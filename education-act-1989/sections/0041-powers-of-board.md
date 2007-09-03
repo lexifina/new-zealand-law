@@ -1,15 +1,8 @@
 # Section 41: Powers of Board
 
-- **((1))** The Board has—
+*[repealed]*
 
-  - **((a))** The powers given to it by this Act or any other enactment; and
+## History
 
-  - **((b))** All other powers reasonably necessary to enable it to perform its function efficiently and economically.
-
-- **((2))** The Board has power to charge for its services,—
-
-  - **((a))** Whether the services are provided on behalf of the Crown or privately; and
-
-  - **((b))** Whether the charges are by way of fee or otherwise.
-
-- **((3))** Subsection (2) of this section does not limit the generality of subsection (1) of this section, or clauses 6 to 9 of the Second Schedule to this Act.
+- Subsection (2) was substituted, as from 23 July 1990, by section 13(1) Education Amendment Act 1990 (1990 No 60).
+- Part 4 (comprising sections 36 to 41) was repealed, as from the effective date (being 28 February 2002), by section 86(2) Education Standards Act 2001 (2001 No 88).

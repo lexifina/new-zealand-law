@@ -1,11 +1,7 @@
 # Section 56: Council may decide not to proceed with matter
 
-Subject to section 57 of this Act, the Council may decide not to proceed with any matter it has taken up if, while considering the matter, it has become satisfied that—
+*[repealed]*
 
-- **((a))** The matter is trivial; or
+## History
 
-- **((b))** The original request to the Council was frivolous or vexatious; or
-
-- **((c))** The applicant is not closely enough involved in the matter; or
-
-- **((d))** Further action in respect of the matter is unnecessary or undesirable.
+- Part 6 (comprising sections 48 to 59) was repealed, as from 1 October 1991, by section 2(3)(a) Education Amendment Act 1991 (No 2) (1991 No 90).

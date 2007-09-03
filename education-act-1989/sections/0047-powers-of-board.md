@@ -1,15 +1,8 @@
 # Section 47: Powers of Board
 
-- **((1))** The Board has—
+*[repealed]*
 
-  - **((a))** The powers given to it by this Act or any other enactment; and
+## History
 
-  - **((b))** All other powers reasonably necessary to enable it to perform its function efficiently and economically.
-
-- **((2))** The Board has power to charge for its services,—
-
-  - **((a))** Whether the services are provided on behalf of the Crown or privately; and
-
-  - **((b))** Whether the charges are by way of fee or otherwise.
-
-- **((3))** Subsection (2) of this section does not limit the generality of subsection (1) of this section, or clauses 6 to 10 of the Third Schedule to this Act.
+- Subsection (2) was substituted, as from 23 July 1990, by section 13(2) Education Amendment Act 1990 (1990 No 60).
+- Part 5 (sections 42 to 47) was repealed, as from 6 April 2004, by section 5(2) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).

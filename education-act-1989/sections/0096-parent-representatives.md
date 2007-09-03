@@ -1,31 +1,29 @@
 # Section 96: Parent representatives
 
-- **((1))** The parent representatives on the lone Board of an intermediate school shall be people who are—
+- **(1)** The parent representatives on the lone Board of an intermediate school shall be elected by people who are—
 
-  - **((a))** Parents of students (other than adult students)—
+  - **(a)** Parents of students (other than adult students)—
 
-    - **((i))** Enrolled full-time at the school when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes; or
+    - **(i)** Enrolled full-time at the school when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes; or
 
-    - **((ii))** Likely to be enrolled full-time at the school in the year after the year the election is held; or
+    - **(ii)** Likely to be enrolled full-time at the school in the year after the year the election is held; or
 
-  - **((b))** Adult students (other than adult students who are also parents of students so enrolled) enrolled full-time at the school when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes,—
+  - **(b)** Adult students (other than adult students who are also parents of students so enrolled) enrolled full-time at the school when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes
 
-  elected from among themselves.
+- **(2)** The parent representatives on the lone Board of any other state school shall be elected by people who are—
 
-- **((2))** The parent representatives on the lone Board of any other state school shall be people who are—
+  - **(a)** Parents of students (other than adult students) enrolled full-time at the school when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes; or
 
-  - **((a))** Parents of students (other than adult students) enrolled full-time at the school when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes; or
+  - **(b)** Adult students (other than adult students who are also parents of students so enrolled) enrolled full-time at the school when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes
 
-  - **((b))** Adult students (other than adult students who are also parents of students so enrolled) enrolled full-time at the school when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes,—
+- **(3)** The parent representatives on the combined Board of 2 or more state schools shall be elected by people who are—
 
-  elected from among themselves.
+  - **(a)** Parents of students (other than adult students) enrolled full-time at a school that the Board administers when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes; or
 
-- **((3))** The parent representatives on the combined Board of 2 or more state schools shall be people who are—
+  - **(b)** Parents of students (other than adult students) likely to be enrolled full-time at an intermediate school that the Board administers in the year after the year the election is held; or
 
-  - **((a))** Parents of students (other than adult students) enrolled full-time at a school that the Board administers when the roll for the election (or, where there is a supplementary roll, the supplementary roll) closes; or
+  - **(c)** Adult students (other than adult students who are also parents of students so enrolled) enrolled full-time at a school administered by the Board when the roll for the election closes
 
-  - **((b))** Parents of students (other than adult students) likely to be enrolled full-time at an intermediate school that the Board administers in the year after the year the election is held; or
+## History
 
-  - **((c))** Adult students (other than adult students who are also parents of students so enrolled) enrolled full-time at a school administered by the Board when the roll for the election closes,—
-
-  elected from among themselves.
+- Subsections (1), (2) and (3) were amended, as from 1 January 1992, by section 14(a) and (b) Education Amendment Act (No 4) 1991 (1991 No 136) by inserting the words elected by and by omitting the words elected from among themselves, respectively.

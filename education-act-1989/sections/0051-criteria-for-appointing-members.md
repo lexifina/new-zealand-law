@@ -1,13 +1,7 @@
 # Section 51: Criteria for appointing members
 
-- **((1))** It is desirable that the Council’s membership should, so far as is reasonably practicable, reflect—
+*[repealed]*
 
-  - **((a))** The differing interests and needs of children in the early childhood, primary, and secondary sectors of the school system; and
+## History
 
-  - **((b))** The fact that approximately half the population of New Zealand is male and half female; and
-
-  - **((c))** The ethnic diversity of the New Zealand population; and
-
-  - **((d))** The other diversities of New Zealand society.
-
-- **((2))** In appointing members, the Minister shall have regard to subsection (1) of this section.
+- Part 6 (comprising sections 48 to 59) was repealed, as from 1 October 1991, by section 2(3)(a) Education Amendment Act 1991 (No 2) (1991 No 90).

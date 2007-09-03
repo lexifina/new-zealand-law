@@ -1,7 +1,7 @@
 # Section 54: Powers of Council
 
-The Council has—
+*[repealed]*
 
-- **((a))** The powers given to it by this Act or any other enactment; and
+## History
 
-- **((b))** All other powers reasonably necessary to enable it to perform its function.
+- Part 6 (comprising sections 48 to 59) was repealed, as from 1 October 1991, by section 2(3)(a) Education Amendment Act 1991 (No 2) (1991 No 90).

@@ -1,7 +1,7 @@
 # Section 135: Powers of Registration Board
 
-The Registration Board has—
+*[repealed]*
 
-- **((a))** The powers given to it by this Act or any other enactment; and
+## History
 
-- **((b))** All other powers reasonably necessary to enable it to perform its functions under this Part of this Act.
+- Sections 131 to 135 were repealed, as from 1 February 2002, by section 33 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(c) Education Standards Act Commencement Order 2001 (SR 2001/384).

@@ -1,7 +1,7 @@
 # Section 80: No transfer between grants
 
-Except with the consent of the Minister, and in accordance with any conditions subject to which the consent was given, no Board shall—
+*[repealed]*
 
-- **((a))** Use any part of a teacher salaries grant for any purpose other than the payment of teacher salaries; or
+## History
 
-- **((b))** Use any part of an operational activities grant for the payment of teacher salaries.
+- Section 79 was substituted, and sections 80 and 81 were repealed, as from 8 August 1991, by section 5(1) Education Amendment Act (No 2) 1991 (1991 No 90).

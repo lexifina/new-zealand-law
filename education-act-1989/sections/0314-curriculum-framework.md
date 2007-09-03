@@ -1,0 +1,29 @@
+# Section 314: Curriculum framework
+
+- **(1)** The Minister may prescribe a curriculum framework for any or all of the following:
+
+  - **(a)** all licensed early childhood services:
+
+  - **(b)** all certificated playgroups:
+
+  - **(c)** all licensed early childhood services and certificated playgroups.
+
+- **(2)** The Minister may not prescribe a curriculum framework or amend any prescribed curriculum framework, unless the Minister has consulted with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by the curriculum framework or the amendment, as the case may be.
+
+- **(3)** As soon as practicable after prescribing or amending a curriculum framework, the Minister must publish a notice in the *Gazette* —
+
+  - **(a)** stating that a curriculum framework has been prescribed or, as the case requires, amended; and
+
+  - **(b)** setting out the curriculum framework or the amendment to the curriculum framework in its entirety, or stating where or how a copy of the curriculum framework or the amendment to the curriculum framework can be obtained by members of the public.
+
+- **(4)** Without limiting the generality of subsection (1), a notice under subsection (3) may—
+
+  - **(a)** specify different commencement dates for different provisions of the curriculum framework or for different purposes; and
+
+  - **(b)** specify a transitional period during which service providers may elect to comply with another specified curriculum requirement and specify a date on which service providers must comply with the curriculum framework.
+
+- **(5)**
+
+## History
+
+- Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).

@@ -6,38 +6,84 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: Rights to Primary and Secondary Education
+### Part 1: Rights to primary and secondary education
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Right to free primary and secondary education](sections/0003-right-to-free-primary-and-secondary-education.md)
-- [Section 4: Foreign students](sections/0004-foreign-students.md)
+- [Section 3A: Restriction on attendance at certain schools](sections/0003a-restriction-on-attendance-at-certain-schools.md) *(repealed)*
+- [Section 4: Enrolment of foreign students](sections/0004-enrolment-of-foreign-students.md)
+- [Section 4A: Certain foreign students may enrol at state schools as of right](sections/0004a-certain-foreign-students-may-enrol-at-state-schools-as-of-right.md)
+- [Section 4B: Fees for foreign students](sections/0004b-fees-for-foreign-students.md)
+- [Section 4C: Minister may exempt certain foreign students from payment of fees](sections/0004c-minister-may-exempt-certain-foreign-students-from-payment-of-fees.md)
+- [Section 4D: Boards to reimburse the Crown for expenditure in respect of foreign students](sections/0004d-boards-to-reimburse-the-crown-for-expenditure-in-respect-of-foreign-st.md)
 - [Section 5: Restrictions on enrolment at primary school](sections/0005-restrictions-on-enrolment-at-primary-school.md)
 - [Section 6: Restrictions on enrolment at secondary school](sections/0006-restrictions-on-enrolment-at-secondary-school.md)
 - [Section 7: Additional restrictions on enrolment at correspondence school](sections/0007-additional-restrictions-on-enrolment-at-correspondence-school.md)
+- [Section 7A: Adult domestic students and domestic students exempted from attendance may be required to pay fees for tuition from correspondence schools](sections/0007a-adult-domestic-students-and-domestic-students-exempted-from-attendance.md)
+- [Section 7B: Fees for evening classes, etc](sections/0007b-fees-for-evening-classes-etc.md)
 - [Section 8: Equal rights to primary and secondary education](sections/0008-equal-rights-to-primary-and-secondary-education.md)
 - [Section 9: Special education](sections/0009-special-education.md)
 - [Section 10: Right of reconsideration](sections/0010-right-of-reconsideration.md)
 
-### Part II: Enrolment Schemes, and Suspension, Expulsion, and Exclusion of Students
+### Part 2: Enrolment schemes, and suspension, expulsion, and exclusion of students
 
-- [Section 11: Limitations on enrolment at certain primary schools](sections/0011-limitations-on-enrolment-at-certain-primary-schools.md)
-- [Section 12: Enrolment schemes for certain other schools](sections/0012-enrolment-schemes-for-certain-other-schools.md)
-- [Section 13: Principals may suspend students](sections/0013-principals-may-suspend-students.md)
-- [Section 14: Principals to give notice of suspensions](sections/0014-principals-to-give-notice-of-suspensions.md)
-- [Section 15: Students suspended for specified period](sections/0015-students-suspended-for-specified-period.md)
-- [Section 16: Students under 15 suspended for unspecified period](sections/0016-students-under-15-suspended-for-unspecified-period.md)
-- [Section 17: Students 15 or over to be reinstated or expelled if suspended for unspecified period](sections/0017-students-15-or-over-to-be-reinstated-or-expelled-if-suspended-for-unsp.md)
-- [Section 18: Suspended and expelled students may enrol at other schools](sections/0018-suspended-and-expelled-students-may-enrol-at-other-schools.md)
-- [Section 19: Principal may exclude student who is not clean enough or may have communicable disease](sections/0019-principal-may-exclude-student-who-is-not-clean-enough-or-may-have-comm.md)
+- [Section 11: Limitations on enrolment at certain primary schools](sections/0011-limitations-on-enrolment-at-certain-primary-schools.md) *(repealed)*
 
-### Part III: Enrolment and Attendance of Students
+*Enrolment schemes*
 
-- [Section 20: New Zealand citizens and residents between 6 and 15 to go to school](sections/0020-new-zealand-citizens-and-residents-between-6-and-15-to-go-to-school.md)
+- [Section 11A: Purpose and principles](sections/0011a-purpose-and-principles.md)
+- [Section 11B: Interpretation](sections/0011b-interpretation.md)
+- [Section 11C: Content of enrolment scheme](sections/0011c-content-of-enrolment-scheme.md)
+- [Section 11D: Effect of home zone](sections/0011d-effect-of-home-zone.md)
+- [Section 11E: How a school defines its home zone](sections/0011e-how-a-school-defines-its-home-zone.md)
+- [Section 11F: How to select applicants who live outside home zone](sections/0011f-how-to-select-applicants-who-live-outside-home-zone.md)
+- [Section 11G: Instructions and guidelines on operation of enrolment schemes](sections/0011g-instructions-and-guidelines-on-operation-of-enrolment-schemes.md)
+- [Section 11H: Process for developing and adopting enrolment scheme](sections/0011h-process-for-developing-and-adopting-enrolment-scheme.md)
+- [Section 11I: Proposed enrolment schemes to be approved by Secretary](sections/0011i-proposed-enrolment-schemes-to-be-approved-by-secretary.md)
+- [Section 11J: Information about school's enrolment scheme](sections/0011j-information-about-school-s-enrolment-scheme.md)
+- [Section 11K: Commencement of enrolment scheme](sections/0011k-commencement-of-enrolment-scheme.md)
+- [Section 11L: End of enrolment scheme](sections/0011l-end-of-enrolment-scheme.md)
+- [Section 11M: Amendment of enrolment scheme](sections/0011m-amendment-of-enrolment-scheme.md)
+- [Section 11MA: Making minor amendments to enrolment schemes](sections/0011ma-making-minor-amendments-to-enrolment-schemes.md)
+- [Section 11N: Pre-enrolment in schools with enrolment schemes](sections/0011n-pre-enrolment-in-schools-with-enrolment-schemes.md)
+- [Section 11O: Enrolment may be annulled if based on false information or temporary residence](sections/0011o-enrolment-may-be-annulled-if-based-on-false-information-or-temporary-r.md)
+- [Section 11OA: Review of student's enrolment](sections/0011oa-review-of-student-s-enrolment.md)
+- [Section 11P: Secretary may direct Board to enrol applicant](sections/0011p-secretary-may-direct-board-to-enrol-applicant.md)
+- [Section 11PA: Annual review of enrolment scheme](sections/0011pa-annual-review-of-enrolment-scheme.md)
+- [Section 11PB: Enrolment schemes of certain state schools](sections/0011pb-enrolment-schemes-of-certain-state-schools.md)
+- [Section 11Q: Obligation to report to Parliament on enrolment schemes](sections/0011q-obligation-to-report-to-parliament-on-enrolment-schemes.md)
+- [Section 12: Enrolment schemes for certain other schools](sections/0012-enrolment-schemes-for-certain-other-schools.md) *(repealed)*
+- [Section 12A: Out-of-zone applicants for certain language courses](sections/0012a-out-of-zone-applicants-for-certain-language-courses.md) *(repealed)*
+- [Section 12B: Exemptions from enrolment schemes in exceptional cases](sections/0012b-exemptions-from-enrolment-schemes-in-exceptional-cases.md) *(repealed)*
+
+*Standing-down, suspension, exclusion, and expulsion of students*
+
+- [Section 13: Purpose](sections/0013-purpose.md)
+- [Section 14: Principal may stand-down or suspend students](sections/0014-principal-may-stand-down-or-suspend-students.md)
+- [Section 15: Board's powers when suspended student younger than 16](sections/0015-board-s-powers-when-suspended-student-younger-than-16.md)
+- [Section 16: Secretary's powers when excluded student younger than 16](sections/0016-secretary-s-powers-when-excluded-student-younger-than-16.md)
+- [Section 17: Board's powers when suspended student 16 or older](sections/0017-board-s-powers-when-suspended-student-16-or-older.md)
+- [Section 17A: Duties of principal when student stood-down or suspended](sections/0017a-duties-of-principal-when-student-stood-down-or-suspended.md)
+- [Section 17B: Who may attend Board meeting concerning suspensions](sections/0017b-who-may-attend-board-meeting-concerning-suspensions.md)
+- [Section 17C: Effect of suspension on school register](sections/0017c-effect-of-suspension-on-school-register.md)
+- [Section 17D: Re-enrolment of excluded or expelled student](sections/0017d-re-enrolment-of-excluded-or-expelled-student.md)
+- [Section 18: Notice requirements for stand-downs, suspensions, exclusions, and expulsions](sections/0018-notice-requirements-for-stand-downs-suspensions-exclusions-and-expulsi.md)
+- [Section 18AA: Secretary may make rules](sections/0018aa-secretary-may-make-rules.md)
+- [Section 18A: Recommendation that student should attend particular school](sections/0018a-recommendation-that-student-should-attend-particular-school.md)
+- [Section 19: Principal may preclude student for health reasons](sections/0019-principal-may-preclude-student-for-health-reasons.md)
+
+### Part 3: Enrolment and attendance of students
+
+- [Section 20: New Zealand citizens and residents between 6 and 16 to go to school](sections/0020-new-zealand-citizens-and-residents-between-6-and-16-to-go-to-school.md)
 - [Section 21: Long term exemptions from enrolment](sections/0021-long-term-exemptions-from-enrolment.md)
 - [Section 22: Secretary may exempt from enrolment](sections/0022-secretary-may-exempt-from-enrolment.md)
+- [Section 22A: Secretary may exempt from enrolment persons placed in residence or programme under Children, Young Persons, and Their Families Act 1989](sections/0022a-secretary-may-exempt-from-enrolment-persons-placed-in-residence-or-pro.md)
 - [Section 23: Effect of exemption](sections/0023-effect-of-exemption.md)
 - [Section 24: Penalty for failure to enrol](sections/0024-penalty-for-failure-to-enrol.md)
 - [Section 25: Students required to enrol must attend school](sections/0025-students-required-to-enrol-must-attend-school.md)
+- [Section 25A: Release from tuition on religious or cultural grounds](sections/0025a-release-from-tuition-on-religious-or-cultural-grounds.md)
+- [Section 25AA: Release from tuition in specified parts of health curriculum](sections/0025aa-release-from-tuition-in-specified-parts-of-health-curriculum.md)
+- [Section 25B: Release from school](sections/0025b-release-from-school.md)
 - [Section 26: Exemption from attendance](sections/0026-exemption-from-attendance.md)
 - [Section 27: Principal may exempt from attendance for short period](sections/0027-principal-may-exempt-from-attendance-for-short-period.md)
 - [Section 28: Secretary may require parents of certain children to enrol them at correspondence school](sections/0028-secretary-may-require-parents-of-certain-children-to-enrol-them-at-cor.md)
@@ -45,154 +91,985 @@
 - [Section 30: Employment of school-age children](sections/0030-employment-of-school-age-children.md)
 - [Section 31: Ensuring attendance of students](sections/0031-ensuring-attendance-of-students.md)
 - [Section 32: Hearings of proceedings may be private](sections/0032-hearings-of-proceedings-may-be-private.md)
-- [Section 33: Evidence of school roll, etc.](sections/0033-evidence-of-school-roll-etc.md)
+- [Section 33: Evidence of school roll, etc](sections/0033-evidence-of-school-roll-etc.md)
 - [Section 34: Burden of proof on parents](sections/0034-burden-of-proof-on-parents.md)
 - [Section 35: Fines to be paid to Boards](sections/0035-fines-to-be-paid-to-boards.md)
+- [Section 35A: Registration and inspection of private schools](sections/0035a-registration-and-inspection-of-private-schools.md)
+- [Section 35AA: Suspensions and expulsions of students from private schools to be notified to Secretary](sections/0035aa-suspensions-and-expulsions-of-students-from-private-schools-to-be-noti.md)
+- [Section 35B: Courses for foreign students](sections/0035b-courses-for-foreign-students.md)
+- [Section 35C: Grants for private schools](sections/0035c-grants-for-private-schools.md)
 
-### Part IV: Special Education Service
+### Part 4: Specialist Education Services Board
 
-- [Section 36: Interpretation](sections/0036-interpretation.md)
-- [Section 37: Special Education Service Board](sections/0037-special-education-service-board.md)
-- [Section 38: Membership of Board](sections/0038-membership-of-board.md)
-- [Section 39: Function of Board](sections/0039-function-of-board.md)
-- [Section 40: Board responsible to Minister](sections/0040-board-responsible-to-minister.md)
-- [Section 41: Powers of Board](sections/0041-powers-of-board.md)
+> The heading to Part 4 was amended, as from 1 August 2000, by regulation 4(1) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117), by substituting the words Specialist Education Services Board for the words Special Education Service
 
-### Part V: Early Childhood Development Unit
+> Part 4 (comprising sections 36 to 41) was repealed, as from the effective date (being 28 February 2002), by section 86(2) Education Standards Act 2001 (2001 No 88).
 
-- [Section 42: Interpretation](sections/0042-interpretation.md)
-- [Section 43: Early Childhood Development Unit Board](sections/0043-early-childhood-development-unit-board.md)
-- [Section 44: Membership of Board](sections/0044-membership-of-board.md)
-- [Section 45: Function of Board](sections/0045-function-of-board.md)
-- [Section 46: Board responsible to Minister](sections/0046-board-responsible-to-minister.md)
-- [Section 47: Powers of Board](sections/0047-powers-of-board.md)
+- [Section 36: Interpretation](sections/0036-interpretation.md) *(repealed)*
+- [Section 37: Board continued for purposes of this Part](sections/0037-board-continued-for-purposes-of-this-part.md) *(repealed)*
+- [Section 38: Membership of Board](sections/0038-membership-of-board.md) *(repealed)*
+- [Section 39: Function of Board](sections/0039-function-of-board.md) *(repealed)*
+- [Section 39A: Minister may require Board to negotiate document of accountability](sections/0039a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
+- [Section 39B: Minister may prepare document where no agreement reached](sections/0039b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
+- [Section 39C: Contents of documents](sections/0039c-contents-of-documents.md) *(repealed)*
+- [Section 39D: Amendments to documents](sections/0039d-amendments-to-documents.md) *(repealed)*
+- [Section 39E: Revocation of documents](sections/0039e-revocation-of-documents.md) *(repealed)*
+- [Section 39F: Board to comply with document of accountability](sections/0039f-board-to-comply-with-document-of-accountability.md) *(repealed)*
+- [Section 39G: Non-compliance with document](sections/0039g-non-compliance-with-document.md) *(repealed)*
+- [Section 39H: Minister may dismiss Board where non-compliance not rectified](sections/0039h-minister-may-dismiss-board-where-non-compliance-not-rectified.md) *(repealed)*
+- [Section 39I: Minister to publish certain documents and directions](sections/0039i-minister-to-publish-certain-documents-and-directions.md) *(repealed)*
+- [Section 40: Board responsible to Minister](sections/0040-board-responsible-to-minister.md) *(repealed)*
+- [Section 41: Powers of Board](sections/0041-powers-of-board.md) *(repealed)*
 
-### Part VI: Parent Advocacy Council
+### Part 5: Early childhood development board
 
-- [Section 48: Interpretation](sections/0048-interpretation.md)
-- [Section 49: Parent Advocacy Council](sections/0049-parent-advocacy-council.md)
-- [Section 50: Membership of Council](sections/0050-membership-of-council.md)
-- [Section 51: Criteria for appointing members](sections/0051-criteria-for-appointing-members.md)
-- [Section 52: Function of Council](sections/0052-function-of-council.md)
-- [Section 53: Council may refuse to act in certain cases](sections/0053-council-may-refuse-to-act-in-certain-cases.md)
-- [Section 54: Powers of Council](sections/0054-powers-of-council.md)
-- [Section 55: Procedure where Council takes matter up](sections/0055-procedure-where-council-takes-matter-up.md)
-- [Section 56: Council may decide not to proceed with matter](sections/0056-council-may-decide-not-to-proceed-with-matter.md)
-- [Section 57: Board to give reasons](sections/0057-board-to-give-reasons.md)
-- [Section 58: Procedure where matter deserves action](sections/0058-procedure-where-matter-deserves-action.md)
-- [Section 59: Power to obtain information](sections/0059-power-to-obtain-information.md)
+> The heading to Part 5 was amended, as from 1 August 2000, by regulation 4(1) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117) by substituting the words Early Childhood Development Board for the words Early Childhood Development Unit
 
-### Part VII: Control and Management of State Schools
+> Part 5 (sections 42 to 47) was repealed, as from 6 April 2004, by section 5(2) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
+
+- [Section 42: Interpretation](sections/0042-interpretation.md) *(repealed)*
+- [Section 43: Board continued for purposes of this Part](sections/0043-board-continued-for-purposes-of-this-part.md) *(repealed)*
+- [Section 44: Membership of Board](sections/0044-membership-of-board.md) *(repealed)*
+- [Section 45: Function of Board](sections/0045-function-of-board.md) *(repealed)*
+- [Section 45A: Minister may require Board to negotiate document of accountability](sections/0045a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
+- [Section 45B: Minister may prepare document where no agreement reached](sections/0045b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
+- [Section 45C: Contents of documents](sections/0045c-contents-of-documents.md) *(repealed)*
+- [Section 45D: Amendments to documents](sections/0045d-amendments-to-documents.md) *(repealed)*
+- [Section 45E: Revocation of documents](sections/0045e-revocation-of-documents.md) *(repealed)*
+- [Section 45F: Board to comply with document of accountability](sections/0045f-board-to-comply-with-document-of-accountability.md) *(repealed)*
+- [Section 45G: Non-compliance with document](sections/0045g-non-compliance-with-document.md) *(repealed)*
+- [Section 45H: Minister may dismiss Board where non-compliance not rectified](sections/0045h-minister-may-dismiss-board-where-non-compliance-not-rectified.md) *(repealed)*
+- [Section 45I: Minister to publish certain documents and directions](sections/0045i-minister-to-publish-certain-documents-and-directions.md) *(repealed)*
+- [Section 46: Board responsible to Minister](sections/0046-board-responsible-to-minister.md) *(repealed)*
+- [Section 47: Powers of Board](sections/0047-powers-of-board.md) *(repealed)*
+
+### Part 6: Parent Advocacy Council
+
+- [Section 48: Interpretation](sections/0048-interpretation.md) *(repealed)*
+- [Section 49: Parent Advocacy Council](sections/0049-parent-advocacy-council.md) *(repealed)*
+- [Section 50: Membership of Council](sections/0050-membership-of-council.md) *(repealed)*
+- [Section 51: Criteria for appointing members](sections/0051-criteria-for-appointing-members.md) *(repealed)*
+- [Section 52: Function of Council](sections/0052-function-of-council.md) *(repealed)*
+- [Section 53: Council may refuse to act in certain cases](sections/0053-council-may-refuse-to-act-in-certain-cases.md) *(repealed)*
+- [Section 54: Powers of Council](sections/0054-powers-of-council.md) *(repealed)*
+- [Section 55: Procedure where Council takes matter up](sections/0055-procedure-where-council-takes-matter-up.md) *(repealed)*
+- [Section 56: Council may decide not to proceed with matter](sections/0056-council-may-decide-not-to-proceed-with-matter.md) *(repealed)*
+- [Section 57: Council to give reasons](sections/0057-council-to-give-reasons.md) *(repealed)*
+- [Section 58: Procedure where matter deserves action](sections/0058-procedure-where-matter-deserves-action.md) *(repealed)*
+- [Section 59: Power to obtain information](sections/0059-power-to-obtain-information.md) *(repealed)*
+
+### Part 7: Control and management of state schools
 
 - [Section 60: Interpretation](sections/0060-interpretation.md)
-- [Section 61: Charters](sections/0061-charters.md)
-- [Section 62: Views and concerns of Maori communities to be considered](sections/0062-views-and-concerns-of-maori-communities-to-be-considered.md)
-- [Section 63: Charters deemed to contain certain aims](sections/0063-charters-deemed-to-contain-certain-aims.md)
-- [Section 64: Effect of charter](sections/0064-effect-of-charter.md)
+- [Section 60A: National education guidelines](sections/0060a-national-education-guidelines.md)
+- [Section 60B: Consultation about treatment of health curriculum](sections/0060b-consultation-about-treatment-of-health-curriculum.md)
+- [Section 61: School charter](sections/0061-school-charter.md)
+- [Section 62: Procedural requirements of preparing or updating school charter](sections/0062-procedural-requirements-of-preparing-or-updating-school-charter.md)
+- [Section 63: Effect of school charter](sections/0063-effect-of-school-charter.md)
+- [Section 63A: When school charter or updated charter takes effect](sections/0063a-when-school-charter-or-updated-charter-takes-effect.md)
+- [Section 63B: Board must make copies of school charter available](sections/0063b-board-must-make-copies-of-school-charter-available.md)
+- [Section 64: Effect of charter](sections/0064-effect-of-charter.md) *(repealed)*
+- [Section 64A: Secretary may require Board to get specialist support](sections/0064a-secretary-may-require-board-to-get-specialist-support.md) *(repealed)*
 - [Section 65: Staff](sections/0065-staff.md)
-- [Section 66: Boards may appoint special committees](sections/0066-boards-may-appoint-special-committees.md)
-- [Section 67: Boards may borrow money](sections/0067-boards-may-borrow-money.md)
-- [Section 68: Boards may receive property for scholarships](sections/0068-boards-may-receive-property-for-scholarships.md)
+- [Section 65A: Length of school year](sections/0065a-length-of-school-year.md)
+- [Section 65B: Terms](sections/0065b-terms.md)
+- [Section 65C: Holidays](sections/0065c-holidays.md)
+- [Section 65D: Exceptions in particular cases](sections/0065d-exceptions-in-particular-cases.md)
+- [Section 65E: Emergencies](sections/0065e-emergencies.md)
+- [Section 65F: Application of provisions](sections/0065f-application-of-provisions.md)
+- [Section 65G: Minister to act by means of instructions](sections/0065g-minister-to-act-by-means-of-instructions.md)
+- [Section 65H: Application of Crown Entities Act 2004](sections/0065h-application-of-crown-entities-act-2004.md)
+- [Section 66: Delegations](sections/0066-delegations.md)
+- [Section 66A: No delegation of power to borrow](sections/0066a-no-delegation-of-power-to-borrow.md)
+- [Section 66B: Application of new acquisition of securities, borrowing, guarantees, indemnities, and derivative transactions rules](sections/0066b-application-of-new-acquisition-of-securities-borrowing-guarantees-inde.md)
+- [Section 67: Restrictions on borrowing](sections/0067-restrictions-on-borrowing.md)
+- [Section 67A: Restrictions on giving of guarantees and indemnities](sections/0067a-restrictions-on-giving-of-guarantees-and-indemnities.md)
+- [Section 67B: Restrictions on use of derivatives](sections/0067b-restrictions-on-use-of-derivatives.md)
+- [Section 68: Gifts](sections/0068-gifts.md)
 - [Section 69: Real property](sections/0069-real-property.md)
-- [Section 70: Occupancy of property owned by the Crown](sections/0070-occupancy-of-property-owned-by-the-crown.md)
+- [Section 70: Occupancy of property and buildings](sections/0070-occupancy-of-property-and-buildings.md)
+- [Section 70A: Minister may declare land to be no longer needed for educational purposes](sections/0070a-minister-may-declare-land-to-be-no-longer-needed-for-educational-purpo.md)
+- [Section 70B: Leases and licences granted by Boards](sections/0070b-leases-and-licences-granted-by-boards.md)
+- [Section 70C: Other agreements to occupy school land or buildings](sections/0070c-other-agreements-to-occupy-school-land-or-buildings.md)
 - [Section 71: Courses and visits](sections/0071-courses-and-visits.md)
 - [Section 72: Bylaws](sections/0072-bylaws.md)
-- [Section 73: Investment](sections/0073-investment.md)
+- [Section 73: Restrictions on acquisition of securities](sections/0073-restrictions-on-acquisition-of-securities.md)
 - [Section 74: Work for other Boards](sections/0074-work-for-other-boards.md)
 - [Section 75: Boards to control management of schools](sections/0075-boards-to-control-management-of-schools.md)
 - [Section 76: Principals](sections/0076-principals.md)
 - [Section 77: Guidance and counselling](sections/0077-guidance-and-counselling.md)
+- [Section 77A: Enrolment records](sections/0077a-enrolment-records.md)
 - [Section 78: Regulations relating to control and management of schools](sections/0078-regulations-relating-to-control-and-management-of-schools.md)
+- [Section 78A: Powers of entry and inspection](sections/0078a-powers-of-entry-and-inspection.md)
+- [Section 78B: Entry where school suspected of being unregistered](sections/0078b-entry-where-school-suspected-of-being-unregistered.md)
+- [Section 78C: Police vetting of non-teaching and unregistered employees at schools](sections/0078c-police-vetting-of-non-teaching-and-unregistered-employees-at-schools.md)
+- [Section 78CA: Police vetting of contractors and their employees who work at schools](sections/0078ca-police-vetting-of-contractors-and-their-employees-who-work-at-schools.md)
+- [Section 78CB: Internal procedures relating to police vets](sections/0078cb-internal-procedures-relating-to-police-vets.md)
+- [Section 78D: School risk management scheme](sections/0078d-school-risk-management-scheme.md)
+- [Section 78E: School risk management scheme fees](sections/0078e-school-risk-management-scheme-fees.md)
+- [Section 78F: Regulations relating to school risk management scheme](sections/0078f-regulations-relating-to-school-risk-management-scheme.md)
+- [Section 78G: Former school risk management schemes](sections/0078g-former-school-risk-management-schemes.md)
 
-### Part VIII: Financial
+### Part 7A: Interventions in schools
+
+> Part 7A (comprising sections 78H to 78T) was inserted, as from 25 October 2001, by section 20 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+
+- [Section 78H: Purpose of Part](sections/0078h-purpose-of-part.md)
+- [Section 78I: Application of interventions](sections/0078i-application-of-interventions.md)
+- [Section 78J: Requirement to provide information](sections/0078j-requirement-to-provide-information.md)
+- [Section 78K: Specialist help](sections/0078k-specialist-help.md)
+- [Section 78L: Action plans](sections/0078l-action-plans.md)
+- [Section 78M: Limited statutory manager](sections/0078m-limited-statutory-manager.md)
+- [Section 78N: Dissolution of Board and appointment of commissioner](sections/0078n-dissolution-of-board-and-appointment-of-commissioner.md)
+- [Section 78NA: No compensation for loss of office](sections/0078na-no-compensation-for-loss-of-office.md)
+- [Section 78O: Commissioners](sections/0078o-commissioners.md)
+- [Section 78P: Commissioner sets date for election of trustees](sections/0078p-commissioner-sets-date-for-election-of-trustees.md)
+- [Section 78Q: Protection of limited statutory managers and commissioners](sections/0078q-protection-of-limited-statutory-managers-and-commissioners.md)
+- [Section 78R: Annual review of interventions](sections/0078r-annual-review-of-interventions.md)
+- [Section 78S: Application of interventions to integrated schools](sections/0078s-application-of-interventions-to-integrated-schools.md)
+- [Section 78T: Application of interventions to Kura Kaupapa Maori](sections/0078t-application-of-interventions-to-kura-kaupapa-maori.md)
+
+### Part 8: Financial
 
 - [Section 79: Grants for Boards](sections/0079-grants-for-boards.md)
-- [Section 80: No transfer between grants](sections/0080-no-transfer-between-grants.md)
-- [Section 81: Payment of teacher salaries from sources other than grants](sections/0081-payment-of-teacher-salaries-from-sources-other-than-grants.md)
-- [Section 82: Annual financial statements](sections/0082-annual-financial-statements.md)
-- [Section 83: Responsibility for financial statements](sections/0083-responsibility-for-financial-statements.md)
-- [Section 84: Audit report on financial statements](sections/0084-audit-report-on-financial-statements.md)
-- [Section 85: Financial statements to be included in annual report](sections/0085-financial-statements-to-be-included-in-annual-report.md)
-- [Section 86: Financial year](sections/0086-financial-year.md)
+- [Section 80: No transfer between grants](sections/0080-no-transfer-between-grants.md) *(repealed)*
+- [Section 81: Payment of teacher salaries from sources other than grants](sections/0081-payment-of-teacher-salaries-from-sources-other-than-grants.md) *(repealed)*
+- [Section 81A: Grants for correspondence schools](sections/0081a-grants-for-correspondence-schools.md)
+- [Section 81B: Management of financial management system](sections/0081b-management-of-financial-management-system.md) *(repealed)*
+- [Section 82: Annual financial statements](sections/0082-annual-financial-statements.md) *(repealed)*
+- [Section 83: Responsibility for financial statements](sections/0083-responsibility-for-financial-statements.md) *(repealed)*
+- [Section 84: Audit report on financial statements](sections/0084-audit-report-on-financial-statements.md) *(repealed)*
+- [Section 85: Financial statements to be included in annual report](sections/0085-financial-statements-to-be-included-in-annual-report.md) *(repealed)*
+- [Section 86: Financial year](sections/0086-financial-year.md) *(repealed)*
 - [Section 87: Annual reports](sections/0087-annual-reports.md)
+- [Section 87A: Audit](sections/0087a-audit.md)
+- [Section 87B: Report on performance of schools' sector](sections/0087b-report-on-performance-of-schools-sector.md)
+- [Section 87C: Annual financial statements of Boards](sections/0087c-annual-financial-statements-of-boards.md)
 - [Section 88: Payment of travel costs and attendance fees](sections/0088-payment-of-travel-costs-and-attendance-fees.md)
+- [Section 88A: Rent for teachers' residences](sections/0088a-rent-for-teachers-residences.md)
 - [Section 89: Payroll service](sections/0089-payroll-service.md)
-- [Section 90: Application of Public Finance Act 1989](sections/0090-application-of-public-finance-act-1989.md)
-- [Section 91: Transitional funding arrangement for teacher salaries](sections/0091-transitional-funding-arrangement-for-teacher-salaries.md)
+- [Section 90: Application of Public Finance Act 1989](sections/0090-application-of-public-finance-act-1989.md) *(repealed)*
+- [Section 91: Transitional funding arrangements for teacher salaries](sections/0091-transitional-funding-arrangements-for-teacher-salaries.md) *(repealed)*
 
-### Part IX: School Boards
+### Part 8A: Payment of teacher salaries
+
+> Part 8A, comprising sections 91A to 91M, was inserted, as from 7 December 1992, by section 2(1) Education Amendment Act 1992 (1992 No 107).
+
+- [Section 91A: Interpretation](sections/0091a-interpretation.md)
+- [Section 91B: Application](sections/0091b-application.md)
+
+*Payment of salaries*
+
+- [Section 91C: Salaries of teachers at certain schools to be paid by the Crown](sections/0091c-salaries-of-teachers-at-certain-schools-to-be-paid-by-the-crown.md)
+- [Section 91D: Agreements to move from central payment of teacher salaries](sections/0091d-agreements-to-move-from-central-payment-of-teacher-salaries.md) *(repealed)*
+- [Section 91E: Payment of salaries of certain teachers out of grants](sections/0091e-payment-of-salaries-of-certain-teachers-out-of-grants.md) *(repealed)*
+- [Section 91F: Restrictions on payment of salaries of regular teachers by Boards of payrolled schools](sections/0091f-restrictions-on-payment-of-salaries-of-regular-teachers-by-boards-of-p.md)
+- [Section 91G: Relieving teachers](sections/0091g-relieving-teachers.md)
+
+*Limitations on staffing*
+
+- [Section 91H: Limitations on appointment and employment of regular teachers at payrolled schools](sections/0091h-limitations-on-appointment-and-employment-of-regular-teachers-at-payro.md)
+- [Section 91I: Secretary may grant exemptions in individual cases](sections/0091i-secretary-may-grant-exemptions-in-individual-cases.md)
+- [Section 91J: Boards to comply with limitations](sections/0091j-boards-to-comply-with-limitations.md)
+- [Section 91K: Reduction in grants where limitations not complied with](sections/0091k-reduction-in-grants-where-limitations-not-complied-with.md)
+- [Section 91L: Staffing levels for 1992](sections/0091l-staffing-levels-for-1992.md)
+
+*Application period may be extended*
+
+- [Section 91M: Application period may be extended](sections/0091m-application-period-may-be-extended.md)
+- [Section 91N: Power of Secretary to employ teachers](sections/0091n-power-of-secretary-to-employ-teachers.md)
+
+### Part 9: School boards
 
 - [Section 92: Interpretation](sections/0092-interpretation.md)
 - [Section 93: Schools and special institutions to have Boards of Trustees](sections/0093-schools-and-special-institutions-to-have-boards-of-trustees.md)
-- [Section 94: Membership of Boards of state schools](sections/0094-membership-of-boards-of-state-schools.md)
+- [Section 94: Constitution of Boards of state schools](sections/0094-constitution-of-boards-of-state-schools.md)
+- [Section 94A: Proprietors of integrated schools may vary number of trustees they appoint](sections/0094a-proprietors-of-integrated-schools-may-vary-number-of-trustees-they-app.md)
+- [Section 94B: Boards may alter their own constitutions](sections/0094b-boards-may-alter-their-own-constitutions.md)
+- [Section 94C: Limitations on co-option and appointment of trustees](sections/0094c-limitations-on-co-option-and-appointment-of-trustees.md)
 - [Section 95: Boards of correspondence schools and certain other educational institutions](sections/0095-boards-of-correspondence-schools-and-certain-other-educational-institu.md)
 - [Section 96: Parent representatives](sections/0096-parent-representatives.md)
 - [Section 97: Staff and student representatives](sections/0097-staff-and-student-representatives.md)
 - [Section 98: Boards of newly established schools](sections/0098-boards-of-newly-established-schools.md)
 - [Section 99: Criteria for selecting co-opted and appointed trustees](sections/0099-criteria-for-selecting-co-opted-and-appointed-trustees.md)
-- [Section 100: Annual meetings](sections/0100-annual-meetings.md)
+- [Section 100: Availability of annual report](sections/0100-availability-of-annual-report.md)
 - [Section 101: Elections of trustees](sections/0101-elections-of-trustees.md)
+- [Section 101A: Staggered elections for parent representatives](sections/0101a-staggered-elections-for-parent-representatives.md)
+- [Section 101B: Consultation requirements for staggered elections of parent representatives](sections/0101b-consultation-requirements-for-staggered-elections-of-parent-representa.md)
 - [Section 102: Term of office](sections/0102-term-of-office.md)
 - [Section 103: Certain persons ineligible to be trustees](sections/0103-certain-persons-ineligible-to-be-trustees.md)
+- [Section 103A: Financial interests that disqualify persons from being trustees](sections/0103a-financial-interests-that-disqualify-persons-from-being-trustees.md)
+- [Section 103B: Requirements before appointment](sections/0103b-requirements-before-appointment.md)
 - [Section 104: When casual vacancies arise](sections/0104-when-casual-vacancies-arise.md)
-- [Section 105: Filling of casual vacancies](sections/0105-filling-of-casual-vacancies.md)
-- [Section 106: Commissioner may be appointed if Board inactive or trustees too few](sections/0106-commissioner-may-be-appointed-if-board-inactive-or-trustees-too-few.md)
-- [Section 107: Minister may dissolve Board for cause, and direct appointment of commissioner](sections/0107-minister-may-dissolve-board-for-cause-and-direct-appointment-of-commis.md)
-- [Section 108: Consultation with proprietors of integrated school](sections/0108-consultation-with-proprietors-of-integrated-school.md)
-- [Section 109: Commissioners](sections/0109-commissioners.md)
+- [Section 105: Filling casual vacancies of elected trustees](sections/0105-filling-casual-vacancies-of-elected-trustees.md)
+- [Section 105A: Minister may approve alternative constitution in certain cases](sections/0105a-minister-may-approve-alternative-constitution-in-certain-cases.md)
+- [Section 106: Commissioner may be appointed if Board inactive or trustees too few](sections/0106-commissioner-may-be-appointed-if-board-inactive-or-trustees-too-few.md) *(repealed)*
+- [Section 107: Minister may dissolve Board for cause, and direct appointment of commissioner](sections/0107-minister-may-dissolve-board-for-cause-and-direct-appointment-of-commis.md) *(repealed)*
+- [Section 108: Consultation with proprietors of integrated school](sections/0108-consultation-with-proprietors-of-integrated-school.md) *(repealed)*
+- [Section 109: Commissioners](sections/0109-commissioners.md) *(repealed)*
+- [Section 109A: Provisions relating to Board with staggered election cycle where commissioner appointed](sections/0109a-provisions-relating-to-board-with-staggered-election-cycle-where-commi.md)
 - [Section 110: Boards may combine](sections/0110-boards-may-combine.md)
 - [Section 111: Restrictions on combining](sections/0111-restrictions-on-combining.md)
 - [Section 112: Minister may split combined Board](sections/0112-minister-may-split-combined-board.md)
 - [Section 113: Property held in trust](sections/0113-property-held-in-trust.md)
-- [Section 114: Allocation of employees after combined Board Split](sections/0114-allocation-of-employees-after-combined-board-split.md)
+- [Section 114: Allocation of employees after combined Board split](sections/0114-allocation-of-employees-after-combined-board-split.md)
 - [Section 115: Transfer of assets of split combined Board](sections/0115-transfer-of-assets-of-split-combined-board.md)
 - [Section 116: Each school to be represented on combined Board](sections/0116-each-school-to-be-represented-on-combined-board.md)
+- [Section 116A: Appointment of principal of combined Board](sections/0116a-appointment-of-principal-of-combined-board.md)
 - [Section 117: Other provisions applying to Boards](sections/0117-other-provisions-applying-to-boards.md)
 - [Section 118: Regulations](sections/0118-regulations.md)
 - [Section 119: Savings](sections/0119-savings.md)
 
-### Part X: Teacher Registration
+### Part 10: Teacher registration
+
+> The heading Restrictions on Appointment and Employment of Teaching Staff was inserted, as from 1 January 1997, by section 4 Education Amendment Act 1996 (1996 No 98).
+
+> The heading Teacher Registration was inserted, as from 1 January 1997, by section 10(2) Education Amendment Act 1996 (1996 No 98).
+
+> The heading Limited Authority to Teach was inserted, as from 1 January 1997, by section 8 Education Amendment Act 1996 (1996 No 98).
+
+> The heading Teacher Registration Board was repealed, as from 1 February 2002, by section 33 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
 
 - [Section 120: Interpretation](sections/0120-interpretation.md)
+
+*Restrictions on appointment and employment of teaching staff*
+
+- [Section 120A: Restrictions on appointment of teachers](sections/0120a-restrictions-on-appointment-of-teachers.md)
+- [Section 120B: Restrictions on continued employment of teachers](sections/0120b-restrictions-on-continued-employment-of-teachers.md)
+
+*Teacher registration*
+
 - [Section 121: Applications for registration as teacher](sections/0121-applications-for-registration-as-teacher.md)
 - [Section 122: Full registration](sections/0122-full-registration.md)
 - [Section 123: Provisional registration](sections/0123-provisional-registration.md)
 - [Section 124: Registration of experienced teachers](sections/0124-registration-of-experienced-teachers.md)
-- [Section 125: Determining whether or not teaching employment satisfactory](sections/0125-determining-whether-or-not-teaching-employment-satisfactory.md)
-- [Section 126: Appeals from decisions of Registration Board](sections/0126-appeals-from-decisions-of-registration-board.md)
-- [Section 127: Expiry of registration](sections/0127-expiry-of-registration.md)
-- [Section 128: Registration Board to keep register](sections/0128-registration-board-to-keep-register.md)
-- [Section 129: Deregistration](sections/0129-deregistration.md)
+- [Section 124A: Determining whether or not training satisfactory](sections/0124a-determining-whether-or-not-training-satisfactory.md)
+- [Section 124B: Determining good character and fitness to be teacher](sections/0124b-determining-good-character-and-fitness-to-be-teacher.md)
+- [Section 125: Determining whether or not employment satisfactorily completed](sections/0125-determining-whether-or-not-employment-satisfactorily-completed.md)
+- [Section 126: Appeals from decisions of Teachers Council](sections/0126-appeals-from-decisions-of-teachers-council.md)
+- [Section 127: Expiry of teacher registration](sections/0127-expiry-of-teacher-registration.md)
+- [Section 127A: Voluntary deregistration](sections/0127a-voluntary-deregistration.md)
+- [Section 128: Teachers Council to keep register](sections/0128-teachers-council-to-keep-register.md)
+- [Section 129: Cancellation of registration as teacher and cancellation of limited authority to teach](sections/0129-cancellation-of-registration-as-teacher-and-cancellation-of-limited-au.md)
+- [Section 129A: Reclassification of teacher's registration](sections/0129a-reclassification-of-teacher-s-registration.md)
 - [Section 130: Practising certificates](sections/0130-practising-certificates.md)
-- [Section 131: Teacher Registration Board](sections/0131-teacher-registration-board.md)
-- [Section 132: Membership of Registration Board](sections/0132-membership-of-registration-board.md)
-- [Section 133: Certain people ineligible to be members](sections/0133-certain-people-ineligible-to-be-members.md)
-- [Section 134: Co-opted members](sections/0134-co-opted-members.md)
-- [Section 135: Powers of Registration Board](sections/0135-powers-of-registration-board.md)
-- [Section 136: Registration Board may charge fees and impose costs](sections/0136-registration-board-may-charge-fees-and-impose-costs.md)
+
+*Limited authority to teach*
+
+- [Section 130A: Purpose of limited authority to teach](sections/0130a-purpose-of-limited-authority-to-teach.md)
+- [Section 130B: Limited authority to teach](sections/0130b-limited-authority-to-teach.md)
+- [Section 130C: Determining character and likely teaching ability](sections/0130c-determining-character-and-likely-teaching-ability.md)
+- [Section 130D: Appeals from decisions](sections/0130d-appeals-from-decisions.md)
+- [Section 130E: Period of authorisation](sections/0130e-period-of-authorisation.md)
+- [Section 130F: Teachers Council to keep list](sections/0130f-teachers-council-to-keep-list.md)
+- [Section 130G: Cancellation of authorisation](sections/0130g-cancellation-of-authorisation.md) *(repealed)*
+- [Section 130H: Fees and costs](sections/0130h-fees-and-costs.md)
+
+*Teacher Registration Board*
+
+- [Section 131: Teacher Registration Board](sections/0131-teacher-registration-board.md) *(repealed)*
+- [Section 132: Membership of Registration Board](sections/0132-membership-of-registration-board.md) *(repealed)*
+- [Section 133: Certain people ineligible to be members](sections/0133-certain-people-ineligible-to-be-members.md) *(repealed)*
+- [Section 134: Co-opted members](sections/0134-co-opted-members.md) *(repealed)*
+- [Section 135: Powers of Registration Board](sections/0135-powers-of-registration-board.md) *(repealed)*
+- [Section 135A: Teachers Council may disclose certain information](sections/0135a-teachers-council-may-disclose-certain-information.md)
+- [Section 136: Teachers Council may charge fees and impose costs](sections/0136-teachers-council-may-charge-fees-and-impose-costs.md)
 - [Section 137: Offences](sections/0137-offences.md)
-- [Section 138: Registration Board to notify cancellations](sections/0138-registration-board-to-notify-cancellations.md)
+- [Section 138: Council to notify cancellations](sections/0138-council-to-notify-cancellations.md) *(repealed)*
+- [Section 138A: Notification of convictions](sections/0138a-notification-of-convictions.md) *(repealed)*
+- [Section 138B: Notification by certain employers](sections/0138b-notification-by-certain-employers.md) *(repealed)*
 - [Section 139: Transitional provisions](sections/0139-transitional-provisions.md)
 
-### Part XI: Miscellaneous
+### Part 10A: New Zealand Teachers Council
 
-- [Section 140: Initial appointment of primary teachers](sections/0140-initial-appointment-of-primary-teachers.md)
+> Part 10A (comprising sections 139AA to 139AZD) was inserted, as from 1 February 2002, by section 37(1) Education Standards Act 2001 (2001 No 88). *See* sections 70 to 77 of that Act for transitional provisions. *See* clause 2(1)(d) Education Standards Act Commencement Order 2001 (SR 2001/384) and clause 2(2) of that Order as to sections 139AK to 139AZC coming into force on a date to be appointed by Order in Council. Sections 139AK to 139AZC came into force, as from 1 September 2004, pursuant to clause 3 Education Standards Act Commencement Order 2004 (SR 2004/235).
+
+- [Section 139AA: Purpose of Part](sections/0139aa-purpose-of-part.md)
+- [Section 139AB: Interpretation](sections/0139ab-interpretation.md)
+
+*Teachers council*
+
+- [Section 139AC: New Zealand Teachers Council established](sections/0139ac-new-zealand-teachers-council-established.md)
+- [Section 139AD: Composition of Teachers Council](sections/0139ad-composition-of-teachers-council.md)
+- [Section 139AE: Functions of Teachers Council](sections/0139ae-functions-of-teachers-council.md)
+- [Section 139AF: Powers of Teachers Council](sections/0139af-powers-of-teachers-council.md)
+- [Section 139AG: Ministerial directions](sections/0139ag-ministerial-directions.md)
+- [Section 139AH: Advisory groups](sections/0139ah-advisory-groups.md)
+- [Section 139AI: Code of ethics](sections/0139ai-code-of-ethics.md)
+- [Section 139AJ: Teachers Council to make rules](sections/0139aj-teachers-council-to-make-rules.md)
+- [Section 139AJA: Delegations](sections/0139aja-delegations.md)
+- [Section 139AJB: Chief Executive](sections/0139ajb-chief-executive.md)
+- [Section 139AJC: Superannuation](sections/0139ajc-superannuation.md)
+
+*Mandatory reporting*
+
+- [Section 139AK: Mandatory reporting of dismissals and resignations](sections/0139ak-mandatory-reporting-of-dismissals-and-resignations.md)
+- [Section 139AL: Mandatory reporting of complaints received about former employees](sections/0139al-mandatory-reporting-of-complaints-received-about-former-employees.md)
+- [Section 139AM: Mandatory reporting of possible serious misconduct](sections/0139am-mandatory-reporting-of-possible-serious-misconduct.md)
+- [Section 139AN: Mandatory reporting of failure to reach required level of competence](sections/0139an-mandatory-reporting-of-failure-to-reach-required-level-of-competence.md)
+- [Section 139AO: Offence to fail to report](sections/0139ao-offence-to-fail-to-report.md)
+- [Section 139AP: Mandatory reporting of convictions](sections/0139ap-mandatory-reporting-of-convictions.md)
+
+*Disciplinary functions*
+
+- [Section 139AQ: Disciplinary bodies](sections/0139aq-disciplinary-bodies.md)
+- [Section 139AR: Complaints of misconduct](sections/0139ar-complaints-of-misconduct.md)
+- [Section 139AS: Complaints and reports relating to teacher conduct](sections/0139as-complaints-and-reports-relating-to-teacher-conduct.md)
+- [Section 139AT: Powers of Complaints Assessment Committee](sections/0139at-powers-of-complaints-assessment-committee.md)
+- [Section 139AU: Interim suspension to enable investigation](sections/0139au-interim-suspension-to-enable-investigation.md)
+- [Section 139AV: Investigation by Complaints Assessment Committee of reports of convictions](sections/0139av-investigation-by-complaints-assessment-committee-of-reports-of-convict.md)
+- [Section 139AW: Powers of Disciplinary Tribunal](sections/0139aw-powers-of-disciplinary-tribunal.md)
+- [Section 139AX: Evidence at hearings](sections/0139ax-evidence-at-hearings.md)
+- [Section 139AY: Powers of Disciplinary Tribunal in relation to witnesses](sections/0139ay-powers-of-disciplinary-tribunal-in-relation-to-witnesses.md)
+- [Section 139AZ: Offences](sections/0139az-offences.md)
+- [Section 139AZA: Privileges and immunities](sections/0139aza-privileges-and-immunities.md)
+- [Section 139AZB: Appeals](sections/0139azb-appeals.md)
+
+*Review of competence*
+
+- [Section 139AZC: Complaints about competence](sections/0139azc-complaints-about-competence.md)
+
+*Police vetting*
+
+- [Section 139AZD: Teachers Council must co-ordinate police vetting](sections/0139azd-teachers-council-must-co-ordinate-police-vetting.md)
+
+### Part 11: Miscellaneous
+
+- [Section 139A: No corporal punishment in early childhood centres or registered schools](sections/0139a-no-corporal-punishment-in-early-childhood-centres-or-registered-school.md)
+- [Section 139B: Building Act 2004](sections/0139b-building-act-2004.md)
+- [Section 139C: Offence of insulting, abusing, or intimidating staff](sections/0139c-offence-of-insulting-abusing-or-intimidating-staff.md)
+- [Section 139D: School transport](sections/0139d-school-transport.md)
+- [Section 139E: Bonds for trainee teachers](sections/0139e-bonds-for-trainee-teachers.md)
+- [Section 140: Initial appointment of primary teachers](sections/0140-initial-appointment-of-primary-teachers.md) *(repealed)*
 - [Section 141: Consequential amendments to Private Schools Conditional Integration Act 1975](sections/0141-consequential-amendments-to-private-schools-conditional-integration-ac.md)
 - [Section 142: Other consequential amendments, repeals, revocations, and savings](sections/0142-other-consequential-amendments-repeals-revocations-and-savings.md)
 - [Section 143: Education Boards and Secondary Schools Councils abolished](sections/0143-education-boards-and-secondary-schools-councils-abolished.md)
 - [Section 144: Department of Education abolished](sections/0144-department-of-education-abolished.md)
+- [Section 144A: Secretary may require information for proper administration of Act](sections/0144a-secretary-may-require-information-for-proper-administration-of-act.md)
+- [Section 144B: Purpose of sections 144C to 144E](sections/0144b-purpose-of-sections-144c-to-144e.md)
+- [Section 144C: Regulations about school hostels](sections/0144c-regulations-about-school-hostels.md)
+- [Section 144D: Inspection of hostels](sections/0144d-inspection-of-hostels.md)
+- [Section 144E: Authorised person for purpose of section 144D](sections/0144e-authorised-person-for-purpose-of-section-144d.md)
+
+### Part 12: Establishment of schools
+
+> Part 12, comprising sections 145-158, was inserted, as from 1 January 1990, by section 14 Education Amendment Act 1989 (1989 No 156).
+
+- [Section 145: Interpretation](sections/0145-interpretation.md)
+- [Section 146: Minister may establish schools](sections/0146-minister-may-establish-schools.md)
+- [Section 146A: Single sex schools](sections/0146a-single-sex-schools.md)
+- [Section 147: Names of state schools](sections/0147-names-of-state-schools.md)
+- [Section 148: Normal schools, etc](sections/0148-normal-schools-etc.md)
+- [Section 149: Intermediate departments](sections/0149-intermediate-departments.md)
+- [Section 150: Contributing schools](sections/0150-contributing-schools.md)
+- [Section 151: Provision of education at composite schools](sections/0151-provision-of-education-at-composite-schools.md)
+- [Section 152: Correspondence schools](sections/0152-correspondence-schools.md)
+- [Section 153: Minister may change class of school](sections/0153-minister-may-change-class-of-school.md)
+- [Section 154: Closure of schools](sections/0154-closure-of-schools.md)
+- [Section 154A: Minister may redesignate, or remove designation from, schools](sections/0154a-minister-may-redesignate-or-remove-designation-from-schools.md)
+- [Section 155: Kura Kaupapa Maori](sections/0155-kura-kaupapa-maori.md)
+- [Section 155A: Te Aho Matua](sections/0155a-te-aho-matua.md)
+- [Section 155B: Te kaitiaki o Te Aho Matua](sections/0155b-te-kaitiaki-o-te-aho-matua.md)
+- [Section 155C: Application of section 155](sections/0155c-application-of-section-155.md)
+- [Section 155D: Provisions applying to Kura Kaupapa Maori established before commencement of Education (Te Aho Matua) Amendment Act 1999](sections/0155d-provisions-applying-to-kura-kaupapa-maori-established-before-commencem.md)
+- [Section 155E: Acknowledgment of adoption of Te Aho Matua](sections/0155e-acknowledgment-of-adoption-of-te-aho-matua.md)
+- [Section 155F: Protection of term *Kura Kaupapa Maori*](sections/0155f-protection-of-term-kura-kaupapa-maori.md)
+- [Section 156: Designated character schools](sections/0156-designated-character-schools.md)
+- [Section 156A: Minister may merge schools](sections/0156a-minister-may-merge-schools.md)
+- [Section 156B: Restrictions on mergers in certain cases](sections/0156b-restrictions-on-mergers-in-certain-cases.md)
+- [Section 156C: Property held in trust](sections/0156c-property-held-in-trust.md)
+- [Section 157: Consultations](sections/0157-consultations.md)
+- [Section 157A: Community education forums](sections/0157a-community-education-forums.md)
+- [Section 158: Provision by one Board of tuition for students enrolled at school administered by another](sections/0158-provision-by-one-board-of-tuition-for-students-enrolled-at-school-admi.md)
+
+### Part 13: General provisions relating to tertiary education
+
+> Part 13, comprising section 159, was inserted, as from 23 July 1990, by section 35 Education Amendment Act 1990 (1990 No 60).
+
+> The heading to Part 13 was substituted, as from 1 January 2003, by section 5 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50). The previous heading read Interpretation.
+
+- [Section 159AAA: Object of provisions relating to tertiary education](sections/0159aaa-object-of-provisions-relating-to-tertiary-education.md)
+- [Section 159: Interpretation](sections/0159-interpretation.md)
+- [Section 159AA: Tertiary education strategy](sections/0159aa-tertiary-education-strategy.md)
+- [Section 159AB: Importance of tertiary education strategy](sections/0159ab-importance-of-tertiary-education-strategy.md)
+- [Section 159AC: Statement of tertiary education priorities](sections/0159ac-statement-of-tertiary-education-priorities.md)
+- [Section 159AD: Roles within tertiary education sector](sections/0159ad-roles-within-tertiary-education-sector.md)
+- [Section 159AE: Ministry may hold and disseminate information](sections/0159ae-ministry-may-hold-and-disseminate-information.md)
+- [Section 159AF: Secretary may delegate certain powers and functions to Commission](sections/0159af-secretary-may-delegate-certain-powers-and-functions-to-commission.md)
+
+### Part 13A: Tertiary Education Commission
+
+> Part 13A (comprising sections 159A to 159ZF) was inserted, as from 1 January 2003, by section 9 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+
+
+*Preliminary provisions*
+
+- [Section 159A: Purpose of Part](sections/0159a-purpose-of-part.md)
+- [Section 159B: Definition of organisation](sections/0159b-definition-of-organisation.md)
+
+*Establishment of Commission*
+
+- [Section 159C: Establishment of Commission](sections/0159c-establishment-of-commission.md)
+- [Section 159D: Composition of Commission](sections/0159d-composition-of-commission.md)
+- [Section 159E: Charging](sections/0159e-charging.md)
+
+*Functions of Commission*
+
+- [Section 159F: Functions of Commission](sections/0159f-functions-of-commission.md)
+- [Section 159G: Principles guiding how Commission operates](sections/0159g-principles-guiding-how-commission-operates.md)
+- [Section 159H: Minister may review performance of Commission](sections/0159h-minister-may-review-performance-of-commission.md) *(repealed)*
+- [Section 159I: Delegation of functions or powers of Minister](sections/0159i-delegation-of-functions-or-powers-of-minister.md)
+- [Section 159J: Minister may direct Commission](sections/0159j-minister-may-direct-commission.md)
+- [Section 159K: Application of Commerce Act 1986](sections/0159k-application-of-commerce-act-1986.md)
+- [Section 159KA: Chief executive](sections/0159ka-chief-executive.md)
+- [Section 159KB: Responsibilities of chief executive](sections/0159kb-responsibilities-of-chief-executive.md)
+- [Section 159KC: Declaration of interests](sections/0159kc-declaration-of-interests.md)
+- [Section 159KD: Superannuation](sections/0159kd-superannuation.md)
+- [Section 159KE: Statement of intent](sections/0159ke-statement-of-intent.md)
+- [Section 159KF: Annual report](sections/0159kf-annual-report.md)
+- [Section 159KG: Certain powers must not be delegated](sections/0159kg-certain-powers-must-not-be-delegated.md)
+
+*Charters*
+
+- [Section 159L: What is a charter?](sections/0159l-what-is-a-charter.md)
+- [Section 159M: Content of charters, and assessment criteria](sections/0159m-content-of-charters-and-assessment-criteria.md)
+- [Section 159N: Organisations that must or may have a charter](sections/0159n-organisations-that-must-or-may-have-a-charter.md)
+- [Section 159O: Preparing charters](sections/0159o-preparing-charters.md)
+- [Section 159P: Minister's approval of charters](sections/0159p-minister-s-approval-of-charters.md)
+- [Section 159Q: Minister's special powers in relation to charters of institutions](sections/0159q-minister-s-special-powers-in-relation-to-charters-of-institutions.md)
+- [Section 159R: Minister may approve interim charters for institutions](sections/0159r-minister-may-approve-interim-charters-for-institutions.md)
+- [Section 159S: Amendments to, and review of, charters](sections/0159s-amendments-to-and-review-of-charters.md)
+- [Section 159T: Expiry of charters](sections/0159t-expiry-of-charters.md)
+- [Section 159U: Charter may lapse if organisation does not receive funding](sections/0159u-charter-may-lapse-if-organisation-does-not-receive-funding.md)
+- [Section 159V: Charters must be available](sections/0159v-charters-must-be-available.md)
+
+*Profiles*
+
+- [Section 159W: What is a profile?](sections/0159w-what-is-a-profile.md)
+- [Section 159X: Content of profiles and criteria for approval](sections/0159x-content-of-profiles-and-criteria-for-approval.md)
+- [Section 159Y: Organisations that must have a profile](sections/0159y-organisations-that-must-have-a-profile.md)
+- [Section 159Z: Profiles must be publicly available](sections/0159z-profiles-must-be-publicly-available.md)
+
+*Funding by Commission*
+
+- [Section 159ZA: Minister must determine design of funding mechanisms](sections/0159za-minister-must-determine-design-of-funding-mechanisms.md)
+- [Section 159ZB: Approval of profiles for funding purposes](sections/0159zb-approval-of-profiles-for-funding-purposes.md)
+- [Section 159ZC: Payment of funding](sections/0159zc-payment-of-funding.md)
+- [Section 159ZD: Conditions on funding](sections/0159zd-conditions-on-funding.md)
+- [Section 159ZE: Accountability for funding received under section 159ZC](sections/0159ze-accountability-for-funding-received-under-section-159zc.md)
+- [Section 159ZF: Commission may suspend funding](sections/0159zf-commission-may-suspend-funding.md)
+
+### Part 14: Establishment and disestablishment of tertiary institutions
+
+> Part 14, comprising sections 160 to 164, was inserted, as from 23 July 1990, by section 36 Education Amendment Act 1990 (1990 No 60).
+
+- [Section 160: Object](sections/0160-object.md)
+- [Section 161: Academic freedom](sections/0161-academic-freedom.md)
+- [Section 162: Establishment of institutions](sections/0162-establishment-of-institutions.md)
+- [Section 163: Constitution of institutions](sections/0163-constitution-of-institutions.md)
+- [Section 164: Disestablishment of institutions](sections/0164-disestablishment-of-institutions.md)
+
+### Part 15: Administration of tertiary institutions
+
+> Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section 37 Education Amendment Act 1990 (1990 No 60).
+
+> This heading was repealed, as from 1 January 2004, by section 15 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+
+> The heading Institutions at risk was inserted, as from 25 October 2001, by section 47 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+
+> This heading was repealed, as from 1 January 2004, by section 17(1) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+
+
+*Councils*
+
+- [Section 165: Institutions to be governed by Councils](sections/0165-institutions-to-be-governed-by-councils.md)
+- [Section 166: Incorporation](sections/0166-incorporation.md)
+- [Section 167: Affixing of Council's common seal](sections/0167-affixing-of-council-s-common-seal.md)
+
+*Constitution of Councils*
+
+- [Section 168: Constitutions of Councils of existing institutions](sections/0168-constitutions-of-councils-of-existing-institutions.md)
+- [Section 169: Constitutions of Councils of new institutions](sections/0169-constitutions-of-councils-of-new-institutions.md)
+- [Section 170: Amendment of constitution](sections/0170-amendment-of-constitution.md)
+- [Section 171: Requirements as to constitutions of Councils](sections/0171-requirements-as-to-constitutions-of-councils.md)
+- [Section 172: Transitional provisions relating to an institution's first Council](sections/0172-transitional-provisions-relating-to-an-institution-s-first-council.md)
+- [Section 173: Term of office](sections/0173-term-of-office.md)
+- [Section 174: Vacation of office](sections/0174-vacation-of-office.md)
+- [Section 175: Disclosure of interest](sections/0175-disclosure-of-interest.md)
+- [Section 176: Casual vacancies](sections/0176-casual-vacancies.md)
+- [Section 177: Chairperson and Deputy Chairperson](sections/0177-chairperson-and-deputy-chairperson.md)
+- [Section 178: Meetings of Councils](sections/0178-meetings-of-councils.md)
+- [Section 179: Fees and allowances](sections/0179-fees-and-allowances.md)
+
+*Functions and duties of Councils*
+
+- [Section 180: Functions of Councils](sections/0180-functions-of-councils.md)
+- [Section 181: Duties of Councils](sections/0181-duties-of-councils.md)
+- [Section 182: Determination of policy](sections/0182-determination-of-policy.md)
+- [Section 183: Personal liability](sections/0183-personal-liability.md)
+
+*Charters*
+
+- [Section 184: Each institution to have charter](sections/0184-each-institution-to-have-charter.md) *(repealed)*
+- [Section 184A: Interim arrangements for charters](sections/0184a-interim-arrangements-for-charters.md) *(repealed)*
+- [Section 185: Consultations](sections/0185-consultations.md) *(repealed)*
+- [Section 186: Consideration of proposed charter or amendment](sections/0186-consideration-of-proposed-charter-or-amendment.md) *(repealed)*
+- [Section 187: Power of Minister to initiate amendment of charter](sections/0187-power-of-minister-to-initiate-amendment-of-charter.md) *(repealed)*
+- [Section 188: Approval of charter or amendment](sections/0188-approval-of-charter-or-amendment.md) *(repealed)*
+- [Section 189: What happens if institution has no charter](sections/0189-what-happens-if-institution-has-no-charter.md) *(repealed)*
+- [Section 190: Mandatory requirements for charter](sections/0190-mandatory-requirements-for-charter.md) *(repealed)*
+- [Section 191: Charter to be available for inspection](sections/0191-charter-to-be-available-for-inspection.md) *(repealed)*
+
+*Profiles*
+
+- [Section 191A: Each institution to have a profile](sections/0191a-each-institution-to-have-a-profile.md)
+
+*Powers of institutions and Councils*
+
+- [Section 192: Powers of institutions](sections/0192-powers-of-institutions.md)
+- [Section 193: Powers of Councils](sections/0193-powers-of-councils.md)
+- [Section 194: Statutes](sections/0194-statutes.md)
+- [Section 195: Trust property](sections/0195-trust-property.md)
+
+*Institutions at risk*
+
+- [Section 195A: Criteria for risk assessment of institutions](sections/0195a-criteria-for-risk-assessment-of-institutions.md)
+- [Section 195B: Institutions to provide information if required](sections/0195b-institutions-to-provide-information-if-required.md)
+- [Section 195C: Minister may appoint Crown observer](sections/0195c-minister-may-appoint-crown-observer.md)
+- [Section 195D: Minister may dissolve Council and appoint commissioner](sections/0195d-minister-may-dissolve-council-and-appoint-commissioner.md)
+- [Section 195E: Powers and functions of commissioner](sections/0195e-powers-and-functions-of-commissioner.md)
+- [Section 195F: Minister to appoint advisory committee](sections/0195f-minister-to-appoint-advisory-committee.md)
+- [Section 195G: Review of operation of sections 195A to 195F](sections/0195g-review-of-operation-of-sections-195a-to-195f.md)
+
+*Chief executive and staff*
+
+- [Section 196: Duties of chief executive](sections/0196-duties-of-chief-executive.md)
+- [Section 197: Delegation by chief executive](sections/0197-delegation-by-chief-executive.md)
+- [Section 198: Transitional provisions for employment of staff](sections/0198-transitional-provisions-for-employment-of-staff.md)
+
+*Bulk funding*
+
+- [Section 199: Grants to institutions](sections/0199-grants-to-institutions.md) *(repealed)*
+
+*Finance*
+
+- [Section 200: Bank accounts](sections/0200-bank-accounts.md)
+- [Section 201: Proper accounts to be kept](sections/0201-proper-accounts-to-be-kept.md)
+- [Section 201A: How institutions may use income and capital](sections/0201a-how-institutions-may-use-income-and-capital.md)
+- [Section 201B: Gifts](sections/0201b-gifts.md)
+- [Section 202: Application of money](sections/0202-application-of-money.md)
+- [Section 203: Institutions are Crown entities](sections/0203-institutions-are-crown-entities.md)
+
+*Miscellaneous provisions*
+
+- [Section 204: Transfer of assets and liabilities on commencement](sections/0204-transfer-of-assets-and-liabilities-on-commencement.md)
+- [Section 205: Taxes and duties in relation to property of existing institutions](sections/0205-taxes-and-duties-in-relation-to-property-of-existing-institutions.md)
+- [Section 206: Transfer of Crown assets and liabilities to institutions](sections/0206-transfer-of-crown-assets-and-liabilities-to-institutions.md)
+- [Section 207: Provisions relating to transfer of land](sections/0207-provisions-relating-to-transfer-of-land.md)
+- [Section 208: Title to land](sections/0208-title-to-land.md)
+- [Section 209: Land certification](sections/0209-land-certification.md)
+- [Section 210: Maori land claims](sections/0210-maori-land-claims.md)
+- [Section 211: District Land Registrar to register necessary memorial](sections/0211-district-land-registrar-to-register-necessary-memorial.md)
+- [Section 212: Resumption of land on recommendations of Waitangi Tribunal](sections/0212-resumption-of-land-on-recommendations-of-waitangi-tribunal.md)
+- [Section 213: Resumption of land to be effected under Public Works Act 1981](sections/0213-resumption-of-land-to-be-effected-under-public-works-act-1981.md)
+- [Section 214: Resumption of Wahi Tapu](sections/0214-resumption-of-wahi-tapu.md)
+- [Section 215: Orders in Council relating to transfer of assets and liabilities](sections/0215-orders-in-council-relating-to-transfer-of-assets-and-liabilities.md)
+- [Section 216: Interpretation relating to transfer of assets and liabilities](sections/0216-interpretation-relating-to-transfer-of-assets-and-liabilities.md)
+- [Section 217: Effect of disestablishment](sections/0217-effect-of-disestablishment.md)
+- [Section 218: Taxes and duties where disestablished institution incorporated into other institution](sections/0218-taxes-and-duties-where-disestablished-institution-incorporated-into-ot.md)
+- [Section 219: Taxes and duties in other cases](sections/0219-taxes-and-duties-in-other-cases.md)
+- [Section 220: Annual report](sections/0220-annual-report.md)
+- [Section 221: Annual report to be available for inspection](sections/0221-annual-report-to-be-available-for-inspection.md)
+- [Section 222: Delegation by Council](sections/0222-delegation-by-council.md)
+
+### Part 16: Courses and students
+
+> Part 16, comprising sections 223 to 229, was inserted, as from 1 January 1991, by section 38 Education Amendment Act 1990 (1990 No 60).
+
+- [Section 223: Courses](sections/0223-courses.md)
+- [Section 224: Enrolment of students](sections/0224-enrolment-of-students.md)
+- [Section 225: Records relating to students](sections/0225-records-relating-to-students.md)
+- [Section 226: Secretary may require information](sections/0226-secretary-may-require-information.md)
+- [Section 226A: Disclosure of enrolment information by institutions](sections/0226a-disclosure-of-enrolment-information-by-institutions.md)
+- [Section 226B: Offences concerning information requests](sections/0226b-offences-concerning-information-requests.md)
+- [Section 227: Fees for domestic students](sections/0227-fees-for-domestic-students.md)
+- [Section 228: Fees for foreign students](sections/0228-fees-for-foreign-students.md)
+- [Section 228A: Tertiary institutions to give prospective students information about fees](sections/0228a-tertiary-institutions-to-give-prospective-students-information-about-f.md)
+- [Section 229: Fees payable to associations of students](sections/0229-fees-payable-to-associations-of-students.md) *(repealed)*
+- [Section 229A: Institutions at which membership of students association is compulsory](sections/0229a-institutions-at-which-membership-of-students-association-is-compulsory.md)
+- [Section 229B: Initiating change relating to compulsory membership of students association](sections/0229b-initiating-change-relating-to-compulsory-membership-of-students-associ.md)
+- [Section 229C: Council to conduct vote on issue of compulsory membership of students association](sections/0229c-council-to-conduct-vote-on-issue-of-compulsory-membership-of-students.md)
+- [Section 229D: Sections 229A to 229C apply to private training establishments](sections/0229d-sections-229a-to-229c-apply-to-private-training-establishments.md)
+- [Section 229E: Councils to conduct referenda](sections/0229e-councils-to-conduct-referenda.md) *(repealed)*
+- [Section 229F: Voting slip](sections/0229f-voting-slip.md) *(repealed)*
+- [Section 229G: Disclosure, refund, and fixing of compulsory fees](sections/0229g-disclosure-refund-and-fixing-of-compulsory-fees.md) *(repealed)*
+- [Section 229H: Close, and declaration of result, of referendum](sections/0229h-close-and-declaration-of-result-of-referendum.md) *(repealed)*
+- [Section 229I: Campaign funding to be equalised](sections/0229i-campaign-funding-to-be-equalised.md) *(repealed)*
+- [Section 229J: Association to disclose value of resources used for campaign](sections/0229j-association-to-disclose-value-of-resources-used-for-campaign.md) *(repealed)*
+- [Section 229K: Group receiving equalisation money to account for its use](sections/0229k-group-receiving-equalisation-money-to-account-for-its-use.md) *(repealed)*
+- [Section 229L: Undue influence](sections/0229l-undue-influence.md) *(repealed)*
+- [Section 229M: Complaints](sections/0229m-complaints.md) *(repealed)*
+- [Section 229N: Provisions applying when membership of association of students is voluntary](sections/0229n-provisions-applying-when-membership-of-association-of-students-is-volu.md) *(repealed)*
+- [Section 229O: Association of students may prescribe fee for membership, and Council may collect it](sections/0229o-association-of-students-may-prescribe-fee-for-membership-and-council-m.md) *(repealed)*
+- [Section 229P: Provisions applying when membership of association of students is compulsory](sections/0229p-provisions-applying-when-membership-of-association-of-students-is-comp.md) *(repealed)*
+- [Section 229Q: Association of students may prescribe fee for membership, and Council may collect it](sections/0229q-association-of-students-may-prescribe-fee-for-membership-and-council-m.md) *(repealed)*
+
+*Part to apply to private training establishments*
+
+- [Section 229R: Application to private training establishments](sections/0229r-application-to-private-training-establishments.md) *(repealed)*
+
+### Part 17: Education Review Office
+
+> Part 17 (comprising sections 230 and 231) was inserted, as from 1 January 1991, by section 39 Education Amendment Act 1990 (1990 No 60).
+
+> Part 17 (comprising sections 230 and 231) was repealed, as from 25 June 1993, by section 26(4)(b) Education Amendment Act 1993 (1993 No 51).
+
+- [Section 230: Review of institutions](sections/0230-review-of-institutions.md) *(repealed)*
+- [Section 231: Powers of Chief Review Officer](sections/0231-powers-of-chief-review-officer.md) *(repealed)*
+
+### Part 18: Private training establishments
+
+> Part 18, comprising sections 232 to 238, was inserted, as from 23 July 1990, by section 40 Education Amendment Act 1990 (1990 No 60).
+
+- [Section 232: Courses for foreign students to be quality assured unless exempt](sections/0232-courses-for-foreign-students-to-be-quality-assured-unless-exempt.md)
+- [Section 233: Provision of approved courses](sections/0233-provision-of-approved-courses.md)
+- [Section 234: Applications for registration](sections/0234-applications-for-registration.md)
+- [Section 235: Certain applications not to be considered](sections/0235-certain-applications-not-to-be-considered.md)
+- [Section 236: Grant or refusal of application](sections/0236-grant-or-refusal-of-application.md)
+- [Section 236AA: Conditions on registration](sections/0236aa-conditions-on-registration.md)
+- [Section 236A: Information, withdrawals, and refunds](sections/0236a-information-withdrawals-and-refunds.md)
+- [Section 236B: Establishment to notify immigration officer if student withdraws from course](sections/0236b-establishment-to-notify-immigration-officer-if-student-withdraws-from.md)
+- [Section 236C: Fees for domestic students must not exceed maximums set in conditions of funding](sections/0236c-fees-for-domestic-students-must-not-exceed-maximums-set-in-conditions.md)
+- [Section 237: Cancellation of registration](sections/0237-cancellation-of-registration.md)
+- [Section 238: Notice](sections/0238-notice.md) *(repealed)*
+- [Section 238A: Grants to private training establishments](sections/0238a-grants-to-private-training-establishments.md) *(repealed)*
+- [Section 238B: Disclosure of enrolment information by private training establishments](sections/0238b-disclosure-of-enrolment-information-by-private-training-establishments.md)
+- [Section 238C: Offences concerning information requests](sections/0238c-offences-concerning-information-requests.md)
+
+### Part 18A: International students
+
+> Part 18A (comprising sections 238D to 238H) was inserted, as from 25 October 2001, by section 48 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+
+> The heading to Part 18A was amended, as from 12 December 2002, by section 27 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50) by substituting the word International for the words Code of practice for providers who enrol international.
+
+- [Section 238D: Interpretation](sections/0238d-interpretation.md)
+- [Section 238E: Signatories to code may enrol persons as international students](sections/0238e-signatories-to-code-may-enrol-persons-as-international-students.md)
+- [Section 238F: Code](sections/0238f-code.md)
+- [Section 238G: Sanctions](sections/0238g-sanctions.md)
+- [Section 238H: Export education levy](sections/0238h-export-education-levy.md)
+- [Section 238I: Purpose and administration of export education levy](sections/0238i-purpose-and-administration-of-export-education-levy.md)
+
+### Part 19: Vice-Chancellors Committee
+
+> Part 19, comprising sections 239 to 245, was inserted, as from 23 July 1990, by section 41 Education Amendment Act 1990 (1990 No 60).
+
+- [Section 239: Definitions](sections/0239-definitions.md)
+- [Section 240: Establishment of Committee](sections/0240-establishment-of-committee.md)
+- [Section 241: Functions of Committee](sections/0241-functions-of-committee.md)
+- [Section 242: Powers of Committee](sections/0242-powers-of-committee.md)
+- [Section 243: Devolution of certain property](sections/0243-devolution-of-certain-property.md)
+- [Section 244: Taxes and duties in relation to Vice-Chancellors Committee](sections/0244-taxes-and-duties-in-relation-to-vice-chancellors-committee.md)
+- [Section 245: General saving of statutes, etc, of University of New Zealand](sections/0245-general-saving-of-statutes-etc-of-university-of-new-zealand.md)
+
+### Part 20: New Zealand Qualifications Authority
+
+> Part 20, comprising sections 246 to 268, was inserted, as from 23 July 1990, by section 42 Education Amendment Act 1990 (1990 No 60).
+
+- [Section 246: Definitions](sections/0246-definitions.md)
+- [Section 247: Object](sections/0247-object.md)
+- [Section 248: Establishment of Authority](sections/0248-establishment-of-authority.md)
+- [Section 249: Constitution](sections/0249-constitution.md)
+- [Section 250: Committees](sections/0250-committees.md)
+- [Section 251: Delegation by Authority](sections/0251-delegation-by-authority.md)
+- [Section 252: Delegation by chief executive](sections/0252-delegation-by-chief-executive.md) *(repealed)*
+- [Section 253: Functions of Authority](sections/0253-functions-of-authority.md)
+- [Section 254: General powers of Authority](sections/0254-general-powers-of-authority.md)
+- [Section 254A: Child care allowances](sections/0254a-child-care-allowances.md)
+- [Section 254B: Chief executive](sections/0254b-chief-executive.md)
+- [Section 254C: Membership of Government Superannuation Fund](sections/0254c-membership-of-government-superannuation-fund.md)
+- [Section 254D: Employees transferring from other Government employment](sections/0254d-employees-transferring-from-other-government-employment.md)
+- [Section 254E: Taxation](sections/0254e-taxation.md)
+- [Section 255: Power to obtain information](sections/0255-power-to-obtain-information.md)
+- [Section 255A: Compliance notices](sections/0255a-compliance-notices.md)
+- [Section 256: Research](sections/0256-research.md)
+- [Section 257: Entrance to universities](sections/0257-entrance-to-universities.md)
+- [Section 258: Approval of courses](sections/0258-approval-of-courses.md)
+- [Section 258A: Conditions on course approvals](sections/0258a-conditions-on-course-approvals.md)
+- [Section 259: Accreditation to provide approved courses](sections/0259-accreditation-to-provide-approved-courses.md)
+- [Section 259A: Conditions on accreditation to provide approved courses](sections/0259a-conditions-on-accreditation-to-provide-approved-courses.md)
+- [Section 260: Exercise of certain powers of Authority](sections/0260-exercise-of-certain-powers-of-authority.md)
+- [Section 261: Only accredited institutions to provide approved courses](sections/0261-only-accredited-institutions-to-provide-approved-courses.md)
+- [Section 262: Notice](sections/0262-notice.md)
+- [Section 263: Awards for approved nationally recognised courses](sections/0263-awards-for-approved-nationally-recognised-courses.md)
+- [Section 264: Applications for consents by Authority](sections/0264-applications-for-consents-by-authority.md)
+- [Section 264A: Minister may consent to registered establishments using certain terms in their names](sections/0264a-minister-may-consent-to-registered-establishments-using-certain-terms.md)
+- [Section 265: Examination and assessment](sections/0265-examination-and-assessment.md)
+- [Section 266: Fees](sections/0266-fees.md)
+- [Section 267: Saving of certain statutes, etc, of University of New Zealand](sections/0267-saving-of-certain-statutes-etc-of-university-of-new-zealand.md)
+- [Section 268: Powers of Minister](sections/0268-powers-of-minister.md)
+
+### Part 21: Skill New Zealand
+
+> Part 21, comprising sections 269 to 277, was inserted, as from 23 July 1990, by section 43 Education Amendment Act 1990 (1990 No 60).
+
+> The heading to Part 21 was amended, as from 1 August 2000, by regulation 4(1) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117), by substituting the words Skill New Zealand for the words Education Training and Support Agency.
+
+> Part 21 (comprising sections 269 to 277) was repealed, as from 1 January 2003, by section 41 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+
+- [Section 269: Definitions](sections/0269-definitions.md) *(repealed)*
+- [Section 270: Agency continued for purposes of this Part](sections/0270-agency-continued-for-purposes-of-this-part.md) *(repealed)*
+- [Section 271: Function of Agency](sections/0271-function-of-agency.md) *(repealed)*
+- [Section 272: Continuation of Board](sections/0272-continuation-of-board.md) *(repealed)*
+- [Section 273: Charter of Agency](sections/0273-charter-of-agency.md) *(repealed)*
+- [Section 273A: Minister may require Board to negotiate document of accountability](sections/0273a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
+- [Section 273B: Minister may prepare document where no agreement reached](sections/0273b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
+- [Section 273C: Contents of documents](sections/0273c-contents-of-documents.md) *(repealed)*
+- [Section 273D: Amendments to documents](sections/0273d-amendments-to-documents.md) *(repealed)*
+- [Section 273E: Revocation of documents](sections/0273e-revocation-of-documents.md) *(repealed)*
+- [Section 273F: Board to comply with document of accountability](sections/0273f-board-to-comply-with-document-of-accountability.md) *(repealed)*
+- [Section 273G: Non-compliance with document](sections/0273g-non-compliance-with-document.md) *(repealed)*
+- [Section 273H: Minister may dismiss Board where non-compliance not rectified](sections/0273h-minister-may-dismiss-board-where-non-compliance-not-rectified.md) *(repealed)*
+- [Section 273I: Minister to publish certain documents and directions](sections/0273i-minister-to-publish-certain-documents-and-directions.md) *(repealed)*
+- [Section 274: Communication of Government policy to the Board](sections/0274-communication-of-government-policy-to-the-board.md) *(repealed)*
+- [Section 275: Power of Secretary to obtain information](sections/0275-power-of-secretary-to-obtain-information.md) *(repealed)*
+- [Section 276: Powers of Board](sections/0276-powers-of-board.md) *(repealed)*
+- [Section 277: Transitional provisions relating to Education and Training Support Agency](sections/0277-transitional-provisions-relating-to-education-and-training-support-age.md) *(repealed)*
+
+### Part 22: Career Services
+
+> Part 22 (comprising sections 278 to 286) was inserted, as from 23 July 1990, by section 44 Education Amendment Act 1990 (1990 No 60).
+
+> The heading to Part 22 was amended, as from 25 June 1993, by section 21(2)(a) Education Amendment Act 1993 (1993 No 51) by substituting the word CAREERS for the words CAREER DEVELOPMENT AND TRANSITION EDUCATION.
+
+> The heading to Part 22 was amended, as from 1 August 2000, by regulation 4(1) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117), by substituting the words Career Services for the words Careers Service.
+
+- [Section 278: Definitions](sections/0278-definitions.md)
+- [Section 279: Service continued for purposes of Part 22](sections/0279-service-continued-for-purposes-of-part-22.md)
+- [Section 280: Functions of Service](sections/0280-functions-of-service.md)
+- [Section 281: Continuation of Board](sections/0281-continuation-of-board.md)
+- [Section 282: Duties of Board](sections/0282-duties-of-board.md)
+- [Section 283: Charter of Service](sections/0283-charter-of-service.md) *(repealed)*
+- [Section 283A: Minister may require Board to negotiate document of accountability](sections/0283a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
+- [Section 283B: Minister may prepare document where no agreement reached](sections/0283b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
+- [Section 283C: Contents of documents](sections/0283c-contents-of-documents.md)
+- [Section 283D: Amendments to documents](sections/0283d-amendments-to-documents.md) *(repealed)*
+- [Section 283E: Revocation of documents](sections/0283e-revocation-of-documents.md) *(repealed)*
+- [Section 283F: Board to comply with document of accountability](sections/0283f-board-to-comply-with-document-of-accountability.md) *(repealed)*
+- [Section 283G: Non-compliance with document](sections/0283g-non-compliance-with-document.md) *(repealed)*
+- [Section 283H: Minister may dismiss Board where non-compliance not rectified](sections/0283h-minister-may-dismiss-board-where-non-compliance-not-rectified.md)
+- [Section 283I: Minister to publish certain documents and directions](sections/0283i-minister-to-publish-certain-documents-and-directions.md) *(repealed)*
+- [Section 284: Communication of Government policy to the Board](sections/0284-communication-of-government-policy-to-the-board.md) *(repealed)*
+- [Section 285: Power of Secretary to obtain information](sections/0285-power-of-secretary-to-obtain-information.md) *(repealed)*
+- [Section 286: Powers of Board](sections/0286-powers-of-board.md)
+- [Section 286A: Child care allowances](sections/0286a-child-care-allowances.md)
+- [Section 286B: Chief executive](sections/0286b-chief-executive.md)
+- [Section 286C: Membership of Government Superannuation Fund](sections/0286c-membership-of-government-superannuation-fund.md)
+- [Section 286D: Employees transferring from Ministry and Education Boards](sections/0286d-employees-transferring-from-ministry-and-education-boards.md)
+- [Section 286E: Board may not delegate power to appoint general manager](sections/0286e-board-may-not-delegate-power-to-appoint-general-manager.md)
+- [Section 286F: Delegations to general manager](sections/0286f-delegations-to-general-manager.md)
+- [Section 286G: Taxation](sections/0286g-taxation.md)
+
+### Part 23: Tertiary Research Board
+
+> Part 23 (comprising sections 287 to 291) was inserted, as from 23 July 1990, by section 45 Education Amendment Act 1990 (1990 No 60).
+
+> Part 23 (comprising sections 287 to 291) was repealed, as from 1 January 2003, by section 45(1) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+
+- [Section 287: Definitions](sections/0287-definitions.md) *(repealed)*
+- [Section 288: Establishment of Board](sections/0288-establishment-of-board.md) *(repealed)*
+- [Section 289: Constitution of Board](sections/0289-constitution-of-board.md) *(repealed)*
+- [Section 290: Functions of Board](sections/0290-functions-of-board.md) *(repealed)*
+- [Section 291: Powers of Board](sections/0291-powers-of-board.md) *(repealed)*
+
+### Part 24: Miscellaneous provisions
+
+> Part 24 (comprising sections 292 to 301) was inserted, as from 23 July 1990, by section 46 Education Amendment Act 1990 (1990 No 60).
+
+- [Section 292: Offences](sections/0292-offences.md)
+- [Section 293: Transitional provisions consequential on repeal of Adult Education Act 1963](sections/0293-transitional-provisions-consequential-on-repeal-of-adult-education-act.md)
+- [Section 294: Taxes and duties in relation to property of former National Council of Adult Education](sections/0294-taxes-and-duties-in-relation-to-property-of-former-national-council-of.md)
+- [Section 295: Transitional provisions consequential on repeal of Trades Certification Act 1966](sections/0295-transitional-provisions-consequential-on-repeal-of-trades-certificatio.md)
+- [Section 296: Taxes and duties in relation to property of former New Zealand Trades Certification Board](sections/0296-taxes-and-duties-in-relation-to-property-of-former-new-zealand-trades.md)
+- [Section 297: Transitional provisions consequential on repeal of Universities Act 1961](sections/0297-transitional-provisions-consequential-on-repeal-of-universities-act-19.md)
+- [Section 298: Taxes and duties in relation to certain property of former University Grants Committee](sections/0298-taxes-and-duties-in-relation-to-certain-property-of-former-university.md)
+- [Section 299: Transitional provisions consequential on repeal of Vocational Awards Act 1979](sections/0299-transitional-provisions-consequential-on-repeal-of-vocational-awards-a.md)
+- [Section 300: Taxes and duties in relation to property of former Authority for Advanced Vocational Awards](sections/0300-taxes-and-duties-in-relation-to-property-of-former-authority-for-advan.md)
+- [Section 301: Regulations](sections/0301-regulations.md)
+- [Section 301A: Change of names of education entities](sections/0301a-change-of-names-of-education-entities.md)
+
+### Part 25: Student allowances and administration of student loans
+
+> Part 25 (comprising sections 302 to 307) was inserted, as from 23 July 1990, by section 48 Education Amendment Act 1990 (1990 No 60).
+
+> The heading was amended, as from 1 November 1999, by section 4 Education Amendment Act 1999 (1999 No 107) by inserting the words and administration of student loans.
+
+- [Section 302: Interpretation](sections/0302-interpretation.md)
+- [Section 303: Student allowances](sections/0303-student-allowances.md)
+- [Section 304: Student Allowance Appeal Authority](sections/0304-student-allowance-appeal-authority.md)
+- [Section 305: Appeals](sections/0305-appeals.md)
+- [Section 306: Procedures to be prescribed](sections/0306-procedures-to-be-prescribed.md)
+- [Section 306A: Disclosure of enrolment information by secondary schools](sections/0306a-disclosure-of-enrolment-information-by-secondary-schools.md)
+- [Section 307: Recipients of allowances may be required to provide information](sections/0307-recipients-of-allowances-may-be-required-to-provide-information.md)
+- [Section 307AA: Offences concerning allowances](sections/0307aa-offences-concerning-allowances.md)
+- [Section 307AB: Allowances identified by *Gazette* notice](sections/0307ab-allowances-identified-by-gazette-notice.md)
+- [Section 307AC: Bonded scholarships](sections/0307ac-bonded-scholarships.md)
+- [Section 307A: Use of student allowance information for purposes of Social Security Act 1964](sections/0307a-use-of-student-allowance-information-for-purposes-of-social-security-a.md)
+- [Section 307B: Recovery of debts](sections/0307b-recovery-of-debts.md)
+- [Section 307C: Ministry may carry out information matching of student loan information](sections/0307c-ministry-may-carry-out-information-matching-of-student-loan-informatio.md) *(repealed)*
+- [Section 307D: Details of academic performance](sections/0307d-details-of-academic-performance.md)
+
+### Part 26: Early childhood education, and home-based care
+
+> Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).
+
+- [Section 308: Interpretation](sections/0308-interpretation.md)
+
+*Funding*
+
+- [Section 309: Bulk funding of chartered services](sections/0309-bulk-funding-of-chartered-services.md)
+- [Section 310: Loans to chartered services](sections/0310-loans-to-chartered-services.md)
+- [Section 311: Administrative requirements](sections/0311-administrative-requirements.md)
+- [Section 311A: Grants to licence-exempt centres](sections/0311a-grants-to-licence-exempt-centres.md)
+- [Section 311B: Reporting requirements if grant paid to licence-exempt centre](sections/0311b-reporting-requirements-if-grant-paid-to-licence-exempt-centre.md)
+
+*Charters*
+
+- [Section 312: Approval of charters](sections/0312-approval-of-charters.md)
+- [Section 313: Effect of charter](sections/0313-effect-of-charter.md)
+- [Section 314: Curriculum framework](sections/0314-curriculum-framework.md)
+- [Section 315: Police vetting of non-teaching and unregistered employees at early childhood services](sections/0315-police-vetting-of-non-teaching-and-unregistered-employees-at-early-chi.md)
+- [Section 315AA: Police vetting of contractors and their employees who work at early childhood services](sections/0315aa-police-vetting-of-contractors-and-their-employees-who-work-at-early-ch.md)
+- [Section 315AB: Internal procedures relating to police vets](sections/0315ab-internal-procedures-relating-to-police-vets.md)
+- [Section 315A: Payment of fees for attendance of children at kindergartens](sections/0315a-payment-of-fees-for-attendance-of-children-at-kindergartens.md)
+
+*Licensing of early childhood centres, etc*
+
+- [Section 316: Early childhood centres to be licensed](sections/0316-early-childhood-centres-to-be-licensed.md)
+- [Section 317: Regulations relating to licensing](sections/0317-regulations-relating-to-licensing.md)
+- [Section 318: Powers of entry and inspection of early childhood centres](sections/0318-powers-of-entry-and-inspection-of-early-childhood-centres.md)
+- [Section 319: Regulations relating to certification of playgroups](sections/0319-regulations-relating-to-certification-of-playgroups.md)
+
+*Powers of entry and inspection*
+
+- [Section 319A: Parent's right of entry](sections/0319a-parent-s-right-of-entry.md) *(repealed)*
+- [Section 319B: Powers of entry and inspection without warrant](sections/0319b-powers-of-entry-and-inspection-without-warrant.md) *(repealed)*
+- [Section 319C: Powers of entry and inspection with warrant](sections/0319c-powers-of-entry-and-inspection-with-warrant.md) *(repealed)*
+
+*Police vetting of employees*
+
+- [Section 319D: Police vetting of non-teaching and unregistered employees at licensed early childhood services](sections/0319d-police-vetting-of-non-teaching-and-unregistered-employees-at-licensed.md) *(repealed)*
+- [Section 319E: Police vetting of contractors and their employees who work at licensed early childhood services](sections/0319e-police-vetting-of-contractors-and-their-employees-who-work-at-licensed.md) *(repealed)*
+- [Section 319F: Internal procedures relating to police vets](sections/0319f-internal-procedures-relating-to-police-vets.md) *(repealed)*
+
+*Miscellaneous*
+
+- [Section 319G: Offence of insulting, abusing, or intimidating staff](sections/0319g-offence-of-insulting-abusing-or-intimidating-staff.md) *(repealed)*
+- [Section 319H: Offence of obstructing power of entry](sections/0319h-offence-of-obstructing-power-of-entry.md) *(repealed)*
+- [Section 319I: Payment of fees for attendance of children at kindergartens](sections/0319i-payment-of-fees-for-attendance-of-children-at-kindergartens.md) *(repealed)*
+- [Section 319J: Centres situated on property owned by the Crown](sections/0319j-centres-situated-on-property-owned-by-the-crown.md) *(repealed)*
+
+*Transitional provisions*
+
+- [Section 319K: Existing early childhood centres deemed to be licensed](sections/0319k-existing-early-childhood-centres-deemed-to-be-licensed.md) *(repealed)*
+- [Section 319L: Existing chartered care arrangers deemed to be licensed](sections/0319l-existing-chartered-care-arrangers-deemed-to-be-licensed.md) *(repealed)*
+- [Section 319M: Funding conditions during transitional period](sections/0319m-funding-conditions-during-transitional-period.md) *(repealed)*
+- [Section 319N: Existing regulations preserved](sections/0319n-existing-regulations-preserved.md) *(repealed)*
+- [Section 319O: Licence-exempt centres may continue](sections/0319o-licence-exempt-centres-may-continue.md) *(repealed)*
+
+### Part 27: Recognition and funding of other services
+
+> Part 27 (comprising sections 320 to 322) was inserted, as from 1 January 1992, by section 33 Education Amendment Act (No 4) 1991 (1991 No 136).
+
+- [Section 320: Interpretation](sections/0320-interpretation.md)
+- [Section 321: Grants to educational bodies](sections/0321-grants-to-educational-bodies.md)
+- [Section 322: Educational bodies to keep accounts](sections/0322-educational-bodies-to-keep-accounts.md)
+
+### Part 28: Review of educational services
+
+> Part 28 (comprising sections 323 to 328) was inserted, as from 25 June 1993, by section 25 Education Amendment Act 1993 (1993 No 51).
+
+> The heading Provisions Concerning Students With Enrolment Exemption was inserted, as from 19 December 1998, by section 58 Education Amendment Act (No 2) 1998 (1998 No 118).
+
+> The heading Provisions concerning hostels was inserted, as from 25 October 2001, by section 63 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+
+> The heading Provisions concerning hostels was inserted, as from 25 October 2001, by section 63 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+
+- [Section 323: Interpretation](sections/0323-interpretation.md)
+- [Section 324: Educational services to which this Part applies](sections/0324-educational-services-to-which-this-part-applies.md)
+- [Section 325: Chief Review Officer to perform certain functions](sections/0325-chief-review-officer-to-perform-certain-functions.md)
+- [Section 326: Review officers](sections/0326-review-officers.md)
+- [Section 327: Powers of entry and inspection](sections/0327-powers-of-entry-and-inspection.md)
+- [Section 328: Review officers to prove identity](sections/0328-review-officers-to-prove-identity.md)
+
+*Provisions concerning students with enrolment exemption*
+
+- [Section 328A: Functions of Chief Review Officer](sections/0328a-functions-of-chief-review-officer.md)
+- [Section 328B: Review officers](sections/0328b-review-officers.md)
+- [Section 328C: Powers of review officers for purposes of sections 328A to 328D](sections/0328c-powers-of-review-officers-for-purposes-of-sections-328a-to-328d.md)
+- [Section 328D: Review officers to prove identity before acting under section 328C](sections/0328d-review-officers-to-prove-identity-before-acting-under-section-328c.md)
+
+*Provisions concerning hostels*
+
+- [Section 328E: Functions of Chief Review Officer](sections/0328e-functions-of-chief-review-officer.md)
+- [Section 328F: Review officers](sections/0328f-review-officers.md)
+- [Section 328G: Powers of review officers for purposes of sections 328E to 328H](sections/0328g-powers-of-review-officers-for-purposes-of-sections-328e-to-328h.md)
+- [Section 328H: Review officers to prove identity before acting under section 328G](sections/0328h-review-officers-to-prove-identity-before-acting-under-section-328g.md)
+
+*Provisions concerning hostels*
+
+- [Section 328E: Functions of Chief Review Officer](sections/0328e-functions-of-chief-review-officer-part-0028.md)
+- [Section 328F: Review officers](sections/0328f-review-officers-part-0028.md)
+- [Section 328G: Powers of review officers for purposes of sections 328E to 328H](sections/0328g-powers-of-review-officers-for-purposes-of-sections-328e-to-328h-part-0028.md)
+- [Section 328H: Review officers to prove identity before acting under section 328G](sections/0328h-review-officers-to-prove-identity-before-acting-under-section-328g-part-0028.md)
+
+### Part 29: Learning Media Limited
+
+> Part 29 (comprising sections 329 to 340) was inserted, as from 25 June 1993, by section 27 Education Amendment Act 1993 (1993 No 51).
+
+- [Section 329: Interpretation](sections/0329-interpretation.md)
+- [Section 330: Incorporation of company](sections/0330-incorporation-of-company.md) *(repealed)*
+- [Section 331: Principal objective of company](sections/0331-principal-objective-of-company.md)
+- [Section 332: Crown shareholding](sections/0332-crown-shareholding.md) *(repealed)*
+- [Section 333: Application of Government Superannuation Fund Act 1956](sections/0333-application-of-government-superannuation-fund-act-1956.md)
+- [Section 334: Application of Public Finance Act 1989](sections/0334-application-of-public-finance-act-1989.md) *(repealed)*
+- [Section 335: Auditor](sections/0335-auditor.md) *(repealed)*
+- [Section 336: Application of Companies Act 1955](sections/0336-application-of-companies-act-1955.md) *(repealed)*
+- [Section 337: Personnel policy](sections/0337-personnel-policy.md) *(repealed)*
+- [Section 338: Equal employment opportunities programme](sections/0338-equal-employment-opportunities-programme.md) *(repealed)*
+- [Section 339: Consultation with State Services Commissioner](sections/0339-consultation-with-state-services-commissioner.md) *(repealed)*
+- [Section 340: Existing rights, assets, liabilities, and debts](sections/0340-existing-rights-assets-liabilities-and-debts.md)
+
+### Part 30: National student numbers
+
+> Part 30 (comprising sections 341 to 347) was inserted, as from 17 May 2006, by section 54 Education Amendment Act 2006 (2006 No 19).
+
+- [Section 341: Purpose](sections/0341-purpose.md)
+- [Section 342: Interpretation](sections/0342-interpretation.md)
+- [Section 343: Assigning national student numbers](sections/0343-assigning-national-student-numbers.md)
+- [Section 344: Use of national student numbers](sections/0344-use-of-national-student-numbers.md)
+- [Section 345: Student may use or disclose own national student number](sections/0345-student-may-use-or-disclose-own-national-student-number.md)
+- [Section 346: Offences](sections/0346-offences.md)
+- [Section 347: Regulations](sections/0347-regulations.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Transitional Provisions Relating to Special Education](schedules/0001-transitional-provisions-relating-to-special-education/index.md)
-- [SECOND SCHEDULE: Administrative Provisions Applying to Special Education Service Board](schedules/0002-administrative-provisions-applying-to-special-education-service-board/index.md)
-- [THIRD SCHEDULE: Administrative Provisions Applying to Early Childhood Development Unit Board](schedules/0003-administrative-provisions-applying-to-early-childhood-development-unit/index.md)
-- [FOURTH SCHEDULE: Administrative Provisions Applying to Parent Advocacy Council](schedules/0004-administrative-provisions-applying-to-parent-advocacy-council/index.md)
-- [FIFTH SCHEDULE: Specified Institutions](schedules/0005-specified-institutions.md)
-- [SIXTH SCHEDULE: Other Provisions Applying to Boards](schedules/0006-other-provisions-applying-to-boards/index.md)
-- [SEVENTH SCHEDULE: Administrative Provisions Relating to Teacher Registration Board](schedules/0007-administrative-provisions-relating-to-teacher-registration-board/index.md)
-- [EIGHTH SCHEDULE: Consequential Amendments to Private Schools Conditional Integration Act 1975](schedules/0008-consequential-amendments-to-private-schools-conditional-integration-ac.md)
-- [NINTH SCHEDULE: Consequential Amendments to Education Act 1964](schedules/0009-consequential-amendments-to-education-act-1964.md)
-- [TENTH SCHEDULE: Other Consequential Amendments](schedules/0010-other-consequential-amendments.md)
-- [ELEVENTH SCHEDULE: Consequential Repeals](schedules/0011-consequential-repeals.md)
-- [TWELFTH SCHEDULE: Consequential Revocations](schedules/0012-consequential-revocations.md)
+- [Schedule 1: Transitional provisions relating to special education](schedules/0001-transitional-provisions-relating-to-special-education.md) *(repealed)*
+- [Schedule 2: Administrative provisions applying to Board continued by section 37](schedules/0002-administrative-provisions-applying-to-board-continued-by-section-37.md) *(repealed)*
+- [Schedule 3: Administrative provisions applying to Board continued by section 43](schedules/0003-administrative-provisions-applying-to-board-continued-by-section-43.md) *(repealed)*
+- [Schedule 4: Administrative provisions applying to Parent Advocacy Council](schedules/0004-administrative-provisions-applying-to-parent-advocacy-council.md) *(repealed)*
+- [Schedule 5: Specified institutions](schedules/0005-specified-institutions.md)
+- [Schedule 5A: Application of Crown Entities Act 2004 to School Boards of Trustees](schedules/0005a-application-of-crown-entities-act-2004-to-school-boards-of-trustees.md)
+- [Schedule 6: Other provisions applying to Boards](schedules/0006-other-provisions-applying-to-boards.md)
+- [Schedule 7: New Zealand Teachers Council and members](schedules/0007-new-zealand-teachers-council-and-members.md) *(repealed)*
+- [Schedule 8: Consequential amendments to Private Schools Conditional Integration Act 1975](schedules/0008-consequential-amendments-to-private-schools-conditional-integration-ac.md)
+- [Schedule 9: Consequential amendments to Education Act 1964](schedules/0009-consequential-amendments-to-education-act-1964.md)
+- [Schedule 10: Other consequential amendments](schedules/0010-other-consequential-amendments.md)
+- [Schedule 11: Consequential Repeals](schedules/0011-consequential-repeals.md)
+- [Schedule 12: Consequential revocations](schedules/0012-consequential-revocations.md)
+- [Schedule 13: Existing institutions](schedules/0013-existing-institutions.md)
+- [Schedule 13A: Application of Crown Entities Act 2004 to Tertiary Education Institutions](schedules/0013a-application-of-crown-entities-act-2004-to-tertiary-education-instituti.md)
+- [Schedule 14: Administrative provisions applying to Vice-Chancellors Committee](schedules/0014-administrative-provisions-applying-to-vice-chancellors-committee.md)
+- [Schedule 15: Administrative provisions applying to New Zealand Qualifications Authority](schedules/0015-administrative-provisions-applying-to-new-zealand-qualifications-autho.md) *(repealed)*
+- [Schedule 16: Administrative provisions applying to the agency continued by section 270](schedules/0016-administrative-provisions-applying-to-the-agency-continued-by-section.md) *(repealed)*
+- [Schedule 17: Administrative provisions applying to the service continued by section 279](schedules/0017-administrative-provisions-applying-to-the-service-continued-by-section.md) *(repealed)*
+- [Schedule 18: Administrative provisions applying to Tertiary Research Board](schedules/0018-administrative-provisions-applying-to-tertiary-research-board.md) *(repealed)*

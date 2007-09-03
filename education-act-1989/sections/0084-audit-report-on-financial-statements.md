@@ -1,5 +1,7 @@
 # Section 84: Audit report on financial statements
 
-- **((1))** Within 30 days of receiving a Board’s annual financial statements, the Audit Office shall issue an audit report, and return the statements to the Board with the report attached.
+*[repealed]*
 
-- **((2))** For the purposes of issuing an audit report, the Audit Office has and may exercise all powers it has under Part II of the Public Finance Act 1977.
+## History
+
+- Sections 82 to 86 were repealed, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).

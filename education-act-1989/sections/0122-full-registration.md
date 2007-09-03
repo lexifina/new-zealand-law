@@ -1,15 +1,17 @@
 # Section 122: Full registration
 
-The Registration Board shall register an applicant under section 121 of this Act if satisfied that the applicant—
+The Teachers Council shall register an applicant under section 121 of this Act if satisfied that the applicant—
 
-- **((a))** Is of good character; and
+- **(a)** Is of good character; and
 
-- **((b))** Is fit to be a teacher; and
+- **(b)** Is fit to be a teacher; and
 
-- **((c))** Has satisfactorily completed training recognised by the Registration Board as suitable for people who want to teach; and
+- **(c)** Is satisfactorily trained to teach; and
 
-- **((d))** Has within the past 5 years satisfactorily completed an uninterrupted period of employment as a teacher of 2 years, or some shorter period or periods approved by the Registration Board for the applicant, in—
+- **(d)** Has satisfactory recent teaching experience.
 
-  - **((i))** The general education system; or
+## History
 
-  - **((ii))** An educational institution in New Zealand approved by the Registration Board for the purposes of this section.
+- Paragraph (c) was substituted, as from 23 July 1990, by section 26(2) Education Amendment Act 1990 (1990 No 60).
+- Paragraph (d) was substituted, as from 1 January 1997, by section 3(3) Education Amendment Act 1996 (1996 No 98).
+- Section 122 was amended, as 1 February 2002, by section 82(2) Education Standards Act 2001 (2001 No 88) by substituting the words Teachers Council for the words Registration Board. *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(f) Education Standards Act Commencement Order 2001 (SR 2001/384).

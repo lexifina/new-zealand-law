@@ -1,0 +1,31 @@
+# Section 307B: Recovery of debts
+
+- **(1)** This section applies to any person who is indebted to the Crown in respect of the payment to that person of an allowance, or the payment to that person of an allowance at a rate, or the payment to that person of any amount of a student loan or other money, to which he or she was not or is no longer entitled.
+
+- **(2)** The Secretary is entitled to recover the amount of the debt—
+
+  - **(a)** In the case of an allowance debt, by deduction from—
+
+    - **(i)** Any allowance; or
+
+    - **(ii)** Any benefit under the Social Security Act 1964 to which that person may become subsequently entitled; or
+
+  - **(aa)** In the case of a student loan debt, by deduction from—
+
+    - **(i)** Any allowance (including any case where the living costs have already been paid under the loan for the period to which the debt relates); or
+
+    - **(ii)** Any benefit under the Social Security Act 1964 to which that person may become subsequently entitled; or
+
+  - **(ab)** In the case of a benefit debt, by deduction from any allowance; or.
+
+  - **(b)** At the suit of the Secretary; or
+
+  - **(c)** By deduction notice under section 86A of the Social Security Act 1964.
+
+- **(3)** For the purposes of subsection (2)(c), sections 86A and 86B to 86J of the Social Security Act 1964 apply with any necessary modifications.
+
+## History
+
+- Section 307B was inserted, as from 1 October 1998, by section 11 Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Subsection (1) was substituted, as from 1 November 1999, by section 9(1) Education Amendment Act 1999 (1999 No 107).
+- Subsection (2)(a) was substituted, and subsection (2)(aa) and (ab) were inserted, as from 1 November 1999, by section 9(2) Education Amendment Act 1999 (1999 No 107).

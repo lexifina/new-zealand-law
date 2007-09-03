@@ -1,9 +1,8 @@
 # Section 38: Membership of Board
 
-- **((1))** The Board comprises—
+*[repealed]*
 
-  - **((a))** 6 members, appointed by the Minister; and
+## History
 
-  - **((b))** The chief executive for the time being of the Board.
-
-- **((2))** The Minister shall appoint one member to preside at meetings of the Board.
+- Sections 37 and 38 were substituted, as from 19 December 1998, by section 15(1) Education Amendment Act (No 2) 1998 (1998 No 118).
+- Part 4 (comprising sections 36 to 41) was repealed, as from the effective date (being 28 February 2002), by section 86(2) Education Standards Act 2001 (2001 No 88).

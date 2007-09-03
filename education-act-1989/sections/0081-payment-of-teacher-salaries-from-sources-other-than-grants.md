@@ -1,9 +1,8 @@
 # Section 81: Payment of teacher salaries from sources other than grants
 
-- **((1))** A Board shall not pay any part (or all) of a teacher’s salary out of money that is not part of a teacher salaries grant or an operational activities grant except—
+*[repealed]*
 
-  - **((a))** With the Minister’s consent; and
+## History
 
-  - **((b))** In accordance with any conditions subject to which the consent was given.
-
-- **((2))** The Minister shall withhold consent under subsection (1) of this section unless satisfied that special circumstances applying to the school or institution concerned make it inappropriate for the Minister to do so.
+- Subsection (2) was substituted, as from 1 January 1990, by section 13(2) Education Amendment Act 1989 (1989 No 156).
+- Section 79 was substituted, and sections 80 and 81 were repealed, as from 8 August 1991, by section 5(1) Education Amendment Act (No 2) 1991 (1991 No 90).

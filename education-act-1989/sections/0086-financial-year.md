@@ -1,3 +1,7 @@
 # Section 86: Financial year
 
-A Board’s financial year ends with the 31st day of December, or another day for the time being determined by the Minister.
+*[repealed]*
+
+## History
+
+- Sections 82 to 86 were repealed, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).

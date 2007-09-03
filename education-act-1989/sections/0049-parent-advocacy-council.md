@@ -1,5 +1,7 @@
 # Section 49: Parent Advocacy Council
 
-- **((1))** There is hereby established the Parent Advocacy Council.
+*[repealed]*
 
-- **((2))** The Fourth Schedule to this Act applies to the Council.
+## History
+
+- Part 6 (comprising sections 48 to 59) was repealed, as from 1 October 1991, by section 2(3)(a) Education Amendment Act 1991 (No 2) (1991 No 90).

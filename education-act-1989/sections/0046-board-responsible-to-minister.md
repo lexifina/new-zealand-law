@@ -1,11 +1,8 @@
 # Section 46: Board responsible to Minister
 
-- **((1))** The Board is responsible to the Minister for—
+*[repealed]*
 
-  - **((a))** Carrying out the Board’s function; and
+## History
 
-  - **((b))** The Board’s general conduct; and
-
-  - **((c))** The efficient, effective, and economical management of the Board’s activities.
-
-- **((2))** Notwithstanding subsection (1) of this section, in matters relating to decisions on individual employees (whether matters relating to the appointment, promotion, demotion, transfer, disciplining, or cessation of the employment of any employee, or any other matters), the Board is not responsible to the Minister but shall act independently.
+- Subsection (1) was amended, as from 25 June 1993, by section 6(2) Education Amendment Act 1993 (1993 No 51) by inserting the words (to the extent that its document of accountability is relevant to any of those matters, in accordance with the document).
+- Part 5 (sections 42 to 47) was repealed, as from 6 April 2004, by section 5(2) Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).

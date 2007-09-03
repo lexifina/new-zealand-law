@@ -1,0 +1,52 @@
+# Section 206: Transfer of Crown assets and liabilities to institutions
+
+- **(1)** Notwithstanding any Act, rule of law, or agreement, the Minister may, on behalf of the Crown, do any one or more of the following:
+
+  - **(a)** Transfer to an institution assets and liabilities of the Crown (being assets and liabilities relating to the activities to be carried on by the institution):
+
+  - **(b)** Vest in an institution any rights conferred by designations under operative district schemes applying to land transferred to the institution:
+
+  - **(c)** Grant to an institution leases, licences, easements, permits, or rights of any kind in respect of any assets or liabilities of the Crown,—
+
+  on any terms and conditions the Minister agrees with the institution's chief executive.
+
+- **(2)** The Minister shall, within 12 sitting days after taking any action under subsection (1) of this section, lay before the House of Representatives a copy of the document by which the action was taken.
+
+- **(3)** Assets that are fixed to, or are under or over, any land may be transferred to an institution pursuant to this section whether or not any interest in the land is also transferred; but, where any such asset is so transferred, the asset and the land shall be regarded as separate assets each capable of separate ownership.
+
+- **(4)** Any asset or liability of the Crown may be transferred to an institution pursuant to this section whether or not any Act or agreement relating to the asset or liability permits such a transfer or requires any consent to such a transfer.
+
+- **(5)** Where a transfer of the kind described in subsection (4) of this section takes place,—
+
+  - **(a)** The transfer does not entitle any person to terminate, alter, or in any way affect the rights or liabilities of the Crown or the institution under any Act or agreement:
+
+  - **(b)** If the transfer is registrable, the person responsible for keeping the register shall register the transfer forthwith after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister:
+
+  - **(c)** The laying before the House of Representatives of any document relating to the transfer shall be deemed to be notice of the transfer, and any third party shall after the date of the document deal with the institution in place of the Crown:
+
+  - **(d)** The Crown remains liable to any third party as if the asset or liability had not been transferred:
+
+  - **(e)** Any satisfaction or performance by the institution in respect of the asset or liability shall be deemed to be also satisfaction or performance by the Crown:
+
+  - **(f)** Any satisfaction or performance in respect of the asset or liability by any third party to the benefit of the institution shall be deemed to be also to the benefit of the Crown.
+
+- **(6)** No provision in any agreement limiting the Crown's right to sell any assets to third parties, or for determining the consideration for the sale of any assets to third parties, or obliging the Crown to account to any person for the whole or part of the proceeds of sale by the Crown of any assets to third parties, or obliging the Crown to pay a greater price than otherwise by reason of or as a consequence of the sale of any assets to third parties, shall have any application or effect in respect of any agreement or transfer entered into or effected pursuant to or under this section or pursuant to such an agreement or transfer.
+
+- **(7)** Where—
+
+  - **(a)** Land, interests in land, licences, permits, or rights created on terms and conditions wholly or partly set out in any Act are transferred to an institution pursuant to this section; and
+
+  - **(b)** The Governor-General has by Order in Council declared that this subsection shall apply in respect of that land or those interests, licences, permits, or rights—
+
+  then, whether or not the Act is repealed, such of the terms and conditions set out in the Act as are specified in the Order in Council (with all necessary modifications) shall continue to apply in respect of that land or those interests, licences, permits, or rights after the transfer unless the institution and the holders of that land or those interests, licences, permits, or rights otherwise agree.
+
+- **(8)**
+
+- **(9)**
+
+- **(10)** Where any requirement has been made under section 43 or section 118 of the Town and Country Planning Act 1977 in respect of any work which has been transferred to an institution pursuant to this Act, the procedures specified in the Town and Country Planning Act 1977 may be completed as if a Minister of the Crown continued to be financially responsible for the work and as if the work were a public work.
+
+## History
+
+- Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section 37 Education Amendment Act 1990 (1990 No 60).
+- Subsections (8) and (9) were repealed, as from 23 July 1993, by section 2 Education Amendment Act (No 2) 1993 (1993 No 77).

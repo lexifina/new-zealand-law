@@ -1,39 +1,13 @@
 # Section 109: Commissioners
 
-- **((1))** A commissioner shall have and may exercise and perform all the powers, functions, and duties of the Board.
+*[repealed]*
 
-- **((2))** Any thing that, if done by or on behalf of a Board, must be done by the affixing of the Board’s seal, or by the signature of 2 or more trustees, or both, may be done by the signature of a commissioner.
+## History
 
-- **((3))** The Secretary may at any time, by notice in the *Gazette*, terminate the appointment of any commissioner, and appoint another.
-
-- **((4))** If a commissioner—
-
-  - **((a))** Resigns by written notice to the Secretary; or
-
-  - **((b))** Dies,—
-
-  the Secretary may, by notice in the *Gazette*, appoint another.
-
-- **((5))** A commissioner may, by notice in the *Gazette*, appoint a day or days for the holding of elections of trustees for a new Board; and in that case, subject to subsections (6) and (7) of this section,—
-
-  - **((a))** Elections shall be held on that day or those days; and
-
-  - **((b))** The commissioner shall go out of office on the 7th day after that day.
-
-- **((6))** Where—
-
-  - **((a))** A commissioner is appointed before the 1st day of July in an election year; and
-
-  - **((b))** By the 30th day of November in the year following the election year no day (being a day before the third Tuesday of the following December) has been appointed under subsection (5) of this section for the holding of elections of trustees for a new Board,—
-
-  elections shall be held on that Tuesday, and the commissioner shall go out of office 7 days later.
-
-- **((7))** Where—
-
-  - **((a))** A commissioner is appointed after the 30th day of June in an election year and before the next election year; and
-
-  - **((b))** By the 30th day of June in that next election year no day (being a day before the first Tuesday of the following August) has been appointed under subsection (5) of this section for the holding of elections of trustees for a new Board for the school,—
-
-  elections shall be held on that Tuesday, and the commissioner shall go out of office 7 days later.
-
-- **((8))** There shall be paid to a commissioner, out of the funds of the Board, any remuneration the Secretary for the time being determines.
+- Subsection (6)(a) was amended, as from 15 December 1994, by section 3(4)(a) Education Amendment Act 1994 (1994 No 148) by substituting the word April for the word July.
+- Subsection (6)(b) was amended, as from 15 December 1994, by section 3(4)(b) Education Amendment Act 1994 (1994 No 148) by substituting the words 31st day of August for the words 30th day of November, and the word September for the word December.
+- Subsection (7)(a) was amended, as from 15 December 1994, by section 3(4)(c) Education Amendment Act 1994 (1994 No 148) by substituting the words 31st day of March for the words 30th day of June.
+- Subsection (7)(b) was amended, as from 15 December 1994, by section 3(4)(d) Education Amendment Act 1994 (1994 No 148) by substituting the words 31st day of March for the words 30th day of June, and the words third Tuesday of the following May for the words first Tuesday of the following August.
+- Subsections (7A) and (7B) were inserted, as from 19 December 1998, by section 29(1) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.
+- Subsection (9) was inserted, as from 19 December 1998, by section 29(2) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.
+- Sections 106 to 109 were repealed, as from 25 October 2001, by section 22 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
