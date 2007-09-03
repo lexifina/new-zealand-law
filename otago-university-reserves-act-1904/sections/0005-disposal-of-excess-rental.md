@@ -1,3 +1,7 @@
-# Section 5: Disposal of excess rental.
+# Section 5: Disposal of excess rental
 
-If the actual amount of rent received from such reserves during any period of ten years (less two and one-half per centum thereof) exceeds the amount payable to the said Council under this Act during that period, such excess shall be disposed of in such manner as Parliament from time to time directs.
+*[repealed]*
+
+## History
+
+- Sections 3, 4, 5, and the proviso to section 6, were repealed, as from 31 October 1917, by section 118(3) Reserves and other Lands Disposal and Public Bodies Empowering Act 1917 (1917 No 26).

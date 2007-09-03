@@ -1,4 +1,7 @@
-# Section 4: Payment if rent received decreases below present rental.
+# Section 4: Payment if rent received decreases below present rental
 
-If from any cause the rents received under this Act by the Receiver of Land Revenue are at any time less than the amount required to be paid by him to the Council, the Colonial Treasurer is hereby authorised to pay out of the ordinary land revenues a sum sufficient to make up such amount:
-Provided that the amount so paid out of the ordinary land revenues shall be repaid whenever the rents received by the Receiver are in excess of the amounts required to be paid to the Council.
+*[repealed]*
+
+## History
+
+- Sections 3, 4, 5, and the proviso to section 6, were repealed, as from 31 October 1917, by section 118(3) Reserves and other Lands Disposal and Public Bodies Empowering Act 1917 (1917 No 26).
