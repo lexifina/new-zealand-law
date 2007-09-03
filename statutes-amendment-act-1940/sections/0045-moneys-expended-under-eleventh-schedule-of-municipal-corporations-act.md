@@ -1,9 +1,0 @@
-# Section 45: Moneys expended under Eleventh Schedule of Municipal Corporations Act, 1933, to be charge on land.
-
-- **((1))** In any case where, whether before or after the passing of this Act, an order has been made under the Eleventh Schedule to the principal Act requiring any dangerous building to be secured or taken down and any moneys are recoverable by the Council under the provisions of that Schedule, whether the moneys were expended before or after the passing of this Act, the Council may deposit with the District Land Registrar or the Registrar of Deeds, as the case may be, in the land registration district in which is situated the land whereon the building was erected, a certificate under the hand of the Clerk or other responsible officer of the Council describing the land and specifying the amount recoverable as aforesaid, and the Registrar shall thereupon register the certificate in respect of that land.
-
-- **((2))** The moneys specified in a certificate registered under this section in respect of any land shall, until the payment thereof, be a charge on the land.
-  The charge shall be deemed to have been created at the time of the registration of the certificate, and that registration shall be deemed to be registration of the charge for the purposes of the Statutory Land Charges Registration Act, 1928.
-
-- **((3))** Every charge created by this section shall, save as hereinafter provided, have priority over all existing or subsequent mortgages, charges, or encumbrances howsoever created.
-  Notwithstanding anything to the contrary in any other Act, if any land subject to a charge created by this section is also subject to a charge created by that other Act, the charges shall rank equally with each other unless by virtue of that other Act the charge created thereby would be deferred to the charge created by this section.

@@ -1,3 +1,0 @@
-# Section 21: Approval of regulations affecting part of an industry.
-
-In any case where regulations being made under section nine of the principal Act in relation to any plan do not affect the whole of the industry to which the plan relates, it shall be sufficient compliance with the requirements of subsection six of that section if the material proposals contained in the regulations are submitted to and approved by a majority of the persons engaged as principals in the branch or branches of the industry affected thereby or by persons employing a majority of the workers engaged in that branch or those branches of the industry.
