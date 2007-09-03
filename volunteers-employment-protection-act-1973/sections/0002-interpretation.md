@@ -1,43 +1,93 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Apprentice” means an apprentice within the meaning of the Apprentices Act 1948; and includes any person employed in any employment the time served in which is part of a qualifying period described by or under any Act for any trade, profession, or calling; and contract of apprenticeship has a corresponding meaning:
+  **Armed Forces** —
 
-  “Armed Forces” means the Armed Forces within the meaning of the Defence Act 1971; and includes any branch, corps, command, formation, unit, or other part of the Armed Forces; but does not include any part of the cadet forces:
+  - **(a)** means the Armed Forces within the meaning of the Defence Act 1990; and
 
-  “Inspector of Factories” means an Inspector of Factories appointed under the Factories Act 1946:
+  - **(b)** includes any branch, corps, command, formation, unit, or other part of the Armed Forces within the meaning of the Defence Act 1990; but
 
-  “Minister” means the Minister of Labour:
+  - **(c)** does not include any part of the cadet forces
 
-  “Protected voluntary service or training”—
+  **chief executive** means the chief executive of the department
 
-  - **((a))** Means voluntary service or training in the Armed Forces for a period or periods of:
+  **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-    - **((i))** Whole-time service in the form of one or more periods of continuous training not exceeding in the aggregate 3 months with the Armed Forces; and
+  **employee** has the same meaning as in section 6 of the Employment Relations Act 2000
 
-    - **((ii))** Part-time service in the form of annual, special, weekend, and evening training, not exceeding in the aggregate 3 weeks in any training year:
+  **employment agreement** has the meaning given to that term in section 5 of the Employment Relations Act 2000 and, for the avoidance of doubt, includes any employment contract that continues in force under section 242 of the Employment Relations Act 2000
 
-  - **((b))** Includes—
+  **Employment Court** means the Employment Court constituted under the Employment Relations Act 2000
 
-    - **((i))** Any period or periods spent in travelling to and from any place of service or training:
+  **Employment Relations Authority** means the Employment Relations Authority established under the Employment Relations Act 2000
 
-    - **((ii))** Any period or periods during which a volunteer is prevented from resuming employment after service or training because of sickness or any reasonable cause attributable to the service or training:
+  **Labour Inspector** means a Labour Inspector designated under section 223 of the Employment Relations Act 2000
 
-  “Secretary” means the Secretary of Labour appointed under the Labour Department Act 1954; and includes any person for the time being authorised to exercise or perform any of the Secretary’s powers or functions:
+  **protected voluntary** service or training—
 
-  “Training year” means the period commencing on the 1st day of April in one year and ending with the 31st day of March in the following year, both dates inclusive:
+  - **(a)** means voluntary service or training in the Armed Forces necessitating an absence from employment (other than during a period of holiday or leave to which the employee is entitled other than by virtue of this Act) for a period or periods of—
 
-  “Undertaking” includes any business, whether carried on by way of trade or not, and the activities of any body of persons, whether incorporated or not:
+    - **(i)** whole-time service in the form of one or more periods of continuous service or training not exceeding in the aggregate 3 months in any training year with the Armed Forces; and
 
-  “Worker” means any person who is employed by any employer.
+    - **(ii)** part-time service in the form of annual, special, weekend, and evening service or training, not exceeding in the aggregate 3 weeks in any training year; and
 
-- **((2))** Where any worker employed in any undertaking has volunteered for service or training, and any change takes place in the person carrying on that undertaking, or that undertaking becomes comprised in any other undertaking, references in this Act to the employer of that worker shall be construed as references to the person for the time being carrying on that undertaking or that other undertaking, as the case may be:
+  - **(b)** includes—
 
-  Provided that, where the worker was employed in a branch or part of an undertaking which becomes, or becomes part of, some other undertaking, and either—
+    - **(i)** any period or periods spent in travelling to and from any place of service or training:
 
-  - **((a))** He has as a consequence become employed in that other undertaking; or
+    - **(ii)** any period or periods during which a volunteer is prevented from resuming employment after service or training because of sickness or any reasonable cause attributable to the service or training; but
 
-  - **((b))** It is reasonable to suppose that he would as a consequence have been employed in that other undertaking if his employment had not been interrupted by his service or training,—
+  - **(c)** does not include any service that, even though it necessitates an absence from employment, is service in respect of which leave may be granted under Part 2 or Part 3
 
-  this subsection shall have effect as if that branch or part were itself an undertaking.
+  **reserve forces** has the meaning given to that term by section 2(1) of the Defence Act 1990
+
+  **State employee** means—
+
+  - **(a)** every person whose rate of remuneration is determined under the State Sector Act 1988:
+
+  - **(b)** every person whose rate of remuneration is determined under any of the provisions of sections 67, 67A, 75, and 76 of the Police Act 1958:
+
+  - **(c)** every person employed in the State services whose remuneration is determined by the Remuneration Authority
+
+  **State services** has the meaning given to that term by section 2 of the State Sector Act 1988
+
+  **territorial forces** has the meaning given to that term by section 2(1) of the Defence Act 1990
+
+  **training year** means the period commencing on 1 July in one year and ending with 30 June in the following year, both dates inclusive
+
+  **undertaking** includes any business, whether carried on by way of trade or not, and the activities of any body of persons, whether incorporated or not
+
+  **union** means a union registered under the Employment Relations Act 2000
+
+  **volunteers leave**—
+
+  - **(a)** means leave to which an employee is entitled in accordance with Part 1 or Part 2 or Part 3; and
+
+  - **(b)** includes leave of the kind described in paragraph (a) to which an employee is entitled by virtue of—
+
+    - **(i)** any Act other than this Act; or
+
+    - **(ii)** any employment agreement.
+
+- **(2)** Where it is necessary, for the purposes of applying any of the provisions of sections 7A, 14H(b), and 14R, to ascertain, in relation to any of the circumstances mentioned in clauses 1 to 5 of Schedule 2,—
+
+  - **(a)** whether any employee has remained in the employment of the same employer during any period of time; or
+
+  - **(b)** whether any employee has resumed employment with the same employer,—
+
+  the provisions of that schedule apply.
+
+## History
+
+- Apprentice: the Apprenticeship Act 1983 was substituted for the repealed Apprentices Act 1948. That Act was repealed, as from 1 July 1992, by section 14(1) Industrial Training Act 1992 (1992 No 55).
+- Armed Forces: the Defence Act 1971 was repealed as from 1 April 1990, by section 105(2) Defence Act 1990 (1990 No 28).
+- Inspector of Factories: a reference to the Factories and Commercial Premises Act 1981 was substituted, as from 3 September 1981, for a reference to the Factories Act 1946.
+- Inspector of Factories: this definition was repealed, as from 31 August 1990, by section 2 Volunteers Employment Protection Amendment Act 1990 (1990 No 114).
+- Labour Inspector: this definition was inserted, as from 31 August 1990, by section 2 Volunteers Employment Protection Amendment Act 1990 (1990 No 114). The words section 143 of the Employment Contracts Act 1991 replace an earlier reference to section 197 of the Labour Relations Act 1987 and have been updated without specific authority.
+- Labour Inspector: this definition was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Minister: this definition was repealed, as from 8 March 1985, by section 2 Volunteers Employment Protection Amendment Act 1985 (1985 No 46).
+- Protected voluntary service or training: this definition was substituted, as from 30 March 1987, by section 2(1) Volunteers Employment Protection Amendment Act 1987 (1987 No 59).
+- Secretary: the words chief executive of the Department of Labour were substituted, as from 16 October 1989, for the words, Secretary of Labour appointed under the Labour Department Act 1954, pursuant to section 2(8) Labour Department Act Repeal Act 1989 (1989 No 82).
+- Worker: this definition was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 2 was substituted, as from 1 April 2004, by section 4 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
