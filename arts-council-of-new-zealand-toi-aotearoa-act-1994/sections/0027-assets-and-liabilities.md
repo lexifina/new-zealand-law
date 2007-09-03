@@ -1,3 +1,7 @@
 # Section 27: Assets and liabilities
 
-On the commencement of this Act all assets and liabilities of the Queen Elizabeth the Second Arts Council of New Zealand shall become assets and liabilities of the Arts Council.
+*[repealed]*
+
+## History
+
+- Sections 25 to 30 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

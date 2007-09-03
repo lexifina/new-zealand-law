@@ -1,15 +1,7 @@
 # Section 34: Consequential amendments
 
-- **((1))** The enactments specified in the Second Schedule to this Act are hereby consequentially amended in the manner indicated in that Schedule.
+*[repealed]*
 
-- **((2))** The Public Bodies Contracts Act 1959 is hereby amended by omitting from Part II of the First Schedule the item relating to the Queen Elizabeth the Second Arts Council of New Zealand, and inserting, in its appropriate alphabetical order, the following item:
+## History
 
-  “The Arts Council of New Zealand Toi Aotearoa
-
-  1994, No. 19—The Arts Council of New Zealand Toi Aotearoa Act 1994.”
-
-- **((3))** The Local Authorities (Members’ Interests) Act 1968 is hereby amended by omitting from Part II of the First Schedule the item relating to the Queen Elizabeth the Second Arts Council of New Zealand, and inserting, in its appropriate alphabetical order, the following item:
-
-  “The Arts Council of New Zealand Toi Aotearoa
-
-  1994, No. 19—The Arts Council of New Zealand Toi Aotearoa Act 1994.”
+- Section 34 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

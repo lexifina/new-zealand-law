@@ -1,5 +1,7 @@
 # Section 28: Vesting of assets
 
-- **((1))** On the commencement of this Act all real and personal property vested in the Queen Elizabeth the Second Arts Council of New Zealand shall vest in the Arts Council subject to all liabilities, charges, obligations, or trusts affecting that property.
+*[repealed]*
 
-- **((2))** All money payable to the Queen Elizabeth the Second Arts Council of New Zealand shall become payable to the Arts Council.
+## History
+
+- Sections 25 to 30 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
