@@ -1,39 +1,29 @@
 # Section 58: New Zealand Local Government Association Limited
 
-- **((1))** Section 594b(1)﻿(b) of the principal Act (as enacted by section 34(1) of the Local Government Amendment Act (No. 2) 1989) is hereby amended by adding to subparagraph (iii) the expression ;or.
+- **(1)**
 
-- **((2))** Section 594b(1)﻿(b) of the principal Act (as so enacted) is hereby further amended by adding the following subparagraphs:
+- **(2)**
 
-  - **(“(iv))** The New Zealand Local Government Association Limited; or
+- **(3)**
 
-  - **(“(v))** Any company or any other organisation (as defined in subsection (2) of this section) of which the New Zealand Local Government Association Limited has control directly or indirectly by any means whatsoever.”
+- **(4)**
 
-- **((3))** Section 594b of the principal Act (as so enacted) is hereby further amended by inserting, after subsection (1), the following subsection:
+- **(5)**
 
-  - **(“(1a))** Notwithstanding subparagraphs (iv) and (v) of subsection (1)﻿(b) of this section, for the purposes of the Inland Revenue Acts (as defined in section 2 of the Inland Revenue Department Act 1974), the New Zealand Local Government Association Limited and any company or other organisation of a kind described in subparagraph (v) of subsection (1)﻿(b) of this section shall be a local authority trading enterprise within the meaning of this Part of this Act.”
+- **(6)**
 
-- **((4))** Section 692n(1) of the principal Act (as inserted by section 66 of this Act) is hereby amended by repealing paragraph (b), and substituting the following paragraph:
+- **(7)**
 
-  - **(“(b))** To the New Zealand Local Government Association Limited; and”.
+- **(8)**
 
-- **((5))** The enactments specified in the First Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+- **(9)**
 
-- **((6))** The following enactments are hereby consequentially repealed:
+- **(10)**
 
-  - **((a))** The Agricultural and Pests Destruction Amendment Act 1988:
+## History
 
-  - **((b))** The Children’s Health Camps Amendment Act 1988:
-
-  - **((c))** The Dog Control and Hydatids Amendment Act 1988:
-
-  - **((d))** The Noxious Plants Amendment Act 1988:
-
-  - **((e))** The Plumbers, Gasfitters, and Drainlayers Amendment Act 1988.
-
-- **((7))** Notwithstanding anything in subsections (5) and (6) of this section, any person who, immediately before the commencement of this section, held office as a member of any Council or Board pursuant to any provision repealed by that subsection shall, unless that person sooner dies or vacates office under any provision of the Act under which that person was appointed, continue to hold that office until the expiry of the term for which that person was appointed, and shall be eligible for reappointment.
-
-- **((8))** Where any person is continued in office by subsection (7) of this section as a member of a Council or Board appointed under any Act, that person shall, after the commencement of this section, be deemed to have been appointed to the Council or Board on the nomination of the New Zealand Local Government Association Limited.
-
-- **((9))** Any person who, immediately before the commencement of this section, held office pursuant to any provision of any Act as the deputy of the person to whom subsection (7) of this section applies or was authorised by any provision of any Act to act in the place of any person to whom subsection (7) of this section shall continue to hold that office or may continue to so act, as the case may require, as if this section had not been passed.
-
-- **((10))** This section and the First Schedule to this Act shall come into force on a date to be appointed by the Governor-General by Order in Council; and different dates may be so appointed for the purpose of different provisions of the section and for provisions of the section and the First Schedule.
+- Subsections (1) to (4) were repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Subsection (5) was repealed, as from 28 June 2006, by section 6 Local Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Subsection (6)(b) was repealed, as from 1 April 2000, by section 7 Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
+- Subsection (6)(c) was repealed, as from 1 July 1996, by section 80 Dog Control Act 1996 (1996 No 13).
+- Subsections (6) to (10) were repealed, as from 28 June 2006, by section 6 Local Local Government Act 1974 Amendment Act 2006 (2006 No 27).

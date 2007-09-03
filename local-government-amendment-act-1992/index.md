@@ -6,86 +6,86 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: Amendments to Principal Act
+### Part 1: Amendments to principal Act
 
-- [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Unitary authorities](sections/0003-unitary-authorities.md)
-- [Section 4: Regional boundaries](sections/0004-regional-boundaries.md)
-- [Section 5: Out-districts](sections/0005-out-districts.md)
-- [Section 6: Functions of regional councils](sections/0006-functions-of-regional-councils.md)
-- [Section 7: New sections inserted](sections/0007-new-sections-inserted.md)
-- [Section 19: Tax areas for purposes of tax](sections/0019-tax-areas-for-purposes-of-tax.md)
-- [Section 20: Alteration of scale of tax](sections/0020-alteration-of-scale-of-tax.md)
-- [Section 21: Functions of distribution authority](sections/0021-functions-of-distribution-authority.md)
-- [Section 22: Transfer by distribution authority of authorised cost of services](sections/0022-transfer-by-distribution-authority-of-authorised-cost-of-services.md)
-- [Section 23: Distribution of proceeds](sections/0023-distribution-of-proceeds.md)
-- [Section 24: Special provisions applying to Wellington Regional Council](sections/0024-special-provisions-applying-to-wellington-regional-council.md)
-- [Section 25: Annual report to public concerning performance](sections/0025-annual-report-to-public-concerning-performance.md)
-- [Section 26: Interpretation](sections/0026-interpretation.md)
-- [Section 27: Property for council purposes](sections/0027-property-for-council-purposes.md)
-- [Section 28: New sections inserted](sections/0028-new-sections-inserted.md)
-- [Section 29: Interpretation](sections/0029-interpretation.md)
-- [Section 30: General powers](sections/0030-general-powers.md)
-- [Section 31: Method to be adopted](sections/0031-method-to-be-adopted.md)
+- [Section 2](sections/0002.md)
+- [Section 3](sections/0003.md) *(repealed)*
+- [Section 4](sections/0004.md) *(repealed)*
+- [Section 5](sections/0005.md)
+- [Section 6](sections/0006.md) *(repealed)*
+- [Section 7](sections/0007.md) *(repealed)*
+- [Section 8](sections/0008.md) *(repealed)*
+- [Section 9](sections/0009.md)
+- [Section 10](sections/0010.md) *(repealed)*
+- [Section 11](sections/0011.md) *(repealed)*
+- [Section 12](sections/0012.md) *(repealed)*
+- [Section 13](sections/0013.md) *(repealed)*
+- [Section 14](sections/0014.md) *(repealed)*
+- [Section 15](sections/0015.md)
+- [Section 16](sections/0016.md)
+- [Section 17](sections/0017.md)
+- [Section 18](sections/0018.md)
+- [Section 19](sections/0019.md)
+- [Section 20](sections/0020.md)
+- [Section 21](sections/0021.md)
+- [Section 22](sections/0022.md)
+- [Section 23](sections/0023.md)
+- [Section 24](sections/0024.md) *(repealed)*
+- [Section 25](sections/0025.md) *(repealed)*
+- [Section 26](sections/0026.md) *(repealed)*
+- [Section 27](sections/0027.md) *(repealed)*
+- [Section 28](sections/0028.md) *(repealed)*
+- [Section 29](sections/0029.md)
+- [Section 30](sections/0030.md) *(repealed)*
+- [Section 31](sections/0031.md) *(repealed)*
 - [Section 32: Documents of abolished local authorities](sections/0032-documents-of-abolished-local-authorities.md)
-- [Section 33: Repeal of Part XIXa](sections/0033-repeal-of-part-xixa.md)
-- [Section 34: Interpretation](sections/0034-interpretation.md)
-- [Section 35: Control of roads](sections/0035-control-of-roads.md)
-- [Section 36: Removal of abandoned vehicles from roads](sections/0036-removal-of-abandoned-vehicles-from-roads.md)
-- [Section 37: Repeal of Part XXII](sections/0037-repeal-of-part-xxii.md)
-- [Section 38: Interpretation and application](sections/0038-interpretation-and-application.md)
-- [Section 39: Control of source of water supply](sections/0039-control-of-source-of-water-supply.md)
-- [Section 40: Supply of water outside district](sections/0040-supply-of-water-outside-district.md)
-- [Section 41: Diversion of water from waterworks in case of flood](sections/0041-diversion-of-water-from-waterworks-in-case-of-flood.md)
-- [Section 42: Repeal of Part XXIV](sections/0042-repeal-of-part-xxiv.md)
-- [Section 43: Interpretation](sections/0043-interpretation.md)
-- [Section 44: Discontinuance of water race](sections/0044-discontinuance-of-water-race.md)
-- [Section 45: Interpretation and application](sections/0045-interpretation-and-application.md)
-- [Section 46: Repeal of Part XXVII](sections/0046-repeal-of-part-xxvii.md)
-- [Section 47: Interpretation](sections/0047-interpretation.md)
-- [Section 48: Council may undertake trade wastes disposal](sections/0048-council-may-undertake-trade-wastes-disposal.md)
-- [Section 49: Repeal of provisions relating to regional energy supply](sections/0049-repeal-of-provisions-relating-to-regional-energy-supply.md)
-- [Section 50: Repeal of provisions relating to regional refuse collection and disposal](sections/0050-repeal-of-provisions-relating-to-regional-refuse-collection-and-dispos.md)
-- [Section 51: Interpretation](sections/0051-interpretation.md)
+- [Section 33: Repeal of Part 19A](sections/0033-repeal-of-part-19a.md)
+- [Section 34](sections/0034.md)
+- [Section 35](sections/0035.md)
+- [Section 36](sections/0036.md)
+- [Section 37: Repeal of Part 22](sections/0037-repeal-of-part-22.md)
+- [Section 38](sections/0038.md) *(repealed)*
+- [Section 39](sections/0039.md) *(repealed)*
+- [Section 40](sections/0040.md) *(repealed)*
+- [Section 41](sections/0041.md) *(repealed)*
+- [Section 42](sections/0042.md)
+- [Section 43](sections/0043.md) *(repealed)*
+- [Section 44](sections/0044.md) *(repealed)*
+- [Section 45](sections/0045.md) *(repealed)*
+- [Section 46](sections/0046.md)
+- [Section 47](sections/0047.md) *(repealed)*
+- [Section 48](sections/0048.md) *(repealed)*
+- [Section 49](sections/0049.md)
+- [Section 50](sections/0050.md)
+- [Section 51: Interpretation](sections/0051-interpretation.md) *(repealed)*
 - [Section 52: Repeal](sections/0052-repeal.md)
-- [Section 53: Interpretation](sections/0053-interpretation.md)
-- [Section 54: Regional councils](sections/0054-regional-councils.md)
-- [Section 55: Interpretation](sections/0055-interpretation.md)
-- [Section 56: Provision of parking places and buildings and transport stations](sections/0056-provision-of-parking-places-and-buildings-and-transport-stations.md)
-- [Section 57: New sections inserted](sections/0057-new-sections-inserted.md)
-
-*“Public Relations and Public Information*
-
-- [Section “593a: Power of regional council to engage in public relations and public information activities](sections/0593a-power-of-regional-council-to-engage-in-public-relations-and-public-inf.md)
-
-*“Promotion of Tourism*
-
-- [Section “593b: Tourism](sections/0593b-tourism.md)
+- [Section 53](sections/0053.md) *(repealed)*
+- [Section 54](sections/0054.md) *(repealed)*
+- [Section 55](sections/0055.md) *(repealed)*
+- [Section 56](sections/0056.md)
+- [Section 57](sections/0057.md) *(repealed)*
 - [Section 58: New Zealand Local Government Association Limited](sections/0058-new-zealand-local-government-association-limited.md)
-- [Section 59: Reports and accounts](sections/0059-reports-and-accounts.md)
-- [Section 60: Interpretation](sections/0060-interpretation.md)
-- [Section 61: New sections substituted](sections/0061-new-sections-substituted.md)
-- [Section 62: Regional councils may contribute to works of constituent authorities](sections/0062-regional-councils-may-contribute-to-works-of-constituent-authorities.md)
-- [Section 63: Application of Part XLIII](sections/0063-application-of-part-xliii.md)
-- [Section 64: Subject-matter of bylaws](sections/0064-subject-matter-of-bylaws.md)
-- [Section 65: Enforcement and administration of regional bylaws](sections/0065-enforcement-and-administration-of-regional-bylaws.md)
-- [Section 66: New Part XLIIIb inserted](sections/0066-new-part-xliiib-inserted.md)
+- [Section 59](sections/0059.md)
+- [Section 60](sections/0060.md) *(repealed)*
+- [Section 61](sections/0061.md)
+- [Section 62](sections/0062.md) *(repealed)*
+- [Section 63](sections/0063.md) *(repealed)*
+- [Section 64](sections/0064.md) *(repealed)*
+- [Section 65](sections/0065.md) *(repealed)*
+- [Section 66](sections/0066.md) *(repealed)*
 - [Section 67: New sections substituted](sections/0067-new-sections-substituted.md)
-- [Section 68: New Part XLIVb inserted](sections/0068-new-part-xlivb-inserted.md)
-- [Section 69: Authority to act](sections/0069-authority-to-act.md)
-- [Section 70: Annual report](sections/0070-annual-report.md)
-- [Section 71: Application of Act to Crown](sections/0071-application-of-act-to-crown.md)
-- [Section 72: Repeal of Schedule 1a](sections/0072-repeal-of-schedule-1a.md)
-- [Section 73: Schedule 3b amended](sections/0073-schedule-3b-amended.md)
-- [Section 74: New Schedule 4a inserted](sections/0074-new-schedule-4a-inserted.md)
-- [Section 75: New Seventh Schedule substituted](sections/0075-new-seventh-schedule-substituted.md)
-- [Section 76: New Schedule 17a inserted](sections/0076-new-schedule-17a-inserted.md)
+- [Section 68](sections/0068.md) *(repealed)*
+- [Section 69](sections/0069.md) *(repealed)*
+- [Section 70](sections/0070.md)
+- [Section 71](sections/0071.md) *(repealed)*
+- [Section 72: Repeal of Schedule 1A](sections/0072-repeal-of-schedule-1a.md)
+- [Section 73](sections/0073.md) *(repealed)*
+- [Section 74](sections/0074.md) *(repealed)*
+- [Section 75](sections/0075.md) *(repealed)*
+- [Section 76](sections/0076.md) *(repealed)*
 - [Section 77: Auckland Centennial Memorial Park](sections/0077-auckland-centennial-memorial-park.md)
-- [Section 78: Repeals](sections/0078-repeals.md)
-
-*Amendment to Ombudsmen Act 1975*
-
-- [Section 79: First Schedule amended](sections/0079-first-schedule-amended.md)
+- [Section 78](sections/0078.md)
+- [Section 79](sections/0079.md) *(repealed)*
 
 *Amendments to Canterbury Provincial Buildings Vesting Act 1928*
 
@@ -97,15 +97,12 @@
 - [Section 82: New sections substituted](sections/0082-new-sections-substituted.md)
 - [Section 83: Authority to be local authority](sections/0083-authority-to-be-local-authority.md)
 - [Section 84: Appeals](sections/0084-appeals.md)
-- [Section 85: New First and Second Schedules](sections/0085-new-first-and-second-schedules.md)
+- [Section 85: New Schedules 1 and 2](sections/0085-new-schedules-1-and-2.md)
 - [Section 86: Repeals](sections/0086-repeals.md)
 - [Section 87: Saving](sections/0087-saving.md)
+- [Section 88](sections/0088.md)
 
-*Revocation*
-
-- [Section 88: Revocation](sections/0088-revocation.md)
-
-*Transitional Provisions and Savings*
+*Transitional provisions and savings*
 
 - [Section 89: Regional roads and motorways in Auckland](sections/0089-regional-roads-and-motorways-in-auckland.md)
 - [Section 90: Forestry in Manawatu-Wanganui region](sections/0090-forestry-in-manawatu-wanganui-region.md)
@@ -125,13 +122,13 @@
 - [Section 104: Obligation to achieve objectives of this Act](sections/0104-obligation-to-achieve-objectives-of-this-act.md)
 - [Section 105: Certain matters not affected by transfer of functions, duties, or powers](sections/0105-certain-matters-not-affected-by-transfer-of-functions-duties-or-powers.md)
 - [Section 106: Registers](sections/0106-registers.md)
-- [Section 107: Membership and constituencies of regional councils](sections/0107-membership-and-constituencies-of-regional-councils.md)
+- [Section 107: Membership and constituencies of regional councils](sections/0107-membership-and-constituencies-of-regional-councils.md) *(repealed)*
 
 *Validation*
 
 - [Section 108: Validation of differential rating](sections/0108-validation-of-differential-rating.md)
 
-### Part II: Establishment of Unitary Authorities in Nelson-Marlborough Region
+### Part 2: Establishment of unitary authorities in Nelson-Marlborough region
 
 - [Section 109: Commencement](sections/0109-commencement.md)
 - [Section 110: Constitution of regions](sections/0110-constitution-of-regions.md)
@@ -146,7 +143,7 @@
 - [Section 119: Residual authority](sections/0119-residual-authority.md)
 - [Section 120: Liability for redundancy and other costs](sections/0120-liability-for-redundancy-and-other-costs.md)
 
-*Transitional Committee*
+*Transitional committee*
 
 - [Section 121: Establishment of transitional committee](sections/0121-establishment-of-transitional-committee.md)
 - [Section 122: Purposes of transitional committee](sections/0122-purposes-of-transitional-committee.md)
@@ -166,7 +163,7 @@
 - [Section 136: Discharge of transitional committee](sections/0136-discharge-of-transitional-committee.md)
 - [Section 137: Protection of persons acting in relation to transitional matters](sections/0137-protection-of-persons-acting-in-relation-to-transitional-matters.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 138: Nassella Tussock District](sections/0138-nassella-tussock-district.md)
 - [Section 139: Abolition of joint committee](sections/0139-abolition-of-joint-committee.md)
@@ -176,7 +173,7 @@
 - [Section 143: Marlborough District harbour responsibilities](sections/0143-marlborough-district-harbour-responsibilities.md)
 - [Section 144: Kaikoura Harbour](sections/0144-kaikoura-harbour.md)
 - [Section 145: Tasman District harbour responsibilities](sections/0145-tasman-district-harbour-responsibilities.md)
-- [Section 146: Power of Marlborough District Council to make and levy works and services rate in administrative rating area](sections/0146-power-of-marlborough-district-council-to-make-and-levy-works-and-servi.md)
+- [Section 146: Power of Marlborough District Council to make and levy works and services rate in administrative rating area](sections/0146-power-of-marlborough-district-council-to-make-and-levy-works-and-servi.md) *(repealed)*
 - [Section 147: Membership of Marlborough District Council](sections/0147-membership-of-marlborough-district-council.md)
 - [Section 148: Review of wards and membership](sections/0148-review-of-wards-and-membership.md)
 - [Section 149: Application of provisions of principal Act](sections/0149-application-of-provisions-of-principal-act.md)
@@ -184,10 +181,10 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Consequential Amendments](schedules/0001-consequential-amendments.md)
-- [SECOND SCHEDULE: NEW SCHEDULE 4A TO PRINCIPAL ACT](schedules/0002-new-schedule-4a-to-principal-act.md)
-- [THIRD SCHEDULE: NEW SCHEDULE 17a TO PRINCIPAL ACT](schedules/0003-new-schedule-17a-to-principal-act.md)
-- [FOURTH SCHEDULE: NEW SEVENTH SCHEDULE TO PRINCIPAL ACT](schedules/0004-new-seventh-schedule-to-principal-act.md)
-- [FIFTH SCHEDULE: Enactments Repealed](schedules/0005-enactments-repealed.md)
-- [SIXTH SCHEDULE: NEW FIRST AND SECOND SCHEDULES TO SUMMIT ROAD (CANTERBURY) PROTECTION ACT 1963](schedules/0006-new-first-and-second-schedules-to-summit-road-canterbury-protection-ac.md)
-- [SEVENTH SCHEDULE: Membership and Constituencies of Regional Councils for Purposes of Triennial General Election to be Held on 10 October 1992](schedules/0007-membership-and-constituencies-of-regional-councils-for-purposes-of-tri.md)
+- [Schedule 1: Consequential amendments](schedules/0001-consequential-amendments.md)
+- [Schedule 2: New Schedule 4A to principal Act](schedules/0002-new-schedule-4a-to-principal-act.md) *(repealed)*
+- [Schedule 3: New Schedule 17A to principal Act](schedules/0003-new-schedule-17a-to-principal-act.md) *(repealed)*
+- [Schedule 4: New Schedule 7 to principal Act](schedules/0004-new-schedule-7-to-principal-act.md) *(repealed)*
+- [Schedule 5: Enactments repealed](schedules/0005-enactments-repealed.md)
+- [Schedule 6: New Schedules 1 and 2 to Summit Road (Canterbury) Protection Act 1963](schedules/0006-new-schedules-1-and-2-to-summit-road-canterbury-protection-act-1963.md)
+- [Schedule 7: Membership and constituencies of regional councils for purposes of triennial general election to be held on 10 October 1992](schedules/0007-membership-and-constituencies-of-regional-councils-for-purposes-of-tri.md) *(repealed)*

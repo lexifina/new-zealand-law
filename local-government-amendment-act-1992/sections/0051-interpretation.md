@@ -1,9 +1,7 @@
 # Section 51: Interpretation
 
-- **((1))** Section 549 of the principal Act (as enacted by section 2 of the Local Government Amendment Act 1979) is hereby amended by repealing the definitions of the terms council and district (as substituted by section 31 of the Local Government Amendment Act 1985), and substituting the following definitions:
+*[repealed]*
 
-  “‘Council’ means a territorial authority:
+## History
 
-  “‘District’ means the district of a territorial authority:”.
-
-- **((2))** Section 31 of the Local Government Amendment Act 1985 is hereby consequentially repealed.
+- Section 51 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

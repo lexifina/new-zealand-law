@@ -1,7 +1,7 @@
 # Section 107: Membership and constituencies of regional councils
 
-- **((1))** For the purposes of the triennial general election that is to be held on the 10th day of October 1992, the membership and constituencies of regional councils shall be those set out in the Seventh Schedule to this Act.
+*[repealed]*
 
-- **((2))** For the avoidance of doubt, it is hereby declared that the membership and constituencies of regional councils, as determined by subsection (1) of this section, shall apply for the purposes of the triennial general election to be held on the 10th day of October 1992, notwithstanding any determinations made (whether before or after the commencement of this section) in accordance with sections 101h to 101k of the principal Act.
+## History
 
-- **((3))** Nothing in this section limits, after the 10th day of October 1992, the application to regional councils of sections 101h to 101k of the principal Act.
+- Section 107 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
