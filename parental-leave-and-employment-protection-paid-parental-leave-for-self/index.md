@@ -32,7 +32,7 @@
 - [Section 20: New heading and section 70G inserted](sections/0020-new-heading-and-section-70g-inserted.md)
 - [Section 21: New sections 71A and 71B substituted](sections/0021-new-sections-71a-and-71b-substituted.md)
 - [Section 22: Interpretation of this Part](sections/0022-interpretation-of-this-part.md)
-- [Section 23: New sections 71CA to 71CD inserted](sections/0023-new-sections-71ca-to-71cd-inserted.md)
+- [Section 23: New sections 71CA to 71 CD inserted](sections/0023-new-sections-71ca-to-71-cd-inserted.md)
 - [Section 24: Entitlement to parental leave payment](sections/0024-entitlement-to-parental-leave-payment.md)
 - [Section 25: New section 71DA inserted](sections/0025-new-section-71da-inserted.md)
 - [Section 26: New sections 71E and 71EA substituted](sections/0026-new-sections-71e-and-71ea-substituted.md)
@@ -59,4 +59,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to principal Act](schedules/9999-consequential-amendments-to-principal-act.md)
+- [Schedule: Consequential amendments to principal Act](schedules/schedule-consequential-amendments-to-principal-act.md)
