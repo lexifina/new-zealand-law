@@ -1,3 +1,3 @@
-# Section 4: Grounds of jurisdiction need not be stated.
+# Section 4: Grounds of jurisdiction need not be stated
 
 No judgment, order, conviction, warrant, or other document or instrument made or issued by any inferior Court, or in pursuance of any proceedings in any such Court, shall, in any proceedings whatsoever, be quashed, or declared invalid, or held to be invalid because that judgment, order, conviction, warrant, document, or instrument does not state on the face of it the grounds of the jurisdiction by virtue of which it was so made or issued, or because it states those grounds imperfectly or erroneously; and it shall be presumed that sufficient grounds of jurisdiction existed unless it is proved or appears on the face thereof that the judgment, order, conviction, warrant, document, or instrument was made or issued without or in excess of jurisdiction.
