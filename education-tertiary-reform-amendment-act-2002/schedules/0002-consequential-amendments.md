@@ -2,7 +2,7 @@
 
 *Made under s 37*
 
-### Part 1: Acts amended
+### 1: Acts amended
 
 ### Education Amendment Act 1990 (1990 No 60)
 
@@ -22,9 +22,9 @@ Repeal section 19.
 
 Omit paragraph (cb) from the definition of *controlling authority* in section 2, and substitute the following paragraphs:
 
-- **(“(cb))** a contributor employed by Career Services established under Part XXII of the Education Act 1989 means the general manager of that Service:
+- **(cb)** a contributor employed by Career Services established under Part XXII of the Education Act 1989 means the general manager of that Service:
 
-- **(“(cc))** a contributor employed by the Tertiary Education Commission established under Part 13A of the Education Act 1989 means the chief executive of the Commission:”.
+- **(cc)** a contributor employed by the Tertiary Education Commission established under Part 13A of the Education Act 1989 means the chief executive of the Commission:
 
 ### Modern Apprenticeship Training Act 2000 (2000 No 94)
 
@@ -34,17 +34,17 @@ Omit from the definition of *apprenticeship co-ordinator* in section 4 the word 
 
 Insert in section 4, in its appropriate alphabetical order, the following definition:
 
-“**Commission** means the Tertiary Education Commission established by section 159C of the Education Act 1989”.
+**Commission** means the Tertiary Education Commission established by section 159C of the Education Act 1989.
 
 Omit from the definition of *funding agreement* in section 4 the word Agency in both places where it appears and substitute in each case the word Commission.
 
-Omit from the heading above section 9 the word *Agency’s* and substitute the word *Commission’s*.
+Omit from the heading above section 9 the word Agency's and substitute the word Commission's.
 
 Omit from the heading to section 9 and section 9 the word Agency in both places where it appears and substitute in each case the word Commission.
 
 Omit from section 10(1) the word Agency and substitute the word Commission.
 
-Omit from section 10(1)﻿(a) the words the existence of other funding agreements, or funding agreements under the Industry Training Act 1992 and substitute the words the existence of other funding arrangements.
+Omit from section 10(1)(a) the words the existence of other funding agreements, or funding agreements under the Industry Training Act 1992 and substitute the words the existence of other funding arrangements.
 
 Omit from section 11 the word Agency in both places where it appears and substitute in each case the word Commission.
 
@@ -78,7 +78,7 @@ Insert in the Fourth, Fifth, Sixth, and Seventh Schedules, in its appropriate al
 
 Omit from the Fourth, Fifth, Sixth, and Seventh Schedules the items relating to Skill New Zealand and the Tertiary Research Board.
 
-### Part 2: Regulations amended
+### 2: Regulations amended
 
 ### Education (Change of Name of Education Entities) Order 2000 (SR 2000/117)
 
@@ -88,4 +88,4 @@ Revoke clause 3(3) and so much of the Schedule as relates to Skill New Zealand.
 
 Revoke clause 2(11) and substitute:
 
-- **(“(11))** the chief executive of the Tertiary Education Commission:”.
+- **(11)** the chief executive of the Tertiary Education Commission:
