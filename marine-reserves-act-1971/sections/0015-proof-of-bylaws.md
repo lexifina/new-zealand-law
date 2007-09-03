@@ -1,3 +1,7 @@
 # Section 15: Proof of bylaws
 
-The publication in the *Gazette* of any bylaws purporting to have been made by a management committee under this Act and to have been approved by the Minister shall be conclusive evidence that the bylaws have been duly made and approved under this Act.
+*[repealed]*
+
+## History
+
+- Sections 14 to 16 were repealed, as from 10 April 1990, by section 53 Conservation Law Reform Act 1990 (1990 No 31).

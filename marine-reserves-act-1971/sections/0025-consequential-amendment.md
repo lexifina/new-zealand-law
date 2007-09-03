@@ -1,3 +1,7 @@
 # Section 25: Consequential amendment
 
-The Schedule to the Petroleum Act 1937 is hereby amended by adding the words 1971, No. 15—The Marine Reserves Act 1971.
+*[repealed]*
+
+## History
+
+- Section 25 was repealed, as from 1 October 1975, by section 9 Petroleum Amendment Act 1975 (1975 No 43).
