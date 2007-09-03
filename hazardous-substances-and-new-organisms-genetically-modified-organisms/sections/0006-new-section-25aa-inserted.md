@@ -1,7 +1,7 @@
 # Section 6: New section 25AA inserted
 
-The principal Act is amended by inserting, before section 25, the following section:
+*[repealed]*
 
-## “25AA: This Part subject to Part 5A
+## History
 
-This Part applies subject to Part 5A.”
+- Section 6 was repealed, as from 30 October 2003, by section 13(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

@@ -15,9 +15,9 @@
 ### Part 2: Amendments to principal Act
 
 - [Section 5: Interpretation](sections/0005-interpretation.md)
-- [Section 6: New section 25AA inserted](sections/0006-new-section-25aa-inserted.md)
+- [Section 6: New section 25AA inserted](sections/0006-new-section-25aa-inserted.md) *(repealed)*
 - [Section 7: New section 44A inserted](sections/0007-new-section-44a-inserted.md)
 - [Section 8: New section 45A inserted](sections/0008-new-section-45a-inserted.md)
-- [Section 9: New Part 5A inserted](sections/0009-new-part-5a-inserted.md)
+- [Section 9: New Part 5A inserted](sections/0009-new-part-5a-inserted.md) *(repealed)*
 - [Section 10: Transitional provision](sections/0010-transitional-provision.md)
-- [Section 11: Third Schedule amended](sections/0011-third-schedule-amended.md)
+- [Section 11: Schedule 3 amended](sections/0011-schedule-3-amended.md)
