@@ -1,0 +1,13 @@
+# Section 58: Security to be given by lessee in respect of expenditure of chief executive or of advances
+
+- **(1)** In addition to the security by way of charge imposed by or pursuant to the foregoing provisions of this Part of this Act, the chief executive may require the lessee of any land that is subject to this Part to give, in respect of any money advanced to the lessee or in respect of any money expended by the chief executive (whether before or after the grant of the lease), such mortgages, assignments, orders, or other securities as the chief executive thinks fit over the lessee's interest in the land or over the stock, chattels, machinery, and implements from time to time on the land, or over the produce of the land or stock, or the money derived from farming operations or otherwise in respect of the land, or over any other real or personal property of the lessee.
+
+- **(2)** Subject to any regulations made for the purposes of this Part of this Act, any mortgage, assignment, order, or other security given under this section may be taken in the name of Her Majesty or in the name of the chief executive, and shall be in such form and shall contain such terms and provisions as the chief executive thinks fit.
+
+- **(3)** Subject to any regulations made for the purposes of this Part of this Act, any mortgage, assignment, order, or other security under this section may, whether or not the money secured thereby has been repaid, be at any time wholly or partly discharged or cancelled by direction of the chief executive, but not otherwise.
+
+- **(4)** The remedies of the chief executive against a lessee, by virtue of any security given under this section, shall be exhausted before the chief executive proceeds to enforce any charge on the land imposed by the foregoing provisions of this Part in respect of the liabilities of the lessee.
+
+## History
+
+- The words chief executive (of the Ministry of Maori Development) were substituted, as from 1 January 1992, for the words General-Manager (of the Iwi Transition Agency) pursuant to section 9(2) Ministry of Maori Development Act 1991 (1991 No 145).

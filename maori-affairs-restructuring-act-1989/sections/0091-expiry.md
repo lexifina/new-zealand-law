@@ -1,3 +1,7 @@
 # Section 91: Expiry
 
-This Act shall expire with the close of the 30th day of September 1994.
+*[repealed]*
+
+## History
+
+- Section 91 was repealed, as from 1 January 1992, by section 10(1) Ministry of Maori Development Act 1991 (1991 No 145).

@@ -1,3 +1,7 @@
 # Section 10: Enactments amended consequential upon restructuring of Department
 
-The enactments specified in the first column of the First Schedule to this Act are hereby amended in the manner indicated in the second column of that Schedule.
+*[repealed]*
+
+## History
+
+- Sections 10 to 12 were repealed, as from 1 January 1992, by section 10(1) Ministry of Maori Development Act 1991 (1991 No 145).

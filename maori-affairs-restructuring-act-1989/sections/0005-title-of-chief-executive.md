@@ -1,3 +1,7 @@
 # Section 5: Title of chief executive
 
-The chief executive of the Iwi Transition Agency shall be known as the General Manager.
+*[repealed]*
+
+## History
+
+- Sections 4 to 8 were repealed, as from 1 January 1992, by section 10(1) Ministry of Maori Development Act 1991 (1991 No 145).

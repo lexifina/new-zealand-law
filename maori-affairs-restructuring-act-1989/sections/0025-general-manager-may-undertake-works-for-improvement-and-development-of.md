@@ -1,3 +1,0 @@
-# Section 25: General Manager may undertake works for improvement and development of land
-
-On any land that is for the time being subject to this Part of this Act, the General Manager may cause to be carried out or may undertake such works for the improvement or development of the land as the General Manager thinks fit, including (but not to the exclusion of any works of a kind not specifically mentioned) the survey, drainage, reclamation, roading, bridging, fencing, clearing, grassing, planting, topdressing, and manuring of the land, the construction, maintenance, repair, and insurance of buildings and other erections, and the provision of water supply or other services.
