@@ -14,7 +14,7 @@
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: Act binds the Crown](sections/0006-act-binds-the-crown.md)
 
-### Part Part 2: New Zealand Racing Board
+### Part 2: New Zealand Racing Board
 
 - [Section 7: Establishment of Board](sections/0007-establishment-of-board.md)
 - [Section 8: Objectives of Board](sections/0008-objectives-of-board.md)
@@ -42,7 +42,7 @@
 
 - [Section 22: Other provisions in Schedule 1 and rules](sections/0022-other-provisions-in-schedule-1-and-rules.md)
 
-### Part Part 3: Racing codes and clubs
+### Part 3: Racing codes and clubs
 
 - [Section 23: Racing codes must prepare statement of intent and business plan](sections/0023-racing-codes-must-prepare-statement-of-intent-and-business-plan.md)
 - [Section 24: Restriction on use of certain names](sections/0024-restriction-on-use-of-certain-names.md)
@@ -118,8 +118,29 @@
 - [Section 61: Use of betting systems for gaming purposes, etc](sections/0061-use-of-betting-systems-for-gaming-purposes-etc.md)
 - [Section 62: Amalgamation with overseas betting systems](sections/0062-amalgamation-with-overseas-betting-systems.md)
 - [Section 63: Restrictions on betting](sections/0063-restrictions-on-betting.md)
+- [Section 63A: Power to require particulars](sections/0063a-power-to-require-particulars.md)
 - [Section 64: Betting contracts enforceable](sections/0064-betting-contracts-enforceable.md)
 - [Section 65: Bets may be refused](sections/0065-bets-may-be-refused.md)
+
+### Part 6A: Territorial authority consent
+
+> Part 6A (comprising sections 65A to 65E) and Part 6B (comprising sections 65F to 65J) were inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
+
+- [Section 65A: When territorial authority consent is required](sections/0065a-when-territorial-authority-consent-is-required.md)
+- [Section 65B: Application for territorial authority consent](sections/0065b-application-for-territorial-authority-consent.md)
+- [Section 65C: Considering and determining application for territorial authority consent](sections/0065c-considering-and-determining-application-for-territorial-authority-cons.md)
+- [Section 65D: Territorial authority must adopt Board venue policy](sections/0065d-territorial-authority-must-adopt-board-venue-policy.md)
+- [Section 65E: Adoption and review of Board venue policy](sections/0065e-adoption-and-review-of-board-venue-policy.md)
+
+### Part 6B: Harm prevention and minimisation
+
+> Part 6A (comprising sections 65A to 65E) and Part 6B (comprising sections 65F to 65J) were inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
+
+- [Section 65F: Regulations relating to harm prevention and minimisation](sections/0065f-regulations-relating-to-harm-prevention-and-minimisation.md)
+- [Section 65G: Regulations relating to admission to and exclusion from Board venues](sections/0065g-regulations-relating-to-admission-to-and-exclusion-from-board-venues.md)
+- [Section 65H: Regulations relating to exclusion of problem gamblers from Board venues and racecourses](sections/0065h-regulations-relating-to-exclusion-of-problem-gamblers-from-board-venue.md)
+- [Section 65I: Board must pay problem gambling levy](sections/0065i-board-must-pay-problem-gambling-levy.md)
+- [Section 65J: Board must provide information to Secretary](sections/0065j-board-must-provide-information-to-secretary.md)
 
 ### Part 7: Miscellaneous
 
@@ -136,18 +157,18 @@
 - [Section 73: NZRIB and TAB abolished](sections/0073-nzrib-and-tab-abolished.md)
 - [Section 74: Vesting of property and liabilities](sections/0074-vesting-of-property-and-liabilities.md)
 - [Section 75: Records and registers](sections/0075-records-and-registers.md)
-- [Section 76: Taxes and duties](sections/0076-taxes-and-duties.md)
+- [Section 76: Taxes and duties The vesting in the Board under section 74 of all property and liabilities of the NZRIB and TAB-](sections/0076-taxes-and-duties-the-vesting-in-the-board-under-section-74-of-all-prop.md)
 - [Section 77: Certain matters not affected by restructuring](sections/0077-certain-matters-not-affected-by-restructuring.md)
 - [Section 78: Final reports and accounts](sections/0078-final-reports-and-accounts.md)
 - [Section 79: Transfer of employees](sections/0079-transfer-of-employees.md)
-- [Section 80: Members not entitled to compensation for loss of office No person is entitled to any compensation for loss of office as a member of NZRIB or TAB by reason of the abolition of those entities by this Act.](sections/0080-members-not-entitled-to-compensation-for-loss-of-office-no-person-is-e.md)
+- [Section 80: Members not entitled to compensation for loss of office](sections/0080-members-not-entitled-to-compensation-for-loss-of-office.md)
 - [Section 81: Continuation of judicial offices](sections/0081-continuation-of-judicial-offices.md)
 
 ### Schedules
 
-- [Schedule 1: Provisions relating to New Zealand Racing Board](schedules/0001-provisions-relating-to-new-zealand-racing-board/index.md)
+- [Schedule 1: Provisions relating to New Zealand Racing Board](schedules/0001-provisions-relating-to-new-zealand-racing-board.md)
 - [Schedule 2: Provisions relating to performance and efficiency audit of Board](schedules/0002-provisions-relating-to-performance-and-efficiency-audit-of-board.md)
-- [Schedule 3: Provisions relating to racing judicial system](schedules/0003-provisions-relating-to-racing-judicial-system/index.md)
+- [Schedule 3: Provisions relating to racing judicial system](schedules/0003-provisions-relating-to-racing-judicial-system.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
 - [Schedule 5: Consequential amendments to regulations](schedules/0005-consequential-amendments-to-regulations.md)
 - [Schedule 6: Enactments repealed](schedules/0006-enactments-repealed.md)

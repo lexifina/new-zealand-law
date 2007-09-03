@@ -1,5 +1,5 @@
 # Section 69: Consequential amendments
 
-- **((1))** The Acts specified in Schedule 4 are amended in the manner indicated in that schedule.
+- **(1)** The Acts specified in Schedule 4 are amended in the manner indicated in that schedule.
 
-- **((2))** The regulations specified in Schedule 5 are amended in the manner indicated in that schedule.
+- **(2)** The regulations specified in Schedule 5 are amended in the manner indicated in that schedule.

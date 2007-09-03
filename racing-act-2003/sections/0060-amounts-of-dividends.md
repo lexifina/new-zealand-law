@@ -1,7 +1,12 @@
 # Section 60: Amounts of dividends
 
-- **((1))** Except in any circumstances that the Board may specify by notice in the *Gazette*, the Board must not pay out by way of dividend an amount less than the amount invested for any bet on which a dividend is payable.
+- **(1)** Except in any circumstances that the Board may specify by notice in the *Gazette*, the Board must not pay out by way of dividend an amount less than the amount invested for any bet on which a dividend is payable.
 
-- **((2))** It is not necessary for the Board, or a racing club conducting equalisator betting, to pay out as part of a dividend a fraction of 10 cents, unless the fraction amounts to or exceeds 5 cents, in which case 5 cents must be paid.
+- **(2)** Rules made under sections 52 and 54 must state the denomination to which dividends will be rounded and paid out by the Board or, in the case of equalisator betting, a racing club.
 
-- **((3))** All amounts not payable as part of a dividend under subsection (2) may be retained by the Board or the racing club, and must be regarded for all purposes as part of the Board’s or the club’s funds.
+- **(3)** All amounts not payable as part of a dividend because of rounding in accordance with rules made under sections 52 and 54 may be retained by the Board, or the racing club conducting equalisator betting, and must be regarded for all purposes as part of the Board's or the racing club's funds.
+
+## History
+
+- Subsection (2) was substituted, as from 1 November 2006, by section 5(1) Racing Amendment Act 2006 (2006 No 52).
+- Subsection (3) was substituted, as from 1 November 2006, by section 5(2) Racing Amendment Act 2006 (2006 No 52).

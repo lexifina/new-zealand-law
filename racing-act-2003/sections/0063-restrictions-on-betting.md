@@ -1,27 +1,39 @@
 # Section 63: Restrictions on betting
 
-- **((1))** In this section, *bet* means a bet made with the Board (whether directly or through a racing club or other agent) or a racing club conducting equalisator betting.
+- **(1)** Every person commits an offence who,—
 
-- **((2))** Every member, officer, agent, or employee of a racing club, or of the Board, or of an agent of the Board, commits an offence who—
+  - **(a)** being under 18 years, makes a bet, whether on his or her own behalf or on behalf of another person; or
 
-  - **((a))** knowingly receives or registers or takes into account, or knowingly permits to be received or registered or taken into account, a bet by any person apparently under the age of 18 years, whether the bet is made by that person on his or her own behalf or on behalf of any other person; or
+  - **(b)** makes a bet on behalf of any person under 18 years.
 
-  - **((b))** knowingly extends credit to any person for the purpose of enabling that person to make a bet.
+- **(2)** Every member, officer, agent or employee of a racing club, or of the Board, or of an agent of the Board, commits an offence who—
 
-- **((3))** Every person commits an offence who,—
+  - **(a)** receives, registers, or takes into account a bet by a person under 18 years, whether the bet is made by that person on his or her own behalf or on behalf of any other person; or
 
-  - **((a))** being under the age of 18 years, makes or attempts to make a bet, whether on his or her own behalf or on behalf of another person; or
+  - **(b)** permits to be received, registered, or taken into account a bet by a person under 18 years, whether the bet is made by that person on his or her own behalf or on behalf of any other person; or
 
-  - **((b))** makes or attempts to make a bet on behalf of any person under the age of 18 years.
+  - **(c)** offers or provides credit to any person if he or she knows, or ought to know, that the credit is intended to be used to make a bet.
 
-- **((4))** If any person appearing to be under the age of 18 years makes or attempts to make a bet, any member of the police or any member, officer, agent, or employee of a racing club, or of the Board, or of an agent of the Board, as the case may be, may demand from that person a driver licence or other equivalent evidence verifying his or her age.
+- **(3)** It is a defence to a charge under subsection (2)(a) or (b) if the defendant proves that he or she had reasonable grounds to believe the person to whom the charge relates was 18 years or over.
 
-- **((5))** Every person commits an offence who, being required under subsection (4) to give information regarding his or her age, fails to give that information, or gives or supplies any false information relating to his or her age.
+- **(4)** Without limiting subsection (3), reasonable grounds exist for the purposes of that subsection if the defendant proves that he or she had sighted an evidence of age document of the person to whom the charge relates, indicating that the person was 18 years or over.
 
-- **((6))** Every person who commits an offence against this section is liable on summary conviction to,—
+- **(5)** Every person who commits an offence against this section is liable on summary conviction to,—
 
-  - **((a))** in the case of an offence against subsection (2), a fine not exceeding $2,000:
+  - **(a)** in the case of an offence against subsection (1)(a), a fine not exceeding $500:
 
-  - **((b))** in the case of an offence against subsection (3), a fine not exceeding $500:
+  - **(b)** in the case of an offence against subsection (1)(b), a fine not exceeding $1000:
 
-  - **((c))** in the case of an offence against subsection (5), a fine not exceeding $500.
+  - **(c)** in the case of an offence against subsection (2)(a) or (b), a fine not exceeding $5,000:
+
+  - **(d)** in the case of an offence against subsection (2)(c), a fine not exceeding $10,000:
+
+- **(6)** In this section and section 63A,—
+
+  **bet** means a bet made with the Board (whether directly or through a racing club or other agent) or a racing club conducting equalisator betting
+
+  **evidence of age document** has the same meaning as in section 2A of the Sale of Liquor Act 1989.
+
+## History
+
+- Section 63 was substituted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.

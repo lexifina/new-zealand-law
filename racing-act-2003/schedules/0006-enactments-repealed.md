@@ -1,6 +1,6 @@
 # Schedule 6: Enactments repealed
 
-*Made under s 70*
+*Made under s 67*
 
 ### Finance Act 1977 (1977 No 75)
 
@@ -22,7 +22,7 @@ Section 3(1).
 
 Section 4.
 
-### Goods and Services Tax Amendment Act (No 2) 1989(1989 No 152)
+### Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152)
 
 Section 6(3).
 
@@ -42,4 +42,4 @@ Sections 2 and 3.
 
 Section 2(a).
 
-### Seddon Shield Districts Trotting Jackpot Empowering Act 1977(P) (1977 No 2)
+### Seddon Shield Districts Trotting Jackpot Empowering Act 1977 (P) (1977 No 2)
