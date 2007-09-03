@@ -1,9 +1,7 @@
 # Section 272: Levies to be separately accounted for
 
-All levies imposed under section 262 of this Act are to be—
+*[repealed]*
 
-- **((a))** Collected; and
+## History
 
-- **((b))** Paid into a Crown Bank Account; and
-
-- **((c))** Separately accounted for.
+- Sections 272 to 275 were repealed, as from 1 February 2001, by section 63 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order 2000 (SR 2000/182).

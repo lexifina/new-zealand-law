@@ -1,25 +1,9 @@
 # Section 350: Transitional period for registration of mortgages
 
-- **((1))** Subject to this section, at any time before the 1st day of October in the calendar year in which Part VIII of this Act commences, a party to a mortgage over quota issued under the Fisheries Act 1983 may, by application in the approved form accompanied by the prescribed fee (if any), apply to have the mortgage registered in the Quota Register under sections 136 to 146 of this Act when those sections come into force.
+*[repealed]*
 
-- **((2))** For the purposes of subsection (1) of this section, the chief executive shall, by notice in the *Gazette*, specify—
+## History
 
-  - **((a))** A person or class of persons to whom and a place or places at which applications can be made; and
-
-  - **((b))** A date, which shall be not less than 6 months before the 1st day of October in the year in which Part VIII of this Act commences, after which parties to mortgages may make applications for registration.
-
-- **((3))** For the purposes of section 136(3) of this Act, the number of quota shares to be charged at the time of registration of the mortgage shall be calculated as follows:
-
-  - **((a))** If the mortgage purports to charge all quota of a stock owned by the mortgagor, the mortgage registered shall charge the number of quota shares of that stock held by the mortgagor on the date of registration of the mortgage under this Act:
-
-  - **((b))** If the mortgage purports to charge a specified amount of quota for a stock, the Registrar of Quota shall first determine, in accordance with section 343 of this Act, the number of quota shares to be allocated for that specified amount of quota, and,—
-
-    - **((i))** If the mortgagor owns not less than that number of shares for the stock on the date of registration, the mortgage registered under this Act shall charge that number of shares:
-
-    - **((ii))** If the mortgagor owns less than that number of shares for the stock on the date of registration, the mortgage registered under this Act shall charge that lesser number of shares.
-
-- **((4))** The Registrar of Quota shall, on the 1st day of October in the calendar year in which Part VIII of this Act commences, register in the Register of Quota the mortgages in respect of which applications have been made in accordance with this section.
-
-- **((5))** Notwithstanding section 158 of this Act, but subject to section 136 of this Act, the Registrar of Quota shall register mortgages under this section in the chronological order in which they were executed.
-
-- **((6))** For the purposes of section 64 of this Act, any mortgage to be registered under this section shall be registered immediately after the necessary adjustments to quota referred to in paragraph (b) of that section and before the registration of any forward transfers referred to in section 348 of this Act are actioned.
+- Subsection (2)(b) was amended, as from 1 October 2001, by section 30 Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) substituting the expression 3 months for the expression 6 months. *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
+- Subsections (3)(b), (4) and (5) were amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for the words Registrar of Quota.
+- Sections 349 to 352 were repealed, as from 1 October 2004, by section 60 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.

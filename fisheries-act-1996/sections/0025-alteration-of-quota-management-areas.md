@@ -1,61 +1,65 @@
 # Section 25: Alteration of quota management areas
 
-- **((1))** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister,—
+- **(1)** The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister,—
 
-  - **((a))** Alter any quota management area for any stock—
+  - **(a)** Alter a quota management area or quota management areas—
 
-    - **((i))** By dividing the area into smaller quota management areas defined in the order; or
+    - **(i)** By dividing an area into smaller quota management areas; or
 
-    - **((ii))** By amalgamating 2 or more quota management areas; or
+    - **(ii)** By amalgamating a quota management area (or defined area or areas within a quota management area) with any adjoining quota management areas (or defined area or areas within any adjoining quota management area); or
 
-    - **((iii))** By amalgamating any quota management area (or defined area or areas within any quota management area) with any adjoining quota management area (or defined area or areas within any adjoining quota management area); or
+    - **(iii)** By dividing a multi-species stock into 2 or more stocks; or
 
-    - **((iv))** By doing any combination of the things referred to in the preceding provisions of this paragraph:
+    - **(iv)** By amalgamating 2 or more quota management stocks; or
 
-  - **((b))** In relation to quota for squid in a quota management area being altered under this section, remove any method restriction applying to that quota.
+    - **(v)** By doing any combination of those things:
 
-- **((2))** Before recommending the alteration of any quota management area for any stock under subsection (1) of this section, the Minister—
+  - **(b)** In relation to quota for squid in a quota management area being altered under this section, remove any method restriction applying to that quota:
 
-  - **((a))** Shall have regard to—
+  - **(c)** Amend Schedule 1 by adding a description of any new quota management area or quota management areas created as a result of an alteration under paragraph (a).
 
-    - **((i))** Noncommercial fishing interests in the affected area; and
+- **(2)** The Minister may make a recommendation under subsection (1) if—
 
-    - **((ii))** The biological characteristics of the stock; and
+  - **(a)** The Minister complies with section 25A and quota owners who hold in the aggregate not fewer than 75 000 000 quota shares for any stock that would be affected by the proposed alteration have requested the Minister to make such a recommendation; or
 
-    - **((iii))** The agreement referred to in subsection (4) of this section; and
+  - **(b)** The Minister complies with section 25B, in which case a request specified in paragraph (a) is not required.
 
-    - **((iv))** Such other matters as the Minister considers relevant; and
+- **(3)** Before recommending the alteration of any quota management area under subsection (1), the Minister must—
 
-  - **((b))** Shall consult such persons and organisations as the Minister considers are representative of those classes of persons having an interest in the relevant quota management area, including Maori, recreational, commercial, and environmental interests.
+  - **(a)** Have regard to—
 
-- **((3))** The Minister shall not recommend the alteration of any quota management area under subsection (1) of this section unless, at least 90 days before the date that the alteration is to take effect, the Minister is satisfied that—
+    - **(i)** Non-commercial fishing interests in the affected area; and
 
-  - **((a))** The purpose of this Act would be achieved better by altering the quota management area or areas; and
+    - **(ii)** The biological characteristics of each stock that would be affected by the recommendation; and
 
-  - **((b))** The alteration would not unduly prejudice any quota owner who—
+    - **(iii)** Such other matters as the Minister considers relevant; and
 
-    - **((i))** Owns quota shares for the stock or stocks in the quota management area or quota management areas concerned; and
+  - **(b)** Consult the persons and organisations considered by the Minister to be representative of those classes of persons having an interest in the relevant quota management area, including Maori, recreational, commercial and environmental interests; and
 
-    - **((ii))** Is opposed to the alteration; and
+  - **(c)** Provide for the input and participation of tangata whenua who have—
 
-  - **((c))** An agreement that, in the Minister’s opinion, satisfactorily addresses the matters set out in subsection (4) of this section, has been executed (either as an original or in counterparts) by the quota owners who hold in the aggregate not less than 75,000,000 quota shares for each of the stock or stocks for the area or areas being altered; and
+    - **(i)** A non-commercial interest in the stock or stocks concerned; or
 
-  - **((d))** The quota owners have publicly notified their intention to seek an alteration of the quota management area or areas.
+    - **(ii)** An interest in the effects of fishing on the aquatic environment in the area or areas concerned; and
 
-- **((4))** The agreement between quota owners under this section shall, as a minimum, include provisions that address—
+  - **(d)** For the purpose of paragraph (c), have particular regard to Kaitiakitanga.
 
-  - **((a))** The boundaries of the proposed quota management area or quota management areas; and
+- **(4)** The Minister's recommendation under subsection (1) must reflect what is in the quota owners' agreement referred to in section 25A, or in the plan referred to in section 25B, as the case may be.
 
-  - **((b))** The manner in which quota shares are to be apportioned within the proposed quota management area or quota management areas; and
+- **(5)** Every Order in Council made under subsection (1)—
 
-  - **((c))** The interests of any aggrieved quota owner who holds quota shares in any area affected by the proposed alteration; and
+  - **(a)** Comes into force on the commencement of the first day of the fishing year to which it relates; and
 
-  - **((d))** In the case of any alteration in a quota management area or quota management areas for squid, whether any method restriction applying to squid quota should be removed; and
+  - **(b)** Must be made no fewer than 90 days before it comes into force.
 
-  - **((e))** Any other matter required by the Minister to be addressed.
+- **(6)** When an Order in Council is made under subsection (1), the chief executive must ensure that—
 
-- **((5))** The agreement may include provisions to resolve any grievance of a quota owner who holds quota shares in any area affected by the proposed alteration if, and only if, the Minister so requires.
+  - **(a)** A memorial is recorded in the appropriate register against all quota for any stock affected by the alteration; and
 
-- **((6))** Every Order in Council made under subsection (1) of this section shall come into force on the commencement of the first day of the fishing year to which it relates, as stated in the order.
+  - **(b)** The memorial is to the effect that the stock will be affected by the alteration.
 
-- **((7))** The chief executive shall, immediately after the making of an Order in Council under subsection (1) of this section, direct the relevant Registrar of Quota to record against all quota for the stock or stocks in respect of which one or more quota management areas are being altered a memorial to the effect that the quota management area to which the quota relates will be altered under this section.
+## History
+
+- Subsection (3)(d) was amended, as from 1 October 2001, by section 7 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67), by inserting the words ; and.
+- Subsection (3)(e) was inserted, as from 1 October 2001, by section 7 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
+- Section 25 was substituted, as from 1 October 2001, by section 10 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).

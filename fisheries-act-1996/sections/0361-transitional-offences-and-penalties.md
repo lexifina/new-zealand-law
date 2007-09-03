@@ -1,25 +1,17 @@
 # Section 361: Transitional offences and penalties
 
-- **((1))** Notwithstanding any other provision of this Act, every person who commits an offence against section 15(3) or section 16(5) or section 121(3) of this Act, or against any regulations made under this Act, shall, if section 252 of this Act is not in force on the date of the commission of the offence, be liable,—
+*[repealed]*
 
-  - **((a))** In the case of an offence against section 15(3) or section 16(5) of this Act, to a fine not exceeding $100,000:
+## History
 
-  - **((b))** In the case of an offence against section 121(3) of this Act, to a fine not exceeding $5,000:
-
-  - **((c))** In the case of an offence against regulations made under this Act, to—
-
-    - **((i))** The fine specified in the relevant regulations (but subject to a limit of $100,000); or
-
-    - **((ii))** If no fine is specified in the relevant regulations, to a fine not exceeding $100,000.
-
-- **((2))** Notwithstanding any other provision of this Act, offences referred to in subsection (1) of this section shall be deemed to be offences against the Fisheries Act 1983 and the provisions of that Act (including provisions relating to proceedings, defences, and penalties), where applicable and with the modifications set out in subsection (3) of this section and any other necessary modifications, shall apply in respect of such offences accordingly.
-
-- **((3))** For the purposes of applying to offences referred to in subsection (1) of this section the provisions of the Fisheries Act 1983 relating to forfeiture,—
-
-  - **((a))** Section 107B(3) of that Act is deemed to apply to offences referred to in subsection (1)﻿(a) of this section; and
-
-  - **((b))** Section 107B(4) of that Act is deemed to apply to offences referred to in subsection (1)﻿(b) of this section; and
-
-  - **((c))** Section 107B(3) of that Act is deemed to apply to offences referred to in subsection (1)﻿(c) of this section for which the maximum fine exceeds $5,000; and
-
-  - **((d))** Section 107B(4) of that Act is deemed to apply to offences referred to in subsection (1)﻿(c) of this section for which the maximum fine does not exceed $5,000.
+- Subsection (1) was amended, as from 23 June 1998, by section 29 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by substituting the expression section 15(6) or section 16(6) for the expression section 15(3) or section 16(5).
+- Subsection (1) was amended, as from 9 September 1999, by section 79(1) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by inserting the words or section 296B(5) or section 296ZC(3) or section 296ZD(2).
+- Subsection (1) was amended, as from 1 July 2000, by section 13(a) Fisheries Amendment Act 2000 (2000 No 20) by inserting the words or any provision of Part 12.
+- Subsection (1) was amended, as from 1 May 2001, by section 31(1) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting the words or any provision of Part 6A. *See* clause 4(g) Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Subsection (1) was amended, as from 26 May 2001, by section 39 Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33) by inserting, after the expression section 16(6), the words or section 113A(2).
+- Subsection (1)(a) was amended, as from 1 July 2000, by section 13(b) Fisheries Amendment Act 2000 (2000 No 20) by inserting the words or of Part 12.
+- Subsection (1)(a) was amended, as from 1 May 2001, by section 31(2) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting the words or section 113J(2) or 113L(2) or 113ZD(4). *See* clause 4(g) Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Subsection (1)(b) was amended, as from 1 May 2001, by section 31(3) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting the words or section 113M(2). *See* clause 4(g) Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Subsection (1)(d) was inserted, as from 9 September 1999, by section 79(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Subsection (1)(d) was amended, as from 1 May 2001, by section 31(4) Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103) by inserting the words or section 113A(2) or section 113D(5) or section 113E(3) or section 113W(4). *See* clause 4(g) Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 361 was repealed, as from 1 October 2004, by section 60 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.

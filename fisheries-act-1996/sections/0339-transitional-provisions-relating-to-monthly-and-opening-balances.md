@@ -1,7 +1,7 @@
 # Section 339: Transitional provisions relating to monthly and opening balances
 
-Notwithstanding the repeal of section 28ZCA of the Fisheries Act 1983 by section 314 of this Act, it is hereby declared that—
+*[repealed]*
 
-- **((a))** The objection procedure set out in section 28ZCA of the Fisheries Act 1983 applies, and has always applied, only to assessments of monthly and opening balances made by the chief executive in respect of any period ending before the 1st day of April 1993:
+## History
 
-- **((b))** The review procedure set out in the Fisheries (Catch Against Quota) Regulations 1993 applies, and has always applied, in respect of any period commencing on or after that date.
+- Section 339 was repealed, as from 1 October 2004, by section 60 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.

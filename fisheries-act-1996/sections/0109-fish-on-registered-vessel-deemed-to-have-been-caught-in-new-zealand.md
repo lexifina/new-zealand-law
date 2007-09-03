@@ -1,15 +1,14 @@
 # Section 109: Fish on registered vessel deemed to have been caught in New Zealand
 
-- **((1))** For the purpose of this Act, all fish, aquatic life, or seaweed on board, landed from, or transferred to or from, a vessel registered under this Act or any New Zealand ship, whether found on board, landed, or transferred within New Zealand, New Zealand fisheries waters, or elsewhere, shall be deemed to have been taken in New Zealand fisheries waters and the provisions of this Act shall apply accordingly.
+- **(1)** For the purpose of this Act, all fish, aquatic life, or seaweed on board, landed from, or transferred to or from, a vessel registered under this Act or a New Zealand ship is deemed to have been taken in New Zealand fisheries waters and the provisions of this Act apply accordingly.
 
-- **((2))** Subsection (1) of this section does not apply in respect of fish, aquatic life, or seaweed lawfully taken outside New Zealand fisheries waters if—
+- **(2)** Subsection (1) applies—
 
-  - **((a))** The fish, aquatic life, or seaweed was taken by a vessel with the prior approval of the chief executive and the taking, storage, transportation, recording, reporting, landing, and disposal of the fish, aquatic life, or seaweed was in accordance with any conditions of the chief executive’s approval; or
+  - **(a)** Unless the contrary is proved; and
 
-  - **((b))** The fish, aquatic life, or seaweed—
+  - **(b)** Whether the fish, aquatic life, or seaweed is found on board, or landed, or transferred within New Zealand or New Zealand fisheries waters or elsewhere.
 
-    - **((i))** Will be, or has been, landed in any country other than New Zealand before being brought into New Zealand fisheries waters; or
+## History
 
-    - **((ii))** Will never be brought into New Zealand.
-
-- **((3))** Applications for approval by the chief executive under subsection (2)﻿(a) of this section shall be made in the approved form and be accompanied by the prescribed fee (if any).
+- Subsection (3) was repealed, as from 9 September 1999, by section 86 Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 109 was substituted, as from 1 October 2001, by section 14 Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103). *See* clause 4 Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).

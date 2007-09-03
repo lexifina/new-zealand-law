@@ -1,19 +1,7 @@
 # Section 101: Matters to be shown in Fishing Vessel Register
 
-The Fishing Vessel Register shall contain the following particulars in relation to every vessel currently registered under this Act:
+*[repealed]*
 
-- **((a))** The name of the vessel:
+## History
 
-- **((b))** The name and postal address of the owner of the vessel:
-
-- **((c))** The name and postal address of the operator and notified users (if any) of the vessel:
-
-- **((d))** The name and address of the authorised agent (if any) for the purpose of section 103 or section 105 of this Act:
-
-- **((e))** The vessel identification number:
-
-- **((f))** Whether the vessel is registered as a fishing vessel or a fish carrier:
-
-- **((g))** The period for which the vessel is registered:
-
-- **((h))** Such other particulars as may be required by regulations made under section 297 of this Act.
+- Section 101 was repealed, as from 1 October 2001, by section 37 Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(2) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).

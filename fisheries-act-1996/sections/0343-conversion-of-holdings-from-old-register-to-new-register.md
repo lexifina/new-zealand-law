@@ -1,19 +1,12 @@
 # Section 343: Conversion of holdings from old register to new register
 
-- **((1))** On the 1st day of October in the calendar year in which Part VIII of this Act comes into force, but before actioning any other quota transactions, the chief executive shall convert the individual transferable quota owned by each person into quota shares in accordance with subsection (2) of this section and direct the Registrar of Quota to record in the relevant Quota Register the number of quota shares owned by that person.
+*[repealed]*
 
-- **((2))** Quota shall be converted in accordance with the following formula:
+## History
 
-> (a÷b)×100,000,000=c
-
-  where—
-
-  - **(a)** is the amount of individual transferable quota (expressed in kilogrammes) for the stock concerned that was owned by the quota owner under the Fisheries Act 1983 as at the close of the 30th day of September immediately preceding the commencement of Part VIII of this Act; and
-
-  - **(b)** is the total allowable commercial catch for the stock (expressed in kilogrammes) as at the close of that 30th day of September; and
-
-  - **(c)** is the number of quota shares to which the quota owner is entitled for the stock concerned under this section.
-
-- **((3))** Notwithstanding anything in any other enactment or rule of law, the conversion of quota under this section does not constitute an allocation of new quota.
-
-- **((4))** As soon as practicable after the Registrar, in accordance with this section, records in the relevant Quota Register the number of quota shares owned by a person, the Registrar shall notify that person of the number of quota shares registered as being owned by that person.
+- Subsection (1) was substituted, as from 30 September 2001, by section 32(1) Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Subsections (2A) to (2C) were inserted, as from 30 September 2001, by section 32(2) Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Subsection (3) was substituted, as from 30 September 2001, by section 32(3) Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
+- Subsection (4) was amended, as from 9 September 1999, pursuant to section 90(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words chief executive for the word Registrar.
+- Sections 342 to 344 were repealed, as from 1 October 2004, by section 60 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Subsections (1)(b), (2B), and (2C) were to be amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by substituting the words Te Ohu Kai Moana Trustee Limited for the words the Commission wherever they appear. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401). However, this amendment would appear to be redundant as section 343 had already been repealed, as from 1 October 2004, see above.

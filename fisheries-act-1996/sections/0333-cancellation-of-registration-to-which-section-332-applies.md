@@ -1,9 +1,8 @@
 # Section 333: Cancellation of registration to which section 332 applies
 
-- **((1))** If the chief executive has decided, on reasonable grounds and after receipt of advice from the Secretary of Labour, that a breach of any statutory provisions referred to in section 332(6) has occurred, the chief executive shall, as soon as practicable, notify the Registrar referred to in section 57 of the Fisheries Act 1983 of that occurrence and that Registrar shall immediately cancel the registration of that vessel.
+*[repealed]*
 
-- **((2))** For the purposes of subsection (1) of this section, reasonable grounds for a belief that a breach has occurred includes—
+## History
 
-  - **((a))** Advice from the Secretary of Labour that a decision or order of the Employment Tribunal or Employment Court has been made to that effect:
-
-  - **((b))** Advice from the Secretary of Labour to the effect that any information or records requested, whether from an authorised agent in accordance with section 332(3) of this Act or from the employer, have not been provided.
+- Subsection (2) was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Sections 332 to 337 were repealed, as from 1 October 2004, by section 60 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.

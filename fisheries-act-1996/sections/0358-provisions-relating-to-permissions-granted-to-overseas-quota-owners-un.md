@@ -1,5 +1,7 @@
 # Section 358: Provisions relating to permissions granted to overseas quota owners under section 28Z of Fisheries Act 1983
 
-- **((1))** Every declaration published under section 28Z(4) of the Fisheries Act 1983 and in force immediately before the date of the repeal of that provision shall have effect on and from that date as if it were a declaration published under section 56(2) of this Act.
+*[repealed]*
 
-- **((2))** Every permission granted under section 28Z(9) of the Fisheries Act 1983 and in force immediately before the date of the repeal of that provision shall have effect on and from that date as if it were a permission granted under section 57(3) of this Act.
+## History
+
+- Section 358 was repealed, as from 25 August 2005, by section 75 Overseas Investment Act 2005 (2005 No 82). *See* sections 76 to 79 of that Act as to the transitional provisions. See clause 2 Overseas Investment Act Commencement Order 2005 (SR 2005/219).

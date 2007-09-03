@@ -1,13 +1,7 @@
 # Section 71: Defences applicable to individual fishers
 
-- **((1))** Section 243 of this Act does not apply where a commercial fisher commits an offence against section 69(3) of this Act in respect of a quota management stock and, at the time of the commission of the offence, the commercial fisher is (in relation to that stock) subject to this section.
+*[repealed]*
 
-- **((2))** A commercial fisher who in any fishing year (in this section called the first fishing year) takes an amount of reported catch for any one stock that exceeds the amount of annual catch entitlement for that stock owned by that commercial fisher as at the close of the 15th day of the next fishing year (in this section called the second fishing year) shall become subject to this section (in relation to that stock) on and from the commencement of the first day of the second month of the second fishing year and ceases to be so subject to this section with the close of the last day of the first month of the fishing year next following the second fishing year.
+## History
 
-- **((3))** A commercial fisher who, by the close of the 15th day of the second fishing year, fails to comply with the requirements of this Act relating to the recording and reporting of the taking, return, or landing of fish, aquatic life, or seaweed taken during the first fishing year shall become subject to this section (in relation to all stocks) on and from the commencement of the first day of the second month of the second fishing year and ceases to be so subject to this section with the close of the last day of the first month of the fishing year next following the second fishing year.
-
-- **((4))** If a commercial fisher requests a review under section 80 of this Act of the total amount of that commercial fisher’s reported catch for any stock notified to that fisher under that section and, as a result of the final determination of that review, the total amount of catch for that stock reported by that commercial fisher is reduced to an amount less than or equal to the total amount of annual catch entitlement for that stock held by that commercial fisher, the commercial fisher shall (in relation to that stock) cease to be subject to this section on the beginning of the first day of the first month following the final determination of that review.
-
-- **((5))** Nothing in this section applies to any stock that is for the time being named in the Eighth Schedule to this Act.
-
-- **((6))** The chief executive shall notify every commercial fisher who has become, or has ceased to be, subject to this section of the date on which that commercial fisher became or ceased to be subject to this section; but the failure to give or receive such notification shall not affect the application of this section to any person.
+- Sections 69 to 71 were repealed, as from 9 September 1999, by section 85(c) Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

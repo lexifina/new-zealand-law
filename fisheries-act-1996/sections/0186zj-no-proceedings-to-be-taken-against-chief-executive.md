@@ -1,0 +1,9 @@
+# Section 186ZJ: No proceedings to be taken against chief executive
+
+- **(1)** No civil or criminal proceedings are to be brought against the chief executive in respect of any decision of the chief executive under section 186ZH or section 186ZI.
+
+- **(2)** However, subsection (1) does not apply in relation to proceedings seeking, under Part 1 of the Judicature Amendment Act 1972, judicial review of a decision by the chief executive.
+
+## History
+
+- Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section 8 Fisheries Amendment Act (No 3) 2004 (2004 No 104).

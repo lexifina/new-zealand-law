@@ -1,14 +1,10 @@
-# FOURTH SCHEDULE: Stocks for which Provisional Catch History not Prorated
+# Schedule 4: Stocks for which provisional catch history not prorated
 
-*Made under Section 35 and 39*
+*[repealed]*
 
-| *Snake Bank cockles* | *The species* *Austrovenus stutchburyi* in the Home Point to Mangawhai Heads fisheries waters, as defined in regulation 4C(a) of the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. |
-| --- | --- |
-| *Coromandel scallops* | *The species* *Pecten novaezelandiae* in the Coromandel Scallop Fishery, as defined in the Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986. |
-| *Foveaux Strait oysters* | *The species* *Tiostrea chilensis* in the Foveaux Strait Dredge Oyster Fishery, as defined in the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986. |
-| *Freshwater eels* | *The species* *Anguilla australis, Anguilla dieffenbachii*, and *Anguilla reinhardii*, in all areas in New Zealand fisheries waters. |
-| *Kingfish* | *The species* *Seriola lalandi* in all areas in New Zealand fisheries waters. |
-| *Kahawai* | *The species* *Arripis trutta* in all areas in New Zealand fisheries waters. |
-| *Blue mackerel* | *The species* *Scomber australasicus* in all areas in New Zealand fisheries waters. |
-| *Butterfish* | *The species* *Odax pullus* in all areas in New Zealand fisheries waters. |
-| *Southern bluefin tuna* | *The species* *Thunnus maccoyii* and *Thunnus thynnus* in all areas in New Zealand fisheries waters. |
+*Made under Sections 35 and 39*
+
+## History
+
+- The item Fouveaux Strait oysters was omitted, as from 1 April 1998, by section 12 Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Schedule 4 was repealed, as from 1 October 2004, by section 61 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.

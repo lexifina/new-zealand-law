@@ -1,0 +1,7 @@
+# Section 186L: Information to be shown in fish farmer register
+
+The fish farmer register must contain the information required by regulations made under section 297.
+
+## History
+
+- Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section 8 Fisheries Amendment Act (No 3) 2004 (2004 No 104).

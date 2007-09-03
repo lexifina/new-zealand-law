@@ -1,0 +1,23 @@
+# Section 186ZH: Lodging aquaculture agreements with chief executive for registration
+
+- **(1)** If an aquaculture agreement lodged with the chief executive for registration does not comply with this subpart, the chief executive must—
+
+  - **(a)** return the agreement to the person who lodged it or another person whom the chief executive considers is entitled to receive it; and
+
+  - **(b)** provide reasons to the person to whom the agreement is returned as to why the agreement has not been registered.
+
+- **(2)** If an aquaculture agreement lodged with the chief executive for registration complies with this subpart, the chief executive must—
+
+  - **(a)** register the agreement in the register of aquaculture agreements kept by the chief executive; and
+
+  - **(b)** notify the person who lodged it, or another person whom the chief executive considers is entitled to receive notification, that the agreement has been registered.
+
+- **(3)** In deciding whether to register an aquaculture agreement, the chief executive—
+
+  - **(a)** is entitled to rely on the information in the agreement as sufficient evidence that a fisher has consented under section 186ZF, unless the chief executive has notice of evidence to the contrary; and
+
+  - **(b)** is not required to verify the identity of a fisher appearing to consent in the agreement.
+
+## History
+
+- Part 9A (comprising sections 186C to 186ZL) was inserted, as from 1 January 2005, by section 8 Fisheries Amendment Act (No 3) 2004 (2004 No 104).

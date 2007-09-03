@@ -1,5 +1,7 @@
 # Section 356: Dispute resolution
 
-- **((1))** Until a statement of procedure for the resolution of disputes exists under section 115 of this Act, it is sufficient compliance with the requirements of paragraphs (a) and (b) of section 117(1) of this Act if the Minister is satisfied that the parties to a dispute have been unable to resolve the dispute.
+*[repealed]*
 
-- **((2))** Part VII of this Act shall be deemed to apply to disputes about the effects of fishing or fish farming on the fishing activities of any person who has a current fishing interest provided for or authorised by or under the Fisheries Act 1983.
+## History
+
+- Sections 354 to 356 were repealed, as from 1 October 2004, by section 60 Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
