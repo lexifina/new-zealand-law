@@ -1,0 +1,9 @@
+# Section 43: Contravention of orders or directions under section 41
+
+- **(1)** Every person commits an offence who breaches an order or direction made or given under section 41(1)(a) or (b) or (c) or (d) or evades or attempts to evade the order or direction.
+
+- **(2)** Every person who commits an offence against subsection (1) is liable on summary conviction,—
+
+  - **(a)** in the case of an individual, to a fine not exceeding $1,000:
+
+  - **(b)** in the case of a body corporate, to a fine not exceeding $5,000.

@@ -1,0 +1,47 @@
+# Section 18: Secretary deducts money for legal aid, reparation, and earlier orders, then pays surplus into account
+
+- **(1)** On receiving money under section 17, the Secretary must, as soon as practicable,—
+
+  - **(a)** first, pay out of that money any sum necessary to satisfy fully any relevant charge—
+
+    - **(i)** in favour of the Legal Services Agency; and
+
+    - **(ii)** on proceeds of proceedings relating to the specified claim, and to which a grant of legal aid relates; and
+
+    - **(iii)** arising by operation of section 32 of the Legal Services Act 2000; and
+
+  - **(b)** second, pay out of that money any sum necessary to satisfy fully any amounts of reparation owed by the accused or the offender; and
+
+  - **(c)** third, pay out of that money any sum necessary to satisfy fully any amounts owed by the accused or the offender under any relevant order made under section 46 following an earlier receipt of money under section 17; and
+
+  - **(d)** fourth, pay any surplus remaining into the account.
+
+- **(2)** In this section,—
+
+  **amounts of reparation** means—
+
+  - **(a)** an amount due under a sentence of reparation imposed under—
+
+    - **(i)** the Sentencing Act 2002; or
+
+    - **(ii)** the Criminal Justice Act 1985; and
+
+  - **(b)** an amount due under an order of reparation
+
+  **order of reparation** means—
+
+  - **(a)** an order under section 106, section 108, or section 110 of the Sentencing Act 2002; or
+
+  - **(b)** an order under section 84(1)(b) of the Children, Young Persons, and Their Families Act 1989; or
+
+  - **(c)** an order under section 283(f) or (g) of the Children, Young Persons, and Their Families Act 1989; or
+
+  - **(d)** an order that requires the payment of an amount to compensate, or to make restitution to, the victim of an offence against an enactment.
+
+- **(3)** Subsection (1)(b) applies regardless of the conditions of a relevant sentence of reparation or order of reparation, for example, any conditions in respect of the following matters:
+
+  - **(a)** whether the total amount of reparation to be paid is to be paid in 1 lump sum or in instalments:
+
+  - **(b)** if the amount is to be paid in 1 lump sum, whether it is to be paid immediately or at some specified future date:
+
+  - **(c)** if the amount is to be paid in instalments, the frequency and amounts of the instalments.

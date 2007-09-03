@@ -1,0 +1,25 @@
+# Section 35: Access to relevant court documents or records
+
+- **(1)** To help to determine a claim filed under section 28, the Tribunal may, by making a request for the purpose to the appropriate Registrar or to the Judge Advocate General, and without paying a fee, access or search, inspect, and take or be issued with copies of or extracts from, court documents or records that—
+
+  - **(a)** relate to criminal proceedings, proceedings of a court-martial held under the Armed Forces Discipline Act 1971, or proceedings of an officer exercising summary powers under that Act; and
+
+  - **(b)** are or may be relevant to the determination of the claim.
+
+- **(2)** Those court documents or records include—
+
+  - **(a)** criminal records kept under section 71 of the Summary Proceedings Act 1957, including—
+
+    - **(i)** a reserved decision entered in those records; and
+
+    - **(ii)** a minute or memorandum of criminal proceedings in a District Court appointed for the exercise of criminal jurisdiction; and
+
+  - **(b)** documents referred to in the Criminal Proceedings (Search of Court Records) Rules 1974, including—
+
+    - **(i)** the register of persons committed for trial and sentence, the register commonly known as the Return of Prisoners Tried and Sentenced, and the indexes to those registers; and
+
+    - **(ii)** a file, or part of a file, or document relating to a criminal proceeding; and
+
+  - **(c)** records of court-martial proceedings delivered to, and kept in accordance with the directions of, the Judge Advocate General, under section 145 of the Armed Forces Discipline Act 1971; and
+
+  - **(d)** any documents or records (for example, a charge report) created in connection with, and retained after, the summary disposal of a charge by an officer exercising summary powers under the Armed Forces Discipline Act 1971.
