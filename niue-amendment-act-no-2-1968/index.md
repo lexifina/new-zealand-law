@@ -7,7 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part I: Land Tenure
+### Part 1: Land tenure
 
 - [Section 3: Classification of land in Niue](sections/0003-classification-of-land-in-niue.md)
 - [Section 4: All land in Niue vested in the Crown](sections/0004-all-land-in-niue-vested-in-the-crown.md)
@@ -15,7 +15,7 @@
 - [Section 6: Administration and tenure of land](sections/0006-administration-and-tenure-of-land.md)
 - [Section 7: Saving of existing interests in Niuean land](sections/0007-saving-of-existing-interests-in-niuean-land.md)
 
-### Part II: Crown Land
+### Part 2: Crown land
 
 - [Section 8: Grants of Crown land](sections/0008-grants-of-crown-land.md)
 - [Section 9: Crown land may be declared Niuean land](sections/0009-crown-land-may-be-declared-niuean-land.md)
@@ -24,14 +24,14 @@
 - [Section 12: Revocation of Warrant taking land](sections/0012-revocation-of-warrant-taking-land.md)
 - [Section 13: Compensation for land taken](sections/0013-compensation-for-land-taken.md)
 - [Section 14: Resumption of Crown land for public purposes](sections/0014-resumption-of-crown-land-for-public-purposes.md)
-- [Section 15: Reservation of land so taken or resumed](sections/0015-reservation-of-land-so-taken-or-resumed.md)
-- [Section 16: Purchase of land for public purposes](sections/0016-purchase-of-land-for-public-purposes.md)
+- [Section 15](sections/0015.md) *(repealed)*
+- [Section 16: Acquisition of land for public purposes](sections/0016-acquisition-of-land-for-public-purposes.md)
 - [Section 17: Public purpose for which land held may be altered](sections/0017-public-purpose-for-which-land-held-may-be-altered.md)
-- [Section 18: Control of Crown land by Resident Commissioner](sections/0018-control-of-crown-land-by-resident-commissioner.md)
+- [Section 18: Control of Crown land by Cabinet of Ministers](sections/0018-control-of-crown-land-by-cabinet-of-ministers.md)
 - [Section 19: Saving of reserves under the Cook Islands Government Act 1908](sections/0019-saving-of-reserves-under-the-cook-islands-government-act-1908.md)
 - [Section 20: Power to revoke or amend existing Orders in Council](sections/0020-power-to-revoke-or-amend-existing-orders-in-council.md)
 
-### Part III: Niuean Land
+### Part 3: Niuean land
 
 - [Section 21: Ownership in Niuean land](sections/0021-ownership-in-niuean-land.md)
 - [Section 22: Investigation of title to Niuean land](sections/0022-investigation-of-title-to-niuean-land.md)
@@ -39,26 +39,23 @@
 - [Section 24: No alienation of Niuean land](sections/0024-no-alienation-of-niuean-land.md)
 - [Section 25: For certain purposes Niuean land to be deemed Crown land](sections/0025-for-certain-purposes-niuean-land-to-be-deemed-crown-land.md)
 
-### Part IV: Land for Church Purposes
+### Part 4: Land for Church purposes
 
 - [Section 26: Vesting of land for Church purposes](sections/0026-vesting-of-land-for-church-purposes.md)
 - [Section 27: Land vested for Church purposes may be acquired by the Crown](sections/0027-land-vested-for-church-purposes-may-be-acquired-by-the-crown.md)
 - [Section 28: Existing records and instruments](sections/0028-existing-records-and-instruments.md)
 
-### Part V: The Land Court of Niue
+### Part 5: The Land Court of Niue
 
-
-*Constitution of the Land Court*
-
-- [Section 29: Land Court constituted](sections/0029-land-court-constituted.md)
-- [Section 30: Judges and Commissioners of the Land Court](sections/0030-judges-and-commissioners-of-the-land-court.md)
-- [Section 31: Appointment and tenure of Judges and Commissioners](sections/0031-appointment-and-tenure-of-judges-and-commissioners.md)
-- [Section 32: Temporary Judges](sections/0032-temporary-judges.md)
-- [Section 33: Judges of Maori Land Court may be appointed to Niue Land Court](sections/0033-judges-of-maori-land-court-may-be-appointed-to-niue-land-court.md)
-- [Section 34: Deputy of Chief Judge](sections/0034-deputy-of-chief-judge.md)
-- [Section 35: Resident Commissioner may act as Judge of the Land Court](sections/0035-resident-commissioner-may-act-as-judge-of-the-land-court.md)
-- [Section 36: Commissioners of Land Court](sections/0036-commissioners-of-land-court.md)
-- [Section 37: Salary of Judges and Commissioners](sections/0037-salary-of-judges-and-commissioners.md)
+- [Section 29](sections/0029.md) *(repealed)*
+- [Section 30](sections/0030.md) *(repealed)*
+- [Section 31](sections/0031.md) *(repealed)*
+- [Section 32](sections/0032.md) *(repealed)*
+- [Section 33](sections/0033.md) *(repealed)*
+- [Section 34](sections/0034.md) *(repealed)*
+- [Section 35](sections/0035.md) *(repealed)*
+- [Section 36](sections/0036.md) *(repealed)*
+- [Section 37](sections/0037.md) *(repealed)*
 - [Section 38: Registrar and Deputy Registrar of Land Court](sections/0038-registrar-and-deputy-registrar-of-land-court.md)
 - [Section 39: Administrative officers](sections/0039-administrative-officers.md)
 - [Section 40: Records of Land Court](sections/0040-records-of-land-court.md)
@@ -69,7 +66,7 @@
 - [Section 45: Rehearings](sections/0045-rehearings.md)
 - [Section 46: Sittings of Land Court](sections/0046-sittings-of-land-court.md)
 
-*General Jurisdiction of the Land Court*
+*General jurisdiction of the Land Court*
 
 - [Section 47: Jurisdiction of Land Court](sections/0047-jurisdiction-of-land-court.md)
 - [Section 48: Order in Council may confer jurisdiction on Land Court](sections/0048-order-in-council-may-confer-jurisdiction-on-land-court.md)
@@ -98,10 +95,10 @@
 - [Section 65: Discharge of persons in contempt](sections/0065-discharge-of-persons-in-contempt.md)
 - [Section 66: Jurisdiction in contempt may be exercised at any time or place](sections/0066-jurisdiction-in-contempt-may-be-exercised-at-any-time-or-place.md)
 
-### Part VI: The Land Appellate Court of Niue
+### Part 6: The Land Appellate Court of Niue
 
-- [Section 67: Land Appellate Court constituted](sections/0067-land-appellate-court-constituted.md)
-- [Section 68: Judges of the Land Appellate Court](sections/0068-judges-of-the-land-appellate-court.md)
+- [Section 67](sections/0067.md) *(repealed)*
+- [Section 68](sections/0068.md) *(repealed)*
 - [Section 69: Proceedings may be continued before different Judges](sections/0069-proceedings-may-be-continued-before-different-judges.md)
 - [Section 70: Decision of majority to be decision of Court](sections/0070-decision-of-majority-to-be-decision-of-court.md)
 - [Section 71: Officers of Land Court to be officers of Land Appellate Court](sections/0071-officers-of-land-court-to-be-officers-of-land-appellate-court.md)
@@ -118,9 +115,9 @@
 - [Section 82: Contempt](sections/0082-contempt.md)
 - [Section 83: Land Appellate Court may order surveys](sections/0083-land-appellate-court-may-order-surveys.md)
 
-### Part VII: Roads
+### Part 7: Roads
 
-- [Section 84: Definition of road](sections/0084-definition-of-road.md)
+- [Section 84: Definition of *road*](sections/0084-definition-of-road.md)
 - [Section 85: Public rights over roads](sections/0085-public-rights-over-roads.md)
 - [Section 86: Warrant declaring existing roads](sections/0086-warrant-declaring-existing-roads.md)
 - [Section 87: Warrants declaring new roads](sections/0087-warrants-declaring-new-roads.md)
@@ -128,7 +125,7 @@
 - [Section 89: Access to land](sections/0089-access-to-land.md)
 - [Section 90: Closing of roads](sections/0090-closing-of-roads.md)
 
-### Part VIII: Adoption
+### Part 8: Adoption
 
 - [Section 91: Interpretation](sections/0091-interpretation.md)
 - [Section 92: Adoption by Niuean custom invalid](sections/0092-adoption-by-niuean-custom-invalid.md)
@@ -142,12 +139,12 @@
 - [Section 100: Adoption order may be varied or discharged](sections/0100-adoption-order-may-be-varied-or-discharged.md)
 - [Section 101: Adoption orders under Cook Islands Amendment Act 1921](sections/0101-adoption-orders-under-cook-islands-amendment-act-1921.md)
 
-### Part IX: Miscellaneous Provisions
+### Part 9: Miscellaneous provisions
 
 - [Section 102: Consequential amendments](sections/0102-consequential-amendments.md)
-- [Section 103: Repeals](sections/0103-repeals.md)
-- [Section 104: Reserved enactment](sections/0104-reserved-enactment.md)
+- [Section 103](sections/0103.md)
+- [Section 104](sections/0104.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule : Consequential Amendments of Principal Act](schedules/9999-consequential-amendments-of-principal-act.md)
+- [Schedule: Consequential amendments of principal Act](schedules/schedule-consequential-amendments-of-principal-act.md)
