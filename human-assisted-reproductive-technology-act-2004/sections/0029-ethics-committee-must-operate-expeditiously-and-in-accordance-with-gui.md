@@ -2,6 +2,6 @@
 
 In the performance of its functions and the exercise of its powers, the ethics committee must operate—
 
-- **((a))** in accordance with any guidelines issued by the advisory committee; and
+- **(a)** in accordance with any guidelines issued by the advisory committee; and
 
-- **((b))** expeditiously, having regard, in particular, to the effect that undue delay may have on the reproductive capacity of individuals.
+- **(b)** expeditiously, having regard, in particular, to the effect that undue delay may have on the reproductive capacity of individuals.

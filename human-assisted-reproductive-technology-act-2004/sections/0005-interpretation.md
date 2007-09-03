@@ -6,25 +6,25 @@ In this Act, unless the context otherwise requires,—
 
 **approval**, in relation to the ethics committee, means an approval given by the ethics committee under section 19
 
-**assisted reproductive procedure or procedure**—
+**assisted reproductive procedure** or procedure—
 
-- **((a))** means a procedure performed for the purpose of assisting human reproduction that involves—
+- **(a)** means a procedure performed for the purpose of assisting human reproduction that involves—
 
-  - **((i))** the creation of an in vitro human embryo; or
+  - **(i)** the creation of an in vitro human embryo; or
 
-  - **((ii))** the storage, manipulation, or use of an in vitro human gamete or an in vitro human embryo; or
+  - **(ii)** the storage, manipulation, or use of an in vitro human gamete or an in vitro human embryo; or
 
-  - **((iii))** the use of cells derived from an in vitro human embryo; or
+  - **(iii)** the use of cells derived from an in vitro human embryo; or
 
-  - **((iv))** the implantation into a human being of human gametes or human embryos; but
+  - **(iv)** the implantation into a human being of human gametes or human embryos; but
 
-- **((b))** does not include an established procedure
+- **(b)** does not include an established procedure
 
-**authorised person**—
+**authorised person** —
 
-- **((a))** means a person authorised in writing by the Director-General of Health to enter and inspect premises for the purposes of this Act; and
+- **(a)** means a person authorised in writing by the Director-General of Health to enter and inspect premises for the purposes of this Act; and
 
-- **((b))** includes the Director-General of Health
+- **(b)** includes the Director-General of Health
 
 **cloned embryo** means a human embryo that is a genetic copy (whether identical or not) of a living or dead human being, a still-born child, a human embryo, or a human foetus
 
@@ -36,17 +36,17 @@ In this Act, unless the context otherwise requires,—
 
 **donor** means a person from whose cells a donated embryo is formed or from whose body a donated cell is derived; and,—
 
-- **((a))** in relation to a donor offspring, means the donor or donors of a donated embryo or a donated cell from which the donor offspring was formed; and
+- **(a)** in relation to a donor offspring, means the donor or donors of a donated embryo or a donated cell from which the donor offspring was formed; and
 
-- **((b))** in relation to an embryo that is a donated embryo or is formed from a donated cell, means the donor or donors of that donated embryo or donated cell; and
+- **(b)** in relation to an embryo that is a donated embryo or is formed from a donated cell, means the donor or donors of that donated embryo or donated cell; and
 
-- **((c))** in relation to a provider, means the donor or donors of a donated embryo or a donated cell used or available for use in a service performed or arranged by the provider
+- **(c)** in relation to a provider, means the donor or donors of a donated embryo or a donated cell used or available for use in a service performed or arranged by the provider
 
 **donor offspring**,—
 
-- **((a))** in relation to a donor, means a person formed from a donated embryo, or a donated cell, that is derived wholly or partly from the donor’s body; and
+- **(a)** in relation to a donor, means a person formed from a donated embryo, or a donated cell, that is derived wholly or partly from the donor's body; and
 
-- **((b))** in relation to a provider, means a person formed from a donated embryo or a donated cell used in a service performed or arranged by the provider
+- **(b)** in relation to a provider, means a person formed from a donated embryo or a donated cell used in a service performed or arranged by the provider
 
 **embryo** includes a zygote and a cell or a group of cells that has the capacity to develop into an individual; but does not include stem cells derived from an embryo
 
@@ -56,31 +56,31 @@ In this Act, unless the context otherwise requires,—
 
 **gamete** means—
 
-- **((a))** an egg or a sperm, whether mature or not; or
+- **(a)** an egg or a sperm, whether mature or not; or
 
-- **((b))** any other cell (whether naturally occurring or artificially formed or modified) that—
+- **(b)** any other cell (whether naturally occurring or artificially formed or modified) that—
 
-  - **((i))** contains only 1 copy of all or most chromosomes; and
+  - **(i)** contains only 1 copy of all or most chromosomes; and
 
-  - **((ii))** is capable of being used for reproductive purposes
+  - **(ii)** is capable of being used for reproductive purposes
 
-**guardian**, in relation to a donor offspring, means the donor offspring’s guardian within the meaning of the Guardianship Act 1968
+**guardian**, in relation to a donor offspring, means the donor offspring's guardian within the meaning of the Guardianship Act 1968
 
 **human reproductive research** means research that uses or creates a human gamete, a human embryo, or a hybrid embryo
 
 **hybrid embryo** means an embryo that is formed—
 
-- **((a))** by fusing a human gamete with a non-human gamete; or
+- **(a)** by fusing a human gamete with a non-human gamete; or
 
-- **((b))** by fusing or compacting a cell of a human embryo with the cell of a non-human embryo; or
+- **(b)** by fusing or compacting a cell of a human embryo with the cell of a non-human embryo; or
 
-- **((c))** by fusing or compacting a cell or cells of a human embryo with the cell or cells of another human embryo; or
+- **(c)** by fusing or compacting a cell or cells of a human embryo with the cell or cells of another human embryo; or
 
-- **((d))** by transferring the nucleus of a human cell into a non-human egg or a non-human embryo; or
+- **(d)** by transferring the nucleus of a human cell into a non-human egg or a non-human embryo; or
 
-- **((e))** by transferring the nucleus of a non-human cell into a human egg or a human embryo
+- **(e)** by transferring the nucleus of a non-human cell into a human egg or a human embryo
 
-**identifying information**, in relation to any person, means that person’s name, address, or contact details; and includes any information that is likely to enable another person to ascertain that person’s name, address, or contact details
+**identifying information**, in relation to any person, means that person's name, address, or contact details; and includes any information that is likely to enable another person to ascertain that person's name, address, or contact details
 
 **implant** includes insert into and inject into
 
@@ -92,9 +92,9 @@ In this Act, unless the context otherwise requires,—
 
 **provider**—
 
-- **((a))** means a person who, in the course of a business (whether or not carried on with a view to making a profit), performs, or arranges the performance of, services in which donated embryos or donated cells are used; and
+- **(a)** means a person who, in the course of a business (whether or not carried on with a view to making a profit), performs, or arranges the performance of, services in which donated embryos or donated cells are used; and
 
-- **((b))** includes a successor provider
+- **(b)** includes a successor provider
 
 **Registrar-General** means the person for the time being appointed to that office under section 79(1) of the Births, Deaths, and Marriages Registration Act 1995
 
