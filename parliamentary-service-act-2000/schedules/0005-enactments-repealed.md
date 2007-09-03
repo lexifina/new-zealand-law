@@ -1,4 +1,4 @@
-# Schedule 5: Schedule 5 Enactments repealed
+# Schedule 5: Enactments repealed
 
 *Made under s 40*
 
@@ -8,7 +8,7 @@ Sections 33 and 34.
 
 ### Constitution Act 1986 (1986 No 114)
 
-So much of the First Schedule as relates to the Parliamentary Service Act 1985.
+So much of Schedule 1 as relates to the Parliamentary Service Act 1985.
 
 ### Parliamentary Service Act 1985 (1985 No 128)
 

@@ -2,37 +2,37 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Bowen House lease or the lease** means all agreements, authorities, and instruments under which, immediately before the commencement of this Act, the Parliamentary Service Commission held interests, licences, or rights in or in respect of—
+**Bowen House lease** or **the lease** means all agreements, authorities, and instruments under which, immediately before the commencement of this Act, the Parliamentary Service Commission held interests, licences, or rights in or in respect of—
 
-- **((a))** the building known as Bowen House situated on the corner of Lambton Quay and Bowen Street in Wellington; or
+- **(a)** the building known as Bowen House situated on the corner of Lambton Quay and Bowen Street in Wellington; or
 
-- **((b))** any land adjoining that building
+- **(b)** any land adjoining that building
 
 **department** has the same meaning as in section 2 of the State Sector Act 1988
 
 **Deputy Speaker** means—
 
-- **((a))** the Deputy Speaker of the House of Representatives; or
+- **(a)** the Deputy Speaker of the House of Representatives; or
 
-- **((b))** in relation to the period commencing immediately after the dissolution or expiry of a Parliament and ending with the first meeting of the House of Representatives after the general election, the person who held the office of Deputy Speaker at the time of the dissolution or expiry of the Parliament
+- **(b)** in relation to the period commencing immediately after the dissolution or expiry of a Parliament and ending with the first meeting of the House of Representatives after the general election, the person who held the office of Deputy Speaker at the time of the dissolution or expiry of the Parliament
 
 **General Manager** means the General Manager of the Parliamentary Service
 
 **Leader of the House** means the Leader of the House of Representatives
 
-**Parliamentary Corporation or Corporation** means the body corporate established by section 27
+**Parliamentary Corporation** or **Corporation** means the body corporate established by section 27
 
-**parliamentary precincts** means all of the following:
+**parliamentary precincts** means all of the following
 
-- **((a))** the land described in Schedule 3:
+- **(a)** the land described in Schedule 3:
 
-- **((b))** land and premises that are subject to the Bowen House lease:
+- **(b)** land and premises that are subject to the Bowen House lease:
 
-- **((c))** any other land or premises added to the parliamentary precincts by a resolution of the House of Representatives under section 25
+- **(c)** any other land or premises added to the parliamentary precincts by a resolution of the House of Representatives under section 25
 
-**Parliamentary Service or Service** means the Parliamentary Service continued by section 6
+**Parliamentary Service** or **Service** means the Parliamentary Service continued by section 6
 
-**Parliamentary Service Commission or Commission** means the Parliamentary Service Commission established by section 13
+**Parliamentary Service Commission** or **Commission** means the Parliamentary Service Commission established by section 13
 
 **Public Service** has the same meaning as in section 2 of the State Sector Act 1988
 
@@ -42,8 +42,8 @@ In this Act, unless the context otherwise requires,—
 
 **Speaker** means—
 
-- **((a))** the Speaker of the House of Representatives; or
+- **(a)** the Speaker of the House of Representatives; or
 
-- **((b))** in relation to the period commencing immediately after the close of any polling day at a general election and ending with the first meeting of the House of Representatives after the general election, the person who held the office of Speaker of the House of Representatives on that day
+- **(b)** in relation to the period commencing immediately after the close of any polling day at a general election and ending with the first meeting of the House of Representatives after the general election, the person who held the office of Speaker of the House of Representatives on that day
 
 **support services** includes the provision of accommodation.

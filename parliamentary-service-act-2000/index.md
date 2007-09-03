@@ -16,11 +16,11 @@
 ### Part 2: Delivery of services and funding entitlements for House of Representatives and its members
 
 
-*Parliamentary Service*
+*Parliamentary service*
 
 - [Section 6: Parliamentary Service](sections/0006-parliamentary-service.md)
 - [Section 7: Principal duties of Parliamentary Service](sections/0007-principal-duties-of-parliamentary-service.md)
-- [Section 8: Services provided in accordance with Speaker’s directions](sections/0008-services-provided-in-accordance-with-speakers-directions.md)
+- [Section 8: Services provided in accordance with Speaker's directions](sections/0008-services-provided-in-accordance-with-speaker-s-directions.md)
 - [Section 9: Other functions of Parliamentary Service](sections/0009-other-functions-of-parliamentary-service.md)
 
 *General Manager of Parliamentary Service*
@@ -73,7 +73,7 @@
 ### Part 5: Miscellaneous provisions
 
 
-*Exercise of Speaker’s powers*
+*Exercise of Speaker's powers*
 
 - [Section 33: Deputy Speaker may act as Speaker](sections/0033-deputy-speaker-may-act-as-speaker.md)
 - [Section 34: Delegation of powers by Speaker](sections/0034-delegation-of-powers-by-speaker.md)
@@ -92,8 +92,8 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying in respect of Parliamentary Service](schedules/0001-provisions-applying-in-respect-of-parliamentary-service/index.md)
-- [Schedule 2: Provisions applying in respect of Parliamentary Service Commission](schedules/0002-provisions-applying-in-respect-of-parliamentary-service-commission/index.md)
+- [Schedule 1: Provisions applying in respect of Parliamentary Service](schedules/0001-provisions-applying-in-respect-of-parliamentary-service.md)
+- [Schedule 2: Provisions applying in respect of Parliamentary Service Commission](schedules/0002-provisions-applying-in-respect-of-parliamentary-service-commission.md)
 - [Schedule 3: Description of land vested in Her Majesty the Queen for parliamentary purposes](schedules/0003-description-of-land-vested-in-her-majesty-the-queen-for-parliamentary.md)
 - [Schedule 4: Provisions applying in respect of Parliamentary Corporation](schedules/0004-provisions-applying-in-respect-of-parliamentary-corporation.md)
-- [Schedule 5: Schedule 5 Enactments repealed](schedules/0005-schedule-5-enactments-repealed.md)
+- [Schedule 5: Enactments repealed](schedules/0005-enactments-repealed.md)
