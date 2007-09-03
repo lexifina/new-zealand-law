@@ -5,4 +5,4 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
-- [Section 2: Second Schedule amended](sections/0002-second-schedule-amended.md)
+- [Section 2: Schedule 2 amended](sections/0002-schedule-2-amended.md)
