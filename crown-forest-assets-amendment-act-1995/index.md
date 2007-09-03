@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: New sections substituted](sections/0003-new-sections-substituted.md)
+- [Section 1](sections/0001.md)
+- [Section 2](sections/0002.md)
+- [Section 3](sections/0003.md)
 - [Section 4: Validation of certain Crown forestry licences](sections/0004-validation-of-certain-crown-forestry-licences.md)
