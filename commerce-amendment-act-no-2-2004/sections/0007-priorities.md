@@ -2,6 +2,6 @@
 
 Section 57K(1) of the principal Act is amended by—
 
-- **((a))** omitting from paragraph (b) the word or”; and
+- **(a)** omitting from paragraph (b) the word ; or ; and
 
-- **((b))** repealing paragraph (c).
+- **(b)** repealing paragraph (c).
