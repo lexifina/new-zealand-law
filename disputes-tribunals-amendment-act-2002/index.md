@@ -15,5 +15,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 1 of principal Acts](schedules/9999-new-schedule-1-of-principal-acts.md)
-- [Schedule 1: Powers and jurisdiction of Disputes Tribunals](schedules/0001-powers-and-jurisdiction-of-disputes-tribunals.md)
+- [Schedule: New Schedule 1 of principal Act](schedules/schedule-new-schedule-1-of-principal-act.md)
