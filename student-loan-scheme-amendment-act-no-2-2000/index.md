@@ -11,7 +11,7 @@
 
 - [Section 3: Sections 4 to 12 and 15 apply on and from 2000/01 income year](sections/0003-sections-4-to-12-and-15-apply-on-and-from-2000-01-income-year.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: Repayment obligation for borrowers who are nonresident for part of income year](sections/0005-repayment-obligation-for-borrowers-who-are-nonresident-for-part-of-inc.md)
+- [Section 5: Repayment obligation for borrowers who are non-resident for part of income year](sections/0005-repayment-obligation-for-borrowers-who-are-non-resident-for-part-of-in.md)
 - [Section 6: New headings and sections 38A to 41 substituted](sections/0006-new-headings-and-sections-38a-to-41-substituted.md)
 - [Section 7: New section 50 substituted](sections/0007-new-section-50-substituted.md)
 - [Section 8: New section 55 substituted](sections/0008-new-section-55-substituted.md)
@@ -33,4 +33,4 @@
 
 *Amendment to Privacy Act 1993*
 
-- [Section 18: Third Schedule of Privacy Act 1993 amended](sections/0018-third-schedule-of-privacy-act-1993-amended.md)
+- [Section 18: Schedule 3 of Privacy Act 1993 amended](sections/0018-schedule-3-of-privacy-act-1993-amended.md)
