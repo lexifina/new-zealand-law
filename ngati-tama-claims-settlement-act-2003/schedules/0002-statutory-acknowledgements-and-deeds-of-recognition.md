@@ -2,10 +2,11 @@
 
 *Made under ss 53, 61*
 
-### Part 1: Areas for which both statutory acknowledgement and deed of recognition provided*Taranaki Land District*
+### 1: Areas for which both statutory acknowledgement and deed of recognition provided
 
-| *Area* | *Location* |
+| *Taranaki Land District* |  |
 | --- | --- |
+| *Area* | *Location* |
 | Part of Mimi-Pukearuhe coast marginal strip | As shown on SO 14705 |
 | Part of Mount Messenger conservation area in the Ngati Tama area of interest | As shown on SO 14706 |
 | Moki conservation area | As shown on SO 14707 |
@@ -15,10 +16,11 @@
 | Mohakatino River | As shown on SO 14718 |
 | Tongaporutu River | As shown on SO 14719 |
 
-### Part 2: Areas for which only statutory acknowledgement provided*Taranaki Land District*
+### 2: Areas for which only statutory acknowledgement provided
 
-| Area | Description |
+| *Taranaki Land District* |  |
 | --- | --- |
+| *Area* | *Location* |
 | Mohakatino River (No 1) marginal strip | As shown on SO 14713 |
 | Mohakatino River (No 2) marginal strip | As shown on SO 14715 |
 | Mohakatino coastal marginal strip | As shown on SO 14749 |

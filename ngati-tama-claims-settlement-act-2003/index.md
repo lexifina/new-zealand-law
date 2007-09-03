@@ -69,7 +69,7 @@
 *General provisions*
 
 - [Section 20: Authority to issue, amend, or cancel protocols](sections/0020-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 21: Protocols subject to the Crown’s obligations](sections/0021-protocols-subject-to-the-crowns-obligations.md)
+- [Section 21: Protocols subject to the Crown's obligations](sections/0021-protocols-subject-to-the-crown-s-obligations.md)
 - [Section 22: Enforceability of protocols](sections/0022-enforceability-of-protocols.md)
 - [Section 23: Limitation of rights](sections/0023-limitation-of-rights.md)
 

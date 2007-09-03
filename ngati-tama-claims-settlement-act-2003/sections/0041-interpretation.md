@@ -16,19 +16,19 @@ In this subpart, unless the context otherwise requires,—
 
 **Uruti site** means the land described by that name in Part 1 of Schedule 1
 
-**Whitecliffs conservation area** means the following land in the Taranaki Land District—New Plymouth District:
+**Whitecliffs conservation area** means the following land in the Taranaki Land District—New Plymouth District
 
-- **((a))** 45.7400 hectares, more or less, being Section 1 SO 313261.
-  Part *Gazette* 1899 page 164; and
+- **(a)** 45.7400 hectares, more or less, being Section 1 SO 313261.
+  Part Gazette 1899 page 164; and
 
-- **((b))** 122.8920 hectares, more or less, being Section 6 SO 313250.
+- **(b)** 122.8920 hectares, more or less, being Section 6 SO 313250.
   And Section 5 SO 313259.
-  Part *Gazette* 1906 page 829; and
+  Part Gazette 1906 page 829; and
 
-- **((c))** 75.0590 hectares, more or less, being Section 3 SO 313260.
-  Part *Gazette* 1906 page 829 and Part *Gazette* Notice 300730.1; and
+- **(c)** 75.0590 hectares, more or less, being Section 3 SO 313260.
+  Part Gazette 1906 page 829 and Part Gazette Notice 300730.1; and
 
-- **((d))** 264.7175 hectares, more or less, being Sections 4A and 20 Block IV Mimi Survey District.
-  Part *Gazette* 1906 page 829
+- **(d)** 264.7175 hectares, more or less, being Sections 4A and 20 Block IV Mimi Survey District.
+  Part Gazette 1906 page 829
 
 **Whitecliffs site** means the land described by that name in Part 1 of Schedule 1.
