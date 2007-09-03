@@ -2,6 +2,6 @@
 
 The Minister may, to assist the Board in carrying out its functions,—
 
-- **((a))** arrange for work to be done for the Board:
+- **(a)** arrange for work to be done for the Board:
 
-- **((b))** supply any information to the Board.
+- **(b)** supply any information to the Board.

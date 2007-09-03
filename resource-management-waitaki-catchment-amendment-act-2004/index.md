@@ -40,7 +40,7 @@
 
 - [Section 17: Development of regional plan by Board](sections/0017-development-of-regional-plan-by-board.md)
 
-*Matters relevant to regional plan*
+*Matters relevant to the regional plan*
 
 - [Section 18: Application of principal Act to development, contents, and approval of regional plan](sections/0018-application-of-principal-act-to-development-contents-and-approval-of-r.md)
 
@@ -96,5 +96,5 @@
 
 ### Schedules
 
-- [Schedule 1: Further provisions applying in relation to Board](schedules/0001-further-provisions-applying-in-relation-to-board/index.md)
+- [Schedule 1: Further provisions applying in relation to Board](schedules/0001-further-provisions-applying-in-relation-to-board.md)
 - [Schedule 2: Resource consent applications and notices of requirement for designations to which Part 4 applies](schedules/0002-resource-consent-applications-and-notices-of-requirement-for-designati.md)
