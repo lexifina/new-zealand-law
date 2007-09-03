@@ -6,10 +6,10 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of participating jurisdiction](sections/0003-meaning-of-participating-jurisdiction.md)
-- [Section 4: Meaning of registration](sections/0004-meaning-of-registration.md)
+- [Section 3: Meaning of *participating jurisdiction*](sections/0003-meaning-of-participating-jurisdiction.md)
+- [Section 4: Meaning of *registration*](sections/0004-meaning-of-registration.md)
 
-### Part 1: Preliminary Provisions
+### Part 1: Preliminary provisions
 
 - [Section 5: Application](sections/0005-application.md)
 - [Section 6: Operation of this Act in relation to Australia](sections/0006-operation-of-this-act-in-relation-to-australia.md)
@@ -30,12 +30,12 @@
 - [Section 15: Trans-Tasman mutual recognition principle in relation to occupations](sections/0015-trans-tasman-mutual-recognition-principle-in-relation-to-occupations.md)
 - [Section 16: Section 15 not to affect operation of certain laws](sections/0016-section-15-not-to-affect-operation-of-certain-laws.md)
 
-*Entitlement to Registration*
+*Entitlement to registration*
 
 - [Section 17: Entitlement to registration and continued registration](sections/0017-entitlement-to-registration-and-continued-registration.md)
 - [Section 18: Residence or domicile irrelevant](sections/0018-residence-or-domicile-irrelevant.md)
 
-*Procedure for Registration*
+*Procedure for registration*
 
 - [Section 19: Notification to local registration authority](sections/0019-notification-to-local-registration-authority.md)
 - [Section 20: Action following notice](sections/0020-action-following-notice.md)
@@ -43,7 +43,7 @@
 - [Section 22: Refusal of registration](sections/0022-refusal-of-registration.md)
 - [Section 23: Notification](sections/0023-notification.md)
 
-*Interim Arrangements*
+*Interim arrangements*
 
 - [Section 24: Deemed registration](sections/0024-deemed-registration.md)
 - [Section 25: Imposition of conditions on deemed registration](sections/0025-imposition-of-conditions-on-deemed-registration.md)
@@ -51,13 +51,13 @@
 - [Section 27: Application of relevant law to deemed registration](sections/0027-application-of-relevant-law-to-deemed-registration.md)
 - [Section 28: Cessation of deemed registration](sections/0028-cessation-of-deemed-registration.md)
 
-*Declarations as to Equivalent Occupations*
+*Declarations as to equivalent occupations*
 
 - [Section 29: Declarations as to equivalence of occupations](sections/0029-declarations-as-to-equivalence-of-occupations.md)
 - [Section 30: Declarations by Tribunal](sections/0030-declarations-by-tribunal.md)
 - [Section 31: Declarations by Ministers](sections/0031-declarations-by-ministers.md)
 
-*General Provisions*
+*General provisions*
 
 - [Section 32: Disciplinary action](sections/0032-disciplinary-action.md)
 - [Section 33: Furnishing information](sections/0033-furnishing-information.md)
@@ -87,7 +87,7 @@
 - [Section 51: Remuneration and travelling allowances](sections/0051-remuneration-and-travelling-allowances.md)
 - [Section 52: Members of Tribunal not personally liable](sections/0052-members-of-tribunal-not-personally-liable.md)
 
-*Parties to Review*
+*Parties to review*
 
 - [Section 53: Parties to review](sections/0053-parties-to-review.md)
 
@@ -95,7 +95,7 @@
 
 - [Section 54: Conferences](sections/0054-conferences.md)
 - [Section 55: Procedure at conferences](sections/0055-procedure-at-conferences.md)
-- [Section 56: Conference chairperson’s participation in hearing](sections/0056-conference-chairpersons-participation-in-hearing.md)
+- [Section 56: Conference chairperson's participation in hearing](sections/0056-conference-chairperson-s-participation-in-hearing.md)
 - [Section 57: Evidence not admissible](sections/0057-evidence-not-admissible.md)
 
 *Procedure*
@@ -108,7 +108,7 @@
 - [Section 63: Evidence](sections/0063-evidence.md)
 - [Section 64: Witness summons](sections/0064-witness-summons.md)
 - [Section 65: Service of summons](sections/0065-service-of-summons.md)
-- [Section 66: Witnesses’ allowances](sections/0066-witnesses-allowances.md)
+- [Section 66: Witnesses' allowances](sections/0066-witnesses-allowances.md)
 - [Section 67: Privileges and immunities](sections/0067-privileges-and-immunities.md)
 - [Section 68: Non-attendance or refusal to co-operate](sections/0068-non-attendance-or-refusal-to-co-operate.md)
 - [Section 69: Contempt of Tribunal](sections/0069-contempt-of-tribunal.md)
@@ -118,9 +118,9 @@
 - [Section 73: Regulations](sections/0073-regulations.md)
 - [Section 74: New Zealand member of Australian Tribunal](sections/0074-new-zealand-member-of-australian-tribunal.md)
 
-### Part 5: Exclusions and Exemptions
+### Part 5: Exclusions and exemptions
 
-- [Section 75: Meaning of endorsed](sections/0075-meaning-of-endorsed.md)
+- [Section 75: Meaning of *endorsed*](sections/0075-meaning-of-endorsed.md)
 - [Section 76: Interpretation of Schedules](sections/0076-interpretation-of-schedules.md)
 - [Section 77: Exclusions](sections/0077-exclusions.md)
 - [Section 78: Amendments to Schedule 1](sections/0078-amendments-to-schedule-1.md)
@@ -142,5 +142,5 @@
 
 - [Schedule 1: Exclusions](schedules/0001-exclusions.md)
 - [Schedule 2: Permanent Exemptions](schedules/0002-permanent-exemptions.md)
-- [Schedule 3: Special Exemptions](schedules/0003-special-exemptions.md)
-- [Schedule 4: Exempt Laws Relating to Occupations](schedules/0004-exempt-laws-relating-to-occupations.md)
+- [Schedule 3: Special exemptions](schedules/0003-special-exemptions.md)
+- [Schedule 4: Exempt laws relating to occupations](schedules/0004-exempt-laws-relating-to-occupations.md)

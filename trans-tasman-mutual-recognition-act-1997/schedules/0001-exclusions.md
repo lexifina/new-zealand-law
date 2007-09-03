@@ -6,11 +6,11 @@
 
 This category concerns laws relating to customs controls and tariffs, to the extent that those laws provide for—
 
-- **((a))** The imposition of tariffs or the taking of related measures; or
+- **(a)** The imposition of tariffs or the taking of related measures; or
 
-- **((b))** The imposition of anti-dumping duties or countervailing duties or the taking of related measures; or
+- **(b)** The imposition of anti-dumping duties or countervailing duties or the taking of related measures; or
 
-- **((c))** The prohibition or restriction of imports—
+- **(c)** The prohibition or restriction of imports—
 
 and would be affected by the Trans-Tasman mutual recognition principle in relation to goods.
 
@@ -24,11 +24,11 @@ Tariff Act 1988
 
 Customs and Excise Act 1996
 
-— Section 54
+—Section 54
 
-— Any Order in Council made or deemed to have been made under section 54 and in force
+—Any Order in Council made or deemed to have been made under section 54 and in force
 
-— First Schedule
+—Schedule 1
 
 Any other provision of the law by or under which goods are prohibited from importation into New Zealand, or the importation of goods into New Zealand is restricted
 
@@ -36,9 +36,9 @@ Any other provision of the law by or under which goods are prohibited from impor
 
 This category concerns laws relating to intellectual property, to the extent that those laws—
 
-- **((a))** Provide for the protection of intellectual property rights; and
+- **(a)** Provide for the protection of intellectual property rights; and
 
-- **((b))** Would be affected by the Trans-Tasman mutual recognition principle in relation to goods.
+- **(b)** Would be affected by the Trans-Tasman mutual recognition principle in relation to goods.
 
 The laws specified or described below are excluded from the operation of this Act:
 
@@ -80,9 +80,9 @@ Ozone Layer Protection Act 1990
 
 This category concerns laws relating to taxation, to the extent that those laws—
 
-- **((a))** Provide for the imposition of taxes on the sale of locally produced and imported goods in a non-discriminatory way; and
+- **(a)** Provide for the imposition of taxes on the sale of locally produced and imported goods in a non-discriminatory way; and
 
-- **((b))** Would be affected by the Trans-Tasman mutual recognition principle in relation to goods.
+- **(b)** Would be affected by the Trans-Tasman mutual recognition principle in relation to goods.
 
 The laws specified or described below are excluded from the operation of this Act:
 
