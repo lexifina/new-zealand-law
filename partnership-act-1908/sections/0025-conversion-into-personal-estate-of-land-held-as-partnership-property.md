@@ -1,5 +1,3 @@
-# Section 25: Conversion into personal estate of land held as partnership property.
-
-### Ibid, sec. 25
+# Section 25: Conversion into personal estate of land held as partnership property
 
 Where land has become partnership property it shall, unless the contrary intention appears, be treated as between the partners (including the representatives of a deceased partner), and also as between the heirs of a deceased partner and his executors or administrators, as personal and not real estate.

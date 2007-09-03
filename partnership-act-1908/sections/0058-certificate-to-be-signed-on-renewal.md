@@ -1,7 +1,5 @@
-# Section 58: Certificate to be signed on renewal.
+# Section 58: Certificate to be signed on renewal
 
-### Ibid, sec. 68
+- **(1)** Upon every renewal or continuation beyond the time originally agreed on for the duration of a special partnership a certificate thereof shall be signed, acknowledged, registered, and published in like manner as the original certificate.
 
-- **((1.))** Upon every renewal or continuation beyond the time originally agreed on for the duration of a special partnership a certificate thereof shall be signed, acknowledged, registered, and published in like manner as the original certificate.
-
-- **((2.))** Every partnership renewed or continued otherwise than in conformity with the provisions of this section shall be deemed general.
+- **(2)** Every partnership renewed or continued otherwise than in conformity with the provisions of this section shall be deemed general.

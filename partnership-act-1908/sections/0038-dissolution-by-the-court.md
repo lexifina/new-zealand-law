@@ -1,17 +1,15 @@
-# Section 38: Dissolution by the Court.
+# Section 38: Dissolution by the Court
 
-### Ibid, sec. 38
+On application by a partner the Court may declare a dissolution of the partnership in any of the following cases:
 
-On application by a partner the Court may declare a dissolution of the partnership in any of the following cases:—
+- **(a)** Where a partner is found lunatic by inquisition, or is shown to the satisfaction of the Court to be of permanently unsound mind, in either of which cases the application may be made as well on behalf of that partner by his committee or next friend or person having title to intervene as by any other partner:
 
-- **((a.))** Where a partner is found lunatic by inquisition, or is shown to the satisfaction of the Court to be of permanently unsound mind, in either of which cases the application may be made as well on behalf of that partner by his committee or next friend or person having title to intervene as by any other partner:
+- **(b)** Where a partner, other than the partner suing, becomes in any other way permanently incapable of performing his part of the partnership contract:
 
-- **((b.))** Where a partner, other than the partner suing, becomes in any other way permanently incapable of performing his part of the partnership contract:
+- **(c)** Where a partner, other than the partner suing, has been guilty of such conduct as in the opinion of the Court, regard being had to the nature of the business, is calculated to prejudicially affect the carrying on of the business:
 
-- **((c.))** Where a partner, other than the partner suing, has been guilty of such conduct as in the opinion of the Court, regard being had to the nature of the business, is calculated to prejudicially affect the carrying-on of the business:
+- **(d)** Where a partner, other than the partner suing, wilfully or persistently commits a breach of the partnership agreement, or otherwise so conducts himself in matters relating to the partnership business that it is not reasonably practicable for the other partner or partners to carry on the business in partnership with him:
 
-- **((d.))** Where a partner, other than the partner suing, wilfully or persistently commits a breach of the partnership agreement, or otherwise so conducts himself in matters relating to the partnership business that it is not reasonably practicable for the other partner or partners to carry on the business in partnership with him:
+- **(e)** Where the business of the partnership can only be carried on at a loss:
 
-- **((e.))** Where the business of the partnership can only be carried on at a loss:
-
-- **((f.))** Where circumstances have arisen which, in the opinion of the Court, render it just and equitable that the partnership be dissolved.
+- **(f)** Where circumstances have arisen which, in the opinion of the Court, render it just and equitable that the partnership be dissolved.

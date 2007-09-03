@@ -1,5 +1,3 @@
-# Section 66: Books of account to be kept, and to be open to inspection.
+# Section 66: Books of account to be kept, and to be open to inspection
 
-### Ibid, sec. 76
-
-If the general partners do not at all times cause regular books of account to be kept, or do not have the same open at all reasonable times to the inspection of the special partners, such special partners shall be entitled to have the special partnership dissolved and the accounts thereof taken by the Supreme Court.
+If the general partners do not at all times cause regular books of account to be kept, or do not have the same open at all reasonable times to the inspection of the special partners, such special partners shall be entitled to have the special partnership dissolved and the accounts thereof taken by the High Court.

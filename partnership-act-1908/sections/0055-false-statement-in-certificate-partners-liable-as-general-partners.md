@@ -1,6 +1,4 @@
-# Section 55: If false statement in certificate, all partners to be liable as general partners.
-
-### Ibid, sec. 65
+# Section 55: False statement in certificate: partners liable as general partners
 
 If any false statement is made in any such certificate, all the persons interested in the special partnership shall be liable for all the engagements thereof as general partners:
 

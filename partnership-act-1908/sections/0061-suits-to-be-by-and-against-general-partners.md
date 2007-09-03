@@ -1,5 +1,3 @@
-# Section 61: Suits to be by and against general partners.
+# Section 61: Suits to be by and against general partners
 
-### 1880, No. 12. sec. 71
-
-All suits respecting the business of any special partnership shall be prosecuted! by and against the general partners only, except in the cases in which it is provided by this Act that special partners shall or may be deemed general partners, in which cases every special partner who becomes liable as a general partner may be joined or not in the action as a defendant, at the discretion of the party suing.
+All suits respecting the business of any special partnership shall be prosecuted by and against the general partners only, except in the cases in which it is provided by this Act that special partners shall or may be deemed general partners, in which cases every special partner who beomes liable as a general partner may be joined or not in the action as a defendant, at the discretion of the party suing.

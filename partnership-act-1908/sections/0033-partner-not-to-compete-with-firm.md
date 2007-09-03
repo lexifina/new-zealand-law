@@ -1,5 +1,3 @@
-# Section 33: Duty of partner not to compete with firm.
-
-### 1891, No. 6, sec. 33
+# Section 33: Partner not to compete with firm
 
 If a partner, without the consent of the other partners, carries on any business of the same nature as and competing with that of the firm, he must account for and pay over to the firm all profits made by him in that business.

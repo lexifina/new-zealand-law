@@ -1,5 +1,3 @@
-# Section 65: Frauds by partners.
-
-### Ibid, sec. 75
+# Section 65: Frauds by partners
 
 Every partner guilty of any fraud in the affairs of the partnership shall be liable civilly to the party injured to the extent of his damage, and shall also be liable to an indictment for a crime punishable by fine or imprisonment, or both, at the discretion of the Court by which he is tried.

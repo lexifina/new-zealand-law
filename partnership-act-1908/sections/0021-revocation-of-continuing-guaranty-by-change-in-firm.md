@@ -1,5 +1,3 @@
-# Section 21: Revocation of continuing guaranty by change in firm.
+# Section 21: Revocation of continuing guaranty by change in firm
 
-### Ibid, sec. 21
-
-A continuing guaranty given either to a firm or to a third person in respect of the transactions of a firm is, in. the absence of agreement to the contrary, revoked as to future transactions by any change in the constitution of the firm to which, or of the firm in respect of the transactions of which, the guaranty was given.
+A continuing guaranty given either to a firm or to a third person in respect of the transactions of a firm is, in the absence of agreement to the contrary, revoked as to future transactions by any change in the constitution of the firm to which, or of the firm in respect of the transactions of which, the guaranty was given.
