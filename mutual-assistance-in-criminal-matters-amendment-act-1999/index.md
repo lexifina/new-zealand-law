@@ -13,5 +13,5 @@
 
 ### Schedules
 
-- [Schedule 1: New Parts Added to Schedule 1 of Principal Act](schedules/0001-new-parts-added-to-schedule-1-of-principal-act.md)
-- [Schedule 2: New Part Added to Schedule 2 of Principal Act](schedules/0002-new-part-added-to-schedule-2-of-principal-act.md)
+- [Schedule 1: New parts added to Schedule 1 of principal Act](schedules/0001-new-parts-added-to-schedule-1-of-principal-act.md)
+- [Schedule 2: New part added to Schedule 2 of principal Act](schedules/0002-new-part-added-to-schedule-2-of-principal-act.md)
