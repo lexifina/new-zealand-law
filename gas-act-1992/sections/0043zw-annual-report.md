@@ -1,0 +1,29 @@
+# Section 43ZW: Annual report
+
+- **(1)** Within 3 months after the end of each financial year, the industry body must deliver to the Minister an annual report of the industry body's operations and performance for that year, including—
+
+  - **(a)** information that is necessary to enable an informed assessment to be made of the industry body's operations and performance under this Part for that year, including an assessment against its strategic plan prepared under this subpart at the beginning of the year and against the GPS objectives and outcomes; and
+
+  - **(b)** a report on the exercise of the powers conferred on it by this Part during the year; and
+
+  - **(c)** audited consolidated financial statements for the industry body for that financial year that have been prepared in accordance with the Financial Reporting Act 1993 as if the industry body were a reporting entity under that Act; and
+
+  - **(d)** the report on those financial statements that is signed by an auditor who was appointed or reappointed by the industry body within 12 months before the end of the period to which the statements relate; and
+
+  - **(e)** a report of the matters required to be included in the annual report of a company by paragraphs (e), (f), and (g) of section 211(1) of the Companies Act 1993; and those paragraphs apply as if references to—
+
+    - **(i)** an accounting period were references to that year; and
+
+    - **(ii)** the company were references to the industry body; and
+
+    - **(iii)** a director or former director were references to a member or former member of the board of the industry body; and
+
+  - **(f)** the disclosures required under section 43ZX; and
+
+  - **(g)** any matters that relate to or affect the body's operations that the body is otherwise required, or has undertaken, or wishes to report on in its annual report.
+
+- **(2)** An annual report must be in writing, be dated, and be signed on behalf of the board of the industry body by 2 members of the board of the industry body.
+
+## History
+
+- Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).

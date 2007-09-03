@@ -5,41 +5,43 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1A: Purposes](sections/0001a-purposes.md) *(repealed)*
 
-### Part I: Preliminary Provisions
+### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Application](sections/0003-application.md)
 - [Section 4: Act to bind the Crown](sections/0004-act-to-bind-the-crown.md)
 
-### Part II: General
+### Part 2: General
 
 
-*Gas Operators*
+*Gas operators*
 
-- [Section 5: Order in Council declaring person to be gas operator](sections/0005-order-in-council-declaring-person-to-be-gas-operator.md)
+- [Section 5: Declaration of person as gas operator](sections/0005-declaration-of-person-as-gas-operator.md)
 
-*Functions and Powers of Secretary*
+*Functions and powers of Secretary*
 
 - [Section 6: Functions of Secretary](sections/0006-functions-of-secretary.md)
-- [Section 7: Inspection of distribution systems, etc.](sections/0007-inspection-of-distribution-systems-etc.md)
+- [Section 7: Inspection of distribution systems, etc](sections/0007-inspection-of-distribution-systems-etc.md)
 - [Section 8: Report to be compiled](sections/0008-report-to-be-compiled.md)
 - [Section 9: Special powers of Secretary](sections/0009-special-powers-of-secretary.md)
-- [Section 10: Objections to Secretary’s requirements](sections/0010-objections-to-secretarys-requirements.md)
+- [Section 10: Objections to Secretary's requirements](sections/0010-objections-to-secretary-s-requirements.md)
 - [Section 11: Effect of notice or requirement pending hearing](sections/0011-effect-of-notice-or-requirement-pending-hearing.md)
 - [Section 12: Procedure on hearing of objection](sections/0012-procedure-on-hearing-of-objection.md)
 - [Section 13: Appeal on question of law](sections/0013-appeal-on-question-of-law.md)
 - [Section 14: Secretary may require immediate compliance](sections/0014-secretary-may-require-immediate-compliance.md)
 - [Section 15: Appeal against decision on application for injunction](sections/0015-appeal-against-decision-on-application-for-injunction.md)
 - [Section 16: Assessors](sections/0016-assessors.md)
-- [Section 17: Notification and investigation of accidents](sections/0017-notification-and-investigation-of-accidents.md)
+- [Section 17: Notification of accidents](sections/0017-notification-of-accidents.md)
+- [Section 17A: Transfer of accident information](sections/0017a-transfer-of-accident-information.md)
 - [Section 18: Interference with scene of accident](sections/0018-interference-with-scene-of-accident.md)
 - [Section 19: Inquiries into accidents](sections/0019-inquiries-into-accidents.md)
 - [Section 20: Assistance to Secretary](sections/0020-assistance-to-secretary.md)
 - [Section 21: Obstructing Secretary](sections/0021-obstructing-secretary.md)
 - [Section 22: Privilege against self-incrimination](sections/0022-privilege-against-self-incrimination.md)
 
-### Part III: Powers and Duties of Gas Operators and Other Owners of Gas Fittings
+### Part 3: Powers and duties of gas operators and other owners of gas fittings
 
 - [Section 23: Protection of existing fittings](sections/0023-protection-of-existing-fittings.md)
 - [Section 24: Rights of entry in respect of existing fittings](sections/0024-rights-of-entry-in-respect-of-existing-fittings.md)
@@ -51,12 +53,12 @@
 - [Section 30: Appeal on question of law](sections/0030-appeal-on-question-of-law.md)
 - [Section 31: Charging for access to road reserve](sections/0031-charging-for-access-to-road-reserve.md)
 - [Section 32: Rights of entry in respect of level crossings](sections/0032-rights-of-entry-in-respect-of-level-crossings.md)
-- [Section 33: Local authority, etc., may require fittings to be moved](sections/0033-local-authority-etc-may-require-fittings-to-be-moved.md)
+- [Section 33: Local authority, etc, may require fittings to be moved](sections/0033-local-authority-etc-may-require-fittings-to-be-moved.md)
 - [Section 34: Cost of work required under section 33](sections/0034-cost-of-work-required-under-section-33.md)
 - [Section 35: Transit New Zealand Act 1989 not to apply](sections/0035-transit-new-zealand-act-1989-not-to-apply.md)
 - [Section 36: Owners and occupiers of private land and buildings may move fittings](sections/0036-owners-and-occupiers-of-private-land-and-buildings-may-move-fittings.md)
 
-### Part IV: Gas Codes of Practice
+### Part 4: Gas codes of practice
 
 - [Section 37: Issue of gas code of practice](sections/0037-issue-of-gas-code-of-practice.md)
 - [Section 38: Code may incorporate official standards by reference](sections/0038-code-may-incorporate-official-standards-by-reference.md)
@@ -66,14 +68,165 @@
 - [Section 42: Citation of code](sections/0042-citation-of-code.md)
 - [Section 43: Proof of code](sections/0043-proof-of-code.md)
 
-### Part V: Miscellaneous Provisions
+### Part 4A: Governance of Gas Industry
+
+> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+
+
+#### Subpart 1: General and regulation-making powers
+
+> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+
+
+*Preliminary provisions*
+
+- [Section 43A: Purpose](sections/0043a-purpose.md)
+- [Section 43B: Outline of Part](sections/0043b-outline-of-part.md)
+- [Section 43C: Outline of regulation-making powers](sections/0043c-outline-of-regulation-making-powers.md)
+- [Section 43D: Interpretation](sections/0043d-interpretation.md)
+
+*Complaints resolution system*
+
+- [Section 43E: Complaints resolution system](sections/0043e-complaints-resolution-system.md)
+
+*Gas industry regulation-making powers*
+
+- [Section 43F: Gas governance regulations for wholesale market, processing facilities, transmission, and distribution of gas](sections/0043f-gas-governance-regulations-for-wholesale-market-processing-facilities.md)
+- [Section 43G: Other gas governance regulations](sections/0043g-other-gas-governance-regulations.md)
+- [Section 43H: Low fixed charge tariff option for domestic consumers](sections/0043h-low-fixed-charge-tariff-option-for-domestic-consumers.md)
+
+*Process for making recommendations for gas governance regulations*
+
+- [Section 43I: Which gas governance regulations can be made if there is no industry body or Commission](sections/0043i-which-gas-governance-regulations-can-be-made-if-there-is-no-industry-b.md)
+- [Section 43J: Which gas governance regulations can be made if there is industry body but no Commission](sections/0043j-which-gas-governance-regulations-can-be-made-if-there-is-industry-body.md)
+- [Section 43K: Which gas governance regulations can be made if there is Commission](sections/0043k-which-gas-governance-regulations-can-be-made-if-there-is-commission.md)
+- [Section 43L: Consultation before making recommendation for gas governance regulations](sections/0043l-consultation-before-making-recommendation-for-gas-governance-regulatio.md)
+- [Section 43M: Other process for making recommendations for gas governance regulations](sections/0043m-other-process-for-making-recommendations-for-gas-governance-regulation.md)
+- [Section 43N: Assessment of proposed gas governance regulations](sections/0043n-assessment-of-proposed-gas-governance-regulations.md)
+- [Section 43O: Process after making recommendation for gas governance regulation](sections/0043o-process-after-making-recommendation-for-gas-governance-regulation.md)
+- [Section 43P: Urgent regulations](sections/0043p-urgent-regulations.md)
+
+*Gas governance rules*
+
+- [Section 43Q: Gas governance rules](sections/0043q-gas-governance-rules.md)
+- [Section 43R: Method of making gas governance rules](sections/0043r-method-of-making-gas-governance-rules.md)
+
+*Supplementary provisions*
+
+- [Section 43S: Supplementary empowering provision for regulations and rules](sections/0043s-supplementary-empowering-provision-for-regulations-and-rules.md)
+- [Section 43T: Supplementary empowering provision for regulations](sections/0043t-supplementary-empowering-provision-for-regulations.md)
+
+*Provisions that apply if gas governance regulations or rules are in force*
+
+- [Section 43U: Party must co-operate with investigations](sections/0043u-party-must-co-operate-with-investigations.md)
+- [Section 43V: Privileges protected](sections/0043v-privileges-protected.md)
+- [Section 43W: Limits on investigation powers](sections/0043w-limits-on-investigation-powers.md)
+- [Section 43X: Rulings Panel may make certain orders](sections/0043x-rulings-panel-may-make-certain-orders.md)
+- [Section 43Y: Restriction of remedies](sections/0043y-restriction-of-remedies.md)
+- [Section 43Z: Limit on tort claims against service providers](sections/0043z-limit-on-tort-claims-against-service-providers.md)
+
+*Appeals*
+
+- [Section 43ZA: Appeals on ground of lack of jurisdiction](sections/0043za-appeals-on-ground-of-lack-of-jurisdiction.md)
+- [Section 43ZB: Judicial review not precluded](sections/0043zb-judicial-review-not-precluded.md)
+- [Section 43ZC: Appeals on question of law in relation to decisions by industry body, Commission, or Rulings Panel](sections/0043zc-appeals-on-question-of-law-in-relation-to-decisions-by-industry-body-c.md)
+- [Section 43ZD: Right of appeal against suspension or termination orders](sections/0043zd-right-of-appeal-against-suspension-or-termination-orders.md)
+- [Section 43ZE: Persons entitled to appeal](sections/0043ze-persons-entitled-to-appeal.md)
+- [Section 43ZF: Determination of appeals](sections/0043zf-determination-of-appeals.md)
+- [Section 43ZG: High Court may refer appeals back to industry body, Commission, or Rulings Panel for reconsideration](sections/0043zg-high-court-may-refer-appeals-back-to-industry-body-commission-or-rulin.md)
+- [Section 43ZH: Provisions pending determination of appeal](sections/0043zh-provisions-pending-determination-of-appeal.md)
+- [Section 43ZI: High Court may order proceedings be heard in private](sections/0043zi-high-court-may-order-proceedings-be-heard-in-private.md)
+- [Section 43ZJ: Appeal to Court of Appeal in certain cases](sections/0043zj-appeal-to-court-of-appeal-in-certain-cases.md)
+
+#### Subpart 2: Co-regulation of gas industry
+
+> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+
+- [Section 43ZK: Purpose of subpart](sections/0043zk-purpose-of-subpart.md)
+
+*Approval of industry body*
+
+- [Section 43ZL: Approval of industry body](sections/0043zl-approval-of-industry-body.md)
+- [Section 43ZM: Revocation of approval of industry body](sections/0043zm-revocation-of-approval-of-industry-body.md)
+
+*Objectives of industry body in relation to recommendations for gas governance regulations*
+
+- [Section 43ZN: Objectives of industry body in recommending regulations for wholesale market, processing facilities, transmission, and distribution of gas](sections/0043zn-objectives-of-industry-body-in-recommending-regulations-for-wholesale.md)
+
+*GPS objectives and outcomes*
+
+- [Section 43ZO: Setting of GPS objectives and outcomes](sections/0043zo-setting-of-gps-objectives-and-outcomes.md)
+- [Section 43ZP: What Minister can do with industry body recommendations about wholesale market, processing facilities, transmission, and distribution of gas](sections/0043zp-what-minister-can-do-with-industry-body-recommendations-about-wholesal.md)
+
+*Industry body strategic plan*
+
+- [Section 43ZQ: Industry body strategic plan](sections/0043zq-industry-body-strategic-plan.md)
+- [Section 43ZR: Extra information required in strategic plan for first financial year](sections/0043zr-extra-information-required-in-strategic-plan-for-first-financial-year.md)
+- [Section 43ZS: Application and term of strategic plan](sections/0043zs-application-and-term-of-strategic-plan.md)
+- [Section 43ZT: Process for providing strategic plan to Minister](sections/0043zt-process-for-providing-strategic-plan-to-minister.md)
+- [Section 43ZU: Amendments by industry body](sections/0043zu-amendments-by-industry-body.md)
+- [Section 43ZV: Strategic plan must be publicised](sections/0043zv-strategic-plan-must-be-publicised.md)
+
+*Industry body annual report*
+
+- [Section 43ZW: Annual report](sections/0043zw-annual-report.md)
+- [Section 43ZX: Disclosure of payments in respect of industry body board members and employees](sections/0043zx-disclosure-of-payments-in-respect-of-industry-body-board-members-and-e.md)
+- [Section 43ZY: Annual report must be presented to House of Representatives](sections/0043zy-annual-report-must-be-presented-to-house-of-representatives.md)
+
+*Miscellaneous provisions*
+
+- [Section 43ZZ: Publication of industry body documents](sections/0043zz-publication-of-industry-body-documents.md)
+- [Section 43ZZA: Auditors](sections/0043zza-auditors.md)
+
+*Levy to fund industry body*
+
+- [Section 43ZZB: Industry body recommendation for levy regulations](sections/0043zzb-industry-body-recommendation-for-levy-regulations.md)
+- [Section 43ZZC: Costs that may be met from levy](sections/0043zzc-costs-that-may-be-met-from-levy.md)
+- [Section 43ZZD: Minister must accept recommendations if certain conditions met](sections/0043zzd-minister-must-accept-recommendations-if-certain-conditions-met.md)
+- [Section 43ZZE: Levy regulations that may be made](sections/0043zze-levy-regulations-that-may-be-made.md)
+- [Section 43ZZF: Expiry of subpart](sections/0043zzf-expiry-of-subpart.md)
+
+#### Subpart 3: Governance of gas industry by Energy Commission
+
+> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+
+
+*Preliminary provisions*
+
+- [Section 43ZZG: Purpose](sections/0043zzg-purpose.md) *(repealed)*
+
+*Energy Commission*
+
+- [Section 43ZZH: Commission to govern gas industry established](sections/0043zzh-commission-to-govern-gas-industry-established.md) *(repealed)*
+- [Section 43ZZI: Continuation of Commission's functions, objectives, etc](sections/0043zzi-continuation-of-commission-s-functions-objectives-etc.md) *(repealed)*
+- [Section 43ZZJ: Additional principal objective of Energy Commission](sections/0043zzj-additional-principal-objective-of-energy-commission.md) *(repealed)*
+- [Section 43ZZK: Additional specific outcomes in relation to gas](sections/0043zzk-additional-specific-outcomes-in-relation-to-gas.md) *(repealed)*
+- [Section 43ZZL: Additional functions](sections/0043zzl-additional-functions.md) *(repealed)*
+- [Section 43ZZM: Additional duties of members](sections/0043zzm-additional-duties-of-members.md) *(repealed)*
+
+*Role of Energy Commission in relation to gas governance regulations and rules*
+
+- [Section 43ZZN: Objectives of recommendations](sections/0043zzn-objectives-of-recommendations.md) *(repealed)*
+- [Section 43ZZO: Consultation and accountability sections apply](sections/0043zzo-consultation-and-accountability-sections-apply.md) *(repealed)*
+- [Section 43ZZP: Levy of industry participants](sections/0043zzp-levy-of-industry-participants.md) *(repealed)*
+- [Section 43ZZQ: Amendments to Ombudsmen Act 1975 and Public Finance Act 1989](sections/0043zzq-amendments-to-ombudsmen-act-1975-and-public-finance-act-1989.md) *(repealed)*
+
+#### Subpart 4: Exemptions from restrictive trade practice provisions of Commerce Act 1986
+
+> Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+
+- [Section 43ZZR: Authorisations for purposes of Commerce Act 1986](sections/0043zzr-authorisations-for-purposes-of-commerce-act-1986.md)
+
+### Part 5: Miscellaneous provisions
 
 
 *General*
 
 - [Section 44: Gas suppliers](sections/0044-gas-suppliers.md)
 - [Section 45: Standards for gas supply](sections/0045-standards-for-gas-supply.md)
-- [Section 46: Safety requirements for distribution systems, etc.](sections/0046-safety-requirements-for-distribution-systems-etc.md)
+- [Section 46: Safety requirements for distribution systems, etc](sections/0046-safety-requirements-for-distribution-systems-etc.md)
+- [Section 46A: Owners or operators of gas supply systems must have safety management system](sections/0046a-owners-or-operators-of-gas-supply-systems-must-have-safety-management.md) *(repealed)*
+- [Section 46B: Offence to breach requirement to have safety management system](sections/0046b-offence-to-breach-requirement-to-have-safety-management-system.md) *(repealed)*
 - [Section 47: Testing and inspection of gasfitting work](sections/0047-testing-and-inspection-of-gasfitting-work.md)
 - [Section 48: Power of entry](sections/0048-power-of-entry.md)
 - [Section 49: Power to require information](sections/0049-power-to-require-information.md)
@@ -85,15 +238,25 @@
 *Regulations—General*
 
 - [Section 54: Regulations](sections/0054-regulations.md)
+- [Section 54A: Regulations that prescribe requirements for safety management systems](sections/0054a-regulations-that-prescribe-requirements-for-safety-management-systems.md)
+- [Section 54B: Miscellaneous provisions relating to regulations that prescribe requirements for safety management systems](sections/0054b-miscellaneous-provisions-relating-to-regulations-that-prescribe-requir.md)
 
-*Regulations—Information Disclosure*
+*Regulations—information disclosure*
 
 - [Section 55: Regulations relating to information disclosure](sections/0055-regulations-relating-to-information-disclosure.md)
 - [Section 56: Information to be supplied to Secretary](sections/0056-information-to-be-supplied-to-secretary.md)
+- [Section 56A: Reasonable charge may be imposed for providing copies of statements](sections/0056a-reasonable-charge-may-be-imposed-for-providing-copies-of-statements.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
+- [Section 56B: Offences for actions or omissions likely to cause serious harm or significant property damage](sections/0056b-offences-for-actions-or-omissions-likely-to-cause-serious-harm-or-sign.md) *(repealed)*
 - [Section 57: Offences](sections/0057-offences.md)
+- [Section 57A: Time for laying information](sections/0057a-time-for-laying-information.md) *(repealed)*
+- [Section 57B: Infringement offences](sections/0057b-infringement-offences.md) *(repealed)*
+- [Section 57C: Infringement notices](sections/0057c-infringement-notices.md) *(repealed)*
+- [Section 57D: Procedural requirements for infringement notices](sections/0057d-procedural-requirements-for-infringement-notices.md) *(repealed)*
+- [Section 57E: Payment of infringement fee](sections/0057e-payment-of-infringement-fee.md) *(repealed)*
+- [Section 57F: Effect of infringement notice](sections/0057f-effect-of-infringement-notice.md) *(repealed)*
 - [Section 58: Repeals, revocations, and consequential amendments](sections/0058-repeals-revocations-and-consequential-amendments.md)
 - [Section 59: Savings](sections/0059-savings.md)
 
@@ -103,6 +266,6 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Enactments Repealed](schedules/0001-enactments-repealed.md)
-- [SECOND SCHEDULE: Enactments Amended](schedules/0002-enactments-amended/index.md)
-- [THIRD SCHEDULE: Regulations Revoked](schedules/0003-regulations-revoked.md)
+- [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
+- [Schedule 3: Regulations revoked](schedules/0003-regulations-revoked.md)

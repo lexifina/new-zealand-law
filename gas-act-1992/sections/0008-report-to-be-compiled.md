@@ -1,25 +1,27 @@
 # Section 8: Report to be compiled
 
-- **((1))** Where any test is carried out under section 7 of this Act, the person who carries out the test shall—
+- **(1)** Where any test is carried out under section 7 of this Act, the person who carries out the test shall—
 
-  - **((a))** Compile a written report of the results of the test; and (b) Give a copy of the report to—
+  - **(a)** Compile a written report of the results of the test; and
 
-    - **((i))** The person whom the person reasonably believed to be in charge of the place in which the test was carried out or from which any substance or fittings or gas appliance was taken for testing; and
+  - **(b)** Give a copy of the report to—
 
-    - **((ii))** The owner or occupier of that place (where that person is not the person referred to in subparagraph (i) of this paragraph); and
+    - **(i)** The person whom the person reasonably believed to be in charge of the place in which the test was carried out or from which any substance or fittings or gas appliance was taken for testing; and
 
-    - **((iii))** The person who had control of or, as the case may be, who was using that substance or those fittings or that gas appliance (where that person is not the person referred to in subparagraph (i) or subparagraph (ii) of this paragraph).
+    - **(ii)** The owner or occupier of that place (where that person is not the person referred to in subparagraph (i) of this paragraph); and
 
-- **((2))** Where any inspection is carried out under section 7 of this Act, the person who carries out the inspection shall—
+    - **(iii)** The person who had control of or, as the case may be, who was using that substance or those fittings or that gas appliance (where that person is not the person referred to in subparagraph (i) or subparagraph (ii) of this paragraph).
 
-  - **((a))** Compile a written report of the results of the inspection; and
+- **(2)** Where any inspection is carried out under section 7 of this Act, the person who carries out the inspection shall—
 
-  - **((b))** Give a copy of the report to any person who is entitled to receive it and who requests such a copy.
+  - **(a)** Compile a written report of the results of the inspection; and
 
-- **((3))** Without limiting any other enactment, the following persons are entitled, on request, to be given a copy of a report compiled in respect of an inspection carried out under section 7 of this Act in any place:
+  - **(b)** Give a copy of the report to any person who is entitled to receive it and who requests such a copy.
 
-  - **((a))** The owner of that place:
+- **(3)** Without limiting any other enactment, the following persons are entitled, on request, to be given a copy of a report compiled in respect of an inspection carried out under section 7 of this Act in any place:
 
-  - **((b))** The occupier of that place:
+  - **(a)** The owner of that place:
 
-  - **((c))** The gas distributor, gas retailer, or consumer concerned (where that person is not the owner or occupier of that place).
+  - **(b)** The occupier of that place:
+
+  - **(c)** The gas distributor, gas retailer, or consumer concerned (where that person is not the owner or occupier of that place).
