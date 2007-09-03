@@ -1,7 +1,7 @@
-# Section 60: Real estate agents’ trust accounts to be audited
+# Section 60: Real estate agents' trust accounts to be audited
 
-- **((1))** Every general or particular trust account of a real estate agent shall be audited at the times and in the manner prescribed by regulations made under this Act.
+- **(1)** Every general or particular trust account of a real estate agent shall be audited at the times and in the manner prescribed by regulations made under this Act.
 
-- **((2))** Every real estate agent commits an offence who fails to appoint an auditor within the time prescribed, or who fails to comply with the provisions of any regulations relating to the audit of real estate agents’ trust accounts.
+- **(2)** Every real estate agent commits an offence who fails to appoint an auditor within the time prescribed, or who fails to comply with the provisions of any regulations relating to the audit of real estate agents' trust accounts.
 
-- **((3))** All information obtained by an auditor in the course of the audit of any trust account under this Act shall be treated as confidential, subject only to such rights of publication as may be prescribed in furtherance of the proper purposes of the audit.
+- **(3)** All information obtained by an auditor in the course of the audit of any trust account under this Act shall be treated as confidential, subject only to such rights of publication as may be prescribed in furtherance of the proper purposes of the audit.

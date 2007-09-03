@@ -1,9 +1,9 @@
 # Section 52: Licensee to have registered office
 
-- **((1))** Every licensee shall have a registered office.
+*[repealed]*
 
-- **((2))** Subject to subsection (3) of this section, the registered office shall be at the licensee’s principal place of business.
+## History
 
-- **((3))** A licensee may at any time, by notice in writing given to the Registrar, change the address of his registered office to that of any of his branch offices.
-
-- **((4))** A copy of any such notice shall be forwarded by the licensee to the Institute within 7 days after having been given to the Registrar.
+- Subsection (2) was substituted, as from 20 October 1978, by section 2(1) Real Estate Agents Amendment Act 1978 (1978 No 120).
+- Subsection (5) was added, as from 20 October 1978, by section 2(2) Real Estate Agents Amendment Act 1978 (1978 No 120).
+- This section and the preceding heading were repealed, as from 10 December 1982, by section 13(1) Real Estate Agents Amendment Act 1982 (1982 No 129).

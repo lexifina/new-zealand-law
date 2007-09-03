@@ -1,31 +1,62 @@
-# Section 3: Meaning of real estate agent
+# Section 3: Meaning of **real estate agent**
 
-- **((1))** For the purposes of this Act, every person shall be deemed to be a real estate agent who acts, or who holds himself out to the public as ready to act, for reward as an agent in respect of the sale or other disposal of land or of businesses (either with or without any interest in land) or the purchase or other acquisition of land or of businesses (either with or without any interest in land), or in respect of the leasing or letting of land, whether or not that person carries on any other business.
+- **(1)** For the purposes of this Act, every person shall be deemed to be a real estate agent who acts, or who holds himself or herself out to the public as ready to act, for reward as an agent in respect of the sale or other disposal of land or of businesses (either with or without any interest in land) or the purchase or other acquisition of land or of businesses (either with or without any interest in land), or in respect of the leasing or letting of land, whether or not that person carries on any other business.
 
-- **((2))** Notwithstanding subsection (1) of this section, no person shall be deemed to be a real estate agent for the purposes of this Act by reason only of the fact that—
+- **(2)** Notwithstanding subsection (1) of this section, no person shall be deemed to be a real estate agent for the purposes of this Act by reason only of the fact that—
 
-  - **((a))** Being a solicitor, he acts, in the course of his business as a solicitor, as agent in respect of the sale or purchase or other disposal or acquisition of land or of businesses (either with or without any interest in land) or in respect of the leasing or letting of land, unless he is remunerated for so acting by commission in addition to, or instead of, his professional charges:
+  - **(a)** Being a solicitor, he or she acts, in the course of his or her business as a solicitor, as agent in respect of the sale or purchase or other disposal or acquisition of land or of businesses (either with or without any interest in land) or in respect of the leasing or letting of land, unless he or she is remunerated for so acting by commission in addition to, or instead of, his or her professional charges:
 
-  - **((b))** He sells or offers to sell any land by auction:
+  - **(b)** He or she sells or offers to sell any land by auction:
 
-  - **((c))** He carries on business or enters into a transaction or series of transactions pursuant to a permit granted to him by the Board under section 34 of this Act.
+  - **(c)** He or she carries on business or enters into a transaction or series of transactions pursuant to a permit granted to him or her by the Board under section 34 of this Act.
 
-- **((3))** Where 2 or more persons carry on business jointly as real estate agents, each of those persons shall be deemed to be a real estate agent.
+  - **(d)** Being the Landcorp Farming Limited or an employee thereof, he, she or it sells or otherwise deals with any lands of the Crown or any land of a State enterprise within the meaning of the State-Owned Enterprises Act 1986:
 
-- **((4))** For the purposes of this section, the collection or receipt of rent money by—
+  - **(e)** On or before the 31st day of March 1989, being Government Property Services Limited or any subsidiary thereof or in either case an employee thereof, he, she or it acts for reward as agent for the Crown or any State enterprise within the meaning of the State-Owned Enterprises Act 1986 in respect of the sale or other disposal of land or of businesses (either with or without any interest in land) or the purchase or other acquisition of land or of businesses (either with or without any interest in land) or in respect of the leasing or letting of land or in respect of the collection or receipt of rent money:
 
-  - **((a))** A real estate agent or any person employed by that real estate agent; or
+  - **(f)** On or before the 31st day of March 1990, being Works and Development Services Corporation (NZ) Limited or any subsidiary thereof or in either case an employee thereof, he, she, or it acts for reward as agent for the Crown or a State enterprise within the meaning of the State-Owned Enterprises Act 1986, in respect of—
 
-  - **((b))** A director, officer, or employee of a company that is a real estate agent; or
+    - **(i)** The sale or other disposal of land or of businesses (either with or without any interest in land); or
 
-  - **((c))** A company in which a real estate agent holds, directly or indirectly, a majority of the shares or control of the voting power—
+    - **(ii)** The purchase or other acquisition of land or of businesses (either with or without any interest in land); or
+
+    - **(iii)** The leasing or letting of land; or
+
+    - **(iv)** The collection or receipt of rent money.
+
+- **(3)** Where 2 or more persons carry on business jointly as real estate agents, each of those persons shall be deemed to be a real estate agent.
+
+- **(4)** For the purposes of this section, the collection or receipt of rent money by—
+
+  - **(a)** A real estate agent or any person employed by that real estate agent; or
+
+  - **(b)** A director, officer, or employee of a company that is a real estate agent; or
+
+  - **(c)** A company in which a real estate agent holds, directly or indirectly, a majority of the shares or control of the voting power—
 
   shall be deemed to be the carrying on of business as a real estate agent.
 
-- **((5))** Subsection (4) of this section shall not apply in respect of the collection or receipt of rent money by a person or company on his or its own behalf.
+- **(5)** Subsection (4) of this section shall not apply in respect of the collection or receipt of rent money by a person on the person's own behalf.
 
-- **((6))** Notwithstanding anything to the contrary in this Act, any salaried employee of a stock and station agent licensee who is primarily and predominantly employed in stock and station agency work and who also, in the course of that employment, engages in work relating to the business of a real estate agent but only to the extent of effecting introductions to persons interested in selling or purchasing or otherwise disposing of or acquiring or leasing or letting farm land, shall—
+- **(6)** Notwithstanding anything to the contrary in this Act, any salaried employee of a stock and station agent licensee who is primarily and predominantly employed in stock and station agency work and who also, in the course of that employment, engages in work relating to the business of a real estate agent but only to the extent of effecting introductions to persons interested in selling or purchasing or otherwise disposing of or acquiring or leasing or letting farm land, shall—
 
-  - **((a))** Be deemed not to be a real estate agent or salesman; and
+  - **(a)** Be deemed not to be a real estate agent or salesman; and
 
-  - **((b))** Be deemed not to be carrying on the business of a real estate agent.
+  - **(b)** Be deemed not to be carrying on the business of a real estate agent.
+
+- **(7)**
+
+- **(8)**
+
+## History
+
+- Subsection (2)(d) was inserted, as from 1 April 1987, by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124).
+- Subsection (2)(d) was amended, as from 12 April 2001, by clause 4 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23) by substituting the words Landcorp Farming Limited for the words Land Corporation Limited.
+- Subsection (2)(e) was inserted, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117). *See* section 14(1) Finance Act (No 2) 1988 (1988 No 128) as to the repeal of this paragraph by Order in Council.
+- Subsection (2)(f) was inserted, as from 1 April 1988, by section 11(1) State-Owned Enterprises Amendment Act 1988 (1988 No 1).
+- Subsection (5) was amended, as from 23 March 1992, by section 3(6) Real Estate Agents Amendment Act 1992 (1992 No 12) by substituting the words on the person's for the words or company on his or its.
+- See section 3(2) to (5) Real Estate Agents Amendment Act 1992 (1992 No 12) for the following amendments, as from 23 March 1992:
+- insertion of or herself after himself: section 3(1).
+- insertion of or she after He and he: section 3(2).
+- insertion of or her after his: section 3(2)(a).
+- insertion of or her after him: section 3(2)(c).
