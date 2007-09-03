@@ -2,6 +2,6 @@
 
 The share allocation plans—
 
-- **((a))** must provide that shares or other instruments allocated to growers are allocated and issued without payment; and
+- **(a)** must provide that shares or other instruments allocated to growers are allocated and issued without payment; and
 
-- **((b))** must specify clearly the basis for allocation.
+- **(b)** must specify clearly the basis for allocation.

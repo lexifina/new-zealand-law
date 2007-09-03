@@ -50,7 +50,7 @@
 - [Section 26: Identification of growers](sections/0026-identification-of-growers.md)
 - [Section 27: Other contents of share allocation plans](sections/0027-other-contents-of-share-allocation-plans.md)
 - [Section 28: Company constitution must include certain matters](sections/0028-company-constitution-must-include-certain-matters.md)
-- [Section 29: Minister’s consent needed to certain changes](sections/0029-ministers-consent-needed-to-certain-changes.md)
+- [Section 29: Minister's consent needed to certain changes](sections/0029-minister-s-consent-needed-to-certain-changes.md)
 - [Section 30: Board functions](sections/0030-board-functions.md)
 
 *Ministerial involvement with restructuring plan*

@@ -4,35 +4,35 @@ In this Act, unless the context otherwise requires,—
 
 **assets of the Board**—
 
-- **((a))** means property of the Board of all kinds, both real and personal, of whatever nature and wherever situated; and
+- **(a)** means property of the Board of all kinds, both real and personal, of whatever nature and wherever situated; and
 
-- **((b))** without limiting paragraph (a), includes—
+- **(b)** without limiting paragraph (a), includes-
 
-  - **((i))** property over which the Board has a power of disposition or appointment; and
+  - **(i)** property over which the Board has a power of disposition or appointment; and
 
-  - **((ii))** copyright, patents, registered designs, trade marks, know-how, service marks, trade secrets, or other intellectual or industrial property owned by the Board; and
+  - **(ii)** copyright, patents, registered designs, trade marks, know-how, service marks, trade secrets, or other intellectual or industrial property owned by the Board; and
 
-  - **((iii))** applications pending for patents, trade marks, copyright, and other intellectual or industrial property of the Board; and
+  - **(iii)** applications pending for patents, trade marks, copyright, and other intellectual or industrial property of the Board; and
 
-  - **((iv))** choses in action and money owned by, or vested in, the Board; and
+  - **(iv)** choses in action and money owned by, or vested in, the Board; and
 
-  - **((v))** the Board’s goodwill; and
+  - **(v)** the Board's goodwill; and
 
-  - **((vi))** rights, interests, and claims in or to property of every kind that are exercisable by, or vested in, or capable of being made by, the Board,—
+  - **(vi)** rights, interests, and claims in or to property of every kind that are exercisable by, or vested in, or capable of being made by, the Board,—
 
-    - **((A))** whether or not arising from, accruing under, created or evidenced by, or the subject of an instrument or other document; and
+    - **(A)** whether or not arising from, accruing under, created or evidenced by, or the subject of an instrument or other document; and
 
-    - **((B))** whether liquidated or unliquidated; and
+    - **(B)** whether liquidated or unliquidated; and
 
-    - **((C))** whether actual, contingent, prospective, or vested
+    - **(C)** whether actual, contingent, prospective, or vested
 
 **Board** means the New Zealand Wool Board established under the Wool Board Act 1997
 
-**collection agent**—
+**collection agent** —
 
-- **((a))** means a person designated under section 41 to collect levy for the company; and
+- **(a)** means a person designated under section 41 to collect levy for the company; and
 
-- **((b))** includes a person designated to collect levy for the Board under section 37(1) of the Wool Board Act 1997 on the date this Act comes into force
+- **(b)** includes a person designated to collect levy for the Board under section 37(1) of the Wool Board Act 1997 on the date this Act comes into force
 
 **company** means the Wool Board Disestablishment Company Limited into which the Board converts under section 5
 
@@ -56,9 +56,9 @@ In this Act, unless the context otherwise requires,—
 
 **restructuring plan** means—
 
-- **((a))** the plan prepared by the Board and approved by the Minister under Part 3; or
+- **(a)** the plan prepared by the Board and approved by the Minister under Part 3; or
 
-- **((b))** the plan arranged by the Minister under Part 3
+- **(b)** the plan arranged by the Minister under Part 3
 
 **rights of the Board** means all rights, powers, privileges, and immunities of the Board, whether actual, contingent, or prospective
 
@@ -72,6 +72,6 @@ In this Act, unless the context otherwise requires,—
 
 **wool**—
 
-- **((a))** means the wool of sheep, whether greasy, scoured, washed, carbonised, fellmongered, or sliped; and
+- **(a)** means the wool of sheep, whether greasy, scoured, washed, carbonised, fellmongered, or sliped; and
 
-- **((b))** includes dag wool, wool on the skin (whether tanned or not), processed wool, and manufactured wool (including wool noils and wool waste).
+- **(b)** includes dag wool, wool on the skin (whether tanned or not), processed wool, and manufactured wool (including wool noils and wool waste).

@@ -1,19 +1,19 @@
 # Section 52: Appointment of auditor
 
-- **((1))** The Minister may appoint a person referred to in subsection (2) as an auditor to exercise the powers in section 51 if the company so requests.
+- **(1)** The Minister may appoint a person referred to in subsection (2) as an auditor to exercise the powers in section 51 if the company so requests.
 
-- **((2))** A person whom the Minister may appoint as an auditor under subsection (1) must be a chartered accountant (as defined in section 19 of the Institute of Chartered Accountants of New Zealand Act 1996).
+- **(2)** A person whom the Minister may appoint as an auditor under subsection (1) must be a chartered accountant (as defined in section 19 of the Institute of Chartered Accountants of New Zealand Act 1996).
 
-- **((3))** However, the Minister must not appoint a person as an auditor who is an officer or employee of—
+- **(3)** However, the Minister must not appoint a person as an auditor who is an officer or employee of—
 
-  - **((a))** the company; or
+  - **(a)** the company; or
 
-  - **((b))** a collection agent; or
+  - **(b)** a collection agent; or
 
-  - **((c))** a person who is or may be liable to pay levy.
+  - **(c)** a person who is or may be liable to pay levy.
 
-- **((4))** The Minister must supply an auditor appointed under this section with a warrant of authorisation that states the powers and duties of the auditor.
+- **(4)** The Minister must supply an auditor appointed under this section with a warrant of authorisation that states the powers and duties of the auditor.
 
-- **((5))** An auditor who holds a warrant of authorisation issued under this section must, on the termination of that auditor’s appointment, surrender that warrant to the Minister.
+- **(5)** An auditor who holds a warrant of authorisation issued under this section must, on the termination of that auditor's appointment, surrender that warrant to the Minister.
 
-- **((6))** A person appointed as an auditor is entitled to remuneration paid by the company.
+- **(6)** A person appointed as an auditor is entitled to remuneration paid by the company.
