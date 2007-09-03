@@ -2,4 +2,4 @@
 
 An Act to amend the State-Owned Enterprises Act 1986 in relation to Contact Energy Limited
 
-Be it enacted by the Parliament of New Zealand as follows:
+BE IT ENACTED by the Parliament of New Zealand as follows:
