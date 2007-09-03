@@ -1,9 +1,9 @@
 # Section 9: Employees as Council members
 
-- **((1))** No person in the employment of the University or of Lincoln College shall be eligible for office as a member of the Council, otherwise than under paragraph (a) or paragraph (b) of subsection (2) of section 6 of this Act, unless he is a member elected by the Professorial Board or the lecturers:
+*[repealed]*
 
-  Provided that the Council may pay to any member for the time being of the Council who has acted, at the request of the Council, as an examiner, assessor, or moderator in any subject or examination a fee or stipend determined in accordance with paragraph (c) of section 18 of this Act; and no person to whom any such fee or stipend is paid shall be ineligible as aforesaid:
+## History
 
-  Provided also that no person shall be ineligible as aforesaid by reason of any other employment by the University if the amount paid to him in any financial year in respect of that employment does not exceed four hundred pounds.
-
-- **((2))** A member of the Council who is in the employment of the University shall not be entitled to vote on any question before the Council or any committee of the Council which directly affects his salary or in which he, either alone or in common with other members of the staff, has a direct pecuniary interest.
+- In subsection (1) the words in square brackets were substituted for the expression $1,500 (as substituted by section 7 of the Decimal Currency Act 1964 for the expression £750, which had been substituted by section 3 of the University of Auckland Amendment Act 1966 for the expression £400), as from 1 January 1973. by section 8(2) of the University of Albany Amendment Act 1973 (1973 No 12). *See* 1(3) of that Act.
+- Subsection (2) was repealed by section 9(1) Local Authorities (Members' Interests) Act 1968.
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

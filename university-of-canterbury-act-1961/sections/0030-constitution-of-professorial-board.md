@@ -1,23 +1,9 @@
 # Section 30: Constitution of Professorial Board
 
-- **((1))** There shall be a Professorial Board of the University of Canterbury.
+*[repealed]*
 
-- **((2))** The Professorial Board shall consist of:
+## History
 
-  - **((a))** The Vice-Chancellor:
-
-  - **((b))** The professors of the University:
-
-  - **((c))** The heads of teaching departments of the University who are not professors:
-
-  - **((d))** The deans of the faculties who are not otherwise members of the Professorial Board:
-
-  - **((e))** Such lecturers of the University as the Council may from time to time appoint to be members of the Professorial Board:
-
-  - **((f))** Such other members of the staff of the University as the Council, on the recommendation of the Professorial Board, may from time to time appoint to be members of the Professorial Board:
-
-  - **((g))** The principal of Lincoln College:
-
-  - **((h))** The professors of Lincoln College:
-
-  - **((i))** The University librarian.
+- In subsection (2)(f) the words of the staff were omitted, as from 12 October 1977, by section 6(1) of the University of Canterbury Amendment Act 1977.
+- In subsection (2), paragraph (j) was added, as from 12 October 1977, by section 6(2) of the University of Canterbury Amendment Act 1977.
+- Sections 22 to 54 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

@@ -1,17 +1,8 @@
 # Section 34: Functions of Professorial Board
 
-- **((1))** The Professorial Board shall have power of its own motion, or at the request of the Council, to make recommendations or reports to the Council on any matter affecting the University.
+*[repealed]*
 
-- **((2))** The Professorial Board shall be specially charged with:
+## History
 
-  - **((a))** The duty of furthering and coordinating the work of faculties and departments and of encouraging scholarship and research; and
-
-  - **((b))** The management of the Library.
-
-- **((3))** The Professorial Board shall have power to deal with all matters relating to the maintenance of discipline amongst the students of the University, and shall have such powers of fining, suspending, and expelling students guilty of breaches of discipline, and such other powers of whatsoever kind, as may be conferred on it by statutes or regulations made under the authority of this Act:
-
-  Provided that any person aggrieved by any action of the Professorial Board may appeal to the Council, whose decision shall be final.
-
-- **((4))** The Professorial Board shall have power to approve personal courses of study proposed by individual students:
-
-  Provided that the Professorial Board shall not approve personal courses of study for a degree or other academic qualification in such a way as to introduce general restrictions not provided for in the course regulations governing the course of study for that degree or other academic qualification.
+- In subsection (2)(b) the words in square brackets were added, as from 12 October 1977, by section 7 of the University of Canterbury Amendment Act 1977.
+- Sections 22 to 54 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

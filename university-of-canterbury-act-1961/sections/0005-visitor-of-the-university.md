@@ -1,3 +1,7 @@
 # Section 5: Visitor of the University
 
-The Governor-General shall be the Visitor of the University, and shall have all the powers and functions usually possessed by Visitors.
+*[repealed]*
+
+## History
+
+- Sections (5) to (19) were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

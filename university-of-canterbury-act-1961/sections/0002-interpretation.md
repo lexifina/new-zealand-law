@@ -1,27 +1,91 @@
 # Section 2: Interpretation
 
-In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-“The Chancellor” means the Chancellor of the University of Canterbury elected under this Act:
+  **Assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
 
-“The Council” means the Council of the University of Canterbury:
+> Assisted student: this definition was inserted, as from 1 January 1990, by section 43(2) Education Amendment Act 1989 (1989 No 156).
 
-“Financial year” means the financial year of the University fixed by the Council with the concurrence of the University Grants Committee:
+  **The Chancellor**
 
-“General course of study” means the structure of any course for a degree or other academic qualification and the subjects of study in the course; and includes the content of any subject in the course, any set works or periods to be studied, the extent and nature of any practical work required for any such subject, any prerequisites to the course or to the subjects of study in the course, and the types of examination:
+> The Chancellor: this definition was repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
 
-“Lecturer” means a member of the staff of the University of Canterbury who is in terms of his appointment an associate professor, a reader, a senior lecturer, or a lecturer of the University; and includes such other persons and classes of persons as the Council from time to time determines:
+  **The Council** means the Council of the University of Canterbury constituted in accordance with Part 15 of the Education Act 1989
 
-“Personal course of study” means the subjects which an individual student selects for a degree or other academic qualification in accordance with the general course of study for the time being prescribed for all students for the degree or other academic qualification:
+> The Council: this definition was amended, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60) by inserting the words constituted in accordance with Part 15 of the Education Act 1989.
 
-“The Pro-Chancellor” means the Pro-Chancellor of the University of Canterbury elected under this Act:
+  **Domestic student** means a person who is not a foreign student
 
-“Professor” means a professor of the University of Canterbury; but does not include an associate professor:
+> Domestic student and Exempt student: these definitions were inserted, as from 1 January 1990, by section 43(2) Education Amendment Act 1989 (1989 No 156).
 
-“The Professorial Board” means the Professorial Board of the University of Canterbury:
+  **Exempt student** means a foreign student who—
 
-“The Registrar” means the Registrar of the University of Canterbury:
+  - **(a)** Is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
 
-“The University” means the University of Canterbury constituted under this Act:
+  - **(b)** Is for the time being exempted under section 48B(2) of this Act:
 
-“The Vice-Chancellor” means the Vice-Chancellor and Rector of the University of Canterbury appointed under this Act.
+> Domestic student and Exempt student: these definitions were inserted, as from 1 January 1990, by section 43(2) Education Amendment Act 1989 (1989 No 156).
+
+  **Financial Year**
+
+> Financial Year: this definition was repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+
+  **Foreign student** means a person who is not a New Zealand citizen, and is—
+
+  - **(a)** A person to whom section 7 of the Immigration Act 1987 applies; or
+
+  - **(b)** A person obliged by or pursuant to that Act or any other enactment to leave New Zealand immediately or within a specified time; or
+
+  - **(c)** Deemed for the purposes of that Act to be in New Zealand illegally:
+
+> Foreign student: this definition was inserted, as from 1 January 1990, by section 43(2) Education Amendment Act 1989 (1989 No 156).
+
+  **General course of study**
+
+> General course of study: this definition was amended, as from 12 October 1977, by section 2 University of Canterbury Amendment Act 1977 (1977 No 41) by inserting the words , co-requisites, or restrictions.
+
+> General course of study: this definition was repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+
+  **Lecturer** means a member of the staff of the University of Canterbury who is in terms of his appointment an associate professor, a reader, a senior lecturer, or a lecturer of the University; and includes such other persons and classes of persons as the Council from time to time determines
+
+  **Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
+
+> Minister: this definition was inserted, as from 1 January 1990, by section 43(2) Education Amendment Act 1989 (1989 No 156).
+
+  **Personal course of study**
+
+> Personal course of study, The Pro-Chancellor and Professorial Board: these definitions were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+
+  **The Pro-Chancellor**
+
+> Personal course of study, The Pro-Chancellor and Professorial Board: these definitions were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+
+  **Professor** means a professor of the University of Canterbury; but does not include an associate professor
+
+  **Professorial Board**
+
+> Personal course of study, The Pro-Chancellor and Professorial Board: these definitions were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+
+  **The Registrar** means the Registrar of the University of Canterbury
+
+  **Secretary** means the chief executive of the Ministry of Education
+
+> Secretary: this definition was inserted, as from 1 January 1990, by section 43(2) Education Amendment Act 1989 (1989 No 156).
+
+  **The University** means the University of Canterbury constituted under this Act
+
+  **The Vice-Chancellor**
+
+> The Vice-Chancellor: this definition was repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+
+- **(2)** In the absence of proof to the contrary,—
+
+  - **(a)** A certificate signed by the chief executive of the Ministry of External Relations and Trade that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an assistance programme administered by the New Zealand Government; or
+
+  - **(b)** A certificate signed by the Secretary that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an exchange programme approved by the New Zealand Government,—
+
+  is, for the purposes of subsection (1) of this section, conclusive evidence of the matter certified; and judicial notice shall be taken of the signature on any such certificate of the chief executive or (as the case may be) the Secretary.
+
+## History
+
+- Subsection (2) was inserted, as from 1 January 1990, by section 43(3) Education Amendment Act 1989 (1989 No 156).

@@ -1,22 +1,7 @@
 # Section 7: Transitional provisions
 
-Notwithstanding the reconstitution of the Council by section 6 of this Act,—
+*[repealed]*
 
-- **((a))** Every member of the Council who was in office immediately before the commencement of this Act shall, unless he sooner vacates his office under subsection (1) of section 11 of this Act, continue in office as a member of the Council until the expiration of the term for which he was elected or appointed, but if he so vacates office the casual vacancy so arising shall be filled as if all the other provisions of this Act had not been passed.
-  The current term of office of each member shall be computed from the actual date of its commencement:
+## History
 
-- **((b))** The provisions of this Act shall apply to those of the last-mentioned members of the Council who were elected or appointed under paragraphs (g) and (h) of section 5 of the University of Canterbury Act 1933 (as substituted by section 5 of the University of Canterbury Amendment Act 1957) as if they had been elected under paragraphs (h) and (i) respectively of subsection (2) of section 6 of this Act:
-
-- **((c))** The first member of the Council appointed by the Lincoln College Council shall come into office at the commencement of this Act or as soon thereafter as he is appointed:
-
-- **((d))** Upon the expiry in the year nineteen hundred and sixty-two of the term of office of one of the members of the Council elected by such of the members of the House of Representatives as for the time being represent electoral districts within the Canterbury University District, that member of the Council shall forthwith go out of office, and shall not be replaced; and the member to be elected under paragraph (g) of subsection (2) of section 6 of this Act shall then for the first time following his election under that paragraph become a member of the Council:
-
-- **((e))** Upon the expiry in the year nineteen hundred and sixty-two of the term of office of the primary teachers’ representative on the Council elected under paragraph (c) of subsection (2) of the said section 5 of the University of Canterbury Act 1933, that member of the Council shall forthwith go out of office, and shall not be replaced; and the third member to be elected under paragraph (h) of subsection (2) of section 6 of this Act shall then for the first time following his election under that paragraph become a member of the Council:
-
-- **((f))** Upon the expiry in the year nineteen hundred and sixty-two of the term of office of the member of the Council appointed by the Executive of the Canterbury University Students’ Association (Incorporated), that member of the Council shall forthwith go out of office, and shall not be replaced; and the Council may then appoint the first member under paragraph (d) of subsection (2) of section 6 of this Act, who shall then for the first time following his appointment under that paragraph become a member of the Council:
-
-- **((g))** Upon the expiry in the year nineteen hundred and sixty-three of the term of office of the remaining member of the Council elected by such of the members of the House of Representatives as for the time being represent electoral districts within the Canterbury University District, that member of the Council shall forthwith go out of office, and shall not be replaced; and the Council may then appoint the second member under paragraph (d) of subsection (2) of section 6 of this Act, who shall then for the first time following his appointment under that paragraph become a member of the Council:
-
-- **((h))** Upon the expiry in the year nineteen hundred and sixty-four of the term of office of the post-primary teachers’ representative on the Council elected under paragraph (d) of subsection (2) of the said section 5 of the University of Canterbury Act 1933, that member of the Council shall forthwith go out of office, and shall not be replaced; and the sixth member to be elected under paragraph (f) of subsection (2) of section 6 of this Act shall then for the first time become a member of the Council:
-
-- **((i))** Upon the expiry in the year nineteen hundred and sixty-four of the term of office of the member of the Council appointed by the Canterbury Education Board, that member shall forthwith go out of office, and shall not be replaced; and the Council may then appoint the third member under paragraph (d) of subsection (2) of section 6 of this Act, who shall then for the first time following his appointment under that paragraph become a member of the Council.
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

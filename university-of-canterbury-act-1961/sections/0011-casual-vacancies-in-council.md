@@ -1,23 +1,13 @@
 # Section 11: Casual vacancies in Council
 
-- **((1))** If the Chancellor or the Pro-Chancellor or any elected or appointed member of the Council—
+*[repealed]*
 
-  - **((a))** Dies; or
+## History
 
-  - **((b))** Resigns his office by writing under his hand delivered to the Registrar; or
-
-  - **((c))** Is absent without leave from three consecutive meetings of the Council; or
-
-  - **((d))** Becomes ineligible for election or appointment to the Council under the provision of this Act under which he was elected or appointed; or
-
-  - **((e))** Becomes a mentally defective person within the meaning of the Mental Health Act 1911; or
-
-  - **((f))** Is adjudged a bankrupt; or
-
-  - **((g))** Is convicted of any offence punishable by imprisonment,—
-
-  he shall thereupon cease to be a member, and the vacancy thereby created shall be deemed to be a casual vacancy.
-
-- **((2))** If any elected or appointed member of the Council becomes the Mayor of Christchurch or the Vice-Chancellor, a casual vacancy shall arise in respect of the office previously held by him.
-
-- **((3))** Every casual vacancy in the office of an elected or appointed member of the Council (other than a member appointed by the Council under paragraph (d) of subsection (2) of section 6 of this Act) shall, as soon as practicable, be filled by the election or appointment of a new member in the same manner as in the case of the vacating member, and the member elected or appointed to fill any casual vacancy shall hold office for only the residue of the term of the vacating member.
+- In subsection (1) the words in the first set of square brackets were inserted, as from 27 November 1970, by section 2(4) of the University of Auckland Amendment Act 1970 (1970 No 105).
+- In subsection (1)(e) the reference to a mentally disordered person within the meaning of the Mental Health Act 1969 was substituted for a reference to a mentally defective person within the meaning of the Mental Health Act 1911 by section 129(4) of the Mental Health Act 1969.
+- In subsection (1), paras (g) and (h) were substituted for the original paragraph (g), as from 27 November 1970, by section 2(1) of the University of Auckland Amendment Act 1970 (1970 No 105).
+- Subss (1A) and (1B) were inserted, as from 27 November 1970, by section 2(2) of the University of Auckland Amendment Act 1970 (1970 No 105).
+- Subsection (2) was amended, as from 12 October 1977, by section 3(2) University of Canterbury Amendment Act 1977 (1977 No 41) by inserting the words the Chairman of the Waimariri County Council,.
+- In subsection (3) the words in square brackets were inserted, as from 27 November 1970, by section 2(3) of the University of Auckland Amendment Act 1970 (1970 No 105).
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

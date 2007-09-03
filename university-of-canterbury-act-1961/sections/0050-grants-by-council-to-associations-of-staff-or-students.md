@@ -1,3 +1,7 @@
 # Section 50: Grants by Council to associations of staff or students
 
-The Council may from time to time make grants or loans from its funds on such terms and conditions as it thinks fit to any association or organisation of staff or students of the University.
+*[repealed]*
+
+## History
+
+- Sections 22 to 54 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

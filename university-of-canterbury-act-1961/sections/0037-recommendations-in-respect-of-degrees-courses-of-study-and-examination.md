@@ -1,15 +1,7 @@
 # Section 37: Recommendations in respect of degrees, courses of study, and examinations
 
-- **((1))** The Professorial Board of Lincoln College shall have power to recommend to the Professorial Board of the University that the last-mentioned Board shall recommend to the Council of the University that the Council shall make any statute, regulation, or decision with respect to any degree or other academic qualification in agriculture, agricultural science, or any related field of study at Lincoln College, being a degree or other academic qualification of the University of Canterbury, or to any course of study for the same, or to any examination for the same, or to the appointment or removal of any examiner, assessor, or moderator for the same.
+*[repealed]*
 
-- **((2))** The Professorial Board of the University shall not make any such recommendation unless that Board first receives and considers any recommendation which the Professorial Board of Lincoln College may make in that behalf.
+## History
 
-- **((3))** The Professorial Board of the University shall consider any such recommendation, and shall make its recommendation thereon to the Council of the University.
-
-- **((4))** Before any such recommendation of the Professorial Board of the University is transmitted to the Council, it shall first be submitted to the Council of Lincoln College, which may make such comment thereon and recommend such modification thereof as it thinks fit.
-
-- **((5))** After the expiration of a reasonable time from the submission to the Council of Lincoln College of any recommendation of the Professorial Board of the University or, subject to subsection (6) of this section, upon receipt of any comment or recommendation thereon from the Council of Lincoln College, the Registrar of the University shall transmit to the Council of the University for its consideration and determination the recommendation of the Professorial Board of the University together with any comment or recommendation thereon made by the Council of Lincoln College.
-
-- **((6))** Notwithstanding anything in subsection (5) of this section, in the event of the Council of Lincoln College disagreeing with any recommendation of the Professorial Board of the University, either the Vice-Chancellor of the University or the Principal of Lincoln College may refer the matter for further consideration to the Professorial Board of Lincoln College, the Professorial Board of the University, and the Council of Lincoln College in that order, and any recommendation made on such further consideration by the Professorial Board of the University, together with any comment or recommendation thereon made by the Professorial Board of Lincoln College and the Council of Lincoln College, shall thereupon be transmitted to the Council of the University for its consideration and determination.
-
-- **((7))** The Council of the University may, if it thinks fit, relax or modify the application of all or any of the provisions of this section in respect of any decision to confer or award any degree or other academic qualification.
+- Sections 22 to 54 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

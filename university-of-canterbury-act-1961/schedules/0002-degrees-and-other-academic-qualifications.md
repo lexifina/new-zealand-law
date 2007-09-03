@@ -1,35 +1,9 @@
-# SECOND SCHEDULE: DEGREES AND OTHER ACADEMIC QUALIFICATIONS
+# Schedule 2: Degrees and other academic qualifications
 
-*Made under Section 19(1), (2)*
+*[repealed]*
 
-*Degrees:*
+*Made under Section 19(1)(2)*
 
-Bachelor of Agriculture.
+## History
 
-Bachelor and Master of Agricultural Science.
-
-Bachelor and Master of Arts.
-
-Bachelor and Master of Commerce.
-
-Bachelor and Master of Engineering.
-
-Bachelor, Master, and Doctor of Laws.
-
-Doctor of Literature.
-
-Bachelor and Doctor of Music.
-
-Doctor of Philosophy.
-
-Bachelor, Master, and Doctor of Science.
-
-*Diplomas in:*
-
-Clinical Psychology.
-
-Education.
-
-Fine Arts.
-
-Music.
+- Schedules 1, 2, and 3 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

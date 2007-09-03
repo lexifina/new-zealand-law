@@ -1,5 +1,7 @@
 # Section 48: Council to prescribe fees
 
-There shall be payable by the students of the University or any of them such fees as the Council from time to time prescribes:
+*[repealed]*
 
-Provided that scales of tuition and of examination fees may be so prescribed only with the concurrence of the University Grants Committee.
+## History
+
+- Sections 22 to 53 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
