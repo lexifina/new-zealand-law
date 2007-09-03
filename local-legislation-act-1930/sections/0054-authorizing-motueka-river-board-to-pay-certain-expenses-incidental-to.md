@@ -1,3 +1,3 @@
-# Section 54: Authorizing Motueka River Board to pay certain expenses incidental to constitution of Motueka River District.
+# Section 54: Authorizing Motueka River Board to pay certain expenses incidental to constitution of Motueka River District
 
 The Motueka River Board is hereby empowered to pay out of its funds the expenses incurred by any ratepayers within the Motueka River District prior to the election of the said Board, whether before or after the constitution of the said district, in preparing, promoting, and maintaining the petition for the constitution of the said district (including the cost of advertising the said petition), save that no such expenses or costs shall be so paid unless the Audit Office certifies that they are reasonable and have been incurred in good faith for any of the purposes aforesaid.

@@ -1,4 +1,4 @@
-# Section 48: Authorizing Otago Harbour Board to lease certain land to Crown.
+# Section 48: Authorizing Otago Harbour Board to lease certain land to Crown
 
 Whereas the land hereinafter described is required as a site for a drill-hall for the Royal Naval Volunteer Reserve:
 And whereas the said land is vested in the Otago Harbour Board, and the said Board is prepared, subject to the necessary power being conferred upon it by legislation, to lease such land to His Majesty the King for the term and in manner hereinafter mentioned:
