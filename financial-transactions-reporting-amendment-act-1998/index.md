@@ -16,4 +16,4 @@
 
 ### Schedules
 
-- [Schedule : NEW SCHEDULE SUBSTITUTED IN PRINCIPAL ACT](schedules/9999-new-schedule-substituted-in-principal-act.md)
+- [Schedule: New Schedule substituted in principal Act](schedules/schedule-new-schedule-substituted-in-principal-act.md)
