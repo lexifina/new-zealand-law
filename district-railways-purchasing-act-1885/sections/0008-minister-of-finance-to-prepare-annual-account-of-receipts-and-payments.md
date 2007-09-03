@@ -1,0 +1,8 @@
+# Section 8: Minister of Finance to prepare annual account of receipts and payments on account of each railway
+
+Within six months after the thirty-first day of March in the year one thousand eight hundred and eighty-six, and within the same period in each succeeding year for nineteen years thereafter, the Minister of Finance shall cause an account to be prepared in respect of each railway constructed under the District Railways Acts and purchased under this Act, so far as the same is from time to time open for traffic, setting forth the total receipts and expenditure from and on account of the same during such year, including in such expenditure the cost of working and maintaining the railway and the annual interest payable, on the debenture bonds issued for the purchase of the same, and showing the deficiency, if any, of the receipts to meet such expenditure; and in case any such deficiency shall appear therein, the Minister of Finance shall send such account, when certified by the Controller and Auditor-General, to the Property-Tax Commissioner.
+
+## History
+
+- Section 8 was amended, as from 22 September 1885, by section 12 District Railways Purchasing Act 1885 Extension and Amendment Act 1886 (1886 No 32), by substituting the words within six months after the thirty-first day of March in the year one thousand eight hundred and eighty-six, and within the same period in each succeeding year for the words within forty days after the thirty-first day of March in the year one thousand eight hundred and eighty-six, and on the same day in each succeeding year.
+- The reference to Minister of Finance was substituted, as from 19 November 1907, for a reference to Colonial Treasurer by section 2 Parliamentary and Executive titles Act 1907 (1907 No 50).
