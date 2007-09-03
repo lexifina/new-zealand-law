@@ -2,6 +2,6 @@
 
 An innkeeper shall not be liable as an innkeeper for the loss of or damage to the property of a guest if the innkeeper proves that—
 
-- **((a))** The loss or damage was caused by the default, neglect, or wilful act of the guest or a servant of or person accompanying the guest, or by an act of God or of the Queen’s enemies; or
+- **(a)** The loss or damage was caused by the default, neglect, or wilful act of the guest or a servant of or person accompanying the guest, or by an act of God or of the Queen's enemies; or
 
-- **((b))** The guest had assumed exclusive charge and custody of the property or the room in which the property was at the time of the loss or damage, so as to show an intention to relieve the innkeeper from all responsibility.
+- **(b)** The guest had assumed exclusive charge and custody of the property or the room in which the property was at the time of the loss or damage, so as to show an intention to relieve the innkeeper from all responsibility.

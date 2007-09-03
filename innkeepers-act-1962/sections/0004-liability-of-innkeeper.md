@@ -1,5 +1,5 @@
 # Section 4: Liability of innkeeper
 
-- **((1))** Subject to the provisions of this Act, every innkeeper shall be liable as an innkeeper for the loss of or damage to property brought to the inn by any guest, whether or not the loss or damage was caused by the default or negligence of another guest or of the innkeeper or his servant or agent.
+- **(1)** Subject to the provisions of this Act, every innkeeper shall be liable as an innkeeper for the loss of or damage to property brought to the inn by any guest, whether or not the loss or damage was caused by the default or negligence of another guest or of the innkeeper or his servant or agent.
 
-- **((2))** The provisions of this Act shall not limit or affect any other liability incurred by an innkeeper in respect of any property brought to the inn.
+- **(2)** The provisions of this Act shall not limit or affect any other liability incurred by an innkeeper in respect of any property brought to the inn.

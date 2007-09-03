@@ -1,5 +1,5 @@
 # Section 3: Replacement of existing law
 
-- **((1))** The provisions of sections 2 and 4 to 9 of this Act shall have effect, in place of the rules of the common law and of the provisions of any previous enactment, to define an innkeeper and to regulate his liability as an innkeeper for the loss of or damage to property brought to the inn by guests, and to define the persons to whom he is so liable.
+- **(1)** The provisions of sections 2 and 4 to 9 of this Act shall have effect, in place of the rules of the common law and of the provisions of any previous enactment, to define an innkeeper and to regulate his liability as an innkeeper for the loss of or damage to property brought to the inn by guests, and to define the persons to whom he is so liable.
 
-- **((2))** Without limiting the generality of subsection (1) of this section, it is hereby declared that nothing in section 86 of the Fires Prevention (Metropolis) Act 1774 of the Parliament of Great Britain shall be construed to affect in any way the liability of an innkeeper as an innkeeper, or to prevent any action being taken against him in respect of such liability.
+- **(2)** Without limiting the generality of subsection (1) of this section, it is hereby declared that nothing in section 86 of the Fires Prevention (Metropolis) Act 1774 of the Parliament of Great Britain shall be construed to affect in any way the liability of an innkeeper as an innkeeper, or to prevent any action being taken against him in respect of such liability.
