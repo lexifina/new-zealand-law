@@ -1,5 +1,5 @@
 # Section 158: Part 9 request involving national security
 
-- **((1))** If a request for assistance made under Part 9 of the Statute appears to concern the production of any documents or disclosure of evidence that would, in the opinion of the Attorney-General, prejudice New Zealand’s national security interests, that request must be dealt with in accordance with the process specified in sections 161 and 162.
+- **(1)** If a request for assistance made under Part 9 of the Statute appears to concern the production of any documents or disclosure of evidence that would, in the opinion of the Attorney-General, prejudice New Zealand's national security interests, that request must be dealt with in accordance with the process specified in sections 161 and 162.
 
-- **((2))** If, having followed the specified process the matter is not able to be resolved, the Attorney-General may refuse the request or decline to authorise the production of the documents or giving of the evidence, as the case may be.
+- **(2)** If, having followed the specified process the matter is not able to be resolved, the Attorney-General may refuse the request or decline to authorise the production of the documents or giving of the evidence, as the case may be.

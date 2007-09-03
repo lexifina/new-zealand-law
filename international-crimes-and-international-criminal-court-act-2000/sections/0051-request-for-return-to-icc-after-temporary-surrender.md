@@ -1,13 +1,13 @@
 # Section 51: Request for return to ICC after temporary surrender
 
-- **((1))** The Minister may make a surrender order in relation to a person who was surrendered to the ICC under a temporary surrender order if—
+- **(1)** The Minister may make a surrender order in relation to a person who was surrendered to the ICC under a temporary surrender order if—
 
-  - **((a))** the person has been convicted by the ICC of an international crime and sentenced to imprisonment; and
+  - **(a)** the person has been convicted by the ICC of an international crime and sentenced to imprisonment; and
 
-  - **((b))** the person is returned to New Zealand in order for the New Zealand proceedings or sentence to be completed; and
+  - **(b)** the person is returned to New Zealand in order for the New Zealand proceedings or sentence to be completed; and
 
-  - **((c))** the ICC makes a request at any time before the person is no longer the subject of New Zealand proceedings or ceases to be liable to be detained in a New Zealand prison, that, when he or she is no longer the subject of proceedings or ceases to be so liable, the person be surrendered to serve the sentence imposed by the ICC.
+  - **(c)** the ICC makes a request at any time before the person is no longer the subject of New Zealand proceedings or ceases to be liable to be detained in a New Zealand prison, that, when he or she is no longer the subject of proceedings or ceases to be so liable, the person be surrendered to serve the sentence imposed by the ICC.
 
-- **((2))** Before making an order under subsection (1), the Minister must determine in accordance with section 47(2) that the person is to be surrendered.
+- **(2)** Before making an order under subsection (1), the Minister must determine in accordance with section 47(2) that the person is to be surrendered.
 
-- **((3))** If a surrender order is made under this section, the order takes effect on the same day that the person ceases to be subject to the New Zealand proceedings or ceases to be liable to be detained in a New Zealand prison.
+- **(3)** If a surrender order is made under this section, the order takes effect on the same day that the person ceases to be subject to the New Zealand proceedings or ceases to be liable to be detained in a New Zealand prison.

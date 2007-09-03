@@ -1,9 +1,9 @@
 # Section 111: Request relating to property associated with crime
 
-- **((1))** This section applies if the ICC requests assistance under article 93(1)﻿(k) of the Statute in identifying, tracing and freezing, or seizing tainted property for the purpose of eventual forfeiture.
+- **(1)** This section applies if the ICC requests assistance under article 93(1)(k) of the Statute in identifying, tracing and freezing, or seizing tainted property for the purpose of eventual forfeiture.
 
-- **((2))** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
+- **(2)** The Attorney-General may give authority for the request to proceed if the Attorney-General is satisfied that—
 
-  - **((a))** the request relates to an international crime that is being investigated by the Prosecutor, or which is the subject of proceedings before the ICC; and
+  - **(a)** the request relates to an international crime that is being investigated by the Prosecutor, or which is the subject of proceedings before the ICC; and
 
-  - **((b))** tainted property is or may be located in New Zealand.
+  - **(b)** tainted property is or may be located in New Zealand.

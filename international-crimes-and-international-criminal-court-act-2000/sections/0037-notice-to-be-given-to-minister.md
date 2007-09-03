@@ -1,11 +1,11 @@
 # Section 37: Notice to be given to Minister
 
-- **((1))** If a District Court Judge issues a provisional arrest warrant under section 36, the applicant for the warrant must report the issue of the warrant to the Minister without delay.
+- **(1)** If a District Court Judge issues a provisional arrest warrant under section 36, the applicant for the warrant must report the issue of the warrant to the Minister without delay.
 
-- **((2))** The applicant must include in the report to the Minister a copy of the warrant issued by the ICC, or the judgment of conviction, as applicable, and the other documentary evidence that the applicant produced to the Judge.
+- **(2)** The applicant must include in the report to the Minister a copy of the warrant issued by the ICC, or the judgment of conviction, as applicable, and the other documentary evidence that the applicant produced to the Judge.
 
-- **((3))** On receipt of the report under subsection (1), the Minister may, if the Minister thinks fit, order that the proceedings be discontinued.
+- **(3)** On receipt of the report under subsection (1), the Minister may, if the Minister thinks fit, order that the proceedings be discontinued.
 
-- **((4))** If the Minister orders that the proceedings be discontinued, the Minister may cancel any warrant of arrest and order the discharge of any person arrested under the warrant.
+- **(4)** If the Minister orders that the proceedings be discontinued, the Minister may cancel any warrant of arrest and order the discharge of any person arrested under the warrant.
 
-- **((5))** The Minister must notify the District Court of any action taken under subsection (3) or subsection (4).
+- **(5)** The Minister must notify the District Court of any action taken under subsection (3) or subsection (4).

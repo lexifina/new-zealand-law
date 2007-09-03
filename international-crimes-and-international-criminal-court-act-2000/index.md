@@ -34,7 +34,7 @@
 
 *Consent to prosecutions for international crimes*
 
-- [Section 13: Attorney-General’s consent to prosecutions required](sections/0013-attorney-generals-consent-to-prosecutions-required.md)
+- [Section 13: Attorney-General's consent to prosecutions required](sections/0013-attorney-general-s-consent-to-prosecutions-required.md)
 
 *Jurisdiction to try offences against administration of justice*
 
@@ -52,7 +52,7 @@
 
 *Consent to prosecutions for offences against administration of justice*
 
-- [Section 22: Attorney-General’s consent to prosecutions required](sections/0022-attorney-generals-consent-to-prosecutions-required.md)
+- [Section 22: Attorney-General's consent to prosecutions required](sections/0022-attorney-general-s-consent-to-prosecutions-required.md)
 
 *Co-operation relating to offences against administration of justice*
 
@@ -134,7 +134,7 @@
 *Appeals against determinations of eligibility for surrender*
 
 - [Section 67: Appeal on question of law only by way of case stated](sections/0067-appeal-on-question-of-law-only-by-way-of-case-stated.md)
-- [Section 68: Application to appeal of certain provisions of Summary Proceedings Act 1957](sections/0068-application-to-appeal-of-certain-provisions-of-summary-proceedings-act.md)
+- [Section 68: Application to appeal of certain provisions of Summary Proceedings Act 1957 and Bail Act 2000](sections/0068-application-to-appeal-of-certain-provisions-of-summary-proceedings-act.md)
 - [Section 69: Custody pending determination of appeal](sections/0069-custody-pending-determination-of-appeal.md)
 - [Section 70: Waiver of rights to apply for habeas corpus or to lodge appeal](sections/0070-waiver-of-rights-to-apply-for-habeas-corpus-or-to-lodge-appeal.md)
 - [Section 71: Powers of court on appeal](sections/0071-powers-of-court-on-appeal.md)
@@ -191,7 +191,7 @@
 - [Section 95: Request for temporary transfer of prisoner](sections/0095-request-for-temporary-transfer-of-prisoner.md)
 - [Section 96: Consent required and assurances may be sought](sections/0096-consent-required-and-assurances-may-be-sought.md)
 - [Section 97: Attorney-General may arrange for transfer](sections/0097-attorney-general-may-arrange-for-transfer.md)
-- [Section 98: Effect of transfer on prisoner’s sentence](sections/0098-effect-of-transfer-on-prisoners-sentence.md)
+- [Section 98: Effect of transfer on prisoner's sentence](sections/0098-effect-of-transfer-on-prisoner-s-sentence.md)
 - [Section 99: Request for information about time spent in custody overseas](sections/0099-request-for-information-about-time-spent-in-custody-overseas.md)
 
 *Examination of places or sites*
@@ -281,7 +281,7 @@
 - [Section 140: Request for sentence to be served in New Zealand](sections/0140-request-for-sentence-to-be-served-in-new-zealand.md)
 - [Section 141: Prisoner to be held in custody](sections/0141-prisoner-to-be-held-in-custody.md)
 - [Section 142: Order for detention to act as authority for detention](sections/0142-order-for-detention-to-act-as-authority-for-detention.md)
-- [Section 143: Criminal Justice Act 1985 does not apply in certain](sections/0143-criminal-justice-act-1985-does-not-apply-in-certain.md)
+- [Section 143: Parole Act 2002 does not apply in certain cases](sections/0143-parole-act-2002-does-not-apply-in-certain-cases.md)
 - [Section 144: Transfer of prisoner to ICC for review of sentence](sections/0144-transfer-of-prisoner-to-icc-for-review-of-sentence.md)
 - [Section 145: Transfer of prisoner to ICC for other purposes](sections/0145-transfer-of-prisoner-to-icc-for-other-purposes.md)
 - [Section 146: Transfer of prisoner to another State to complete sentence](sections/0146-transfer-of-prisoner-to-another-state-to-complete-sentence.md)
@@ -310,18 +310,18 @@
 - [Section 160: Other situations involving national security](sections/0160-other-situations-involving-national-security.md)
 - [Section 161: Consultation with ICC required](sections/0161-consultation-with-icc-required.md)
 - [Section 162: Procedure where no resolution](sections/0162-procedure-where-no-resolution.md)
-- [Section 163: Attorney-General must take into account ICC’s ability to refer matter to Security Council](sections/0163-attorney-general-must-take-into-account-iccs-ability-to-refer-matter-t.md)
+- [Section 163: Attorney-General must take into account ICC's ability to refer matter to Security Council](sections/0163-attorney-general-must-take-into-account-icc-s-ability-to-refer-matter.md)
 
 *Information provided by third party*
 
 - [Section 164: Disclosure of information provided by third party](sections/0164-disclosure-of-information-provided-by-third-party.md)
-- [Section 165: Request for New Zealand’s consent to disclosure](sections/0165-request-for-new-zealands-consent-to-disclosure.md)
+- [Section 165: Request for New Zealand's consent to disclosure](sections/0165-request-for-new-zealand-s-consent-to-disclosure.md)
 
 ### Part 9: Investigations or sittings of ICC in New Zealand
 
 - [Section 166: Prosecutor may conduct investigations in New Zealand](sections/0166-prosecutor-may-conduct-investigations-in-new-zealand.md)
 - [Section 167: ICC sittings in New Zealand](sections/0167-icc-sittings-in-new-zealand.md)
-- [Section 168: ICC’s powers while sitting in New Zealand](sections/0168-iccs-powers-while-sitting-in-new-zealand.md)
+- [Section 168: ICC's powers while sitting in New Zealand](sections/0168-icc-s-powers-while-sitting-in-new-zealand.md)
 - [Section 169: ICC may administer oaths in New Zealand](sections/0169-icc-may-administer-oaths-in-new-zealand.md)
 - [Section 170: Orders made by ICC not subject to review](sections/0170-orders-made-by-icc-not-subject-to-review.md)
 - [Section 171: Power to detain ICC prisoners in New Zealand prisons if ICC holds sitting in New Zealand](sections/0171-power-to-detain-icc-prisoners-in-new-zealand-prisons-if-icc-holds-sitt.md)
@@ -337,6 +337,8 @@
 
 ### Part 11: Miscellaneous provisions and consequential amendments
 
+> This heading was repealed, as from 1 June 2005, by section 208(1) Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+
 
 *Miscellaneous provisions*
 
@@ -350,7 +352,7 @@
 
 *Consequential amendment to Criminal Justice Act 1985*
 
-- [Section 182: Amendment to Criminal Justice Act 1985](sections/0182-amendment-to-criminal-justice-act-1985.md)
+- [Section 182: Amendment to Criminal Justice Act 1985](sections/0182-amendment-to-criminal-justice-act-1985.md) *(repealed)*
 
 *Consequential amendment to Diplomatic Privileges and Immunities Act 1968*
 
@@ -366,7 +368,7 @@
 
 *Consequential amendment to Penal Institutions Act 1954*
 
-- [Section 186: Amendment to Penal Institutions Act 1954](sections/0186-amendment-to-penal-institutions-act-1954.md)
+- [Section 186: Amendment to Penal Institutions Act 1954](sections/0186-amendment-to-penal-institutions-act-1954.md) *(repealed)*
 
 *Consequential amendments to Proceeds of Crime Act 1991*
 
@@ -374,4 +376,4 @@
 
 ### Schedules
 
-- [Schedule : Rome Statute of the International Criminal Court*](schedules/9999-rome-statute-of-the-international-criminal-court.md)
+- [Schedule](schedules/schedule.md)

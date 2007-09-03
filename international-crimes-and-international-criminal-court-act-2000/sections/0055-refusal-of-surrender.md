@@ -1,21 +1,21 @@
 # Section 55: Refusal of surrender
 
-- **((1))** The Minister must refuse a request by the ICC for the surrender of a person if—
+- **(1)** The Minister must refuse a request by the ICC for the surrender of a person if—
 
-  - **((a))** there have been previous proceedings against the person and section 57(4) applies; or
+  - **(a)** there have been previous proceedings against the person and section 57(4) applies; or
 
-  - **((b))** the ICC determines that the case is inadmissible and section 59(3) or section 60(2) applies; or
+  - **(b)** the ICC determines that the case is inadmissible and section 59(3) or section 60(2) applies; or
 
-  - **((c))** section 66(3) applies.
+  - **(c)** section 66(3) applies.
 
-- **((2))** The Minister may refuse a request by the ICC for the surrender of a person if—
+- **(2)** The Minister may refuse a request by the ICC for the surrender of a person if—
 
-  - **((a))** there are competing requests from the ICC and a State that is not a party to the Statute relating to the same conduct and section 63(4) applies; or
+  - **(a)** there are competing requests from the ICC and a State that is not a party to the Statute relating to the same conduct and section 63(4) applies; or
 
-  - **((b))** there are competing requests from the ICC and a State that is not a party to the Statute relating to different conduct and section 64(3) applies.
+  - **(b)** there are competing requests from the ICC and a State that is not a party to the Statute relating to different conduct and section 64(3) applies.
 
-- **((3))** To avoid doubt,—
+- **(3)** To avoid doubt,—
 
-  - **((a))** the only grounds on which surrender to the ICC may be refused are those specified in this section and, if applicable, section 23(2) (which relates to offences involving the administration of justice); and
+  - **(a)** the only grounds on which surrender to the ICC may be refused are those specified in this section and, if applicable, section 23(2) (which relates to offences involving the administration of justice); and
 
-  - **((b))** the restrictions on surrender specified in the Extradition Act 1999 do not apply in relation to a request for surrender from the ICC.
+  - **(b)** the restrictions on surrender specified in the Extradition Act 1999 do not apply in relation to a request for surrender from the ICC.

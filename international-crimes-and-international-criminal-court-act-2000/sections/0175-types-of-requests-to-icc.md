@@ -2,6 +2,6 @@
 
 A request may be made under this Part for any assistance that the ICC may lawfully give including, without limitation,—
 
-- **((a))** the transmission of statements, documents, or other types of evidence obtained in the course of an investigation or a trial conducted by the ICC; and
+- **(a)** the transmission of statements, documents, or other types of evidence obtained in the course of an investigation or a trial conducted by the ICC; and
 
-- **((b))** the questioning of any person detained by order of the ICC.
+- **(b)** the questioning of any person detained by order of the ICC.

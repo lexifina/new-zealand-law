@@ -1,17 +1,17 @@
 # Section 145: Transfer of prisoner to ICC for other purposes
 
-- **((1))** This section applies if the ICC—
+- **(1)** This section applies if the ICC—
 
-  - **((a))** directs that an ICC prisoner appear before it to give evidence in another case; or
+  - **(a)** directs that an ICC prisoner appear before it to give evidence in another case; or
 
-  - **((b))** requests that an ICC prisoner appear before it for any other reason.
+  - **(b)** requests that an ICC prisoner appear before it for any other reason.
 
-- **((2))** The Minister,—
+- **(2)** The Minister,—
 
-  - **((a))** if subsection (1)﻿(a) applies, must direct that the ICC prisoner be transferred to the ICC:
+  - **(a)** if subsection (1)(a) applies, must direct that the ICC prisoner be transferred to the ICC:
 
-  - **((b))** if subsection (1)﻿(b) applies, may direct that the ICC prisoner be transferred to the ICC if the Minister is satisfied that the interests of justice require the prisoner’s attendance at the ICC.
+  - **(b)** if subsection (1)(b) applies, may direct that the ICC prisoner be transferred to the ICC if the Minister is satisfied that the interests of justice require the prisoner's attendance at the ICC.
 
-- **((3))** If the Minister gives a direction under subsection (2), section 144(3) and (4) apply, with any necessary modifications.
+- **(3)** If the Minister gives a direction under subsection (2), section 144(3) and (4) apply, with any necessary modifications.
 
-- **((4))** This section does not apply if the request by the ICC is a request to which section 95(1) applies.
+- **(4)** This section does not apply if the request by the ICC is a request to which section 95(1) applies.

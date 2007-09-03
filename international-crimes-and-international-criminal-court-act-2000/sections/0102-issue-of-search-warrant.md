@@ -1,13 +1,13 @@
 # Section 102: Issue of search warrant
 
-- **((1))** This section applies if a District Court Judge, on an application in writing made on oath or affirmation by a member of the police, is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
+- **(1)** This section applies if a District Court Judge, on an application in writing made on oath or affirmation by a member of the police, is satisfied that there are reasonable grounds for believing that there is in or on any place or thing—
 
-  - **((a))** any thing on or in respect of which an international crime has been, or is suspected of having been, committed; or
+  - **(a)** any thing on or in respect of which an international crime has been, or is suspected of having been, committed; or
 
-  - **((b))** any thing that may be evidence as to the commission of any such crime.
+  - **(b)** any thing that may be evidence as to the commission of any such crime.
 
-- **((2))** If this section applies, the District Court Judge may issue a warrant in respect of any thing referred to in subsection (1).
+- **(2)** If this section applies, the District Court Judge may issue a warrant in respect of any thing referred to in subsection (1).
 
-- **((3))** A Judge must not issue a warrant under this section unless the application contains, or the applicant otherwise supplies to the Judge, such information as the Judge requires concerning the grounds on which the warrant is sought.
+- **(3)** A Judge must not issue a warrant under this section unless the application contains, or the applicant otherwise supplies to the Judge, such information as the Judge requires concerning the grounds on which the warrant is sought.
 
-- **((4))** A Judge may issue a warrant under this section subject to such conditions as the Judge thinks fit.
+- **(4)** A Judge may issue a warrant under this section subject to such conditions as the Judge thinks fit.

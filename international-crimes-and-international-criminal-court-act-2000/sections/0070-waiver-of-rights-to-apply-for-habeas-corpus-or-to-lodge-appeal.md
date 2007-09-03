@@ -2,6 +2,6 @@
 
 Without limiting section 45, a person whose surrender is sought may, by a waiver in the prescribed form, waive the following rights:
 
-- **((a))** the right to make an application for a writ of habeas corpus within 15 days after the issue of a warrant of detention; and
+- **(a)** the right to make an application for a writ of habeas corpus within 15 days after the issue of a warrant of detention; and
 
-- **((b))** the right, in relation to any international crime or crimes for which the District Court has determined that the person is eligible for surrender, to lodge an appeal under this Part.
+- **(b)** the right, in relation to any international crime or crimes for which the District Court has determined that the person is eligible for surrender, to lodge an appeal under this Part.
