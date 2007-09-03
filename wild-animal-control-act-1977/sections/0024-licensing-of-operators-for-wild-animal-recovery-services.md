@@ -1,9 +1,17 @@
 # Section 24: Licensing of operators for wild animal recovery services
 
-- **((1))** The Director-General may issue a licence to operate a wild animal recovery service on any land.
+*[repealed]*
 
-- **((2))** Every person commits an offence against this Act who, at any time after the expiration of 3 months from the date of the commencement of this Act, commercially hunts or kills animals as the operator of a wild animal recovery service without a licence issued under this section.
+## History
 
-- **((3))** Any person whose application to the Director-General for such a licence has been refused or granted otherwise than in terms of his application, or any person whose existing licence is varied or revoked, may appeal to the Minister in writing stating the grounds of his appeal.
-
-- **((4))** For the purpose of deciding any such appeal, the Minister may consult any person or body, or refer any matter for decision by an independent appeal authority, whether an existing authority or one set up by the Minister for the purpose, and any decision of the Minister or of any such independent appeal authority which is given to the appellant in writing in respect of the appeal shall be final.
+- Subsection (1) was amended, as from 14 December 1979, by section 9(1) Wild Animal Control Amendment Act 1979 (1979 No 146) by inserting the words , and may, either on application or of his own volition, amend or revoke such a licence.
+- Subsection (1) was substituted, as from 12 October 1982, by section 7(1) Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Subsection (1A) was inserted, as from 14 December 1979, by section 9(2) Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Subsection (1A) was substituted, and subsection (1AA) to (1AC) were inserted, as from 12 October 1982, by section 7(1) Wild Animal Control Amendment Act 1982 (1982 No 26).
+- Subsection (1B) was inserted, as from 14 December 1979, by section 9(2) Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Subsection (1B) was amended, as from 12 October 1982, by section 7(2) Wild Animal Control Amendment Act 1982 (1982 No 26) by substituting the words subsections (1A) and (1AC) for the words subsection (1A). It was further amended by the same provision by inserting the word , suspended.
+- Subsection (2) was amended, as from 14 December 1979, by section 8(c) Wild Animal Control Amendment Act 1979 (1979 No 146) by substituting the word operates for the words commercially hunts or kills animals as the operator of.
+- Subsection (3) was amended, as from 12 October 1982, by section 7(3) Wild Animal Control Amendment Act 1982 (1982 No 26) by inserting the word , suspended,.
+- Subsections (5) to (7) were inserted, 14 December 1979, by section 9(3) Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Subsection (7) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words chief executive of the Department for Courts for the words Secretary for Justice.
+- Part 2 (comprising sections 21 to 23) was substituted, as from 1 October 1999, for the previous Part 2 (comprising sections 21 to 26) by section 9 Wild Animal Control Amendment Act 1997 (1997 No 80).

@@ -8,51 +8,59 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
 
-### Part I: Wild Animal Control
+### Part 1: Wild animal control
 
 - [Section 4: Wild animals to be controlled](sections/0004-wild-animals-to-be-controlled.md)
-- [Section 5: Minister’s general powers](sections/0005-ministers-general-powers.md)
-- [Section 6: Delegation of Minister’s powers](sections/0006-delegation-of-ministers-powers.md)
+- [Section 5: Minister's general powers](sections/0005-minister-s-general-powers.md)
+- [Section 5A: General provisions relating to general policies and wild animal control plans](sections/0005a-general-provisions-relating-to-general-policies-and-wild-animal-contro.md)
+- [Section 5B: Management of wild animals](sections/0005b-management-of-wild-animals.md)
+- [Section 6: Delegation of Minister's powers](sections/0006-delegation-of-minister-s-powers.md)
 - [Section 7: Director-General may delegate certain powers](sections/0007-director-general-may-delegate-certain-powers.md)
 - [Section 8: Hunting or killing of wild animals](sections/0008-hunting-or-killing-of-wild-animals.md)
 - [Section 9: Ownership of wild animals](sections/0009-ownership-of-wild-animals.md)
 - [Section 10: Provisions to secure concerted action](sections/0010-provisions-to-secure-concerted-action.md)
 - [Section 11: Restrictions on liberation of wild animals](sections/0011-restrictions-on-liberation-of-wild-animals.md)
 - [Section 12: Keeping of specified wild animals in captivity](sections/0012-keeping-of-specified-wild-animals-in-captivity.md)
-- [Section 13: Powers of Forest Officers](sections/0013-powers-of-forest-officers.md)
-- [Section 14: Forest Officers’ powers of inspection of occupied Crown-owned land](sections/0014-forest-officers-powers-of-inspection-of-occupied-crown-owned-land.md)
+- [Section 12A: Deer farms](sections/0012a-deer-farms.md)
+- [Section 12B: Safari parks](sections/0012b-safari-parks.md)
+- [Section 12C: Powers of Director-General in relation to deer farms and safari parks](sections/0012c-powers-of-director-general-in-relation-to-deer-farms-and-safari-parks.md)
+- [Section 13: Powers of Warranted Officers](sections/0013-powers-of-warranted-officers.md)
+- [Section 14: Warranted Officers' powers of inspection of occupied Crown-owned land](sections/0014-warranted-officers-powers-of-inspection-of-occupied-crown-owned-land.md)
 - [Section 15: Obligations of lessees of Crown-owned land](sections/0015-obligations-of-lessees-of-crown-owned-land.md)
 - [Section 16: Entry on land for purposes of Act](sections/0016-entry-on-land-for-purposes-of-act.md)
-- [Section 17: Wild animals on State forest land](sections/0017-wild-animals-on-state-forest-land.md)
+- [Section 17: Wild animals on land administered by the Department of Conservation under the Conservation Act 1987 or any other enactment](sections/0017-wild-animals-on-land-administered-by-the-department-of-conservation-un.md)
 - [Section 18: Fencing of land](sections/0018-fencing-of-land.md)
 - [Section 19: Tenancies](sections/0019-tenancies.md)
-- [Section 20: Special provisions relating to goats](sections/0020-special-provisions-relating-to-goats.md)
+- [Section 20: Special provisions relating to goats](sections/0020-special-provisions-relating-to-goats.md) *(repealed)*
 
-### Part II: Wild Animal Recovery by Aircraft on Crown-owned Land, Including National Park Land and Maritime Park Land, and on Certain Other Land
+### Part 2: Concessions for wild animal recovery operations on certain Crown-owned and other land
 
-- [Section 21: Power to issue permits to enter onto Crown-owned land for wild animal recovery hunting](sections/0021-power-to-issue-permits-to-enter-onto-crown-owned-land-for-wild-animal.md)
+> Part 2 (comprising sections 21 to 23) was substituted, as from 1 October 1999, for the previous Part 2 (comprising sections 21 to 26) by section 9 Wild Animal Control Amendment Act 1997 (1997 No 80). The previous Part title read WILD ANIMAL RECOVERY BY AIRCRAFT ON CROWN-OWNED LAND, INCLUDING NATIONAL PARK LAND AND MARITIME PARK LAND, AND ON CERTAIN OTHER LAND.
+
+- [Section 21: Purpose of this Part](sections/0021-purpose-of-this-part.md)
 - [Section 22: Consultation with authority or person in control of land](sections/0022-consultation-with-authority-or-person-in-control-of-land.md)
-- [Section 23: Zoning of land into specified wild animal recovery hunting areas](sections/0023-zoning-of-land-into-specified-wild-animal-recovery-hunting-areas.md)
-- [Section 24: Licensing of operators for wild animal recovery services](sections/0024-licensing-of-operators-for-wild-animal-recovery-services.md)
-- [Section 25: Obligations of holders of permits](sections/0025-obligations-of-holders-of-permits.md)
-- [Section 26: Allocation, cancellation, and variation of permits](sections/0026-allocation-cancellation-and-variation-of-permits.md)
+- [Section 23: Matters to which Minister to have regard in considering application for concession](sections/0023-matters-to-which-minister-to-have-regard-in-considering-application-fo.md)
+- [Section 24: Licensing of operators for wild animal recovery services](sections/0024-licensing-of-operators-for-wild-animal-recovery-services.md) *(repealed)*
+- [Section 25: Obligations of holders of permits](sections/0025-obligations-of-holders-of-permits.md) *(repealed)*
+- [Section 26: Allocation, cancellation, and variation of permits](sections/0026-allocation-cancellation-and-variation-of-permits.md) *(repealed)*
 
-### Part III: Recreational Hunting
+### Part 3: Recreational hunting
 
 - [Section 27: Declaration of recreational hunting areas](sections/0027-declaration-of-recreational-hunting-areas.md)
 - [Section 28: Management of recreational hunting areas](sections/0028-management-of-recreational-hunting-areas.md)
 - [Section 29: National Recreational Hunting Advisory Committee](sections/0029-national-recreational-hunting-advisory-committee.md)
 
-### Part IV: Powers of Local Authorities
+### Part 4: Powers of local authorities
 
 - [Section 30: Local authority may apply funds for destruction of wild animals](sections/0030-local-authority-may-apply-funds-for-destruction-of-wild-animals.md)
 - [Section 31: Local authorities to submit plans for destruction for approval of Minister](sections/0031-local-authorities-to-submit-plans-for-destruction-for-approval-of-mini.md)
 
-### Part V: General Provisions
+### Part 5: General provisions
 
 - [Section 32: Protection of officers and others](sections/0032-protection-of-officers-and-others.md)
 - [Section 33: Notices](sections/0033-notices.md)
-- [Section 34: Offenders to give name and address to officers, etc.](sections/0034-offenders-to-give-name-and-address-to-officers-etc.md)
+- [Section 34: Offenders to give name and address to officers, etc](sections/0034-offenders-to-give-name-and-address-to-officers-etc.md)
+- [Section 34A: Owner or hirer of aircraft to give information as to identity of pilot, etc](sections/0034a-owner-or-hirer-of-aircraft-to-give-information-as-to-identity-of-pilot.md)
 - [Section 35: Offenders liable for payment of expenses](sections/0035-offenders-liable-for-payment-of-expenses.md)
 - [Section 36: Offences](sections/0036-offences.md)
 - [Section 37: Offences to be tried summarily](sections/0037-offences-to-be-tried-summarily.md)
@@ -66,4 +74,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments Repealed](schedules/9999-enactments-repealed.md)
+- [Schedule: Enactments repealed](schedules/schedule-enactments-repealed.md)

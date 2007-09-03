@@ -1,15 +1,40 @@
 # Section 22: Consultation with authority or person in control of land
 
-- **((1))** Where in respect of Crown-owned land, including National Park land and Maritime Park land and defence areas, the Director-General considers, or the land controlling authority of any Crown-owned land or the owner or occupier of any other land requests, that, for the purposes of controlling wild animals, the land should be hunted for wild animal recovery using aircraft, the Director-General shall seek and give effect to the views of the owner or occupier or authority in control of the land as to the areas to be hunted, the periods during which any permits are to apply, and any other conditions that the owner, occupier, or authority in control of the land may consider should apply:
+- **(1)** Despite any other Act, the Minister has exclusive authority to grant, in accordance with Part 3B of the Conservation Act 1987, concessions authorising the holder of the concession to enter any land described in subsection (2) and engage in wild animal recovery operations.
 
-  Provided that the Director-General shall not be obliged to give effect to any condition or view expressed by any authority or person in control of any land if he considers such a condition or view to be unduly restrictive or to mitigate against any campaign to achieve concerted action, or to achieve efficient control of wild animals, or is otherwise contrary to the intent and purposes of this Act.
+- **(2)** The land is—
 
-- **((2))** Before any permit is issued for any wild animal recovery hunting on any Crown-owned land or on any land included by authority of the owner or occupier thereof, the Director-General shall advise the owner or occupier of the land or the land controlling authority, as the case may be, of—
+  - **(a)** Crown-owned land that is—
 
-  - **((a))** The number of wild animal recovery operators to be issued entry permits to hunt on the land, and any special conditions; and
+    - **(i)** A *conservation area*, or deemed to be a conservation area, under the Conservation Act 1987:
 
-  - **((b))** All details of any zoning extending over the land and zone boundaries, and seasons, periods, and times during which wild animal recovery hunting may be restricted or prohibited:
+    - **(ii)** A *national park* under the National Parks Act 1980:
 
-    Provided that where the Director-General wishes to cancel or vary the boundaries of any wild animal recovery zone, or any conditions under which any permit to enter to hunt wild animals is issued, he shall first seek the views of the owner or occupier of the land, or the land controlling authority.
+    - **(iii)** A *reserve* under the Reserves Act 1977,—
 
-- **((3))** Notwithstanding anything in subsection (2) of this section, where in the opinion of the Director-General it is necessary to cancel, or vary any permit for wild animal recovery because of a danger to life or property or any emergency that has arisen, or where the owner or occupier of the land or the land controlling authority is not available for immediate prior consultation, the Director-General may cancel, or vary the entry permit for wild animal recovery without prior consultation.
+      - **(A)** Including a reserve that is controlled or managed by an administering body under any of sections 28, 29, 30, 35, and 36 of that Act; but
+
+      - **(B)** Excluding a reserve vested in an administering body under that Act or another Act:
+
+    - **(iv)** A *wildlife sanctuary* or *wildlife refuge* or *wildlife management reserve* under the Wildlife Act 1953:
+
+  - **(b)** Other land to which the National Parks Act 1980
+
+- **(3)** For the purposes of subsection (1), Part 3B of the Conservation Act 1987 (except for sections 17O(4) and 17U(3)) applies as if references in that Part to a conservation area were references to—
+
+  - **(a)** A national park in the case of land described in subsection (2)(a)(ii):
+
+  - **(b)** A reserve in the case of land described in subsection (2)(a)(iii):
+
+  - **(c)** A wildlife sanctuary or wildlife refuge or wildlife management reserve, as appropriate, in the case of land described in subsection (2)(a)(iv):
+
+  - **(d)** Land administered as if it were a national park in the case of land described in subsection (2)(b),—
+
+  and in each case with any other necessary modifications.
+
+- **(4)** Nothing in this section limits or affects the powers of the Director-General under section 27.
+
+## History
+
+- The original subsection (1) was amended, as from 14 December 1979, by section 8(b) Wild Animal Control Amendment Act 1979 (1979 No 146) by omitting the words using aircraft.
+- Part 2 (comprising sections 21 to 23) was substituted, as from 1 October 1999, for the previous Part 2 (comprising sections 21 to 26) by section 9 Wild Animal Control Amendment Act 1997 (1997 No 80).
