@@ -1,13 +1,7 @@
 # Section 14: Amendments to Rating Powers Act 1988
 
-- **((1))** The Rating Powers Act 1988 is hereby amended by repealing—
+*[repealed]*
 
-  - **((a))** Sections 55 and 59; and
+## History
 
-  - **((b))** Part XV.
-
-- **((2))** Section 6 of the Rating Powers Amendment Act 1992 is hereby consequentially repealed.
-
-- **((3))** Notwithstanding the repeal of sections 55 and 59 of the Rating Powers Act 1988 by subsection (1)﻿(a) of this section, it shall be lawful for any local authority that is levying a special rate immediately before the commencement of this section to continue to levy that special rate until the close of the 30 th day of June 1999.
-
-- **((4))** This section shall come into force on the 1st day of July 1998.
+- Section 14 was repealed, as from 1 July 2003, by section 138(1) Local Government (Rating) Act 2002 (2002 No 6). *See* section 138(2) of that Act for the savings provision that provides that the Acts and regulations continue in force to the extent necessary for the levying and collection of rates made or levied for the financial year ending on 30 June 2003 or a previous financial year.
