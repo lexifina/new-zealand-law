@@ -1,11 +1,7 @@
-# Section 48: Authorizing Tokomaru Bay Harbour Board to purchase certain land and buildings by instalments.
+# Section 48: Authorizing Tokomaru Bay Harbour Board to purchase certain land and buildings by instalments
 
-Whereas the New Zealand Shipping Company, Limited (hereinafter referred to as the said company), has offered to sell to the Waiapu County Council, in its capacity as the Tokomaru Bay Harbour Board (hereinafter referred to as the said Board), all that piece or parcel of land containing two acres and thirty-two perches, more or less, being Lot 1 on deposited plan 1815, part Tawhiti If Block, in Block IVa, Tokomaru Survey District, and being the whole of the land in certificate of title, Volume 50, folio 226, Gisborne Registry (hereinafter referred to as the said land), together with the buildings and plant thereon and certain rolling-stock, for the sum of thirteen thousand pounds, payable by the sum of two thousand pounds in cash and the balance, with interest at the rate of not more than six pounds per centum per annum, by annual instalments to be spread over a period not exceeding twenty years as may be arranged between the said company and the said Board:
-And whereas the said Board considers the said offer is very advantageous to the ratepayers and inhabitants of the Tokomaru Bay Harbour District and of the County of Waiapu, and is desirous of accepting the same:
-And whereas the said Board has available from its accumulated funds a sum of two thousand pounds with which to pay the cash deposit aforesaid, and is in a position to pay the instalments of balance purchase-money out of its annual revenue:
-And whereas doubts have arisen as to the power and authority of the said Board to enter into a contract to purchase or to purchase the said land, buildings, plant, and rolling-stock upon the terms and conditions above recited:
-Be it therefore enacted as follows:—
+*[repealed]*
 
-- **((1))** Notwithstanding anything contained in any Act or any rule of law to the contrary, it shall be lawful for the said Board to enter into a contract to purchase and to purchase from the said company the said land, together with the buildings and plant thereon and certain rolling-stock to be agreed on, for the sum of thirteen thousand pounds.
+## History
 
-- **((2))** The said Board is also hereby empowered and authorized to pay, pursuant to terms to that effect inserted in the contract, the purchase-money referred to in the last preceding subsection by way of instalments, a first payment of two thousand pounds being made on the conclusion of the contract of purchase, and the balance being payable by annual instalments of such amount and extending over such period not exceeding twenty years as is agreed upon between the said Board and the said company, with interest not exceeding six per centum per annum payable by the said Board on the date of the payment of the annual instalment on the amount of the purchase-money from time to time outstanding.
+- Section 48: repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).
