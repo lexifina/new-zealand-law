@@ -1,3 +1,7 @@
 # Section 4: Saving
 
-Notwithstanding section 66 of the principal Act (as substituted by section 3 of this Act), in the case of a pastoral lease granted before the commencement of this Act, the rent payable under that lease before its first renewal shall be calculated, and the basis upon which that rent is calculated shall be ascertained, as if this Act had not been passed.
+*[repealed]*
+
+## History
+
+- Sections 3 and 4 were repealed, as from 23 June 1998, by section 104 Crown Pastoral Land Act 1998 (1998 No 65).
