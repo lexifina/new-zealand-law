@@ -37,7 +37,7 @@
 - [Section 31: New section 134AA inserted](sections/0031-new-section-134aa-inserted.md)
 - [Section 32: Recovery of fees](sections/0032-recovery-of-fees.md)
 
-*Consequential amendments*
+### Part : Consequential amendments
 
 - [Section 33: Transitional rights of other licenceholders under Part 13](sections/0033-transitional-rights-of-other-licenceholders-under-part-13.md)
 - [Section 34: Conditions to lapse if public funding ceases](sections/0034-conditions-to-lapse-if-public-funding-ceases.md)

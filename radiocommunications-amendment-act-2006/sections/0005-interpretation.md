@@ -1,41 +1,55 @@
 # Section 5: Interpretation
 
-- **((1))** Section 2(1) is amended by inserting the following definition after the definition of *Court Registrar:*
+- **(1)** Section 2(1) is amended by inserting the following definition after the definition of *Court Registrar*:
 
-  “**current management rights** has the meaning given to it by section 47A(1)”.
+  **current management rights** has the meaning given to it by section 47A(1)
 
-- **((2))** Section 2(1) is amended by inserting the following definition after the definition of *harmful interference:*
+  .
 
-  “**inappropriate receiver** means a receiver prescribed as an inappropriate receiver by regulations made under section 134(1B)”.
+- **(2)** Section 2(1) is amended by inserting the following definition after the definition of *harmful interference*:
 
-- **((3))** Section 2(1) is amended by repealing the definition of *infringement offence* and substituting the following definition:
+  **inappropriate receiver** means a receiver prescribed as an inappropriate receiver by regulations made under section 134(1B)
 
-  “**infringement offence** means—
+  .
 
-  - **(“(a))** an offence under section 24A:
+- **(3)** Section 2(1) is amended by repealing the definition of *infringement offence* and substituting the following definition:
 
-  - **(“(b))** an offence prescribed as an infringement offence in regulations made under section 134(1)﻿(ja)”.
+  **infringement offence** means—
 
-- **((4))** Section 2(1) is amended by repealing the definition of *interference* and substituting the following definition:
+  - **(a)** an offence under section 24A:
 
-  “**interference—**
+  - **(b)** an offence prescribed as an infringement offence in regulations made under section 134(1)(ja)
 
-  - **(“(a))** means the effect of radio waves owing to 1 or more emissions, radiations, or inductions, or any combination of 1 or more of those things, on the reception of radiocommunications; but
+  .
 
-  - **(“(b))** does not include any effect on the reception of radiocommunications by inappropriate receivers”.
+- **(4)** Section 2(1) is amended by repealing the definition of *interference* and substituting the following definition:
 
-- **((5))** Section 2(1) is amended by repealing the definition of *record of management rights* and substituting the following definition:
+  **interference**—
 
-  “**record of management rights—**
+  - **(a)** means the effect of radio waves owing to 1 or more emissions, radiations, or inductions, or any combination of 1 or more of those things, on the reception of radiocommunications; but
 
-  - **(“(a))** means a record of management rights constituted under section 10(2); and
+  - **(b)** does not include any effect on the reception of radiocommunications by inappropriate receivers
 
-  - **(“(b))** includes a record of management rights created under section 45, 47, or 47B”.
+  .
 
-- **((6))** Section 2(1) is amended by repealing the definition of *Secretary* and substituting the following definition:
+- **(5)** Section 2(1) is amended by repealing the definition of *record of management rights* and substituting the following definition:
 
-  “**Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act”.
+  **record of management rights**—
 
-- **((7))** Section 2(1) is amended by inserting the following definition after the definition of *spectrum licence:*
+  - **(a)** means a record of management rights constituted under section 10(2); and
 
-  “**successive management rights** has the meaning given to it by section 47A(1)”.
+  - **(b)** includes a record of management rights created under section 45, 47, or 47B
+
+  .
+
+- **(6)** Section 2(1) is amended by repealing the definition of *Secretary* and substituting the following definition:
+
+  **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+  .
+
+- **(7)** Section 2(1) is amended by inserting the following definition after the definition of *spectrum licence*:
+
+  **successive management rights** has the meaning given to it by section 47A(1)
+
+  .
