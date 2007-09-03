@@ -1,0 +1,13 @@
+# Section 17: Regulations for registry
+
+With respect to the registry under this Act of a trade union, and of the rules thereof, the following provisions shall have effect:
+
+- **(a)** An application to register the trade union and printed copies of the rules, together with a list of the titles and names of the officers, shall be sent to the Registrar:
+
+- **(b)** The Registrar, on being satisfied that the trade union has complied with the regulations respecting registry in force under this Act, shall register such trade union and such rules:
+
+- **(c)** No trade union shall be registered under a name identical with that under which any other existing trade union has been registered, or so nearly resembling such name as to be likely to deceive the members or the public:
+
+- **(d)** Where a trade union applying to be registered has been in operation for more than a year before the date of such application, there shall be delivered to the Registrar before the registry thereof a general statement of the receipts, funds, effects, and expenditure of such trade union, in the same form and showing the same particulars as if it were the annual general statement required as hereinafter mentioned to be transmitted annually to the Registrar:
+
+- **(e)** The Registrar on registering such trade union shall issue a certificate of registry, which certificate, unless proved to have been withdrawn or cancelled, shall be conclusive evidence that the provisions of this Act with respect to registry have been complied with.

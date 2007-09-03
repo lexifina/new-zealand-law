@@ -1,0 +1,3 @@
+# Section 27: Failure to give notice
+
+A trade union which fails to give any notice or send any document which it is required by this Act to give or send, and every officer or other person bound by the rules thereof to give or send the same, or if there is no such officer, then every member of the committee of management of the union, unless proved to have been ignorant of or to have attempted to prevent the omission to give or send the same, is liable to a fine not exceeding $10 and not less than $2, recoverable at the suit of the Registrar or of any person aggrieved, and to an additional fine of the like amount for each week during which the omission continues.
