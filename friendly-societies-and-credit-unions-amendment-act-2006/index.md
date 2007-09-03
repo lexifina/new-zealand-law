@@ -17,6 +17,6 @@
 - [Section 11: Cancellation or suspension of registration, and dissolution of credit union](sections/0011-cancellation-or-suspension-of-registration-and-dissolution-of-credit-u.md)
 - [Section 12: Associations of credit unions to be registered](sections/0012-associations-of-credit-unions-to-be-registered.md)
 
-*Transitional provision*
+### Part : Transitional provision
 
-- [Section 13: Proceedings in relation to section 135(4)﻿(b), 138(c), or 140(1)﻿(c)﻿(ii)](sections/0013-proceedings-in-relation-to-section-135-4-b-138-c-or-140-1-c-ii.md)
+- [Section 13: Proceedings in relation to section 135(4)(b), 138(c), or 140(1)(c)(ii)](sections/0013-proceedings-in-relation-to-section-135-4-b-138-c-or-140-1-c-ii.md)
