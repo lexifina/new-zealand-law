@@ -27,9 +27,6 @@
 ### Schedules
 
 - [Schedule 1: Schedules 11 to 13 added to principal Act](schedules/0001-schedules-11-to-13-added-to-principal-act.md)
-- [Schedule 11: Rates of Veterans’ Pensions](schedules/0011-rates-of-veterans-pensions.md)
-- [Schedule 12: Payments on death of veteran or veteran’s spouse](schedules/0012-payments-on-death-of-veteran-or-veterans-spouse.md)
-- [Schedule 13: Specified Pacific countries](schedules/0013-specified-pacific-countries.md)
 - [Schedule 2: Consequential amendments to other Acts](schedules/0002-consequential-amendments-to-other-acts.md)
 - [Schedule 3: Consequential amendments to regulations](schedules/0003-consequential-amendments-to-regulations.md)
 - [Schedule 4: Acts consequentially repealed](schedules/0004-acts-consequentially-repealed.md)
