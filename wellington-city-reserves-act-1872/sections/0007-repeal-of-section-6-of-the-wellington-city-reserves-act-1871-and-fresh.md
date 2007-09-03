@@ -1,4 +1,7 @@
-# Section 7: Repeal of section 6 of The Wellington City Reserves Act, 1871, and fresh provisions in lieu thereof.
+# Section 7: Repeal of section 6 of The Wellington City Reserves Act, 1871, and fresh provisions in lieu thereof
 
-Section six of The Wellington City Reserves Act, 1871, is hereby repealed, and in lieu thereof it is hereby enacted, that the said Superintendent may, with the advice and consent aforesaid, appropriate any part of the land described in the Second Schedule to the said Act, not exceeding twenty acres thereof, for the purposes of an Orphanage and Hospital and of grounds to be annexed thereto, and may convey the same to Trustees for the purposes of such Orphanage and Hospital, in such manner and subject to such conditions as to the said Superintendent, with the advice and consent aforesaid, shall seem meet:
-Provided that nothing herein contained shall authorize the granting of such land for the purposes of a denominational Orphanage and Hospital.
+*[repealed]*
+
+## History
+
+- This Act, excepting sections 8 and 9, was repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).

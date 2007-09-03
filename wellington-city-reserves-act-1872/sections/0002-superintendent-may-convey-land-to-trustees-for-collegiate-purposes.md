@@ -1,3 +1,7 @@
-# Section 2: Superintendent may convey land to Trustees for Collegiate purposes.
+# Section 2: Superintendent may convey land to Trustees for Collegiate purposes
 
-The Superintendent of the Province of Wellington may, with the advice and consent of his Executive Council, appropriate any part of the land described in the First Schedule to this Act to the purposes of a Collegiate Institution, affiliated or to be affiliated to the New Zealand University, and of grounds to be annexed thereto, and may convey the same to Trustees for the purposes of such Institution in such manner and subject to such conditions as to the said Superintendent, with such advice and consent as aforesaid, shall seem meet.
+*[repealed]*
+
+## History
+
+- This Act, excepting sections 8 and 9, was repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).

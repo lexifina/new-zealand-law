@@ -2,6 +2,6 @@
 
 An Act to make further Provisions respecting Part of the Wellington City Reserves.
 
-Preamble.WHEREAS by The Wellington City Reserves Act, 1871, it is amongst other things enacted that the Superintendent of the Province of Wellington should convey the whole of the land comprised in the First Schedule thereto annexed to the Mayor Councillors and Burgesses for the time being of the City of Wellington, to hold the same to the said Mayor Councillors and Burgesses and their successors upon such trusts and for such purposes of public utility to the City of Wellington and its inhabitants as should in and by the deed or deeds of conveyance thereof be expressed and declared:And whereas it is by the said Act also enacted that the Superintendent might, with the advice and consent of his Executive Council, appropriate any part of the land described in the Second Schedule to the said Act to the purposes of a Lunatic Asylum for the Province of Wellington and of grounds to be annexed thereto, and might convey the same to Trustees for the purposes of such Asylum in such manner and subject to such conditions as to the said Superintendent, with the advice and consent aforesaid, should seem meet:And whereas it is expedient that the Superintendent should in lieu of the powers aforesaid have the powers hereinafter mentioned:
+Preamble
 
-Be it therefore enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—

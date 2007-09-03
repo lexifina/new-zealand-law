@@ -1,4 +1,7 @@
-# Section 5: Superintendent may set apart land for the purposes of a Hospital.
+# Section 5: Superintendent may set apart land for the purposes of a Hospital
 
-The said Superintendent may, with the advice and consent aforesaid, set apart and appropriate for the purposes of a General Hospital, and of grounds to be annexed thereto, the land described in the Third Schedule to this Act, and may by deed either declare the same to be vested in him as such Superintendent as aforesaid, or may convey the same to Trustees for that purpose, in such manner and subject to such conditions as to the said Superintendent, with such advice and consent as aforesaid, shall seem meet.
-That the appropriation aforesaid shall be subject to the vested right, if any, of all persons and bodies politic or corporate which at the date of the passing of this Act exist under any deed or instrument appertaining or relating to the said land.
+*[repealed]*
+
+## History
+
+- This Act, excepting sections 8 and 9, was repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).

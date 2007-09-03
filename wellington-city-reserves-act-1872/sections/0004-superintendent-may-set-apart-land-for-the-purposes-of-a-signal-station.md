@@ -1,3 +1,7 @@
-# Section 4: Superintendent may set apart land for the purposes of a Signal Station.
+# Section 4: Superintendent may set apart land for the purposes of a Signal Station
 
-The said Superintendent may, with the advice and consent aforesaid, set apart and appropriate for the purposes of a Signal Station in connection with the Harbour of Wellington, the piece or parcel of land described in the Second Schedule to this Act, and may by deed declare the same to be vested in him as such Superintendent as aforesaid for that purpose, in such manner and subject to such conditions as to the said Superintendent shall seem meet.
+*[repealed]*
+
+## History
+
+- This Act, excepting sections 8 and 9, was repealed, as from 19 November 1907, by section 2 Statutes Repeal Act 1907 (1907 No 40).
