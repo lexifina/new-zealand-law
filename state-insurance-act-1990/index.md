@@ -23,13 +23,13 @@
 - [Section 17: Certain provisions of State Sector Act 1988 to apply to company](sections/0017-certain-provisions-of-state-sector-act-1988-to-apply-to-company.md)
 - [Section 18: Contributors to Government Superannuation Fund](sections/0018-contributors-to-government-superannuation-fund.md)
 - [Section 19: Application of State-Owned Enterprises Act 1986](sections/0019-application-of-state-owned-enterprises-act-1986.md)
-- [Section 20: Application of Fourteenth Schedule to Income Tax Act 1976](sections/0020-application-of-fourteenth-schedule-to-income-tax-act-1976.md)
+- [Section 20](sections/0020.md) *(repealed)*
 - [Section 21: Application of Ombudsmen Act 1975](sections/0021-application-of-ombudsmen-act-1975.md)
-- [Section 22: Income Tax Act 1976 amended](sections/0022-income-tax-act-1976-amended.md)
+- [Section 22](sections/0022.md) *(repealed)*
 - [Section 23: Consequential amendments](sections/0023-consequential-amendments.md)
 - [Section 24: Repeals](sections/0024-repeals.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Enactments Amended](schedules/0001-enactments-amended.md)
-- [SECOND SCHEDULE: Enactments Repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
