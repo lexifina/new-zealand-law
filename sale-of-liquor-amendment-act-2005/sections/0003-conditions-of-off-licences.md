@@ -2,10 +2,10 @@
 
 Section 14 of the principal Act is amended by adding the following subsections:
 
-- **(“(4))** This section applies—
+- **(4)** This section applies—
 
-  - **(“(a))** not only to licences issued on or after the commencement of this section; but
+  - **(a)** not only to licences issued on or after the commencement of this section; but
 
-  - **(“(b))** also to licences in force immediately before the commencement of this section.
+  - **(b)** also to licences in force immediately before the commencement of this section.
 
-- **(“(5))** Subsection (4) applies to avoid doubt.”
+- **(5)** Subsection (4) applies to avoid doubt.
