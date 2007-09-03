@@ -11,3 +11,4 @@
 - [Section 5: Arrest and detention of offender](sections/0005-arrest-and-detention-of-offender.md)
 - [Section 6: Misconduct or neglect of duty](sections/0006-misconduct-or-neglect-of-duty.md)
 - [Section 7: Saving of jurisdiction](sections/0007-saving-of-jurisdiction.md)
+- [Section 8: Act to be administered in Police Department](sections/0008-act-to-be-administered-in-police-department.md)
