@@ -1,7 +1,9 @@
 # Section 36: Council to consult Senate on academic matters
 
-The Council shall not make any statute or regulation or decision in relation to entrance to the University or to any course of study or to the prescription of any subject for any degree or other academic qualification or certificate, or to any fellowship, scholarship, bursary, prize, or award or the examination or qualification therefor, or to the admission, attendance, and discipline of students, or to examinations and other academic tests, or to the institution of the offices of professor or lecturer, or to the appointment of academic staff, including the Vice-Chancellor and Deputy Vice-Chancellor, or to the appointment of examiners, assessors, or moderators, or to honorary degrees and other academic distinctions, or to the affiliation of any institution or branch or department thereof, until it has first received and considered any recommendation that the Senate may make in that behalf, unless the Senate, having had a reasonable opportunity to make such a recommendation, has failed to do so:
+*[repealed]*
 
-Provided that a decision to confer an honorary degree or academic distinction shall be made in the manner provided in subsection (3) of section 19 of this Act, and nothing in this section shall apply to such a decision:
+## History
 
-Provided also that in the case of appointments to the academic staff, the Council shall need only to secure a recommendation from a committee of the Senate appointed under section 35 of this Act.
+- In subsection (1) the words the appointment or removal of academic staff were substituted for the words the appointment of academic staff, and the words or the removal of academic staff were inserted by section 6(1)(a) and (b) University of Auckland Amendment Act 1966.
+- Subsection (2) was added, as from 2 September 1966, by section 6(2) University of Auckland Amendment Act 1966.
+- Sections 22 to 53 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

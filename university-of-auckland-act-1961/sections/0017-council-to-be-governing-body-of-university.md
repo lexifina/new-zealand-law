@@ -1,5 +1,8 @@
 # Section 17: Council to be governing body of University
 
-The Council shall be the governing body of the University through which the corporation of the University shall act, and shall have the entire management of and superintendence over the affairs, concerns, and property of the University; and, subject to the provisions of this Act and any other Act, shall in respect of all such matters have authority to act in such manner as appears to it to be best calculated to promote the interests of the University and of any other institution controlled by the Council and to promote and foster adult education:
+*[repealed]*
 
-Provided that the Council shall not make any final decision on any matter mentioned in section 36 of this Act until it has first consulted the Senate, or in the case of any appointment of academic staff the committee of the Senate specified in the second proviso to that section, and considered any recommendations the Senate or committee may make in that behalf, unless the Senate or committee, having had reasonable opportunity to make such recommendations, has failed to do so.
+## History
+
+- In the proviso the words or removal were inserted, as from 2 September 1966, by section 6(3) University of Auckland Amendment Act 1966 (1966 No 11).
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

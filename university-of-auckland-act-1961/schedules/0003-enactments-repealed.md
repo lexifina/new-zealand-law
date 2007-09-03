@@ -1,7 +1,9 @@
-# THIRD SCHEDULE: Enactments Repealed
+# Schedule 3: Enactments repealed
+
+*[repealed]*
 
 *Made under Section 53(1)*
 
-1954, No. 74—The University of Auckland Act 1954.
+## History
 
-1957, No. 25—The University of Auckland Amendment Act 1957.
+- Schedules 1, 2, and 3 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

@@ -1,3 +1,7 @@
 # Section 12: Proceedings of Council not affected by vacancies, etc.
 
-No act or proceeding of the Council, or of any committee thereof, or of any person acting as a member of the Council, shall be invalidated in consequence of there being a vacancy in the number of the Council at the time of that act or proceeding, or of the subsequent discovery that there was some defect in the election or appointment of any person so acting, or that he was incapable of being or had ceased to be such a member.
+*[repealed]*
+
+## History
+
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

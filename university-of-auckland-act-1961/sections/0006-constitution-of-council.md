@@ -1,25 +1,14 @@
 # Section 6: Constitution of Council
 
-- **((1))** There shall be a Council of the University, to be called the Council of the University of Auckland.
+*[repealed]*
 
-- **((2))** The Council shall consist of —
+## History
 
-  - **((a))** Three members to be appointed by the Governor-General:
-
-  - **((b))** The Vice-Chancellor or, while there is no Vice-Chancellor in office or during the absence or incapacity of the Vice-Chancellor,—
-
-    - **((i))** The Deputy Vice-Chancellor; or
-
-    - **((ii))** While there is no Deputy Vice-Chancellor in office or during the absence or incapacity of the Deputy Vice-Chancellor, the Chairman of the Senate:
-
-  - **((c))** Five members to be appointed by the Senate, of whom four shall be professors, and one shall be a lecturer appointed by the Senate from its sub-professorial members:
-
-  - **((d))** Six members to be elected by the Court of Convocation for the Auckland University District:
-
-  - **((e))** One member to be elected by the governing bodies of State secondary schools, technical schools, and combined schools, and such registered private secondary schools as the Council may from time to time determine, being in all cases schools situated in the Auckland University District, each governing body to have one vote for the purposes of any such election:
-
-  - **((f))** One member to be appointed by the Executive Committee of the Auckland University Students’ Association Incorporated:
-
-  - **((g))** Such number of members (not exceeding three) as the Council from time to time after the commencement of this Act thinks fit, to be appointed by the Council:
-
-  - **((h))** The Mayor of Auckland.
+- In subsection (2)(c) words were added by section 2 University of Auckland Amendment Act 1966; the latter section has since been repealed, as from 12 October 1977, by section 3(4) University of Auckland Amendment Act 1977.
+- Subsection (2)(ca) was inserted by section 3(1) University of Auckland Amendment Act 1977 (1977 No 36).
+- Subsection (2)(f) was substituted, by section 3(2)University of Auckland Amendment Act 1977 (1977 No 36).
+- Subsection (2)(fa) was inserted, by section 3(2)University of Auckland Amendment Act 1977 (1977 No 36).
+- Subsection (2)(i) was inserted by section 53(2) University of Albany Act 1972 (as to the coming into force of this amendment, see section 1(2) of that Act and section 1(2) University of Albany Amendment Act 1973).
+- The first subsection (3) was added by section 53(2) University of Albany Act 1972 (as to the coming into force of this amendment, see section 1(2) of that Act and section 1(2) University of Albany Act 1973).
+- A second subsection (3) was added by section 3(3) University of Auckland Amendment Act 1977.
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

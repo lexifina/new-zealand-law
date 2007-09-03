@@ -1,19 +1,12 @@
 # Section 30: Constitution of Senate
 
-- **((1))** There shall be a Senate of the University of Auckland.
+*[repealed]*
 
-- **((2))** The Senate shall consist of:
+## History
 
-  - **((a))** The Vice-Chancellor:
-
-  - **((b))** The professors of the University:
-
-  - **((c))** The librarian of the University:
-
-  - **((d))** Two lecturers to be elected by the full-time lecturers of the University:
-
-  - **((e))** Such other members of the University as the Council, with the advice of the Senate, may from time to time appoint.
-
-- **((3))** The Council may from time to time make statutes or regulations defining the time and manner of holding elections for the purposes of paragraph (d) of subsection (2) of this section, the persons and classes of persons eligible to vote at those elections, and the term for which persons so elected shall hold office.
-
-- **((4))** The Senate of the University of Auckland is hereby declared to be the same body as the Professorial Board of the University of Auckland constituted by section 23 of the University of Auckland Act 1954; and every reference in any enactment or document to the Professorial Board of the University of Auckland shall hereafter be read as a reference to the Senate of the University of Auckland.
+- Subsection (2)(d) and (e) were substituted by section 7(1) University of Auckland Amendment Act 1977.
+- Subsection (2)(f) was inserted by section 7(1) University of Auckland Amendment Act 1977.
+- Subsection (3) was substituted by section 5 University of Auckland Amendment Act 1966.
+- Subsection (3) was substituted by section 7(2) University of Auckland Amendment Act 1977.
+- Subsections (3A), (3B), and (3C) were inserted by section 7(2) University of Auckland Amendment Act 1977.
+- Sections 22 to 53 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

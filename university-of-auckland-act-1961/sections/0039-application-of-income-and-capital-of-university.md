@@ -1,3 +1,8 @@
 # Section 39: Application of income and capital of University
 
-Subject to the provisions of this Act and any other Act and to the terms of any trust or endowment, the income and capital of the University shall be applied in doing whatever the Council thinks expedient in order that the University may best accomplish the purposes for which it is established.
+*[repealed]*
+
+## History
+
+- Subsection (2) was inserted by section 7 University of Auckland Amendment Act 1966.
+- Sections 22 to 53 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

@@ -1,9 +1,13 @@
 # Section 3: Constitution of the University
 
-- **((1))** For the advancement of knowledge and the dissemination and maintenance thereof by teaching and research there shall be in the Auckland University District a University to be called the University of Auckland.
+- **(1)** For the advancement of knowledge and the dissemination and maintenance thereof by teaching and research there shall be a University to be called the University of Auckland.
 
-- **((2))** The University shall consist of the Council, the professors emeriti, the professors, lecturers, junior lecturers, Registrar, and librarian of the University for the time being in office, the graduates and undergraduates of the University, the graduates of the University of New Zealand whose names are for the time being on the register of the Court of Convocation of the Auckland University District, and such other persons and classes of persons as the Council may from time to time determine.
+- **(2)** The University shall consist of the Council, the professors emeriti, the professors, lecturers, junior lecturers, Registrar, and librarian of the University for the time being in office, the graduates and undergraduates of the University, the graduates of the University of New Zealand whose names are for the time being on the register of the Court of Convocation of the University of Auckland, and such other persons and classes of persons as the Council may from time to time determine.
 
-- **((3))** The University shall be a body corporate with perpetual succession and a common seal, and may hold real and personal property, and sue and be sued, and do and suffer all that bodies corporate may do and suffer.
+- **(3)** The University shall be a body corporate with perpetual succession and a common seal, and may hold real and personal property, and sue and be sued, and do and suffer all that bodies corporate may do and suffer.
 
-- **((4))** The University established under this Act is hereby declared to be the same institution as the institution of that name existing immediately before the commencement of this Act under the University of Auckland Act 1954 (as amended by the University of Auckland Amendment Act 1957), which institution was originally established under the name of the Auckland University College under the Auckland University College Act 1882.
+- **(4)** The University established under this Act is hereby declared to be the same institution as the institution of that name existing immediately before the commencement of this Act under the University of Auckland Act 1954 (as amended by the University of Auckland Amendment Act 1957), which institution was originally established under the name of the Auckland University College under the Auckland University College Act 1882.
+
+## History
+
+- Subsections (1) and (2) were amended, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

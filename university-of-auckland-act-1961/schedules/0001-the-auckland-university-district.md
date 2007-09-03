@@ -1,5 +1,9 @@
-# FIRST SCHEDULE: The Auckland University District
+# Schedule 1: The Auckland University District
+
+*[repealed]*
 
 *Made under Section 4(1)*
 
-The Provincial District of Auckland and those portions of the Provincial District of Taranaki which are within the boundaries of the Counties of Waitomo and Taumarunui.
+## History
+
+- Schedules 1, 2, and 3 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
