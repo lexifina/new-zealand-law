@@ -1,3 +1,3 @@
-# Section 6: Tenancies for short periods.
+# Section 6: Tenancies for short periods
 
 Notwithstanding anything contained in the said Act, it shall be lawful for the Board to let any of its lands by public auction or public tender or by private contracts for a tenancy from year to year, or for any less period, and in each case determinable as may be agreed upon, and in cases contemplated by this section a lease need not be executed; and, subject and without prejudice to any agreement between the Board and the tenant to the contrary, the provisions contained in the Schedule to the said Act shall not be deemed to apply to any such tenancy.
