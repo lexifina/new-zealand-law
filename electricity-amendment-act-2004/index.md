@@ -31,12 +31,12 @@
 - [Section 25: New subparts 2 and 3 substituted](sections/0025-new-subparts-2-and-3-substituted.md)
 - [Section 26: Schedule 2A amended](sections/0026-schedule-2a-amended.md)
 
-*Transitional provision relating to reserve energy*
+### Part : Transitional provision relating to reserve energy
 
 - [Section 27: Minister may direct Commission to enter contract relating to Whirinaki power station](sections/0027-minister-may-direct-commission-to-enter-contract-relating-to-whirinaki.md)
 - [Section 28: Provisions relating to direction](sections/0028-provisions-relating-to-direction.md)
 - [Section 29: Provisions relating to availability of contract](sections/0029-provisions-relating-to-availability-of-contract.md)
 
-*Miscellaneous*
+### Part : Miscellaneous
 
 - [Section 30: Electricity Amendment Act 2001 amended](sections/0030-electricity-amendment-act-2001-amended.md)

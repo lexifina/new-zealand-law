@@ -1,13 +1,13 @@
 # Section 28: Provisions relating to direction
 
-- **((1))** The Minister must consult with the Commission before giving a direction under section 27.
+- **(1)**
 
-- **((2))** The direction must be in writing, signed by the Minister.
+- **(2)**
 
-- **((3))** As soon as practicable after giving the direction, the Minister must—
+- **(3)**
 
-  - **((a))** give notice in the *Gazette* that the direction has been given; and
+- **(4)** The direction may not be amended, revoked, or replaced.
 
-  - **((b))** present a copy of the direction to the House of Representatives.
+## History
 
-- **((4))** The direction may not be amended, revoked, or replaced.
+- Subsections (1) to (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
