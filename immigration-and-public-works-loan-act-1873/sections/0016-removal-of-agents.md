@@ -1,3 +1,3 @@
-# Section 16: Removal of Agents.
+# Section 16: Removal of Agents
 
 The Governor may at any time remove or accept the resignation of any Agent appointed by him under this Act, and appoint another person in his place.
