@@ -1,43 +1,51 @@
 # Section 30: Requirements for valid demand
 
-- **((1))** A demand must be made by notice in writing—
+- **(1)** A demand must be made by notice in writing—
 
-  - **((a))** signed by a specified number of electors; and
+  - **(a)** signed by a specified number of electors; and
 
-  - **((b))** delivered to the principal office of the local authority, either—
+  - **(b)** delivered to the principal office of the local authority.
 
-    - **((i))** before the date of the public notice given under section 28; or
+- **(2)** An elector may sign a demand and be treated as 1 of the specified number of electors only if—
 
-    - **((ii))** no later than 90 days after the date of the public notice given under section 28.
+  - **(a)** the name of that elector appears,—
 
-- **((2))** An elector may sign a demand and be treated as 1 of the specified number of electors only if—
+    - **(i)** in the case of a territorial authority, on the electoral roll of the territorial authority; and
 
-  - **((a))** the name of that elector appears,—
+    - **(ii)** in the case of any other local authority, on the electoral roll of any territorial authority or other local authority as the name of a person eligible to vote in an election of that local authority; or
 
-    - **((i))** in the case of a territorial authority, on the electoral roll of the territorial authority; and
+  - **(b)** in a case where the name of an elector does not appear on a roll in accordance with paragraph (a),—
 
-    - **((ii))** in the case of any other local authority, on the electoral roll of any territorial authority or other local authority as the name of a person eligible to vote in an election of that local authority; or
+    - **(i)** the name of the elector is included on the most recently published electoral roll for any electoral district under the Electoral Act 1993 or is currently the subject of a direction by the Chief Registrar under section 115 of that Act (which relates to unpublished names); and
 
-  - **((b))** in a case where the name of an elector does not appear on a roll in accordance with paragraph (a),—
+    - **(ii)** the address for which the elector is registered as a parliamentary elector is within the local government area of the local authority; or
 
-    - **((i))** the name of the elector is included on the most recently published electoral roll for any electoral district under the Electoral Act 1993 or is currently the subject of a direction by the Chief Registrar under section 115 of that Act (which relates to unpublished names); and
+  - **(c)** the address given by the elector who signed the demand is—
 
-    - **((ii))** the address for which the elector is registered as a parliamentary elector is within the local government area of the local authority; or
+    - **(i)** confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
 
-  - **((c))** the address given by the elector who signed the demand is—
+    - **(ii)** within the district of the local authority; or
 
-    - **((i))** confirmed by a Registrar of Electors as the address at which the elector is registered as a parliamentary elector; and
+  - **(d)** the elector has enrolled, or has been nominated, as a ratepayer elector and is qualified to vote as a ratepayer elector in elections of the local authority.
 
-    - **((ii))** within the district of the local authority; or
+- **(3)** Every elector who signs a demand must state, against his or her signature,—
 
-  - **((d))** the elector has enrolled, or has been nominated, as a ratepayer elector and is qualified to vote as a ratepayer elector in elections of the local authority.
+  - **(a)** the elector's name; and
 
-- **((3))** Every elector who signs a demand must state, against his or her signature,—
+  - **(b)** the address for which the person is qualified as an elector of the local authority.
 
-  - **((a))** the elector’s name; and
+- **(3A)** If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
 
-  - **((b))** the address for which the person is qualified as an elector of the local authority.
+  - **(a)** must be held after 21 May in that year; and
 
-- **((4))** The principal administrative officer of the local authority must, as soon as is practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with section 29 and this section.
+  - **(b)** has effect in accordance with section 34(2) (which provides that the poll has effect for the purposes of the next but one triennial general election of the local authority and the subsequent triennial general election).
 
-- **((5))** This section is subject to section 32.
+- **(4)** The chief executive of the local authority must, as soon as is practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with section 29 and this section.
+
+- **(5)** This section is subject to section 32.
+
+## History
+
+- Subsection (1)(b) was substituted, as from 25 December 2002, by section 12(1) Local Electoral Amendment Act 2002 (2002 No 85).
+- Subsection (3A) was inserted, as from 25 December 2002, by section 12(2) Local Electoral Amendment Act 2002 (2002 No 85).
+- Subsection (4) was amended, as from 25 December 2002, by section 12(3) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words chief executive for the words principal administrative officer.

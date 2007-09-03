@@ -1,0 +1,17 @@
+# Section 19Q: Obligation to forward appeals and objections to Commission
+
+If the territorial authority or regional council receives any appeal under section 19O or any objection under section 19P, the territorial authority or regional council must, as soon as practicable, but, in the year of a triennial general election, in no case later than 15 January, forward to the Commission—
+
+- **(a)** the resolution made under section 19H or section 19I or section 19J and any resolution made under section 19N(1)(a) that made amendments to the resolution made under section 19H or section 19I or section 19J; and
+
+- **(b)** a copy of the public notice given under section 19N(1)(b); and
+
+- **(c)** every submission made to the territorial authority or regional council on the resolution made by the territorial authority or regional council under section 19H or section 19I or section 19J; and
+
+- **(d)** every appeal and objection received by the territorial authority or regional council under section 19O or section 19P; and
+
+- **(e)** such information concerning the communities of interest and population of the district or region or community, or any proposed ward or constituency or subdivision, as is held by the territorial authority or regional council and is necessary for the purposes of section 19R.
+
+## History
+
+- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section 6 Local Electoral Amendment Act 2002 (2002 No 85). *See* section 55 of that Act as to certain determinations remaining in effect.

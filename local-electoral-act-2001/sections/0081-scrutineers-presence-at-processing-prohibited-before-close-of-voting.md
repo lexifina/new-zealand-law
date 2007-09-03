@@ -1,11 +1,11 @@
-# Section 81: Scrutineers’ presence at processing prohibited before close of voting
+# Section 81: Scrutineers' presence at processing prohibited before close of voting
 
-- **((1))** No scrutineer may be present when any step referred to in section 80 is being taken during the voting period.
+- **(1)** No scrutineer may be present when any step referred to in section 80 is being taken during the voting period.
 
-- **((2))** Any scrutineer may be present when—
+- **(2)**
 
-  - **((a))** a scrutiny to which section 83 applies is being conducted; or
+- **(3)**
 
-  - **((b))** any step referred to in section 80 is being completed after the close of voting.
+## History
 
-- **((3))** Subsection (2) is subject to section 68(4).
+- Subsections (2) and (3) were repealed, as from 25 December 2002, by section 29 Local Electoral Amendment Act 2002 (2002 No 85).

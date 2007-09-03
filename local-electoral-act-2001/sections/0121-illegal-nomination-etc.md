@@ -2,8 +2,8 @@
 
 Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who—
 
-- **((a))** consents to being nominated as a candidate for an elective office knowing that he or she is incapable under any Act of holding that office; or
+- **(a)** consents to being nominated as a candidate for an elective office knowing that he or she is incapable under any Act of holding that office; or
 
-- **((b))** signs a nomination paper purporting to nominate as a candidate a person who is, to the knowledge of the person signing, incapable under any Act of holding that office; or
+- **(b)** signs a nomination paper purporting to nominate as a candidate a person who is, to the knowledge of the person signing, incapable under any Act of holding that office; or
 
-- **((c))** signs a nomination paper purporting to nominate another person as a candidate knowing that he or she is not qualified to vote at the election of the person named in the nomination paper as the candidate.
+- **(c)** signs a nomination paper purporting to nominate another person as a candidate knowing that he or she is not qualified to vote at the election of the person named in the nomination paper as the candidate.

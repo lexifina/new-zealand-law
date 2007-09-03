@@ -1,23 +1,27 @@
 # Section 120: Election to fill extraordinary vacancy
 
-- **((1))** If an extraordinary vacancy is to be filled by an election,—
+- **(1)** If an extraordinary vacancy is to be filled by an election,—
 
-  - **((a))** the principal administrative officer of the local authority concerned must give notice of the vacancy to the electoral officer; and
+  - **(a)** the chief executive of the local authority concerned must give notice of the vacancy to the electoral officer; and
 
-  - **((b))** the election must be held not later than 82 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
+  - **(b)** the election must be held not later than 82 days after the date on which the electoral officer receives notice of the vacancy, and the provisions of this Act and any regulations made under this Act apply accordingly and with any necessary modifications.
 
-- **((2))** If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or community board—
+- **(2)** If an election is to be held under subsection (1), an election must be held at the same time to fill every extraordinary vacancy on the local authority or community board—
 
-  - **((a))** that is unfilled at the time the extraordinary vacancy occurred; or
+  - **(a)** that is unfilled at the time the extraordinary vacancy occurred; or
 
-  - **((b))** that is created after the extraordinary vacancy occurred and before the election commences.
+  - **(b)** that is created after the extraordinary vacancy occurred and before the election commences.
 
-- **((3))** If the electoral officer receives notice of an extraordinary vacancy to which subsection (2)﻿(b) refers before the commencement of voting at the election, the electoral officer may—
+- **(3)** If the electoral officer receives notice of an extraordinary vacancy to which subsection (2)(b) refers before the commencement of voting at the election, the electoral officer may—
 
-  - **((a))** countermand the notice previously given in respect of the election to fill the first-mentioned vacancy or vacancies; and
+  - **(a)** countermand the notice previously given in respect of the election to fill the first-mentioned vacancy or vacancies; and
 
-  - **((b))** give fresh notice appointing the polling day for an election to fill all the vacancies.
+  - **(b)** give fresh notice appointing the polling day for an election to fill all the vacancies.
 
-- **((4))** All nominations received in respect of the countermanded election that are still in effect on the date of the giving of the fresh public notice continue in effect as if they had been made in respect of the election to be held on the substituted day appointed by the electoral officer.
+- **(4)** All nominations received in respect of the countermanded election that are still in effect on the date of the giving of the fresh public notice continue in effect as if they had been made in respect of the election to be held on the substituted day appointed by the electoral officer.
 
-- **((5))** Any qualified person who was not nominated as a candidate at the countermanded election may be nominated as a candidate at the election to be held on the substituted date.
+- **(5)** Any qualified person who was not nominated as a candidate at the countermanded election may be nominated as a candidate at the election to be held on the substituted date.
+
+## History
+
+- Subsection (1)(a) was amended, as from 25 December 2002, by section 41 Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words chief executive for the words principal administrative officer.

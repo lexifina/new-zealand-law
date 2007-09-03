@@ -2,11 +2,11 @@
 
 *Made under s 152*
 
-### Part 1: Enactments repealed
+### 1: Enactments repealed
 
 ### Health Reforms (Transitional Provisions) Act 1993 (1993 No 23)
 
-So much of the Fourth Schedule as relates to the Local Elections and Polls Act 1976.
+So much of Schedule 4 4 as relates to the Local Elections and Polls Act 1976.
 
 ### Local Elections and Polls Act 1976 (1976 No 144)
 
@@ -20,7 +20,7 @@ Sections 11 to 13.
 
 ### Local Government Amendment Act (No 3) 1996 (1996 No 83)
 
-So much of the Second Schedule as relates to the Local Elections and Polls Act 1976.
+So much of Schedule 2 as relates to the Local Elections and Polls Act 1976.
 
 ### Postal Services Act 1998 (1998 No 2)
 
@@ -30,7 +30,7 @@ So much of the Schedule as relates to the Local Elections and Polls Act 1976.
 
 Section 3.
 
-### Part 2: Regulations revoked
+### 2: Regulations revoked
 
 ### Harbour Boards Elections Regulations 1952 (SR 1952/16)
 
