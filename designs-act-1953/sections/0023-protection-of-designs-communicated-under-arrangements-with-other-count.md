@@ -1,17 +1,17 @@
-# Section 23: Protection of designs communicated under arrangements with other countries.
+# Section 23: Protection of designs communicated under arrangements with other countries
 
-- **((1))** Subject to the provisions of this section, regulations may be made under this Act for securing that, where a design has been communicated in accordance with an agreement or arrangement made between Her Majesty’s Government in New Zealand and the Government of any other country for the supply or mutual exchange of information or articles,—
+- **(1)** Subject to the provisions of this section, regulations may be made under this Act for securing that, where a design has been communicated in accordance with an agreement or arrangement made between Her Majesty's Government in New Zealand and the Government of any other country for the supply or mutual exchange of information or articles,—
 
-  - **((a))** An application for the registration of the design made by the person from whom the design was communicated, or his personal representative or assignee, shall not be prejudiced, and the registration of the design in pursuance of such an application shall not be invalidated, by reason only that the design has been communicated as aforesaid or that in consequence thereof—
+  - **(a)** An application for the registration of the design made by the person from whom the design was communicated, or his personal representative or assignee, shall not be prejudiced, and the registration of the design in pursuance of such an application shall not be invalidated, by reason only that the design has been communicated as aforesaid or that in consequence thereof—
 
-    - **((i))** The design has been published or applied; or
+    - **(i)** The design has been published or applied; or
 
-    - **((ii))** An application for registration of the design has been made by any other person, or the design has been registered on such an application:
+    - **(ii)** An application for registration of the design has been made by any other person, or the design has been registered on such an application:
 
-  - **((b))** Any application for the registration of a design made in consequence of such a communication as aforesaid may be refused and any registration of a design made on such an application may be cancelled.
+  - **(b)** Any application for the registration of a design made in consequence of such a communication as aforesaid may be refused and any registration of a design made on such an application may be cancelled.
 
-- **((2))** Regulations made under subsection one of this section may provide that the publication or application of a design, or the making of any application for registration thereof, shall, in such circumstances and subject to such conditions or exceptions as may be prescribed by the regulations be presumed to have been in consequence of such a communication as is mentioned in that subsection.
+- **(2)** Regulations made under subsection (1) of this section may provide that the publication or application of a design, or the making of any application for registration thereof, shall, in such circumstances and subject to such conditions or exceptions as may be prescribed by the regulations, be presumed to have been in consequence of such a communication as is mentioned in that subsection.
 
-- **((3))** The power to make regulations under this section, so far as it is exercisable for the benefit of persons from whom designs have been communicated to Her Majesty’s Government in New Zealand by the Government of any other country, shall only be exercised if and to the extent that the Governor-General is satisfied that substantially equivalent provision has been or will be made under the law of that country for the benefit of persons from whom designs have been communicated by Her Majesty’s Government in New Zealand to the Government of that country.
+- **(3)** The power to make regulations under this section, so far as it is exercisable for the benefit of persons from whom designs have been communicated to Her Majesty's Government in New Zealand by the Government of any other country, shall only be exercised if and to the extent that the Governor-General is satisfied that substantially equivalent provision has been or will be made under the law of that country for the benefit of persons from whom designs have been communicated by Her Majesty's Government in New Zealand to the Government of that country.
 
-- **((4))** References in subsection three of this section to the communication of a design to or by Her Majesty’s Government in New Zealand or the Government of any other country shall be construed as including references to the communication of the design by or to any person authorized in that behalf by the Government in question.
+- **(4)** References in subsection (3) of this section to the communication of a design to or by Her Majesty's Government in New Zealand or the Government of any other country shall be construed as including references to the communication of the design by or to any person authorised in that behalf by the Government in question.

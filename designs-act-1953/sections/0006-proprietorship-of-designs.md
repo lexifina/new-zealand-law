@@ -1,7 +1,7 @@
-# Section 6: Proprietorship of designs.
+# Section 6: Proprietorship of designs
 
-- **((1))** Subject to the provisions of this section, the author of a design shall be treated for the purposes of this Act as the proprietor of the design:
+- **(1)** Subject to the provisions of this section, the author of a design shall be treated for the purposes of this Act as the proprietor of the design:
 
   Provided that where the design is executed by the author for another person for good consideration, that other person shall be treated for the purposes of this Act as the proprietor.
 
-- **((2))** Where a design, or the right to apply a design to any article, becomes vested, whether by assignment, transmission, or operation of law, in any person other than the original proprietor, either alone or jointly with the original proprietor, that other person, or, as the case may be, the original proprietor and that other person, shall be treated for the purposes of this Act as the proprietor of the design or as the proprietor of the design in relation to that article.
+- **(2)** Where a design, or the right to apply a design to any article, becomes vested, whether by assignment, transmission, or operation of law, in any person other than the original proprietor, either alone or jointly with the original proprietor, that other person, or, as the case may be, the original proprietor and that other person, shall be treated for the purposes of this Act as the proprietor of the design or as the proprietor of the design in relation to that article.

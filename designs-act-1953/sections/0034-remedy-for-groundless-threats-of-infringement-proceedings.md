@@ -1,13 +1,13 @@
-# Section 34: Remedy for groundless threats of infringement proceedings.
+# Section 34: Remedy for groundless threats of infringement proceedings
 
-- **((1))** Where any person (whether entitled to or interested in a registered design or an application for registration of a design or not) by circulars, advertisements, or otherwise threatens any other person with, proceedings for infringement of the copyright in a registered design, any person aggrieved thereby may bring an action against him for any such relief as is mentioned in subsection two of this section.
+- **(1)** Where any person (whether entitled to or interested in a registered design or an application for registration of a design or not) by circulars, advertisements, or otherwise threatens any other person with proceedings for infringement of the copyright in a registered design, any person aggrieved thereby may bring an action against him for any such relief as is mentioned in subsection (2) of this section.
 
-- **((2))** Unless in any action brought by virtue of this section the defendant proves that the acts in respect of which proceedings were threatened constitute or, if done, would constitute an infringement of the copyright in a registered design the registration of which is not shown by the plaintiff to be invalid, the plaintiff shall be entitled to the following relief, that is to say:
+- **(2)** Unless in any action brought by virtue of this section the defendant proves that the acts in respect of which proceedings were threatened constitute or, if done, would constitute an infringement of the copyright in a registered design the registration of which is not shown by the plaintiff to be invalid, the plaintiff shall be entitled to the following relief, that is to say:
 
-  - **((a))** A declaration to the effect that the threats are unjustifiable; and
+  - **(a)** A declaration to the effect that the threats are unjustifiable; and
 
-  - **((b))** An injunction against the continuance of the threats; and
+  - **(b)** An injunction against the continuance of the threats; and
 
-  - **((c))** Such damages, if any, as he has sustained thereby.
+  - **(c)** Such damages, if any, as he has sustained thereby.
 
-- **((3))** For the avoidance of doubt it is hereby declared that a mere notification that a design is registered does not constitute a threat of proceedings within the meaning of this section.
+- **(3)** For the avoidance of doubt it is hereby declared that a mere notification that a design is registered does not constitute a threat of proceedings within the meaning of this section.

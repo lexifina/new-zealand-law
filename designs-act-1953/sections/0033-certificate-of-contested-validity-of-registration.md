@@ -1,7 +1,7 @@
-# Section 33: Certificate of contested validity of registration.
+# Section 33: Certificate of contested validity of registration
 
-- **((1))** If in any proceedings before the Court the validity of the registration of a design is contested, and it is found by the Court that the design is validly registered, the Court may certify that the validity of the registration of the design was contested in those proceedings.
+- **(1)** If in any proceedings before the Court the validity of the registration of a design is contested, and it is found by the Court that the design is validly registered, the Court may certify that the validity of the registration of the design was contested in those proceedings.
 
-- **((2))** Where any such certificate has been granted, then, if in any subsequent proceedings before the Court for infringement of the copyright in the registered design or for cancellation of the registration of the design a final order or judgment is made or given in favour of the registered proprietor, he shall, unless the Court otherwise directs, be entitled to his costs as between solicitor and client:
+- **(2)** Where any such certificate has been granted, then, if in any subsequent proceedings before the Court for infringement of the copyright in the registered design or for cancellation of the registration of the design a final order or judgment is made or given in favour of the registered proprietor, he shall, unless the Court otherwise directs, be entitled to his costs as between solicitor and client:
 
   Provided that this subsection shall not apply to the costs of any appeal in any such proceedings as aforesaid.
