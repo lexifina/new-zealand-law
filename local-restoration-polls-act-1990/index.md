@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: “No-licence district” defined](sections/0003-no-licence-district-defined.md)
+- [Section 3: *No-licence district* defined](sections/0003-no-licence-district-defined.md)
 - [Section 4: Local restoration poll to be taken on day of general election](sections/0004-local-restoration-poll-to-be-taken-on-day-of-general-election.md)
 - [Section 5: Returning Officer for no-licence district](sections/0005-returning-officer-for-no-licence-district.md)
 - [Section 6: Names of electors](sections/0006-names-of-electors.md)
@@ -27,7 +27,7 @@
 - [Section 21: Publicity for local restoration poll](sections/0021-publicity-for-local-restoration-poll.md)
 - [Section 22: Election expenses](sections/0022-election-expenses.md)
 
-*Petitions*
+### Part : Petitions
 
 - [Section 23: Sections of Electoral Act 1956 applied](sections/0023-sections-of-electoral-act-1956-applied.md)
 - [Section 24: Petition for inquiry](sections/0024-petition-for-inquiry.md)
@@ -42,5 +42,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/9999.md)
-- [Schedule](schedules/9999-2.md)
+- [Schedule](schedules/schedule.md)
