@@ -1,4 +1,4 @@
-# Schedule : Consequential amendments to other enactments converting Crown companies into State enterprises
+# Schedule: Consequential amendments to other enactments converting Crown companies into State enterprises
 
 *Made under s 5*
 
@@ -10,7 +10,7 @@ Repeal sections 4 to 10 and 12 to 20.
 
 Repeal the definition of *company* in section 329 and substitute:
 
-**“company** means Learning Media Limited, a State enterprise under the State-Owned Enterprises Act 1986”.
+**company** means Learning Media Limited, a State enterprise under the State-Owned Enterprises Act 1986.
 
 Repeal the definition of *Minister* in section 329.
 
@@ -18,11 +18,11 @@ Repeal section 330.
 
 Repeal section 331 and substitute:
 
-## “331: Principal objective of company
+## 331: Principal objective of company
 
-- **(“(1))** The company’s principal objective is to provide, pursuant to contracts with the Secretary, the basic materials and services necessary to support the national education guidelines (within the meaning of section 60).
+- **(1)** The company's principal objective is to provide, pursuant to contracts with the Secretary, the basic materials and services necessary to support the national education guidelines (within the meaning of section 60).
 
-- **(“(2))** Subsection (1) does not limit section 4 of the State-Owned Enterprises Act 1986.”
+- **(2)** Subsection (1) does not limit section 4 of the State-Owned Enterprises Act 1986.
 
 Repeal sections 332 and 334 to 339.
 
