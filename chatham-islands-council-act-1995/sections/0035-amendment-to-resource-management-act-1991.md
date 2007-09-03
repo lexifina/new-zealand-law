@@ -1,5 +1,7 @@
 # Section 35: Amendment to Resource Management Act 1991
 
-Section 2(1) of the Resource Management Act 1991 is hereby consequentially amended by repealing the definition of the term regional council, and substituting the following definition:
+*[repealed]*
 
-“‘Regional council’ has the same meaning as in the Local Government Act 1974:”.
+## History
+
+- Section 35 was repealed, as from 7 July 2004, by section 4 Chatham Islands Council Amendment Act 2004 (2004 No 60).

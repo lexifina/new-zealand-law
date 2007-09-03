@@ -2,6 +2,6 @@
 
 The following enactments are hereby repealed:
 
-- **((a))** The Chatham Islands County Council Empowering Act 1980:
+- **(a)** The Chatham Islands County Council Empowering Act 1980:
 
-- **((b))** The Chatham Islands County Council (Rates and Dues Validation) Act 1991.
+- **(b)** The Chatham Islands County Council (Rates and Dues Validation) Act 1991.

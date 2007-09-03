@@ -2,22 +2,32 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Council dues” means the dues authorised by section 14 of this Act to be levied by the Chatham Islands Council:
+**council-controlled organisation** has the meaning set out in section 6(1) of the Local Government Act 2002
 
-“Former council” means the Chatham Islands County Council:
+> council-controlled organisation: this definition was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-“Goods”—
+**Council dues** means the dues authorised by section 14 of this Act to be levied by the Chatham Islands Council
 
-- **((a))** Means all kinds of property; and
+**Former council** means the Chatham Islands County Council
 
-- **((b))** Includes animals; but
+**generally accepted accounting practice** has the meaning given to it by section 5(1) of the Local Government Act 2002
 
-- **((c))** Does not include ships’ stores or aircraft stores:
+> Generally accepted accounting practice: inserted, as from 27 July 1996, by section 7 Local Government Amendment Act (No 3) 1996 (1996 No 83).
 
-“Ship”—
+> Generally accepted accounting practice: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-- **((a))** Means every description of vessel, boat, ferry, or craft used in navigation, whether or not it has any means of propulsion, and regardless of that means; and
+**Goods**—
 
-- **((b))** Includes a barge:
+- **(a)** Means all kinds of property; and
 
-“Member”, in relation to the Chatham Islands Council, includes the Mayor.
+- **(b)** Includes animals; but
+
+- **(c)** Does not include ships' stores or aircraft stores:
+
+**Ship**—
+
+- **(a)** Means every description of vessel, boat, ferry, or craft used in navigation, whether or not it has any means of propulsion, and regardless of that means; and
+
+- **(b)** Includes a barge:
+
+**Member**, in relation to the Chatham Islands Council, includes the Mayor.

@@ -1,7 +1,7 @@
 # Section 37: Amendments to Income Tax Act 1994
 
-Section DJ 3 of the Income Tax Act 1994 is hereby amended—
+*[repealed]*
 
-- **((a))** By inserting, before the words county dues, the expression dues (being; and
+## History
 
-- **((b))** By inserting, after the expression 1980, the words or Council dues levied under the Chatham Islands Council Act 1995).
+- Section 37 was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
