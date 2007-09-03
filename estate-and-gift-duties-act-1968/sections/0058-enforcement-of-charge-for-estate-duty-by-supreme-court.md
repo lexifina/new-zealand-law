@@ -1,7 +1,0 @@
-# Section 58: Enforcement of charge for estate duty by Supreme Court
-
-- **((1))** Where under this Act any estate duty constitutes a charge on any property, the Supreme Court may on application by the Commissioner make such order as it thinks fit, either for the payment of all or part of that property to the Commissioner, or for the sale or realisation of all or part of the property and the payment of the proceeds to the Commissioner, or for the appointment of a receiver of the rents, profits, or income thereof and the payment of the rents, profits, or income to the Commissioner, in each case sufficient to meet the duty and the costs of the Commissioner.
-
-- **((2))** Where any property has been sold under any such order, the Supreme Court may, on the application of the purchaser or of the Commissioner, make an order vesting the property in the purchaser.
-
-- **((3))** Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order, and the order shall be subject to stamp duty accordingly; and, in the case of land or any interest in land or a mining privilege or lease or licence under the Mining Act 1926, the purchaser’s title thereto shall be registered accordingly under the Land Transfer Act 1952 or the Deeds Registration Act 1908 or the Mining Act 1926, as the case may require.

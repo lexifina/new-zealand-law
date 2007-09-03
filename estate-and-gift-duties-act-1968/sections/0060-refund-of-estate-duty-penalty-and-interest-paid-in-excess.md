@@ -1,9 +1,10 @@
 # Section 60: Refund of estate duty, penalty, and interest paid in excess
 
-- **((1))** Subject to subsections (2) and (3) of this section, where, at any time within eight years after the date of payment, or if application for the refund is made in writing within that period, the Commissioner is satisfied that estate duty, penalty on estate duty, or interest on estate duty has been paid in excess, whether as a result of any remission under section 59 of this Act or otherwise howsoever, he may refund the excess to the person entitled.
+*[repealed]*
 
-- **((2))** Where estate duty has been assessed or reassessed in pursuance of an order of Court under the Law Reform (Testamentary Promises) Act 1949 or the Family Protection Act 1955, the Commissioner shall refund to the person entitled thereto any estate duty, penalty on estate duty, or interest on estate duty paid in excess.
+## History
 
-- **((3))** Where estate duty has been assessed or reassessed under subsection (2) of section 26 of this Act or that subsection as extended by section 29 of this Act, the Commissioner shall refund to the person entitled thereto any estate duty, penalty on estate duty, or interest on estate duty paid in excess, together with interest at five percent per annum from the date of payment.
-
-- **((4))** All money payable under this Act by way of refund of estate duty, penalty on estate duty, or interest on estate duty shall be paid out of the Consolidated Revenue Account without further appropriation than this Act.
+- Subsection (3A) was inserted, as from 17 December 1992, by section 9 Estate Duty Abolition Act 1993 (1993 No 13).
+- The reference to the Crown Bank Account was substituted for a reference to the Consolidated Account (as substituted for a reference to the Consolidated Fund by section 4(4) Public Revenues Amendment Act 1963 and to the Consolidated Revenue Account by section 114(6) Public Finance Act 1977) by section 83(7) Public Finance Act 1989 (1989 No 44).
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.
+- Notwithstanding the repeal of this section, subsection (5) was inserted by section 76 Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101), with application on and after 1 April 2000. *See* section 14 Estate Duty Repeal Act 1999 (1999 No 64) as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

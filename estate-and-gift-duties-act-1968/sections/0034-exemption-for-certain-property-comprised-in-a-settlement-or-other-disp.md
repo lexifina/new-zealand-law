@@ -1,11 +1,7 @@
 # Section 34: Exemption for certain property comprised in a settlement or other disposition of property made by deceased
 
-- **((1))** Where any settlement, trust, or other disposition of property was made by the deceased for a consideration in money or money’s worth paid before or owing at the date of death of the deceased, either to the deceased for his own use and benefit or to any other person in satisfaction of a debt incurred by the deceased for full consideration in money or money’s worth wholly for his own use and benefit, the property comprised in the settlement, trust, or other disposition of property shall not be included in the dutiable estate of the deceased under section 12 of this Act to the extent of—
+*[repealed]*
 
-  - **((a))** The amount of any such consideration so paid together with interest at the rate of five percent per annum on so much thereof and for such period as, in the opinion of the Commissioner, is in all the circumstances reasonable; and
+## History
 
-  - **((b))** An amount equal to the value as at the date of death of the deceased of any such consideration so owing.
-
-- **((2))** Notwithstanding the provisions of subsection (1) of this section, no such exemption shall be made in respect of any consideration by way of a benefit to the deceased for the term of his life or of the life of any other person, or for any period determined by reference to the death of the deceased or of any other person, except to the extent to which the total amount paid in respect of that benefit for the period from the date of the settlement, trust, or other disposition of property until the date of death of the deceased exceeds such amount as, in the opinion of the Commissioner, is, in all the circumstances, equal to a reasonable return from the property for that period.
-
-- **((3))** Subject to subsection (2) of section 12 of this Act, where after the date of any settlement, trust, or other disposition of property made by the deceased improvements are made otherwise than by or at the expense of the deceased to any land comprised in the settlement, trust, or other disposition of property, the improvements shall not be included in the dutiable estate of the deceased under that section.
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

@@ -1,13 +1,9 @@
 # Section 49: Assessment of estate duty
 
-- **((1))** On the delivery of the administrators’ statement, the Commissioner shall assess the estate duty payable.
+*[repealed]*
 
-- **((2))** If the administrator fails to deliver the administrators’ statement within the time limited by subsection (1) of section 46 of this Act, or if no administration is obtained within six months after the death of the deceased, the Commissioner may assess the estate duty payable, and recover payment of the duty so assessed, in the same manner, with all necessary modifications, as if the administrators’ statement had been delivered.
+## History
 
-- **((3))** Notwithstanding any assessment or payment of estate duty, or any notice by the Commissioner that no such duty is payable, the Commissioner may at any time and from time to time thereafter, if for any reason whatever any estate duty has not been correctly assessed, make an assessment or amend the assessment of estate duty.
-
-- **((4))** As soon as conveniently may be after an assessment or amended assessment has been made, the Commissioner shall give notice of his assessment or amended assessment to the administrator, or to the person who delivered the administrators’ statement or, in the case of an assessment under subsection (2) of this section or any amendment to such an assessment, to the appropriate person.
-
-- **((5))** If the Commissioner is of the opinion that no estate duty is payable he shall give notice accordingly to the person to whom notice of an assessment would be required to be given under subsection (4) of this section.
-
-- **((6))** Save as provided in Part VII of this Act with respect to objections, no assessment or amended assessment of estate duty, penalty on estate duty, or interest on estate duty shall be disputed in any Court or in any proceedings (including proceedings before a Board of Review), and except as aforesaid every such assessment or amended assessment shall be final and conclusive in favour of the Crown.
+- Subsection (2) was amended, as from 22 March 1989, by section 4 Estate and Gift Duties Amendment Act 1989 (1989 No 9) by substituting the words If an administrator who is required pursuant to section 46 of this Act to deliver an administrators' statement fails to do so within the time specified in that section for the words If the administrator fails to deliver the administrators' statement within the time limited by subsection (1) of section 46 of this Act.
+- Subsection (6) was amended, as from 1 January 1975, by section 50(2) Inland Revenue Department Act 1974 (1974 No 133) by substituting the reference to a Taxation Review Authority for a reference to a Board of Review.
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

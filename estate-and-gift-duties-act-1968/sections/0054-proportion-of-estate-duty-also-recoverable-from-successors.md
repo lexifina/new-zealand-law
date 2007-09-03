@@ -1,15 +1,10 @@
 # Section 54: Proportion of estate duty also recoverable from successors
 
-- **((1))** Without excluding the liability of the administrator under this Act, a proportionate part of the estate duty payable on the final balance of the estate of the deceased shall constitute a debt due and payable to the Crown by each successor of the deceased and by the trustee of each successor, calculated in accordance with the following formula:
+*[repealed]*
 
-  where—
+## History
 
-  - **(a)** is the value of the succession of that successor; and
-
-  - **(b)** is the total value of the successions in the dutiable estate; and
-
-  - **(c)** is the estate duty calculated in accordance with section 4 of this Act, less the amount of any deductions made under section 40 or section 41 of this Act:
-
-    Provided that where any deductions have been made under sections 36 to 39 of this Act in respect of the succession of that successor, the liability of that successor shall be reduced by the amount of such deductions.
-
-- **((2))** Notwithstanding the provisions of subsection (1) of this section, where the interest of any successor is a future interest he shall not become so liable for estate duty until his interest becomes an interest in possession.
+- In subsection (1) the original proviso was amended, as from 22 June 1972, by section 6(2)(c) Estate and Gift Duties Amendment Act 1972 (1972 No 25) by substituting the words sections 36 to 39A for the words sections 36 to 39.
+- Subsection (1) the original proviso was repealed, as from 21 June 1979, by section 9 Estate and Gift Duties Amendment Act 1979 (1979 No 24).
+- Subsection (1) proviso was inserted, as from 4 July 1980, by section 2(3) Estate and Gift Duties Amendment Act 1980 (1980 No 22).
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

@@ -1,5 +1,7 @@
 # Section 50: Composition for estate duty
 
-- **((1))** Where by reason of the complexity or uncertainty of the facts, or from any other cause, it is difficult or impracticable to ascertain exactly the amount of any estate duty payable, or so to ascertain that amount without undue delay or expense, the Commissioner may assess by way of composition for the duty so payable such sum as he thinks proper in the circumstances, and he may accept payment of the sum so assessed in full discharge of all claims for that duty.
+*[repealed]*
 
-- **((2))** No such composition shall constitute a good discharge from duty if it has been procured by fraud or by failure to disclose material facts.
+## History
+
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

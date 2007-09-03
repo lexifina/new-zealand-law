@@ -1,5 +1,7 @@
 # Section 27: Date of valuation of successions
 
-Every succession shall be valued as at the date of death of the deceased:
+*[repealed]*
 
-Provided that where the succession is to property included in the dutiable estate under section 10 or section 11 of this Act, the value shall be determined as at the date of the gift.
+## History
+
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

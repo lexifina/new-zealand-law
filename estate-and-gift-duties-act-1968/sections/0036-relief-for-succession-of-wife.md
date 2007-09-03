@@ -1,11 +1,9 @@
 # Section 36: Relief for succession of wife
 
-There shall, in respect of the succession of the wife of the deceased in his dutiable estate, be deducted from the estate duty otherwise payable an amount calculated in accordance with the following formula:
+*[repealed]*
 
-where—
+## History
 
-- **(a)** is the value of the succession of the wife or thirty thousand dollars, whichever is the less; and
-
-- **(b)** is the final balance of the estate; and
-
-- **(c)** is the estate duty calculated in accordance with section 4 of this Act.
+- Item a was amended, as from 26 June 1969, by section 3 Estate and Gift Duties Amendment Act 1969 (1969 No 26) by substituting the expression $40,000 for the words thirty thousand dollars.
+- Item a was amended, as from 30 May 1974, by section 5(1) Estate and Gift Duties Amendment Act 1974 (1974 No 32) by substituting the expression $60,000 for the expression $40,000.
+- Section 36 was repealed, as from 21 June 1979, by section 5(1)(a) Estate and Gift Duties Amendment Act 1979 (1979 No 24).

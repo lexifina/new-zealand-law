@@ -1,3 +1,7 @@
 # Section 16: Benefit under group superannuation scheme
 
-The dutiable estate shall, subject to section 35 of this Act, include any pension or other benefit which is payable or granted out of or under a group superannuation scheme on or in consequence of the death of the deceased, whether pursuant to a pre-existing right or an election or the exercise of a discretion or otherwise howsoever.
+*[repealed]*
+
+## History
+
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

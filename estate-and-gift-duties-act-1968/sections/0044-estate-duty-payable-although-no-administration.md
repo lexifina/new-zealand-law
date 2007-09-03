@@ -1,3 +1,7 @@
 # Section 44: Estate duty payable although no administration
 
-The estate of a deceased person shall not be exempt from estate duty by reason merely of the fact that no administration has been, or need be, or can be made in New Zealand in respect of that estate, and in any such case all the provisions of this Act shall, so far as applicable, apply notwithstanding the fact that there is no administrator of the estate.
+*[repealed]*
+
+## History
+
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

@@ -1,5 +1,7 @@
 # Section 7: Property passing under will or intestacy
 
-- **((1))** The dutiable estate shall include all property of the deceased which passes under his will or intestacy, except property held by him as trustee for another person.
+*[repealed]*
 
-- **((2))** For the purposes of this Act, the provisions of any order of Court under the Law Reform (Testamentary Promises) Act 1949 or the Family Protection Act 1955 shall apply as if they were part of the will of the deceased, or, if the deceased died without leaving a will, as if the deceased had died leaving a will containing the provisions of the order.
+## History
+
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

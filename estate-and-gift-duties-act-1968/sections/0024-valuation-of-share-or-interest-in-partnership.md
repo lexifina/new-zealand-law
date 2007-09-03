@@ -1,7 +1,7 @@
 # Section 24: Valuation of share or interest in partnership
 
-For estate duty purposes, in ascertaining the value of a share or interest of a partner in a partnership, no account shall be taken by the Commissioner of any provisions in any agreement or arrangement by the partners which in any way restrict the value of that share or interest, except to the extent that the Commissioner is satisfied that those provisions are reasonable having regard to all relevant matters, including, but without limiting the generality of the relevant matters to which the Commissioner shall have regard,—
+*[repealed]*
 
-- **((a))** The contribution to the partnership made by the respective partners by way of services, management, capital, or otherwise:
+## History
 
-- **((b))** The benefits received from the partnership by the respective partners.
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

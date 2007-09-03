@@ -1,7 +1,8 @@
 # Section 25: Valuation of annuities and other interests for life or other periods, or expectant on death or other events
 
-- **((1))** For estate duty purposes, the expectation of life of any person shall be deemed to be the appropriate period specified in Table A or Table B in the Second Schedule to this Act, according to the sex and age of that person:
+*[repealed]*
 
-  Provided that the expectation of life of any person who is suffering from a mortal illness shall be ascertained by the Commissioner in such manner as he thinks fit.
+## History
 
-- **((2))** For estate duty purposes, the value of any annuity or other interest for the life of any person or for any other period, or the value of any interest expectant on the death of any person or on any other event, shall be calculated on the basis of compound interest at the rate of five percent per annum with annual rests, and accordingly Tables A, B, C, and D in the Second Schedule to this Act shall be used as far as they are applicable.
+- Subsection (1) was substituted, as from 16 October 1971, by section 2 Estate and Gift Duties Amendment Act 1971 (1971 No 26).
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

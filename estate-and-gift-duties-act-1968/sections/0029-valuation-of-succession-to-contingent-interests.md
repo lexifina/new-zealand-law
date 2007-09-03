@@ -1,3 +1,7 @@
 # Section 29: Valuation of succession to contingent interests
 
-In valuing any succession, section 26 of this Act shall, with all necessary modifications, apply with respect to every contingency affecting the succession in the same manner as it applies with respect to contingencies affecting the interest of the deceased in, or the value of, any property forming part of his dutiable estate.
+*[repealed]*
+
+## History
+
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

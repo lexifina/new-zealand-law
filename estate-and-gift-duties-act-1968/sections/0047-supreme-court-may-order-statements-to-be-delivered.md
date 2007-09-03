@@ -1,5 +1,0 @@
-# Section 47: Supreme Court may order statements to be delivered
-
-- **((1))** If any administrator fails to deliver to the Commissioner any administrators’ statement or corrective administrators’ statement, the Commissioner may apply to the Supreme Court for an order directing the administrator to deliver the required statement within such period as the Court may order; and, on the hearing of the application, the Court may make such order in that behalf as it thinks fit, and any such order may be enforced by attachment in accordance with the practice of the Supreme Court.
-
-- **((2))** The Commissioner may apply to the Supreme Court for such an order as is referred to in subsection (1) of this section, although the time allowed by this Act for the delivery of the administrators’ statement has not expired; and, if the Court is of the opinion that sufficient reason has been shown for requiring delivery of the administrators’ statement before the said time has expired, it may make an order accordingly.

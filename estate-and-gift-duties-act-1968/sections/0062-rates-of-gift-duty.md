@@ -6,8 +6,11 @@ where—
 
 - **(a)** is the value of the dutiable gift; and
 
-- **(b)** is the value of the dutiable gift together with any other dutiable gifts made at the same time or within twelve months subsequently or previously (whether before or after the commencement of this Act) by the same donor to the same or any other donee; and
+- **(b)** is the value of the dutiable gift together with any other dutiable gifts made at the same time or within 12 months subsequently or previously (whether before or after the commencement of this Act) by the same donor to the same or any other donee; and
 
-- **(c)** is the amount of gift duty payable on item b at the rate set out in the Third Schedule to this Act:
+- **(c)** is the amount of gift duty payable on item b at the rate set out in Schedule 3 to this Act:
 
-  Provided that where the dutiable gift is effected by an instrument which is exempted under section 77 of the Stamp Duties Act 1954 from conveyance duty on the amount on which gift duty is payable, the gift duty payable on the dutiable gift shall not be less than the amount of conveyance duty from which the instrument is so exempted.
+## History
+
+- The proviso was substituted, as from 1 January 1972, by section 100 Stamp and Cheque Duties Act 1971 (1971 No 51).
+- The proviso was repealed, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61).

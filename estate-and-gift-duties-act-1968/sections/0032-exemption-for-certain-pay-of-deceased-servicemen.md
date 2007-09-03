@@ -1,3 +1,7 @@
 # Section 32: Exemption for certain pay of deceased servicemen
 
-The dutiable estate of a deceased serviceman shall not include any pay that by reason of the deceased’s service as a serviceman is payable for any period after the death of the deceased either to the estate of the deceased or to any other person.
+*[repealed]*
+
+## History
+
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.

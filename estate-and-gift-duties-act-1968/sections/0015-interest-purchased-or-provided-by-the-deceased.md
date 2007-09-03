@@ -1,12 +1,7 @@
 # Section 15: Interest purchased or provided by the deceased
 
-- **((1))** Subject to this section, the dutiable estate shall include any annuity or other interest (other than any pension or other benefit under a group superannuation scheme) purchased or provided by the deceased, whether before or after the commencement of this Act, either by himself alone or in concert or by arrangement with any other person, to the extent of the beneficial interest accruing or arising by survivorship or otherwise on the death of the deceased.
+*[repealed]*
 
-- **((2))** Where such an annuity or other interest was purchased or provided partly by the deceased and partly by any other person, so much of that annuity or other interest as was purchased or provided by the deceased shall be deemed to be an annuity or other interest to which this section applies.
-  For this purpose the deceased shall be deemed to have purchased or provided the proportion of any such annuity or other interest that is equivalent to the proportion contributed by the deceased of the total amount in money or money’s worth contributed towards purchasing or providing that annuity or other interest.
+## History
 
-- **((3))** Where the deceased has entered into a contract for a benefit to a person who is not a party to the contract, and the contract is enforceable by the administrator of the estate of the deceased, then, notwithstanding that the contract is not enforceable by the person for whose benefit the contract was made, the benefit shall be deemed to be a beneficial interest.
-
-- **((4))** The extent of any beneficial interest accruing or arising by survivorship or otherwise on the death of the deceased shall be ascertained without regard to any interest in expectancy that the beneficiary may have had therein before the death.
-
-- **((5))** Where an interest under or in a contract or trust made or created wholly or in part for the purpose of providing benefits on or after the death of any employee of an employer was conditional, directly or indirectly, on an employee serving or continuing to serve as an employee of that employer after the making or creation of the contract or trust, that interest shall, to the extent of the beneficial interest accruing or arising on the death of that employee, be deemed to have been purchased or provided by the employee, and for this purpose a director of a company shall be deemed to be an employee of that company.
+- Parts 1 to 3 (sections 3 to 60) were repealed, as from 24 May 1999, by section 5 Estate Duty Repeal Act 1999 (1999 No 64). *See* section 14 of that Act as to the repealed provisions of section 2, Parts 1 to 3, and Schedule 1 of this Act continuing to apply to the estate of any person who died before 17 December 1992.
