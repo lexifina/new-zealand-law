@@ -12,6 +12,6 @@
 - [Section 6: Considering and determining application for territorial authority consent](sections/0006-considering-and-determining-application-for-territorial-authority-cons.md)
 - [Section 7: Gaming machine profits must be banked](sections/0007-gaming-machine-profits-must-be-banked.md)
 - [Section 8: Affected transactions](sections/0008-affected-transactions.md)
-- [Section 9: Content and conditions of licensed promoter’s licence](sections/0009-content-and-conditions-of-licensed-promoters-licence.md)
+- [Section 9: Content and conditions of licensed promoter's licence](sections/0009-content-and-conditions-of-licensed-promoter-s-licence.md)
 - [Section 10: Regulations relating to infringement offences](sections/0010-regulations-relating-to-infringement-offences.md)
 - [Section 11: Power to make game rules](sections/0011-power-to-make-game-rules.md)
