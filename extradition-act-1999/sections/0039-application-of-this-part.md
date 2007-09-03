@@ -2,6 +2,6 @@
 
 This Part applies to—
 
-- **((a))** Australia; and
+- **(a)** Australia; and
 
-- **((b))** Any designated country.
+- **(b)** Any designated country.

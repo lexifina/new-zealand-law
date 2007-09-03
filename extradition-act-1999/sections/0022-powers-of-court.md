@@ -1,13 +1,27 @@
 # Section 22: Powers of court
 
-- **((1))** In proceedings under this Part, except as expressly provided in this Act or in regulations made under section 102,—
+- **(1)** In proceedings under this Part, except as expressly provided in this Act or in regulations made under section 102,—
 
-  - **((a))** The court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the proceedings were a preliminary hearing of an information for an indictable offence alleged to have been committed within the jurisdiction of New Zealand; and
+  - **(a)** The court has the same jurisdiction and powers, and must conduct the proceedings in the same manner, as if the proceedings were a preliminary hearing of an information for an indictable offence alleged to have been committed within the jurisdiction of New Zealand; and
 
-  - **((b))** The provisions of Parts V and Va and sections 203, 204, and 206 of the Summary Proceedings Act 1957 and Part VII of the Criminal Justice Act 1985 apply to the proceedings, so far as applicable and with the necessary modifications.
+  - **(b)** The following provisions apply to the proceedings, so far as applicable and with the necessary modifications:
 
-- **((2))** Despite section 5 of the Summary Proceedings Act 1957, a District Court presided over by Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
+    - **(i)** Parts 5 and 5A and sections 203, 204, and 206 of the Summary Proceedings Act 1957:
 
-- **((3))** Despite subsections (1) to (3) of section 46 of the Summary Proceedings Act 1957 (as applied by section 153 of that Act), a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
+    - **(ii)** Parts 1 (except sections 9 to 12), 2, and 4 of the Bail Act 2000:
 
-- **((4))** Despite section 46(5) of the Summary Proceedings Act 1957, section 318 of the Crimes Act 1961 does not apply to a decision whether or not to grant bail under this Part.
+    - **(iii)** the Criminal Procedure (Mentally Impaired Persons) Act 2003.
+
+- **(2)** Despite section 5 of the Summary Proceedings Act 1957, a District Court presided over by Justices or 1 or more Community Magistrates does not have jurisdiction to conduct proceedings under this Part.
+
+- **(3)** Despite section 46(1) and (2) of the Summary Proceedings Act 1957 (as applied by section 153 of that Act) and section 28(2) of the Bail Act 2000, a decision under this Part to remand a person in custody or on bail may be made only by a Judge.
+
+- **(4)**
+
+## History
+
+- Subsection (1)(b) was substituted, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
+- Subsection (1)(b)(iii) was substituted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Subsection (3) was amended, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38) by substituting the expression (1) and (2) for the expression (1) to (3). *See* section 75 of that Act as to the savings provisions.
+- Subsection (3) was substituted, as from 19 December 2002, by section 6 Extradition Amendment Act (No 2) 2002 (2002 No 64).
+- Subsection (4) was repealed, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
