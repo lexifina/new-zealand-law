@@ -1,9 +1,9 @@
-# Section 40: Volunteers protected in certain cases.
+# Section 40: Volunteers protected in certain cases
 
-### Ibid, sec. 55
+- **(1)** Every person who claims without valuable consideration through any other person who has claimed for valuable consideration shall be entitled to the same protection as the person through whom he so claims.
 
-- **((1.))** Every person who claims without valuable consideration through any other person who has claimed for valuable consideration shall be entitled to the same protection as the person through whom he so claims.
+- **(2)**
 
-### Voluntary conveyance. Ibid, sec. 56
+## History
 
-- **((2.))** A voluntary conveyance, being duly registered, shall not be defeated by any subsequent conveyance for valuable consideration, whether such latter conveyance is registered or not.
+- Subprov 2 was repealed, as from 1 January 1953, by section 155(2) Property Law Act 1952 (1952 No 51)
