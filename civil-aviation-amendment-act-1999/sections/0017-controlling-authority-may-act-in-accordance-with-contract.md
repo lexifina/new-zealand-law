@@ -1,3 +1,7 @@
 # Section 17: Controlling authority may act in accordance with contract
 
-Subject to any conditions imposed by the Director under the rules under which the controlling authority must operate, the controlling authority may act in accordance with the contract between itself and an event organiser referred to in section 16.
+*[expired]*
+
+## History
+
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section 7 of this Act.

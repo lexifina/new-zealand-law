@@ -1,3 +1,7 @@
 # Section 7: Expiry of this Part
 
-This Part expires on the close of 30 June 2000.
+*[expired]*
+
+## History
+
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section 7 of this Act.

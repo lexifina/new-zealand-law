@@ -1,3 +1,7 @@
 # Section 8: Purpose of this Part
 
-The purpose of this Part is to make provision for the accrediting of persons permitted to enter airspace for purposes connected with the 1999–2000 America’s Cup regatta.
+*[expired]*
+
+## History
+
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section 7 of this Act.

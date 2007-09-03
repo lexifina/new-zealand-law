@@ -1,5 +1,7 @@
 # Section 12: Disclosure of costs of event organiser
 
-- **((1))** An event organiser must, whenever so requested by the Minister, disclose to the Minister the costs of the type specified in section 11(3) that have been incurred by the event organiser.
+*[expired]*
 
-- **((2))** Despite anything in the Official Information Act 1982, the Minister must, whenever so requested by any person, disclose to that person any information obtained under subsection (1).
+## History
+
+- Part 2 (comprising sections 6-17) expired, as from the close of 30 June 2000, pursuant to section 7 of this Act.
