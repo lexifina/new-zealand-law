@@ -19,4 +19,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments consequential upon change of title of Master of High Court](schedules/9999-amendments-consequential-upon-change-of-title-of-master-of-high-court.md)
+- [Schedule: Amendments consequential upon change of title of Master of the High Court](schedules/schedule-amendments-consequential-upon-change-of-title-of-master-of-the-high-co.md)
