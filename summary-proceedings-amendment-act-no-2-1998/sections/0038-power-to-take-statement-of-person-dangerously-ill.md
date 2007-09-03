@@ -1,3 +1,7 @@
 # Section 38: Power to take statement of person dangerously ill
 
-Section 175 of the principal Act is amended by inserting, after the word Justice wherever it appears, the words or Community Magistrate.
+*[repealed]*
+
+## History
+
+- Sections 38 and 39 were repealed as from 1 January 2001, by section 4(2) Summary Proceedings Amendment Act 2000 (2000 No 82).

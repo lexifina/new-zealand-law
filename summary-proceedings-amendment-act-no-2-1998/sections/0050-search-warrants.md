@@ -1,7 +1,5 @@
 # Section 50: Search warrants
 
-Section 198 of the principal Act is amended—
+- **(a)** This paragraph amended s 198(1) of the principal Act.
 
-- **((a))** By inserting in subsection (1), after the word Justice, the words or Community Magistrate; and
-
-- **((b))** By inserting in subsection (6), after the word Justice, the words Community Magistrate,.
+- **(b)** This paragraph amended s 198(6) of the principal Act.

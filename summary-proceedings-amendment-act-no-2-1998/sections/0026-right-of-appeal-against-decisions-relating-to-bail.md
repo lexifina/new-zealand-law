@@ -1,3 +1,7 @@
 # Section 26: Right of appeal against decisions relating to bail
 
-Section 115d of the principal Act (as substituted by section 11 of the Summary Proceedings Amendment Act (No. 2) 1991) is amended by inserting in subsection (3)﻿(b), after the words A District Court Judge, the words or Justice.
+*[repealed]*
+
+## History
+
+- Section 26 was repealed, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.

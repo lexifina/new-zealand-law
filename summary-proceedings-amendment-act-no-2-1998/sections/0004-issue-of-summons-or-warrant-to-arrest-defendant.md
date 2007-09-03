@@ -1,9 +1,9 @@
 # Section 4: Issue of summons or warrant to arrest defendant
 
-- **((1))** Section 19(1)﻿(a) of the principal Act is amended by inserting, after the word Justice, the words or Community Magistrate.
+- **(1)** This subsection amended s 19(1)(a) of the principal Act.
 
-- **((2))** Section 19(1)﻿(b) of the principal Act is amended—
+- **(2)**
 
-  - **((a))** By inserting, after the words any Justice, the words or any Community Magistrate; and
+  - **(a)** This paragraph amended s 19(1)(b) of the principal Act.
 
-  - **((b))** By inserting in subparagraph (i), and also in subparagraph (ii), after the words the Justice, the words or Community Magistrate.
+  - **(b)** This paragraph amended s 19(1)(b)(i) of the principal Act.
