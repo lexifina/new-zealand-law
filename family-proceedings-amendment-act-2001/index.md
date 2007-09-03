@@ -9,7 +9,7 @@
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: New section 13 substituted](sections/0004-new-section-13-substituted.md)
 - [Section 5: Power of Chairman to make consent orders](sections/0005-power-of-chairman-to-make-consent-orders.md)
-- [Section 6: New heading to Part VI substituted](sections/0006-new-heading-to-part-vi-substituted.md)
+- [Section 6: New heading to Part 6 substituted](sections/0006-new-heading-to-part-6-substituted.md)
 - [Section 7: New section 60 substituted](sections/0007-new-section-60-substituted.md)
 - [Section 8: New heading and sections 63 to 66 substituted](sections/0008-new-heading-and-sections-63-to-66-substituted.md)
 - [Section 9: New sections 70 to 70B substituted](sections/0009-new-sections-70-to-70b-substituted.md)
