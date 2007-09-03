@@ -10,7 +10,7 @@
 - [Section 4: Liability to the Crown and marine agencies for costs of cleaning up pollution](sections/0004-liability-to-the-crown-and-marine-agencies-for-costs-of-cleaning-up-po.md)
 - [Section 5: New section 345 substituted](sections/0005-new-section-345-substituted.md)
 - [Section 6: Maximum amount of liability of shipowners for pollution damage](sections/0006-maximum-amount-of-liability-of-shipowners-for-pollution-damage.md)
-- [Section 7: Defences to shipowner’s liability for pollution damage](sections/0007-defences-to-shipowners-liability-for-pollution-damage.md)
+- [Section 7: Defences to shipowner's liability for pollution damage](sections/0007-defences-to-shipowner-s-liability-for-pollution-damage.md)
 - [Section 8: Proceedings against third parties in respect of pollution from ships](sections/0008-proceedings-against-third-parties-in-respect-of-pollution-from-ships.md)
 - [Section 9: Liability to the Crown and marine agencies for costs of cleaning up pollution](sections/0009-liability-to-the-crown-and-marine-agencies-for-costs-of-cleaning-up-po.md)
 - [Section 10: New section 356 substituted](sections/0010-new-section-356-substituted.md)
