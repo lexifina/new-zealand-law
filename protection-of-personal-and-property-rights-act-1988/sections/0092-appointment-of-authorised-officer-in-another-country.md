@@ -1,0 +1,3 @@
+# Section 92: Appointment of authorised officer in another country
+
+If it appears to the manager of a person subject to a property order in New Zealand that the person is possessed of or entitled to or interested in property in any country in respect of which an Order in Council under section 91(1) of this Act is for the time being in force, the manager may deliver to an authorised officer in that country a certificate to the effect that the person is subject to a property order, and may by instrument in writing under his or her hand (or seal, if a trustee corporation) authorise that officer to collect, manage, sell, or otherwise dispose of and manage such property, or to make inquiry respecting it.
