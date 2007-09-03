@@ -1,7 +1,5 @@
 # Section 2: Regulations
 
-Section 205(1)﻿(c) of the principal Act is amended—
+- **(a)** This paragraph amended s 205(1)(c) of the principal Act.
 
-- **((a))** By omitting the words regular forces, and substituting the words Armed Forces:
-
-  - **((b))** By repealing subparagraph (iii).
+- **(b)** This paragraph repealed s 205(1)(c)(iii) of the principal Act.
