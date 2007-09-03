@@ -1,13 +1,13 @@
 # Section 96: Requirements when executing warrant
 
-- **((1))** Any member of the police or animal product officer who executes a search warrant must carry the warrant with him or her, and produce it for inspection, along with evidence of his or her identity,—
+- **(1)** Any member of the police or animal product officer who executes a search warrant must carry the warrant with him or her, and produce it for inspection, along with evidence of his or her identity,—
 
-  - **((a))** On first entering the place specified in the warrant, to the person appearing to be in charge of the place; and
+  - **(a)** On first entering the place specified in the warrant, to the person appearing to be in charge of the place; and
 
-  - **((b))** Whenever subsequently required to do so, at the place specified in the warrant, by any other person appearing to be in charge of the place or any part of the place.
+  - **(b)** Whenever subsequently required to do so, at the place specified in the warrant, by any other person appearing to be in charge of the place or any part of the place.
 
-- **((2))** If the occupier of the place is not present at the time the search warrant is executed, the member of the police or officer must leave in a prominent location at the place a written statement of the time and date of the search, the name of the member of the police or officer, and the address of the police station or other office to which enquiries should be made.
+- **(2)** If the occupier of the place is not present at the time the search warrant is executed, the member of the police or officer must leave in a prominent location at the place a written statement of the time and date of the search, the name of the member of the police or officer, and the address of the police station or other office to which enquiries should be made.
 
-- **((3))** If anything is seized in the execution of a search warrant, the member of the police or officer executing the search warrant must leave in a prominent location at the place, or deliver or send by registered mail to the occupier within 10 working days after the search, a written inventory of all things seized.
+- **(3)** If anything is seized in the execution of a search warrant, the member of the police or officer executing the search warrant must leave in a prominent location at the place, or deliver or send by registered mail to the occupier within 10 working days after the search, a written inventory of all things seized.
 
-- **((4))** A member of the police or officer who is exercising a power of entry in relation to a marae or a building associated with a marae must have regard to the kawa of the marae so far as is practicable in the circumstances.
+- **(4)** A member of the police or officer who is exercising a power of entry in relation to a marae or a building associated with a marae must have regard to the kawa of the marae so far as is practicable in the circumstances.

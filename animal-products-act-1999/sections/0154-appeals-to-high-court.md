@@ -1,17 +1,21 @@
 # Section 154: Appeals to High Court
 
-- **((1))** Where, on any application under section 147, a District Court—
+- **(1AA)** This subsection applies to a decision of a District Court, on an application under section 147, to—
 
-  - **((a))** Has made or refused to make a compliance order; or
+  - **(a)** make or refuse to make a compliance order; or
 
-  - **((b))** Has otherwise finally determined or has dismissed the proceedings,—
+  - **(b)** dismiss the proceedings; or
 
-  any party to the proceedings or any other person prejudicially affected may appeal to the High Court in accordance with this section.
+  - **(c)** otherwise finally determine the proceedings.
 
-- **((2))** An appeal under this section must be made—
+- **(1)** A party to proceedings in which there is made a decision to which subsection (1AA) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
 
-  - **((a))** Within 21 days after the making of the order or decision or within such further time as the Court may allow in accordance with section 73(1) of the District Courts Act 1947; and
+- **(2)** The High Court Rules and sections 74 to 78 of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 72 of that Act.
 
-  - **((b))** In accordance with the provisions of Part V of that Act (except subsections (1) and (3) of section 71A), which apply with any necessary modifications.
+- **(3)**
 
-- **((3))** Subject to section 155, the decision of the High Court on an appeal to that Court under this section is final.
+## History
+
+- Subsection (1AA) was inserted, as from 24 November 2003, by section 4 District Courts Amendment Act 2002 (2002 No 63). *See* section 5 of that Act for the transitional provision relating to appeals. See clause 2 District Courts Amendment Act Commencement Order 2003 (SR 2003/281).
+- Subsections (1) and (2) were substituted, as from 24 November 2003, by section 4 District Courts Amendment Act 2002 (2002 No 63). *See* section 5 of that Act for the transitional provision relating to appeals. See clause 2 District Courts Amendment Act Commencement Order 2003 (SR 2003/281).
+- Subsection (3) was repealed, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.

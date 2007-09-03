@@ -1,13 +1,13 @@
 # Section 132: Breach of compliance order
 
-- **((1))** A person commits an offence against this Act who, without reasonable excuse, breaches or fails to comply with the terms of a compliance order or interim compliance order issued under section 150 or section 151.
+- **(1)** A person commits an offence against this Act who, without reasonable excuse, breaches or fails to comply with the terms of a compliance order or interim compliance order issued under section 150 or section 151.
 
-- **((2))** A person who commits an offence against this section is liable on summary conviction to—
+- **(2)** A person who commits an offence against this section is liable on summary conviction to—
 
-  - **((a))** A fine not exceeding—
+  - **(a)** A fine not exceeding—
 
-    - **((i))** $300,000, in the case of a body corporate; or
+    - **(i)** $300,000, in the case of a body corporate; or
 
-    - **((ii))** $50,000, in the case of an individual; and
+    - **(ii)** $50,000, in the case of an individual; and
 
-  - **((b))** An additional fine not exceeding $2,000 for every day on which the breach or failure continues.
+  - **(b)** An additional fine not exceeding $2,000 for every day on which the breach or failure continues.

@@ -2,6 +2,6 @@
 
 After considering an application for a compliance order, the Court may—
 
-- **((a))** Make an appropriate order under section 146; or
+- **(a)** Make an appropriate order under section 146; or
 
-- **((b))** Refuse the application.
+- **(b)** Refuse the application.

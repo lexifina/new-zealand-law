@@ -1,9 +1,14 @@
 # Section 47: Object of this Part
 
-The object of this Part is to facilitate overseas market access for animal material and products exported from New Zealand by—
+The object of this Part is to facilitate sustainable international trade in animal material and animal products from New Zealand by—
 
-- **((a))** Providing that the requirements of foreign governments, as agreed by New Zealand, are available to, and met by, exporters and others; and
+- **(a)** providing for the specifying of requirements that must be met in relation to all or any classes or descriptions of animal material or animal products for them to be eligible for export; and
 
-- **((b))** Providing for systems to be maintained to provide and safeguard the assurances required by foreign governments for animal material and products; and
+- **(b)** providing for requirements and systems intended to safeguard official assurances provided by New Zealand in respect of animal material and animal products; and
 
-- **((c))** As a means of facilitating the above 2 aims, providing for the registration of exporters of animal products intended for human or animal consumption, and exporters of certain other animal material or products.
+- **(c)** providing for the registration of exporters of animal material and animal products, where appropriate.
+
+## History
+
+- Paragraph (c) was substituted, as from 26 September 2002, by section 23 Animal Products Amendment Act 2002 (2002 No 29).
+- Section 47 was substituted, as from 1 June 2005, by section 13 Animal Products Amendment Act 2005 (2005 No 26).

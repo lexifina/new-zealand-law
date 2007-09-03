@@ -6,22 +6,24 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Preliminary Provisions
+### Part 1: Preliminary provisions
 
 - [Section 2: Object of Act](sections/0002-object-of-act.md)
 - [Section 3: General scheme of Act](sections/0003-general-scheme-of-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: Product processed fit for intended purpose](sections/0005-product-processed-fit-for-intended-purpose.md)
-- [Section 6: References to this Act include references to Animal Products (Ancillary and Transitional Provisions) Act 1999](sections/0006-references-to-this-act-include-references-to-animal-products-ancillary.md)
+- [Section 5: Product processed *fit for intended purpose*](sections/0005-product-processed-fit-for-intended-purpose.md)
+- [Section 6: References to this Act include references to Animal Products (Ancillary and Transitional Provisions) Act 1999, etc](sections/0006-references-to-this-act-include-references-to-animal-products-ancillary.md)
 
-*Application of Act Generally*
+*Application of Act generally*
 
 - [Section 7: Products and material to which Act generally applies](sections/0007-products-and-material-to-which-act-generally-applies.md)
 - [Section 8: Products and material excluded from ambit of Act](sections/0008-products-and-material-excluded-from-ambit-of-act.md)
 - [Section 9: Exemptions from ambit of Act by Order in Council](sections/0009-exemptions-from-ambit-of-act-by-order-in-council.md)
 - [Section 10: Application of Act includes exclusive economic zone](sections/0010-application-of-act-includes-exclusive-economic-zone.md)
 
-### Part 2: Risk Management Programmes
+### Part 2: Risk management programmes
+
+> This heading was substituted, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26). It previously read Recognised risk management programme verifying agencies and accredited verifiers.
 
 - [Section 11: Object of this Part](sections/0011-object-of-this-part.md)
 - [Section 12: What is a risk management programme?](sections/0012-what-is-a-risk-management-programme.md)
@@ -30,8 +32,9 @@
 - [Section 15: Certain persons may be required to have risk management programme by Order in Council](sections/0015-certain-persons-may-be-required-to-have-risk-management-programme-by-o.md)
 - [Section 16: Duties of operators of risk management programmes](sections/0016-duties-of-operators-of-risk-management-programmes.md)
 - [Section 17: Contents of and requirements for risk management programmes](sections/0017-contents-of-and-requirements-for-risk-management-programmes.md)
+- [Section 17A: Multi-business risk management programmes](sections/0017a-multi-business-risk-management-programmes.md)
 
-*Registration of Risk Management Programmes*
+*Registration of risk management programmes*
 
 - [Section 18: Register of risk management programmes](sections/0018-register-of-risk-management-programmes.md)
 - [Section 19: Matters to be shown in register of risk management programmes](sections/0019-matters-to-be-shown-in-register-of-risk-management-programmes.md)
@@ -40,26 +43,27 @@
 - [Section 22: Registration of risk management programme](sections/0022-registration-of-risk-management-programme.md)
 - [Section 23: Refusal to register programme](sections/0023-refusal-to-register-programme.md)
 - [Section 24: Registration may not be transferred](sections/0024-registration-may-not-be-transferred.md)
-- [Section 25: Amendment of risk management programme](sections/0025-amendment-of-risk-management-programme.md)
+- [Section 25: Significant amendments to risk management programme](sections/0025-significant-amendments-to-risk-management-programme.md)
 - [Section 26: Updates of minor amendments to risk management programmes](sections/0026-updates-of-minor-amendments-to-risk-management-programmes.md)
 - [Section 27: Suspension of operations under registered programme](sections/0027-suspension-of-operations-under-registered-programme.md)
 - [Section 28: Deregistration of risk management programme](sections/0028-deregistration-of-risk-management-programme.md)
+- [Section 28A: Removal of business operator from coverage of wider risk management programme](sections/0028a-removal-of-business-operator-from-coverage-of-wider-risk-management-pr.md)
 - [Section 29: Surrender of registration](sections/0029-surrender-of-registration.md)
 - [Section 30: Risk management programme in conflict with regulations or specifications](sections/0030-risk-management-programme-in-conflict-with-regulations-or-specificatio.md)
 
-*Relationship Between Food Act Regime and Risk Management Programmes*
+*Relationship between Food Act regime and risk management programmes*
 
 - [Section 31: Object of sections 32 to 34](sections/0031-object-of-sections-32-to-34.md)
 - [Section 32: Secondary processors of animal products which are food may elect to operate under risk management programme](sections/0032-secondary-processors-of-animal-products-which-are-food-may-elect-to-op.md)
 - [Section 33: Implications of failure to elect in case of animal product which is food whose export requires an official assurance](sections/0033-implications-of-failure-to-elect-in-case-of-animal-product-which-is-fo.md)
 - [Section 34: Alternate or intermittent use of risk management programmes and food safety programmes](sections/0034-alternate-or-intermittent-use-of-risk-management-programmes-and-food-s.md)
 
-*Recognised Risk Management Programme Verifying Agencies and Accredited Verifiers*
+*Recognised agencies and risk management programme verifiers*
 
-- [Section 35: Director-General to recognise agencies and accredit persons to perform verification functions in respect of risk management programmes](sections/0035-director-general-to-recognise-agencies-and-accredit-persons-to-perform.md)
-- [Section 36: Director-General may require notification by verifying agency of termination of contracts](sections/0036-director-general-may-require-notification-by-verifying-agency-of-termi.md)
+- [Section 35: Director-General to recognise agencies and persons to perform verification functions in respect of risk management programmes](sections/0035-director-general-to-recognise-agencies-and-persons-to-perform-verifica.md)
+- [Section 36: Director-General may require notification by recognised agency of termination of contracts](sections/0036-director-general-may-require-notification-by-recognised-agency-of-term.md)
 
-### Part 3: Regulated Control Schemes
+### Part 3: Regulated control schemes
 
 - [Section 37: Object of this Part](sections/0037-object-of-this-part.md)
 - [Section 38: Nature of regulated control schemes](sections/0038-nature-of-regulated-control-schemes.md)
@@ -67,7 +71,7 @@
 - [Section 40: Director-General may set specifications and other requirements for purposes of regulated control schemes](sections/0040-director-general-may-set-specifications-and-other-requirements-for-pur.md)
 - [Section 41: Emergency control schemes](sections/0041-emergency-control-schemes.md)
 
-### Part 4: Animal Product Standards and Specifications
+### Part 4: Animal product standards and specifications
 
 - [Section 42: Object of this Part](sections/0042-object-of-this-part.md)
 - [Section 43: Application of standards and specifications](sections/0043-application-of-standards-and-specifications.md)
@@ -75,7 +79,11 @@
 - [Section 45: Director-General may issue specifications supplementary to animal product standards](sections/0045-director-general-may-issue-specifications-supplementary-to-animal-prod.md)
 - [Section 46: Emergency animal product standards and specifications](sections/0046-emergency-animal-product-standards-and-specifications.md)
 
-### Part 5: Export of Animal Material and Products
+### Part 5: Export of animal material and products
+
+> This heading was repealed, as from 1 June 2005, pursuant to section 17 Animal Products Amendment Act 2005 (2005 No 26).
+
+> This heading was inserted, as from 1 June 2005, by section 17 Animal Products Amendment Act 2005 (2005 No 26).
 
 - [Section 47: Object of this Part](sections/0047-object-of-this-part.md)
 - [Section 48: Exporters of animal products for human or animal consumption, and certain other animal material and products, must be registered](sections/0048-exporters-of-animal-products-for-human-or-animal-consumption-and-certa.md)
@@ -83,7 +91,7 @@
 - [Section 50: Director-General may exempt certain consignments](sections/0050-director-general-may-exempt-certain-consignments.md)
 - [Section 51: Duties of exporters](sections/0051-duties-of-exporters.md)
 
-*Registration of Exporters*
+*Registration of exporters*
 
 - [Section 52: Director-General to maintain register of exporters](sections/0052-director-general-to-maintain-register-of-exporters.md)
 - [Section 53: Matters to be shown in register of exporters](sections/0053-matters-to-be-shown-in-register-of-exporters.md)
@@ -94,26 +102,50 @@
 - [Section 58: Deregistration of exporters](sections/0058-deregistration-of-exporters.md)
 - [Section 59: Refusal to register or decision to deregister may be reviewed in certain cases](sections/0059-refusal-to-register-or-decision-to-deregister-may-be-reviewed-in-certa.md)
 
-*Market Access Requirements and Official Assurances to Foreign Governments*
+*Market access requirements and official assurances to foreign governments*
 
-- [Section 60: Director-General to notify or make available access requirements for overseas markets](sections/0060-director-general-to-notify-or-make-available-access-requirements-for-o.md)
+- [Section 59A: Director-General to notify general requirements for animal product or material for export](sections/0059a-director-general-to-notify-general-requirements-for-animal-product-or.md) *(repealed)*
+
+*Export requirements and official assurances*
+
+- [Section 60: Export requirements](sections/0060-export-requirements.md)
+- [Section 60A: Director-General to notify or make available export requirements](sections/0060a-director-general-to-notify-or-make-available-export-requirements.md)
+- [Section 60B: Exemption from requirements of food standards where appropriate](sections/0060b-exemption-from-requirements-of-food-standards-where-appropriate.md)
 - [Section 61: Director-General may issue official assurances](sections/0061-director-general-may-issue-official-assurances.md)
+- [Section 61A: No Crown liability](sections/0061a-no-crown-liability.md)
 - [Section 62: Form and content of official assurance](sections/0062-form-and-content-of-official-assurance.md)
 - [Section 63: Obtaining of official assurance](sections/0063-obtaining-of-official-assurance.md)
 - [Section 64: Official assurance may be withdrawn, and reissued](sections/0064-official-assurance-may-be-withdrawn-and-reissued.md)
 - [Section 65: Persons who may be authorised to issue official assurances](sections/0065-persons-who-may-be-authorised-to-issue-official-assurances.md)
 
-### Part 6: Homekill and Recreational Catch
+### Part 5A: Game estates
+
+> Part 5A (comprising sections 65A to 65L) was inserted, as from 26 September 2002, by section 29 Animal Products Amendment Act 2002 (2002 No 29).
+
+- [Section 65A: Object of this Part](sections/0065a-object-of-this-part.md)
+- [Section 65B: What is a game estate?](sections/0065b-what-is-a-game-estate.md)
+- [Section 65C: Use and disposal of animal material and product from game estate animals](sections/0065c-use-and-disposal-of-animal-material-and-product-from-game-estate-anima.md)
+- [Section 65D: Game estates that must be listed](sections/0065d-game-estates-that-must-be-listed.md)
+- [Section 65E: Director-General to maintain list of game estates](sections/0065e-director-general-to-maintain-list-of-game-estates.md)
+- [Section 65F: Matters to be shown in list of game estates](sections/0065f-matters-to-be-shown-in-list-of-game-estates.md)
+- [Section 65G: Applications for listing](sections/0065g-applications-for-listing.md)
+- [Section 65H: Listing as game estate](sections/0065h-listing-as-game-estate.md)
+- [Section 65I: Refusal to list](sections/0065i-refusal-to-list.md)
+- [Section 65J: Delisting](sections/0065j-delisting.md)
+- [Section 65K: Review of decision to refuse to list, or to delist](sections/0065k-review-of-decision-to-refuse-to-list-or-to-delist.md)
+- [Section 65L: Listing fee payable](sections/0065l-listing-fee-payable.md)
+
+### Part 6: Homekill and recreational catch
 
 - [Section 66: Object of this Part](sections/0066-object-of-this-part.md)
 - [Section 67: Homekill allowed](sections/0067-homekill-allowed.md)
 - [Section 68: Processing of recreational catch](sections/0068-processing-of-recreational-catch.md)
 - [Section 69: Homekill and recreational catch service providers](sections/0069-homekill-and-recreational-catch-service-providers.md)
-- [Section 70: Limitation on dual regulated animal product and homekill or recreational catch operations being carried out at same premises or place](sections/0070-limitation-on-dual-regulated-animal-product-and-homekill-or-recreation.md)
+- [Section 70: Limitation on regulated animal product and homekill or recreational catch operations being carried out at same premises or place](sections/0070-limitation-on-regulated-animal-product-and-homekill-or-recreational-ca.md)
 - [Section 71: Requirements for dual operator butchers](sections/0071-requirements-for-dual-operator-butchers.md)
 - [Section 72: Product processed by homekill or recreational catch service provider ceases to be regulated animal product](sections/0072-product-processed-by-homekill-or-recreational-catch-service-provider-c.md)
 
-*Listing of Homekill and Recreational Catch Service Providers*
+*Listing of homekill and recreational catch service providers*
 
 - [Section 73: Director-General to maintain list of homekill and recreational catch service providers](sections/0073-director-general-to-maintain-list-of-homekill-and-recreational-catch-s.md)
 - [Section 74: Matters to be shown in list of homekill and recreational catch service providers](sections/0074-matters-to-be-shown-in-list-of-homekill-and-recreational-catch-service.md)
@@ -121,10 +153,10 @@
 - [Section 76: Listing as homekill or recreational catch service provider](sections/0076-listing-as-homekill-or-recreational-catch-service-provider.md)
 - [Section 77: Annual listing fee payable](sections/0077-annual-listing-fee-payable.md)
 
-### Part 7: Officers, Powers, Etc
+### Part 7: Officers, powers, etc
 
 
-*Appointment of Officers*
+*Appointment of officers*
 
 - [Section 78: Appointment of animal product officers](sections/0078-appointment-of-animal-product-officers.md)
 - [Section 79: Appointment of official assessors](sections/0079-appointment-of-official-assessors.md)
@@ -133,13 +165,15 @@
 
 - [Section 80: Director-General may issue notices](sections/0080-director-general-may-issue-notices.md)
 - [Section 81: Director-General may give directions](sections/0081-director-general-may-give-directions.md)
+- [Section 81A: Director-General may require declarations as to supply or movement of animals, animal material, or animal products](sections/0081a-director-general-may-require-declarations-as-to-supply-or-movement-of.md)
+- [Section 81B: Director-General may impose movement and related controls](sections/0081b-director-general-may-impose-movement-and-related-controls.md)
 - [Section 82: Power to direct disposal, etc, of animal material or product in certain circumstances](sections/0082-power-to-direct-disposal-etc-of-animal-material-or-product-in-certain.md)
 - [Section 83: Director-General may give statements as to New Zealand animal product standard](sections/0083-director-general-may-give-statements-as-to-new-zealand-animal-product.md)
 - [Section 84: Privileged statements by Director-General](sections/0084-privileged-statements-by-director-general.md)
 - [Section 85: Recall of animal material and animal product](sections/0085-recall-of-animal-material-and-animal-product.md)
 - [Section 86: Delegation by Director-General](sections/0086-delegation-by-director-general.md)
 
-*Powers of Animal Product Officers*
+*Powers of animal product officers*
 
 - [Section 87: Power of entry](sections/0087-power-of-entry.md)
 - [Section 88: Power to examine, etc](sections/0088-power-to-examine-etc.md)
@@ -148,39 +182,42 @@
 - [Section 91: Power to require presentation of live animals](sections/0091-power-to-require-presentation-of-live-animals.md)
 - [Section 92: Powers under search warrant](sections/0092-powers-under-search-warrant.md)
 
-*Powers of Official Assessors*
+*Powers of official assessors*
 
 - [Section 93: Powers of official assessors](sections/0093-powers-of-official-assessors.md)
 
-*Search Warrants*
+*Search warrants*
 
 - [Section 94: Issue of search warrant](sections/0094-issue-of-search-warrant.md)
 - [Section 95: Powers of police and animal product officers under warrant](sections/0095-powers-of-police-and-animal-product-officers-under-warrant.md)
 - [Section 96: Requirements when executing warrant](sections/0096-requirements-when-executing-warrant.md)
 - [Section 97: Disposal of property seized under search warrant](sections/0097-disposal-of-property-seized-under-search-warrant.md)
 
-*General Provisions*
+*General provisions*
 
 - [Section 98: Protection of persons acting under authority of Act, etc](sections/0098-protection-of-persons-acting-under-authority-of-act-etc.md)
 
-### Part 8: Recognised Agencies and Accredited Persons
+### Part 8: Recognised agencies and persons
+
+> This heading was amended, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26) by omitting the word accredited.
 
 - [Section 99: Object of this Part](sections/0099-object-of-this-part.md)
 - [Section 100: Director-General may recognise agencies that may be responsible for verification and other specialist functions](sections/0100-director-general-may-recognise-agencies-that-may-be-responsible-for-ve.md)
-- [Section 101: Director-General may accredit persons to carry out verification or other specialist functions](sections/0101-director-general-may-accredit-persons-to-carry-out-verification-or-oth.md)
-- [Section 102: Applications for recognition or accreditation](sections/0102-applications-for-recognition-or-accreditation.md)
-- [Section 103: Grant of recognition or accreditation](sections/0103-grant-of-recognition-or-accreditation.md)
-- [Section 104: Refusal to grant recognition or accreditation](sections/0104-refusal-to-grant-recognition-or-accreditation.md)
-- [Section 105: Conditions of recognition or accreditation](sections/0105-conditions-of-recognition-or-accreditation.md)
+- [Section 101: Director-General may recognise persons to carry out verification or other specialist functions](sections/0101-director-general-may-recognise-persons-to-carry-out-verification-or-ot.md)
+- [Section 102: Applications for recognition](sections/0102-applications-for-recognition.md)
+- [Section 103: Grant of recognition](sections/0103-grant-of-recognition.md)
+- [Section 104: Refusal to grant recognition](sections/0104-refusal-to-grant-recognition.md)
+- [Section 105: Conditions of recognition](sections/0105-conditions-of-recognition.md)
 - [Section 106: Duties of recognised agencies](sections/0106-duties-of-recognised-agencies.md)
-- [Section 107: Duties of accredited persons](sections/0107-duties-of-accredited-persons.md)
-- [Section 108: Recognition and accreditation fees](sections/0108-recognition-and-accreditation-fees.md)
-- [Section 109: Withdrawal of recognition or accreditation](sections/0109-withdrawal-of-recognition-or-accreditation.md)
-- [Section 110: Surrender of recognition or accreditation](sections/0110-surrender-of-recognition-or-accreditation.md)
-- [Section 111: Substituted notice of recognition or accreditation](sections/0111-substituted-notice-of-recognition-or-accreditation.md)
-- [Section 112: Director-General to keep list of recognised agencies and accredited persons](sections/0112-director-general-to-keep-list-of-recognised-agencies-and-accredited-pe.md)
+- [Section 107: Duties of recognised persons](sections/0107-duties-of-recognised-persons.md)
+- [Section 108: Recognition fees](sections/0108-recognition-fees.md)
+- [Section 108A: Suspension of recognition](sections/0108a-suspension-of-recognition.md)
+- [Section 109: Withdrawal of recognition](sections/0109-withdrawal-of-recognition.md)
+- [Section 110: Surrender of recognition](sections/0110-surrender-of-recognition.md)
+- [Section 111: Substituted notice of recognition](sections/0111-substituted-notice-of-recognition.md)
+- [Section 112: Director-General to keep list of recognised agencies and persons](sections/0112-director-general-to-keep-list-of-recognised-agencies-and-persons.md)
 
-### Part 9: Cost Recovery
+### Part 9: Cost recovery
 
 - [Section 113: Principles of cost recovery](sections/0113-principles-of-cost-recovery.md)
 - [Section 114: Methods of cost recovery](sections/0114-methods-of-cost-recovery.md)
@@ -196,7 +233,7 @@
 - [Section 124: Obligation to pay fee, levy, or charge not suspended by dispute](sections/0124-obligation-to-pay-fee-levy-or-charge-not-suspended-by-dispute.md)
 - [Section 125: Levy regulations to be confirmed](sections/0125-levy-regulations-to-be-confirmed.md)
 
-### Part 10: Offences, Penalties, and Proceedings
+### Part 10: Offences, penalties, and proceedings
 
 - [Section 126: Offences involving endangerment of human or animal health](sections/0126-offences-involving-endangerment-of-human-or-animal-health.md)
 - [Section 127: Offences involving deception](sections/0127-offences-involving-deception.md)
@@ -219,7 +256,7 @@
 - [Section 144: Liability of companies and persons for actions of agent or employee](sections/0144-liability-of-companies-and-persons-for-actions-of-agent-or-employee.md)
 - [Section 145: Offences generally punishable on summary conviction](sections/0145-offences-generally-punishable-on-summary-conviction.md)
 
-*Compliance Orders*
+*Compliance orders*
 
 - [Section 146: Compliance orders](sections/0146-compliance-orders.md)
 - [Section 147: Application for compliance order](sections/0147-application-for-compliance-order.md)
@@ -230,43 +267,44 @@
 - [Section 152: Change or cancellation of compliance order](sections/0152-change-or-cancellation-of-compliance-order.md)
 - [Section 153: Compliance with compliance order](sections/0153-compliance-with-compliance-order.md)
 - [Section 154: Appeals to High Court](sections/0154-appeals-to-high-court.md)
-- [Section 155: Appeals to Court of Appeal](sections/0155-appeals-to-court-of-appeal.md)
+- [Section 155: Appeals to Court of Appeal or Supreme Court](sections/0155-appeals-to-court-of-appeal-or-supreme-court.md)
 - [Section 156: Effect of appeal](sections/0156-effect-of-appeal.md)
 - [Section 157: Rules of court](sections/0157-rules-of-court.md)
 
-### Part 11: Miscellaneous Provisions
+### Part 11: Miscellaneous provisions
 
 
-*Identification and Related Systems*
+*Identification and related systems*
 
 - [Section 158: Identification systems and devices](sections/0158-identification-systems-and-devices.md)
 
-*Recordkeeping Requirements and Use of Information*
+*Recordkeeping requirements and use of information*
 
 - [Section 159: Records and returns](sections/0159-records-and-returns.md)
 - [Section 160: Records to be available for inspection, etc](sections/0160-records-to-be-available-for-inspection-etc.md)
 - [Section 161: Disclosure of information for purpose of ensuring product safety, etc](sections/0161-disclosure-of-information-for-purpose-of-ensuring-product-safety-etc.md)
 
-*Right of Review*
+*Right of review*
 
 - [Section 162: Right of review of certain decisions made under delegated authority](sections/0162-right-of-review-of-certain-decisions-made-under-delegated-authority.md)
 
-*Consultation, Notification, Etc*
+*Consultation, notification, etc*
 
 - [Section 163: Consultation requirements for making of certain Orders in Council, specifications, etc](sections/0163-consultation-requirements-for-making-of-certain-orders-in-council-spec.md)
 - [Section 164: Notification of certain matters](sections/0164-notification-of-certain-matters.md)
 - [Section 165: Service of individual notices, etc](sections/0165-service-of-individual-notices-etc.md)
+- [Section 165A: Directions, etc, to non-Ministry persons with functions under Act](sections/0165a-directions-etc-to-non-ministry-persons-with-functions-under-act.md)
 
-*Regulations, Notices, Etc*
+*Regulations, notices, etc*
 
 - [Section 166: Regulations](sections/0166-regulations.md)
 - [Section 167: Notices](sections/0167-notices.md)
 - [Section 168: Incorporation of material by reference into regulations, notices, and orders](sections/0168-incorporation-of-material-by-reference-into-regulations-notices-and-or.md)
 
-*Repeals, Amendments, and Transitional Provisions*
+*Repeals, amendments, and transitional provisions*
 
 - [Section 169: Repeals, amendments, and transitional provisions appear in Animal Products (Ancillary and Transitional Provisions) Act 1999](sections/0169-repeals-amendments-and-transitional-provisions-appear-in-animal-produc.md)
 
 ### Schedules
 
-- [Schedule : Search Warrant](schedules/9999-search-warrant.md)
+- [Schedule](schedules/schedule.md)

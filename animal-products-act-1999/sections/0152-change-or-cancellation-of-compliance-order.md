@@ -1,13 +1,13 @@
 # Section 152: Change or cancellation of compliance order
 
-- **((1))** Without limiting section 151(5), any person directly affected by a compliance order may at any time apply to a District Court in the prescribed manner to change or cancel the order.
+- **(1)** Without limiting section 151(5), any person directly affected by a compliance order may at any time apply to a District Court in the prescribed manner to change or cancel the order.
 
-- **((2))** The applicant must, within 5 working days after making the application, serve notice of the application in the prescribed manner on the Director-General and on any other person (outside the Ministry) who was directly affected by the original order.
+- **(2)** The applicant must, within 5 working days after making the application, serve notice of the application in the prescribed manner on the Director-General and on any other person (outside the Ministry) who was directly affected by the original order.
 
-- **((3))** Before deciding an application to change or cancel a compliance order, the Court must hear the applicant, the Director-General, and any person directly affected by the original compliance order who wishes to be heard.
+- **(3)** Before deciding an application to change or cancel a compliance order, the Court must hear the applicant, the Director-General, and any person directly affected by the original compliance order who wishes to be heard.
 
-- **((4))** After considering the application, the Court may—
+- **(4)** After considering the application, the Court may—
 
-  - **((a))** Change or cancel the compliance order; or
+  - **(a)** Change or cancel the compliance order; or
 
-  - **((b))** Refuse the application.
+  - **(b)** Refuse the application.
