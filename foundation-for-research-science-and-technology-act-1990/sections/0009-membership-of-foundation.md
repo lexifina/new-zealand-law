@@ -1,11 +1,20 @@
 # Section 9: Membership of Foundation
 
-- **((1))** The Foundation shall consist of not fewer than 5 nor more than 9 members, who shall be appointed by the Governor-General on the recommendation of the Minister.
+- **(1)** The Foundation shall consist of not fewer than 5 nor more than 9 members.
 
-- **((2))** No person shall be recommended for appointment as a member of the Foundation unless, in the opinion of the Minister, that person is qualified for appointment, having regard to the functions and powers of the Foundation.
+- **(2)**
 
-- **((3))** In making any recommendation to the Governor-General under subsection (1) of this section, the Minister shall have regard to the desirability of the Foundation’s reflecting, so far as is reasonably practicable, the gender composition and ethnic composition of the population of New Zealand.
+- **(3)**
 
-- **((4))** One member of the Foundation shall be appointed as Presiding Member and another shall be appointed as Deputy Presiding Member.
+- **(3A)** Members of the Foundation are the board for the purposes of the Crown Entities Act 2004.
 
-- **((5))** Any person appointed as a member of the Foundation may hold that office concurrently with any other office.
+- **(4)**
+
+- **(5)**
+
+## History
+
+- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words , who shall be appointed by the Governor-General on the recommendation of the Minister.
+- Subsections (2) and (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (3A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsections (4) and (5) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

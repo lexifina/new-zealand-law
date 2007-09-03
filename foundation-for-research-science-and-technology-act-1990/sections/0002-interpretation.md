@@ -2,22 +2,36 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Foundation” means the Foundation for Research, Science, and Technology established by section 4 of this Act:
+**Foundation** means the Foundation for Research, Science, and Technology established by section 4 of this Act
 
-“Minister” means the Minister of Research, Science, and Technology:
+**Minister** means the Minister of Research, Science, and Technology
 
-“Ministry” means the Ministry of Research, Science, and Technology:
+**Ministerial scheme** means a scheme that is for the time being the subject of a direction to the Foundation pursuant to section 8A of this Act
 
-“Public good science outputs” means science outputs—
+**Ministry** means the Ministry of Research, Science, and Technology
 
-- **((a))** That are likely to increase knowledge or understanding of the physical, biological, or social environment; or
+**Outputs** means goods or services; and includes knowledge and information
 
-- **((b))** That are likely to develop, maintain, or increase research skills or scientific expertise that are or is of particular importance to New Zealand; or
+**Public good science and technology** means science or technology—
 
-- **((c))** That may be of benefit to New Zealand, but are unlikely to be funded, or adequately funded, from non-governmental sources:
+- **(a)** That is likely to increase knowledge or understanding of the physical, biological, or social environment; or
 
-“Research” means scientific research; and includes scientific development, and services:
+- **(b)** That is likely to develop, maintain, or increase skills or scientific or technological expertise that is of particular importance to New Zealand; or
 
-“Science” includes the social sciences; and “scientific” has a corresponding meaning:
+- **(c)** That may be of benefit to New Zealand, but is unlikely to be funded, or adequately funded, from non-governmental sources:
 
-“Science outputs” means goods and services (including information) that relate to research, science, or technology.
+**Research**—
+
+- **(a)** Means—
+
+  - **(i)** Scientific research:
+
+  - **(ii)** Technological research; and
+
+- **(b)** Includes scientific development and technological development, and related services:
+
+**Science** includes the physical sciences, the biological sciences, and the social sciences; and **scientific** has a corresponding meaning.
+
+## History
+
+- Section 2 was substituted, as from 1 April 1993, by section 2 Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
