@@ -6,57 +6,57 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 
-### Part I: Monetary Benefits
+### Part 1: Monetary benefits
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Investigation of claims and grant of benefits](sections/0003-investigation-of-claims-and-grant-of-benefits.md)
-- [Section 4: Residential qualifications for superannuation benefits](sections/0004-residential-qualifications-for-superannuation-benefits.md)
-- [Section 5: Residential qualifications for age benefits](sections/0005-residential-qualifications-for-age-benefits.md)
+- [Section 3](sections/0003.md)
+- [Section 4](sections/0004.md) *(repealed)*
+- [Section 5](sections/0005.md) *(repealed)*
 - [Section 6: Repealing provisions relating to income exemption where application for age benefit deferred](sections/0006-repealing-provisions-relating-to-income-exemption-where-application-fo.md)
-- [Section 7: Additional benefit for South African War veterans](sections/0007-additional-benefit-for-south-african-war-veterans.md)
-- [Section 8: Orphans’ benefits](sections/0008-orphans-benefits.md)
-- [Section 9: Period for which family benefit payable](sections/0009-period-for-which-family-benefit-payable.md)
-- [Section 10: Invalids’ benefits](sections/0010-invalids-benefits.md)
-- [Section 11: Residential qualifications for invalids’ benefits](sections/0011-residential-qualifications-for-invalids-benefits.md)
-- [Section 12: Subsidy on earnings of blind beneficiaries](sections/0012-subsidy-on-earnings-of-blind-beneficiaries.md)
-- [Section 13: Medical examination of invalids](sections/0013-medical-examination-of-invalids.md)
-- [Section 14: Sickness benefits](sections/0014-sickness-benefits.md)
-- [Section 15: Medical examination of applicants for sickness benefits](sections/0015-medical-examination-of-applicants-for-sickness-benefits.md)
-- [Section 16: Period for which sickness benefit payable](sections/0016-period-for-which-sickness-benefit-payable.md)
-- [Section 17: Unemployment benefits](sections/0017-unemployment-benefits.md)
-- [Section 18: Period for which unemployment benefit payable](sections/0018-period-for-which-unemployment-benefit-payable.md)
-- [Section 19: Additional benefit for dependent children](sections/0019-additional-benefit-for-dependent-children.md)
-- [Section 20: Amending certain special provisions](sections/0020-amending-certain-special-provisions.md)
-- [Section 21: Conjugal status for benefit purposes](sections/0021-conjugal-status-for-benefit-purposes.md)
-- [Section 22: Special exemption for severe disablement](sections/0022-special-exemption-for-severe-disablement.md)
-- [Section 23: Rate of benefits if overseas pension payable](sections/0023-rate-of-benefits-if-overseas-pension-payable.md)
-- [Section 24: Limitation where applicant receiving another benefit or war pension](sections/0024-limitation-where-applicant-receiving-another-benefit-or-war-pension.md)
-- [Section 25: Limitation in certain other cases](sections/0025-limitation-in-certain-other-cases.md)
-- [Section 26: Periods for which benefits payable](sections/0026-periods-for-which-benefits-payable.md)
-- [Section 27: Termination of benefit on death of beneficiary](sections/0027-termination-of-benefit-on-death-of-beneficiary.md)
-- [Section 28: Increasing rates of benefits in respect of period 16 February 1972 to 4 July 1972](sections/0028-increasing-rates-of-benefits-in-respect-of-period-16-february-1972-to.md)
-- [Section 29: Increasing rates of benefits on and after 5 July 1972](sections/0029-increasing-rates-of-benefits-on-and-after-5-july-1972.md)
+- [Section 7](sections/0007.md) *(repealed)*
+- [Section 8](sections/0008.md) *(repealed)*
+- [Section 9](sections/0009.md) *(repealed)*
+- [Section 10](sections/0010.md)
+- [Section 11](sections/0011.md)
+- [Section 12](sections/0012.md) *(repealed)*
+- [Section 13](sections/0013.md)
+- [Section 14](sections/0014.md)
+- [Section 15](sections/0015.md) *(repealed)*
+- [Section 16](sections/0016.md) *(repealed)*
+- [Section 17](sections/0017.md) *(repealed)*
+- [Section 18](sections/0018.md) *(repealed)*
+- [Section 19](sections/0019.md) *(repealed)*
+- [Section 20](sections/0020.md) *(repealed)*
+- [Section 21](sections/0021.md) *(repealed)*
+- [Section 22](sections/0022.md)
+- [Section 23](sections/0023.md) *(repealed)*
+- [Section 24](sections/0024.md)
+- [Section 25](sections/0025.md)
+- [Section 26](sections/0026.md) *(repealed)*
+- [Section 27](sections/0027.md) *(repealed)*
+- [Section 28](sections/0028.md) *(repealed)*
+- [Section 29](sections/0029.md) *(repealed)*
 
-### Part II: Medical and Hospital Benefits and Other Related Benefits
+### Part 2: Medical and hospital benefits and other related benefits
 
-- [Section 30: Interpretation](sections/0030-interpretation.md)
-- [Section 31: Entitlement to benefits](sections/0031-entitlement-to-benefits.md)
-- [Section 32: Fees for general medical services](sections/0032-fees-for-general-medical-services.md)
-- [Section 33: Additional fees for general medical services on public holidays and at nights](sections/0033-additional-fees-for-general-medical-services-on-public-holidays-and-at.md)
-- [Section 34: Specialist medical services](sections/0034-specialist-medical-services.md)
-- [Section 35: Immunisation benefit](sections/0035-immunisation-benefit.md)
-- [Section 36: Recovery of fees from patients](sections/0036-recovery-of-fees-from-patients.md)
-- [Section 37: Application of new benefits](sections/0037-application-of-new-benefits.md)
+- [Section 30](sections/0030.md) *(repealed)*
+- [Section 31](sections/0031.md) *(repealed)*
+- [Section 32](sections/0032.md) *(repealed)*
+- [Section 33](sections/0033.md) *(repealed)*
+- [Section 34](sections/0034.md) *(repealed)*
+- [Section 35](sections/0035.md) *(repealed)*
+- [Section 36](sections/0036.md) *(repealed)*
+- [Section 37](sections/0037.md) *(repealed)*
 
-### Part III: General Provisions
+### Part 3: General provisions
 
-- [Section 38: Rehabilitation allowances](sections/0038-rehabilitation-allowances.md)
-- [Section 39: Payment of supplementary assistance may be deemed an advance](sections/0039-payment-of-supplementary-assistance-may-be-deemed-an-advance.md)
-- [Section 40: Advances to beneficiaries and war pensioners for repair or maintenance of home](sections/0040-advances-to-beneficiaries-and-war-pensioners-for-repair-or-maintenance.md)
-- [Section 41: Offences](sections/0041-offences.md)
-- [Section 42: Amending Family Benefits (Home Ownership) Act 1964](sections/0042-amending-family-benefits-home-ownership-act-1964.md)
+- [Section 38](sections/0038.md)
+- [Section 39](sections/0039.md) *(repealed)*
+- [Section 40](sections/0040.md)
+- [Section 41](sections/0041.md)
+- [Section 42](sections/0042.md) *(repealed)*
 
 ### Schedules
 
-- [FIRST SCHEDULE: Amendments to Principal Act Increasing Rates of Benefits in Respect of Period 16 February 1972 to July 1972](schedules/0001-amendments-to-principal-act-increasing-rates-of-benefits-in-respect-of.md)
-- [SECOND SCHEDULE: NEW FIRST TO TENTH, TWELFTH, FOURTEENTH AND FIFTEENTH SCHEDULES TO PRINCIPAL ACT](schedules/0002-new-first-to-tenth-twelfth-fourteenth-and-fifteenth-schedules-to-princ.md)
+- [Schedule 1](schedules/0001.md) *(repealed)*
+- [Schedule 2](schedules/0002.md) *(repealed)*
