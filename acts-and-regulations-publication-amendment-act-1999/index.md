@@ -6,14 +6,14 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Amendments to Principal Act
+### Part 1: Amendments to principal Act
 
 - [Section 2: Printing and publication of instruments other than regulations](sections/0002-printing-and-publication-of-instruments-other-than-regulations.md)
 - [Section 3: Incorporation of amendments in reprints](sections/0003-incorporation-of-amendments-in-reprints.md)
 - [Section 4: New heading and sections inserted](sections/0004-new-heading-and-sections-inserted.md)
 - [Section 5: Repeal of spent provisions](sections/0005-repeal-of-spent-provisions.md)
 
-### Part 2: Consequential Amendments to Other Enactments
+### Part 2: Consequential amendments to other enactments
 
 
 *Amendments to Evidence Act 1908*
