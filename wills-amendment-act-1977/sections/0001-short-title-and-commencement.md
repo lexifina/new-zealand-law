@@ -1,5 +1,5 @@
 # Section 1: Short Title and commencement
 
-- **((1))** This Act may be cited as the Wills Amendment Act 1977, and shall, for the purposes of the law of New Zealand, be read together with and deemed part of the Wills Act 1837 of the United Kingdom Parliament (hereinafter referred to as the principal Act).
+- **(1)** This Act may be cited as the Wills Amendment Act 1977, and shall, for the purposes of the law of New Zealand, be read together with and deemed part of the Wills Act 1837 of the United Kingdom Parliament (hereinafter referred to as the principal Act).
 
-- **((2))** This Act shall come into force on the 1st day of July 1978.
+- **(2)** This Act shall come into force on the 1st day of July 1978.
