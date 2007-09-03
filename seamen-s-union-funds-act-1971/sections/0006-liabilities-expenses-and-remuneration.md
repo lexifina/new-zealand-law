@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 6(2): replaced, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 6(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Subsection (2) was substituted, as from 1 March 2002, by section 170(1) Public Trust Act (2001 No 100). *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Subsection (3) was amended, as from 1 March 2002, by section 170(1) Public Trust Act (2001 No 100), by substituting the words Public Trust for the words the Public Trustee. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
