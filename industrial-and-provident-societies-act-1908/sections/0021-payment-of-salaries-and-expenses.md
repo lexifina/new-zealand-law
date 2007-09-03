@@ -1,5 +1,8 @@
-# Section 21: Payment of salaries and expenses.
+# Section 21: Payment of salaries and expenses
 
-### Ibid, sec. 22
+*[repealed]*
 
-The Minister of Finance shall, out of money to be provided by Parliament, pay such sums of money for defraying the expenses of carrying this Act into execution, whether as a salary or remuneration to the Registrar, or as salaries or remuneration for actuaries, accountants, clerks, servants, and inspectors, computation of tables, publication of documents, diffusion of information, expenses of prosecutions, travelling-expenses, and other allowances of the Registrar, and all other expenses which may be incurred for carrying out the purposes of this Act, and may also pay to any auditors to be appointed under this Act such remuneration (if any) as the Minister of Finance from time to time allows.
+## History
+
+- Section 21 was amended, as from 3 December 1948, by section 20(2)(c) Statutes Amendment Act 1948 (1948 No 77) by omitting the words and may also pay to any auditors to be appointed under this Act such remuneration (if any) as the Minister of Finance from time to time allows.
+- Section 21 was repealed, as from 16 October 1957, by section 7(1)(a) Industrial and Provident Societies Amendment Act 1957 (1957 No 28).

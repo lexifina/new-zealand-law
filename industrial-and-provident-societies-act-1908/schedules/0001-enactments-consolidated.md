@@ -1,3 +1,5 @@
-# FIRST SCHEDULE: Enactments consolidated
+# Schedule 1: Enactments consolidated
 
-1877, No. 11.—The Industrial and Provident Societies Act, 1877.
+*Made under Section 1(2)*
+
+1877, No 11—The Industrial and Provident Societies Act 1877.

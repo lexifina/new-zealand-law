@@ -1,43 +1,32 @@
-# Section 5: Registry of societies.
+# Section 5: Registry of societies
 
-### Ibid, sec. 6 1906, No. 58, sec. 11
+With respect to the registry of societies the following provisions shall have effect:
 
-With respect to the registry of societies the following provisions shall have effect:—
+- **(a)** No society can be registered under this Act which does not consist of 7 persons at least:
 
-### To consist of seven persons at least.
+- **(b)** For the purpose of registry, an application to register the society, signed by 7 members and the secretary, and 3 written or printed copies of the rules, shall be sent to the Registrar:
 
-- **((a.))** No society can be registered under this Act which does not consist of seven persons at least.
+- **(c)** No society shall be registered under a name which is identical with that of any other society registered under this Act, or of a company carrying on business in New Zealand (whether registered in New Zealand or not), or of any other body corporate established or registered in New Zealand under any Act, or so nearly resembles that name as to be calculated to deceive, except where that other society or company or body corporate, as the case may be, signifies its consent in such manner as the Registrar requires, and the Registrar is satisfied that registration of the society by the proposed name will not be contrary to the public interest:
 
-### Application for registry.
+- **(ca)** Except with the consent of the High Court, no society shall be registered by a name which, in the opinion of the Registrar, is undesirable:
 
-- **((b.))** For the purpose of registry, an application to register the society, signed by seven members and the secretary, and two written or printed copies of the rules, shall be sent to the Registrar.
+- **(d)** The words Society Limited shall be the last words in the name of every society registered under this Act:
 
-### Identity or similarity of names not to be allowed.
+- **(e)** The Registrar, on being satisfied that the requirements of this Act have been complied with, shall issue to the society an acknowledgment of registry in the form numbered (1) in Schedule 4 to this Act:
 
-- **((c.))** No society shall be registered under a name identical with that under which any other existing society is registered, or so nearly resembling such name as to be likely, in the opinion of the Registrar, to deceive the members or the public as to its identity; and no society shall change its name without sanction of the Registrar or otherwise than is hereinafter provided.
+- **(f)**
 
-### Limited to be last word of name.
+- **(g)**
 
-- **((d.))** The word Limited shall be the last word in the name of every society registered under this Act.
+- **(h)** If the refusal of registry is overruled on appeal, an acknowledgment of registry shall thereupon be given to the society by the Registrar:
 
-### Acknowledgment of registry.
+- **(i)** The acknowledgment of registry shall be conclusive evidence that the society therein mentioned is duly registered, unless it is proved that the registry of the society has been suspended or cancelled.
 
-- **((e.))** The Registrar, on being satisfied that a society has complied with the provisions as to registry under this Act, shall issue to such society an acknowledgment of registry in the form numbered (1) in the Fourth Schedule hereto.
+## History
 
-### Appeals from refusal to register.
-
-- **((f.))** If the Registrar refuses to register the society, or any rules, the society may appeal from such refusal to the Supreme Court.
-
-### Judges to make rules as to appeals.
-
-- **((g.))** Any three or more of the Judges of the Supreme Court, of whom the Chief Justice shall be one, shall make rules or orders as to the form of appeals and the trying thereof and otherwise relating thereto:
-
-  Provided that all such rules shall be subject to the approval of the Governor in Council.
-
-### If refusal overruled, acknowledgment to be given.
-
-- **((h.))** If the refusal of registry is overruled on appeal, an acknowledgment of registry shall thereupon be given to the society by the Registrar.
-
-### Effect of acknowledgment of registry.
-
-- **((i.))** The acknowledgment of registry shall be conclusive evidence that the society therein mentioned is duly registered, unless it is proved that the registry of the society has been suspended or cancelled.
+- Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(a) Industrial and Provident Societies Amendment Act 1957 by substituting the figure 3 for the figure 2.
+- Paragraph (c) was substituted, as from 22 October 1952, by section 2 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
+- Paragraph (ca) was inserted, as from 14 October 1981, by section 2 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
+- Paragraph (d) was substituted , as from 22 October 1952, by section 3 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
+- Paragraph (e) was substituted, as from 1 July 1994, by section 2 Industrial and Provident Societies Amendment Act 1994 (1994 No 39).
+- Paragraphs (f) and (g) were repealed, as from 14 October 1981, by section 7 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
