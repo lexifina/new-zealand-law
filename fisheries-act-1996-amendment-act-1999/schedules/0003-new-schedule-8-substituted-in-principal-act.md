@@ -1,15 +1,16 @@
-# SCHEDULE 3: NEW EIGHTH SCHEDULE SUBSTITUTED IN PRINCIPAL ACT
+# Schedule 3: New Schedule 8 substituted in principal Act
 
 *Made under Section 88(4)*
 
-### “EIGHTH SCHEDULE: “Minimum Annual Holdings of Annual Catch Entitlement for Specified Stocks
+### Eighth Schedule: Minimum annual holdings of annual catch entitlement for specified stocks
 
 *Made under Section 74*
 
-### PART 1
+### 1
 
-| Stock | Minimum Holding (Tonnes) |
+|  | Minimum Holding |
 | --- | --- |
+| Stock | (Tonnes) |
 | CRA1 | 3 |
 | CRA2 | 3 |
 | CRA3 | 3 |
@@ -21,6 +22,7 @@
 | CRA9 | 3 |
 | CRA10 | 3 |
 | OYS7 | 3 |
+| OYU5 | 3 |
 | PHC1 | 3 |
 | PAU1 | 1 |
 | PAU2 | 1 |
@@ -32,12 +34,13 @@
 | PAU6 | 1 |
 | PAU6A | 1 |
 | PAU7 | 1 |
-| PAU 10 | 1 |
+| PAU10 | 1 |
 | SCA1 | 3 |
 | SCA7 | 3 |
 
-### PART 2
+### 2
 
-| Stock | Minimum Holding (Oysters) |
+| Stock | Minimum Holding |
 | --- | --- |
+|  | (Oysters) |
 | OYU5 | 29 000 |

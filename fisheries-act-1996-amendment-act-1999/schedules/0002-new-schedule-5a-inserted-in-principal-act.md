@@ -1,10 +1,10 @@
-# Schedule 2: NEW SCHEDULE 5a INSERTED IN PRINCIPAL ACT
+# Schedule 2: New Schedule 5A inserted in principal Act
 
 *Made under Section 88(2)*
 
-### “SCHEDULE 5A: Stocks to Which Sections 67a and 340a do not Apply
+### 5A: Stocks to which sections 67A and 340A do not apply
 
-*Made under Sections 67a and 840a*
+*Made under Sections 67A and 340A*
 
 CRA1
 
@@ -52,8 +52,8 @@ PAU6A
 
 PAU7
 
-PAU 10
+PAU10
 
 SCA1
 
-SCA7”
+SCA7

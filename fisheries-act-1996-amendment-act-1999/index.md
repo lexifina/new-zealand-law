@@ -6,11 +6,11 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Amendments to Principal Act
+### Part 1: Amendments to principal Act
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of associated person in relation to quota](sections/0003-meaning-of-associated-person-in-relation-to-quota.md)
-- [Section 4: Meaning of associated person in relation to issue of fishing permits](sections/0004-meaning-of-associated-person-in-relation-to-issue-of-fishing-permits.md)
+- [Section 3: Meaning of **associated person** in relation to quota](sections/0003-meaning-of-associated-person-in-relation-to-quota.md)
+- [Section 4: Meaning of **associated person** in relation to issue of fishing permits](sections/0004-meaning-of-associated-person-in-relation-to-issue-of-fishing-permits.md)
 - [Section 5: Sustainability measures](sections/0005-sustainability-measures.md)
 - [Section 6: Fisheries plans](sections/0006-fisheries-plans.md)
 - [Section 7: Consultation](sections/0007-consultation.md)
@@ -42,7 +42,6 @@
 - [Section 33: Fishing permit may be issued subject to conditions](sections/0033-fishing-permit-may-be-issued-subject-to-conditions.md)
 - [Section 34: Qualification for holding fishing permit and moratorium](sections/0034-qualification-for-holding-fishing-permit-and-moratorium.md)
 - [Section 35: New sections inserted](sections/0035-new-sections-inserted.md)
-- [Section “93b: Expiry of section 93a](sections/0093b-expiry-of-section-93a.md)
 - [Section 36: Revocation of fishing permit](sections/0036-revocation-of-fishing-permit.md)
 - [Section 37: Matters to be shown in Permit Register and Fishing Vessel Register](sections/0037-matters-to-be-shown-in-permit-register-and-fishing-vessel-register.md)
 - [Section 38: Fishing vessels must be registered](sections/0038-fishing-vessels-must-be-registered.md)
@@ -50,12 +49,12 @@
 - [Section 40: Fish on registered vessel deemed to have been taken for purpose of sale](sections/0040-fish-on-registered-vessel-deemed-to-have-been-taken-for-purpose-of-sal.md)
 - [Section 41: Chief executive to have use of seal](sections/0041-chief-executive-to-have-use-of-seal.md)
 - [Section 42: Matters to be shown in Annual Catch Entitlement Register](sections/0042-matters-to-be-shown-in-annual-catch-entitlement-register.md)
-- [Section 48: Types of caveats](sections/0048-types-of-caveats.md)
+- [Section 43: Types of caveats](sections/0043-types-of-caveats.md)
 - [Section 44: Caveat against transfer of quota or annual catch entitlement](sections/0044-caveat-against-transfer-of-quota-or-annual-catch-entitlement.md)
 - [Section 45: Registration procedure](sections/0045-registration-procedure.md)
 - [Section 46: Person claiming under operation of law may apply to have interest registered](sections/0046-person-claiming-under-operation-of-law-may-apply-to-have-interest-regi.md)
 - [Section 47: Procedure on application](sections/0047-procedure-on-application.md)
-- [Section 48: Compensation for mistake or. Wrongdoing inkeeping of registers](sections/0048-compensation-for-mistake-or-wrongdoing-inkeeping-of-registers.md)
+- [Section 48: Compensation for mistake or wrongdoing in keeping of registers](sections/0048-compensation-for-mistake-or-wrongdoing-in-keeping-of-registers.md)
 - [Section 49: Notice of action to be served on Attorney-General and Registrar](sections/0049-notice-of-action-to-be-served-on-attorney-general-and-registrar.md)
 - [Section 50: Crown caveats preventing registration of transactions](sections/0050-crown-caveats-preventing-registration-of-transactions.md)
 - [Section 51: Breach of conditions or requirements](sections/0051-breach-of-conditions-or-requirements.md)
@@ -70,7 +69,7 @@
 - [Section 60: Provisions relating to forfeit property](sections/0060-provisions-relating-to-forfeit-property.md)
 - [Section 61: Prohibition of fishing activity in case of reoffending](sections/0061-prohibition-of-fishing-activity-in-case-of-reoffending.md)
 - [Section 62: New heading and sections inserted](sections/0062-new-heading-and-sections-inserted.md)
-- [Section 63: New Part substituted](sections/0063-new-part-substituted.md)
+- [Section 63: New part substituted](sections/0063-new-part-substituted.md)
 - [Section 64: Use of outside agencies in performance of functions under Act](sections/0064-use-of-outside-agencies-in-performance-of-functions-under-act.md)
 - [Section 65: New Part inserted](sections/0065-new-part-inserted.md)
 - [Section 66: General regulations](sections/0066-general-regulations.md)
@@ -81,7 +80,7 @@
 - [Section 71: Protection of the Crown, etc](sections/0071-protection-of-the-crown-etc.md)
 - [Section 72: Transitional provisions relating to foreign ownership](sections/0072-transitional-provisions-relating-to-foreign-ownership.md)
 - [Section 73: New sections substituted](sections/0073-new-sections-substituted.md)
-- [Section 74: Conversion of holdings from old register to new register](sections/0074-conversion-of-holdings-from-old-register-to-new-register.md)
+- [Section 74: Conversion of holdings from old register to new register](sections/0074-conversion-of-holdings-from-old-register-to-new-register.md) *(repealed)*
 - [Section 75: Provisions relating to allocation of annual catch entitlement under leases in first fishing year](sections/0075-provisions-relating-to-allocation-of-annual-catch-entitlement-under-le.md)
 - [Section 76: Provisions relating to caveats, etc, over converted quota](sections/0076-provisions-relating-to-caveats-etc-over-converted-quota.md)
 - [Section 77: Expiry of section 354](sections/0077-expiry-of-section-354.md)
@@ -93,7 +92,7 @@
 - [Section 83: New sections inserted](sections/0083-new-sections-inserted.md)
 - [Section 84: New sections inserted](sections/0084-new-sections-inserted.md)
 
-### Part 2: Repeals, Consequential Amendments, and Transitional Provisions
+### Part 2: Repeals, consequential amendments, and transitional provisions
 
 - [Section 85: Repeals](sections/0085-repeals.md)
 - [Section 86: Consequential repeals and amendment](sections/0086-consequential-repeals-and-amendment.md)
@@ -105,7 +104,7 @@
 
 ### Schedules
 
-- [Schedule 1: Descriptions of New Quota Management Areas Inserted](schedules/0001-descriptions-of-new-quota-management-areas-inserted.md)
-- [Schedule 2: NEW SCHEDULE 5a INSERTED IN PRINCIPAL ACT](schedules/0002-new-schedule-5a-inserted-in-principal-act.md)
-- [SCHEDULE 3: NEW EIGHTH SCHEDULE SUBSTITUTED IN PRINCIPAL ACT](schedules/schedule-0003-new-eighth-schedule-substituted-in-principal-act.md)
-- [Schedule 4: NEW PARTS 6 TO 12 ADDED TO NINTH SCHEDULE OF PRINCIPAL ACT](schedules/0004-new-parts-6-to-12-added-to-ninth-schedule-of-principal-act.md)
+- [Schedule 1: Descriptions of new quota management areas inserted](schedules/0001-descriptions-of-new-quota-management-areas-inserted.md)
+- [Schedule 2: New Schedule 5A inserted in principal Act](schedules/0002-new-schedule-5a-inserted-in-principal-act.md)
+- [Schedule 3: New Schedule 8 substituted in principal Act](schedules/0003-new-schedule-8-substituted-in-principal-act.md)
+- [Schedule 4: New Parts 6 to 12 added to Schedule 9 of principal Act](schedules/0004-new-parts-6-to-12-added-to-schedule-9-of-principal-act.md)
