@@ -2,6 +2,6 @@
 
 The principal Act is amended by inserting, after section 119, the following section:
 
-## “119A: Vesting of ota whakanoho
+## 119A: Vesting of ota whakanoho
 
-Sections 117 to 119 apply, with all necessary modifications, to an occupation order as if it were a beneficial interest in Maori freehold land.”
+Sections 117 to 119 apply, with all necessary modifications, to an occupation order as if it were a beneficial interest in Maori freehold land.

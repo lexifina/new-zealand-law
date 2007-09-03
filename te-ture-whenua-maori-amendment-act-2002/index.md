@@ -23,7 +23,7 @@
 - [Section 8: New section 22A inserted](sections/0008-new-section-22a-inserted.md)
 - [Section 9: Power of Court to make order to restore effect of lost instruments of alienation](sections/0009-power-of-court-to-make-order-to-restore-effect-of-lost-instruments-of.md)
 - [Section 10: New section 30 substituted](sections/0010-new-section-30-substituted.md)
-- [Section 11: New sections 30A to 301 inserted](sections/0011-new-sections-30a-to-301-inserted.md)
+- [Section 11: New sections 30A to 30J inserted](sections/0011-new-sections-30a-to-30j-inserted.md)
 - [Section 12: Consequential changes](sections/0012-consequential-changes.md)
 
 *Amendments relating to Maori Land Court Special Aid Fund*
@@ -77,7 +77,7 @@
 - [Section 38: New section 274A inserted](sections/0038-new-section-274a-inserted.md)
 - [Section 39: Accounts and balance sheet](sections/0039-accounts-and-balance-sheet.md)
 - [Section 40: Appointment and duties of auditor](sections/0040-appointment-and-duties-of-auditor.md)
-- [Section 41: Investigation of incorporation’s affairs](sections/0041-investigation-of-incorporations-affairs.md)
+- [Section 41: Investigation of incorporation's affairs](sections/0041-investigation-of-incorporation-s-affairs.md)
 - [Section 42: Power of Court to require officers to attend to explain non-compliance with statutory requirements](sections/0042-power-of-court-to-require-officers-to-attend-to-explain-non-compliance.md)
 
 *Amendments relating to title reconstruction and improvement*

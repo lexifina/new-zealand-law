@@ -2,8 +2,8 @@
 
 The principal Act is amended by inserting, after section 227, the following section:
 
-## “227A: Interested trustees
+## 227A: Interested trustees
 
-- **(“(1))** A person is not disqualified from being elected or from holding office as a trustee because of that person’s employment as a servant or officer of the trust, or interest or concern in any contract made by the trust.
+- **(1)** A person is not disqualified from being elected or from holding office as a trustee because of that person's employment as a servant or officer of the trust, or interest or concern in any contract made by the trust.
 
-- **(“(2))** A trustee must not vote or participate in the discussion on any matter before the trust that directly or indirectly affects that person’s remuneration or the terms of that person’s employment as a servant or officer of the trust, or that directly or indirectly affects any contract in which that person may be interested or concerned other than as a trustee of another trust.”
+- **(2)** A trustee must not vote or participate in the discussion on any matter before the trust that directly or indirectly affects that person's remuneration or the terms of that person's employment as a servant or officer of the trust, or that directly or indirectly affects any contract in which that person may be interested or concerned other than as a trustee of another trust.

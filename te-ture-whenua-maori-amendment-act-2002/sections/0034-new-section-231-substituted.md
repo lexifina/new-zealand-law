@@ -2,16 +2,16 @@
 
 The principal Act is amended by repealing section 231, and substituting the following section:
 
-## “231: Review of trusts
+## 231: Review of trusts
 
-- **(“(1))** The trustees or a beneficiary of a trust (other than a kai tiaki trust) constituted under this Part may apply to the Court to review the terms, operation, or other aspect of the trust.
+- **(1)** The trustees or a beneficiary of a trust (other than a kai tiaki trust) constituted under this Part may apply to the Court to review the terms, operation, or other aspect of the trust.
 
-- **(“(2))** There can be no more than 1 review of a trust within a period of 24 consecutive months.
+- **(2)** There can be no more than 1 review of a trust within a period of 24 consecutive months.
 
-- **(“(3))** The Court may, on any review,—
+- **(3)** The Court may, on any review,—
 
-  - **(“(a))** confirm the trust order for the trust without variation; or
+  - **(a)** confirm the trust order for the trust without variation; or
 
-  - **(“(b))** exercise its powers under section 244; or
+  - **(b)** exercise its powers under section 244; or
 
-  - **(“(c))** terminate the trust if the Court is satisfied that there is a sufficient degree of support for termination among the beneficiaries.”
+  - **(c)** terminate the trust if the Court is satisfied that there is a sufficient degree of support for termination among the beneficiaries.

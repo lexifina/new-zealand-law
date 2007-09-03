@@ -2,22 +2,22 @@
 
 The following provisions of the principal Act are repealed:
 
-- **((a))** section 3:
+- **(a)** section 3:
 
-- **((b))** section 147(2) and (3):
+- **(b)** section 147(2) and (3):
 
-- **((c))** section 153:
+- **(c)** section 153:
 
-- **((d))** section 154:
+- **(d)** section 154:
 
-- **((e))** section 161:
+- **(e)** section 161:
 
-- **((f))** section 199(3) and (4):
+- **(f)** section 199(3) and (4):
 
-- **((g))** section 228:
+- **(g)** section 228:
 
-- **((h))** section 254:
+- **(h)** section 254:
 
-- **((i))** section 255:
+- **(i)** section 255:
 
-- **((j))** section 305.
+- **(j)** section 305.
