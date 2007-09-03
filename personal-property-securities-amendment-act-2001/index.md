@@ -21,6 +21,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedules 1 and 2 substituted](schedules/9999-new-schedules-1-and-2-substituted.md)
-- [Schedule 1: Acts amended](schedules/0001-acts-amended.md)
-- [Schedule 2: Regulations amended](schedules/0002-regulations-amended.md)
+- [Schedule: New Schedules 1 and 2 substituted](schedules/schedule-new-schedules-1-and-2-substituted.md)
