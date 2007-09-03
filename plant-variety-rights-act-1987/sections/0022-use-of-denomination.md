@@ -2,8 +2,8 @@
 
 Any person who sells reproductive material of—
 
-- **((a))** A protected variety; or
+- **(a)** A protected variety; or
 
-- **((b))** A variety that was a protected variety until the grant made in respect of it expired,—
+- **(b)** A variety that was a protected variety until the grant made in respect of it expired,—
 
 shall use its denomination, and shall not associate any trade mark, trade name, or other similar indication with that denomination unless that denomination is clearly recognisable.

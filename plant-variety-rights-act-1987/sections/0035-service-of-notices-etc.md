@@ -1,11 +1,11 @@
-# Section 35: Service of notices, etc.
+# Section 35: Service of notices, etc
 
-- **((1))** Where any notice has to be given or any document has to be served under this Act, it may be given or served by—
+- **(1)** Where any notice has to be given or any document has to be served under this Act, it may be given or served by—
 
-  - **((a))** Delivering it to the person to whom it has to be given or on whom it has to be served; or
+  - **(a)** Delivering it to the person to whom it has to be given or on whom it has to be served; or
 
-  - **((b))** Leaving it at the usual or last known place of abode or address for service in New Zealand of that person; or
+  - **(b)** Leaving it at the usual or last known place of abode or address for service in New Zealand of that person; or
 
-  - **((c))** Sending it by post in a registered letter addressed to that person at that person’s usual or last known place of abode or address for service in New Zealand.
+  - **(c)** Sending it by post in a registered letter addressed to that person at that person's usual or last known place of abode or address for service in New Zealand.
 
-- **((2))** Where a notice or document is sent by post in the manner described in subsection (1)﻿(c) of this section, it shall be deemed to have been given or served at the time at which the letter would have been delivered in the ordinary course of post.
+- **(2)** Where a notice or document is sent by post in the manner described in subsection (1)(c) of this section, it shall be deemed to have been given or served at the time at which the letter would have been delivered in the ordinary course of post.
