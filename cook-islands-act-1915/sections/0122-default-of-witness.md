@@ -1,3 +1,7 @@
-# Section 122: Default of witness.
+# Section 122: Default of witness
 
-Any person upon whom any such summons has been served and who neglects or fails without sufficient cause shown by him to appear or to produce any document which he is so required to produce, and any person, whether summoned to attend or not, who, being present in Court and being required to give evidence or to produce any document then in his possession, refuses, without sufficient cause shown by him, to be sworn or to give evidence or to produce that document, and any person who, having been sworn to give evidence in any proceeding, neglects or fails without sufficient cause shown by him to appear at such time as the Court directs for the purpose of giving further evidence in the proceeding, shall be guilty of contempt of the High Court, and may be dealt with accordingly.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

@@ -1,5 +1,8 @@
-# Section 385: Security for costs.
+# Section 385: Security for costs
 
-- **((1.))** In any proceeding and at any stage thereof the Native Land Court may require any party thereto to deposit any sum of money as security for costs, and in default of such deposit being made the Court may stay the proceeding either wholly or in respect of the party so in default.
+*[repealed]*
 
-- **((2.))** When any sum has been so deposited as security for costs it shall be disposed of in such manner as the Court directs.
+## History
+
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Sections 371-385 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

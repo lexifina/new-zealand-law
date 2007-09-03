@@ -1,5 +1,0 @@
-# Section 629: Demise of the Crown Act, 1908. in force in Cook Islands.
-
-- **((1.))** The Demise of the Crown Act, 1908, shall extend to and be in force in the Cook Islands.
-
-- **((2.))** The term New Zealand as used in that Act shall, both in New Zealand and in the Cook Islands, be construed as including the Cook Islands.

@@ -1,3 +1,0 @@
-# Section 597: Persons in New Zealand concerned in importation of intoxicating liquor into Cook Islands guilty of an offence.
-
-Every person who in New Zealand is knowingly concerned in the importation or attempted importation of intoxicating liquor into the Cook Islands in breach of the last preceding section, or is knowingly concerned in the exportation of intoxicating liquor from New Zealand or elsewhere for importation into the Cook Islands in breach of that section, shall be deemed guilty of an offence against the Customs Act, 1913, and shall be liable accordingly to a penalty of two hundred pounds.

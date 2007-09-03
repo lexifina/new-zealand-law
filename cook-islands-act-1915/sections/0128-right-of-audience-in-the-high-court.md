@@ -1,3 +1,7 @@
-# Section 128: Right of audience in the High Court.
+# Section 128: Right of audience in the High Court
 
-In any proceeding in the High Court, whether civil or criminal, any party thereto may be represented either by a barrister or solicitor of the Supreme Court of New Zealand, or, with the leave of the Court, by any other agent, but any such leave may be at any time withdrawn.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

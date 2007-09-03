@@ -1,3 +1,7 @@
-# Section 149: Punishment of contempt.
+# Section 149: Punishment of contempt
 
-Every person who commits contempt of the High Court shall be liable to a fine not exceeding fifty pounds or to imprisonment for any term not exceeding six months.
+*[repealed]*
+
+## History
+
+- Sections 148-152 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

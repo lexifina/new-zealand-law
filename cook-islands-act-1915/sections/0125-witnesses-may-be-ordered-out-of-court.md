@@ -1,3 +1,7 @@
-# Section 125: Witnesses may be ordered out of Court.
+# Section 125: Witnesses may be ordered out of Court
 
-The High Court may, if it thinks fit, at any time during any proceedings, whether civil or criminal, order all witnesses other than the witness under examination to go and remain outside the Court until required to give evidence; and any witness who disobeys any such order shall be guilty of contempt of Court.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

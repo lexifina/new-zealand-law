@@ -1,3 +1,7 @@
-# Section 374: Records.
+# Section 374: Records
 
-Registers shall be kept by the Registrars in which shall be recorded minutes of all applications made by the Court and of all orders and proceedings made or had thereon.
+*[repealed]*
+
+## History
+
+- Sections 371-385 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

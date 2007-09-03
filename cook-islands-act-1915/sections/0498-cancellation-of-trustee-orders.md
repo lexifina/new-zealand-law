@@ -1,3 +1,3 @@
-# Section 498: Cancellation of trustee orders.
+# Section 498: Cancellation of trustee orders
 
 The Court may at any time make an order cancelling or varying a trustee order.

@@ -1,3 +1,7 @@
-# Section 160: Dismissal of appeal for non-prosecution.
+# Section 160: Dismissal of appeal for non-prosecution
 
-If the appellant does not prosecute his appeal with due diligence, the respondent may apply either to the High Court or to the Supreme Court for an order dismissing the appeal for non-prosecution; and if such order is made by either Court the costs of the appeal and the security entered into by the appellant shall be dealt with in such manner as that Court may direct.
+*[repealed]*
+
+## History
+
+- Sections 158-161 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

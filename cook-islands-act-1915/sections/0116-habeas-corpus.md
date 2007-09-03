@@ -1,3 +1,7 @@
-# Section 116: Habeas corpus.
+# Section 116: Habeas corpus
 
-The High Court may, on the application of any person, make an order for the release of any person from unlawful imprisonment or detention, or for the production before the Court of any person alleged to be unlawfully imprisoned or detained, and every person who disobeys any such order shall be guilty of contempt of the High Court.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

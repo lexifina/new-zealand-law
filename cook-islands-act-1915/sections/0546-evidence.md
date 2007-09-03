@@ -1,5 +1,5 @@
-# Section 546: Evidence.
+# Section 546: Evidence
 
-- **((1.))** The evidence of the mother of an illegitimate child or of any woman who is with child as aforesaid shall not be necessary for the making of an affiliation order.
+- **(1)** The evidence of the mother of an illegitimate child or of any woman who is with child as aforesaid shall not be necessary for the making of an affiliation order.
 
-- **((2.))** No person shall be adjudged to be the father of an illegitimate child upon the evidence of the mother or of a woman who is with child as aforesaid, unless her evidence is corroborated in some material particular to the satisfaction of the Court.
+- **(2)** No person shall be adjudged to be the father of an illegitimate child upon the evidence of the mother or of a woman who is with child as aforesaid, unless her evidence is corroborated in some material particular to the satisfaction of the Court.

@@ -1,5 +1,0 @@
-# Section 106: Acting-Judges of the High Court.
-
-- **((1.))** While the office of Chief Judge of the High Court is vacant, or while such Chief Judge is incapable by reason of sickness or absence from the Cook Islands of executing the duties of his office, the Resident Commissioner of Rarotonga (or his Deputy lawfully acting as such) may, without further authority or appointment, act as Chief Judge of the High Court, and the fact of the Resident Commissioner or his Deputy so acting shall be conclusive proof of his authority so to do.
-
-- **((2.))** While the office of the Judge of the High Court stationed at Niue is vacant, or while that Judge is incapable by reason of sickness or absence from the Cook Islands of executing the duties of his office, the Resident Commissioner of Niue (or his Deputy lawfully acting as such) may, without further authority or appointment, act in Niue as a Judge of the High Court, and the fact of the Resident Commissioner or his Deputy so acting shall be conclusive proof of his authority so to do.

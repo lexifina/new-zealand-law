@@ -1,7 +1,7 @@
-# Section 150: Jurisdiction of High Court.
+# Section 150: Jurisdiction of High Court
 
-The offence of contempt of the High Court shall be punishable by the High Court either—
+*[repealed]*
 
-- **((a.))** In the ordinary course of the criminal jurisdiction of that Court; or
+## History
 
-- **((b.))** In accordance with the following provisions.
+- Sections 148-152 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

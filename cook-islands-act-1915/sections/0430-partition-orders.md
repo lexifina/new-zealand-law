@@ -1,5 +1,5 @@
-# Section 430: Partition orders.
+# Section 430: Partition orders
 
-- **((1.))** Native freehold land may be partitioned by the making of partition orders.
+- **(1)** Native freehold land may be partitioned by the making of partition orders.
 
-- **((2.))** Each such order shall constitute without any conveyance or other instrument of assurance the title to the parcel of land therein included.
+- **(2)** Each such order shall constitute without any conveyance or other instument of assurance the title to the parcel of land therein included.

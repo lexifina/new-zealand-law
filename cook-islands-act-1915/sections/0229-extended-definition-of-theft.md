@@ -1,3 +1,0 @@
-# Section 229: Extended definition of theft.
-
-Without in any way limiting the generality of the foregoing definition of theft, every person shall be deemed guilty of theft who holds, receives, or obtains any money, valuable security, or other thing whatsoever capable of being stolen, subject to any obligation (whether arising from an express or implied trust, or from an express or implied contract, or from any other source whatsoever) to deal with such money, valuable security, or thing in any manner, and who fraudulently or dishonestly deals with it in any other manner or fails to deal with it in accordance with such obligation.

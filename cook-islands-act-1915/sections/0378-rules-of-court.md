@@ -1,5 +1,9 @@
-# Section 378: Rules of Court.
+# Section 378: Rules of Court
 
-- **((1.))** The Governor in Council may make, vary, or revoke such rules of Court as are consistent with this Act for regulating the practice and procedure of the Native Land Court in all matters within its jurisdiction, and prescribing the fees payable in respect of the proceedings of the Court.
+*[repealed]*
 
-- **((2.))** So far as such rules do not extend, but subject to this Act, the Court shall in all matters proceed in such manner as seems just and convenient in the particular case.
+## History
+
+- Subs (1) was substituted for the original sub (1), as from 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- In subsection (2) the words in square brackets were substituted for the words rules do, as from 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Sections 371-385 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

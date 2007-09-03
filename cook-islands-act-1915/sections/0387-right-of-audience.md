@@ -1,5 +1,8 @@
-# Section 387: Right of audience.
+# Section 387: Right of audience
 
-- **((1.))** Any person entitled to appear in any proceedings in the Native Land Court may appear either personally or with the leave of the Court by an agent or representative.
+*[repealed]*
 
-- **((2.))** Such leave may be given on such terms as the Court thinks fit, and may at any time be withdrawn.
+## History
+
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Sections 387-390 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

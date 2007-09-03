@@ -1,5 +1,7 @@
-# Section 311: Conviction without sentence.
+# Section 311: Conviction without sentence
 
-- **((1.))** If on any criminal trial the Court thinks that the charge, though proved, is in the particular case of so trifling a nature or was committed under such circumstances that no punishment should be imposed, the Court may convict the accused and discharge him without sentence, either unconditionally or on such conditions as the Court thinks fit to impose.
+*[repealed]*
 
-- **((2.))** If any person who is so convicted and discharged on conditions commits any breach of those conditions, he shall be guilty of an offence punishable in the same manner as the offence of which he was so previously convicted.
+## History
+
+- Sections 278-314B were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

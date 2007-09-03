@@ -1,3 +1,3 @@
-# Section 578: Cancellation of order.
+# Section 578: Cancellation of order
 
 Any such order may be at any time cancelled by the High Court.

@@ -1,3 +1,8 @@
-# Section 384: Costs.
+# Section 384: Costs
 
-In any proceeding the Native Land Court may make such order as it thinks fit as to the payment of the costs thereof, or of any proceedings or matters incidental or preliminary thereto, by or to any person who is a party to that proceeding, whether the persons by and to whom the costs are so made payable are parties in the same or different interests.
+*[repealed]*
+
+## History
+
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Sections 371-385 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

@@ -1,5 +1,7 @@
-# Section 132: Minutes of judgments.
+# Section 132: Minutes of judgments
 
-- **((1.))** Every judgment of the High Court shall be deemed to be complete when a minute thereof has been made in the record-books of the Court and signed by a Judge thereof.
+*[repealed]*
 
-- **((2.))** When necessary the judgment may at any time thereafter be drawn up under the seal of the Court.
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

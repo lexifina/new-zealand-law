@@ -1,5 +1,0 @@
-# Section 632: Mercantile Law Act, 1908, in force in Cook Islands.
-
-- **((1.))** The Mercantile Law Act, 1908, shall extend to and be in force in the Cook Islands.
-
-- **((2.))** Both in the application of that Act to the Cook Islands and in its application to New Zealand the term New Zealand as used in that Act shall be deemed to include the Cook Islands as being part of New Zealand.

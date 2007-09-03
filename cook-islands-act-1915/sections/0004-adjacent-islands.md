@@ -1,3 +1,3 @@
-# Section 4: Adjacent islands.
+# Section 4: Adjacent islands
 
-Each island forming part of the Cook Islands shall for all purposes be deemed to include all smaller islands lying within ten miles of the coasts thereof.
+Each island forming part of the Cook Islands shall for all purposes be deemed to include all smaller islands lying within 10 miles of the coasts thereof.

@@ -1,7 +1,9 @@
-# Section 376: Deputy of Chief Judge.
+# Section 376: Deputy of Chief Judge
 
-- **((1.))** The Governor may during the incapacity, illness, or absence from the Cook Islands of the Chief Judge of the Native Land Court, or during any vacancy in the office of Chief Judge, appoint any other Judge of that Court or any other fit person to act as Deputy for the Chief Judge, and may at any time revoke any such appointment.
+*[repealed]*
 
-- **((2.))** During the continuance of any such appointment the person so appointed shall have, exercise, and perform all the powers and duties of the Chief Judge.
+## History
 
-- **((3.))** The fact of any person appointed by the Governor in that behalf acting as Chief Judge shall be conclusive of the validity of the appointment and of his authority so to act, and no act done by the Chief Judge shall be questioned or invalidated on the ground that any such appointment of any other person as a Deputy was at that time in force.
+- In subsection (1) and (3) the words High Commissioner were substituted for the words Governor-General, as from 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- In subsection (1) the reference to the Land Court was substituted for a reference to the Native Land Court by section 57(4) of the Cook Islands Amendment Act 1964.
+- Sections 371-385 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

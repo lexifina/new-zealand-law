@@ -1,5 +1,8 @@
-# Section 115: Injunction, certiorari, mandamus, and prohibition.
+# Section 115: Injunction, certiorari, mandamus, and prohibition
 
-- **((1.))** The High Court may exercise by way of order in the ordinary course of its civil procedure the same jurisdiction as that possessed and exercised for the time being by the Supreme Court of New Zealand by way or in lieu of injunction, certiorari, mandamus, scire facias, and prohibition, including the power of awarding damages in lieu of injunctions.
+*[repealed]*
 
-- **((2.))** No such jurisdiction by way of mandamus, certiorari, or prohibition shall be exercised by the High Court as against the Native Land Court.
+## History
+
+- In subsection (2) the references to the Land Court and the Land Appellate Court were substituted for references to the Native Land Court and the Native Appellate Court. as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

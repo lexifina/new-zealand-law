@@ -1,3 +1,7 @@
-# Section 138: Issue of writs of sale or possession.
+# Section 138: Issue of writs of sale or possession
 
-Every writ of sale or writ of possession shall be issued by a Registrar of the High Court under the seal of that Court, and shall be addressed to an officer of the Court or to a constable.
+*[repealed]*
+
+## History
+
+- Sections 135-140 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

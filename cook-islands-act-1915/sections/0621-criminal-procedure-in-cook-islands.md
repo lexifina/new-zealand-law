@@ -1,3 +1,7 @@
-# Section 621: Criminal procedure in Cook Islands.
+# Section 621: Criminal procedure in Cook Islands
 
-In every enactment in force in the Cook Islands every reference to the trial of offences by way of indictment or by way of summary proceedings shall, in the application of that enactment to the Cook Islands, be construed as a reference to the trial of such offences by the High Court in the ordinary course of its criminal jurisdiction and procedure.
+*[repealed]*
+
+## History
+
+- Section 621 was repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

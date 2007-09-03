@@ -1,5 +1,9 @@
-# Section 365: Saving of reserves under the Cook Islands Government Act, 1908.
+# Section 365: Saving of reserves under the Cook Islands Government Act 1908
 
-- **((1.))** All reserves heretofore established under section twenty-one of the Cook Islands Government Act, 1908, or the corresponding provisions of any former Act, shall be deemed to have been established under this Part of this Act.
+- **(1)** All reserves heretofore established under section 21 of the Cook Islands Government Act 1908, or the corresponding provisions of any former Act, shall be deemed to have been established under this Part of this Act.
 
-- **((2.))** Paragraph (*b*) of section twenty-one of the Cook Islands Government Act, 1908, shall, notwithstanding the repeal of that Act by this Act, continue to apply to all reserves for the purpose of Imperial military or naval defence which before the commencement of this Act have been vested by Proclamation in any person or authority for the purpose aforesaid.
+- **(2)** Paragraph (b) of subsection (3) of section 21 of the Cook Islands Government Act 1908 shall, notwithstanding the repeal of that Act by this Act, continue to apply to all reserves for the purpose of Imperial military or naval defence which before the commencement of this Act have been vested by Proclamation in any person or authority for the purpose aforesaid.
+
+## History
+
+- In subsection (2) the words of subsection (3) of have been inserted to correct an obvious omission.

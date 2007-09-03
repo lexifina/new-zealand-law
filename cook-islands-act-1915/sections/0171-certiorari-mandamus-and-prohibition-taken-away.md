@@ -1,3 +1,8 @@
-# Section 171: Certiorari, mandamus, and prohibition taken away.
+# Section 171: Certiorari, mandamus, and prohibition taken away
 
-The Supreme Court shall not exercise control over any Court in the Cook Islands (whether in respect of want of jurisdiction or otherwise) by way of certiorari, mandamus, or prohibition, or in any other manner save by way of appeal in accordance with the provisions of this Act in that behalf.
+*[repealed]*
+
+## History
+
+- The words in square brackets were inserted, as from 7 June 1965, by section 3(1) Cook Islands Amendment Act 1965 (1965 No 1).
+- Section 171 was repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

@@ -1,3 +1,3 @@
-# Section 605: Existing roads.
+# Section 605: Existing roads
 
 All roads existing in the Cook Islands at the commencement of this Act shall continue to exist as if established under this Act.

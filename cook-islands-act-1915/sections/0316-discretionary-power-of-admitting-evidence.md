@@ -1,3 +1,0 @@
-# Section 316: Discretionary power of admitting evidence.
-
-Subject to the provisions of this Act, a Court may in any proceeding admit and receive such evidence as it thinks fit, and accept and act on such evidence as it thinks sufficient, whether such evidence is or is not admissible or sufficient at common law.

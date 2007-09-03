@@ -1,5 +1,5 @@
-# Section 459: Applications for adoption.
+# Section 459: Applications for adoption
 
-- **((1.))** No such order shall be made except on the application of the adopting parent.
+- **(1)** No such order shall be made except on the application of the adopting parent.
 
-- **((2.))** Any such application may be made jointly by a husband and wife, and in such case the order of adoption may be made in favour of both or either of the applicants.
+- **(2)** Any such application may be made jointly by a husband and wife, and in such case the order of adoption may be made in favour of both or either of the applicants.

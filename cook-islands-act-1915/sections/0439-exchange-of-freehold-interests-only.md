@@ -1,3 +1,3 @@
-# Section 439: Exchange of freehold interests only.
+# Section 439: Exchange of freehold interests only
 
 Any freehold interest in Native freehold land may be so exchanged for a freehold interest in any other Native freehold land or in European or Crown land.

@@ -1,3 +1,0 @@
-# Section 18: Appointment of acting officers by Resident Commissioner.
-
-When any officer of the Cook Islands Public Service, other than a Judge of the High Court or of the Native Land Court, is absent from the island in which he is stationed, or is suspended from his office, or is, in the opinion of the Resident Commissioner having jurisdiction over the island in which that officer is stationed, incapable by reason of sickness or otherwise of performing the duties of his office, or when his office is vacant, the said Resident Commissioner may appoint any other fit person to execute such office temporarily during such absence, suspension, incapacity, or vacancy, or may himself execute such office during such period.

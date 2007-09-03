@@ -1,3 +1,3 @@
-# Section 454: Estate of Native other than land to be assets for payment of debts.
+# Section 454: Estate of Native other than land to be assets for payment of debts
 
 The estate of a Native (other than his interest in Native land) shall upon his death be assets for the payment of his debts and liabilities in the same manner and to the same extent as if he had been a European.

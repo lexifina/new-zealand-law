@@ -1,0 +1,16 @@
+# Section 635: Patents Act, Designs Act, Trade Marks Act, and Merchandise Marks Act in force in Cook Islands
+
+- **(1)** The Patents Act 1953, the Designs Act 1953, the Trade Marks Act 1953, and the Merchandise Marks Act 1954 shall apply to the Cook Islands in the same manner in all respects as if the Cook Islands were for all purposes part of New Zealand, and the term *New Zealand* as used in those Acts shall, both in New Zealand and in the Cook Islands, be construed as including the Cook Islands accordingly.
+
+- **(2)**
+
+- **(3)** Offences punishable on summary conviction under those Acts shall, if committed in the Cook Islands, be punishable by the High Court in the ordinary course of its criminal jurisdiction.
+
+- **(4)** All patents in force in New Zealand at the commencement of this Act shall extend to and be in force in the Cook Islands in the same manner as in New Zealand.
+
+- **(5)** All designs and trade marks registered in New Zealand at the commencement of this Act shall have the same protection in the Cook Islands as in New Zealand.
+
+## History
+
+- In subsection (1) the words in the first set of square brackets were substituted for the words The Patents, Designs, and Trade Marks Act 1911 by section 23(2)(a) of the Merchandise Marks Act 1954; and in subsections (1) and (3) the words those Acts were substituted for the words that Act by section 23(2)(b) of that Act.
+- Section 635(2) was repealed by section 2(1) of the Cook Islands Amendment Act 1966.

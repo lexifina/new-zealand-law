@@ -1,3 +1,3 @@
-# Section 329: Absence of religious belief.
+# Section 329: Absence of religious belief
 
 Where an oath has been duly made the fact that the person making the same had at the time of making the same no religious belief shall not for any purpose affect the validity of the oath.

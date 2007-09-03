@@ -1,9 +1,9 @@
-# Section 158: Order granting leave to appeal.
+# Section 158: Order granting leave to appeal
 
-- **((1.))** No such appeal shall be brought except in pursuance of an order of the High Court granting leave to appeal.
+*[repealed]*
 
-- **((2.))** Application to the Court for leave to appeal shall be made at the time when judgment is given or within twenty-one days thereafter.
+## History
 
-- **((3.))** Such leave shall be granted only on condition that the appellant within a period to be fixed by the Court, not exceeding two months from the date of the hearing of the application, gives security to the satisfaction of the Court or the Registrar thereof in a sum not exceeding one hundred pounds for the payment of the costs of the appeal.
-
-- **((4.))** The order granting leave to appeal shall not be sealed until such security has been duly given.
+- This section was substituted for the original section 158 by section 4 of the Cook Islands Amendment Act 956.
+- In subsection (1) the words in double square brackets were substituted for the words No appeal under Article 61 of the Constitution or under section 157 of this Act (as substituted by section 3(1) of the Cook Islands Amendment Act 1965), as from 1 January 1967, by section 3(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Sections 158-161 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

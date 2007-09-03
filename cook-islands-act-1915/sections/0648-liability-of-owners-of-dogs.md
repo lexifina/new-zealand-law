@@ -1,3 +1,3 @@
-# Section 648: Liability of owners of dogs.
+# Section 648: Liability of owners of dogs
 
 In any action for damages for the act of a dog in attacking a human being or any animal, it shall be no defence that the defendant had no knowledge of the dangerous or mischievous character of the dog.

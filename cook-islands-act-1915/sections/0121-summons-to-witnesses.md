@@ -1,3 +1,7 @@
-# Section 121: Summons to witnesses.
+# Section 121: Summons to witnesses
 
-A Judge or Registrar of the High Court may in any proceeding before the Court, whether civil or criminal, issue a summons to any person requiring him to appear before the Court at the time and place mentioned in the summons, there to give evidence in that proceeding or to produce any document to the Court in that proceeding.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

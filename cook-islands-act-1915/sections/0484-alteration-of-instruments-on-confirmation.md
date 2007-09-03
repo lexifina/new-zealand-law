@@ -1,5 +1,5 @@
-# Section 484: Alteration of instruments on confirmation.
+# Section 484: Alteration of instruments on confirmation
 
-- **((1.))** On an application for confirmation the Court may, with the consent of all parties to the instrument of alienation, make, under the seal of the Court, such alterations in that instrument as may be thought necessary in order to justify confirmation, and may thereupon confirm the alienation.
+- **(1)** On an application for confirmation the Court may, with the consent of all parties to the instrument of alienation, make, under the seal of the Court, such alterations in that instrument as may be thought necessary in order to justify confirmation, and may thereupon confirm the alienation.
 
-- **((2.))** The instrument of alienation as so altered shall, if otherwise valid, take effect as if such alterations had been made prior to the execution thereof.
+- **(2)** The instrument of alienation as so altered shall, if otherwise valid, take effect as if such alterations had been made prior to the execution thereof.

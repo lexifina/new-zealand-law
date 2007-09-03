@@ -1,0 +1,5 @@
+# Section 1: Short Title and commencement
+
+- **(1)** This Act may be cited as the Cook Islands Act 1915.
+
+- **(2)** This Act shall come into operation on a day to be notified by the Governor by Proclamation in the New Zealand Gazette.

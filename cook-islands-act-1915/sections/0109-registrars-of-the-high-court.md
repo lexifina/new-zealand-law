@@ -1,9 +1,10 @@
-# Section 109: Registrars of the High Court.
+# Section 109: Registrars of the High Court
 
-- **((1.))** There shall be not less than two Registrars of the High Court, to be appointed by the Governor, and to hold office during his pleasure.
+*[repealed]*
 
-- **((2.))** One of such Registrars shall execute his office in the Island of Niue.
+## History
 
-- **((3.))** Another Registrar shall execute his office at Rarotonga, and at such other places in the Cook Islands as may be necessary or expedient.
-
-- **((4.))** The Registrars shall keep the records of the High Court, and shall perform all such administrative duties in respect of that Court as the Chief Judge may from time to time direct.
+- Subsection (1) the words in the first set of square brackets were substituted for the words not less than two by section 2(1) of the Cook Islands Amendment Act 1966; and the words in the second set of square brackets were substituted for the words by the Governor-General, and to hold office during his pleasure by section 95(1) of the Cook Islands Amendment Act 1957.
+- Subsection (2) was repealed, as from 1 January 1967, by section 2(1) Cook Islands Amendment Act 1966 (1966 No 39).
+- In subsection (3) the words in square brackets were substituted for the words another Registrar, as from 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

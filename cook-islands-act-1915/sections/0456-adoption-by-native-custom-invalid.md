@@ -1,3 +1,3 @@
-# Section 456: Adoption by Native custom invalid.
+# Section 456: Adoption by Native custom invalid
 
 No adoption by Native custom, whether made before or after the commencement of this Act, shall be of any force or effect whether in respect of intestate succession or otherwise.

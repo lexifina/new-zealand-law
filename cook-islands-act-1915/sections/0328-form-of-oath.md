@@ -1,7 +1,0 @@
-# Section 328: Form of oath.
-
-Except when the person making the oath so consents to any other form of oath, an oath shall, whether in a judicial or other proceeding, be made in one of the two forms following:—
-
-- **((a.))** The person making the oath may, while holding in his hand a copy of the Bible, New Testament, or Old Testament, repeat the words of the oath as prescribed or allowed by law; or
-
-- **((b.))** The officer administering the oath may repeat the appropriate form of adjuration commencing with the words Do you swear by Almighty God, or words to the like effect, and concluding with the words of the oath as prescribed or allowed by law, and the person making the oath shall thereupon, while holding in his hand a copy of the Bible, Old Testament, or New Testament, indicate his assent to the oath so administered by uttering the words I do, or other words to the like effect.

@@ -1,5 +1,8 @@
-# Section 403: Contempt in face of the Court.
+# Section 403: Contempt in face of the Court
 
-- **((1.))** If the contempt is committed in the presence or hearing of the Native Land Court, any Judge then and there sitting in that Court may without order or warrant direct any constable, officer of the Court, or other person to arrest the person so guilty of contempt, and to bring him before the Court.
+*[repealed]*
 
-- **((2.))** The Court may thereupon, after giving the person so arrested a reasonable opportunity of being heard in his defence, either order him to pay a fine not exceeding fifty pounds or, by warrant under the seal of the Court, commit him to prison for any period not exceeding six months.
+## History
+
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Sections 400-408 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

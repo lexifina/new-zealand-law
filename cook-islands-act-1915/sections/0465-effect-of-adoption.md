@@ -1,3 +1,3 @@
-# Section 465: Effect of adoption.
+# Section 465: Effect of adoption
 
 An order of adoption shall have in respect of succession to the estate of any Native the same operation and effect as that which is attributed by Native custom to adoption by Native custom.

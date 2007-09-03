@@ -1,3 +1,0 @@
-# Section 338: Return to Now Zealand in custody.
-
-Any person against whom an order of return to New Zealand has been so made shall, so soon as practicable thereafter, be taken from the Cook Islands to New Zealand in a ship belonging to His Majesty or in a British ship, and in the custody either of the master of that ship or of such other person as a Judge of the High Court may approve, and shall on arrival in New Zealand be there delivered into the custody of an officer of police, to be dealt with in the same manner as if he had been arrested in New Zealand in pursuance of the original warrant issued there for his arrest.

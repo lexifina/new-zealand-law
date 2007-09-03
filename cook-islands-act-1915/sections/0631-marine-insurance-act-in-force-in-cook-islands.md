@@ -1,0 +1,3 @@
+# Section 631: Marine Insurance Act in force in Cook Islands
+
+The Marine Insurance Act 1908 shall extend to and be in force in the Cook Islands.

@@ -1,3 +1,3 @@
-# Section 460: Who may be adopted.
+# Section 460: Who may be adopted
 
 No person other than a Native or the descendant of a Native (whether legitimate or illegitimate) shall be capable of being adopted by a Native.

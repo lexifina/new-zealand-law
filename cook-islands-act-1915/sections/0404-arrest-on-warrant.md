@@ -1,3 +1,8 @@
-# Section 404: Arrest on warrant.
+# Section 404: Arrest on warrant
 
-If contempt of the Native Land Court is committed otherwise than in the sight or hearing of the Court, any Judge of that Court may issue his warrant for the arrest of the offender or may summon him to appear before the Court.
+*[repealed]*
+
+## History
+
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Sections 400-408 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

@@ -1,3 +1,7 @@
-# Section 113: Records of the High Court.
+# Section 113: Records of the High Court
 
-The Registrars of the High Court shall keep proper books in which shall be entered minutes of all proceedings in the High Court, whether in its civil or criminal jurisdiction.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

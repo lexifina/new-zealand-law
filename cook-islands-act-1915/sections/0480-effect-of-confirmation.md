@@ -1,3 +1,3 @@
-# Section 480: Effect of confirmation.
+# Section 480: Effect of confirmation
 
 On confirmation being so granted the instrument of alienation shall (if otherwise valid) take effect according to its tenor as from the date at which it would have taken effect if no such confirmation had been required.

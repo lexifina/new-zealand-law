@@ -1,3 +1,3 @@
-# Section 486: Alienations to the Crown.
+# Section 486: Alienations to the Crown
 
 The provisions of this Part of this Act shall, except where otherwise expressly provided, extend to alienations of Native land to the Crown.

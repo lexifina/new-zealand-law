@@ -1,3 +1,3 @@
-# Section 481: Confirmation of inconsistent instruments.
+# Section 481: Confirmation of inconsistent instruments
 
-If confirmation is granted of two or more inconsistent instruments of alienation of the same land, the priority of those instruments as against each other shall depend upon the respective dates of confirmation, and not upon the dates of the execution of the instruments.
+If confirmation is granted of 2 or more inconsistent instruments of alienation of the same land, the priority of those instruments as against each other shall depend upon the respective dates of confirmation, and not upon the dates of the execution of the instruments.

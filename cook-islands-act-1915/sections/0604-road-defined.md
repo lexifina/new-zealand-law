@@ -1,3 +1,3 @@
-# Section 604: Road defined
+# Section 604: *Road* defined
 
-In this Act the term road means a public right of way, or the land which is subject to such a right of way, as the context may require.
+In this Act the term **road** means a public right of way, or the land which is subject to such a right of way, as the context may require.

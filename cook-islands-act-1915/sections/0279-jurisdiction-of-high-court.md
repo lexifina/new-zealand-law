@@ -1,3 +1,7 @@
-# Section 279: Jurisdiction of High Court.
+# Section 279: Jurisdiction of High Court
 
-Except where otherwise expressly provided, all offences against the laws of the Cook Islands may be tried in the High Court in accordance with this Part of this Act.
+*[repealed]*
+
+## History
+
+- Sections 278-314B were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

@@ -1,3 +1,7 @@
-# Section 136: Effect of writ of possession.
+# Section 136: Effect of writ of possession
 
-A writ of possession shall authorize the officer to whom it is addressed to deliver to any party named in the writ possession of any land or of any chattels specified in the writ, and for that purpose to eject any other person from such land, or to seize and take possession of any such chattels.
+*[repealed]*
+
+## History
+
+- Sections 135-140 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

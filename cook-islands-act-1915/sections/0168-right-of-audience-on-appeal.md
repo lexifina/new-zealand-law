@@ -1,3 +1,7 @@
-# Section 168: Right of audience on appeal.
+# Section 168: Right of audience on appeal
 
-On every case stated for the Supreme Court of New Zealand, and in every appeal to that Court, the parties may either appear in person or be represented by a barrister of the Supreme Court, or may submit their arguments to the Supreme Court in writing.
+*[repealed]*
+
+## History
+
+- Sections 164-168 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

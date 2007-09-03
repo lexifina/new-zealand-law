@@ -1,3 +1,9 @@
-# Section 407: Discharge of persons in contempt.
+# Section 407: Discharge of persons in contempt
 
-Any person so committed to prison for contempt or for default in payment of a fine may be at any time discharged, and any fine so imposed may be at any time remitted in whole or in part, either by order of the Native Land Court or by warrant under the hand of a Resident Commissioner.
+*[repealed]*
+
+## History
+
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- The words in the second set of square brackets were substituted for the words a Resident Commissioner, as from 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Sections 400-408 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

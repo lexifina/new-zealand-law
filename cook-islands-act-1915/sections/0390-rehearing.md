@@ -1,9 +1,8 @@
-# Section 390: Rehearing.
+# Section 390: Rehearing
 
-- **((1.))** On the application of any person interested, the Native Land Court may, if it thinks fit, grant a rehearing of any matter either wholly or as to any part thereof.
+*[repealed]*
 
-- **((2.))** On any such rehearing the Court may either affirm, vary, or annul its former determination, and may exercise any jurisdiction which it might have exercised on the original hearing.
+## History
 
-- **((3.))** Any such rehearing may be granted on such terms as to costs and otherwise as the Court thinks fit.
-
-- **((4.))** No order shall be so varied or annulled at any time after the signing and sealing thereof.
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Sections 387-390 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

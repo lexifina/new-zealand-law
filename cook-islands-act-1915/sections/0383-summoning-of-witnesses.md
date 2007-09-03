@@ -1,3 +1,8 @@
-# Section 383: Summoning of witnesses.
+# Section 383: Summoning of witnesses
 
-Any person who has been duly summoned to give evidence before the Native Land Court, or there to produce any document, and who neglects or fails without sufficient cause shown by him to appear or to produce any such document, and any person, whether summoned to attend or not, who, being present in Court and being required to give evidence or to produce any document then in his possession, refuses, without sufficient cause shown by him, to be sworn or to give evidence or to produce that document, and any person who, having been sworn to give evidence in any proceeding, neglects or fails without sufficient cause shown by him to appear at such time as the Court directs for the purpose of giving further evidence in the proceeding, shall be guilty of contempt of the Native Land Court, and may be dealt with accordingly.
+*[repealed]*
+
+## History
+
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Sections 371-385 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).

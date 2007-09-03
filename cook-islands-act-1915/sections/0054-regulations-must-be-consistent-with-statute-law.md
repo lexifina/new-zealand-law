@@ -1,3 +1,0 @@
-# Section 54: Regulations must be consistent with statute law.
-
-No regulation made by the Governor in Council shall be of any force or effect so far as it is repugnant to this or any other Act of Parliament of New Zealand in force in the Cook Islands, but no such regulation shall be deemed to be repugnant to this Act because it is repugnant to the law of England as established in the Cook Islands by section six hundred and fifteen of this Act, or because it deals with a matter already dealt with by this or any other Act; and every such regulation shall take effect according to its tenor, save so far as inconsistent with any such Act.

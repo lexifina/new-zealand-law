@@ -1,3 +1,3 @@
-# Section 3: Application.
+# Section 3: Application
 
-Except so far as a contrary intention appears, this Act shall apply to the Cook Islands only, and not to New Zealand.
+Except so far as a contrary intention appears this Act shall apply to the Cook Islands only, and not to New Zealand.

@@ -1,3 +1,7 @@
-# Section 159: Transmission of record.
+# Section 159: Transmission of record
 
-On the sealing of the order granting leave to appeal, a copy of the record of the proceedings in which the judgment appealed against was given (including the reasons for the judgment, and, where necessary, a statement of the facts or of the evidence) shall be prepared by the appellant and transmitted by the Registrar of the High Court under the seal of that Court to the Registrar of the Supreme Court of New Zealand at Auckland.
+*[repealed]*
+
+## History
+
+- Sections 158-161 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

@@ -1,9 +1,7 @@
-# Section 117: Custody of minors.
+# Section 117: Custody of minors
 
-- **((1.))** The High Court may, on the application of any person, from time to time make such order as it thinks fit with respect to the custody of any minor (being unmarried) by any parent or guardian of that minor.
+*[repealed]*
 
-- **((2.))** Where the Court is satisfied that the minor has no parent or guardian fit to have such custody, the Court may make such order as it thinks fit for the custody of the minor by any other person.
+## History
 
-- **((3.))** The jurisdiction conferred by this section shall in all cases be exercised in such manner as the Court deems most conducive to the welfare of the minor.
-
-- **((4.))** Parent in this section includes an adoptive parent and the father or mother of a minor who is illegitimate.
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

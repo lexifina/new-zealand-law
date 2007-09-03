@@ -1,3 +1,7 @@
-# Section 346: Return to the Cook Islands in custody.
+# Section 346: Return to the Cook Islands in custody
 
-Any person against whom an order of return to the Cook Islands has been so made shall, so soon as practicable thereafter, be taken from New Zealand to the Cook Islands in a ship belonging to His Majesty or in a British ship, and in the custody either of the master of that ship or of such other person as a Magistrate may approve, and shall on arrival in the Cook Islands be there delivered into lawful custody, to be dealt with in the same manner as if he had been arrested in the Cook Islands in pursuance of the original warrant issued there for his arrest.
+Any person against whom an order of return to the Cook Islands has been so made shall, so soon as practicable thereafter, be taken from New Zealand to the Cook Islands in the custody of such person as a District Court Judge may approve, and shall on arrival in the Cook Islands be there delivered into lawful custody, to be dealt with in the same manner as if he had been arrested in the Cook Islands in pursuance of the original warrant issued there for his arrest.
+
+## History
+
+- Section 346 of the Cook Islands Act 1915 was amended by section 3(1) of 1980 No 107.

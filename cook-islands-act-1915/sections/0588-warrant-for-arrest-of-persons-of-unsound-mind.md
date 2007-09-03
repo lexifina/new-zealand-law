@@ -1,3 +1,3 @@
-# Section 588: Warrant for arrest of persons of unsound mind.
+# Section 588: Warrant for arrest of persons of unsound mind
 
 Any person against whom an application has been made for an order of medical custody may be arrested by any constable or other person under a warrant issued by a Judge or Registrar of the High Court.

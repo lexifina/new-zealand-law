@@ -1,3 +1,3 @@
-# Section 616: Jurisdiction of the High Court.
+# Section 616: Jurisdiction of the High Court
 
 For the purposes of the last preceding section all rules of common law or equity relating to the jurisdiction of the superior Courts of common law and of equity in England shall be construed as relating to the jurisdiction of the High Court of the Cook Islands.

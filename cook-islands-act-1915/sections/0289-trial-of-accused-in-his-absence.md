@@ -1,3 +1,7 @@
-# Section 289: Trial of accused in his absence.
+# Section 289: Trial of accused in his absence
 
-When any person is prosecuted for an offence punishable by fine only and has been duly summoned to appear before the High Court and fails to appear in accordance with the summons, the Court may try and sentence him for that offence in his absence.
+*[repealed]*
+
+## History
+
+- Sections 278-314B were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

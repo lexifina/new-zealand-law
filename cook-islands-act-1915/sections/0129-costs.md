@@ -1,3 +1,7 @@
-# Section 129: Costs.
+# Section 129: Costs
 
-In any civil proceeding in the High Court the Court shall have power to make such order as it thinks just for the payment of the costs of the proceeding by or to any party thereto.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

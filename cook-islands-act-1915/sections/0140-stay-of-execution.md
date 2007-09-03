@@ -1,3 +1,7 @@
-# Section 140: Stay of execution.
+# Section 140: Stay of execution
 
-The High Court may in any civil proceedings stay the execution of any judgment for such term as the Court thinks fit.
+*[repealed]*
+
+## History
+
+- Sections 135-140 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

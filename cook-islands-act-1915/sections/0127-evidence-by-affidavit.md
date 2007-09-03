@@ -1,3 +1,7 @@
-# Section 127: Evidence by affidavit.
+# Section 127: Evidence by affidavit
 
-In any civil proceedings in the High Court evidence may be taken either orally or by affidavit, but in actions and other proceedings *inter partes* such affidavits shall not be admissible without the leave of the Court.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

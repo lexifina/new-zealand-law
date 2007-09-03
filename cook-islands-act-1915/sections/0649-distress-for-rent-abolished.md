@@ -1,5 +1,5 @@
-# Section 649: Distress for rent abolished.
+# Section 649: Distress for rent abolished
 
-- **((1.))** Notwithstanding anything to the contrary in any Act, or in any rule of law or in any lease to the contrary, it shall not be lawful for any person to distrain for rent.
+- **(1)** Notwithstanding anything to the contrary in any Act, or in any rule of law or in any lease to the contrary, it shall not be lawful for any person to distrain for rent.
 
-- **((2.))** This section shall extend and apply to leases granted by the Crown.
+- **(2)** This section shall extend and apply to leases granted by the Crown.

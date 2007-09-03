@@ -1,3 +1,8 @@
-# Section 152: Discharge of persons in contempt.
+# Section 152: Discharge of persons in contempt
 
-A person imprisoned for contempt, or for default in payment of a fine imposed upon him for contempt, may be at any time discharged; and any fine so imposed may be at any time remitted in whole or in part, either by order of the Court or by warrant under the hand of a Resident Commissioner.
+*[repealed]*
+
+## History
+
+- The words in square brackets were substituted for the words a Resident Commissioner, as from 1 January 1967, by section 2(1) of the Cook Islands Amendment Act 1966 (1966 No 39).
+- Sections 148-152 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

@@ -1,3 +1,3 @@
-# Section 463: Adoptions by more than one person.
+# Section 463: Adoptions by more than one person
 
 No child adopted by any adopting parent shall in the lifetime of that parent and while the order of adoption remains in force be adopted by any other person save the husband or wife of that parent.

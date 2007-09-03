@@ -1,3 +1,0 @@
-# Section 21: Concurrent offices in both services.
-
-When an officer so holds concurrent offices in both services, his status, rights, and liabilities in each service shall be unaffected by the fact that he holds office in the other service; and in respect of each office he shall be subject to the laws governing the service to which that office belongs; irrespective of his tenure of an office in the other service; and he shall in respect of each service be qualified for promotion, increase of salary, and appointment to any other office in the same manner as if he held no office in the other service.

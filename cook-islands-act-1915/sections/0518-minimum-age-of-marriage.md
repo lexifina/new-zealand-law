@@ -1,3 +1,3 @@
-# Section 518: Minimum age of marriage.
+# Section 518: Minimum age of marriage
 
-A marriage officer shall not solemnize or record any marriage unless the husband is at least eighteen years of age and the wife is at least fifteen years of age, but no marriage shall be invalidated by a breach of the provisions of this section.
+A marriage officer shall not solemnise or record any marriage unless the husband is at least 18 years of age and the wife is at least 15 years of age, but no marriage shall be invalidated by a breach of the provisions of this section.

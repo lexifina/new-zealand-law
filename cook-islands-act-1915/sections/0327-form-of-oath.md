@@ -1,3 +1,3 @@
-# Section 327: Form of oath.
+# Section 327: Form of oath
 
 Every oath, whether in a judicial proceeding or not, may be made in such form as the person making the same consents to, whether expressly or impliedly.

@@ -1,5 +1,7 @@
-# Section 135: Writs of sale and possession.
+# Section 135: Writs of sale and possession
 
-- **((1.))** Where by any judgment of the High Court in its civil jurisdiction any person is ordered to pay any sum of money, the party to whom the money is payable may cause a writ of sale to be issued.
+*[repealed]*
 
-- **((2.))** When by any judgment of the High Court any person is ordered to deliver possession of land or chattels, the party to whom such land or chattels are ordered to be delivered may cause a writ of possession to be issued.
+## History
+
+- Sections 135-140 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

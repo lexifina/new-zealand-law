@@ -1,3 +1,3 @@
-# Section 414: Operation of orders heretofore made.
+# Section 414: Operation of orders heretofore made
 
 All orders made by the Cook Islands Land Titles Court and in force at the commencement of this Act shall continue in full force and effect.

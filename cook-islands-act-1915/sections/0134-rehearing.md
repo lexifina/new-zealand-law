@@ -1,3 +1,7 @@
-# Section 134: Rehearing.
+# Section 134: Rehearing
 
-On application made at any time within fourteen days after the date of any judgment given by the High Court in its civil jurisdiction the Court may, if it thinks fit, rehear the matter, and may on such rehearing either affirm, reverse, or vary such judgment.
+*[repealed]*
+
+## History
+
+- Sections 109-134 were repealed, as from 23 November 1982, by section 2 Cook Island Amendment Act 1982 (1982 No 65).

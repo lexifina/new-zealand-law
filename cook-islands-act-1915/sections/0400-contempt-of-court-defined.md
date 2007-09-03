@@ -1,15 +1,9 @@
-# Section 400: Contempt of Court defined.
+# Section 400: Contempt of Court defined
 
-Every person is guilty of contempt of the Native Land Court who—
+*[repealed]*
 
-- **((a.))** Disobeys any order of that Court or of a Judge thereof, otherwise than by making default in the payment of any sum of money payable under such an order; or
+## History
 
-- **((b.))** Uses any abusive, insulting, offensive, or threatening words or behaviour in the presence or hearing of the Court; or
-
-- **((c.))** Assaults, resists, or obstructs, or incites any other person to assault, resist, or obstruct, any constable or officer of the Court in serving any process of the Court or in executing any warrant or order of the Court or of a Judge thereof; or
-
-- **((d.))** By any words or behaviour in the presence or hearing of the Court obstructs in any manner the proper and orderly administration of justice in the Court; or
-
-- **((e.))** Does any other thing which elsewhere in this Act or in any other Act is declared to be a contempt of the Native Land Court; or
-
-- **((f.))** Aids, abets, counsels, procures, or incites any other person to commit contempt of the said Court.
+- The references to the Land Court were substituted for references to the Native Land Court, as from 17 November 1964, by section 57(4) of the Cook Islands Amendment Act 1964 (1964 No 70).
+- In paragraph (e) the words in the first set of square brackets were inserted, as from 7 June 1965, by section 3(1) of the Cook Islands Amendment Act 1965 (1965 No 1).
+- Sections 400-408 were repealed, as from 23 November 1982, by section 2 Cook Islands Amendment Act 1982 (1982 No 65).
