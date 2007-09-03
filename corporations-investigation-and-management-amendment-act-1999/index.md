@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Tide](sections/0001-short-tide.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Statutory management of corporations and associated persons](sections/0002-statutory-management-of-corporations-and-associated-persons.md)
 - [Section 3: Moratorium](sections/0003-moratorium.md)
 - [Section 4: Statutory manager may suspend payment of money owing](sections/0004-statutory-manager-may-suspend-payment-of-money-owing.md)
