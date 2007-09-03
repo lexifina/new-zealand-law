@@ -22,7 +22,7 @@
 - [Section 10: Role of midwives](sections/0010-role-of-midwives.md)
 - [Section 11: Adjustments to eligibility criteria based on average hours of work and allowing for periods of authorised leave](sections/0011-adjustments-to-eligibility-criteria-based-on-average-hours-of-work-and.md)
 - [Section 12: New section 39A inserted](sections/0012-new-section-39a-inserted.md)
-- [Section 13: Employer’s obligations in respect of remuneration and holiday pay](sections/0013-employers-obligations-in-respect-of-remuneration-and-holiday-pay.md)
+- [Section 13: Employer's obligations in respect of remuneration and holiday pay](sections/0013-employer-s-obligations-in-respect-of-remuneration-and-holiday-pay.md)
 - [Section 14: State employees](sections/0014-state-employees.md)
 - [Section 15: Parental leave complaints](sections/0015-parental-leave-complaints.md)
 - [Section 16: Remedies](sections/0016-remedies.md)
