@@ -2,6 +2,6 @@
 
 *Made under s 11(4)*
 
-### Part 7
+### 7
 
 The Convention on Combating Bribery of Foreign Public Officials in International Business Transactions, done at Paris on 17 December 1997.
