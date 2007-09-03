@@ -1,7 +1,7 @@
 # Section 21: Contracts of Commission
 
-The Public Bodies Contracts Act 1959 is hereby amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:
+*[repealed]*
 
-“The Broadcasting Commission
+## History
 
-1989, No. 25—The Broadcasting Act 1989.”
+- Section 21 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
