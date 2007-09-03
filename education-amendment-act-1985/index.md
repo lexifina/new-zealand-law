@@ -10,4 +10,4 @@
 
 ### Schedules
 
-- [Schedule : Designated Schools](schedules/9999-designated-schools.md)
+- [Schedule: Designated schools](schedules/schedule-designated-schools.md)

@@ -1,4 +1,4 @@
-# Schedule : Designated Schools
+# Schedule: Designated schools
 
 *Made under Section 3(1)*
 
@@ -9,13 +9,11 @@
 | Raumanga Intermediate | Kihikihi Primary |
 | Whangarei Intermediate | Paterangi Primary |
 | Glenbervie Primary | Pekerau Primary |
-| Kamo East Primary | St Patrick’s Primary |
+| Kamo East Primary | St Patrick's Primary |
 | Ngungaru Primary | Te Awamutu Primary |
 | Otangarei Primary |  |
 | Tikipunga Primary |  |
-
 | *Porirua* | *Christchurch* |
-| --- | --- |
 | Aotea College | Hillmorton High School |
 | Waitangirua Intermediate | Christchurch South Intermediate |
 | Corinna Primary | Manning Intermediate |
