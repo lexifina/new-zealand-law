@@ -2,6 +2,6 @@
 
 It shall be the duty of every party to a parental leave complaint—
 
-- **((a))** To promote the settlement of the complaint under the procedures provided in sections 57 to 67 of this Act; and
+- **(a)** To promote the settlement of the complaint under the procedures provided in sections 57 to 67 of this Act; and
 
-- **((b))** To abstain from any action that might impede the effective functioning of the procedures.
+- **(b)** To abstain from any action that might impede the effective functioning of the procedures.

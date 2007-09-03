@@ -1,9 +1,12 @@
 # Section 75: Consequential amendments
 
-- **((1))** The First Schedule to the Labour Department Act 1954 is hereby amended by omitting the item relating to the Maternity Leave and Employment Protection Act 1980.
+- **(1)**
 
-- **((2))** The First Schedule to the Labour Department Act 1954 is hereby further amended by inserting, in its appropriate alphabetical order, the following item:
+- **(2)**
 
-  “The Parental Leave and Employment Protection Act 1987.”
+- **(3)**
 
-- **((3))** Section 33(1) of the Holidays Act 1981 is hereby amended by inserting, after the words Except as otherwise expressly provided by this Act, the words or by section 42 or section 72(4) of the Parental Leave and Employment Protection Act 1987.
+## History
+
+- Subsections (1) and (2) were repealed, as from 16 October 1989, by section 2(2) Labour Department Act Repeal Act 1989 (1989 No 82).
+- Subsection (3) was repealed, as from 1 April 2004, by section 91(1) Holidays Act 2003 (2003 No 129).
