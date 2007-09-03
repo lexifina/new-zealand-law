@@ -2,15 +2,15 @@
 
 *Made under s 59*
 
-### *Statutory area*
+### Statutory area
 
-The area to which this statutory acknowledgement applies (*statutory area*) is the area known as the Kaipara Harbour, as shown on SO Plan 70053.
+The area to which this statutory acknowledgement applies (statutory area) is the area known as the Kaipara Harbour, as shown on SO Plan 70053.
 
-### *Preamble*
+### Preamble
 
 Under section 59 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.3 of the deed of settlement), the Crown acknowledges the statement by Te Uri o Hau of the cultural, spiritual, historic, and traditional association of Te Uri o Hau with the Kaipara Harbour as set out below.
 
-### *Cultural, spiritual, historic, and traditional association of Te Uri o Hau with the statutory area*
+### Cultural, spiritual, historic, and traditional association of Te Uri o Hau with the statutory area
 
 Te Uri o Hau has used the Kaipara Harbour for food and other resource gathering since long before 1840 and continue to do so today.
 Te Uri o Hau are kaitiaki (guardians) of the harbour and its resources.
@@ -19,6 +19,7 @@ There are many traditional land blocks surrounding the harbour that take their n
 There are natural features, which include sandbanks and reefs that have also been named after tupuna of Te Uri o Hau.
 Many whanau have also been given names that refer to these features.
 Indeed the very name given to the harbour, Kai meaning food and Para meaning king fern, is our acknowledgment of the sustenance obtained by our people in and around the harbour.
+
 The Kaipara Harbour is a primary source of life and well being for Te Uri o Hau.
 The harbour has provided kaimoana (seafood) as well as communication routes.
 This is obvious in the placement of nga marae tuturu (the ancestral marae) of Te Uri o Hau at the headlands and on the foreshores of the harbour.
@@ -27,7 +28,7 @@ Te Uri o Hau believe that water is the very life force of our people, a basic an
 The harbour is a flowing together of the waters of many rivers as elaborated in the whaikorero (oral history) of our tupuna (ancestors) and honoured by each generation thereafter.
 The harbour has always been of the utmost importance to Te Uri o Hau.
 
-### *Oruawharo River*
+### Oruawharo River
 
 The Oruawharo River was named after a rangatira, Ruawharo, who resided in the area around the river.
 The land adjoining the river, where the Te Uri o Hau marae Rangimarie is sited is also named Oruawharo.
@@ -46,7 +47,7 @@ The mauri (life force) of the Oruawharo River represents the essence that binds 
 All elements of the natural environment possess a life force and all forms of life are related.
 Mauri is a critical element of the spiritual relationship of Te Uri o Hau with the Oruawharo River.
 
-### *Wairoa River*
+### Wairoa River
 
 The Wairoa River is one of the traditional communication links for all of Te Uri o Hau marae around the Kaipara Harbour.
 The awa (river) was used extensively throughout Te Uri o Hau history and last century prior to roads being established.
@@ -72,7 +73,7 @@ The mauri (life force) of the Wairoa River represents the essence that binds the
 All elements of the natural environment possess a life force and all forms of life are related.
 Mauri is critical element of the spiritual relationship for Te Uri o Hau.
 
-### *Otamatea River*
+### Otamatea River
 
 The Otamatea is a tidal tributary of the Kaipara Harbour.
 The land block known as Ranganui meaning the great spur divides the eastern end of the Otamatea into the Wairau River flowing northeast and the Kaiwaka River flowing southeast.
@@ -111,7 +112,7 @@ The mauri (life force) of the Otamatea River represents the essence that binds t
 All elements of the natural environment possess a life force and all forms of life are related.
 Mauri is a critical element of the spiritual relationship of Te Uri o Hau with the Otamatea River.
 
-### *Arapaoa River*
+### Arapaoa River
 
 The Arapaoa River received its name, which in translation means Smoky Pathway, when Te Uri o Hau burnt off the scrub around the river once the land around the river was recognised as having good soil for planting crops.
 Te Uri o Hau Kaumatua and Kuia have said that the smoke was so thick that you had to take every precaution when travelling up the river.
@@ -126,7 +127,7 @@ The mauri of the Arapaoa River represents the essence that binds the physical an
 All elements of the natural environment possess a life force and all forms of life are related.
 Mauri is critical element of the spiritual relationship of Te Uri o Hau with the Arapaoa River.
 
-### *Whakakei River*
+### Whakakei River
 
 Whakakei means to lift the harvest or to lift the nets.
 The Whakakei was well known for the big snapper that could be caught there due to the shellfish and worms found only in this area.
@@ -144,28 +145,28 @@ The mauri (life force) of the Whakakei River represents the essence that binds t
 All elements of the natural environment posses a life force and all forms of life are related.
 Mauri is the critical element of the spiritual relationship of Te Uri o Hau with the Whakakei River.
 
-### *Purposes of statutory acknowledgement*
+### Purposes of statutory acknowledgement
 
 Under section 58 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the deed of settlement), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are:
 
-- **((a))** to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under section 64 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
+- **(a)** to require that consent authorities forward summaries of resource consent applications to Te Uri o Hau governance entity as required by regulations made under section 64 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.8 of the deed of settlement); and
 
-- **((b))** to require that consent authorities, the Historic Places Trust or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Kaipara Harbour, as provided in sections 60 to 62 of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
+- **(b)** to require that consent authorities, the Historic Places Trust or the Environment Court, as the case may be, have regard to this statutory acknowledgement in relation to the Kaipara Harbour, as provided in sections 60 to 62 of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.4, 5.2.5, and 5.2.6 of the deed of settlement); and
 
-- **((c))** to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Kaipara Harbour as provided in section 65 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement).
+- **(c)** to enable Te Uri o Hau governance entity and any member of Te Uri o Hau to cite this statutory acknowledgement as evidence of the association of Te Uri o Hau to the Kaipara Harbour as provided in section 65 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.11 of the deed of settlement).
 
-### *Limitations on effect of statutory acknowledgement*
+### Limitations on effect of statutory acknowledgement
 
 Except as expressly provided in sections 58, 60, 61, 62, and 65 of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.2, 5.2.4, 5.2.5, 5.2.6, and 5.2.11 of the deed of settlement):
 
-- **((a))** this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
+- **(a)** this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
 
-- **((b))** without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Te Uri o Hau with the Kaipara Harbour than that person or entity would give under the relevant statute, regulation, or bylaw, if no statutory acknowledgement existed in respect of the Kaipara harbour.
+- **(b)** without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Te Uri o Hau with the Kaipara Harbour than that person or entity would give under the relevant statute, regulation, or bylaw, if no statutory acknowledgement existed in respect of the Kaipara harbour.
 
 Except as expressly provided in Part 5 of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
 Except as expressly provided in Part 5 of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Kaipara Harbour.
 
-### *No limitation on the Crown*
+### No limitation on the Crown
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Kaipara Harbour to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.

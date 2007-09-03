@@ -12,6 +12,6 @@ In this subpart,—
 
 **Te Uri o Hau values** means the statement by Te Uri o Hau of the cultural, spiritual, historic, and traditional association of Te Uri o Hau with a Kirihipi overlay area, the text of which,—
 
-- **((a))** in relation to the Manukapua Government Purpose (Wildlife Management) Reserve, is set out in Schedule 3; and
+- **(a)** in relation to the Manukapua Government Purpose (Wildlife Management) Reserve, is set out in Schedule 3; and
 
-- **((b))** in relation to the Pouto stewardship area, is set out in Schedule 4.
+- **(b)** in relation to the Pouto stewardship area, is set out in Schedule 4.

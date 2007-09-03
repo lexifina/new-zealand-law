@@ -1,23 +1,27 @@
 # Section 113: Limitation of rights
 
-- **((1))** A protocol referred to in clause 5.12.2(a) of the deed of settlement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights of any kind relating to, land held, managed, or administered, or flora or fauna managed or administered, under—
+- **(1)** A protocol referred to in clause 5.12.2(a) of the deed of settlement does not have the effect of granting, creating, or providing evidence of an estate or interest in, or any rights of any kind relating to, land held, managed, or administered, or flora or fauna managed or administered, under—
 
-  - **((a))** the Conservation Act 1987; or
+  - **(a)** the Conservation Act 1987; or
 
-  - **((b))** the statutes listed in the First Schedule of that Act.
+  - **(b)** the statutes listed in the First Schedule of that Act.
 
-- **((2))** A protocol referred to in clause 5.12.2(b) of the deed of settlement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind relating to, any assets or other property rights held, managed, or administered under fisheries legislation (including fish, aquatic life, or seaweed).
+- **(2)** A protocol referred to in clause 5.12.2(b) of the deed of settlement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind relating to, any assets or other property rights held, managed, or administered under fisheries legislation (including fish, aquatic life, or seaweed).
 
-- **((3))** A protocol referred to in clause 5.12.2(c) of the deed of settlement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind relating to any Crown-owned mineral held, managed, or administered under the Crown Minerals Act 1991.
+- **(3)** A protocol referred to in clause 5.12.2(c) of the deed of settlement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind relating to any Crown-owned mineral held, managed, or administered under the Crown Minerals Act 1991.
 
-- **((4))** A protocol referred to in clause 5.12.2(d) of the deed of settlement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind relating to, antiquities or artefacts, held, managed, or administered under the Antiquities Act 1975.
+- **(4)** A protocol referred to in clause 5.12.2(d) of the deed of settlement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind relating to, protected New Zealand objects or nga taonga tuturu, held, managed, or administered under the Antiquities Act 1975.
 
-- **((5))** In this section,—
+- **(5)** In this section,—
 
   **fisheries legislation** means—
 
-  - **((a))** the Fisheries Act 1983:
+  - **(a)** the Fisheries Act 1983:
 
-  - **((b))** the Fisheries Act 1996:
+  - **(b)** the Fisheries Act 1996:
 
-  - **((c))** all regulations made under either, or both, of those Acts.
+  - **(c)** all regulations made under either, or both, of those Acts.
+
+## History
+
+- Subsection (4) was amended, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37) by substituting the words protected New Zealand objects or nga taonga tuturu for the words antiquities or artefacts.

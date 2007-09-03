@@ -2,15 +2,15 @@
 
 *Made under s 39*
 
-### *Description of area*
+### Description of area
 
 The area to which this schedule applies is the area known as the Pouto stewardship area, as shown on SO Plan 70051.
 
-### *Preamble*
+### Preamble
 
 Under section 42 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.1.3 of the deed of settlement), the Crown acknowledges the statement by Te Uri o Hau of the cultural, spiritual, historic, and traditional values of Te Uri o Hau relating to Pouto stewardship area, as set out below.
 
-### *Statement of values by Te Uri o Hau relating to Pouto*
+### Statement of values by Te Uri o Hau relating to Pouto
 
 Te Uri o Hau have a very special relationship with this area.
 It is recognised as a major Wahi Tapu (sacred area) because many of our tupuna (ancestors) are buried here.

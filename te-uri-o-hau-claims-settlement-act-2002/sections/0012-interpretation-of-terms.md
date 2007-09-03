@@ -4,11 +4,11 @@ In this Act, unless the context otherwise requires,—
 
 **business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **((a))** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
 
-- **((b))** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
-- **((c))** the days observed as the anniversaries of the provinces of Wellington and Northland
+- **(c)** the days observed as the anniversaries of the provinces of Wellington and Northland
 
 **chief executive** means the chief executive of Land Information New Zealand
 
@@ -22,31 +22,31 @@ In this Act, unless the context otherwise requires,—
 
 **cultural redress property** means a property listed in Schedule 2
 
-**deed of settlement**—
+**deed of settlement** —
 
-- **((a))** means the deed of settlement executed on 13 December 2000 by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and Sir Graham Stanley Latimer, Morehu Kena, Jimmy Maramatanga Connelly, William Harry Pomare, Russell Rata Kemp, Rawson Sydney Ambrose Wright, and Tapihana Shelford, as mandated negotiators for Te Uri o Hau; and
+- **(a)** means the deed of settlement executed on 13 December 2000 by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and Sir Graham Stanley Latimer, Morehu Kena, Jimmy Maramatanga Connelly, William Harry Pomare, Russell Rata Kemp, Rawson Sydney Ambrose Wright, and Tapihana Shelford, as mandated negotiators for Te Uri o Hau; and
 
-- **((b))** includes—
+- **(b)** includes—
 
-  - **((i))** the attachments to and schedules of the deed of settlement; and
+  - **(i)** the attachments to and schedules of the deed of settlement; and
 
-  - **((ii))** any amendments from time to time to the deed of settlement or to the attachments or to the schedules
+  - **(ii)** any amendments from time to time to the deed of settlement or to the attachments or to the schedules
 
 **descent**,—
 
-- **((a))** in relation to a person, means direct descent by birth or adoption; and
+- **(a)** in relation to a person, means direct descent by birth or adoption; and
 
-- **((b))** in relation to a tribal group, means direct descent by birth or adoption from the acknowledged founding ancestor or ancestors of that tribal group
+- **(b)** in relation to a tribal group, means direct descent by birth or adoption from the acknowledged founding ancestor or ancestors of that tribal group
 
 **encumbrance** means a tenancy, lease, licence, licence to occupy, easement, covenant, or other third party right, that—
 
-- **((a))** affects a cultural redress property, whether registered or unregistered, and is either—
+- **(a)** affects a cultural redress property, whether registered or unregistered, and is either—
 
-  - **((i))** part of the description of the cultural redress property in Schedule 2; or
+  - **(i)** part of the description of the cultural redress property in Schedule 2; or
 
-  - **((ii))** to be entered into under section 4 of the deed of settlement; or
+  - **(ii)** to be entered into under section 4 of the deed of settlement; or
 
-- **((b))** affects a commercial redress property and is part of the description of the commercial redress property in attachment 7.1 or attachment 7.2 to the deed of settlement
+- **(b)** affects a commercial redress property and is part of the description of the commercial redress property in attachment 7.1 or attachment 7.2 to the deed of settlement
 
 **Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 

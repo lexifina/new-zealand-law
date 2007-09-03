@@ -1,21 +1,21 @@
 # Section 65: Use of statutory acknowledgement with submissions
 
-- **((1))** Te Uri o Hau governance entity and any member of Te Uri o Hau may, as evidence of the association of Te Uri o Hau with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
+- **(1)** Te Uri o Hau governance entity and any member of Te Uri o Hau may, as evidence of the association of Te Uri o Hau with a statutory area, cite the relevant statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the statutory area.
 
-- **((2))** The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
+- **(2)** The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
-  - **((a))** consent authorities:
+  - **(a)** consent authorities:
 
-  - **((b))** the Environment Court:
+  - **(b)** the Environment Court:
 
-  - **((c))** the Historic Places Trust:
+  - **(c)** the Historic Places Trust:
 
-  - **((d))** parties to proceedings before those bodies:
+  - **(d)** parties to proceedings before those bodies:
 
-  - **((e))** any other person able to participate in those proceedings.
+  - **(e)** any other person able to participate in those proceedings.
 
-- **((3))** Despite subsection (2), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
+- **(3)** Despite subsection (2), the statutory acknowledgement may be taken into account by the bodies and persons specified in that subsection.
 
-- **((4))** Neither Te Uri o Hau governance entity nor any member of Te Uri o Hau is precluded from stating that Te Uri o Hau have an association with a statutory area that is not described in the statutory acknowledgement.
+- **(4)** Neither Te Uri o Hau governance entity nor any member of Te Uri o Hau is precluded from stating that Te Uri o Hau have an association with a statutory area that is not described in the statutory acknowledgement.
 
-- **((5))** The content and existence of the statutory acknowledgement do not derogate from a statement made under subsection (4).
+- **(5)** The content and existence of the statutory acknowledgement do not derogate from a statement made under subsection (4).

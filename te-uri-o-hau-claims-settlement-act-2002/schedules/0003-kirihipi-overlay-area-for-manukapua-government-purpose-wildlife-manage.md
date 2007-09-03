@@ -2,15 +2,15 @@
 
 *Made under s 39*
 
-### *Description of area*
+### Description of area
 
 The area to which this schedule applies is the area known as the Manukapua Government Purpose (Wildlife Management) Reserve, as shown on SO Plan 70052.
 
-### *Preamble*
+### Preamble
 
 Under section 42 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.1.3 of the deed of settlement), the Crown acknowledges the statement by Te Uri o Hau of the cultural, spiritual, historic, and traditional values of Te Uri o Hau relating to Manukapua Government Purposes (Wildlife Management) Reserve, as set out below.
 
-### *Statement of values by Te Uri o Hau relating to Manukapua*
+### Statement of values by Te Uri o Hau relating to Manukapua
 
 Manukapua (cloud of birds) is extremely significant to Te Uri o Hau because it is the remains of Taporapora, the tauranga waka (landing place) of our ancestral waka (canoe), the Mahuhu ki te Rangi.
 
@@ -23,7 +23,7 @@ This wharenui housed their taonga (treasures) brought with them from Hawaiki.
 
 Rongomai married a wahine (woman) from the surrounding area and relocated his kaianga (village) from Taporapora to Manukapua and the Okahukura peninsula.
 From this kaianga he used the surrounding land and water to gather kai (food) for the people.
-Te Uri o Hau whaikorero (oration) passed down from generation to generation talks of Rongomai’s drowning and of a great tempest that washed away Taporapora because Rongomai did not perform the appropriate karakia before he went fishing.
+Te Uri o Hau whaikorero (oration) passed down from generation to generation talks of Rongomai's drowning and of a great tempest that washed away Taporapora because Rongomai did not perform the appropriate karakia before he went fishing.
 
 For Te Uri o Hau, histories such as these represent the links and the continuity between past and present generations.
 They reinforce tribal identity and solidarity, and document the events that shaped Te Uri o Hau as a people.
