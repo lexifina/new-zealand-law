@@ -1,0 +1,3 @@
+# Section 41: Validation of exercise of Director-General's powers pursuant to a purported delegation
+
+If any officer of the Department has, at any time before the commencement of this section, purported to exercise any power, function, or discretion of the Director-General under the Social Security Act 1964, and the exercise of that power, function, or discretion would have been valid if it had been carried out pursuant to a valid delegation by the Director-General (with the written consent of the Minister of Social Welfare) pursuant to section 10 of the Social Security Act 1964, the exercise of that power, function, or discretion shall be deemed to have been valid.
