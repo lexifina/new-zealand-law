@@ -1,3 +1,0 @@
-# Section 10: Land Valuation Court to determine disputes.
-
-Where in respect of any subsisting lease any dispute arises between the lessee and the Maori Trustee as to the existence in the lessee of any right to compensation for improvements, or as to the extent of any such right, or as to the nature and kind of improvements in respect of which the lessee has any such right, the lessee or the Maori Trustee may refer the dispute to the Valuation Court for determination, and that Court shall have exclusive jurisdiction, in accordance with the provisions of this Act, to determine the dispute accordingly.
