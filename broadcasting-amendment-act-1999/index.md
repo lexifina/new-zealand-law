@@ -4,9 +4,9 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Short Title and Commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Transitional Provisions
+### Part 1: Transitional provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Public broadcasting fees](sections/0003-public-broadcasting-fees.md)
