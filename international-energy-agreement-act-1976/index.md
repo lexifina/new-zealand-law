@@ -13,9 +13,9 @@
 - [Section 7: Power to obtain information](sections/0007-power-to-obtain-information.md)
 - [Section 8: Further provisions as to directions under sections 6 and 7](sections/0008-further-provisions-as-to-directions-under-sections-6-and-7.md)
 - [Section 9: Power of entry](sections/0009-power-of-entry.md)
-- [Section 10: Liability of directors etc. where offence committed by body corporate](sections/0010-liability-of-directors-etc-where-offence-committed-by-body-corporate.md)
+- [Section 10: Liability of directors, etc, where offence committed by body corporate](sections/0010-liability-of-directors-etc-where-offence-committed-by-body-corporate.md)
 - [Section 11: Search warrants](sections/0011-search-warrants.md)
 
 ### Schedules
 
-- [Schedule : AGREEMENT ON AN INTERNATIONAL ENERGY PROGRAM](schedules/9999-agreement-on-an-international-energy-program.md)
+- [Schedule](schedules/schedule.md)
