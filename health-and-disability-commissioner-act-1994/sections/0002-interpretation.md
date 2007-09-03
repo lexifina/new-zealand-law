@@ -1,115 +1,177 @@
 # Section 2: Interpretation
 
-In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-“Action”, in relation to a health care provider or a disability services provider, includes failure to act; and also includes any policy or practice:
+  **Action**, in relation to a health care provider or a disability services provider, includes failure to act; and also includes any policy or practice
 
-“Advocacy services” means the provision of health and disability services consumer advocates; and also includes the provision of such administrative services as may be necessary to enable those advocates to exercise and perform their functions and powers:
+  **Advocacy services** means the provision of health and disability services consumer advocates; and also includes the provision of such administrative services as may be necessary to enable those advocates to exercise and perform their functions and powers
 
-“Advocacy services agreement” means an agreement under which the Crown agrees to provide money to a person in return for the person providing, or arranging for the provision of, advocacy services:
+  **Advocacy services agreement** means an agreement under which the Crown agrees to provide money to a person in return for the person providing, or arranging for the provision of, advocacy services
 
-“Advocate” means a health and disability services consumer advocate provided pursuant to an advocacy services agreement:
+  **Advocate** means a health and disability services consumer advocate provided pursuant to an advocacy services agreement
 
-“Code of Health and Disability Services Consumers’ Rights” or Code means the Code of Health and Disability Services Consumers’ Rights for the time being prescribed by regulations made under section 74(1) of this Act:
+  **appropriate authority** includes, for the purposes of any assessment or investigation of any action on the part of a health practitioner that was taken when the health practitioner was registered under a former health registration enactment, the authority that, under section 178(1) of the Health Practitioners Competence Assurance Act 2003, is, in relation to that health practitioner, the successor authority
 
-“Commissioner” means the Health and Disability Commissioner appointed under section 8 of this Act:
+> appropriate authority: this definition was inserted, as from 18 September 2004, by section 3(4) Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
 
-“Complaints Review Tribunal” or Tribunal means the Complaints Review Tribunal continued by section 93 of the Human Rights Act 1993:
+  **authority** has the same meaning as in section 5 of the Health Practitioners Competence Assurance Act 2003; and includes the Social Workers Registration Board established by section 97 of the Social Workers Registration Act 2003
 
-“Deputy Commissioner”. means the Deputy Health and Disability Commissioner appointed under section 9 of this Act:
+> authority: this definition was inserted, as from 18 September 2004, by section 3(4) Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
 
-“Director of Advocacy” means the person for the time being designated under section 24(1) of this Act as the Director of Health and Disability Services Consumer Advocacy:
+> authority: this definition was amended, as from 1 October 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by inserting the words ; and includes the Social Workers Registration Board established by section 97 of the Social Workers Registration Act 2003. *See* section 2(4) of that Act and also clause 3 Social Workers Registration Act Commencement Order 2003 (SR 2003/250) as to the commencement. See sections 178 to 227 of that Act as to the transitional provisions.
 
-“Director of Proceedings” means the person for the time being designated under section 15(1) of this Act as the Director of Proceedings:
+  **Code of Health and Disability Services Consumers' Rights** or **Code** means the Code of Health and Disability Services Consumers' Rights for the time being prescribed by regulations made under section 74(1) of this Act
 
-“Disability services” includes goods, services, and facilities—
+  **Commissioner** means the Health and Disability Commissioner appointed in accordance with section 8 of this Act and section 28(1)(b) of the Crown Entities Act 2004
 
-- **((a))** Provided to people with disabilities for their care or support or to promote their independence; or
+> Commissioner: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words in accordance with section 8 of this Act and section 28(1)(b) of the Crown Entities Act 2004 for the words under section 8 of this Act.
 
-- **((b))** Provided for purposes related or incidental to the care or support or people with disabilities or to the promotion of the independence of such people:
+  **Complaints Review Tribunal** or **Tribunal**
 
-“Disability services consumer” means any person with a disability that—
+> Complaints Review Tribunal or Tribunal: this definition was repealed, as from 1 January 2002, by section 71 Human Rights Amendment Act 2001 (2001 No 96).
 
-- **((a))** Reduces that person’s ability to function independently; and
+  **Deputy Commissioner** means a Deputy Health and Disability Commissioner appointed under section 9 of this Act
 
-- **((b))** Means that the person is likely to need support for an indefinite period:
+> Deputy Commissioner: this definition was amended, as from 18 September 2004, by section 3(1) Health and Disability Commissioner Amendment Act 2003 (2003 No 49) by substituting the word a for the word the. *See* section 22 of that Act as to the transitional provisions.
 
-“Disability services provider” means any person who provides, or holds himself or herself or itself out as providing, disability services:
+  **Director of Advocacy** means the person for the time being designated under section 24(1) of this Act as the Director of Health and Disability Services Consumer Advocacy
 
-“Disciplinary proceedings” means proceedings of a disciplinary nature taken under any health registration enactment:
+  **Director of Proceedings** means the person for the time being designated under section 15(1) of this Act as the Director of Proceedings
 
-“Document” has the meaning given to it by section 2(1) of the Official Information Act 1982:
+  **Disability services** includes goods, services, and facilities—
 
-“Health” means human health:
+  - **(a)** Provided to people with disabilities for their care or support or to promote their independence; or
 
-“Health care institution” means—
+  - **(b)** Provided for purposes related or incidental to the care or support of people with disabilities or to the promotion of the independence of such people:
 
-- **((a))** A licensed hospital within the meaning of the Hospitals Act 1957:
+  **Disability services consumer** means any person with a disability that—
 
-- **((b))** A hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
+  - **(a)** Reduces that person's ability to function independently; and
 
-- **((c))** A children’s health camp within the meaning of the Children’s Health Camps Act 1972:
+  - **(b)** Means that the person is likely to need support for an indefinite period:
 
-- **((d))** An aged persons’ home licensed under regulations for the time being in force pursuant to section 120A of the Health Act 1956:
+  **Disability services provider** means any person who provides, or holds himself or herself or itself out as providing, disability services
 
-- **((e))** A home registered under the Disabled Persons Community Welfare Act 1975:
+  **Disciplinary proceedings** means proceedings of a disciplinary nature taken under any former health registration enactment or the Health Practitioners Competence Assurance Act 2003
 
-- **((f))** A certified institution within the meaning of the Alcoholism and Drug Addiction Act 1966:
+> Disciplinary proceedings: this definition was amended, as from 18 September 2004, by section 3(2) Health and Disability Commissioner Amendment Act 2003 (2003 No 49) by substituting the words any former health registration enactment or the Health Practitioners Competence Assurance Act 2003 for the words any health registration enactment. *See* section 22 of that Act as to the transitional provisions.
 
-“Health care procedure” means any health treatment, health examination, health teaching, or health research administered to or carried out on or in respect of any person by any health care provider; and includes any provision of health services to any person by any health care provider:
+  **Document** has the meaning given to it by section 2(1) of the Official Information Act 1982
 
-“Health care provider” has the meaning given to it by section 3 of this Act:
+  **former health registration enactment** means any of the former enactments specified in Schedule 1
 
-“Health consumer” includes any person on or in respect of whom any health care procedure is carried out:
+> former health registration enactment: this definition was inserted, as from 18 September 2004, by section 3(4) Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
 
-“Health professional body” means any authority or body that is empowered, under or by virtue of any enactment or law, or the rules of any body or association, to exercise disciplinary powers in respect of any registered health professional:
+  **Health** means human health
 
-“Health registration enactment” means any of the enactments specified in the First Schedule to this Act:
+  **health care institution** means—
 
-“Health services”—
+  - **(a)** premises used to provide health care services within the meaning of the Health and Disability Services (Safety) Act 2001, in compliance with that Act; or
 
-- **((a))** Means—
+  - **(b)** a children's health camp operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development; or
 
-  - **((i))** Services to promote health:
+  - **(c)** a certified institution within the meaning of the Alcoholism and Drug Addiction Act 1966
 
-  - **((ii))** Services to protect health:
+> Health care institution: paragraph (c) of this definition was amended, as from 1 April 2000, by section 8 Children's Health Camps Board Dissolution Act 1999 (1999 No 141) by substituting the words operated by Children's Health Camps—The New Zealand Foundation for Child and Family Health and Development for the words within the meaning of the Children's Health Camps Act 1972.
 
-  - **((iii))** Services to prevent disease or ill-health:
+> Health care institution: this definition was substituted, as from 1 October 2002, by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
 
-  - **((iv))** Treatment services:
+  **Health care procedure** means any health treatment, health examination, health teaching, or health research administered to or carried out on or in respect of any person by any health care provider; and includes any provision of health services to any person by any health care provider
 
-  - **((v))** Nursing services:
+  **Health care provider** has the meaning given to it by section 3 of this Act
 
-  - **((vi))** Rehabilitative services:
+  **Health consumer** includes any person on or in respect of whom any health care procedure is carried out
 
-  - **((vii))** Diagnostic services; and
+  **health practitioner**—
 
-- **((b))** Includes—
+  - **(a)** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003; and
 
-  - **((i))** Psychotherapy and counselling services:
+  - **(b)** includes—
 
-  - **((ii))** Contraception services and advice:
+    - **(i)** a former health practitioner within the meaning of that section; and
 
-  - **((iii))** Fertility services:
+    - **(ii)** a person who was conditionally or unconditionally registered, or has held a certificate of registration, under a former health registration enactment; and
 
-  - **((iv))** Sterilisation services:
+    - **(iii)** a person who is receiving training or gaining experience under the supervision of a health practitioner; and
 
-“Human Rights Commission” means the Human Rights Commission continued by section 4 of the Human Rights Act 1993:
+    - **(iii)** a registered social worker within the meaning of the Social Workers Registration Act 2003
 
-“Informed consent”, in relation to a health consumer on or in respect of whom there is carried out any health care procedure, means consent to that procedure where that consent—
+> health practitioner: this definition was inserted, as from 18 September 2004, by section 3(4) Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
 
-- **((a))** Is freely given, by the health consumer or, where applicable, by any person who is entitled to consent on that health consumer’s behalf; and
+> health practitioner: subparagraph (ii) of this definition was to be amended, as from 1 October 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by inserting the expression ; and. However, this amendment has been editorially made to the first subpara (iii) as subpara (ii) already included the expression ; and. *See* section 2(4) of that Act and also clause 3 Social Workers Registration Act Commencement Order 2003 (SR 2003/250) as to the commencement. See sections 178 to 227 of that Act as to the transitional provisions.
 
-- **((b))** Is obtained in accordance with such requirements as are prescribed by the Code:
+> health practitioner: a second subparagraph (iii) of this definition was inserted, as from 1 October 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* section 2(4) of that Act and also clause 3 Social Workers Registration Act Commencement Order 2003 (SR 2003/250) as to the commencement. See sections 178 to 227 of that Act as to the transitional provisions.
 
-“Minister” means the Minister of Health:
+  **Health professional body**
 
-“Ministry” means the Ministry of Health, being the department of the Public Service referred to by that name:
+> Health professional body: this definition was repealed, as from 18 September 2004, by section 3(3) Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
 
-“Purchaser” has the same meaning as in section 20 of the Health and Disability Services Act 1993:
+  **Health registration enactment**
 
-“Registered health professional” has the meaning given to it by section 4 of this Act:
+> Health registration enactment: this definition was repealed, as from 18 September 2004, by section 3(3) Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
 
-“Services” means health services and disability services or both:
+  **Health services**—
 
-“Sitting day” means a sitting day of the House of Representatives.
+  - **(a)** Means—
+
+    - **(i)** Services to promote health:
+
+    - **(ii)** Services to protect health:
+
+    - **(iii)** Services to prevent disease or ill-health:
+
+    - **(iv)** Treatment services:
+
+    - **(v)** Nursing services:
+
+    - **(vi)** Rehabilitative services:
+
+    - **(vii)** Diagnostic services; and
+
+  - **(b)** Includes—
+
+    - **(i)** Psychotherapy and counselling services:
+
+    - **(ii)** Contraception services and advice:
+
+    - **(iii)** Fertility services:
+
+    - **(iv)** Sterilisation services:
+
+  **Human Rights Commission** means the Human Rights Commission continued by section 4 of the Human Rights Act 1993
+
+  **Human Rights Review Tribunal or Tribunal** means the Human Rights Review Tribunal continued by section 93 of the Human Rights Act 1993.
+
+> Human Rights Review Tribunal or Tribunal: this definition was inserted, as from 1 January 2002, by section 71 Human Rights Amendment Act 2001 (2001 No 96).
+
+  **Informed consent**, in relation to a health consumer on or in respect of whom there is carried out any health care procedure, means consent to that procedure where that consent—
+
+  - **(a)** Is freely given, by the health consumer or, where applicable, by any person who is entitled to consent on that health consumer's behalf; and
+
+  - **(b)** Is obtained in accordance with such requirements as are prescribed by the Code:
+
+  **Minister** means the Minister of Health
+
+  **Ministry** means the Ministry of Health, being the department of the Public Service referred to by that name
+
+  **Purchaser**
+
+> Purchaser: this definition was repealed, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+
+  **Registered health professional**
+
+> Registered health professional: this definition was repealed, as from 18 September 2004, by section 3(3) Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
+
+  **Services** means health services and disability services or both
+
+  **Sitting day** means a sitting day of the House of Representatives.
+
+- **(2)** For the purposes of its application to any matter or situation arising or existing at any time, this Act—
+
+  - **(a)** applies to an institution that was then a health care institution by virtue of the definition of that term then in subsection (1) as if it had always been a health care institution by virtue of the current definition of that term in that subsection; and
+
+  - **(b)** applies to a person who was then a health care provider by virtue of section 3 as it then was as if the person had always been a health care institution by virtue of that section as it currently is.
+
+## History
+
+- Subsection (2) was inserted, as from 1 October 2002, by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.

@@ -1,5 +1,7 @@
 # Section 78: Amendment to Public Finance Act 1989
 
-The Public Finance Act 1989 is hereby amended by inserting in the Fourth, Fifth, and Seventh Schedules (as added by section 41 of the Public Finance Amendment Act 1992), in each case in its appropriate alphabetical order, the following item:
+*[repealed]*
 
-“Health and Disability Commissioner.”
+## History
+
+- Sections 77 and 78 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

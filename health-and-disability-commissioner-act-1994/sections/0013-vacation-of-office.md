@@ -1,5 +1,7 @@
 # Section 13: Vacation of office
 
-- **((1))** The Commissioner may at any time be removed from office by the Governor-General on the recommendation of the Minister for inability to perform the duties of the office, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+*[repealed]*
 
-- **((2))** The Commissioner may at any time resign his or her office by notice in writing addressed to the Minister.
+## History
+
+- Sections 11 to 13 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

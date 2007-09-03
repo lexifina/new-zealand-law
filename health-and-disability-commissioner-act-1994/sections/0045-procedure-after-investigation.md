@@ -1,27 +1,42 @@
 # Section 45: Procedure after investigation
 
-Where, after making any investigation under this Part of this Act, the Commissioner is of the opinion that any action that was the subject-matter of the investigation was in breach of the Code, the Commissioner may do all or any of the following:
+- **(1)** This section applies if, after making an investigation under this Part, the Commissioner is of the opinion that any action that was the subject matter of the investigation—
 
-- **((a))** Report the Commissioner’s opinion, with reasons, to the health care provider or, as the case requires, the disability services provider whose action was the subject-matter of the investigation, and may make such recommendations as the Commissioner thinks fit, including a recommendation that disciplinary proceedings be taken against any officer or employee or member of the health care provider or, as the case requires, of the disability services provider:
+  - **(a)** was in breach of the Code; or
 
-- **((b))** Report the Commissioner’s opinion, with reasons, together with such recommendations (if any) as the Commissioner thinks fit, to all or any of the following:
+  - **(b)** in the case of an action of a health practitioner that was taken at a time before 1 July 1996, affected a health consumer and was, at the time that it was taken, a ground for bringing disciplinary proceedings against the health practitioner under a former health registration enactment.
 
-  - **((i))** Any purchaser:
+- **(2)** If this section applies, the Commissioner may do all or any of the following:
 
-  - **((ii))** Any health professional body:
+  - **(a)** report the Commissioner's opinion, with reasons, to any health care provider or disability services provider whose action was the subject matter of the investigation, and may make any recommendations as the Commissioner thinks fit:
 
-  - **((iii))** Any other person that the Commissioner considers appropriate:
+  - **(b)** report the Commissioner's opinion, with reasons, together with any recommendations that the Commissioner thinks fit, to all or any of the following:
 
-- **((c))** Make such report to the Minister as the Commissioner thinks fit:
+    - **(i)** any authority or professional body:
 
-- **((d))** Make a complaint to any health professional body in respect of any person:
+    - **(ii)** the Accident Compensation Corporation:
 
-- **((e))** Where any person wishes to make such a complaint, assist that person to do so:
+    - **(iii)** any other person that the Commissioner considers appropriate:
 
-- **((f))** Refer the matter to the Director of Proceedings for the purpose of deciding whether any one or more of the following actions should be taken:
+  - **(c)** make any report to the Minister that the Commissioner thinks fit:
 
-  - **((i))** Any of the actions contemplated by section 47 of this Act:
+  - **(d)** make a complaint to any authority in respect of any person:
 
-  - **((ii))** The institution of proceedings under section 50 of this Act:
+  - **(e)** if any person wishes to make such a complaint, assist that person to do so:
 
-  - **((iii))** The institution of disciplinary proceedings.
+  - **(f)** refer 1 or more health care providers or disability services providers to the Director of Proceedings for the purpose of deciding whether any 1 or more of the following actions should be taken in relation to those providers:
+
+    - **(i)** any of the actions contemplated by section 47:
+
+    - **(ii)** the institution of proceedings under section 50:
+
+    - **(iii)** the institution of disciplinary proceedings.
+
+- **(3)** On referring 1 or more health care providers or disability services providers to the Director of Proceedings under subsection (2)(f), the Commissioner must advise the Director of Proceedings of any relevant factors of the kind specified in section 44(3).
+
+- **(4)** Subsection (2)(f)(ii) does not apply if this section applies because of subsection (1)(b).
+
+## History
+
+- Paragraph (b)(i) was repealed, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Sections 31 to 45 were substituted, as from 18 September 2004, by section 9 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.

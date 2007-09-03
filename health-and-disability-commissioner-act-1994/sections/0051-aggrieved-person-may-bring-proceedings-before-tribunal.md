@@ -2,10 +2,10 @@
 
 Notwithstanding section 50(2) of this Act but subject to section 53 of this Act, the aggrieved person (whether personally or by any person authorised to act on his or her behalf) may bring proceedings before the Tribunal against a person to whom section 50 of this Act applies if he or she wishes to do so, and—
 
-- **((a))** The Director of Proceedings is of the opinion that the complaint does not have substance or that the matter ought not to be proceeded with; or
+- **(a)** the Commissioner, having found a breach of the Code on the part of the person to whom that section applies, has not referred the person to the Director of Proceedings under section 45(2)(f); or
 
-- **((b))** In a case where the Director of Proceedings would be entitled to bring proceedings, the Director of Proceedings—
+- **(b)** the Director of Proceedings declines or fails to take proceedings.
 
-  - **((i))** Agrees to the aggrieved person bringing proceedings; or
+## History
 
-  - **((ii))** Declines to take proceedings.
+- Paragraphs (a) and (b) were substituted, as from 18 September 2004, by section 15 Health and Disability Commissioner Amendment Act 2003 (2003 No 49). *See* section 22 of that Act as to the transitional provisions.
