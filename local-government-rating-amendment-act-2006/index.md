@@ -16,17 +16,16 @@
 - [Section 10: New Part 4A inserted](sections/0010-new-part-4a-inserted.md)
 - [Section 11: New Schedule 3A inserted](sections/0011-new-schedule-3a-inserted.md)
 
-*Transitional provisions*
+### Part : Transitional provisions
 
 - [Section 12: Transitional provision in relation to amended rates assessments for errors in rating information database or rates record](sections/0012-transitional-provision-in-relation-to-amended-rates-assessments-for-er.md)
 - [Section 13: Transitional provision in relation to long-term council community plans for period beginning on 1 July 2006](sections/0013-transitional-provision-in-relation-to-long-term-council-community-plan.md)
 
-*Amendments to other enactments*
+### Part : Amendments to other enactments
 
 - [Section 14: Amendment to Auckland War Memorial Museum Act 1996](sections/0014-amendment-to-auckland-war-memorial-museum-act-1996.md)
 - [Section 15: Amendments to Local Government Act 2002 consequential to insertion of new Part 4A in principal Act](sections/0015-amendments-to-local-government-act-2002-consequential-to-insertion-of.md)
 
 ### Schedules
 
-- [Schedule : New Schedule 3A of Local Government (Rating) Act 2002](schedules/9999-new-schedule-3a-of-local-government-rating-act-2002.md)
-- [Schedule 3A: Lump sum contributions](schedules/0003a-lump-sum-contributions/index.md)
+- [Schedule: New Schedule 3A of Local Government (Rating) Act 2002](schedules/schedule-new-schedule-3a-of-local-government-rating-act-2002.md)
