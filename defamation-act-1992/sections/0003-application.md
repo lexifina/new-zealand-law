@@ -1,7 +1,7 @@
 # Section 3: Application
 
-- **((1))** This Act binds the Crown.
+- **(1)** This Act binds the Crown.
 
-- **((2))** This Act applies to proceedings commenced after this Act comes into force, whenever the cause of action arose.
+- **(2)** This Act applies to proceedings commenced after this Act comes into force, whenever the cause of action arose.
 
-- **((3))** This Act does not apply to proceedings commenced before this Act comes into force.
+- **(3)** This Act does not apply to proceedings commenced before this Act comes into force.
