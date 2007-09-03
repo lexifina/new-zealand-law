@@ -1,7 +1,7 @@
 # Section 19: Repeals and savings
 
-- **((1))** The enactments specified in the Schedule to this Act are hereby repealed.
+*[repealed]*
 
-- **((2))** The repeal by subsection (1) of this section of the Westport Coal Company Act 1948 and the Taupiri and Renown Coal Companies Act 1950 shall not affect anything effected by either of those Acts.
+## History
 
-- **((3))** The repeal by subsection (1) of this section of Part III of the Finance Act 1986 shall not affect the validity of anything validated by that Part.
+- Section 19 was repealed, as from 30 June 1988, by section 20(1) Finance Act 1988 (1988 No 107).

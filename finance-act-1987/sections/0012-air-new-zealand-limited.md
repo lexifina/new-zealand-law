@@ -1,3 +1,7 @@
 # Section 12: Air New Zealand Limited
 
-So much of the First Schedule to the State-Owned Enterprises Act 1986 as relates to Air New Zealand Limited is hereby repealed.
+*[repealed]*
+
+## History
+
+- Section 12 was repealed, as from 30 June 1988, by section 20(1) Finance Act 1988 (1988 No 107).
