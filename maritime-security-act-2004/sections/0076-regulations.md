@@ -1,37 +1,37 @@
 # Section 76: Regulations
 
-- **((1))** The Governor-General may, by Order in Council, on the recommendation of the Minister, make regulations for all or any of the following purposes:
+- **(1)** The Governor-General may, by Order in Council, on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
-  - **((a))** prescribing, or providing for the fixing of, fees and charges payable in respect of security functions provided by, or security activities undertaken by, a government department or Crown entity:
+  - **(a)** prescribing, or providing for the fixing of, fees and charges payable in respect of security functions provided by, or security activities undertaken by, a government department or Crown entity:
 
-  - **((b))** prescribing the security requirements for a ship or port facility, including (but not limited to)—
+  - **(b)** prescribing the security requirements for a ship or port facility, including (but not limited to)—
 
-    - **((i))** a declaration of security:
+    - **(i)** a declaration of security:
 
-    - **((ii))** a ship security assessment or a port facility security assessment:
+    - **(ii)** a ship security assessment or a port facility security assessment:
 
-    - **((iii))** a ship security plan or a port facility security plan:
+    - **(iii)** a ship security plan or a port facility security plan:
 
-    - **((iv))** an identification system for accessing a port security area or a port facility:
+    - **(iv)** an identification system for accessing a port security area or a port facility:
 
-  - **((c))** prescribing—
+  - **(c)** prescribing—
 
-    - **((i))** the scope and subject matter of training courses relevant to the Convention or Code; and
+    - **(i)** the scope and subject matter of training courses relevant to the Convention or Code; and
 
-    - **((ii))** the criteria and process to be used by the Designated Authority to approve—
+    - **(ii)** the criteria and process to be used by the Designated Authority to approve—
 
-      - **((A))** those training courses (if any); and
+      - **(A)** those training courses (if any); and
 
-      - **((B))** the providers of those training courses (if any):
+      - **(B)** the providers of those training courses (if any):
 
-  - **((d))** prescribing the functions and duties of any person under an obligation to carry out responsibilities in accordance with the Convention and the Code:
+  - **(d)** prescribing the functions and duties of any person under an obligation to carry out responsibilities in accordance with the Convention and the Code:
 
-  - **((e))** providing for any other matters that are contemplated by, or necessary for giving full effect to, the provisions of this Act or for its due administration.
+  - **(e)** providing for any other matters that are contemplated by, or necessary for giving full effect to, the provisions of this Act or for its due administration.
 
-- **((2))** Regulations made under this section may prescribe offences and penalties for contravention of, or non-compliance with, their provisions, on the summary conviction of any offender, not exceeding,—
+- **(2)** Regulations made under this section may prescribe offences and penalties for contravention of, or non-compliance with, their provisions, on the summary conviction of any offender, not exceeding,—
 
-  - **((a))** in the case of an individual, a fine of $5,000; and
+  - **(a)** in the case of an individual, a fine of $5,000; and
 
-  - **((b))** in the case of a body corporate, a fine of $30,000.
+  - **(b)** in the case of a body corporate, a fine of $30,000.
 
-- **((3))** For the purposes of this section, *Crown entity* includes the Aviation Security Service established under the Civil Aviation Act 1990.
+- **(3)** For the purposes of this section, Crown entity includes the Aviation Security Service established under the Civil Aviation Act 1990.

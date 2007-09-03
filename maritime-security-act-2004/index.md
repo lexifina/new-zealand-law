@@ -55,7 +55,7 @@
 - [Section 34: Steps to take if ship does not comply with Act](sections/0034-steps-to-take-if-ship-does-not-comply-with-act.md)
 - [Section 35: Certain provisions do not apply if master withdraws intention to enter port](sections/0035-certain-provisions-do-not-apply-if-master-withdraws-intention-to-enter.md)
 - [Section 36: Additional requirements](sections/0036-additional-requirements.md)
-- [Section 37: Master’s responsibilities for ship safety and security](sections/0037-masters-responsibilities-for-ship-safety-and-security.md)
+- [Section 37: Master's responsibilities for ship safety and security](sections/0037-master-s-responsibilities-for-ship-safety-and-security.md)
 
 *Port security*
 
@@ -130,4 +130,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to Maritime Regulations and Maritime Rules](schedules/9999-consequential-amendments-to-maritime-regulations-and-maritime-rules.md)
+- [Schedule: Consequential amendments to Maritime Regulations and Maritime Rules](schedules/schedule-consequential-amendments-to-maritime-regulations-and-maritime-rules.md)

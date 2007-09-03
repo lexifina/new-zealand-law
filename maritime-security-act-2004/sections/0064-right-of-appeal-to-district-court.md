@@ -1,15 +1,15 @@
 # Section 64: Right of appeal to District Court
 
-- **((1))** A person has a right of appeal to a District Court if affected by a decision of the chief executive under section 23, section 25, section 41, or section 43.
+- **(1)** A person has a right of appeal to a District Court if affected by a decision of the chief executive under section 23, section 25, section 41, or section 43.
 
-- **((2))** The Court may confirm, reverse, or modify the decision appealed against.
+- **(2)** The Court may confirm, reverse, or modify the decision appealed against.
 
-- **((3))** Every decision appealed against under this section continues in force pending the determination of the appeal, and no person is excused from complying with any of the provisions of this Act on the ground that any appeal is pending.
+- **(3)** Every decision appealed against under this section continues in force pending the determination of the appeal, and no person is excused from complying with any of the provisions of this Act on the ground that any appeal is pending.
 
-- **((4))** Even though an appeal under this section may have been determined in favour of the appellant, the chief executive may, subject to the like right of appeal, revoke the District Court’s approval of a ship security plan or a port facility security plan if the chief executive has sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
+- **(4)** Even though an appeal under this section may have been determined in favour of the appellant, the chief executive may, subject to the like right of appeal, revoke the District Court's approval of a ship security plan or a port facility security plan if the chief executive has sufficient grounds supported by facts or evidence discovered since the hearing of the appeal.
 
-- **((5))** If the chief executive revokes the District Court’s approval of—
+- **(5)** If the chief executive revokes the District Court's approval of—
 
-  - **((a))** a ship security plan, the chief executive must notify the company in writing; or
+  - **(a)** a ship security plan, the chief executive must notify the company in writing; or
 
-  - **((b))** a port facility security plan, the chief executive must notify the port facility operator in writing.
+  - **(b)** a port facility security plan, the chief executive must notify the port facility operator in writing.

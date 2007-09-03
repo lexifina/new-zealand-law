@@ -2,6 +2,6 @@
 
 Every person who intentionally contravenes section 61 by entering or leaving an exclusion zone without authorisation commits an offence and is liable,—
 
-- **((a))** in the case of an individual, to a fine not exceeding $10,000; or
+- **(a)** in the case of an individual, to a fine not exceeding $10,000; or
 
-- **((b))** in the case of a body corporate, to a fine not exceeding $100,000.
+- **(b)** in the case of a body corporate, to a fine not exceeding $100,000.
