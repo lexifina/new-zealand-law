@@ -2,18 +2,40 @@
 
 *Made under s 4(1)*
 
-- **(1)** Convention for the Suppression of Unlawful Seizure of Aircraft, done at The Hague on 16 December 1970.
+## 1
 
-- **(2)** Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 23 September 1971.
+Convention for the Suppression of Unlawful Seizure of Aircraft, done at The Hague on 16 December 1970.
 
-- **(3)** Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents, adopted by the General Assembly of the United Nations on 14 December 1973.
+## 2
 
-- **(4)** International Convention against the Taking of Hostages, adopted by the General Assembly of the United Nations on 17 December 1979.
+Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 23 September 1971.
 
-- **(5)** Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, supplementary to the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 24 February 1988.
+## 3
 
-- **(6)** Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation, done at Rome on 10 March 1988.
+Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents, adopted by the General Assembly of the United Nations on 14 December 1973.
 
-- **(7)** Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms located on the Continental Shelf, done at Rome on 10 March 1988.
+## 4
 
-- **(8)** International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997.
+International Convention against the Taking of Hostages, adopted by the General Assembly of the United Nations on 17 December 1979.
+
+## 5
+
+Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, supplementary to the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on 24 February 1988.
+
+## 6
+
+Convention for the Suppression of Unlawful Acts against the Safety of Maritime Navigation, done at Rome on 10 March 1988.
+
+## 7
+
+Protocol for the Suppression of Unlawful Acts against the Safety of Fixed Platforms located on the Continental Shelf, done at Rome on 10 March 1988.
+
+## 8
+
+International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997.
+
+## 9
+
+Convention on the Physical Protection of Nuclear Material, done at New York and Vienna, 3 March 1980.
+
+> Paragraph 9 was inserted, as from 18 January 2004, by section 17 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).

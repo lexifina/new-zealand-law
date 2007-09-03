@@ -16,6 +16,14 @@
 
 ### Part 2: Suppression of terrorism
 
+> This heading was inserted, as from 18 January 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
+> This heading was inserted, as from 17 February 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 5 Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
+> This heading was inserted, as from 18 January 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
+> This heading was inserted, as from 12 December 2003 by section 9(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
+
 
 *Terrorist bombing*
 
@@ -45,6 +53,19 @@
 
 - [Section 13: Participating in terrorist groups](sections/0013-participating-in-terrorist-groups.md)
 
+*Harbouring or concealing terrorists*
+
+- [Section 13A: Harbouring or concealing terrorists](sections/0013a-harbouring-or-concealing-terrorists.md)
+
+*Offences relating to plastic explosives and nuclear materials*
+
+- [Section 13B: Offences involving use and movement of unmarked plastic explosives](sections/0013b-offences-involving-use-and-movement-of-unmarked-plastic-explosives.md)
+- [Section 13C: Offences involving physical protection of nuclear material](sections/0013c-offences-involving-physical-protection-of-nuclear-material.md)
+
+*Importation, acquisition, possession, or control of radioactive material*
+
+- [Section 13D: Importation, acquisition, etc, of radioactive material](sections/0013d-importation-acquisition-etc-of-radioactive-material.md)
+
 *Extraterritorial jurisdiction*
 
 - [Section 14: Offences also apply in certain cases outside New Zealand](sections/0014-offences-also-apply-in-certain-cases-outside-new-zealand.md)
@@ -72,6 +93,7 @@
 - [Section 27: Content of notice to public and others](sections/0027-content-of-notice-to-public-and-others.md)
 - [Section 28: Further notification of making of designation](sections/0028-further-notification-of-making-of-designation.md)
 - [Section 29: Designations not invalid for certain reasons](sections/0029-designations-not-invalid-for-certain-reasons.md)
+- [Section 29A: Changes of description of designated entities](sections/0029a-changes-of-description-of-designated-entities.md)
 
 *Material on which designations may be based*
 
@@ -100,15 +122,22 @@
 - [Section 46: Protection of persons](sections/0046-protection-of-persons.md)
 - [Section 47: Protection of identity of persons making reports](sections/0047-protection-of-identity-of-persons-making-reports.md)
 
+*Customs' powers in relation to certain property*
+
+- [Section 47A: Detention of goods suspected to be terrorist property](sections/0047a-detention-of-goods-suspected-to-be-terrorist-property.md)
+- [Section 47B: Return of cash necessary to satisfy essential human needs](sections/0047b-return-of-cash-necessary-to-satisfy-essential-human-needs.md)
+- [Section 47C: Further provisions about detention under section 47A](sections/0047c-further-provisions-about-detention-under-section-47a.md)
+- [Section 47D: Return of goods detained under section 47A](sections/0047d-return-of-goods-detained-under-section-47a.md)
+- [Section 47E: Extension of 7-day period in section 47D(1)(a)](sections/0047e-extension-of-7-day-period-in-section-47d-1-a.md)
+- [Section 47F: Custody of certain goods detained under section 47A](sections/0047f-custody-of-certain-goods-detained-under-section-47a.md)
+- [Section 47G: Offences in relation to certain detained goods](sections/0047g-offences-in-relation-to-certain-detained-goods.md)
+
 *Management of property subject to section 9*
 
 - [Section 48: Direction that Official Assignee take control of property](sections/0048-direction-that-official-assignee-take-control-of-property.md)
 - [Section 49: Notice of direction](sections/0049-notice-of-direction.md)
 - [Section 50: Variation, revocation, or expiry of direction](sections/0050-variation-revocation-or-expiry-of-direction.md)
 - [Section 51: Further provisions on management of property subject to section 9](sections/0051-further-provisions-on-management-of-property-subject-to-section-9.md)
-
-*Relief for third parties if property is subject to section 9 or application for forfeiture, or is forfeited*
-
 - [Section 52: Third parties may apply for relief](sections/0052-third-parties-may-apply-for-relief.md)
 - [Section 53: Limits on applications under section 52(3)](sections/0053-limits-on-applications-under-section-52-3.md)
 - [Section 54: Court may grant relief to third party](sections/0054-court-may-grant-relief-to-third-party.md)
@@ -136,7 +165,7 @@
 - [Section 64: Attorney-General to indicate to relevant States Parties whether New Zealand to exercise jurisdiction](sections/0064-attorney-general-to-indicate-to-relevant-states-parties-whether-new-ze.md)
 - [Section 65: Attorney-General to notify relevant States Parties if person taken into custody](sections/0065-attorney-general-to-notify-relevant-states-parties-if-person-taken-int.md)
 - [Section 66: Rights of certain persons taken into custody to communicate with consular representative, etc](sections/0066-rights-of-certain-persons-taken-into-custody-to-communicate-with-consu.md)
-- [Section 67: Attorney-General’s consent to prosecutions required](sections/0067-attorney-generals-consent-to-prosecutions-required.md)
+- [Section 67: Attorney-General's consent to prosecutions required](sections/0067-attorney-general-s-consent-to-prosecutions-required.md)
 - [Section 68: Attorney-General to communicate outcome of prosecution](sections/0068-attorney-general-to-communicate-outcome-of-prosecution.md)
 
 *Extradition*
@@ -184,8 +213,10 @@
 
 ### Schedules
 
-- [Schedule 1: International Convention for the Suppression of Terrorist Bombings](schedules/0001-international-convention-for-the-suppression-of-terrorist-bombings.md)
+- [Schedule 1](schedules/0001.md)
 - [Schedule 2: International Convention for the Suppression of the Financing of Terrorism](schedules/0002-international-convention-for-the-suppression-of-the-financing-of-terro.md)
+- [Schedule 2A: Convention on the Physical Protection of Nuclear Material](schedules/0002a-convention-on-the-physical-protection-of-nuclear-material.md)
+- [Schedule 2B: Convention on the Marking of Plastic Explosives for the Purpose of Detection](schedules/0002b-convention-on-the-marking-of-plastic-explosives-for-the-purpose-of-det.md)
 - [Schedule 3: Specified terrorism conventions](schedules/0003-specified-terrorism-conventions.md)
 - [Schedule 4: United Nations Security Council Resolution 1373 (2001)](schedules/0004-united-nations-security-council-resolution-1373-2001.md)
 - [Schedule 5: Details to be included in suspicious property reports](schedules/0005-details-to-be-included-in-suspicious-property-reports.md)

@@ -1,14 +1,14 @@
 # Section 4: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  **act against a specified terrorism convention** means an act—
+  **act** against a specified terrorism convention means an act—
 
-  - **((a))** that constitutes an offence as defined in a specified terrorism convention; and
+  - **(a)** that constitutes an offence as defined in a specified terrorism convention; and
 
-  - **((b))** that is not excluded from the application of the specified terrorism convention (for example, because an international aspect required by 1 or more of its provisions does not exist)
+  - **(b)** that is not excluded from the application of the specified terrorism convention (for example, because an international aspect required by 1 or more of its provisions does not exist)
 
-  **Anti-terrorism Resolution** means Resolution 1373(2001) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 28 September 2001, a copy of which is set out in Schedule 4
+  **Anti-terrorism Resolution** means Resolution 1373 (2001) of the Security Council of the United Nations, adopted under Chapter VII of the United Nations Charter on 28 September 2001, a copy of which is set out in Schedule 4
 
   **Bombings Convention** means the International Convention for the Suppression of Terrorist Bombings, adopted by the General Assembly of the United Nations at New York on 15 December 1997, a copy of the English text of which is set out in Schedule 1
 
@@ -20,17 +20,21 @@
 
   **deal with** has the meaning given to it in section 9(5)
 
+  **duly authorised military device** means an explosive article, including, but not restricted to, a shell, bomb, projectile, mine, missile, rocket, shaped charge, grenade, and perforator, manufactured exclusively for lawful military or police purposes and approved for those purposes by the Environmental Risk Management Authority
+
+> duly authorised military device: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
   **entity** means a person, group, trust, partnership, or fund, or an unincorporated association or organisation
 
   **explosive or other lethal device** means—
 
-  - **((a))** an explosive or incendiary weapon or device that is designed, or has the capability, to cause death, serious bodily injury, or substantial material damage; or
+  - **(a)** an explosive or incendiary weapon or device that is designed, or has the capability, to cause death, serious bodily injury, or substantial material damage; or
 
-  - **((b))** a weapon or device that is designed, or has the capability, to cause death, serious bodily injury, or substantial material damage through the release, dissemination, or impact of—
+  - **(b)** a weapon or device that is designed, or has the capability, to cause death, serious bodily injury, or substantial material damage through the release, dissemination, or impact of—
 
-    - **((i))** toxic chemicals, biological agents or toxins or similar substances; or
+    - **(i)** toxic chemicals, biological agents or toxins or similar substances; or
 
-    - **((ii))** radiation or radioactive material
+    - **(ii)** radiation or radioactive material
 
   **facility and financial institution** have the meanings referred to in section 44(5)
 
@@ -38,49 +42,79 @@
 
   **financing of terrorism**—
 
-  - **((a))** means an offence against section 8(1); but
+  - **(a)** means an offence against section 8(1) or (2A); but
 
-  - **((b))** despite paragraph (a), in sections 18, 68, and 69, means an offence of that kind involving a terrorist act of a kind referred to in section 5(1)﻿(b) or (c)
+  - **(b)** despite paragraph (a), in sections 18, 68, and 69, means an offence of that kind involving a terrorist act of a kind referred to in section 5(1)(b) or (c)
+
+> financing of terrorism: paragraph (a) of this definition was amended, as from 22 June 2005, by section 3 Terrorism Suppression Amendment Act 2005 (2005 No 83) by substituting the expression section 8(1) or (2A) for the expression section 8(1).
 
   **funds**—
 
-  - **((a))** means assets of every kind, whether tangible or intangible, moveable or immoveable, however acquired; and
+  - **(a)** means assets of every kind, whether tangible or intangible, moveable or immoveable, however acquired; and
 
-  - **((b))** includes legal documents or instruments (for example, bank credits, travellers’ cheques, bank cheques, money orders, shares, securities, bonds, drafts, and letters of credit) in any form (for example, in electronic or digital form) evidencing title to, or an interest in, assets of any kind
+  - **(b)** includes legal documents or instruments (for example, bank credits, travellers' cheques, bank cheques, money orders, shares, securities, bonds, drafts, and letters of credit) in any form (for example, in electronic or digital form) evidencing title to, or an interest in, assets of any kind
 
   **infrastructure facility** means a facility (whether publicly or privately owned) providing or distributing basic services for a population (for example, water, sewage disposal, energy, fuel, or communications)
 
   **intelligence and security agency** means—
 
-  - **((a))** the New Zealand Security Intelligence Service:
+  - **(a)** the New Zealand Security Intelligence Service:
 
-  - **((b))** the Government Communications Security Bureau:
+  - **(b)** the Government Communications Security Bureau:
 
-  - **((c))** any other agency declared by the Governor-General from time to time by Order in Council as an intelligence and security agency for the purposes of the Inspector-General of Intelligence and Security Act 1996
+  - **(c)** any other agency declared by the Governor-General from time to time by Order in Council as an intelligence and security agency for the purposes of the Inspector-General of Intelligence and Security Act 1996
 
   **international organisation** means any organisation of States or Governments of States, or any organ or agency of any organisation of that kind
 
   **make available** has the meaning given to it in section 10(6)
 
+  **manufacture** means any process, including reprocessing, that produces plastic explosives
+
+> manufacture: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
+  **nuclear material** has the same meaning as in Article 1(a) of the Nuclear Material Convention
+
+> nuclear material: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
+  **Nuclear Material Convention** means the Convention on the Physical Protection of Nuclear Material, done at New York and Vienna on 3 March 1980, a copy of the English text of which is set out in Schedule 2A
+
+> Nuclear Material Convention: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
+  **nuclear material offence** means an offence against section 13C
+
+> nuclear material offence: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
   **Official Assignee** means the Official Assignee of New Zealand
 
   **ordinarily resident in New Zealand** has the meaning given to it in subsection (2)
 
-  **place of public use**—
+  **place of public use** —
 
-  - **((a))** means those parts of any building, land, street, waterway, or other location that are accessible or open to members of the public (whether continuously, periodically, or occasionally, and whether for free or on payment of a charge, and whether any owner or occupier of the place is lawfully entitled to exclude or eject any person from the place); and
+  - **(a)** means those parts of any building, land, street, waterway, or other location that are accessible or open to members of the public (whether continuously, periodically, or occasionally, and whether for free or on payment of a charge, and whether any owner or occupier of the place is lawfully entitled to exclude or eject any person from the place); and
 
-  - **((b))** includes any commercial, business, cultural, historical, educational, religious, governmental, entertainment, recreational, or similar place that is so accessible or open to the public
+  - **(b)** includes any commercial, business, cultural, historical, educational, religious, governmental, entertainment, recreational, or similar place that is so accessible or open to the public
+
+  **plastic explosives** means explosive products, including explosives in flexible or elastic sheet form, formulated with 1 or more high explosives that, in their pure form, have a vapour pressure less than 10-4 Pa at a temperature of 25°C; and are formulated with a binder material and are, as a mixture, malleable or flexible at room temperature
+
+> plastic explosives: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
+  **Plastic Explosives Convention** means the Convention on the Marking of Plastic Explosives for the Purpose of Detection, done at Montreal on 1 March 1991, a copy of the English text of which is set out in Schedule 2B
+
+> Plastic Explosives Convention: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
 
   **privileged communication** has the meaning given to it in section 45
 
   **property**—
 
-  - **((a))** means real or personal property of any description, whether situated in New Zealand or elsewhere and whether tangible or intangible; and
+  - **(a)** means real or personal property of any description, whether situated in New Zealand or elsewhere and whether tangible or intangible; and
 
-  - **((b))** includes an interest in any real or personal property of that kind
+  - **(b)** includes an interest in any real or personal property of that kind
 
   **public transportation system** means all conveyances (for example, aircraft, trains, ships, ferries, trucks, buses, or taxis), facilities, buildings, and objects (whether publicly or privately owned) used in or for services that are available to the public for the transportation of persons or cargo
+
+  **radioactive material** has the same meaning as in section 2(1) of the Radiation Protection Act 1965
+
+> radioactive material: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
 
   **relevant date** has the meaning given to it in section 69(4)
 
@@ -92,21 +126,21 @@
 
   **specified agency** means—
 
-  - **((a))** an intelligence and security agency; or
+  - **(a)** an intelligence and security agency; or
 
-  - **((b))** the New Zealand Police
+  - **(b)** the New Zealand Police
 
   **specified terrorism convention** means any treaty specified in Schedule 3
 
-  **State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, taxi, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties:
+  **State or government facility** means any conveyance (for example, an aircraft, train, ship, ferry, truck, bus, taxi, or car) or facility (whether permanent or temporary) used or occupied by any of the following persons in connection with their official duties
 
-  - **((a))** representatives of a State:
+  - **(a)** representatives of a State:
 
-  - **((b))** members of the executive, legislative, or judicial branch of the Government of a State:
+  - **(b)** members of the executive, legislative, or judicial branch of the Government of a State:
 
-  - **((c))** employees or officials of a State, or of any other public authority or entity:
+  - **(c)** employees or officials of a State, or of any other public authority or entity:
 
-  - **((d))** employees or officials of an intergovernmental organisation
+  - **(d)** employees or officials of an intergovernmental organisation
 
   **suspicious property report** means a report under section 43 and that (except as provided in section 44(2)) contains the details specified in Schedule 5
 
@@ -116,22 +150,32 @@
 
   **terrorist act in armed conflict** means an act—
 
-  - **((a))** that occurs in a situation of armed conflict; and
+  - **(a)** that occurs in a situation of armed conflict; and
 
-  - **((b))** the purpose of which, by its nature or context, is to intimidate a population, or to compel a government or an international organisation to do or abstain from doing any act; and
+  - **(b)** the purpose of which, by its nature or context, is to intimidate a population, or to compel a government or an international organisation to do or abstain from doing any act; and
 
-  - **((c))** that is intended to cause death or serious bodily injury to a civilian or other person not taking an active part in the hostilities in that situation; and
+  - **(c)** that is intended to cause death or serious bodily injury to a civilian or other person not taking an active part in the hostilities in that situation; and
 
-  - **((d))** that is not excluded from the application of the Financing Convention by article 3 of that Convention
+  - **(d)** that is not excluded from the application of the Financing Convention by article 3 of that Convention
 
   **terrorist bombing** means an offence against section 7(1)
 
   **transaction** has the meaning referred to in section 44(5).
 
-- **((2))** For the purposes of this Act, a person must be treated as being *ordinarily resident in New Zealand* if—
+  **unmarked**, in relation to a plastic explosive, means that has not had introduced into it at manufacture, in accordance with the technical annex to the Plastic Explosives Convention, a detection agent listed in Part 2 of that annex.
 
-  - **((a))** the person’s home is in New Zealand; or
+> unmarked: this definition was inserted, as from 18 January 2004, by section 4(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
 
-  - **((b))** the person is residing in New Zealand with the intention of residing in New Zealand indefinitely; or
+- **(2)** For the purposes of this Act, a person must be treated as being ordinarily resident in New Zealand if—
 
-  - **((c))** having resided in New Zealand with the intention of establishing his or her home in New Zealand, or with the intention of residing in New Zealand indefinitely, the person is outside New Zealand but has an intention to return to establish his or her home in New Zealand or to reside in New Zealand indefinitely.
+  - **(a)** the person's home is in New Zealand; or
+
+  - **(b)** the person is residing in New Zealand with the intention of residing in New Zealand indefinitely; or
+
+  - **(c)** having resided in New Zealand with the intention of establishing his or her home in New Zealand, or with the intention of residing in New Zealand indefinitely, the person is outside New Zealand but has an intention to return to establish his or her home in New Zealand or to reside in New Zealand indefinitely.
+
+- **(3)** Terms and expressions used and not defined in this Act but defined in the Nuclear Material Convention, the Plastic Explosives Convention, or the Technical Annex to the Plastic Explosives Convention have the same meaning as in those Conventions and Annex, unless the context otherwise requires.
+
+## History
+
+- Subsection (3) was inserted, as from 18 January 2004, by section 4(2) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
