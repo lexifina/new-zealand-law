@@ -2,4 +2,4 @@
 
 Section 28 of the principal Act is amended by adding the following paragraph:
 
-- **(“(e))** carrying out his or her functions under Schedule 12.”
+- **(e)** carrying out his or her functions under Schedule 12.

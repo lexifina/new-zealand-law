@@ -2,4 +2,4 @@
 
 Section 237A(1) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
-- **(“(b))** show as vesting in the Crown any part of the allotment that is in the coastal marine area.”
+- **(b)** show as vesting in the Crown any part of the allotment that is in the coastal marine area.

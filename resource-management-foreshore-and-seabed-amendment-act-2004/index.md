@@ -36,11 +36,11 @@
 - [Section 30: Proceedings to be heard by Environment Judge](sections/0030-proceedings-to-be-heard-by-environment-judge.md)
 - [Section 31: Power of entry for inspection](sections/0031-power-of-entry-for-inspection.md)
 - [Section 32: Power of entry for survey](sections/0032-power-of-entry-for-survey.md)
-- [Section 33: Crown’s existing rights to resources to continue](sections/0033-crowns-existing-rights-to-resources-to-continue.md)
+- [Section 33: Crown's existing rights to resources to continue](sections/0033-crown-s-existing-rights-to-resources-to-continue.md)
 - [Section 34: Vesting of reclaimed land](sections/0034-vesting-of-reclaimed-land.md)
 - [Section 35: New sections 355AA and 355AB inserted](sections/0035-new-sections-355aa-and-355ab-inserted.md)
-- [Section 36: First Schedule amended](sections/0036-first-schedule-amended.md)
-- [Section 37: Fourth Schedule amended](sections/0037-fourth-schedule-amended.md)
+- [Section 36: Schedule 1 amended](sections/0036-schedule-1-amended.md)
+- [Section 37: Schedule 4 amended](sections/0037-schedule-4-amended.md)
 - [Section 38: New Schedule 12 added](sections/0038-new-schedule-12-added.md)
 - [Section 39: Regulation amended](sections/0039-regulation-amended.md)
 - [Section 40: Continuation and completion of applications, etc, under principal Act](sections/0040-continuation-and-completion-of-applications-etc-under-principal-act.md)
@@ -50,5 +50,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 12 of Resource Management Act 1991](schedules/9999-new-schedule-12-of-resource-management-act-1991.md)
-- [Schedule 12: Adverse effects assessment and report and controls in relation to a recognised customary activity](schedules/0012-adverse-effects-assessment-and-report-and-controls-in-relation-to-a-re/index.md)
+- [Schedule: New Schedule 12 of Resource Management Act 1991](schedules/schedule-new-schedule-12-of-resource-management-act-1991.md)
