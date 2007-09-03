@@ -1,3 +1,3 @@
 # Section 6: New sections inserted
 
-The principal Act is amended by inserting, after section 9, the following sections:
+This section inserted ss 9A to 9D of the principal Act.
