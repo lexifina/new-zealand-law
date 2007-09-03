@@ -1,9 +1,7 @@
-# Section 2: Interpretation.
-
-### 1885, No. 23, sec. 10
+# Section 2: Interpretation
 
 In this Act, if not inconsistent with the context,—
 
-“Chattels” includes “goods”:
+**Chattels** includes goods
 
-“Stock” means and includes horses, cattle, sheep, and pigs.
+**Stock** means and includes horses, cattle, sheep, and pigs.
