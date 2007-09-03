@@ -6,9 +6,9 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of court and courtroom](sections/0003-meaning-of-court-and-courtroom.md)
+- [Section 3: Meaning of *court* and *courtroom*](sections/0003-meaning-of-court-and-courtroom.md)
 
-*Provision of court security officers*
+### Part : Provision of court security officers
 
 - [Section 4: Chief executive may appoint, or contract for, court security officers](sections/0004-chief-executive-may-appoint-or-contract-for-court-security-officers.md)
 - [Section 5: Appointment of court security officers](sections/0005-appointment-of-court-security-officers.md)
@@ -19,7 +19,7 @@
 - [Section 10: Courts in which court security officers may exercise powers and duties](sections/0010-courts-in-which-court-security-officers-may-exercise-powers-and-duties.md)
 - [Section 11: Courtrooms in which court security officers may be present](sections/0011-courtrooms-in-which-court-security-officers-may-be-present.md)
 
-*Powers and duties of court security officers*
+### Part : Powers and duties of court security officers
 
 - [Section 12: Power to ask for identification](sections/0012-power-to-ask-for-identification.md)
 - [Section 13: Power to ask to search](sections/0013-power-to-ask-to-search.md)
@@ -34,7 +34,7 @@
 - [Section 22: Consequences of denial of entry to, or removal from, court](sections/0022-consequences-of-denial-of-entry-to-or-removal-from-court.md)
 - [Section 23: Duty of court security officer to inform of consequences when person denied entry or removed](sections/0023-duty-of-court-security-officer-to-inform-of-consequences-when-person-d.md)
 
-*Limits on powers of court security officers*
+### Part : Limits on powers of court security officers
 
 - [Section 24: Powers not generally applicable to presiding judicial officers and other exempted persons](sections/0024-powers-not-generally-applicable-to-presiding-judicial-officers-and-oth.md)
 - [Section 25: Powers not generally applicable to persons in custody of certain agencies](sections/0025-powers-not-generally-applicable-to-persons-in-custody-of-certain-agenc.md)
@@ -43,21 +43,21 @@
 - [Section 28: When powers applicable in courtroom where proceedings being heard](sections/0028-when-powers-applicable-in-courtroom-where-proceedings-being-heard.md)
 - [Section 29: Powers not generally applicable if police involved](sections/0029-powers-not-generally-applicable-if-police-involved.md)
 
-*Offence to obstruct court security officer*
+### Part : Offence to obstruct court security officer
 
 - [Section 30: Offence to obstruct court security officer](sections/0030-offence-to-obstruct-court-security-officer.md)
 
-*Immunities*
+### Part : Immunities
 
 - [Section 31: Immunity of court security officers](sections/0031-immunity-of-court-security-officers.md)
 - [Section 32: Immunity of persons helping court security officers](sections/0032-immunity-of-persons-helping-court-security-officers.md)
 
-*Other related powers*
+### Part : Other related powers
 
 - [Section 33: Powers of other officials: court security officers may exercise](sections/0033-powers-of-other-officials-court-security-officers-may-exercise.md)
 - [Section 34: Powers of court security officers: police officers may exercise](sections/0034-powers-of-court-security-officers-police-officers-may-exercise.md)
 - [Section 35: Powers of other persons not affected](sections/0035-powers-of-other-persons-not-affected.md)
 
-*Regulations*
+### Part : Regulations
 
 - [Section 36: Regulations](sections/0036-regulations.md)

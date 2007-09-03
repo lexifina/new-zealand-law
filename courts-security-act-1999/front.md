@@ -2,8 +2,8 @@
 
 An Act to provide for—
 
-- **((a))** The security of courts; and
+- **(a)** The security of courts; and
 
-- **((b))** The safety of the public and others who access and use the courts
+- **(b)** The safety of the public and others who access and use the courts
 
 BE IT ENACTED by the Parliament of New Zealand as follows:

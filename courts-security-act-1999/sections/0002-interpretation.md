@@ -2,102 +2,108 @@
 
 In this Act, unless the context otherwise requires,—
 
-“Appointed court security officer” means a person appointed under section 5:
+**Appointed court security officer** means a person appointed under section 5
 
-“Chief executive” means the chief executive of the department:
+**Chief executive** means the chief executive of the department
 
-“Contracted court security officer” means a person employed by a court security contractor to enable the contractor to perform the court security contract:
+**Contracted court security officer** means a person employed by a court security contractor to enable the contractor to perform the court security contract
 
-“Court” has the meaning given to it by section 3:
+**Court** has the meaning given to it by section 3
 
-“Courtroom” has the meaning given to it by section 3:
+**Courtroom** has the meaning given to it by section 3
 
-“Court security contract”, or contract, means a contract—
+**Court security contract**, or **contract**, means a contract—
 
-- **((a))** That is made between the chief executive and a court security contractor for the provision, by the contractor, of persons as court security officers; and
+- **(a)** That is made between the chief executive and a court security contractor for the provision, by the contractor, of persons as court security officers; and
 
-- **((b))** That complies with section 7:
+- **(b)** That complies with section 7:
 
-“Court security contractor”, or contractor, means a person with whom the chief executive makes a court security contract:
+**Court security contractor**, or **contractor**, means a person with whom the chief executive makes a court security contract
 
-“Court security officer”, or officer, includes an appointed court security officer and a contracted court security officer:
+**Court security officer**, or **officer**, includes an appointed court security officer and a contracted court security officer
 
-“Department” means the Department for Courts:
+**Department** means the Department for Courts
 
-“General language” means language that a court security officer could reasonably understand to be a direction or a request to exercise a power or duty under this Act, even though the language does not refer, either at all or correctly, to any or all of—
+**General language** means language that a court security officer could reasonably understand to be a direction or a request to exercise a power or duty under this Act, even though the language does not refer, either at all or correctly, to any or all of—
 
-- **((a))** The name of this Act; or
+- **(a)** The name of this Act; or
 
-- **((b))** The number of a section of this Act; or
+- **(b)** The number of a section of this Act; or
 
-- **((c))** The words used in this Act to describe a power or duty of a court security officer:
+- **(c)** The words used in this Act to describe a power or duty of a court security officer:
 
-“Judge” means—
+**Judge** means—
 
-- **((a))** The Chief Justice of New Zealand:
+- **(a)** The Chief Justice of New Zealand:
 
-- **((b))** The President of the Court of Appeal:
+- **(aa)** any other Judge of the Supreme Court:
 
-- **((c))** Any other Judge of the Court of Appeal:
+- **(b)** The President of the Court of Appeal:
 
-- **((d))** Any other Judge of the High Court:
+- **(c)** Any other Judge of the Court of Appeal:
 
-- **((e))** The Chief District Court Judge:
+- **(d)** Any other Judge of the High Court:
 
-- **((f))** The Principal Family Court Judge:
+- **(e)** The Chief District Court Judge:
 
-- **((g))** The Principal Youth Court Judge:
+- **(f)** The Principal Family Court Judge:
 
-- **((h))** The Principal Environment Judge:
+- **(g)** The Principal Youth Court Judge:
 
-- **((i))** Any other District Court Judge (including a Family Court Judge, a Youth Court Judge, an Environment Judge, and an alternate Environment Judge):
+- **(h)** The Principal Environment Judge:
 
-- **((j))** The Chief Judge of the Maori Land Court:
+- **(i)** Any other District Court Judge (including a Family Court Judge, a Youth Court Judge, an Environment Judge, and an alternate Environment Judge):
 
-- **((k))** The Deputy Chief Judge of the Maori Land Court:
+- **(j)** The Chief Judge of the Maori Land Court:
 
-- **((l))** Any other Judge of the Maori Land Court:
+- **(k)** The Deputy Chief Judge of the Maori Land Court:
 
-- **((m))** Any Judge of the Courts Martial Appeal Court:
+- **(l)** Any other Judge of the Maori Land Court:
 
-- **((n))** Any Master of the High Court:
+- **(m)** Any Judge of the Courts Martial Appeal Court:
 
-- **((o))** Any member of the Waitangi Tribunal:
+- **(n)** Any Associate Judge of the High Court:
 
-- **((p))** Any Environment Commissioner:
+- **(o)** Any member of the Waitangi Tribunal:
 
-- **((q))** Any officer, specified in regulations made under section 36, who presides over a body declared to be a body to which this Act applies by regulations made under section 36:
+- **(p)** Any Environment Commissioner:
 
-“Minister” means the Minister of the Crown who is for the time being responsible for the administration of this Act, under the authority of any warrant or with the authority of the Prime Minister:
+- **(q)** Any officer, specified in regulations made under section 36, who presides over a body declared to be a body to which this Act applies by regulations made under section 36:
 
-“Police officer” means a sworn member of the police:
+> Judge: paragraph (aa) of this definition was inserted, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
 
-“Presiding judicial officer” means any of the following persons who is presiding over proceedings:
+> Judge: paragraph (n) of this definition was amended, as from 20 May 2004, by section 6(2) Judicature Amendment Act 2004 (2004 No 45) by substituting the words Associate Judge for the word Master.
 
-- **((a))** A judge:
+**Minister** means the Minister of the Crown who is for the time being responsible for the administration of this Act, under the authority of any warrant or with the authority of the Prime Minister
 
-- **((b))** A justice of the peace:
+**Police officer** means a sworn member of the police
 
-- **((c))** A community magistrate:
+**Presiding judicial officer** means any of the following persons who is presiding over proceedings
 
-- **((d))** A registrar or deputy registrar of a court:
+- **(a)** A Judge:
 
-- **((e))** A coroner:
+- **(b)** A justice of the peace:
 
-- **((f))** The Principal Disputes Referee, or a referee, holding office under the Disputes Tribunals Act 1988:
+- **(c)** A community magistrate:
 
-- **((g))** The Principal Tenancy Adjudicator, or a tenancy adjudicator, holding office under the Residential Tenancies Act 1986:
+- **(d)** A registrar or deputy registrar of a court:
 
-“Scanner search” means a search of a person or of property by means of equipment that does not require the touching of the person or the property:
+- **(e)** A coroner:
 
-“Specified offence”—
+- **(f)** The Principal Disputes Referee, or a referee, holding office under the Disputes Tribunals Act 1988:
 
-- **((a))** Means an offence under any of—
+- **(g)** The Principal Tenancy Adjudicator, or a tenancy adjudicator, holding office under the Residential Tenancies Act 1986:
 
-  - **((i))** Sections 87, 121, 167 to 177, 188 to 194, 196 to 199, 202a, 202c, 305, or 306 of the Crimes Act 1961; or
+**Scanner search** means a search of a person or of property by means of equipment that does not require the touching of the person or the property
 
-  - **((ii))** Sections 9, 13, or 13a of the Summary Offences Act 1981; or
+**Specified offence**—
 
-  - **((iii))** Section 45 of the Arms Act 1983; and
+- **(a)** Means an offence under any of—
 
-- **((b))** Includes an attempt to commit an offence specified in paragraph (a).
+  - **(i)** Sections 87, 121, 167 to 177, 188 to 194, 196 to 199, 202A, 202C, 305, or 306 of the Crimes Act 1961; or
+
+  - **(ii)** Sections 9, 13, or 13A of the Summary Offences Act 1981; or
+
+  - **(iii)** Section 45 of the Arms Act 1983; and
+
+- **(b)** Includes an attempt to commit an offence specified in paragraph (a).
