@@ -9,83 +9,86 @@
 
 ### Part 1: Amendments to Income Tax Act 1994
 
-- [Section 3: Income Tax Act 1994](sections/0003-income-tax-act-1994.md)
-- [Section 4: Double tax agreements](sections/0004-double-tax-agreements.md)
-- [Section 5: Exempt income—interest](sections/0005-exempt-incomeinterest.md)
-- [Section 6: Non-residents’ exempt income](sections/0006-non-residents-exempt-income.md)
-- [Section 7: Non-profit bodies’ and charities’ exempt income](sections/0007-non-profit-bodies-and-charities-exempt-income.md)
-- [Section 8: Section DI 2 replaced](sections/0008-section-di-2-replaced.md)
-- [Section 9: Section DJ 4 replaced](sections/0009-section-dj-4-replaced.md)
-- [Section 10: Reassessments](sections/0010-reassessments.md)
-- [Section 11: Transfer of depreciable property between associated persons](sections/0011-transfer-of-depreciable-property-between-associated-persons.md)
-- [Section 12: Cash basis holder](sections/0012-cash-basis-holder.md)
-- [Section 13: Cash basis person rules for trustees](sections/0013-cash-basis-person-rules-for-trustees.md)
-- [Section 14: Refunds from adverse event income equalisation accounts](sections/0014-refunds-from-adverse-event-income-equalisation-accounts.md)
-- [Section 15: Cost of producing films](sections/0015-cost-of-producing-films.md)
-- [Section 16: Transfer of property or obligations under financial arrangements deemed to be at market value](sections/0016-transfer-of-property-or-obligations-under-financial-arrangements-deeme.md)
-- [Section 17: New section FE 6B inserted](sections/0017-new-section-fe-6b-inserted.md)
-- [Section 18: Rules for determining New Zealand foreign attributed income group debt percentage](sections/0018-rules-for-determining-new-zealand-foreign-attributed-income-group-debt.md)
-- [Section 19: Income assessable to beneficiaries](sections/0019-income-assessable-to-beneficiaries.md)
-- [Section 20: New section GC 27B inserted](sections/0020-new-section-gc-27b-inserted.md)
-- [Section 21: Group investment funds](sections/0021-group-investment-funds.md)
-- [Section 22: Payment of qualifying company election tax](sections/0022-payment-of-qualifying-company-election-tax.md)
-- [Section 23: Gross income assessable to beneficiaries](sections/0023-gross-income-assessable-to-beneficiaries.md)
-- [Section 24: Exceptions](sections/0024-exceptions.md)
-- [Section 25: Trustee income](sections/0025-trustee-income.md)
-- [Section 26: Commissioner may determine amount of trustee income](sections/0026-commissioner-may-determine-amount-of-trustee-income.md)
-- [Section 27: Part HI replaced](sections/0027-part-hi-replaced.md)
-- [Section 28: Section HK 14 repealed](sections/0028-section-hk-14-repealed.md)
-- [Section 29: Specified activity net losses](sections/0029-specified-activity-net-losses.md)
-- [Section 30: Attributed foreign net losses](sections/0030-attributed-foreign-net-losses.md)
-- [Section 31: Foreign investment fund net losses](sections/0031-foreign-investment-fund-net-losses.md)
-- [Section 32: Policyholder net losses](sections/0032-policyholder-net-losses.md)
-- [Section 33: Low income rebate](sections/0033-low-income-rebate.md)
-- [Section 34: Rebate for gifts of money](sections/0034-rebate-for-gifts-of-money.md)
-- [Section 35: Rebate for interest on home vendor mortgages](sections/0035-rebate-for-interest-on-home-vendor-mortgages.md)
-- [Section 36: Determination of amount of credit in certain cases](sections/0036-determination-of-amount-of-credit-in-certain-cases.md)
-- [Section 37: Credit of tax for imputation credit](sections/0037-credit-of-tax-for-imputation-credit.md)
-- [Section 38: Foreign tax credits—controlled foreign companies](sections/0038-foreign-tax-creditscontrolled-foreign-companies.md)
-- [Section 39: Tax deductions to be credited against tax assessed](sections/0039-tax-deductions-to-be-credited-against-tax-assessed.md)
-- [Section 40: New section LD 3B inserted](sections/0040-new-section-ld-3b-inserted.md)
-- [Section 41: New Part MBB inserted](sections/0041-new-part-mbb-inserted.md)
-- [Section 42: Part MC replaced](sections/0042-part-mc-replaced.md)
-- [Section 43: Refund of excess tax](sections/0043-refund-of-excess-tax.md)
-- [Section 44: New section MD 2B inserted](sections/0044-new-section-md-2b-inserted.md)
-- [Section 45: Companies required to maintain imputation credit account](sections/0045-companies-required-to-maintain-imputation-credit-account.md)
-- [Section 46: Credits arising to imputation credit account](sections/0046-credits-arising-to-imputation-credit-account.md)
-- [Section 47: Debits arising to imputation credit account](sections/0047-debits-arising-to-imputation-credit-account.md)
-- [Section 48: Amount of imputation credit to be attached to cash distribution](sections/0048-amount-of-imputation-credit-to-be-attached-to-cash-distribution.md)
-- [Section 49: Notional distribution deemed to be dividend](sections/0049-notional-distribution-deemed-to-be-dividend.md)
-- [Section 50: Credits and debits arising to branch equivalent tax account of company](sections/0050-credits-and-debits-arising-to-branch-equivalent-tax-account-of-company.md)
-- [Section 51: Debits and credits arising to group branch equivalent tax account](sections/0051-debits-and-credits-arising-to-group-branch-equivalent-tax-account.md)
-- [Section 52: Use of consolidated group credit to reduce dividend withholding payment, or use of group or individual debit to satisfy income tax liability](sections/0052-use-of-consolidated-group-credit-to-reduce-dividend-withholding-paymen.md)
-- [Section 53: New Part MK inserted](sections/0053-new-part-mk-inserted.md)
-- [Section 54: New Part NBB inserted](sections/0054-new-part-nbb-inserted.md)
-- [Section 55: Part NC heading replaced](sections/0055-part-nc-heading-replaced.md)
-- [Section 56: Tax deductions to be made by employers](sections/0056-tax-deductions-to-be-made-by-employers.md)
-- [Section 57: Payment to be made by employee where tax deduction exceeds source deduction payment](sections/0057-payment-to-be-made-by-employee-where-tax-deduction-exceeds-source-dedu.md)
-- [Section 58: Applications of tax codes specified in tax code declarations or tax code certificates](sections/0058-applications-of-tax-codes-specified-in-tax-code-declarations-or-tax-co.md)
-- [Section 59: Employee using incorrect tax code](sections/0059-employee-using-incorrect-tax-code.md)
-- [Section 60: Cross heading amended](sections/0060-cross-heading-amended.md)
-- [Section 61: Payment of tax deductions to Commissioner](sections/0061-payment-of-tax-deductions-to-commissioner.md)
-- [Section 62: Cross heading repealed](sections/0062-cross-heading-repealed.md)
-- [Section 63: Section NC 17 repealed](sections/0063-section-nc-17-repealed.md)
-- [Section 64: Bond, etc in lieu of tax deductions in case of certain nonresident employees](sections/0064-bond-etc-in-lieu-of-tax-deductions-in-case-of-certain-nonresident-empl.md)
-- [Section 65: Amount of tax deductions deemed to be received by employee](sections/0065-amount-of-tax-deductions-deemed-to-be-received-by-employee.md)
-- [Section 66: Application of other provisions to amounts payable under PAYE rules](sections/0066-application-of-other-provisions-to-amounts-payable-under-paye-rules.md)
-- [Section 67: Employer’s liability for fringe benefit tax](sections/0067-employers-liability-for-fringe-benefit-tax.md)
-- [Section 68: Application of RWT rules](sections/0068-application-of-rwt-rules.md)
-- [Section 69: Deduction of resident withholding tax](sections/0069-deduction-of-resident-withholding-tax.md)
-- [Section 70: Companies to notify interest payer](sections/0070-companies-to-notify-interest-payer.md)
-- [Section 71: Payment of deductions of resident withholding tax to Commissioner](sections/0071-payment-of-deductions-of-resident-withholding-tax-to-commissioner.md)
-- [Section 72: Resident withholding tax deductions varied to correct errors](sections/0072-resident-withholding-tax-deductions-varied-to-correct-errors.md)
-- [Section 73: New section NF 8B inserted](sections/0073-new-section-nf-8b-inserted.md)
-- [Section 75: Definitions](sections/0075-definitions.md)
-- [Section 76: New section OB 3B inserted](sections/0076-new-section-ob-3b-inserted.md)
-- [Section 77: References to particular regimes in former Act, etc](sections/0077-references-to-particular-regimes-in-former-act-etc.md)
-- [Section 78: Schedule 1—Basic rates of income tax and specified superannuation contribution withholding tax](sections/0078-schedule-1basic-rates-of-income-tax-and-specified-superannuation-contr.md)
-- [Section 79: Schedule 13—Months for payment of provisional tax and terminal tax](sections/0079-schedule-13months-for-payment-of-provisional-tax-and-terminal-tax.md)
-- [Section 80: Schedule 14—Rate of resident withholding tax deductions](sections/0080-schedule-14rate-of-resident-withholding-tax-deductions.md)
+> Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+
+- [Section 3: Income Tax Act 1994](sections/0003-income-tax-act-1994.md) *(repealed)*
+- [Section 4: Double tax agreements](sections/0004-double-tax-agreements.md) *(repealed)*
+- [Section 5: Exempt income—interest](sections/0005-exempt-incomeinterest.md) *(repealed)*
+- [Section 6: Non-residents' exempt income](sections/0006-non-residents-exempt-income.md) *(repealed)*
+- [Section 7: Non-profit bodies' and charities' exempt income](sections/0007-non-profit-bodies-and-charities-exempt-income.md) *(repealed)*
+- [Section 8: Section DI 2 replaced](sections/0008-section-di-2-replaced.md) *(repealed)*
+- [Section 9: Section DJ 4 replaced](sections/0009-section-dj-4-replaced.md) *(repealed)*
+- [Section 10: Reassessments](sections/0010-reassessments.md) *(repealed)*
+- [Section 11: Transfer of depreciable property between associated persons](sections/0011-transfer-of-depreciable-property-between-associated-persons.md) *(repealed)*
+- [Section 12: Cash basis holder](sections/0012-cash-basis-holder.md) *(repealed)*
+- [Section 13: Cash basis person rules for trustees](sections/0013-cash-basis-person-rules-for-trustees.md) *(repealed)*
+- [Section 14: Refunds from adverse event income equalisation accounts](sections/0014-refunds-from-adverse-event-income-equalisation-accounts.md) *(repealed)*
+- [Section 15: Cost of producing films](sections/0015-cost-of-producing-films.md) *(repealed)*
+- [Section 16: Transfer of property or obligations under financial arrangements deemed to be at market value](sections/0016-transfer-of-property-or-obligations-under-financial-arrangements-deeme.md) *(repealed)*
+- [Section 17: New section FE 6B inserted](sections/0017-new-section-fe-6b-inserted.md) *(repealed)*
+- [Section 18: Rules for determining New Zealand foreign attributed income group debt percentage](sections/0018-rules-for-determining-new-zealand-foreign-attributed-income-group-debt.md) *(repealed)*
+- [Section 19: Income assessable to beneficiaries](sections/0019-income-assessable-to-beneficiaries.md) *(repealed)*
+- [Section 20: New section GC 27B inserted](sections/0020-new-section-gc-27b-inserted.md) *(repealed)*
+- [Section 21: Group investment funds](sections/0021-group-investment-funds.md) *(repealed)*
+- [Section 22: Payment of qualifying company election tax](sections/0022-payment-of-qualifying-company-election-tax.md) *(repealed)*
+- [Section 23: Gross income assessable to beneficiaries](sections/0023-gross-income-assessable-to-beneficiaries.md) *(repealed)*
+- [Section 24: Exceptions](sections/0024-exceptions.md) *(repealed)*
+- [Section 25: Trustee income](sections/0025-trustee-income.md) *(repealed)*
+- [Section 26: Commissioner may determine amount of trustee income](sections/0026-commissioner-may-determine-amount-of-trustee-income.md) *(repealed)*
+- [Section 27: Part HI replaced](sections/0027-part-hi-replaced.md) *(repealed)*
+- [Section 28: Section HK 14 repealed](sections/0028-section-hk-14-repealed.md) *(repealed)*
+- [Section 29: Specified activity net losses](sections/0029-specified-activity-net-losses.md) *(repealed)*
+- [Section 30: Attributed foreign net losses](sections/0030-attributed-foreign-net-losses.md) *(repealed)*
+- [Section 31: Foreign investment fund net losses](sections/0031-foreign-investment-fund-net-losses.md) *(repealed)*
+- [Section 32: Policyholder net losses](sections/0032-policyholder-net-losses.md) *(repealed)*
+- [Section 33: Low income rebate](sections/0033-low-income-rebate.md) *(repealed)*
+- [Section 34: Rebate for gifts of money](sections/0034-rebate-for-gifts-of-money.md) *(repealed)*
+- [Section 35: Rebate for interest on home vendor mortgages](sections/0035-rebate-for-interest-on-home-vendor-mortgages.md) *(repealed)*
+- [Section 36: Determination of amount of credit in certain cases](sections/0036-determination-of-amount-of-credit-in-certain-cases.md) *(repealed)*
+- [Section 37: Credit of tax for imputation credit](sections/0037-credit-of-tax-for-imputation-credit.md) *(repealed)*
+- [Section 38: Foreign tax credits—controlled foreign companies](sections/0038-foreign-tax-creditscontrolled-foreign-companies.md) *(repealed)*
+- [Section 39: Tax deductions to be credited against tax assessed](sections/0039-tax-deductions-to-be-credited-against-tax-assessed.md) *(repealed)*
+- [Section 40: New section LD 3B inserted](sections/0040-new-section-ld-3b-inserted.md) *(repealed)*
+- [Section 41: New Part MBB inserted](sections/0041-new-part-mbb-inserted.md) *(repealed)*
+- [Section 42: Part MC replaced](sections/0042-part-mc-replaced.md) *(repealed)*
+- [Section 43: Refund of excess tax](sections/0043-refund-of-excess-tax.md) *(repealed)*
+- [Section 44: New section MD 2B inserted](sections/0044-new-section-md-2b-inserted.md) *(repealed)*
+- [Section 45: Companies required to maintain imputation credit account](sections/0045-companies-required-to-maintain-imputation-credit-account.md) *(repealed)*
+- [Section 46: Credits arising to imputation credit account](sections/0046-credits-arising-to-imputation-credit-account.md) *(repealed)*
+- [Section 47: Debits arising to imputation credit account](sections/0047-debits-arising-to-imputation-credit-account.md) *(repealed)*
+- [Section 48: Amount of imputation credit to be attached to cash distribution](sections/0048-amount-of-imputation-credit-to-be-attached-to-cash-distribution.md) *(repealed)*
+- [Section 49: Notional distribution deemed to be dividend](sections/0049-notional-distribution-deemed-to-be-dividend.md) *(repealed)*
+- [Section 50: Credits and debits arising to branch equivalent tax account of company](sections/0050-credits-and-debits-arising-to-branch-equivalent-tax-account-of-company.md) *(repealed)*
+- [Section 51: Debits and credits arising to group branch equivalent tax account](sections/0051-debits-and-credits-arising-to-group-branch-equivalent-tax-account.md) *(repealed)*
+- [Section 52: Use of consolidated group credit to reduce dividend withholding payment, or use of group or individual debit to satisfy income tax liability](sections/0052-use-of-consolidated-group-credit-to-reduce-dividend-withholding-paymen.md) *(repealed)*
+- [Section 53: New Part MK inserted](sections/0053-new-part-mk-inserted.md) *(repealed)*
+- [Section 54: New Part NBB inserted](sections/0054-new-part-nbb-inserted.md) *(repealed)*
+- [Section 55: Part NC heading replaced](sections/0055-part-nc-heading-replaced.md) *(repealed)*
+- [Section 56: Tax deductions to be made by employers](sections/0056-tax-deductions-to-be-made-by-employers.md) *(repealed)*
+- [Section 57: Payment to be made by employee where tax deduction exceeds source deduction payment](sections/0057-payment-to-be-made-by-employee-where-tax-deduction-exceeds-source-dedu.md) *(repealed)*
+- [Section 58: Applications of tax codes specified in tax code declarations or tax code certificates](sections/0058-applications-of-tax-codes-specified-in-tax-code-declarations-or-tax-co.md) *(repealed)*
+- [Section 59: Employee using incorrect tax code](sections/0059-employee-using-incorrect-tax-code.md) *(repealed)*
+- [Section 60: Cross heading amended](sections/0060-cross-heading-amended.md) *(repealed)*
+- [Section 61: Payment of tax deductions to Commissioner](sections/0061-payment-of-tax-deductions-to-commissioner.md) *(repealed)*
+- [Section 62: Cross heading repealed](sections/0062-cross-heading-repealed.md) *(repealed)*
+- [Section 63: Section NC 17 repealed](sections/0063-section-nc-17-repealed.md) *(repealed)*
+- [Section 64: Bond, etc in lieu of tax deductions in case of certain non-resident employees](sections/0064-bond-etc-in-lieu-of-tax-deductions-in-case-of-certain-non-resident-emp.md) *(repealed)*
+- [Section 65: Amount of tax deductions deemed to be received by employee](sections/0065-amount-of-tax-deductions-deemed-to-be-received-by-employee.md) *(repealed)*
+- [Section 66: Application of other provisions to amounts payable under PAYE rules](sections/0066-application-of-other-provisions-to-amounts-payable-under-paye-rules.md) *(repealed)*
+- [Section 67: Employer's liability for fringe benefit tax](sections/0067-employer-s-liability-for-fringe-benefit-tax.md) *(repealed)*
+- [Section 68: Application of RWT rules](sections/0068-application-of-rwt-rules.md) *(repealed)*
+- [Section 69: Deduction of resident withholding tax](sections/0069-deduction-of-resident-withholding-tax.md) *(repealed)*
+- [Section 70: Companies to notify interest payer](sections/0070-companies-to-notify-interest-payer.md) *(repealed)*
+- [Section 71: Payment of deductions of resident withholding tax to Commissioner](sections/0071-payment-of-deductions-of-resident-withholding-tax-to-commissioner.md) *(repealed)*
+- [Section 72: Resident withholding tax deductions varied to correct errors](sections/0072-resident-withholding-tax-deductions-varied-to-correct-errors.md) *(repealed)*
+- [Section 73: New section NF 8B inserted](sections/0073-new-section-nf-8b-inserted.md) *(repealed)*
+- [Section 74: Amount of dividend withholding payment to be deducted](sections/0074-amount-of-dividend-withholding-payment-to-be-deducted.md) *(repealed)*
+- [Section 75: Definitions](sections/0075-definitions.md) *(repealed)*
+- [Section 76: New section OB 3B inserted](sections/0076-new-section-ob-3b-inserted.md) *(repealed)*
+- [Section 77: References to particular regimes in former Act, etc](sections/0077-references-to-particular-regimes-in-former-act-etc.md) *(repealed)*
+- [Section 78: Schedule 1—Basic rates of income tax and specified superannuation contribution withholding tax](sections/0078-schedule-1basic-rates-of-income-tax-and-specified-superannuation-contr.md) *(repealed)*
+- [Section 79: Schedule 13—Months for payment of provisional tax and terminal tax](sections/0079-schedule-13months-for-payment-of-provisional-tax-and-terminal-tax.md) *(repealed)*
+- [Section 80: Schedule 14—Rate of resident withholding tax deductions](sections/0080-schedule-14rate-of-resident-withholding-tax-deductions.md) *(repealed)*
 
 ### Part 2: Amendments to Tax Administration Act 1994
 
@@ -152,7 +155,7 @@
 - [Section 141: New section 165A inserted](sections/0141-new-section-165a-inserted.md)
 - [Section 142: Recovery of tax deductions from employers](sections/0142-recovery-of-tax-deductions-from-employers.md)
 - [Section 143: Employer failing to make tax deductions](sections/0143-employer-failing-to-make-tax-deductions.md)
-- [Section 144: Unpaid tax deductions, etc to constitute charge on employer’s property](sections/0144-unpaid-tax-deductions-etc-to-constitute-charge-on-employers-property.md)
+- [Section 144: Unpaid tax deductions, etc to constitute charge on employer's property](sections/0144-unpaid-tax-deductions-etc-to-constitute-charge-on-employer-s-property.md)
 - [Section 145: New section 173MB inserted](sections/0145-new-section-173mb-inserted.md)
 - [Section 146: Power of Commissioner in respect of small amounts of refunds or tax payable](sections/0146-power-of-commissioner-in-respect-of-small-amounts-of-refunds-or-tax-pa.md)
 - [Section 147: New section 181B inserted](sections/0147-new-section-181b-inserted.md)

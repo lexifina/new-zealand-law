@@ -1,5 +1,7 @@
 # Section 33: Low income rebate
 
-- **((1))** In section KC 1(4), in item b of the formula and taxable distributions under section HH 3 is replaced by taxable distributions under section HH 3, and taxable Maori authority distributions.
+*[repealed]*
 
-- **((2))** Subsection (1) applies for the 2004–05 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

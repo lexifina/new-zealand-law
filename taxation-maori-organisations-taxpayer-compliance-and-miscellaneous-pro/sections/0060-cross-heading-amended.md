@@ -1,5 +1,7 @@
 # Section 60: Cross heading amended
 
-- **((1))** In the cross heading immediately before section NC 15, *or PAYE intermediary* is inserted after *employer*.
+*[repealed]*
 
-- **((2))** Subsection (1) applies for pay periods beginning on and after 1 April 2004.
+## History
+
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,7 +1,7 @@
 # Section 22: Payment of qualifying company election tax
 
-- **((1))** Section HG 12(1)﻿(a) is replaced by:
+*[repealed]*
 
-  - **(“(a))** make payment to the Commissioner of the qualifying company election tax no later than the company’s terminal tax date for the income year in which the relevant time, as defined in section HG 11(2), falls; and”.
+## History
 
-- **((2))** Subsection (1) applies for the 2002–03 and subsequent income years.
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,11 +1,7 @@
 # Section 45: Companies required to maintain imputation credit account
 
-- **((1))** In section ME 1(2)—
+*[repealed]*
 
-  - **((a))** in paragraph (i), applies. is replaced by applies; or:
+## History
 
-  - **((b))** after paragraph (i), the following is inserted:
-
-    - **(“(j))** a Maori authority.”
-
-- **((2))** Subsection (1) applies for the 2004–05 and subsequent income years.
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,13 +1,7 @@
 # Section 68: Application of RWT rules
 
-- **((1))** After section NF 1(2)﻿(a)﻿(vii), the following is added:
+*[repealed]*
 
-  - **(“(ix))** interest paid to an intermediary by a client of the intermediary in the operation of a tax pooling account.”
+## History
 
-- **((2))** After section NF 1(2)﻿(b), and before the proviso, the following is inserted:
-
-  - **(“(c))** taxable Maori authority distributions:”.
-
-- **((3))** In the proviso to section NF 1(2), and (b) is replaced by , (b) and (c).
-
-- **((4))** Subsections (2) and (3) apply for the 2004–05 and subsequent income years.
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

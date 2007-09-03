@@ -1,5 +1,7 @@
 # Section 23: Gross income assessable to beneficiaries
 
-- **((1))** In section HH 3(6), or a Maori to whom Part HI applies is omitted.
+*[repealed]*
 
-- **((2))** Subsection (1) applies for the 2004–05 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

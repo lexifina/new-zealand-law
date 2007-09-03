@@ -1,11 +1,7 @@
 # Section 48: Amount of imputation credit to be attached to cash distribution
 
-- **((1))** In section ME 36(1), the definition of item b is replaced by:
+*[repealed]*
 
-  - **(“b)** is the basic rate of income tax, expressed as a percentage, stated in—
+## History
 
-    - **(“(a))** Schedule 1, Part A, clause 5 if the co-operative company is not a Maori authority; or
-
-    - **(“(b))** Schedule 1, Part A, clause 2 if the co-operative company is a Maori authority.”
-
-- **((2))** Subsection (1) applies for the 2004–05 and subsequent income years.
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

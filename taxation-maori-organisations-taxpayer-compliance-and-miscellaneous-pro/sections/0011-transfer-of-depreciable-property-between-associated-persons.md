@@ -1,7 +1,7 @@
 # Section 11: Transfer of depreciable property between associated persons
 
-- **((1))** After section EG 17(3), the following is inserted:
+*[repealed]*
 
-  - **(“(3B))** Unless subsection (3) applies, subsection (1) applies to a taxpayer who acquires property from an amalgamating company as part of an amalgamation that is not a qualifying amalgamation as if the cost of the property to the taxpayer for the purposes of subsection (1)﻿(d)﻿(ii) and (1)﻿(e)﻿(ii) were the value given by section FE 5.”
+## History
 
-- **((2))** Subsection (1) applies to property acquired by a taxpayer on and after 14 May 2002 as part of a non-qualifying amalgamation.
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

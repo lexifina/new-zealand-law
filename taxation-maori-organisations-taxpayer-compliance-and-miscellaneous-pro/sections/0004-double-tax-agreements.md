@@ -1,21 +1,7 @@
 # Section 4: Double tax agreements
 
-- **((1))** In section BH 1(1)—
+*[repealed]*
 
-  - **((a))** the subsection heading is replaced by Definitions:
+## History
 
-  - **((b))** in the definition of *double tax agreement*, tenor. is replaced by tenor:
-
-  - **((c))** after the definition of *double tax agreement*, the following is added:
-
-    “*tax*, in subsection (3)﻿(c), has the meaning given by paragraphs (a)﻿(i) to (v) of the definition of *tax* in the Tax Administration Act 1994.”
-
-- **((2))** In section BH 1(3), in relation to income tax and unpaid tax notwithstanding anything in this Act or in any other enactment is replaced by the following:
-
-  “, notwithstanding anything in this Act or in any other enactment, in relation to—
-
-  - **(“(a))** income tax:
-
-  - **(“(b))** unpaid tax:
-
-  - **(“(c))** the exchange of information that relates to a tax”.
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

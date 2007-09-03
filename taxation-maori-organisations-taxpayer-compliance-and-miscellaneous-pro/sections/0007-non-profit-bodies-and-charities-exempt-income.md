@@ -1,5 +1,7 @@
-# Section 7: Non-profit bodies’ and charities’ exempt income
+# Section 7: Non-profit bodies' and charities' exempt income
 
-- **((1))** In section CB 4(1)﻿(c) and CB 4(1)﻿(e), and maintained is inserted after established.
+*[repealed]*
 
-- **((2))** Subsection (1) applies for the 2003–04 and subsequent income years.
+## History
+
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

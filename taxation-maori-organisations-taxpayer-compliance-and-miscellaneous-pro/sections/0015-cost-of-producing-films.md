@@ -1,7 +1,7 @@
 # Section 15: Cost of producing films
 
-- **((1))** After section EO 4(2), the following is inserted:
+*[repealed]*
 
-  - **(“(2B))** If the taxpayer reimburses the other person for any expenditure on interest incurred by the other person in producing the film, the taxpayer may treat the reimbursed expenditure as film production expenditure.”
+## History
 
-- **((2))** Subsection (1) applies to the reimbursement of expenditure incurred in the 1997–98 and subsequent income years.
+- Part 1 (sections 3 to 80) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
