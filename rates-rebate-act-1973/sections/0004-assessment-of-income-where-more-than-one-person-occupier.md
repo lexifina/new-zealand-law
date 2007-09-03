@@ -1,3 +1,0 @@
-# Section 4: Assessment of income where more than one person occupier
-
-Where the names of 2 or more persons appear in the district valuation roll as the occupiers of any residential property and application for a rebate under this Act is made by one of those occupiers, then, for the purposes of section 3 of this Act, the income for the immediately preceding rating year of such of the other occupiers as were ordinarily resident on the property at the commencement of the rating year in respect of which the application is made shall be added to and be deemed to be income for that preceding rating year of the occupier making the application.
