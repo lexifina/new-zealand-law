@@ -1,3 +1,3 @@
 # Section 12: New Schedule 4 added
 
-The principal Act is amended by adding the Schedule 4 set out in Schedule 1.
+This section inserted Schedule 4 of the principal Act.
