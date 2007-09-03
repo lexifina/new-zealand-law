@@ -2,4 +2,6 @@
 
 Section 189 of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
 
-- **(“(b))** owners, caveators, and mortgagees of quota, and owners and caveators of annual catch entitlements:”.
+- **(b)** owners, caveators, and mortgagees of quota, and owners and caveators of annual catch entitlements:
+
+.
