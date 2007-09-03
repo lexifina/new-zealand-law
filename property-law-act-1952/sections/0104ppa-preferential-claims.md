@@ -12,7 +12,7 @@
 
   - **(a)** First, to reimburse the mortgagee for the reasonable expenses of the mortgagee in entering into possession of the mortgaged property or receiving income from the mortgaged property, as the case may be, or of doing anything that the mortgagee is required or entitled to do; and
 
-  - **(b)** Secondly, to pay preferential claims to the extent and in the order of priority specified in Schedule 7 (except clauses 1 and 9(b)) to the Companies Act 1993—
+  - **(b)** Secondly, to pay preferential claims to the extent and in the order of priority specified in Schedule 7 (except clauses 1(1) and 2(1)(b)) to the Companies Act 1993—
 
   before paying from those assets any claim of the mortgagee.
 
@@ -35,4 +35,5 @@
 - Section 104PPA was inserted, as from 1 July 1994, by section 3 Property Law Amendment Act 1994 (1994 No 13).
 - Subsection (1) was substituted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
 - Subsection (2) was amended, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126) by substituting the words accounts receivable and inventory that are subject to the security interest or their proceeds for the words property that is subject to the charge. It was further amended by section 191(1) of that Act by inserting, before the words any claim, the words from those assets. *See* also Part 12 of that Act for transitional provisions.
+- Section 104PPA(2)(b): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Subsections (5) and (6) were inserted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
