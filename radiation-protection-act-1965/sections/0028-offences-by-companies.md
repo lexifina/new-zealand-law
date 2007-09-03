@@ -1,7 +1,7 @@
 # Section 28: Offences by companies
 
-Where any company is convicted of an offence against this Act, every director and every officer concerned in the management of the company shall be guilty of a like offence unless he proves either
+Where any company is convicted of an offence against this Act, every director and every officer concerned in the management of the company shall be guilty of a like offence unless he proves either—
 
-- **((a))** That the offence was committed without his knowledge or consent; or
+- **(a)** That the offence was committed without his knowledge or consent; or
 
-- **((b))** That he took all reasonable steps to prevent the commission of the offence.
+- **(b)** That he took all reasonable steps to prevent the commission of the offence.
