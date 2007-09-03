@@ -5,4 +5,4 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
-- [Section 2: Privileges, immunities, and capacities of the Commonwealth Secretariat and persons connected therewith](sections/0002-privileges-immunities-and-capacities-of-the-commonwealth-secretariat-a.md)
+- [Section 2](sections/0002.md)
