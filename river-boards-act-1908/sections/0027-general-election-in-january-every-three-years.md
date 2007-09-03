@@ -1,5 +1,7 @@
-# Section 27: General election in January every three years.
+# Section 27: General election in January every three years
 
-### Ibid, sec. 27
+*[repealed]*
 
-On the second Tuesday in January, one thousand nine hundred and nine, and on the same day in every third year thereafter, all the members of the Board shall go out of office, and a general election of members shall take place.
+## History
+
+- Section 27 was repealed, as from 31 October 1934, by section 2(3) River Boards Amendment Act 1934 (1934 No 23).

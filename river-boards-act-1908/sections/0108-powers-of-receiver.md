@@ -1,5 +1,10 @@
-# Section 108: Powers of Receiver.
+# Section 108: Powers of Receiver
 
-### 1885, No. 28, sec. 11
+*[repealed]*
 
-A Receiver, when appointed under The Local Bodies’ Loans Act, 1908, may, in respect of making, levying, and recovering rates, both general and special, exercise all powers of a River Board and of a local authority respectively, and may himself make, raise, and collect such rates, or require such local authority to do so, and the neglect or omission to elect members of such local authority shall not affect the powers of such Receiver.
+## History
+
+- The Local Bodies Loans Act 1908 was repealed, as from 11 December 1913, by section 115(1) Local Bodies Loans Act 1913 (1913 No 30).
+- That reference was in turn substituted, as from 1 October 1926, by section 126(1) Local Bodies Loans Act 1926 (1926 No 14).
+- That reference was in turn substituted, as from 1 April 1957, by section 135(1) Local Authorities Loans Act 1956 (1956 No 63).
+- Sections 107 and 108 were repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

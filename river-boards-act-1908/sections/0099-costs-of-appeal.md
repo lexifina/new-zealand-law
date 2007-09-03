@@ -1,5 +1,7 @@
-# Section 99: Costs of appeal.
+# Section 99: Costs of appeal
 
-### 1884, No. 49, sec. 103
+*[repealed]*
 
-The Court before which any appeal is heard shall have full power to award the costs incident to such appeal and the hearing thereof to either of the parties.
+## History
+
+- Sections 95 to 105 were repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).

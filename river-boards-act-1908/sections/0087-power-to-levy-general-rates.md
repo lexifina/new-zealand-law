@@ -1,14 +1,11 @@
-# Section 87: Power to levy general rates.
+# Section 87: Power to levy general rates
 
-### Ibid, sec. 88 1891, No. 20, sec. 2
+*[repealed]*
 
-- **((1.))** The Board may from time to time, as it thinks fit, by special order make and levy general rates within its district for carrying into effect the general purposes of this Act.
-  Or it may by special order direct general rates, to an amount fixed by such order, to be made and levied within its district, in which case such rates shall be made, levied, and collected on behalf of the Board by the local authorities within the river district in manner as hereinafter mentioned.
+## History
 
-- **((2.))** The total amount of such rates made for any one year shall not exceed six-farthings in the pound on the rateable value of property in the district.
-
-### 1885, No. 28, sec. 10
-
-- **((3.))** The Board may by special order direct that all rates to be made and levied by it shall be collected by the officers of the Board, or in manner as the Board directs, and for that purpose it may also make all appointments and do all things necessary for or towards the collection of such rates.
-
-- **((4.))** So long as such last-mentioned special order remains in force the provisions of sections one hundred and one to one hundred and five hereof shall be deemed to be suspended in the district.
+- Section 87 was repealed, as from 28 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
+- Subsections (1) and (3) were amended, as from 2 November 1910, by section 7 River Boards Amendment Act 1910 (1910 No 23) by omitting the words by special order.
+- Subsection (4) was amended, as from 2 November 1910, by section 7 River Boards Amendment Act 1910 (1910 No 23) by substituting the word direction for the words special order.
+- Subsection (2) was substituted, as from 22 October 1952, by section 3 River Boards Amendment Act 1952 (1952 No 48).
+- The Rating Act 1925 was substituted, as from 1 April 1968, by a reference to the Rating Act 1967 pursuant to section 177(1) Rating Act 1967 (1967 No 123).

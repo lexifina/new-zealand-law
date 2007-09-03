@@ -1,5 +1,7 @@
-# Section 11: Boards of districts united to be dissolved.
+# Section 11: Boards of districts united to be dissolved
 
-### Ibid, sec. 11
+*[repealed]*
 
-On such union the Boards of the original districts shall be dissolved, and the Governor shall make provision for the election of the first Board of the united district and for its first meeting in the same manner as in the case of a new district.
+## History
+
+- Sections 6 to 14 were repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

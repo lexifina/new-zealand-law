@@ -1,5 +1,7 @@
-# Section 40: Before whom affidavits sworn.
+# Section 40: Before whom affidavits sworn
 
-### Ibid, sec. 41
+Any affidavit used or made in any such proceeding may be sworn before any person authorised to take affidavits in the High Court.
 
-Any affidavit used or made in any such proceeding may be sworn before any person authorised to take affidavits in the Supreme Court.
+## History
+
+- The words High Court were substituted, as from 1 April 1980, for the words the Supreme Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).

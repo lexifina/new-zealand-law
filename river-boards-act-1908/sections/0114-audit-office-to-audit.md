@@ -1,9 +1,16 @@
-# Section 114: Audit Office to audit.
+# Section 114: Audit Office to audit
 
-### Ibid, sec. 127
+- **(1)** Before the 1st day of October in every year the Secretary shall balance the accounts of the Board for the year that ended with the preceding 31st day of March, and shall prepare a full and true statement of accounts showing all rates made and levied, and all money received and expended, during that year, and of all debts owing by and to the Board at the end of that year.
 
-- **((1.))** The accounts of the Clerk shall be audited by the Audit Office under The Public Revenues Act, 1908.
+- **(2)** Every statement so prepared shall forthwith be signed by the Secretary and submitted to the Audit Office for audit.
 
-### Balance-sheet up to 31st March to be sent to Audit Office before 14th April Ibid., sec. 124 1892, No. 32, sec. 6
+- **(3)** Not later than 2 months after any audited statement has been received from the Audit Office, the Board shall hold either any ordinary meeting or a special meeting to consider the statement and the Audit Office report on it.
 
-- **((2.))** On or before the fourteenth day of April in each year the Clerk shall prepare and send to the Audit Office a yearly balance-sheet, being an abstract of all the transactions in the accounts during the year ending on the thirty-first day of March previous, together with a statement of the whole assets and liabilities of the Board on the said thirty-first day of March; and the Board shall, in the month of May, hold a special meeting for considering such balance-sheet and settling the same, and when so settled the Chairman shall sign the balance-sheet.
+- **(4)** The Chairman shall endorse upon the statement, and the report on it, the fact that it has been considered by the Board and the date of the meeting at which it was so considered.
+
+- **(5)** As soon as possible after the expiration of 2 months after any audited statement has been received by the Board, copies thereof and of the report of the Audit Office shall be made available for inspection at the office of the Board by any ratepayer, or any person holding any security charged upon the property of the Board, during office hours; and the Secretary shall forthwith give public notice in one or more newspapers circulating in the district that the statement and report are available as aforesaid.
+
+## History
+
+- Section 114 was substituted, as from 9 December 1976, by section 2(1) River Boards Amendment Act 1976 (1976 No 118).
+- The original subsection (3) was inserted, as from 2 November 1910, by section 4 River Boards Amendment Act 1910 (1910 No 23).

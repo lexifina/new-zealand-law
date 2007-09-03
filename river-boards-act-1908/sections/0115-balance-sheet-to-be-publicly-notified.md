@@ -1,5 +1,8 @@
-# Section 115: Balance-sheet to be publicly notified.
+# Section 115: Balance sheet to be publicly notified
 
-### 1884, No. 49, sec. 126
+*[repealed]*
 
-The Board shall cause such balance-sheet and detailed statement of account to be published or posted in some public place for the information of the ratepayers.
+## History
+
+- The words together with the certificate of the Audit Office were inserted, as from 2 November 1910, by section 5 River Boards Amendment Act 1910 (1910 No 23).
+- Section 115 was repealed, as from 9 December 1976, by section 2(1) River Boards Amendment Act 1976 (1976 No 118).
