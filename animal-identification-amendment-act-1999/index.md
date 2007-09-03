@@ -4,5 +4,5 @@
 
 ## Contents
 
-- [Section 1: Short Tide](sections/0001-short-tide.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Recovery of stray stock](sections/0002-recovery-of-stray-stock.md)
