@@ -86,7 +86,7 @@
 
 - [Section 45: Appointment of safety assessors](sections/0045-appointment-of-safety-assessors.md)
 - [Section 46: Functions and duties of safety assessors](sections/0046-functions-and-duties-of-safety-assessors.md)
-- [Section 47: Powers of safety assessors to obtain information, etc.](sections/0047-powers-of-safety-assessors-to-obtain-information-etc.md)
+- [Section 47: Powers of safety assessors to obtain information, etc](sections/0047-powers-of-safety-assessors-to-obtain-information-etc.md)
 - [Section 48: Powers of entry of safety assessors](sections/0048-powers-of-entry-of-safety-assessors.md)
 
 #### Subpart 5: Rules and regulations
@@ -94,11 +94,11 @@
 
 *Rules*
 
-- [Section 49: Minister’s power to make ordinary rules](sections/0049-ministers-power-to-make-ordinary-rules.md)
+- [Section 49: Minister's power to make ordinary rules](sections/0049-minister-s-power-to-make-ordinary-rules.md)
 - [Section 50: Rules concerning behaviour on railways or railway premises](sections/0050-rules-concerning-behaviour-on-railways-or-railway-premises.md)
 - [Section 51: Rules concerning dangerous goods](sections/0051-rules-concerning-dangerous-goods.md)
 - [Section 52: Rules concerning rail vehicles, railway premises, and railway infrastructure](sections/0052-rules-concerning-rail-vehicles-railway-premises-and-railway-infrastruc.md)
-- [Section 53: Rules concerning authorisation, standard-setting, etc.](sections/0053-rules-concerning-authorisation-standard-setting-etc.md)
+- [Section 53: Rules concerning authorisation, standard-setting, etc](sections/0053-rules-concerning-authorisation-standard-setting-etc.md)
 - [Section 54: Other provisions concerning ordinary rules](sections/0054-other-provisions-concerning-ordinary-rules.md)
 - [Section 55: Procedure concerning ordinary rules](sections/0055-procedure-concerning-ordinary-rules.md)
 - [Section 56: Director may make emergency rules](sections/0056-director-may-make-emergency-rules.md)
@@ -124,7 +124,7 @@
 
 - [Section 68: Appeal to District Court](sections/0068-appeal-to-district-court.md)
 - [Section 69: Procedure](sections/0069-procedure.md)
-- [Section 70: Decision of Director to continue in force pending appeal, etc.](sections/0070-decision-of-director-to-continue-in-force-pending-appeal-etc.md)
+- [Section 70: Decision of Director to continue in force pending appeal, etc](sections/0070-decision-of-director-to-continue-in-force-pending-appeal-etc.md)
 - [Section 71: Appeal to High Court on question of law](sections/0071-appeal-to-high-court-on-question-of-law.md)
 - [Section 72: Further appeal to Court of Appeal](sections/0072-further-appeal-to-court-of-appeal.md)
 

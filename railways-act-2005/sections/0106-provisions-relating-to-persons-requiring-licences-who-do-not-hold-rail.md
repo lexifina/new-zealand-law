@@ -1,29 +1,29 @@
 # Section 106: Provisions relating to persons requiring licences who do not hold rail service licences under Transport Services Licensing Act 1989
 
-- **((1))** This section applies to a person who, at the date of commencement of this Act,—
+- **(1)** This section applies to a person who, at the date of commencement of this Act,—
 
-  - **((a))** carries out rail activities; and
+  - **(a)** carries out rail activities; and
 
-  - **((b))** is required to be licensed under this Act; and
+  - **(b)** is required to be licensed under this Act; and
 
-  - **((c))** is not the holder of a rail service licence granted under the Transport Services Licensing Act 1989.
+  - **(c)** is not the holder of a rail service licence granted under the Transport Services Licensing Act 1989.
 
-- **((2))** A person to whom this section applies must,—
+- **(2)** A person to whom this section applies must,—
 
-  - **((a))** not later than 1 month after the commencement of this Act, provide the Director with a written statement of that person’s rail activities, including (but not limited to)—
+  - **(a)** not later than 1 month after the commencement of this Act, provide the Director with a written statement of that person's rail activities, including (but not limited to)—
 
-    - **((i))** that person’s name; and
+    - **(i)** that person's name; and
 
-    - **((ii))** if the person is an access provider, the location, length, and gauge of the track controlled by that person, and the location and extent of that person’s train control activities; and
+    - **(ii)** if the person is an access provider, the location, length, and gauge of the track controlled by that person, and the location and extent of that person's train control activities; and
 
-    - **((iii))** any details that may be required by the regulations by which that person was prescribed to be a rail participant; and
+    - **(iii)** any details that may be required by the regulations by which that person was prescribed to be a rail participant; and
 
-  - **((b))** not later than 8 months after the commencement of this Act, apply for a licence under this Act.
+  - **(b)** not later than 8 months after the commencement of this Act, apply for a licence under this Act.
 
-- **((3))** The Director must issue an interim licence to a person who has provided the written statement specified in subsection (2)﻿(a) not later than 10 working days after receipt of that statement.
+- **(3)** The Director must issue an interim licence to a person who has provided the written statement specified in subsection (2)(a) not later than 10 working days after receipt of that statement.
 
-- **((4))** An interim licence issued under subsection (3)—
+- **(4)** An interim licence issued under subsection (3)—
 
-  - **((a))** expires 18 months after the commencement of this Act or when an application for a licence under this Act is granted (whichever is the sooner); and
+  - **(a)** expires 18 months after the commencement of this Act or when an application for a licence under this Act is granted (whichever is the sooner); and
 
-  - **((b))** may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under section 17.
+  - **(b)** may be revoked, suspended, or otherwise dealt with under this Act as if it were a licence granted under section 17.

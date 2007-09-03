@@ -1,25 +1,25 @@
 # Section 34: Requirement by Director to replace or vary approved safety case
 
-- **((1))** The Director may, at any time, require the replacement or variation of an approved safety case if the Director—
+- **(1)** The Director may, at any time, require the replacement or variation of an approved safety case if the Director—
 
-  - **((a))** considers it necessary in the interests of safety; and
+  - **(a)** considers it necessary in the interests of safety; and
 
-  - **((b))** is satisfied that—
+  - **(b)** is satisfied that—
 
-    - **((i))** the action is necessary to ensure compliance with this Act or the rules; or
+    - **(i)** the action is necessary to ensure compliance with this Act or the rules; or
 
-    - **((ii))** the licence holder has failed to comply with this Act or the rules; or
+    - **(ii)** the licence holder has failed to comply with this Act or the rules; or
 
-    - **((iii))** the licence holder gave false or misleading information for the purpose of obtaining the licence; or
+    - **(iii)** the licence holder gave false or misleading information for the purpose of obtaining the licence; or
 
-    - **((iv))** the licence holder failed to comply with any conditions of the licence; or
+    - **(iv)** the licence holder failed to comply with any conditions of the licence; or
 
-    - **((v))** circumstances have changed significantly and the licence holder’s approved safety case does not adequately provide for those changed circumstances.
+    - **(v)** circumstances have changed significantly and the licence holder's approved safety case does not adequately provide for those changed circumstances.
 
-- **((2))** If a replacement or variation is required under subsection (1), the Director must, by written notice, inform the licence holder—
+- **(2)** If a replacement or variation is required under subsection (1), the Director must, by written notice, inform the licence holder—
 
-  - **((a))** of the reasons for the requirement; and
+  - **(a)** of the reasons for the requirement; and
 
-  - **((b))** that the licence holder may, within a reasonable time specified in the notice, make written submissions regarding the replacement or variation that the Director requires.
+  - **(b)** that the licence holder may, within a reasonable time specified in the notice, make written submissions regarding the replacement or variation that the Director requires.
 
-- **((3))** Nothing in this section affects a power of the Director under this Act, or any other Act, to take any other action in respect of a rail document or person.
+- **(3)** Nothing in this section affects a power of the Director under this Act, or any other Act, to take any other action in respect of a rail document or person.

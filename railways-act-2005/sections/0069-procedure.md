@@ -1,17 +1,17 @@
 # Section 69: Procedure
 
-- **((1))** An appeal under section 68 must be brought, by way of an originating application, no later than 28 days after the date on which the appellant was notified under this Act of the decision appealed against, or within any further period that the District Court may allow.
+- **(1)** An appeal under section 68 must be brought, by way of an originating application, no later than 28 days after the date on which the appellant was notified under this Act of the decision appealed against, or within any further period that the District Court may allow.
 
-- **((2))** When considering an appeal under section 68,—
+- **(2)** When considering an appeal under section 68,—
 
-  - **((a))** a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
+  - **(a)** a District Court may hear all evidence tendered and representations made by, or on behalf of, any party to the appeal that the Court considers relevant to the appeal, whether or not that evidence would be otherwise admissible in the Court; and
 
-  - **((b))** the Court may—
+  - **(b)** the Court may—
 
-    - **((i))** confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Director that may be necessary to give effect to the Court’s decision; or
+    - **(i)** confirm, reverse, or modify the decision appealed against, make the orders, and give the directions to the Director that may be necessary to give effect to the Court's decision; or
 
-    - **((ii))** refer the matter back to the Director with directions to reconsider the whole or any part of the matter; and
+    - **(ii)** refer the matter back to the Director with directions to reconsider the whole or any part of the matter; and
 
-  - **((c))** subject to this section, an appeal must be made and determined in accordance with the District Courts Act 1947 and the rules of the District Court made under that Act.
+  - **(c)** subject to this section, an appeal must be made and determined in accordance with the District Courts Act 1947 and the rules of the District Court made under that Act.
 
-- **((3))** Subject to sections 71 and 72, the decision of the District Court on an appeal under section 68 is final.
+- **(3)** Subject to sections 71 and 72, the decision of the District Court on an appeal under section 68 is final.
