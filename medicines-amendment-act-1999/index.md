@@ -6,10 +6,10 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Amendments to Principal Act
+### Part 1: Amendments to principal Act
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of medicine, new medicine, prescription medicine, and restricted medicine](sections/0003-meaning-of-medicine-new-medicine-prescription-medicine-and-restricted.md)
+- [Section 3: Meaning of *medicine*, *new medicine*, *prescription medicine*, and *restricted medicine*](sections/0003-meaning-of-medicine-new-medicine-prescription-medicine-and-restricted.md)
 - [Section 4: Sale of medicines by retail](sections/0004-sale-of-medicines-by-retail.md)
 - [Section 5: Administering prescription medicines](sections/0005-administering-prescription-medicines.md)
 - [Section 6: Exemptions for practitioners and others](sections/0006-exemptions-for-practitioners-and-others.md)
@@ -23,11 +23,11 @@
 - [Section 14: Regulations](sections/0014-regulations.md)
 - [Section 15: New sections inserted](sections/0015-new-sections-inserted.md)
 
-### Part 2: Amendments to Other Enactments
+### Part 2: Amendments to other enactments
 
 - [Section 16: Amendments to other enactments](sections/0016-amendments-to-other-enactments.md)
 - [Section 17: Repeals](sections/0017-repeals.md)
 
 ### Schedules
 
-- [Schedule : Amendments to Other Enactments](schedules/9999-amendments-to-other-enactments.md)
+- [Schedule: Amendments to other enactments](schedules/schedule-amendments-to-other-enactments.md)

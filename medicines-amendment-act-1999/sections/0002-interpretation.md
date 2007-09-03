@@ -1,53 +1,57 @@
 # Section 2: Interpretation
 
-- **((1))** Section 2(1) of the principal Act is amended by repealing the definition of the term dentist, and substituting the following definition:
+- **(1)** Section 2(1) of the principal Act is amended by repealing the definition of the term *dentist*, and substituting the following definition:
 
-  “‘Dentist’ means a person who is registered as a dentist under the Dental Act 1988:”.
+  **Dentist** means a person who is registered as a dentist under the Dental Act 1988
 
-- **((2))** Section 2(1) of the principal Act is amended by repealing the definition of the term veterinary surgeon, and substituting the following definition:
+  .
 
-  “‘Veterinarian’ means a person who is registered as a veterinarian under the Veterinarians Act 1994.”
+- **(2)** Section 2(1) of the principal Act is amended by repealing the definition of the term *veterinary surgeon*, and substituting the following definition:
 
-- **((3))** Section 2(1) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
+  **Veterinarian** means a person who is registered as a veterinarian under the Veterinarians Act 1994.
 
-  “‘Designated prescriber’ means a person, other than a practitioner or a registered midwife, who—
+- **(3)** Section 2(1) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
 
-  - **(“(a))** Belongs to a class of registered health professionals authorised by regulations made under this Act to prescribe any specified class or description of prescription medicines subject to the satisfaction of requirements specified in or imposed under those regulations; and
+  **Designated prescriber** means a person, other than a practitioner or a registered midwife, who—
 
-  - **(“(b))** Satisfies any applicable requirement relating to competency, qualifications, or training specified in or imposed under regulations made under this Act:
+  - **(a)** Belongs to a class of registered health professionals authorised by regulations made under this Act to prescribe any specified class or description of prescription medicines subject to the satisfaction of requirements specified in or imposed under those regulations; and
 
-  “‘Health services’ has the same meaning as it has in section 2 of the Health and Disability Commissioner Act 1994:
+  - **(b)** Satisfies any applicable requirement relating to competency, qualifications, or training specified in or imposed under regulations made under this Act:
 
-  “‘Registered health professional’ means—
+  **Health services** has the same meaning as it has in section 2 of the Health and Disability Commissioner Act 1994
 
-  - **(“(a))** A medical practitioner:
+  **Registered health professional** means—
 
-  - **(“(b))** A dentist:
+  - **(a)** A medical practitioner:
 
-  - **(“(c))** A clinical dental technician, which for the purposes of this Act means any person for the time being registered as a clinical dental technician under the Dental Act 1988, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
+  - **(b)** A dentist:
 
-  - **(“(d))** A dental technician, which for the purposes of this Act means any person for the time being registered as a dental technician under the Dental Act 1988, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
+  - **(c)** A clinical dental technician, which for the purposes of this Act means any person for the time being registered as a clinical dental technician under the Dental Act 1988, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
 
-  - **(“(e))** A pharmacist:
+  - **(d)** A dental technician, which for the purposes of this Act means any person for the time being registered as a dental technician under the Dental Act 1988, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
 
-  - **(“(f))** A nurse, which for the purposes of this Act means any person for the time being registered or enrolled as a nurse(whether as a comprehensive nurse, or a general nurse, or otherwise), or as a midwife, under the Nurses Act 1977, including a holder of a provisional certificate of registration or enrolment, and a holder of a certificate of temporary registration or a certificate of temporary enrolment, under that Act:
+  - **(e)** A pharmacist:
 
-  - **(“(g))** A psychologist, which for the purposes of this Act means any person for the time being registered as a psychologist under the Psychologists Act 1981, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
+  - **(f)** A nurse, which for the purposes of this Act means any person for the time being registered or enrolled as a nurse (whether as a comprehensive nurse, or a general nurse, or otherwise), or as a midwife, under the Nurses Act 1977, including a holder of a provisional certificate of registration or enrolment, and a holder of a certificate of temporary registration or a certificate of temporary enrolment, under that Act:
 
-  - **(“(h))** A chiropractor, which for the purposes of this Act means any person for the time being registered as a chiropractor under the Chiropractors Act 1982, including a holder of a certificate of temporary registration under that Act:
+  - **(g)** A psychologist, which for the purposes of this Act means any person for the time being registered as a psychologist under the Psychologists Act 1981, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
 
-  - **(“(i))** An optician:
+  - **(h)** A chiropractor, which for the purposes of this Act means any person for the time being registered as a chiropractor under the Chiropractors Act 1982, including a holder of a certificate of temporary registration under that Act:
 
-  - **(“(j))** A dietitian, which for the purposes of this Act means any person for the time being registered as a dietitian under the Dietitians Act 1950, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
+  - **(i)** An optician:
 
-  - **(“(k))** An occupational therapist, which for the purposes of this Act means any person for the time being registered as an occupational therapist under the Occupational Therapy Act 1949, including a holder of a provisional certificate of registration under that Act:
+  - **(j)** A dietitian, which for the purposes of this Act means any person for the time being registered as a dietitian under the Dietitians Act 1950, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
 
-  - **(“(l))** A physiotherapist, which for the purposes of this Act means any person for the time being registered as a physiotherapist under the Physiotherapy Act 1949, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
+  - **(k)** An occupational therapist, which for the purposes of this Act means any person for the time being registered as an occupational therapist under the Occupational Therapy Act 1949, including a holder of a provisional certificate of registration under that Act:
 
-  - **(“(m))** A person for the time being registered as a medical laboratory technologist or a medical radiation technologist or a podiatrist under the Medical Auxiliaries Act 1966, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
+  - **(l)** A physiotherapist, which for the purposes of this Act means any person for the time being registered as a physiotherapist under the Physiotherapy Act 1949, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
 
-  “‘Standing order’ means—
+  - **(m)** A person for the time being registered as a medical laboratory technologist or a medical radiation technologist or a podiatrist under the Medical Auxiliaries Act 1966, including a holder of a provisional certificate of registration, and a holder of a certificate of temporary registration, under that Act:
 
-  - **(“(a))** A written instruction issued by a practitioner or registered midwife, in accordance with any applicable regulations, authorising any specified class of persons engaged in the delivery of health services to supply and administer any specified class or description of prescription medicines to any specified class of persons, in circumstances specified in the instruction, without a prescription:
+  **Standing order** means—
 
-  - **(“(b))** A written instruction issued by a veterinarian, in accordance with any applicable regulations, authorising any specified class of persons to supply and administer any specified class or description of prescription medicines to any specified class of animals, in circumstances specified in the instruction, without a prescription:”.
+  - **(a)** A written instruction issued by a practitioner or registered midwife, in accordance with any applicable regulations, authorising any specified class of persons engaged in the delivery of health services to supply and administer any specified class or description of prescription medicines to any specified class of persons, in circumstances specified in the instruction, without a prescription:
+
+  - **(b)** A written instruction issued by a veterinarian, in accordance with any applicable regulations, authorising any specified class of persons to supply and administer any specified class or description of prescription medicines to any specified class of animals, in circumstances specified in the instruction, without a prescription:
+
+  .

@@ -1,23 +1,27 @@
-# Section 3: Meaning of medicine, new medicine, prescription medicine, and restricted medicine
+# Section 3: Meaning of *medicine*, *new medicine*, *prescription medicine*, and *restricted medicine*
 
-- **((1))** Section 3(1)﻿(b) of the principal Act is amended by repealing subparagraph(ii), and substituting the following subparagraph:
+- **(1)** Section 3(1)(b) of the principal Act is amended by repealing subparagraph (ii), and substituting the following subparagraph:
 
-  - **(“(ii))** By a practitioner, or registered midwife, or designated prescriber, or in accordance with a standing order; or”.
+  - **(ii)** By a practitioner, or registered midwife, or designated prescriber, or in accordance with a standing order; or
 
-- **((2))** Section 3(3) of the principal Act is amended by repealing the definition of the term prescription medicine, and substituting the following definition:
+  .
 
-  “‘Prescription medicine’ means a medicine that is declared by regulations made under this Act or by a notice given under section 106 to be one that, except as may be permitted by regulations made under this Act, may be—
+- **(2)** Section 3(3) of the principal Act is amended by repealing the definition of the term *prescription medicine*, and substituting the following definition:
 
-  - **(“(a))** Sold by retail only under a prescription given by a practitioner, registered midwife, veterinarian, or a designated prescriber; and
+  **Prescription medicine** means a medicine that is declared by regulations made under this Act or by a notice given under section 106 to be one that, except as may be permitted by regulations made under this Act, may be—
 
-  - **(“(b))** Supplied in circumstances corresponding to retail sale only—
+  - **(a)** Sold by retail only under a prescription given by a practitioner, registered midwife, veterinarian, or a designated prescriber; and
 
-    - **(“(i))** Under a prescription given by a practitioner, registered midwife, veterinarian, or a designated prescriber; or
+  - **(b)** Supplied in circumstances corresponding to retail sale only—
 
-    - **(“(ii))** In accordance with a standing order; and
+    - **(i)** Under a prescription given by a practitioner, registered midwife, veterinarian, or a designated prescriber; or
 
-  - **(“(c))** Administered only in accordance with—
+    - **(ii)** In accordance with a standing order; and
 
-    - **(“(i))** A prescription given by a practitioner, registered midwife, veterinarian, or a designated prescriber; or
+  - **(c)** Administered only in accordance with—
 
-    - **(“(ii))** A standing order:”.
+    - **(i)** A prescription given by a practitioner, registered midwife, veterinarian, or a designated prescriber; or
+
+    - **(ii)** A standing order:
+
+  .
