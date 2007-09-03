@@ -1,5 +1,7 @@
-# Section 188: Use of words “Land Transport Safety Authority”
+# Section 188: Use of words *Land Transport Safety Authority*
 
-- **((1))** No company or other body may be incorporated or registered under a name that contains the words Land Transport Safety Authority or under a name that, in the opinion of the Registrar of Companies, or the appropriate registering authority within the meaning of section 2 of the Flags, Emblems, and Names Protection Act 1981, so resembles such a name as to be likely to deceive.
+*[repealed]*
 
-- **((2))** Nothing in subsection (1) applies to the Authority or to a person who is appropriately authorised by the Authority.
+## History
+
+- Section 188 was repealed, as from 1 December 2004, by section 11(1)(e) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.

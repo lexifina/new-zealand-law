@@ -1,19 +1,34 @@
 # Section 164: Matters to be taken into account in making rules
 
-- **((1))** The ordinary rules made by the Minister and the emergency rules made by the Director may not be inconsistent with New Zealand’s international obligations concerning land transport safety.
+- **(1)** The ordinary rules made by the Minister and the emergency rules made by the Director may not be inconsistent with New Zealand's international obligations concerning land transport safety.
 
-- **((2))** In making a rule, the Minister or the Director (as the case may be) must have regard to, and give such weight as he or she considers appropriate in each case to, the following:
+- **(2)** In making a rule, the Minister or the Director (as the case may be) must have regard to, and give such weight as he or she considers appropriate in each case to, the following:
 
-  - **((a))** The level of risk existing to land transport safety in each proposed activity or service:
+  - **(a)** The level of risk existing to land transport safety in each proposed activity or service:
 
-  - **((b))** The nature of the particular activity or service for which the rule is being established:
+  - **(b)** The nature of the particular activity or service for which the rule is being established:
 
-  - **((c))** The level of risk existing to land transport safety in New Zealand in general:
+  - **(c)** The level of risk existing to land transport safety in New Zealand in general:
 
-  - **((d))** The need to maintain land transport safety:
+  - **(d)** the need to maintain and improve land transport safety and security, including (but not limited to) personal security:
 
-  - **((e))** The costs of implementing land transport safety measures:
+  - **(e)** whether the proposed rule—
 
-  - **((f))** The international circumstances in respect of land transport safety:
+    - **(i)** assists economic development:
 
-  - **((g))** Such other matters as the Minister (in the case of ordinary rules) or the Director (in the case of emergency rules) considers appropriate in the circumstances.
+    - **(ii)** improves access and mobility:
+
+    - **(iii)** protects and promotes public health:
+
+    - **(iv)** ensures environmental sustainability:
+
+  - **(ea)** the costs of implementing measures for which the rule is being proposed:
+
+  - **(f)** The international circumstances in respect of land transport safety:
+
+  - **(g)** Such other matters as the Minister (in the case of ordinary rules) or the Director (in the case of emergency rules) considers appropriate in the circumstances.
+
+## History
+
+- Subsection (2)(d) and (e) was substituted, as from 1 December 2004, by section 5 Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+- Subsection (2)(ea) was inserted, as from 1 December 2004, by section 5 Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.

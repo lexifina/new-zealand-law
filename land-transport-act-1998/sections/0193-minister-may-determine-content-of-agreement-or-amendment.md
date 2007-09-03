@@ -1,5 +1,7 @@
 # Section 193: Minister may determine content of agreement or amendment
 
-- **((1))** If the Authority fails to comply with section 192(1), the draft performance agreement must be prepared by the Minister and that agreement constitutes the performance agreement between the Minister and the Authority for that year.
+*[repealed]*
 
-- **((2))** If the Authority fails within a reasonable time to comply to the satisfaction of the Minister with section 192(5), the Minister must determine the amendment and approve the agreement so amended.
+## History
+
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section 11(1)(g) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.

@@ -1,25 +1,25 @@
 # Section 121: Enforcement officer may immobilise vehicle, etc, if driver incapable of proper control of vehicle
 
-- **((1))** An enforcement officer may exercise all or any of the powers conferred by subsection (2) if he or she believes on reasonable grounds that—
+- **(1)** An enforcement officer may exercise all or any of the powers conferred by subsection (2) if he or she believes on reasonable grounds that—
 
-  - **((a))** Either—
+  - **(a)** Either—
 
-    - **((i))** A person who is for the time being in charge of a motor vehicle is, because of his or her physical or mental condition (however arising), incapable of having proper control of the vehicle; or
+    - **(i)** A person who is for the time being in charge of a motor vehicle is, because of his or her physical or mental condition (however arising), incapable of having proper control of the vehicle; or
 
-    - **((ii))** The requirements of any enactment concerning driving hours are not being complied with; and
+    - **(ii)** The requirements of any enactment concerning driving hours are not being complied with; and
 
-  - **((b))** In all the circumstances, the direction or prohibition or action is necessary in the interests of that person or of any other person or of the public.
+  - **(b)** In all the circumstances, the direction or prohibition or action is necessary in the interests of that person or of any other person or of the public.
 
-- **((2))** The enforcement officer may—
+- **(2)** The enforcement officer may—
 
-  - **((a))** Forbid that person to drive a motor vehicle for such period as the enforcement officer specifies:
+  - **(a)** Forbid that person to drive a motor vehicle for such period as the enforcement officer specifies:
 
-  - **((b))** Direct the person to drive the vehicle to a specified place where the driver may obtain rest, or where the load on the vehicle or other conditions make it appropriate that the driver should drive to that place:
+  - **(b)** Direct the person to drive the vehicle to a specified place where the driver may obtain rest, or where the load on the vehicle or other conditions make it appropriate that the driver should drive to that place:
 
-  - **((c))** Take possession of all ignition or other keys of the vehicle, and for that purpose require that person to deliver up immediately all such keys:
+  - **(c)** Take possession of all ignition or other keys of the vehicle, and for that purpose require that person to deliver up immediately all such keys:
 
-  - **((d))** Take such steps as may be necessary to render the vehicle immobile or to remove it to a place where it does not constitute a traffic hazard.
+  - **(d)** Take such steps as may be necessary to render the vehicle immobile or to remove it to a place where it does not constitute a traffic hazard.
 
-- **((3))** The period for which an enforcement officer forbids a person to drive under subsection (2)﻿(a) must, where the result of an evidential breath test undergone by the person indicates that the proportion of alcohol in the person’s breath exceeds 400 micrograms of alcohol per litre of breath, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
+- **(3)** The period for which an enforcement officer forbids a person to drive under subsection (2)(a) must, where the result of an evidential breath test undergone by the person indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
 
-- **((4))** An enforcement officer may arrest without warrant a person who fails to comply with a direction given under this section or does or attempts to do any act that is for the time being forbidden under this section.
+- **(4)** An enforcement officer may arrest without warrant a person who fails to comply with a direction given under this section or does or attempts to do any act that is for the time being forbidden under this section.

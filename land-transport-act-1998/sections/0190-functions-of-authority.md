@@ -1,21 +1,8 @@
 # Section 190: Functions of Authority
 
-- **((1))** In carrying out its principal objective, the Authority has the following functions:
+*[repealed]*
 
-  - **((a))** To establish safety standards concerning entry into, and operation in, the land transport system:
+## History
 
-  - **((b))** To monitor adherence to safety standards within the land transport system:
-
-  - **((c))** To ensure regular reviews of the land transport system to promote the improvement and development of its safety:
-
-  - **((d))** To investigate and review land transport accidents and incidents in its capacity as the responsible safety authority, subject to any limitations set out in the Transport Accident Investigation Commission Act 1990:
-
-  - **((e))** To maintain and preserve records and documents concerning activities within the land transport system, and in particular to maintain the Land Transport Register:
-
-  - **((f))** To provide to the Minister such information and advice as the Minister may from time to time require:
-
-  - **((g))** To promote safety in the land transport system by providing safety information and advice, and fostering safety information education programmes:
-
-  - **((h))** To carry out its functions in relation to the safety (administration) programme under the Transit New Zealand Act 1989.
-
-- **((2))** The Authority must carry out such other land transport functions, and such land transport duties, as the Minister may from time to time prescribe by notice in the *Gazette*.
+- Subsection (1)(h) was amended, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118) by substituting the words Land Transport Management Act 2003 for the words Transit New Zealand Act 1989. *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section 11(1)(g) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.

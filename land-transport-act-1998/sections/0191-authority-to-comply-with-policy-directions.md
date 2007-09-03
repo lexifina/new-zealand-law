@@ -1,7 +1,7 @@
 # Section 191: Authority to comply with policy directions
 
-- **((1))** In the exercise of its functions and powers under this Act, the Authority must have regard to the policy of the Government in relation to land transport, and must comply with any directions concerning that policy given to it in writing signed by the Minister.
+*[repealed]*
 
-- **((2))** As soon as practicable after any such direction is given, the Minister must publish in the *Gazette* and present to the House of Representatives a copy of that direction.
+## History
 
-- **((3))** The Minister may not give any direction under subsection (1) which requires the Authority to do, or refrain from doing, a particular act, or bring about a particular result, in respect of a particular person or persons.
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section 11(1)(g) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.

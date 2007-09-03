@@ -6,15 +6,15 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Preliminary Provisions
+### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part 2: Primary Responsibilities of Participants in Land Transport System
+### Part 2: Primary responsibilities of participants in land transport system
 
 
-*General Responsibilities*
+*General responsibilities*
 
 - [Section 4: General requirements for participants in land transport system](sections/0004-general-requirements-for-participants-in-land-transport-system.md)
 - [Section 5: Drivers to be licensed](sections/0005-drivers-to-be-licensed.md)
@@ -23,20 +23,22 @@
 - [Section 8: Drivers not to be careless or inconsiderate](sections/0008-drivers-not-to-be-careless-or-inconsiderate.md)
 - [Section 9: Loads transported by vehicles to be secured](sections/0009-loads-transported-by-vehicles-to-be-secured.md)
 
-*Responsibilities of Road Users under Ordinary and Emergency Rules*
+*Responsibilities of road users under ordinary and emergency rules*
 
 - [Section 10: Road users and others to comply with ordinary rules and emergency rules](sections/0010-road-users-and-others-to-comply-with-ordinary-rules-and-emergency-rule.md)
 
-*Responsibilities Concerning Use of Alcohol or Drugs*
+*Responsibilities concerning use of alcohol or drugs*
 
 - [Section 11: Drivers not to exceed specified alcohol limits](sections/0011-drivers-not-to-exceed-specified-alcohol-limits.md)
 - [Section 12: Persons not to drive while under influence of alcohol or drugs](sections/0012-persons-not-to-drive-while-under-influence-of-alcohol-or-drugs.md)
 
-*Responsibilities of Drivers and Other Road Users Concerning Enforcement Officers*
+*Responsibilities of drivers and other road users concerning enforcement officers*
 
 - [Section 13: Drivers and other road users to comply with directions of enforcement officers, etc](sections/0013-drivers-and-other-road-users-to-comply-with-directions-of-enforcement.md)
 
-### Part 3: Additional Responsibilities Concerning Road Transport
+### Part 3: Additional responsibilities concerning road transport
+
+> This heading was inserted, as from 16 January 2006, by section 11 Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 14: False or misleading information not to be given](sections/0014-false-or-misleading-information-not-to-be-given.md)
 - [Section 15: Persons not to impersonate enforcement officers](sections/0015-persons-not-to-impersonate-enforcement-officers.md)
@@ -46,9 +48,15 @@
 - [Section 19: Licences of certain persons subject to Mental Health (Compulsory Assessment and Treatment) Act 1992 to be suspended](sections/0019-licences-of-certain-persons-subject-to-mental-health-compulsory-assess.md)
 - [Section 20: Traffic surveys not to be conducted unless approved by Director](sections/0020-traffic-surveys-not-to-be-conducted-unless-approved-by-director.md)
 - [Section 21: Enforcement officers to ameliorate hazards](sections/0021-enforcement-officers-to-ameliorate-hazards.md)
-- [Section 22: Driver’s duties where accident occurs](sections/0022-drivers-duties-where-accident-occurs.md)
+- [Section 22: Driver's duties where accident occurs](sections/0022-driver-s-duties-where-accident-occurs.md)
+- [Section 22A: Persons not to engage in unauthorised street or drag racing, or other related prohibited activities on roads](sections/0022a-persons-not-to-engage-in-unauthorised-street-or-drag-racing-or-other-r.md)
 
-### Part 4: Driver Licensing
+*Traction engine safety*
+
+- [Section 22B: Operators of traction engines to hold appropriate current qualification](sections/0022b-operators-of-traction-engines-to-hold-appropriate-current-qualificatio.md)
+- [Section 22C: Traction engine to be safe and operated in compliance with regulations and rules](sections/0022c-traction-engine-to-be-safe-and-operated-in-compliance-with-regulations.md)
+
+### Part 4: Driver licensing
 
 - [Section 23: Issue of driver licences](sections/0023-issue-of-driver-licences.md)
 - [Section 24: Director may issue temporary driver licences](sections/0024-director-may-issue-temporary-driver-licences.md)
@@ -56,44 +64,122 @@
 - [Section 26: Drivers may be tested and examined](sections/0026-drivers-may-be-tested-and-examined.md)
 - [Section 27: Suspension and revocation of licences](sections/0027-suspension-and-revocation-of-licences.md)
 - [Section 28: Photographic driver licence](sections/0028-photographic-driver-licence.md)
+- [Section 28A: Transitional provisions for photographic driver licences](sections/0028a-transitional-provisions-for-photographic-driver-licences.md)
 - [Section 29: Certain driver licences have no effect](sections/0029-certain-driver-licences-have-no-effect.md)
-- [Section 30: Driver licences are property of Director and are to be returned if suspended, revoked, etc](sections/0030-driver-licences-are-property-of-director-and-are-to-be-returned-if-sus.md)
+- [Section 29A: Persons convicted of specified serious offences prohibited from holding passenger endorsement](sections/0029a-persons-convicted-of-specified-serious-offences-prohibited-from-holdin.md)
+- [Section 29B: Passenger endorsement may be reinstated in certain cases](sections/0029b-passenger-endorsement-may-be-reinstated-in-certain-cases.md)
+- [Section 30: Driver licences are property of Director and are to be surrendered in certain circumstances](sections/0030-driver-licences-are-property-of-director-and-are-to-be-surrendered-in.md)
 
-### Part 5: Offences Relating to Driving (Other Than Alcohol Related Offences) and Penalties
+### Part 4A: Transport services licensing
 
 
-*Offences Relating to Driver Licensing*
+#### Subpart 1: Primary responsibilities of holders of transport service licences
 
-- [Section 31: Contravention of sections 5(1)﻿(a), 5(1)﻿(b), 5(4), 30(2), or 30(3)](sections/0031-contravention-of-sections-5-1-a-5-1-b-5-4-30-2-or-30-3.md)
-- [Section 32: Contravention of section 5(1)﻿(c)](sections/0032-contravention-of-section-5-1-c.md)
+- [Section 30A: Requirements for vehicles](sections/0030a-requirements-for-vehicles.md) *(repealed)*
+- [Section 30B: Provision of identification information in Braille](sections/0030b-provision-of-identification-information-in-braille.md) *(repealed)*
+
+#### Subpart 2: Fit and proper person test
+
+
+*Assessment criteria*
+
+- [Section 30C: General safety criteria](sections/0030c-general-safety-criteria.md) *(repealed)*
+- [Section 30D: Additional criteria for small passenger service vehicles and vehicle recovery service](sections/0030d-additional-criteria-for-small-passenger-service-vehicles-and-vehicle-r.md) *(repealed)*
+- [Section 30E: Additional criteria for large passenger service vehicles](sections/0030e-additional-criteria-for-large-passenger-service-vehicles.md) *(repealed)*
+- [Section 30F: Additional criteria for goods service](sections/0030f-additional-criteria-for-goods-service.md) *(repealed)*
+
+*Information requirements*
+
+- [Section 30G: Director may require information for fit and proper person assessment](sections/0030g-director-may-require-information-for-fit-and-proper-person-assessment.md) *(repealed)*
+- [Section 30H: Director's duties concerning prejudicial information](sections/0030h-director-s-duties-concerning-prejudicial-information.md) *(repealed)*
+- [Section 30I: Non-disclosure by Director of information for safety reasons](sections/0030i-non-disclosure-by-director-of-information-for-safety-reasons.md) *(repealed)*
+
+#### Subpart 3: Licensing of transport services
+
+- [Section 30J: Transport service operators may not carry on certain transport services unless licensed to do so](sections/0030j-transport-service-operators-may-not-carry-on-certain-transport-service.md) *(repealed)*
+- [Section 30K: Application for transport service licence](sections/0030k-application-for-transport-service-licence.md) *(repealed)*
+- [Section 30L: Grant of licence](sections/0030l-grant-of-licence.md) *(repealed)*
+- [Section 30M: Conditions of transport service licences](sections/0030m-conditions-of-transport-service-licences.md) *(repealed)*
+- [Section 30N: Transfer, assignment, or lease of transport service licence prohibited](sections/0030n-transfer-assignment-or-lease-of-transport-service-licence-prohibited.md) *(repealed)*
+- [Section 30O: Term of transport service licence](sections/0030o-term-of-transport-service-licence.md) *(repealed)*
+- [Section 30P: Director may grant applications for approved taxi organisations](sections/0030p-director-may-grant-applications-for-approved-taxi-organisations.md) *(repealed)*
+- [Section 30Q: Circumstances in which Director must grant applications for approved taxi organisations](sections/0030q-circumstances-in-which-director-must-grant-applications-for-approved-t.md) *(repealed)*
+- [Section 30R: Director may revoke approval](sections/0030r-director-may-revoke-approval.md) *(repealed)*
+
+#### Subpart 4: Revocation of transport service licences
+
+- [Section 30S: When Director may revoke transport service licence](sections/0030s-when-director-may-revoke-transport-service-licence.md) *(repealed)*
+- [Section 30T: Procedure Director must follow before revoking transport service licence](sections/0030t-procedure-director-must-follow-before-revoking-transport-service-licen.md) *(repealed)*
+- [Section 30U: Suspension of transport service licence](sections/0030u-suspension-of-transport-service-licence.md) *(repealed)*
+
+#### Subpart 5: Adverse decisions
+
+- [Section 30V: Interpretation](sections/0030v-interpretation.md) *(repealed)*
+- [Section 30W: Director to notify proposal to make adverse decision](sections/0030w-director-to-notify-proposal-to-make-adverse-decision.md) *(repealed)*
+- [Section 30X: Procedure for consideration of information](sections/0030x-procedure-for-consideration-of-information.md) *(repealed)*
+- [Section 30Y: Director's determination](sections/0030y-director-s-determination.md) *(repealed)*
+
+### Part 4B: Work time and logbooks
+
+- [Section 30Z: Application of Part](sections/0030z-application-of-part.md) *(repealed)*
+- [Section 30ZA: Director may grant exemptions or approve alternative fatigue management schemes](sections/0030za-director-may-grant-exemptions-or-approve-alternative-fatigue-managemen.md) *(repealed)*
+
+#### Subpart 1: Work time
+
+- [Section 30ZB: Application of subpart](sections/0030zb-application-of-subpart.md) *(repealed)*
+- [Section 30ZC: Limits on work time](sections/0030zc-limits-on-work-time.md) *(repealed)*
+- [Section 30ZD: Records must be kept](sections/0030zd-records-must-be-kept.md) *(repealed)*
+
+#### Subpart 2: Logbooks
+
+- [Section 30ZE: Application of subpart](sections/0030ze-application-of-subpart.md) *(repealed)*
+- [Section 30ZF: Drivers must maintain logbooks](sections/0030zf-drivers-must-maintain-logbooks.md) *(repealed)*
+- [Section 30ZG: Director may approve or revoke alternative means of recording matters](sections/0030zg-director-may-approve-or-revoke-alternative-means-of-recording-matters.md) *(repealed)*
+- [Section 30ZH: Duties regarding logbooks](sections/0030zh-duties-regarding-logbooks.md) *(repealed)*
+
+#### Subpart 3: Evidence in proceedings
+
+- [Section 30ZI: Evidence in proceedings for offences against subpart 1 or subpart 2](sections/0030zi-evidence-in-proceedings-for-offences-against-subpart-1-or-subpart-2.md) *(repealed)*
+
+### Part 5: Offences relating to driving (other than alcohol-related offences) and penalties
+
+
+*Offences relating to driver licensing*
+
+- [Section 31: Contravention of sections 5(1)(a), 5(1)(b), 5(4), 30(2), 30(3), or 30(4A)](sections/0031-contravention-of-sections-5-1-a-5-1-b-5-4-30-2-30-3-or-30-4a.md)
+- [Section 32: Contravention of section 5(1)(c)](sections/0032-contravention-of-section-5-1-c.md)
 - [Section 33: Contravention of section 5(2) or (3)](sections/0033-contravention-of-section-5-2-or-3.md)
+- [Section 33A: Offence to operate as driving instructor without authorisation](sections/0033a-offence-to-operate-as-driving-instructor-without-authorisation.md)
 
-*Offences Relating to Driving (Other Than Offences Involving Alcohol)*
+*Offences relating to driving (other than offences involving alcohol)*
 
 - [Section 34: Contravention of section 6](sections/0034-contravention-of-section-6.md)
 - [Section 35: Contravention of section 7, or section 22 where no injury or death involved](sections/0035-contravention-of-section-7-or-section-22-where-no-injury-or-death-invo.md)
 - [Section 36: Contravention of section 7 or section 22 involving injury or death](sections/0036-contravention-of-section-7-or-section-22-involving-injury-or-death.md)
+- [Section 36A: Contravention of section 22A](sections/0036a-contravention-of-section-22a.md)
+- [Section 36B: Contravention of section 22B or section 22C](sections/0036b-contravention-of-section-22b-or-section-22c.md)
 - [Section 37: Contravention of section 8](sections/0037-contravention-of-section-8.md)
 - [Section 38: Contravention of section 8 causing injury or death](sections/0038-contravention-of-section-8-causing-injury-or-death.md)
 - [Section 39: Aggravated careless use of vehicle causing injury or death](sections/0039-aggravated-careless-use-of-vehicle-causing-injury-or-death.md)
 
-*Offences Relating to Rules*
+*Offences relating to rules*
 
 - [Section 40: Contravention of ordinary rules](sections/0040-contravention-of-ordinary-rules.md)
 - [Section 41: Contravention of emergency rules](sections/0041-contravention-of-emergency-rules.md)
 
-*Loading Offences*
+*Loading offences*
 
 - [Section 42: Failure to secure load](sections/0042-failure-to-secure-load.md)
 - [Section 43: Overloading offences](sections/0043-overloading-offences.md)
+- [Section 43A: Courts may impose appropriate fines for infringement offences that are not overloading offences](sections/0043a-courts-may-impose-appropriate-fines-for-infringement-offences-that-are.md)
 
-*Other Offences*
+*Other offences*
 
 - [Section 44: Contravention of section 14](sections/0044-contravention-of-section-14.md)
 - [Section 45: Contravention of section 17](sections/0045-contravention-of-section-17.md)
 - [Section 46: Contravention of section 20](sections/0046-contravention-of-section-20.md)
-- [Section 47: Contravention of section 22(4) or (5)](sections/0047-contravention-of-section-22-4-or-5.md)
-- [Section 48: Contravention of section 92(4)](sections/0048-contravention-of-section-92-4.md)
+- [Section 47: Contravention of section 22(2), (3), (4), or (5)](sections/0047-contravention-of-section-22-2-3-4-or-5.md)
+- [Section 48: Contravention of section 92 (4)](sections/0048-contravention-of-section-92-4.md)
 - [Section 49: Contravention of section 97(5) or (6)](sections/0049-contravention-of-section-97-5-or-6.md)
 - [Section 50: Contravention of section 117(2)](sections/0050-contravention-of-section-117-2.md)
 - [Section 51: Contravention of section 198(4)](sections/0051-contravention-of-section-198-4.md)
@@ -102,10 +188,10 @@
 - [Section 54: Personation of enforcement officer](sections/0054-personation-of-enforcement-officer.md)
 - [Section 55: Tampering with vehicle surveillance equipment](sections/0055-tampering-with-vehicle-surveillance-equipment.md)
 
-### Part 6: Driving Offences Involving Drink or Drugs, and Penalties and Procedures
+### Part 6: Driving offences involving drink or drugs, and penalties and procedures
 
 
-*Offences and Penalties*
+*Offences and penalties*
 
 - [Section 56: Contravention of specified breath or blood-alcohol limit](sections/0056-contravention-of-specified-breath-or-blood-alcohol-limit.md)
 - [Section 57: Contravention of specified breath or blood-alcohol limit by person younger than 20](sections/0057-contravention-of-specified-breath-or-blood-alcohol-limit-by-person-you.md)
@@ -120,37 +206,75 @@
 
 - [Section 64: Defences](sections/0064-defences.md)
 
-*Repeat Offences*
+*Repeat offences*
 
 - [Section 65: Mandatory penalties for repeat offences involving use of alcohol or drugs](sections/0065-mandatory-penalties-for-repeat-offences-involving-use-of-alcohol-or-dr.md)
 
-*Name Suppression*
+*Name suppression*
 
 - [Section 66: Names of drivers convicted of alcohol or drug-related offences may not be suppressed](sections/0066-names-of-drivers-convicted-of-alcohol-or-drug-related-offences-may-not.md)
 
-*Blood Test Fee*
+*Blood test fee*
 
 - [Section 67: Blood test fee](sections/0067-blood-test-fee.md)
 
-*Enforcement Procedures for Offences Involving Intoxication*
+*Enforcement procedures for offences involving intoxication*
 
 - [Section 68: Who must undergo breath screening test](sections/0068-who-must-undergo-breath-screening-test.md)
 - [Section 69: Who must undergo evidential breath test](sections/0069-who-must-undergo-evidential-breath-test.md)
 - [Section 70: Person may be required to undergo further evidential breath test if initial test fails to produce result](sections/0070-person-may-be-required-to-undergo-further-evidential-breath-test-if-in.md)
-- [Section 71: Meaning of “apparently younger than 20”](sections/0071-meaning-of-apparently-younger-than-20.md)
+- [Section 70A: Right to elect blood test](sections/0070a-right-to-elect-blood-test.md)
+- [Section 71: Meaning of *apparently younger than 20*](sections/0071-meaning-of-apparently-younger-than-20.md)
 - [Section 72: Who must give blood specimen at places other than hospital or surgery](sections/0072-who-must-give-blood-specimen-at-places-other-than-hospital-or-surgery.md)
 - [Section 73: Who must give blood specimen in hospital or surgery](sections/0073-who-must-give-blood-specimen-in-hospital-or-surgery.md)
 - [Section 74: Procedure for dealing with blood specimens](sections/0074-procedure-for-dealing-with-blood-specimens.md)
 
-*Evidential Provisions*
+*Evidential provisions*
 
 - [Section 75: Certificates in blood-alcohol proceedings](sections/0075-certificates-in-blood-alcohol-proceedings.md)
+- [Section 75A: Certificates of compliance for evidential breath-testing devices](sections/0075a-certificates-of-compliance-for-evidential-breath-testing-devices.md)
 - [Section 76: Presumptions relating to blood specimens](sections/0076-presumptions-relating-to-blood-specimens.md)
 - [Section 77: Presumptions relating to alcohol-testing](sections/0077-presumptions-relating-to-alcohol-testing.md)
 - [Section 78: Presumptions as to age of driver](sections/0078-presumptions-as-to-age-of-driver.md)
 - [Section 79: Circumstances in which certificate not admissible in proceedings](sections/0079-circumstances-in-which-certificate-not-admissible-in-proceedings.md)
 
-### Part 7: Disqualification, Demerit Points, Licence Suspension, and Vehicle Impoundment
+### Part 6A: Offences relating to transport services and penalties
+
+- [Section 79A: Offence to carry on transport service without licence](sections/0079a-offence-to-carry-on-transport-service-without-licence.md) *(repealed)*
+- [Section 79B: Provision of incorrect information](sections/0079b-provision-of-incorrect-information.md) *(repealed)*
+- [Section 79C: Failure to present vehicle for inspection](sections/0079c-failure-to-present-vehicle-for-inspection.md) *(repealed)*
+- [Section 79D: Contravention of section 30K](sections/0079d-contravention-of-section-30k.md) *(repealed)*
+- [Section 79E: Liability of persons who use unlicensed transport service](sections/0079e-liability-of-persons-who-use-unlicensed-transport-service.md) *(repealed)*
+- [Section 79F: Contravention of section 30M](sections/0079f-contravention-of-section-30m.md) *(repealed)*
+- [Section 79G: Contravention of section 87G](sections/0079g-contravention-of-section-87g.md) *(repealed)*
+- [Section 79H: Contravention of section 128A](sections/0079h-contravention-of-section-128a.md) *(repealed)*
+- [Section 79I: Contravention of section 128B](sections/0079i-contravention-of-section-128b.md) *(repealed)*
+- [Section 79J: Liability of employers and principal](sections/0079j-liability-of-employers-and-principal.md) *(repealed)*
+- [Section 79K: Liability of directors of bodies corporate](sections/0079k-liability-of-directors-of-bodies-corporate.md) *(repealed)*
+- [Section 79L: Court may require convicted transport service licence holder to sit examination](sections/0079l-court-may-require-convicted-transport-service-licence-holder-to-sit-ex.md) *(repealed)*
+- [Section 79M: Penalties for failure to pay passenger service fares](sections/0079m-penalties-for-failure-to-pay-passenger-service-fares.md) *(repealed)*
+
+### Part 6B: Offences relating to work time and logbooks
+
+
+#### Subpart 1: Work time
+
+- [Section 79N: Failure to keep or produce records or comply with conditions of exemption or approval](sections/0079n-failure-to-keep-or-produce-records-or-comply-with-conditions-of-exempt.md) *(repealed)*
+- [Section 79O: Failure to comply with prescribed work time restrictions or rest time requirements](sections/0079o-failure-to-comply-with-prescribed-work-time-restrictions-or-rest-time.md) *(repealed)*
+- [Section 79P: Defences to work time offences](sections/0079p-defences-to-work-time-offences.md) *(repealed)*
+
+#### Subpart 2: Logbooks
+
+- [Section 79Q: Failure to discharge duties regarding logbooks](sections/0079q-failure-to-discharge-duties-regarding-logbooks.md) *(repealed)*
+- [Section 79R: Offences and proceedings concerning logbooks](sections/0079r-offences-and-proceedings-concerning-logbooks.md) *(repealed)*
+- [Section 79S: Defences to logbook offences](sections/0079s-defences-to-logbook-offences.md) *(repealed)*
+
+### Part 6C: Offences relating to chain of responsibility
+
+- [Section 79T: Offence to cause or require driver to breach speed limits, maximum work time, or rest time requirements](sections/0079t-offence-to-cause-or-require-driver-to-breach-speed-limits-maximum-work.md) *(repealed)*
+- [Section 79U: Offence to cause or require driver to breach maximum gross weight limits](sections/0079u-offence-to-cause-or-require-driver-to-breach-maximum-gross-weight-limi.md)
+
+### Part 7: Disqualification, demerit points, licence suspension, and vehicle impoundment
 
 
 *Disqualification*
@@ -158,80 +282,101 @@
 - [Section 80: General penalty of disqualification may be imposed if offence involves road safety](sections/0080-general-penalty-of-disqualification-may-be-imposed-if-offence-involves.md)
 - [Section 81: Provisions relating to mandatory disqualification](sections/0081-provisions-relating-to-mandatory-disqualification.md)
 - [Section 82: Effect of disqualification](sections/0082-effect-of-disqualification.md)
-- [Section 83: Holder to undergo prescribed tests if disqualified for more than 1 year](sections/0083-holder-to-undergo-prescribed-tests-if-disqualified-for-more-than-1-yea.md)
+- [Section 83: Holder to undergo approved tests or courses if disqualified for more than 1 year](sections/0083-holder-to-undergo-approved-tests-or-courses-if-disqualified-for-more-t.md)
 - [Section 84: New licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes](sections/0084-new-licence-or-endorsement-to-be-issued-if-disqualified-driver-qualifi.md)
 - [Section 85: When disqualification starts](sections/0085-when-disqualification-starts.md)
 - [Section 86: Term of disqualification if person already disqualified](sections/0086-term-of-disqualification-if-person-already-disqualified.md)
 - [Section 87: Particulars of court orders relating to disqualification to be sent to Director and offender](sections/0087-particulars-of-court-orders-relating-to-disqualification-to-be-sent-to.md)
 
-*Demerit Points System*
+*Disqualification of transport service driver and other persons*
+
+- [Section 87A: Disqualification of transport service driver](sections/0087a-disqualification-of-transport-service-driver.md) *(repealed)*
+- [Section 87B: Disqualification of holder of transport service licence from holding transport service licence](sections/0087b-disqualification-of-holder-of-transport-service-licence-from-holding-t.md) *(repealed)*
+- [Section 87C: Procedure for disqualifying person under section 87A or section 87B](sections/0087c-procedure-for-disqualifying-person-under-section-87a-or-section-87b.md) *(repealed)*
+
+*Suspension of transport service driver and other persons*
+
+- [Section 87D: Immediate suspension of transport service driver and other persons in interests of public safety](sections/0087d-immediate-suspension-of-transport-service-driver-and-other-persons-in.md) *(repealed)*
+- [Section 87E: Procedure for suspending a person under section 87D](sections/0087e-procedure-for-suspending-a-person-under-section-87d.md) *(repealed)*
+- [Section 87F: Term of suspension](sections/0087f-term-of-suspension.md) *(repealed)*
+
+*Effect of disqualification or suspension of transport service driver and other persons*
+
+- [Section 87G: Effect of disqualification or suspension of transport service driver and other persons](sections/0087g-effect-of-disqualification-or-suspension-of-transport-service-driver-a.md) *(repealed)*
+
+*Demerit points system*
 
 - [Section 88: Demerit points to be recorded by Director](sections/0088-demerit-points-to-be-recorded-by-director.md)
 - [Section 89: Notice of demerit points](sections/0089-notice-of-demerit-points.md)
 - [Section 90: Suspension of licence or disqualification from driving under demerit points system](sections/0090-suspension-of-licence-or-disqualification-from-driving-under-demerit-p.md)
 - [Section 91: Cancellation and reinstatement of demerit points](sections/0091-cancellation-and-reinstatement-of-demerit-points.md)
 
-*Other Penalties*
+*Other penalties*
 
 - [Section 92: Compulsory attendance at driving improvement course or dangerous goods course](sections/0092-compulsory-attendance-at-driving-improvement-course-or-dangerous-goods.md)
 - [Section 93: Court may order compulsory driving test](sections/0093-court-may-order-compulsory-driving-test.md)
 - [Section 94: Substitution of community-based sentences](sections/0094-substitution-of-community-based-sentences.md)
 
-*Mandatory Suspension of Driver Licence*
+*Mandatory suspension of driver licence*
 
 - [Section 95: Mandatory 28-day suspension of driver licence in certain circumstances](sections/0095-mandatory-28-day-suspension-of-driver-licence-in-certain-circumstances.md)
 
-*Impoundment of Vehicles*
+*Impoundment of vehicles*
 
-- [Section 96: Vehicle to be seized and impounded for 28 days in certain circumstances](sections/0096-vehicle-to-be-seized-and-impounded-for-28-days-in-certain-circumstance.md)
+- [Section 96: Vehicle seized and impounded for 28 days in certain circumstances](sections/0096-vehicle-seized-and-impounded-for-28-days-in-certain-circumstances.md)
+- [Section 96A: Impoundment of vehicle used in transport service](sections/0096a-impoundment-of-vehicle-used-in-transport-service.md) *(repealed)*
 - [Section 97: Storage of impounded vehicles](sections/0097-storage-of-impounded-vehicles.md)
 - [Section 98: Release of vehicle after 28 days](sections/0098-release-of-vehicle-after-28-days.md)
 
-### Part 8: Mitigation of Penalties and Rights of Appeal
+### Part 8: Mitigation of penalties and rights of appeal
 
 
-*Removal of Disqualifications*
+*Removal of disqualifications*
 
-- [Section 99: Court may remove disqualification](sections/0099-court-may-remove-disqualification.md)
+- [Section 99: Court may reduce disqualification](sections/0099-court-may-reduce-disqualification.md)
+- [Section 99A: Director may approve programmes](sections/0099a-director-may-approve-programmes.md)
 - [Section 100: Director to remove certain disqualifications](sections/0100-director-to-remove-certain-disqualifications.md)
 
-*Removal of Licence Suspension and Return of Impounded Vehicles*
+*Removal of licence suspension and return of impounded vehicles*
 
 - [Section 101: Appeal to Director against mandatory suspension of driver licence](sections/0101-appeal-to-director-against-mandatory-suspension-of-driver-licence.md)
 - [Section 102: Appeal to Police against impoundment of vehicle](sections/0102-appeal-to-police-against-impoundment-of-vehicle.md)
 
-*Grant of Limited Licence*
+*Grant of limited licence*
 
 - [Section 103: Persons who may apply to court for limited licence](sections/0103-persons-who-may-apply-to-court-for-limited-licence.md)
 - [Section 104: Issue of limited licence to be delayed or prohibited in certain cases](sections/0104-issue-of-limited-licence-to-be-delayed-or-prohibited-in-certain-cases.md)
 - [Section 105: Court may make order authorising grant of limited licence](sections/0105-court-may-make-order-authorising-grant-of-limited-licence.md)
 
-*Rights of Appeal*
+*Rights of appeal*
 
 - [Section 106: General right of appeal to District Court](sections/0106-general-right-of-appeal-to-district-court.md)
 - [Section 107: Appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification](sections/0107-appeals-against-court-orders-relating-to-disqualification-or-grant-of.md)
-- [Section 108: Appeal against Director’s refusal to remove disqualification](sections/0108-appeal-against-directors-refusal-to-remove-disqualification.md)
+- [Section 108: Appeal against Director's refusal to remove disqualification](sections/0108-appeal-against-director-s-refusal-to-remove-disqualification.md)
 - [Section 109: Appeal against refusal of Director to remove suspension of driver licence](sections/0109-appeal-against-refusal-of-director-to-remove-suspension-of-driver-lice.md)
 - [Section 110: Appeal against refusal of Police to direct release of impounded vehicle](sections/0110-appeal-against-refusal-of-police-to-direct-release-of-impounded-vehicl.md)
 - [Section 111: Procedure](sections/0111-procedure.md)
+- [Section 111A: Appeal to High Court on question of law](sections/0111a-appeal-to-high-court-on-question-of-law.md) *(repealed)*
+- [Section 111B: Further appeal to Court of Appeal](sections/0111b-further-appeal-to-court-of-appeal.md) *(repealed)*
 
-*Demerit Points*
+*Demerit points*
 
 - [Section 112: Effect of appeal on demerit points](sections/0112-effect-of-appeal-on-demerit-points.md)
 
-### Part 9: Enforcement of Responsibilities
+### Part 9: Enforcement of responsibilities
 
 
-*General Enforcement Powers*
+*General enforcement powers*
 
 - [Section 113: Enforcement officers may enforce transport legislation](sections/0113-enforcement-officers-may-enforce-transport-legislation.md)
+- [Section 113A: Power to inspect records](sections/0113a-power-to-inspect-records.md) *(repealed)*
 - [Section 114: Power to require driver to stop and give name and address, etc](sections/0114-power-to-require-driver-to-stop-and-give-name-and-address-etc.md)
 - [Section 115: Enforcement officers may give directions prohibiting driving of vehicles](sections/0115-enforcement-officers-may-give-directions-prohibiting-driving-of-vehicl.md)
 - [Section 116: Enforcement of directions](sections/0116-enforcement-of-directions.md)
 - [Section 117: Moved vehicle not to be damaged and to be returned to person entitled to possession](sections/0117-moved-vehicle-not-to-be-damaged-and-to-be-returned-to-person-entitled.md)
 - [Section 118: Owner or hirer to give information as to identity of driver or passenger](sections/0118-owner-or-hirer-to-give-information-as-to-identity-of-driver-or-passeng.md)
 
-*Powers of Entry, Arrest, Immobilisation, and Impoundment*
+*Powers of entry, arrest, immobilisation, and impoundment*
 
 - [Section 119: Powers of entry](sections/0119-powers-of-entry.md)
 - [Section 120: Arrest of persons for alcohol or drug-related offences, or assault on enforcement officer](sections/0120-arrest-of-persons-for-alcohol-or-drug-related-offences-or-assault-on-e.md)
@@ -239,36 +384,38 @@
 - [Section 122: Enforcement officer may seize and impound vehicle for up to 12 hours in emergency](sections/0122-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-12-hours-i.md)
 - [Section 123: Enforcement officer may seize and impound vehicle for up to 7 days where serious accident or hit and run offence or for failure to stop](sections/0123-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-7-days-whe.md)
 
-*Enforcement Powers for Offences Involving Certain Vehicles*
+*Enforcement powers for offences involving certain vehicles*
 
 - [Section 124: Inspection of vehicles required to have evidence of vehicle inspection and certificate of loading](sections/0124-inspection-of-vehicles-required-to-have-evidence-of-vehicle-inspection.md)
 - [Section 125: Stopping, inspection, and weighing of heavy vehicles and certain transport service vehicles](sections/0125-stopping-inspection-and-weighing-of-heavy-vehicles-and-certain-transpo.md)
 - [Section 126: Off-loading of overweight vehicle](sections/0126-off-loading-of-overweight-vehicle.md)
 - [Section 127: Protection against claims resulting from action under section 125 or section 126](sections/0127-protection-against-claims-resulting-from-action-under-section-125-or-s.md)
 - [Section 128: Enforcement officer to order heavy vehicle to stop until load secured](sections/0128-enforcement-officer-to-order-heavy-vehicle-to-stop-until-load-secured.md)
+- [Section 128A: Enforcement officer's powers in respect of non-complying small passenger service vehicles](sections/0128a-enforcement-officer-s-powers-in-respect-of-non-complying-small-passeng.md) *(repealed)*
+- [Section 128B: Enforcement officer's powers in respect of non-complying vehicle recovery service vehicles](sections/0128b-enforcement-officer-s-powers-in-respect-of-non-complying-vehicle-recov.md) *(repealed)*
 
-*Dangerous Goods*
+*Dangerous goods*
 
 - [Section 129: Vehicles may be inspected and directed to remain stopped for contravening dangerous goods rules](sections/0129-vehicles-may-be-inspected-and-directed-to-remain-stopped-for-contraven.md)
-- [Section 130: Power to inspect rail service vehicles and railway lines](sections/0130-power-to-inspect-rail-service-vehicles-and-railway-lines.md)
+- [Section 130: Power to inspect railway lines](sections/0130-power-to-inspect-railway-lines.md)
 - [Section 131: Power to inspect premises used for loading and unloading of dangerous goods](sections/0131-power-to-inspect-premises-used-for-loading-and-unloading-of-dangerous.md)
 - [Section 132: Inspection powers concerning dangerous goods](sections/0132-inspection-powers-concerning-dangerous-goods.md)
 
-### Part 10: Proceedings Enforcing Responsibilities
+### Part 10: Proceedings enforcing responsibilities
 
 - [Section 133: Owner liability for moving vehicle offences](sections/0133-owner-liability-for-moving-vehicle-offences.md)
 - [Section 134: Strict liability for offences involving insecure loads and loads falling from vehicles](sections/0134-strict-liability-for-offences-involving-insecure-loads-and-loads-falli.md)
 
-*Commencement of Proceedings*
+*Commencement of proceedings*
 
 - [Section 135: Offences punishable summarily](sections/0135-offences-punishable-summarily.md)
 - [Section 136: Time for instituting proceedings](sections/0136-time-for-instituting-proceedings.md)
 
-*Certain Matters Not Defences*
+*Certain matters not defences*
 
 - [Section 137: Compliance with speed limit and certain other matters not to be defences](sections/0137-compliance-with-speed-limit-and-certain-other-matters-not-to-be-defenc.md)
 
-*Infringement Offences*
+*Infringement offences*
 
 - [Section 138: Infringement offences](sections/0138-infringement-offences.md)
 - [Section 139: Issue of infringement notice](sections/0139-issue-of-infringement-notice.md)
@@ -281,16 +428,17 @@
 - [Section 143: Evidence of driver licence](sections/0143-evidence-of-driver-licence.md)
 - [Section 144: Evidence in certain proceedings](sections/0144-evidence-in-certain-proceedings.md)
 - [Section 145: Evidence of approved vehicle surveillance equipment](sections/0145-evidence-of-approved-vehicle-surveillance-equipment.md)
-- [Section 146: Evidence of testing and accuracy of speedmeasuring devices, etc](sections/0146-evidence-of-testing-and-accuracy-of-speedmeasuring-devices-etc.md)
+- [Section 145A: Evidence and proof](sections/0145a-evidence-and-proof.md) *(repealed)*
+- [Section 146: Evidence of testing and accuracy of speed-measuring devices, etc](sections/0146-evidence-of-testing-and-accuracy-of-speed-measuring-devices-etc.md)
 - [Section 147: Evidence of accuracy of weighing devices and sites](sections/0147-evidence-of-accuracy-of-weighing-devices-and-sites.md)
 - [Section 148: Presumptions relating to axle weights and dangerous goods](sections/0148-presumptions-relating-to-axle-weights-and-dangerous-goods.md)
 - [Section 149: Admissibility of certain statements by drivers of certain vehicles](sections/0149-admissibility-of-certain-statements-by-drivers-of-certain-vehicles.md)
 - [Section 150: Evidence of certain documents](sections/0150-evidence-of-certain-documents.md)
 - [Section 151: Evidence of rules](sections/0151-evidence-of-rules.md)
 
-### Part 11: Land Transport Subordinate Legislation
+### Part 11: Land transport subordinate legislation
 
-- [Section 152: Minister’s general power to make ordinary rules](sections/0152-ministers-general-power-to-make-ordinary-rules.md)
+- [Section 152: Power of Minister to make ordinary rules](sections/0152-power-of-minister-to-make-ordinary-rules.md)
 - [Section 153: Rules concerning road user behaviour](sections/0153-rules-concerning-road-user-behaviour.md)
 - [Section 154: Rules concerning driver licensing](sections/0154-rules-concerning-driver-licensing.md)
 - [Section 155: Rules concerning vehicles](sections/0155-rules-concerning-vehicles.md)
@@ -301,12 +449,12 @@
 - [Section 160: Other provisions concerning ordinary rules](sections/0160-other-provisions-concerning-ordinary-rules.md)
 - [Section 161: Procedure concerning ordinary rules](sections/0161-procedure-concerning-ordinary-rules.md)
 
-*Emergency Rules*
+*Emergency rules*
 
 - [Section 162: Director may make emergency rules](sections/0162-director-may-make-emergency-rules.md)
 - [Section 163: Procedure for making emergency rules](sections/0163-procedure-for-making-emergency-rules.md)
 
-*General Provisions Concerning Making of Rules*
+*General provisions concerning making of rules*
 
 - [Section 164: Matters to be taken into account in making rules](sections/0164-matters-to-be-taken-into-account-in-making-rules.md)
 - [Section 165: Incorporation by reference](sections/0165-incorporation-by-reference.md)
@@ -316,15 +464,17 @@
 
 - [Section 167: Regulations](sections/0167-regulations.md)
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)
+- [Section 168A: Director may declare that vehicle is mobility device or is not motor vehicle](sections/0168a-director-may-declare-that-vehicle-is-mobility-device-or-is-not-motor-v.md)
 
-### Part 12: The Crown and Land Transport
+### Part 12: The Crown and land transport
 
-- [Section 169: Functions of Minister](sections/0169-functions-of-minister.md)
+- [Section 169: Objectives of Minister](sections/0169-objectives-of-minister.md)
+- [Section 169A: Functions of Minister](sections/0169a-functions-of-minister.md)
 
-### Part 13: Land Transport Strategies
+### Part 13: Land transport strategies
 
 
-*National Land Transport Strategy*
+*National land transport strategy*
 
 - [Section 170: National land transport strategy](sections/0170-national-land-transport-strategy.md)
 - [Section 171: Procedure for completing national land transport strategy](sections/0171-procedure-for-completing-national-land-transport-strategy.md)
@@ -332,67 +482,78 @@
 - [Section 173: Amendment or revocation of national land transport strategy](sections/0173-amendment-or-revocation-of-national-land-transport-strategy.md)
 - [Section 174: Effect of national land transport strategy](sections/0174-effect-of-national-land-transport-strategy.md)
 
-*Regional Land Transport Strategies*
+*Regional land transport strategies*
 
 - [Section 175: Regional land transport strategies](sections/0175-regional-land-transport-strategies.md)
 - [Section 176: Currency of regional land transport strategies](sections/0176-currency-of-regional-land-transport-strategies.md)
 - [Section 177: Copies of regional land transport strategy to be made available to certain persons](sections/0177-copies-of-regional-land-transport-strategy-to-be-made-available-to-cer.md)
 - [Section 178: Regional land transport committees](sections/0178-regional-land-transport-committees.md)
-- [Section 179: Duty to consult in respect of regional land transport strategy](sections/0179-duty-to-consult-in-respect-of-regional-land-transport-strategy.md)
+- [Section 179: Consultation requirements for preparation of regional land transport strategies](sections/0179-consultation-requirements-for-preparation-of-regional-land-transport-s.md)
 - [Section 180: Regional councils to consider contracting out functions under this Act](sections/0180-regional-councils-to-consider-contracting-out-functions-under-this-act.md)
-- [Section 181: Effect of regional land transport strategy](sections/0181-effect-of-regional-land-transport-strategy.md)
+- [Section 181: Effect of regional land transport strategies](sections/0181-effect-of-regional-land-transport-strategies.md)
 - [Section 182: Annual reports on regional land transport strategy](sections/0182-annual-reports-on-regional-land-transport-strategy.md)
 - [Section 183: Certain territorial authorities to prepare land transport strategy](sections/0183-certain-territorial-authorities-to-prepare-land-transport-strategy.md)
 
-### Part 14: Land Transport Safety Authority of New Zealand
+### Part 14: Director of Land Transport
 
-- [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md)
-- [Section 185: Authority to be Crown entity](sections/0185-authority-to-be-crown-entity.md)
-- [Section 186: Director of Land Transport Safety](sections/0186-director-of-land-transport-safety.md)
-- [Section 187: Acting Director of Land Transport Safety](sections/0187-acting-director-of-land-transport-safety.md)
-- [Section 188: Use of words “Land Transport Safety Authority”](sections/0188-use-of-words-land-transport-safety-authority.md)
+> This heading was substituted for the heading Land Transport Safety Authority of New Zealand, as from 1 December 2004, by section 10 Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+
+> This heading was repealed, as from 1 December 2004, by section 11(1)(f) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+
+> This heading was repealed, as from 1 December 2004, by section 11(1)(h) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+
+> This heading was repealed, as from 1 December 2004, by section 11(1)(i) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+
+- [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md) *(repealed)*
+- [Section 185: Authority to be Crown entity](sections/0185-authority-to-be-crown-entity.md) *(repealed)*
+- [Section 186: Director of Land Transport](sections/0186-director-of-land-transport.md)
+- [Section 187: Acting Director](sections/0187-acting-director.md)
+- [Section 188: Use of words *Land Transport Safety Authority*](sections/0188-use-of-words-land-transport-safety-authority.md) *(repealed)*
 
 *Role of Land Transport Safety Authority and Director*
 
-- [Section 189: Principal objective of Authority](sections/0189-principal-objective-of-authority.md)
-- [Section 190: Functions of Authority](sections/0190-functions-of-authority.md)
-- [Section 191: Authority to comply with policy directions](sections/0191-authority-to-comply-with-policy-directions.md)
-- [Section 192: Performance agreement](sections/0192-performance-agreement.md)
-- [Section 193: Minister may determine content of agreement or amendment](sections/0193-minister-may-determine-content-of-agreement-or-amendment.md)
-- [Section 194: Amendment of agreement](sections/0194-amendment-of-agreement.md)
-- [Section 195: Service charter](sections/0195-service-charter.md)
+- [Section 189: Principal objective of Authority](sections/0189-principal-objective-of-authority.md) *(repealed)*
+- [Section 190: Functions of Authority](sections/0190-functions-of-authority.md) *(repealed)*
+- [Section 191: Authority to comply with policy directions](sections/0191-authority-to-comply-with-policy-directions.md) *(repealed)*
+- [Section 192: Performance agreement](sections/0192-performance-agreement.md) *(repealed)*
+- [Section 193: Minister may determine content of agreement or amendment](sections/0193-minister-may-determine-content-of-agreement-or-amendment.md) *(repealed)*
+- [Section 194: Amendment of agreement](sections/0194-amendment-of-agreement.md) *(repealed)*
+- [Section 195: Service charter](sections/0195-service-charter.md) *(repealed)*
 
-*Powers and Additional Functions of Authority and Director*
+*Powers and additional functions of Authority and Director*
 
-- [Section 196: Authority to have powers of natural person](sections/0196-authority-to-have-powers-of-natural-person.md)
+- [Section 196: Authority to have powers of natural person](sections/0196-authority-to-have-powers-of-natural-person.md) *(repealed)*
 - [Section 197: Functions and powers of Director](sections/0197-functions-and-powers-of-director.md)
 - [Section 198: Inspections and audits](sections/0198-inspections-and-audits.md)
 - [Section 199: Authority to maintain register of driver licences](sections/0199-authority-to-maintain-register-of-driver-licences.md)
+- [Section 199A: Register of transport service licences](sections/0199a-register-of-transport-service-licences.md) *(repealed)*
 - [Section 200: Restrictions on access to photographic images of driver licence holders](sections/0200-restrictions-on-access-to-photographic-images-of-driver-licence-holder.md)
 
-*Use of Outside Agencies in Performance of Functions*
+*Use of outside agencies in performance of functions*
 
-- [Section 201: Authority to consider delegating or contracting out of functions and powers](sections/0201-authority-to-consider-delegating-or-contracting-out-of-functions-and-p.md)
-- [Section 202: Authority may arrange for services to be provided by outside agencies](sections/0202-authority-may-arrange-for-services-to-be-provided-by-outside-agencies.md)
+- [Section 201: Authority to consider delegating or contracting out of functions and powers](sections/0201-authority-to-consider-delegating-or-contracting-out-of-functions-and-p.md) *(repealed)*
+- [Section 202: Authority may arrange for services to be provided by outside agencies](sections/0202-authority-may-arrange-for-services-to-be-provided-by-outside-agencies.md) *(repealed)*
 
 *Delegations*
 
-- [Section 203: Authority may delegate functions or powers to employees](sections/0203-authority-may-delegate-functions-or-powers-to-employees.md)
+- [Section 203: Authority may delegate functions or powers to employees](sections/0203-authority-may-delegate-functions-or-powers-to-employees.md) *(repealed)*
 - [Section 204: Director may delegate functions or powers to employees of Authority](sections/0204-director-may-delegate-functions-or-powers-to-employees-of-authority.md)
-- [Section 205: Authority and Director may delegate functions or powers to persons outside Authority](sections/0205-authority-and-director-may-delegate-functions-or-powers-to-persons-out.md)
-- [Section 206: General provisions concerning delegations](sections/0206-general-provisions-concerning-delegations.md)
-- [Section 207: Delegation of Minister’s functions or powers to Authority](sections/0207-delegation-of-ministers-functions-or-powers-to-authority.md)
+- [Section 205: Director may delegate functions or powers to persons outside Authority](sections/0205-director-may-delegate-functions-or-powers-to-persons-outside-authority.md)
+- [Section 206: General provisions concerning delegations under sections 204 and 205](sections/0206-general-provisions-concerning-delegations-under-sections-204-and-205.md)
+- [Section 207: Delegation of Minister's functions or powers to Authority](sections/0207-delegation-of-minister-s-functions-or-powers-to-authority.md)
 
-### Part 15: Miscellaneous Provisions
+### Part 15: Miscellaneous provisions
 
 - [Section 208: Appointment of enforcement officers and dangerous goods enforcement officers](sections/0208-appointment-of-enforcement-officers-and-dangerous-goods-enforcement-of.md)
 - [Section 209: Taking of blood specimens for statistical or research purposes](sections/0209-taking-of-blood-specimens-for-statistical-or-research-purposes.md)
 - [Section 210: Service of notices](sections/0210-service-of-notices.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)
+- [Section 211A: Payment of fees](sections/0211a-payment-of-fees.md) *(repealed)*
 - [Section 212: Authority to pay sum to Assessment Centres](sections/0212-authority-to-pay-sum-to-assessment-centres.md)
 - [Section 213: Customs control over imported vehicles](sections/0213-customs-control-over-imported-vehicles.md)
+- [Section 213A: Public right of way at level crossings](sections/0213a-public-right-of-way-at-level-crossings.md)
 
-### Part 16: Repeals, Amendments to Other Enactments, and Transitional and Savings Provisions
+### Part 16: Repeals, amendments to other enactments, and transitional and savings provisions
 
 - [Section 214: Repeals](sections/0214-repeals.md)
 - [Section 215: Amendments to other enactments](sections/0215-amendments-to-other-enactments.md)
@@ -416,7 +577,7 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions Concerning Land Transport Safety Authority of New Zealand](schedules/0001-provisions-concerning-land-transport-safety-authority-of-new-zealand.md)
-- [Schedule 2: Enactments Repealed](schedules/0002-enactments-repealed.md)
-- [Schedule 3: Enactments Amended](schedules/0003-enactments-amended.md)
-- [Schedule 4: New Parts I, II, V, VII, VIII, IX, and X Substituted in Second Schedule of Transport Act 1962](schedules/0004-new-parts-i-ii-v-vii-viii-ix-and-x-substituted-in-second-schedule-of-t.md)
+- [Schedule 1: Provisions concerning Land Transport Safety Authority of New Zealand](schedules/0001-provisions-concerning-land-transport-safety-authority-of-new-zealand.md) *(repealed)*
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
+- [Schedule 4: New Parts 1, 2, 5, 7, 8, 9, and 10 substituted in Schedule 2 of Transport Act 1962](schedules/0004-new-parts-1-2-5-7-8-9-and-10-substituted-in-schedule-2-of-transport-ac.md)

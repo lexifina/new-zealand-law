@@ -1,9 +1,7 @@
 # Section 185: Authority to be Crown entity
 
-- **((1))** The Authority is a body corporate owned by the Crown with perpetual succession, but does not need a common seal.
+*[repealed]*
 
-- **((2))** The Authority is a Crown entity for the purposes of the Public Finance Act 1989.
+## History
 
-- **((3))** The provisions of Schedule 1 apply for the purposes of this Part.
-
-- **((4))** For the purposes of section 37 of the Summary Proceedings Act 1957, the Authority is a department of State.
+- Section 185 was repealed, as from 1 December 2004, by section 11(1)(d) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.

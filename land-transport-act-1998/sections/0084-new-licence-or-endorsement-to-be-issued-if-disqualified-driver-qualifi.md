@@ -1,9 +1,27 @@
 # Section 84: New licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes
 
-If a person to whom section 83(1) applies—
+- **(1)** This section applies if—
 
-- **((a))** Holds a driver licence authorising that person to drive 2 or more classes of motor vehicles; and
+  - **(a)** section 83(1) applies; and
 
-- **((b))** Undergoes and passes the prescribed tests and examinations for only 1 or more but not all of the classes of motor vehicles that he or she is authorised to drive by virtue of that licence,—
+  - **(b)** the person—
 
-the Director must issue a new licence or endorse the existing licence, and then that person is authorised to drive only motor vehicles of a class or classes specified in the new licence or in the endorsement.
+    - **(i)** applies for a class of licence that the person held immediately before that person was disqualified; and
+
+    - **(ii)** qualifies for that class of licence by any or all of the following:
+
+      - **(A)** completing any courses approved by the Director for that purpose:
+
+      - **(B)** passing the tests and examinations approved by the Director for that purpose.
+
+- **(2)** If this section applies, then the Director must—
+
+  - **(a)** issue a new licence to that person to authorise that person to drive the relevant class of motor vehicle and all lower classes of motor vehicles for which that person held a licence immediately before he or she was disqualified; or
+
+  - **(b)** endorse that person's existing licence to authorise that person to drive the relevant class of motor vehicle and all lower classes of motor vehicles for which that person held a licence immediately before he or she was disqualified.
+
+- **(3)** A class of licence to drive a motorcycle does not entitle a person to drive a motor vehicle other than a motor vehicle authorised by that class of licence.
+
+## History
+
+- Section 84 was substituted, as from 16 January 2006, by section 44 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

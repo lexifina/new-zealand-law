@@ -1,27 +1,32 @@
 # Section 107: Appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification
 
-- **((1))** A person who has been disqualified by order of a District Court from holding or obtaining a driver licence may appeal to the High Court against a decision of a District Court—
+- **(1)** A person who has been disqualified by order of a District Court from holding or obtaining a driver licence may appeal to the High Court against a decision of a District Court by—
 
-  - **((a))** Refusing to grant the person a limited licence; or
+  - **(a)** refusing to grant the person a limited licence; or
 
-  - **((b))** Refusing to remove the person’s disqualification; or
+  - **(b)** refusing to reduce the person's disqualification.
 
-  - **((c))** Refusing to defer the operation of a disqualification order under subsection (2);—
+- **(2)** If it thinks fit, a District Court may, on an application by a person who has appealed to the High Court under subsection (1) or section 107 or section 115 of the Summary Proceedings Act 1957, defer the operation of the disqualification order pending the determination of the appeal.
 
-  and the provisions of Part IV of the Summary Proceedings Act 1957 apply with the necessary modifications.
+- **(2A)** If the District Court refuses to defer the operation of the disqualification order pending the appeal, the person who applied for the disqualification order to be deferred may appeal to the High Court against that decision of the District Court.
 
-- **((2))** If a person appeals to the High Court under subsection (1), a District Court may, if it thinks fit, defer the operation of the order pending the determination of the appeal.
+- **(2B)** Part 4 of the Summary Proceedings Act 1957 applies, with the necessary modifications, to an appeal to the High Court under subsection (1) or subsection (2A).
 
-- **((3))** A person who is disqualified by an order of the High Court from holding or obtaining a driver licence may, with the leave of the Court of Appeal, appeal to that court against a decision of the High Court—
+- **(3)** A person who is disqualified by an order of the High Court from holding or obtaining a driver licence may, with the leave of the Court of Appeal, appeal to that court against a decision of the High Court—
 
-  - **((a))** Refusing to grant the person a limited licence; or
+  - **(a)** Refusing to grant the person a limited licence; or
 
-  - **((b))** Refusing to remove the person’s disqualification;—
+  - **(b)** Refusing to remove the person's disqualification;—
 
   and the provisions of subsections (3) to (5) of section 379A of the Crimes Act 1961 apply with the necessary modifications, as if it were an appeal under that section.
 
-- **((4))** If an application is made to the Court of Appeal for leave to appeal to that court against a sentence of a District Court or the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the determination of the appeal.
+- **(4)** If an application is made to the Court of Appeal for leave to appeal to that court against a sentence of a District Court or the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the determination of the appeal.
 
-- **((5))** If any such appeal to the High Court or Court of Appeal is allowed, whether in whole or in part, the Registrar of the High Court must notify the Director of the result of the appeal.
+- **(5)** If any such appeal to the High Court or Court of Appeal is allowed, whether in whole or in part, the Registrar of the High Court must notify the Director of the result of the appeal.
 
-- **((6))** In determining the period for which a person is disqualified from holding or obtaining a licence, any time during which the operation of the disqualification order is deferred under this section must be disregarded.
+- **(6)** In determining the period for which a person is disqualified from holding or obtaining a licence, any time during which the operation of the disqualification order is deferred under this section must be disregarded.
+
+## History
+
+- Subsections (1) and (2) were substituted, as from 22 June 2005, by section 60 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Subsections (2A) and (2B) were inserted, as from 22 June 2005, by section 60 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

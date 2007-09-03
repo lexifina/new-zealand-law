@@ -1,5 +1,7 @@
 # Section 194: Amendment of agreement
 
-- **((1))** At any time during a financial year, the Minister and the Authority may in writing agree to amend the performance agreement for that year.
+*[repealed]*
 
-- **((2))** At any time during a financial year, the Minister may direct the Authority to amend a provision of the performance agreement in respect of that year, and the Authority must amend the performance agreement according to the directions given by the Minister.
+## History
+
+- Sections 190 to 195 were repealed, as from 1 December 2004, by section 11(1)(g) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.

@@ -1,45 +1,51 @@
 # Section 105: Court may make order authorising grant of limited licence
 
-- **((1))** A court may at any time make an order under this section authorising the applicant to obtain, immediately or after the expiration of such period as the court may specify, a driver licence (a limited licence) authorising the applicant to drive to such extent (being the least extent that it is necessary to alleviate extreme or undue hardship) as the court specifies in the order.
+- **(1)** A court may at any time make an order under this section authorising the applicant to obtain, immediately or after the expiration of such period as the court may specify, a driver licence (*a limited licence*) authorising the applicant to drive to such extent (being the least extent that it is necessary to alleviate extreme or undue hardship) as the court specifies in the order.
 
-- **((2))** The court may make an order under this section if satisfied that—
+- **(2)** The court may make an order under this section if satisfied that—
 
-  - **((a))** The disqualification or suspension has resulted or will result in—
+  - **(a)** The disqualification or suspension has resulted or will result in—
 
-    - **((i))** Extreme hardship to the applicant (whether in relation to employment or otherwise); or
+    - **(i)** Extreme hardship to the applicant (whether in relation to employment or otherwise); or
 
-    - **((ii))** Undue hardship to a person other than the applicant (whether in relation to employment or otherwise); and
+    - **(ii)** Undue hardship to a person other than the applicant (whether in relation to employment or otherwise); and
 
-  - **((b))** An order under this section is not contrary to the interests of public safety.
+  - **(b)** An order under this section is not contrary to the interests of public safety.
 
-- **((3))** In making an order under this section, the court—
+- **(3)** In making an order under this section, the court—
 
-  - **((a))** Must specify—
+  - **(a)** Must specify—
 
-    - **((i))** The purpose for which the limited licence is issued; and
+    - **(i)** The purpose for which the limited licence is issued; and
 
-    - **((ii))** The particular vehicle or the type of vehicle which may be driven; and
+    - **(ii)** The particular vehicle or the type of vehicle which may be driven; and
 
-    - **((iii))** The days of the week and times at which that vehicle may be driven; and
+    - **(iii)** The days of the week and times at which that vehicle may be driven; and
 
-    - **((iv))** Such other matters as may be necessary to limit the order to alleviating the hardship which was alleged and proved; and
+    - **(iv)** Such other matters as may be necessary to limit the order to alleviating the hardship which was alleged and proved; and
 
-  - **((b))** May specify in the order such other matters as the court thinks fit.
+  - **(b)** May specify in the order such other matters as the court thinks fit.
 
-- **((4))** If the application relates to a disqualification order made by a District Court, the application must be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
+- **(4)** If the application relates to a disqualification order made by a District Court, the application must be made to a District Court Judge exercising jurisdiction in the court by which the order was made.
 
-- **((5))** If an application under this section is refused,—
+- **(5)** If an application under this section is refused,—
 
-  - **((a))** The court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
+  - **(a)** The court may accept a further application in respect of the same order if satisfied that the application is supported by relevant evidence that was not available when the previous application was heard; but
 
-  - **((b))** Otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
+  - **(b)** Otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-- **((6))** If the court makes an order under this section, the Director must, despite anything in this Act to the contrary but otherwise subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the terms of the order.
+- **(6)** If the court makes an order under this section, the Director must, despite anything in this Act to the contrary but otherwise subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the terms of the order.
 
-- **((7))** If the holder of a limited licence, or a person who is authorised to obtain a limited licence but has not become the holder of such a licence, is convicted of an offence for which an order of disqualification is imposed,—
+- **(7)** If the holder of a limited licence, or a person who is authorised to obtain a limited licence but has not become the holder of such a licence, is convicted of an offence for which an order of disqualification is imposed,—
 
-  - **((a))** The limited licence must be revoked or may not be issued (as the case may be) and the original order of disqualification is revived and has effect for the balance of the term for which it was originally imposed; and
+  - **(a)** The limited licence must be revoked or may not be issued (as the case may be) and the original order of disqualification is revived and has effect for the balance of the term for which it was originally imposed; and
 
-  - **((b))** Unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
+  - **(b)** Unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
 
-- **((8))** The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Authority.
+- **(8)** The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Authority.
+
+- **(9)** Despite section 104(3)(b), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
+
+## History
+
+- Subsection (9) was inserted, as from 22 June 2005, by section 59 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

@@ -1,19 +1,19 @@
 # Section 125: Stopping, inspection, and weighing of heavy vehicles and certain transport service vehicles
 
-- **((1))** An enforcement officer may at any time exercise all or any of the following powers in respect of a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle) on a road:
+- **(1)** An enforcement officer may at any time exercise all or any of the following powers in respect of a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle) on a road:
 
-  - **((a))** Inspect the load on the vehicle:
+  - **(a)** Inspect the load on the vehicle:
 
-  - **((b))** Measure, or require to be measured, the weight of the vehicle or the weight on any of its axles:
+  - **(b)** Measure, or require to be measured, the weight of the vehicle or the weight on any of its axles:
 
-  - **((c))** Direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the Road User Charges Act 1977 or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
+  - **(c)** Direct the driver or person in charge of the vehicle to drive the vehicle to a site and on to a weighing device specified by the enforcement officer for the purpose of enforcing the provisions of this Act or the Road User Charges Act 1977 or any other enactment, even though the driver may not otherwise be permitted to drive the vehicle to that site.
 
-- **((2))** The power conferred by subsection (1)﻿(c) is also exercisable in respect of a vehicle an enforcement officer believes to be a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle).
+- **(2)** The power conferred by subsection (1)(c) is also exercisable in respect of a vehicle an enforcement officer believes to be a heavy motor vehicle or transport service vehicle (other than a light rental service vehicle).
 
-- **((3))** Except where the driver has failed to stop when directed under subsection (4), nothing in subsection (1) authorises an enforcement officer to direct the driver or person in charge, in order to drive the vehicle to a site or weighing device, to travel a distance that would increase the total length of the journey by—
+- **(3)** Except where the driver has failed to stop when directed under subsection (4), nothing in subsection (1) authorises an enforcement officer to direct the driver or person in charge, in order to drive the vehicle to a site or weighing device, to travel a distance that would increase the total length of the journey by—
 
-  - **((a))** More than 5 km; or
+  - **(a)** More than 5 km; or
 
-  - **((b))** More than 20 km, if the officer has good cause to suspect that the driver has detoured from the normal route for the purpose of avoiding being required to have the weight of the vehicle or on any axle of the vehicle measured.
+  - **(b)** More than 20 km, if the officer has good cause to suspect that the driver has detoured from the normal route for the purpose of avoiding being required to have the weight of the vehicle or on any axle of the vehicle measured.
 
-- **((4))** The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign displaying the words ALL TRUCKS STOP or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.
+- **(4)** The driver of a heavy motor vehicle or goods service vehicle must, whenever directed by a sign displaying the words ALL TRUCKS STOP or by an enforcement officer, stop the vehicle and keep it stopped so that an enforcement officer may determine whether or not to take any action under subsection (1) or to complete the exercise of any other power conferred on an enforcement officer by this Act.

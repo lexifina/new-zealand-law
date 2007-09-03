@@ -1,3 +1,7 @@
 # Section 201: Authority to consider delegating or contracting out of functions and powers
 
-In the course of performing its functions and powers, the Authority must consider whether it could most efficiently and effectively perform those functions and powers by means of its own operations or by delegating or contracting out those operations to appropriate persons selected after an appropriate competitive process.
+*[repealed]*
+
+## History
+
+- Section 201 was repealed, as from 1 December 2004, by section 11(1)(i) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.

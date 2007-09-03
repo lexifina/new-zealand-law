@@ -1,51 +1,55 @@
 # Section 75: Certificates in blood-alcohol proceedings
 
-- **((1))** Except as provided in section 79, production of a certificate to which this section applies in proceedings for an offence against this Part is sufficient evidence, in the absence of proof to the contrary, of such of the matters as are stated in the certificate and of the sufficiency of the authority and qualifications of the person by whom the certificate is made and, in the case of a certificate referred to in subsection (5), of the person who carried out the analysis.
+- **(1)** Except as provided in section 79, production of a certificate to which this section applies in proceedings for an offence against this Part is sufficient evidence, in the absence of proof to the contrary, of such of the matters as are stated in the certificate and of the sufficiency of the authority and qualifications of the person by whom the certificate is made and, in the case of a certificate referred to in subsection (5), of the person who carried out the analysis.
 
-- **((2))** This section applies to a certificate purporting to be signed by a registered medical practitioner or medical officer and certifying that—
+- **(2)** This section applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying that—
 
-  - **((a))** A specimen of venous blood was taken by the practitioner or medical officer in accordance with normal medical procedures from a person named in the certificate; and
+  - **(a)** A specimen of venous blood was taken by the practitioner or medical officer in accordance with normal medical procedures from a person named in the certificate; and
 
-  - **((b))** The specimen was divided by the practitioner or medical officer into 2 parts, or the specimen was insufficient for division and the practitioner or medical officer took a further specimen; and
+  - **(b)** The specimen was divided by the practitioner or medical officer into 2 parts, or the specimen was insufficient for division and the practitioner or medical officer took a further specimen; and
 
-  - **((c))** The practitioner or medical officer placed and sealed in a separate bottle each part or specimen (as the case may be); and
+  - **(c)** The practitioner or medical officer placed and sealed in a separate bottle each part or specimen (as the case may be); and
 
-  - **((d))** Each such separate bottle was received by the practitioner or medical officer in a sealed blood specimen collecting kit; and
+  - **(d)** Each such separate bottle was received by the practitioner or medical officer in a sealed blood specimen collecting kit; and
 
-  - **((e))** The practitioner or medical officer handed each such separate bottle to an enforcement officer named in the certificate.
+  - **(e)** The practitioner or medical officer handed each such separate bottle to an enforcement officer named in the certificate.
 
-- **((3))** This section also applies to a certificate purporting to be signed by a registered medical practitioner and certifying that—
+- **(3)** This section also applies to a certificate purporting to be signed by a medical practitioner and certifying that—
 
-  - **((a))** The person named in the certificate was in a hospital or doctor’s surgery; and
+  - **(a)** The person named in the certificate was in a hospital or doctor's surgery; and
 
-  - **((b))** The practitioner, being a registered medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other registered medical practitioner or any medical officer from the person under section 73; and
+  - **(b)** The practitioner, being a medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other medical practitioner or any medical officer from the person under section 73; and
 
-  - **((c))** At the time the blood specimen was taken from the person, the practitioner had reasonable grounds to suspect that the person was in the hospital or doctor’s surgery as a result of an accident involving a motor vehicle; and
+  - **(c)** At the time the blood specimen was taken from the person, the practitioner had reasonable grounds to suspect that the person was in the hospital or doctor's surgery as a result of an accident involving a motor vehicle; and
 
-  - **((d))** Before taking the blood specimen or causing the blood specimen to be taken from the person, the practitioner examined the person and was satisfied that the taking of the blood specimen would not be prejudicial to the person’s proper care or treatment; and
+  - **(d)** Before taking the blood specimen or causing the blood specimen to be taken from the person, the practitioner examined the person and was satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
 
-  - **((e))** The practitioner either—
+  - **(e)** The practitioner either—
 
-    - **((i))** Told the person that the blood specimen was being or had been taken under section 73 for evidential purposes; or
+    - **(i)** Told the person that the blood specimen was being or had been taken under section 73 for evidential purposes; or
 
-    - **((ii))** If the person was unconscious when the specimen was taken, notified the person in writing as soon as practicable that the blood specimen was taken under section 73 for evidential purposes.
+    - **(ii)** If the person was unconscious when the specimen was taken, notified the person in writing as soon as practicable that the blood specimen was taken under section 73 for evidential purposes.
 
-- **((4))** This section also applies to a certificate purporting to be signed by a registered medical practitioner or medical officer and certifying—
+- **(4)** This section also applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying—
 
-  - **((a))** All the matters referred to in paragraphs (a) to (d) of subsection (2); and
+  - **(a)** All the matters referred to in paragraphs (a) to (d) of subsection (2); and
 
-  - **((b))** That the practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, both parts of the specimen (or both specimens) to a specified approved analyst in accordance with section 74; and
+  - **(b)** That the practitioner or medical officer sent or caused to be sent by post, personal delivery, or delivery by courier, on a specified date, both parts of the specimen (or both specimens) to a specified approved analyst in accordance with section 74; and
 
-  - **((c))** That the practitioner or medical officer notified the Commissioner in writing of the approved analyst to whom the parts of the specimen (or the specimens) were delivered or posted.
+  - **(c)** That the practitioner or medical officer notified the Commissioner in writing of the approved analyst to whom the parts of the specimen (or the specimens) were delivered or posted.
 
-- **((5))** This section also applies to a certificate purporting to be signed by an approved analyst and certifying that—
+- **(5)** This section also applies to a certificate purporting to be signed by an approved analyst and certifying that—
 
-  - **((a))** A blood specimen in a sealed bottle was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by registered post or personal delivery or delivery by courier; and
+  - **(a)** A blood specimen in a sealed bottle was, on a specified date, delivered to an approved analyst (or a person employed by an approved laboratory and approved for the purpose by an approved analyst) for analysis, and was delivered by registered post or personal delivery or delivery by courier; and
 
-  - **((b))** On analysis of the blood specimen by an analyst specified in the certificate, a specified proportion of alcohol or of a drug, or both (as the case may be), was found in the specimen; and
+  - **(b)** On analysis of the blood specimen by an analyst specified in the certificate, a specified proportion of alcohol or of a drug, or both (as the case may be), was found in the specimen; and
 
-  - **((c))** No such deterioration or congealing was found as would prevent a proper analysis.
+  - **(c)** No such deterioration or congealing was found as would prevent a proper analysis.
 
-- **((6))** This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under section 74, a part of a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
+- **(6)** This section also applies to a certificate purporting to be signed by an approved analyst and certifying that, following an application under section 74, a part of a blood specimen was posted to a specified private analyst by registered post, personal delivery, or delivery by courier, and addressed to the private analyst at the address given in the application.
 
-- **((7))** For the purposes of this section, it is not necessary for the person making a certificate to specify his or her entitlement to give the certificate if the certificate indicates that the person belongs to the general category of persons who may make such a certificate.
+- **(7)** For the purposes of this section, it is not necessary for the person making a certificate to specify his or her entitlement to give the certificate if the certificate indicates that the person belongs to the general category of persons who may make such a certificate.
+
+## History
+
+- Subsections (2) to (4) were amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered wherever it occurred. *See* sections 178 to 227 of that Act as to the transitional provisions.

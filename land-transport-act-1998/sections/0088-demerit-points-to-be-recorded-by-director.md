@@ -1,19 +1,23 @@
 # Section 88: Demerit points to be recorded by Director
 
-- **((1))** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (demerit points) as may be prescribed for that offence.
+- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (*demerit points*) as may be prescribed for that offence.
 
-- **((2))** The Registrar of the court must send to the Director particulars of convictions to which subsection (1) applies.
+- **(2)** The Registrar of the court must send to the Director particulars of convictions to which subsection (1) applies.
 
-- **((3))** If a person is convicted of 2 or more offences arising out of the same set of circumstances,—
+- **(3)** If a person is convicted of 2 or more offences arising out of the same set of circumstances,—
 
-  - **((a))** Demerit points must be recorded in relation to 1 offence only; and
+  - **(a)** Demerit points must be recorded in relation to 1 offence only; and
 
-  - **((b))** If those offences do not carry the same number of points, points must be recorded for the offence or 1 of the offences that carries the greatest number of points.
+  - **(b)** If those offences do not carry the same number of points, points must be recorded for the offence or 1 of the offences that carries the greatest number of points.
 
-- **((4))** Demerit points recorded under subsection (1) have effect on and from the date of the commission of the offence for which the points are recorded.
+- **(4)** Demerit points recorded under subsection (1) have effect on and from the date of the commission of the offence for which the points are recorded.
 
-- **((5))** In the case of an infringement offence where an infringement notice has been issued and the infringement fee paid to the enforcement authority at the address for payment specified in the notice before or within 28 days after service of a reminder notice for that offence, the following provisions apply for the purposes of subsection (4):
+- **(5)** For the purposes of subsections (1) and (4), if an infringement fee is paid to the enforcement authority at the address for payment specified in the infringement notice before or within 28 days after service of a reminder notice for that offence or within 5 days after the expiry of that 28-day period, the following provisions apply to an infringement offence:
 
-  - **((a))** The date on which the infringement notice was issued is to be treated as the date on which the offence was committed:
+  - **(a)** the date on which the infringement notice was issued is to be treated as the date on which the offence was committed; and
 
-  - **((b))** A summary conviction for the offence is deemed to have been entered against the offender on the date of the payment of the infringement fee.
+  - **(b)** a summary conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee.
+
+## History
+
+- Subsection (5) was substituted, as from 16 January 2006, by section 46 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

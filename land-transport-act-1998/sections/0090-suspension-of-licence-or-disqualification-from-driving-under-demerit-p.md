@@ -1,11 +1,21 @@
 # Section 90: Suspension of licence or disqualification from driving under demerit points system
 
-- **((1))** If, in any 2-year period, a total of 100 or more demerit points is recorded against a person, the Director must, by notice in writing given to that person, either—
+- **(1)** If, in any 2-year period, a total of 100 or more demerit points have effect against a person, the Director must, by notice in writing given to that person, either—
 
-  - **((a))** Suspend that person’s current driver licence for 3 months; or
+  - **(a)** suspend that person's current driver licence for 3 months; or
 
-  - **((b))** If the person does not hold a current driver licence on the date of the giving of the notice, disqualify the person from holding or obtaining a driver licence for 3 months,—
+  - **(b)** if the person does not hold a current driver licence on the date of the giving of the notice, disqualify the person from holding or obtaining a driver licence for 3 months.
 
-  and the suspension or disqualification starts on the date the notice is given to that person.
+- **(2)** If the Director has been unsuccessful in giving notice to a person under subsection (1), an enforcement officer may, by notice in writing given to that person, either—
 
-- **((2))** A person whose driver licence has been suspended under subsection (1) is disqualified from holding or obtaining a driver licence while the suspension is in force.
+  - **(a)** suspend that person's current driver licence for 3 months; or
+
+  - **(b)** if the person does not hold a current driver licence on the date of the giving of the notice, disqualify the person from holding or obtaining a driver licence for 3 months.
+
+- **(3)** A suspension or disqualification under subsection (1) or subsection (2) starts on the date the notice is given to the person.
+
+- **(4)** A person whose driver licence has been suspended under subsection (1) or subsection (2) may not hold or obtain a driver licence while the suspension is in force.
+
+## History
+
+- Section 90 was substituted, as from 19 December 2005, by section 47 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions. *See* clause 2 Land Transport Amendment Act Commencement Order 2005 (SR 2005/336).

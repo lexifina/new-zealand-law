@@ -1,75 +1,89 @@
 # Section 167: Regulations
 
-- **((1))** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+- **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **((a))** Specifying those breaches of the rules that constitute offences against this Act:
+  - **(a)** Specifying those breaches of the rules that constitute offences against this Act:
 
-  - **((b))** Specifying infringement offences for the purposes of this Act:
+  - **(b)** Specifying infringement offences for the purposes of this Act:
 
-  - **((c))** Setting out defences to offences referred to in paragraph (a) or paragraph (b):
+  - **(c)** Setting out defences to offences referred to in paragraph (a) or paragraph (b):
 
-  - **((d))** Setting the maximum penalty for each offence prescribed under paragraph (a), which,—
+  - **(d)** Setting the maximum penalty for each offence prescribed under paragraph (a), which,—
 
-    - **((i))** In the case of an individual, may be a fine not exceeding $10,000; or
+    - **(i)** In the case of an individual, may be a fine not exceeding $10,000; or
 
-    - **((ii))** In the case of a body corporate, may be a fine not exceeding $50,000:
+    - **(ii)** In the case of a body corporate, may be a fine not exceeding $50,000:
 
-  - **((e))** Setting the infringement fee for each offence prescribed under paragraph (b), which,—
+  - **(e)** Setting the infringement fee for each offence prescribed under paragraph (b), which,—
 
-    - **((i))** In the case of an individual, may not exceed $2,000; or
+    - **(i)** In the case of an individual, may not exceed $2,000; or
 
-    - **((ii))** In the case of a body corporate, may not exceed $10,000; or
+    - **(ii)** In the case of a body corporate, may not exceed $10,000; or
 
-    - **((iii))** In the case of an infringement offence involving road user charges, may not exceed $15,000:
+    - **(iii)** In the case of an infringement offence involving road user charges, may not exceed $15,000; or
 
-  - **((f))** Setting the penalty for each overloading infringement offence against section 43:
+    - **(iv)** in the case of an overloading offence, may not exceed $10,000:
 
-  - **((g))** Setting the number of demerit points to be recorded in relation to offences against this Act or any regulations (which offences are in connection with the driving of a motor vehicle), including regulations—
+  - **(f)** Setting the penalty for each overloading infringement offence against section 43:
 
-    - **((i))** Providing for a greater number of demerit points to be recorded in respect of a second or subsequent conviction for an offence:
+  - **(fa)** setting the infringement fee for a toll offence:
 
-    - **((ii))** Setting a graduated scale of demerit points for speeding offences:
+  - **(g)** Setting the number of demerit points to be recorded in relation to offences against this Act or any regulations (which offences are in connection with the driving of a motor vehicle), including regulations—
 
-  - **((h))** Creating offences against any regulations made under this Act; and setting the maximum penalty for each offence, which,—
+    - **(i)** Providing for a greater number of demerit points to be recorded in respect of a second or subsequent conviction for an offence:
 
-    - **((i))** In the case of an individual, may not exceed $10,000; or
+    - **(ii)** Setting a graduated scale of demerit points for speeding offences:
 
-    - **((ii))** In the case of a body corporate, may not exceed $50,000:
+  - **(h)** Creating offences against any regulations made under this Act; and setting the maximum penalty for each offence, which,—
 
-  - **((i))** Declaring which offences against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, are moving vehicle offences for the purposes of this Act:
+    - **(i)** In the case of an individual, may not exceed $10,000; or
 
-  - **((j))** Specifying the matters for which fees or charges are to be paid under this Act or any other enactment concerning land transport:
+    - **(ii)** In the case of a body corporate, may not exceed $50,000:
 
-  - **((k))** Providing for the collection of land transport related fees and charges:
+  - **(i)** Declaring which offences against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, are moving vehicle offences for the purposes of this Act:
 
-  - **((l))** Prescribing forms for the purposes of this Act:
+  - **(j)** Specifying the matters for which fees or charges are to be paid under this Act or any other enactment concerning land transport:
 
-  - **((m))** Specifying the conditions, requirements, and other provisions that must be included in arrangements the Commissioner or an authorised officer may enter into for the purposes of section 97 with vehicle recovery service operators or storage providers, including provisions specifying or providing for—
+  - **(k)** Providing for the collection of land transport related fees and charges:
 
-    - **((i))** The investigations that may be carried out by the Commissioner or an authorised officer for the purposes of the arrangement:
+  - **(l)** Prescribing forms for the purposes of this Act:
 
-    - **((ii))** The qualifications or standards that must be met by employees of the operator or provider who are likely in the course of their duties to have contact with members of the public or access to impounded vehicles:
+  - **(m)** Specifying the conditions, requirements, and other provisions that must be included in arrangements the Commissioner or an authorised officer may enter into for the purposes of section 97 with vehicle recovery service operators or storage providers, including provisions specifying or providing for—
 
-    - **((iii))** The vetting of prospective employees of the operator or provider:
+    - **(i)** The investigations that may be carried out by the Commissioner or an authorised officer for the purposes of the arrangement:
 
-    - **((iv))** Measures to ensure the security of impounded vehicles and personal property carried in or on them:
+    - **(ii)** The qualifications or standards that must be met by employees of the operator or provider who are likely in the course of their duties to have contact with members of the public or access to impounded vehicles:
 
-    - **((v))** The hours during which the Police and members of the public are to have access to the premises:
+    - **(iii)** The vetting of prospective employees of the operator or provider:
 
-    - **((vi))** The arrangements for the payment of fees and charges in respect of impounded vehicles:
+    - **(iv)** Measures to ensure the security of impounded vehicles and personal property carried in or on them:
 
-  - **((n))** Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+    - **(v)** The hours during which the Police and members of the public are to have access to the premises:
 
-- **((2))** The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
+    - **(vi)** The arrangements for the payment of fees and charges in respect of impounded vehicles:
 
-  - **((a))** Is 60 demerit points in the case of—
+  - **(ma)**
 
-    - **((i))** An offence against any of sections 35(1), 36(1), 38(1), and 39(1) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
+  - **(mb)**
 
-    - **((ii))** An offence against any of sections 56(1), 56(2), 58(1), 60(1), 61(1), 61(2), and 62(1) (which relate to offences involving alcohol or drugs):
+  - **(n)** Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-    - **((iii))** An offence against section 33(1) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
+- **(2)** The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
 
-    - **((iv))** A first or second offence against section 32(1) (which relates to offences involving driving while disqualified or contrary to a limited licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
+  - **(a)** Is 60 demerit points in the case of—
 
-  - **((b))** Is 50 demerit points in the case of any other offence.
+    - **(i)** An offence against any of sections 35(1), 36(1), 38(1), and 39(1) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
+
+    - **(ii)** An offence against any of sections 56(1), 56(2), 58(1), 60(1), 61(1), 61(2), and 62(1) (which relate to offences involving alcohol or drugs):
+
+    - **(iii)** An offence against section 33(1) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
+
+    - **(iv)** A first or second offence against section 32(1) (which relates to offences involving driving while disqualified or contrary to a limited licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
+
+  - **(b)** Is 50 demerit points in the case of any other offence.
+
+## History
+
+- Subsection (1)(e)(iii) was amended, as from 22 June 2005, by section 78(1) Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Subsection (1)(e)(iv) was inserted, as from 22 June 2005, by section 78(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Subsection (1)(fa) was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.

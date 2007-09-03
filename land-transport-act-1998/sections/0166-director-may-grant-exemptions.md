@@ -1,17 +1,21 @@
 # Section 166: Director may grant exemptions
 
-- **((1))** The Director may, if he or she considers it appropriate and upon such conditions as he or she considers appropriate, exempt a person, vehicle, or land transport related service from a specified requirement in a rule made under this Part.
+- **(1)** The Director may, if he or she considers it appropriate and upon such conditions as he or she considers appropriate, exempt a person, vehicle, rail vehicle, or land transport related service from a specified requirement in a rule made under this Part.
 
-- **((2))** Before granting an exemption under this section, the Director must be satisfied in the circumstances of each case that the risk to safety will not be significantly increased by the granting of the exemption and that—
+- **(2)** Before granting an exemption under this section, the Director must be satisfied in the circumstances of each case that the risk to safety will not be significantly increased by the granting of the exemption and that—
 
-  - **((a))** The requirement has been substantially complied with and that further compliance is unnecessary; or
+  - **(a)** The requirement has been substantially complied with and that further compliance is unnecessary; or
 
-  - **((b))** The action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
+  - **(b)** The action taken or provision made in respect of the matter to which the requirement relates is as effective or more effective than actual compliance with the requirement; or
 
-  - **((c))** The prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
+  - **(c)** The prescribed requirements are clearly unreasonable or inappropriate in the particular case; or
 
-  - **((d))** Events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case.
+  - **(d)** Events have occurred that make the prescribed requirements unnecessary or inappropriate in the particular case.
 
-- **((3))** The number and nature of exemptions granted under subsection (1) must be notified in the *Gazette* at intervals not longer than 3 months.
+- **(3)** The number and nature of exemptions granted under subsection (1) must be notified in the *Gazette* at intervals not longer than 3 months.
 
-- **((4))** Nothing in this section applies in a case where a rule specifically provides that no exemptions are to be granted, but in other cases nothing in the rules limits or affects the Director’s powers under this section.
+- **(4)** Nothing in this section applies in a case where a rule specifically provides that no exemptions are to be granted, but in other cases nothing in the rules limits or affects the Director's powers under this section.
+
+## History
+
+- Subsection (1) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words rail vehicle, after the word vehicle,. *See* sections 105 to 111 of that Act as to the transitional provisions.
