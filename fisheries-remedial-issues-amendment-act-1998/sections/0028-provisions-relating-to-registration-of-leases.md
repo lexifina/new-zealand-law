@@ -1,3 +1,7 @@
 # Section 28: Provisions relating to registration of leases
 
-Section 347(3) of the principal Act is amended by omitting the expression subsection (3), and substituting the expression subsection (2).
+*[repealed]*
+
+## History
+
+- Section 28 was repealed, as from 1 October 2001, by section 35(4) Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).

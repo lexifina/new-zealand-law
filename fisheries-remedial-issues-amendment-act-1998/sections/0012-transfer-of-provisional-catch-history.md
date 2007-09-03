@@ -1,5 +1,7 @@
 # Section 12: Transfer of provisional catch history
 
-Section 37(1) of the principal Act is amended by repealing paragraph (b), and substituting the following paragraph:
+*[repealed]*
 
-- **(“(b))** The transferee is a current fishing permit holder or is the Crown; and”.
+## History
+
+- Section 12 was repealed, as from 1 October 2001, by section 7 Fisheries Amendment Act 2001 (2001 No 65).

@@ -1,9 +1,7 @@
 # Section 22: Consultation on fisheries services required before levy order (other than amending order) made
 
-Section 266 of the principal Act is amended—
+- **(a)** This paragraph amended s 266(2) of the principal Act.
 
-- **((a))** By omitting from subsection (2) the words in the financial year preceding that year:
+- **(b)** This paragraph amended s 266(3) of the principal Act.
 
-- **((b))** By omitting from subsection (3) the words financial year in which consultation takes place, and substituting the words end of the financial year in which consultation commenced:
-
-- **((c))** By inserting in subsection (4), after the word consultation, the word commenced.
+- **(c)** This paragraph amended s 266(4) of the principal Act.
