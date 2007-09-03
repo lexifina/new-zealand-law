@@ -12,4 +12,4 @@
 
 ### Schedules
 
-- [Schedule : New Part Added to Schedule 1 of Mutual Assistance in Criminal Matters Act 1992](schedules/9999-new-part-added-to-schedule-1-of-mutual-assistance-in-criminal-matters.md)
+- [Schedule: New Part added to Schedule 1 of Mutual Assistance in Criminal Matters Act 1992](schedules/schedule-new-part-added-to-schedule-1-of-mutual-assistance-in-criminal-matters.md)
