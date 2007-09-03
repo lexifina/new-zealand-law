@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Successors](sections/0003-successors.md)
 - [Section 4: Certain existing building works allowed](sections/0004-certain-existing-building-works-allowed.md)
-- [Section 5: Changes to plans which will allow activities](sections/0005-changes-to-plans-which-will-allow-activities.md)
+- [Section 5: Changes to plans which will allow activities](sections/0005-changes-to-plans-which-will-allow-activities.md) *(repealed)*
 - [Section 6: Planning Tribunal re-named Environment Court](sections/0006-planning-tribunal-re-named-environment-court.md)
 - [Section 7: Appointment of Environment Judges and alternate Environment Judges](sections/0007-appointment-of-environment-judges-and-alternate-environment-judges.md)
 - [Section 8: Eligibility for appointment as Environment Commissioner or Deputy Environment Commissioner](sections/0008-eligibility-for-appointment-as-environment-commissioner-or-deputy-envi.md)

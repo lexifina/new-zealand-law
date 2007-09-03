@@ -1,17 +1,7 @@
 # Section 5: Changes to plans which will allow activities
 
-- **((1))** Section 19(1)﻿(b)﻿(ii) of the principal Act is hereby amended by inserting, after the word withdrawn where it first occurs, the words or rejected.
+*[repealed]*
 
-- **((2))** Section 19 of the principal Act is hereby amended by adding the following subsection:
+## History
 
-  - **(“(2))** Where—
-
-    - **(“(a))** A submission is made in respect of a proposed plan which, if accepted, would allow an activity that would otherwise not be allowed unless a resource consent was obtained, and that submission is accepted; and
-
-    - **(“(b))** The time for lodging an appeal against the decision to accept the submission has expired and—
-
-  - **(“(i))** No such appeal has been lodged; or
-
-  - **(“(ii))** All such appeals have been withdrawn or dismissed—
-
-  then, notwithstanding any other provision of this Act, the activity may be undertaken as an activity which is allowed as if that part of the plan had become operative.”
+- Section 5 was repealed, as from 1 August 2003, by section 96 Resource Management Amendment Act 2003 (2003 No 23). *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
