@@ -1,39 +1,20 @@
-# FIRST SCHEDULE: United Kingdom Enactments Ceasing to Have Effect in New Zealand
+# Schedule 1: United Kingdom enactments ceasing to have effect in New Zealand
 
 *Made under Section 35(1)*
 
-Eliz., c. 5—
+31 Eliz, c 5 - An Act Concerning Informers.
 
-An Act Concerning Informers.
+21 Jas I, c 16 - The Limitation Act 1623
 
-21 Jas.
-I, c. 16—
+4 and 5 Anne, c 3 - An Act for the amendment of the Law and the better Advancement of Justice:
+Sections 17 to 19
 
-The Limitation Act, 1623.
+9 Geo III, c 16 - The Crown Suits Act 1769
 
-4 & 5 Anne, c. 3—
+9 Geo IV, c 14 - The Statute of Frauds Amendment Act 1828:
+Sections 1 to 4
 
-An Act for the amendment of the Law and the better Advancement of Justice:
-Sections 17 to 19.
+3 and 4 Will IV, c 27 - The Real Property Limitation Act 1833
 
-9 Geo.
-III, c. 16—
-
-The Crown Suits Act, 1769.
-
-9 Geo.
-IV, c. 14—
-
-The Statute of Frauds Amendment Act, 1828:
-Sections 1 to 4.
-
-3 & 4 Will.
-IV, c. 27—
-
-The Real Property Limitation Act, 1833.
-
-3 & 4 Will.
-IV, c. 42—
-
-The Civil Procedure Act, 1833:
-Sections 3 to 7.
+3 and 4 Will IV, c 42 - The Civil Procedure Act 1833:
+Sections 3 to 7

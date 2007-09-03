@@ -1,4 +1,4 @@
-# Section 11: Accrual of right of action in case of forfeiture or breach of condition.
+# Section 11: Accrual of right of action in case of forfeiture or breach of condition
 
 A right of action to recover land by virtue of a forfeiture or breach of condition shall be deemed to have accrued on the date on which the forfeiture was incurred or the condition broken:
 

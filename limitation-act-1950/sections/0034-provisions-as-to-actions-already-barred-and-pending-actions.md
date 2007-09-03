@@ -1,7 +1,7 @@
-# Section 34: Provisions as to actions already barred and pending actions.
+# Section 34: Provisions as to actions already barred and pending actions
 
 Nothing in this Act shall—
 
-- **(“(a))** Enable any action to be brought which was barred before the commencement of this Act by an enactment repealed or amended by this Act or ceasing to have effect by virtue of this Act, except in so far as the cause of action or right of action may be revived by an acknowledgment or part payment made in accordance with the provisions of this Act; or
+- **(a)** Enable any action to be brought which was barred before the commencement of this Act by an enactment repealed or amended by this Act or ceasing to have effect by virtue of this Act, except in so far as the cause of action or right of action may be revived by an acknowledgment or part payment made in accordance with the provisions of this Act; or
 
-- **(“(b))** Affect any action or arbitration commenced before the commencement of this Act or the title to any property which is the subject of any such action or arbitration.
+- **(b)** Affect any action or arbitration commenced before the commencement of this Act or the title to any property which is the subject of any such action or arbitration.

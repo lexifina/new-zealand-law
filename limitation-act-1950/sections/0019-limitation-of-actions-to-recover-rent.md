@@ -1,3 +1,3 @@
-# Section 19: Limitation of actions to recover rent.
+# Section 19: Limitation of actions to recover rent
 
-No action shall be brought, or distress made, to recover arrears of rent or damages in respect thereof, after the expiration of six years from the date on which the arrears became due.
+No action shall be brought, or distress made, to recover arrears of rent or damages in respect thereof, after the expiration of 6 years from the date on which the arrears became due.

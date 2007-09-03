@@ -1,9 +1,18 @@
-# Section 6: Application of Act to land of the Crown, Maori customary land, and land subject to the Land Transfer Act, 1915.
+# Section 6: Application of Act to land of the Crown, Maori customary land, and land subject to the Land Transfer Act
 
-- **((1))** Subject to the provisions of the next succeeding subsection, nothing in this Act shall apply to any Maori land which is customary land within the meaning of the Maori Land Act, 1931.
+- **(1)** Subject to subsections (1A) and (2) of this section, nothing in this Act shall apply to any land that is Maori customary land within the meaning of Te Ture Whenua Maori Act 1993.
 
-### Ibid., Vol. VI, p. 103; Vol. VII, p. 1162 1948, No. 64 1935, No. 27
+- **(1A)** Notwithstanding anything in subsection (1) of this section, but subject to section 7A of this Act,—
 
-- **((2))** This Act shall be subject to the Land Transfer Act, 1915, the Land Act, 1948, sections one hundred and fifteen and five hundred and fifty-four of the Maori Land Act, 1931, and section twelve of the Public Works Amendment Act, 1935, so far as it is inconsistent with anything contained in those enactments.
+  - **(a)** Where any action to recover land that is Maori customary land within the meaning of Te Ture Whenua Maori Act 1993 is brought against the Crown or any person claiming through the Crown, this Act shall apply to that action; and
 
-- **((3))** Nothing in this Act shall affect the right of His Majesty to any minerals (including uranium, petroleum, and coal).
+  - **(b)** Where any action for damages or an injunction in respect of any trespass or injury to Maori customary land is brought against the Crown, or any person claiming through the Crown, this Act shall apply to that action.
+
+- **(2)** This Act shall be subject to the Land Transfer Act 1952, the Land Act 1948, section 344 of Te Ture Whenua Maori Act 1993, and section 51 of the Public Works Act 1981, so far as it is inconsistent with anything contained in those enactments.
+
+- **(3)** Nothing in this Act shall affect the right of Her Majesty to any minerals (including uranium, petroleum, and coal).
+
+## History
+
+- Subsection (1) was substituted, and subsection (1A) was inserted, as from 1 July 1993, by section 360 Te Ture Whenua Maori Act/ Maori Land Act 1993 (1993 No 4).
+- Subsection (2) was substituted, as from 1 July 1993, by section 360 Te Ture Whenua Maori Act / Maori Land Act 1993 (1993 No 4).
