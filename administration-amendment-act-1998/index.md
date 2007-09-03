@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Tide](sections/0001-short-tide.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Devolution of loan stock without administration](sections/0002-devolution-of-loan-stock-without-administration.md)
 - [Section 3: Vesting of shares or debentures without administration](sections/0003-vesting-of-shares-or-debentures-without-administration.md)
 - [Section 4: Payment without administration](sections/0004-payment-without-administration.md)

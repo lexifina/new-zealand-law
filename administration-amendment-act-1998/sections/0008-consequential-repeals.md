@@ -2,6 +2,6 @@
 
 The following Acts are consequentially repealed:
 
-- **((a))** The Administration Amendment Act 1987:
+- **(a)** The Administration Amendment Act 1987:
 
-- **((b))** The Administration Amendment Act 1994.
+- **(b)** The Administration Amendment Act 1994.
