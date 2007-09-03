@@ -1,15 +1,13 @@
-# Section 7: Tainui Maori Trust Board.
+# Section 7: Tainui Maori Trust Board
 
-### 1946, No. 19
+*[repealed]*
 
-- **((1))** The body corporate constituted by section five of the Waikato-Maniapoto Maori Claims Settlement Act 1946, under the name of the Tainui Maori Trust Board, shall continue to exist under that name.
+## History
 
-- **((2))** There shall, without further appropriation than this section, be paid out of the Consolidated Fund to the Board on the first day of April in each year, the sum of five thousand pounds.
-
-- **((3))** In addition to the sum referred to in subsection two of this section there shall, without further appropriation than this section, be paid out of the Consolidated Fund to the Board on the first day of April in each year up to and including the year nineteen hundred and ninety-one, the sum of one thousand pounds.
-
-- **((4))** The beneficiaries of the Board are hereby declared to be the members of the Tainui tribes and their descendants.
-
-### 1863, No. 8
-
-- **((5))** For the purposes of this section, the expression Tainui tribes means such of the Tainui tribes, or sections of the Tainui tribes, as were the owners according to Maori custom of the lands (being the areas shown blue on the plan lodged in the office of the Chief Surveyor, at Auckland, under Number 15226, red) in the Waikato district which were confiscated by Proclamations and Orders in Council made from time to time in or about the years eighteen hundred and sixty-four and eighteen hundred and sixty-five pursuant to the New Zealand Settlements Act 1863 and certain amendments thereof.
+- Section 7 was repealed, as from 30 April 1999, by section 28(4)(a) Waikato Raupatu Claims Settlement Act 1995 (1995 No 58). *See* clause 2 Waikato Raupatu Claims Settlement Act Commencement Order 1999 (SR 1999/110).
+- In subsection (2) the expression $15,000 was substituted for the expression five thousand pounds by section 8(1)(b) of the Maori Purposes Act 1977.
+- Subsection (2) was amended by section 86(1) Public Finance Act 1989 (1989 No 44) by substituting the words public money for the words the Consolidated Account.
+- Subsections (2), (2A), and (3) were repealed, as from 15 November 1995, by section 27(1) Waikato Raupatu Claims Settlement Act 1995 (1995 No 58). *See* clause 2 Waikato Raupatu Claims Settlement Act Commencement Order 1995 (SR 1995/247).
+- Subsection (2A) was inserted by section 5 of the Maori Purposes Act 1978.
+- Subsection (3) was amended by section 86(1) Public Finance Act 1989 (1989 No 44) by substituting the words public money for the words the Consolidated Account.
+- Subsection (4A) was inserted by section 12 of the Maori Purposes Act 1968.

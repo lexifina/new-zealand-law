@@ -1,4 +1,4 @@
-# Section 21: Chairman of Committee.
+# Section 21: Chairman of Committee
 
 The Chairman of a Committee may be appointed and removed by the Board:
 

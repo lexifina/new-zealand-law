@@ -1,3 +1,3 @@
-# Section 54: Election not invalid by reason of certain irregularities.
+# Section 54: Election not invalid by reason of certain irregularities
 
 An election under this Part of this Act shall not be invalid by reason of any irregularity in any of the proceedings preliminary to the voting, or by reason of any failure to hold an election at any place appointed for holding an election, or to comply with the directions contained in this Act or in regulations under this Act as to the conduct of elections or the counting of the votes, or by reason of any mistake in the use of the forms used at any such elections, if it appears that the election was conducted in accordance with the principles laid down in this Part of this Act, and that the irregularity, failure, or mistake did not affect the result of the election.
