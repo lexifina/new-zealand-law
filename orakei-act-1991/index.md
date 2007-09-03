@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part PART I: Vesting and Status of Hapu Land
+### Part 1: Vesting and status of hapu land
 
 - [Section 4: Vesting of hapu land in Trust Board](sections/0004-vesting-of-hapu-land-in-trust-board.md)
 - [Section 5: Status of hapu land](sections/0005-status-of-hapu-land.md)
@@ -16,7 +16,7 @@
 - [Section 7: Roads](sections/0007-roads.md)
 - [Section 8: Whenua rangatira](sections/0008-whenua-rangatira.md)
 
-### Part PART II: Ngati Whatua o Orakei Maori Trust Board
+### Part 2: Ngati Whatua O Orakei Maori Trust Board
 
 - [Section 9: Ngati Whatua o Orakei Maori Trust Board](sections/0009-ngati-whatua-o-orakei-maori-trust-board.md)
 - [Section 10: Beneficiaries](sections/0010-beneficiaries.md)
@@ -30,7 +30,7 @@
 - [Section 18: Naming of whenua rangatira](sections/0018-naming-of-whenua-rangatira.md)
 - [Section 19: Power of Trust Board to negotiate outstanding claims](sections/0019-power-of-trust-board-to-negotiate-outstanding-claims.md)
 
-### Part PART III: Ngati Whatua o Orakei Reserves Board
+### Part 3: Ngati Whatua O Orakei Reserves Board
 
 - [Section 20: Ngati Whatua o Orakei Reserves Board established](sections/0020-ngati-whatua-o-orakei-reserves-board-established.md)
 - [Section 21: Duties and powers of Reserves Board](sections/0021-duties-and-powers-of-reserves-board.md)
@@ -45,7 +45,7 @@
 - [Section 30: Accounting and auditing of Reserves Board](sections/0030-accounting-and-auditing-of-reserves-board.md)
 - [Section 31: Charitable nature of purposes of Reserves Board](sections/0031-charitable-nature-of-purposes-of-reserves-board.md)
 
-### Part PART IV: Miscellaneous Provisions
+### Part 4: Miscellaneous provisions
 
 - [Section 32: Zoning](sections/0032-zoning.md)
 - [Section 33: Subdivision of development land for housing purposes](sections/0033-subdivision-of-development-land-for-housing-purposes.md)
@@ -61,6 +61,6 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Papakainga](schedules/0001-papakainga.md)
-- [SECOND SCHEDULE: Roads](schedules/0002-roads.md)
-- [THIRD SCHEDULE: Whenua Rangatira](schedules/0003-whenua-rangatira.md)
+- [Schedule 1: Papakainga](schedules/0001-papakainga.md)
+- [Schedule 2: Roads](schedules/0002-roads.md)
+- [Schedule 3: Whenua Rangatira](schedules/0003-whenua-rangatira.md)
