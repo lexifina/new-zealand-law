@@ -1,3 +1,3 @@
 # Section 17: Defence to prove that specified acts done for lawful purpose
 
-A specified act cannot be relied on to establish harassment for the purposes of section 16(1)﻿(a) if the respondent proves that the specified act was done for a lawful purpose.
+A specified act cannot be relied on to establish harassment for the purposes of section 16(1)(a) if the respondent proves that the specified act was done for a lawful purpose.

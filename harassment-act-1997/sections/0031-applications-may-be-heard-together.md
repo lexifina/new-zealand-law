@@ -1,5 +1,5 @@
 # Section 31: Applications may be heard together
 
-- **((1))** A Court may hear and determine an application for a restraining order in conjunction with 1 or more other applications for a restraining order in any case where all the applications are made against the same person (whether or not any or all of those applications also relate to any other person).
+- **(1)** A Court may hear and determine an application for a restraining order in conjunction with 1 or more other applications for a restraining order in any case where all the applications are made against the same person (whether or not any or all of those applications also relate to any other person).
 
-- **((2))** Subsection (1) does not limit any other provision under which applications may be dealt with together.
+- **(2)** Subsection (1) does not limit any other provision under which applications may be dealt with together.
