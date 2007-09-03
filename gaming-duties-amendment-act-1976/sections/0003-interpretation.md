@@ -1,9 +1,10 @@
 # Section 3: Interpretation
 
-- **((1))** Section 3 of the principal Act is hereby amended by repealing the definition of gross investments, and substituting the following definition:
+- **(1)**
 
-  “‘Gross investments’, in respect of each race at every race meeting conducted by any racing club, means the total amount of betting registered on the totalisator, including bets received at totalisator agencies and subsequently registered on the totalisator, after first making any refunds under section 41 of the Racing Act 1971; and includes bets received at a totalisator agency which, because of circumstances beyond the control of the Totalisator Agency Board, are unable to be registered on the totalisator but in respect of which dividends may be declared pursuant to section 88(2) of the Racing Act 1971:”.
+- **(2)**
 
-- **((2))** The said section 3 is hereby further amended by repealing the definition of special investments, and substituting the following definition:
+## History
 
-  “‘Special investments’ means the total amount of betting registered on the off-course totalisator (as defined in the Racing Act 1971) after first making any refunds under section 96 of that Act:”.
+- Subsection (1) was repealed, as from 1 October 1986, by section 21(3)(a) of the Racing Amendment Act 1986 (1986 No 68).
+- Subsection (2) was repealed, as from 1 August 2003, by section 70(2) Racing Act 2003 (2003 No 3). *See* sections 71 to 81 of that Act as to the transitional provisions. *See* clause 2 Racing Act Commencement Order 2003 (SR 2003/134).
