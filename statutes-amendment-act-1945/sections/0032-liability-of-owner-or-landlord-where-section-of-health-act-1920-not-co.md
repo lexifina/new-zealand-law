@@ -1,5 +1,0 @@
-# Section 32: Liability of owner or landlord where section of Health Act, 1920, not complied with.
-
-Section thirty-six of the Health Act, 1920, is hereby amended by repealing subsection three, and substituting the following subsection:—
-
-- **(“(3))** Where any building intended for use as a dwellinghouse is erected or rebuilt in contravention of this section, or where any building or part of a building is let or sublet as a dwellinghouse in contravention of this section, the owner of the building, or, in the case of any such subletting as aforesaid, the person for the time being entitled to receive the rent payable in respect of the subletting, shall be liable on summary conviction, in addition to any penalty under the last preceding subsection, to a fine of five pounds for every day during which the building so erected or rebuilt or any part thereof, or, as the case may be, the building or part thereof so let or sublet, is inhabited while not in conformity with the requirements of this section.”

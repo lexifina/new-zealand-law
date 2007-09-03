@@ -1,5 +1,5 @@
-# Section 80: Recovery of cost of works where three-fourths of owners agree to make payments.
+# Section 80: Recovery of cost of works where three-fourths of owners agree to make payments
 
 In any case where any works are to be constructed by a Board and the Board has agreed with the owners of some of the lands on or near which the works are to be constructed for the payment by those owners of part of the cost of the works, being not less than three-fourths of the total amount which in the opinion of the Board should be paid by owners of land, but the owners of other lands which are likely to receive benefit from the proposed works refuse to pay such amounts towards the cost of the work as the Board considers to be fair and equitable, the Board may, in any Court of competent jurisdiction, recover those amounts, or such smaller amounts, if any, as in the circumstances the Court considers reasonable, from the owners as debts due by the respective owners to the Board:
 
-Provided that this section shall not apply unless the number of owners who have agreed to pay part of the cost of the works is at least three times the number of the owners who have refused so to do.
+Provided that this section shall not apply unless the number of owners who have agreed to pay part of the cost of the works is at least 3 times the number of the owners who have refused so to do.

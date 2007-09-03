@@ -1,3 +1,0 @@
-# Section 78: Provision for subsidy on administrative rates in certain cases.
-
-If in the case of any catchment district the Council is satisfied that the amount that will be provided by the levying of an administrative rate of the maximum amount authorized by section eighty-four of the principal Act will not be sufficient to provide for the efficient administration of the district, the Council may pay such further amount to the Board of the district by way of subsidy on the administrative rate as should, in the opinion of the Council, be sufficient to provide for the efficient administration of the district.

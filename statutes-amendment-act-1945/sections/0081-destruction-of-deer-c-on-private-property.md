@@ -1,5 +1,0 @@
-# Section 81: Destruction of deer, &c., on private property.
-
-- **((1))** If in the opinion of the Council or of any Board deer, opossums, or other wild animals on land which is privately owned or occupied are likely to destroy or damage any trees, shrubs, plants, or grasses, the existence of which may tend to mitigate soil erosion or to promote soil conservation or the control of floods, the Council or the Board may report the matter to the Minister of Internal Affairs who if he is satisfied that it is desirable so to do may authorize any person to enter upon the land to kill the deer, opossums, or other wild animals thereon, subject to such conditions and during such period as may be specified in the authority.
-
-- **((2))** Notwithstanding anything to the contrary in section thirty-eight of the Animals Protection and Game Act, 1921–22, or in any other enactment or in any rule of law any person acting pursuant to any authority granted under the last preceding subsection and in accordance with the terms thereof may enter upon any land which is privately owned or occupied without the consent of the owner or occupier thereof.
