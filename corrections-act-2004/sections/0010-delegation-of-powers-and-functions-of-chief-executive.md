@@ -2,24 +2,24 @@
 
 Despite anything in sections 41 and 42 of the State Sector Act 1988 or in any other provision of this Act or of any other enactment, the chief executive must not delegate to any staff member of a prison—
 
-- **((a))** the power to make an application under section 60(1) of the Parole Act 2002 (which relates to the recall of offenders); or
+- **(a)** the power to make an application under section 60(1) of the Parole Act 2002 (which relates to the recall of offenders); or
 
-- **((b))** the power to make an application under section 107 of the Parole Act 2002 (which relates to orders that offenders not be released); or
+- **(b)** the power to make an application under section 107 of the Parole Act 2002 (which relates to orders that offenders not be released); or
 
-- **((c))** the power to designate employees as hearing adjudicators under section 15; or
+- **(c)** the power to designate employees as hearing adjudicators under section 15; or
 
-- **((d))** the power to appoint inspectors of corrections under section 28; or
+- **(d)** the power to appoint inspectors of corrections under section 28; or
 
-- **((e))** the power to authorise extended periods of detention in a police jail under section 34(5); or
+- **(e)** the power to authorise extended periods of detention in a police jail under section 34(5); or
 
-- **((f))** the powers conferred by section 58 or section 59(1)﻿(b) (which relate to the segregation of prisoners on the grounds of security, good order, or safety; or for the purpose of protective custody); or
+- **(f)** the powers conferred by section 58 or section 59(1)(b) (which relate to the segregation of prisoners on the grounds of security, good order, or safety; or for the purpose of protective custody); or
 
-- **((g))** the power to grant approvals under section 66(5)﻿(a) (which relates to the types and conditions of work to be provided for prisoners); or
+- **(g)** the power to grant approvals under section 66(5)(a) (which relates to the types and conditions of work to be provided for prisoners); or
 
-- **((h))** the power to appoint security monitors under section 172; or
+- **(h)** the power to appoint security monitors under section 172; or
 
-- **((i))** the power to issue guidelines or instructions under section 196; or
+- **(i)** the power to issue guidelines or instructions under section 196; or
 
-- **((j))** the power to appoint monitors under section 215; or
+- **(j)** the power to appoint monitors under section 215; or
 
-- **((k))** any power, function, or duty conferred or imposed on the chief executive by or under this enactment or any other enactment where the power, function, or duty relates to the review of any act or omission of any staff member of a contract prison.
+- **(k)** any power, function, or duty conferred or imposed on the chief executive by or under this enactment or any other enactment where the power, function, or duty relates to the review of any act or omission of any staff member of a contract prison.

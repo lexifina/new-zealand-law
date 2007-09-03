@@ -1,25 +1,25 @@
 # Section 156: Investigation of complaints by inspector of corrections
 
-- **((1))** An inspector of corrections may investigate a complaint in any manner that the inspector considers appropriate (which may include, without limitation, referring the complaint to another person for consideration).
+- **(1)** An inspector of corrections may investigate a complaint in any manner that the inspector considers appropriate (which may include, without limitation, referring the complaint to another person for consideration).
 
-- **((2))** While investigating a complaint, an inspector must be given access to—
+- **(2)** While investigating a complaint, an inspector must be given access to—
 
-  - **((a))** any person within the prison (including any police station to which section 36 applies), community work centre, or probation office, or to any person at any other place (including a dwellinghouse) at which the complainant is or was detained or required to attend, work, or live; and
+  - **(a)** any person within the prison (including any police station to which section 36 applies), community work centre, or probation office, or to any person at any other place (including a dwellinghouse) at which the complainant is or was detained or required to attend, work, or live; and
 
-  - **((b))** any contractor, security contractor, or other person who is or has been responsible for—
+  - **(b)** any contractor, security contractor, or other person who is or has been responsible for—
 
-    - **((i))** the supervision or oversight of a complainant while the complainant carries or carried out his or her sentence or order; or
+    - **(i)** the supervision or oversight of a complainant while the complainant carries or carried out his or her sentence or order; or
 
-    - **((ii))** the monitoring of a complainant while the complainant is or was on home detention; or
+    - **(ii)** the monitoring of a complainant while the complainant is or was on home detention; or
 
-    - **((iii))** the performance of any escort or courtroom custodial duties in relation to the complainant; and
+    - **(iii)** the performance of any escort or courtroom custodial duties in relation to the complainant; and
 
-  - **((c))** any records held by an employee of the department or any other person referred to in paragraph (a) or paragraph (b) that are relevant to the complaint (other than personnel records relating to a member or members of the police).
+  - **(c)** any records held by an employee of the department or any other person referred to in paragraph (a) or paragraph (b) that are relevant to the complaint (other than personnel records relating to a member or members of the police).
 
-- **((3))** If an inspector investigates a complaint, the inspector must conduct the investigation reasonably promptly, and must inform the complainant and the other persons concerned, promptly after the conclusion of the investigation and in a manner that the inspector considers appropriate, of—
+- **(3)** If an inspector investigates a complaint, the inspector must conduct the investigation reasonably promptly, and must inform the complainant and the other persons concerned, promptly after the conclusion of the investigation and in a manner that the inspector considers appropriate, of—
 
-  - **((a))** the result of the investigation; and
+  - **(a)** the result of the investigation; and
 
-  - **((b))** any further action that the inspector proposes to take in respect of the complaint.
+  - **(b)** any further action that the inspector proposes to take in respect of the complaint.
 
-- **((4))** An inspector must keep records of every complaint that the inspector receives and deals with.
+- **(4)** An inspector must keep records of every complaint that the inspector receives and deals with.

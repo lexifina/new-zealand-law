@@ -1,27 +1,38 @@
 # Section 25: Functions of probation officers
 
-- **((1))** It is the function of every probation officer—
+- **(1)** It is the function of every probation officer—
 
-  - **((a))** to supervise all persons placed under the officer’s supervision under a sentence of supervision or while on home detention under subpart 2 of Part 1 of the Parole Act 2002, and to ensure that the conditions of the sentence or of the release are complied with:
+  - **(a)** to supervise all persons placed under the officer's supervision under a sentence of supervision or while on home detention under subpart 2 of Part 1 of the Parole Act 2002, and to ensure that the conditions of the sentence or of the release are complied with:
 
-  - **((b))** to arrange and administer the sentences of supervision and community work referred to the officer for that administration, and to ensure that the sentences are carried out:
+  - **(ab)** to supervise all persons placed under the officer's supervision under an extended supervision order made under Part 1A of the Parole Act 2002, and to ensure that the conditions of the order are complied with:
 
-  - **((c))** to co-ordinate and arrange community involvement (including the use of volunteers) in the administration of any particular community-based sentence, or any particular release under the Parole Act 2002, where appropriate and in accordance with any instructions issued by a controlling officer:
+  - **(ac)** to supervise all offenders released on parole and to ensure that the conditions of parole are complied with:
 
-  - **((d))** to arrange, provide, and monitor rehabilitative and reintegrative programmes or related services for offenders, where appropriate, if directed to do so by a controlling officer:
+  - **(ad)** to supervise offenders released on compassionate release under section 41 of the Parole Act 2002 and to ensure that the conditions of release (if any) are complied with:
 
-  - **((e))** to provide all the reports and information that a court, the New Zealand Parole Board, or a prison manager may require under any enactment:
+  - **(b)** to arrange and administer the sentences of supervision and community work referred to the officer for that administration, and to ensure that the sentences are carried out:
 
-  - **((f))** to perform any other function that is prescribed by or under this Act or any other enactment.
+  - **(c)** to co-ordinate and arrange community involvement (including the use of volunteers) in the administration of any particular community-based sentence, or any particular release under the Parole Act 2002, where appropriate and in accordance with any instructions issued by a controlling officer:
 
-- **((2))** It is the function of every probation officer or person who is designated or appointed to manage or be employed at a community work centre—
+  - **(d)** to arrange, provide, and monitor rehabilitative and reintegrative programmes or related services for offenders, where appropriate, if directed to do so by a controlling officer:
 
-  - **((a))** to monitor the compliance by offenders with the conditions of the sentence of community work; and
+  - **(e)** to provide all the reports and information that a court, the New Zealand Parole Board, or a prison manager may require under any enactment:
 
-  - **((b))** to ensure that authorised work is available for offenders sentenced to community work; and
+  - **(f)** to perform any other function that is prescribed by or under this Act or any other enactment.
 
-  - **((c))** to perform any other function that is prescribed by or under this Act or any other enactment; and
+- **(2)** It is the function of every probation officer or person who is designated or appointed to manage or be employed at a community work centre—
 
-  - **((d))** to report to the controlling officer in the officer’s probation area on the matters specified in paragraphs (a) to (c) and on any other matter relating to community work that he or she thinks fit.
+  - **(a)** to monitor the compliance by offenders with the conditions of the sentence of community work; and
 
-- **((3))** A probation officer may commence or prosecute any proceedings in any court on behalf of any other probation officer.
+  - **(b)** to ensure that authorised work is available for offenders sentenced to community work; and
+
+  - **(c)** to perform any other function that is prescribed by or under this Act or any other enactment; and
+
+  - **(d)** to report to the controlling officer in the officer's probation area on the matters specified in paragraphs (a) to (c) and on any other matter relating to community work that he or she thinks fit.
+
+- **(3)** A probation officer may commence or prosecute any proceedings in any court on behalf of any other probation officer.
+
+## History
+
+- Subsection (1)(ab) was inserted, as from 8 July 2004, by section 14(3) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Subsection (1)(ac) and (ad) were inserted, as from 15 December 2005, by section 4 Corrections Amendment Act 2005 (2005 No 97).

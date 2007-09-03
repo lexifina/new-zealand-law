@@ -2,6 +2,6 @@
 
 A prisoner must promptly obey every lawful order given to him or her by—
 
-- **((a))** an officer; or
+- **(a)** an officer; or
 
-- **((b))** a staff member.
+- **(b)** a staff member.

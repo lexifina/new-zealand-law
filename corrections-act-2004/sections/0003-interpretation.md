@@ -1,30 +1,30 @@
 # Section 3: Interpretation
 
-- **((1))** In this section, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  **attendance for judicial purposes**, in relation to any person, includes the attendance of that person, whether as a party or as a witness, before any of the following tribunals:
+  **attendance for judicial purposes**, in relation to any person, includes the attendance of that person, whether as a party or as a witness, before any of the following tribunals
 
-  - **((a))** any court of justice:
+  - **(a)** any court of justice:
 
-  - **((b))** the House of Representatives or any Committee of that House:
+  - **(b)** the House of Representatives or any Committee of that House:
 
-  - **((c))** any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take evidence on oath:
+  - **(c)** any arbitrator or umpire, or any person or body of persons authorised by law to make an inquiry and take, evidence on oath:
 
-  - **((d))** any legal tribunal by which any legal right or liability can be established:
+  - **(d)** any legal tribunal by which any legal right or liability can be established:
 
-  - **((e))** any person acting as a court or tribunal having the power to hold a judicial proceeding:
+  - **(e)** any person acting as a court or tribunal having the power to hold a judicial proceeding:
 
-  - **((f))** any family group conference within the meaning of section 2(1) of the Children, Young Persons, and Their Families Act 1989:
+  - **(f)** any family group conference within the meaning of section 2(1) of the Children, Young Persons, and Their Families Act 1989:
 
-  - **((g))** any court-martial under the Armed Forces Discipline Act 1971:
+  - **(g)** any court-martial under the Armed Forces Discipline Act 1971:
 
-  - **((h))** any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of section 108 of the Crimes Act 1961 (which relates to perjury)
+  - **(h)** any other person or body of persons the proceedings, or any part of the proceedings, of whom or of which are deemed to be a judicial proceeding for the purposes of section 108 of the Crimes Act 1961 (which relates to perjury)
 
   **authorised property** means any property that is—
 
-  - **((a))** specified in this Act or in regulations made under this Act as property that may be issued to a prisoner; and
+  - **(a)** specified in this Act or in regulations made under this Act as property that may be issued to a prisoner; and
 
-  - **((b))** kept by, or retained on behalf of, the prisoner in accordance with this Act and any regulations made under this Act
+  - **(b)** kept by, or retained on behalf of, the prisoner in accordance with this Act and any regulations made under this Act
 
   **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -32,17 +32,17 @@
 
   **complaint**—
 
-  - **((a))** includes a complaint about—
+  - **(a)** includes a complaint about—
 
-    - **((i))** the treatment of a person who is or was under control or supervision; or
+    - **(i)** the treatment of a person who is or was under control or supervision; or
 
-    - **((ii))** the conditions in the prison, community work centre, probation office, or any other place (including a dwellinghouse) at which a person referred to in subparagraph (i) is or was detained, or is or was required to attend, work, or live; or
+    - **(ii)** the conditions in the prison, community work centre, probation office, or any other place (including a dwellinghouse) at which a person referred to in subparagraph (i) is or was detained, or is or was required to attend, work, or live; or
 
-    - **((iii))** a decision in respect of a request by a person referred to in subparagraph (i) for information; or
+    - **(iii)** a decision in respect of a request by a person referred to in subparagraph (i) for information; or
 
-    - **((iv))** a decision relating to a person referred to in subparagraph (i) for which no other right of appeal or review exists under any enactment; but
+    - **(iv)** a decision relating to a person referred to in subparagraph (i) for which no other right of appeal or review exists under any enactment; but
 
-  - **((b))** does not include any action taken by a prisoner to review or appeal a decision by a hearing adjudicator or Visiting Justice under subpart 5 of Part 2 or any other complaint by a prisoner about a decision of that kind
+  - **(b)** does not include any action taken by a prisoner to review or appeal a decision by a hearing adjudicator or Visiting Justice under subpart 5 of Part 2 or any other complaint by a prisoner about a decision of that kind
 
   **contract prison** means a prison that is for the time being managed under a management contract entered into under section 4A of the Penal Institutions Act 1954
 
@@ -50,17 +50,17 @@
 
   **corrections prison**—
 
-  - **((a))** includes a prison operated by the department (including a temporary prison) and a contract prison; but
+  - **(a)** includes a prison operated by the department (including a temporary prison) and a contract prison; but
 
-  - **((b))** does not include a police jail
+  - **(b)** does not include a police jail
 
   **correspondence**—
 
-  - **((a))** means a handwritten, typed, or printed message that is mail or is contained in any mail; and
+  - **(a)** means a handwritten, typed, or printed message that is mail or is contained in any mail; and
 
-  - **((b))** includes a handwritten, typed, or printed manuscript contained in any mail; but
+  - **(b)** includes a handwritten, typed, or printed manuscript contained in any mail; but
 
-  - **((c))** does not include an electronic message or a fax
+  - **(c)** does not include an electronic message or a fax
 
   **courtroom custodial duty** means the custody, control, and supervision of a person while he or she is at any place at which the attendance of that person is required for judicial purposes
 
@@ -74,9 +74,9 @@
 
   **drug** means—
 
-  - **((a))** a controlled drug within the meaning of the Misuse of Drugs Act 1975:
+  - **(a)** a controlled drug within the meaning of the Misuse of Drugs Act 1975:
 
-  - **((b))** a prescription medicine or restricted medicine within the meaning of the Medicines Act 1981
+  - **(b)** a prescription medicine or restricted medicine within the meaning of the Medicines Act 1981
 
   **electronic message** means any communication transmitted by electronic means that is capable of being displayed on a visual display unit
 
@@ -84,49 +84,51 @@
 
   **enforcement officer**—
 
-  - **((a))** means a person who is a member of the police, or who—
+  - **(a)** means a person who is a member of the police, or who—
 
-    - **((i))** is an officer or employee of the Public Service (as defined in section 2 of the State Sector Act 1988) or a local authority; and
+    - **(i)** is an officer or employee of the Public Service (as defined in section 2 of the State Sector Act 1988) or a local authority; and
 
-    - **((ii))** is acting in the course of his or her official duties (being duties consisting of or including the detection, investigation, or prosecution of offences); but
+    - **(ii)** is acting in the course of his or her official duties (being duties consisting of or including the detection, investigation, or prosecution of offences); but
 
-  - **((b))** does not include an officer (as defined in this subsection)
+  - **(b)** does not include an officer (as defined in this subsection)
 
   **escort duty**—
 
-  - **((a))** means the transport of persons in custody—
+  - **(a)** means the transport of persons in custody—
 
-    - **((i))** to or from a prison or police station; or
+    - **(i)** to or from a prison or police station; or
 
-    - **((ii))** to or from any place at which their attendance is or has been required for judicial purposes; or
+    - **(ii)** to or from any place at which their attendance is or has been required for judicial purposes; or
 
-    - **((iii))** to or from a residence (within the meaning of the Children, Young Persons, and Their Families Act 1989); or
+    - **(iii)** to or from a residence (within the meaning of the Children, Young Persons, and Their Families Act 1989); or
 
-    - **((iv))** in connection with any temporary removal from custody under section 62; or
+    - **(iv)** in connection with any temporary removal from custody under section 62; or
 
-    - **((v))** for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992; and
+    - **(v)** for the purposes of the Mental Health (Compulsory Assessment and Treatment) Act 1992; and
 
-  - **((b))** includes their custody, control, and supervision during that transport, and any custody, control, and supervision while they are at any place to or from which they are transported (other than a prison or police station) that is incidental to that transport
+  - **(b)** includes their custody, control, and supervision during that transport, and any custody, control, and supervision while they are at any place to or from which they are transported (other than a prison or police station) that is incidental to that transport
 
   **escort services** means the provision of persons to undertake escort duties
 
   **family**, in relation to any person, includes—
 
-  - **((a))** any person to whom the person is related; and
+  - **(a)** any person to whom the person is related; and
 
-  - **((b))** the person’s spouse or de facto partner (whether of the same or opposite gender); and
+  - **(b)** the person's spouse, civil union partner, or de facto partner; and
 
-  - **((c))** the person’s family group
+  - **(c)** the person's family group
+
+> family: paragraph (b) of this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
 
   **family group**, in relation to any person, means a family group or extended family—
 
-  - **((a))** in which there is at least 1 adult member—
+  - **(a)** in which there is at least 1 adult member—
 
-    - **((i))** with whom the person has a biological or legal relationship; or
+    - **(i)** with whom the person has a biological or legal relationship; or
 
-    - **((ii))** to whom the person has a significant psychological attachment; or
+    - **(ii)** to whom the person has a significant psychological attachment; or
 
-  - **((b))** that is the person’s whanau or other culturally recognised family group
+  - **(b)** that is the person's whanau or other culturally recognised family group
 
   **firearm** has the same meaning as in section 2 of the Arms Act 1983
 
@@ -140,13 +142,13 @@
 
   **legal adviser**—
 
-  - **((a))** means a person holding a current practising certificate under section 57 of the Law Practitioners Act 1982 who represents a prisoner; and
+  - **(a)** means a person holding a current practising certificate under section 57 of the Law Practitioners Act 1982 who represents a prisoner; and
 
-  - **((b))** includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member at a court-martial or other proceedings
+  - **(b)** includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member at a court-martial or other proceedings
 
   **mail** means any letter, package, parcel, or postcard sent or delivered to or by a prisoner
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003, as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003, as a practitioner of the profession of medicine
 
   **medicine** has the same meaning as in section 3 of the Medicines Act 1981
 
@@ -158,97 +160,99 @@
 
   **offender**—
 
-  - **((a))** means a person who is under control or supervision; and
+  - **(a)** means a person who is under control or supervision; and
 
-  - **((b))** includes a person who is dealt with or is liable to be dealt with for non-payment of a sum of money, disobedience of a court order, or contempt of court; but
+  - **(b)** includes a person who is dealt with or is liable to be dealt with for non-payment of a sum of money, disobedience of a court order, or contempt of court; but
 
-  - **((c))** does not include—
+  - **(c)** does not include—
 
-    - **((i))** a person who is under control or supervision by reason only that the person is in custody awaiting trial; or
+    - **(i)** a person who is under control or supervision by reason only that the person is in custody awaiting trial; or
 
-    - **((ii))** a person who is detained solely as a consequence of a warrant or other order issued under the Immigration Act 1987
+    - **(ii)** a person who is detained solely as a consequence of a warrant or other order issued under the Immigration Act 1987
 
   **officer**—
 
-  - **((a))** means—
+  - **(a)** means—
 
-    - **((i))** the manager of a prison:
+    - **(i)** the manager of a prison:
 
-    - **((ii))** any person appointed or engaged under section 11 to provide custodial services in respect of a prison:
+    - **(ii)** any person appointed or engaged under section 11 to provide custodial services in respect of a prison:
 
-    - **((iii))** any person appointed under section 17(1):
+    - **(iii)** any person appointed under section 17(1):
 
-    - **((iv))** any person appointed or engaged under section 17(2) to carry out the obligations of a security contractor under a contract to undertake escort duties or courtroom custodial duties, or both, but only while that person is carrying out functions set out in section 18(1) or the powers and functions referred to in section 18(2):
+    - **(iv)** any person appointed or engaged under section 17(2) to carry out the obligations of a security contractor under a contract to undertake escort duties or courtroom custodial duties, or both, but only while that person is carrying out functions set out in section 18(1) or the powers and functions referred to in section 18(2):
 
-    - **((v))** any employee of the department who the chief executive designates to carry out the powers and functions of an officer in respect of 2 or more prisons; but
+    - **(v)** any employee of the department who the chief executive designates to carry out the powers and functions of an officer in respect of 2 or more prisons; but
 
-  - **((b))** does not include any employee or independent contractor appointed or engaged to provide non-custodial services in respect of any prison or any prisoner
+  - **(b)** does not include any employee or independent contractor appointed or engaged to provide non-custodial services in respect of any prison or any prisoner
 
   **official agency** means—
 
-  - **((a))** an inspector of corrections; or
+  - **(a)** an inspector of corrections; or
 
-  - **((b))** a monitor; or
+  - **(b)** a monitor; or
 
-  - **((c))** a security monitor; or
+  - **(c)** a security monitor; or
 
-  - **((d))** a Visiting Justice; or
+  - **(d)** a Visiting Justice; or
 
-  - **((e))** an Ombudsman; or
+  - **(e)** an Ombudsman; or
 
-  - **((f))** the Commissioner for Children; or
+  - **(f)** the Commissioner for Children; or
 
-  - **((g))** the Health and Disability Commissioner; or
+  - **(g)** the Health and Disability Commissioner; or
 
-  - **((h))** the Human Rights Commission; or
+  - **(h)** the Human Rights Commission; or
 
-  - **((i))** the Police Complaints Authority; or
+  - **(i)** the Police Complaints Authority; or
 
-  - **((j))** the Privacy Commissioner
+  - **(j)** the Privacy Commissioner
 
   **Ombudsman** includes any employee of the Office of the Ombudsmen
 
   **person under control or supervision** means—
 
-  - **((a))** a prisoner:
+  - **(a)** a prisoner:
 
-  - **((b))** a person who is subject to a community-based sentence:
+  - **(b)** a person who is subject to a community-based sentence:
 
-  - **((c))** a person who is on home detention:
+  - **(c)** a person who is on home detention:
 
-  - **((d))** a person who is subject to conditions under the Parole Act 2002 or under section 93 of the Sentencing Act 2002
+  - **(d)** a person who is subject to conditions under the Parole Act 2002 or under section 93 of the Sentencing Act 2002
+
+  - **(e)**
 
   **Police Complaints Authority** includes any employee of the Authority
 
-  **police jail** means a prison established or deemed to be established as a police jail under section 32(1)﻿(b)
+  **police jail** means a prison established or deemed to be established as a police jail under section 32(l)(b)
 
   **prescribed** means prescribed by this Act or by any regulations made under this Act
 
   **prison**—
 
-  - **((a))** means a prison established or deemed to be established under section 32; and
+  - **(a)** means a prison established or deemed to be established under section 32; and
 
-  - **((b))** to avoid doubt, includes any land or building declared to be a prison
+  - **(b)** to avoid doubt, includes any land or building declared to be a prison
 
   **prison manager** or **manager**—
 
-  - **((a))** means a person appointed or engaged as the manager of a prison under section 11; and
+  - **(a)** means a person appointed or engaged as the manager of a prison under section 11; and
 
-  - **((b))** includes, in relation to any site within a prison declared by the chief executive to be a discrete site for the purposes of this Act, the person (if any) appointed or engaged by the chief executive to exercise the powers and perform the functions of the prison manager in relation to that site
+  - **(b)** includes, in relation to any site within a prison declared by the chief executive to be a discrete site for the purposes of this Act, the person (if any) appointed or engaged by the chief executive to exercise the powers and perform the functions of the prison manager in relation to that site
 
-  **prisoner** means any person for the time being in the legal custody under this Act of either of the following persons:
+  **prisoner** means any person for the time being in the legal custody under this Act of either of the following persons
 
-  - **((a))** the chief executive:
+  - **(a)** the chief executive:
 
-  - **((b))** the Commissioner of Police
+  - **(b)** the Commissioner of Police
 
   **prisoner property** means an item that—
 
-  - **((a))** is part of a prisoner’s personal belongings, and is in the prisoner’s possession at the time of admission to a prison; or
+  - **(a)** is part of a prisoner's personal belongings, and is in the prisoner's possession at the time of admission to a prison; or
 
-  - **((b))** is acquired by a prisoner while in a prison; or
+  - **(b)** is acquired by a prisoner while in a prison; or
 
-  - **((c))** is received by a staff member of a prison on behalf of a prisoner
+  - **(c)** is received by a staff member of a prison on behalf of a prisoner
 
   **Privacy Commissioner** includes any employee of, or contractor engaged by, the Privacy Commissioner
 
@@ -258,11 +262,11 @@
 
   **random-testing programme** means a programme—
 
-  - **((a))** under which a class or classes of prisoners are identified so that certain prisoners in that class or those classes may be required to submit to a prescribed procedure for the purpose of detecting whether or not the prisoners have used drugs, consumed alcohol, or both; and
+  - **(a)** under which a class or classes of prisoners are identified so that certain prisoners in that class or those classes may be required to submit to a prescribed procedure for the purpose of detecting whether or not the prisoners have used drugs, consumed alcohol, or both; and
 
-  - **((b))** under which the prisoners from a particular class who are to be required to submit to a prescribed procedure are selected by a method that ensures that each prisoner in that class has an equal chance of being selected; and
+  - **(b)** under which the prisoners from a particular class who are to be required to submit to a prescribed procedure are selected by a method that ensures that each prisoner in that class has an equal chance of being selected; and
 
-  - **((c))** that is established and operated in accordance with any applicable regulations made under this Act
+  - **(c)** that is established and operated in accordance with any applicable regulations made under this Act
 
   **reasonably promptly** means as soon as is reasonable in all the circumstances
 
@@ -270,9 +274,9 @@
 
   **rehabilitative programme**—
 
-  - **((a))** means a programme designed to reduce reoffending by facilitating the rehabilitation of prisoners sentenced to imprisonment and their reintegration into society; and
+  - **(a)** means a programme designed to reduce reoffending by facilitating the rehabilitation of prisoners sentenced to imprisonment and their reintegration into society; and
 
-  - **((b))** includes any medical, psychological, social, therapeutic, cultural, educational, employment-related, rehabilitative, or reintegrative programme
+  - **(b)** includes any medical, psychological, social, therapeutic, cultural, educational, employment-related, rehabilitative, or reintegrative programme
 
   **security contract** means a contract entered into with the chief executive under section 166
 
@@ -290,92 +294,96 @@
 
   **specified visitor** means—
 
-  - **((a))** a person or class of persons approved by the chief executive as an official visitor to 1 or more prisons:
+  - **(a)** a person or class of persons approved by the chief executive as an official visitor to 1 or more prisons:
 
-  - **((b))** a person (other than a staff member) approved by the prison manager as an official visitor to that prison for 1 or more prescribed purposes
+  - **(b)** a person (other than a staff member) approved by the prison manager as an official visitor to that prison for 1 or more prescribed purposes
 
   **staff member of a prison** or **staff member**—
 
-  - **((a))** means—
+  - **(a)** means—
 
-    - **((i))** any officer of a prison; and
+    - **(i)** any officer of a prison; and
 
-    - **((ii))** any employee or independent contractor appointed or engaged to provide non-custodial services in respect of a prison or any prisoner detained in a prison; and
+    - **(ii)** any employee or independent contractor appointed or engaged to provide non-custodial services in respect of a prison or any prisoner detained in a prison; and
 
-  - **((b))** in relation to any particular prison, means—
+  - **(b)** in relation to any particular prison, means—
 
-    - **((i))** any officer of that prison; and
+    - **(i)** any officer of that prison; and
 
-    - **((ii))** any employee or independent contractor appointed or engaged to provide non-custodial services in respect of that prison or any prisoner detained in that prison
+    - **(ii)** any employee or independent contractor appointed or engaged to provide non-custodial services in respect of that prison or any prisoner detained in that prison
 
   **statutory visitor** means—
 
-  - **((a))** an inspector of corrections; or
+  - **(a)** an inspector of corrections; or
 
-  - **((b))** a Visiting Justice; or
+  - **(b)** a Visiting Justice; or
 
-  - **((c))** a monitor; or
+  - **(c)** a monitor; or
 
-  - **((d))** a security monitor; or
+  - **(d)** a security monitor; or
 
-  - **((e))** the Minister; or
+  - **(e)** the Minister; or
 
-  - **((f))** the chief executive; or
+  - **(f)** the chief executive; or
 
-  - **((g))** an Ombudsman; or
+  - **(g)** an Ombudsman; or
 
-  - **((h))** a member of the Human Rights Commission; or
+  - **(h)** a member of the Human Rights Commission; or—
 
-  - **((i))** a member of Parliament exercising the right conferred by section 161; or
+  - **(i)** a member of Parliament exercising the right conferred by section 161; or
 
-  - **((j))** a Justice of the Peace exercising the right conferred by section 162; or
+  - **(j)** a Justice of the Peace exercising the right conferred by section 162; or
 
-  - **((k))** a commanding officer of a prisoner who is a service prisoner, or a representative of that commanding officer; or
+  - **(k)** a commanding officer of a prisoner who is a service prisoner, or a representative of that commanding officer; or
 
-  - **((l))** a service authority nominated by the commanding officer of a prisoner who is a service prisoner for the purpose of visiting that prisoner; or
+  - **(l)** a service authority nominated by the commanding officer of a prisoner who is a service prisoner for the purpose of visiting that prisoner; or
 
-  - **((m))** a consular representative; or
+  - **(m)** a consular representative; or
 
-  - **((n))** an investigating officer
+  - **(n)** an investigating officer
 
   **trust account** means a trust account operated under section 46
 
   **unauthorised item** means—
 
-  - **((a))** any article that could, while in the possession of any prisoner, be harmful to that prisoner or to any other person:
+  - **(a)** any article that could, while in the possession of any prisoner, be harmful to that prisoner or to any other person:
 
-  - **((b))** any drug, alcohol, or other intoxicating substance:
+  - **(b)** any drug, alcohol, or other intoxicating substance:
 
-  - **((c))** any cellular telephone:
+  - **(c)** any cellular telephone:
 
-  - **((d))** any thing that could be used for the purpose of facilitating the escape from lawful custody of any person:
+  - **(d)** any thing that could be used for the purpose of facilitating the escape from lawful custody of any person:
 
-  - **((e))** in relation to any person, any thing that may not lawfully be retained in the person’s possession:
+  - **(e)** in relation to any person, any thing that may not lawfully be retained in the person's possession:
 
-  - **((f))** any article or thing that is in the possession of any person in contravention or intended contravention of section 128, section 129(a), section 141, section 143, or section 144:
+  - **(f)** any article or thing that is in the possession of any person in contravention or intended contravention of section 128, section 129(a), section 141, section 143, or section 144:
 
-  - **((g))** any offensive weapon within the meaning of section 202A of the Crimes Act 1961:
+  - **(g)** any offensive weapon within the meaning of section 202A of the Crimes Act 1961:
 
-  - **((h))** any disabling substance within the meaning of that section:
+  - **(h)** any disabling substance within the meaning of that section:
 
-  - **((i))** any article or thing declared to be an unauthorised item by regulations made under this Act
+  - **(i)** any article or thing declared to be an unauthorised item by regulations made under this Act
 
   **Visiting Justice** means—
 
-  - **((a))** a District Court Judge; or
+  - **(a)** a District Court Judge; or
 
-  - **((b))** a person appointed under section 19(2) to be a Visiting Justice
+  - **(b)** a person appointed under section 19(2) to be a Visiting Justice
 
   **visitor**—
 
-  - **((a))** means a person (other than a staff member, a security officer, or another prisoner) who visits a prison; and
+  - **(a)** means a person (other than a staff member, a security officer, or another prisoner) who visits a prison; and
 
-  - **((b))** includes a statutory visitor and a specified visitor.
+  - **(b)** includes a statutory visitor and a specified visitor.
 
-- **((2))** If any provision of this Act requires that any person employed or engaged for any position be suitable for that position, and that position involves dealing with persons under control or supervision, that person’s suitability must be determined in accordance with whether or not that person is competent to exercise or perform his or her powers, duties, and functions under this Act, or any regulations made under this Act, in a fair and humane manner, because of—
+- **(2)** If any provision of this Act requires that any person employed or engaged for any position be suitable for that position, and that position involves dealing with persons under control or supervision, that person's suitability must be determined in accordance with whether or not that person is competent to exercise or perform his or her powers, duties, and functions under this Act, or any regulations made under this Act, in a fair and humane manner, because of—
 
-  - **((a))** his or her character and personality; and
+  - **(a)** his or her character and personality; and
 
-  - **((b))** his or her training, skills, qualifications, or work experience; and
+  - **(b)** his or her training, skills, qualifications, or work experience; and
 
-  - **((c))** other relevant experience.
+  - **(c)** other relevant experience.
+
+## History
+
+- Subsection (1) was amended, as from 15 December 2005, by section 3 Corrections Amendment Act 2005 (2005 No 97) by substituting Act for section where it first appears.

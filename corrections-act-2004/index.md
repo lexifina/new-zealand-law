@@ -77,7 +77,7 @@
 - [Section 41: Photographing and measuring of prisoner](sections/0041-photographing-and-measuring-of-prisoner.md)
 - [Section 42: Certain information to be given to recently received prisoners](sections/0042-certain-information-to-be-given-to-recently-received-prisoners.md)
 
-*Prisoners’ property*
+*Prisoners' property*
 
 - [Section 43: Authorised property](sections/0043-authorised-property.md)
 - [Section 44: Standard conditions of issue and transfer of issued items](sections/0044-standard-conditions-of-issue-and-transfer-of-issued-items.md)
@@ -95,7 +95,7 @@
 *Assessment, use of time, management plans, and programmes*
 
 - [Section 49: Prisoners must be assessed on reception and have needs addressed](sections/0049-prisoners-must-be-assessed-on-reception-and-have-needs-addressed.md)
-- [Section 50: Prisoners’ use of time](sections/0050-prisoners-use-of-time.md)
+- [Section 50: Prisoners' use of time](sections/0050-prisoners-use-of-time.md)
 - [Section 51: Management plans](sections/0051-management-plans.md)
 - [Section 52: Rehabilitative programmes](sections/0052-rehabilitative-programmes.md)
 
@@ -214,7 +214,7 @@
 *Telephone calls may be monitored*
 
 - [Section 111: Interpretation](sections/0111-interpretation.md)
-- [Section 112: Purposes of monitoring prisoners’ calls](sections/0112-purposes-of-monitoring-prisoners-calls.md)
+- [Section 112: Purposes of monitoring prisoners' calls](sections/0112-purposes-of-monitoring-prisoners-calls.md)
 - [Section 113: Prisoner calls that may be monitored](sections/0113-prisoner-calls-that-may-be-monitored.md)
 - [Section 114: Certain calls must not be monitored](sections/0114-certain-calls-must-not-be-monitored.md)
 - [Section 115: Only certain persons may monitor](sections/0115-only-certain-persons-may-monitor.md)
@@ -289,6 +289,7 @@
 
 - [Section 161: Right of member of Parliament to visit prisons](sections/0161-right-of-member-of-parliament-to-visit-prisons.md)
 - [Section 162: Right of Justice of the Peace to visit prison](sections/0162-right-of-justice-of-the-peace-to-visit-prison.md)
+- [Section 162A: Crimes of Torture Act 1989 not limited](sections/0162a-crimes-of-torture-act-1989-not-limited.md)
 
 *Identification of certain persons*
 
@@ -327,6 +328,14 @@
 - [Section 180: Prisoner information may be disclosed for social security purposes](sections/0180-prisoner-information-may-be-disclosed-for-social-security-purposes.md)
 - [Section 181: Offender information may be disclosed for immigration purposes](sections/0181-offender-information-may-be-disclosed-for-immigration-purposes.md)
 - [Section 182: Offender information may be disclosed to facilitate monitoring of certain offenders](sections/0182-offender-information-may-be-disclosed-to-facilitate-monitoring-of-cert.md)
+
+*Information sharing about child sex offenders*
+
+- [Section 182A: Information sharing about child sex offenders](sections/0182a-information-sharing-about-child-sex-offenders.md)
+- [Section 182B: Definition of child sex offender](sections/0182b-definition-of-child-sex-offender.md)
+- [Section 182C: Definition of specified agency](sections/0182c-definition-of-specified-agency.md)
+- [Section 182D: Information sharing agreements](sections/0182d-information-sharing-agreements.md)
+- [Section 182E: Application of agreements](sections/0182e-application-of-agreements.md)
 
 *Inquests*
 
@@ -373,7 +382,7 @@
 
 - [Section 200: Regulations](sections/0200-regulations.md)
 - [Section 201: Regulations relating to good management of corrections system](sections/0201-regulations-relating-to-good-management-of-corrections-system.md)
-- [Section 202: Regulations relating to safe custody of prisoners](sections/0202-regulations-relating-to-safe-custody-of-prisoners.md)
+- [Section 202: Regulations relating to safe custody of prisoners Regulations made under section 200(1)(c) may include (without limitation) provisions—](sections/0202-regulations-relating-to-safe-custody-of-prisoners-regulations-made-und.md)
 - [Section 203: Regulations relating to treatment of prisoners](sections/0203-regulations-relating-to-treatment-of-prisoners.md)
 
 *Amendments to the Immigration Act 1987*

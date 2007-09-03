@@ -1,43 +1,49 @@
 # Section 200: Regulations
 
-- **((1))** The Governor-General may, by Order in Council, make regulations—
+- **(1)** The Governor-General may, by Order in Council, make regulations—
 
-  - **((a))** ensuring the good management of—
+  - **(a)** ensuring the good management of—
 
-    - **((i))** prisons:
+    - **(i)** prisons:
 
-    - **((ii))** community work centres:
+    - **(ii)** community work centres:
 
-    - **((iii))** the corrections system generally:
+    - **(iii)** the corrections system generally:
 
-  - **((b))** prescribing the powers and functions of—
+  - **(b)** prescribing the powers and functions of—
 
-    - **((i))** staff members of prisons:
+    - **(i)** staff members of prisons:
 
-    - **((ii))** probation officers:
+    - **(ii)** probation officers:
 
-    - **((iii))** employees of the department supervising offenders undergoing community work:
+    - **(iii)** employees of the department supervising offenders undergoing community work:
 
-    - **((iv))** security officers:
+    - **(iv)** security officers:
 
-  - **((c))** ensuring the safe custody of prisoners:
+    - **(v)** controlling officers of probation areas:
 
-  - **((d))** providing for the management, care, treatment, wellbeing, and reintegration into the community of the following persons:
+  - **(c)** ensuring the safe custody of prisoners:
 
-    - **((i))** prisoners:
+  - **(d)** providing for the management, care, treatment, well-being, and reintegration into the community of the following persons:
 
-    - **((ii))** other persons under control or supervision:
+    - **(i)** prisoners:
 
-  - **((e))** regulating the provision, and carrying out, of courtroom custodial services or escort services, or both:
+    - **(ii)** other persons under control or supervision:
 
-  - **((f))** prescribing fees, or the method of determining fees, to be paid to any class or classes of Visiting Justice appointed under section 19(2):
+  - **(e)** regulating the provision, and carrying out, of courtroom custodial services or escort services, or both:
 
-  - **((g))** providing for any other matters contemplated by the Act, necessary for its administration, or necessary for giving it full effect.
+  - **(f)** prescribing fees, or the method of determining fees, to be paid to any class or classes of Visiting Justice appointed under section 19(2):
 
-- **((2))** Without limiting the generality of subsection (1), any regulations made under this Act may apply—
+  - **(g)** providing for any other matters contemplated by the Act, necessary for its administration, or necessary for giving it full effect.
 
-  - **((a))** generally in respect of all prisons or in respect of any specified prison or in respect of prisons of any specified class or classes:
+- **(2)** Without limiting the generality of subsection (1), any regulations made under this Act may apply—
 
-  - **((b))** generally in respect of all community work centres or in respect of any specified work centre or in respect of community work centres of any specified class or classes:
+  - **(a)** generally in respect of all prisons or in respect of any specified prison or in respect of prisons of any specified class or classes:
 
-  - **((c))** generally in respect of all persons (whether persons under control or supervision, staff members at any prison, employees of the department supervising offenders undergoing community work, probation officers, security officers, contractors, security contractors, independent contractors, visitors, or any other person) or in respect of persons or office holders of any specified class or classes.
+  - **(b)** generally in respect of all community work centres or in respect of any specified work centre or in respect of community work centres of any specified class or classes:
+
+  - **(c)** generally in respect of all persons (whether persons under control or supervision, staff members at any prison, employees of the department supervising offenders undergoing community work, probation officers, security officers, contractors, security contractors, independent contractors, visitors, or any other person) or in respect of persons or office holders of any specified class or classes.
+
+## History
+
+- Subsection (1)(b)(v) was inserted, as from 15 December 2005, by section 6 Corrections Amendment Act 2005 (2005 No 97).

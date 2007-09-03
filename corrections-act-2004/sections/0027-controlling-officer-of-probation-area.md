@@ -1,13 +1,13 @@
 # Section 27: Controlling officer of probation area
 
-- **((1))** The chief executive must appoint under the State Sector Act 1988 a controlling officer for each probation area.
+- **(1)** The chief executive must appoint under the State Sector Act 1988 a controlling officer for each probation area.
 
-- **((2))** A controlling officer must oversee the administration of all community-based sentences being served in his or her probation area and is responsible for probation officers and community work centres in that area.
+- **(2)** A controlling officer must oversee the administration of all community-based sentences being served in his or her probation area and is responsible for probation officers and community work centres in that area.
 
-- **((3))** Subject to any directions given by the chief executive, a controlling officer may delegate, in writing, to any probation officer or to any other officer or employee of the department all or any of his or her powers and functions as a controlling officer in respect of his or her probation area.
+- **(3)** Subject to any directions given by the chief executive, a controlling officer may delegate, in writing, to any probation officer or to any other officer or employee of the department all or any of his or her powers and functions as a controlling officer in respect of his or her probation area.
 
-- **((4))** A person appointed or designated to manage a community work centre may, if permitted by a delegation referred to in subsection (3), delegate to any employee engaged at the centre any power so delegated.
+- **(4)** A person appointed or designated to manage a community work centre may, if permitted by a delegation referred to in subsection (3), delegate to any employee engaged at the centre any power so delegated.
 
-- **((5))** The fact that any officer or employee of the department exercises or performs any power or function of a controlling officer is conclusive evidence of his or her authority to do so.
+- **(5)** The fact that any officer or employee of the department exercises or performs any power or function of a controlling officer is conclusive evidence of his or her authority to do so.
 
-- **((6))** A controlling officer has and may exercise all the powers of a probation officer in respect of his or her probation area.
+- **(6)** A controlling officer has and may exercise all the powers of a probation officer in respect of his or her probation area.

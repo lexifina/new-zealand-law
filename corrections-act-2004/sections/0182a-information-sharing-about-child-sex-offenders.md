@@ -1,0 +1,19 @@
+# Section 182A: Information sharing about child sex offenders
+
+- **(1)** A specified agency that enters into an information sharing agreement under section 182D with another specified agency is authorised to disclose to that agency any personal information about a child sex offender, but only if the disclosure is for, or relates to, a purpose listed in subsection (3).
+
+- **(2)** Nothing in subsection (1) limits the operation of the Privacy Act 1993 or section 182 of this Act.
+
+- **(3)** The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:—
+
+  - **(a)** to monitor compliance by the child sex offender with his or her release conditions, detention conditions, conditions of a sentence of supervision, or conditions of an extended supervision order:
+
+  - **(b)** to manage the risk that the offender may commit further sexual offences against children:
+
+  - **(c)** to identify any increased risk that the offender may breach his or her conditions or will commit further sexual offences against children:
+
+  - **(d)** to facilitate the reintegration of the offender into the community.
+
+## History
+
+- Section 182A and preceding heading were inserted, as from 8 July 2004, by section 14(5) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67)

@@ -6,7 +6,7 @@
 
 ### Coroners Act 1988 (1988 No 111)
 
-So much of the First Schedule as relates to the Penal Institutions Act 1954.
+> Coroners Act 1988: this item was repealed, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
 
 ### Crimes Amendment Act (No 2) 1997 (1997 No 93)
 
@@ -18,7 +18,7 @@ Sections 124, 124A, 125, 126, 127, 129, and 137.
 
 ### Department of Justice (Restructuring) Act 1995 (1995 No 39)
 
-So much of the Second Schedule as relates to the Penal Institutions Act 1954.
+So much of Schedule 2 as relates to the Penal Institutions Act 1954.
 
 ### Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96)
 
