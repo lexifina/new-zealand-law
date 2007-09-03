@@ -5,7 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 2: Amendment to Tide](sections/0002-amendment-to-tide.md)
+- [Section 2: Amendment to Title](sections/0002-amendment-to-title.md)
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: Security agreements to which Act applies](sections/0004-security-agreements-to-which-act-applies.md)
 - [Section 5: New Part inserted](sections/0005-new-part-inserted.md)
@@ -18,4 +18,4 @@
 
 ### Schedules
 
-- [Schedule : Technical Amendments to Principal Act](schedules/9999-technical-amendments-to-principal-act.md)
+- [Schedule: Technical Amendments to Principal Act](schedules/schedule-technical-amendments-to-principal-act.md)
