@@ -1,3 +1,7 @@
 # Section 28: Court may order view
 
-At any time during a trial, whether or not the evidence for any or all of the parties has been closed, the Court may, on the application of any party or of its own motion, order a view if the Court considers that that course is proper or necessary in the interests of justice.
+*[repealed]*
+
+## History
+
+- Section 28 was repealed, as from 1 August 2007, by section 215 Evidence Act 2006 (2006 No 69). *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
