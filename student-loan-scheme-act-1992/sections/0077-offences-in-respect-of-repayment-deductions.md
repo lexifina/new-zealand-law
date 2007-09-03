@@ -1,17 +1,27 @@
 # Section 77: Offences in respect of repayment deductions
 
-- **((1))** Subject to subsection (3) of this section, every person commits an offence against this Act who—
+- **(1)** Subject to subsection (3) of this section, every borrower commits an offence against this Act who—
 
-  - **((a))** Being an employer, fails wholly or in part to make a repayment deduction in accordance with the obligations of the person under Part II of this Act; or
+  - **(a)**
 
-  - **((b))** Wilfully applies or wilfully permits to be applied the amount of any repayment deduction, or any part of any such deduction, for any purpose other than the payment of that deduction to the Commissioner; or
+  - **(b)**
 
-  - **((c))** Fails to duly pay to the Commissioner the amount of any repayment deduction, or any part of such deduction; or
+  - **(c)**
 
-  - **((d))** Wilfully fails to notify an employer in accordance with section 18 of this Act, or wilfully fails to supply information to the Commissioner as required by section 24 of this Act, or wilfully gives any false information, or wilfully misleads or attempts to mislead the Commissioner or any other officer, or any employer or other person, in relation to any matter or thing affecting a repayment deduction; or
+  - **(d)** Wilfully fails to notify an employer or a PAYE intermediary in accordance with section 18 of this Act or wilfully gives any false information, or wilfully misleads or attempts to mislead the Commissioner or any other officer, or any employer or other person, in relation to any matter or thing affecting a repayment deduction; or
 
-  - **((e))** Negligently fails to notify an employer in accordance with section 18 of this Act, or negligently fails to supply information to the Commissioner as required by section 24 of this Act, or negligently gives any false information, or negligently misleads or attempts to mislead the Commissioner or any other officer, or any employer or other person, in relation to any matter or thing affecting a repayment deduction.
+  - **(e)** Negligently fails to notify an employer or a PAYE intermediary in accordance with section 18 of this Act, , or negligently gives any false information, or negligently misleads or attempts to mislead the Commissioner or any other officer, or any employer or other person, in relation to any matter or thing affecting a repayment deduction.
 
-- **((2))** For the purposes of subsection (1)﻿(b) and subsection (1)﻿(c) of this section, a repayment deduction shall be deemed to have been made if and when payment is made of the net amount of any amount included in the earnings of an employee.
+- **(2)**
 
-- **((3))** A person shall not be convicted of an offence under subsection (1)﻿(c) of this section if the person satisfies the Court that the amount of the repayment deduction required to be made under Part II of this Act has been paid to the Commissioner, and that the person’s failure to make payment of the repayment deduction within the prescribed time was due to illness, accident, or other cause beyond the person’s control.
+- **(3)**
+
+## History
+
+- Subsection (1) was amended, as from 1 April 1997, by section 18(1)(a) Student Loan Scheme Amendment Act 1996 (1996 No 63) by substituting the words every borrower commits for the words every person commits.
+- Subsection (1)(a) to (c) was repealed, as from 1 April 1997, by section 18(1)(b) Student Loan Scheme Amendment Act 1996 (1996 No 63).
+- Subsection (1)(d) was amended, as from 1 April 1997, by section 18(1)(c) Student Loan Scheme Amendment Act 1996 (1996 No 63) by omitting the words , or wilfully fails to supply information to the Commissioner as required by section 24 of this Act,.
+- Subsection (1)(d) was amended by section 11(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words or a PAYE intermediary after the words an employer with application as from 1 April 2004.
+- Subsection (1)(e) was amended, as from 1 April 1997, by section 18(1)(d) Student Loan Scheme Amendment Act 1996 (1996 No 63) by omitting the words or negligently fails to supply information to the Commissioner as required by section 24 of this Act.
+- Subsection (1)(e) was amended by section 11(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) by inserting the words or a PAYE intermediary after the words an employer with application as from 1 April 2004.
+- Subsections (2) and (3) were repealed, as from 1 April 1997, by section 18(2) Student Loan Scheme Amendment Act 1996 (1996 No 63).

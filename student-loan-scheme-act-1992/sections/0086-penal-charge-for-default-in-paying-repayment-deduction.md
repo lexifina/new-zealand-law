@@ -1,7 +1,8 @@
 # Section 86: Penal charge for default in paying repayment deduction
 
-- **((1))** Where any employer knowingly applies or permits to be applied any repayment deduction, in whole or in part, for any purpose other than the payment of that repayment deduction to the Commissioner, that employer shall be chargeable by way of penalty, in addition to any penalty imposed by this Act, with a further amount (to be known as a penal charge) not exceeding an amount equal to treble the amount in respect of which default has been made (to be known as the deficient repayment deduction); and sections 369 and 420 to 426 of the Income Tax Act 1976 (which relate to the nature of penal tax and contain provisions relating to assessment, objections, and recovery) shall apply as if the penal charge were an amount of penal tax in respect of which the Commissioner of Inland Revenue had made an assessment under section 422 of the Income Tax Act 1976.
+*[repealed]*
 
-- **((2))** For the purposes of subsection (1) of this section, a repayment deduction shall be deemed to have been applied for a purpose other than the payment of that repayment deduction to the Commissioner if a deduction made in accordance with Part II of this Act has not been paid to the Commissioner by the due date.
+## History
 
-- **((3))** Notwithstanding subsection (1) of this section, no employer shall be chargeable with a penal charge under this section if that employer satisfies the Commissioner that the amount of the repayment deduction has been accounted for, and that the employer’s failure to account for it within the prescribed time was due to illness, accident, or other cause beyond the employer’s control.
+- Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words sections 186 to 194 of the Tax Administration Act 1994 for the words sections 369 and 420 to 426 of the Income Tax Act 1976. It was further amended by the same provision by substituting the words section 188 of the Tax Administration Act 1994 for the words section 422 of the Income Tax Act 1976.
+- Section 86 was repealed, as from 1 April 1997, by section 22 Student Loan Scheme Amendment Act 1996 (1996 No 63).

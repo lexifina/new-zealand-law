@@ -1,113 +1,247 @@
 # Section 2: Interpretation
 
-In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-“Assessable income” means assessable income as defined in section 2 of the Income Tax Act 1976:
+  **Assessable income**
 
-“Base interest rate”—
+> income: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
 
-- **((a))** Means,—
+> Assessable income: this definition was omitted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 
-  - **((i))** In respect of the income year ending with the 31st day of March 1993, 6 percent:
+  **Base interest rate**—
 
-  - **((ii))** In respect of each subsequent income year, such rate as is prescribed in respect of that income year by regulations made under section 87 of this Act in the last 6 months of the immediately preceding income year; and
+  - **(a)** Means,—
 
-- **((b))** Includes any interest rate specified in a loan contract as the real interest rate:
+    - **(i)** In respect of the tax year ending with the 31st day of March 1993, 6 percent:
 
-“Borrower” means any person who has received a student loan and who has not fully repaid that loan:
+    - **(ii)** In respect of each subsequent tax year, such rate as is prescribed in respect of that tax year by regulations made under section 87 of this Act in the last 6 months of the immediately preceding tax year; and
 
-“Commissioner” means the Commissioner of Inland Revenue as defined in the Inland Revenue Department Act 1974:
+  - **(b)** Includes any interest rate specified in a loan contract as the *real interest rate*:
 
-“Department” means the Inland Revenue Department:
+> Base interest rate: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
 
-“Employee” means an employee as defined in section 2 of the Income Tax Act 1976:
+  **Borrower** means any person who has received a student loan and who has not fully repaid that loan
 
-“Employer” means an employer as defined in section 2 of the Income Tax Act 1976:
+  **Challenge**, for the purposes of Part 5 of this Act, has the meaning given to it in section 3(1) of the Tax Administration Act 1994:.
 
-“Extra emolument”, in relation to any person, means an extra emolument as defined in section 2 of the Income Tax Act 1976:
+> Challenge: inserted, as from 1 October 1996, by section 2(1) Student Loan Scheme Amendment Act 1996 (1996 No 63).
 
-“Income-tested benefit” means an income-tested benefit as defined in section 2 of the Income Tax Act 1976:
+  **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964
 
-“Income year”, in respect of the income of any person, means an income year as defined in section 2 of the Income Tax Act 1976:
+> Chief Executive: this definition was inserted, as from 19 September 2000, by section 3(1) Student Loan Scheme Amendment Act 2000 (2000 No 33).
 
-“Interest adjustment rate” means,—
+  **collection** includes administration of a zero loan balance by the Commissioner for the purposes of determining whether the borrower is entitled to an interest write-off or interest reduction or refund under this Act
 
-- **((a))** In respect of the income year ending with the 31st day of March 1993, 2.2 percent:
+> Collection: this definition was inserted by section 4(1) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
 
-- **((b))** In respect of each subsequent income year, such rate as is prescribed in respect of that income year by regulations made under section 87 of this Act in the last 6 months of the immediately preceding income year:
+  **Commissioner** means the Commissioner of Inland Revenue as defined in the Tax Administration Act 1994
 
-“Interim repayment” means any repayment required to be made in accordance with sections 26 to 28 of this Act:
+> Commissioner: amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting Tax Administration Act 1994 for Inland Revenue Department Act 1974.
 
-“IRD loan balance” means the total amount outstanding under all loans—
+  **Department** means the Inland Revenue Department
 
-- **((a))** Obtained by the borrower under the student loan scheme; and
+  **Employee** means an employee as defined in paragraph (a) of the definition of *employee* in section OB 1 of the Income Tax Act 2004
 
-- **((b))** Transferred to the Commissioner for administration:
+> Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting paragraph (a) of the definition of *employee* in section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
 
-“Lender” means Her Majesty the Queen in right of New Zealand and acting through and by the Minister of Education:
+> Employee: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 
-“Loan balance” means the total amount outstanding under all loans obtained by the borrower under the student loan scheme:
+  **Employer** means an employer as defined in paragraphs (a) and (b) of the definition of *employer* in section OB 1 of the Income Tax Act 2004
 
-“Loan contract” means any loan agreement or contract entered into by the lender and the borrower under the student loan scheme:
+> Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
 
-“Loan manager” means any person who is appointed by the lender from time to time to establish and administer loan balances under the student loan scheme (other than any such loan balances that have been transferred to the Commissioner for collection):
+> Employer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting paragraphs (a) and (b) of the definition of *employer* in section OB 1 of the Income Tax Act 2004 for paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994.
 
-“Loan year” means a period of 12 months commencing on the 1st day of January and ending with the 31st day of December:
+  **extra emolument**, in relation to any person, has the meaning given to extra pay in section OB 1 of the Income Tax Act 2004.
 
-“Non-resident” means a person who is not resident in New Zealand in terms of section 241 of the Income Tax Act 1976:
+> Extra emolument: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
 
-“Non-resident repayment obligation” means a repayment obligation imposed under Part III of this Act:
+> Extra emolument: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 
-“Penal charge” means a charge imposed under section 87 of this Act:
+  **gross income** has the meaning given to income in section OB 1 of the Income Tax Act 2004.
 
-“Penal repayment obligation” means an obligation imposed under section 85 of this Act:
+> Gross income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
 
-“Penalty” means—
+> Gross income: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 
-- **((a))** Any penalty chargeable under the loan contract for failure to pay any repayment obligation:
+  **Income-tested benefit** means an *income-tested benefit* as defined in section OB 1 of the Income Tax Act 2004
 
-- **((b))** Any penalty or additional charge or other late payment charge chargeable under this Act or under the Income Tax Act 1976 (as applied by this Act):
+> Income-tested benefit: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
 
-“Periodic payer” means a borrower who is obliged to make interim repayments in accordance with sections 26 to 28 of this Act:
+> Income-tested benefit: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 
-“Primary employment earnings”, in relation to an employee and to any pay period, means primary employment earnings as defined in section 2 of the Income Tax Act 1976:
+  **Income year**
 
-“Repayment deduction” means any amount required to be deducted from salary or wages in accordance with Part II of this Act:
+> year: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
 
-“Repayment obligation”, in respect of any income year, means,—
+> Income year: this definition was omitted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 
-- **((a))** In the case of a borrower who is a resident for the whole of the income year, any repayment obligation assessed by the Commissioner under Part II of this Act:
+  **Interest adjustment rate** means,—
 
-- **((b))** In the case of a borrower who is a non-resident for the whole or part of the income year, any repayment obligation assessed by the Commissioner under Part III of this Act:
+  - **(a)** In respect of the tax year ending with the 31st day of March 1993, 2.2 percent:
 
-“Repayment percentage” means 10 percent or such other rate as may be determined by regulations made under section 87 of this Act:
+  - **(b)** In respect of each subsequent tax year, such rate as is prescribed in respect of that tax year by regulations made under section 87 of this Act in the last 6 months of the immediately preceding tax year:
 
-“Repayment threshold” means,—
+> Interest adjustment rate: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever it appears.
 
-- **((a))** In respect of the income year ending with the 31st day of March 1993, $12,670:
+  **Interim repayment** means any repayment required to be made in accordance with sections 26 to 28 of this Act
 
-- **((b))** In respect of the income year ending with the 31st day of March 1994 and each subsequent income year, $13,104 or such other amount as may be determined by regulations made under section 87 of this Act:
+  **IRD loan balance** means the total amount outstanding under all loans—
 
-“Resident” means a person who is resident in New Zealand in terms of section 241 of the Income Tax Act 1976:
+  - **(a)** obtained by the borrower under the student loan scheme; and
 
-“Residual repayment obligation” has the meaning given to that term by section 26(2) of this Act:
+  - **(b)** transferred to the Commissioner for collection—
 
-“Salary or wages”, in relation to any person, means salary or wages as defined in section 2 of the Income Tax Act 1976, except that, in this Act, it includes extra emoluments:
+  and includes any increase under section 103
 
-“Secondary employment earnings”, in relation to an employee and to any pay period, means secondary employment earnings as defined in section 2 of the Income Tax Act 1976:
+> IRD loan balance: paragraph (b) of this definition was amended by section 4(1) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) by substituting collection for administration, with application as from the income year commencing on 1 April 2000.
 
-“Student loan”—
+> IRD loan balance: this definition was substituted, as from 1 April 2007, by section 4(2) Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-- **((a))** Means any money advanced under the student loan scheme to a borrower; and
+  **Lender** means Her Majesty the Queen in right of New Zealand and acting through and by the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964
 
-- **((b))** Includes—
+> Lender: this definition was amended, as from 19 September 2000, by section 3(2) Student Loan Scheme Amendment Act 2000 (2000 No 33) by substituting Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964 for Minister of Education.
 
-  - **((i))** Any interest charged in respect of money advanced to a borrower under the student loan scheme; and
+  **Loan balance** means the total amount outstanding under all loans obtained by the borrower under the student loan scheme, and includes any increase under section 103
 
-  - **((ii))** Any administration fee payable, in accordance with a loan contract, by the borrower under that loan contract to the lender under that loan contract:
+> Loan balance: this definition was amended, as from 1 April 2007, by section 4(3) Student Loan Scheme Amendment Act 2007 (2007 No 13) by adding , and includes any increase under section 103.
 
-“Student loan scheme” means the scheme established by the lender on the 1st day of January 1992 to provide loan assistance to tertiary students; and includes the scheme so established as amended from time to time:
+  **Loan contract** means any loan agreement or contract entered into by the lender and the borrower under the student loan scheme
 
-“Terminal repayment obligation” has the same meaning as in section 29(2) of this Act:
+  **Loan manager** means any person who is appointed by the lender from time to time to establish and administer loan balances under the student loan scheme (other than any such loan balances that have been transferred to the Commissioner for collection)
 
-“Total interest rate” means the sum of the base interest rate and the interest adjustment rate.
+  **Loan year** means a period of 12 months commencing on the 1st day of January and ending with the 31st day of December
+
+  **Net income** means net income as defined in section OB 1 of the Income Tax Act 2004
+
+> Net income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+
+> Net income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+
+  **New Zealand based** has the meaning set out in subsection (2)
+
+> New Zealand based: this definition was inserted, as from 1 April 2007, by section 4(4) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
+  **Non-resident** means a person who is not resident in New Zealand in terms of section OE 1 of the Income Tax Act 2004
+
+> Non-resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OE 1 of the Income Tax Act 1994 for section 241 of the Income Tax Act 1976.
+
+> Non-resident: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for the words Income Tax Act 1994.
+
+  **overseas based** has the meaning set out in subsection (3)
+
+> overseas based: this definition was inserted, as from 1 April 2007, by section 4(4) Student Loan Scheme Amendment Act 2007 (2007 No 13).
+
+  **overseas based repayment obligation** means a repayment obligation imposed under Part 3 of this Act
+
+> Non-resident repayment obligation: this definition was amended, as from 1 April 2007, by section 4(5) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting overseas based for non-resident.
+
+  **PAYE intermediary** means a PAYE intermediary as defined in section OB 1 of the Income Tax Act 2004.
+
+> PAYE intermediary: this definition was inserted by section 4(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004
+
+> PAYE intermediary: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+
+  **Penal charge** means a charge imposed under section 86 of this Act
+
+> Penal charge: this definition was inserted, as from , by section 2 Student Loan Scheme Amendment Act 1993 (1993 No 12) by substituting section 86 for section 87.
+
+  **Penal repayment obligation** means an obligation imposed under section 85 of this Act
+
+  **Penalty** means—
+
+  - **(a)** Any penalty chargeable under the loan contract for failure to pay any repayment obligation:
+
+  - **(b)** Any penalty or additional charge or other late payment charge chargeable under this Act or under the Tax Administration Act 1994 (as applied by this Act):
+
+> Penalty: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting Tax Administration Act 1994 for Income Tax Act 1976.
+
+  **Periodic payer** means a borrower who is obliged to make interim repayments in accordance with sections 26 to 28 of this Act
+
+  **Primary employment earnings**, in relation to an employee and to any pay period, means *primary employment earnings* as defined in section OB 1 of the Income Tax Act 2004
+
+> Primary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+
+> Primary employment earnings: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+
+  **repayment code** means the repayment code specified in section 17B
+
+> repayment code: this definition was inserted by section 4(1) Student Loan Scheme Amendment Act (No 2) 2003 (2003 No 124) with application for pay periods ending as from 25 November 2003.
+
+  **Repayment deduction** means any amount required to be deducted from salary or wages in accordance with Part 2 of this Act
+
+  **Repayment obligation**, in respect of any tax year, means,—
+
+  - **(a)** In the case of a borrower who is New Zealand based for the whole of the tax year, any repayment obligation assessed by the Commissioner under Part 2 of this Act:
+
+  - **(b)** In the case of a borrower who is overseas based for the whole or part of the tax year, any repayment obligation assessed by the Commissioner under Part 3 of this Act:
+
+> Repayment obligation: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
+
+> Repayment obligation: paragraph (a) of this definition was amended, as from 1 April 2007, by section 4(6)(a) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting New Zealand based for a resident.
+
+> Repayment obligation: paragraph (b) of this definition was amended, as from 1 April 2007, by section 4(6)(b) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting overseas based for a non-resident.
+
+  **Repayment percentage** means 10 percent or such other rate as may be determined by regulations made under section 87 of this Act
+
+  **Repayment threshold** means,—
+
+  - **(a)** In respect of the tax year ending with the 31st day of March 1993, $12,670:
+
+  - **(b)** In respect of the tax year ending with the 31st day of March 1994 and each subsequent tax year, $13,104 or such other amount as may be determined by regulations made under section 87 of this Act:
+
+> Repayment threshold: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
+
+  **Resident** means a person who is resident in New Zealand in terms of section OE 1 of the Income Tax Act 2004
+
+> Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OE 1 of the Income Tax Act 1994 for section 241 of the Income Tax Act 1976.
+
+> Resident: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+
+  **Residual repayment obligation** has the meaning given to that term by section 26(2) of this Act
+
+  **Salary or wages**, in relation to any person, means *salary or wages* as defined in section OB 1 of the Income Tax Act 2004, except that, in this Act, it includes extra emoluments
+
+> Salary or wages: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+
+> Salary or wages: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+
+  **Secondary employment earnings**, in relation to an employee and to any pay period, means *secondary employment earnings* as defined in section OB 1 of the Income Tax Act 2004
+
+> secondary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+
+> secondary employment earnings: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+
+  **Student loan**—
+
+  - **(a)** Means any money advanced under the student loan scheme to a borrower; and
+
+  - **(b)** Includes—
+
+    - **(i)** Any interest charged in respect of money advanced to a borrower under the student loan scheme; and
+
+    - **(ii)** Any administration fee payable, in accordance with a loan contract, by the borrower under that loan contract to the lender under that loan contract:
+
+  **Student loan scheme** means the scheme established by the lender on the 1st day of January 1992 to provide loan assistance to tertiary students; and includes the scheme so established as amended from time to time
+
+  **tax year**, in respect of the income of a person, means a tax year as defined in section OB 1 of the Income Tax Act 2004
+
+> tax year: this definition was inserted, as from 1 April 2005, by section 161 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+
+  **Terminal repayment obligation** has the same meaning as in section 29(2) of this Act
+
+  **total interest rate** means,—
+
+  - **(a)** in respect of any tax year ending on or before 31 March 2006, the sum of the base interest rate and the interest adjustment rate:
+
+  - **(b)** in respect of each tax year ending after 31 March 2006, the rate prescribed in respect of that tax year by regulations made under section 87 in the last 6 months of the immediately preceding tax year.
+
+> total interest rate: this definition was substituted, as from 22 December 2005, by section 3 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+
+- **(2)** For the purposes of this Act, a borrower is **New Zealand based** for each day on which that borrower is entitled to a full interest write-off under section 38AA.
+
+- **(3)** For the purposes of this Act, a borrower is **overseas based** for each day on which that borrower is not entitled to a full interest write-off under section 38AA.
+
+## History
+
+- Subsections (2) and (3) were inserted, as from 1 April 2007, by section 4(8) Student Loan Scheme Amendment Act 2007 (2007 No 13).

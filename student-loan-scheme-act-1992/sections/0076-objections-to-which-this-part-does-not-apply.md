@@ -1,11 +1,7 @@
 # Section 76: Objections to which this Part does not apply
 
-Except so far as may be expressly provided in this Act, this Part of this Act shall not confer any right of objection with respect to—
+*[repealed]*
 
-- **((a))** The rate of interest charged under the loan contract:
+## History
 
-- **((b))** Any decision or determination of the Commissioner made in exercise of any power or discretion conferred upon the Commissioner to enlarge or extend the time for giving any notice, making any application, furnishing any return, or doing any other act, matter, or thing:
-
-- **((c))** Any matter which is left to the discretion, judgment, opinion, approval, consent, or determination of the Commissioner:
-
-- **((d))** Any matter in respect of which it is expressly provided that there shall be no right of objection to the decision or determination of the Commissioner.
+- Sections 70 to 76 were repealed, as from 1 October 1996, by section 17(1) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* section 17(2) and (3) of that Act for transitional provisions.

@@ -1,3 +1,7 @@
 # Section 70: Manner in which objection to be made
 
-Every objection under section 64 or section 65 or section 66 or section 67 or section 68 of this Act shall be made by delivering or posting to the Commissioner a written notice of objection stating the grounds of that person’s objection.
+*[repealed]*
+
+## History
+
+- Sections 70 to 76 were repealed, as from 1 October 1996, by section 17(1) Student Loan Scheme Amendment Act 1996 (1996 No 63). *See* section 17(2) and (3) of that Act for transitional provisions.
