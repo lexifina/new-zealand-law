@@ -1,3 +1,9 @@
-# Section 14: Duty of Board to furnish prescribed information.
+# Section 14: Duty of Board to furnish prescribed information
 
-It shall be the duty of every Board to furnish to the Medical Officer of Health such information and particulars as may be prescribed with respect to persons suffering or suspected of suffering from tuberculosis who are admitted to or discharged from, or are patients in or attending for examination or treatment at, any institution or tuberculosis clinic under the control of the Board.
+*[repealed]*
+
+## History
+
+- Section 14 was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by substituting the words area health board and every Hospital Board for the word Board where it first occurs.
+- Section 14 was further amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by substituting the words area health board or Hospital Board for the word Board where it secondly occurs.
+- Sections 11 to 14 were repealed, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
