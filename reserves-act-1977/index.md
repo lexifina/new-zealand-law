@@ -7,31 +7,38 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part I: Administration
+### Part 1: Administration
 
 - [Section 3: General purpose of this Act](sections/0003-general-purpose-of-this-act.md)
 - [Section 4: Minister may require reports as to land to be reserved or otherwise protected](sections/0004-minister-may-require-reports-as-to-land-to-be-reserved-or-otherwise-pr.md)
 - [Section 5: Restricting application of this Act](sections/0005-restricting-application-of-this-act.md)
+- [Section 5A: Director-General to administer special leases and grazing permits over certain reserves](sections/0005a-director-general-to-administer-special-leases-and-grazing-permits-over.md)
 - [Section 6: Powers of Minister in cases of doubt](sections/0006-powers-of-minister-in-cases-of-doubt.md)
 - [Section 7: Director of Reserves](sections/0007-director-of-reserves.md)
 - [Section 8: Rangers](sections/0008-rangers.md)
 - [Section 9: Committees](sections/0009-committees.md)
-- [Section 10: Delegation of Minister’s powers](sections/0010-delegation-of-ministers-powers.md)
+- [Section 10: Delegation of Minister's powers](sections/0010-delegation-of-minister-s-powers.md)
 - [Section 11: Department may engage persons on contract](sections/0011-department-may-engage-persons-on-contract.md)
 
-### Part II: Acquisition of Land for Reserves
+### Part 2: Acquisition of land for reserves
 
-- [Section 12: Minister’s powers](sections/0012-ministers-powers.md)
-- [Section 13: Minister may declare reserve to be a New Zealand reserve](sections/0013-minister-may-declare-reserve-to-be-a-new-zealand-reserve.md)
+- [Section 12: Minister's powers](sections/0012-minister-s-powers.md)
+- [Section 13: Governor-General may declare reserve to be National reserve](sections/0013-governor-general-may-declare-reserve-to-be-national-reserve.md)
 - [Section 14: Local authority may declare land vested in it to be a reserve](sections/0014-local-authority-may-declare-land-vested-in-it-to-be-a-reserve.md)
 - [Section 15: Exchange of reserves for other land](sections/0015-exchange-of-reserves-for-other-land.md)
 
-### Part III: Classification and Management of Reserves
+### Part 2A: Policy
+
+> Part 2A, comprising section 15A, was inserted, as from 10 April 1990, by section 94 Conservation Law Reform Act 1990 (1990 No 31).
+
+- [Section 15A: General policy](sections/0015a-general-policy.md)
+
+### Part 3: Classification and management of reserves
 
 
-*Classification and Purpose of Reserves*
+*Classification and purpose of reserves*
 
-- [Section 16: Minister to classify reserves](sections/0016-minister-to-classify-reserves.md)
+- [Section 16: Classification of reserves](sections/0016-classification-of-reserves.md)
 - [Section 17: Recreation reserves](sections/0017-recreation-reserves.md)
 - [Section 18: Historic reserves](sections/0018-historic-reserves.md)
 - [Section 19: Scenic reserves](sections/0019-scenic-reserves.md)
@@ -40,11 +47,13 @@
 - [Section 22: Government purpose reserves](sections/0022-government-purpose-reserves.md)
 - [Section 23: Local purpose reserves](sections/0023-local-purpose-reserves.md)
 - [Section 24: Change of classification or purpose or revocation of reserves](sections/0024-change-of-classification-or-purpose-or-revocation-of-reserves.md)
+- [Section 24A: Change of purpose of reserve by territorial authority or regional council](sections/0024a-change-of-purpose-of-reserve-by-territorial-authority-or-regional-coun.md)
 - [Section 25: Effect of revocation of reserve or change of classification or purpose](sections/0025-effect-of-revocation-of-reserve-or-change-of-classification-or-purpose.md)
 
-*Management and Control of Reserves*
+*Management and control of reserves*
 
 - [Section 26: Vesting of reserves](sections/0026-vesting-of-reserves.md)
+- [Section 26A: Vesting of certain reserves](sections/0026a-vesting-of-certain-reserves.md)
 - [Section 27: Cancelling vesting of reserves](sections/0027-cancelling-vesting-of-reserves.md)
 - [Section 28: Appointing a local authority to control and manage a reserve](sections/0028-appointing-a-local-authority-to-control-and-manage-a-reserve.md)
 - [Section 29: Appointing a voluntary organisation to control and manage a reserve](sections/0029-appointing-a-voluntary-organisation-to-control-and-manage-a-reserve.md)
@@ -58,13 +67,16 @@
 - [Section 37: Administering body may control and manage more than one reserve](sections/0037-administering-body-may-control-and-manage-more-than-one-reserve.md)
 - [Section 38: Control and management of land that is not a reserve](sections/0038-control-and-management-of-land-that-is-not-a-reserve.md)
 - [Section 39: Provision of technical assistance to administering body](sections/0039-provision-of-technical-assistance-to-administering-body.md)
+- [Section 39A: Annual financial statements](sections/0039a-annual-financial-statements.md)
 
-*Functions of Administering Body*
+*Functions of administering body*
 
 - [Section 40: Functions of administering body](sections/0040-functions-of-administering-body.md)
+- [Section 40A: Conservation management strategies](sections/0040a-conservation-management-strategies.md)
+- [Section 40B: Conservation management plans in respect of reserves administered by Department](sections/0040b-conservation-management-plans-in-respect-of-reserves-administered-by-d.md)
 - [Section 41: Management plans](sections/0041-management-plans.md)
 
-*General Powers of Minister and of Administering Body*
+*General powers of Minister and of administering body*
 
 - [Section 42: Preservation of trees and bush](sections/0042-preservation-of-trees-and-bush.md)
 - [Section 43: Fencing and maintenance of reserves](sections/0043-fencing-and-maintenance-of-reserves.md)
@@ -73,12 +85,14 @@
 - [Section 46: Grant of rights to Maoris](sections/0046-grant-of-rights-to-maoris.md)
 - [Section 47: Wilderness areas](sections/0047-wilderness-areas.md)
 - [Section 48: Grants of rights of way and other easements](sections/0048-grants-of-rights-of-way-and-other-easements.md)
+- [Section 48A: Use of reserve for communications station](sections/0048a-use-of-reserve-for-communications-station.md)
 - [Section 49: Taking of specimens](sections/0049-taking-of-specimens.md)
 - [Section 50: Taking or killing of fauna](sections/0050-taking-or-killing-of-fauna.md)
 - [Section 51: Introduction of flora and fauna](sections/0051-introduction-of-flora-and-fauna.md)
+- [Section 51A: Introduction of biological control organisms](sections/0051a-introduction-of-biological-control-organisms.md)
 - [Section 52: Union of reserves](sections/0052-union-of-reserves.md)
 
-*Particular Powers of Minister and Administering Body*
+*Particular powers of Minister and administering body*
 
 - [Section 53: Powers (other than leasing) in respect of recreation reserves](sections/0053-powers-other-than-leasing-in-respect-of-recreation-reserves.md)
 - [Section 54: Leasing powers in respect of recreation reserves (except farming, grazing, or afforestation leases)](sections/0054-leasing-powers-in-respect-of-recreation-reserves-except-farming-grazin.md)
@@ -86,14 +100,17 @@
 - [Section 56: Leasing powers in respect of scenic reserves](sections/0056-leasing-powers-in-respect-of-scenic-reserves.md)
 - [Section 57: Powers in respect of nature reserves](sections/0057-powers-in-respect-of-nature-reserves.md)
 - [Section 58: Powers in respect of historic reserves](sections/0058-powers-in-respect-of-historic-reserves.md)
+- [Section 58A: Leasing powers in respect of historic reserves](sections/0058a-leasing-powers-in-respect-of-historic-reserves.md)
 - [Section 59: Powers in respect of scientific reserves](sections/0059-powers-in-respect-of-scientific-reserves.md)
+- [Section 59A: Granting of concessions on reserves administered by Crown](sections/0059a-granting-of-concessions-on-reserves-administered-by-crown.md)
 - [Section 60: Powers in respect of Government purpose reserves](sections/0060-powers-in-respect-of-government-purpose-reserves.md)
 - [Section 61: Powers (including leasing) in respect of local purpose reserves](sections/0061-powers-including-leasing-in-respect-of-local-purpose-reserves.md)
+- [Section 61A: Leases in respect of reserves for aerodrome purposes](sections/0061a-leases-in-respect-of-reserves-for-aerodrome-purposes.md)
 - [Section 62: Powers of Commissioner of Crown Lands](sections/0062-powers-of-commissioner-of-crown-lands.md)
 - [Section 63: Reserves not vested in the Crown](sections/0063-reserves-not-vested-in-the-crown.md)
 - [Section 64: Administering body may purchase land on deferred payments](sections/0064-administering-body-may-purchase-land-on-deferred-payments.md)
 
-*Special Provisions as to Recreation Reserves Set Apart for Racecourse Purposes*
+*Special provisions as to recreation reserves set apart for racecourse purposes*
 
 - [Section 65: Bylaws](sections/0065-bylaws.md)
 - [Section 66: Club may use reserve on conditions](sections/0066-club-may-use-reserve-on-conditions.md)
@@ -102,10 +119,10 @@
 - [Section 69: Annual statement of accounts and report](sections/0069-annual-statement-of-accounts-and-report.md)
 - [Section 70: Special Acts dealing with racecourse reserves to be read subject to this Act](sections/0070-special-acts-dealing-with-racecourse-reserves-to-be-read-subject-to-th.md)
 
-*Farming and Other Leases*
+*Farming and other leases*
 
 - [Section 71: Farming by administering body](sections/0071-farming-by-administering-body.md)
-- [Section 72: Farming by Land Settlement Board](sections/0072-farming-by-land-settlement-board.md)
+- [Section 72: Farming by another person or body](sections/0072-farming-by-another-person-or-body.md)
 - [Section 73: Leasing of recreation reserves for farming, grazing, afforestation, or other purposes](sections/0073-leasing-of-recreation-reserves-for-farming-grazing-afforestation-or-ot.md)
 - [Section 74: Licences to occupy reserves temporarily](sections/0074-licences-to-occupy-reserves-temporarily.md)
 
@@ -113,12 +130,13 @@
 
 - [Section 75: Afforestation by administering body](sections/0075-afforestation-by-administering-body.md)
 
-*Protected Private Land, and Conservation Covenants*
+*Protected private land, and conservation covenants*
 
 - [Section 76: Declaration of protected private land](sections/0076-declaration-of-protected-private-land.md)
 - [Section 77: Conservation covenants](sections/0077-conservation-covenants.md)
+- [Section 77A: Nga Whenua Rahui kawenata](sections/0077a-nga-whenua-rahui-kawenata.md)
 
-### Part IV: Financial Provisions
+### Part 4: Financial provisions
 
 - [Section 78: Application of revenue from reserves](sections/0078-application-of-revenue-from-reserves.md)
 - [Section 79: Funds of administering bodies](sections/0079-funds-of-administering-bodies.md)
@@ -128,15 +146,17 @@
 - [Section 83: Application of proceeds from exchange](sections/0083-application-of-proceeds-from-exchange.md)
 - [Section 84: Minister may authorise diversion of money](sections/0084-minister-may-authorise-diversion-of-money.md)
 - [Section 85: Minister may authorise expenditure of money on land that is not a reserve](sections/0085-minister-may-authorise-expenditure-of-money-on-land-that-is-not-a-rese.md)
+- [Section 85A: Minister may authorise certain administering bodies to spend proceeds from certain reserves for other purposes](sections/0085a-minister-may-authorise-certain-administering-bodies-to-spend-proceeds.md)
 - [Section 86: Payment of rates on Maori reservations](sections/0086-payment-of-rates-on-maori-reservations.md)
 - [Section 87: Payment of rates on protected private land](sections/0087-payment-of-rates-on-protected-private-land.md)
 - [Section 88: Annual statement and audit of accounts](sections/0088-annual-statement-and-audit-of-accounts.md)
+- [Section 88A: Crown entities](sections/0088a-crown-entities.md)
 - [Section 89: Contributions and advances by local authorities](sections/0089-contributions-and-advances-by-local-authorities.md)
 - [Section 90: Borrowing powers of administering body](sections/0090-borrowing-powers-of-administering-body.md)
 - [Section 91: Administering body may have debit in accounts in anticipation of revenue](sections/0091-administering-body-may-have-debit-in-accounts-in-anticipation-of-reven.md)
 - [Section 92: Relief of lessees and licensees of reserves](sections/0092-relief-of-lessees-and-licensees-of-reserves.md)
 
-### Part V: Miscellaneous Provisions
+### Part 5: Miscellaneous provisions
 
 
 *Offences*
@@ -149,6 +169,7 @@
 - [Section 98: Offences with respect to officers or rangers](sections/0098-offences-with-respect-to-officers-or-rangers.md)
 - [Section 99: Time within which information may be laid](sections/0099-time-within-which-information-may-be-laid.md)
 - [Section 100: Stopping and searching of boats](sections/0100-stopping-and-searching-of-boats.md)
+- [Section 100A: Removal of boats in certain circumstances](sections/0100a-removal-of-boats-in-certain-circumstances.md)
 - [Section 101: Proceedings in respect of offences](sections/0101-proceedings-in-respect-of-offences.md)
 - [Section 102: Evidence of offences](sections/0102-evidence-of-offences.md)
 - [Section 103: General penalty for offences](sections/0103-general-penalty-for-offences.md)
@@ -163,9 +184,9 @@
 
 *Mining*
 
-- [Section 109: Application of Mining Act 1971 and Coal Mines Act 1925 to reserves](sections/0109-application-of-mining-act-1971-and-coal-mines-act-1925-to-reserves.md)
+- [Section 109: Application of Mining Act 1971 and Coal Mines Act 1979 to reserves](sections/0109-application-of-mining-act-1971-and-coal-mines-act-1979-to-reserves.md)
 
-*General Provisions*
+*General provisions*
 
 - [Section 110: Removal and disposal of vehicles and boats](sections/0110-removal-and-disposal-of-vehicles-and-boats.md)
 - [Section 111: Road reserve may be dedicated as a road](sections/0111-road-reserve-may-be-dedicated-as-a-road.md)
@@ -180,12 +201,14 @@
 - [Section 120: Rights of objection and of making submissions](sections/0120-rights-of-objection-and-of-making-submissions.md)
 - [Section 121: Minister may give conditional consent or approval](sections/0121-minister-may-give-conditional-consent-or-approval.md)
 - [Section 122: Special provisions as to reserves administered under Tourist and Health Resorts Control Act 1908](sections/0122-special-provisions-as-to-reserves-administered-under-tourist-and-healt.md)
+- [Section 122A: Control of dogs](sections/0122a-control-of-dogs.md)
 - [Section 123: Regulations](sections/0123-regulations.md)
 - [Section 124: Amendments](sections/0124-amendments.md)
 - [Section 125: Repeals](sections/0125-repeals.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Basic Provisions Applicable to Leases or Licences of Recreation Reserves and Scenic Reserves](schedules/0001-basic-provisions-applicable-to-leases-or-licences-of-recreation-reserv.md)
-- [SECOND SCHEDULE: Enactments Amended](schedules/0002-enactments-amended.md)
-- [THIRD SCHEDULE: Enactments Repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 1: Basic provisions applicable to leases or licences of recreation reserves and scenic reserves](schedules/0001-basic-provisions-applicable-to-leases-or-licences-of-recreation-reserv.md)
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
+- [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 4: Land that may be held as reserve](schedules/0004-land-that-may-be-held-as-reserve.md)
