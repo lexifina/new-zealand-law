@@ -1,5 +1,10 @@
 # Section 62: Power to dispose of property
 
-- **((1))** Subject to the provisions of the Act under which any land was acquired or taken the Commission may sell, lease, mortgage, charge, or otherwise dispose of any real or personal property vested in it.
+*[repealed]*
 
-- **((2))** Every such sale, lease, mortgage, charge, or other disposition of any land or buildings shall be subject to the consent of the Minister which may be given generally or in any particular case or class of cases, and the Minister, in consenting to any such sale, lease, mortgage, charge, or other disposition, may, notwithstanding anything in section 104 of the Local Authorities Loans Act 1956, impose conditions as to the manner in which any money obtained therefrom shall be expended, and the Commission shall expend the money accordingly.
+## History
+
+- Subsection (3) was inserted, as from 20 October 1978, by section 23 Fire Service Amendment Act 1978 (1978 No 29).
+- Section 62 was substituted, as from 1 January 1991, by section 45(1) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2) was amended, as from 1 July 1998, by section 2(3) Fire Service Amendment Act 1998 (1998 No 13) by omitting the words , unless the provisions of section 104 of the Local Authorities Loans Act 1956 otherwise apply,.
+- Section 62 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

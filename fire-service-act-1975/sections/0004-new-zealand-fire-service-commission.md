@@ -1,15 +1,32 @@
 # Section 4: New Zealand Fire Service Commission
 
-- **((1))** There is hereby constituted a commission to be known as the New Zealand Fire Service Commission.
+- **(1)** There is hereby constituted a commission to be known as the New Zealand Fire Service Commission.
 
-- **((2))** The New Zealand Fire Service Commission shall be a body corporate having perpetual succession and a common seal and with power to acquire, hold, and dispose of real and personal property, to sue and to be sued, and to do and suffer all such other acts and things as bodies corporate may lawfully do or suffer.
+- **(2)** The Commission is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
 
-- **((3))** The New Zealand Fire Service Commission is hereby declared to be the successor of the Fire Service Commission.
+- **(2A)** The Crown Entities Act 2004 applies to the Commission except to the extent that this Act expressly provides otherwise.
 
-- **((4))** The Fire Service Commission is hereby abolished.
+- **(3)** The New Zealand Fire Service Commission is hereby declared to be the successor of the Fire Service Commission.
 
-- **((5))** Every reference in any enactment or any document to the Fire Service Commission shall hereafter, unless the context otherwise requires, be read as a reference to the New Zealand Fire Service Commission.
+- **(4)** The Fire Service Commission is hereby abolished.
 
-- **((6))** The common seal of the New Zealand Fire Service Commission shall not be affixed to any deed or instrument except pursuant to a resolution of the Commission, and every deed or instrument required to be under seal shall be signed by 2 persons, of whom one shall be a member of the Commission, and the other either a member of the Commission or an employee of the Commission authorised in that behalf by the Commission.
+- **(5)** Every reference in any enactment or any document to the Fire Service Commission shall hereafter, unless the context otherwise requires, be read as a reference to the New Zealand Fire Service Commission.
 
-- **((7))** The New Zealand Fire Service Commission shall be deemed to be a local authority for the purposes of the Public Revenues Act 1953, the Town and Country Planning Act 1953, and the Local Authorities Loans Act 1956.
+- **(6)**
+
+- **(7)** The New Zealand Fire Service Commission shall be deemed to be a local authority for the purposes of Part 2 of the Public Works Act 1981, and the Reserves Act 1977,.
+
+- **(8)**
+
+## History
+
+- Subsection (2) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (2A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (6) was repealed, as from 1 January 1991, by section 4 Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (7) was substituted, as from 20 October 1978, by section 3 Fire Service Amendment Act 1978 (1978 No 49).
+- Subsection (7) was amended, as from 1 February 1982, by section 247(4) Public Works Act 1981 (1981 No 35) by inserting the words Part 2 of the Public Works Act 1981.
+- Subsection (7) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by omitting the words and the Town and Country Planning Act 1977.
+- Subsection (7) was amended, as from 1 July 1998, by section 2(1) Fire Service Amendment Act 1998 (1998 No 13) by omitting the words the Local Authorities Loans Act 1956,.
+- Subsection (7) was amended, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10) by omitting the words the Public Finance Act 1977,.
+- Subsection (8) was inserted, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).
+- Subsection (8) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

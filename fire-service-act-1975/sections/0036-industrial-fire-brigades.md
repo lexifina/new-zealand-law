@@ -1,44 +1,44 @@
 # Section 36: Industrial fire brigades
 
-- **((1))** The owner or occupier of any commercial or industrial premises may, for the purpose of protecting those premises from fire, organise and maintain a group of persons as an industrial fire brigade and appoint a principal officer for the group.
+- **(1)** The owner or occupier of any commercial or industrial premises may, for the purpose of protecting those premises from fire, organise and maintain a group of persons as an industrial fire brigade and appoint a principal officer for the group.
 
-- **((2))** In organising the group, the owner or occupier shall set out in writing the conditions of service of the group and those conditions shall be expressed in the instrument under which the group is organised, or in rules and regulations of the group, or in regulations which apply to the group.
+- **(2)** In organising the group, the owner or occupier shall set out in writing the conditions of service of the group and those conditions shall be expressed in the instrument under which the group is organised, or in rules and regulations of the group, or in regulations which apply to the group.
 
-- **((3))** Where any group of persons is proposed to be organised as an industrial fire brigade within any Fire District or in any area or on any premises which the fire brigade of the Fire District is under an obligation to protect, the owner or occupier who is organising the group shall enter into an agreement with the Commission for the co-ordination of the proposed industrial fire brigade and any fire brigade authorised or employed by the Commission in the event of a fire on the premises of that owner or occupier.
+- **(3)** Where any group of persons is proposed to be organised as an industrial fire brigade within any Fire District or in any area or on any premises which the fire brigade of the Fire District is under an obligation to protect, the owner or occupier who is organising the group shall enter into an agreement with the Commission for the co-ordination of the proposed industrial fire brigade and any fire brigade authorised or employed by the Commission in the event of a fire on the premises of that owner or occupier.
 
-- **((4))** Notwithstanding anything in section 28 of this Act, any agreement made pursuant to subsection (3) of this section may make all necessary provision for the unified command of the proposed industrial fire brigade and any other fire brigade when they are co-operating on the premises which the proposed industrial fire brigade has been organised to protect.
+- **(4)** Notwithstanding anything in section 28 of this Act, any agreement made pursuant to subsection (3) of this section may make all necessary provision for the unified command of the proposed industrial fire brigade and any other fire brigade when they are co-operating on the premises which the proposed industrial fire brigade has been organised to protect.
 
-- **((5))** Where any group of persons has been organised in accordance with the foregoing provisions of this section, the owner or occupier of the premises which the group has been organised to protect may apply to the Commission for the group to be registered as an industrial fire brigade for the purposes of this Act.
+- **(5)** Where any group of persons has been organised in accordance with the foregoing provisions of this section, the owner or occupier of the premises which the group has been organised to protect may apply to the Commission for the group to be registered as an industrial fire brigade for the purposes of this Act.
 
-- **((6))** On any application for registration the Commission shall satisfy itself—
+- **(6)** On any application for registration the Commission shall satisfy itself—
 
-  - **((a))** That the conditions of organisation of the group and the conditions of service under which the persons in the group will perform their duties are such as will ensure the maintenance of good conduct, discipline, and efficiency among them, and their speedy attendance with the necessary equipment on the occasion of an alarm of fire; and
+  - **(a)** That the conditions of organisation of the group and the conditions of service under which the persons in the group will perform their duties are such as will ensure the maintenance of good conduct, discipline, and efficiency among them, and their speedy attendance with the necessary equipment on the occasion of an alarm of fire; and
 
-  - **((b))** That the group is or will become reasonably efficient as to staffing, equipment, and training to operate as an industrial fire brigade and to meet the requirements of the premises which it is intended to protect.
+  - **(b)** That the group is or will become reasonably efficient as to staffing, equipment, and training to operate as an industrial fire brigade and to meet the requirements of the premises which it is intended to protect.
 
-- **((7))** Where the Commission is satisfied that the requirements of subsection (6) of this section have been met, it may register the group as an industrial fire brigade.
+- **(7)** Where the Commission is satisfied that the requirements of subsection (6) of this section have been met, it may register the group as an industrial fire brigade.
   In making any such registration the Commission may impose any conditions it considers necessary, but the imposition of conditions shall not affect the validity of the registration.
 
-- **((8))** The Commission may revoke the registration of an industrial fire brigade if—
+- **(8)** The Commission may revoke the registration of an industrial fire brigade if—
 
-  - **((a))** It ceases to function as an industrial fire brigade; or
+  - **(a)** It ceases to function as an industrial fire brigade; or
 
-  - **((b))** It fails for 2 consecutive years to maintain such reasonable standard of efficiency as the Commission may determine to be proper in the circumstances.
+  - **(b)** It fails for 2 consecutive years to maintain such reasonable standard of efficiency as the Commission may determine to be proper in the circumstances.
 
-- **((9))** The Commission may enter into an agreement with the owner or occupier of any premises protected by any industrial fire brigade providing for that industrial fire brigade to conform to any co-ordination scheme for the time being in force:
+- **(9)** The Commission may enter into an agreement with the owner or occupier of any premises protected by any industrial fire brigade providing for that industrial fire brigade to conform to any co-ordination scheme for the time being in force:
 
   Provided that nothing in any such agreement shall require the utilisation outside those premises of any industrial fire brigade or of any members or equipment of that industrial fire brigade deemed by the owner or occupier of those premises to be essential for the protection of those premises at the time when a call for assistance is received from any other place.
 
-- **((10))** Where any industrial fire brigade operates either on the premises for the protection of which it is maintained or outside those premises under an agreement made pursuant to subsection (9) of this section—
+- **(10)** Where any industrial fire brigade operates either on the premises for the protection of which it is maintained or outside those premises under an agreement made pursuant to subsection (9) of this section—
 
-  - **((a))** The principal officer of that industrial fire brigade may perform all the functions and duties and exercise all the powers of the person for the time being in charge of a fire brigade under section 28(4) of this Act where—
+  - **(a)** The principal officer of that industrial fire brigade may perform all the functions and duties and exercise all the powers of the person for the time being in charge of a fire brigade under section 28(4) of this Act where—
 
-    - **((i))** No such person is present at the fire; or
+    - **(i)** No such person is present at the fire; or
 
-    - **((ii))** The principal officer is in charge of the unified command pursuant to subsection (4) of this section; and
+    - **(ii)** The principal officer is in charge of the unified command pursuant to subsection (4) of this section; and
 
-  - **((b))** Sections 42 and 43 of this Act shall apply as if the owner or occupier who organised the industrial fire brigade were a Chief Fire Officer, the industrial fire brigade were a fire brigade, and the members thereof were members of a fire brigade.
+  - **(b)** Sections 42 and 43 of this Act shall apply as if the owner or occupier who organised the industrial fire brigade were a Chief Fire Officer, the industrial fire brigade were a fire brigade, and the members thereof were members of a fire brigade.
 
-- **((11))** No member of an industrial fire brigade shall be required to become a member of any service organisation by reason of his services with the industrial fire brigade unless that member has entered into an agreement of service as a fulltime member of that industrial fire brigade.
+- **(11)** No member of an industrial fire brigade shall be required to become a member of any service organisation by reason of his services with the industrial fire brigade unless that member has entered into an agreement of service as a fulltime member of that industrial fire brigade.
 
-- **((12))** The Crown may, in respect of any premises or property owned or occupied by it, organise and maintain a group of persons and appoint a principal officer to the group for the purposes of protecting those premises or that property from fire, and may apply for registration of that group as an industrial fire brigade, and in any such case the provisions of this section shall apply as though the Crown was an owner or occupier of commercial or industrial premises.
+- **(12)** The Crown may, in respect of any premises or property owned or occupied by it, organise and maintain a group of persons and appoint a principal officer to the group for the purposes of protecting those premises or that property from fire, and may apply for registration of that group as an industrial fire brigade, and in any such case the provisions of this section shall apply as though the Crown was an owner or occupier of commercial or industrial premises.

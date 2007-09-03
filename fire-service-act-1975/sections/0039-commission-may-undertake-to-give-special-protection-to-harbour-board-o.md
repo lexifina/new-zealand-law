@@ -1,3 +1,0 @@
-# Section 39: Commission may undertake to give special protection to Harbour Board or to owner of property outside a Fire District
-
-The Commission may from time to time enter into an agreement with a Harbour Board or with the owner or occupier of property situated outside a Fire District with respect to any property in the possession or under the control of that Harbour Board or of that owner or occupier to afford that property a greater measure of protection from fire than it would receive under this Act or under the Forest and Rural Fires Act 1955, otherwise than by maintaining or assisting in maintaining an industrial fire brigade.

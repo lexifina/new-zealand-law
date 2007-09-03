@@ -1,7 +1,0 @@
-# Section 47: Liability to make contributions to meet estimated expenditure of Commission
-
-- **((1))** There shall be paid to the Commission in respect of the total estimated expenditure of the Commission in each financial year by the insurance companies a contribution equal to 22 percent of the total gross amount of the premiums received by or due to them as shown in the returns sent by them to the Commission, pursuant to section 51 of this Act, during the year ended on the 31st day of December immediately preceding the commencement of that financial year.
-
-- **((2))** There shall be paid to the Commission in respect of the total estimated expenditure of the Commission in each financial year, out of money appropriated by Parliament for the purpose, a contribution which, when added to the amount of the other contribution paid under this section and to the amount of the levy paid to the Commission in that financial year under section 48 of this Act, equals the amount of that total estimated expenditure.
-
-- **((3))** For the purposes of subsection (2) of this section, the contribution payable in each financial year shall in the first instance be calculated at 27.5 percent of the amount of the total estimated expenditure of the Commission, and the first instalment payable in the next succeeding financial year shall be adjusted accordingly to amend the contribution payable to that prescribed by that subsection.

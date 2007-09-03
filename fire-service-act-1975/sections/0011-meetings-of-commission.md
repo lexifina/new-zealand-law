@@ -1,11 +1,9 @@
 # Section 11: Meetings of Commission
 
-- **((1))** Meetings of the Commission shall be held at such times and places as the Commission or the Chairman thereof from time to time determines.
+*[repealed]*
 
-- **((2))** At all meetings of the Commission 2 Commissioners shall be a quorum.
+## History
 
-- **((3))** At any meeting of the Commission the Chairman shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
-
-- **((4))** Subject to this Act, the decision of the Commission on any matter shall be determined by the majority of the Commissioners as are present and vote at the meeting.
-
-- **((5))** Subject to this Act, the Commission may regulate its procedure in such manner as its thinks fit.
+- Section 11 was substituted, as from 1 January 1991, by section 10 Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2) was amended, as from 26 September 2000, by section 4 Fire Service Amendment Act 2000 (2000 No 36), by substituting the expression 3 for the expression 2.
+- Sections 10 to 13 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

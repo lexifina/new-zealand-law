@@ -1,3 +1,7 @@
 # Section 13: Directions by Minister
 
-The Commission shall comply with all directions given by the Minister in writing with respect to the policy of the Government in connection with this Act.
+*[repealed]*
+
+## History
+
+- Sections 10 to 13 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

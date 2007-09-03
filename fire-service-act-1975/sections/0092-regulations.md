@@ -1,59 +1,83 @@
 # Section 92: Regulations
 
-- **((1))** The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving effect to the provisions of this Act and for the due administration thereof.
+- **(1)** The Governor-General may from time to time, by Order in Council, make all such regulations as may in his opinion be necessary or expedient for giving effect to the provisions of this Act and for the due administration thereof.
 
-- **((2))** Without limiting the general power hereinbefore conferred, regulations may be made under this section for all or any of the following purposes namely:
+- **(2)** Without limiting the general power hereinbefore conferred, regulations may be made under this section for all or any of the following purposes namely:
 
-  - **((a))** Determining the functions, duties, and powers of the Commission under section 16 of this Act:
+  - **(a)**
 
-  - **((b))** Providing for the administration, maintenance, duties, discipline, and control of the Fire Service:
+  - **(b)** Providing for the administration, maintenance, duties, discipline, and control of the Fire Service:
 
-  - **((c))** Prescribing the ranks in the Fire Service, and providing for the appointment of any person to any such rank:
+  - **(c)** Prescribing the ranks in the Fire Service, and providing for the appointment of any person to any such rank:
 
-  - **((d))** Prescribing any matter relating to the conditions of employment of employees of the Commission, being any matter not dealt with by any determination or Tribunal order under Part VI of this Act:
+  - **(d)**
 
-  - **((e))** Prescribing the retiring ages of members of the Fire Service, or of any class or classes of such members:
+  - **(da)** Prescribing the conditions under which, and circumstances when, medical examinations of employees may be carried out:
 
-  - **((f))** Prescribing such matters relating to the superannuation of members of the Fire Service as may be considered necessary:
+  - **(e)** Prescribing the retiring ages of members of the Fire Service, or of any class or classes of such members:
 
-  - **((g))** Prescribing the procedure at and regulating the conduct of appeals and inquiries under this Act and enabling the taking of evidence on commission for the purposes of any such appeal or inquiry:
+  - **(f)**
 
-  - **((h))** Providing for the determination of the amount of rent to be paid by any member of the Fire Service who is permitted to use for the purpose of residence or granted a tenancy of any premises or any part of any premises belonging to the Commission and for the deduction of the amount payable in respect of that use or tenancy from any money due or at any time becoming due from the Commission whether by way of salary or otherwise:
+  - **(g)** Prescribing the procedure at and regulating the conduct of inquiries under this Act and enabling the taking of evidence on commission for the purposes of any such inquiry:
 
-  - **((i))** Prescribing the form of any return or statutory declaration required under section 51 of this Act:
+  - **(h)**
 
-  - **((j))** Prescribing the charges to be made for fire brigade attendance:
+  - **(i)** Prescribing the form of any return or certificate or statutory declaration under sections 49, 49A, 49B, 50, and 51A of this Act:
 
-  - **((k))** Providing for the responsibility for payment of charges for fire brigade attendance at emergency fires:
+  - **(j)**
 
-  - **((l))** Prohibiting or restricting the sale for domestic use of any apparatus or equipment that may cause injury to persons by burning, or the ignition of clothing or fabrics, by contact with heating elements or flames:
+  - **(k)**
 
-  - **((m))** Controlling the sale and use of fire extinguishers:
+  - **(l)** Prohibiting or restricting the sale for domestic use of any apparatus or equipment that may cause injury to persons by burning, or the ignition of clothing or fabrics, by contact with heating elements or flames:
 
-  - **((n))** Prescribing standards of fire safety:
+  - **(m)** Controlling the sale and use of fire extinguishers:
 
-  - **((o))** Prescribing offences for breaches of any such regulations, or for failure to comply with any lawful direction thereunder, and prescribing, on summary conviction, a fine not exceeding $200 in respect of any such offence, and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues:
+  - **(n)** Prescribing standards of fire safety:
 
-  - **((p))** Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
+  - **(na)** Prescribing the design, siting, installation, dimensions, markings, and recommended distance from buildings of fire hydrants, whether by reference to a New Zealand Standard or otherwise:
 
-- **((3))** Without limiting the power to make regulations conferred by subsection (1) of this section, regulations may also be made under this section requiring the owners or occupiers of buildings used for such purposes as may be prescribed in the regulations—
+  - **(nb)** Prescribing the design, installation, dimensions, and markings of riser mains, whether by reference to a New Zealand Standard or otherwise:
 
-  - **((a))** To provide schemes to the satisfaction of the Commission for the expeditious and efficient evacuation of persons from the buildings and the prevention of panic among them in the event of the buildings being endangered by fire; and
+  - **(nc)** prescribing, for the purposes of section 21A, the minimum amounts of hazardous substances stored or processed in a relevant building:
 
-  - **((b))** To make such reasonable provision as may be necessary (having regard to all the circumstances of the case) for the testing of the schemes—
+  - **(nd)** prescribing, for the purposes of section 21B, the matters to be included in an evacuation scheme:
 
-  and requiring the Commission to ensure that regulations made under this paragraph are complied with:
+  - **(ne)** prescribing, for the purposes of section 21B, the minimum standards required for automatic sprinkler systems:
 
-  Provided that no regulations may be made under this subsection in respect of separate dwellings or buildings used principally or exclusively for flats or apartments or in respect of buildings to which Part XXII of the Municipal Corporations Act 1954 or Part XXIII of the Counties Act 1956 applies.
+  - **(nf)** prescribing the form of—
 
-- **((4))** Any regulations made under subsection (3) of this section shall make provision—
+    - **(i)** applications under sections 21C and 21H; and
 
-  - **((a))** For the owner or occupier of any building who is required by the Commission to take measures or precautions to ensure the expeditious and efficient evacuation of persons from the building in the event of the building being endangered by fire to make objection to the Commission; and
+    - **(ii)** notifications under section 21E:
 
-  - **((b))** For the hearing and determination of any such objection.
+  - **(o)** Prescribing offences for breaches of any such regulations, or for failure to comply with any lawful direction thereunder, and prescribing, on summary conviction, a fine not exceeding $200 in respect of any such offence, and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence continues:
 
-- **((5))** Any regulations made under this section shall come into force on a date to be specified therein in that behalf (whether before or after the date on which they are made), and if no such date is specified shall come into force on the date of the making thereof.
+  - **(p)** Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
 
-- **((6))** All regulations made under this section shall be laid before Parliament within 28 days after the making thereof if Parliament is then in session, and, if not, shall be laid before Parliament within 28 days.
+- **(3)**
 
-- **((7))** Regulations made under this Act may be so made as to apply generally throughout New Zealand or within any specified part or parts thereof, or within the whole of New Zealand except such part or parts as may be specified in the regulations.
+- **(4)**
+
+- **(5)** Any regulations made under this section shall come into force on a date to be specified therein in that behalf (whether before or after the date on which they are made), and if no such date is specified shall come into force on the date of the making thereof.
+
+- **(6)**
+
+- **(7)** Regulations made under this Act may be so made as to apply generally throughout New Zealand or within any specified part or parts thereof, or within the whole of New Zealand except such part or parts as may be specified in the regulations.
+
+## History
+
+- Subsection (2)(a) was repealed, as from 1 January 1991, by section 63(1) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2)(d) was repealed, as from 1 January 1991, by section 63(2) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2)(da) was inserted, as from 1 January 1991, by section 63(3) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2)(f) was repealed, as from 1 January 1991, by section 63(4) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2)(g) was substituted, as from 1 January 1991, by section 63(5) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2)(h) was repealed, as from 1 January 1991, by section 34(2)(b) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2)(i) was substituted, as from 1 July 1986, by section 16 Fire Service Amendment Act 1986 (1986 No 18).
+- Subsection (2)(i) was amended, as from 1 January 1991, by section 38(4) Fire Service Amendment Act 1990 (1990 No 136) by substituting the expression 50, and 51A for the expression and 50
+- Subsection (2)(h) and (2)(k) were repealed, as from 1 January 1991, by section 34(2)(b) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2)(na) and (nb) were inserted, as from 1 January 1991, by section 63(6) Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2)(nc) to (nf) was inserted, as from 1 October 2006, by section 11(1) Fire Service Amendment Act 2005 (2005 No 52). *See* clause 2 Fire Service Amendment Act Commencement Order 2006 (SR 2006/122).
+- Subsection (3) was substituted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Subsection (3) was repealed, as from 1 October 2006, by section 11(2) Fire Service Amendment Act 2005 (2005 No 52). *See* clause 2 Fire Service Amendment Act Commencement Order 2006 (SR 2006/122).
+- Subsection (4) was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Subsection (6) was repealed, as from 10 December 1976, by section 2 Fire Service Amendment Act 1976 (1976 No 90).

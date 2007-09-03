@@ -1,7 +1,7 @@
 # Section 91: Restriction on public use of words fire engineer in certain cases
 
-- **((1))** Subject to subsection (2) of this section, every person commits an offence under this section who publicly uses in connection with his business, trade, calling, or profession any written words intended or likely to cause any person to believe that he is a fire engineer or engaged in a like occupation.
+*[repealed]*
 
-- **((2))** It shall not be an offence under this section for a person to use the aforesaid words if he possesses one or more of the qualifications in fire engineering (by examination or otherwise) as the Commission may from time to time declare, by notice in the *Gazette*, to be sufficient for the purposes of complying with this subsection.
+## History
 
-- **((3))** In every prosecution for an offence against this section the burden of proving that the defendant possesses any of the qualifications required by subsection (2) of this section shall be on the defendant.
+- Section 91 was repealed, as from 1 January 2004, by section 76 Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).

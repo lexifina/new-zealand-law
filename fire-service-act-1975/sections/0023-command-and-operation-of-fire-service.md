@@ -1,17 +1,18 @@
 # Section 23: Command and operation of Fire Service
 
-- **((1))** Each Fire Commissioner shall, in accordance with the policy of, and the standards laid down by, the Commission, be charged with—
+- **(1)** The National Commander shall, in accordance with the policy of the Commission, be charged with—
 
-  - **((a))** The direction of all technical matters, including training; and
+  - **(a)** The direction of all technical matters, including training; and
 
-  - **((b))** The operational command of the Fire Service in the event of war or on the occurrence of any emergency fire or, so far as he considers necessary, on the coming into operation of any co-ordination scheme; and
+  - **(b)** The operational command of the Fire Service; and
 
-  - **((c))** Such other functions and duties as may from time to time be delegated to him by the Commission for the purposes of this Act.
+  - **(c)** Such other functions and duties as may from time to time be delegated to the National Commander by the Chief Executive for the purposes of this Act.
 
-- **((2))** The command of the Fire Service under subsection (1)﻿(b) of this section shall be exercised by the Fire Commissioner for the time being appointed under section 10 of this Act as the Deputy Chairman of the Commission:
+- **(2)** The National Commander shall have all the powers of the Commission as are necessary for the purpose of exercising the National Commander's functions and duties, and, for the purposes of any of the matters set out in section 29 or any fire or other emergency, shall have all the powers of the Chief Fire Officer in any Fire District, whether or not that Fire District has a Chief Fire Officer, and the National Commander in so exercising the powers of a Chief Fire Officer shall be deemed to be the Chief Fire Officer of that Fire District for the duration of time that those powers are exercised, and may delegate such powers to whomsoever the National Commander may deem appropriate.
 
-  Provided that on the occurrence from any cause of a vacancy in the office of Deputy Chairman, and in the case of the absence from duty of the Deputy Chairman (from whatever cause arising) and so long as the vacancy or absence continues, the other Fire Commissioner shall exercise such command.
+- **(3)** The fact that the National Commander performs any function or duty or exercises any power of the Commission under this Act shall be sufficient evidence of the National Commander's authority to do so.
 
-- **((3))** Each Fire Commissioner shall have and may exercise all the powers of the Commission as are necessary and expedient for the purpose of exercising his functions and duties and shall have and may exercise all the powers of a Chief Fire Officer.
+## History
 
-- **((4))** The fact that any Fire Commissioner performs any function or duty or exercises any power of the Commission under this Act shall be sufficient evidence of his authority to do so.
+- Section 23 was substituted, as from 1 January 1991, by section 17 Fire Service Amendment Act 1990 (1990 No 136).
+- Subsection (2) was amended, as from 19 December 2002, by section 3 Fire Service Amendment Act 2002 (2002 No 65) by inserting the words any of the matters set out in section 29 or after the words for the purposes of.

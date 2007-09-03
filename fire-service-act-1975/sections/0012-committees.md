@@ -1,10 +1,8 @@
 # Section 12: Committees
 
-- **((1))** The Commission, by resolution, may appoint advisory committees to advise the Commission on such matters as may be referred to them by the Commission.
-  Any person may be a member of an advisory committee notwithstanding that he is not a member of the Commission.
+*[repealed]*
 
-- **((2))** The Commission may appoint a member of any committee appointed under this section to be the Chairman thereof, and that power may be exercised by the committee where the Commission, on the appointment of the committee, does not appoint a Chairman.
+## History
 
-- **((3))** The Commission may at any time, and from time to time, alter, continue, or reconstitute any committee or discharge any committee or discharge any member of a committee, and, if it thinks fit, appoint another member in his stead.
-
-- **((4))** Subject to any directions given by the Commission, any committee appointed under this section may regulate its own procedure.
+- Subsection (2) was amended, as from 1 January 1991, by section 11 Fire Service Amendment Act 1990 (1990 No 136) by substituting the word Chairperson in 2 places for the word Chairman.
+- Sections 10 to 13 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

@@ -1,12 +1,9 @@
-# SECOND SCHEDULE: Enactments Amended
+# Schedule 2: Enactments amended
+
+*[repealed]*
 
 *Made under Section 93(3)*
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1955, No. 44—The Forest and Rural Fire Act 1955 (1957 Reprint, Vol. 5, p. 349) | By omitting from paragraph (d) of the definition of the term County area and also from paragraph (b) of the definition of the term State area in section 2 the words an Urban Fire Authority, and substituting in each case the words the New Zealand Fire Service Commission. |
-| By omitting from section 15(1) the words any Urban Fire Authority, and substituting the words the New Zealand Fire Service Commission. |  |
-| By omitting from section 15(2) the words Any Urban Fire Authority, and substituting the words The Chief Fire Officer of any Fire District. |  |
-| By omitting from the proviso to section 15(2) the words the Urban Fire Authority, and substituting the words the Chief Fire Officer. |  |
-| By omitting from section 16 the words Urban Fire Authority, and inserting, before the words Any Fire Authority, the words The New Zealand Fire Service Commission and. |  |
-| 1974, No. 66—The Local Government Act 1974 | By omitting from the First Schedule the item relating to Fire Boards. |
+## History
+
+- Schedule 2 is completely repealed. The item relating to the Forest and Rural Fires Act 1955 (1955 No 44) was repealed, as from 1 April 1979, by section 70(e) Forest and Rural Fires Act 1977 (1977 No 52). The item relating to the Local Government Act 1974 (1974 No 66) was impliedly repealed, as from 25 November 1976, by section 2(1) Local Government Amendment Act 1976 (1976 No 55).
