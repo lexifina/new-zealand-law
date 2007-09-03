@@ -19,23 +19,23 @@
 - [Section 7: Board to prepare and maintain statement of strategic and consultative intent](sections/0007-board-to-prepare-and-maintain-statement-of-strategic-and-consultative.md)
 - [Section 8: Board to consult pig farmers](sections/0008-board-to-consult-pig-farmers.md)
 - [Section 9: Board to consult representative organisations](sections/0009-board-to-consult-representative-organisations.md)
-- [Section 10: Board to take account of farmers’ concerns and views](sections/0010-board-to-take-account-of-farmers-concerns-and-views.md)
+- [Section 10: Board to take account of farmers' concerns and views](sections/0010-board-to-take-account-of-farmers-concerns-and-views.md)
 - [Section 11: Powers of Board](sections/0011-powers-of-board.md)
 - [Section 12: International obligations](sections/0012-international-obligations.md)
 - [Section 13: Management of Board](sections/0013-management-of-board.md)
-- [Section 14: Application of Part II of Commerce Act 1986](sections/0014-application-of-part-ii-of-commerce-act-1986.md)
+- [Section 14: Application of Part 2 of Commerce Act 1986](sections/0014-application-of-part-2-of-commerce-act-1986.md)
 - [Section 15: Provisions applying to directors](sections/0015-provisions-applying-to-directors.md)
 - [Section 16: Provisions applying to Board and board of directors](sections/0016-provisions-applying-to-board-and-board-of-directors.md)
 
 ### Part 3: Administration
 
 
-*Meetings of Pig Farmers*
+*Meetings of pig farmers*
 
-- [Section 17: Meetings of pig formers](sections/0017-meetings-of-pig-formers.md)
+- [Section 17: Meetings of pig farmers](sections/0017-meetings-of-pig-farmers.md)
 - [Section 18: Matters for consideration at annual general meeting](sections/0018-matters-for-consideration-at-annual-general-meeting.md)
 
-*Remuneration of Directors, and Indemnity and Insurance of Directors, Employees, Etc.*
+*Remuneration of directors, and indemnity and insurance of directors, employees, etc*
 
 - [Section 19: Remuneration of directors](sections/0019-remuneration-of-directors.md)
 - [Section 20: Restrictions on indemnity and insurance](sections/0020-restrictions-on-indemnity-and-insurance.md)
@@ -43,14 +43,14 @@
 - [Section 22: Permitted insurance for directors](sections/0022-permitted-insurance-for-directors.md)
 - [Section 23: Permitted insurance for other officials](sections/0023-permitted-insurance-for-other-officials.md)
 
-*Other Matters*
+*Other matters*
 
 - [Section 24: Board to prepare financial statements](sections/0024-board-to-prepare-financial-statements.md)
 - [Section 25: Audit of financial statements](sections/0025-audit-of-financial-statements.md)
 - [Section 26: Remuneration of auditor](sections/0026-remuneration-of-auditor.md)
 - [Section 27: Annual report and statements to be presented to House of Representatives](sections/0027-annual-report-and-statements-to-be-presented-to-house-of-representativ.md)
 
-*Performance and Efficiency Audits*
+*Performance and efficiency audits*
 
 - [Section 28: Performance and efficiency audits](sections/0028-performance-and-efficiency-audits.md)
 - [Section 29: Timing of performance audits](sections/0029-timing-of-performance-audits.md)
@@ -60,7 +60,7 @@
 - [Section 33: Report on performance and efficiency of Board](sections/0033-report-on-performance-and-efficiency-of-board.md)
 - [Section 34: Board to pay for performance audits](sections/0034-board-to-pay-for-performance-audits.md)
 
-### Part 4: Pork Industry Board Levy
+### Part 4: Pork Industry Board levy
 
 - [Section 35: Pork Industry Board levy](sections/0035-pork-industry-board-levy.md)
 - [Section 36: Levy returns](sections/0036-levy-returns.md)
@@ -76,7 +76,7 @@
 - [Section 46: Duties of persons executing warrants](sections/0046-duties-of-persons-executing-warrants.md)
 - [Section 47: Other duties of persons carrying out inspections](sections/0047-other-duties-of-persons-carrying-out-inspections.md)
 
-### Part 5: Miscellaneous Provisions
+### Part 5: Miscellaneous provisions
 
 - [Section 48: Requirement for certain persons to provide certain information to Board](sections/0048-requirement-for-certain-persons-to-provide-certain-information-to-boar.md)
 - [Section 49: Offences and penalties](sections/0049-offences-and-penalties.md)
@@ -88,7 +88,7 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions Applying to Directors of Board](schedules/0001-provisions-applying-to-directors-of-board.md)
-- [Schedule 2: Provisions Applying to Board and Board of Directors](schedules/0002-provisions-applying-to-board-and-board-of-directors/index.md)
-- [Schedule 3: Forms of Warrant to Search Place other than Place of Business](schedules/0003-forms-of-warrant-to-search-place-other-than-place-of-business.md)
-- [Schedule 4: Enactments Repealed](schedules/0004-enactments-repealed.md)
+- [Schedule 1: Provisions applying to directors of Board](schedules/0001-provisions-applying-to-directors-of-board.md)
+- [Schedule 2: Provisions applying to Board and board of directors](schedules/0002-provisions-applying-to-board-and-board-of-directors.md)
+- [Schedule 3: Forms of warrant to search place other than place of business](schedules/0003-forms-of-warrant-to-search-place-other-than-place-of-business.md)
+- [Schedule 4: Enactments repealed](schedules/0004-enactments-repealed.md)
