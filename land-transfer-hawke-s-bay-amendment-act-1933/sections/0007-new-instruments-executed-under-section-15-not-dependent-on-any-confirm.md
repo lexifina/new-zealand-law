@@ -1,0 +1,3 @@
+# Section 7: New instruments executed under section 15 not dependent on any confirmation or approval that may have been required in respect of destroyed instruments
+
+Where pursuant to section 15 of the special Act any person is required to execute an instrument in replacement of a destroyed instrument, it shall not be necessary to obtain in respect of the new instrument any consent, approval, or confirmation that may have been required in respect of the destroyed instrument, but unless and until the contrary is proved, every such consent, approval, or confirmation shall be deemed to have been duly given in respect of the destroyed instrument on or before its registration.
