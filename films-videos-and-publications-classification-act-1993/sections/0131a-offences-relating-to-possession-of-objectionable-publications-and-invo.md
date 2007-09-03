@@ -1,0 +1,13 @@
+# Section 131A: Offences relating to possession of objectionable publications and involving knowledge
+
+- **(1)** Every person commits an offence who does any act that constitutes an offence against section 131(1), knowing or having reasonable cause to believe that the publication is objectionable.
+
+- **(2)** Every person who commits an offence against subsection (1) is liable,—
+
+  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 5 years or to a fine not exceeding $50,000:
+
+  - **(b)** in the case of a body corporate, to a fine not exceeding $100,000.
+
+## History
+
+- Section 131A was inserted, as from 22 February 2005, by section 31(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

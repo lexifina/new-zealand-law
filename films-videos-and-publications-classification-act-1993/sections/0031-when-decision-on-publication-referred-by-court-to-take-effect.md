@@ -2,12 +2,16 @@
 
 Where,—
 
-- **((a))** In any civil or criminal proceedings, a publication is referred to the Classification Office pursuant to section 29(1) or section 41(3) of this Act by a court; and
+- **(a)** In any civil or criminal proceedings, a publication is referred to the Classification Office pursuant to section 29(1) or section 41(3) of this Act by a court; and
 
-- **((b))** The Classification Office makes a decision with respect to that publication,—
+- **(b)** The Classification Office makes a decision with respect to that publication,—
 
 then, subject to section 55(3) of this Act, that decision shall be of no effect in relation to those proceedings until,—
 
-- **((c))** If no application for a review of that decision is lodged pursuant to section 47 of this Act within the period of 30 working days prescribed by section 48(1)﻿(b) of this Act, the expiry of that period; or
+- **(c)** if no application for a review of that decision is lodged pursuant to section 47 before the relevant deadline specified in section 48A, that deadline; or
 
-- **((d))** If any such application for a review is lodged within that period, the Board has made a determination in relation to that review.
+- **(d)** if an application for a review of that kind is lodged before that deadline, the Board has made a determination in relation to that review.
+
+## History
+
+- Paragraphs (c) and (d) were substituted, as from 22 February 2005, by section 19(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section 18(3) of that Act as to this amendment applying only in respect of a decision of the Classification Office made as from 22 February 2005.

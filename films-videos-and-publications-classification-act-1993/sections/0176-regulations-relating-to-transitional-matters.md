@@ -1,21 +1,9 @@
 # Section 176: Regulations relating to transitional matters
 
-Without limiting section 149 of this Act, regulations may be made under that section prescribing transitional and savings provisions relating to the coming into force of this Act, which may be in addition to or in place of any of the provisions of this Part of this Act; and, without limiting the generality of the foregoing, any such regulations may—
+*[repealed]*
 
-- **((a))** Prescribe, in relation to—
+## History
 
-  - **((i))** Ratings and classifications under the Video Recordings Act 1987; and
-
-  - **((ii))** Classifications under the Films Act 1983,—
-
-  their equivalent ratings and classifications under this Act:
-
-- **((b))** Provide for the assigning of a rating or a classification to a film in any case where, because decisions have been made in respect of that film under both the Films Act 1983 and the Video Recordings Act 1987, it is not otherwise possible to assign one equivalent rating or classification to that film:
-
-- **((c))** Provide, in relation to any film in respect of which a decision has been made under the Films Act 1983 or the Video Recordings Act 1987 or both, that for a specified transitional period or until the sooner issue of a label under this Act in respect of the film,—
-
-  - **((i))** Compliance with all or any of the requirements of the Films Act 1983 with respect to the exhibition of a film shall be deemed to be compliance with all or any of the requirements of this Act with respect to the public exhibition of that film:
-
-  - **((ii))** Compliance with all or any of the requirements of the Video Recordings Act 1987 with respect to the labelling of a video recording shall be deemed to be compliance with all or any of the requirements of this Act with respect to the public supply of that film:
-
-- **((d))** Prescribe transitional and savings provisions relating to film posters in respect of which a decision made under the Films Act 1983 before the date of the commencement of section 150 of this Act is subsisting at that date.
+- Paragraphs (a), (b) and (d) of the original section 176 were repealed, as from 28 July 1997, by section 3 Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44). *See* section 5 Films, Videos, and Publications Classification Amendment Act 1997 (1997 No 44) as to the savings provisions in relation to regulations.
+- Section 176 was substituted, as from 24 March 1999, by section 4 Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13). *See* section 7 of that Act as to the savings provisions in relation to regulations.
+- Section 176 was repealed, as from 1 April 1999, pursuant to section 177(a) of this Act.

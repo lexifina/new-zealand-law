@@ -6,32 +6,36 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: Preliminary Provisions
+### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of objectionable](sections/0003-meaning-of-objectionable.md)
-- [Section 4: Whether publication objectionable a matter of expert judgment](sections/0004-whether-publication-objectionable-a-matter-of-expert-judgment.md)
+- [Section 3: Meaning of *objectionable*](sections/0003-meaning-of-objectionable.md)
+- [Section 3A: Publication may be age-restricted if it contains highly offensive language likely to cause serious harm](sections/0003a-publication-may-be-age-restricted-if-it-contains-highly-offensive-lang.md)
+- [Section 3B: Publication may be age-restricted if likely to be injurious to public good for specified reasons](sections/0003b-publication-may-be-age-restricted-if-likely-to-be-injurious-to-public.md)
+- [Section 3C: Procedure for classification under sections 3A and 3B](sections/0003c-procedure-for-classification-under-sections-3a-and-3b.md)
+- [Section 3D: How sections 3A and 3B relate to sections 3 and 23(2)(c)](sections/0003d-how-sections-3a-and-3b-relate-to-sections-3-and-23-2-c.md)
+- [Section 4: Classification of publications a matter of expert judgment](sections/0004-classification-of-publications-a-matter-of-expert-judgment.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 
-### Part II: Labelling of Films
+### Part 2: Labelling of films
 
 
-*Labelling Requirements*
+*Labelling requirements*
 
 - [Section 6: Films to be labelled](sections/0006-films-to-be-labelled.md)
 - [Section 7: Trade screenings](sections/0007-trade-screenings.md)
 - [Section 8: Films exempt from labelling requirements](sections/0008-films-exempt-from-labelling-requirements.md)
 
-*Issue of Labels*
+*Issue of labels*
 
 - [Section 9: Applications for issue of label](sections/0009-applications-for-issue-of-label.md)
 - [Section 10: Issue of labels](sections/0010-issue-of-labels.md)
 - [Section 11: Rating and description applicable to copies](sections/0011-rating-and-description-applicable-to-copies.md)
 
-### Part III: Classification of Publications
+### Part 3: Classification of publications
 
 
-*Submission of Publications*
+*Submission of publications*
 
 - [Section 12: Submission of films by labelling body](sections/0012-submission-of-films-by-labelling-body.md)
 - [Section 13: Submission of publications by others](sections/0013-submission-of-publications-by-others.md)
@@ -45,7 +49,7 @@
 - [Section 21: Other assistance](sections/0021-other-assistance.md)
 - [Section 22: No right to be heard](sections/0022-no-right-to-be-heard.md)
 
-*Examination and Classification of Publications*
+*Examination and classification of publications*
 
 - [Section 23: Examination and classification](sections/0023-examination-and-classification.md)
 - [Section 24: Soundtrack to be considered](sections/0024-soundtrack-to-be-considered.md)
@@ -54,28 +58,29 @@
 - [Section 27: Conditions relating to display of restricted publications](sections/0027-conditions-relating-to-display-of-restricted-publications.md)
 - [Section 28: Further provisions relating to conditions on public display of restricted publications](sections/0028-further-provisions-relating-to-conditions-on-public-display-of-restric.md)
 
-*Referral of Publications by Courts*
+*Referral of publications by courts*
 
 - [Section 29: Character of publications arising in court proceedings](sections/0029-character-of-publications-arising-in-court-proceedings.md)
 - [Section 30: Report of findings to be sent to court](sections/0030-report-of-findings-to-be-sent-to-court.md)
 - [Section 31: When decision on publication referred by court to take effect](sections/0031-when-decision-on-publication-referred-by-court-to-take-effect.md)
 
-*Excisions From and Alterations to Films*
+*Excisions from and alterations to films*
 
 - [Section 32: Excisions from and alterations to films](sections/0032-excisions-from-and-alterations-to-films.md)
 - [Section 33: Procedure for making excisions and alterations](sections/0033-procedure-for-making-excisions-and-alterations.md)
 - [Section 34: Classification to apply only if excisions and alterations actually made](sections/0034-classification-to-apply-only-if-excisions-and-alterations-actually-mad.md)
 - [Section 35: Provisions to apply to soundtracks](sections/0035-provisions-to-apply-to-soundtracks.md)
 
-*Issue of Labels*
+*Issue of labels*
 
 - [Section 36: Issue of labels in respect of films](sections/0036-issue-of-labels-in-respect-of-films.md)
+- [Section 36A: Issue of labels in respect of other publications that are classified as restricted publications](sections/0036a-issue-of-labels-in-respect-of-other-publications-that-are-classified-a.md)
 
-*Serial Publications*
+*Serial publications*
 
 - [Section 37: Serial publications](sections/0037-serial-publications.md)
 
-*Classification Decisions*
+*Classification decisions*
 
 - [Section 38: Decisions of Classification Office](sections/0038-decisions-of-classification-office.md)
 - [Section 39: Register of Classification Decisions](sections/0039-register-of-classification-decisions.md)
@@ -83,7 +88,7 @@
 - [Section 41: Decisions to be conclusive evidence](sections/0041-decisions-to-be-conclusive-evidence.md)
 - [Section 42: Reconsideration of publications](sections/0042-reconsideration-of-publications.md)
 
-*Film Posters*
+*Film posters*
 
 - [Section 43: Film posters](sections/0043-film-posters.md)
 
@@ -93,21 +98,22 @@
 - [Section 45: Notification of decision](sections/0045-notification-of-decision.md)
 - [Section 46: Burden of proof](sections/0046-burden-of-proof.md)
 
-### Part IV: Review of Classification Decisions
+### Part 4: Review of classification decisions
 
 
-*Applications for Review*
+*Applications for review*
 
 - [Section 47: Right of review](sections/0047-right-of-review.md)
 - [Section 48: Applications for review](sections/0048-applications-for-review.md)
+- [Section 48A: Deadline for lodging applications for review](sections/0048a-deadline-for-lodging-applications-for-review.md)
 
-*Interim Restrictions on Review*
+*Interim restrictions on review*
 
 - [Section 49: Interim restriction orders](sections/0049-interim-restriction-orders.md)
 - [Section 50: Notification of interim restriction order](sections/0050-notification-of-interim-restriction-order.md)
 - [Section 51: Duration and revocation of interim restriction order](sections/0051-duration-and-revocation-of-interim-restriction-order.md)
 
-*Conduct of Reviews*
+*Conduct of reviews*
 
 - [Section 52: Conduct of reviews](sections/0052-conduct-of-reviews.md)
 - [Section 53: Procedure](sections/0053-procedure.md)
@@ -116,7 +122,7 @@
 - [Section 56: Reconsideration of decisions referred under section 41(3)](sections/0056-reconsideration-of-decisions-referred-under-section-41-3.md)
 - [Section 57: Board may state case for High Court](sections/0057-board-may-state-case-for-high-court.md)
 
-### Part V: Appeals
+### Part 5: Appeals
 
 
 *Appeal to High Court*
@@ -131,7 +137,7 @@
 - [Section 65: Extension of time](sections/0065-extension-of-time.md)
 - [Section 66: Date of hearing](sections/0066-date-of-hearing.md)
 
-*Interim Restrictions on Appeal*
+*Interim restrictions on appeal*
 
 - [Section 67: Imposition of interim restrictions on appeal](sections/0067-imposition-of-interim-restrictions-on-appeal.md)
 - [Section 68: Notification of interim restriction order](sections/0068-notification-of-interim-restriction-order.md)
@@ -141,10 +147,10 @@
 
 - [Section 70: Appeal against decision of High Court](sections/0070-appeal-against-decision-of-high-court.md)
 
-### Part VI: Bodies
+### Part 6: Bodies
 
 
-*Labelling Body*
+*Labelling body*
 
 - [Section 71: Functions of labelling body](sections/0071-functions-of-labelling-body.md)
 - [Section 72: Approval of labelling body](sections/0072-approval-of-labelling-body.md)
@@ -156,18 +162,18 @@
 
 - [Section 76: Office of Film and Literature Classification](sections/0076-office-of-film-and-literature-classification.md)
 - [Section 77: Functions of Classification Office](sections/0077-functions-of-classification-office.md)
-- [Section 78: Powers of Classification Office](sections/0078-powers-of-classification-office.md)
+- [Section 78: Powers of Classification Office](sections/0078-powers-of-classification-office.md) *(repealed)*
 - [Section 79: Membership of Classification Office](sections/0079-membership-of-classification-office.md)
 - [Section 80: Appointments to Classification Office](sections/0080-appointments-to-classification-office.md)
 - [Section 81: Term of office](sections/0081-term-of-office.md)
-- [Section 82: Continuation in office after term expires](sections/0082-continuation-in-office-after-term-expires.md)
-- [Section 83: Vacation of office](sections/0083-vacation-of-office.md)
+- [Section 82: Continuation in office after term expires](sections/0082-continuation-in-office-after-term-expires.md) *(repealed)*
+- [Section 83: Vacation of office as chairperson and deputy chairperson](sections/0083-vacation-of-office-as-chairperson-and-deputy-chairperson.md)
 - [Section 84: Holding of other offices](sections/0084-holding-of-other-offices.md)
 - [Section 85: Administration of Classification Office](sections/0085-administration-of-classification-office.md)
 - [Section 86: Exercise of powers by Deputy Chief Censor](sections/0086-exercise-of-powers-by-deputy-chief-censor.md)
 - [Section 87: Chief Censor may delegate powers](sections/0087-chief-censor-may-delegate-powers.md)
 - [Section 88: Information Unit](sections/0088-information-unit.md)
-- [Section 89: Annual report](sections/0089-annual-report.md)
+- [Section 89: Annual report](sections/0089-annual-report.md) *(repealed)*
 - [Section 90: Further provisions relating to Classification Office](sections/0090-further-provisions-relating-to-classification-office.md)
 
 *Film and Literature Board of Review*
@@ -185,20 +191,24 @@
 - [Section 101: Board may sit in divisions](sections/0101-board-may-sit-in-divisions.md)
 - [Section 102: Provision of administrative services to Board](sections/0102-provision-of-administrative-services-to-board.md)
 
-*Inspectors of Publications*
+*Inspectors of publications*
 
 - [Section 103: Inspectors of Publications](sections/0103-inspectors-of-publications.md)
 - [Section 104: Inspectors who are not public servants](sections/0104-inspectors-who-are-not-public-servants.md)
 - [Section 105: Authority to act as Inspector](sections/0105-authority-to-act-as-inspector.md)
 
-### Part VII: Search and Seizure
+### Part 7: Search and seizure
 
 - [Section 106: Powers of Inspectors](sections/0106-powers-of-inspectors.md)
 - [Section 107: Inspector may seize publications](sections/0107-inspector-may-seize-publications.md)
 - [Section 108: Seizure of objectionable publications](sections/0108-seizure-of-objectionable-publications.md)
-- [Section 109: Search warrants](sections/0109-search-warrants.md)
+- [Section 109: Search warrants for offences against specified sections (other than sections 126 and 131A)](sections/0109-search-warrants-for-offences-against-specified-sections-other-than-sec.md)
+- [Section 109A: Search warrants from District Court Judges for offences against sections 126 and 131A](sections/0109a-search-warrants-from-district-court-judges-for-offences-against-sectio.md)
+- [Section 109B: Search warrants from Registrars, etc, for offences against section 126 or section 131A](sections/0109b-search-warrants-from-registrars-etc-for-offences-against-section-126-o.md)
+- [Section 109C: Who may apply for search warrants](sections/0109c-who-may-apply-for-search-warrants.md)
 - [Section 110: Form and content of search warrant](sections/0110-form-and-content-of-search-warrant.md)
 - [Section 111: Powers conferred by warrant](sections/0111-powers-conferred-by-warrant.md)
+- [Section 111A: Power to stop vehicles](sections/0111a-power-to-stop-vehicles.md)
 - [Section 112: Person executing warrant to produce evidence of authority](sections/0112-person-executing-warrant-to-produce-evidence-of-authority.md)
 - [Section 113: Notice of execution of warrant](sections/0113-notice-of-execution-of-warrant.md)
 - [Section 114: Custody of property seized](sections/0114-custody-of-property-seized.md)
@@ -206,21 +216,24 @@
 - [Section 116: Disposal of publications seized](sections/0116-disposal-of-publications-seized.md)
 - [Section 117: Appeal against order for destruction](sections/0117-appeal-against-order-for-destruction.md)
 - [Section 118: Disposal of things seized](sections/0118-disposal-of-things-seized.md)
+- [Section 118A: Application of Customs and Excise Act 1996](sections/0118a-application-of-customs-and-excise-act-1996.md)
 - [Section 119: No action to lie](sections/0119-no-action-to-lie.md)
 
-### Part VIII: Offences
+### Part 8: Offences
 
 
-*Offences Relating to Labelling*
+*Offences relating to labelling*
 
 - [Section 120: Non-compliance with labelling requirements](sections/0120-non-compliance-with-labelling-requirements.md)
 - [Section 121: Unlawful issue of labels](sections/0121-unlawful-issue-of-labels.md)
 
-*Offences Involving Objectionable or Restricted Publications*
+*Offences involving objectionable or restricted publications*
 
-- [Section 122: Interpretation](sections/0122-interpretation.md)
+- [Section 122: Meaning of distribute in sections 123 to 132](sections/0122-meaning-of-distribute-in-sections-123-to-132.md)
+- [Section 122A: Definitions for section 122](sections/0122a-definitions-for-section-122.md)
 - [Section 123: Offences of strict liability relating to objectionable publications](sections/0123-offences-of-strict-liability-relating-to-objectionable-publications.md)
 - [Section 124: Offences involving knowledge in relation to objectionable publications](sections/0124-offences-involving-knowledge-in-relation-to-objectionable-publications.md)
+- [Section 124A: Where distribution, importation, etc, not an offence](sections/0124a-where-distribution-importation-etc-not-an-offence.md)
 - [Section 125: Offences of strict liability involving restricted publications](sections/0125-offences-of-strict-liability-involving-restricted-publications.md)
 - [Section 126: Offences involving knowledge in relation to restricted publications](sections/0126-offences-involving-knowledge-in-relation-to-restricted-publications.md)
 - [Section 127: Exhibition to persons under 18](sections/0127-exhibition-to-persons-under-18.md)
@@ -228,28 +241,34 @@
 - [Section 129: Offences in public place](sections/0129-offences-in-public-place.md)
 - [Section 130: Breach of conditions on display of restricted publications](sections/0130-breach-of-conditions-on-display-of-restricted-publications.md)
 - [Section 131: Offence to possess objectionable publication](sections/0131-offence-to-possess-objectionable-publication.md)
+- [Section 131A: Offences relating to possession of objectionable publications and involving knowledge](sections/0131a-offences-relating-to-possession-of-objectionable-publications-and-invo.md)
 - [Section 132: Exhibiting parts of a publication](sections/0132-exhibiting-parts-of-a-publication.md)
+- [Section 132A: Aggravating factor to be taken into account in sentencing, etc, for certain publications offences](sections/0132a-aggravating-factor-to-be-taken-into-account-in-sentencing-etc-for-cert.md)
 
-*Miscellaneous Offences*
+*Miscellaneous offences*
 
 - [Section 133: Contravention of serial publication order or interim restriction order](sections/0133-contravention-of-serial-publication-order-or-interim-restriction-order.md)
 - [Section 134: Obstruction of Inspector](sections/0134-obstruction-of-inspector.md)
 - [Section 135: Failure to surrender warrant](sections/0135-failure-to-surrender-warrant.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 136: Disposal and forfeiture following conviction](sections/0136-disposal-and-forfeiture-following-conviction.md)
 - [Section 137: No action to lie](sections/0137-no-action-to-lie.md)
 - [Section 138: Liability of employers and principals](sections/0138-liability-of-employers-and-principals.md)
 - [Section 139: Directors and officers of bodies corporate](sections/0139-directors-and-officers-of-bodies-corporate.md)
-- [Section 140: Evidence of publication, etc.](sections/0140-evidence-of-publication-etc.md)
+- [Section 140: Evidence of publication, etc](sections/0140-evidence-of-publication-etc.md)
 - [Section 141: Relief from contracts](sections/0141-relief-from-contracts.md)
+- [Section 141A: Offences punishable on conviction on indictment](sections/0141a-offences-punishable-on-conviction-on-indictment.md)
 - [Section 142: Offences punishable on summary conviction](sections/0142-offences-punishable-on-summary-conviction.md)
 - [Section 143: Extending time for taking prosecutions](sections/0143-extending-time-for-taking-prosecutions.md)
 - [Section 144: Leave of Attorney-General to prosecute](sections/0144-leave-of-attorney-general-to-prosecute.md)
 - [Section 145: Delegation of powers by Commissioner of Police](sections/0145-delegation-of-powers-by-commissioner-of-police.md)
+- [Section 145A: Extraterritorial jurisdiction for certain offences as required by Optional Protocol](sections/0145a-extraterritorial-jurisdiction-for-certain-offences-as-required-by-opti.md)
+- [Section 145B: Attorney-General's consent required where jurisdiction claimed under section 145A](sections/0145b-attorney-general-s-consent-required-where-jurisdiction-claimed-under-s.md)
+- [Section 145C: Offences deemed to be included in extradition treaties](sections/0145c-offences-deemed-to-be-included-in-extradition-treaties.md)
 
-### Part IX: Miscellaneous Provisions
+### Part 9: Miscellaneous provisions
 
 
 *General*
@@ -262,11 +281,11 @@
 
 - [Section 149: Regulations](sections/0149-regulations.md)
 
-*Consequential Amendments, Repeals, and Revocation*
+*Consequential amendments, repeals, and revocation*
 
 - [Section 150: Consequential amendments, repeals, and revocation](sections/0150-consequential-amendments-repeals-and-revocation.md)
 
-### Part X: Transitional Provisions
+### Part 10: Transitional provisions
 
 
 *Indecent Publications Act 1963*
@@ -298,11 +317,11 @@
 - [Section 169: Proceedings pending before Chief Censor or Board of Review](sections/0169-proceedings-pending-before-chief-censor-or-board-of-review.md)
 - [Section 170: Proceedings before High Court or Court of Appeal](sections/0170-proceedings-before-high-court-or-court-of-appeal.md)
 
-*Dual Censorship Decisions*
+*Dual censorship decisions*
 
 - [Section 171: Dual censorship decisions](sections/0171-dual-censorship-decisions.md)
 
-*Miscellaneous Provisions*
+*Miscellaneous provisions*
 
 - [Section 172: Vacation of office of existing office-holders](sections/0172-vacation-of-office-of-existing-office-holders.md)
 - [Section 173: Existing Inspectors deemed to be Inspectors](sections/0173-existing-inspectors-deemed-to-be-inspectors.md)
@@ -311,11 +330,11 @@
 
 *Regulations*
 
-- [Section 176: Regulations relating to transitional matters](sections/0176-regulations-relating-to-transitional-matters.md)
+- [Section 176: Regulations relating to transitional matters](sections/0176-regulations-relating-to-transitional-matters.md) *(repealed)*
 - [Section 177: Expiry of section 176](sections/0177-expiry-of-section-176.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Provisions Applying in Respect of Classification Office](schedules/0001-provisions-applying-in-respect-of-classification-office/index.md)
-- [SECOND SCHEDULE: Enactments Amended](schedules/0002-enactments-amended.md)
-- [THIRD SCHEDULE: Enactments Repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 1: Provisions applying in respect of Classification Office](schedules/0001-provisions-applying-in-respect-of-classification-office.md)
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
+- [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)

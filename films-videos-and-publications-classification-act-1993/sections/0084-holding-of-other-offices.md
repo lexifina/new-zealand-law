@@ -1,3 +1,9 @@
 # Section 84: Holding of other offices
 
-Neither the Chief Censor nor the Deputy Chief Censor shall be capable of being a member of Parliament or of a local authority, and shall not, without the approval of the Minister in each particular case, hold any office of trust or profit or engage in any occupation for reward outside the duties of their office.
+- **(1)** Neither the Chief Censor nor the Deputy Chief Censor may be a member of a local authority.
+
+- **(2)** This section does not limit section 30 of the Crown Entities Act 2004.
+
+## History
+
+- Section 84 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

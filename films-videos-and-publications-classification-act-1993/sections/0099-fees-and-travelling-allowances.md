@@ -1,5 +1,13 @@
 # Section 99: Fees and travelling allowances
 
-- **((1))** The Board is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+- **(1)** A member of the Board is entitled—
 
-- **((2))** There may be paid to the members of the Board remuneration by way of fees and allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
+  - **(a)** to receive remuneration not within paragraph (b) for services as a member at a rate and of a kind determined by the Minister in accordance with the fees framework; and
+
+  - **(b)** in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
+
+- **(2)** For the purposes of subsection (1)(b), *fees framework* means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+
+## History
+
+- Section 99 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

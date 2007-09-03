@@ -1,3 +1,7 @@
 # Section 78: Powers of Classification Office
 
-The Classification Office shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+*[repealed]*
+
+## History
+
+- Section 78 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

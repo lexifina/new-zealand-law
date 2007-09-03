@@ -1,11 +1,13 @@
 # Section 79: Membership of Classification Office
 
-- **((1))** The Classification Office shall consist of the following persons:
+- **(1)** The Classification Office consists of the Chief Censor and the Deputy Chief Censor.
 
-  - **((a))** A Chief Censor of Film and Literature:
+- **(2)** The Chief Censor and the Deputy Chief Censor are the board for the purposes of the Crown Entities Act 2004.
 
-  - **((b))** A Deputy Chief Censor of Film and Literature:
+- **(3)** The Chief Censor and the Deputy Chief Censor hold office as chairperson and deputy chairperson of the board respectively, for the same term as they hold office as Chief Censor and Deputy Chief Censor, for the purposes of the Crown Entities Act 2004.
 
-  - **((c))** Such other persons as are appointed under this Act as classification officers.
+- **(4)** Subsection (3) applies despite anything to the contrary in Schedule 5 of that Act.
 
-- **((2))** The powers and functions of the Classification Office shall not be affected by any vacancy in the office of Chief Censor or Deputy Chief Censor.
+## History
+
+- Section 79 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

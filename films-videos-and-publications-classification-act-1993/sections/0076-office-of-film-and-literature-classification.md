@@ -1,7 +1,11 @@
 # Section 76: Office of Film and Literature Classification
 
-- **((1))** There shall be an office called the Office of Film and Literature Classification.
+- **(1)** There shall be an office called the Office of Film and Literature Classification.
 
-- **((2))** The Classification Office shall be a body corporate with perpetual succession and a common seal, and shall have and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
+- **(2)** The Office of Film and Literature Classification is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
 
-- **((3))** The Classification Office shall be a Crown entity for the purposes of the Public Finance Act 1989.
+- **(3)** The Crown Entities Act 2004 applies except to the extent that this Act expressly provides otherwise.
+
+## History
+
+- Subsections (2) and (3) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
