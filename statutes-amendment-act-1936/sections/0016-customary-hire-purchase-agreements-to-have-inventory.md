@@ -1,5 +1,7 @@
-# Section 16: Customary hire-purchase agreements to have inventory.
+# Section 16: Customary hire purchase agreements to have inventory
 
-### Ibid., pp. 643, 655
+*[repealed]*
 
-The provisions of section twenty-three of the Chattels Transfer Act, 1924, shall apply to customary hire-purchase agreements as defined in section fifty-seven of that Act to the same extent as if such agreements were instruments within the meaning of that Act.
+## History
+
+- Section 16 was repealed, as from 1 May 2002, by section 192(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.

@@ -1,5 +1,0 @@
-# Section 14: Board of Trade Regulations.
-
-- **((1))** The general authority to make Board of Trade Regulations, for the regulation and control of industries in any manner which is deemed necessary for the maintenance and prosperity of those industries and the economic welfare of New Zealand, conferred on the Governor-General in Council by paragraph (*e*) of subsection one of section twenty-six of the Board of Trade Act, 1919, shall not be restricted or in any way affected by any of the specific powers conferred on him by paragraphs (a) to (*d*) of the said subsection, and no regulations made under the said section shall be deemed to be invalid because they deal with any matter provided for by any other Act or because of repugnancy to any such Act.
-
-- **((2))** All regulations heretofore made by the Governor-General in Council, purporting to be made under the authority conferred on him by the said section twenty-six, shall, as from the making thereof, be deemed to have been made with full power and authority and to have been and to be valid and of full effect accordingly.

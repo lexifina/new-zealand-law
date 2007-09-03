@@ -1,5 +1,0 @@
-# Section 29: Fire Boards deemed to be local authorities within meaning of the Local Bodies’ Loans Act, 1926, for certain purposes.
-
-- **((1))** For the purpose of the issue of debentures as provided by section thirty-one of the Fire Brigades Act, 1926, a Fire Board shall be deemed to be a local authority within the meaning of the Local Bodies’ Loans Act, 1926, save that it shall not be necessary to take the steps prescribed by sections nine to thirteen of that Act in respect of a loan raised under the authority of that section.
-
-- **((2))** In particular, but without limiting the general application of the Local Bodies’ Loans Act, 1926, and in addition to any other provisions heretofore or hereafter made to apply, the provisions of sections twenty-seven to thirty-five, thirty-seven, thirty-eight, forty-five, and forty-seven to sixty-one thereof, and of Parts IV, V, and VI thereof, shall, with the necessary modifications, apply with respect to the issue of debentures by a Fire Board under the authority of the said section thirty-one of the Fire Brigades Act, 1926.

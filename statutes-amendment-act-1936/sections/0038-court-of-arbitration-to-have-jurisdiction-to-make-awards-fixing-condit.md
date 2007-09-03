@@ -1,5 +1,0 @@
-# Section 38: Court of Arbitration to have jurisdiction to make awards fixing conditions of employment and rates of remuneration of officers and servants of local authorities and public bodies.
-
-- **((1))** The Court of Arbitration shall have jurisdiction to make an award under the Industrial Conciliation and Arbitration Act, 1925, in relation to the employment by any local authority or public body of any of its officers, servants, or workmen, and the provisions of such award, in so far as they fix rates of remuneration or other conditions of employment, shall not be deemed to be restricted or in any way affected by reason of the fact that any local authority or public body bound thereby may be empowered by any Act to fix the rates of remuneration or the conditions of employment of its officers, servants, or workmen, or of any of them.
-
-- **((2))** The rates of remuneration and the conditions of employment of such officers, servants, and workmen as aforesaid are hereby declared to be industrial matters within the meaning of the said Act.
