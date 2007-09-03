@@ -2,4 +2,4 @@
 
 Section 385(1) is amended by adding the following paragraph:
 
-- **(“(g))** that is in voluntary administration under Part 15A.”
+- **(g)** that is in voluntary administration under Part 15A.
