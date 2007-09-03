@@ -1,3 +1,7 @@
 # Section 11: Contracts to marry
 
-No contract to marry any person entered into by a minor (other than a minor who has been married) shall be binding on either party, and nothing in section 5 or section 6 of this Act shall apply to any such contract.
+*[repealed]*
+
+## History
+
+- Section 11 was repealed, as from 3 October 1975, by section 6(6) Domestic Actions Act 1975 (1975 No 53).
