@@ -1,17 +1,25 @@
 # Section 4: Rural fire districts
 
-- **((1))** For the purpose of fire control the Governor-General may from time to time by Order in Council constitute any part or parts of New Zealand to be a rural fire district, with such name and from such date, whether before or after or at the date of the Order, as may be specified in the Order:
+- **(1)** For the purpose of fire control, the National Rural Fire Authority may from time to time, by notice in the *Gazette*, constitute any part or parts of New Zealand to be a rural fire district, with such name and from such date, whether before or after or at the date of the notice, as may be specified in the notice:
 
-  Provided that, where no such date is specified, each district shall be deemed to come into being on the date of the Order constituting it:
+  Provided that, where no such date is specified, each district shall be deemed to come into being on the day after the date on which the notice constituting it is gazetted.
 
-- **((2))** Every area for the time being and from time to time—
+- **(2)** Where any area described in a notice published under subsection (1) of this section—
 
-  - **((a))** Being a defence area within the meaning of the Defence Act 1971; and
+  - **(a)** Is a defence area within the meaning of the Defence Act 1990; and
 
-  - **((b))** Not included in a Fire District within the meaning of the Fire Service Act 1975; and
+  - **(b)** Is not included in a Fire District within the meaning of the Fire Service Act 1975; and
 
-  - **((c))** Sufficiently described by any notice published in the *Gazette* by the Minister of Forests at the request of the Minister of Defence (which notice may, in like manner, be wholly or partly revoked or amended) pursuant to this Act—
+  - **(c)** Has been included in the notice at the request of the Minister of Defence,—
 
-  shall, from the date such notice is so published, or from such other date as may be stated in that notice, be a rural fire district of which the Minister of Defence shall, unless otherwise stated in the notice, be the Fire Authority.
+  that area shall, on the date on which the notice is gazetted, or on such other date as may be stated in that notice, become a rural fire district of which the Minister of Defence is, unless otherwise stated in the notice, the Fire Authority.
 
-- **((3))** The Governor-General may, if he thinks fit, from time to time in like manner alter or redefine the boundaries of any rural fire district by the inclusion therein or the exclusion therefrom of any area, and may in like manner abolish any rural fire district.
+- **(3)** Any notice published under subsection (1) of this section at the request of the Minister of Defence may at any time, at the request of the Minister of Defence, be revoked, in whole or in part, or amended.
+
+- **(4)** The National Rural Fire Authority may, if it thinks fit, from time to time in like manner alter or redefine the boundaries of any rural fire district by the inclusion therein or the exclusion therefrom of any area, and may in like manner abolish any rural fire district.
+
+## History
+
+- Subsection (2)(c) was amended, as from 1 April 1987, by section 2(1)(c) Forest and Rural Fires Amendment Act 1987 (1987 No 119) by substituting the word Forestry for the word Forests.
+- Sections 4 to 6 were substituted, as from 1 January 1991, by section 4 Forest and Rural Fires Amendment Act 1990 (1990 No 137). *See* section 37 of that Act for the transitional provisions.
+- Subsection (2)(b) was amended, as from 2 September 1996, by section 3 Forest and Rural Fires Amendment Act 1996 (1996 No 123) by inserting the word not.
