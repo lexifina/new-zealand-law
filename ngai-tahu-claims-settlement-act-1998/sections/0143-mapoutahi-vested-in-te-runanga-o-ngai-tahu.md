@@ -1,9 +1,9 @@
-# Section 143: Māpoutahi vested in Te Rūnanga o Ngāi Tahu
+# Section 143: Mapoutahi vested in Te Runanga o Ngai Tahu
 
-- **((1))** In this section, Māpoutahi means the land described by that name in Part A of Schedule 7.
+- **(1)** In this section, **Mapoutahi** means the land described by that name in Part A of Schedule 7.
 
-- **((2))** The reservation of Māpoutahi as a reserve is revoked.
+- **(2)** The reservation of Mapoutahi as a reserve is revoked.
 
-- **((3))** The fee simple estate in Māpoutahi is vested in Te Rūnanga o Ngāi Tahu, subject to the encumbrances relating to Māpoutahi described in Part A of Schedule 7.
+- **(3)** The fee simple estate in Mapoutahi is vested in Te Runanga o Ngai Tahu, subject to the encumbrances relating to Mapoutahi described in Part A of Schedule 7.
 
-- **((4))** For the purposes of section 471, the vesting by subsection (3) is free from the requirement under Part IVA of the Conservation Act 1987 to reserve a marginal strip.
+- **(4)** For the purposes of section 471, the vesting by subsection (3) is free from the requirement under Part 4A of the Conservation Act 1987 to reserve a marginal strip.

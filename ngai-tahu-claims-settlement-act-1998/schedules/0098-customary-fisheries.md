@@ -1,25 +1,21 @@
-# Schedule 98: Customary Fisheries
+# Schedule 98: Customary fisheries
 
-*Made under Section 297*
+*Made under SECTION 297*
 
-### A: *Part A—Taonga Fish Species*
-
-| Name in Māori | Name in English | Scientific Name |
+| Name in Maori | Name in English | Scientific Name |
 | --- | --- | --- |
-| Kāeo | Sea tulip | *Pyura pachydermatum* |
+| Kaeo | Sea tulip | *Pyura pachydermatum* |
 | Koeke | Common shrimp | *Palaemon affinis* |
-| Kōkopu/Hawai | Giant bully | *Gobiomorphus gobioides* |
-| Kōwaro | Canterbury mudfish | *Neochanna burrowsius* |
+| Kokopu/Hawai | Giant bully | *Gobiomorphus gobioides* |
+| Kowaro | Canterbury mudfish | *Neochanna burrowsius* |
 | Paraki/Ngaiore | Common smelt | *Retropinna retropinna* |
-| Piripiripōhatu | Torrentfish | *Cheimarrichthys posteri* |
-| Taiwharu | Giant kōkopu | *Galaxias argenteus* |
+| Piripiripohatu | Torrentfish | *Cheimarrichthys fosteri* |
+| Taiwharu | Giant kokopu | *Galaxias argenteus* |
 
-### B: Shellfish Species
-
-| Name in Māori | Name in English | Scientific Name |
+| Name in Maori | Name in English | Scientific Name |
 | --- | --- | --- |
-| Pipi/Kākahi | Pipi | *Paphies australe* |
+| Pipi/Kakahi | Pipi | *Paphies australe* |
 | Tuaki | Cockle | *Austrovenus stutchburgi* |
-| Tuaki/Hākiari, Kuhakuha/Pūrimu | Surfclam | *Dosinia anus, Paphies donacina, Mactra discor, Mactra murchsoni, Spisula aequilateralis, Basina yatei*, or *Dosinia subrosa* |
+| Tuaki/Hakiari, Kuhakuha/Purimu | Surfclam | *Dosinia anus, Paphies donacina, Mactra discor, Mactra murchsoni, Spisula aequilateralis, Basina yatei,* or *Dosinia subrosa* |
 | Tuatua | Tuatua | *Paphies subtriangulata, Paphies donacina* |
-| Waikaka/Pūpū | Mudsnail | *Amphibola crenata, Turbo smaragdus, Zedilom* spp. |
+| Waikaka/Pupu | Mudsnail | *Amphibola crenata, Turbo smaragdus, Zedilom* spp |

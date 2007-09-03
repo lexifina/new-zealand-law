@@ -1,11 +1,11 @@
-# Section 65: Notice to Te Rūnanga o Ngāi Tahu before disposal
+# Section 65: Notice to Te Runanga o Ngai Tahu before disposal
 
-- **((1))** A Crown body or other body concerned must, before disposing of any special land, give written notice to Te Rūnanga o Ngāi Tahu.
+- **(1)** A Crown body or other body concerned must, before disposing of any special land, give written notice to Te Runanga o Ngai Tahu.
 
-- **((2))** The notice must—
+- **(2)** The notice must—
 
-  - **((a))** Provide, in relation to the special land concerned, the information specified in section 53(a); and
+  - **(a)** Provide, in relation to the special land concerned, the information specified in section 53(a); and
 
-  - **((b))** State the price and other proposed terms and conditions of disposal; and
+  - **(b)** State the price and other proposed terms and conditions of disposal; and
 
-  - **((c))** Offer to dispose of the special land to Te Rūnanga o Ngāi Tahu at that price and on those terms and conditions.
+  - **(c)** Offer to dispose of the special land to Te Runanga o Ngai Tahu at that price and on those terms and conditions.

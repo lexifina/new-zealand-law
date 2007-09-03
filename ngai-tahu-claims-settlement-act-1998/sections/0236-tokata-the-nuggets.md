@@ -1,5 +1,5 @@
-# Section 236: Tokatā (The Nuggets)
+# Section 236: Tokata (The Nuggets)
 
-- **((1))** If any part of the area described as the Islands in Item 11 of attachment 12.129 of the deed of settlement is confirmed at any time to be in Crown ownership, that area becomes part of the site known as Tokatā (The Nuggets) for the purposes of sections 230 to 233 on the date on which the confirmation of Crown ownership is notified in the *Gazette* pursuant to subsection (2).
+- **(1)** If any part of the area described as the Islands in Item 11 of attachment 12.129 of the deed of settlement is confirmed at any time to be in Crown ownership, that area becomes part of the site known as Tokata (The Nuggets) for the purposes of sections 230 to 233 on the date on which the confirmation of Crown ownership is notified in the *Gazette* pursuant to subsection (2).
 
-- **((2))** As soon as reasonably practicable after any part of the Islands are confirmed to be in Crown ownership, the Minister of the Crown responsible for the department which manages that area must notify that confirmation, and the inclusion of that area as part of the site known as Tokatā (The Nuggets) pursuant to subsection (1), in the *Gazette*.
+- **(2)** As soon as reasonably practicable after any part of the Islands are confirmed to be in Crown ownership, the Minister of the Crown responsible for the department which manages that area must notify that confirmation, and the inclusion of that area as part of the site known as Tokata (The Nuggets) pursuant to subsection (1), in the *Gazette*.

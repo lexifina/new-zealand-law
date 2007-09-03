@@ -1,11 +1,11 @@
 # Section 277: Interpretation
 
-In sections 278 to 280, the term native game birds means the following species:
+In sections 278 to 280, the term **native game birds** means the following species:
 
-- **((a))** Maunu/Pārera (Grey duck—*Anas superciliosa*):
+- **(a)** Maunu/Parera (Grey duck—*Anas superciliosa*):
 
-- **((b))** Pākura/Pūkeko (Pūkeko—*Porphyrio porphyrio*):
+- **(b)** Pakura/Pukeko (Pukeko—*Porphyrio porphyrio*):
 
-- **((c))** Pūtakitaki (Paradise shelduck—*Tadorna variegatda*):
+- **(c)** Putakitaki (Paradise shelduck—*Tadorna variegata*):
 
-- **((d))** Tētē (Shoveller—*Anas rhynochotis*).
+- **(d)** Tete (Shoveller—*Anas rhynochotis*).
