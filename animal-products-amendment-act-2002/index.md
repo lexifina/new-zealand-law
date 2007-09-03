@@ -56,4 +56,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments consequential on changed definitions](schedules/9999-amendments-consequential-on-changed-definitions.md)
+- [Schedule: Amendments consequential on changed definitions](schedules/schedule-amendments-consequential-on-changed-definitions.md)
