@@ -1,13 +1,8 @@
-# Section 39: Evidence in respect of register of drivers’ licences
+# Section 39: Evidence in respect of register of drivers' licences
 
-In any proceedings against any person for acting in contravention of section 37(1) of this Act, a certificate purporting to be signed by an officer of the Ministry of Transport to the effect that that officer has checked the register of drivers’ licences kept by the Secretary under section 45 of this Act, and—
+*[repealed]*
 
-- **((a))** Has found no record that, on or before the date of the alleged offence, the person had ever held a driver’s licence; or
+## History
 
-- **((b))** Has found a record that the person has held a licence to drive a vehicle of the class referred to in the proceedings, and that, at the date of the alleged offence, the licence had expired; or
-
-- **((c))** Has found a record that, at the date of the alleged offence, the person held a licence to drive a vehicle, but not a vehicle of the class referred to in the proceedings; or
-
-- **((d))** Has found a record that the person held a licence to drive a vehicle, but not a vehicle of the class referred to in the proceedings, and that, at the date of the alleged offence, the licence had expired—
-
-shall, in the absence of proof to the contrary, be sufficient evidence of the matters contained in the certificate.
+- Section 39 was amended, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88) by substituting the word Authority for the word Secretary.
+- Sections 37, 39, 40(1), 40(3), 40(4), 43, 44(2), 45A, and 46 were repealed, as from 1 March 1999, by section 214(1) Land Transport Act 1998 (1998 No 110).

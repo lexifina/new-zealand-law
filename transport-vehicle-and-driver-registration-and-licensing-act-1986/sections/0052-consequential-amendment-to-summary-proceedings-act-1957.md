@@ -1,3 +1,0 @@
-# Section 52: Consequential amendment to Summary Proceedings Act 1957
-
-Section 2(1) of the Summary Proceedings Act 1957 is hereby amended by omitting from the definition of the term minor traffic offence (as inserted by section 15(2) of the Transport Amendment Act 1980) the expression Parts II to V of the Transport Act 1962 or against any regulation or bylaw made under that Act, and substituting the expression Part IV or Part V of the Transport Act 1962 or against any regulation or bylaw made under that Act, the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or any regulation made under that Act.

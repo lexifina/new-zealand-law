@@ -1,13 +1,8 @@
-# Section 41: Inspection of drivers’ licences
+# Section 41: Inspection of drivers' licences
 
-- **((1))** The driver of any motor vehicle shall produce his driver’s licence for inspection whenever required to do so by a constable or traffic officer.
+*[repealed]*
 
-- **((2))** The driver shall be deemed to have complied with subsection (1) of this section if, within 7 days after having been so required to produce his driver’s licence, the driver produces it at a place specified by the constable or traffic officer.
+## History
 
-- **((3))** Whether or not a driver’s licence is produced for inspection under this section, the driver shall, if so required by the constable or traffic officer,—
-
-  - **((a))** Disclose the driver’s date and place of birth to establish that the driver is the holder of the licence; or
-
-  - **((b))** If the constable or traffic officer is not satisfied by the information supplied, establish the driver’s identity by some other means.
-
-- **((4))** Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who fails to comply with any requirement made under this section.
+- Subsection (2) was amended, as from 1 August 1987, by section 5 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1987 (1987 No 107) by inserting the words Except where regulations made under this Act require the driver to produce a licence immediately for inspection whenever required to do so by a constable or traffic officer,.
+- Sections 40(2), 41, 42, 44(1), 45, 47, 48, and 48A were repealed, as from 3 May 1999, by section 214(2) Land Transport Act 1998 (1998 No 110). *See* clause 2 Land Transport (Commencement of Repeals) Order (No 2) 1999 (SR 1999/97).

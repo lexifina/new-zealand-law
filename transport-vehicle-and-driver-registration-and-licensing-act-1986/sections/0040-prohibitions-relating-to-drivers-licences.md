@@ -1,9 +1,8 @@
-# Section 40: Prohibitions relating to drivers’ licences
+# Section 40: Prohibitions relating to drivers' licences
 
-- **((1))** A person who holds a driver’s licence shall not apply for or obtain another driver’s licence while the licence held by that person is in force; and any licence that is so obtained shall be of no effect.
+*[repealed]*
 
-- **((2))** No person who is under the age of 15 years shall apply for or obtain a driver’s licence; and any licence that is obtained by any such person shall be of no effect.
+## History
 
-- **((3))** Any driver’s licence obtained by any person who is a committed patient or a special patient within the meaning of the Mental Health Act 1969 shall be of no effect.
-
-- **((4))** Every person commits an offence and is liable on summary conviction to a fine not exceeding $500 who, being a person to whom subsection (1) or subsection (2) of this section applies, applies for or obtains a driver’s licence.
+- Sections 37, 39, 40(1), 40(3), 40(4), 43, 44(2), 45A, and 46 were repealed, as from 1 March 1999, by section 214(1) Land Transport Act 1998 (1998 No 110).
+- Sections 40(2), 41, 42, 44(1), 45, 47, 48, and 48A were repealed, as from 3 May 1999, by section 214(2) Land Transport Act 1998 (1998 No 110). *See* clause 2 Land Transport (Commencement of Repeals) Order (No 2) 1999 (SR 1999/97).

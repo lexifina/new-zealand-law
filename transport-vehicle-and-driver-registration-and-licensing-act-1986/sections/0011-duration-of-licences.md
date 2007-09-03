@@ -1,15 +1,34 @@
 # Section 11: Duration of licences
 
-- **((1))** Subject to subsections (2) and(3) of this section, a licence for a motor vehicle shall be issued and remain in force (unless previously cancelled) for a period of 12 months (or, if the owner of the motor vehicle so requests, for a period of 6 months), and shall come into force—
+- **(1)** Subject to this section, a licence in respect of a motor vehicle shall be issued and shall have effect (unless it is cancelled) for a period of 12 months commencing,—
 
-  - **((a))** In the case of a licence issued before or not more than 1 month after any previous licence issued for that motor vehicle expires, on the day following the expiry of that previous licence:
+  - **(a)** If a licence has previously been issued in respect of the vehicle, and—
 
-  - **((b))** In any other case, on the day the licence is issued.
+    - **(i)** That previous licence has not expired, on the day after the expiry of that previous licence; or
 
-- **((2))** Any licence that comes into force on the 1st day of July 1986 shall be issued for such period as the Registrar determines, being a period of not less than 93 days nor more than 457 days and the fees and accident compensation levy payable shall be adjusted accordingly.
+    - **(ii)** That previous licence has expired, but has been expired for 12 months or less, on the day after the day on which the previous licence expired; or
 
-- **((3))** Where the period determined under subsection (2) of this section in respect of any licence is more than one year and the owner of the motor vehicle is a natural person, the licence shall be issued for one year if the owner so requests.
+    - **(iii)** More than 12 months has elapsed since the expiry of that previous licence, on the day after the most recent anniversary of the expiry of that previous licence:
 
-- **((4))** Where any licence is issued in accordance with a request under subsection (3) of this section, the next licence issued in respect of that vehicle shall be issued for the remainder of the period determined by the Registrar under subsection (2) of this section.
+  - **(b)** If a licence has not previously been issued in respect of the vehicle, on the day after the date of the issue of the licence.
 
-- **((5))** Except in the case of a licence issued under subsection (2) of this section, the Registrar shall, if the owner of any motor vehicle so requests, issue a licence for any motor vehicle for a period which ends on the expiry date of any current licence issued for any other motor vehicle owned by that person.
+- **(2)** If the applicant for a licence in respect of a motor vehicle so requests, the period for which a licence is issued or deemed to be issued under subsection (1) of this section shall be reduced by 6 months.
+
+- **(3)** If the applicant for a licence in respect of a motor vehicle is a new owner of that motor vehicle, that applicant may, if the licence in respect of the motor vehicle expired before the applicant became the owner of that motor vehicle, elect to have the period for the new licence commence on the day after the date on which the applicant became the owner of the motor vehicle.
+
+- **(4)** The Registrar may, if the owner of any motor vehicle so requests, issue a licence for any motor vehicle for a period that—
+
+  - **(a)** Ends on the expiry date of either—
+
+    - **(i)** Any current licence for any other motor vehicle owned by that person; or
+
+    - **(ii)** Any current warrant of fitness or certificate of fitness, or evidence of vehicle inspection under the Land Transport Act 1998, in respect of the vehicle in respect of which the request is made; or
+
+  - **(b)** Is specified by that person, being not less than 3 months and not more than 12 months.
+
+## History
+
+- Subsection (1) of the original section 11 was amended, as from 30 October 1995, by section 10(2) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110) by substituting the word A for the words Subject to subsections (2) and (3) of this section, a. *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 2) 1995 (SR 1995/200).
+- Subsections (2) to (4) of the original section 11 were repealed, as from 30 October 1995, by section 10(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 2) 1995 (SR 1995/200).
+- This section was substituted, as from 1 September 1997, by section 6(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45). *See* clause 2(a) Transport (Vehicle and Driver Registration and Licensing) Amendment Acts Commencement Order 1997 (SR 1997/140).
+- Subsection (4)(a)(ii) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by inserting the words , or evidence of vehicle inspection under the Land Transport Act 1998,.

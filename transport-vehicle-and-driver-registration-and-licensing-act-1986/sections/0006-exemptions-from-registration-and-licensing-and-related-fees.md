@@ -1,5 +1,7 @@
 # Section 6: Exemptions from registration and licensing and related fees
 
-- **((1))** The vehicles described in the First Schedule to this Act are hereby exempted from the requirements of section 5 of this Act and the requirements to pay registration fees and licence fees, to the extent specified in that Schedule.
+*[repealed]*
 
-- **((2))** The Minister may, subject to such conditions as the Minister thinks fit, waive the requirement to pay registration fees or licence fees in respect of any specified vehicle.
+## History
+
+- Section 6 was repealed, as from 1 December 1994, by section 4(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order 1994 (SR 1994/243)

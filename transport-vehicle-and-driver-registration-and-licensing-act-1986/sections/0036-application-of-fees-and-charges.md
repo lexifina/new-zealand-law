@@ -1,9 +1,9 @@
 # Section 36: Application of fees and charges
 
-- **((1))** Except as provided in subsection (2) of this section, all fees and charges received on behalf of the Crown under this Part of this Act shall be paid into the Public Account to the credit of the Consolidated Account.
+All prescribed fees (not being fines or other penalties) received on behalf of the Crown under this Part of this Act shall be paid into the Crown Bank Account and credited to the National Roads Account.
 
-- **((2))** There shall be paid into the Post Office Account—
+## History
 
-  - **((a))** All money received in respect of charges made for supplying registration plates or licences to denote the registration or licensing of motor vehicles:
-
-  - **((b))** All fees received in respect of applications for certificates as to the particulars recorded in any register kept under this Part of this Act.
+- This section was substituted, as from 1 October 1989, by section 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1989 (1989 No 78).
+- This section was amended, as from 1 July 1996, by section 29 Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the words National Roads Account for the words Land Transport Fund.
+- Section 36 was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words prescribed fees for the words fees and charges.
