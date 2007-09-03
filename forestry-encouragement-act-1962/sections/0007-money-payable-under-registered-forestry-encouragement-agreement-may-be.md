@@ -1,0 +1,32 @@
+# Section 7: Money payable under registered forestry encouragement agreement may be made a charge on the land
+
+- **(1)** If at any time there is default in the observance or performance of any of the obligations which are specified in the forestry encouragement agreement, the Conservator may deposit with the Registrar a certificate under his hand specifying the amount payable and unpaid under the agreement in respect of the default, and the Registrar shall thereupon, without fee, register the certificate in respect of the estate or interest in the land affected by the agreement.
+
+- **(2)** Upon registration of the certificate, the amount mentioned therein, and all money which after the signing of the certificate and before the release thereof accrues due under the forestry encouragement agreement, shall, until payment thereof, be a charge on the said estate or interest in the land affected by the agreement Every charge in respect of which a certificate is registered under subsection (1) of this section shall have priority in relation to all other transactions affecting the land as if it had been registered or is deemed (under subsection (8A) of section 5 of this Act, as inserted by section 8(2) of the Forestry Encouragement Amendment Act 1965) to have been registered at the time when the forestry encouragement agreement was registered under this Act, and section 105 of the Land Transfer Act 1952 shall apply as if the charge arose under a mortgage and created an estate or interest in the land.
+  Any priority of any such charge, or (where the charge has not yet arisen) the right to any such priority which will arise from the prior registration of the relevant forestry encouragement agreement and the subsequent registration of a certificate under subsection (1) of this section relative thereto, may be postponed or advanced or otherwise varied wholly or in part in relation to any other charge or lien of any description by the registration without fee in the office of the appropriate Registrar,—
+
+  - **(a)** Where the land affected is subject to the Land Transfer Act 1952, of a memorandum of priority under section 103 of that Act signed by the Minister or a Conservator and by the registered owner of the land and any person who is detrimentally affected thereby; or
+
+  - **(b)** Where the land affected is not subject to the Land Transfer Act 1952, of a memorandum of priority in like form signed by the Minister or a Conservator and by the registered owner of the land and any person who is detrimentally affected thereby, which memorandum shall have the effect of a deed.
+
+- **(2A)** For the purposes of paragraph (a) of subsection (2) of this section, a registered forestry encouragement agreement shall be deemed to be a charge within the meaning of section 103 of the Land Transfer Act 1952.
+
+- **(2B)** Notwithstanding anything to the contrary in this Act or any other Act, the effect of the registration of a memorandum of priority as aforesaid postponing the priority of a forestry encouragement agreement shall, except as expressly provided in the memorandum, be to postpone the priority arising from the registration of any certificate relative to that agreement registered under subsection (1) of this section in the manner and to the extent that the priority of the agreement is postponed by the memorandum.
+
+- **(3)** Where any occupier has an interest in the land as lessee under a lease, the charge shall extend to the interest (if any) of the lessee in any improvements to the land and in any money that may be payable by the lessor and by an incoming tenant and otherwise for any such improvements, whether during the term of the lease or thereafter.
+
+- **(4)** For the purpose of enforcing any charge under this section, the High Court or a Judge thereof may make such order as it or he thinks fit, either for the sale of the estate or interest which is subject to a charge, or for the appointment of a receiver or otherwise; and any order for sale shall be carried into effect by the Sheriff in the same manner as in the case of a writ for sale, with any modifications that may be necessary or may be provided by rules of Court in that behalf:
+
+  Provided that, in the case of Maori freehold land within the meaning of the Maori Affairs Act 1953, the charge shall be enforceable against the owner of that land only by the appointment of a receiver in accordance with section 33 of that Act and subsections (3) to (5) of that section shall apply to the receiver so appointed.
+
+## History
+
+- In subsection (1) the words in respect of the land were omitted by section 4 of the Forestry Encouragement Amendment Act 1967.
+- In subsection (1) and (2) the words forestry encouragement agreement were substituted for the words farm forestry agreement by section 6(1) of the Forestry Encouragement Amendment Act 1965.
+- In subsection (2) the words Unless the Conservator otherwise agrees in any case at the time when he signs the certificate or at any earlier or later time (as amended by section 2 of the Farm Forestry Amendment Act 1964) were omitted by section 9(1)(a) of the Forestry Encouragement Amendment Act 1965.
+- In subsection (2) the words in the second set of single square brackets were inserted by section 9(1)(b) of the Forestry Encouragement Amendment Act 1965.
+- In subsection (2) the words in the fourth set of single square brackets were added by section 9(2) of the Forestry Encouragement Amendment Act 1965.
+- In subsection (2) the words in the first set of double square brackets were substituted for the words postponed in favour of any other charge or lien of any description by section 5(a) of the Forestry Encouragement Amendment Act 1967.
+- In subsection (2) the words in the second and third sets of double square brackets were inserted by section 5(b) of the Forestry Encouragement Amendment Act 1967.
+- Subsection (2A) and (2B) were inserted by section 9(3) of the Forestry Encouragement Amendment Act 1965.
+- In subsection (4) the reference to the High Court was substituted for a reference to the Supreme Court by section 12 of the Judicature Amendment Act 1979.
