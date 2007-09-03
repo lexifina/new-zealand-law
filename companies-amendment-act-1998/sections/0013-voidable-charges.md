@@ -1,21 +1,5 @@
 # Section 13: Voidable charges
 
-- **((1))** Section 293(6) of the principal Act is amended by adding the expression ; and to the end of paragraph (b), and also by adding the following paragraph:
+- **(1)** This section amended s 293(6)(b) and inserted s 293(6)(c) of the principal Act.
 
-  - **(“(c))** If—
-
-    - **(“(i))** An application was made to the Court to put a company into liquidation; and
-
-    - **(“(ii))** After the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of section 241(2),—
-
-    the period of a year before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date of the commencement of the liquidation.”
-
-- **((2))** Section 293(7) of the principal Act is amended by adding the expression ; and to the end of paragraph (b), and also by adding the following paragraph:
-
-  - **(“(c))** If—
-
-    - **(“(i))** An application was made to the Court to put a company into liquidation; and
-
-    - **(“(ii))** After the making of the application to the Court a liquidator was appointed under paragraph (a) or paragraph (b) of section 241(2),—
-
-    the period of 6 months before the making of the application to the Court together with the period commencing on the date of the making of that application and ending on the date of the commencement of the liquidation.”
+- **(2)** This section amended s 293(7)(b) and inserted s 293(7)(c) of the principal Act.

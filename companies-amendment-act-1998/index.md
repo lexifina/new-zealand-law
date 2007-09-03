@@ -5,7 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title](sections/0001-short-title.md)
-- [Section 2: Meaning of redeemable](sections/0002-meaning-of-redeemable.md)
+- [Section 2: Meaning of *redeemable*](sections/0002-meaning-of-redeemable.md)
 - [Section 3: Liability of former shareholders](sections/0003-liability-of-former-shareholders.md)
 - [Section 4: Annual meeting of shareholders](sections/0004-annual-meeting-of-shareholders.md)
 - [Section 5: Indemnity and insurance](sections/0005-indemnity-and-insurance.md)
@@ -23,5 +23,5 @@
 - [Section 17: Establishment of Liquidation Surplus Account](sections/0017-establishment-of-liquidation-surplus-account.md)
 - [Section 18: Grounds for removal from register](sections/0018-grounds-for-removal-from-register.md)
 - [Section 19: Service of documents on companies in legal proceedings](sections/0019-service-of-documents-on-companies-in-legal-proceedings.md)
-- [Section 20: First Schedule amended](sections/0020-first-schedule-amended.md)
-- [Section 21: Fifth Schedule amended](sections/0021-fifth-schedule-amended.md)
+- [Section 20: Schedule 1 amended](sections/0020-schedule-1-amended.md)
+- [Section 21: Schedule 5 amended](sections/0021-schedule-5-amended.md)
