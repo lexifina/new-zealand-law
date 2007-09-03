@@ -12,7 +12,8 @@
 - [Section 6: Relief may be granted where mistake by one party is known to opposing party or is common or mutual](sections/0006-relief-may-be-granted-where-mistake-by-one-party-is-known-to-opposing.md)
 - [Section 7: Nature of relief](sections/0007-nature-of-relief.md)
 - [Section 8: Rights of third persons not affected](sections/0008-rights-of-third-persons-not-affected.md)
-- [Section 9: Jurisdiction of Magistrates’ Courts](sections/0009-jurisdiction-of-magistrates-courts.md)
-- [Section 10: Jurisdiction of Small Claims Tribunals](sections/0010-jurisdiction-of-small-claims-tribunals.md)
-- [Section 11: Amendment to Arbitration Act 1908](sections/0011-amendment-to-arbitration-act-1908.md)
+- [Section 9: Jurisdiction of District Courts](sections/0009-jurisdiction-of-district-courts.md) *(repealed)*
+- [Section 10: Jurisdiction of Disputes Tribunals](sections/0010-jurisdiction-of-disputes-tribunals.md) *(repealed)*
+- [Section 11: Amendment to Arbitration Act 1908](sections/0011-amendment-to-arbitration-act-1908.md) *(repealed)*
+- [Section 11A: Act does not apply to contracts governed by foreign law](sections/0011a-act-does-not-apply-to-contracts-governed-by-foreign-law.md)
 - [Section 12: Application of Act](sections/0012-application-of-act.md)

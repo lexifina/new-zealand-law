@@ -1,11 +1,15 @@
 # Section 2: Interpretation
 
-- **((1))** In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-  “Court” means the Supreme Court or a Magistrate’s Court that has jurisdiction under section 9 of this Act or a Small Claims Tribunal that has jurisdiction under section 10 of this Act:
+  **Court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined
 
-  “Mistake” means a mistake, whether of law or of fact.
+> Court: this definition was substituted, as from 1 March 1989, by section 64 Disputes Tribunals Act 1988 (1988 No 110).
 
-- **((2))** For the purposes of this Act, and without limiting the meaning of the term mistake of law, but subject to section 6(2)﻿(a) of this Act, a mistake in the interpretation of a document is a mistake of law.
+> Court: this definition was substituted, as from 19 December 2002, by section 3 Contractual Mistakes Amendment Act 2002 (2002 No 78).
 
-- **((3))** There is a contract for the purposes of this Act where a contract would have come into existence but for circumstances of the kind described in section 6(1)﻿(a) of this Act.
+  **Mistake** means a mistake, whether of law or of fact.
+
+- **(2)** For the purposes of this Act, and without limiting the meaning of the term *mistake of law*, but subject to section 6(2)(a) of this Act, a mistake in the interpretation of a document is a mistake of law.
+
+- **(3)** There is a contract for the purposes of this Act where a contract would have come into existence but for circumstances of the kind described in section 6(1)(a) of this Act.
