@@ -41,5 +41,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 1A inserted in principal Act](schedules/9999-new-schedule-1a-inserted-in-principal-act.md)
-- [Schedule 1A: Preparation and change of regional coastal plans providing for aquaculture activities](schedules/0001a-preparation-and-change-of-regional-coastal-plans-providing-for-aquacul/index.md)
+- [Schedule: New Schedule 1A inserted in principal Act](schedules/schedule-new-schedule-1a-inserted-in-principal-act.md)
