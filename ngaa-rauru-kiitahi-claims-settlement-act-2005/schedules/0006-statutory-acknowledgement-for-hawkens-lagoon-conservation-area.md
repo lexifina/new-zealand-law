@@ -2,15 +2,15 @@
 
 *Made under s 40*
 
-### *Statutory area*
+### Statutory area
 
 The area to which this statutory acknowledgement applies is the area known as Hawkens Lagoon Conservation Area, the general location of which is indicated on SO 314758.
 
-### *Preamble*
+### Preamble
 
 Under section 40, the Crown acknowledges the statement by Ngaa Rauru Kiitahi of the cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with the Hawkens Lagoon Conservation Area as set out below.
 
-### *Cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with statutory area*
+### Cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with statutory area
 
 Tapuarau is the name given to the area at the mouth of the Waitotara River within the Tapuarau Conservation Area.
 The main hapuu of Ngaa Rauru Kiitahi that used Tapuarau included Ngaati Hine Waiatarua, Ngaati Hou Tipua, Ngaa Ariki, and Ngaati Ruaiti.

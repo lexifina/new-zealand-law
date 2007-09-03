@@ -31,11 +31,11 @@
 #### Subpart 1: Settlement of historical claims
 
 
-**Jurisdictions of courts, etc, removed**
+*Jurisdictions of courts, etc, removed*
 
 - [Section 15: Settlement of Ngaa Rauru Kiitahi historical claims final](sections/0015-settlement-of-ngaa-rauru-kiitahi-historical-claims-final.md)
 
-**Treaty of Waitangi Act 1975 amended**
+*Treaty of Waitangi Act 1975 amended*
 
 - [Section 16: Jurisdiction of Tribunal to consider claims](sections/0016-jurisdiction-of-tribunal-to-consider-claims.md)
 
@@ -64,7 +64,7 @@
 *General provisions*
 
 - [Section 21: Authority to issue, amend, or cancel protocols](sections/0021-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 22: Protocols subject to the Crown’s obligations](sections/0022-protocols-subject-to-the-crowns-obligations.md)
+- [Section 22: Protocols subject to the Crown's obligations](sections/0022-protocols-subject-to-the-crown-s-obligations.md)
 - [Section 23: Enforceability of protocols](sections/0023-enforceability-of-protocols.md)
 - [Section 24: Limitation of rights](sections/0024-limitation-of-rights.md)
 
@@ -157,9 +157,9 @@
 
 - [Section 68: Uukaipoo entitlements must not impede public access](sections/0068-uukaipoo-entitlements-must-not-impede-public-access.md)
 - [Section 69: Crown functions to continue](sections/0069-crown-functions-to-continue.md)
-- [Section 70: Uukaipoo entitlement does not restrict the Crown’s right to dispose of land](sections/0070-uukaipoo-entitlement-does-not-restrict-the-crowns-right-to-dispose-of.md)
+- [Section 70: Uukaipoo entitlement does not restrict the Crown's right to dispose of land](sections/0070-uukaipoo-entitlement-does-not-restrict-the-crown-s-right-to-dispose-of.md)
 - [Section 71: Governance entity may enforce rights against other persons](sections/0071-governance-entity-may-enforce-rights-against-other-persons.md)
-- [Section 72: Crown’s obligation to provide lawful access](sections/0072-crowns-obligation-to-provide-lawful-access.md)
+- [Section 72: Crown's obligation to provide lawful access](sections/0072-crown-s-obligation-to-provide-lawful-access.md)
 - [Section 73: Compliance with laws, bylaws, and land and water management practices](sections/0073-compliance-with-laws-bylaws-and-land-and-water-management-practices.md)
 - [Section 74: Rights of governance entity under Uukaipoo entitlement not assignable](sections/0074-rights-of-governance-entity-under-uukaipoo-entitlement-not-assignable.md)
 
@@ -177,17 +177,17 @@
 
 *Application of other enactments*
 
-- [Section 81: Part IIIB of Conservation Act 1987 not to apply](sections/0081-part-iiib-of-conservation-act-1987-not-to-apply.md)
+- [Section 81: Part 3B of Conservation Act 1987 not to apply](sections/0081-part-3b-of-conservation-act-1987-not-to-apply.md)
 - [Section 82: Local Government (Rating) Act 2002](sections/0082-local-government-rating-act-2002.md)
 - [Section 83: Section 44 of Reserves Act 1977 not to apply](sections/0083-section-44-of-reserves-act-1977-not-to-apply.md)
-- [Section 84: Section 11 and Part X of Resource Management Act 1991 do not apply](sections/0084-section-11-and-part-x-of-resource-management-act-1991-do-not-apply.md)
+- [Section 84: Section 11 and Part 10 of Resource Management Act 1991 do not apply](sections/0084-section-11-and-part-10-of-resource-management-act-1991-do-not-apply.md)
 
 #### Subpart 5: Toopuni
 
 - [Section 85: Interpretation](sections/0085-interpretation.md)
 - [Section 86: Declaration of Toopuni](sections/0086-declaration-of-toopuni.md)
 - [Section 87: Purposes of Toopuni](sections/0087-purposes-of-toopuni.md)
-- [Section 88: Crown’s acknowledgement of Ngaa Rauru Kiitahi values](sections/0088-crowns-acknowledgement-of-ngaa-rauru-kiitahi-values.md)
+- [Section 88: Crown's acknowledgement of Ngaa Rauru Kiitahi values](sections/0088-crown-s-acknowledgement-of-ngaa-rauru-kiitahi-values.md)
 - [Section 89: Agreement on protection principles](sections/0089-agreement-on-protection-principles.md)
 - [Section 90: New Zealand Conservation Authority and Conservation Boards to have particular regard to Ngaa Rauru Kiitahi values](sections/0090-new-zealand-conservation-authority-and-conservation-boards-to-have-par.md)
 - [Section 91: New Zealand Conservation Authority and relevant Conservation Boards to consult with governance entity](sections/0091-new-zealand-conservation-authority-and-relevant-conservation-boards-to.md)

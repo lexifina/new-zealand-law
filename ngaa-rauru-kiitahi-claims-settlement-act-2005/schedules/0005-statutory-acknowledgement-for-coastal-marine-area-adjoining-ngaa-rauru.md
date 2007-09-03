@@ -2,17 +2,17 @@
 
 *Made under s 40*
 
-### *Statutory area*
+### Statutory area
 
 The area to which this statutory acknowledgement applies is the area known as the Coastal Marine Area adjoining the Ngaa Rauru Kiitahi area of interest, the general location of which is indicated on SO 314770.
 
-### *Preamble*
+### Preamble
 
 Under section 40, the Crown acknowledges the statement by Ngaa Rauru Kiitahi of the cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with the Coastal Marine Area adjoining the Ngaa Rauru Kiitahi area of interest as set out below.
 
-### *Cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with statutory area*
+### Cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with statutory area
 
-Within this coastal area between Rangitaawhi and Wai-o-Turi Marae is Te Kiri 0 Rauru, the skin of Rauru.
+Within this coastal area between Rangitaawhi and Wai-o-Turi Marae is Te Kiri o Rauru, the skin of Rauru.
 Te Kiri o Rauru is an important life force that has contributed to the physical and spiritual well-being of Ngaa Rauru Kiitahi.
 
 Ngaa Rauru Kiitahi used the entire coastal area from Te Awanui o Taikehu (Patea River) to the mouth of the Whanganui River and inland for food gathering, and as a means of transport.

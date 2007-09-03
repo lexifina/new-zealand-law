@@ -2,15 +2,15 @@
 
 *Made under s 40*
 
-### *Statutory area*
+### Statutory area
 
 The area to which this statutory acknowledgement applies the area known as Patea River, the general location of which is indicated and described on SO 314766.
 
-### *Preamble*
+### Preamble
 
 Under section 40, the Crown acknowledges the statement by Ngaa Rauru Kiitahi of the cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with the Patea River as set out below.
 
-### *Cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with statutory area*
+### Cultural, spiritual, historical, and traditional association of Ngaa Rauru Kiitahi with statutory area
 
 Ngaa Rauru Kiitahi knows the Patea River by the name of Te Awanui o Taikehu.
 Te Awanui o Taikehu is the life force that has sustained all whaanau and hapuu of Ngaa Rauru Kiitahi who have resided along the banks of the Patea River, and within this area.

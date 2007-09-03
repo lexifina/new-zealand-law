@@ -8,14 +8,14 @@ In this subpart, unless the context otherwise requires,—
 
 **Uukaipoo entitlement** means an entitlement granted to the governance entity—
 
-- **((a))** under this subpart; and
+- **(a)** under this subpart; and
 
-- **((b))** over the sites described in Schedule 2, or a site granted as a replacement site under section 76 or section 77; and
+- **(b)** over the sites described in Schedule 2, or a site granted as a replacement site under section 76 or section 77; and
 
-- **((c))** in the form provided for under section 59(3)
+- **(c)** in the form provided for under section 59(3)
 
 **Uukaipoo site** means a site—
 
-- **((a))** described in Schedule 2; or
+- **(a)** described in Schedule 2; or
 
-- **((b))** granted as a replacement site under section 76 or section 77.
+- **(b)** granted as a replacement site under section 76 or section 77.

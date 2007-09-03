@@ -2,6 +2,6 @@
 
 The governance entity and the Crown may agree on and publicise protection principles that are directed at the Minister of Conservation—
 
-- **((a))** avoiding harm to Ngaa Rauru Kiitahi values in relation to the Toopuni; or
+- **(a)** avoiding harm to Ngaa Rauru Kiitahi values in relation to the Toopuni; or
 
-- **((b))** avoiding the diminishing of Ngaa Rauru Kiitahi values in relation to the Toopuni.
+- **(b)** avoiding the diminishing of Ngaa Rauru Kiitahi values in relation to the Toopuni.
