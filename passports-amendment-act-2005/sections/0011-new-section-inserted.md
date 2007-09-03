@@ -2,32 +2,32 @@
 
 The principal Act is amended by inserting, after section 8, the following section:
 
-## “8A: Cancellation of passport on grounds of national security
+## 8A: Cancellation of passport on grounds of national security
 
-- **(“(1))** The Minister may, by notice in writing, recall any New Zealand passport, and cancel it or retain possession of it, if the Minister believes on reasonable grounds that—
+- **(1)** The Minister may, by notice in writing, recall any New Zealand passport, and cancel it or retain possession of it, if the Minister believes on reasonable grounds that—
 
-  - **(“(a))** the person is a danger to the security of New Zealand because the person intends to engage in, or facilitate,—
+  - **(a)** the person is a danger to the security of New Zealand because the person intends to engage in, or facilitate,—
 
-    - **(“(i))** a terrorist act within the meaning of section 5 of the Terrorism Suppression Act 2002; or
+    - **(i)** a terrorist act within the meaning of section 5 of the Terrorism Suppression Act 2002; or
 
-    - **(“(ii))** the proliferation of weapons of mass destruction; or
+    - **(ii)** the proliferation of weapons of mass destruction; or
 
-    - **(“(iii))** any unlawful activity designed or likely to cause devastating or serious economic damage to New Zealand, carried out for purposes of commercial or economic gain; and
+    - **(iii)** any unlawful activity designed or likely to cause devastating or serious economic damage to New Zealand, carried out for purposes of commercial or economic gain; and
 
-  - **(“(b))** the danger to the security of New Zealand cannot be effectively averted by other means; and
+  - **(b)** the danger to the security of New Zealand cannot be effectively averted by other means; and
 
-  - **(“(c))** the cancellation of the passport, or its retention by the Minister, will prevent or effectively impede the ability of the person to carry out the intended action.
+  - **(c)** the cancellation of the passport, or its retention by the Minister, will prevent or effectively impede the ability of the person to carry out the intended action.
 
-- **(“(2))** If the Minister cancels or retains possession of a passport under this section,—
+- **(2)** If the Minister cancels or retains possession of a passport under this section,—
 
-  - **(“(a))** the Minister must notify the person in writing of the cancellation or retention, and the reasons for it; and
+  - **(a)** the Minister must notify the person in writing of the cancellation or retention, and the reasons for it; and
 
-  - **(“(b))** the person is not entitled to obtain that passport or another New Zealand passport during the 12-month period starting with the date of the notice, unless the Minister’s decision under this section is revoked by the Minister or by a court.
+  - **(b)** the person is not entitled to obtain that passport or another New Zealand passport during the 12-month period starting with the date of the notice, unless the Minister's decision under this section is revoked by the Minister or by a court.
 
-- **(“(3))** The Minister may, at any time before the expiry of the 12 month period referred to in subsection (2)﻿(b), apply to a Judge of the High Court for an order to extend for a further period not exceeding 12 months the period during which the person is not entitled to obtain the passport or another New Zealand passport.
+- **(3)** The Minister may, at any time before the expiry of the 12-month period referred to in subsection (2)(b), apply to a Judge of the High Court for an order to extend for a further period not exceeding 12 months the period during which the person is not entitled to obtain the passport or another New Zealand passport.
 
-- **(“(4))** The Judge must make the order applied for if satisfied that—
+- **(4)** The Judge must make the order applied for if satisfied that—
 
-  - **(“(a))** the information presented in support of the application is credible, having regard to its source or sources; and
+  - **(a)** the information presented in support of the application is credible, having regard to its source or sources; and
 
-  - **(“(b))** the information reasonably supports a finding that paragraphs (a), (b), and (c) of subsection (1) still apply in relation to the person concerned.”
+  - **(b)** the information reasonably supports a finding that paragraphs (a), (b), and (c) of subsection (1) still apply in relation to the person concerned.

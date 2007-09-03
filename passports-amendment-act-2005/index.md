@@ -8,7 +8,7 @@
 - [Section 2: Commencement](sections/0002-commencement.md)
 - [Section 3: Title amended](sections/0003-title-amended.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: Part I heading amended](sections/0005-part-i-heading-amended.md)
+- [Section 5: Part 1 heading amended](sections/0005-part-1-heading-amended.md)
 - [Section 6: Issue of passport](sections/0006-issue-of-passport.md)
 - [Section 7: New section inserted](sections/0007-new-section-inserted.md)
 - [Section 8: Life of passport](sections/0008-life-of-passport.md)
