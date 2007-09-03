@@ -1,0 +1,3 @@
+# Section 10: Transitional provision in relation to membership of Electoral Commission
+
+Every person who holds office as a member of the Broadcasting Standards Authority under section 26(3)(b) of the Broadcasting Act 1989 immediately before the commencement of this section, shall be deemed, as from the commencement of this section, to have vacated office as a member of the Broadcasting Standards Authority and to have been appointed as a member of the Electoral Commission under section 8(4)(b) of the principal Act (as added by section 3 of this Act) for a term beginning with the commencement of this section and ending with the close of the 11th day of December 1996.
