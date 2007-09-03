@@ -6,17 +6,11 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: New Parts XVIII to XXII of Principal Act
+### Part 1: New Parts 18 to 22 of principal Act
 
-- [Section 2: New Parts XVIII to XXII of principal Act inserted](sections/0002-new-parts-xviii-to-xxii-of-principal-act-inserted.md)
+- [Section 2](sections/0002.md)
 
-### Part II: Miscellaneous Provisions
+### Part 2: Miscellaneous provisions
 
-- [Section 3: Consequential amendments](sections/0003-consequential-amendments.md)
+- [Section 3](sections/0003.md)
 - [Section 4: Repeals and savings](sections/0004-repeals-and-savings.md)
-
-### Schedules
-
-- [FIRST SCHEDULE: NEW TENTH, ELEVENTH, TWELFTH, AND THIRTEENTH SCHEDULES TO PRINCIPAL ACT](schedules/0001-new-tenth-eleventh-twelfth-and-thirteenth-schedules-to-principal-act.md)
-- [SECOND SCHEDULE: Enactments Amended](schedules/0002-enactments-amended.md)
-- [THIRD SCHEDULE: Enactments Repealed](schedules/0003-enactments-repealed.md)
