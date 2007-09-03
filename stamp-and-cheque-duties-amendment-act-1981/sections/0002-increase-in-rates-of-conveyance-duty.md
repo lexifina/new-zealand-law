@@ -1,13 +1,9 @@
 # Section 2: Increase in rates of conveyance duty
 
-- **((1))** Section 15 of the principal Act is hereby amended by inserting, after subsection (2), the following subsection:
+- **(1)** *This subsection inserted section 15(2A) of the principal Act*.
 
-  - **(“(2a))** Conveyance duty shall be computed—
+- **(2)**
 
-    - **(“(a))** On that part of the value that does not exceed $50,000, at the rate of $1 for each $100 and for such amount as may be less than $100; and
+## History
 
-    - **(“(b))** On that part of the value that exceeds $50,000 but does not exceed $100,000, at the rate of $1.50 for each $100 and for such amount as may be less than $100; and
-
-    - **(“(c))** On that part of the value that exceeds $100,000, at the rate of $2 for each $100 and for such amount as may be less than $100.”
-
-- **((2))** Section 15(3) of the principal Act is hereby amended by omitting the words Conveyance duty shall be computed at the rate of $1 for each $100, and for such amount as may be less than $100, of the value of the property conveyed; but, and substituting the words Notwithstanding the rates of conveyance duty specified in subsection (2a) of this section,.
+- Subsection (2) was repealed, as from 17 March 1988, by section 7(2) Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
