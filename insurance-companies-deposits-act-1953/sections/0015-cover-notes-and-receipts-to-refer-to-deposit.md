@@ -1,0 +1,5 @@
+# Section 15: Cover notes and receipts to refer to deposit
+
+- **(1)** Every cover note and every receipt or other document acknowledging the receipt of a premium in respect of a contract of insurance issued by any agent or underwriter required to make a deposit under this Act in respect of the class of insurance business represented by that contract, or issued by any person acting as the servant or agent of any such agent or underwriter, at any time after the deposit is required to be made shall bear on the face thereof the name of the agent or underwriter by whom the deposit has been made, together with a statement to the effect that a deposit has been so made and is available as security for the contract of insurance evidenced by the cover note, receipt, or other document as aforesaid.
+
+- **(2)** Every person who issues any such cover note, receipt, or other document as aforesaid that does not conform to the requirements of this section commits an offence, and is liable on summary conviction to a fine not exceeding $100.
