@@ -16,7 +16,5 @@
 
 ### Schedules
 
-- [Schedule 1: SCHEDULES ADDED TO MUTUAL ASSISTANCE IN CRIMINAL MATTERS ACT 1992](schedules/0001-schedules-added-to-mutual-assistance-in-criminal-matters-act-1992.md)
-- [Schedule 1: Conventions](schedules/0001-conventions.md)
-- [Schedule 2](schedules/0002.md)
-- [Schedule 2: Consequential Amendments to Mutual Assistance in Criminal Matters Act 1992](schedules/0002-consequential-amendments-to-mutual-assistance-in-criminal-matters-act.md)
+- [Schedule 1: Schedules added to Mutual Assistance in Criminal Matters Act 1992](schedules/0001-schedules-added-to-mutual-assistance-in-criminal-matters-act-1992.md)
+- [Schedule 2: Consequential amendments to Mutual Assistance in Criminal Matters Act 1992](schedules/0002-consequential-amendments-to-mutual-assistance-in-criminal-matters-act.md)

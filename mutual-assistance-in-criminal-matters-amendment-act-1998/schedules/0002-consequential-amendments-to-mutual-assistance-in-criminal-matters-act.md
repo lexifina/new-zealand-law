@@ -1,4 +1,4 @@
-# Schedule 2: Consequential Amendments to Mutual Assistance in Criminal Matters Act 1992
+# Schedule 2: Consequential amendments to Mutual Assistance in Criminal Matters Act 1992
 
 *Made under Section 9*
 
