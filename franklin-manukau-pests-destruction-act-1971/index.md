@@ -11,4 +11,4 @@
 - [Section 5: Nomination of members by Manukau City Council](sections/0005-nomination-of-members-by-manukau-city-council.md)
 - [Section 6: Tenure of office of members representing City of Manukau](sections/0006-tenure-of-office-of-members-representing-city-of-manukau.md)
 - [Section 7: Validation of appointments of present members](sections/0007-validation-of-appointments-of-present-members.md)
-- [Section 8: Collection of Board’s revenue directly from Franklin County Council](sections/0008-collection-of-boards-revenue-directly-from-franklin-county-council.md)
+- [Section 8: Collection of Board's revenue directly from Franklin County Council](sections/0008-collection-of-board-s-revenue-directly-from-franklin-county-council.md)
