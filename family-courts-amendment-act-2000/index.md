@@ -13,4 +13,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments](schedules/9999-consequential-amendments.md)
+- [Schedule: Consequential Amendments](schedules/schedule-consequential-amendments.md)
