@@ -4,50 +4,53 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Interpretation.](sections/0002-interpretation.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Interpretation](sections/0002-interpretation.md)
 
-*Making of Adoption Orders*
+### Part : Making of adoption orders
 
-- [Section 3: Power to make adoption orders.](sections/0003-power-to-make-adoption-orders.md)
-- [Section 4: Restrictions on making adoption orders.](sections/0004-restrictions-on-making-adoption-orders.md)
-- [Section 5: Interim orders to be made in first instance.](sections/0005-interim-orders-to-be-made-in-first-instance.md)
-- [Section 6: Restrictions on placing or keeping a child in a home for adoption.](sections/0006-restrictions-on-placing-or-keeping-a-child-in-a-home-for-adoption.md)
-- [Section 7: Consents to adoptions.](sections/0007-consents-to-adoptions.md)
-- [Section 8: Cases where consent may be dispensed with.](sections/0008-cases-where-consent-may-be-dispensed-with.md)
-- [Section 9: Withdrawal of consents.](sections/0009-withdrawal-of-consents.md)
-- [Section 10: Child Welfare Officer to report.](sections/0010-child-welfare-officer-to-report.md)
-- [Section 11: Restrictions on making of orders in respect of adoption.](sections/0011-restrictions-on-making-of-orders-in-respect-of-adoption.md)
-- [Section 12: Revocation of interim order.](sections/0012-revocation-of-interim-order.md)
-- [Section 13: Issue of adoption order where an interim order has been made.](sections/0013-issue-of-adoption-order-where-an-interim-order-has-been-made.md)
-- [Section 14: Date on which adoption order becomes effective.](sections/0014-date-on-which-adoption-order-becomes-effective.md)
+- [Section 3: Power to make adoption orders](sections/0003-power-to-make-adoption-orders.md)
+- [Section 4: Restrictions on making adoption orders](sections/0004-restrictions-on-making-adoption-orders.md)
+- [Section 5: Interim orders to be made in first instance](sections/0005-interim-orders-to-be-made-in-first-instance.md)
+- [Section 6: Restrictions on placing or keeping a child in a home for adoption](sections/0006-restrictions-on-placing-or-keeping-a-child-in-a-home-for-adoption.md)
+- [Section 7: Consents to adoptions](sections/0007-consents-to-adoptions.md)
+- [Section 8: Cases where consent may be dispensed with](sections/0008-cases-where-consent-may-be-dispensed-with.md)
+- [Section 9: Withdrawal of consents](sections/0009-withdrawal-of-consents.md)
+- [Section 10: Social Worker to report](sections/0010-social-worker-to-report.md)
+- [Section 11: Restrictions on making of orders in respect of adoption](sections/0011-restrictions-on-making-of-orders-in-respect-of-adoption.md)
+- [Section 12: Revocation of interim order](sections/0012-revocation-of-interim-order.md)
+- [Section 13: Issue of adoption order where an interim order has been made](sections/0013-issue-of-adoption-order-where-an-interim-order-has-been-made.md)
+- [Section 13A: Appeal against refusal to make interim order or adoption order](sections/0013a-appeal-against-refusal-to-make-interim-order-or-adoption-order.md)
+- [Section 14: Date on which adoption order becomes effective](sections/0014-date-on-which-adoption-order-becomes-effective.md)
 
-*Effect of Interim Orders and Adoption Orders*
+### Part : Effect of interim orders and adoption orders
 
-- [Section 15: Effect of interim order.](sections/0015-effect-of-interim-order.md)
-- [Section 16: Effect of adoption order.](sections/0016-effect-of-adoption-order.md)
-- [Section 17: Effect of overseas adoption.](sections/0017-effect-of-overseas-adoption.md)
+- [Section 15: Effect of interim order](sections/0015-effect-of-interim-order.md)
+- [Section 16: Effect of adoption order](sections/0016-effect-of-adoption-order.md)
+- [Section 17: Effect of overseas adoption](sections/0017-effect-of-overseas-adoption.md)
 
-*Maori Adoptions*
+### Part : Maori adoptions
 
-- [Section 18: Application of Act to Maoris.](sections/0018-application-of-act-to-maoris.md)
-- [Section 19: Adoptions according to Maori custom not operative.](sections/0019-adoptions-according-to-maori-custom-not-operative.md)
+- [Section 18: Application of Act to Maoris](sections/0018-application-of-act-to-maoris.md)
+- [Section 19: Adoptions according to Maori custom not operative](sections/0019-adoptions-according-to-maori-custom-not-operative.md)
 
-*Miscellaneous*
+### Part : Miscellaneous
 
-- [Section 20: Adoption order may be varied or discharged.](sections/0020-adoption-order-may-be-varied-or-discharged.md)
-- [Section 21: Court to which application for adoption order shall be made.](sections/0021-court-to-which-application-for-adoption-order-shall-be-made.md)
-- [Section 22: Applications not to be heard in open Court.](sections/0022-applications-not-to-be-heard-in-open-court.md)
-- [Section 23: Adoption records not open for inspection.](sections/0023-adoption-records-not-open-for-inspection.md)
-- [Section 24: Evidence in adoption cases.](sections/0024-evidence-in-adoption-cases.md)
-- [Section 25: Prohibition of payments in consideration of adoption.](sections/0025-prohibition-of-payments-in-consideration-of-adoption.md)
-- [Section 26: Restriction upon advertisements.](sections/0026-restriction-upon-advertisements.md)
-- [Section 27: Offences.](sections/0027-offences.md)
-- [Section 28: Regulations.](sections/0028-regulations.md)
-- [Section 29: Consequential amendments.](sections/0029-consequential-amendments.md)
-- [Section 30: Repeals and savings.](sections/0030-repeals-and-savings.md)
+- [Section 20: Adoption order may be varied or discharged](sections/0020-adoption-order-may-be-varied-or-discharged.md)
+- [Section 21: Court to which application for adoption order shall be made](sections/0021-court-to-which-application-for-adoption-order-shall-be-made.md) *(repealed)*
+- [Section 22: Applications not to be heard in open Court](sections/0022-applications-not-to-be-heard-in-open-court.md)
+- [Section 23: Inspection of adoption records](sections/0023-inspection-of-adoption-records.md)
+- [Section 23A: Report on application for inspection](sections/0023a-report-on-application-for-inspection.md)
+- [Section 24: Evidence in adoption cases](sections/0024-evidence-in-adoption-cases.md)
+- [Section 25: Prohibition of payments in consideration of adoption](sections/0025-prohibition-of-payments-in-consideration-of-adoption.md)
+- [Section 26: Restriction upon advertisements](sections/0026-restriction-upon-advertisements.md)
+- [Section 27: Offences](sections/0027-offences.md)
+- [Section 28: Regulations](sections/0028-regulations.md)
+- [Section 28A: Rules](sections/0028a-rules.md)
+- [Section 29: Consequential amendments](sections/0029-consequential-amendments.md)
+- [Section 30: Repeals and savings](sections/0030-repeals-and-savings.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Consequential Amendments](schedules/0001-consequential-amendments.md)
-- [SECOND SCHEDULE: Enactments Repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 1: Consequential Amendments](schedules/0001-consequential-amendments.md) *(repealed)*
+- [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)

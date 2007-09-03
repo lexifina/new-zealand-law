@@ -1,5 +1,7 @@
-# Section 21: Court to which application for adoption order shall be made.
+# Section 21: Court to which application for adoption order shall be made
 
-Where the applicant, or (in the case of a joint application) one of the applicants, is a Maori and the child is a Maori, the application for an adoption order shall be made to and considered by the Maori Land Court; but every other application for an adoption order shall be made to and considered by a Magistrate’s Court of civil jurisdiction:
+*[repealed]*
 
-Provided that no adoption order shall be invalid by reason of the fact that it was made in the wrong Court.
+## History
+
+- Section 21 was repealed by section 7 Adoption Amendment Act 1962 (1962 No 134).

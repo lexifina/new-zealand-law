@@ -1,3 +1,3 @@
-# Section 29: Consequential amendments.
+# Section 29: Consequential amendments
 
-The enactments specified in the First Schedule to this Act are hereby amended in the manner indicated in that Schedule.
+The enactments specified in Schedule 1 to this Act are hereby amended in the manner indicated in that Schedule.
