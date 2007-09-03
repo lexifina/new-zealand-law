@@ -1,3 +1,0 @@
-# Section 11: Evidence as to deceased’s reasons for dispositions.
-
-Without restricting the evidence which is admissible or the matters which may be taken into account on any application under this Act, it is hereby declared that on any such application the Court may have regard to the deceased’s reasons, so far as they are ascertainable, for making the dispositions made by his will, or for not making any provision or any further provision, as the case may be, for any person; and the Court may accept such evidence of those reasons as it considers sufficient, whether or not the same would be otherwise admissible in a Court of law.

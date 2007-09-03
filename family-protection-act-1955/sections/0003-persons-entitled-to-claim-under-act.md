@@ -1,33 +1,40 @@
-# Section 3: Persons entitled to claim under Act.
+# Section 3: Persons entitled to claim under Act
 
-### 1908, No. 60, s﻿.﻿33(1) 1936, No. 58, s. 26 1939, No. 39, s. 22 1943, No. 20, s. 14 1947, No. 60, s. 15
+- **(1)** An application for provision out of the estate of any deceased person may be made under this Act by or on behalf of all or any of the following persons:
 
-An application for provision out of the estate of any deceased person may be made under this Act by or on behalf of all or any of the following persons:
+  - **(a)** the spouse or civil union partner of the deceased:
 
-- **((a))** The wife or husband of the deceased:
+  - **(aa)** a de facto partner who was living in a de facto relationship with the deceased at the date of his or her death:.
 
-- **((b))** The children of the deceased, whether legitimate or illegitimate:
+  - **(b)** The children of the deceased:
 
-- **((c))** The grandchildren of the deceased, being children (whether legitimate or illegitimate) of any child (whether legitimate or illegitimate) of the deceased:
+  - **(c)** The grandchildren of the deceased living at his death:
 
-  Provided that no claim under this Act may be made by any such grandchild of the deceased, unless—
+  - **(d)** The stepchildren of the deceased who were being maintained wholly or partly or were legally entitled to be maintained wholly or partly by the deceased immediately before his death:
 
-  - **((i))** The parent through whom he is related to the deceased has died (whether in the lifetime of the deceased or subsequently); or
+  - **(e)** the parents of the deceased.
 
-  - **((ii))** That parent has deserted or failed to maintain the grandchild; or
+- **(1A)** A parent of the deceased may not make a claim under this Act unless—
 
-  - **((iii))** The grandchild and the persons (if any) who have custody of the grandchild do not know the whereabouts of that parent; or
+  - **(a)** the parent was being maintained wholly or partly, or was legally entitled to be maintained wholly or partly, by the deceased immediately before his or her death; or
 
-  - **((iv))** That parent is an undischarged bankrupt; or
+  - **(b)** at the date of the claim, none of the following is living:
 
-  - **((v))** That parent is a mentally defective person within the meaning of the Mental Health Act 1911:
+    - **(i)** the spouse or civil union partner of the deceased:
 
-- **((d))** The stepchildren of the deceased who were being maintained wholly or partly or were legally entitled to be maintained wholly or partly by the deceased immediately before his death:
+    - **(ii)** a de facto partner of the deceased in whose favour the Court can make an order under this Act:
 
-- **((e))** The parents of the deceased, whether their relationship is legitimate or illegitimate:
+    - **(iii)** a child of the marriage, civil union, or de facto relationship of the deceased.
 
-  Provided that no claim under this Act may be made by any such parent, unless—
+- **(2)** In considering any application by a grandchild of any deceased person for provision out of the estate of that person, the Court, in considering the moral duty of the deceased at the date of his death, shall have regard to all the circumstances of the case, and shall have regard to any provision made by the deceased, or by the Court in pursuance of this Act, in favour of either or both of the grandchild's parents.
 
-  - **((i))** The parent was being maintained wholly or partly or was legally entitled to be maintained wholly or partly by the deceased immediately before his or her death; or
+## History
 
-  - **((ii))** At the date of the claim, no wife or husband or legitimate child of the deceased is living.
+- Subsection (1)(aa) was inserted, as from 1 February 2002, by section 5(1) Family Protection Amendment Act 2001 (2001 No 8), with application only in respect of the estates of persons who die on or after 1 February 2002.
+- Subsection (1)(a) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Subsection (1)(b) and (c) were substituted, as from 1 January 1970, by section 12(2) Status of Children Act 1969 (1969 No 18).
+- Subsection (1)(e) was amended by section 12(2) Status of Children Act 1969 (1969 No 18) by omitting the words whether their relationship is legitimate or illegitimate and by substituting in para (e)(ii) the words child of a marriage for the words legitimate child.
+- Subsection (1)(e) was substituted, as from 1 February 2002, by section 5(2) Family Protection Amendment Act 2001 (2001 No 8), with application only in respect of the estates of persons who die on or after 1 February 2002.
+- Subsection (1)(e) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Subsection (1A) was inserted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Subsection (2) was inserted by section 3(2) Family Protection Amendment Act 1967 (1967 No 47).
