@@ -1,35 +1,51 @@
 # Section 9: General prohibitions on sales
 
-- **((1))** If a standard is prescribed in respect of the composition of any kind of food, no person shall sell any article under such a name or description as to lead an intending purchaser to believe that he is purchasing that kind of food unless the article complies with the standard.
+- **(1)** If, in respect of the composition of any kind of food, a standard is prescribed—
 
-- **((2))** If a person sells an article to a purchaser in response to a request for a food of a kind for which a standard is prescribed, he shall be deemed to sell a food of that kind and under such description as is specified in subsection (1) of this section unless he clearly notifies the purchaser at the time of sale that the article is not of that kind.
+  - **(a)** by or under regulations made under this Act; or
 
-- **((3))** Notwithstanding that a food otherwise complies with the standard prescribed for that kind of food, it shall be deemed not to comply with that standard if anything has been added to it—
+  - **(b)** by any food standard,—
 
-  - **((a))** The addition of which to that kind of food is not expressly required or permitted by regulations made under this Act; or
+  no person shall sell any article under such a name or description as to lead an intending purchaser to believe that the intending purchaser is purchasing that kind of food unless the article complies with the standard.
 
-  - **((b))** In a quantity or proportion greater than that so required or permitted; or
+- **(2)** If a person sells an article to a purchaser in response to a request for a food of a kind for which a standard is prescribed by or under regulations made under this Act or by any food standard, the first-mentioned person shall be deemed to sell a food of that kind and under such description as is specified in subsection (1) of this section unless that person clearly notifies the purchaser at the time of sale that the article is not of that kind.
 
-  - **((c))** That does not comply with the standard, if any, prescribed for that kind of food.
+- **(3)** Notwithstanding that a food otherwise complies with the standard prescribed for that kind of food by or under regulations made under this Act or by any food standard, it shall be deemed not to comply with that standard if anything has been added to it—
 
-- **((4))** No person shall prepare or pack for sale, or sell,—
+  - **(a)** the addition of which to that kind of food is not expressly required or permitted by regulations made under this Act or by any food standard; or
 
-  - **((a))** Any food that is unsound or unfit for human consumption or contaminated; or
+  - **(b)** in a quantity or proportion greater than that so required or permitted; or
 
-  - **((b))** Any food containing or having attached to it or enclosed with it or in contact with any extraneous thing—
+  - **(c)** that does not comply with the standard, if any, prescribed for that kind of food by or under regulations made under this Act or by any food standard.
 
-    - **((i))** That is injurious to health or harmful; or
+- **(4)** No person shall prepare or pack for sale, or sell,—
 
-    - **((ii))** That is offensive; or
+  - **(a)** any food that is unsound or unfit for human consumption or contaminated; or
 
-    - **((iii))** The presence of which would be unexpected and unreasonable in food of that description prepared or packed for sale in accordance with good trade practice; or
+  - **(b)** any food containing, or having attached to it or enclosed with it or in contact with it, any extraneous thing—
 
-  - **((c))** Any food in any package, or any package intended to contain food, if that package is made wholly or partly of a material that may render the food injurious to health or that may taint the food; or
+    - **(i)** that is injurious to health or harmful; or
 
-  - **((d))** Any appliance that may render the food injurious to health or that may taint the food.
+    - **(ii)** that is offensive; or
 
-- **((5))** Every person who contravenes any of the provisions of this section commits an offence and is liable—
+    - **(iii)** the presence of which would be unexpected and unreasonable in food of that description prepared or packed for sale in accordance with good trade practice; or
 
-  - **((a))** To imprisonment for a term not exceeding 3 months or a fine not exceeding $3,000, in a case where he commits the offence knowingly; or
+  - **(c)** any food in any package, or any package intended to contain food, if that package is made wholly or partly of a material that may render the food injurious to health or that may taint the food; or
 
-  - **((b))** To a fine not exceeding $1,000, in any other case.
+  - **(d)** any appliance that may render the food injurious to health or that may taint the food.
+
+- **(5)** Every individual who contravenes any of the provisions of this section commits an offence and is liable,—
+
+  - **(a)** in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+
+  - **(b)** in any other case, to a fine not exceeding $3,000.
+
+- **(6)** Every body corporate who contravenes any of the provisions of this section commits an offence and is liable,—
+
+  - **(a)** in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+
+  - **(b)** in any other case, to a fine not exceeding $5,000.
+
+## History
+
+- Section 9: substituted, on 1 July 1996, by section 4 of the Food Amendment Act 1996 (1996 No 41).
