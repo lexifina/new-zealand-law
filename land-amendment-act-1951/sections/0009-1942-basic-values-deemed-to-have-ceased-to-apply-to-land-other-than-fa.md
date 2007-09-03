@@ -1,0 +1,3 @@
+# Section 9: 1942 basic values deemed to have ceased to apply to land other than farm land as from 23 February 1950
+
+Notwithstanding anything in the Servicemen's Settlement Act 1950, the proviso to subsection (6) of section 122 of the principal Act (as in force before the passing of the Land Amendment Act 1950) and the proviso to subsection (2) of section 131 of the principal Act, shall be deemed to have ceased to apply with respect to Crown land other than farm land on the 23rd day of February 1950 (being the date of the commencement of the Servicemen's Settlement and Land Sales Regulations 1949, Amendment No 1).
