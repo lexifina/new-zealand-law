@@ -48,23 +48,29 @@
 - [Section 27: Other matters](sections/0027-other-matters.md)
 - [Section 28: Care and rehabilitation plan may be varied](sections/0028-care-and-rehabilitation-plan-may-be-varied.md)
 
-### Part 4: Compulsory care and rehabilitation of inmates and former special patients
+### Part 4: Compulsory care and rehabilitation of prisoners and former special patients
+
+> The heading to Part 4 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisoners for the word inmates. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
 
-#### Subpart 1: Assessment of inmates and former special patients
+#### Subpart 1: Assessment of prisoners and former special patients
 
-- [Section 29: Application for assessment of inmate or former special patient](sections/0029-application-for-assessment-of-inmate-or-former-special-patient.md)
+> The heading to Subpart 1 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisoners for the word inmates. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+
+- [Section 29: Application for assessment of prisoner or former special patient](sections/0029-application-for-assessment-of-prisoner-or-former-special-patient.md)
 - [Section 30: Matters to be stated in application](sections/0030-matters-to-be-stated-in-application.md)
 - [Section 31: Application to be accompanied by certificate](sections/0031-application-to-be-accompanied-by-certificate.md)
 - [Section 32: Arrangements for assessment](sections/0032-arrangements-for-assessment.md)
 - [Section 33: Assessment of child or young person](sections/0033-assessment-of-child-or-young-person.md)
 - [Section 34: Timing for, and place of, assessment](sections/0034-timing-for-and-place-of-assessment.md)
 - [Section 35: Proposed care recipients may have to stay in facility](sections/0035-proposed-care-recipients-may-have-to-stay-in-facility.md)
-- [Section 36: Inmates to appear in court](sections/0036-inmates-to-appear-in-court.md)
+- [Section 36: Prisoners to appear in court](sections/0036-prisoners-to-appear-in-court.md)
 - [Section 37: Assessment examination](sections/0037-assessment-examination.md)
 - [Section 38: Result of assessment](sections/0038-result-of-assessment.md)
 
-#### Subpart 2: Compulsory care orders for inmates and former special patients
+#### Subpart 2: Compulsory care orders for prisoners and former special patients
+
+> The heading to Subpart 2 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prisoners for the word inmates. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
 
 *Applications for compulsory care orders*
@@ -80,7 +86,7 @@
 *Making compulsory care order*
 
 - [Section 43: Visiting Judge, wherever possible, to hear application](sections/0043-visiting-judge-wherever-possible-to-hear-application.md)
-- [Section 44: Court to consider proposed care recipient’s condition](sections/0044-court-to-consider-proposed-care-recipients-condition.md)
+- [Section 44: Court to consider proposed care recipient's condition](sections/0044-court-to-consider-proposed-care-recipient-s-condition.md)
 - [Section 45: Jurisdiction to make compulsory care order](sections/0045-jurisdiction-to-make-compulsory-care-order.md)
 - [Section 46: Term of compulsory care order](sections/0046-term-of-compulsory-care-order.md)
 
@@ -96,7 +102,7 @@
 
 *Specific rights of care recipients*
 
-- [Section 48: Care recipients are consumers under Code of Health and Disability Services Consumers’ Rights](sections/0048-care-recipients-are-consumers-under-code-of-health-and-disability-serv.md)
+- [Section 48: Care recipients are consumers under Code of Health and Disability Services Consumers' Rights](sections/0048-care-recipients-are-consumers-under-code-of-health-and-disability-serv.md)
 - [Section 49: General rights to information](sections/0049-general-rights-to-information.md)
 - [Section 50: Respect for cultural identity](sections/0050-respect-for-cultural-identity.md)
 - [Section 51: Medical treatment](sections/0051-medical-treatment.md)
@@ -175,7 +181,7 @@
 - [Section 85: Extension of compulsory care order](sections/0085-extension-of-compulsory-care-order.md)
 - [Section 86: Co-ordinator may seek variation of compulsory care order](sections/0086-co-ordinator-may-seek-variation-of-compulsory-care-order.md)
 - [Section 87: Court may defer expiry of order if application for extension pending](sections/0087-court-may-defer-expiry-of-order-if-application-for-extension-pending.md)
-- [Section 88: Co-ordinator and Court to have regard to specialist assessor’s certificate](sections/0088-co-ordinator-and-court-to-have-regard-to-specialist-assessors-certific.md)
+- [Section 88: Co-ordinator and Court to have regard to specialist assessor's certificate](sections/0088-co-ordinator-and-court-to-have-regard-to-specialist-assessor-s-certifi.md)
 
 #### Subpart 4: Status of certain special care recipients
 
@@ -204,7 +210,7 @@
 *Inspections*
 
 - [Section 95: Visits by district inspectors](sections/0095-visits-by-district-inspectors.md)
-- [Section 96: Inspectors’ access to persons and documents](sections/0096-inspectors-access-to-persons-and-documents.md)
+- [Section 96: Inspectors' access to persons and documents](sections/0096-inspectors-access-to-persons-and-documents.md)
 
 *Complaints about breaches of rights*
 
@@ -298,6 +304,7 @@
 - [Section 145: No proceedings against district inspectors unless bad faith shown](sections/0145-no-proceedings-against-district-inspectors-unless-bad-faith-shown.md)
 - [Section 146: Designation of specialist assessors and medical consultants](sections/0146-designation-of-specialist-assessors-and-medical-consultants.md)
 - [Section 147: Director-General of Health may call for reports](sections/0147-director-general-of-health-may-call-for-reports.md)
+- [Section 147A: Crimes of Torture Act 1989 not limited](sections/0147a-crimes-of-torture-act-1989-not-limited.md)
 
 *Standards, rules, and regulations*
 
