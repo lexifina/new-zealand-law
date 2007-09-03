@@ -1,25 +1,29 @@
 # Section 100: Considering and determining application for territorial authority consent
 
-- **((1))** A territorial authority must—
+- **(1)** A territorial authority must—
 
-  - **((a))** consider an application for a territorial authority consent in accordance with its gambling venue policy; and
+  - **(a)** consider an application for a territorial authority consent in accordance with its class 4 venue policy; and
 
-  - **((b))** then either—
+  - **(b)** then either—
 
-    - **((i))** grant a consent with or without a condition specifying the maximum number of gaming machines that may be operated at the venue; or
+    - **(i)** grant a consent with or without a condition specifying the maximum number of gaming machines that may be operated at the venue; or
 
-    - **((ii))** not grant a consent.
+    - **(ii)** not grant a consent.
 
-- **((2))** However, if a corporate society applies for a territorial authority consent for an amendment to a class 4 venue licence to allow an increase in the number of gaming machines that may be operated at a venue, a territorial authority—
+- **(2)** However, if a corporate society applies for a territorial authority consent for an amendment to a class 4 venue licence to allow an increase in the number of gaming machines that may be operated at a venue, a territorial authority—
 
-  - **((a))** must consider and determine the application in accordance with subsection (1); but
+  - **(a)** must consider and determine the application in accordance with subsection (1); but
 
-  - **((b))** may not include a condition specifying a maximum number of machines that may be operated at the venue that is fewer than the number of machines that may be operated currently at the venue.
+  - **(b)** may not include a condition specifying a maximum number of machines that may be operated at the venue that is fewer than the number of machines that may be operated currently at the venue.
 
-- **((3))** The territorial authority must notify the applicant of its determination within 30 working days after the later of—
+- **(3)** The territorial authority must notify the applicant of its determination within 30 working days after the later of—
 
-  - **((a))** the date of receipt of the application; or
+  - **(a)** the date of receipt of the application; or
 
-  - **((b))** the date that it adopts a gambling venue policy.
+  - **(b)** the date that it adopts a class 4 venue policy.
 
-- **((4))** A territorial authority must not consider an application for a territorial authority consent before it has a gambling venue policy.
+- **(4)** A territorial authority must not consider an application for a territorial authority consent before it has a class 4 venue policy.
+
+## History
+
+- Section 100 was amended, as from 15 December 2005, by section 6 Gambling Amendment Act (No 2) 2005 (2005 No 104) by substituting the words class 4 for the word gambling wherever it appears.

@@ -1,13 +1,13 @@
 # Section 78: Consequences of appeal regarding class 4 venue licence
 
-- **((1))** The conditions of a class 4 venue licence remain unchanged pending the outcome of an appeal if the appellant appeals an amendment or revocation of a condition or the addition of a new condition under section 77(1)﻿(b).
+- **(1)** The conditions of a class 4 venue licence remain unchanged pending the outcome of an appeal if the appellant appeals an amendment or revocation of a condition or the addition of a new condition under section 77(1)(b).
 
-- **((2))** A class 4 venue licence remains in force until—
+- **(2)** A class 4 venue licence remains in force until—
 
-  - **((a))** the expiry of the period for an appeal under section 77(2); or
+  - **(a)** the expiry of the period for an appeal under section 77(2); or
 
-  - **((b))** the outcome of an appeal, if the appellant—
+  - **(b)** the outcome of an appeal, if the appellant—
 
-    - **((i))** appeals a refusal to renew or amend the licence under section 77(1)﻿(c) or (d); or
+    - **(i)** appeals a refusal to renew or amend the licence under section 77(1)(c) or (d); or
 
-    - **((ii))** appeals a decision to suspend or cancel the licence under section 77(1)﻿(e).
+    - **(ii)** appeals a decision to suspend or cancel the licence under section 77(1)(e).

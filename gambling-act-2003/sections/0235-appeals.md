@@ -1,15 +1,15 @@
 # Section 235: Appeals
 
-- **((1))** A person affected by a decision of the Gambling Commission in performing any of the functions in section 224(1)﻿(a) to (f) may appeal that decision to the High Court.
+- **(1)** A person affected by a decision of the Gambling Commission in performing any of the functions in section 224(1)(a) to (f) may appeal that decision to the High Court.
 
-- **((2))** The High Court may reconsider afresh a matter that comes to it on appeal and may confirm, modify, or reverse a decision of the Gambling Commission or may direct the Gambling Commission to reconsider a decision.
+- **(2)** The High Court may reconsider afresh a matter that comes to it on appeal and may confirm, modify, or reverse a decision of the Gambling Commission or may direct the Gambling Commission to reconsider a decision.
 
-- **((3))** A person may appeal a decision of the High Court made on appeal under subsection (1) to the Court of Appeal—
+- **(3)** A person may appeal a decision of the High Court made on appeal under subsection (1) to the Court of Appeal—
 
-  - **((a))** on a point of law only; and
+  - **(a)** on a point of law only; and
 
-  - **((b))** with the leave of the Court of Appeal.
+  - **(b)** with the leave of the Court of Appeal.
 
-- **((4))** An appeal under subsection (1) or subsection (3) must be made within 15 working days of the date of the notice of the Gambling Commission’s decision, or any longer period that the High Court or the Court of Appeal may allow.
+- **(4)** An appeal under subsection (1) or subsection (3) must be made within 15 working days of the date of the notice of the Gambling Commission's decision, or any longer period that the High Court or the Court of Appeal may allow.
 
-- **((5))** There is no appeal to a court against a decision of the Gambling Commission in performing the functions in section 224(1)﻿(g) to (q).
+- **(5)** There is no appeal to a court against a decision of the Gambling Commission in performing the functions in section 224(1)(g) to (q).

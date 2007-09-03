@@ -26,14 +26,14 @@
 
 - **(12)** Procedures, forms, and, if appropriate, formulas for, or with respect to,—
 
-  - **((a))** hold percentages and calculations of hold percentages; and
+  - **(a)** hold percentages and calculations of hold percentages; and
 
-  - **((b))** revenue drop; and
+  - **(b)** revenue drop; and
 
-  - **((c))** expense and overhead schedules; and
+  - **(c)** expense and overhead schedules; and
 
-  - **((d))** complementary services; and
+  - **(d)** complementary services; and
 
-  - **((e))** salary arrangements; and
+  - **(e)** salary arrangements; and
 
-  - **((f))** personnel practices.
+  - **(f)** personnel practices.

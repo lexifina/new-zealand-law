@@ -1,9 +1,7 @@
 # Section 239: Capacity and powers
 
-- **((1))** The Lotteries Commission has—
+*[repealed]*
 
-  - **((a))** the capacity, rights, powers, and privileges of a natural person; and
+## History
 
-  - **((b))** any additional powers conferred by this Act or any other Act.
-
-- **((2))** The Lotteries Commission may exercise its powers only for the purpose of carrying out its functions.
+- Section 239 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

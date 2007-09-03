@@ -1,13 +1,13 @@
 # Section 147: Surrender of casino licence
 
-- **((1))** The holder of a casino licence—
+- **(1)** The holder of a casino licence—
 
-  - **((a))** must surrender the licence to the Secretary, if it is cancelled; and
+  - **(a)** must surrender the licence to the Secretary, if it is cancelled; and
 
-  - **((b))** may surrender the licence to the Secretary at any time.
+  - **(b)** may surrender the licence to the Secretary at any time.
 
-- **((2))** A surrender is effected by delivering to the Secretary—
+- **(2)** A surrender is effected by delivering to the Secretary—
 
-  - **((a))** notice to that effect; and
+  - **(a)** notice to that effect; and
 
-  - **((b))** the licence.
+  - **(b)** the licence.

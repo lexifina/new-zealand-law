@@ -1,3 +1,7 @@
 # Section 265: Financial year
 
-The financial year of the Lotteries Commission is the period commencing with 1 July in each year and ending with 30 June in the following year.
+*[repealed]*
+
+## History
+
+- Section 265 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

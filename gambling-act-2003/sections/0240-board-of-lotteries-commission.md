@@ -1,5 +1,9 @@
 # Section 240: Board of Lotteries Commission
 
-- **((1))** The board of the Lotteries Commission consists of 5 members to be appointed by the Minister, having regard to the appointees’ knowledge, skills, and experience relating to the functions and powers of the Commission.
+- **(1)** The board of the Lotteries Commission consists of 5 members.
 
-- **((2))** In appointing a member, the Minister must take into account the desirability of promoting diversity in membership of Crown entities.
+- **(2)** Members of the Lotteries Commission are the board for the purposes of the Crown Entities Act 2004.
+
+## History
+
+- Section 240 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

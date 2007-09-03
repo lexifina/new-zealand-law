@@ -8,11 +8,11 @@
 
 - **(3)** The conduct of games.
 
-- **(4)** Within a cashier’s cage, the receipt, storage, and disbursement of chips and cash, and the redemption of chips and the recording of all transactions pertaining to gambling.
+- **(4)** Within a cashier's cage, the receipt, storage, and disbursement of chips and cash, and the redemption of chips and the recording of all transactions pertaining to gambling.
 
 - **(5)** The collection and security of money at the gambling tables and other places where gambling is conducted.
 
-- **(6)** The transfer of chips to and from the gaming tables and other places where games are conducted and to and from a cashier’s cage.
+- **(6)** The transfer of chips to and from the gaming tables and other places where games are conducted and to and from a cashier's cage.
 
 - **(7)** The transfer of money from the gaming tables and other places where games are conducted to other areas for counting.
 

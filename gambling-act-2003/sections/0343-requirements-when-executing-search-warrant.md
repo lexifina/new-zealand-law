@@ -1,17 +1,17 @@
 # Section 343: Requirements when executing search warrant
 
-- **((1))** A gambling inspector or member of the police who executes a search warrant must carry the warrant with him or her, and produce it for inspection, along with evidence of his or her identity,—
+- **(1)** A gambling inspector or member of the police who executes a search warrant must carry the warrant with him or her, and produce it for inspection, along with evidence of his or her identity,—
 
-  - **((a))** on first entering the place specified in the warrant, to the person appearing to be in charge of the place; and
+  - **(a)** on first entering the place specified in the warrant, to the person appearing to be in charge of the place; and
 
-  - **((b))** whenever subsequently required to do so at the place specified in the warrant, by any other person appearing to be in charge of the place or any part of the place.
+  - **(b)** whenever subsequently required to do so at the place specified in the warrant, by any other person appearing to be in charge of the place or any part of the place.
 
-- **((2))** If the owner or occupier of the place is not present at the time the search warrant is executed, the gambling inspector or member of the police must leave in a prominent location at the place a written statement that includes the following information:
+- **(2)** If the owner or occupier of the place is not present at the time the search warrant is executed, the gambling inspector or member of the police must leave in a prominent location at the place a written statement that includes the following information:
 
-  - **((a))** the time and date of the search; and
+  - **(a)** the time and date of the search; and
 
-  - **((b))** the name of the gambling inspector or member of the police who executed the search; and
+  - **(b)** the name of the gambling inspector or member of the police who executed the search; and
 
-  - **((c))** the address of the office of the gambling inspector or the police station to which enquiries should be made.
+  - **(c)** the address of the office of the gambling inspector or the police station to which enquiries should be made.
 
-- **((3))** If any thing is seized in the execution of a search warrant, the gambling inspector or member of the police executing the warrant must leave in a prominent location at the place, or deliver or send by registered mail to the owner or occupier within 10 working days after the search, a written inventory of all things seized.
+- **(3)** If any thing is seized in the execution of a search warrant, the gambling inspector or member of the police executing the warrant must leave in a prominent location at the place, or deliver or send by registered mail to the owner or occupier within 10 working days after the search, a written inventory of all things seized.

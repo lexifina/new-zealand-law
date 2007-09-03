@@ -1,0 +1,39 @@
+# Section 53: Content and conditions of class 4 operator's licence
+
+- **(1)** A class 4 operator's licence granted after the commencement of this section must include the following information and conditions:
+
+  - **(a)** the name of the corporate society that holds the licence; and
+
+  - **(b)** the commencement date and expiry date (which must be not later than 18 months after the commencement date) of the licence; and
+
+  - **(c)** a specific description of the authorised purposes to or for which net proceeds from the class 4 gambling are intended to be applied or distributed; and
+
+  - **(d)** any other information or conditions added by the Secretary.
+
+- **(2)** The conditions that the Secretary may add to a class 4 operator's licence include—
+
+  - **(a)** conditions intended to minimise risks of players becoming problem gamblers:
+
+  - **(b)** conditions concerning the management of the gambling, including the records that must be maintained and reporting requirements:
+
+  - **(c)** conditions concerning the management, application, and distribution of funds derived from gambling and from the investment of those funds:
+
+  - **(d)** conditions that restrict the authorised purposes to or for which net proceeds from the class 4 gambling may be applied or distributed:
+
+  - **(e)** conditions requiring the corporate society to inform players of the odds of winning, and specifying how that information is to be displayed or provided:
+
+  - **(f)** conditions encouraging responsible gambling:
+
+  - **(g)** any other conditions consistent with this Act that the Secretary considers will promote or ensure compliance with this Act.
+
+- **(3)** The Secretary may—
+
+  - **(a)** amend or revoke a condition of a class 4 operator's licence; or
+
+  - **(b)** add new conditions to a class 4 operator's licence.
+
+- **(4)** If the Secretary decides to amend or revoke a condition or add a new condition to a class 4 operator's licence, the Secretary must notify the corporate society of—
+
+  - **(a)** the right to appeal the decision; and
+
+  - **(b)** the process to be followed for an appeal under section 61.

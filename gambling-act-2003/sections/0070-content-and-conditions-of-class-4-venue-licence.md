@@ -1,63 +1,63 @@
 # Section 70: Content and conditions of class 4 venue licence
 
-- **((1))** A class 4 venue licence granted after the commencement of this section must include the following information and conditions:
+- **(1)** A class 4 venue licence granted after the commencement of this section must include the following information and conditions:
 
-  - **((a))** the name of the corporate society that holds the licence; and
+  - **(a)** the name of the corporate society that holds the licence; and
 
-  - **((b))** the commencement date and expiry date (which must be not later than 18 months after the commencement date) of the licence; and
+  - **(b)** the commencement date and expiry date (which must be not later than 18 months after the commencement date) of the licence; and
 
-  - **((c))** the authorised purpose of the corporate society; and
+  - **(c)** the authorised purpose of the corporate society; and
 
-  - **((d))** the name of the venue operator; and
+  - **(d)** the name of the venue operator; and
 
-  - **((e))** the name of the venue manager; and
+  - **(e)** the name of the venue manager; and
 
-  - **((f))** a description of the class 4 venue and its location; and
+  - **(f)** a description of the class 4 venue and its location; and
 
-  - **((g))** conditions about the class 4 gambling that may be conducted at the venue, including the number of gaming machines that may be operated; and
+  - **(g)** conditions about the class 4 gambling that may be conducted at the venue, including the number of gaming machines that may be operated; and
 
-  - **((h))** details of the gambling equipment that may be operated at the venue; and
+  - **(h)** details of the gambling equipment that may be operated at the venue; and
 
-  - **((i))** conditions to prevent class 4 gambling being conducted at the venue unless the primary activity of the venue is offered and available at that time; and
+  - **(i)** conditions to prevent class 4 gambling being conducted at the venue unless the primary activity of the venue is offered and available at that time; and
 
-  - **((j))** any other conditions added by the Secretary.
+  - **(j)** any other conditions added by the Secretary.
 
-- **((2))** The conditions that the Secretary may add to a class 4 venue licence include—
+- **(2)** The conditions that the Secretary may add to a class 4 venue licence include—
 
-  - **((a))** procedures to ensure that both the venue operator and the venue manager can supervise effectively—
+  - **(a)** procedures to ensure that both the venue operator and the venue manager can supervise effectively—
 
-    - **((i))** the class 4 gambling at the venue; and
+    - **(i)** the class 4 gambling at the venue; and
 
-    - **((ii))** the venue personnel:
+    - **(ii)** the venue personnel:
 
-  - **((b))** conditions to minimise the possibility of persons under 18 years old gaining access to class 4 gambling at the class 4 venue:
+  - **(b)** conditions to minimise the possibility of persons under 18 years old gaining access to class 4 gambling at the class 4 venue:
 
-  - **((c))** procedures for banking money from the gambling:
+  - **(c)** procedures for banking money from the gambling:
 
-  - **((d))** conditions regarding the application or distribution of net proceeds from the class 4 gambling to or for authorised purposes:
+  - **(d)** conditions regarding the application or distribution of net proceeds from the class 4 gambling to or for authorised purposes:
 
-  - **((e))** if the corporate society accepts applications for the distribution of net proceeds from gambling, conditions about the process for making, and the provision of information about how to make, an application:
+  - **(e)** if the corporate society accepts applications for the distribution of net proceeds from gambling, conditions about the process for making, and the provision of information about how to make, an application:
 
-  - **((f))** conditions regarding the display of the class 4 venue licence at the venue:
+  - **(f)** conditions regarding the display of the class 4 venue licence at the venue:
 
-  - **((g))** procedures to encourage responsible gambling at the venue:
+  - **(g)** procedures to encourage responsible gambling at the venue:
 
-  - **((h))** conditions specifying areas within a class 4 venue as the only areas permitted for conducting class 4 gambling:
+  - **(h)** conditions specifying areas within a class 4 venue as the only areas permitted for conducting class 4 gambling:
 
-  - **((i))** any other conditions consistent with this Act that the Secretary considers will promote or ensure compliance with this Act.
+  - **(i)** any other conditions consistent with this Act that the Secretary considers will promote or ensure compliance with this Act.
 
-- **((3))** The Secretary may—
+- **(3)** The Secretary may—
 
-  - **((a))** amend or revoke a condition of a class 4 venue licence; or
+  - **(a)** amend or revoke a condition of a class 4 venue licence; or
 
-  - **((b))** add new conditions to a class 4 venue licence.
+  - **(b)** add new conditions to a class 4 venue licence.
 
-- **((4))** If the Secretary decides to amend or revoke a condition or add a new condition to a class 4 venue licence, the Secretary must notify the corporate society or the parties to the venue agreement, and the venue manager, of—
+- **(4)** If the Secretary decides to amend or revoke a condition or add a new condition to a class 4 venue licence, the Secretary must notify the corporate society or the parties to the venue agreement, and the venue manager, of—
 
-  - **((a))** the right to appeal the decision; and
+  - **(a)** the right to appeal the decision; and
 
-  - **((b))** the process to be followed for an appeal under section 77.
+  - **(b)** the process to be followed for an appeal under section 77.
 
-- **((5))** Despite subsection (1)﻿(b), a class 4 venue licence expires on the date that a class 4 operator’s licence held by the corporate society that holds the class 4 venue licence is surrendered, expires, or is cancelled.
+- **(5)** Despite subsection (1)(b), a class 4 venue licence expires on the date that a class 4 operator's licence held by the corporate society that holds the class 4 venue licence is surrendered, expires, or is cancelled.
 
-- **((6))** For the purposes of subsection (1)﻿(i), if the class 4 venue is a racecourse, the primary activity of the venue must be treated as including the provision of sports, recreation, entertainment, and convention facilities.
+- **(6)** For the purposes of subsection (1)(i), if the class 4 venue is a racecourse, the primary activity of the venue must be treated as including the provision of sports, recreation, entertainment, and convention facilities.

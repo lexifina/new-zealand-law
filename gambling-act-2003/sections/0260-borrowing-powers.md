@@ -1,9 +1,7 @@
 # Section 260: Borrowing powers
 
-- **((1))** The Lotteries Commission may borrow money from any bank by way of overdraft or in accordance with section 288.
+*[repealed]*
 
-- **((2))** Without limiting subsection (1), the Lotteries Commission may, with the prior written approval of the Minister,—
+## History
 
-  - **((a))** borrow money by way of mortgage, debentures, bonds, or otherwise:
-
-  - **((b))** mortgage or charge any of its real or personal property, whether present or future, in the manner that it thinks fit.
+- Section 260 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
