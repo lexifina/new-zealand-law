@@ -1,0 +1,7 @@
+# Section 22: Power to fix payment and fees for burials
+
+The Greytown Cemetery Trustees and The Masterton Cemetery Trustees, under such conditions and restrictions as they may think proper, and which shall have been approved by the Superintendent and his Executive Council, may sell the exclusive right of burial, either in perpetuity or for a limited period, in any part of their respective cemeteries, and also the right of constructing any vault or place of burial with the exclusive right of burial therein, in perpetuity or for a limited period, and also the right of erecting and placing any monument gravestone tablet or monumental inscription in their respective cemeteries; and shall also, subject to such approval as aforesaid, fix and settle and receive such fees and payment in respect of interments in their respective cemeteries as they shall think fit, and also the sums to be paid for the exclusive right of burial either in perpetuity or for a limited period, and also the right of erecting and placing any monument tablet gravestone or monumental inscription in their respective cemeteries, and may from time to time, subject as aforesaid, revise and alter such fees.
+
+## History
+
+- This Act as far as it relates to the Masterton Park Trustees and the land, part of Section 19 in the Township of Masterton, vested in them under the provisions thereof in trust for park purposes and a public park, was repealed, as from 2 November 1901, by section 2 Masterton Public Park Management Act 1901 (1901 No 21(L)).
