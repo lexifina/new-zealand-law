@@ -1,0 +1,19 @@
+# Section 30: Specified Pacific country
+
+- **(1)** In sections 31 to 35, **specified Pacific country** means a country or territory—
+
+  - **(a)** that is listed in Schedule 2; and
+
+  - **(b)** that is not a country with which New Zealand has a reciprocal agreement in force under section 19 of the Social Welfare (Transitional Provisions) Act 1990, which relates to the portability of New Zealand superannuation.
+
+- **(2)** The Governor-General may from time to time, by Order in Council, amend Schedule 2 by—
+
+  - **(a)** adding the name of any Pacific country or territory; or
+
+  - **(b)** omitting the former name of a country or territory and substituting its new name.
+
+- **(3)** The Order in Council must state the date on which it takes effect, which may be a date before the date on which it is made.
+
+- **(4)** The Order in Council applies to payments of New Zealand superannuation under section 31 payable on or after the date on which the order takes effect.
+
+- **(5)** Section 61H(3) to (6) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)(a) as if it had been made under that section.
