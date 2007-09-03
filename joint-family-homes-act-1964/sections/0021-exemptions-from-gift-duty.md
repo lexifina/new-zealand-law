@@ -1,21 +1,31 @@
 # Section 21: Exemptions from gift duty
 
-- **((1))** The following dispositions of property shall be deemed not to be gifts within the meaning of Part IV of the Estate and Gift Duties Act 1955:
+- **(1)** The following dispositions of property shall not constitute dutiable gifts for the purposes of the Estate and Gift Duties Act 1968:
 
-  - **((a))** Any settlement of property under this Act:
+  - **(a)** Subject to subsection (2) of this section, any settlement:
 
-  - **((b))** Any revesting of the property upon the cancellation of such a settlement:
+  - **(b)** Upon the cancellation of a settlement under paragraph (a), paragraph (c), paragraph (d), paragraph (e), or paragraph (f) of section 10(1) of this Act while the husband and wife are both living,—
 
-  - **((c))** Any repayment by a joint owner of a joint family home of any money which was charged on the settled property or any part thereof at the time of the settlement, or any payment made by any such joint owner for the purpose of improving the joint family home or of acquiring any additional, new, substituted, or different estate or interest therein:
+    - **(i)** Any vesting of the property in the husband and wife as tenants in common in equal shares:
 
-    Provided that, where any repayment or payment to which the foregoing provisions of this paragraph apply would have been a gift if it had been made immediately before the settlement, and the settlement is subsequently cancelled under paragraph (a), paragraph (d), paragraph (e), or paragraph (f) of subsection (1) of section 10 of this Act while the husband and wife are both living, the repayment or payment shall be deemed to become a gift upon the cancellation of the settlement except to the extent to which the person benefiting thereby recoups the amount repaid or paid to the person who made the repayment or payment forthwith upon the cancellation of the certificate:
+    - **(ii)** Any vesting of the net proceeds of the sale, transfer, or other disposition of the property in the husband and wife in equal shares:
 
-  - **((d))** Any payment made by either joint tenant of a joint family home forthwith upon the cancellation of the settlement under paragraph (a), paragraph (d), paragraph (e), or paragraph (f) of subsection (1) of section 10 of this Act to recoup the other joint tenant, without interest, any amount which would become a gift under the proviso to paragraph (c) of this subsection if it were not recouped:
+    - **(iii)** Any vesting of the net proceeds of the sale, transfer, or other disposition of the property in the sole settlor or, as the case may require, in the settlors pursuant to section 11(3) of this Act:
 
-  - **((e))** Any payment made with the consent of both joint tenants of a joint family home out of any money derived from the sale, transfer, mortgage, charge, lease, or other disposition of the settled property and forthwith upon the receipt of the money by the joint tenants—
+    - **(iv)** Any revesting of the property in the sole settlor or, as the case may require, in the settlors pursuant to section 11(4) of this Act:
 
-    - **((i))** To any settlor of the property of any amount which the settlor would have been entitled to receive if the settlor had retained the interest in the settled property to which he or she was entitled immediately before the settlement and if the money so derived had been applied in the first instance to recoup the joint tenants, without interest, any amounts contributed by either or both of them to repay any money which was secured by mortgage or otherwise on the settled property at any time while it was settled, or to pay for improvements to the joint family home or for acquiring any additional, new, substituted, or different estate or interest therein; or
+  - **(c)** Any release or repayment by a joint owner of a joint family home of any money which was charged on the settled property or any part of it at the time of settlement, or any payment made by any such joint owner for the purpose of improving the joint family home, or of acquiring any additional, new, substituted, or different estate or interest in the joint family home.
 
-    - **((ii))** To either joint tenant of any amount required to recoup that joint tenant, without interest, any amount contributed by that joint tenant to repay any money which was secured by mortgage or otherwise on the settled property at any time while it was settled, or to pay for improvements to the joint family home or for acquiring any additional, new, substituted, or different estate or interest therein.
+- **(2)** Subsection (1)(a) of this section shall not apply to any settlement where—
 
-- **((2))** Except as provided in subsection (1) of this section, where any person who is or has been a joint tenant of a joint family home receives any money which arises from the sale, transfer, mortgage, charge, lease, or other disposition of the property which was settled, any amount which that person receives in excess of the amount to which that person would have been entitled if the property had not been settled under this Act shall be deemed to be a gift within the meaning of Part IV of the Estate and Gift Duties Act 1955 to that person from the other joint tenant, unless that person forthwith restores the amount of the excess to the other joint tenant.
+  - **(a)** The husband and wife on whom the property is settled have, prior to the date of the settlement, been the joint tenants under this Act of any other settled property the settlement of which has been cancelled; and
+
+  - **(b)** The Commissioner of Inland Revenue is not satisfied that—
+
+    - **(i)** The husband and wife contributed in substantially equal shares towards the purchase of the present settled property; or
+
+    - **(ii)** If the husband and wife did not contribute in substantially equal shares, the contribution made by each spouse was equivalent to, or in the same proportion as, the share or interest to which each spouse was entitled on the cancellation of the previous settlement or, where there has been more than one such previous settlement, of the immediately preceding settlement.
+
+## History
+
+- Section 21 was substituted for the original section 21 by section 11(1) of the Joint Family Homes Amendment Act 1974.
