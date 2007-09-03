@@ -1,7 +1,0 @@
-# Section 187: Customs duties on motor spirits and motor spirits duty
-
-- **((1))** Of the money received under items 332.100.2, 512.240.4, and 599.991.9 of the Customs Tariff as Customs duties on motor spirits imported into New Zealand, or entered therein for home consumption, and of the money received under the Motor Spirits Duty Act 1961 as motor spirits duty, the following amount shall be deemed to be received as a tax in respect of the use of motor vehicles (hereinafter referred to as motor spirits tax)—namely, one shilling and threepence three farthings per gallon.
-
-- **((2))** Subject to the provisions of subsection (4) of section 22 of the National Roads Act 1953, all money received as motor spirits tax (except money so received in respect of motor spirits imported into the Cook Islands or entered therein for home consumption), after deducting a proportionate amount of any refunds or drawbacks of duties made under the Customs Act 1913, or made under that Act as applied by the Motor Spirits Duty Act 1961, shall be paid into the Public Account to the credit of the National Roads Fund.
-
-- **((3))** All refunds or drawbacks of duties in respect of motor spirits made under the Customs Act 1913, or made under that Act as applied by the Motor Spirits Duty Act 1961, shall be apportioned rateably between the amount of those duties payable into the Consolidated Fund and the amount thereof deemed by this section to be received as motor spirits tax in the proportion that each such amount bears to the total of those amounts.

@@ -1,3 +1,0 @@
-# Section 41: Retention and custody of licence of disqualified driver
-
-Where by an order of a Court the holder of a driver’s licence is disqualified from holding or obtaining a licence, the Court shall, on production of the licence for endorsement, retain the licence and forward it to the local authority by which the licence was issued, or, in the case of a licence issued by the Commissioner to a member of the armed forces to the Commissioner, and the local authority or the Commissioner, as the case may be, shall keep the licence until the disqualification has expired or been removed and the person entitled to the licence has made a demand in writing for its return to him.

@@ -1,9 +1,10 @@
 # Section 15: Unauthorised, deceptive, or obscured registration plates or unauthorised licence
 
-Every person commits an offence who—
+*[repealed]*
 
-- **((a))** Affixes or causes to be affixed to any motor vehicle any registration plate or licence which is not authorised by this Act or by regulations thereunder, and which is likely to be mistaken for any authorised registration plate or licence; or
+## History
 
-- **((b))** In any licensing year affixes or causes to be affixed to any motor vehicle any licence not being a licence issued for that motor vehicle for that licensing year or authorised to be used on that motor vehicle in that licensing year; or
-
-- **((c))** Uses any motor vehicle while any registration plate or licence affixed to the motor vehicle in accordance with this Part of this Act is in any way obscured, or is rendered or allowed to become not easily distinguishable, whether by night or by day.
+- Paragraph (a) was substituted by paragraphs (a) and (aa), as from 4 April 1985, by section 5 Transport Amendment Act (No 2) 1985 (1985 No 76).
+- Paragraph (c) was amended, as from 29 October 1974, by section 3 Transport Amendment Act 1974 (1974 No 61) by inserting the word or
+- Paragraphs (d) and (e) were inserted, as from 29 October 1974, by section 3 Transport Amendment Act 1974 (1974 No 61).
+- Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

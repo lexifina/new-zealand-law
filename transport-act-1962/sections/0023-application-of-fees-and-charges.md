@@ -1,9 +1,9 @@
 # Section 23: Application of fees and charges
 
-- **((1))** Except as provided in subsection (2) of this section, all fees and charges received on behalf of the Crown under this Part of this Act shall be paid into the Public Account to the credit of the National Roads Fund.
+*[repealed]*
 
-- **((2))** There shall be paid into the Post Office Account—
+## History
 
-  - **((a))** All money received in respect of charges made for supplying registration plates or licences to denote the registration or annual licensing of motor vehicles:
-
-  - **((b))** All fees received in respect of applications for certificates as to the particulars recorded in any register kept under this Part of this Act.
+- Subsection (1) was amended, as from 29 October 1974, by section 4 Transport Amendment Act 1974 (1974 No 61), by omitting the words National Roads Fund and substituting the words Consolidated Revenue Account.
+- Subsection (1) was amended, as from 1 April 1978, by section 114(5) Public Finance Act 1977 (1977 No 65), by omitting the words Consolidated Revenue Account and substituting the words Consolidated Account.
+- Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

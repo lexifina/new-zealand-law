@@ -7,122 +7,202 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part I: Administration
+### Part 1: Administration
 
-- [Section 3: Transport Department](sections/0003-transport-department.md)
-- [Section 4: Commissioner of Transport and other officers](sections/0004-commissioner-of-transport-and-other-officers.md)
-- [Section 5: Inquiries for purposes of transport coordination](sections/0005-inquiries-for-purposes-of-transport-coordination.md)
+- [Section 3: Transport Department](sections/0003-transport-department.md) *(repealed)*
+- [Section 4: Commissioner of Transport and other officers](sections/0004-commissioner-of-transport-and-other-officers.md) *(repealed)*
+- [Section 5: Inquiries for purposes of transport co-ordination](sections/0005-inquiries-for-purposes-of-transport-co-ordination.md) *(repealed)*
+- [Section 6: Appointment of traffic officers](sections/0006-appointment-of-traffic-officers.md) *(repealed)*
+- [Section 7: Appointment of parking wardens](sections/0007-appointment-of-parking-wardens.md)
 
-### Part II: Registration and Licensing of Motor Vehicles
+### Part 2: Registration and licensing of motor vehicles
 
-- [Section 6: Licensing year defined](sections/0006-licensing-year-defined.md)
+> Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
 
-*Registration and Licensing of Motor Vehicles*
+- [Section 8: Registrar of Motor Vehicles, and Deputy Registrars](sections/0008-registrar-of-motor-vehicles-and-deputy-registrars.md) *(repealed)*
+- [Section 9: Applications for registration](sections/0009-applications-for-registration.md) *(repealed)*
+- [Section 10: Issue of registration certificate and plates](sections/0010-issue-of-registration-certificate-and-plates.md) *(repealed)*
+- [Section 11: Annual licences](sections/0011-annual-licences.md) *(repealed)*
+- [Section 12: Application for licence for motor vehicle](sections/0012-application-for-licence-for-motor-vehicle.md) *(repealed)*
+- [Section 13: Exemption from registration and licence fees](sections/0013-exemption-from-registration-and-licence-fees.md) *(repealed)*
+- [Section 14: Issue of licences for motor vehicles](sections/0014-issue-of-licences-for-motor-vehicles.md) *(repealed)*
+- [Section 14A: Form of registration plates and licences](sections/0014a-form-of-registration-plates-and-licences.md) *(repealed)*
+- [Section 14B: Duplicate certificates of registration and substitute registration plates and licences](sections/0014b-duplicate-certificates-of-registration-and-substitute-registration-pla.md) *(repealed)*
+- [Section 14C: Change of use of motor vehicle](sections/0014c-change-of-use-of-motor-vehicle.md) *(repealed)*
+- [Section 15: Unauthorised, deceptive, or obscured registration plates or unauthorised licence](sections/0015-unauthorised-deceptive-or-obscured-registration-plates-or-unauthorised.md) *(repealed)*
 
-- [Section 7: Motor vehicles to be registered and to have registration plates and annual licences](sections/0007-motor-vehicles-to-be-registered-and-to-have-registration-plates-and-an.md)
-- [Section 8: Registrar of Motor Vehicles, and Deputy Registrars](sections/0008-registrar-of-motor-vehicles-and-deputy-registrars.md)
-- [Section 9: Applications for registration](sections/0009-applications-for-registration.md)
-- [Section 10: Issue of registration certificate and plates](sections/0010-issue-of-registration-certificate-and-plates.md)
+*Registers of motor vehicles*
 
-*Annual Licences for Motor Vehicles*
+- [Section 16: Registers of motor vehicles](sections/0016-registers-of-motor-vehicles.md) *(repealed)*
+- [Section 17: Details of registers to be supplied to applicants](sections/0017-details-of-registers-to-be-supplied-to-applicants.md) *(repealed)*
+- [Section 18: Notification of change of ownership of motor vehicle](sections/0018-notification-of-change-of-ownership-of-motor-vehicle.md) *(repealed)*
+- [Section 18A: Offences relating to registration, annual licensing, and change of ownership of motor vehicle](sections/0018a-offences-relating-to-registration-annual-licensing-and-change-of-owner.md) *(repealed)*
+- [Section 19: Cancellation of registration on destruction or permanent removal of motor vehicle](sections/0019-cancellation-of-registration-on-destruction-or-permanent-removal-of-mo.md) *(repealed)*
+- [Section 20: Cancellation of registration for not renewing licence for motor vehicle](sections/0020-cancellation-of-registration-for-not-renewing-licence-for-motor-vehicl.md) *(repealed)*
+- [Section 21: No licence for deregistered vehicle until reregistered](sections/0021-no-licence-for-deregistered-vehicle-until-reregistered.md) *(repealed)*
 
-- [Section 11: Annual licences](sections/0011-annual-licences.md)
-- [Section 12: Applications for licences for motor vehicles](sections/0012-applications-for-licences-for-motor-vehicles.md)
-- [Section 13: Exemptions from annual licence fees for motor vehicles](sections/0013-exemptions-from-annual-licence-fees-for-motor-vehicles.md)
-- [Section 14: Issue of licences for motor vehicles](sections/0014-issue-of-licences-for-motor-vehicles.md)
-- [Section 15: Unauthorised, deceptive, or obscured registration plates or unauthorised licence](sections/0015-unauthorised-deceptive-or-obscured-registration-plates-or-unauthorised.md)
+*Special provisions as to dealers in motor vehicles*
 
-*Registers of Motor Vehicles*
+- [Section 22: Trade plates and licences](sections/0022-trade-plates-and-licences.md) *(repealed)*
+- [Section 23: Application of fees and charges](sections/0023-application-of-fees-and-charges.md) *(repealed)*
+- [Section 24: Regulations as to registration and licensing](sections/0024-regulations-as-to-registration-and-licensing.md) *(repealed)*
 
-- [Section 16: Registers of motor vehicles](sections/0016-registers-of-motor-vehicles.md)
-- [Section 17: Details of registers to be supplied to applicants](sections/0017-details-of-registers-to-be-supplied-to-applicants.md)
-- [Section 18: Notification of change of ownership of motor vehicle](sections/0018-notification-of-change-of-ownership-of-motor-vehicle.md)
-- [Section 19: Cancellation of registration on destruction or permanent removal of motor vehicle](sections/0019-cancellation-of-registration-on-destruction-or-permanent-removal-of-mo.md)
-- [Section 20: Cancellation of registration for not renewing licence for motor vehicle](sections/0020-cancellation-of-registration-for-not-renewing-licence-for-motor-vehicl.md)
-- [Section 21: No licence for deregistered vehicle until reregistered](sections/0021-no-licence-for-deregistered-vehicle-until-reregistered.md)
+### Part 3: Licensing of drivers of motor vehicles
 
-*Special Provisions as to Dealers in Motor Vehicles*
+> Part 3 (comprising sections 25 to 29F), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
 
-- [Section 22: Dealers’ plates and licences](sections/0022-dealers-plates-and-licences.md)
+- [Section 25: Unlicensed persons not to drive motor vehicles](sections/0025-unlicensed-persons-not-to-drive-motor-vehicles.md) *(repealed)*
+- [Section 26: Issue of drivers' licences and extensions of licences](sections/0026-issue-of-drivers-licences-and-extensions-of-licences.md) *(repealed)*
+- [Section 26A: Issue of drivers' licences by Secretary for Transport](sections/0026a-issue-of-drivers-licences-by-secretary-for-transport.md) *(repealed)*
+- [Section 27: Inspection of drivers' licences](sections/0027-inspection-of-drivers-licences.md) *(repealed)*
+- [Section 28: Secretary may appoint local authority or other person as agent](sections/0028-secretary-may-appoint-local-authority-or-other-person-as-agent.md) *(repealed)*
+- [Section 28A](sections/0028a.md) *(repealed)*
+- [Section 28B: Professional driving instructors](sections/0028b-professional-driving-instructors.md) *(repealed)*
+- [Section 29: Licences issued by local authorities deemed to have been issued by Secretary](sections/0029-licences-issued-by-local-authorities-deemed-to-have-been-issued-by-sec.md) *(repealed)*
+- [Section 29A: Details of licences issued by issuing authorities to be forwarded to Secretary](sections/0029a-details-of-licences-issued-by-issuing-authorities-to-be-forwarded-to-s.md) *(repealed)*
+- [Section 29B: Issue of drivers' licences and extensions of licences](sections/0029b-issue-of-drivers-licences-and-extensions-of-licences.md) *(repealed)*
+- [Section 29C: National register of driver's licences](sections/0029c-national-register-of-driver-s-licences.md) *(repealed)*
+- [Section 29D: Licences of mentally disordered persons to be suspended](sections/0029d-licences-of-mentally-disordered-persons-to-be-suspended.md) *(repealed)*
+- [Section 29E: Professional driving instructors](sections/0029e-professional-driving-instructors.md) *(repealed)*
+- [Section 29F: Regulations as to motor drivers' licences and driving instructors](sections/0029f-regulations-as-to-motor-drivers-licences-and-driving-instructors.md) *(repealed)*
 
-*Fees and Charges*
+### Part 4: Penalties for offences, and disqualification of drivers
 
-- [Section 23: Application of fees and charges](sections/0023-application-of-fees-and-charges.md)
+> Part 4, comprising sections 30 to 51, was substituted, as from 1 February 1971 (excepting sections 42 and 43 which came into force on 1 July 1971), by section 2 Transport Amendment Act 1970 (1970 No 136). The title of this Part was previously DISQUALIFICATION OF DRIVERS AND ENDORSEMENT OF DRIVERS' LICENCES
 
-*Regulations*
+- [Section 30: General penalties](sections/0030-general-penalties.md)
+- [Section 30AA: Specific penalties](sections/0030aa-specific-penalties.md) *(repealed)*
+- [Section 30AB: Penalties for alcohol and drug related traffic offences](sections/0030ab-penalties-for-alcohol-and-drug-related-traffic-offences.md) *(repealed)*
+- [Section 30AC: Community-based sentence may be substituted for disqualification directed under this Part in certain circumstances](sections/0030ac-community-based-sentence-may-be-substituted-for-disqualification-direc.md) *(repealed)*
+- [Section 30AD: Further penalty in certain cases where person driving vehicle used in transport service](sections/0030ad-further-penalty-in-certain-cases-where-person-driving-vehicle-used-in.md) *(repealed)*
+- [Section 30A: Court orders relating to persons convicted twice or more of alcohol or drug related traffic offences](sections/0030a-court-orders-relating-to-persons-convicted-twice-or-more-of-alcohol-or.md) *(repealed)*
+- [Section 30B: Assessment Centre fee](sections/0030b-assessment-centre-fee.md) *(repealed)*
+- [Section 30C: Removal of disqualification by Director](sections/0030c-removal-of-disqualification-by-director.md) *(repealed)*
+- [Section 30D: Appeal against refusal of Director to remove disqualification](sections/0030d-appeal-against-refusal-of-director-to-remove-disqualification.md) *(repealed)*
+- [Section 31: Application of disqualification provisions where offender already disqualified](sections/0031-application-of-disqualification-provisions-where-offender-already-disq.md) *(repealed)*
+- [Section 32: Disqualification on application by local authority or insurance company or Commissioner of Police or Director](sections/0032-disqualification-on-application-by-local-authority-or-insurance-compan.md) *(repealed)*
+- [Section 33: Effect of disqualification](sections/0033-effect-of-disqualification.md) *(repealed)*
+- [Section 34: Disqualified person not to apply for or obtain driver's licence while disqualified](sections/0034-disqualified-person-not-to-apply-for-or-obtain-driver-s-licence-while.md) *(repealed)*
+- [Section 35: Driving while disqualified or contrary to the terms of a limited licence](sections/0035-driving-while-disqualified-or-contrary-to-the-terms-of-a-limited-licen.md) *(repealed)*
+- [Section 36: Commencement of period of disqualification](sections/0036-commencement-of-period-of-disqualification.md) *(repealed)*
+- [Section 37: Retention and custody of licence of disqualified driver](sections/0037-retention-and-custody-of-licence-of-disqualified-driver.md) *(repealed)*
+- [Section 38: Issue of limited licence to disqualified person](sections/0038-issue-of-limited-licence-to-disqualified-person.md) *(repealed)*
+- [Section 39: Removal of disqualification](sections/0039-removal-of-disqualification.md) *(repealed)*
+- [Section 39A: Approval of traffic improvement schools and defensive driving courses](sections/0039a-approval-of-traffic-improvement-schools-and-defensive-driving-courses.md) *(repealed)*
+- [Section 40: Particulars of disqualification orders and of removal of disqualifications and of order authorising limited licences to be sent to Director and to local authority](sections/0040-particulars-of-disqualification-orders-and-of-removal-of-disqualificat.md) *(repealed)*
+- [Section 41: Appeals against disqualification order or order refusing a limited licence or refusing removal of disqualification](sections/0041-appeals-against-disqualification-order-or-order-refusing-a-limited-lic.md) *(repealed)*
 
-- [Section 24: Regulations as to registration and licensing](sections/0024-regulations-as-to-registration-and-licensing.md)
+*Owner liability*
 
-### Part III: Licensing of Drivers of Motor Vehicles
+- [Section 41A: Owner liability for stationary vehicle offences](sections/0041a-owner-liability-for-stationary-vehicle-offences.md)
+- [Section 41B: Owner liability for moving vehicle offences](sections/0041b-owner-liability-for-moving-vehicle-offences.md) *(repealed)*
+- [Section 42: Evidential provisions relating to approved vehicle surveillance equipment](sections/0042-evidential-provisions-relating-to-approved-vehicle-surveillance-equipm.md) *(repealed)*
 
-- [Section 25: Unlicensed persons not to drive motor vehicles](sections/0025-unlicensed-persons-not-to-drive-motor-vehicles.md)
-- [Section 26: Issue of drivers’ licences and extensions of licences](sections/0026-issue-of-drivers-licences-and-extensions-of-licences.md)
-- [Section 27: Fees for drivers’ licences payable to local authorities](sections/0027-fees-for-drivers-licences-payable-to-local-authorities.md)
-- [Section 28: Licences of mentally defective persons to be suspended](sections/0028-licences-of-mentally-defective-persons-to-be-suspended.md)
-- [Section 29: Regulations as to drivers’ licences](sections/0029-regulations-as-to-drivers-licences.md)
+*Infringement offences*
 
-### Part IV: Disqualification of Drivers and Endorsement of Drivers’ Licences
+- [Section 42A: Infringement offences](sections/0042a-infringement-offences.md)
+- [Section 43: Entitlement to infringement fees](sections/0043-entitlement-to-infringement-fees.md)
+- [Section 43A: Towage fees where parking offences prosecuted](sections/0043a-towage-fees-where-parking-offences-prosecuted.md)
 
+*Demerit points system*
 
-*Disqualification of Drivers*
+- [Section 44: Recording of demerit points](sections/0044-recording-of-demerit-points.md) *(repealed)*
+- [Section 45: Appeal against conviction](sections/0045-appeal-against-conviction.md) *(repealed)*
+- [Section 46: Cancellation of points](sections/0046-cancellation-of-points.md) *(repealed)*
+- [Section 47: Notice of points](sections/0047-notice-of-points.md) *(repealed)*
+- [Section 48: Disqualification under points system](sections/0048-disqualification-under-points-system.md) *(repealed)*
+- [Section 49: Issue of limited licence](sections/0049-issue-of-limited-licence.md) *(repealed)*
+- [Section 50: Disqualified person not to apply for or obtain driver's licence](sections/0050-disqualified-person-not-to-apply-for-or-obtain-driver-s-licence.md) *(repealed)*
+- [Section 51: Regulations as to demerit points](sections/0051-regulations-as-to-demerit-points.md) *(repealed)*
 
-- [Section 30: Offences for which offender liable to disqualification from driving](sections/0030-offences-for-which-offender-liable-to-disqualification-from-driving.md)
-- [Section 31: Offences for which disqualification is obligatory, unless for special reasons Court orders otherwise](sections/0031-offences-for-which-disqualification-is-obligatory-unless-for-special-r.md)
-- [Section 32: Offences for which disqualification is obligatory, unless Court in its discretion orders otherwise](sections/0032-offences-for-which-disqualification-is-obligatory-unless-court-in-its.md)
-- [Section 33: Application of disqualification provisions where offender is already a disqualified person](sections/0033-application-of-disqualification-provisions-where-offender-is-already-a.md)
-- [Section 34: Disqualification on application by local authority or insurance company or Commissioner of Police or Commissioner of Transport](sections/0034-disqualification-on-application-by-local-authority-or-insurance-compan.md)
+### Part 5: Road traffic
 
-*General Provisions with Respect to Disqualification Orders*
+> The heading Breath-alcohol and blood-alcohol offences were substituted, as from 11 December 1988, by section 7 Transport Amendment Act (No 2) 1988 (1988 No 170).
 
-- [Section 35: Partial exemption from disqualification order](sections/0035-partial-exemption-from-disqualification-order.md)
-- [Section 36: Court may direct period of disqualification to commence later than date of order](sections/0036-court-may-direct-period-of-disqualification-to-commence-later-than-dat.md)
-- [Section 37: Effect of disqualification](sections/0037-effect-of-disqualification.md)
-- [Section 38: Disqualified person not to apply for or obtain driver’s licence while disqualified](sections/0038-disqualified-person-not-to-apply-for-or-obtain-drivers-licence-while-d.md)
-- [Section 39: Driving while disqualified or in breach of order for partial disqualification](sections/0039-driving-while-disqualified-or-in-breach-of-order-for-partial-disqualif.md)
-- [Section 40: Appeals against disqualification orders](sections/0040-appeals-against-disqualification-orders.md)
-- [Section 41: Retention and custody of licence of disqualified driver](sections/0041-retention-and-custody-of-licence-of-disqualified-driver.md)
-- [Section 42: Removal of disqualification](sections/0042-removal-of-disqualification.md)
-- [Section 43: Particulars of disqualification orders and of removal of disqualifications to be sent to Commissioner and to local authority](sections/0043-particulars-of-disqualification-orders-and-of-removal-of-disqualificat.md)
+- [Section 52: Speed limits](sections/0052-speed-limits.md) *(repealed)*
+- [Section 52A: Saving of existing speed limits](sections/0052a-saving-of-existing-speed-limits.md)
+- [Section 53: Exemption from speed limits of Police, traffic officers, and ambulance and fire-brigade drivers](sections/0053-exemption-from-speed-limits-of-police-traffic-officers-and-ambulance-a.md) *(repealed)*
+- [Section 54: Compliance with speed limit not a defence to other charges](sections/0054-compliance-with-speed-limit-not-a-defence-to-other-charges.md) *(repealed)*
+- [Section 55: Causing bodily injury or death through reckless or dangerous driving or driving while under the influence of drink or drugs](sections/0055-causing-bodily-injury-or-death-through-reckless-or-dangerous-driving-o.md) *(repealed)*
+- [Section 56: Causing bodily injury or death through careless use of motor vehicle](sections/0056-causing-bodily-injury-or-death-through-careless-use-of-motor-vehicle.md) *(repealed)*
+- [Section 57: Reckless or dangerous driving](sections/0057-reckless-or-dangerous-driving.md) *(repealed)*
 
-*Endorsement of Drivers’ Licences*
+*Breath-alcohol and blood-alcohol offences*
 
-- [Section 44: Offences for which offender liable to have licence endorsed](sections/0044-offences-for-which-offender-liable-to-have-licence-endorsed.md)
-- [Section 45: Endorsement obligatory on disqualification](sections/0045-endorsement-obligatory-on-disqualification.md)
-- [Section 46: Offences for which endorsement obligatory unless the Court orders otherwise](sections/0046-offences-for-which-endorsement-obligatory-unless-the-court-orders-othe.md)
-- [Section 47: Endorsement where disqualification removed](sections/0047-endorsement-where-disqualification-removed.md)
-- [Section 48: Endorsement in case of partial exemption from disqualification](sections/0048-endorsement-in-case-of-partial-exemption-from-disqualification.md)
-- [Section 49: Failing to supply particulars of endorsement to local authority or Commissioner](sections/0049-failing-to-supply-particulars-of-endorsement-to-local-authority-or-com.md)
-- [Section 50: Making of endorsements](sections/0050-making-of-endorsements.md)
-- [Section 51: Particulars of endorsements to be sent to local authority or Commissioner](sections/0051-particulars-of-endorsements-to-be-sent-to-local-authority-or-commissio.md)
+- [Section 57A: Interpretation](sections/0057a-interpretation.md) *(repealed)*
+- [Section 58: Driving with excessive breath-alcohol or blood-alcohol concentration or while under influence of drink or drugs](sections/0058-driving-with-excessive-breath-alcohol-or-blood-alcohol-concentration-o.md) *(repealed)*
+- [Section 58A: Breath screening tests](sections/0058a-breath-screening-tests.md) *(repealed)*
+- [Section 58B: Evidential breath tests](sections/0058b-evidential-breath-tests.md) *(repealed)*
+- [Section 58C: Blood tests](sections/0058c-blood-tests.md) *(repealed)*
+- [Section 58D: Hospital blood tests](sections/0058d-hospital-blood-tests.md) *(repealed)*
+- [Section 58E: Refusal to supply blood specimen](sections/0058e-refusal-to-supply-blood-specimen.md) *(repealed)*
+- [Section 58F: Procedure for dealing with blood specimens](sections/0058f-procedure-for-dealing-with-blood-specimens.md) *(repealed)*
+- [Section 58G: Certificates and presumptions in blood-alcohol proceedings](sections/0058g-certificates-and-presumptions-in-blood-alcohol-proceedings.md) *(repealed)*
+- [Section 58H: Circumstances in which certificate not admissible in proceedings](sections/0058h-circumstances-in-which-certificate-not-admissible-in-proceedings.md) *(repealed)*
+- [Section 58I: Reasonable compliance](sections/0058i-reasonable-compliance.md) *(repealed)*
+- [Section 58J: Taking of blood specimens for statistical or research purposes](sections/0058j-taking-of-blood-specimens-for-statistical-or-research-purposes.md) *(repealed)*
+- [Section 59: Being in charge of motor vehicle while under influence of drink or drugs](sections/0059-being-in-charge-of-motor-vehicle-while-under-influence-of-drink-or-dru.md) *(repealed)*
+- [Section 59A: Driving or attempting to drive with excessive blood-alcohol concentration](sections/0059a-driving-or-attempting-to-drive-with-excessive-blood-alcohol-concentrat.md) *(repealed)*
+- [Section 59B: Breath tests](sections/0059b-breath-tests.md) *(repealed)*
+- [Section 59C: Blood tests](sections/0059c-blood-tests.md) *(repealed)*
+- [Section 59D: Proceedings for offence committed while under the influence of a drug or a drug associated with drink](sections/0059d-proceedings-for-offence-committed-while-under-the-influence-of-a-drug.md) *(repealed)*
+- [Section 59E: Refusal to supply specimen of blood](sections/0059e-refusal-to-supply-specimen-of-blood.md) *(repealed)*
+- [Section 59F: Special provisions as to persons under medical treatment](sections/0059f-special-provisions-as-to-persons-under-medical-treatment.md) *(repealed)*
+- [Section 60: Careless or inconsiderate use of motor vehicle](sections/0060-careless-or-inconsiderate-use-of-motor-vehicle.md) *(repealed)*
 
-### Part V: Road Traffic
+*Miscellaneous provisions with respect to motor driving*
 
-- [Section 52: Speed limit of thirty miles an hour in cities, boroughs, town districts, etc](sections/0052-speed-limit-of-thirty-miles-an-hour-in-cities-boroughs-town-districts.md)
-- [Section 53: Exemption from speed limits of police, traffic officers, and ambulance and fire-brigade drivers](sections/0053-exemption-from-speed-limits-of-police-traffic-officers-and-ambulance-a.md)
-- [Section 54: Compliance with speed limit not a defence to other charges](sections/0054-compliance-with-speed-limit-not-a-defence-to-other-charges.md)
-- [Section 55: Causing bodily injury or death through reckless or dangerous driving or driving while under the influence of drink or drugs](sections/0055-causing-bodily-injury-or-death-through-reckless-or-dangerous-driving-o.md)
-- [Section 56: Causing bodily injury or death through careless use of motor vehicle](sections/0056-causing-bodily-injury-or-death-through-careless-use-of-motor-vehicle.md)
-- [Section 57: Reckless or dangerous driving](sections/0057-reckless-or-dangerous-driving.md)
-- [Section 58: Driving while under influence of drink or drugs](sections/0058-driving-while-under-influence-of-drink-or-drugs.md)
-- [Section 59: Being in charge of motor vehicle while under influence of drink or drugs](sections/0059-being-in-charge-of-motor-vehicle-while-under-influence-of-drink-or-dru.md)
-- [Section 60: Careless or inconsiderate use of motor vehicle](sections/0060-careless-or-inconsiderate-use-of-motor-vehicle.md)
+- [Section 61: Names of drivers under influence of drink or drugs not to be suppressed](sections/0061-names-of-drivers-under-influence-of-drink-or-drugs-not-to-be-suppresse.md) *(repealed)*
+- [Section 62: Arrest of drivers under influence of drink or drugs](sections/0062-arrest-of-drivers-under-influence-of-drink-or-drugs.md) *(repealed)*
+- [Section 62A: Traffic officer may arrest for assault on traffic officer](sections/0062a-traffic-officer-may-arrest-for-assault-on-traffic-officer.md) *(repealed)*
+- [Section 62B: Arrested person to be delivered into police custody](sections/0062b-arrested-person-to-be-delivered-into-police-custody.md) *(repealed)*
+- [Section 63: Constable or traffic officer may prohibit or prevent driving](sections/0063-constable-or-traffic-officer-may-prohibit-or-prevent-driving.md) *(repealed)*
+- [Section 64: Compulsory stopping of certain vehicles at railway crossings](sections/0064-compulsory-stopping-of-certain-vehicles-at-railway-crossings.md) *(repealed)*
+- [Section 65: Duties of motor drivers in cases of accidents](sections/0065-duties-of-motor-drivers-in-cases-of-accidents.md) *(repealed)*
+- [Section 66: User of vehicle to stop when required and give name and address, etc](sections/0066-user-of-vehicle-to-stop-when-required-and-give-name-and-address-etc.md) *(repealed)*
+- [Section 66A: Entry on premises for purpose of exercising powers in relation to breath-alcohol offences](sections/0066a-entry-on-premises-for-purpose-of-exercising-powers-in-relation-to-brea.md) *(repealed)*
+- [Section 67: Owner or hirer to give information as to identity of driver or passenger](sections/0067-owner-or-hirer-to-give-information-as-to-identity-of-driver-or-passeng.md)
+- [Section 68: Power of Court to order attendance at traffic improvement or defensive driving course](sections/0068-power-of-court-to-order-attendance-at-traffic-improvement-or-defensive.md) *(repealed)*
+- [Section 68A: Court may order driving test](sections/0068a-court-may-order-driving-test.md) *(repealed)*
+- [Section 68B: Powers of constables and traffic officers](sections/0068b-powers-of-constables-and-traffic-officers.md) *(repealed)*
+- [Section 68BA: Powers of parking wardens](sections/0068ba-powers-of-parking-wardens.md)
+- [Section 68C: Drivers and pedestrians to comply with traffic directions](sections/0068c-drivers-and-pedestrians-to-comply-with-traffic-directions.md) *(repealed)*
+- [Section 68D: Jurisdiction of traffic officers](sections/0068d-jurisdiction-of-traffic-officers.md) *(repealed)*
+- [Section 68E: Search warrants relating to road user charges offences](sections/0068e-search-warrants-relating-to-road-user-charges-offences.md)
 
-*Miscellaneous Provisions with Respect to Motor Driving*
+*Heavy traffic*
 
-- [Section 61: Names of drivers under influence of drink or drugs not to be suppressed](sections/0061-names-of-drivers-under-influence-of-drink-or-drugs-not-to-be-suppresse.md)
-- [Section 62: Arrest of drivers under influence of drink or drugs](sections/0062-arrest-of-drivers-under-influence-of-drink-or-drugs.md)
-- [Section 63: Constable or traffic officer may forbid incapable person to drive, etc.](sections/0063-constable-or-traffic-officer-may-forbid-incapable-person-to-drive-etc.md)
-- [Section 64: Compulsory stopping of certain vehicles at railway crossings](sections/0064-compulsory-stopping-of-certain-vehicles-at-railway-crossings.md)
-- [Section 65: Duties of motor drivers in cases of accidents](sections/0065-duties-of-motor-drivers-in-cases-of-accidents.md)
-- [Section 66: On demand by constable or traffic officer driver of motor vehicle to stop and give name and address](sections/0066-on-demand-by-constable-or-traffic-officer-driver-of-motor-vehicle-to-s.md)
-- [Section 67: Owner or hirer to give information as to identity of driver](sections/0067-owner-or-hirer-to-give-information-as-to-identity-of-driver.md)
-- [Section 68: Traffic improvement schools](sections/0068-traffic-improvement-schools.md)
+- [Section 69: Limitation of weight of motor vehicles for use on road](sections/0069-limitation-of-weight-of-motor-vehicles-for-use-on-road.md) *(repealed)*
+- [Section 69A: Powers of traffic officers in respect of heavy motor vehicles](sections/0069a-powers-of-traffic-officers-in-respect-of-heavy-motor-vehicles.md) *(repealed)*
+- [Section 69B: Overloading offences](sections/0069b-overloading-offences.md) *(repealed)*
+- [Section 69C: Overloading of Crown vehicles](sections/0069c-overloading-of-crown-vehicles.md) *(repealed)*
+- [Section 69D: Removal and retention of hubodometers by authorised officers](sections/0069d-removal-and-retention-of-hubodometers-by-authorised-officers.md)
+- [Section 70: Strict liability for offences involving insecure loads and loads falling from heavy vehicles](sections/0070-strict-liability-for-offences-involving-insecure-loads-and-loads-falli.md) *(repealed)*
+- [Section 70A: Constable or traffic officer to order stopping of heavy motor vehicle until load is secured](sections/0070a-constable-or-traffic-officer-to-order-stopping-of-heavy-motor-vehicle.md) *(repealed)*
+- [Section 70AA: Restriction of heavy traffic on roads](sections/0070aa-restriction-of-heavy-traffic-on-roads.md)
 
-*Heavy Traffic*
+*Driving hours and logbooks*
 
-- [Section 69: Limitation of weight of motor vehicles for use on road](sections/0069-limitation-of-weight-of-motor-vehicles-for-use-on-road.md)
-- [Section 70: Permission to use overweight vehicles](sections/0070-permission-to-use-overweight-vehicles.md)
-- [Section 71: Restriction of heavy traffic on roads](sections/0071-restriction-of-heavy-traffic-on-roads.md)
+- [Section 70B: Driving hours](sections/0070b-driving-hours.md)
+- [Section 70C: Driver logbooks](sections/0070c-driver-logbooks.md)
+- [Section 70D: Offences and proceedings concerning logbooks and driving hours](sections/0070d-offences-and-proceedings-concerning-logbooks-and-driving-hours.md)
+
+*Hazardous substances*
+
+- [Section 70E: Definition of *hazardous substance*, etc](sections/0070e-definition-of-hazardous-substance-etc.md) *(repealed)*
+- [Section 70F: Duties of operators of vehicles transporting hazardous substances](sections/0070f-duties-of-operators-of-vehicles-transporting-hazardous-substances.md) *(repealed)*
+- [Section 70G: Consignors to advise of presence of hazardous substances](sections/0070g-consignors-to-advise-of-presence-of-hazardous-substances.md) *(repealed)*
+- [Section 70H: Drivers to have licence with hazardous substances endorsement](sections/0070h-drivers-to-have-licence-with-hazardous-substances-endorsement.md) *(repealed)*
+- [Section 70I: Power to stop vehicles for breach of hazardous substances provision](sections/0070i-power-to-stop-vehicles-for-breach-of-hazardous-substances-provision.md) *(repealed)*
+- [Section 70IA: Power to inspect rail service vehicles](sections/0070ia-power-to-inspect-rail-service-vehicles.md) *(repealed)*
+- [Section 70IB: Power to inspect premises used for loading](sections/0070ib-power-to-inspect-premises-used-for-loading.md) *(repealed)*
+- [Section 70J: Heavy motor vehicles of or over 3,500 kg to comply with hazardous substances requirements](sections/0070j-heavy-motor-vehicles-of-or-over-3-500-kg-to-comply-with-hazardous-subs.md) *(repealed)*
+- [Section 70K: Director and Commissioner of Police may appoint hazardous substance enforcement officers](sections/0070k-director-and-commissioner-of-police-may-appoint-hazardous-substance-en.md) *(repealed)*
+- [Section 71: Restriction of heavy traffic on roads](sections/0071-restriction-of-heavy-traffic-on-roads.md) *(repealed)*
+
+*Hovercraft*
+
+- [Section 71A: Use of hovercraft on or over any roads](sections/0071a-use-of-hovercraft-on-or-over-any-roads.md) *(repealed)*
 
 *Bylaws*
 
@@ -130,203 +210,226 @@
 - [Section 73: Publication and proof of bylaws](sections/0073-publication-and-proof-of-bylaws.md)
 - [Section 74: Power of Minister to disallow local bylaws relating to traffic](sections/0074-power-of-minister-to-disallow-local-bylaws-relating-to-traffic.md)
 
-*General Provisions*
+*General provisions*
 
-- [Section 75: City Councils, Borough Councils, County Councils, and independent Town Councils may arrange for enforcement of traffic laws by Transport Department](sections/0075-city-councils-borough-councils-county-councils-and-independent-town-co.md)
-- [Section 76: Removal of abandoned vehicles from roads](sections/0076-removal-of-abandoned-vehicles-from-roads.md)
+- [Section 74A: Minister may ensure roading safety](sections/0074a-minister-may-ensure-roading-safety.md)
+- [Section 75: Local authorities may arrange for enforcement of traffic laws by Transport Department](sections/0075-local-authorities-may-arrange-for-enforcement-of-traffic-laws-by-trans.md) *(repealed)*
+- [Section 76](sections/0076.md) *(repealed)*
+- [Section 76A: Temporary closure of non-essential roads](sections/0076a-temporary-closure-of-non-essential-roads.md) *(repealed)*
+- [Section 76B: Notification of road hazards](sections/0076b-notification-of-road-hazards.md) *(repealed)*
+- [Section 76C: Traffic surveys](sections/0076c-traffic-surveys.md) *(repealed)*
 - [Section 77: Regulations](sections/0077-regulations.md)
-- [Section 78: Fees in respect of heavy-traffic licences](sections/0078-fees-in-respect-of-heavy-traffic-licences.md)
+- [Section 77A: Regulations relating to seat belts and child restraints](sections/0077a-regulations-relating-to-seat-belts-and-child-restraints.md)
+- [Section 77B: Power of Director to approve child restraints and seat belts](sections/0077b-power-of-director-to-approve-child-restraints-and-seat-belts.md)
+- [Section 77C: Manufacture or sale of devices, fittings, or equipment requiring approval](sections/0077c-manufacture-or-sale-of-devices-fittings-or-equipment-requiring-approva.md)
+- [Section 78: Experimental traffic control signs, lights, notices, and markings](sections/0078-experimental-traffic-control-signs-lights-notices-and-markings.md)
+- [Section 78A: Piloting fees](sections/0078a-piloting-fees.md)
 
-### Part VI: Motor-vehicles Insurance (Third-party Risks)
+*Vehicles used in licensed services*
 
-- [Section 79: Owners of motor vehicles required to insure](sections/0079-owners-of-motor-vehicles-required-to-insure.md)
-- [Section 80: Companies willing to undertake business to notify Registrar](sections/0080-companies-willing-to-undertake-business-to-notify-registrar.md)
-- [Section 81: Owners to pay insurance premiums with annual licence fees](sections/0081-owners-to-pay-insurance-premiums-with-annual-licence-fees.md)
-- [Section 82: Contract of insurance to be complete on payment of premium](sections/0082-contract-of-insurance-to-be-complete-on-payment-of-premium.md)
-- [Section 83: Special provisions in respect of change of ownership](sections/0083-special-provisions-in-respect-of-change-of-ownership.md)
-- [Section 84: Making false statement for purpose of effecting a contract of insurance](sections/0084-making-false-statement-for-purpose-of-effecting-a-contract-of-insuranc.md)
-- [Section 85: Owner to give to insurance company notice of accidents, etc.](sections/0085-owner-to-give-to-insurance-company-notice-of-accidents-etc.md)
-- [Section 86: Insurance company may settle claims](sections/0086-insurance-company-may-settle-claims.md)
-- [Section 87: Passengers for hire not to contract themselves out of benefits](sections/0087-passengers-for-hire-not-to-contract-themselves-out-of-benefits.md)
-- [Section 88: Application of money received by way of premiums](sections/0088-application-of-money-received-by-way-of-premiums.md)
-- [Section 89: Regulations as to third-party risks insurance](sections/0089-regulations-as-to-third-party-risks-insurance.md)
-- [Section 90: Provisions applicable where a premium less than the proper premium is paid](sections/0090-provisions-applicable-where-a-premium-less-than-the-proper-premium-is.md)
+- [Section 79: Certificates of fitness](sections/0079-certificates-of-fitness.md) *(repealed)*
+- [Section 79A: Revocation of certificate of fitness](sections/0079a-revocation-of-certificate-of-fitness.md) *(repealed)*
+- [Section 79B: Certificates of loading](sections/0079b-certificates-of-loading.md) *(repealed)*
+- [Section 80: Inspection of vehicles required to have certificates of fitness or permits](sections/0080-inspection-of-vehicles-required-to-have-certificates-of-fitness-or-per.md)
+- [Section 81: Notice of accidents to be given to Director](sections/0081-notice-of-accidents-to-be-given-to-director.md) *(repealed)*
+- [Section 82: Inquiries into accidents](sections/0082-inquiries-into-accidents.md) *(repealed)*
 
-### Part VII: Road-transport Services and Harbour-ferry Services
+### Part 6: Motor vehicles insurance (third-party risks)
 
+> Part 6 (sections 79-90I) of the Act was repealed by section 22(1) Transport Amendment Act 1972 (1972 No 129) which came into force on 1 April 1974 at the same time as the Accident Compensation Scheme commenced.
 
-*Transport Districts and Licensing Authorities*
+- [Section 83](sections/0083.md) *(repealed)*
+- [Section 84](sections/0084.md) *(repealed)*
+- [Section 85](sections/0085.md) *(repealed)*
+- [Section 86](sections/0086.md) *(repealed)*
+- [Section 87](sections/0087.md) *(repealed)*
+- [Section 88](sections/0088.md) *(repealed)*
+- [Section 89](sections/0089.md) *(repealed)*
+- [Section 90](sections/0090.md) *(repealed)*
+- [Section 90A](sections/0090a.md) *(repealed)*
+- [Section 90B](sections/0090b.md) *(repealed)*
+- [Section 90C](sections/0090c.md) *(repealed)*
+- [Section 90D](sections/0090d.md) *(repealed)*
+- [Section 90E](sections/0090e.md) *(repealed)*
+- [Section 90F](sections/0090f.md) *(repealed)*
+- [Section 90G](sections/0090g.md) *(repealed)*
+- [Section 90H](sections/0090h.md) *(repealed)*
+- [Section 90I](sections/0090i.md) *(repealed)*
 
-- [Section 91: Constitution of transport districts](sections/0091-constitution-of-transport-districts.md)
-- [Section 92: Alteration and abolition of districts](sections/0092-alteration-and-abolition-of-districts.md)
-- [Section 93: Licensing Authorities for transport districts](sections/0093-licensing-authorities-for-transport-districts.md)
+### Part 6A: Motor vehicles insurance (third-party risks) indemnity scheme
 
-*Goods-service Districts and Licensing Authorities*
+> Part 6A, comprising sections 90J to 90S, was inserted, as from 16 November 1973, by section 7 Transport Amendment Act 1973 (1973 No 35).
 
-- [Section 94: Constitution of goods-service districts, and Licensing Authorities therefor](sections/0094-constitution-of-goods-service-districts-and-licensing-authorities-ther.md)
+- [Section 90J: Application of this Part](sections/0090j-application-of-this-part.md)
+- [Section 90K: Motor Vehicles (Third-party Risks) Indemnity Fund established](sections/0090k-motor-vehicles-third-party-risks-indemnity-fund-established.md)
+- [Section 90L: Owners to pay indemnity surcharge with licence fees](sections/0090l-owners-to-pay-indemnity-surcharge-with-licence-fees.md)
+- [Section 90M: Change of ownership](sections/0090m-change-of-ownership.md)
+- [Section 90N: Application of money received by way of indemnity surcharge](sections/0090n-application-of-money-received-by-way-of-indemnity-surcharge.md)
+- [Section 90O: Statement to be supplied to Director by insurance companies](sections/0090o-statement-to-be-supplied-to-director-by-insurance-companies.md)
+- [Section 90P: Claims against and payments to Fund](sections/0090p-claims-against-and-payments-to-fund.md)
+- [Section 90Q: Director may inspect accounts](sections/0090q-director-may-inspect-accounts.md)
+- [Section 90R: Vesting of Motor Vehicles (Third-party Risks) Indemnity Fund in Accident Compensation Corporation](sections/0090r-vesting-of-motor-vehicles-third-party-risks-indemnity-fund-in-accident.md)
+- [Section 90S: Regulations](sections/0090s-regulations.md)
 
-*Rental-service Districts and Licensing Authorities*
+### Part 7: Road Traffic Safety Research Council
 
-- [Section 95: Constitution of rental-service districts, and Licensing Authorities therefor](sections/0095-constitution-of-rental-service-districts-and-licensing-authorities-the.md)
+> Part 7, comprising sections 91 to 186, was repealed, as from 1 November 1989, by section 69(1) Transport Services Licensing Act 1989 (1989 No 74).
 
-*Harbour-ferry Service Districts and Licensing Authorities*
+> A new Part 7, comprising sections 91 to 94, was inserted, as from 1 September 1990, by section 3 Ministry of Transport Act Repeal Act 1990 (1990 No 101).
 
-- [Section 96: Constitution of harbour-ferry service districts, and Licensing Authorities therefor](sections/0096-constitution-of-harbour-ferry-service-districts-and-licensing-authorit.md)
-- [Section 97: Certain persons carrying on harbour-ferry service entitled to licence](sections/0097-certain-persons-carrying-on-harbour-ferry-service-entitled-to-licence.md)
+> Part 7, comprising sections 91 to 94, was repealed, as from 29 July 1995, by section 12(2) Transport Amendment Act 1995 (1995 No 44). *See* section 14 of that Act as to the transitional provisions.
 
-*Licensing Authorities*
+- [Section 91: Road Traffic Safety Research Council](sections/0091-road-traffic-safety-research-council.md) *(repealed)*
+- [Section 92: Functions of Council](sections/0092-functions-of-council.md) *(repealed)*
+- [Section 93: Subcommittees of Council](sections/0093-subcommittees-of-council.md) *(repealed)*
+- [Section 94: Remuneration and travelling expenses](sections/0094-remuneration-and-travelling-expenses.md) *(repealed)*
+- [Section 95: Constitution of rental-service districts, and Licensing Authorities therefor](sections/0095-constitution-of-rental-service-districts-and-licensing-authorities-the.md) *(repealed)*
+- [Section 96: Constitution of harbour-ferry service districts, and Licensing Authorities therefor](sections/0096-constitution-of-harbour-ferry-service-districts-and-licensing-authorit.md) *(repealed)*
+- [Section 97: Certain persons carrying on harbour-ferry service entitled to licence](sections/0097-certain-persons-carrying-on-harbour-ferry-service-entitled-to-licence.md) *(repealed)*
+- [Section 98: Disqualification of appointment as Licensing Authority](sections/0098-disqualification-of-appointment-as-licensing-authority.md) *(repealed)*
+- [Section 99: Term of office and vacancies](sections/0099-term-of-office-and-vacancies.md) *(repealed)*
+- [Section 100: Deputies](sections/0100-deputies.md) *(repealed)*
+- [Section 101: Allowances and expense of Licensing Authorities](sections/0101-allowances-and-expense-of-licensing-authorities.md) *(repealed)*
+- [Section 102: Proceedings of Licensing Authorities](sections/0102-proceedings-of-licensing-authorities.md) *(repealed)*
+- [Section 103: Powers, immunities, and privileges of Licensing Authorities](sections/0103-powers-immunities-and-privileges-of-licensing-authorities.md) *(repealed)*
+- [Section 104: Proceedings of Licensing Authority generally to be in public](sections/0104-proceedings-of-licensing-authority-generally-to-be-in-public.md) *(repealed)*
+- [Section 105: Powers in respect of temporary licences](sections/0105-powers-in-respect-of-temporary-licences.md) *(repealed)*
+- [Section 106: Annual report of Licensing Authority](sections/0106-annual-report-of-licensing-authority.md) *(repealed)*
+- [Section 107: Lincensing Appeal Authority, Charges Appeal Authority, and deputies](sections/0107-lincensing-appeal-authority-charges-appeal-authority-and-deputies.md) *(repealed)*
+- [Section 107A: Deputy Licensing Appeal Authority and Deputy Charges Appeal Authority](sections/0107a-deputy-licensing-appeal-authority-and-deputy-charges-appeal-authority.md) *(repealed)*
+- [Section 107B: Remuneration of Licensing Appeal Authority and Charges Appeal Authority and deputies](sections/0107b-remuneration-of-licensing-appeal-authority-and-charges-appeal-authorit.md) *(repealed)*
+- [Section 107C: Seal](sections/0107c-seal.md) *(repealed)*
+- [Section 107D: Function of Licensing Appeal Authority](sections/0107d-function-of-licensing-appeal-authority.md) *(repealed)*
+- [Section 107E: Function and power of Charges Appeal Authority](sections/0107e-function-and-power-of-charges-appeal-authority.md) *(repealed)*
+- [Section 107F: Powers and rights of Appeal Authorities and persons involved in proceedings of Appeal Authorities](sections/0107f-powers-and-rights-of-appeal-authorities-and-persons-involved-in-procee.md) *(repealed)*
+- [Section 107G: Proceedings of Licensing Appeal Authority and Charges Appeal Authority generally to be in public](sections/0107g-proceedings-of-licensing-appeal-authority-and-charges-appeal-authority.md) *(repealed)*
+- [Section 107H: Orders as to costs](sections/0107h-orders-as-to-costs.md) *(repealed)*
+- [Section 108: Passenger services, taxicab services, goods services, rental services, and harbour-ferry services to be licensed](sections/0108-passenger-services-taxicab-services-goods-services-rental-services-and.md) *(repealed)*
+- [Section 109: Restrictions on road carriage of goods where rail available](sections/0109-restrictions-on-road-carriage-of-goods-where-rail-available.md) *(repealed)*
+- [Section 110: Computation of rail distances](sections/0110-computation-of-rail-distances.md) *(repealed)*
+- [Section 111: Circumstances in which route for carriage of goods by rail available](sections/0111-circumstances-in-which-route-for-carriage-of-goods-by-rail-available.md) *(repealed)*
+- [Section 112: Carriage of goods by road in certain urban areas](sections/0112-carriage-of-goods-by-road-in-certain-urban-areas.md) *(repealed)*
+- [Section 113: List of exempted goods may be altered by Order in Council](sections/0113-list-of-exempted-goods-may-be-altered-by-order-in-council.md) *(repealed)*
+- [Section 113A: Waybill to be carried in heavy motor vehicle carrying goods](sections/0113a-waybill-to-be-carried-in-heavy-motor-vehicle-carrying-goods.md) *(repealed)*
+- [Section 113B: Offences and proceedings concerning waybills](sections/0113b-offences-and-proceedings-concerning-waybills.md) *(repealed)*
+- [Section 113C: Offences and proceedings concerning initiators of transport goods](sections/0113c-offences-and-proceedings-concerning-initiators-of-transport-goods.md) *(repealed)*
+- [Section 113D: Powers of entry and inspection of goods and documents](sections/0113d-powers-of-entry-and-inspection-of-goods-and-documents.md) *(repealed)*
+- [Section 113E: Power to inspect and seal vehicles and goods](sections/0113e-power-to-inspect-and-seal-vehicles-and-goods.md) *(repealed)*
+- [Section 113F: Use of premises to hold or store goods on journeys in breach of rail restriction](sections/0113f-use-of-premises-to-hold-or-store-goods-on-journeys-in-breach-of-rail-r.md) *(repealed)*
+- [Section 113G: Permit to carry goods free from restrictions of section 109 of this Act](sections/0113g-permit-to-carry-goods-free-from-restrictions-of-section-109-of-this-ac.md) *(repealed)*
+- [Section 114: Minister may declare certain services to be passenger services or gooods services or rental services](sections/0114-minister-may-declare-certain-services-to-be-passenger-services-or-gooo.md) *(repealed)*
+- [Section 115: Defining proper Licensing Authority to grant or exercise jurisdiction in respect of licenses](sections/0115-defining-proper-licensing-authority-to-grant-or-exercise-jurisdiction.md) *(repealed)*
+- [Section 116: Application for licence](sections/0116-application-for-licence.md) *(repealed)*
+- [Section 117: Application for and determination of application for temporary licence](sections/0117-application-for-and-determination-of-application-for-temporary-licence.md) *(repealed)*
+- [Section 118: Secretary may supply Licensing Authority with information and submissions, and applicant may comment on them](sections/0118-secretary-may-supply-licensing-authority-with-information-and-submissi.md) *(repealed)*
+- [Section 119: Determination of application for certain transport licences](sections/0119-determination-of-application-for-certain-transport-licences.md) *(repealed)*
+- [Section 120: Determination of application for transport licence involving exemption from rail restriction](sections/0120-determination-of-application-for-transport-licence-involving-exemption.md) *(repealed)*
+- [Section 121: Determination of application for taxicab-service licence or passenger-service or harbour-ferry service licence for scheduled service](sections/0121-determination-of-application-for-taxicab-service-licence-or-passenger.md) *(repealed)*
+- [Section 122: Certain evidence and representations relating to taxicab-service licences not to be received](sections/0122-certain-evidence-and-representations-relating-to-taxicab-service-licen.md) *(repealed)*
+- [Section 123: Grant of licence (other than taxicab-service licence)](sections/0123-grant-of-licence-other-than-taxicab-service-licence.md) *(repealed)*
+- [Section 124: Matters to be considered in determining applications for taxicab-service licences](sections/0124-matters-to-be-considered-in-determining-applications-for-taxicab-servi.md) *(repealed)*
+- [Section 125: Power of Licensing Authority to impose conditions and grant exemptions](sections/0125-power-of-licensing-authority-to-impose-conditions-and-grant-exemptions.md) *(repealed)*
+- [Section 126: Conditions to apply to existing licences](sections/0126-conditions-to-apply-to-existing-licences.md) *(repealed)*
+- [Section 127: Conditions applying to licences (other than taxicab-service licences)](sections/0127-conditions-applying-to-licences-other-than-taxicab-service-licences.md) *(repealed)*
+- [Section 128: Compliance with urban transport scheme a condition of certain licences](sections/0128-compliance-with-urban-transport-scheme-a-condition-of-certain-licences.md) *(repealed)*
+- [Section 129: Conditions relating to sceduled services](sections/0129-conditions-relating-to-sceduled-services.md) *(repealed)*
+- [Section 130: Conditions applying to passenger-service and harbour-ferry licences to carry on scheduled service](sections/0130-conditions-applying-to-passenger-service-and-harbour-ferry-licences-to.md) *(repealed)*
+- [Section 131: Condition of taxicab-service licences](sections/0131-condition-of-taxicab-service-licences.md) *(repealed)*
+- [Section 132: Conditions as to vehicles and harbour ferries](sections/0132-conditions-as-to-vehicles-and-harbour-ferries.md) *(repealed)*
+- [Section 133: Conditions as to abandonment or curtailment of service](sections/0133-conditions-as-to-abandonment-or-curtailment-of-service.md) *(repealed)*
+- [Section 134: Form and effect of transport licence](sections/0134-form-and-effect-of-transport-licence.md) *(repealed)*
+- [Section 135: Amendment of licences](sections/0135-amendment-of-licences.md) *(repealed)*
+- [Section 136: Transfer of licence (other than taxicab-service licence) prohibited](sections/0136-transfer-of-licence-other-than-taxicab-service-licence-prohibited.md) *(repealed)*
+- [Section 137: Licences to continue in force until suurendered, cancelled, or revoked](sections/0137-licences-to-continue-in-force-until-suurendered-cancelled-or-revoked.md) *(repealed)*
+- [Section 138: Surrender and cancellation of licences](sections/0138-surrender-and-cancellation-of-licences.md) *(repealed)*
+- [Section 139: Registers of licences](sections/0139-registers-of-licences.md) *(repealed)*
+- [Section 140: Inquiry into operation of licences and breach of conditions](sections/0140-inquiry-into-operation-of-licences-and-breach-of-conditions.md) *(repealed)*
+- [Section 141: Public inquiry where licensee convicted of offence against rail restriction or Road User Charges Act 1977](sections/0141-public-inquiry-where-licensee-convicted-of-offence-against-rail-restri.md) *(repealed)*
+- [Section 142: Inquiry into pricing practices of dominant licensee](sections/0142-inquiry-into-pricing-practices-of-dominant-licensee.md) *(repealed)*
+- [Section 143: Taxicab organisations](sections/0143-taxicab-organisations.md) *(repealed)*
+- [Section 144: Review of taxicab services](sections/0144-review-of-taxicab-services.md) *(repealed)*
+- [Section 145: Leases of taxicab-service licences](sections/0145-leases-of-taxicab-service-licences.md) *(repealed)*
+- [Section 146: Licensing Authorities’ jurisdiction as to charges](sections/0146-licensing-authorities-jurisdiction-as-to-charges.md) *(repealed)*
+- [Section 147: Charges for taxicab services](sections/0147-charges-for-taxicab-services.md) *(repealed)*
+- [Section 148: Applications to prescribe charges](sections/0148-applications-to-prescribe-charges.md) *(repealed)*
+- [Section 149: Principles to be observed by Secretary](sections/0149-principles-to-be-observed-by-secretary.md) *(repealed)*
+- [Section 150: Notice of decisions to be given](sections/0150-notice-of-decisions-to-be-given.md) *(repealed)*
+- [Section 151: Effect of order relating to group of taxicab services](sections/0151-effect-of-order-relating-to-group-of-taxicab-services.md) *(repealed)*
+- [Section 152: Taxicab-service charges to conform to those prescribed](sections/0152-taxicab-service-charges-to-conform-to-those-prescribed.md) *(repealed)*
+- [Section 153: Appeals to Charges Appeal Authority from orders of Secretary](sections/0153-appeals-to-charges-appeal-authority-from-orders-of-secretary.md) *(repealed)*
+- [Section 154: Appeals to Licensing Appeal Authority from decisions of Licensing Authorities](sections/0154-appeals-to-licensing-appeal-authority-from-decisions-of-licensing-auth.md) *(repealed)*
+- [Section 155: Extending time for appeal](sections/0155-extending-time-for-appeal.md) *(repealed)*
+- [Section 156: Procedure on appeals](sections/0156-procedure-on-appeals.md) *(repealed)*
+- [Section 157: Rights of licensee pending determination of appeal](sections/0157-rights-of-licensee-pending-determination-of-appeal.md) *(repealed)*
+- [Section 158: Hearing and determination of appeal](sections/0158-hearing-and-determination-of-appeal.md) *(repealed)*
+- [Section 159: Licensing Appeal Authority or Charges Appeal Authority or Secretary](sections/0159-licensing-appeal-authority-or-charges-appeal-authority-or-secretary.md) *(repealed)*
+- [Section 160: Notice of decision on appeal](sections/0160-notice-of-decision-on-appeal.md) *(repealed)*
+- [Section 161: Appeal on question of law](sections/0161-appeal-on-question-of-law.md) *(repealed)*
+- [Section 162: Notice of appeal](sections/0162-notice-of-appeal.md) *(repealed)*
+- [Section 163: Right to appear and be heard on appeals](sections/0163-right-to-appear-and-be-heard-on-appeals.md) *(repealed)*
+- [Section 164: Orders relating to determination of appeals](sections/0164-orders-relating-to-determination-of-appeals.md) *(repealed)*
+- [Section 165: Dismissal of appeal](sections/0165-dismissal-of-appeal.md) *(repealed)*
+- [Section 166: Appeal in respect of additional point of law](sections/0166-appeal-in-respect-of-additional-point-of-law.md) *(repealed)*
+- [Section 167: Extension of time](sections/0167-extension-of-time.md) *(repealed)*
+- [Section 168: Date of hearing](sections/0168-date-of-hearing.md) *(repealed)*
+- [Section 169: Further appeal to Court of Appeal on question of law](sections/0169-further-appeal-to-court-of-appeal-on-question-of-law.md) *(repealed)*
+- [Section 170: Information for offences under this Part](sections/0170-information-for-offences-under-this-part.md) *(repealed)*
+- [Section 171: Evidence and proof](sections/0171-evidence-and-proof.md) *(repealed)*
+- [Section 172: Admissibility of certain statements](sections/0172-admissibility-of-certain-statements.md) *(repealed)*
+- [Section 173: Marking and identification of goods](sections/0173-marking-and-identification-of-goods.md) *(repealed)*
+- [Section 174: Privilege of certain witnesses](sections/0174-privilege-of-certain-witnesses.md) *(repealed)*
+- [Section 175: Effect of this part on other Acts and bylaws](sections/0175-effect-of-this-part-on-other-acts-and-bylaws.md) *(repealed)*
+- [Section 176: Enforcing orders for costs and expenses](sections/0176-enforcing-orders-for-costs-and-expenses.md) *(repealed)*
+- [Section 177: Application of fees and fines, and expenses of administration](sections/0177-application-of-fees-and-fines-and-expenses-of-administration.md) *(repealed)*
+- [Section 178: Regulations](sections/0178-regulations.md) *(repealed)*
+- [Section 179](sections/0179.md) *(repealed)*
+- [Section 180](sections/0180.md) *(repealed)*
+- [Section 181](sections/0181.md) *(repealed)*
+- [Section 182](sections/0182.md) *(repealed)*
+- [Section 183](sections/0183.md) *(repealed)*
+- [Section 184](sections/0184.md) *(repealed)*
+- [Section 185](sections/0185.md) *(repealed)*
+- [Section 186](sections/0186.md) *(repealed)*
 
-- [Section 98: Disqualification for appointment as Licensing Authority](sections/0098-disqualification-for-appointment-as-licensing-authority.md)
-- [Section 99: Term of office and vacancies](sections/0099-term-of-office-and-vacancies.md)
-- [Section 100: Deputies](sections/0100-deputies.md)
-- [Section 101: Allowances and expenses of Licensing Authorities](sections/0101-allowances-and-expenses-of-licensing-authorities.md)
-- [Section 102: Proceedings of Licensing Authorities](sections/0102-proceedings-of-licensing-authorities.md)
-- [Section 103: Temporary licences](sections/0103-temporary-licences.md)
-- [Section 104: Delegation of power to grant temporary licences](sections/0104-delegation-of-power-to-grant-temporary-licences.md)
-- [Section 105: Licensing Authorities may administer oaths](sections/0105-licensing-authorities-may-administer-oaths.md)
-- [Section 106: Procedure of Licensing Authorities](sections/0106-procedure-of-licensing-authorities.md)
-- [Section 107: Annual report of Licensing Authority](sections/0107-annual-report-of-licensing-authority.md)
+### Part 8: Excise duty
 
-*Passenger Services, Taxicab Services, Goods Services, Rental Services, and Harbour-ferry Services*
+> Part 8 was substituted, as from 6 August 1982, by section 2 Transport Amendment Act (No 2) 1982 (1982 No 10).
 
-- [Section 108: Passenger services, taxicab services, goods services, rental services, and harbour-ferry services to be licensed](sections/0108-passenger-services-taxicab-services-goods-services-rental-services-and.md)
-- [Section 109: Certain services declared to be goods services](sections/0109-certain-services-declared-to-be-goods-services.md)
-- [Section 110: Available route defined](sections/0110-available-route-defined.md)
-- [Section 111: Carriage of goods by linked-up services](sections/0111-carriage-of-goods-by-linked-up-services.md)
-- [Section 112: Amount payable to Crown where goods unlawfully carried by road](sections/0112-amount-payable-to-crown-where-goods-unlawfully-carried-by-road.md)
-- [Section 113: Exemptions from transport licences](sections/0113-exemptions-from-transport-licences.md)
-- [Section 114: Minister may declare certain services to be passenger services or goods services or rental services](sections/0114-minister-may-declare-certain-services-to-be-passenger-services-or-good.md)
-- [Section 115: Defining proper Licensing Authority to grant licences or exercise jurisdiction in respect thereof](sections/0115-defining-proper-licensing-authority-to-grant-licences-or-exercise-juri.md)
-- [Section 116: Application for licence to be forwarded to Commissioner](sections/0116-application-for-licence-to-be-forwarded-to-commissioner.md)
-- [Section 117: Licensing Authority to advertise receipt of application and hold public sitting](sections/0117-licensing-authority-to-advertise-receipt-of-application-and-hold-publi.md)
-- [Section 118: Objections to grant of taxicab-service licences](sections/0118-objections-to-grant-of-taxicab-service-licences.md)
-- [Section 119: Matters to be considered before determining applications for passenger-service or harbour-ferry service licences](sections/0119-matters-to-be-considered-before-determining-applications-for-passenger.md)
-- [Section 120: Preference for applications for passenger-service licences by local authorities and other public bodies in certain cases](sections/0120-preference-for-applications-for-passenger-service-licences-by-local-au.md)
-- [Section 121: Matters to be considered before determining applications for taxicab-service licences](sections/0121-matters-to-be-considered-before-determining-applications-for-taxicab-s.md)
-- [Section 122: Matters to be considered before determining applications for rental-service licences](sections/0122-matters-to-be-considered-before-determining-applications-for-rental-se.md)
-- [Section 123: Matters to be considered before determining applications for goods-service licences](sections/0123-matters-to-be-considered-before-determining-applications-for-goods-ser.md)
-- [Section 124: Special provisions where Government railway available for carriage of goods](sections/0124-special-provisions-where-government-railway-available-for-carriage-of.md)
-- [Section 125: Grant or refusal of licence](sections/0125-grant-or-refusal-of-licence.md)
-- [Section 126: Classification of licences](sections/0126-classification-of-licences.md)
-- [Section 127: Licensing Authority to prescribe terms and conditions of licence](sections/0127-licensing-authority-to-prescribe-terms-and-conditions-of-licence.md)
-- [Section 128: Taxicab organisations](sections/0128-taxicab-organisations.md)
-- [Section 129: Licensees to join taxicab organisations](sections/0129-licensees-to-join-taxicab-organisations.md)
-- [Section 130: Form and effect of transport licence](sections/0130-form-and-effect-of-transport-licence.md)
-- [Section 131: Duration of rental-service licences](sections/0131-duration-of-rental-service-licences.md)
-- [Section 132: Renewal of rental-service licence](sections/0132-renewal-of-rental-service-licence.md)
-- [Section 133: Conditions as to vehicles and harbour ferries](sections/0133-conditions-as-to-vehicles-and-harbour-ferries.md)
-- [Section 134: Review of taxicab services](sections/0134-review-of-taxicab-services.md)
-- [Section 135: Abandonment or curtailment of service](sections/0135-abandonment-or-curtailment-of-service.md)
-- [Section 136: Suspension or curtailment of transport services](sections/0136-suspension-or-curtailment-of-transport-services.md)
-- [Section 137: Issue of licences](sections/0137-issue-of-licences.md)
-- [Section 138: Transfer of licences](sections/0138-transfer-of-licences.md)
-- [Section 139: Amendment of licences](sections/0139-amendment-of-licences.md)
-- [Section 140: Procedure on applications for transfer, amendment, suspension, or abandonment of licences](sections/0140-procedure-on-applications-for-transfer-amendment-suspension-or-abandon.md)
-- [Section 141: Public inquiry into conduct of transport service](sections/0141-public-inquiry-into-conduct-of-transport-service.md)
-- [Section 142: Review of licences](sections/0142-review-of-licences.md)
+> Part 8 was repealed, as from 1 October 1989, by section 116(1) Transit New Zealand Act 1989 (1989 No 75).
 
-*Certificates of Fitness*
+- [Section 187: Interpretation](sections/0187-interpretation.md) *(repealed)*
+- [Section 188: Apportionment of motor spirits duty and sales tax](sections/0188-apportionment-of-motor-spirits-duty-and-sales-tax.md) *(repealed)*
+- [Section 189: Refund of motor spirits duty and sales tax](sections/0189-refund-of-motor-spirits-duty-and-sales-tax.md) *(repealed)*
+- [Section 190: Procedure for obtaining refund](sections/0190-procedure-for-obtaining-refund.md) *(repealed)*
+- [Section 191: Amount of motor spirits duty and sales tax credited to Consolidated Account, and refunds of such duty and tax, may be altered by Order in Council](sections/0191-amount-of-motor-spirits-duty-and-sales-tax-credited-to-consolidated-ac.md) *(repealed)*
 
-- [Section 143: Certificates of fitness or permits](sections/0143-certificates-of-fitness-or-permits.md)
-- [Section 144: Inspection of vehicles used in transport services](sections/0144-inspection-of-vehicles-used-in-transport-services.md)
-
-*Road and Ferry Transport Charges*
-
-- [Section 145: Charges to be prescribed by public body or Commissioner with right of appeal to Charges Appeal Authority](sections/0145-charges-to-be-prescribed-by-public-body-or-commissioner-with-right-of.md)
-- [Section 146: Prescribing of charges by public body or Commissioner](sections/0146-prescribing-of-charges-by-public-body-or-commissioner.md)
-- [Section 147: Orders of public body or Commissioner not to be questioned except before Charges Appeal Authority](sections/0147-orders-of-public-body-or-commissioner-not-to-be-questioned-except-befo.md)
-
-*Application to Prescribe Road and Ferry Charges*
-
-- [Section 148: Applications to prescribe charges](sections/0148-applications-to-prescribe-charges.md)
-- [Section 149: Notice of decisions to be given](sections/0149-notice-of-decisions-to-be-given.md)
-
-*Tramway Fares*
-
-- [Section 150: Tramway fares, tolls, and charges to be prescribed by public body or Commissioner](sections/0150-tramway-fares-tolls-and-charges-to-be-prescribed-by-public-body-or-com.md)
-
-*General Provisions as to Transport Charges*
-
-- [Section 151: Principles to be observed by public body or Commissioner and Charges Appeal Authority](sections/0151-principles-to-be-observed-by-public-body-or-commissioner-and-charges-a.md)
-- [Section 152: Effect of decisions relating to group of transport services](sections/0152-effect-of-decisions-relating-to-group-of-transport-services.md)
-- [Section 153: Charges to conform to those prescribed by order](sections/0153-charges-to-conform-to-those-prescribed-by-order.md)
-- [Section 154: Charges payable under temporary licences](sections/0154-charges-payable-under-temporary-licences.md)
-- [Section 155: Commissioner not to prescribe certain charges](sections/0155-commissioner-not-to-prescribe-certain-charges.md)
-
-*Licensing Appeal Authority and Charges Appeal Authority*
-
-- [Section 156: Transport Licensing Appeal Authority](sections/0156-transport-licensing-appeal-authority.md)
-- [Section 157: Transport Charges Appeal Authority](sections/0157-transport-charges-appeal-authority.md)
-- [Section 158: Deputy of Licensing Appeal Authority or Charges Appeal Authority](sections/0158-deputy-of-licensing-appeal-authority-or-charges-appeal-authority.md)
-- [Section 159: Qualifications for appointment as Licensing Appeal Authority or Charges Appeal Authority](sections/0159-qualifications-for-appointment-as-licensing-appeal-authority-or-charge.md)
-- [Section 160: Seal](sections/0160-seal.md)
-- [Section 161: Functions of Licensing Appeal Authority](sections/0161-functions-of-licensing-appeal-authority.md)
-- [Section 162: Functions of Charges Appeal Authority](sections/0162-functions-of-charges-appeal-authority.md)
-- [Section 163: Evidence in proceedings before Licensing Appeal Authority or Charges Appeal Authority](sections/0163-evidence-in-proceedings-before-licensing-appeal-authority-or-charges-a.md)
-- [Section 164: Proceedings before Licensing Appeal Authority or Charges Appeal Authority not to be questioned for want of form or be subject to appeal](sections/0164-proceedings-before-licensing-appeal-authority-or-charges-appeal-author.md)
-- [Section 165: Sittings of Charges Appeal Authority](sections/0165-sittings-of-charges-appeal-authority.md)
-
-*Appeals to Licensing Appeal Authority and Charges Appeal Authority*
-
-- [Section 166: Appeals to Licensing Appeal Authority from decisions of Licensing Authorities](sections/0166-appeals-to-licensing-appeal-authority-from-decisions-of-licensing-auth.md)
-- [Section 167: Appeals to Charges Appeal Authority from orders of public body or Commissioner](sections/0167-appeals-to-charges-appeal-authority-from-orders-of-public-body-or-comm.md)
-- [Section 168: Appeals to Transport Charges Appeal Authority in respect of fares prescribed for Wellington-Johnsonville road passenger services](sections/0168-appeals-to-transport-charges-appeal-authority-in-respect-of-fares-pres.md)
-- [Section 169: Extending time for appeal](sections/0169-extending-time-for-appeal.md)
-- [Section 170: Procedure on appeals](sections/0170-procedure-on-appeals.md)
-- [Section 171: Rights of licensee pending determination of appeal](sections/0171-rights-of-licensee-pending-determination-of-appeal.md)
-- [Section 172: Hearing and determination of appeal](sections/0172-hearing-and-determination-of-appeal.md)
-- [Section 173: Licensing Appeal Authority or Charges Appeal Authority may refer appeals back to Licensing Authority or public body or Commissioner](sections/0173-licensing-appeal-authority-or-charges-appeal-authority-may-refer-appea.md)
-- [Section 174: Notice of decision on appeal](sections/0174-notice-of-decision-on-appeal.md)
-- [Section 175: Appeal Authority may state case](sections/0175-appeal-authority-may-state-case.md)
-- [Section 176: Orders as to costs](sections/0176-orders-as-to-costs.md)
-
-*Inquiries into Accidents to Motor Vehicles Used in Licensed Services*
-
-- [Section 177: Notice of accidents to be given to Commissioner](sections/0177-notice-of-accidents-to-be-given-to-commissioner.md)
-- [Section 178: Inquiries into accidents](sections/0178-inquiries-into-accidents.md)
-
-*General Provisions*
-
-- [Section 179: Additional matters to be considered by authority dealing with any application](sections/0179-additional-matters-to-be-considered-by-authority-dealing-with-any-appl.md)
-- [Section 180: Registers of licences](sections/0180-registers-of-licences.md)
-- [Section 181: Accounts to be kept and returns to be made by licensees](sections/0181-accounts-to-be-kept-and-returns-to-be-made-by-licensees.md)
-- [Section 182: Information for offences under this Part](sections/0182-information-for-offences-under-this-part.md)
-- [Section 183: Evidence and proof](sections/0183-evidence-and-proof.md)
-- [Section 184: Effect of this Part on other Acts and bylaws](sections/0184-effect-of-this-part-on-other-acts-and-bylaws.md)
-- [Section 185: Application of fees and fines, and expenses of administration](sections/0185-application-of-fees-and-fines-and-expenses-of-administration.md)
-- [Section 186: Regulations](sections/0186-regulations.md)
-
-### Part VIII: Motor Spirits Tax and Milage Tax
-
-
-*Motor Spirits Tax*
-
-- [Section 187: Customs duties on motor spirits and motor spirits duty](sections/0187-customs-duties-on-motor-spirits-and-motor-spirits-duty.md)
-- [Section 188: Refund of duty on motor spirits](sections/0188-refund-of-duty-on-motor-spirits.md)
-- [Section 189: Additional refund of duties on motor spirits](sections/0189-additional-refund-of-duties-on-motor-spirits.md)
-- [Section 190: Refund of duty payable only in respect of specially coloured motor spirits](sections/0190-refund-of-duty-payable-only-in-respect-of-specially-coloured-motor-spi.md)
-
-*Milage Tax*
-
-- [Section 191: Milage tax on certain classes of motor vehicle](sections/0191-milage-tax-on-certain-classes-of-motor-vehicle.md)
-
-### Part IX: Miscellaneous Provisions
+### Part 9: Miscellaneous provisions
 
 - [Section 192: Service of notices](sections/0192-service-of-notices.md)
+- [Section 192A: Personation or obstruction of traffic officers](sections/0192a-personation-or-obstruction-of-traffic-officers.md) *(repealed)*
+- [Section 192B: Offence relating to distance recorder](sections/0192b-offence-relating-to-distance-recorder.md) *(repealed)*
 - [Section 193: General penalty for offences](sections/0193-general-penalty-for-offences.md)
 - [Section 194: Offences punishable summarily](sections/0194-offences-punishable-summarily.md)
+- [Section 194A](sections/0194a.md) *(repealed)*
 - [Section 195: Time for instituting proceedings](sections/0195-time-for-instituting-proceedings.md)
 - [Section 196: Evidence in proceedings](sections/0196-evidence-in-proceedings.md)
-- [Section 197: Evidence of testing and accuracy of weighing or speed measuring devices](sections/0197-evidence-of-testing-and-accuracy-of-weighing-or-speed-measuring-device.md)
-- [Section 198: Auckland Transport Board Act 1928 to be read subject to this Act](sections/0198-auckland-transport-board-act-1928-to-be-read-subject-to-this-act.md)
+- [Section 196A: Admissibility of certain statements](sections/0196a-admissibility-of-certain-statements.md)
+- [Section 196B: Evidence of certain documents](sections/0196b-evidence-of-certain-documents.md)
+- [Section 197: Evidence of testing and accuracy of weighing devices and sites, and speed-measuring devices](sections/0197-evidence-of-testing-and-accuracy-of-weighing-devices-and-sites-and-spe.md) *(repealed)*
+- [Section 197A](sections/0197a.md) *(repealed)*
+- [Section 198: Auckland Transport Board Act 1928 to be read subject to this Act](sections/0198-auckland-transport-board-act-1928-to-be-read-subject-to-this-act.md) *(repealed)*
 - [Section 199: Regulations](sections/0199-regulations.md)
+- [Section 199A: Fees for traffic officer accident reports](sections/0199a-fees-for-traffic-officer-accident-reports.md) *(repealed)*
+- [Section 199B: Transfer of functions and powers of Secretary](sections/0199b-transfer-of-functions-and-powers-of-secretary.md)
+- [Section 199C: Schedules referring to offences may be amended by Order in Council](sections/0199c-schedules-referring-to-offences-may-be-amended-by-order-in-council.md)
 - [Section 200: Act to bind the Crown](sections/0200-act-to-bind-the-crown.md)
 - [Section 201: Repeals, revocations, savings, and consequential amendments](sections/0201-repeals-revocations-savings-and-consequential-amendments.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Annual Licence Fees](schedules/0001-annual-licence-fees.md)
-- [SECOND SCHEDULE: Scale of Milage Tax](schedules/0002-scale-of-milage-tax.md)
-- [THIRD SCHEDULE](schedules/0003.md)
-- [FOURTH SCHEDULE: Enactments Repealed](schedules/0004-enactments-repealed.md)
-- [FIFTH SCHEDULE: Regulations Revoked](schedules/0005-regulations-revoked.md)
+- [Schedule 1](schedules/0001.md) *(repealed)*
+- [Schedule 2: Infringement offences and fees](schedules/0002-infringement-offences-and-fees.md)
+- [Schedule 2A: Offences enforceable by parking wardens](schedules/0002a-offences-enforceable-by-parking-wardens.md)
+- [Schedule 3](schedules/0003.md) *(repealed)*
+- [Schedule 4: Enactments repealed](schedules/0004-enactments-repealed.md)
+- [Schedule 5: Regulations revoked](schedules/0005-regulations-revoked.md)

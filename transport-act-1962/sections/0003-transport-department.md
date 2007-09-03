@@ -1,7 +1,7 @@
 # Section 3: Transport Department
 
-- **((1))** There shall be a Department of State, to be called the Transport Department.
+*[repealed]*
 
-- **((2))** Subject to the control of the Minister, this Act shall be administered in the Department.
+## History
 
-- **((3))** The Department shall have such other functions as may from time to time be lawfully conferred upon it.
+- Section 3 was repealed, as from 25 November 1968, by section 17 Ministry of Transport Act 1968 (1968 No 39)

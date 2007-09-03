@@ -1,7 +1,11 @@
 # Section 11: Annual licences
 
-- **((1))** Licences for motor vehicles in the prescribed form shall be issued for each licensing year, and shall be affixed to the motor vehicles in the prescribed manner.
+*[repealed]*
 
-- **((2))** Without limiting the power to prescribe any other form of licence, regulations may be made under section 199 of this Act providing that licences for any licensing year shall take the form of new registration plates, and in every such case the new registration plates issued in respect of any motor vehicle shall be deemed for the purposes of this Part of this Act to be a licence to use the motor vehicle in that licensing year, and all the provisions of this Part of this Act relating to licences for motor vehicles shall apply to those new registration plates accordingly.
+## History
 
-- **((3))** Except as provided in section 22 of this Act, no licence shall be issued for any motor vehicle that is not for the time being duly registered under this Part of this Act.
+- In subsection (1) the proviso was added, as from 4 December 1964, by section 3 Transport Amendment Act 1964 (1964 No 126).
+- Subsection (4) was inserted, as from 1 April 1974, by section 23 Transport Amendment Act 1972 (1972 No 129). This version was substituted before it could come into force.
+- Subsection (4) was substituted, as from 16 November 1973, by section 8(2) Transport Amendment Act 1973 (1973 No 35).
+- Subsection (4) was amended, as from 1 April 1980, by section 3(1) of the Transport Amendment Act 1980 (1980 No) by inserting the words (if any).
+- Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

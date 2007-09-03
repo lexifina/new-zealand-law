@@ -1,15 +1,10 @@
 # Section 25: Unlicensed persons not to drive motor vehicles
 
-- **((1))** No person shall—
+*[repealed]*
 
-  - **((a))** Drive a motor vehicle on any road, unless he is the holder of a licence for the time being in force which authorises him to drive such a motor vehicle; or
+## History
 
-  - **((b))** Employ or permit any other person to drive a motor vehicle on any road, unless that other person is the holder of a licence for the time being in force which authorises him to drive such a motor vehicle.
-
-- **((2))** Where any person (hereinafter referred to as the learner) is while driving a motor vehicle accompanied by a person seated alongside him who is an approved testing officer for motor drivers and is engaged in testing the learner for the issue or an extension of a driver’s licence, or who is the holder of a licence for the time being in force which authorises him to drive such a motor vehicle and is engaged in teaching the learner to drive,—
-
-  - **((a))** The learner shall be deemed not to act in contravention of paragraph (a) of subsection (1) of this section; and
-
-  - **((b))** The testing officer or any person employing or permitting the learner to drive the motor vehicle shall be deemed not to act in contravention of paragraph (b) of that subsection:
-
-  Provided that nothing in this subsection shall apply where the learner has not attained the age that qualifies him to obtain a licence to drive the motor vehicle that he is being taught to drive, or is subject to an order which disqualifies him from driving that vehicle.
+- Subsection (2) was substituted, as from 4 December 1964, by section 4 Transport Amendment Act 1964 (1964 No 126).
+- Part 3 (comprising sections 25 to 29F), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
+- Subsection (3)(b) was amended, as from 3 April 1985, by section 8 of the Transport Amendment Act (No 2) 1985 (1985 No 76) by inserting, after the words in accordance with, the words or while being tested for.
+- Part 3 (comprising sections 25 to 29F), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

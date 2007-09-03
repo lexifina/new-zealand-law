@@ -1,7 +1,8 @@
 # Section 59: Being in charge of motor vehicle while under influence of drink or drugs
 
-Every person commits an offence who—
+*[repealed]*
 
-- **((a))** While under the influence of drink or a drug to such an extent as to be incapable of having proper control of the vehicle, is in charge of a motor vehicle on any road, but not so as to be liable for conviction for an offence under subsection (2) of section 55 or section 58 of this Act; and
+## History
 
-- **((b))** Having been required by a constable or traffic officer to deliver up all ignition or other keys of the vehicle that are in his possession, has failed to comply forthwith with that requirement.
+- Paragraph (a) was amended, as from 1 December 1978, by section 8(4) Transport Amendment Act (No 3) 1978 by inserting the words or both.
+- Sections 59 to 63 were repealed, as from 1 March 1999, by section 214(1) Land Transport Act 1998 (1998 No 110).

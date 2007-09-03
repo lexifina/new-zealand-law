@@ -1,3 +1,0 @@
-# Section 147: Orders of public body or Commissioner not to be questioned except before Charges Appeal Authority
-
-No proceeding of a public body or of the Commissioner under this Part of this Act shall be held bad for want of form, and, except on the ground of lack of jurisdiction, no proceeding or decision of a public body or of the Commissioner under this Part of this Act relating to the charges which may be made in respect of any transport service shall be liable to be challenged, reviewed, quashed, or called in question in any Court, but there shall be a right of appeal therefrom to the Charges Appeal Authority as hereinafter provided.

@@ -1,3 +1,7 @@
 # Section 97: Certain persons carrying on harbour-ferry service entitled to licence
 
-On the coming into force of an Order in Council under subsection (1) of section 96 of this Act, any person who on the nineteenth day of November, nineteen hundred and forty-eight (being the date of the commencement of the Transport Law Amendment Act 1948), was carrying on a harbour-ferry service in the harbour to which the said order relates and who continued to carry on the service until the date of the commencement of that order shall, subject to the provisions of paragraph (g) of subsection (2) of section 127 and of subsection (3) of section 133 of this Act, be entitled as of right to a harbour-ferry service licence for that service.
+*[repealed]*
+
+## History
+
+- This section was repealed, as from 1 November 1989, by section 69(1) Transport Services Licensing Act 1989 (1989 No 74).

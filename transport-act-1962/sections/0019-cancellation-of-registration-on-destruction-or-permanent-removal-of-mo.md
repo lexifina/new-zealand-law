@@ -1,9 +1,11 @@
 # Section 19: Cancellation of registration on destruction or permanent removal of motor vehicle
 
-- **((1))** If any registered motor vehicle is destroyed, or becomes permanently useless as a motor vehicle, or is removed permanently beyond New Zealand, the owner of the motor vehicle shall forthwith give to a Deputy Registrar notice of its destruction, condition, or removal, as the case may be, and shall deliver to the Deputy Registrar the certificate of registration of the motor vehicle, and if practicable, the registration plates issued for the motor vehicle and the licence (if any) issued for the motor vehicle for the then current licensing year.
-  The Deputy Registrar shall thereupon send the notice to the Registrar, who shall cancel the registration of the motor vehicle.
+*[repealed]*
 
-- **((2))** If the Registrar is satisfied that any motor vehicle has by reason of accident been destroyed or become wholly unfit for further use as such, or that any motor vehicle has been permanently removed from New Zealand, he may, without further appropriation than this section, refund or cause to be refunded out of the Post Office Account such sum as in his discretion he thinks proper, not exceeding one-twelfth of the annual fee for every complete month between the date of the accident or the date of removal from New Zealand, as the case may be, and the end of the period for which the licence fee has been paid.
-  Any adjustment as between the Post Office Account and the National Roads Fund that may be rendered necessary by reason of any refund made pursuant to this subsection may be made without further authority than this subsection.
+## History
 
-- **((3))** Every person commits an offence who gives any notice under subsection (1) of this section which is false in any material particular.
+- Subsection (2) was amended, as from 29 October 1965, by section 3(a) Transport Amendment Act 1965 (1965 No 127), by omitting the words by reason of accident.
+- Subsection (2) was amended, as from 29 October 1965, by section 3(b) Transport Amendment Act 1965 (1965 No 127), by omitting the words date of the accident, and substituting the words date of destruction of the motor vehicle or of its becoming wholly unfit for further use.
+- Subsection (2) was amended, as from 29 October 1974, by section 4 Transport Amendment Act 1974 (1974 No 61), by omitting the words National Roads Fund and substituting the words Consolidated Revenue Account.
+- Subsection (2) was amended, as from 1 April 1978, by section 114(5) Public Finance Act 1977 (1977 No 65), by omitting the words Consolidated Revenue Account and substituting the words Consolidated Account.
+- Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

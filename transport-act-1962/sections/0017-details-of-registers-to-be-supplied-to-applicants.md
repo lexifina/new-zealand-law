@@ -1,10 +1,10 @@
 # Section 17: Details of registers to be supplied to applicants
 
-- **((1))** Any person shall, on making application to the Registrar or to a Deputy Registrar, be entitled to a certificate containing the particulars of all persons recorded in any register kept pursuant to section 16 of this Act as being or having been the registered owner of any specified motor vehicle.
-  Every application under this subsection shall be accompanied by a fee of two shillings.
+*[repealed]*
 
-- **((2))** Any person shall, on making application to the Registrar or to a Deputy Registrar, be entitled to a certificate containing the name and address of the registered owner of a specified motor vehicle.
-  Every application under this subsection shall be accompanied by a fee of one shilling.
+## History
 
-- **((3))** Any officer or servant of the Crown or of a local authority or of an automobile association shall, on making application to the Registrar or to a Deputy Registrar, be entitled to a certificate containing the name and address of the registered owner of a specified motor vehicle where the information is required in the course of his official duties.
-  No fee shall be payable in respect of any application under this subsection.
+- Subsection (1) was amended, as from 1 April 1981, by section 4(a) Transport Amendment Act 1980 (1980 No 96) by substituting the words the prescribed amount for the words 20 cents (as substituted by section 7 of the Decimal Currency Act 1964).
+- Subsections (2) and (3) were substituted, as from 2 December 1983, by section 23(1) Transport Amendment Act (No 3) 1983 (1983 No 35).
+- Subsection (4) was inserted, as from 20 October 1966, by section 4 Transport Amendment Act 1966 (1966 No 107).
+- Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

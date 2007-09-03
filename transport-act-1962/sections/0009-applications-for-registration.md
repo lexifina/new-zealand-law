@@ -1,25 +1,12 @@
 # Section 9: Applications for registration
 
-- **((1))** Application for the registration of any motor vehicle shall be made in the prescribed form by the owner of that motor vehicle to any Deputy Registrar.
+*[repealed]*
 
-- **((2))** Except as provided in subsection (3) of this section, every application under this section shall be accompanied by the appropriate registration fee, that is to say:
+## History
 
-  - **((a))** For any tractor or trailer or power cycle, a fee of one pound:
-
-  - **((b))** For any other motor vehicle, a fee of two pounds.
-
-- **((3))** No fee shall be payable in respect of the registration of any agricultural tractor or of any trailer that is drawn or propelled exclusively by an agricultural tractor.
-
-- **((4))** Every application for the registration of a motor vehicle shall be accompanied by or combined with an application for a licence for the motor vehicle.
-
-- **((5))** Every application for the registration of a motor vehicle shall contain a statement of the milage recorded on the milage recorder (if any) of the vehicle.
-
-- **((6))** Every person commits an offence who—
-
-  - **((a))** In any application for the registration of a motor vehicle makes an incorrect statement as to the milage recorded on the milage recorder (if any) of the vehicle; or
-
-  - **((b))** Alters any milage recorder of a motor vehicle so as to reduce the milage recorded thereon.
-
-- **((7))** Every person commits an offence who makes application for the registration of a motor vehicle which has been previously registered under this Part of this Act or the corresponding provisions of any former Act and the registration of which is still in force.
-
-- **((8))** Section 14 of the Summary Proceedings Act 1957 shall not apply with respect to a prosecution for an offence against subsection (7) of this section.
+- Subsection (1) was substituted, and subsection (1A) was inserted, as from 1 April 1985, by section 2(1) Transport Amendment Act 1985 (1985 No 50).
+- Subsection (2) was substituted, as from 1 July 1967, by section 2(1) of the Transport Amendment Act 1967 (1967 No 1).
+- Subsection (3) was repealed, as from 1 July 1966, by section 5 Transport Amendment Act (No 2) 1965 (1965 No 128).
+- Subsections (5) and (6) were repealed, as from 1 April 1985, by section 2(2) Transport Amendment Act 1985 (1985 No 50). *See* section 1(2) of that Act.
+- Subsection (8) was repealed, as from 29 October 1974, by section 31(2) of the Transport Amendment Act 1974 (1974 No 61).
+- Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

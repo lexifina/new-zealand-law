@@ -1,7 +1,7 @@
 # Section 100: Deputies
 
-- **((1))** In any case in which the Minister is satisfied that any Licensing Authority or member of a Licensing Authority is incapacitated by illness, absence, or other sufficient cause from performing the duties of his office, the Minister may appoint any qualified person to be a deputy to act for him during his incapacity, and any deputy so appointed shall, while he acts as such, be deemed to be the Licensing Authority or a member of the Licensing Authority, as the case may be.
+*[repealed]*
 
-- **((2))** No appointment of a deputy under this section and no acts of any deputy so appointed shall in any proceedings be questioned on the ground that the occasion for his appointment had not arisen or had ceased.
+## History
 
-- **((3))** The provisions of section 98 and subsections (2) to (7) of section 99 of this Act shall, as far as they are applicable and with the necessary modifications, apply with respect to deputies appointed under this section.
+- This section was repealed, as from 1 November 1989, by section 69(1) Transport Services Licensing Act 1989 (1989 No 74).

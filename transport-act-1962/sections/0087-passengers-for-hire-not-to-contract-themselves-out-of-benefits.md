@@ -1,3 +1,0 @@
-# Section 87: Passengers for hire not to contract themselves out of benefits
-
-In any action brought against the owner or person in charge of a motor vehicle, or against an insurance company under or for the purposes of this Part of this Act, in respect of an accident causing the death of or bodily injury to any person being at the time of the accident a passenger for hire in the vehicle, it shall not be a defence that the contract of carriage had excluded or modified the liability of the owner or of any other person to pay damages in respect of accidents due to the negligence or wilful default of the owner, his servants, or agents.

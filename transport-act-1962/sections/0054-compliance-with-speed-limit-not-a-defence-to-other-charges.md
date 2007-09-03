@@ -1,3 +1,7 @@
 # Section 54: Compliance with speed limit not a defence to other charges
 
-It shall be no defence in any proceedings for an offence relating to the use of a motor vehicle on any road, other than the offence of exceeding any speed limit, that at the time of the alleged offence the motor vehicle was being driven at a speed not exceeding any limit of speed duly fixed in respect of that road.
+*[repealed]*
+
+## History
+
+- Sections 54, 55, 56, and 57 were repealed, as from 1 March 1999, by section 214(1) Land Transport Act 1998 (1998 No 110).

@@ -1,11 +1,7 @@
 # Section 8: Registrar of Motor Vehicles, and Deputy Registrars
 
-- **((1))** There shall be a Registrar of Motor Vehicles.
+*[repealed]*
 
-- **((2))** The Registrar shall appoint such Deputy Registrars of Motor Vehicles as may from time to time be required.
+## History
 
-- **((3))** The Registrar and the Deputy Registrars shall be officers of the Government Service.
-
-- **((4))** The offices of Registrar and of Deputy Registrar shall, so far as practicable, having regard to efficiency and to the convenience of the public, be held by members of the Post Office or otherwise concurrently with other offices in the Government Service.
-
-- **((5))** The duties of the Registrar and the Deputy Registrars shall be such as are prescribed by this Act and by regulations made under this Act.
+- Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

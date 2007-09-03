@@ -1,9 +1,0 @@
-# Section 117: Licensing Authority to advertise receipt of application and hold public sitting
-
-- **((1))** On receiving an application for a transport licence, not being an application for a temporary licence, the Licensing Authority shall, in the prescribed form, give not less than fourteen clear days’ public notice of the receipt of the application, specifying in the notice a time and place at which it will hold a public sitting for the purpose of receiving evidence and representations in favour of or against the granting of the application by persons who, in the opinion of the Licensing Authority, are directly interested, and shall also give to the applicant not less than fourteen clear days’ notice of the time and place so specified.
-
-- **((2))** The Licensing Authority shall hold the public sitting in such place as it deems most convenient, having regard to the nature of the business.
-
-- **((3))** At the public sitting the Licensing Authority shall hear all evidence tendered (whether or not it is admissible in a Court of law) and representations made that it deems relevant to the subject-matter of the application, but at any time during the sitting it may decide not to receive further evidence or representations.
-
-- **((4))** Any public sitting may, in the discretion of the Licensing Authority, be adjourned from time to time and from place to place.

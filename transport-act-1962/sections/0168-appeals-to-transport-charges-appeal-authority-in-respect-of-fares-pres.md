@@ -1,3 +1,0 @@
-# Section 168: Appeals to Transport Charges Appeal Authority in respect of fares prescribed for Wellington-Johnsonville road passenger services
-
-Within twenty-one days after the publication in the *Gazette* of notice of any decision of the Minister of Railways under section 33 of the Government Railways Act 1949 prescribing scales of charges in respect of any road passenger service to which Part III of that Act applies, any person who, if the service were one to which section 148 of this Act applied, would be entitled under subsection (1) of that section to make an application to alter or review the charges may appeal to the Charges Appeal Authority from that decision or from any part thereof.

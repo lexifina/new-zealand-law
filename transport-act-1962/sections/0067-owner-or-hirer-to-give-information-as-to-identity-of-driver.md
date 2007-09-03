@@ -1,3 +1,0 @@
-# Section 67: Owner or hirer to give information as to identity of driver
-
-On being informed of any offence alleged to have been committed by the driver of a motor vehicle while in charge thereof (whether the offence is an offence against this Act or any other enactment or any bylaw) and on being requested so to do by a constable or traffic officer, whether orally or in writing, the owner of that vehicle, and also, in the case of a vehicle let on hire, the person to whom it is let on hire, shall give all information in his possession or obtainable by him which may lead to the identification and apprehension of the driver.

@@ -1,41 +1,17 @@
 # Section 18: Notification of change of ownership of motor vehicle
 
-- **((1))** Within seven days after the sale or other disposition of any kind whatsoever of any registered motor vehicle the person selling or otherwise disposing of it shall, in the prescribed form, notify a Deputy Registrar of the sale or other disposition, of the name and address of the new owner, the milage recorded on the milage recorder (if any) of the vehicle, and of such other particulars as may be prescribed.
+*[repealed]*
 
-- **((2))** For the purposes of subsection (1) of this section the following provisions shall apply:
+## History
 
-  - **((a))** Where a motor vehicle which is subject to a hire-purchase agreement is repossessed under the terms of that agreement, the vehicle shall by its repossession be deemed to have been sold or otherwise disposed of by the vendor under that agreement:
-
-  - **((b))** Where a motor vehicle is sold or otherwise disposed of in enforcing any lien or charge or pursuant to any distress warrant or writ of execution, the vehicle shall by that sale or other disposition be deemed to have been sold or otherwise disposed of by the holder of the lien or charge or by the bailiff or sheriff, as the case may be:
-
-  - **((c))** Where any change in the ownership of a motor vehicle takes place by operation of law, the vehicle shall by that change of ownership be deemed to have been sold or otherwise disposed of by the person so acquiring the ownership of that vehicle:
-
-  - **((d))** Where a motor vehicle is sold under the provisions of section 76 of this Act, the vehicle shall be deemed to have been sold by the local authority or, as the case may be, by the National Roads Board.
-
-- **((3))** Every notice given pursuant to this section shall be accompanied by the certificate of registration of the motor vehicle to which the notice applies, save that in any case to which subsection (2) of this section applies, the Deputy Registrar may, in his discretion, waive production of the certificate.
-
-- **((4))** In any case to which paragraph (b) or paragraph (c) or paragraph (d) of subsection (2) of this section applies, the notice given pursuant to this section shall be accompanied by a statutory declaration by the person giving the notice setting out in a form provided or approved by the Deputy Registrar the circumstances of the change of ownership.
-
-- **((5))** Where the Deputy Registrar has waived production of the certificate of registration under the provisions of this section, he shall notify the Registrar, who shall make an entry thereof in the appropriate register and endorse a memorandum thereof on the duplicate certificate of registration issued by him.
-
-- **((6))** Subject to the provisions of this section, the Deputy Registrar shall endorse on the certificate of registration or, in any case where he has waived production of that certificate, on a duplicate certificate issued for that purpose,—
-
-  - **((a))** The name and address of the new owner;
-
-  - **((b))** The milage on the milage recorder (if any) of the vehicle as stated in the notice of sale or other disposition of the motor vehicle; and
-
-  - **((c))** Such other particulars as may be prescribed of the change of ownership of the motor vehicle to which the notice applies,—
-
-  and on the endorsement of those particulars shall issue the certificate or duplicate certificate to the new owner or his authorised agent.
-
-- **((7))** A fee of ten shillings shall be payable for every endorsement of those particulars, and the fee shall accompany the notice of change of ownership.
-
-- **((8))** No particulars of any change of ownership shall be endorsed on the certificate of registration unless the notice of the change is signed by the person required by this section to notify the change of ownership and the endorsement fee has been paid.
-
-- **((9))** Every person commits an offence who in any notice under this section of the sale or other disposition of a motor vehicle makes an incorrect statement as to the milage recorded on the milage recorder (if any) of the vehicle.
-
-- **((10))** No person who becomes the owner of a motor vehicle pursuant to any sale or other disposition as aforesaid shall use that vehicle on any road or permit it to be so used, unless he or his authorised agent has received the certificate of registration or a duplicate thereof duly endorsed with a memorandum of the change of ownership:
-
-  Provided that no person shall be deemed to have committed a breach of this subsection where the provisions of subsection (1) of this section have been complied with in respect of the sale or other disposition of the motor vehicle.
-
-- **((11))** Except where the provisions of subsection (9) of this section apply, every person commits an offence who, with respect to any motor vehicle, fails to comply with any of the provisions of this section or does any act in contravention thereof, and is liable to a fine not exceeding ten pounds, and, in the case of failure to comply with any such provision, to a further fine not exceeding ten pounds for every day on which the vehicle has been used while that failure continues.
+- Subsection (1) was substituted, as from 1 April 1985, by section 4(1) Transport Amendment Act 1985 (1985 No 50). *See* section 1(2) of that Act.
+- Subsection (2)(d) was amended, as from 4 April 1985, by section 6 Transport Amendment Act (No 2) 1985 (1985 No 76) by omitting the expression section 76 of this Act and substituting the expression section 356 of the Local Government Act 1974.
+- Subsection (2A) was inserted, as from 1 April 1985, by section 4(2) Transport Amendment Act 1985 (1985 No 50). *See* section 1(2) of that Act.
+- Subsection (6)(b) was substituted, as from 1 April 1985, by section 4(3) Transport Amendment Act 1985 (1985 No 50). *See* section 1(2) of that Act.
+- Subsection (7) was amended, as from 1 January 1968, by section 6(1) of the Transport Amendment Act 1968, by inserting the words The person selling or otherwise disposing of the motor vehicle shall be primarily liable for the payment of that fee.
+- Subsection (7) was amended, as from 22 May 1982, by section 2 Transport Amendment Act 1982 (1982 No 4) by omitting the words A fee of $10 and substituting the words The appropriate fee prescribed in Part 3 of Schedule 1 to this Act.
+- Subsection (8A) was inserted, as from 2 December 1983, by section 24 Transport Amendment Act (No 3) 1983 (1983 No 35).
+- Subsection (9) was repealed, as from 1 April 1985, by section 5(2) of the Transport Amendment Act 1985 (1985 No 50).
+- Subsection (10) was repealed, as from 1 January 1969, by section 6(2) Transport Amendment Act 1968 (1968 No 148).
+- Subsection (11) (as amended by section 7 of the Decimal Currency Act 1964) was amended, as from 17 December 1980, by section 5 of the Transport Amendment Act 1980 (1980 No 96) by omitting the words $20, and, in the case of failure to comply with any such provision, to a further fine not exceeding $20 for every day on which the vehicle has been used while that failure continues, and substituting the expression $500.
+- Part 2 (comprising sections 8 to 24), was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).

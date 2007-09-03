@@ -1,5 +1,7 @@
 # Section 198: Auckland Transport Board Act 1928 to be read subject to this Act
 
-- **((1))** The Auckland Transport Board Act 1928 shall be read subject to the provisions of this Act.
+*[repealed]*
 
-- **((2))** References in the Auckland Transport Board Act 1928 to the Minister of Works shall hereafter be read as references to the Minister of Transport.
+## History
+
+- Section 198 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

@@ -1,7 +1,0 @@
-# Section 133: Conditions as to vehicles and harbour ferries
-
-- **((1))** No passenger-service licence or goods-service licence or rental-service licence shall be construed to authorise the use on any road of any motor vehicle prohibited from using that road by virtue of any classification of roads under regulations made pursuant to section 77 of this Act.
-
-- **((2))** It shall be a condition of every passenger-service licence or goods-service licence or rental-service licence (whether inserted therein or not) that every vehicle to be used in connection with the service shall be maintained in a fit and proper condition to the satisfaction of the Commissioner, and that the requirements of any regulations made for this purpose are duly fulfilled, and also that no vehicle shall be used in connection with the service unless and until all fees payable in respect of the vehicle and the service under any Act, regulation, or bylaw have been duly paid.
-
-- **((3))** It shall be a condition of every harbour-ferry service licence (whether inserted therein or not) that the licensee shall pay all licence and other fees from time to time due and payable under any Act, regulation, or bylaw in respect of the harbour ferries to be used in the harbour-ferry service and will maintain in force all appropriate certificates required by the Shipping and Seamen Act 1952 in respect of those harbour ferries to enable them to carry passenger or goods for hire, as the case may be, within the limits of the harbour within which the service is to be carried on.
