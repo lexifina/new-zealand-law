@@ -1,3 +1,7 @@
-# Section 20: Inspection of register.
+# Section 20: Inspection of register
 
-The register shall on payment of the prescribed fee be open to inspection within ordinary business hours by any person desirous of inspecting the same.
+*[repealed]*
+
+## History
+
+- Sections 18 to 21 were repealed, as from 4 October 1957, by section 6(1) Auctioneers Amendment Act 1957 (1957 No 11).

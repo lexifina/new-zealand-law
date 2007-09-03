@@ -1,5 +1,7 @@
-# Section 29: Fresh fish may be sold at auction at any time.
+# Section 29: Fresh fish may be sold at auction at any time
 
-- **((1))** Notwithstanding anything in this Act or in any by-law made by any local authority, it shall be lawful for fishermen or for any person appointed by them in that behalf to sell newly caught fish or shell-fish of any kind by auction at any hour of the day or night in the manner usual at auction sales, or in any other manner customary in the fish trade, or to hawk and carry such fish or shell-fish for sale at any private houses by retail, without taking out a license either as auctioneer or as hawker.
+*[repealed]*
 
-- **((2))** Every person who in any way exceeds the authority granted by this section and sells any articles under colour of this section that are not hereby authorized to be sold in the manner provided by this section is liable to the penalties prescribed for selling goods without an auctioneer’s license or a hawker’s license, as the case may be.
+## History
+
+- Section 29 was repealed, as from 4 June 1975, by section 7(2)(a) Municipal Corporations Amendment Act 1975 (1975 No 2).

@@ -1,3 +1,0 @@
-# Section 17: Magistrate may award costs.
-
-On the hearing of any application for a license or for the renewal of a license under this Act the Magistrate shall if any objection to the application has been filed have jurisdiction to determine what costs (if any) shall be paid to or by the objector or the applicant respectively, and to adjudge that such costs be paid.
