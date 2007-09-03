@@ -2,8 +2,8 @@
 
 For a determination made under this Part, the Commission—
 
-- **((a))** is not bound by technicalities, legal forms, or rules of evidence:
+- **(a)** is not bound by technicalities, legal forms, or rules of evidence:
 
-- **((b))** may inform itself of any matter relevant to the determination in any way it thinks appropriate:
+- **(b)** may inform itself of any matter relevant to the determination in any way it thinks appropriate:
 
-- **((c))** must consider all submissions made in relation to the determination and all information and opinions presented or expressed at any conference or public hearing in relation to the determination.
+- **(c)** must consider all submissions made in relation to the determination and all information and opinions presented or expressed at any conference or public hearing in relation to the determination.

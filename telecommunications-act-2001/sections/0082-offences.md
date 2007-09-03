@@ -1,9 +1,7 @@
 # Section 82: Offences
 
-- **((1))** Every liable person and every TSP commits an offence who,—
+*[repealed]*
 
-  - **((a))** without reasonable excuse, fails to comply with section 81; or
+## History
 
-  - **((b))** knowingly provides false or misleading information or documents under section 81.
-
-- **((2))** Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $300,000 and, if the offence is a continuing one, to a further fine not exceeding $10,000 for every day or part of a day during which the offence is continued.
+- Section 82 was repealed, as from 22 December 2006, by section 40 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

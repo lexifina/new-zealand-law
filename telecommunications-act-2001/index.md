@@ -25,7 +25,8 @@
 *Telecommunications Commissioner*
 
 - [Section 9: Appointment of Telecommunications Commissioner](sections/0009-appointment-of-telecommunications-commissioner.md)
-- [Section 10: Performance of Commission’s functions](sections/0010-performance-of-commissions-functions.md)
+- [Section 9A: Functions of Commission in relation to sector monitoring and information dissemination](sections/0009a-functions-of-commission-in-relation-to-sector-monitoring-and-informati.md)
+- [Section 10: Performance of Commission's functions](sections/0010-performance-of-commission-s-functions.md)
 
 *Levy*
 
@@ -36,9 +37,9 @@
 
 *Application of Commerce Act 1986*
 
-- [Section 15: Application of Commerce Act 1986](sections/0015-application-of-commerce-act-1986.md)
+- [Section 15: Application of Commerce Act 1986 and Crown Entities Act 2004](sections/0015-application-of-commerce-act-1986-and-crown-entities-act-2004.md)
 - [Section 16: Application of section 98A of Commerce Act 1986](sections/0016-application-of-section-98a-of-commerce-act-1986.md)
-- [Section 17: Application of section 105 of Commerce Act 1986](sections/0017-application-of-section-105-of-commerce-act-1986.md)
+- [Section 17: Telecommunications Commissioner to consent to delegation of some functions and powers of Commission](sections/0017-telecommunications-commissioner-to-consent-to-delegation-of-some-funct.md)
 
 ### Part 2: Designated services and specified services
 
@@ -47,6 +48,7 @@
 
 - [Section 18: Purpose](sections/0018-purpose.md)
 - [Section 19: Commission and Minister must consider purpose set out in section 18 and additional matters](sections/0019-commission-and-minister-must-consider-purpose-set-out-in-section-18-an.md)
+- [Section 19A: Commission to have regard to economic policies of Government](sections/0019a-commission-to-have-regard-to-economic-policies-of-government.md)
 
 #### Subpart 2: Determinations for designated access services and specified services
 
@@ -56,6 +58,7 @@
 - [Section 20: Application](sections/0020-application.md)
 - [Section 21: When application must be treated as application for pricing review determination](sections/0021-when-application-must-be-treated-as-application-for-pricing-review-det.md)
 - [Section 22: When application may not be made](sections/0022-when-application-may-not-be-made.md)
+- [Section 22A: Effect of application on existing agreement for supply of designated access service or specified service](sections/0022a-effect-of-application-on-existing-agreement-for-supply-of-designated-a.md)
 - [Section 23: Requirements for application](sections/0023-requirements-for-application.md)
 
 *Notification*
@@ -77,8 +80,70 @@
 - [Section 29: Requirements for determination](sections/0029-requirements-for-determination.md)
 - [Section 30: Matters to be included in determination](sections/0030-matters-to-be-included-in-determination.md)
 
+#### Subpart 2A: Standard terms determinations for designated access services and specified services
+
+> Subpart 2A (comprising sections 30A to 30ZD) was inserted, as from 22 December 2006, by section 13 Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* section 62(2)(b) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) for the transitional provision
+
+
+*Preliminary*
+
+- [Section 30A: Overview of subpart](sections/0030a-overview-of-subpart.md)
+- [Section 30B: Interpretation](sections/0030b-interpretation.md)
+
+*Standard terms development process*
+
+- [Section 30C: When standard terms development process may be initiated](sections/0030c-when-standard-terms-development-process-may-be-initiated.md)
+- [Section 30D: Commission must give public notice if Commission initiates standard terms development process](sections/0030d-commission-must-give-public-notice-if-commission-initiates-standard-te.md)
+- [Section 30E: Commission must conduct scoping workshop](sections/0030e-commission-must-conduct-scoping-workshop.md)
+
+*Standard terms proposal*
+
+- [Section 30F: Call for standard terms proposal](sections/0030f-call-for-standard-terms-proposal.md)
+- [Section 30G: Requirements for standard terms proposal](sections/0030g-requirements-for-standard-terms-proposal.md)
+- [Section 30H: Failure to submit standard terms proposal](sections/0030h-failure-to-submit-standard-terms-proposal.md)
+- [Section 30I: Receipt of standard terms proposal](sections/0030i-receipt-of-standard-terms-proposal.md)
+- [Section 30J: Requirement for submissions](sections/0030j-requirement-for-submissions.md)
+
+*Draft standard terms determination*
+
+- [Section 30K: Draft standard terms determination](sections/0030k-draft-standard-terms-determination.md)
+- [Section 30L: Consultation or conferences](sections/0030l-consultation-or-conferences.md)
+
+*Standard terms determination*
+
+- [Section 30M: Standard terms determination](sections/0030m-standard-terms-determination.md)
+- [Section 30N: Commission's discretion to determine how standard terms determination is to be prepared](sections/0030n-commission-s-discretion-to-determine-how-standard-terms-determination.md)
+- [Section 30O: Matters to be included in standard terms determination: general](sections/0030o-matters-to-be-included-in-standard-terms-determination-general.md)
+- [Section 30P: Additional matters to be included in standard terms determination for designated access service](sections/0030p-additional-matters-to-be-included-in-standard-terms-determination-for.md)
+- [Section 30Q: Standard terms determination not to include expiry date](sections/0030q-standard-terms-determination-not-to-include-expiry-date.md)
+- [Section 30R: Review of standard terms determination](sections/0030r-review-of-standard-terms-determination.md)
+
+*Application of standard terms determination*
+
+- [Section 30S: Application of standard terms determination](sections/0030s-application-of-standard-terms-determination.md)
+- [Section 30T: Effect of standard terms determination on determination made under section 27](sections/0030t-effect-of-standard-terms-determination-on-determination-made-under-sec.md)
+
+*Residual terms determination*
+
+- [Section 30U: Purpose of residual terms determination](sections/0030u-purpose-of-residual-terms-determination.md)
+- [Section 30V: Application for residual terms determination](sections/0030v-application-for-residual-terms-determination.md)
+- [Section 30W: When application may not be made](sections/0030w-when-application-may-not-be-made.md)
+- [Section 30X: Requirements for application](sections/0030x-requirements-for-application.md)
+- [Section 30Y: Commission must notify parties](sections/0030y-commission-must-notify-parties.md)
+- [Section 30Z: Commission must decide whether to investigate](sections/0030z-commission-must-decide-whether-to-investigate.md)
+- [Section 30ZA: Consultation or conferences](sections/0030za-consultation-or-conferences.md)
+- [Section 30ZB: Preparation of residual terms determination](sections/0030zb-preparation-of-residual-terms-determination.md)
+- [Section 30ZC: Requirements for residual terms determination](sections/0030zc-requirements-for-residual-terms-determination.md)
+- [Section 30ZD: Matters to be included in residual terms determination](sections/0030zd-matters-to-be-included-in-residual-terms-determination.md)
+
 #### Subpart 3: Determinations for designated multinetwork services
 
+> This heading was inserted, as from 22 December 2006, by section 14 Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
+
+
+*Commission may initiate process for designated multinetwork service determination on own initiative*
+
+- [Section 31AA: Commission may initiate process for designated multinetwork service determination on own initiative](sections/0031aa-commission-may-initiate-process-for-designated-multinetwork-service-de.md)
 
 *Application*
 
@@ -116,12 +181,12 @@
 
 *Notification*
 
-- [Section 44: Commission’s requirements on receiving application](sections/0044-commissions-requirements-on-receiving-application.md)
+- [Section 44: Commission's requirements on receiving application](sections/0044-commission-s-requirements-on-receiving-application.md)
 
 *Calculation of price*
 
 - [Section 45: Access provider to calculate price on request](sections/0045-access-provider-to-calculate-price-on-request.md)
-- [Section 46: Offences](sections/0046-offences.md)
+- [Section 46: Offences](sections/0046-offences.md) *(repealed)*
 
 *Draft determination*
 
@@ -142,24 +207,87 @@
 
 - [Section 53: Procedure for determinations](sections/0053-procedure-for-determinations.md)
 - [Section 54: Applicant may withdraw](sections/0054-applicant-may-withdraw.md)
-- [Section 55: Commission’s costs](sections/0055-commissions-costs.md)
-- [Section 56: Parties’ costs](sections/0056-parties-costs.md)
+- [Section 55: Commission's costs](sections/0055-commission-s-costs.md)
+- [Section 56: Parties' costs](sections/0056-parties-costs.md)
 - [Section 57: Enforcing directions given under section 55 or section 56(2)](sections/0057-enforcing-directions-given-under-section-55-or-section-56-2.md)
 - [Section 58: Clarification of determination](sections/0058-clarification-of-determination.md)
 - [Section 59: Reconsideration of determination](sections/0059-reconsideration-of-determination.md)
 - [Section 60: Appeals from certain determinations under Part 2](sections/0060-appeals-from-certain-determinations-under-part-2.md)
-- [Section 61: Enforcing determinations of Commission](sections/0061-enforcing-determinations-of-commission.md)
+- [Section 61: Enforcing determinations of Commission](sections/0061-enforcing-determinations-of-commission.md) *(repealed)*
 - [Section 62: Expiry of determinations](sections/0062-expiry-of-determinations.md)
 - [Section 63: Application of Commerce Act 1986](sections/0063-application-of-commerce-act-1986.md)
 
 #### Subpart 6: Matters relating to regulation-making powers for designated services and specified services
 
-- [Section 64: Mandatory review of local loop unbundling and access to, and interconnection with, Telecom’s fixed PDN](sections/0064-mandatory-review-of-local-loop-unbundling-and-access-to-and-interconne.md)
-- [Section 65: Expiry of designated services and specified services](sections/0065-expiry-of-designated-services-and-specified-services.md)
+- [Section 64: Mandatory review of local loop unbundling and access to, and interconnection with, Telecom's fixed PDN](sections/0064-mandatory-review-of-local-loop-unbundling-and-access-to-and-interconne.md) *(repealed)*
+- [Section 65: Expiry of designated services and specified services](sections/0065-expiry-of-designated-services-and-specified-services.md) *(repealed)*
 - [Section 66: Alterations to Part 2 or Part 3 of Schedule 1](sections/0066-alterations-to-part-2-or-part-3-of-schedule-1.md)
 - [Section 67: Alterations to clauses 1 to 6 of Schedule 1](sections/0067-alterations-to-clauses-1-to-6-of-schedule-1.md)
-- [Section 68: Minister’s recommendation subject to procedure in Schedule 3](sections/0068-ministers-recommendation-subject-to-procedure-in-schedule-3.md)
+- [Section 68: Minister's recommendation subject to procedure in Schedule 3](sections/0068-minister-s-recommendation-subject-to-procedure-in-schedule-3.md)
+- [Section 68A: Application of Schedule 3A](sections/0068a-application-of-schedule-3a.md)
 - [Section 69: Regulations](sections/0069-regulations.md)
+
+### Part 2A: Operational separation of Telecom
+
+> Part 2A (comprising sections 69A to 69X) was inserted, as from 22 December 2006, by section 32 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+
+*Preliminary provisions*
+
+- [Section 69A: Purposes](sections/0069a-purposes.md)
+- [Section 69B: Overview](sections/0069b-overview.md)
+- [Section 69C: Interpretation](sections/0069c-interpretation.md)
+
+*Requirements for separation plan*
+
+- [Section 69D: Main requirements for separation plan](sections/0069d-main-requirements-for-separation-plan.md)
+- [Section 69E: Meaning of equivalence](sections/0069e-meaning-of-equivalence.md)
+- [Section 69F: Minister must determine further requirements for separation plan](sections/0069f-minister-must-determine-further-requirements-for-separation-plan.md)
+- [Section 69G: How Ministerial determination of further requirements may be made](sections/0069g-how-ministerial-determination-of-further-requirements-may-be-made.md)
+
+*Process for settling separation plan*
+
+- [Section 69H: Preparation of draft separation plan](sections/0069h-preparation-of-draft-separation-plan.md)
+- [Section 69I: Minister must invite public comments on draft separation plan](sections/0069i-minister-must-invite-public-comments-on-draft-separation-plan.md)
+- [Section 69J: Amendment of separation plan after public comments](sections/0069j-amendment-of-separation-plan-after-public-comments.md)
+- [Section 69K: Minister may approve, or decline to approve, separation plan](sections/0069k-minister-may-approve-or-decline-to-approve-separation-plan.md)
+- [Section 69L: Minister may amend separation plan to give better effect to this Part](sections/0069l-minister-may-amend-separation-plan-to-give-better-effect-to-this-part.md)
+- [Section 69M: Failure to submit separation plan](sections/0069m-failure-to-submit-separation-plan.md)
+
+*Implementation of separation plan*
+
+- [Section 69N: Implementation of separation plan](sections/0069n-implementation-of-separation-plan.md)
+- [Section 69O: Telecom must publish separation plan](sections/0069o-telecom-must-publish-separation-plan.md)
+- [Section 69P: Employees](sections/0069p-employees.md)
+
+*Statutory provisions for enforcement of separation plan*
+
+- [Section 69Q: Enforcement and remedies under Part 4A](sections/0069q-enforcement-and-remedies-under-part-4a.md)
+- [Section 69R: Power of Court to grant relief in respect of separation undertakings](sections/0069r-power-of-court-to-grant-relief-in-respect-of-separation-undertakings.md)
+- [Section 69S: Interrelationship of remedies](sections/0069s-interrelationship-of-remedies.md)
+
+*Variation of separation plan*
+
+- [Section 69T: Variation of separation plan](sections/0069t-variation-of-separation-plan.md)
+- [Section 69U: Variation by agreement](sections/0069u-variation-by-agreement.md)
+- [Section 69V: Variation by Minister](sections/0069v-variation-by-minister.md)
+- [Section 69W: Variation by Telecom](sections/0069w-variation-by-telecom.md)
+- [Section 69X: Commission may request variation](sections/0069x-commission-may-request-variation.md)
+
+### Part 2B: Information disclosure requirements
+
+> Part 2B (comprising sections 69Y to 69ZH) was inserted, as from 22 December 2006, by section 32 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+- [Section 69Y: Purpose](sections/0069y-purpose.md)
+- [Section 69Z: Parameters of Part](sections/0069z-parameters-of-part.md)
+- [Section 69ZA: Interpretation](sections/0069za-interpretation.md)
+- [Section 69ZB: Accounting separation of Telecom](sections/0069zb-accounting-separation-of-telecom.md)
+- [Section 69ZC: Information disclosure by all access providers](sections/0069zc-information-disclosure-by-all-access-providers.md)
+- [Section 69ZD: Miscellaneous provisions relating to Commission's information disclosure requirements](sections/0069zd-miscellaneous-provisions-relating-to-commission-s-information-disclosu.md)
+- [Section 69ZE: Publication of Commission's information disclosure requirements](sections/0069ze-publication-of-commission-s-information-disclosure-requirements.md)
+- [Section 69ZF: Information to be supplied to Commission](sections/0069zf-information-to-be-supplied-to-commission.md)
+- [Section 69ZG: Commission to publish summaries](sections/0069zg-commission-to-publish-summaries.md)
+- [Section 69ZH: Reasonable charge may be imposed for providing copies of statements](sections/0069zh-reasonable-charge-may-be-imposed-for-providing-copies-of-statements.md)
 
 ### Part 3: Telecommunications service obligations
 
@@ -168,6 +296,7 @@
 
 - [Section 70: Declaration of TSO instruments](sections/0070-declaration-of-tso-instruments.md)
 - [Section 71: Deemed TSO instrument](sections/0071-deemed-tso-instrument.md)
+- [Section 71A: TSO instrument or deemed TSO instrument may specify total amount payable by all liable persons](sections/0071a-tso-instrument-or-deemed-tso-instrument-may-specify-total-amount-payab.md)
 - [Section 72: New KSO does not alter or revoke constitution of Telecom](sections/0072-new-kso-does-not-alter-or-revoke-constitution-of-telecom.md)
 - [Section 73: When KSO part of original KSO ceases to have effect](sections/0073-when-kso-part-of-original-kso-ceases-to-have-effect.md)
 - [Section 74: Compliance with TSO instrument](sections/0074-compliance-with-tso-instrument.md)
@@ -175,43 +304,71 @@
 - [Section 76: When instrument ceases to be TSO instrument or deemed TSO instrument](sections/0076-when-instrument-ceases-to-be-tso-instrument-or-deemed-tso-instrument.md)
 - [Section 77: Notification of TSO instrument or deemed TSO instrument](sections/0077-notification-of-tso-instrument-or-deemed-tso-instrument.md)
 - [Section 78: Application of Commerce Act 1986](sections/0078-application-of-commerce-act-1986.md)
-- [Section 79: When 2 or more corporate bodies deemed to be 1 person](sections/0079-when-2-or-more-corporate-bodies-deemed-to-be-1-person.md)
+- [Section 79: When 2 or more bodies corporate must be treated as 1 person](sections/0079-when-2-or-more-bodies-corporate-must-be-treated-as-1-person.md)
 
 #### Subpart 2: Annual procedure for determining amounts payable by liable persons
+
+> This heading was inserted, as from 22 December 2006, by section 38 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> This heading was substituted for the heading Draft determination, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> This heading was inserted, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> This heading was inserted, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> This heading was inserted, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> This heading was inserted, as from 22 December 2006, by section 46 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Assessment of compliance*
 
 - [Section 80: Assessment of compliance with TSO instrument](sections/0080-assessment-of-compliance-with-tso-instrument.md)
-- [Section 81: Liable persons and TSP must produce certain information to Commission](sections/0081-liable-persons-and-tsp-must-produce-certain-information-to-commission.md)
-- [Section 82: Offences](sections/0082-offences.md)
+
+*Requirement to produce certain information*
+
+- [Section 81: Liable persons and TSO provider must produce certain information to Commission](sections/0081-liable-persons-and-tso-provider-must-produce-certain-information-to-co.md)
+- [Section 82: Offences](sections/0082-offences.md) *(repealed)*
 
 *Net cost*
 
-- [Section 83: Calculations of net cost and auditor’s report must be given to Commission](sections/0083-calculations-of-net-cost-and-auditors-report-must-be-given-to-commissi.md)
+- [Section 83: Calculations of net cost and auditor's report must be given to Commission](sections/0083-calculations-of-net-cost-and-auditor-s-report-must-be-given-to-commiss.md)
 - [Section 84: Considerations for determining net cost](sections/0084-considerations-for-determining-net-cost.md)
 
 *Amount of revenue received by liable persons in relation to TSO instrument*
 
 - [Section 85: Considerations for determining which revenue basis to use](sections/0085-considerations-for-determining-which-revenue-basis-to-use.md)
 
-*Draft determination*
+*General provision relating to TSO cost allocation determination and TSO cost calculation determination*
 
-- [Section 86: Draft determination](sections/0086-draft-determination.md)
-- [Section 87: Requirements for draft determination](sections/0087-requirements-for-draft-determination.md)
-- [Section 88: Matters to be included in draft determination](sections/0088-matters-to-be-included-in-draft-determination.md)
+- [Section 86: Commission may determine priority between preparation of TSO cost allocation determination and TSO cost calculation determination](sections/0086-commission-may-determine-priority-between-preparation-of-tso-cost-allo.md)
 
-*Conferences*
+*TSO cost allocation determination*
 
-- [Section 89: Conferences](sections/0089-conferences.md)
+- [Section 87: Commission to prepare draft TSO cost allocation determination](sections/0087-commission-to-prepare-draft-tso-cost-allocation-determination.md)
+- [Section 88: Matters to be included in draft TSO cost allocation determination](sections/0088-matters-to-be-included-in-draft-tso-cost-allocation-determination.md)
+- [Section 89: Conferences on draft TSO cost allocation determination](sections/0089-conferences-on-draft-tso-cost-allocation-determination.md)
+- [Section 90: Commission to prepare final TSO cost allocation determination](sections/0090-commission-to-prepare-final-tso-cost-allocation-determination.md)
+- [Section 91: Matters to be included in final TSO cost allocation determination](sections/0091-matters-to-be-included-in-final-tso-cost-allocation-determination.md)
 
-*Determination*
+*TSO cost calculation determination*
 
-- [Section 90: Determination](sections/0090-determination.md)
-- [Section 91: Requirements for determination](sections/0091-requirements-for-determination.md)
-- [Section 92: Matters to be included in determination](sections/0092-matters-to-be-included-in-determination.md)
-- [Section 93: Calculation of amount payable by liable person](sections/0093-calculation-of-amount-payable-by-liable-person.md)
-- [Section 94: Payment by liable persons to TSP](sections/0094-payment-by-liable-persons-to-tsp.md)
+- [Section 92: Commission to prepare draft TSO cost calculation determination](sections/0092-commission-to-prepare-draft-tso-cost-calculation-determination.md)
+- [Section 93: Requirements for draft TSO cost calculation determination](sections/0093-requirements-for-draft-tso-cost-calculation-determination.md)
+- [Section 93A: Matters to be included in draft TSO cost calculation determination](sections/0093a-matters-to-be-included-in-draft-tso-cost-calculation-determination.md)
+- [Section 93B: Conferences on draft TSO cost calculation determination](sections/0093b-conferences-on-draft-tso-cost-calculation-determination.md)
+- [Section 93C: Commission to prepare final TSO cost calculation determination](sections/0093c-commission-to-prepare-final-tso-cost-calculation-determination.md)
+- [Section 93D: Requirements for final TSO cost calculation determination](sections/0093d-requirements-for-final-tso-cost-calculation-determination.md)
+- [Section 93E: Matters to be included in final TSO cost calculation determination](sections/0093e-matters-to-be-included-in-final-tso-cost-calculation-determination.md)
+
+*Calculation of amount payable by liable person*
+
+- [Section 93F: Calculation of amount payable by liable person](sections/0093f-calculation-of-amount-payable-by-liable-person.md)
+- [Section 94: Payment by liable persons to TSO provider](sections/0094-payment-by-liable-persons-to-tso-provider.md)
+
+*Calculation of amount payable by TSO provider*
+
+- [Section 94A: ISO provider must meet residual amount from calculation of TSO charge](sections/0094a-iso-provider-must-meet-residual-amount-from-calculation-of-tso-charge.md)
 
 #### Subpart 3: Remedies and miscellaneous
 
@@ -227,12 +384,17 @@
 *Miscellaneous*
 
 - [Section 100: Right of appeal to High Court](sections/0100-right-of-appeal-to-high-court.md)
+- [Section 100A: Procedure for determinations](sections/0100a-procedure-for-determinations.md)
+- [Section 100B: Commission must include information about deemed TSO instrument in TSO cost calculation determinations](sections/0100b-commission-must-include-information-about-deemed-tso-instrument-in-tso.md)
+- [Section 100C: Duties of Commission in complying with section 100B](sections/0100c-duties-of-commission-in-complying-with-section-100b.md)
 - [Section 101: Regulations](sections/0101-regulations.md)
 
 ### Part 4: Networks
 
 
 #### Subpart 1: Network operators and networks generally
+
+> This heading was inserted, as from 22 December 2006, by section 53 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Declarations of network operator status*
@@ -251,12 +413,16 @@
 - [Section 110: Actions for damages for contravention of section 106](sections/0110-actions-for-damages-for-contravention-of-section-106.md)
 - [Section 111: Injunctions may be granted by High Court for contravention of section 106](sections/0111-injunctions-may-be-granted-by-high-court-for-contravention-of-section.md)
 
+*Information requirement*
+
+- [Section 111A: Information about interconnection arrangements](sections/0111a-information-about-interconnection-arrangements.md)
+
 *Misuse of network*
 
 - [Section 112: Misuse of telephone device](sections/0112-misuse-of-telephone-device.md)
 - [Section 113: Indecent telephone calls for pecuniary gain](sections/0113-indecent-telephone-calls-for-pecuniary-gain.md)
-- [Section 114: Interception of telecommunications for authorised purposes](sections/0114-interception-of-telecommunications-for-authorised-purposes.md)
-- [Section 115: Offence to use or disclose certain information for unauthorised purposes](sections/0115-offence-to-use-or-disclose-certain-information-for-unauthorised-purpos.md)
+- [Section 114: Interception of telecommunications for authorised purposes](sections/0114-interception-of-telecommunications-for-authorised-purposes.md) *(repealed)*
+- [Section 115: Offence to use or disclose certain information for unauthorised purposes](sections/0115-offence-to-use-or-disclose-certain-information-for-unauthorised-purpos.md) *(repealed)*
 
 *Evidence*
 
@@ -326,6 +492,77 @@
 - [Section 155: Protection of existing works](sections/0155-protection-of-existing-works.md)
 - [Section 156: Notices to be in writing](sections/0156-notices-to-be-in-writing.md)
 
+### Part 4A: Enforcement
+
+> Part 4A (sections 156A to 156R) was inserted, as from 22 December 2006, by section 54 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+
+#### Subpart 1: Enforcement of statutory and regulatory provisions
+
+
+*Preliminary*
+
+- [Section 156A: Application of section 156B](sections/0156a-application-of-section-156b.md)
+- [Section 156B: Enforcement actions that Commission may take](sections/0156b-enforcement-actions-that-commission-may-take.md)
+- [Section 156C: Matters that Commission must take into account in deciding what enforcement action to take](sections/0156c-matters-that-commission-must-take-into-account-in-deciding-what-enforc.md)
+
+*Civil infringement notice*
+
+- [Section 156D: Civil infringement notice](sections/0156d-civil-infringement-notice.md)
+- [Section 156E: Objection to civil infringement notice](sections/0156e-objection-to-civil-infringement-notice.md)
+- [Section 156F: Commission must consider objection](sections/0156f-commission-must-consider-objection.md)
+- [Section 156G: Effect of withdrawal of civil infringement notice](sections/0156g-effect-of-withdrawal-of-civil-infringement-notice.md)
+- [Section 156H: Consequence of not paying pecuniary penalty specified in civil infringement notice](sections/0156h-consequence-of-not-paying-pecuniary-penalty-specified-in-civil-infring.md)
+- [Section 156I: Right to appeal](sections/0156i-right-to-appeal.md)
+- [Section 156J: Decision on appeal](sections/0156j-decision-on-appeal.md)
+- [Section 156K: Commission may publish information about issue of civil infringement notice](sections/0156k-commission-may-publish-information-about-issue-of-civil-infringement-n.md)
+
+*Pecuniary penalty*
+
+- [Section 156L: Pecuniary penalty](sections/0156l-pecuniary-penalty.md)
+- [Section 156M: Further penalty may be imposed for continuing breach](sections/0156m-further-penalty-may-be-imposed-for-continuing-breach.md)
+
+#### Subpart 2: Enforcement of determinations, approved codes, and registered undertakings
+
+- [Section 156N: Interpretation](sections/0156n-interpretation.md)
+- [Section 156O: Complaints of breach of enforceable matter](sections/0156o-complaints-of-breach-of-enforceable-matter.md)
+- [Section 156P: Enforcement by High Court](sections/0156p-enforcement-by-high-court.md)
+- [Section 156Q: Remedies for breach of enforceable matter](sections/0156q-remedies-for-breach-of-enforceable-matter.md)
+- [Section 156R: Limit on amount of pecuniary penalty](sections/0156r-limit-on-amount-of-pecuniary-penalty.md)
+
+### Part 4B: Consumer complaints
+
+
+#### Subpart 1: Preliminary
+
+- [Section 156S: Commencement of this Part](sections/0156s-commencement-of-this-part.md) *(repealed)*
+- [Section 156T: Process to apply before Part may be commenced](sections/0156t-process-to-apply-before-part-may-be-commenced.md) *(repealed)*
+- [Section 156U: Purpose of this Part](sections/0156u-purpose-of-this-part.md) *(repealed)*
+- [Section 156V: Interpretation](sections/0156v-interpretation.md) *(repealed)*
+- [Section 156W: Power to exempt service providers from application of consumer complaints system](sections/0156w-power-to-exempt-service-providers-from-application-of-consumer-complai.md) *(repealed)*
+- [Section 156X: Objectives of consumer complaints system](sections/0156x-objectives-of-consumer-complaints-system.md) *(repealed)*
+- [Section 156Y: Requirements for consumer complaints system](sections/0156y-requirements-for-consumer-complaints-system.md) *(repealed)*
+
+#### Subpart 2: Consumer complaints adjudicator
+
+- [Section 156Z: Appointment of consumer complaints adjudicator](sections/0156z-appointment-of-consumer-complaints-adjudicator.md) *(repealed)*
+- [Section 156ZA: Qualification for appointment as consumer complaints adjudicator](sections/0156za-qualification-for-appointment-as-consumer-complaints-adjudicator.md) *(repealed)*
+- [Section 156ZB: Revocation of appointment](sections/0156zb-revocation-of-appointment.md) *(repealed)*
+- [Section 156ZC: Functions and duties of consumer complaints adjudicator](sections/0156zc-functions-and-duties-of-consumer-complaints-adjudicator.md) *(repealed)*
+- [Section 156ZD: Powers of consumer complaints adjudicator in relation to complaints](sections/0156zd-powers-of-consumer-complaints-adjudicator-in-relation-to-complaints.md) *(repealed)*
+- [Section 156ZE: Consumer complaints adjudicator may seek agreed settlement or order compensation](sections/0156ze-consumer-complaints-adjudicator-may-seek-agreed-settlement-or-order-co.md) *(repealed)*
+- [Section 156ZF: Right of appeal](sections/0156zf-right-of-appeal.md) *(repealed)*
+
+#### Subpart 3: Consumer complaints levy
+
+- [Section 156ZG: Purpose of subpart](sections/0156zg-purpose-of-subpart.md) *(repealed)*
+- [Section 156ZH: Consumer complaints levy](sections/0156zh-consumer-complaints-levy.md) *(repealed)*
+- [Section 156ZI: Late payment of consumer complaints levy](sections/0156zi-late-payment-of-consumer-complaints-levy.md) *(repealed)*
+
+#### Subpart 4: Miscellaneous
+
+- [Section 156ZJ: Consultation requirements for making Order in Council or regulation under this Part](sections/0156zj-consultation-requirements-for-making-order-in-council-or-regulation-un.md) *(repealed)*
+
 ### Part 5: Miscellaneous
 
 - [Section 157: Regulations](sections/0157-regulations.md)
@@ -336,7 +573,8 @@
 
 ### Schedules
 
-- [Schedule 1: Designated services and specified services](schedules/0001-designated-services-and-specified-services/index.md)
+- [Schedule 1: Designated services and specified services](schedules/0001-designated-services-and-specified-services.md)
 - [Schedule 2: Telecommunications access codes](schedules/0002-telecommunications-access-codes.md)
-- [Schedule 3: Procedure for altering regulated services](schedules/0003-procedure-for-altering-regulated-services/index.md)
+- [Schedule 3: Procedure for altering regulated services](schedules/0003-procedure-for-altering-regulated-services.md)
+- [Schedule 3A: Undertakings](schedules/0003a-undertakings.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)

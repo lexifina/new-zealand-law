@@ -2,6 +2,6 @@
 
 A variation of—
 
-- **((a))** a TSO instrument must be treated as part of the TSO instrument as long as the TSO instrument continues to meet the requirements set out in section 70(4):
+- **(a)** a TSO instrument must be treated as part of the TSO instrument as long as the TSO instrument continues to meet the requirements set out in section 70(4):
 
-- **((b))** a deemed TSO instrument must be treated as part of the deemed TSO instrument.
+- **(b)** a deemed TSO instrument must be treated as part of the deemed TSO instrument.

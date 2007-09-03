@@ -2,10 +2,30 @@
 
 The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
-- **((a))** prescribing matters in respect of which fees are payable under this Act and the amounts of those fees:
+- **(a)** prescribing matters in respect of which fees are payable under this Act and the amounts of those fees:
 
-- **((b))** authorising the Commission in its discretion, or on any grounds that may be prescribed, to refund, in whole or in part, any prescribed fee that has been paid under this Act:
+- **(b)** authorising the Commission in its discretion, or on any grounds that may be prescribed, to refund, in whole or in part, any prescribed fee that has been paid under this Act:
 
-- **((c))** prescribing forms for the purposes of this Act:
+- **(c)** prescribing forms for the purposes of this Act:
 
-- **((d))** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+- **(ca)** prescribing the form in which a civil infringement notice must be served under section 156D:
+
+- **(cb)** prescribing the amount of the pecuniary penalty that must be specified in a civil infringement notice under section 156D(2)(b) (which may not exceed $2,000):
+
+- **(cc)** prescribing the time within and the manner in which a written objection to a civil infringement notice must be made under section 156E and the information to be included in that written objection:
+
+- **(cd)** prescribing any other information that a notice published by the Commission under section 156K may contain:
+
+- **(ce)** prescribing the procedures or minimum standards to be followed by a consumer complaints adjudicator in dealing with complaints under a consumer complaints system:
+
+- **(cf)** specifying the time frames within which the procedures or minimum standards prescribed under paragraph (ce) must be followed:
+
+- **(cg)** prescribing requirements and other matters concerning the operation and administration of a consumer complaints system:
+
+- **(ch)** setting out minimum requirements for emergency call services and specifying which persons are subject to those requirements:
+
+- **(d)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+## History
+
+- Paragraphs (ca) to (ch) were inserted, as from 22 December 2006, by section 55 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

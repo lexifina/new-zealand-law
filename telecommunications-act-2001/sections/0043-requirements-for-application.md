@@ -2,12 +2,20 @@
 
 An application under section 42 must—
 
-- **((a))** be in writing; and
+- **(a)** be in writing; and
 
-- **((b))** be given to the Commission not later than 15 working days after the date on which the person received the copy of the determination; and
+- **(b)** be given to the Commission not later than 25 working days after,—
 
-- **((c))** be given in the prescribed manner, if any; and
+  - **(i)** for a determination made under section 27, the date on which the person received the copy of the determination; and
 
-- **((d))** contain the prescribed information, if any; and
+  - **(ii)** for a standard terms determination made under section 30M, the date on which public notice of that determination is given under section 30M(c).
 
-- **((e))** be accompanied by the prescribed fee, if any.
+- **(c)** be given in the prescribed manner, if any; and
+
+- **(d)** contain the prescribed information, if any; and
+
+- **(e)** be accompanied by the prescribed fee, if any.
+
+## History
+
+- Paragraph (b) was substituted, as from 22 December 2006, by section 18 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
