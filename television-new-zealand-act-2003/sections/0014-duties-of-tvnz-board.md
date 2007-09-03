@@ -1,3 +1,7 @@
 # Section 14: Duties of TVNZ board
 
-In addition to its duties under the Companies Act 1993, the board of TVNZ must ensure that TVNZ acts in a manner consistent with its current statement of intent.
+*[repealed]*
+
+## History
+
+- Sections 13 to 17 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

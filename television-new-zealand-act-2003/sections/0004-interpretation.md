@@ -1,43 +1,31 @@
 # Section 4: Interpretation
 
-In this Act, unless the context otherwise requires,—
+In this Act, unless the context otherwise requires,-
 
-**Crown entity** has the same meaning as in section 2(1) of the Public Finance Act 1989
+**Crown entity**
 
-**equal employment opportunities programme** means a programme aimed at identifying and eliminating all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons
+> Crown entity: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-**GAAP** means generally accepted accounting practice (as defined in section 2 of the Financial Reporting Act 1993)
+**equal employment opportunities programme**
 
-**good employer** means an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+> equal employment opportunities programme: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-- **((a))** good and safe working conditions; and
+**GAAP** means generally accepted accounting practice (as defined in section 136 of the Crown Entities Act 2004)
 
-- **((b))** an equal employment opportunities programme; and
+> GAAP: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting section 136 of the Crown Entities Act 2004 for section 2 of the Financial Reporting Act 1993.
 
-- **((c))** the impartial selection of suitably qualified persons for appointment; and
+**good employer**
 
-- **((d))** recognition of—
+> good employer: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-  - **((i))** the aims and aspirations of Māori; and
+**shareholding Ministers** has the same meaning as in section 10 of the Crown Entities Act 2004.
 
-  - **((ii))** the employment requirements of Māori; and
-
-  - **((iii))** the need for greater involvement of Māori as employees of the employer operating the personnel policy; and
-
-- **((e))** opportunities for the enhancement of the abilities of individual employees; and
-
-- **((f))** recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
-
-- **((g))** recognition of the employment requirements of women; and
-
-- **((h))** recognition of the employment requirements of persons with disabilities
-
-**shareholding Ministers** means the Minister of Finance and the Minister for the time being responsible for TVNZ
+> shareholding Ministers: this definition was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
 **State enterprise** means an organisation that is named in the First Schedule of the State-Owned Enterprises Act 1986; and includes a subsidiary of such an organisation
 
-**subsidiary** means a company within the meaning of section 5 of the Companies Act 1993
+**THL** means the company Kordia Group Limited (formerly known as Transmission Holdings Limited)
 
-**THL** means the company Transmission Holdings Limited
+> THL: this definition was amended, as from 22 March 2007, by clause 6(2) State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17) by substituting Kordia Group Limited (formerly known as Transmission Holdings Limited) for Transmission Holdings Limited.
 
 **TVNZ** means the company Television New Zealand Limited.

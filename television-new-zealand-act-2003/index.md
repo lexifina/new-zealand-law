@@ -20,25 +20,25 @@
 - [Section 8: Separation of transmission business](sections/0008-separation-of-transmission-business.md)
 - [Section 9: Implementation of separation proposal by Order in Council](sections/0009-implementation-of-separation-proposal-by-order-in-council.md)
 - [Section 10: Transitional provisions](sections/0010-transitional-provisions.md)
-- [Section 11: Responsibilities of shareholding Ministers](sections/0011-responsibilities-of-shareholding-ministers.md)
+- [Section 11: Responsibilities of shareholding Ministers](sections/0011-responsibilities-of-shareholding-ministers.md) *(repealed)*
 - [Section 12: Functions and objectives of TVNZ](sections/0012-functions-and-objectives-of-tvnz.md)
-- [Section 13: TVNZ board](sections/0013-tvnz-board.md)
-- [Section 14: Duties of TVNZ board](sections/0014-duties-of-tvnz-board.md)
-- [Section 15: Ministers to hold all shares in TVNZ](sections/0015-ministers-to-hold-all-shares-in-tvnz.md)
-- [Section 16: Authorising Crown shareholding in TVNZ](sections/0016-authorising-crown-shareholding-in-tvnz.md)
-- [Section 17: Further provisions relating to Ministers’ shareholding in TVNZ](sections/0017-further-provisions-relating-to-ministers-shareholding-in-tvnz.md)
+- [Section 13: TVNZ board](sections/0013-tvnz-board.md) *(repealed)*
+- [Section 14: Duties of TVNZ board](sections/0014-duties-of-tvnz-board.md) *(repealed)*
+- [Section 15: Ministers to hold all shares in TVNZ](sections/0015-ministers-to-hold-all-shares-in-tvnz.md) *(repealed)*
+- [Section 16: Authorising Crown shareholding in TVNZ](sections/0016-authorising-crown-shareholding-in-tvnz.md) *(repealed)*
+- [Section 17: Further provisions relating to Ministers' shareholding in TVNZ](sections/0017-further-provisions-relating-to-ministers-shareholding-in-tvnz.md) *(repealed)*
 - [Section 18: Change in name of TVNZ](sections/0018-change-in-name-of-tvnz.md)
-- [Section 19: Shares or interests of TVNZ in bodies corporate or interests in associations](sections/0019-shares-or-interests-of-tvnz-in-bodies-corporate-or-interests-in-associ.md)
+- [Section 19: Shares or interests of TVNZ in bodies corporate or interests in associations](sections/0019-shares-or-interests-of-tvnz-in-bodies-corporate-or-interests-in-associ.md) *(repealed)*
 
 ### Part 3: Reporting
 
-- [Section 20: Application of Public Finance Act 1989](sections/0020-application-of-public-finance-act-1989.md)
-- [Section 21: Auditor-General is auditor of TVNZ](sections/0021-auditor-general-is-auditor-of-tvnz.md)
+- [Section 20: Application of Crown Entities Act 2004](sections/0020-application-of-crown-entities-act-2004.md)
+- [Section 21: Auditor-General is auditor of TVNZ](sections/0021-auditor-general-is-auditor-of-tvnz.md) *(repealed)*
 - [Section 22: Information required in annual report for TVNZ](sections/0022-information-required-in-annual-report-for-tvnz.md)
 - [Section 23: Additional information requirements for statement of intent](sections/0023-additional-information-requirements-for-statement-of-intent.md)
 - [Section 24: Half-year financial statements](sections/0024-half-year-financial-statements.md)
-- [Section 25: Protection from disclosure of sensitive information](sections/0025-protection-from-disclosure-of-sensitive-information.md)
-- [Section 26: Responsible Minister](sections/0026-responsible-minister.md)
+- [Section 25: Protection from disclosure of sensitive information](sections/0025-protection-from-disclosure-of-sensitive-information.md) *(repealed)*
+- [Section 26: Responsible Minister](sections/0026-responsible-minister.md) *(repealed)*
 
 ### Part 4: Ministers and editorial independence
 
@@ -50,7 +50,7 @@
 
 - [Section 30: Consequential amendments to enactments](sections/0030-consequential-amendments-to-enactments.md)
 - [Section 31: Consequential repeal](sections/0031-consequential-repeal.md)
-- [Section 32: Superannuation or retiring allowances](sections/0032-superannuation-or-retiring-allowances.md)
+- [Section 32: Superannuation or retiring allowances](sections/0032-superannuation-or-retiring-allowances.md) *(repealed)*
 - [Section 33: Existing Government Superannuation Fund members](sections/0033-existing-government-superannuation-fund-members.md)
 - [Section 34: Transfer of land from TVNZ to THL](sections/0034-transfer-of-land-from-tvnz-to-thl.md)
 - [Section 35: Shareholder continuity](sections/0035-shareholder-continuity.md)

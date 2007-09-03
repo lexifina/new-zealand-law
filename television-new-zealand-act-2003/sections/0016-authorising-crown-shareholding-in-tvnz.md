@@ -1,9 +1,7 @@
 # Section 16: Authorising Crown shareholding in TVNZ
 
-- **((1))** The shareholding Ministers may, from time to time, on behalf of the Crown,—
+*[repealed]*
 
-  - **((a))** subscribe for, or otherwise acquire shares in, TVNZ; and
+## History
 
-  - **((b))** exercise any or all of the Crown’s rights as the holder of any shares in TVNZ.
-
-- **((2))** Each shareholding Minister must hold the same number of shares in TVNZ.
+- Sections 13 to 17 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

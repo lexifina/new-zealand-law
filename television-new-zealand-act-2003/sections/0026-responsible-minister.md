@@ -1,3 +1,7 @@
 # Section 26: Responsible Minister
 
-For the purposes of section 45B of the Public Finance Act 1989, *responsible Minister* means either shareholding Minister.
+*[repealed]*
+
+## History
+
+- Sections 25 and 26 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
