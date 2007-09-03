@@ -1,3 +1,3 @@
-# Section III: Short Title.
+# Section III: Short Title
 
-The Short Title of this Act shall be “Nelson College Trust Act 1358.’
+The Short Title of this Act shall be Nelson College Trust Act 1858.
