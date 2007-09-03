@@ -1,11 +1,15 @@
-# Schedule 2: Prohibited new organisms
+# Schedule: New Schedule 2 substituted in principal Act
+
+*Made under s 54*
+
+### 2: Prohibited new organisms
 
 *Made under ss 25(2), 50(1) to (4)*
 
 - **(1)** Any snake of any species whatever.
 
 - **(2)** Any venomous reptile, venomous amphibian, venomous fish, or venomous invertebrate.
-  (In this item, *venomous* means capable of inflicting poisonous wounds harmful to human health.)
+  (In this item, venomous means capable of inflicting poisonous wounds harmful to human health.)
 
 - **(3)** Any American grey squirrel (*Sciurus carolinensis gmelini*).
 
@@ -29,7 +33,7 @@
 
 - **(13)** Any mongoose (family Herpestidae) other than *Suricata suricatta*.
 
-- **(14)** Any member of the family Mustelidae, subfamily Mustelinae, other than ferrets (*Mustela Juro*), weasels (*Mustela nivalis*), and stoats (*Mustela erminea*), and subfamily Lutrinae, other than oriental small clawed otter (*Aonyx cineria*).
+- **(14)** Any member of the family Mustelidae, subfamily Mustelinae, other than ferrets (*Mustela furo*), weasels (*Mustela nivalis*), and stoats (*Mustela erminea*), and subfamily Lutrinae, other than oriental small clawed otter (*Aonyx cineria*).
 
 - **(15)** Any mole (family Talpidae).
 
@@ -63,16 +67,16 @@
 
 - **(30)** Poverty weed (*Iva axillaris*).
 
-- **(31)** Any member of the family Loranthaceae (eg mistletoe), other than *Alepisflavida*, *Lleostylus micranthus*, *Peraxilla colensoi*, *Peraxilla tetrapetala*, *Trilepidea adamsii*, and *Tupeia antarctica*.
+- **(31)** Any member of the family Loranthaceae (eg mistletoe), other than *Alepis flavida*, *Lleostylus micranthus*, *Peraxilla colensoi*, *Peraxilla tetrapetala*, *Trilepidea adamsii*, and *Tupeia antarctica*.
 
-- **(32)** Any member of the genus *Korthalsella* other than *Korthalsella clavata*, *Korthalsella lindsayi*, and *Korthalsella salicomioides*.
+- **(32)** Any member of the genus *Korthalsella* other than *Korthalsella clavata*, *Korthalsella lindsayi*, and *Korthalsella salicornioides*.
 
 - **(33)** Butterbur (*Petasites hybridus*).
 
 - **(34)** Witchweed (all species) (*Striga*).
 
-- **(35)** Strychnine (Strychnos *nux-vomica*).
+- **(35)** Strychnine (*Strychnos nux-vomica*).
 
 - **(36)** *Tourrettia volubilis*.
 
-- **(37)** Puncture vine (Tribulus *terrestris*).
+- **(37)** Puncture vine (*Tribulus terrestris*).

@@ -25,7 +25,7 @@
 - [Section 19: Determination of applications to import or release](sections/0019-determination-of-applications-to-import-or-release.md)
 - [Section 20: New headings and sections 38A to 38L inserted](sections/0020-new-headings-and-sections-38a-to-38l-inserted.md)
 - [Section 21: Importation or development of new organisms in containment](sections/0021-importation-or-development-of-new-organisms-in-containment.md)
-- [Section 22: Application for containment approval for new organisms Section 40(2)﻿(b) of the principal Act is amended by omitting the words and large scale fermentation in both places where they occur.](sections/0022-application-for-containment-approval-for-new-organisms-section-40-2-b.md)
+- [Section 22: Application for containment approval for new organisms](sections/0022-application-for-containment-approval-for-new-organisms.md)
 - [Section 23: New sections 42A and 42B inserted](sections/0023-new-sections-42a-and-42b-inserted.md)
 - [Section 24: New section 43 substituted](sections/0024-new-section-43-substituted.md)
 - [Section 25: Additional matters to be considered for certain developments and field tests](sections/0025-additional-matters-to-be-considered-for-certain-developments-and-field.md)
@@ -42,8 +42,8 @@
 - [Section 36: Time limits and waivers](sections/0036-time-limits-and-waivers.md)
 - [Section 37: Grounds for reassessment of a substance or organism](sections/0037-grounds-for-reassessment-of-a-substance-or-organism.md)
 - [Section 38: Reassessment](sections/0038-reassessment.md)
-- [Section 39: Minister’s power to call in applications with significant effects](sections/0039-ministers-power-to-call-in-applications-with-significant-effects.md)
-- [Section 40: Notification of Minister’s direction](sections/0040-notification-of-ministers-direction.md)
+- [Section 39: Minister's power to call in applications with significant effects](sections/0039-minister-s-power-to-call-in-applications-with-significant-effects.md)
+- [Section 40: Notification of Minister's direction](sections/0040-notification-of-minister-s-direction.md)
 - [Section 41: Conduct of inquiry by Authority](sections/0041-conduct-of-inquiry-by-authority.md)
 - [Section 42: Minister to decide application and notify decision](sections/0042-minister-to-decide-application-and-notify-decision.md)
 - [Section 43: Part 5A repealed](sections/0043-part-5a-repealed.md)
@@ -62,5 +62,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 2 substituted in principal Act](schedules/9999-new-schedule-2-substituted-in-principal-act.md)
-- [Schedule 2: Prohibited new organisms](schedules/0002-prohibited-new-organisms.md)
+- [Schedule: New Schedule 2 substituted in principal Act](schedules/schedule-new-schedule-2-substituted-in-principal-act.md)
