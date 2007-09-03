@@ -17,38 +17,50 @@ Repeal the definitions of *equalisation adjustment* and *equalisation certificat
 Omit from the definition of *general revaluation* the word properties and substitute the words rating units.
 
 Omit from the definition of *improvements* the words by any owner or occupier of the land in the first place where they occur.
+
 Omit from paragraph (a) of the definition of *improvements* the words , whether or not by the owner or occupier of the land,.
+
 Repeal the definition of *local authority* and substitute:
 
-**“local authority** means a territorial authority or regional council".
+**local authority** means a territorial authority or regional council
+
+.
 
 Repeal the definition of *occupier*.
 
 Add to the definition of *owner* the words constituting a rating unit.
 
-Insert, before the definition of *Regional Council:*
+Insert, before the definition of *Regional Council*:
 
-**“rating unit** has the meaning given to it under sections 5B and 5C
+**rating unit** has the meaning given to it under sections 5B and 5C
 
-**“ratepayer** has the same meaning as in section 11 of the Local Government (Rating) Act 2002”.
+**ratepayer** has the same meaning as in section 11 of the Local Government (Rating) Act 2002
+
+.
 
 Repeal the definitions of *rates* and *rates-postponement value* and substitute:
 
-**“rates** means general rates, uniform annual general charges and targeted rates under the Local Government (Rating) Act 2002”.
+**rates** means general rates, uniform annual general charges and targeted rates under the Local Government (Rating) Act 2002
+
+.
 
 Repeal the definitions of *special purpose authority* and *special rateable value*.
 
-Omit from paragraph (a)﻿(i) of the definition of *valuation services* the word property and substitute the word rating unit.
+Omit from paragraph (a)(i) of the definition of *valuation services* the word property and substitute the word rating unit.
 
-Repeal paragraph (a)﻿(iii) of the definition of *valuation services* and substitute:
+Repeal paragraph (a)(iii) of the definition of *valuation services* and substitute:
 
-- **(“(iii))** the distribution of the rateable value of a rating unit for the purpose of section 27(5) of the Local Government (Rating) Act 2002:”.
+- **(iii)** the distribution of the rateable value of a rating unit for the purpose of section 27(5) of the Local Government (Rating) Act 2002:
+
+.
 
 ### Section 4(2)
 
 Repeal paragraph (a) and substitute:
 
-- **(“(a))** make rules in relation to rating units, rating valuations, district valuation rolls, and the distribution of rateable values, in accordance with section 5:”.
+- **(a)** make rules in relation to rating units, rating valuations, district valuation rolls, and the distribution of rateable values, in accordance with section 5:
+
+.
 
 ### Section 5(1)
 
@@ -56,7 +68,9 @@ Insert in paragraph (c), after the word rolls, the words (including what constit
 
 Insert, after paragraph (c):
 
-- **(“(ca))** prescribing rules as to the distribution of rateable values for the purpose of section 27(5) of the Local Government (Rating) Act 2002:”.
+- **(ca)** prescribing rules as to the distribution of rateable values for the purpose of section 27(5) of the Local Government (Rating) Act 2002:
+
+.
 
 Repeal paragraph (e).
 
@@ -66,103 +80,103 @@ Omit from paragraph (f) the words equalisation adjustments, special rating areas
 
 Insert, after section 5:
 
-## “5A: Meaning of certificate of title
+## 5A: Meaning of certificate of title
 
-In sections 5B and 5C, *certificate of title* means a certificate of title—
+In sections 5B and 5C, **certificate of title** means a certificate of title—
 
-- **(“(a))** issued under the Land Transfer Act 1952 for an estate in fee simple; or
+- **(a)** issued under the Land Transfer Act 1952 for an estate in fee simple; or
 
-- **(“(b))** issued under the Unit Titles Act 1972 for a stratum estate; or
+- **(b)** issued under the Unit Titles Act 1972 for a stratum estate; or
 
-- **(“(c))** issued under the Land Transfer Act 1952 for both—
+- **(c)** issued under the Land Transfer Act 1952 for both—
 
-  - **(“(i))** an undivided share in an estate in fee simple; and
+  - **(i)** an undivided share in an estate in fee simple; and
 
-  - **(“(ii))** an estate in leasehold of a building or part of a building on, or to be erected on, land comprised in the estate in fee simple under subparagraph (i).
+  - **(ii)** an estate in leasehold of a building or part of a building on, or to be erected on, land comprised in the estate in fee simple under subparagraph (i).
 
-## “5B: What constitutes rating unit if there is certificate of title
+## 5B: What constitutes rating unit if there is certificate of title
 
-- **(“(1))** For land for which there is a certificate of title, the land comprised in the certificate of title constitutes a rating unit.
+- **(1)** For land for which there is a certificate of title, the land comprised in the certificate of title constitutes a rating unit.
 
-- **(“(2))** However, the Valuer-General may make rules under section 5(1)﻿(c) for the purposes of determining whether particular land comprised in the following constitutes a rating unit:
+- **(2)** However, the Valuer-General may make rules under section 5(1)(c) for the purposes of determining whether particular land comprised in the following constitutes a rating unit:
 
-  - **(“(a))** 2 or more certificates of title:
+  - **(a)** 2 or more certificates of title:
 
-  - **(“(b))** part of a certificate of title.
+  - **(b)** part of a certificate of title.
 
-- **(“(3))** The Valuer-General may make rules—
+- **(3)** The Valuer-General may make rules—
 
-  - **(“(a))** under subsection (2)﻿(a) only for land—
+  - **(a)** under subsection (2)(a) only for land—
 
-    - **(“(i))** that is owned by the same person or persons; and
+    - **(i)** that is owned by the same person or persons; and
 
-    - **(“(ii))** that is used jointly as a single unit; and
+    - **(ii)** that is used jointly as a single unit; and
 
-    - **(“(iii))** that is contiguous or separated only by a road, railway, drain, water race, river, or stream; and
+    - **(iii)** that is contiguous or separated only by a road, railway, drain, water race, river, or stream; and
 
-  - **(“(b))** under subsection (2)﻿(b) only for land—
+  - **(b)** under subsection (2)(b) only for land—
 
-    - **(“(i))** that is—
+    - **(i)** that is—
 
-      - **(“(A))** owned by the Crown; or
+      - **(A)** owned by the Crown; or
 
-      - **(“(B))** surveyed and subject to a separate lease registered under section 115 of the Land Transfer Act 1952; or
+      - **(B)** surveyed and subject to a separate lease registered under section 115 of the Land Transfer Act 1952; or
 
-      - **(“(C))** Māori freehold land subject to an occupation order made by the Māori Land Court under section 328 of Te Ture Whenua Māori Act 1993 (or an equivalent order made under a former provision); and
+      - **(C)** Maori freehold land subject to an occupation order made by the Maori Land Court under section 328 of Te Ture Whenua Maori Act 1993 (or an equivalent order made under a former provision); and
 
-    - **(“(ii))** that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a separate certificate of title.
+    - **(ii)** that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a separate certificate of title.
 
-- **(“(4))** If land in a rating unit is in 2 or more districts, the part in each district constitutes a separate rating unit.
+- **(4)** If land in a rating unit is in 2 or more districts, the part in each district constitutes a separate rating unit.
 
-## “5C: What constitutes rating unit if there is no certificate of title
+## 5C: What constitutes rating unit if there is no certificate of title
 
-- **(“(1))** For land for which there is no certificate of title, what constitutes a rating unit must be determined in accordance with the following principles:
+- **(1)** For land for which there is no certificate of title, what constitutes a rating unit must be determined in accordance with the following principles:
 
-  - **(“(a))** for land owned by the Crown, a rating unit is the land that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a certificate of title:
+  - **(a)** for land owned by the Crown, a rating unit is the land that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a certificate of title:
 
-  - **(“(b))** for land not owned by the Crown, a rating unit is,—
+  - **(b)** for land not owned by the Crown, a rating unit is,—
 
-    - **(“(i))** if an instrument exists, the land described in the instrument; or
+    - **(i)** if an instrument exists, the land described in the instrument; or
 
-    - **(“(ii))** if an instrument does not exist, the land that it would be appropriate, in the opinion of the Valuer-General, to sell or transfer as a separate property.
+    - **(ii)** if an instrument does not exist, the land that it would be appropriate, in the opinion of the Valuer-General, to sell or transfer as a separate property.
 
-- **(“(2))** The Valuer-General must make rules under section 5(1)﻿(c) for the purposes of determining whether particular land, for which there is no certificate of title, constitutes a rating unit.
+- **(2)** The Valuer-General must make rules under section 5(1)(c) for the purposes of determining whether particular land, for which there is no certificate of title, constitutes a rating unit.
 
-- **(“(3))** The rules must be consistent with the principles in subsection (1).
+- **(3)** The rules must be consistent with the principles in subsection (1).
 
-- **(“(4))** Despite subsection (3), the rules may include rules for the purposes of determining whether particular land in subsection (1) comprised in the following constitutes a rating unit:
+- **(4)** Despite subsection (3), the rules may include rules for the purposes of determining whether particular land in subsection (1) comprised in the following constitutes a rating unit:
 
-  - **(“(a))** 2 or more pieces of land (which may include 1 or more pieces of land comprised in a certificate of title):
+  - **(a)** 2 or more pieces of land (which may include 1 or more pieces of land comprised in a certificate of title):
 
-  - **(“(b))** part of a piece of land.
+  - **(b)** part of a piece of land.
 
-- **(“(5))** The Valuer-General may make rules—
+- **(5)** The Valuer-General may make rules—
 
-  - **(“(a))** under subsection (4)﻿(a) only for land—
+  - **(a)** under subsection (4)(a) only for land—
 
-    - **(“(i))** that is owned by the same person or persons; and
+    - **(i)** that is owned by the same person or persons; and
 
-    - **(“(ii))** that is used jointly as a single unit; and
+    - **(ii)** that is used jointly as a single unit; and
 
-    - **(“(iii))** that is contiguous or separated only by a road, railway, drain, water race, river, or stream; and
+    - **(iii)** that is contiguous or separated only by a road, railway, drain, water race, river, or stream; and
 
-  - **(“(b))** under subsection (4)﻿(b) only for land—
+  - **(b)** under subsection (4)(b) only for land—
 
-    - **(“(i))** that is—
+    - **(i)** that is—
 
-      - **(“(A))** owned by the Crown; or
+      - **(A)** owned by the Crown; or
 
-      - **(“(B))** Māori freehold land subject to an occupation order made by the Māori Land Court under section 328 of Te Ture Whenua Māori Act 1993 (or an equivalent order made under a former provision); and
+      - **(B)** Maori freehold land subject to an occupation order made by the Maori Land Court under section 328 of Te Ture Whenua Maori Act 1993 (or an equivalent order made under a former provision); and
 
-    - **(“(ii))** that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a separate certificate of title.
+    - **(ii)** that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a separate certificate of title.
 
-- **(“(6))** If land in a rating unit is in 2 or more districts, the part in each district constitutes a separate rating unit.
+- **(6)** If land in a rating unit is in 2 or more districts, the part in each district constitutes a separate rating unit.
 
-- **(“(7))** In this section, *instrument—*
+- **(7)** In this section, **instrument**—
 
-  - **(“(a))** means an instrument under which ownership of the land is registered or recorded; and
+  - **(a)** means an instrument under which ownership of the land is registered or recorded; and
 
-  - **(“(b))** to avoid doubt, includes an order made by the Māori Land Court determining ownership of land.”
+  - **(b)** to avoid doubt, includes an order made by the Maori Land Court determining ownership of land.
 
 ### Section 6
 
@@ -172,7 +186,9 @@ Repeal.
 
 Repeal subsection (2) and substitute:
 
-- **(“(2))** Each roll must contain the information in respect of each rating unit within the district that is required by the rules.” Repeal subsection (4).
+- **(2)** Each roll must contain the information in respect of each rating unit within the district that is required by the rules.
+
+Repeal subsection (4).
 
 ### Section 9(1)
 
@@ -186,7 +202,7 @@ Omit the word levied and substitute the word assessed.
 
 Add:
 
-- **(“(3))** The roll available for public inspection must not include the name of any person (unless necessary for identifying the rating unit) or any address other than the street address of the rating unit.”
+- **(3)** The roll available for public inspection must not include the name of any person (unless necessary for identifying the rating unit) or any address other than the street address of the rating unit.
 
 ### Section 13
 
@@ -200,7 +216,7 @@ Omit from subsection (1) the words or occupier of land and substitute the words 
 
 Omit from subsection (2) the word property in the first place where it occurs and substitute the words rating unit.
 
-Omit from subsection (2)﻿(b) the word occupier and substitute the word ratepayer.
+Omit from subsection (2)(b) the word occupier and substitute the word ratepayer.
 
 Omit from subsection (3) the words rating purposes and substitute the words the purpose of their rating information database.
 
@@ -208,23 +224,23 @@ Omit from subsection (3) the words rating purposes and substitute the words the 
 
 Repeal and substitute:
 
-## “15: Alteration may be backdated in case of certain omissions
+## 15: Alteration may be backdated in case of certain omissions
 
-- **(“(1))** Subsection (2) applies if, for any reason,—
+- **(1)** Subsection (2) applies if, for any reason,—
 
-  - **(“(a))** the value of the rating unit does not appear in a current district valuation roll, either separately or as part of a larger area; or
+  - **(a)** the value of the rating unit does not appear in a current district valuation roll, either separately or as part of a larger area; or
 
-  - **(“(b))** the value of a rating unit, or of any thing forming part of the unit, has not been included in the value of the unit as it appears in the current district valuation roll.
+  - **(b)** the value of a rating unit, or of any thing forming part of the unit, has not been included in the value of the unit as it appears in the current district valuation roll.
 
-- **(“(2))** The value for the unit or thing must be entered on the valuation roll as from the end of the financial year that precedes the date on which the value is actually entered on the roll.
+- **(2)** The value for the unit or thing must be entered on the valuation roll as from the end of the financial year that precedes the date on which the value is actually entered on the roll.
 
-- **(“(3))** Nothing in subsection (2) authorises the entry on a district valuation roll of any thing as at a date earlier than the existence or commencement of the thing.”
+- **(3)** Nothing in subsection (2) authorises the entry on a district valuation roll of any thing as at a date earlier than the existence or commencement of the thing.
 
 ### Section 16
 
 Repeal subsection (1) and substitute:
 
-- **(“(1))** An owner of, or a ratepayer for (if different), a rating unit may, by written notice to a territorial authority, request the territorial authority to make a new valuation of the unit for the purpose of the district valuation roll.”
+- **(1)** An owner of, or a ratepayer for (if different), a rating unit may, by written notice to a territorial authority, request the territorial authority to make a new valuation of the unit for the purpose of the district valuation roll.
 
 Omit from subsection (4) the words occupier of the land and substitute the words ratepayer (if different).
 
@@ -232,15 +248,15 @@ Omit from subsection (4) the words occupier of the land and substitute the words
 
 Repeal and substitute:
 
-## “17: Notice of alterations, etc, to owner and ratepayer
+## 17: Notice of alterations, etc, to owner and ratepayer
 
-- **(“(1))** Subsection (2) applies if an entry in the district valuation roll has been altered under section 14 or section 16, or a request for a new valuation under section 16 has been refused or has resulted in no change in value.
+- **(1)** Subsection (2) applies if an entry in the district valuation roll has been altered under section 14 or section 16, or a request for a new valuation under section 16 has been refused or has resulted in no change in value.
 
-- **(“(2))** A territorial authority must give to the owner of each rating unit and the ratepayer for the unit (if different)—
+- **(2)** A territorial authority must give to the owner of each rating unit and the ratepayer for the unit (if different)—
 
-  - **(“(a))** a notice of the alteration, refusal, or unchanged value; and
+  - **(a)** a notice of the alteration, refusal, or unchanged value; and
 
-  - **(“(b))** information as to the right of the owner or ratepayer to object to the alteration, refusal, or unchanged value and as to the manner in which an objection may be lodged.”
+  - **(b)** information as to the right of the owner or ratepayer to object to the alteration, refusal, or unchanged value and as to the manner in which an objection may be lodged.
 
 ### Heading immediately before section 18
 
@@ -268,11 +284,11 @@ Repeal.
 
 ### Section 32
 
-Omit from the heading the word *“occupier”* and substitute the word *“ratepayer”*.
+Omit from the heading the word *occupier* and substitute the word *ratepayer*.
 
 Omit subsection (1) and substitute:
 
-- **(“(1))** An owner or ratepayer (if different) may object to any information contained in a notice of valuation or to any other decision required to be notified to the owner or ratepayer under section 13 or section 17.”
+- **(1)** An owner or ratepayer (if different) may object to any information contained in a notice of valuation or to any other decision required to be notified to the owner or ratepayer under section 13 or section 17.
 
 ### Section 33
 
@@ -288,19 +304,19 @@ Omit the words If an owner or occupier or other person objects under section 32 
 
 Repeal subsection (2) and substitute:
 
-- **(“(2))** The territorial authority must also notify the following persons of the matters that are specified in subsection (1) (unless they are the objector):
+- **(2)** The territorial authority must also notify the following persons of the matters that are specified in subsection (1) (unless they are the objector):
 
-  - **(“(a))** the owner of the rating unit:
+  - **(a)** the owner of the rating unit:
 
-  - **(“(b))** the ratepayer for the rating unit (if different from the owner).”
+  - **(b)** the ratepayer for the rating unit (if different from the owner).
 
-Omit from subsection (3)﻿(a) the word occupier and substitute the word ratepayer (if different).
+Omit from subsection (3)(a) the word occupier and substitute the word ratepayer (if different).
 
 ### Section 36(c)
 
 Omit the words or occupier of the land and substitute the words of, and ratepayer for (if different), the rating unit.
 
-### Section 37(2)﻿(b)
+### Section 37(2)(b)
 
 Omit from subparagraph (ii) the words and the occupier of the land and substitute the words of, and the ratepayer for (if different), the rating unit.
 
@@ -316,7 +332,7 @@ Repeal subsection (2).
 
 Add:
 
-- **(“(3))** The certified copy must not include the name of any person or any address other than the street address of the rating unit.”
+- **(3)** The certified copy must not include the name of any person or any address other than the street address of the rating unit.
 
 ### Section 43
 
@@ -324,7 +340,7 @@ Insert in item c of subsection (3), after the words district valuation roll, the
 
 Repeal subsection (5) and substitute:
 
-- **(“(5))** A territorial authority must, without charge, provide a copy of its district valuation roll that contains the information that is required by, or requested by, a regional council to that regional council on request.”
+- **(3)** A territorial authority must, without charge, provide a copy of its district valuation roll that contains the information that is required by, or requested by, a regional council to that regional council on request.
 
 ### Section 44
 
@@ -334,32 +350,32 @@ Repeal.
 
 Repeal subsection (3) and substitute:
 
-- **(“(3))** Subsections (4) to (7) apply to a notice required to be sent by this Act.
+- **(3)** Subsections (4) to (7) apply to a notice required to be sent by this Act.
 
-- **(“(4))** The notice must be in writing and must be sent or delivered—
+- **(4)** The notice must be in writing and must be sent or delivered—
 
-  - **(“(a))** personally; or
+  - **(a)** personally; or
 
-  - **(“(b))** by post addressed to the person at the person’s—
+  - **(b)** by post addressed to the person at the person's—
 
-    - **(“(i))** postal address as notified to the local authority by the person; or
+    - **(i)** postal address as notified to the local authority by the person; or
 
-    - **(“(ii))** last known business or residential address; or
+    - **(ii)** last known business or residential address; or
 
-  - **(“(c))** by fax addressed to the person at the person’s fax number; or
+  - **(c)** by fax addressed to the person at the person's fax number; or
 
-  - **(“(d))** by any other means (including electronic means) acceptable to the person.
+  - **(d)** by any other means (including electronic means) acceptable to the person.
 
-- **(“(5))** A notice that is posted to a person must be treated as received by that person not later than 7 days after the date on which it is posted.
+- **(5)** A notice that is posted to a person must be treated as received by that person not later than 7 days after the date on which it is posted.
 
-- **(“(6))** A notice that is sent to a person at a fax number or electronic address must be treated as received by that person not later than 2 days after the date on which it is sent.
+- **(6)** A notice that is sent to a person at a fax number or electronic address must be treated as received by that person not later than 2 days after the date on which it is sent.
 
-- **(“(7))** However, a notice must not be treated as received if the person to whom it is posted or sent proves that it was not received, otherwise than through fault on the person’s part.”
+- **(7)** However, a notice must not be treated as received if the person to whom it is posted or sent proves that it was not received, otherwise than through fault on the person's part.
 
 ### Section 51
 
 Omit the words territorial authority and substitute the words local authority.
 
-### Section 52(1)﻿(f)
+### Section 52(1)(f)
 
 Omit the words Rating Powers Act 1988 in both places where they occur and substitute in each case the words Local Government (Rating) Act 2002.

@@ -58,7 +58,7 @@
 
 *Regulations relating to rating of educational establishments*
 
-- [Section 24: Regulations relating to rating of educational establishments](sections/0024-regulations-relating-to-rating-of-educational-establishments.md)
+- [Section 25: Regulations relating to rating of educational establishments](sections/0025-regulations-relating-to-rating-of-educational-establishments.md)
 - [Section 26: Report of Ministerial review of rating practice in relation to educational establishments](sections/0026-report-of-ministerial-review-of-rating-practice-in-relation-to-educati.md)
 
 ### Part 2: Rating information database and rates records
@@ -68,6 +68,10 @@
 
 - [Section 27: Rating information database](sections/0027-rating-information-database.md)
 - [Section 28: Inspection of rating information database](sections/0028-inspection-of-rating-information-database.md)
+- [Section 28A: inspection of complete rating information database](sections/0028a-inspection-of-complete-rating-information-database.md)
+- [Section 28B: Local authority must inform owners of right to withhold certain information from database](sections/0028b-local-authority-must-inform-owners-of-right-to-withhold-certain-inform.md)
+- [Section 28C: Owner entered on database may require local authority to withhold information from database](sections/0028c-owner-entered-on-database-may-require-local-authority-to-withhold-info.md)
+- [Section 28D: Transitional provision for local authority to establish database](sections/0028d-transitional-provision-for-local-authority-to-establish-database.md)
 - [Section 29: Objections to rating information database](sections/0029-objections-to-rating-information-database.md)
 
 *Notification of change in circumstances*
@@ -87,6 +91,7 @@
 - [Section 39: Objection to rates records](sections/0039-objection-to-rates-records.md)
 - [Section 40: Local authority may correct errors in rating information database and rates records](sections/0040-local-authority-may-correct-errors-in-rating-information-database-and.md)
 - [Section 41: Amended assessment if error in rating information database or rates record is corrected](sections/0041-amended-assessment-if-error-in-rating-information-database-or-rates-re.md)
+- [Section 41A: Amended assessment to give effect to objection to valuation under Rating Valuations Act 1998](sections/0041a-amended-assessment-to-give-effect-to-objection-to-valuation-under-rati.md)
 - [Section 42: Recovery of additional rates in certain cases](sections/0042-recovery-of-additional-rates-in-certain-cases.md)
 
 ### Part 3: Assessment, payment, and recovery of rates and remission and postponement
@@ -107,7 +112,7 @@
 - [Section 47: Issue of amended rates invoice](sections/0047-issue-of-amended-rates-invoice.md)
 - [Section 48: Delivery of rates assessment and rates invoice](sections/0048-delivery-of-rates-assessment-and-rates-invoice.md)
 - [Section 49: Late delivery of rates invoice](sections/0049-late-delivery-of-rates-invoice.md)
-- [Section 50: Rates invoice based on previous year’s rates](sections/0050-rates-invoice-based-on-previous-years-rates.md)
+- [Section 50: Rates invoice based on previous year's rates](sections/0050-rates-invoice-based-on-previous-year-s-rates.md)
 - [Section 51: Combined rates assessment and rates invoice](sections/0051-combined-rates-assessment-and-rates-invoice.md)
 
 *Collection of rates*
@@ -185,9 +190,9 @@
 - [Section 89: Recording postponed rates](sections/0089-recording-postponed-rates.md)
 - [Section 90: Postponed rates may be registered as charge on rating unit](sections/0090-postponed-rates-may-be-registered-as-charge-on-rating-unit.md)
 
-### Part 4: Rating of Māori freehold land
+### Part 4: Rating of Maori freehold land
 
-- [Section 91: Liability of Māori freehold land for rates](sections/0091-liability-of-maori-freehold-land-for-rates.md)
+- [Section 91: Liability of Maori freehold land for rates](sections/0091-liability-of-maori-freehold-land-for-rates.md)
 
 *District valuation rolls*
 
@@ -197,12 +202,12 @@
 
 - [Section 93: Limitation on trustee liability](sections/0093-limitation-on-trustee-liability.md)
 
-*Māori freehold land in multiple ownership*
+*Maori freehold land in multiple ownership*
 
 - [Section 94: Appointment of person to receive notices](sections/0094-appointment-of-person-to-receive-notices.md)
 - [Section 95: Effect of appointment of owner or agent](sections/0095-effect-of-appointment-of-owner-or-agent.md)
 
-*Person actually using Māori freehold land in multiple ownership*
+*Person actually using Maori freehold land in multiple ownership*
 
 - [Section 96: Person actually using land liable for rates](sections/0096-person-actually-using-land-liable-for-rates.md)
 - [Section 97: Rates assessment delivered to person actually using land](sections/0097-rates-assessment-delivered-to-person-actually-using-land.md)
@@ -211,8 +216,8 @@
 *Charging orders*
 
 - [Section 99: Application for charging order](sections/0099-application-for-charging-order.md)
-- [Section 100: Matters that must be taken into account by Māori Land Court](sections/0100-matters-that-must-be-taken-into-account-by-maori-land-court.md)
-- [Section 101: Powers of Māori Land Court to make charging order](sections/0101-powers-of-maori-land-court-to-make-charging-order.md)
+- [Section 100: Matters that must be taken into account by Maori Land Court](sections/0100-matters-that-must-be-taken-into-account-by-maori-land-court.md)
+- [Section 101: Powers of Maori Land Court to make charging order](sections/0101-powers-of-maori-land-court-to-make-charging-order.md)
 - [Section 102: Charging order must be registered](sections/0102-charging-order-must-be-registered.md)
 - [Section 103: Charging order in favour of owner paying rates](sections/0103-charging-order-in-favour-of-owner-paying-rates.md)
 
@@ -228,7 +233,7 @@
 - [Section 108: Maori Land Court may enforce charging order](sections/0108-maori-land-court-may-enforce-charging-order.md)
 - [Section 109: Scope of order](sections/0109-scope-of-order.md)
 - [Section 110: Cancellation of order to enforce charging order](sections/0110-cancellation-of-order-to-enforce-charging-order.md)
-- [Section 111: Māori Land Court may make order for payment](sections/0111-maori-land-court-may-make-order-for-payment.md)
+- [Section 111: Maori Land Court may make order for payment](sections/0111-maori-land-court-may-make-order-for-payment.md)
 
 *Discharge of charging orders*
 
@@ -239,8 +244,48 @@
 
 - [Section 114: Remission of rates](sections/0114-remission-of-rates.md)
 - [Section 115: Postponement of requirement to pay rates](sections/0115-postponement-of-requirement-to-pay-rates.md)
-- [Section 116: Exemption of Māori freehold land from rates](sections/0116-exemption-of-maori-freehold-land-from-rates.md)
+- [Section 116: Exemption of Maori freehold land from rates](sections/0116-exemption-of-maori-freehold-land-from-rates.md)
 - [Section 117: Effect of exemption](sections/0117-effect-of-exemption.md)
+
+### Part 4A: Lump sum contributions
+
+> Part 4A (comprising sections 117A to 117N) was inserted, as from 28 June 2006, by section 10 Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+
+- [Section 117A: Interpretation](sections/0117a-interpretation.md)
+- [Section 117B: Local authority may fund capital project by lump sum contributions](sections/0117b-local-authority-may-fund-capital-project-by-lump-sum-contributions.md)
+- [Section 117C: Requirement to pay lump sum contribution must not be imposed on ratepayers](sections/0117c-requirement-to-pay-lump-sum-contribution-must-not-be-imposed-on-ratepa.md)
+- [Section 117D: Consequences for local authority if capital project funding plan adopted](sections/0117d-consequences-for-local-authority-if-capital-project-funding-plan-adopt.md)
+
+*Capital project funding plans*
+
+- [Section 117E: Contents of capital project funding plan](sections/0117e-contents-of-capital-project-funding-plan.md)
+
+*Invitations to make lump sum contribution*
+
+- [Section 117F: Invitations to make lump sum contribution](sections/0117f-invitations-to-make-lump-sum-contribution.md)
+- [Section 117G: Contents of invitation](sections/0117g-contents-of-invitation.md)
+
+*Elections to make lump sum contribution*
+
+- [Section 117H: Eligible ratepayer may elect to make lump sum contribution](sections/0117h-eligible-ratepayer-may-elect-to-make-lump-sum-contribution.md)
+- [Section 117I: Lump sum contribution invoice](sections/0117i-lump-sum-contribution-invoice.md)
+- [Section 117J: Consequences for eligible ratepayer (and any future ratepayers) of election to make lump sum contribution](sections/0117j-consequences-for-eligible-ratepayer-and-any-future-ratepayers-of-elect.md)
+
+*Local authority must record certain matters*
+
+- [Section 117K: Local authority must record elections and lump sum contributions in rating information database and rates records](sections/0117k-local-authority-must-record-elections-and-lump-sum-contributions-in-ra.md)
+
+*Change of ownership of rating unit*
+
+- [Section 117L: Local authority must notify new ratepayer of liability in respect of rating unit for lump sum contribution](sections/0117l-local-authority-must-notify-new-ratepayer-of-liability-in-respect-of-r.md)
+
+*Recalculation of lump sum contributions*
+
+- [Section 117M: Recalculation of lump sum contributions](sections/0117m-recalculation-of-lump-sum-contributions.md)
+
+*Late payment or non-payment of lump sum contribution*
+
+- [Section 117N: Late payment or non-payment of lump sum contribution](sections/0117n-late-payment-or-non-payment-of-lump-sum-contribution.md)
 
 ### Part 5: Replacement of rates and miscellaneous matters
 
@@ -301,9 +346,10 @@
 
 ### Schedules
 
-- [Schedule 1: Categories of non-rateable land](schedules/0001-categories-of-non-rateable-land/index.md)
+- [Schedule 1: Categories of non-rateable land](schedules/0001-categories-of-non-rateable-land.md)
 - [Schedule 2: Matters that may be used to define categories of rateable land](schedules/0002-matters-that-may-be-used-to-define-categories-of-rateable-land.md)
-- [Schedule 3: Factors that may be used in calculating liability for targeted rates](schedules/0003-factors-that-may-be-used-in-calculating-liability-for-targeted-rates/index.md)
+- [Schedule 3: Factors that may be used in calculating liability for targeted rates](schedules/0003-factors-that-may-be-used-in-calculating-liability-for-targeted-rates.md)
+- [Schedule 3A: Lump sum contributions](schedules/0003a-lump-sum-contributions.md)
 - [Schedule 4: Amendments to Rating Valuations Act 1998](schedules/0004-amendments-to-rating-valuations-act-1998.md)
-- [Schedule 5: Amendments to other Acts and regulations](schedules/0005-amendments-to-other-acts-and-regulations.md)
-- [Schedule 6: Repeals and revocations](schedules/0006-repeals-and-revocations/index.md)
+- [Schedule 5: Amendments to other Acts and Regulations](schedules/0005-amendments-to-other-acts-and-regulations.md)
+- [Schedule 6: Repeals and revocations](schedules/0006-repeals-and-revocations.md)

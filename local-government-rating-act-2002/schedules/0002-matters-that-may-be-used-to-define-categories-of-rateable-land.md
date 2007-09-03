@@ -8,9 +8,9 @@
 
 - **(3)** The activities that are proposed to be permitted, controlled, or discretionary activities, and the proposed rules for the area in which the land is situated under a proposed district plan or proposed regional plan under the Resource Management Act 1991, but only if—
 
-  - **((a))** no submissions in opposition have been made under clause 6 of the First Schedule of that Act on those proposed activities or rules, and the time for making submissions has expired; or
+  - **(a)** no submissions in opposition have been made under clause 6 of Schedule 1 of that Act on those proposed activities or rules, and the time for making submissions has expired; or
 
-  - **((b))** all submissions in opposition, and any appeals, have been determined, withdrawn, or dismissed.
+  - **(b)** all submissions in opposition, and any appeals, have been determined, withdrawn, or dismissed.
 
 - **(4)** The area of land within each rating unit.
 

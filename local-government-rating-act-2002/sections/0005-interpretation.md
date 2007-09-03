@@ -2,27 +2,43 @@
 
 In this Act, unless the context otherwise requires,—
 
-**abandoned land,** in relation to a rating unit, has the meaning given to it in section 77
+**abandoned land**, in relation to a rating unit, has the meaning given to it in section 77
 
-**annual plan** means an annual plan that is adopted under section 223D of the Local Government Act 1974; and includes a funding policy adopted or included in that plan in accordance with section 122N of that Act
+**annual plan** means an annual plan adopted under section 95 of the Local Government Act 2002
+
+> annual plan: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **annual value** has the meaning set out in section 2(1) of the Rating Valuations Act 1998
 
+**capital project** has the meaning set out in section 117A
+
+> capital project: this definition was inserted, as from 28 June 2006, by section 4(1) Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+
 **capital value** has the meaning set out in section 2(1) of the Rating Valuations Act 1998
 
-**district** has the meaning set out in section 2(1) of the Local Government Act 1974
+**district** means the district of a local authority; and includes a region
+
+> district: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **district valuation roll** means,—
 
-- **((a))** in relation to a territorial authority, a roll prepared for a district under section 7 of the Rating Valuations Act 1998 and approved under section 11 of that Act; and
+- **(a)** in relation to a territorial authority, a roll prepared for a district under section 7 of the Rating Valuations Act 1998 and approved under section 11 of that Act; and
 
-- **((b))** in relation to a regional council, the current district valuation rolls for the districts of the territorial authorities within its region
+- **(b)** in relation to a regional council, the current district valuation rolls for the districts of the territorial authorities within its region
 
-**due date,** in relation to a rate or part of a rate, means the last day for payment of the rate, or part of the rate, that is set out in the rates assessment
+**due date**, in relation to a rate or part of a rate, means the last day for payment of the rate, or part of the rate, that is set out in the rates assessment
 
 **early payment policy** means a policy for the early payment of rates under section 55 or section 56
 
 **financial year** means a period of 12 months beginning on 1 July
+
+**funding impact statement** means,—
+
+- **(a)** in relation to the first financial year to which a long-term council community plan relates, the funding impact statement included in the plan under clause 10 of Schedule 10 of the Local Government Act 2002; and
+
+- **(b)** in relation to any other year, means the funding impact statement included, under clause 13 of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under section 95 of that Act
+
+> funding impact statement: this definition was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **general rate** means a rate set under section 13
 
@@ -34,47 +50,69 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** means a territorial authority or a regional council
 
-**Māori freehold land** means land whose beneficial ownership has been determined by the Māori Land Court by freehold order
+**long-term council community plan** means a long-term council community plan under section 93 of the Local Government Act 2002
 
-**Māori freehold land in multiple ownership** means Māori freehold land owned by more than 2 persons
+> long-term council community plan: this definition was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-**owner** means the person who, whether jointly or separately, is seized or possessed of, or entitled to, any estate or interest in land constituting a rating unit
+**lump sum contribution** has the meaning set out in section 117A
+
+> lump sum contribution: this definition was inserted, as from 28 June 2006, by section 4(1) Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+
+**Maori freehold land** means land whose beneficial ownership has been determined by the Maori Land Court by freehold order
+
+**Maori freehold land in multiple ownership** means Maori freehold land owned by more than 2 persons
+
+**owner** , means the person who, whether jointly or separately, is seized or possessed of, or entitled to, any estate or interest in land constituting a rating unit
 
 **person actually using land** has the meaning given to it in section 96
 
 **postponed rates** means rates for which the requirement to pay is postponed
 
-**postponement policy** means a policy adopted under section 122XB of the Local Government Act 1974
+**postponement policy** means a policy under section 110 of the Local Government Act 2002
+
+> postponement policy: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **public notice** means—
 
-- **((a))** a notice published in a newspaper circulating generally in the district; or
+- **(a)** a notice published in a newspaper circulating generally in the district; or
 
-- **((b))** if there is no newspaper in general circulation in a district, a notice exhibited on placards that are affixed in public places in the district to which the subject matter of the notice relates
+- **(b)** if there is no newspaper in general circulation in a district, a notice exhibited on placards that are affixed in public places in the district to which the subject matter of the notice relates
 
 **Public Trust** has the same meaning as in the Public Trust Act 2001
 
-**rate—**
+**rate**—
 
-- **((a))** means a general rate, a targeted rate, or a uniform annual general charge that is set in accordance with subpart 2 of Part 1; and
+- **(a)** means a general rate, a targeted rate, or a uniform annual general charge that is set in accordance with subpart 2 of Part 1; and
 
-- **((b))** includes a penalty added to a rate in accordance with section 58
+- **(b)** includes a penalty added to a rate in accordance with section 58; but
+
+- **(c)** does not include a lump sum contribution
+
+> rate: paragraph (b) of this definition was amended, as from 28 June 2006, by section 4(2) Local Government (Rating) Amendment Act 2006 (2006 No 28) by adding the expression ; but. *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+
+> rate: paragraph (c) of this definition was inserted, as from 28 June 2006, by section 4(2) Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
 
 **rateable value** means the rateable value of land under section 13(3)
 
-**rates assessment** means the document that gives notice of the ratepayer’s liability to pay rates on a rating unit
+**rates assessment** means the document that gives notice of the ratepayer's liability to pay rates on a rating unit
 
 **rates invoice** means the document that notifies a ratepayer of the amount of rates that are payable for a rating unit under section 46
 
 **rates record** means the record maintained by a local authority under section 37
 
-**rating information database** means the database that is required to be kept by a local authority under section 27 **rating sale** or **rating lease** means a sale or lease of a rating unit under section 68 to enforce a judgment for rates
+**rating information database** means the database that is required to be kept by a local authority under section 27
+
+**rating sale or rating lease** means a sale or lease of a rating unit under section 68 to enforce a judgment for rates
 
 **rating unit** means a rating unit for the purposes of the Rating Valuations Act 1998
 
-**regional council** has the meaning set out in section 2(1) of the Local Government Act 1974
+**regional council** means a regional council within the meaning of the Local Government Act 2002
 
-**remission policy** means a policy adopted under section 122XA of the Local Government Act 1974
+> regional council: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+
+**remission policy** means a policy under section 109 of the Local Government Act 2002
+
+> remission policy: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **remitted rates** means rates for which the requirement to pay is remitted
 
@@ -82,10 +120,14 @@ In this Act, unless the context otherwise requires,—
 
 **sewage disposal** includes sewage collection and sewage treatment
 
-**special consultative procedure** means the procedure prescribed by section 716A of the Local Government Act 1974
+**special consultative procedure** means the procedure set out in section 83 of the Local Government Act 2002
+
+> special consultative procedure: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **targeted rate** means a rate set under section 16 or section 19
 
-**territorial authority** has the meaning set out in section 2(1) of the Local Government Act 1974
+**territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
+
+> territorial authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **uniform annual general charge** means a rate set under section 15.
