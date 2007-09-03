@@ -16,7 +16,7 @@
 - [Section 10: Registers](sections/0010-registers.md)
 - [Section 11: Taxes and duties](sections/0011-taxes-and-duties.md)
 - [Section 12: Private Savings Banks Act 1983 to cease to apply](sections/0012-private-savings-banks-act-1983-to-cease-to-apply.md)
-- [Section 13: Use of words bank, banker, and banking](sections/0013-use-of-words-bank-banker-and-banking.md)
+- [Section 13: Use of words *bank*, *banker*, and *banking*](sections/0013-use-of-words-bank-banker-and-banking.md) *(repealed)*
 - [Section 14: Termination of guarantee of depositors](sections/0014-termination-of-guarantee-of-depositors.md)
 - [Section 15: Notice to depositors](sections/0015-notice-to-depositors.md)
 - [Section 16: Repayment of deposits](sections/0016-repayment-of-deposits.md)
@@ -31,6 +31,6 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Savings Bank Companies’ Successors](schedules/0001-savings-bank-companies-successors.md)
-- [SECOND SCHEDULE: Enactments Amended](schedules/0002-enactments-amended.md)
-- [THIRD SCHEDULE: Order and Regulations Revoked](schedules/0003-order-and-regulations-revoked.md)
+- [Schedule 1: Savings Bank Companies' successors](schedules/0001-savings-bank-companies-successors.md)
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
+- [Schedule 3: Order and regulations revoked](schedules/0003-order-and-regulations-revoked.md)

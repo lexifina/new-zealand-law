@@ -1,3 +1,7 @@
-# Section 13: Use of words bank, banker, and banking
+# Section 13: Use of words *bank*, *banker*, and *banking*
 
-Nothing in section 65(2) of the Reserve Bank of New Zealand Act 1989 shall apply to a company to which the Private Savings Banks Act 1983 has ceased to apply.
+*[repealed]*
+
+## History
+
+- Section 13 was repealed, as from 21 August 2003, by section 48(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
