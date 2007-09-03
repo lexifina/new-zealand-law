@@ -6,6 +6,6 @@ where—
 
 - **(a)** is the money that the regional council may retain
 
-- **(b)** is the total tender money received in the tender concerned
+- **(b)** is the total tender money received in the tender concerned; and
 
 - **(c)** is the percentage of space allocated to the trustee.

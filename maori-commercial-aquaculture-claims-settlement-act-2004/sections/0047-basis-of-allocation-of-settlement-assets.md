@@ -1,15 +1,15 @@
 # Section 47: Basis of allocation of settlement assets
 
-- **((1))** If by the end of the 12-month period specified in section 45(4) the iwi aquaculture organisations have not made a written agreement, the trustee must determine settlement assets allocation entitlements in accordance with this section and Schedule 1.
+- **(1)** If by the end of the 12-month period specified in section 45(4) the iwi aquaculture organisations have not made a written agreement, the trustee must determine settlement assets allocation entitlements in accordance with this section and Schedule 1.
 
-- **((2))** When allocating coastal settlement assets, the trustee must allocate to each iwi the same proportion of settlement assets for the regional coastline that the iwi coastline bears to the total regional coastline as described in a settlement assets allocation entitlement determined in accordance with section 31 and Schedule 1.
+- **(2)** When allocating coastal settlement assets, the trustee must allocate to each iwi the same proportion of settlement assets for the regional coastline that the iwi coastline bears to the total regional coastline as described in a settlement assets allocation entitlement determined in accordance with section 31 and Schedule 1.
 
-- **((3))** The trustee must allocate to an iwi whose territory abuts a harbour specified in Schedule 2 settlement assets in the harbour.
+- **(3)** The trustee must allocate to an iwi whose territory abuts a harbour specified in Schedule 2 settlement assets in the harbour.
 
-- **((4))** If more than 1 iwi has its territory abutting a harbour specified in Schedule 2, the iwi aquaculture organisations of those iwi must take all reasonable steps—
+- **(4)** If more than 1 iwi has its territory abutting a harbour specified in Schedule 2, the iwi aquaculture organisations of those iwi must take all reasonable steps—
 
-  - **((a))** to consult each other:
+  - **(a)** to consult each other:
 
-  - **((b))** to agree on the proportion of the harbour settlement assets for the harbour that must be attributed to each iwi and used subsequently by the iwi aquaculture organisation of each iwi in submitting claims for settlement assets allocation entitlements for that harbour.
+  - **(b)** to agree on the proportion of the harbour settlement assets for the harbour that must be attributed to each iwi and used subsequently by the iwi aquaculture organisation of each iwi in submitting claims for settlement assets allocation entitlements for that harbour.
 
-- **((5))** If, after negotiating in good faith, the iwi aquaculture organisations cannot reach agreement under subsection (4), they may enter into the dispute resolution process provided for in sections 52 to 55.
+- **(5)** If, after negotiating in good faith, the iwi aquaculture organisations cannot reach agreement under subsection (4), they may enter into the dispute resolution process provided for in sections 52 to 55.
