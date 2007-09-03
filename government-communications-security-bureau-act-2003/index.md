@@ -47,7 +47,7 @@
 
 *Provisions applicable to warrants, authorisations, and powers under section 16*
 
-- [Section 20: Director’s functions in relation to warrants and authorisations not to be delegated](sections/0020-directors-functions-in-relation-to-warrants-and-authorisations-not-to.md)
+- [Section 20: Director's functions in relation to warrants and authorisations not to be delegated](sections/0020-director-s-functions-in-relation-to-warrants-and-authorisations-not-to.md)
 - [Section 21: Action taken in accordance with warrant or authorisation justified](sections/0021-action-taken-in-accordance-with-warrant-or-authorisation-justified.md)
 - [Section 22: Term of warrant or authorisation](sections/0022-term-of-warrant-or-authorisation.md)
 - [Section 23: Destruction of irrelevant records obtained by interception](sections/0023-destruction-of-irrelevant-records-obtained-by-interception.md)
