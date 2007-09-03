@@ -4,5 +4,5 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Conversion of company into society.](sections/0002-conversion-of-company-into-society.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Conversion of company into society](sections/0002-conversion-of-company-into-society.md)
