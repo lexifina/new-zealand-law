@@ -1,7 +1,8 @@
 # Section 47: Public broadcasting fees
 
-- **((1))** For the purpose of providing funds to enable it to exercise its functions under this Act, the Commission may charge fees, to be known as public broadcasting fees, in accordance with regulations made under this Act.
+*[repealed]*
 
-- **((2))** Any public broadcasting fee that is not paid in accordance with regulations made under this Act may be recovered from the person liable at the suit of the Commission in any Court of competent jurisdiction.
+## History
 
-- **((3))** The Commission may from time to time enter into agreements or arrangements, on such terms and conditions as it thinks fit, with any person to collect or assist in collecting public broadcasting fees.
+- Subsection (1) was amended, as from 24 May 1999, by section 3 Broadcasting Amendment Act 1999 (1999 No 63) by inserting the words , until 30 June 2000,.
+- Section 47 was repealed, as from 1 July 2000, by section 11(a) Broadcasting Amendment Act 1999 (1999 No 63). *See* section 8 of that Act as to the recovery of money, and section 9 of that Act as to the refund of money paid in excess or error.

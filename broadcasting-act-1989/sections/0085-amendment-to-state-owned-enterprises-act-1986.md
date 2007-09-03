@@ -1,5 +1,7 @@
-# Section 85: Amendment to State Owned Enterprises Act 1986
+# Section 85: Amendment to State-Owned Enterprises Act 1986
 
-The State-Owned Enterprises Act 1986 is hereby amended by inserting in the Second Schedule, in its appropriate alphabetical order, the following item:
+*[repealed]*
 
-“New Zealand Symphony Orchestra Limited”.
+## History
+
+- Section 85 was repealed, as from 21 December 1992, by section 42 Public Finance Amendment Act (1992 No 142).

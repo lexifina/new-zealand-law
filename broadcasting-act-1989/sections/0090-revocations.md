@@ -1,3 +1,3 @@
 # Section 90: Revocations
 
-The regulations and order specified in the Fourth Schedule to this Act are hereby revoked.
+The regulations and order specified in Schedule 4 to this Act are hereby revoked.

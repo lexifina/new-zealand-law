@@ -1,3 +1,7 @@
 # Section 66: Offence
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $100,000 who contravenes any provision of this Part of this Act.
+*[repealed]*
+
+## History
+
+- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).

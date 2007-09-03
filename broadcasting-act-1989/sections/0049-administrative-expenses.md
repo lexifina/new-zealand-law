@@ -1,13 +1,8 @@
 # Section 49: Administrative expenses
 
-- **((1))** The Minister shall in each year give to the Commission, not later than the 30th day of June, notice in writing of the amount that it may spend on account of its own administrative expenses in the immediately succeeding financial year.
+*[repealed]*
 
-- **((2))** The amount specified shall not include the administrative expenses involved in collecting public broadcasting fees.
+## History
 
-- **((3))** The Minister may from time to time by notice in writing given to the Commission increase or reduce any amount specified by the Minister in a notice given under subsection (1) of this section (including a notice amended under this subsection).
-
-- **((4))** Where a notice is given to the Commission under subsection (1) or subsection (3) of this section, the Minister shall, as soon as practicable after the giving of the notice,—
-
-  - **((a))** Publish a copy of it in the *Gazette*; and
-
-  - **((b))** Lay a copy of it before the House of Representatives.
+- Subsection (5) was inserted, as from 1 July 1996, by section 15 Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 49 was repealed, as from 1 July 2000, by section 11(c) Broadcasting Amendment Act 1999 (1999 No 63)

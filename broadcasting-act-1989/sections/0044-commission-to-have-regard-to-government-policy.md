@@ -1,15 +1,23 @@
 # Section 44: Commission to have regard to Government policy
 
-- **((1))** In the exercise of its functions, duties, powers, rights, and authorities under this Act, the Commission shall have regard to the general policy of the Government in relation to broadcasting or to the functions, duties, powers, rights, and authorities of the Commission as that policy is communicated to the Commission from time to time by notice in writing by the Minister, and shall comply with any directions given by the Minister to the Commission by notice in writing pursuant to any such policy.
+- **(1)** The Minister may not give a direction to the Commission in relation to cultural matters.
 
-- **((2))** Nothing in subsection (1) of this section authorises the Minister to give a direction under that subsection in respect of—
+- **(1A)** The Minister shall ensure that at all material times the Minister has notified the Commission of the Government's policies, and provided the Commission with an appropriate direction, in respect of the funding of Radio New Zealand Limited.
 
-  - **((a))** A particular programme; or
+- **(2)** No responsible Minister or any other Minister, and no person acting by or on behalf of or at the direction of a responsible Minister or any other Minister, may give a direction in respect of—
 
-  - **((b))** The gathering or presentation of news or the preparation or presentation of current affairs programmes.
+  - **(a)** A particular programme; or
 
-- **((3))** Where a notice is given to the Commission under subsection (1) of this section, the Minister shall, as soon as practicable after the giving of the notice,—
+  - **(b)** The gathering or presentation of news or the preparation or presentation of current affairs programmes.
 
-  - **((a))** Publish a copy of it in the *Gazette*; and
+- **(3)**
 
-  - **((b))** Lay a copy of it before the House of Representatives.
+## History
+
+- Subsection (1) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (1A) was inserted, as from 1 December 1995, by section 20 Radio New Zealand Act 1995 (1995 No 52). See regulation 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
+- Subsection (1A) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words , pursuant to subsection (1) of this section,.
+- Subsection (2) was amended, as from 1 December 1995, by section 20 Radio New Zealand Act 1995 (1995 No 52) by omitting the words subsection (1) of. See regulation 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
+- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words No responsible Minister or any other Minister, and no person acting by or on behalf of or at the direction of a responsible Minister or any other Minister, may give a direction for the words Nothing in this section authorises the Minister to give a direction under that subsection.
+- Subsection (3) was amended, as from 1 December 1995, by section 20 Radio New Zealand Act 1995 (1995 No 52) by omitting the words subsection (1) of. See regulation 2 Radio New Zealand Act Commencement Order 1995 (SR 1995/226).
+- Subsection (3) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

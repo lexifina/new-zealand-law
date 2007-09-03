@@ -1,3 +1,7 @@
 # Section 56: Control of voting rights
 
-A person who is beneficially entitled to, or is one of the persons beneficially entitled to, any shares shall be deemed (but not to the exclusion of any other person) to be in a position to exercise control of the voting rights in respect of those shares.
+*[repealed]*
+
+## History
+
+- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).

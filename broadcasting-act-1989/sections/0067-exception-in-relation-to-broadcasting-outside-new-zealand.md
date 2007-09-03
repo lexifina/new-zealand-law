@@ -1,3 +1,7 @@
 # Section 67: Exception in relation to broadcasting outside New Zealand
 
-Nothing in this Part of this Act applies in relation to the broadcasting of programmes outside New Zealand, whether or not the programmes are intended to be received in New Zealand.
+*[repealed]*
+
+## History
+
+- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).

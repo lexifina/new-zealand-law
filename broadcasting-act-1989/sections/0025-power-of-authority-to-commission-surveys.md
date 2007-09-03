@@ -1,3 +1,7 @@
 # Section 25: Power of Authority to commission surveys
 
-The Authority may commission programme, audience research, market, or technical surveys for the purpose of obtaining information necessary for the performance of its functions and not available to the Authority from other sources.
+*[repealed]*
+
+## History
+
+- Sections 24 and 25 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

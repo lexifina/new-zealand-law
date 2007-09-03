@@ -1,3 +1,11 @@
 # Section 20: Establishment of Authority
 
-There is hereby established an Authority to be called the Broadcasting Standards Authority.
+- **(1)** There is hereby established an Authority to be called the Broadcasting Standards Authority.
+
+- **(2)** The Authority is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
+
+- **(3)** The Crown Entities Act 2004 applies to the Authority except to the extent that this Act expressly provides otherwise.
+
+## History
+
+- Subsections (2) and (3) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

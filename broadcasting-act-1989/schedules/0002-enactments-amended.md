@@ -1,19 +1,12 @@
-# SECOND SCHEDULE: Enactments Amended
+# Schedule 2: Enactments amended
+
+*[repealed]*
 
 *Made under Section 88*
 
-| Title of Act | Amendment |
-| --- | --- |
-| 1954, No. 46—The Defamation Act 1954 (R.S. Vol. 2, p. 307) | By repealing the definition of the term broadcasting station in section 2(1) (as substituted by section 15 of the Broadcasting Amendment Act (No. 2) 1988), and substituting the following definitions:“‘Broadcast’ has the meaning given to it by section 2 of the Broadcasting Act 1989:“‘Broadcasting station’ means any station from which programmes are broadcast:”. |
-| By inserting in section 2(1), after the definition of the term “newspaper”, the following definition:“‘Programme’ has the meaning given to it by section 2 of the Broadcasting Act 1989:”. |  |
-| 1956, No. 107—The Electoral Act 1956 (R.S. Vol. 19, p. 159) | By repealing paragraph (c) of subsection (1) of section 127 (as substituted by section 39(1) of the Electoral Amendment Act 1981), and substituting the following paragraph:“(c)At any time on polling day before the close of the poll makes any statement having direct or indirect reference to the poll by means of any loudspeaker or public address apparatus or cinematograph or television apparatus:“Provided that this paragraph shall not restrict the publication by radio or television broadcast made by a broadcaster within the meaning of section 2 of the Broadcasting Act 1989 of—“(i)Any advertisement placed by the Chief Electoral Officer; or“(ii)Any non-partisan advertisement broadcast, as a community service, by a broadcaster within the meaning of section 2 of the Broadcasting Act 1989; or“(iii)Any news in relation to an election:”. |
-| By omitting from the third proviso to paragraph (f) of subsection (1) of section 127 (as substituted by section 39(1) of the Electoral Amendment Act 1981) the words “the Broadcasting Corporation of New Zealand or other holder of a warrant under the Broadcasting Act 1976”, and substituting the words “a broadcaster within the meaning of section 2 of the Broadcasting Act 1989”. |  |
-| 1962, No. 33—The Copyright Act 1962 (R.S. Vol. 11, p. 1) | By inserting in section 2(1), after the definition of the term artistic work, the following definition:“‘Broadcaster’ has the meaning given to it by section 2 of the Broadcasting Act 1989:”. |
-| By inserting in section 2(1), after the definition of the term “prescribed”, the following definition:“‘Programme’ has the meaning given to it by section 2 of the Broadcasting Act 1989:”. |  |
-| By repealing subsection (1) of section 15 (as substituted by section 15 of the Broadcasting Amendment Act (No. 2) 1988), and substituting the following subsection:“(1)Copyright shall subsist, subject to the provisions of this Act, in every programme broadcast by a broadcaster.” |  |
-| By omitting from section 15(2) (as amended by section 15 of the Broadcasting Amendment Act (No. 2) 1988) the words broadcasting body, and substituting the words every broadcaster. |  |
-| By omitting from section 15(5) (as amended by section 15 of the Broadcasting Amendment Act (No. 2) 1988) the words a broadcasting body, and substituting the words a broadcaster. |  |
-| By omitting from section 16(as amended by section 15 of the Broadcasting Amendment Act (No. 2) 1988) the words a broadcasting body in both places where they appear, and substituting in each case the words a broadcaster. |  |
-| By omitting from section 60(1) (as amended by section 15 of the Broadcasting Amendment Act (No. 2) 1988) the words any broadcasting station that is established and operated under the Broadcasting Act 1976, and substituting the words a broadcaster. |  |
-| 1975, No. 9—The Ombudsmen Act 1975 (R.S. Vol. 21, p. 657) | By inserting in Part II of the First Schedule, in its appropriate alphabetical order, the following item:“The Broadcasting Commission.” |
-| 1982, No. 156—The Official Information Act 1982 | By inserting in the First Schedule (as substituted by section 23(1) of the Official Information Amendment Act 1987), in their appropriate alphabetical order, the following items:“Broadcasting Standards Authority.“Broadcasting Commission.” |
+## History
+
+- Copyright Act 1962 (1962 No 33): omitted, as from 1 January 1995, by section 236(2) Copyright Act 1994 (1994 No 143).
+- Defamation Act 1954 (1954 No 46): omitted, as from 1 February 1993, by section 56(1) Defamation Act 1992 (1992 No 105).
+- Electoral Act 1956 (1956 No 107): omitted, as from 10 March 1990, by section 65(2)(b) Electoral Amendment Act 1990 (1990 No 1).
+- Schedule 2 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

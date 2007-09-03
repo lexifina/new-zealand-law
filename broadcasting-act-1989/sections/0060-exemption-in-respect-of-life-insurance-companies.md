@@ -1,3 +1,7 @@
 # Section 60: Exemption in respect of life insurance companies
 
-Notwithstanding sections 55 to 59 of this Act, a company, within the meaning of the Life Insurance Act 1908, which on the 30th day of June 1989 was carrying on in New Zealand the business of life insurance (in this section referred to as the insurance company) shall not, while it continues to carry on such business in New Zealand, be deemed for the purposes of this Act (other than section 62(3) of this Act) to have a shareholding interest in a company in relation to any share in that company acquired by the insurance company (whether before or after the commencement of this Act) out of funds held by the insurance company in New Zealand.
+*[repealed]*
+
+## History
+
+- Sections 54 to 68 were repealed, as from 7 May 1991, by section 2(1) Broadcasting Amendment Act 1991 (1991 No 21).

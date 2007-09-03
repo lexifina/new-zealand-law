@@ -1,7 +1,7 @@
 # Section 78: Simulcasting of free-to-air television programmes
 
-- **((1))** Every election programme broadcast by means of free-to-air television broadcasting shall be broadcast simultaneously on all free-to-air television broadcasting stations.
+*[repealed]*
 
-- **((2))** Where an election programme is broadcast simultaneously on all free-to-air television broadcasting stations, the amount of time used in the broadcasting of that election programme shall, for the purposes of this Part of this Act, be the duration of the broadcast multiplied by the number of those free-to-air television broadcasting stations.
+## History
 
-- **((3))** Where a group of television broadcasting stations, such as those operated for the purposes of TV1, are normally operated together as a network, that group shall, for the purposes of this section, be deemed to be one television broadcasting station.
+- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section 8 Broadcasting Amendment Act (No 2) 1990 (1990 No 103). The amending authority did not insert a new section 78.

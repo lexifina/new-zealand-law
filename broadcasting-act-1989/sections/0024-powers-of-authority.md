@@ -1,3 +1,7 @@
 # Section 24: Powers of Authority
 
-The Authority shall have all such powers as are reasonably necessary or expedient to enable it to carry out its functions.
+*[repealed]*
+
+## History
+
+- Sections 24 and 25 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
