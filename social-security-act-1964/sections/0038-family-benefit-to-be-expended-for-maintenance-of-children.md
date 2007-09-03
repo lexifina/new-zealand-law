@@ -1,3 +1,8 @@
 # Section 38: Family benefit to be expended for maintenance of children
 
-All money received by way of family benefit shall be used towards the maintenance or education of the child or children in respect of whom the benefit is paid, and the Commission may refuse to grant a benefit or may terminate the benefit unless the Commission is satisfied the benefit will be or has been properly applied.
+*[repealed]*
+
+## History
+
+- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- Sections 32 to 39 were repealed, as from 1 April 1991, by section 7(1) Social Security Amendment Act 1991 (1991 No 1).

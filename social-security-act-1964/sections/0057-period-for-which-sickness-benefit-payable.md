@@ -1,9 +1,10 @@
 # Section 57: Period for which sickness benefit payable
 
-- **((1))** A sickness benefit shall not be payable in respect of the first seven days of any period of incapacity:
+*[repealed]*
 
-  Provided that the Commission may, in its discretion, determine that the benefit shall be payable for the whole or any part of that period.
+## History
 
-- **((2))** Subject to subsection (1) of this section, a sickness benefit shall commence on such day as the Commission, in its discretion, determines, whether before or after the date on which application for the benefit is received by the Commission.
-
-- **((3))** Except as provided in the foregoing provisions of this section, a sickness benefit shall be payable so long as the incapacity lasts, unless the beneficiary becomes entitled to receive some other benefit.
+- Section 57 was substituted, as from 20 October 1972, by section 16 Social Security Amendment Act 1972 (1972 No 133).
+- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted, as from 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- Section 57 was repealed, as from 1 March 1991, by section 12(1) Social Security Amendment Act 1991 (1991 No 1)

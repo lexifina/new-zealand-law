@@ -1,3 +1,0 @@
-# Section 20: Additional benefit for South African War veterans
-
-In addition to the age benefit computed in accordance with the foregoing provisions of this Part of this Act, there shall be payable a special allowance, at the rate specified in clause 3 of the Second Schedule to this Act, to any beneficiary who served in South Africa as a member of a New Zealand contingent in connection with the South African War, or who, being domiciled in New Zealand at the commencement of that war or having been born in New Zealand, served in South Africa in connection with that war as a member of any of Her Majesty’s Forces other than a New Zealand contingent.

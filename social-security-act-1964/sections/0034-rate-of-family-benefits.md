@@ -1,3 +1,7 @@
 # Section 34: Rate of family benefits
 
-Subject to the provisions of this Part of this Act, the rate of the family benefit payable to any beneficiary shall be the appropriate rate specified in the Fifth Schedule of this Act.
+*[repealed]*
+
+## History
+
+- Sections 32 to 39 were repealed, as from 1 April 1991, by section 7(1) Social Security Amendment Act 1991 (1991 No 1).

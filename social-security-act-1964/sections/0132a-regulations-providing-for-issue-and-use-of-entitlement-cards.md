@@ -1,0 +1,58 @@
+# Section 132A: Regulations providing for issue and use of entitlement cards
+
+- **(1)** Without limiting the general power to make regulations conferred by section 132 of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+
+  - **(a)** Providing for the issue of entitlement cards to various classes of persons:
+
+  - **(b)** Prescribing the classes of persons eligible to be issued with entitlement cards:
+
+  - **(ba)** providing for cardholders' photographs to be affixed to or imaged into a category of entitlement cards and prescribing procedures, requirements, and other matters in relation to those photographs:
+
+  - **(c)** Prescribing and regulating the use of entitlement cards, including (but not limited to)—
+
+    - **(i)** Their use to obtain payment of any benefit, allowance, or payment under this Act:
+
+    - **(ii)** Their use as evidence that the holder or a dependent spouse or partner or child of the holder is exempt from any obligation under this Act or any regulations made under this Act:
+
+    - **(iii)** Their use to obtain any payment or exemption from payment in consideration of services supplied to the holder of the entitlement card, or his or her dependent spouse or partner or child, whether those services are supplied under this Act, any other Act, or otherwise:
+
+    - **(iv)** Placing time limits on the validity of entitlement cards:
+
+    - **(v)** Placing obligations on holders to return entitlement cards to the Department:
+
+    - **(vi)** Any other conditions relating to their use.
+
+  - **(d)** Prescribing offences relating to the improper use of entitlement cards (other than a use which constitutes an offence under section 127 of this Act), or for their non-return after their expiry, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $1,000 and, where the offence is a continuing one, a further amount not exceeding $50 for every day or part of a day during which the offence has continued.
+
+- **(2)** For the avoidance of doubt it is hereby declared that regulations made under this section may provide for entitlement cards to have all or any of a magnetic stripe or a barcode on them, or a microchip embedded in them, which may contain all or any of the following information:
+
+  - **(a)** The cardholder's name:
+
+  - **(b)** An identifying number assigned by the Department to the cardholder:
+
+  - **(c)** A number or code indicating the cardholder's class of eligibility for the card:
+
+  - **(d)** An identifying number assigned to the card:
+
+  - **(e)** The commencement and expiry dates of the card:
+
+  - **(f)** A code number for mailing purposes.
+
+- **(3)** An Order in Council providing for the embedding of microchips in entitlement cards may not be made under this section except on the recommendation of the Minister.
+
+- **(4)** The Minister must not recommend the making of an Order in Council referred to in subsection (3) unless, to ensure privacy and personal information are fully protected, adequate consultation concerning the privacy and security of the information to be contained in the microchip has taken place with—
+
+  - **(a)** the State Services Commission; and
+
+  - **(b)** the Privacy Commissioner; and
+
+  - **(c)** any other State agency, department, or organisation the Minister considers relevant.
+
+## History
+
+- Section 132A was inserted, as from 1 August 1991, by section 22 Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Subsection (1)(ba) was inserted, as from 22 May 2007, by section 5(1) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).
+- Subsection (1)(c)(ii) and (iii) were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (2) was inserted, as from 30 June 1993, by section 32 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Subsection (2) was amended, as from 22 May 2007, by section 5(2) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17) by substituting all or any of a magnetic stripe or a barcode on them, or a microchip embedded in them, for a magnetic stripe on them,.
+- Subsections (3) and (4) were inserted, as from 22 May 2007, by section 5(3) Social Security (Entitlement Cards) Amendment Act 2007 (2007 No 17).

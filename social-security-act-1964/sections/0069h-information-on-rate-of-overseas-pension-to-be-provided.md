@@ -1,0 +1,44 @@
+# Section 69H: Information on rate of overseas pension to be provided
+
+- **(1)** Every applicant for a benefit under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001 shall provide to the chief executive information establishing, to the satisfaction of the chief executive, the rate of any overseas pension granted to any of the following persons:
+
+  - **(a)** The applicant:
+
+  - **(b)** The applicant's spouse or partner:
+
+  - **(c)** Any dependant of the applicant.
+
+- **(2)** Where an applicant does not comply with subsection (1) of this section within 10 working days after applying for the benefit, the chief executive may refuse to grant the benefit applied for.
+
+- **(3)** Every beneficiary under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001 shall provide to the chief executive, as requested from time to time in a written notice given to that person by the chief executive, information establishing, to the satisfaction of the chief executive, the rate of any overseas pension granted to any of the following persons:
+
+  - **(a)** The beneficiary:
+
+  - **(b)** The beneficiary's spouse or partner:
+
+  - **(c)** Any dependant of the beneficiary.
+
+- **(4)** Where a beneficiary does not comply with subsection (3) of this section within 10 working days after the notice has been given, the chief executive may suspend, from such date as the chief executive determines, the benefit granted to the beneficiary until either—
+
+  - **(a)** The beneficiary provides information establishing, to the satisfaction of the chief executive, the rate of any overseas pension granted to the beneficiary or the beneficiary's spouse or partner or any dependant of the beneficiary; or
+
+  - **(b)** The benefit is terminated under subsection (5) of this section,—
+
+  whichever occurs first.
+
+- **(5)** Where a benefit has been suspended under subsection (4) of this section, the chief executive may, not less than 40 working days after the suspension, terminate the benefit from such date as the chief executive determines.
+
+- **(6)** In this section, the term **rate**, in relation to an overseas pension, means the rate of that pension in the currency of the country paying that pension.
+
+## History
+
+- Sections 69G to 69I were inserted, as from 2 October 1996, by section 3 Social Security Amendment Act (No 6) 1996 (1996 No 157).
+- Subsection (1) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (1) was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting the words or under Part 6 of the War Pensions Act 1954 after the words the Social Welfare (Transitional Provisions) Act 1990.
+- Subsection (1) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001 in both places they appear.
+- Subsection (1)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Subsection (3) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Subsection (3) was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting the words or under Part 6 of the War Pensions Act 1954 after the words the Social Welfare (Transitional Provisions) Act 1990.
+- Subsection (3) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001 in both places they appear.
+- Subsections (3)(b) and (4)(a) were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

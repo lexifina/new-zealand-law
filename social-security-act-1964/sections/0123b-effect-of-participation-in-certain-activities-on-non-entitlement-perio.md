@@ -1,0 +1,39 @@
+# Section 123B: Effect of participation in certain activities on non-entitlement period
+
+- **(1)** This section applies to a person who—
+
+  - **(a)** is subject to a 13-week period of non-entitlement under section 60H or section 117; and
+
+  - **(b)** is participating in 1 or more **approved activities**, which are any of the following approved by the chief executive for the purpose:
+
+    - **(i)** job seeker development activities:
+
+    - **(ii)** recognised community activities:
+
+    - **(iii)** part-time work (in the case of a part-time work-tested beneficiary).
+
+- **(2)** If a person to whom this section applies participates satisfactorily in the approved activity or activities for a continuous period of 6 weeks,—
+
+  - **(a)** the remainder of the period of non-entitlement lapses; and
+
+  - **(b)** if the person wishes to again become entitled to a benefit, the person must apply for the benefit and establish his or her eligibility for it.
+
+- **(3)** Despite subsection (2)(b), if the person applies for a benefit, the chief executive must grant the person a benefit during the person's satisfactory participation in the approved activity or activities.
+
+- **(4)** ) Payment of a benefit granted under subsection (3) is subject to the condition that the person is liable to repay the whole of any amount paid during the non-entitlement period if he or she fails to complete a continuous period of 6 weeks of satisfactory participation in an approved activity or activities, or fails to continue satisfactory participation until the end of the non-entitlement period (whichever is earlier).
+
+- **(5)** No obligation to repay under subsection (4) arises if the reason for the person's failure is that he or she—
+
+  - **(a)** ceases to be a work-tested beneficiary or a beneficiary required to comply with a request under section 60HA; or
+
+  - **(b)** obtains, under section 105, an exemption from the work test or an exemption from complying with section 60HA.
+
+- **(6)** If the person is still entitled to the benefit at the end of the period of satisfactory participation or non-entitlement (as the case may be), payment of the benefit is no longer subject to the condition in subsection (4).
+
+- **(7)** Any amount the person is liable to repay under this section may be recovered by the chief executive under section 86(1).
+
+## History
+
+- Sections 101 to 123D were inserted, as from 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Sections 123B and 123C were substituted, as from 1 July 2001, by section 41 Social Security Amendment Act 2001 (2001 No 1).
+- Subsection (7) was amended, as from 26 September 2002, by section 26 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting 86(1) for 86(1A).

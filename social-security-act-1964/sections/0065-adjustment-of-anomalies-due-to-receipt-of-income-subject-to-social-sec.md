@@ -1,3 +1,0 @@
-# Section 65: Adjustment of anomalies due to receipt of income subject to social security income tax
-
-Notwithstanding anything to the contrary in this Part of this Act, where any person whose income is required to be taken into account for the purpose of computing the rate of any benefit has paid or is liable to pay social security income tax on the whole or any part of his income, the Commission, in computing the income of that person, may, to such extent as may be necessary for the adjustment of any anomaly, deduct from his income the whole or any part of the amount of the tax so paid or payable, and the net amount so ascertained shall be deemed to be his income.

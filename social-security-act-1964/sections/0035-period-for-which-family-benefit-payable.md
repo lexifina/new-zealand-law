@@ -1,9 +1,9 @@
 # Section 35: Period for which family benefit payable
 
-- **((1))** A family benefit in respect of a child shall commence on the first day of the pay period in which the child is born:
+*[repealed]*
 
-  Provided that, in any case where application for the benefit is received by the Commission after the expiration of three months from the date of birth of the child, the benefit shall commence on such day as the Commission determines.
+## History
 
-- **((2))** Subject to the provisions of section 32 of this Act, a family benefit in respect of a child shall cease to be payable at the end of the pay period in which the child attains the age of sixteen years.
-
-- **((3))** Where a child in respect of whom a family benefit is payable dies, the benefit in respect of that child shall continue until the end of the pay period in which the child dies, and the amount (if any) unpaid on the date of the death of the child may be paid to the person to whom the family benefit was payable on that date or to such other person as the Commission determines.
+- Section 35 was substituted, as from 20 October 1972, by section 9 Social Security Amendment Act 1972 (1972 No 133).
+- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- Sections 32 to 39 were repealed, as from 1 April 1991, by section 7(1) Social Security Amendment Act 1991 (1991 No 1).

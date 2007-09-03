@@ -1,5 +1,8 @@
-# Section 53: Miners’ widows’ benefits
+# Section 53: Miners' widows' benefits
 
-- **((1))** If any person while in receipt of a miner’s benefit dies leaving a widow, his widow shall be entitled during widowhood to a miner’s widow’s benefit under this section at the rate specified in clause 2 of the Seventh Schedule to this Act.
+*[repealed]*
 
-- **((2))** Where application for a benefit under this section is received by the Commission within three months after the date of death of the husband of the applicant, the benefit shall commence on the day following the date of death of the husband, and in any other case the benefit shall commence on the first day of the pay period in which the application for the benefit is received by the Commission.
+## History
+
+- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- Sections 47 to 53 were repealed, as from 30 June 1993, by section 5(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).

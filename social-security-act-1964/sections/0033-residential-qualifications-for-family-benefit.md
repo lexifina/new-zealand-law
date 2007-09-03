@@ -1,11 +1,8 @@
 # Section 33: Residential qualifications for family benefit
 
-A family benefit shall not be payable in respect of any child, unless at least one of the following conditions is satisfied, namely:
+*[repealed]*
 
-- **((a))** The child was born in New Zealand:
+## History
 
-- **((b))** The mother gave birth to the child while only temporarily absent from New Zealand:
-
-- **((c))** The Commission is satisfied that the child is likely to remain permanently in New Zealand:
-
-- **((d))** The child has resided continuously in New Zealand for not less than twelve months.
+- The words Director-General in paragraph (c) were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- Sections 32 to 39 were repealed, as from 1 April 1991, by section 7(1) Social Security Amendment Act 1991 (1991 No 1).

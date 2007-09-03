@@ -1,13 +1,16 @@
 # Section 84: Benefits to be inalienable
 
-- **((1))** Subject to the provisions of the Family Benefits (Home Ownership) Act 1964, no benefit shall be capable of being assigned or charged or of passing to any other person by operation of law:
+- **(1)** Subject to the provisions of the Family Benefits (Home Ownership) Act 1964, or the Child Support Act 1991 or the Student Loan Scheme Act 1992 and of section 82 of this Act, no benefit shall be capable of being assigned or charged or of passing to any other person by operation of law.
 
-  Provided that nothing herein shall be construed to prevent the Commission from paying the whole or any part of the benefit, with or without the consent of the beneficiary,—
+- **(2)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding $100, who demands or accepts from any beneficiary any benefit order or any acknowledgment or undertaking where that demand, acceptance, acknowledgment, or undertaking would constitute a legal or an equitable assignment of or a charge upon any benefit if the benefit were capable of being legally assigned or charged.
 
-  - **((a))** To any person for the use of the beneficiary or the satisfaction, to the extent thereof, of any of his just debts or liabilities:
+- **(3)**
 
-  - **((b))** To or for the benefit of the wife or husband of the beneficiary or any dependent child or children of the beneficiary.
+## History
 
-- **((2))** Every person commits an offence, and is liable on summary conviction to a fine not exceeding fifty pounds, who demands or accepts from any beneficiary any benefit order or any acknowledgment or undertaking that would constitute a legal or an equitable assignment of or a charge upon any benefit if the benefit were capable of being legally assigned or charged.
-
-- **((3))** In this section the term beneficiary, in relation to a family benefit, means the person to whom the benefit is payable.
+- Subsection (1) was amended, as from 11 October 1978, by section 24(a) Social Security Amendment Act 1978 (1978 No 58) by inserting the words and of section 82 of this Act.
+- Subsection (1) was amended, as from 11 October 1978, by section 24(b) Social Security Amendment Act 1978 (1978 No 58) by repealing the proviso.
+- Subsection (1) was amended, as from 1 April 1992, by section 89 Student Loan Scheme Act 1992 (1992 No 141) by inserting the words or the Student Loan Scheme Act 1992.
+- Subsection (1) was amended, as from 1 July 1992, by section 11 Social Security Amendment (No 5) Act 1991 (1991 No 143) by inserting the words or the Child Support Act 1991.
+- Subsection (2) was amended by section 3 Social Security Amendment Act 1967 (1967 No 4) by substituting where that demand, acceptance, acknowledgment, or undertaking would constitute for that would constitute.
+- Subsection (3) was repealed, as from 1 April 1991, by section 35 Social Security Amendment Act 1991 (1991 No 1).

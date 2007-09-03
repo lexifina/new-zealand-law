@@ -1,13 +1,24 @@
-# Section 28: Orphans’ benefits
+# Section 28: Orphans' benefits
 
-- **((1))** Subject to the provisions of this Part of this Act, every child under the age of sixteen years shall be entitled to be granted an orphan’s benefit under this Part of this Act if the following conditions are satisfied, namely:
+A person who is a principal caregiver in respect of a dependent child shall be entitled to receive an orphan's benefit in respect of that child if—
 
-  - **((a))** That both of his parents are dead; and
+- **(a)** Each of the child's natural or adoptive parents is dead, or cannot be found, or suffers a serious long-term disablement which renders him or her unable to care for the child; and
 
-  - **((b))** That he was born in New Zealand, or that his last surviving parent was ordinarily resident in New Zealand for not less than three years immediately preceding the date of that parent’s death:
+- **(b)** The applicant is likely to be the principal caregiver in respect of the child for at least 1 year from the date of application for the benefit; and
 
-    Provided that, if, by reason of any physical or mental defect, a child is totally incapacitated from earning a living, or for the purpose of assisting in the further education of a child over the age of sixteen years, the Commission may, in its discretion, as if the child had not attained that age, grant or continue a benefit under this section for such period or periods as it thinks fit expiring not later than the last day of the pay period that occurs nearest to the thirty-first day of December in the year in which the child attains the age of eighteen years.
+- **(c)** The applicant is aged 18 years or over; and
 
-- **((2))** An application for a benefit under this section in respect of any child may be made by any person for the time being having the care and control of the child.
+- **(d)** Either—
 
-- **((3))** For the purposes of the foregoing provisions of this section, the term child does not include an illegitimate child.
+  - **(i)** The child is both resident and present in New Zealand; or
+
+  - **(ii)** The applicant has been both resident and present in New Zealand for a continuous period of 12 months at any time.
+
+## History
+
+- Subsection (1) was substituted, as from 20 October 1972, by section 8 Social Security Amendment Act 1972 (1972 No 133).
+- Subsection (3) was repealed, as from 1 January 1970, by section 12(2) Status of Children Act 1969 (1969 No 18).
+- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted, as from 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- Sections 28 and 29 were substituted, as from 1 October 1990, by section 11(1) Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Section 28 was substituted, as from 1 April 1991, by section 5 Social Security Amendment Act 1991 (1991 No 1).

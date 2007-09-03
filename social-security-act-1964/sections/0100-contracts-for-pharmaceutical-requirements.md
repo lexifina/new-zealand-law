@@ -1,5 +1,0 @@
-# Section 100: Contracts for pharmaceutical requirements
-
-- **((1))** Subject to the provisions of subsections (8) to (10) of section 122 of this Act, every proprietor of a pharmacy within the meaning of the Pharmacy Act 1939 who for the time being keeps in accordance with the requirements of that Act and the regulations thereunder an open shop or place of business for the compounding or dispensing of prescriptions shall be approved by the Minister for the purposes of this section, if he signifies to the Minister in the prescribed form and manner that he is willing to supply pharmaceutical requirements at the prices and in accordance with the terms and conditions fixed by the Minister.
-
-- **((2))** The Minister may also, for the purposes of the supply of pharmaceutical requirements, approve any person who is competent and willing to undertake the supply of the same in accordance with terms and conditions fixed by the Minister but is not entitled as of right to a contract under subsection (1) of this section.

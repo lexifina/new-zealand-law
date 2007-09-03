@@ -1,0 +1,27 @@
+# Section 60U: Failure to comply with personal development and employment plan obligations
+
+- **(1)** The chief executive must impose the sanctions set out in section 60Y on a beneficiary if the chief executive considers that a beneficiary has, without a good and sufficient reason,—
+
+  - **(a)** failed to comply with a requirement under section 60Q(1); or
+
+  - **(ab)**
+
+  - **(b)** failed to demonstrate commitment to the goals in the beneficiary's personal development and employment plan.
+
+- **(2)** Before determining that there is a failure by the beneficiary and that the failure is a failure without good and sufficient reason, the chief executive must—
+
+  - **(a)** review the beneficiary's personal development and employment plan (if the beneficiary has one) to determine whether it is appropriate; and
+
+  - **(b)** apply the procedure in section 60V.
+
+- **(3)** For the purposes of this section and sections 60V and 60W, a beneficiary has a good and sufficient reason for failing to demonstrate commitment to achieving the goals set out in a personal development and employment plan if—
+
+  - **(a)** the undertaking by the beneficiary of any activities set out in the plan was dependent on the department taking any action or providing any assistance specified in the plan; and
+
+  - **(b)** the department did not take that action or supply that assistance, or did not do so to the extent or in the manner specified in the plan.
+
+- **(4)** Subsection (3) does not limit the circumstances in which a beneficiary has a good and sufficient reason for failing to demonstrate commitment to the goals set out in a personal development and employment plan.
+
+## History
+
+- Sections 60O to 60Z were inserted, as from 10 March 2003, by section 11 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

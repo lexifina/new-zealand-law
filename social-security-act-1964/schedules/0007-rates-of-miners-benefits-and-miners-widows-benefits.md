@@ -1,12 +1,14 @@
-# SEVENTH SCHEDULE: Rates of Miners’ Benefits and Miners’ Widows’ Benefits
+# Schedule 7: Rates of miners' benefits and miners' widows' benefits
 
-*Made under Sections 49, 53*
+*[repealed]*
 
-- **(1.)**
+*Made under Section 49, 53*
 
-| (a)To a married miner | £249 12s. a year, increased by £249 12s. a year in respect of his wife. |
-| --- | --- |
-| (b)In any other case | £275 12s. a year. |
-| 2.To a miner’s widow | £243 2s. a year. |
+## History
 
-- **(3.)** The rates specified in paragraph (b) of clause 1 and clause 2 of this Schedule may, in the discretion of the Commission, be reduced by an amount not exceeding £26 a year in any case where the Commission is satisfied that the beneficiary is sharing household expenses with any other person.
+- Schedule 7 was substituted, as from 20 July 1983, by section 12(1) Social Security Amendment Act 1983 (1983 No 138).
+- Schedule 7 was amended, as from 1 April 1988, by regulation 2 Social Security (Rates of Benefits) Order 1988 (SR 1988/159).
+- Schedule 7 was amended, as from 1 April 1989, by regulation 2 Social Security (Rates of Benefits and Rate of Allowance) Order 1989 (SR 1989/107).
+- Schedule 7 was amended, as from 1 April 1990, by regulation 2 Social Security (Rates of Benefits) Order 1990 (SR 1990/64).
+- Schedule 7 was amended, as from 1 April 1992, by regulation 2 Social Security (Rates of Benefits) Order 1992 (SR 1992/57).
+- Schedule 7 was repealed, as from 30 June 1993, by section 5(2) Social Security Amendment Act (No 3) 1993 (1993 No 57).

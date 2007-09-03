@@ -1,7 +1,13 @@
-# Section 24: Rates of widows’ benefits
+# Section 24: Rates of widows' benefits
 
-- **((1))** Subject to the provisions of this Part of this Act, the rate of the widow’s benefit payable to any beneficiary shall be the appropriate rate specified in the Third Schedule to this Act.
+- **(1)** Subject to the provisions of this Act, the rate of the widow's benefit payable to any beneficiary shall be the appropriate rate specified in Schedule 3.
 
-- **((2))** In determining the rate of benefit payable to any applicant to whom section 22 of this Act applies, any income (including any pension or allowance under the War Pensions Act 1954) derived by the husband of the applicant shall be taken into account as if it were income derived by the applicant.
+- **(2)**
 
-- **((3))** Where a beneficiary who is in receipt of a widow’s benefit has one or more children dependent upon her and supported by her to the satisfaction of the Commission, the Commission may, in its discretion, increase the rate of the widow’s benefit by a mother’s allowance at a rate not exceeding the appropriate rate specified in clause 3 of the Third Schedule to this Act.
+- **(3)**
+
+## History
+
+- Subsections (2) and (3) were repealed, as from 14 November 1973, by section 5(1) Social Security Amendment Act 1973 (1973 No 34).
+- Section 24 was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
+- Section 24 was amended, as from 1 February 1999, by section 60 Social Security Amendment Act 1998 (1998 No 19) by substituting Schedule 3 for Schedule 3 to this Act.

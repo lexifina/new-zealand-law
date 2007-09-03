@@ -1,5 +1,8 @@
 # Section 52: Funeral grant on death of miner
 
-- **((1))** On the death of any person in receipt of a miner’s benefit, there shall be payable, on application being made within twelve months after the date of death of the deceased, an amount to be fixed by the Commission as the reasonable expenses of his funeral.
+*[repealed]*
 
-- **((2))** Payment under this section may be made to the widow (if any) of the deceased, or to any person by whom the funeral expenses were incurred, or to any person entitled to receive payment in respect of the funeral.
+## History
+
+- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- Sections 47 to 53 were repealed, as from 30 June 1993, by section 5(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).

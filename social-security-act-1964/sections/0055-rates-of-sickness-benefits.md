@@ -1,9 +1,14 @@
 # Section 55: Rates of sickness benefits
 
-- **((1))** Subject to the provisions of this Part of this Act, the rate of the sickness benefit payable to any beneficiary shall be the appropriate rate specified in clause 1 of the Eighth Schedule to this Act:
+*[repealed]*
 
-  Provided that the rate of the sickness benefit shall not in any case exceed the amount by which the weekly earnings of the applicant have been reduced by reason of his incapacity:
+## History
 
-Provided also that in computing the rate of the sickness benefit the Commission may, in its discretion, take no account of any money received by way of holiday pay in respect of statutory holidays and in respect of a period of annual holidays not exceeding three weeks in any year.
-
-- **((2))** Where no payment is made under this section in respect of the wife of a beneficiary, the Commission may, in its discretion, increase the rate of the sickness benefit payable to the beneficiary by an amount not exceeding the amount specified in clause 2 of the Eighth Schedule to this Act in respect of any person who for the time being has the care of the home of the beneficiary.
+- Subsection (1) was amended, as from 1 August 1991, by section 9 Social Security Amendment Act (No 2) 1991 (1991 No 78) by repealing the second proviso.
+- Subsection (1) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act. It was amended by section 4(1) of that Act by substituting Schedule 9 for Schedule 8 to this Act.
+- Subsection (2) was amended by section 11(1) Social Security Amendment Act 1978 (1978 No 58) by substituting spouse for wife.
+- Subsection (2) was amended, as from 1 July 1998, by section 4(2) Social Security Amendment Act 1998 (1998 No 19) by substituting Schedule 9 for Schedule 8 to this Act.
+- Subsection (3) was inserted, as from 1 July 1998, by section 4(3) Social Security Amendment Act 1998 (1998 No 19).
+- The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
+- The words in the Director-General's discretion were substituted, as from 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
+- Sections 54 to 56 were repealed, as from 1 October 1998, by section 24(1) Social Security Amendment Act 1998 (1998 No 19).
