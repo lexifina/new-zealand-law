@@ -4,5 +4,5 @@
 
 ## Contents
 
-- [Section 1: Short Title.](sections/0001-short-title.md)
-- [Section 2: Change of name.](sections/0002-change-of-name.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
+- [Section 2: Change of name](sections/0002-change-of-name.md)
