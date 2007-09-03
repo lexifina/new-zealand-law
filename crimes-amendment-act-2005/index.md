@@ -11,7 +11,7 @@
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
 - [Section 4: Extraterritorial jurisdiction in respect of certain offences with transnational aspects](sections/0004-extraterritorial-jurisdiction-in-respect-of-certain-offences-with-tran.md)
-- [Section 5: Attorney-General’s consent when jurisdiction claimed under section 7A](sections/0005-attorney-generals-consent-when-jurisdiction-claimed-under-section-7a.md)
+- [Section 5: Attorney-General's consent when jurisdiction claimed under section 7A](sections/0005-attorney-general-s-consent-when-jurisdiction-claimed-under-section-7a.md)
 - [Section 6: New section 98AA inserted](sections/0006-new-section-98aa-inserted.md)
 - [Section 7: New sections 127 to 138 substituted](sections/0007-new-sections-127-to-138-substituted.md)
 - [Section 8: New section 144A substituted](sections/0008-new-section-144a-substituted.md)

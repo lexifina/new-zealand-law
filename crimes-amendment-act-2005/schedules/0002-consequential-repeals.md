@@ -2,11 +2,15 @@
 
 *Made under s 11*
 
-### Age of Majority Act 1970 (1970 No 137) So much of the Schedule as relates to the principal Act.
+### Age of Majority Act 1970 (1970 No 137)
+
+So much of the Schedule as relates to the principal Act.
 
 ### Crimes Amendment Act 1969 (1969 No 82)
 
-### Crimes Amendment Act (No 3) 1985 (1985 No 60) Section 2.
+### Crimes Amendment Act (No 3) 1985 (1985 No 60)
+
+Section 2.
 
 ### Crimes Amendment Act (No 4) 1986 (1986 No 82)
 
