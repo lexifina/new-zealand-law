@@ -1,5 +1,7 @@
 # Section 92: Amendments to Waikato Electricity Authority Act 1988
 
-- **((1))** Section 2 of the Waikato Electricity Authority Act 1988 is hereby amended by omitting from paragraph (b) of the definition of the term Joint Committee (as substituted by section 11 of the Electric Power Boards Amendment Act 1989 and amended by section 23 of the Electric Power Boards Amendment Act 1990) the expression 30th day of June 1992, and substituting the expression day before the date appointed by the Governor-General in the Order in Council made under section 76(1) of this Act.
+*[repealed]*
 
-- **((2))** Section 6 of the Waikato Electricity Authority Act 1988 is hereby amended by omitting from subsection (2)﻿(as substituted by section 12 of the Electric Power Boards Amendment Act 1989 and amended by section 23 of the Electric Power Boards Amendment Act 1990) the expression 30th day of June 1992, and substituting the expression day before the date appointed by the Governor-General in the Order in Council made under section 76(1) of this Act.
+## History
+
+- Section 92 was repealed, as from 26 October 1993, by section 79(1)(e) of this Act and pursuant to regulation 2 Energy Companies Act Commencement Order 1993 (SR 1993/322).
