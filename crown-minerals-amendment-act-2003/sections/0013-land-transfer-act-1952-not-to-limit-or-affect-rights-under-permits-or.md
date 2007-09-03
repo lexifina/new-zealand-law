@@ -2,4 +2,4 @@
 
 Section 85 of the principal Act is amended by adding, as subsection (2), the following subsection:
 
-- **(“(2))** This section does not apply to particulars of a permit granted after the commencement of the Crown Minerals Amendment Act 2003.”
+- **(2)** This section does not apply to particulars of a permit granted after the commencement of the Crown Minerals Amendment Act 2003.
