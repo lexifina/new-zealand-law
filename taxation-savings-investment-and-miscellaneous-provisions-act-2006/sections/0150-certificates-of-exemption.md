@@ -2,4 +2,6 @@
 
 In section NF 9(1), after paragraph (b), the following is inserted:
 
-- **(“(c))** any portfolio investment entity:”.
+- **(c)** any portfolio investment entity:
+
+.

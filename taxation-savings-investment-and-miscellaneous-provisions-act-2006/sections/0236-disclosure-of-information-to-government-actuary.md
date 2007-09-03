@@ -2,8 +2,8 @@
 
 In section 18A(2),—
 
-- **((a))** in paragraph (b), inadequate. is replaced by inadequate; or:
+- **(a)** in paragraph (b), inadequate. is replaced by inadequate; or:
 
-- **((b))** the following is added:
+- **(b)** the following is added:
 
-  - **(“(c))** for a registered scheme approved as a complying superannuation fund for the purposes of the Income Tax Act 2004, the registered scheme no longer meets the requirements in section 35(1)﻿(a) to (c).”
+  - **(c)** for a registered scheme approved as a complying superannuation fund for the purposes of the Income Tax Act 2004, the registered scheme no longer meets the requirements in section 35(1)(a) to (c).

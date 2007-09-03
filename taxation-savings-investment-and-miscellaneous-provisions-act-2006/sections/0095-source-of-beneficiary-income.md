@@ -2,6 +2,6 @@
 
 In section HH 3C(1),—
 
-- **((a))** in the words preceding paragraph (a), either is omitted:
+- **(a)** in the words preceding paragraph (a), either is omitted:
 
-- **((b))** in paragraphs (a) to (d) and (e)﻿(i), or” is replaced wherever it occurs by
+- **(b)** in paragraphs (a) to (d) and (e)(i), ; or is replaced wherever it occurs by :.

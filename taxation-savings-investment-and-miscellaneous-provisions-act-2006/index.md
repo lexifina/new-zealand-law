@@ -69,7 +69,7 @@
 - [Section 60: Unqualified grey list CFCs](sections/0060-unqualified-grey-list-cfcs.md)
 - [Section 61: Section EX 33 replaced](sections/0061-section-ex-33-replaced.md)
 - [Section 62: New section EX 33E inserted](sections/0062-new-section-ex-33e-inserted.md)
-- [Section 63: New resident’s accrued superannuation entitlement exemption](sections/0063-new-residents-accrued-superannuation-entitlement-exemption.md)
+- [Section 63: New resident's accrued superannuation entitlement exemption](sections/0063-new-resident-s-accrued-superannuation-entitlement-exemption.md)
 - [Section 64: Four calculation methods](sections/0064-four-calculation-methods.md)
 - [Section 65: Limits on choice of calculation methods](sections/0065-limits-on-choice-of-calculation-methods.md)
 - [Section 66: New section EX 40B inserted](sections/0066-new-section-ex-40b-inserted.md)
@@ -97,13 +97,14 @@
 - [Section 88: Transfer of property or obligations under financial arrangements deemed to be at market value](sections/0088-transfer-of-property-or-obligations-under-financial-arrangements-deeme.md)
 - [Section 89: New Zealand net equity of New Zealand banking group](sections/0089-new-zealand-net-equity-of-new-zealand-banking-group.md)
 - [Section 90: Disposal and resulting acquisition of property by spouse or de facto partner on death of person](sections/0090-disposal-and-resulting-acquisition-of-property-by-spouse-or-de-facto-p.md)
-- [Section 91: Section FI 6 replaced](sections/0091-section-fi-6-replaced.md)
-- [Section 92: Relationship of section FI 2(2) to subpart CB](sections/0092-relationship-of-section-fi-2-2-to-subpart-cb.md)
+- [Section 91: Section F1 6 replaced](sections/0091-section-f1-6-replaced.md)
+- [Section 92: Relationship of section F1 2(2) to subpart CB](sections/0092-relationship-of-section-f1-2-2-to-subpart-cb.md)
 - [Section 93: Attributing interests in FIFs](sections/0093-attributing-interests-in-fifs.md)
 - [Section 94: Taxable income to be calculated generally as if group were single company](sections/0094-taxable-income-to-be-calculated-generally-as-if-group-were-single-comp.md)
 - [Section 95: Source of beneficiary income](sections/0095-source-of-beneficiary-income.md)
 - [Section 96: Distributions by Maori authority](sections/0096-distributions-by-maori-authority.md)
 - [Section 97: New subpart HL inserted](sections/0097-new-subpart-hl-inserted.md)
+- [Section 97B: Application under section HL 11](sections/0097b-application-under-section-hl-11.md)
 - [Section 98: Net losses may be offset against future net income](sections/0098-net-losses-may-be-offset-against-future-net-income.md)
 - [Section 99: FIF net losses](sections/0099-fif-net-losses.md)
 - [Section 100: Companies included in group of companies](sections/0100-companies-included-in-group-of-companies.md)
@@ -187,7 +188,7 @@
 - [Section 175: Person must disclose tax contextual information from tax advice document](sections/0175-person-must-disclose-tax-contextual-information-from-tax-advice-docume.md)
 - [Section 176: New section 28B inserted](sections/0176-new-section-28b-inserted.md)
 - [Section 177: Shareholder dividend statement to be provided by company](sections/0177-shareholder-dividend-statement-to-be-provided-by-company.md)
-- [Section 178: Statement to share supplier when share user makes replacement payment under share-lending arrangement Section 30B(d) and (h) are repealed.](sections/0178-statement-to-share-supplier-when-share-user-makes-replacement-payment.md)
+- [Section 178: Statement to share supplier when share user makes replacement payment under share-lending arrangement](sections/0178-statement-to-share-supplier-when-share-user-makes-replacement-payment.md)
 - [Section 179: Maori authority to give notice of amounts distributed](sections/0179-maori-authority-to-give-notice-of-amounts-distributed.md)
 - [Section 180: New section 31B inserted](sections/0180-new-section-31b-inserted.md)
 - [Section 181: Certification requirements for withdrawals subject to section CS 1 of Income Tax Act 2004](sections/0181-certification-requirements-for-withdrawals-subject-to-section-cs-1-of.md)
@@ -238,7 +239,7 @@
 - [Section 214: Changes in taxable periods](sections/0214-changes-in-taxable-periods.md)
 - [Section 215: When change in taxable period takes effect](sections/0215-when-change-in-taxable-period-takes-effect.md)
 - [Section 216: Taxable period returns](sections/0216-taxable-period-returns.md)
-- [Section 217: Election that sections 11A(1)﻿(q) and (r) and 20C apply](sections/0217-election-that-sections-11a-1-q-and-r-and-20c-apply.md)
+- [Section 217: Election that sections 11A(1)(q) and (r) and 20C apply](sections/0217-election-that-sections-11a-1-q-and-r-and-20c-apply.md)
 - [Section 218: Group of companies](sections/0218-group-of-companies.md)
 
 *Companies Act 1993*
@@ -303,5 +304,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 2 inserted in principal regulations](schedules/9999-new-schedule-2-inserted-in-principal-regulations.md)
-- [Schedule 2: Form of warrant](schedules/0002-form-of-warrant.md)
+- [Schedule: New Schedule 2 inserted in principal regulations](schedules/schedule-new-schedule-2-inserted-in-principal-regulations.md)
