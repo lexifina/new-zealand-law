@@ -1,7 +1,8 @@
 # Section 8: Financial provisions
 
-For the purpose of providing money to be paid or expended in the exercise of its powers under this Act, any local authority, in addition to its powers under this Act or otherwise, may from time to time—
+*[repealed]*
 
-- **((a))** By special order borrow money by way of special loan under the Local Authorities Loans Act 1956:
+## History
 
-- **((b))** In addition to its other rating powers, make, levy, and collect a rate over the whole of its district, or over any specified part or parts thereof which, in its opinion, are particularly benefited by the works or undertaking in respect of which the rate is made.
+- Section 8 was repealed, as from 1 July 1998, by section 16(1) Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Paragraph (b) was repealed, as from 29 June 1988, by section 209(1) Rating Powers Act 1988 (1988 No 97).
