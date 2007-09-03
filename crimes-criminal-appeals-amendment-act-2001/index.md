@@ -22,7 +22,7 @@
 
 ### Part 2: Validation of determinations
 
-- [Section 13: Validation of determinations made before Act commences](sections/0013-validation-of-determinations-made-before-act-commences.md)
+- [Section 13: Validation of determinations made before act commences](sections/0013-validation-of-determinations-made-before-act-commences.md)
 - [Section 14: Application for leave for rehearing](sections/0014-application-for-leave-for-rehearing.md)
 - [Section 15: Decision on application for leave for rehearing](sections/0015-decision-on-application-for-leave-for-rehearing.md)
 - [Section 16: Rehearing of appeals and applications](sections/0016-rehearing-of-appeals-and-applications.md)
