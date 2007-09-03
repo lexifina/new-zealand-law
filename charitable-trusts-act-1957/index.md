@@ -6,14 +6,15 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Act to bind the Crown](sections/0002a-act-to-bind-the-crown.md)
 
-### Part I: Vesting of Property
+### Part 1: Vesting of property
 
 - [Section 3: Property to vest in trustees or their successors](sections/0003-property-to-vest-in-trustees-or-their-successors.md)
 - [Section 4: Evidence of appointment of trustees](sections/0004-evidence-of-appointment-of-trustees.md)
 - [Section 5: Transfer of properties](sections/0005-transfer-of-properties.md)
 
-### Part II: Incorporation of Trust Boards
+### Part 2: Incorporation of trust boards
 
 - [Section 6: Interpretation](sections/0006-interpretation.md)
 - [Section 7: Trustees may apply for incorporation](sections/0007-trustees-may-apply-for-incorporation.md)
@@ -29,19 +30,19 @@
 - [Section 17: Right to appeal to Court](sections/0017-right-to-appeal-to-court.md)
 - [Section 18: Service on a Board](sections/0018-service-on-a-board.md)
 - [Section 19: Form of contracts](sections/0019-form-of-contracts.md)
-- [Section 20: Presumption of validity of acts of trustees, etc.](sections/0020-presumption-of-validity-of-acts-of-trustees-etc.md)
+- [Section 20: Presumption of validity of acts of trustees, etc](sections/0020-presumption-of-validity-of-acts-of-trustees-etc.md)
 - [Section 21: Powers in respect of property](sections/0021-powers-in-respect-of-property.md)
 - [Section 22: Power to incorporate for charitable purposes under other Acts](sections/0022-power-to-incorporate-for-charitable-purposes-under-other-acts.md)
 - [Section 23: New trusts, and alterations of rules, trusts, or registered office](sections/0023-new-trusts-and-alterations-of-rules-trusts-or-registered-office.md)
-- [Section 24: Voluntary winding up of society as a Board](sections/0024-voluntary-winding-up-of-society-as-a-board.md)
-- [Section 25: Winding up of a Board by the Court](sections/0025-winding-up-of-a-board-by-the-court.md)
+- [Section 24: Voluntary liquidation of society as a Board](sections/0024-voluntary-liquidation-of-society-as-a-board.md)
+- [Section 25: Liquidation of a Board by Court](sections/0025-liquidation-of-a-board-by-court.md)
 - [Section 26: Dissolution by Registrar](sections/0026-dissolution-by-registrar.md)
-- [Section 27: Distribution of surplus assets on winding up or dissolution](sections/0027-distribution-of-surplus-assets-on-winding-up-or-dissolution.md)
+- [Section 27: Distribution of surplus assets](sections/0027-distribution-of-surplus-assets.md)
 - [Section 28: Register of Boards and seal of Registrar](sections/0028-register-of-boards-and-seal-of-registrar.md)
 - [Section 29: Inspection, production, and evidence of documents kept by Registrar](sections/0029-inspection-production-and-evidence-of-documents-kept-by-registrar.md)
 - [Section 30: Exemption from fees](sections/0030-exemption-from-fees.md)
 
-### Part III: Schemes in Respect of Certain Charitable Trusts
+### Part 3: Schemes in respect of certain charitable trusts
 
 - [Section 31: Interpretation](sections/0031-interpretation.md)
 - [Section 32: Property may be disposed of for other charitable purposes](sections/0032-property-may-be-disposed-of-for-other-charitable-purposes.md)
@@ -51,9 +52,9 @@
 - [Section 36: Scheme to be advertised](sections/0036-scheme-to-be-advertised.md)
 - [Section 37: Opposition to scheme](sections/0037-opposition-to-scheme.md)
 
-### Part IV: Schemes in Respect of Charitable Funds Raised by Voluntary Contribution
+### Part 4: Schemes in respect of charitable funds raised by voluntary contribution
 
-- [Section 38: Meaning of term charitable purpose in this Part of Act](sections/0038-meaning-of-term-charitable-purpose-in-this-part-of-act.md)
+- [Section 38: Meaning of term *charitable purpose* in this Part of Act](sections/0038-meaning-of-term-charitable-purpose-in-this-part-of-act.md)
 - [Section 39: Funds to which this Part of Act applies](sections/0039-funds-to-which-this-part-of-act-applies.md)
 - [Section 40: Property may be disposed of for other charitable purposes](sections/0040-property-may-be-disposed-of-for-other-charitable-purposes.md)
 - [Section 41: Extension of powers or alteration of mode of administration of trust](sections/0041-extension-of-powers-or-alteration-of-mode-of-administration-of-trust.md)
@@ -62,12 +63,12 @@
 - [Section 44: Subsequent advertisement or notice of other newly proposed purpose](sections/0044-subsequent-advertisement-or-notice-of-other-newly-proposed-purpose.md)
 - [Section 45: Proceedings at meetings](sections/0045-proceedings-at-meetings.md)
 - [Section 46: Scheme committee](sections/0046-scheme-committee.md)
-- [Section 47: Scheme, etc., to be laid before the Attorney-General](sections/0047-scheme-etc-to-be-laid-before-the-attorney-general.md)
+- [Section 47: Scheme, etc, to be laid before the Attorney-General](sections/0047-scheme-etc-to-be-laid-before-the-attorney-general.md)
 - [Section 48: Powers and duties of Attorney-General](sections/0048-powers-and-duties-of-attorney-general.md)
 - [Section 49: Contributor may get back money before date fixed for first meeting of contributors](sections/0049-contributor-may-get-back-money-before-date-fixed-for-first-meeting-of.md)
 - [Section 50: Attorney-General or Court may dispense with meeting of contributors](sections/0050-attorney-general-or-court-may-dispense-with-meeting-of-contributors.md)
 
-### Part V: Miscellaneous Provisions
+### Part 5: Miscellaneous provisions
 
 - [Section 51: Administration of schemes](sections/0051-administration-of-schemes.md)
 - [Section 52: Expenses of scheme](sections/0052-expenses-of-scheme.md)
@@ -80,11 +81,13 @@
 - [Section 59: Holder of property to transfer it in accordance with scheme](sections/0059-holder-of-property-to-transfer-it-in-accordance-with-scheme.md)
 - [Section 60: Proceedings to enforce or vary charitable trust or to require a new scheme](sections/0060-proceedings-to-enforce-or-vary-charitable-trust-or-to-require-a-new-sc.md)
 - [Section 61: Alteration of rules of society or corporation not to affect existing trusts](sections/0061-alteration-of-rules-of-society-or-corporation-not-to-affect-existing-t.md)
+- [Section 61A: Trusts for recreational and similar purposes](sections/0061a-trusts-for-recreational-and-similar-purposes.md)
+- [Section 61B: Inclusion of non-charitable and invalid purposes not to invalidate a trust](sections/0061b-inclusion-of-non-charitable-and-invalid-purposes-not-to-invalidate-a-t.md)
 - [Section 62: Regulations](sections/0062-regulations.md)
-- [Section 63: Repeals, amendment, and savings](sections/0063-repeals-amendment-and-savings.md)
+- [Section 63: Repeals, amendments, and savings](sections/0063-repeals-amendments-and-savings.md)
 
 ### Schedules
 
-- [FIRST SCHEDULE: Memorandum of Appointment of New Trustees](schedules/0001-memorandum-of-appointment-of-new-trustees.md)
-- [SECOND SCHEDULE: Forms of Application for Incorporation as A Board](schedules/0002-forms-of-application-for-incorporation-as-a-board.md)
-- [THIRD SCHEDULE: Enactments Repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 1: Memorandum of appointment of new trustees](schedules/0001-memorandum-of-appointment-of-new-trustees.md)
+- [Schedule 2: Forms of application for incorporation as a board](schedules/0002-forms-of-application-for-incorporation-as-a-board.md)
+- [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)

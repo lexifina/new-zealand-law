@@ -1,14 +1,18 @@
 # Section 29: Inspection, production, and evidence of documents kept by Registrar
 
-- **((1))** Any person may inspect the documents kept by the Registrar on payment of such fees as may be prescribed.
+- **(1)** Any person may inspect the documents kept by the Registrar on payment of such fees as may be prescribed.
 
-- **((2))** Any Board may, on payment of the prescribed fee and on proof that every certificate of the incorporation of the Board which has previously been issued has been lost or destroyed, require the Registrar to issue under his seal a further certificate of incorporation in respect of the Board.
+- **(2)** Any Board may, on payment of the prescribed fee and on proof that every certificate of the incorporation of the Board which has previously been issued has been lost or destroyed, require the Registrar to issue under his seal a further certificate of incorporation in respect of the Board.
 
-- **((3))** Any person may, on payment of the prescribed fee, require a copy of or extract from the register or any document lodged with the Registrar under this Act to be given or certified by the Registrar under his hand and seal.
+- **(3)** Any person may, on payment of the prescribed fee, require a copy of or extract from the register or any document lodged with the Registrar under this Act to be given or certified by the Registrar under his hand and seal.
 
-- **((4))** No process for compelling the production of any document kept by the Registrar shall issue from any Court, except with the leave of that Court, and any such process if issued shall bear thereon a statement that it is issued with the leave of the Court.
+- **(4)** No process for compelling the production of any document kept by the Registrar shall issue from any Court, except with the leave of that Court, and any such process if issued shall bear thereon a statement that it is issued with the leave of the Court.
 
-- **((5))** A copy of or extract from any document kept by or lodged with the Registrar under this Part of this Act, certified to be a true copy or extract under the hand and seal of the Registrar (whose official position it shall not be necessary to prove), shall in all legal proceedings be admissible in evidence as of equal validity with the original document.
+- **(5)** A copy of or extract from any document kept by or lodged with the Registrar under this Part of this Act, certified to be a true copy or extract under the hand and seal of the Registrar (whose official position it shall not be necessary to prove), shall in all legal proceedings be admissible in evidence as of equal validity with the original document.
 
-- **((6))** At any time while there are no regulations prescribing the fees payable under this section, or so far as no such fees are prescribed by any regulations, the fees so payable shall be the same as those payable under the corresponding provisions in section nine of the Companies Act 1955.
-  All fees paid to the Registrar under this Act shall be paid into the Public Account, and shall form part of the Consolidated Fund.
+- **(6)** At any time while there are no regulations prescribing the fees payable under this section, or so far as no such fees are prescribed by any regulations, the fees so payable shall be the same as those payable under the corresponding provisions in section 9 of the Companies Act 1955.
+  All fees paid to the Registrar under this Act shall be paid into the Public Account, and shall form part of the Consolidated Account.
+
+## History
+
+- In subsection (6) the reference to the Consolidated Account were substituted for a reference to the Consolidated Revenue Account (as substituted for a reference to the Consolidated Fund by section 4(4) of the Public Revenues Amendment Act 1963) by section 114(6) of the Public Finance Act 1977.
