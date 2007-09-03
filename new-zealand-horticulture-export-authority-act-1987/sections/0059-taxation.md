@@ -1,3 +1,7 @@
 # Section 59: Taxation
 
-The Authority shall be exempt from land tax and income tax.
+*[repealed]*
+
+## History
+
+- Section 59 was repealed, as from 1 April 1990, by section 10 Land Tax Amendment Act 1989 (1989 No 50).

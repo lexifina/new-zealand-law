@@ -9,7 +9,7 @@
 - [Section 3: Application and limitation of Act](sections/0003-application-and-limitation-of-act.md)
 - [Section 4: Administration of Act](sections/0004-administration-of-act.md)
 
-### Part I: New Zealand Horticulture Export Authority
+### Part 1: New Zealand Horticulture Export Authority
 
 - [Section 5: Establishment](sections/0005-establishment.md)
 - [Section 6: Functions of Authority](sections/0006-functions-of-authority.md)
@@ -30,13 +30,14 @@
 - [Section 21: Protection in respect of acts of Authority and members](sections/0021-protection-in-respect-of-acts-of-authority-and-members.md)
 - [Section 22: Protection of information supplied to Authority](sections/0022-protection-of-information-supplied-to-authority.md)
 - [Section 23: Contracts of Authority and members](sections/0023-contracts-of-authority-and-members.md)
+- [Section 23A: Performance reviews](sections/0023a-performance-reviews.md)
 
-### Part II: Prescribed Products
+### Part 2: Prescribed products
 
 - [Section 24: Order in Council may declare product to be prescribed product](sections/0024-order-in-council-may-declare-product-to-be-prescribed-product.md)
 - [Section 25: Requirements to be met before product may become a prescribed product](sections/0025-requirements-to-be-met-before-product-may-become-a-prescribed-product.md)
 
-*Export Marketing Strategy to be Formulated Where Product Subject to Export Licensing*
+*Export marketing strategy to be formulated where product subject to export licensing*
 
 - [Section 26: Export marketing strategy to be formulated where product subject to export licensing](sections/0026-export-marketing-strategy-to-be-formulated-where-product-subject-to-ex.md)
 - [Section 27: Export marketing strategy to be kept under review](sections/0027-export-marketing-strategy-to-be-kept-under-review.md)
@@ -44,13 +45,13 @@
 - [Section 29: Date of coming into force of approved strategy or proposal for purposes of export licensing](sections/0029-date-of-coming-into-force-of-approved-strategy-or-proposal-for-purpose.md)
 - [Section 30: Notification of approval of strategy or proposal](sections/0030-notification-of-approval-of-strategy-or-proposal.md)
 
-*Amendment or Revocation of Order in Council Declaring Product to be Prescribed Product*
+*Amendment or revocation of Order in Council declaring product to be prescribed product*
 
 - [Section 31: Amendment or revocation of Order in Council](sections/0031-amendment-or-revocation-of-order-in-council.md)
-- [Section 32: Requirements to be met before Ministers may recommend amendment of Order in Council](sections/0032-requirements-to-be-met-before-ministers-may-recommend-amendment-of-ord.md)
-- [Section 33: Requirements to be met before Ministers may recommend revocation of Order in Council](sections/0033-requirements-to-be-met-before-ministers-may-recommend-revocation-of-or.md)
+- [Section 32: Requirements to be met before Minister may recommend amendment of Order in Council](sections/0032-requirements-to-be-met-before-minister-may-recommend-amendment-of-orde.md)
+- [Section 33: Requirements to be met before Minister may recommend revocation of Order in Council](sections/0033-requirements-to-be-met-before-minister-may-recommend-revocation-of-ord.md)
 
-### Part III: Export Licensing
+### Part 3: Export licensing
 
 - [Section 34: Exporters of prescribed product to hold export licence](sections/0034-exporters-of-prescribed-product-to-hold-export-licence.md)
 - [Section 35: Application for export licence](sections/0035-application-for-export-licence.md)
@@ -60,6 +61,7 @@
 - [Section 39: Revocation, suspension, and cancellation of licences](sections/0039-revocation-suspension-and-cancellation-of-licences.md)
 - [Section 40: Exemption for single operation or trial shipment](sections/0040-exemption-for-single-operation-or-trial-shipment.md)
 - [Section 41: Exemption from compliance with export marketing strategy](sections/0041-exemption-from-compliance-with-export-marketing-strategy.md)
+- [Section 41A: Reconsideration of refusal or revocation of exemption, etc](sections/0041a-reconsideration-of-refusal-or-revocation-of-exemption-etc.md)
 - [Section 42: Register of export licences](sections/0042-register-of-export-licences.md)
 
 *Appeals*
@@ -73,7 +75,7 @@
 - [Section 49: Extension of time](sections/0049-extension-of-time.md)
 - [Section 50: Date of hearing](sections/0050-date-of-hearing.md)
 
-### Part IV: Financial Provisions
+### Part 4: Financial provisions
 
 - [Section 51: Funds of Authority](sections/0051-funds-of-authority.md)
 - [Section 52: Bank accounts](sections/0052-bank-accounts.md)
@@ -83,9 +85,9 @@
 - [Section 56: Unauthorised expenditure](sections/0056-unauthorised-expenditure.md)
 - [Section 57: Audit of accounts](sections/0057-audit-of-accounts.md)
 - [Section 58: Annual report and statement of accounts](sections/0058-annual-report-and-statement-of-accounts.md)
-- [Section 59: Taxation](sections/0059-taxation.md)
+- [Section 59: Taxation](sections/0059-taxation.md) *(repealed)*
 
-### Part V: Miscellaneous Provisions
+### Part 5: Miscellaneous provisions
 
 - [Section 60: Act not to derogate from or limit Commerce Act 1986](sections/0060-act-not-to-derogate-from-or-limit-commerce-act-1986.md)
 - [Section 61: Service of notices](sections/0061-service-of-notices.md)
