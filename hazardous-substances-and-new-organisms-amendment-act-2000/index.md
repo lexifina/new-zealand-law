@@ -13,7 +13,7 @@
 - [Section 7: Determination of new organism or hazardous substance](sections/0007-determination-of-new-organism-or-hazardous-substance.md)
 - [Section 8: Application for approval to import or manufacture hazardous substances](sections/0008-application-for-approval-to-import-or-manufacture-hazardous-substances.md)
 - [Section 9: New section 28A inserted](sections/0009-new-section-28a-inserted.md)
-- [Section 10: New section 29A inserted](sections/0010-new-section-29a-inserted.md)
+- [Section 10: New section 29A inserted](sections/0010-new-section-29a-inserted.md) *(repealed)*
 - [Section 11: Importing hazardous substances in containment](sections/0011-importing-hazardous-substances-in-containment.md)
 - [Section 12: Application for hazardous substance containment approval](sections/0012-application-for-hazardous-substance-containment-approval.md)
 - [Section 13: Decision on application](sections/0013-decision-on-application.md)
@@ -44,6 +44,6 @@
 - [Section 38: Transitional provisions - pesticides](sections/0038-transitional-provisions-pesticides.md)
 - [Section 39: Application of this Part](sections/0039-application-of-this-part.md)
 - [Section 40: Transitional provisions - toxic substances](sections/0040-transitional-provisions-toxic-substances.md)
-- [Section 41: Third Schedule](sections/0041-third-schedule.md)
-- [Section 42: Fourth Schedule](sections/0042-fourth-schedule.md)
-- [Section 43: Seventh Schedule](sections/0043-seventh-schedule.md)
+- [Section 41: Schedule 3](sections/0041-schedule-3.md)
+- [Section 42: Schedule 4](sections/0042-schedule-4.md)
+- [Section 43: Schedule 7](sections/0043-schedule-7.md)
