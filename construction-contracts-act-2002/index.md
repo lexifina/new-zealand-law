@@ -94,40 +94,40 @@
 - [Section 40: Consolidation of adjudication proceedings](sections/0040-consolidation-of-adjudication-proceedings.md)
 - [Section 41: Duties of adjudicator](sections/0041-duties-of-adjudicator.md)
 - [Section 42: Powers of adjudicator](sections/0042-powers-of-adjudicator.md)
-- [Section 43: When adjudicator’s powers not affected](sections/0043-when-adjudicators-powers-not-affected.md)
+- [Section 43: When adjudicator's powers not affected](sections/0043-when-adjudicator-s-powers-not-affected.md)
 - [Section 44: Adjudicator may draw inferences and determine dispute based on available information](sections/0044-adjudicator-may-draw-inferences-and-determine-dispute-based-on-availab.md)
 
-#### Subpart 4: Adjudicator’s determination
+#### Subpart 4: Adjudicator's determination
 
-- [Section 45: Adjudicator’s determination: matters to be considered](sections/0045-adjudicators-determination-matters-to-be-considered.md)
-- [Section 46: Adjudicator’s determination: timing](sections/0046-adjudicators-determination-timing.md)
-- [Section 47: Adjudicator’s determination: form](sections/0047-adjudicators-determination-form.md)
-- [Section 48: Adjudicator’s determination: substance](sections/0048-adjudicators-determination-substance.md)
+- [Section 45: Adjudicator's determination: matters to be considered](sections/0045-adjudicator-s-determination-matters-to-be-considered.md)
+- [Section 46: Adjudicator's determination: timing](sections/0046-adjudicator-s-determination-timing.md)
+- [Section 47: Adjudicator's determination: form](sections/0047-adjudicator-s-determination-form.md)
+- [Section 48: Adjudicator's determination: substance](sections/0048-adjudicator-s-determination-substance.md)
 - [Section 49: Approval for issue of charging order over construction site owned by respondent](sections/0049-approval-for-issue-of-charging-order-over-construction-site-owned-by-r.md)
 - [Section 50: Determination of liability of owner who is not respondent and approval of charging order over construction site owned by that owner](sections/0050-determination-of-liability-of-owner-who-is-not-respondent-and-approval.md)
 - [Section 51: Owner who is not respondent may discharge liability and recover amount from respondent](sections/0051-owner-who-is-not-respondent-may-discharge-liability-and-recover-amount.md)
 
-*Review of adjudicator’s determination in respect of owner who is not respondent*
+*Review of adjudicator's determination in respect of owner who is not respondent*
 
-- [Section 52: Owner who is not respondent may apply to District Court for review of adjudicator’s determination](sections/0052-owner-who-is-not-respondent-may-apply-to-district-court-for-review-of.md)
+- [Section 52: Owner who is not respondent may apply to District Court for review of adjudicator's determination](sections/0052-owner-who-is-not-respondent-may-apply-to-district-court-for-review-of.md)
 - [Section 53: Procedure for seeking review](sections/0053-procedure-for-seeking-review.md)
 - [Section 54: Powers of District Court on review](sections/0054-powers-of-district-court-on-review.md)
-- [Section 55: Effect of review on adjudicator’s determination](sections/0055-effect-of-review-on-adjudicators-determination.md)
+- [Section 55: Effect of review on adjudicator's determination](sections/0055-effect-of-review-on-adjudicator-s-determination.md)
 
 *Costs of adjudication proceedings*
 
 - [Section 56: Costs of adjudication proceedings](sections/0056-costs-of-adjudication-proceedings.md)
 
-*Adjudicator’s fees*
+*Adjudicator's fees*
 
-- [Section 57: Adjudicator’s fees](sections/0057-adjudicators-fees.md)
+- [Section 57: Adjudicator's fees](sections/0057-adjudicator-s-fees.md)
 
-#### Subpart 5: Effect of adjudicator’s determination
+#### Subpart 5: Effect of adjudicator's determination
 
-- [Section 58: Enforceability of adjudicator’s determination](sections/0058-enforceability-of-adjudicators-determination.md)
-- [Section 59: Consequences of not complying with adjudicator's determination under section 48(1)﻿(a)](sections/0059-consequences-of-not-complying-with-adjudicator-s-determination-under-s.md)
-- [Section 60: Effect of review or other proceeding on adjudicator’s determination under section 48(1)﻿(a)](sections/0060-effect-of-review-or-other-proceeding-on-adjudicators-determination-und.md)
-- [Section 61: Consequence of not complying with adjudicator’s determination under section 48(1)﻿(b) or (2)](sections/0061-consequence-of-not-complying-with-adjudicators-determination-under-sec.md)
+- [Section 58: Enforceability of adjudicator's determination](sections/0058-enforceability-of-adjudicator-s-determination.md)
+- [Section 59: Consequences of not complying with adjudicator's determination under section 48(1)(a)](sections/0059-consequences-of-not-complying-with-adjudicator-s-determination-under-s.md)
+- [Section 60: Effect of review or other proceeding on adjudicator's determination under section 48(1)(a)](sections/0060-effect-of-review-or-other-proceeding-on-adjudicator-s-determination-un.md)
+- [Section 61: Consequence of not complying with adjudicator's determination under section 48(1)(b) or (2)](sections/0061-consequence-of-not-complying-with-adjudicator-s-determination-under-se.md)
 
 #### Subpart 6: Miscellaneous matters relating to adjudication
 
@@ -135,7 +135,7 @@
 - [Section 63: Special provisions for adjudication if approval for charging order is sought by claimant](sections/0063-special-provisions-for-adjudication-if-approval-for-charging-order-is.md)
 - [Section 64: Compliance with requirements of Act relating to supply of certain information](sections/0064-compliance-with-requirements-of-act-relating-to-supply-of-certain-info.md)
 - [Section 65: Nominating authorities](sections/0065-nominating-authorities.md)
-- [Section 66: Claimant may seek fresh adjudication if no adjudicator’s notice of acceptance received or dispute not determined](sections/0066-claimant-may-seek-fresh-adjudication-if-no-adjudicators-notice-of-acce.md)
+- [Section 66: Claimant may seek fresh adjudication if no adjudicator's notice of acceptance received or dispute not determined](sections/0066-claimant-may-seek-fresh-adjudication-if-no-adjudicator-s-notice-of-acc.md)
 - [Section 67: Parties may be represented at adjudication proceedings](sections/0067-parties-may-be-represented-at-adjudication-proceedings.md)
 - [Section 68: Confidentiality of adjudication proceedings](sections/0068-confidentiality-of-adjudication-proceedings.md)
 - [Section 69: Adjudicators not compellable witnesses](sections/0069-adjudicators-not-compellable-witnesses.md)
@@ -149,18 +149,18 @@
 
 - [Section 72: Suspension of construction work](sections/0072-suspension-of-construction-work.md)
 
-#### Subpart 2: Enforcement of adjudicator’s determination
+#### Subpart 2: Enforcement of adjudicator's determination
 
 
-*Enforcement of adjudicator’s determination generally*
+*Enforcement of adjudicator's determination generally*
 
-- [Section 73: Enforcement of adjudicator’s determination](sections/0073-enforcement-of-adjudicators-determination.md)
+- [Section 73: Enforcement of adjudicator's determination](sections/0073-enforcement-of-adjudicator-s-determination.md)
 - [Section 74: Defendant may oppose entry as judgment](sections/0074-defendant-may-oppose-entry-as-judgment.md)
 - [Section 75: Entry as judgment if defendant takes no steps](sections/0075-entry-as-judgment-if-defendant-takes-no-steps.md)
 
-*Enforcement of adjudicator’s determination involving charging order in respect of construction site*
+*Enforcement of adjudicator's determination involving charging order in respect of construction site*
 
-- [Section 76: Enforcement of adjudicator’s determination involving charging order in respect of construction site](sections/0076-enforcement-of-adjudicators-determination-involving-charging-order-in.md)
+- [Section 76: Enforcement of adjudicator's determination involving charging order in respect of construction site](sections/0076-enforcement-of-adjudicator-s-determination-involving-charging-order-in.md)
 
 *Miscellaneous*
 

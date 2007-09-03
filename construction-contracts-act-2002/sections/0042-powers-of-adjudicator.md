@@ -1,23 +1,23 @@
 # Section 42: Powers of adjudicator
 
-- **((1))** An adjudicator may—
+- **(1)** An adjudicator may—
 
-  - **((a))** conduct the adjudication in any manner that he or she thinks fit; and
+  - **(a)** conduct the adjudication in any manner that he or she thinks fit; and
 
-  - **((b))** request further written submissions from the parties to the adjudication, but must give the relevant parties an opportunity to comment on those submissions; and
+  - **(b)** request further written submissions from the parties to the adjudication, but must give the relevant parties an opportunity to comment on those submissions; and
 
-  - **((c))** request the parties to the adjudication to provide copies of any documents that he or she may reasonably require; and
+  - **(c)** request the parties to the adjudication to provide copies of any documents that he or she may reasonably require; and
 
-  - **((d))** set deadlines for further submissions and comments by the parties; and
+  - **(d)** set deadlines for further submissions and comments by the parties; and
 
-  - **((e))** appoint an expert adviser to report on specific issues (as long as the parties are notified before the appointment is made); and
+  - **(e)** appoint an expert adviser to report on specific issues (as long as the parties are notified before the appointment is made); and
 
-  - **((f))** call a conference of the parties; and
+  - **(f)** call a conference of the parties; and
 
-  - **((g))** carry out an inspection of any construction work or any other thing to which the dispute relates (as long as the consent of the owner or occupier is obtained before entry to any land or premises is made and, if the owner or occupier is a party to the adjudication, that party’s consent must not be unreasonably withheld); and
+  - **(g)** carry out an inspection of any construction work or any other thing to which the dispute relates (as long as the consent of the owner or occupier is obtained before entry to any land or premises is made and, if the owner or occupier is a party to the adjudication, that party's consent must not be unreasonably withheld); and
 
-  - **((h))** request the parties to do any other thing during the course of an adjudication that he or she considers may reasonably be required to enable the effective and complete determination of the questions that have arisen in the adjudication; and
+  - **(h)** request the parties to do any other thing during the course of an adjudication that he or she considers may reasonably be required to enable the effective and complete determination of the questions that have arisen in the adjudication; and
 
-  - **((i))** issue any other reasonable directions that relate to the conduct of the adjudication.
+  - **(i)** issue any other reasonable directions that relate to the conduct of the adjudication.
 
-- **((2))** The parties to the adjudication must comply with any request or direction of the adjudicator made or given in accordance with this section.
+- **(2)** The parties to the adjudication must comply with any request or direction of the adjudicator made or given in accordance with this section.

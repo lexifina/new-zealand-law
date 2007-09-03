@@ -2,10 +2,10 @@
 
 The parties to a construction contract are free to agree between themselves on a mechanism for determining—
 
-- **((a))** the number of progress payments under the contract:
+- **(a)** the number of progress payments under the contract:
 
-- **((b))** the interval between those payments:
+- **(b)** the interval between those payments:
 
-- **((c))** the amount of each of those payments:
+- **(c)** the amount of each of those payments:
 
-- **((d))** the date when each of those payments becomes due.
+- **(d)** the date when each of those payments becomes due.

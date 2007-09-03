@@ -1,13 +1,13 @@
 # Section 37: Response to adjudication claim
 
-- **((1))** A respondent may serve on the adjudicator a written response to the adjudication claim—
+- **(1)** A respondent may serve on the adjudicator a written response to the adjudication claim—
 
-  - **((a))** within 5 working days after receiving that claim; or
+  - **(a)** within 5 working days after receiving that claim; or
 
-  - **((b))** within any further time that the parties to the adjudication agree; or
+  - **(b)** within any further time that the parties to the adjudication agree; or
 
-  - **((c))** within any further time that the adjudicator may allow if the adjudicator considers that, in the circumstances, the additional time is reasonably required to enable the respondent to complete the written response.
+  - **(c)** within any further time that the adjudicator may allow if the adjudicator considers that, in the circumstances, the additional time is reasonably required to enable the respondent to complete the written response.
 
-- **((2))** The response may be accompanied by any other documents.
+- **(2)** The response may be accompanied by any other documents.
 
-- **((3))** The respondent must serve a copy of the response and any accompanying documents on the claimant and every other party to the adjudication either before or immediately after they are served on the adjudicator.
+- **(3)** The respondent must serve a copy of the response and any accompanying documents on the claimant and every other party to the adjudication either before or immediately after they are served on the adjudicator.
