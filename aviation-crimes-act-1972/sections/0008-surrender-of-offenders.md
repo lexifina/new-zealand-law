@@ -1,6 +1,7 @@
 # Section 8: Surrender of offenders
 
-- **((1))** Where the surrender of a person is sought under either the Extradition Act 1965 or the Fugitive Offenders Act 1881 of the United Kingdom Parliament in respect of any act or omission which amounts to the crime of hijacking or to any crime described in section 5 of this Act (including attempting to commit any of the crimes so described, aiding, abetting, inciting, counselling, or procuring any person to commit the crime of hijacking or any of the crimes so described, inciting, counselling, or attempting to procure any person to commit the crime of hijacking or any of the crimes so described when it is not in fact committed, and being an accessory after the 'fact to the crime of hijacking or any of the crimes so described), and for which the person whose surrender is sought could be tried and punished in the country seeking surrender, being a country which is a party to the Hague Convention or the Montreal Convention, as the case may require, that act or omission shall be deemed to have been committed within the jurisdiction of that country notwithstanding that it was committed outside the territory of that country.
-  A certificate given under the hand of the Minister of Foreign Affairs that a country is a party to either Convention shall be sufficient evidence of that fact.
+*[repealed]*
 
-- **((2))** For the purposes of this section, the term country includes any territory for whose international relations the Government of a country is responsible and to which the extradition treaty (if any) and the Hague Convention or, as the case may be, the Montreal Convention, extends.
+## History
+
+- Section 7 was substituted, and section 8 was repealed, as from 1 September 1999, by section 111 Extradition Act 1999 (1999 No 55).

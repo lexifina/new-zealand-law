@@ -1,13 +1,13 @@
-# Section 11: Taking firearms, explosives, etc., on to aircraft
+# Section 11: Taking firearms, explosives, etc, on to aircraft
 
-- **((1))** Everyone commits a crime, and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, or without the permission of the owner or operator of the aircraft or of a person duly authorised by either of them to give such permission, takes or attempts to take on board any aircraft—
+- **(1)** Everyone commits a crime, and is liable on conviction on indictment to imprisonment for a term not exceeding 5 years, who, without lawful authority or reasonable excuse, or without the permission of the owner or operator of the aircraft or of a person duly authorised by either of them to give such permission, takes or attempts to take on board any aircraft—
 
-  - **((a))** Any firearm; or
+  - **(a)** Any firearm; or
 
-  - **((b))** Any other dangerous or offensive weapon or instrument of any kind whatsoever; or
+  - **(b)** Any other dangerous or offensive weapon or instrument of any kind whatsoever; or
 
-  - **((c))** Any ammunition; or
+  - **(c)** Any ammunition; or
 
-  - **((d))** Any explosive substance or device, or any other injurious substance or device of any kind whatsoever which could be used to endanger the safety of the aircraft or of persons on board the aircraft.
+  - **(d)** Any explosive substance or device, or any other injurious substance or device of any kind whatsoever which could be used to endanger the safety of the aircraft or of persons on board the aircraft.
 
-- **((2))** For the purposes of this section, the term firearm means any gun, rifle, or pistol, whether acting by force of explosives or not; and includes any such gun, rifle, or pistol which for the time being is not capable of discharging any shot, bullet, or other missile, but which by its completion or the replacement of any component part or parts or the correction or repair of any defect or defects, would be so capable; and also includes any such gun, rifle, or pistol which is for the time being dismantled.
+- **(2)** For the purposes of this section, the term **firearm** means any gun, rifle, or pistol, whether acting by force of explosives or not; and includes any such gun, rifle, or pistol which for the time being is not capable of discharging any shot, bullet, or other missile, but which by its completion or the replacement of any component part or parts or the correction or repair of any defect or defects, would be so capable; and also includes any such gun, rifle, or pistol which is for the time being dismantled.

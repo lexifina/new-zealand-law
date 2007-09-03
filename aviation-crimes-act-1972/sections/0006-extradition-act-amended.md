@@ -1,7 +1,7 @@
 # Section 6: Extradition Act amended
 
-The First Schedule to the Extradition Act 1965 is hereby amended by adding to Part II (as substituted by section 4(2) of the Extradition Amendment Act 1969 and amended by section 3(2) of the Narcotics Amendment Act 1970), in the appropriate columns thereof, the following words:
+*[repealed]*
 
-| “The Aviation Crimes Act 1972 | 3 | Hijacking |
-| --- | --- | --- |
-|  | 5 | Other crimes relating to aircraft” |
+## History
+
+- Section 6 was repealed, as from 1 September 1999, by section 7 Aviation Crimes Amendment Act 1999 (1999 No 57).
