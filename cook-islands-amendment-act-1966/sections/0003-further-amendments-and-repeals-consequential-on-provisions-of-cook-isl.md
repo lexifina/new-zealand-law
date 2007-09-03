@@ -1,21 +1,17 @@
 # Section 3: Further amendments and repeals consequential on provisions of Cook Islands legislation
 
-- **((1))** Section. 76 of the Cook Islands Amendment Act 1957 is hereby amended by repealing the definitions of the terms Cook Islands Public Service and employee, and substituting the following definitions:
+- **(1)** This subsection amended s 76 Cook Islands Amendment Act 1957 (1957 No 103).
 
-  “‘Cook Islands Public Service’ means the Cook Islands Public Service constituted by Article 72 of the Constitution:
+- **(2)** The following enactments are hereby repealed:
 
-  “‘Employee’, in relation to the Cook Islands Public Service, means a person who is an employee of that Service under the law for the time being in force in the Cook Islands:”.
+  - **(a)** Sections 77, 78, 79, 80, 81, 82, 83A, 84, and 84A of the Cook Islands Amendment Act 1957:
 
-- **((2))** The following enactments are hereby repealed:
+  - **(b)** Section 17 of the Cook Islands Amendment Act 1962:
 
-  - **((a))** Sections 77, 78, 79, 80, 81, 82, 83a, 84, and 84a of the Cook Islands Amendment Act 1957:
+  - **(c)** Section 55 of the Cook Islands Amendment Act 1964:
 
-  - **((b))** Section 17 of the Cook Islands Amendment Act 1962:
+  - **(d)** So much of Schedule 2 to the Cook Islands Amendment Act 1965 as relates to the following provisions of the Cook Islands Amendment Act 1957:
 
-  - **((c))** Section 55 of the Cook Islands Amendment Act 1964:
+    - **(i)** The definition of the term **Cook Islands Public Service** in section 76:
 
-  - **((d))** So much of the Second Schedule to the Cook Islands Amendment Act 1965 as relates to the following provisions of the Cook Islands Amendment Act 1957:
-
-    - **((i))** The definition of the term Cook Islands Public Service in section 76:
-
-    - **((ii))** Sections 77, 78,80,81,82, and 83A.
+    - **(ii)** Sections 77, 78, 80, 81, 82, and 83A.
