@@ -7,20 +7,20 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-*Disclosure by Investment Advisers and Investment Brokers*
+### Part : Disclosure by investment advisers and investment brokers
 
 - [Section 3: Initial disclosure by investment advisers and investment brokers](sections/0003-initial-disclosure-by-investment-advisers-and-investment-brokers.md)
 - [Section 4: Request disclosure by investment advisers](sections/0004-request-disclosure-by-investment-advisers.md)
 
-*Method of Disclosure*
+### Part : Method of disclosure
 
 - [Section 5: Method of disclosure](sections/0005-method-of-disclosure.md)
 
-*Disclosure not to be Misleading*
+### Part : Disclosure not to be misleading
 
 - [Section 6: Disclosure not to be misleading](sections/0006-disclosure-not-to-be-misleading.md)
 
-*Enforcement*
+### Part : Enforcement
 
 - [Section 7: Power to order certain persons not to give investment advice or receive investment money or investment property](sections/0007-power-to-order-certain-persons-not-to-give-investment-advice-or-receiv.md)
 - [Section 8: Injunctions may be granted by Court for contravention](sections/0008-injunctions-may-be-granted-by-court-for-contravention.md)
