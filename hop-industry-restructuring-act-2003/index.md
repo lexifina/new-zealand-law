@@ -32,4 +32,4 @@
 
 ### Schedules
 
-- [Schedule : Provisions relating to restructuring of Board](schedules/9999-provisions-relating-to-restructuring-of-board/index.md)
+- [Schedule: Provisions relating to restructuring of Board](schedules/schedule-provisions-relating-to-restructuring-of-board.md)

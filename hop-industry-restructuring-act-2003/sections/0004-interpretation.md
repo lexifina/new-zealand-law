@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **chairperson** means the person who held office as the chairperson of the Board immediately before the restructuring day
 
-**company** means the company deemed to be registered under the Companies Act 1993 and the Co-operative Companies Act 1996 with the name New Zealand Hop Marketers Limited
+**company** means the company deemed to be registered under the Companies Act 1993 and the Co-operative companies Act 1996 with the name New Zealand Hop Marketers Limited
 
 **hop plant** means the plant with the scientific name *Humulus lupulus*
 
@@ -16,23 +16,23 @@ In this Act, unless the context otherwise requires,—
 
 **producer** means a person—
 
-- **((a))** who has signed a Hop Supplier Agreement with the Board as at 31 July 2003; and
+- **(a)** who has signed a Hop Supplier Agreement with the Board as at 31 July 2003; and
 
-- **((b))** who has supplied hops from the 2003 harvesting season
+- **(b)** who has supplied hops from the 2003 harvesting season
 
-**property** means property of every kind whether tangible or intangible, real or personal, corporeal or incorporeal; and, without limitation, includes—
+**property** means property of every kind whether tangible or intangible, corporeal or incorporeal; and, without limitation, includes—
 
-- **((a))** choses in action or money:
+- **(a)** choses in action or money:
 
-- **((b))** goodwill:
+- **(b)** goodwill:
 
-- **((c))** any copyright, patent, registered design, trademark, know-how, service marks, trade secrets, or other intellectual or industrial property and any applications pending for patents, trademarks, registered designs, and other intellectual or industrial property:
+- **(c)** any copyright, patent, registered design, trademark, know-how, service marks, trade secrets, or other intellectual or industrial property and any applications pending for patents, trademarks, registered designs, and other intellectual or industrial property:
 
-- **((d))** rights, interests, claims of every kind in, or to, property—
+- **(d)** rights, interests, claims of every kind in, or to, property—
 
-  - **((i))** whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise; and
+  - **(i)** whether arising from, accruing under, created or evidenced by, or the subject of, an instrument or otherwise; and
 
-  - **((ii))** whether liquidated or unliquidated, actual, contingent, or prospective
+  - **(ii)** whether liquidated or unliquidated, actual, contingent, or prospective
 
 **restructuring day** means 1 August 2003
 
