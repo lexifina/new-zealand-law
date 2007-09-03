@@ -2,4 +2,4 @@
 
 An Act to amend the Corporations (Investigation and Management) Act 1989
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+The Parliament of New Zealand enacts as follows:
