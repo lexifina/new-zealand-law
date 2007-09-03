@@ -2,4 +2,6 @@
 
 The principal Act is amended by inserting, immediately before section 30, the following heading:
 
-### “Insurance policies”
+### Insurance policies
+
+.

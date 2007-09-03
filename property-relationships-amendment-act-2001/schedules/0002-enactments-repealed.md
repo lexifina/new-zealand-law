@@ -6,7 +6,9 @@
 
 Section 6 and the heading immediately before it.
 
-### Estate and Gift Duties Amendment Act 1983 (1983 No 3) Section 2.
+### Estate and Gift Duties Amendment Act 1983 (1983 No 3)
+
+Section 2
 
 ### Estate Duty Repeal Act 1999 (1999 No 64)
 

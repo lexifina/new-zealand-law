@@ -2,4 +2,6 @@
 
 The principal Act is amended by inserting, immediately before section 35, the following heading:
 
-### “Miscellaneous provisions”
+### Miscellaneous provisions
+
+.

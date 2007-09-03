@@ -2,4 +2,6 @@
 
 The principal Act is amended by inserting, immediately before section 31, the following heading:
 
-### “Superannuation scheme entitlements”
+### Superannuation scheme entitlements
+
+.

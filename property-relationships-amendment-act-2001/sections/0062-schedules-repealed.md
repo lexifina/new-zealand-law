@@ -1,3 +1,3 @@
 # Section 62: Schedules repealed
 
-The principal Act is amended by repealing the First, Second, and Third Schedules.
+The principal Act is amended by repealing Schedules 1, 2, and 3
