@@ -2,6 +2,6 @@
 
 The Mental Health (Compulsory Assessment and Treatment) Act 1992 is amended by inserting, after section 99B, the following section:
 
-## “99C: Crimes of Torture Act 1989 not limited
+## 99C: Crimes of Torture Act 1989 not limited
 
-Nothing in this Act limits the operation of Part 2 of the Crimes of Torture Act 1989.”
+Nothing in this Act limits the operation of Part 2 of the Crimes of Torture Act 1989.

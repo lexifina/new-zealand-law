@@ -2,8 +2,8 @@
 
 The following heading and section are inserted immediately before section 3:
 
-### “Part 1: “Prosecution of Crimes of Torture
+### 1: Prosecution of Crimes of Torture
 
-## “2A: Purpose of this Part
+## 2A: Purpose of this Part
 
-The purpose of this Part is to enable New Zealand to meet its international obligations under the Convention.”
+The purpose of this Part is to enable New Zealand to meet its international obligations under the Convention.

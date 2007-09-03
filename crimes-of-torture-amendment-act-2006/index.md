@@ -14,6 +14,7 @@
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 6: New Part heading and section 2A inserted](sections/0006-new-part-heading-and-section-2a-inserted.md)
 - [Section 7: New Part 2 added](sections/0007-new-part-2-added.md)
+- [Section 8: New schedules added](sections/0008-new-schedules-added.md)
 
 ### Part 2: Amendments to other Acts
 
@@ -26,6 +27,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedules added to principal Act](schedules/9999-new-schedules-added-to-principal-act.md)
-- [Schedule 1: Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment](schedules/0001-convention-against-torture-and-other-cruel-inhuman-or-degrading-treatm.md)
-- [Schedule 2: Optional Protocol to the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment](schedules/0002-optional-protocol-to-the-convention-against-torture-and-other-cruel-in.md)
+- [Schedule: New Schedules added to principal Act](schedules/schedule-new-schedules-added-to-principal-act.md)
