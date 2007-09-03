@@ -1,0 +1,3 @@
+# Section 16: When to become incorporated
+
+When the formalities aforesaid have been complied with, the persons who signed such declaration, together with the trustees or office bearers and the committee for the time being of such institution, and their successors, shall be a body corporate under the name stated in the aforesaid declaration, and shall have the powers, rights, and immunities vested in such bodies by law, with power to such corporation, in its corporate name, from time to time to acquire and hold to it and its successors, for the uses of such corporation, any lands situate within the provincial district.
