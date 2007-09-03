@@ -1,5 +1,7 @@
-# Section 3: Transfer of land by Wellington Hospital Trustees.
+# Section 3: Transfer of land by Wellington Hospital Trustees
 
-- **((1.))** The Trustees of the Wellington Hospital are hereby empowered to convey or transfer to the Victoria College Council the land described in the Second Schedule hereto, on payment of such sum as is assessed as the value thereof by the Valuer-General.
+*[repealed]*
 
-- **((2.))** The Colonial Treasurer may, without further appropriation than this Act, pay out of the Consolidated Fund the sum so assessed.
+## History
+
+- This Act (except section 6) was repealed, as from 27 October 1905, by section 47 Victoria College Act 1905 (1905 No 35).

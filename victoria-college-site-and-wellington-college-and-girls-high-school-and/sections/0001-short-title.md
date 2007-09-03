@@ -1,3 +1,7 @@
-# Section 1: Short Title.
+# Section 1: Short Title
 
-The Short Title of this Act is The Victoria College Site and Wellington College and Girls’ High School and Wellington Hospital Trustees Empowering Act, 1901.
+*[repealed]*
+
+## History
+
+- This Act (except section 6) was repealed, as from 27 October 1905, by section 47 Victoria College Act 1905 (1905 No 35).
