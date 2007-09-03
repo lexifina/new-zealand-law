@@ -1,9 +1,9 @@
 # Section 2: Interpretation
 
-- **((1))** Section 2 of the principal Act is hereby amended by repealing the definition of the term General Manager, and substituting the following definition:
+- **(1)**
 
-  “‘General Manager’ means the General Manager of the Export Guarantee Office:”.
+- **(2)**
 
-- **((2))** Section 2 of the principal Act is hereby further amended by repealing the definition of the term Minister, and substituting the following definition:
+## History
 
-  “‘Minister’ means the Minister of the Crown for the time being charged with the administration of the Export Guarantee Office:”.
+- Subsection (2) was repealed, as from 1 August 1990, by section 10(b) Export Guarantee Amendment Act (No 2) 1990 (1990 No 81).
