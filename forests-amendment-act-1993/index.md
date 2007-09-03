@@ -5,15 +5,15 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: New Part IIIa inserted](sections/0003-new-part-iiia-inserted.md)
-- [Section 4: Powers relating to ships](sections/0004-powers-relating-to-ships.md)
-- [Section 5: Regulations](sections/0005-regulations.md)
-- [Section 6: New Second Schedule added to principal Act](sections/0006-new-second-schedule-added-to-principal-act.md)
-- [Section 7: Transitional provisions relating to section 67d of principal Act](sections/0007-transitional-provisions-relating-to-section-67d-of-principal-act.md)
+- [Section 2](sections/0002.md)
+- [Section 3](sections/0003.md)
+- [Section 4](sections/0004.md)
+- [Section 5](sections/0005.md)
+- [Section 6](sections/0006.md)
+- [Section 7: Transitional provisions relating to section 67D of principal Act](sections/0007-transitional-provisions-relating-to-section-67d-of-principal-act.md)
 - [Section 8: Compensation](sections/0008-compensation.md)
-- [Section 9: Repeals and savings](sections/0009-repeals-and-savings.md)
+- [Section 9](sections/0009.md)
 
 ### Schedules
 
-- [Schedule : NEW SECOND SCHEDULE ADDED TO PRINCIPAL ACT](schedules/9999-new-second-schedule-added-to-principal-act.md)
+- [Schedule: New Schedule 2 added to principal Act](schedules/schedule-new-schedule-2-added-to-principal-act.md)
