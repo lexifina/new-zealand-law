@@ -1,7 +1,7 @@
 # Section 8: Grant of citizenship in special cases
 
-- **((1))** Section 9(1) of the principal Act is hereby amended by repealing paragraph (b).
+- **(1)** *This subsection repealed s 9(1)(b) of the principal Act.*
 
-- **((2))** Section 9(2) of the principal Act is hereby amended by inserting, after the expression section 8, the expression or of section 8a.
+- **(2)** *This subsection amended s 9(2) of the principal Act.*
 
-- **((3))** Section 9(3) of the principal Act is hereby amended by omitting the expression except subsection (1)﻿(b).
+- **(3)** *This subsection amended s 9(3) of the principal Act.*
