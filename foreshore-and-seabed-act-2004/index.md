@@ -73,7 +73,7 @@
 - [Section 34: Matters that must be considered and may be taken into account](sections/0034-matters-that-must-be-considered-and-may-be-taken-into-account.md)
 - [Section 35: Procedure](sections/0035-procedure.md)
 - [Section 36: Consequence of successful application under section 33](sections/0036-consequence-of-successful-application-under-section-33.md)
-- [Section 37: Reference to Ministers under section 36(1)﻿(a)](sections/0037-reference-to-ministers-under-section-36-1-a.md)
+- [Section 37: Reference to Ministers under section 36(1)(a)](sections/0037-reference-to-ministers-under-section-36-1-a.md)
 - [Section 38: No redress other than that given by the Crown](sections/0038-no-redress-other-than-that-given-by-the-crown.md)
 - [Section 39: If no finding made, application may in appropriate cases be considered under Part 3 or Part 4](sections/0039-if-no-finding-made-application-may-in-appropriate-cases-be-considered.md)
 
@@ -83,7 +83,7 @@
 - [Section 41: Directions of High Court](sections/0041-directions-of-high-court.md)
 - [Section 42: Contents of charter](sections/0042-contents-of-charter.md)
 
-*Establishment, administration, and Junctions*
+*Establishment, administration, and functions*
 
 - [Section 43: Establishment of foreshore and seabed reserve and appointment of members of board](sections/0043-establishment-of-foreshore-and-seabed-reserve-and-appointment-of-membe.md)
 - [Section 44: Preparation of management plan for foreshore and seabed reserve](sections/0044-preparation-of-management-plan-for-foreshore-and-seabed-reserve.md)
@@ -92,13 +92,13 @@
 
 - [Section 45: Service and notification of orders](sections/0045-service-and-notification-of-orders.md)
 
-### Part 3: Provisions relating to Māori Land Court and orders it may make
+### Part 3: Provisions relating to Maori Land Court and orders it may make
 
 
-#### Subpart 1: Jurisdiction of Māori Land Court and application of Te Ture Whenua Maori Act 1993
+#### Subpart 1: Jurisdiction of Maori Land Court and application of Te Ture Whenua Maori Act 1993
 
 
-*Jurisdiction of Māori Land Court*
+*Jurisdiction of Maori Land Court*
 
 - [Section 46: Jurisdiction of Maori Land Court](sections/0046-jurisdiction-of-maori-land-court.md)
 
@@ -109,7 +109,7 @@
 #### Subpart 2: Customary rights orders
 
 
-*Applications to Māori Land Court*
+*Applications to Maori Land Court*
 
 - [Section 48: Applications for orders](sections/0048-applications-for-orders.md)
 - [Section 49: Limits to jurisdiction of Maori Land Court under this Part](sections/0049-limits-to-jurisdiction-of-maori-land-court-under-this-part.md)
@@ -121,9 +121,9 @@
 - [Section 52: Effects of customary rights order](sections/0052-effects-of-customary-rights-order.md)
 - [Section 53: Powers of holder](sections/0053-powers-of-holder.md)
 
-*Wāhi tapu*
+*Wahi tapu*
 
-- [Section 54: Protection of wāhi tapu](sections/0054-protection-of-wahi-tapu.md)
+- [Section 54: Protection of wahi tapu](sections/0054-protection-of-wahi-tapu.md)
 
 *Limitations*
 
@@ -148,7 +148,7 @@
 *Appeal rights*
 
 - [Section 63: Rights of appeal against decisions of Maori Land Court](sections/0063-rights-of-appeal-against-decisions-of-maori-land-court.md)
-- [Section 64: When case must be stated to Māori Appellate Court](sections/0064-when-case-must-be-stated-to-maori-appellate-court.md)
+- [Section 64: When case must be stated to Maori Appellate Court](sections/0064-when-case-must-be-stated-to-maori-appellate-court.md)
 - [Section 65: Further rights of appeal](sections/0065-further-rights-of-appeal.md)
 
 ### Part 4: High Court jurisdiction in relation to customary rights orders
@@ -239,5 +239,5 @@
 
 ### Schedules
 
-- [Schedule 1: Procedures of Māori Land Court in exercising jurisdiction in relation to public foreshore and seabed](schedules/0001-procedures-of-maori-land-court-in-exercising-jurisdiction-in-relation/index.md)
+- [Schedule 1: Procedures of Maori Land Court in exercising jurisdiction in relation to public foreshore and seabed](schedules/0001-procedures-of-maori-land-court-in-exercising-jurisdiction-in-relation.md)
 - [Schedule 2: Consequential and related amendments](schedules/0002-consequential-and-related-amendments.md)
