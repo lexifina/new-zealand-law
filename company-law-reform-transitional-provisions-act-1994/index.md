@@ -13,5 +13,5 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: Enactments Amended Consequent Upon Enactment of Companies Act 1993 and Certain Other Acts](schedules/0001-enactments-amended-consequent-upon-enactment-of-companies-act-1993-and.md)
-- [SECOND SCHEDULE: Regulations Amended Consequent Upon Enactment of Companies Act 1993 and Certain Other Acts](schedules/0002-regulations-amended-consequent-upon-enactment-of-companies-act-1993-an.md)
+- [Schedule 1: Enactments amended consequent upon enactment of Companies Act 1993 and certain other Acts](schedules/0001-enactments-amended-consequent-upon-enactment-of-companies-act-1993-and.md)
+- [Schedule 2: Regulations amended consequent upon enactment of Companies Act 1993 and certain other Acts](schedules/0002-regulations-amended-consequent-upon-enactment-of-companies-act-1993-an.md)
