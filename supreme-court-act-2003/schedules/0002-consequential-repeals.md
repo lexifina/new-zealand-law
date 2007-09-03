@@ -10,7 +10,7 @@ Section 13(3).
 
 Sections 153(3) and 154(3).
 
-### Children, Young Persons, and Their Families Act 1989(1989 No 24)
+### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 Section 348(3).
 
@@ -28,7 +28,7 @@ Section 34(4).
 
 ### Judicature Act 1908 (1908 No 89)
 
-Sections 5 and 58(2)﻿(b).
+Sections 5 and 58(2)(b).
 
 ### Judicature Amendment Act 1957 (1957 No 9)
 

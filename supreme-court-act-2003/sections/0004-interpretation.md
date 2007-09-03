@@ -8,37 +8,37 @@ In this Act, unless the context otherwise requires,—
 
 **civil proceeding**—
 
-- **((a))** means any proceeding that is not a criminal proceeding; and
+- **(a)** means any proceeding that is not a criminal proceeding; and
 
-- **((b))** includes a proceeding under the Bail Act 2000
+- **(b)** includes a proceeding under the Bail Act 2000
 
 **decision** means a judgment, decree, order, direction, or determination
 
 **District Court** includes—
 
-- **((a))** a Family Court and a Youth Court; and
+- **(a)** a Family Court and a Youth Court; and
 
-- **((b))** a District Court sitting in its admiralty jurisdiction
+- **(b)** a District Court sitting in its admiralty jurisdiction
 
 **High Court** includes the High Court sitting in its admiralty jurisdiction, or sitting as a permanent Prize Court under the jurisdiction conferred by section 8 of the Admiralty Act 1973
 
 **interlocutory application**—
 
-- **((a))** means an application in a proceeding or intended proceeding for—
+- **(a)** means an application in a proceeding or intended proceeding for—
 
-  - **((i))** an order or a direction relating to a matter of procedure; or
+  - **(i)** an order or a direction relating to a matter of procedure; or
 
-  - **((ii))** in the case of a civil proceeding, for some relief ancillary to the relief claimed in the pleading; and
+  - **(ii)** in the case of a civil proceeding, for some relief ancillary to the relief claimed in the pleading; and
 
-- **((b))** includes an application for a new trial; and
+- **(b)** includes an application for a new trial; and
 
-- **((c))** includes an application to review a decision made on an interlocutory application
+- **(c)** includes an application to review a decision made on an interlocutory application
 
 **New Zealand court** means—
 
-- **((a))** the Supreme Court, the Court of Appeal, the High Court, or a District Court; or
+- **(a)** the Supreme Court, the Court of Appeal, the High Court, or a District Court; or
 
-- **((b))** any of the following specialist courts: a court-martial constituted under Part 6 of the Armed Forces Discipline Act 1971, the Courts Martial Appeal Court constituted by the Courts Martial Appeals Act 1953, the Employment Court, the Environment Court, the Maori Appellate Court, and the Maori Land Court
+- **(b)** any of the following specialist courts: a court-martial constituted under Part 6 of the Armed Forces Discipline Act 1971, the Courts Martial Appeal Court constituted by the Courts Martial Appeals Act 1953, the Employment Court, the Environment Court, the Maori Appellate Court, and the Maori Land Court
 
 **permanent Judge** means a Judge of the Supreme Court who is not an acting Judge
 
@@ -50,8 +50,8 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day that is not—
 
-- **((a))** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, or Waitangi Day; or
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
 
-- **((b))** the day observed as anniversary day in Wellington; or
+- **(b)** the day observed as anniversary day in Wellington; or
 
-- **((c))** a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
+- **(c)** a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
