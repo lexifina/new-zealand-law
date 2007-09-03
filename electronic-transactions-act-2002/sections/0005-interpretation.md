@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 **electronic communication** means a communication by electronic means
 
-**electronic signature,** in relation to information in electronic form, means a method used to identify a person and to indicate that person’s approval of that information
+**electronic signature**, in relation to information in electronic form, means a method used to identify a person and to indicate that person's approval of that information
 
 **information** includes information (whether in its original form or otherwise) that is in the form of a document, a signature, a seal, data, text, images, sound, or speech
 
@@ -20,8 +20,8 @@ In this Act, unless the context otherwise requires,—
 
 **transaction** includes—
 
-- **((a))** a transaction of a non-commercial nature:
+- **(a)** a transaction of a non-commercial nature:
 
-- **((b))** a single communication:
+- **(b)** a single communication:
 
-- **((c))** the outcome of multiple related communications.
+- **(c)** the outcome of multiple related communications.

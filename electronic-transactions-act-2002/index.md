@@ -84,4 +84,4 @@
 
 ### Schedules
 
-- [Schedule : Enactments and provisions excluded from Part 3](schedules/9999-enactments-and-provisions-excluded-from-part-3.md)
+- [Schedule: Enactments and provisions excluded from Part 3](schedules/schedule-enactments-and-provisions-excluded-from-part-3.md)
