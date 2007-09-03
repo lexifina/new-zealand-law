@@ -6,4 +6,4 @@
 
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
-- [Section 3: Fourth Schedule](sections/0003-fourth-schedule.md)
+- [Section 3: Schedule 4](sections/0003-schedule-4.md)
