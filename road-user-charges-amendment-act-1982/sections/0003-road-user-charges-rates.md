@@ -1,21 +1,25 @@
 # Section 3: Road user charges rates
 
-- **((1))** The principal Act is hereby amended by repealing the First Schedule, and substituting the new First Schedule set out in the First Schedule to this Act.
+- **(1)**
 
-- **((2))** The principal Act is hereby further amended by repealing the Second Schedule, and substituting the new Second Schedule set out in the Second Schedule to this Act.
+- **(2)**
 
-- **((3))** The principal Act is hereby further amended by repealing the Third Schedule (as substituted by section 4(1) of the Road User Charges Amendment Act 1981), and substituting the new Third Schedule set out in the Third Schedule to this Act.
+- **(3)**
 
-- **((4))** Section 21 of the principal Act shall not apply in respect of the substitution by subsection (3) of this section of a new Third Schedule to the principal Act.
+- **(4)** Section 21 of the principal Act shall not apply in respect of the substitution by subsection (3) of this section of a new Schedule 3 to the principal Act.
 
-- **((5))** Section 2 of the principal Act is hereby consequentially amended by repealing the definition of the expression licence category.
+- **(5)** *This subsection repealed the definition of the term *licence category* in section 2 of the principal Act.*
 
-- **((6))** The Road User Charges Amendment Act 1981 is hereby consequentially amended by repealing section 4(1) and the First Schedule thereto.
+- **(6)** The Road User Charges Amendment Act 1981 is hereby consequentially amended by repealing section 4(1) and Schedule 1 thereto.
 
-- **((7))** The following Orders in Council are hereby consequentially revoked:
+- **(7)** The following Orders in Council are hereby consequentially revoked:
 
-  - **((a))** The Road User Charges (Time Licences) Order 1978:
+  - **(a)** The Road User Charges (Time Licences) Order 1978:
 
-  - **((b))** The Road User Charges (Time Licences) Order 1979:
+  - **(b)** The Road User Charges (Time Licences) Order 1979:
 
-  - **((c))** The Road User Charges (Rates) Order 1982.
+  - **(c)** The Road User Charges (Rates) Order 1982.
+
+## History
+
+- Subsections (1) to (3) were repealed, as from 21 September 1984, by section 4(6) Road User Charges Amendment Act 1984 (1984 No 5).

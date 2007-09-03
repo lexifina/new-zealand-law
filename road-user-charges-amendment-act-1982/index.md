@@ -10,6 +10,6 @@
 
 ### Schedules
 
-- [FIRST SCHEDULE: NEW FIRST SCHEDULE TO PRINCIPAL ACT](schedules/0001-new-first-schedule-to-principal-act.md)
-- [SECOND SCHEDULE: NEW SECOND SCHEDULE TO PRINCIPAL ACT](schedules/0002-new-second-schedule-to-principal-act.md)
-- [THIRD SCHEDULE: NEW THIRD SCHEDULE TO PRINCIPAL ACT](schedules/0003-new-third-schedule-to-principal-act.md)
+- [Schedule 1: New Schedule 1 to principal Act](schedules/0001-new-schedule-1-to-principal-act.md) *(repealed)*
+- [Schedule 2: New Schedule 2 to principal Act](schedules/0002-new-schedule-2-to-principal-act.md) *(repealed)*
+- [Schedule 3: New Schedule 3 to principal Act](schedules/0003-new-schedule-3-to-principal-act.md) *(repealed)*
