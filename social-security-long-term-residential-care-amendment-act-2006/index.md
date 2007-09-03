@@ -21,8 +21,8 @@
 - [Section 6: Interpretation](sections/0006-interpretation.md)
 - [Section 7: Effect of being assessed as requiring long-term residential care in hospital or rest home indefinitely](sections/0007-effect-of-being-assessed-as-requiring-long-term-residential-care-in-ho.md)
 - [Section 8: Personal obligation to pay for care](sections/0008-personal-obligation-to-pay-for-care.md)
-- [Section 9: Funder’s liability in respect of persons whose assets are equal to or below applicable asset threshold](sections/0009-funders-liability-in-respect-of-persons-whose-assets-are-equal-to-or-b.md)
-- [Section 10: Funder’s liability in respect of exempt persons and elderly victims of crime](sections/0010-funders-liability-in-respect-of-exempt-persons-and-elderly-victims-of.md)
+- [Section 9: Funder's liability in respect of persons whose assets are equal to or below applicable asset threshold](sections/0009-funder-s-liability-in-respect-of-persons-whose-assets-are-equal-to-or.md)
+- [Section 10: Funder's liability in respect of exempt persons and elderly victims of crime](sections/0010-funder-s-liability-in-respect-of-exempt-persons-and-elderly-victims-of.md)
 - [Section 11: Residents assessed as requiring care aged 50 to 64 not required to pay out of assets](sections/0011-residents-assessed-as-requiring-care-aged-50-to-64-not-required-to-pay.md)
 - [Section 12: Date of means assessment](sections/0012-date-of-means-assessment.md)
 - [Section 13: Means assessment as to income](sections/0013-means-assessment-as-to-income.md)
@@ -43,4 +43,4 @@
 
 ### Schedules
 
-- [Schedule : Further Amendments to Schedule 27](schedules/9999-further-amendments-to-schedule-27.md)
+- [Schedule: Further Amendments to Schedule 27](schedules/schedule-further-amendments-to-schedule-27.md)
