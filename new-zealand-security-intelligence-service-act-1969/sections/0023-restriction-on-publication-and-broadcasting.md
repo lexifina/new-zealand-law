@@ -1,7 +1,8 @@
 # Section 23: Restriction on publication and broadcasting
 
-- **((1))** Except with the written consent of the Minister, no report or account of any application, evidence, or proceedings before the Commissioner or of any decision of the Commissioner or the Minister shall be published in any newspaper or other document or broadcast by radio or television or otherwise:
+*[repealed]*
 
-  Provided that nothing in this subsection shall restrict the broadcasting or reporting of proceedings in Parliament.
+## History
 
-- **((2))** Every person who publishes or causes to be published any report or account, or who broadcasts any report or account, in contravention of this section commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 6 months or to a fine not exceeding $200.
+- Subsection (1) was substituted, as from 16 November 1977, by section 14 New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
+- Sections 14 to 24 were repealed, as from 2 July 1996, by section 7(1) New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).

@@ -1,7 +1,9 @@
 # Section 16: Oath to be taken by Commissioner
 
-- **((1))** Before undertaking the duties of his office the Commissioner shall take an oath that he will faithfully and impartially perform all duties of his office, and will not, except in accordance with subsection (1) of section 20 and section 21 of this Act, divulge any information received by him in the exercise of his functions under this Act.
+*[repealed]*
 
-- **((2))** For the purposes of the Official Secrets Act 1951 the Commissioner shall be deemed to be a person holding office under Her Ma jesty.
+## History
 
-- **((3))** The oath shall be administered by a Judge of the Supreme Court.
+- Subsection (2) was substituted, as from 17 December 1982, by section 50 Official Information Act 1982 (1982 No 156).
+- Subsection (3) was amended, as from 1 April 1980, pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124) by substituting the words High Court for the words Supreme Court.
+- Sections 14 to 24 were repealed, as from 2 July 1996, by section 7(1) New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).

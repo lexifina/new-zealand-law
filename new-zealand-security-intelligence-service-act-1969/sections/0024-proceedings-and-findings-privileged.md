@@ -1,9 +1,9 @@
 # Section 24: Proceedings and findings privileged
 
-- **((1))** Except in the case of proceedings for an offence against the Official Secrets Act 1951,—
+*[repealed]*
 
-  - **((a))** No proceedings, civil or criminal, shall lie against the Commissioner for anything he may do or report or say in the course of the exercise or intended exercise of his functions under this Act, unless it is shown that he acted in bad faith:
+## History
 
-  - **((b))** The Commissioner shall not be called to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to his knowledge in the exercise of his functions.
-
-- **((2))** Anything said or any information supplied or any document or material produced by any person in the course of any inquiry by or proceedings before the Commissioner under this Act shall be privileged in the same manner as if the inquiry or proceedings were proceedings in a Court.
+- Section 24 was substituted, as from 17 December 1982, by section 25(1) Official Information Amendment Act 1987 (1987 No 156).
+- Subsection (2) was amended, as from 1 July 1993, by section 129(1) Privacy Act 1993 (1993 No 28) by inserting the words or section 105B.
+- Sections 14 to 24 were repealed, as from 2 July 1996, by section 7(1) New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
