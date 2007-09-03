@@ -1,0 +1,3 @@
+# Section 4: Court or Judge to have discretion in certain cases
+
+In any case coming within the exceptions specified in paragraphs (c) and (d) of section 3 of the Imprisonment for Debt Limitation Act 1908, or within either of those exceptions, any Court or Judge making the order for payment, or having jurisdiction in the action or proceeding in which the order for payment is made, may inquire into the case, and (subject to the provisos contained in the said section 3) may grant or refuse, either absolutely or upon terms, any application for a writ of attachment, or other process or order of arrest or imprisonment, and any application to stay the operation of any such writ, process, or order, or for discharge from arrest or imprisonment thereunder.
