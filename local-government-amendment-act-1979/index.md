@@ -6,16 +6,16 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part I: New Parts XXIII to XLV of Principal Act
+### Part 1: New Parts 23 to 45 of principal Act
 
-- [Section 2: New Parts XXIII to XLV of principal Act inserted](sections/0002-new-parts-xxiii-to-xlv-of-principal-act-inserted.md)
+- [Section 2](sections/0002.md)
 
-### Part II: Miscellaneous Provisions
+### Part 2: Miscellaneous provisions
 
-- [Section 3: New sections inserted in principal Act](sections/0003-new-sections-inserted-in-principal-act.md)
+- [Section 3](sections/0003.md) *(repealed)*
 - [Section 4: Application to company leases, cross leases, and unit titles of provisions as to development](sections/0004-application-to-company-leases-cross-leases-and-unit-titles-of-provisio.md)
-- [Section 5: Amendment of Gas Industry Act 1958](sections/0005-amendment-of-gas-industry-act-1958.md)
-- [Section 6: New Schedules inserted](sections/0006-new-schedules-inserted.md)
+- [Section 5](sections/0005.md) *(repealed)*
+- [Section 6](sections/0006.md)
 - [Section 7: Miscellaneous amendments of principal Act](sections/0007-miscellaneous-amendments-of-principal-act.md)
 - [Section 8: Consequential amendments](sections/0008-consequential-amendments.md)
 - [Section 9: Repeals and revocations](sections/0009-repeals-and-revocations.md)
@@ -23,7 +23,7 @@
 
 ### Schedules
 
-- [First Schedule: New Fourteenth, Fifteenth, Sixteenth, and Seventeenth Schedules to Principal Act](schedules/0001-new-fourteenth-fifteenth-sixteenth-and-seventeenth-schedules-to-princi.md)
-- [Second Schedule: Miscellaneous Amendments of Principal Act](schedules/0002-miscellaneous-amendments-of-principal-act.md)
-- [Third Schedule: Consequential Amendments](schedules/0003-consequential-amendments.md)
-- [Fourth Schedule: Enactments Repealed](schedules/0004-enactments-repealed.md)
+- [Schedule 1: New Schedules 14, 15, 16, and 17 to Principal Act](schedules/0001-new-schedules-14-15-16-and-17-to-principal-act.md)
+- [Schedule 2: Miscellaneous Amendments to Principal Act](schedules/0002-miscellaneous-amendments-to-principal-act.md)
+- [Schedule 3: Consequential Amendments](schedules/0003-consequential-amendments.md)
+- [Schedule 4: Enactments Repealed](schedules/0004-enactments-repealed.md)
