@@ -1,17 +1,17 @@
-# Section 2: Act divided into Parts.
+# Section 2: Act divided into Parts
 
-This Act is divided into Parts as follows:—
+This Act is divided into Parts as follows:
 
-Part I.—Survival of Causes of Action after Death.
+Part 1—Survival of Causes of Action After Death.
 
-Part II.—Deaths by Accidents Compensation.
+Part 2—Deaths by Accidents Compensation.
 
-Part III.—Charges on Insurance-moneys payable as Indemnity for Liability to pay Damages or Compensation.
+Part 3—Charges on Insurance Money Payable as Indemnity for Liability to Pay Damages or Compensation.
 
-Part IV.—Capacity, Property, and Liabilities of Married Women, and Liabilities of Husbands.
+Part 4—Capacity, Property, and Liabilities of Married Women, and Liabilities of Husbands.
 
-Part V.—Liability of Tort-feasors.
+Part 5—Liability of Tortfeasors.
 
-Part VI.—Liability of Employers to their Servants for Injuries caused by the Negligence of Fellow-servants.
+Part 6—Liability of Employers to Their Servants for Injuries Caused by the Negligence of Fellow Servants.
 
-Part VII.—Covenants in Leases not to assign or underlet without Consent of Lessor.
+Part 7—Covenants in Leases Not to Assign or Underlet Without Consent of Lessor.
