@@ -38,4 +38,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to District Courts Rules 1992](schedules/9999-consequential-amendments-to-district-courts-rules-1992.md)
+- [Schedule: Consequential amendments to District Courts Rules 1992](schedules/schedule-consequential-amendments-to-district-courts-rules-1992.md)
