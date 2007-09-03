@@ -1,5 +1,5 @@
 # Statutes Drafting and Compilation Act 1920: long title
 
-An Act to provide for the Establishment of a Law Drafting Office, and for the Appointment of a Law Draftsman and of a Compiler of Statutes.
+An Act to provide for the establishment of a Parliamentary Counsel Office, and for the appointment of a Chief Parliamentary Counsel, a Compiler of Statutes, and other officers
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+> The Long Title was substituted, as from 21 November 1973, by section 2(1) Statutes Drafting and Compilation Amendment Act 1973 (1973 No 102).
