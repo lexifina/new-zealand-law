@@ -1,0 +1,24 @@
+# Section 27: Exemptions for veterinarians and certain registered health practitioners
+
+Notwithstanding anything in section 17 or section 18 of this Act, but subject to the other provisions of this Act and to any regulations made under this Act,—
+
+- **(a)** Any veterinarian may manufacture, sell, supply, or administer a medicine for the treatment of an animal under the care of that veterinarian or under the care of another veterinarian, and may pack or label the medicine for the purposes of any such sale or supply:
+
+- **(b)** any person registered with the Optometrists and Dispensing Opticians Board continued under section 114(1) of the Health Practitioners Competence Assurance Act 2003, and having the appropriate scope of practice as defined by the Board under that Act, may:
+
+  - **(i)** sell or supply a medicine for use in cleaning, soaking, or lubricating contact lenses if the medicine is suitable for that purpose; and
+
+  - **(ii)** pack or label the medicine for the purposes of any sale or supply:
+
+- **(c)** Any person may sell or supply—
+
+  - **(i)** To a veterinarian, or, if so required by that veterinarian, to any other person, any medicine for administration to an animal under the care of that veterinarian:
+
+  - **(ii)** to any person referred to in paragraph (b), any medicine referred to in subparagraph (i) and (ii) of that paragraph.
+
+## History
+
+- The heading to section 27 was amended, as from 18 September 2004, by section 9(1) Medicines Amendment Act 2003 (2003 No 50) by substituting the words certain registered health practitioners for the word opticians.
+- Section 27 was amended, as from 15 October 1999, by section 7 Medicines Amendment Act 1999 (1999 No 117) by substituting the word veterinarian for the words veterinary surgeon, wherever they appear.
+- Paragraph (b) was substituted, as from 18 September 2004, by section 9(2) Medicines Amendment Act 2003 (2003 No 50).
+- Paragraph (c)(ii) was substituted, as from 18 September 2004, by section 9(3) Medicines Amendment Act 2003 (2003 No 50).

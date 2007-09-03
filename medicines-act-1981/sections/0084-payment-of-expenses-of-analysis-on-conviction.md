@@ -1,5 +1,5 @@
 # Section 84: Payment of expenses of analysis on conviction
 
-- **((1))** Where any person is convicted of an offence against this Act or any regulations made under this Act, the Court may order that all fees and other expenses incidental to the analysis of any medicine in respect of which the conviction is obtained shall be paid by the defendant.
+- **(1)** Where any person is convicted of an offence against this Act or any regulations made under this Act, the Court may order that all fees and other expenses incidental to the analysis of any medicine in respect of which the conviction is obtained shall be paid by the defendant.
 
-- **((2))** All such fees and expenses shall be deemed to be part of the costs attending the conviction, and shall be recoverable accordingly.
+- **(2)** All such fees and expenses shall be deemed to be part of the costs attending the conviction, and shall be recoverable accordingly.

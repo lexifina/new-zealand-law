@@ -1,25 +1,32 @@
-# Section 48: Powers of Minister to prohibit prescribing, etc.
+# Section 48: Powers of Minister to prohibit prescribing, etc
 
-- **((1))** Subject to subsection (2) of this section, the Minister may at any time, by notice in the *Gazette*,—
+- **(1)** The Minister may at any time, by notice in the *Gazette*,—
 
-  - **((a))** Prohibit any specified practitioner from prescribing prescription medicines or any particular class or description of prescription medicines:
+  - **(a)** Prohibit any specified practitioner, veterinarian, registered midwife, or designated prescriber from prescribing prescription medicines or any particular class or description of prescription medicines:
 
-  - **((b))** Prohibit, either generally or in relation to any particular class or description of medicines, any specified person from exercising all or any of the rights conferred by this Act, whether those rights are so conferred on persons generally or on a particular class of person to which that person belongs.
+  - **(b)** Prohibit, either generally or in relation to any particular class or description of medicines, any specified person from exercising all or any of the rights conferred by this Act, whether those rights are so conferred on persons generally or on a particular class to which that person belongs.
 
-- **((2))** The Minister shall not exercise any power conferred on him by subsection (1) of this section,—
+- **(2)** The Minister may not exercise any power conferred on him or her by subsection (1),—
 
-  - **((a))** In the case of a medical practitioner, except on the recommendation of the Medical Council of New Zealand; or
+  - **(a)** In the case of a medical practitioner, except on the recommendation of the Medical Council of New Zealand; or
 
-  - **((b))** In the case of a dentist, except on the recommendation of the Dental Council of New Zealand; or
+  - **(b)** In the case of a dentist, except on the recommendation of the Dental Council of New Zealand; or
 
-  - **((c))** In the case of a pharmacist, except on the recommendation of the Council of the Pharmaceutical Society of New Zealand; or
+  - **(c)** In the case of a pharmacist, except on the recommendation of the Pharmacy Council; or
 
-  - **((d))** In the case of a veterinary surgeon, except on the recommendation of the Veterinary Surgeons Board.
+  - **(d)** In the case of a registered midwife or a nurse, except on the recommendation of the Midwifery Council or the Nursing Council of New Zealand; or
 
-- **((3))** The Minister may at any time, by notice in the *Gazette*, revoke any notice given under subsection (1) of this section.
+  - **(e)** In the case of a veterinarian, except on the recommendation of the Veterinary Council of New Zealand; or
 
-- **((4))** Notwithstanding anything in any other Act, each Council or Board referred to in subsection (2) of this section shall, for the purpose of considering and determining whether or not to make a recommendation to the Minister under that subsection, have jurisdiction to inquire into any prescribing of or dealing in medicines by a member of the profession with which it is concerned, and any matter incidental thereto, when such prescribing or dealing has been brought or otherwise comes to its attention.
+  - **(f)** In the case of any designated prescriber to whom paragraphs (c) and (d) do not apply, except on the recommendation of the authority under the Health Practitioners Competence Assurance Act 2003, specified in regulations made under this Act, which has jurisdiction in respect of the class of registered health professional to which the designated prescriber belongs.
 
-- **((5))** For the purposes of subsection (4) of this section, each such Council or Board shall have and may exercise any powers with respect to summoning witnesses, administering oaths, hearing evidence, and other matters of procedure, and with respect to the payment and receiving of costs and expenses, conferred on it, in relation to disciplinary proceedings, by the enactment under which it is constituted, including, in the case of the Council of the Pharmaceutical Society of New Zealand, the powers conferred on the Disciplinary Committee of that Society, but it shall not be necessary, unless the Council or Board so requires, for any other body to conduct an investigation or inquiry or to be represented at the inquiry conducted by the Council or Board.
+- **(3)** The Minister may at any time, by notice in the *Gazette*, revoke any notice given under subsection (1).
 
-- **((6))** Without prejudice to the liability of any person under any other provision of this Act, every person commits an offence against this Act who contravenes any notice given under subsection (1) of this section.
+## History
+
+- Subsection (1)(a) was amended, as from 28 August 1990, by section 24(1) Nurses Amendment Act 1990 (1990 No 107) by inserting the words or registered midwife.
+- Subsection (2)(ba) was inserted, as from 28 August 1990, by section 24(2) Nurses Amendment Act 1990 (1990 No 107).
+- Section 48 was substituted, and section 48A was inserted, as from 15 October 1999, by section 9 Medicines Amendment Act 1999 (1999 No 117).
+- Subsection (2)(c) was amended, as from 18 September 2004, by section 12(1) Medicines Amendment Act 2003 (2003 No 50) by substituting the words Pharmacy Council for the words Council of the Pharmaceutical Society of New Zealand.
+- Subsection (2)(d) was amended, as from 18 September 2004, by section 12(2) Medicines Amendment Act 2003 (2003 No 50) by inserting the words the Midwifery Council or after the words on the recommendation of.
+- Subsection (2)(f) was amended, as from 18 September 2004, by section 12(3) Medicines Amendment Act 2003 (2003 No 50) by substituting the words authority under the Health Practitioners Competence Assurance Act 2003 for the words Council or Board.
