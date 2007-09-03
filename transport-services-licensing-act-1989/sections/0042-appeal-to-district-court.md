@@ -1,29 +1,10 @@
 # Section 42: Appeal to District Court
 
-- **((1))** In any case where the Secretary—
+- **(1)** Any person who is dissatisfied with any decision relating to that person and made by the Director under any of sections 6D, 6E, 6F, 10, 11, 14, 15, 16, 19, 21, 23, 39D, 39E, and 39K of this Act may appeal to a District Court against that decision.
 
-  - **((a))** Refuses under section 10 of this Act to grant a transport service licence; or
+- **(2)** It is hereby declared that the exercise of any power conferred on the Director by any provision referred to in subsection (1) of this section is a decision within the meaning of that subsection.
 
-  - **((b))** Refuses under section 19 of this Act to grant a driver identification card; or
+## History
 
-  - **((c))** Refuses under section 21 of this Act to approve an organisation or person as an approved taxi organisation,—
-
-  the applicant for that licence, card, or approval may appeal against that decision to a District Court.
-
-- **((2))** In any case where the Secretary—
-
-  - **((a))** Revokes a transport service licence under section 11 of this Act; or
-
-  - **((b))** Disqualifies the holder of a transport service licence from holding that licence under section 14 of this Act, with the effect that the licence is revoked pursuant to subsection (6) of that section,—
-
-  the person whose transport service licence is so revoked may appeal against that decision to a District Court.
-
-- **((3))** In any case where the Secretary—
-
-  - **((a))** Disqualifies a person under section 14 of this Act from holding any transport service licence or having control of any transport service (not being a person who has a right of appeal under subsection (2)﻿(b) of this section); or
-
-  - **((b))** Disqualifies a person under section 14 or section 15 of this Act, or suspends a person under section 16 of this Act from driving a vehicle being used in a transport service,—
-
-  the person so disqualified or suspended may appeal against that decision to a District Court.
-
-- **((4))** In any case where the Secretary revokes any approval of an organisation or person as a taxi organisation under section 23 of this Act, the organisation or person whose approval is revoked may appeal against that decision to a District Court.
+- Section 42 was substituted, as from 1 April 1993, by section 22(1) Transport Services Licensing Amendment Act (No 3) 1992 (1992 No 109).
+- Section 42 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word Director for the words Secretary and Secretary for Transport, wherever either term occurred.
