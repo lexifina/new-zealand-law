@@ -9,4 +9,4 @@
 
 ### Schedules
 
-- [Schedule : Cities, Boroughs, and Other Places Deemed to Have Been Appointed as Places for Courts to be Held in Respect of Certain Indictable Offences](schedules/9999-cities-boroughs-and-other-places-deemed-to-have-been-appointed-as-plac.md)
+- [Schedule: Cities, boroughs, and other places deemed to have been appointed as places for courts to be held in respect of certain indictable offences](schedules/schedule-cities-boroughs-and-other-places-deemed-to-have-been-appointed-as-plac.md)
