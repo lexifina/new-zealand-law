@@ -1,25 +1,27 @@
 # Section 26: Niuean antiquities
 
-The principal Act is hereby further amended—
+- **(a)**
 
-- **((a))** By omitting from section 646 the word Minister, and substituting the words Executive Committee:
+- **(b)**
 
-- **((b))** By omitting from section 646 the words he considers, and substituting the words the Executive Committee considers:
+- **(c)**
 
-- **((c))** By omitting from section 647 the word Minister, and substituting the words Executive Committee:
+- **(d)**
 
-- **((d))** By omitting from subsection (1) of section 649 and from the proviso to subsection (3) the word Minister, and substituting in each case the words Executive Committee:
+- **(e)**
 
-- **((e))** By omitting from the same proviso the words he thinks, and substituting the words the Executive Committee thinks:
+- **(f)**
 
-- **((f))** By omitting from section 650 the word Minister, and substituting the words Executive Committee:
+- **(g)**
 
-- **((g))** By omitting from subsection (1) of section 651 the words the Minister may, if he thinks fit, and substituting the words the Executive Committee may, if it thinks fit:
+- **(h)**
 
-- **((h))** By omitting from subsection (1) of section 651 the words Minister directs, and substituting the words Executive Committee directs:
+- **(i)**
 
-- **((i))** By omitting from section 652 the word Minister, and substituting the words Executive Committee:
+- **(j)**
 
-- **((j))** By repealing section 653:
+- **(k)**
 
-- **((k))** By adding to the second column of that part of the First Schedule that relates to the principal Act the words and XXIX.
+## History
+
+- Paragraph (k) was repealed, as from 19 October 1974, by section 3(1) Niue Amendment Act 1974 (1974 No 43). *See* regulation 2 Niue Constitution Act Commencement Order 1974 (SR 1974/286).
