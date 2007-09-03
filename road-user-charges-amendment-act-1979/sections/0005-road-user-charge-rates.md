@@ -1,11 +1,16 @@
 # Section 5: Road user charge rates
 
-- **((1))** The principal Act is hereby amended by repealing the Third Schedule, and substituting the Third Schedule set out in the Schedule to this Act.
+- **(1)**
 
-- **((2))** Section 8(3) of the principal Act is hereby amended by omitting the words by which the minimum reading was overstated by the appropriate rate specified in Part I of the Third Schedule to this Act, and substituting the words in kilometres by which the minimum reading was overstated by the road user charge per kilometre for that licence.
+- **(2)**
 
-- **((3))** Sections 14(2) and 15(2) of the principal Act are hereby amended by omitting the words distance common to both licences by the road user charge rate, and substituting in each case the words distance in kilometres common to both licences by the road user charge per kilometre.
+- **(3)** *This subsection amended sections 14(2) and 15(2) of the principal Act*
 
-- **((4))** Section 21 of the principal Act shall not apply in respect of the substitution, by subsection (1) of this section, of a new Third Schedule to the principal Act.
+- **(4)** Section 21 of the principal Act shall not apply in respect of the substitution, by subsection (1) of this section, of a new Schedule 3 to the principal Act.
 
-- **((5))** The Road User Charges (Rates) Order 1979 is hereby revoked.
+- **(5)** The Road User Charges (Rates) Order 1979 is hereby revoked.
+
+## History
+
+- Subsection (1) was repealed, as from 22 December 1980, by section 4(3) Road User Charges Amendment Act 1980 (1980 No 71).
+- Subsection (2) was repealed, as from 28 October 1995, by section 4(2) Road User Charges Amendment Act 1986 (1986 No 77).
