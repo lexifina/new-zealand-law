@@ -15,8 +15,8 @@
 - [Section 9: Examination of goods subject to control of Customs](sections/0009-examination-of-goods-subject-to-control-of-customs.md)
 - [Section 10: Securities for payment of duty](sections/0010-securities-for-payment-of-duty.md)
 - [Section 11: Chief Executive to give written reasons for decisions open to appeal to Customs Appeal Authority](sections/0011-chief-executive-to-give-written-reasons-for-decisions-open-to-appeal-t.md)
-- [Section 12: Third Schedule amended](sections/0012-third-schedule-amended.md)
+- [Section 12: Schedule 3 amended](sections/0012-schedule-3-amended.md)
 
 ### Schedules
 
-- [Schedule : Amendments to Third Schedule of principal Act](schedules/9999-amendments-to-third-schedule-of-principal-act.md)
+- [Schedule: Amendments to Schedule 3 of principal Act](schedules/schedule-amendments-to-schedule-3-of-principal-act.md)
