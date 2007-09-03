@@ -1,11 +1,9 @@
-# Section 31: Removal of shingle, etc.
+# Section 31: Removal of shingle, etc
 
-- **((1))** This subsection applies to a part of a conservation area if the presence or absence of any soil, sand, boulders, or gravel in the part has or would have a significant effect on the flow, level, volume, or course of water in or flowing through, towards, or from any stream, river, or lake, or the sea.
+*[repealed]*
 
-- **((2))** If satisfied that the moving, removal, or accumulation of any soil, sand, or gravel on a part of a conservation area to which subsection (1) of this section applies would tend to achieve any of the objects specified in section 10 of the Soil Conservation and Rivers Control Act 1941, a catchment board or other local body may, with the consent of the Minister (given generally or in respect of any particular case or description of case),—
+## History
 
-  - **((a))** Move, remove, or accumulate it; or
-
-  - **((b))** Authorise or licence any other person to move, remove, or accumulate it,—
-
-  and take any plants whose taking is a necessary consequence of the action concerned.
+- Subsection (2) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by substituting the words any of the functions specified in section 30(1)(c), (e), and (g) of the Resource Management Act 1991, a regional council for the words any of the objects specified in section 10 of the Soil Conservation and Rivers Control Act 1941, a catchment board or other local body,.
+- Subsection (3) was inserted, as from 10 April 1990, by section 20 Conservation Law Reform Act 1990 (1990 No 31).
+- Sections 31 and 32 were repealed, as from 1 July 1996, by section 15(1) Conservation Amendment Act 1996 (1996 No 1).
