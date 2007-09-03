@@ -1,19 +1,15 @@
 # Section 14: Regulations
 
-- **((1))** Section 39(1) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
+- **(1)** This subsection substituted s 39(1)(a) of the principal Act.
 
-  - **(“(a))** Prescribing forms, certificates, notices, leaflets, signs, particulars, and notifications, and the persons by whom and the persons to whom any such forms, certificates, notices, leaflets, signs, particulars, and notifications are to be supplied:”.
+- **(2)**
 
-- **((2))** Section 39(1) of the principal Act is amended by repealing paragraph (d), and substituting the following paragraph:
+- **(3)** This subsection substituted s 39(1)(g), and inserted s 39(1)(ga) of the principal Act.
 
-  - **(“(d))** Restricting, regulating, and prescribing conditions in respect of the advertising of tobacco products inside a retailer’s place of business:”.
+- **(4)** This subsection repealed s 39(2) of the principal Act.
 
-- **((3))** Section 39(1) of the principal Act is amended by repealing paragraph (g), and substituting the following paragraphs:
+- **(5)** The Smoke-free Environments Amendment Act 1990 is consequentially repealed.
 
-  - **(“(g))** Specifying harmful constituents of tobacco products for the purposes of this Part:
+## History
 
-  - **(“(ga))** Prohibiting harmful constituents of tobacco products for the purposes of section 31(a):”.
-
-- **((4))** Section 39(2) of the principal Act (as added by section 2 of the Smoke-free Environments Amendment Act 1990) is repealed.
-
-- **((5))** The Smoke-free Environments Amendment Act 1990 is consequentially repealed.
+- Subsection (2), which substituted section 39(1)(d) of the principal Act, was repealed, as from 11 December 1998, by section 7(4)(b) of this Act.
