@@ -1,3 +1,0 @@
-# Section 3: Land in Second Schedule to be conveyed to the Superintendent.
-
-For the purpose of carrying into effect any arrangement for the sale or conveyance of the Wesleyan Reserve to the Superintendent for the time being of the said Province of Wellington the said James Watkin his heirs or assigns shall within six calendar months after the passing of this Act upon payment of the balance of the purchase money convey to the said Superintendent and his successors the land described in the Second Schedule hereunto annexed and from and after the execution of such conveyance the said land shall be deemed to be absolutely freed and discharged from all trusts theretofore affecting the same.
