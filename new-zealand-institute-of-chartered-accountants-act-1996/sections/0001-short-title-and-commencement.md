@@ -1,0 +1,7 @@
+# Section 1: Short Title and commencement
+
+- **(1)** This Act may be cited as the Institute of Chartered Accountants of New Zealand Act 1996.
+
+- **(2)** Except as provided in subsection (3) of this section, this Act shall come into force on the 1st day of October 1996.
+
+- **(3)** Subsections (3) and (4) of section 21 of this Act shall come into force on a date to be appointed by the Governor-General by Order in Council.

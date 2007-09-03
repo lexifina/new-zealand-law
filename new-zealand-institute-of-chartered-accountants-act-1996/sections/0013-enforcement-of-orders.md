@@ -1,0 +1,5 @@
+# Section 13: Enforcement of orders
+
+- **(1)** Where the Professional Conduct Committee or a disciplinary body, acting in accordance with this Act or the rules, makes an order or otherwise exercises any power in respect of any person who is or was a member of the Institute, that order or other exercise of any power has effect whether or not that person remains a member of the Institute.
+
+- **(2)** Where the Professional Conduct Committee or a disciplinary body, acting in accordance with this Act or the rules, orders any person who is or was a member of the Institute to pay a penalty, expenses, or other monetary amount to the Institute, that amount is recoverable by the Institute from that person as a debt due to the Institute, whether or not that person remains a member of the Institute.

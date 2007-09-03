@@ -1,0 +1,41 @@
+# Section 11: Disciplinary bodies may summon witnesses
+
+- **(1)** A District Court Judge may, on the application of a party to proceedings before a disciplinary body, give a certificate authorising the disciplinary body to issue a summons under this section.
+
+- **(2)** A District Court Judge shall not give a certificate under subsection (1) of this section unless satisfied that—
+
+  - **(a)** The evidence of the witness is or may be material to the hearing of a matter by the disciplinary body; and
+
+  - **(b)** It is necessary or desirable that the summons be issued to compel the attendance of the witness at the hearing.
+
+- **(3)** A disciplinary body shall, on production of a certificate referred to in subsection (1) of this section, issue a summons in writing, signed by a member of the disciplinary body, requiring a person specified in the summons to attend a hearing of the disciplinary body at the time and place specified in the summons and do all or any of the following at the hearing:
+
+  - **(a)** Give evidence:
+
+  - **(b)** Give evidence under oath:
+
+  - **(c)** Produce documents, things, or information or any specified documents, things, or information in the possession or control of that person that are relevant to the hearing.
+
+- **(4)** A disciplinary body may require that any documents or information produced under this section be verified by oath, statutory declaration, or otherwise.
+
+- **(5)** A disciplinary body may—
+
+  - **(a)** Require that copies of any documents or information produced under this section must also be provided to any person appearing at the hearing; and
+
+  - **(b)** Impose any terms and conditions in respect of the provision of copies of any documents or information to a person appearing at the hearing and the use that may be made of them.
+
+- **(6)** A summons may be served—
+
+  - **(a)** By delivering it to the person summoned; or
+
+  - **(b)** By posting it to the person summoned at that person's usual place of residence.
+
+- **(7)** A summons must,—
+
+  - **(a)** If it is to be served under subsection (6)(a) of this section, be served at least 24 hours before the attendance of the witness is required:
+
+  - **(b)** If it is to be served under subsection (6)(b) of this section, be served at least 10 days before the attendance of the witness is required.
+
+- **(8)** A summons that is posted shall be treated as having been served when it would have been served in the ordinary course of post.
+
+- **(9)** There shall be paid or tendered to the witness by the person requiring the attendance of the witness at the time the summons is served, or at some other reasonable time before the hearing, the sum estimated to be payable to that witness for fees, allowances, and expenses in accordance with the scales for the time being prescribed by regulations under the Summary Proceedings Act 1957.
