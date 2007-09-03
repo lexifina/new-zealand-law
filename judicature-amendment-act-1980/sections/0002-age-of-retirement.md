@@ -1,7 +1,12 @@
 # Section 2: Age of retirement
 
-- **((1))** Section 13(1) of the principal Act is hereby amended by omitting the expression seventy-two, and substituting the expression 68.
+- **(1)**
 
-- **((2))** Section 14 of the principal Act (as inserted by section 3 of the Judicature Amendment Act 1963) is hereby amended by omitting the expression seventy-two in both places where it occurs, and substituting in each case the expression 68.
+- **(2)** *This subsection amended section 14 of the principal Act.*
 
-- **((3))** Notwithstanding subsection (1) or subsection (2) of this section, any Judge who is in office at the commencement of this section may, at his option, continue in office until he attains the age of 72.
+- **(3)** Notwithstanding subsection (2) of this section, any Judge who is in office at the commencement of this section may, at his option, continue in office until he attains the age of 72.
+
+## History
+
+- Subsection (1) was repealed, as from 14 October 1981, by section 3(4)(b) Judicature Amendment Act 1981.
+- In subsection (3) the words subsection (1) or were omitted, as from 14 October 1981, by section 3(3) of the Judicature Amendment Act 1981 (1981 No 40).
