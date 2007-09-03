@@ -12,7 +12,7 @@
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Purpose of Act](sections/0004-purpose-of-act.md)
 
-### Part 2: Importation, Manufacture, and Sale of Agricultural Compounds
+### Part 2: Importation, manufacture, and sale of agricultural compounds
 
 
 *Importation*
@@ -22,7 +22,7 @@
 - [Section 7: Declaration](sections/0007-declaration.md)
 - [Section 8: Prohibition of sale or use](sections/0008-prohibition-of-sale-or-use.md)
 
-*Registration of Agricultural Compounds*
+*Registration of agricultural compounds*
 
 - [Section 9: Application for registration](sections/0009-application-for-registration.md)
 - [Section 10: Form of application](sections/0010-form-of-application.md)
@@ -47,7 +47,7 @@
 - [Section 29: Reassessment of trade name products](sections/0029-reassessment-of-trade-name-products.md)
 - [Section 30: Reassessment of provisional registration](sections/0030-reassessment-of-provisional-registration.md)
 - [Section 31: Director-General may prohibit or restrict product](sections/0031-director-general-may-prohibit-or-restrict-product.md)
-- [Section 32: Meaning of new information](sections/0032-meaning-of-new-information.md)
+- [Section 32: Meaning of **new information**](sections/0032-meaning-of-new-information.md)
 - [Section 33: No compensation following reassessment](sections/0033-no-compensation-following-reassessment.md)
 - [Section 34: Transfer and surrender of registration](sections/0034-transfer-and-surrender-of-registration.md)
 - [Section 35: Rights of registrant](sections/0035-rights-of-registrant.md)
@@ -57,8 +57,8 @@
 - [Section 36: Powers and functions of Director-General](sections/0036-powers-and-functions-of-director-general.md)
 - [Section 37: Delegation by Director-General](sections/0037-delegation-by-director-general.md)
 - [Section 38: Policy directions](sections/0038-policy-directions.md)
-- [Section 39: Minister’s power to call in applications with significant effects](sections/0039-ministers-power-to-call-in-applications-with-significant-effects.md)
-- [Section 40: Notification of Minister’s direction](sections/0040-notification-of-ministers-direction.md)
+- [Section 39: Minister's power to call in applications with significant effects](sections/0039-minister-s-power-to-call-in-applications-with-significant-effects.md)
+- [Section 40: Notification of Minister's direction](sections/0040-notification-of-minister-s-direction.md)
 - [Section 41: Board of inquiry](sections/0041-board-of-inquiry.md)
 - [Section 42: Investigation by Board of Inquiry](sections/0042-investigation-by-board-of-inquiry.md)
 - [Section 43: Board of Inquiry to report to Minister](sections/0043-board-of-inquiry-to-report-to-minister.md)
@@ -97,13 +97,13 @@
 - [Section 70: Powers of entry with warrant](sections/0070-powers-of-entry-with-warrant.md)
 - [Section 71: Disposal of property seized](sections/0071-disposal-of-property-seized.md)
 
-### Part 6: Protection of Certain Confidential Information About Innovative Agricultural Compounds
+### Part 6: Protection of certain confidential information about innovative agricultural compounds
 
 - [Section 72: Interpretation](sections/0072-interpretation.md)
 - [Section 73: Protection of confidential supporting information about innovative agricultural compounds](sections/0073-protection-of-confidential-supporting-information-about-innovative-agr.md)
 - [Section 74: Circumstances where protection under section 73 does not apply](sections/0074-circumstances-where-protection-under-section-73-does-not-apply.md)
 
-### Part 7: Miscellaneous Provisions
+### Part 7: Miscellaneous provisions
 
 - [Section 75: Regulations](sections/0075-regulations.md)
 - [Section 76: Recommendation of Order in Council](sections/0076-recommendation-of-order-in-council.md)
@@ -118,7 +118,7 @@
 - [Section 85: Amendments to other Acts](sections/0085-amendments-to-other-acts.md)
 - [Section 86: Repeals and revocations](sections/0086-repeals-and-revocations.md)
 
-### Part 8: Transitional Provisions
+### Part 8: Transitional provisions
 
 
 *General*
@@ -130,7 +130,7 @@
 - [Section 91: Application for registration made before commencement of Act](sections/0091-application-for-registration-made-before-commencement-of-act.md)
 - [Section 92: Continuation of registration](sections/0092-continuation-of-registration.md)
 
-*Animal Remedies*
+*Animal remedies*
 
 - [Section 93: Applications for licences made before commencement of Act](sections/0093-applications-for-licences-made-before-commencement-of-act.md)
 - [Section 94: Continuation of licences](sections/0094-continuation-of-licences.md)
@@ -148,7 +148,7 @@
 - [Section 106: Reissue of licence](sections/0106-reissue-of-licence.md)
 - [Section 107: Revocation or suspension of licences](sections/0107-revocation-or-suspension-of-licences.md)
 - [Section 108: Variation of particulars](sections/0108-variation-of-particulars.md)
-- [Section 109: Information protected under Part IIA of Animal Remedies Act 1967](sections/0109-information-protected-under-part-iia-of-animal-remedies-act-1967.md)
+- [Section 109: Information protected under Part 2A of Animal Remedies Act 1967](sections/0109-information-protected-under-part-2a-of-animal-remedies-act-1967.md)
 - [Section 110: Regulations to continue to apply](sections/0110-regulations-to-continue-to-apply.md)
 - [Section 111: Transfer of assets of Animal Remedies Board](sections/0111-transfer-of-assets-of-animal-remedies-board.md)
 
@@ -163,13 +163,13 @@
 - [Section 118: Review of registration](sections/0118-review-of-registration.md)
 - [Section 119: Warranties](sections/0119-warranties.md)
 - [Section 120: Pesticides register](sections/0120-pesticides-register.md)
-- [Section 121: Information protected under Part IIA of Pesticides Act 1979](sections/0121-information-protected-under-part-iia-of-pesticides-act-1979.md)
+- [Section 121: Information protected under Part 2A of Pesticides Act 1979](sections/0121-information-protected-under-part-2a-of-pesticides-act-1979.md)
 - [Section 122: Regulations to continue to apply](sections/0122-regulations-to-continue-to-apply.md)
 
 ### Schedules
 
-- [Schedule 1: Search Warrant](schedules/0001-search-warrant.md)
-- [Schedule 2: Enactments Amended](schedules/0002-enactments-amended.md)
-- [Schedule 3: Enactments Repealed](schedules/0003-enactments-repealed.md)
-- [Schedule 4: Regulations and Orders Revoked](schedules/0004-regulations-and-orders-revoked.md)
-- [Schedule 5: Regulations and Orders Continued in Force](schedules/0005-regulations-and-orders-continued-in-force.md)
+- [Schedule 1](schedules/0001.md)
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
+- [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 4: Regulations and orders revoked](schedules/0004-regulations-and-orders-revoked.md)
+- [Schedule 5: Regulations and orders continued in force](schedules/0005-regulations-and-orders-continued-in-force.md)
