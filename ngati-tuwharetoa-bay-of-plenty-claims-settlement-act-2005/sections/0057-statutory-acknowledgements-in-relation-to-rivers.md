@@ -2,10 +2,10 @@
 
 If a statutory acknowledgement relates to a river, the river does not include—
 
-- **((a))** a part of the bed of the river that is not owned by the Crown; or
+- **(a)** a part of the bed of the river that is not owned by the Crown; or
 
-- **((b))** land that the waters of the river do not cover at its fullest flow without overlapping its banks; or
+- **(b)** land that the waters of the river do not cover at its fullest flow without overlapping its banks; or
 
-- **((c))** an artificial watercourse; or
+- **(c)** an artificial watercourse; or
 
-- **((d))** a tributary flowing into the river.
+- **(d)** a tributary flowing into the river.

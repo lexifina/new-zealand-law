@@ -2,7 +2,7 @@
 
 In this subpart, unless the context otherwise requires,—
 
-**joint advisory committee or committee** means the committee appointed under subpart 4 of Part 4 of the Ngāti Awa Claims Settlement Act 2005
+**joint advisory committee** or **committee** means the committee appointed under subpart 4 of Part 4 of the Ngati Awa Claims Settlement Act 2005
 
 **Minister** means the Minister of Conservation
 

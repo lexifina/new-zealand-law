@@ -1,4 +1,4 @@
-# Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
+# Ngati Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
 
 - Act 2005 No 72
 
@@ -7,23 +7,23 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 
-### Part 1: Acknowledgements and apology by the Crown to Ngāti Tuwharetoa (Bay of Plenty), and preliminary provisions
+### Part 1: Acknowledgements and apology by the Crown to Ngati Tuwharetoa (Bay of Plenty), and preliminary provisions
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Act binds the Crown](sections/0004-act-binds-the-crown.md)
 - [Section 5: Outline](sections/0005-outline.md)
 - [Section 6: Acknowledgements and apology](sections/0006-acknowledgements-and-apology.md)
-- [Section 7: Text of acknowledgements in Māori—Ngā Whakaaetanga na te Karauna](sections/0007-text-of-acknowledgements-in-maoringa-whakaaetanga-na-te-karauna.md)
+- [Section 7: Text of acknowledgements in Maori—Nga Whakaaetanga na te Karauna](sections/0007-text-of-acknowledgements-in-maoringa-whakaaetanga-na-te-karauna.md)
 - [Section 8: Text of acknowledgements in English](sections/0008-text-of-acknowledgements-in-english.md)
-- [Section 9: Text of apology in Māori—Te Whakapaha na te Karauna](sections/0009-text-of-apology-in-maorite-whakapaha-na-te-karauna.md)
+- [Section 9: Text of apology in Maori—Te Whakapaha na te Karauna](sections/0009-text-of-apology-in-maorite-whakapaha-na-te-karauna.md)
 - [Section 10: Text of apology in English](sections/0010-text-of-apology-in-english.md)
 
 ### Part 2: Interpretation
 
 - [Section 11: Interpretation of Act generally](sections/0011-interpretation-of-act-generally.md)
 - [Section 12: Interpretation](sections/0012-interpretation.md)
-- [Section 13: Meaning of Ngāti Tuwharetoa (Bay of Plenty)](sections/0013-meaning-of-ngati-tuwharetoa-bay-of-plenty.md)
-- [Section 14: Meaning of Ngāti Tuwharetoa (Bay of Plenty) historical claims](sections/0014-meaning-of-ngati-tuwharetoa-bay-of-plenty-historical-claims.md)
+- [Section 13: Meaning of Ngati Tuwharetoa (Bay of Plenty)](sections/0013-meaning-of-ngati-tuwharetoa-bay-of-plenty.md)
+- [Section 14: Meaning of Ngati Tuwharetoa (Bay of Plenty) historical claims](sections/0014-meaning-of-ngati-tuwharetoa-bay-of-plenty-historical-claims.md)
 
 ### Part 3: Settlement of historical claims and miscellaneous matters
 
@@ -31,9 +31,9 @@
 #### Subpart 1: Settlement of historical claims
 
 
-*Jurisdiction of courts, etc, removed*
+*urisdiction of courts, etc, removed*
 
-- [Section 15: Settlement of Ngāti Tuwharetoa (Bay of Plenty) historical claims final](sections/0015-settlement-of-ngati-tuwharetoa-bay-of-plenty-historical-claims-final.md)
+- [Section 15: Settlement of Ngati Tuwharetoa (Bay of Plenty) historical claims final](sections/0015-settlement-of-ngati-tuwharetoa-bay-of-plenty-historical-claims-final.md)
 
 *Treaty of Waitangi Act 1975 amended*
 
@@ -64,7 +64,7 @@
 *General provisions*
 
 - [Section 21: Authority to issue, amend, or cancel protocols](sections/0021-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 22: Protocols subject to the Crown’s obligations](sections/0022-protocols-subject-to-the-crowns-obligations.md)
+- [Section 22: Protocols subject to the Crown's obligations](sections/0022-protocols-subject-to-the-crown-s-obligations.md)
 - [Section 23: Enforceability of protocols](sections/0023-enforceability-of-protocols.md)
 - [Section 24: Limitation of rights](sections/0024-limitation-of-rights.md)
 
@@ -157,7 +157,7 @@
 - [Section 73: Notification of Nohoanga entitlement](sections/0073-notification-of-nohoanga-entitlement.md)
 - [Section 74: Form of Nohoanga entitlement may be varied](sections/0074-form-of-nohoanga-entitlement-may-be-varied.md)
 - [Section 75: Purpose of Nohoanga entitlements](sections/0075-purpose-of-nohoanga-entitlements.md)
-- [Section 76: Occupation of entitlement land by members of Ngāti Tuwharetoa (Bay of Plenty)](sections/0076-occupation-of-entitlement-land-by-members-of-ngati-tuwharetoa-bay-of-p.md)
+- [Section 76: Occupation of entitlement land by members of Ngati Tuwharetoa (Bay of Plenty)](sections/0076-occupation-of-entitlement-land-by-members-of-ngati-tuwharetoa-bay-of-p.md)
 - [Section 77: Period of occupation of entitlement land](sections/0077-period-of-occupation-of-entitlement-land.md)
 - [Section 78: Right to erect temporary dwellings](sections/0078-right-to-erect-temporary-dwellings.md)
 - [Section 79: Condition of land when occupation ceases](sections/0079-condition-of-land-when-occupation-ceases.md)
@@ -167,9 +167,9 @@
 
 - [Section 81: Nohoanga entitlements must not impede public access](sections/0081-nohoanga-entitlements-must-not-impede-public-access.md)
 - [Section 82: Crown functions to continue](sections/0082-crown-functions-to-continue.md)
-- [Section 83: Nohoanga entitlement does not restrict the Crown’s right to alienate land](sections/0083-nohoanga-entitlement-does-not-restrict-the-crowns-right-to-alienate-la.md)
+- [Section 83: Nohoanga entitlement does not restrict the Crown's right to alienate land](sections/0083-nohoanga-entitlement-does-not-restrict-the-crown-s-right-to-alienate-l.md)
 - [Section 84: Governance entity may enforce rights against other persons](sections/0084-governance-entity-may-enforce-rights-against-other-persons.md)
-- [Section 85: Crown’s obligation to provide lawful access](sections/0085-crowns-obligation-to-provide-lawful-access.md)
+- [Section 85: Crown's obligation to provide lawful access](sections/0085-crown-s-obligation-to-provide-lawful-access.md)
 - [Section 86: Compliance with laws, bylaws, and land and water management practices](sections/0086-compliance-with-laws-bylaws-and-land-and-water-management-practices.md)
 - [Section 87: Rights of governance entity under Nohoanga entitlement not assignable](sections/0087-rights-of-governance-entity-under-nohoanga-entitlement-not-assignable.md)
 
@@ -187,19 +187,19 @@
 
 *Application of other enactments*
 
-- [Section 94: Part IIIB of Conservation Act 1987 not to apply](sections/0094-part-iiib-of-conservation-act-1987-not-to-apply.md)
+- [Section 94: Part 3B of Conservation Act 1987 not to apply](sections/0094-part-3b-of-conservation-act-1987-not-to-apply.md)
 - [Section 95: Local Government (Rating) Act 2002](sections/0095-local-government-rating-act-2002.md)
 - [Section 96: Section 44 of Reserves Act 1977 not to apply](sections/0096-section-44-of-reserves-act-1977-not-to-apply.md)
-- [Section 97: Section 11 and Part X of Resource Management Act 1991 not to apply](sections/0097-section-11-and-part-x-of-resource-management-act-1991-not-to-apply.md)
+- [Section 97: Section 11 and Part 10 of Resource Management Act 1991 not to apply](sections/0097-section-11-and-part-10-of-resource-management-act-1991-not-to-apply.md)
 
 #### Subpart 6: Owhakatihi
 
-- [Section 98: Meaning of Ngāti Tuwharetoa (Bay of Plenty) values](sections/0098-meaning-of-ngati-tuwharetoa-bay-of-plenty-values.md)
+- [Section 98: Meaning of Ngati Tuwharetoa (Bay of Plenty) values](sections/0098-meaning-of-ngati-tuwharetoa-bay-of-plenty-values.md)
 - [Section 99: Declaration of Owhakatihi](sections/0099-declaration-of-owhakatihi.md)
-- [Section 100: Crown’s acknowledgement of Ngāti Tuwharetoa (Bay of Plenty) values](sections/0100-crowns-acknowledgement-of-ngati-tuwharetoa-bay-of-plenty-values.md)
+- [Section 100: Crown's acknowledgement of Ngati Tuwharetoa (Bay of Plenty) values](sections/0100-crown-s-acknowledgement-of-ngati-tuwharetoa-bay-of-plenty-values.md)
 - [Section 101: Purposes of Owhakatihi](sections/0101-purposes-of-owhakatihi.md)
 - [Section 102: Agreement on protection principles](sections/0102-agreement-on-protection-principles.md)
-- [Section 103: New Zealand Conservation Authority and Conservation Boards to have particular regard to Ngāti Tuwharetoa (Bay of Plenty) values](sections/0103-new-zealand-conservation-authority-and-conservation-boards-to-have-par.md)
+- [Section 103: New Zealand Conservation Authority and Conservation Boards to have particular regard to Ngati Tuwharetoa (Bay of Plenty) values](sections/0103-new-zealand-conservation-authority-and-conservation-boards-to-have-par.md)
 - [Section 104: New Zealand Conservation Authority and relevant Conservation Boards to consult with governance entity](sections/0104-new-zealand-conservation-authority-and-relevant-conservation-boards-to.md)
 - [Section 105: Notification of Owhakatihi](sections/0105-notification-of-owhakatihi.md)
 - [Section 106: Actions by Director-General](sections/0106-actions-by-director-general.md)
