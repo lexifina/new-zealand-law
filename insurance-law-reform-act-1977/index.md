@@ -13,7 +13,7 @@
 - [Section 7: Mis-statement of age](sections/0007-mis-statement-of-age.md)
 - [Section 8: Arbitration clauses not binding](sections/0008-arbitration-clauses-not-binding.md)
 - [Section 9: Time limits on claims under contracts of insurance](sections/0009-time-limits-on-claims-under-contracts-of-insurance.md)
-- [Section 10: Salesman, etc., to be agents of insurer](sections/0010-salesman-etc-to-be-agents-of-insurer.md)
+- [Section 10: Salesman, etc, to be agents of insurer](sections/0010-salesman-etc-to-be-agents-of-insurer.md)
 - [Section 11: Certain exclusions forbidden](sections/0011-certain-exclusions-forbidden.md)
 - [Section 12: Actions on or in relation to contracts of insurance to be tried before a Judge alone](sections/0012-actions-on-or-in-relation-to-contracts-of-insurance-to-be-tried-before.md)
 - [Section 13: Application of Act](sections/0013-application-of-act.md)

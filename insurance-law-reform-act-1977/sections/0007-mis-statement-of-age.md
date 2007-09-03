@@ -1,11 +1,11 @@
 # Section 7: Mis-statement of age
 
-- **((1))** A life policy is not avoided by reason only of a mis-statement of the age of the life insured.
+- **(1)** A life policy is not avoided by reason only of a mis-statement of the age of the life insured.
 
-- **((2))** Where the true age as shown by the proofs is greater than that on which the policy was based, the company may vary the sum insured by, and the bonuses (if any) allotted to, the policy so that, as varied, they bear the same proportion to the sum insured by, and the bonuses (if any) allotted to, the policy before variation as the amount of the premiums that have become payable under the policy as issued bears to the amount of the premiums that would have become payable if the policy had been based on the true age.
+- **(2)** Where the true age as shown by the proofs is greater than that on which the policy was based, the company may vary the sum insured by, and the bonuses (if any) allotted to, the policy so that, as varied, they bear the same proportion to the sum insured by, and the bonuses (if any) allotted to, the policy before variation as the amount of the premiums that have become payable under the policy as issued bears to the amount of the premiums that would have become payable if the policy had been based on the true age.
 
-- **((3))** Where the true age as shown by the proofs is less than that on which the policy was based, the company shall either—
+- **(3)** Where the true age as shown by the proofs is less than that on which the policy was based, the company shall either—
 
-  - **((a))** Vary the sum insured by, and the bonuses (if any) allotted to, the policy so that, as varied, they bear the same proportion to the sum insured by, and the bonuses (if any) allotted to, the policy before variation as the amount of the premiums that have become payable under the policy as issued bears to the amount of the premiums that would have become payable if the policy had been based on the true age; or
+  - **(a)** Vary the sum insured by, and the bonuses (if any) allotted to, the policy so that, as varied, they bear the same proportion to the sum insured by, and the bonuses (if any) allotted to, the policy before variation as the amount of the premiums that have become payable under the policy as issued bears to the amount of the premiums that would have become payable if the policy had been based on the true age; or
 
-  - **((b))** Reduce, as from the date of issue of the policy, the premium payable to the amount that would have been payable if the policy had been based on the true age and repay to the policy owner the amount of overpayments of premium less any amount that has been paid as the cash value of bonuses in excess of the cash value that would have been paid if the policy had been based on the true age.
+  - **(b)** Reduce, as from the date of issue of the policy, the premium payable to the amount that would have been payable if the policy had been based on the true age and repay to the policy owner the amount of overpayments of premium less any amount that has been paid as the cash value of bonuses in excess of the cash value that would have been paid if the policy had been based on the true age.

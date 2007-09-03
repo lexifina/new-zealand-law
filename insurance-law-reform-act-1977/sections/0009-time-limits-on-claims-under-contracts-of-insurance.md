@@ -1,15 +1,15 @@
 # Section 9: Time limits on claims under contracts of insurance
 
-- **((1))** A provision of a contract of insurance prescribing any manner in which or any limit of time within which notice of any claim by the insured under such contract must be given or prescribing any limit of time within which any suit or action by the insured must be brought shall—
+- **(1)** A provision of a contract of insurance prescribing any manner in which or any limit of time within which notice of any claim by the insured under such contract must be given or prescribing any limit of time within which any suit or action by the insured must be brought shall—
 
-  - **((a))** If that contract of insurance is embodied in a life policy and the claim, suit, or action relates to the death of the insured, not bind the insured; and
+  - **(a)** If that contract of insurance is embodied in a life policy and the claim, suit, or action relates to the death of the insured, not bind the insured; and
 
-  - **((b))** In any other case, bind the insured only if in the opinion of the arbitrator or Court determining the claim the insurer has in the particular circumstances been so prejudiced by the failure of the insured to comply with such provision that it would be inequitable if such provision were not to bind the insured.
+  - **(b)** In any other case, bind the insured only if in the opinion of the arbitrator or Court determining the claim the insurer has in the particular circumstances been so prejudiced by the failure of the insured to comply with such provision that it would be inequitable if such provision were not to bind the insured.
 
-- **((2))** Where—
+- **(2)** Where—
 
-  - **((a))** The insured under any contract of insurance to which subsection (1)﻿(b) of this section applies fails to give notice of any claim in any manner or within any limit of time prescribed by the contract; and
+  - **(a)** The insured under any contract of insurance to which subsection (1)(b) of this section applies fails to give notice of any claim in any manner or within any limit of time prescribed by the contract; and
 
-  - **((b))** The cost of repairing, replacing, or reinstating any property when it falls to be met is greater than that which would have applied if the notice had been given in the manner or within the time so prescribed,—
+  - **(b)** The cost of repairing, replacing, or reinstating any property when it falls to be met is greater than that which would have applied if the notice had been given in the manner or within the time so prescribed,—
 
-  that greater cost shall not constitute prejudice to the insurer for the purposes of subsection (1)﻿(b) of this section, but the insurer shall not be obliged to apply or pay in repairing, replacing, or reinstating the property a greater sum than that for which he would have been liable if the notice of claim had been given in the manner or within the time so prescribed.
+  that greater cost shall not constitute prejudice to the insurer for the purposes of subsection (1)(b) of this section, but the insurer shall not be obliged to apply or pay in repairing, replacing, or reinstating the property a greater sum than that for which he would have been liable if the notice of claim had been given in the manner or within the time so prescribed.
