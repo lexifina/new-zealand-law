@@ -1,4 +1,4 @@
-# Schedule 3: Consequential amendments to Fifth Schedule of Privacy Act 1993 arising out of abolition of Department for Courts
+# Schedule 3: Consequential amendments to Schedule 5 of Privacy Act 1993 arising out of abolition of Department for Courts
 
 *Made under s 12(3)*
 
@@ -6,7 +6,7 @@
 
 Omit from the third column the items that relate to the Ministry of Justice.
 
-Omit the heading *Department for Courts Records* and substitute the heading *Ministry of Justice Records*.
+Omit the heading Department for Courts Records and substitute the heading Ministry of Justice Records.
 
 ### Items related to heading Police Records
 
@@ -22,15 +22,15 @@ Omit from the third column, opposite the item Offender identity, the item relati
 
 Ministry of Justice (access is limited to—
 
-- **((a))** identity details for the purposes of—
+- **(a)** identity details for the purposes of—
 
-  - **((i))** entering information relating to prosecutions initiated otherwise than by the Police or the Land Transport Safety Authority of New Zealand; or
+  - **(i)** entering information relating to prosecutions initiated otherwise than by the Police or the Land Transport Safety Authority of New Zealand; or
 
-  - **((ii))** providing assistance to victims in accordance with the Criminal Justice Act 1985, the Sentencing Act 2002, the Parole Act 2002, and the Victims’ Rights Act 2002; or
+  - **(ii)** providing assistance to victims in accordance with the Criminal Justice Act 1985. the Sentencing Act 2002, the Parole Act 2002, and the Victims' Rights Act 2002; or
 
-  - **((iii))** updating an existing database of court proceedings; or
+  - **(iii)** updating an existing database of court proceedings; or
 
-- **((b))** obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned).
+- **(b)** obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned).
 
 Omit from the third column, opposite the item Victim identity, the words Department for Courts and substitute the words Ministry of Justice.
 

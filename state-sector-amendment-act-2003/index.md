@@ -22,7 +22,7 @@
 *Specific reorganisations*
 
 - [Section 6: Interpretation](sections/0006-interpretation.md)
-- [Section 7: First Schedule amended](sections/0007-first-schedule-amended.md)
+- [Section 7: Schedule 1 amended](sections/0007-schedule-1-amended.md)
 - [Section 8: Effect of reorganisation on employees](sections/0008-effect-of-reorganisation-on-employees.md)
 - [Section 9: Restriction of compensation for technical redundancy arising from reorganisations](sections/0009-restriction-of-compensation-for-technical-redundancy-arising-from-reor.md)
 - [Section 10: Reappointment of employees following reorganisations](sections/0010-reappointment-of-employees-following-reorganisations.md)
@@ -37,4 +37,4 @@
 
 - [Schedule 1: Consequential amendments to enactments arising out of the reorganisation resulting in Ministry of Social Development](schedules/0001-consequential-amendments-to-enactments-arising-out-of-the-reorganisati.md)
 - [Schedule 2: Consequential amendments to enactments arising out of abolition of Department for Courts](schedules/0002-consequential-amendments-to-enactments-arising-out-of-abolition-of-dep.md)
-- [Schedule 3: Consequential amendments to Fifth Schedule of Privacy Act 1993 arising out of abolition of Department for Courts](schedules/0003-consequential-amendments-to-fifth-schedule-of-privacy-act-1993-arising.md)
+- [Schedule 3: Consequential amendments to Schedule 5 of Privacy Act 1993 arising out of abolition of Department for Courts](schedules/0003-consequential-amendments-to-schedule-5-of-privacy-act-1993-arising-out.md)
