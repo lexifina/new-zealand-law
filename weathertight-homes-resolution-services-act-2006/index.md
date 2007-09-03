@@ -260,7 +260,6 @@
 
 - [Section 147: Claims to which this subpart applies](sections/0147-claims-to-which-this-subpart-applies.md)
 - [Section 148: Claim may continue under former Act or be withdrawn](sections/0148-claim-may-continue-under-former-act-or-be-withdrawn.md)
-- [Section 148A: How former Act modified for section 148(1)](sections/0148a-how-former-act-modified-for-section-148-1.md)
 - [Section 149: Who deals with claims to which section 148 applies](sections/0149-who-deals-with-claims-to-which-section-148-applies.md)
 
 *How matters may proceed if claim under former Act withdrawn*
@@ -285,4 +284,3 @@
 - [Schedule 1: Overview of types of claims by owners of dwellinghouses](schedules/0001-overview-of-types-of-claims-by-owners-of-dwellinghouses.md)
 - [Schedule 2: Overview of types of claims by representatives of multi-unit complexes](schedules/0002-overview-of-types-of-claims-by-representatives-of-multi-unit-complexes.md)
 - [Schedule 3: Members and adjudications](schedules/0003-members-and-adjudications.md)
-- [Schedule 4: Modifications to former Act for section 148(1)](schedules/0004-modifications-to-former-act-for-section-148-1.md)

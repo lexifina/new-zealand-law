@@ -52,8 +52,6 @@ In this Act, unless the context otherwise requires,—
 
 **cross-lease complex** means a complex containing dwellinghouses held under the arrangement commonly referred to as a cross-lease title
 
-**damages** means any form of monetary compensation or damages (however described)
-
 **deficiency**, in relation to a building, means any aspect of its design, construction, or alteration, or of materials used in its construction or alteration, that has enabled (or, as the case requires, is likely in future to enable) water to penetrate it
 
 **Department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
@@ -81,12 +79,6 @@ In this Act, unless the context otherwise requires,—
 **eligible claim** means a claim by the owner of a dwellinghouse that has been evaluated under section 48 by the chief executive, or reconsidered under section 49 by the chair, as meeting the eligibility criteria
 
 **full assessor's report** means a report of the kind described in section 42
-
-**general damages** means damages that—
-
-- **(a)** cannot be objectively quantified in monetary terms; and therefore
-
-- **(b)** are assessed and quantified in broader terms
 
 **invasive testing**—
 
@@ -140,12 +132,6 @@ In this Act, unless the context otherwise requires,—
 
 **member** means a person appointed under section 103 to be a member of the tribunal
 
-**mental distress** means all or any of the following
-
-- **(a)** emotional or mental anxiety:
-
-- **(b)** distress or stress
-
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
 
 **Ministry** means the Ministry of Justice
@@ -163,8 +149,6 @@ In this Act, unless the context otherwise requires,—
 **parties**, in relation to a claim, means the claimant and any 1 or more respondents in relation to that claim
 
 **prescribed** means prescribed by regulations under this Act
-
-**relevant mental distress**, in relation to a claim, means mental distress suffered as a consequence of all or any of the damage, deficiencies, loss of value, and penetration of water specified in section 50(1)(a) to (e)
 
 **representative**,—
 
@@ -207,10 +191,3 @@ In this Act, unless the context otherwise requires,—
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
 - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
-
-## History
-
-- Section 8 *damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 8 *general damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 8 *mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 8 *relevant mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).

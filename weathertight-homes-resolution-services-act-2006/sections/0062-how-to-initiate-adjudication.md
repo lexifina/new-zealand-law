@@ -18,7 +18,7 @@
 
   - **(b)** the nature and a brief description of the claim and of the parties involved; and
 
-  - **(c)** the remedy (*see* section 50) that is sought; and
+  - **(c)** the relief or remedy that is sought; and
 
   - **(d)** the names and addresses of the parties to the adjudication; and
 
@@ -27,8 +27,3 @@
 - **(4)** Every copy of the application that is served on another party to the adjudication must be accompanied by a copy of the assessor's report that relates to the claim, and may be accompanied by any other documents.
 
 - **(5)** Until the commencement of the first regulations prescribing a fee for the purposes of subsection (2)(b), this Act has effect as if a fee of $400 is prescribed.
-
-## History
-
-- Section 62(3)(c): amended, on 29 August 2007, by section 8(a) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 62(3)(c): amended, on 29 August 2007, by section 8(b) of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).

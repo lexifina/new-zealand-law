@@ -1,10 +1,6 @@
 # Section 90: Tribunal's determination: substance
 
-- **(1)** The tribunal may make any order that a court of competent jurisdiction could make in relation to a claim in accordance with principles of law.
-
-- **(1A)** An order under subsection (1) may require the payment of general damages (for example, for relevant mental distress).
-
-- **(1B)** Subsection (1A) does not limit subsection (1).
+- **(1)** A tribunal may make any order that a court of competent jurisdiction could make in relation to a claim in accordance with principles of law.
 
 - **(2)** However, if the tribunal makes an order under subsection (1) that requires a person to take any action other than the payment of money, the tribunal must also determine an amount of money that is payable by the person required to take the action, and a date by which that amount is payable if that person fails or refuses to take the action before that date.
 
@@ -19,9 +15,3 @@
   - **(a)** must terminate the adjudication proceedings; and
 
   - **(b)** if requested by the parties, may record the settlement in the form of a determination on agreed terms.
-
-## History
-
-- Section 90(1): substituted, on 29 August 2007, by section 9 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 90(1A): inserted, on 29 August 2007, by section 9 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
-- Section 90(1B): inserted, on 29 August 2007, by section 9 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
