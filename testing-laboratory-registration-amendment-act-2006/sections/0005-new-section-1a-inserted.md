@@ -2,6 +2,6 @@
 
 The following section is inserted after section 1:
 
-## “1A: Purpose
+## 1A: Purpose
 
-The purpose of this Act is to provide for the development and maintenance of good conformity assessment practice in New Zealand that is consistent with international practice and facilitates trade.”
+The purpose of this Act is to provide for the development and maintenance of good conformity assessment practice in New Zealand that is consistent with international practice and facilitates trade.

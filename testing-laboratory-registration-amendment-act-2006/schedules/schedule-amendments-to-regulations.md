@@ -1,4 +1,4 @@
-# Schedule : Amendments to regulations
+# Schedule: Amendments to regulations
 
 *Made under s 13*
 
@@ -8,9 +8,9 @@ Definition of *certificate of fitness* in regulation 2: omit a certifying author
 
 Definition of *certifying authority* in regulation 2: revoke.
 
-Regulation 2: insert after the definition of *fixed installation:*
+Regulation 2: insert after the definition of *fixed installation*:
 
-“**inspection body** means a person or organisation recognised by the Secretary under regulation 24”.
+**inspection body** means a person or organisation recognised by the Secretary under regulation 24.
 
 Heading to regulation 24: omit *certifying authorities* and substitute *inspection bodies*.
 
@@ -18,17 +18,17 @@ Regulation 24(1): omit a certifying authority and substitute an inspection body.
 
 Regulation 24(2): omit a certifying authority and substitute an inspection body.
 
-Regulation 24(2)﻿(a) and (b): omit certifying authority wherever it appears and substitute in each case inspection body.
+Regulation 24(2)(a) and (b): omit certifying authority wherever it appears and substitute in each case inspection body.
 
 Regulation 24(3): omit a certifying authority and substitute an inspection body.
 
-Regulation 24(3)﻿(b): omit The certifying authority and substitute The inspection body.
+Regulation 24(3)(b): omit The certifying authority and substitute The inspection body.
 
 Regulation 24(4): omit a certifying authority and substitute an inspection body.
 
 Regulation 24(4): omit the certifying authority and substitute the inspection body.
 
-Regulation 24(4): omit the certifying authority’s and substitute the inspection body’s.
+Regulation 24(4): omit the certifying authority's and substitute the inspection body's.
 
 Heading to regulation 25: omit *Certifying authority* and substitute *Inspection body*.
 
@@ -46,9 +46,9 @@ Definition of *certificate of fitness* in regulation 2: omit a certifying author
 
 Definition of *certifying authority* in regulation 2: revoke.
 
-Regulation 2: insert after the definition of *geothermal fluid:*
+Regulation 2: insert after the definition of *geothermal fluid*:
 
-“**inspection body** means a person or organisation recognised by the Secretary under regulation 9”.
+**inspection body** means a person or organisation recognised by the Secretary under regulation 9.
 
 Heading to regulation 9: omit *certifying authorities* and substitute *inspection bodies*.
 
@@ -56,17 +56,17 @@ Regulation 9(1): omit a certifying authority and substitute an inspection body.
 
 Regulation 9(2): omit a certifying authority and substitute an inspection body.
 
-Regulation 9(2)﻿(a) and (b): omit certifying authority wherever it appears and substitute in each case inspection body.
+Regulation 9(2)(a) and (b): omit certifying authority wherever it appears and substitute in each case inspection body.
 
 Regulation 9(3): omit a certifying authority and substitute an inspection body.
 
-Regulation 9(3)﻿(b): omit the certifying authority and substitute the inspection body.
+Regulation 9(3)(b): omit the certifying authority and substitute the inspection body.
 
 Regulation 9(4): omit a certifying authority and substitute an inspection body.
 
 Regulation 9(4): omit the certifying authority and substitute the inspection body.
 
-Regulation 9(4): omit the certifying authority’s and substitute the inspection body’s.
+Regulation 9(4): omit the certifying authority's and substitute the inspection body's.
 
 Heading to regulation 10: omit *Certifying authority* and substitute *Inspection body*.
 

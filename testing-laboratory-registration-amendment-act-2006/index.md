@@ -20,4 +20,4 @@
 
 ### Schedules
 
-- [Schedule : Amendments to regulations](schedules/9999-amendments-to-regulations.md)
+- [Schedule: Amendments to regulations](schedules/schedule-amendments-to-regulations.md)
