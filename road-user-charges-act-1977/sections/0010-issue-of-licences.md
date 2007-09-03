@@ -1,15 +1,29 @@
 # Section 10: Issue of licences
 
-- **((1))** Every issuing officer to whom an application for a licence is made in accordance with sections 8 and 9 of this Act shall as soon as practicable—
+- **(1)** Every licence shall be in the prescribed form and colour and contain the prescribed information.
 
-  - **((a))** Ensure that there is inserted without alteration in a licence in the prescribed form and colour—
+- **(2)** No licence shall relate to more than one vehicle.
 
-    - **((i))** The information specified in the application in accordance with paragraphs (b) to (g) of section 8(1) of this Act; and
+- **(3)** Licences may be issued—
 
-    - **((ii))** Such other information or matters as are provided for in the form of licence; and
+  - **(a)** By the chief executive in such manner as he or she thinks fit:
 
-  - **((b))** In the case of a supplementary licence that is to be endorsed with the word Permit, ensure that the licence is so endorsed; and
+  - **(b)** By such persons (whether or not employed in the Ministry of Transport) and in such manner as the chief executive may authorise in that behalf.
 
-  - **((c))** Issue the licence, together with any appropriate prescribed labels, to the applicant or his agent.
+- **(4)** Without limiting subsection (3) of this section, the chief executive may authorise any employee or agent of any such authorised person to issue licences.
 
-- **((2))** No licence shall relate to more than one motor vehicle.
+- **(5)** Any person authorised by or under this section to issue licences may issue, in a form prescribed by the chief executive, proof of purchase of a licence.
+
+- **(6)** The chief executive or any other person authorised to issue licences may decline to issue a licence in any case where—
+
+  - **(a)** The applicant has an outstanding debt under this Act; or
+
+  - **(b)** The weight specified in the application is less than the tare weight of the vehicle for which the licence is sought; or
+
+  - **(c)** By virtue of regulations made under section 24 of this Act, the applicant is not entitled to hold a licence.
+
+- **(7)** Where the applicant has a history of failing to pay the appropriate road user charge or the prescribed administration fee, or both, when making an application for a licence, the issue of a licence may be made conditional on the payment in cash of the amounts due or the giving of an appropriate security in respect of those amounts.
+
+## History
+
+- This section was substituted, and section 10A inserted, as from 1 April 1993, by section 6 Road User Charges Amendment Act 1992 (1992 No 114).

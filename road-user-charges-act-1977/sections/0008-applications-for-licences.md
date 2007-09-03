@@ -1,49 +1,25 @@
 # Section 8: Applications for licences
 
-- **((1))** Subject to sections 12 and 13 of this Act, every application for a licence for a motor vehicle shall be in a form provided for the purpose by the Registrar and, subject to subsections (2) to (6) of this section, shall contain the following information:
+- **(1)** Every application for a licence for a motor vehicle shall—
 
-  - **((a))** The full name and address of the applicant:
+  - **(a)** Be in a form provided for the purpose by the chief executive; and
 
-  - **((b))** The number or distinguishing mark shown on the registration plate or plates of the motor vehicle:
+  - **(b)** Contain such information as is prescribed by regulations made under section 24 of this Act.
 
-  - **((c))** The vehicle type number of the motor vehicle:
+- **(2)** Without limiting subsection (1)(b) of this section, any such regulations may—
 
-  - **((d))** The maximum gross weight to be specified in the licence:
+  - **(a)** Specify the persons who are entitled to make applications and hold licences:
 
-  - **((e))** In the case of a distance licence or a supplementary licence only,—
+  - **(b)** Require an applicant to furnish the chief executive with a completed bank authority, on a form provided by the chief executive or by a bank, directing a specified bank to effect an automatic transfer of funds to the Crown Bank Account, where an applicant wishes to make payments under this Act in that manner:
 
-    - **((i))** The serial number (if any) of the distance recorder fitted to the motor vehicle, and whether the distance recorder records in kilometres or in miles:
+  - **(c)** Prescribed the manner of calculating the distance to which the licence relates, in the case of a distance licence.
 
-    - **((ii))** Except in the case of a supplementary licence that is to be endorsed with the word Permit, the maximum reading and minimum reading to be specified in the licence:
+- **(3)** In every application under this section for a distance licence for a motor vehicle, the minimum reading to be specified in the licence shall not be greater than the maximum reading specified in the last properly issued licence for that vehicle.
+  Where an application for a distance licence is made in contravention of this subsection, the amount arrived at by multiplying the distance in kilometres by which the minimum reading was overstated by the road user charge per kilometre for that licence shall, until paid in full to, or remitted by, the chief executive, constitute a debt to the Crown by the applicant for the licence, and may be recovered accordingly in any Court of competent jurisdiction.
 
-  - **((f))** In the case of a supplementary licence only, whether the licence is to be endorsed with the word Permit, and, if the licence is to be so endorsed, the distance to which the licence is to relate:
+## History
 
-  - **((g))** In the case of a time licence only, the period during which the licence is to be in force:
-
-  - **((h))** Such other information as is prescribed by regulations made under this Act.
-
-  Every such application shall be signed by the applicant or his agent.
-
-- **((2))** In every application under this section for a licence, the maximum gross weight to be specified in the licence shall be an integral multiple of 1 tonne.
-
-- **((3))** In every application under this section for a distance licence for a motor vehicle (other than for the first such licence for that vehicle), the minimum reading to be specified in the licence shall be not greater than—
-
-  - **((a))** Where the last distance licence held in respect of the motor vehicle is surrendered pursuant to section 17 of this Act, the reading of the distance recorder fitted to the motor vehicle, at the time of the application to surrender the licence (or, where the licence ceased to be valid by virtue of section 21 of this Act, at the time the licence ceased to be valid):
-
-  - **((b))** In any other case, the maximum reading specified in the last distance licence held in respect of the motor vehicle.
-
-  Where an application for a distance licence is made in contravention of this subsection, the amount arrived at by multiplying the distance by which the minimum reading was overstated by the appropriate rate specified in Part I of the Third Schedule to this Act shall, until paid in full to or remitted by the Commissioner, constitute a debt due to the Crown by the applicant for the licence, and may be recovered accordingly in any Court of competent jurisdiction.
-
-- **((4))** In every application under this section for a distance licence for a motor vehicle, the distance to which the licence is to relate shall be an integral multiple of—
-
-  - **((a))** 1000 kilometres, where the distance recorder fitted to the motor vehicle records in kilometres:
-
-  - **((b))** 621 miles, where the distance recorder fitted to the motor vehicle records in miles.
-
-- **((5))** In every application under this section for a supplementary licence for a motor vehicle, the distance to which the licence is to relate shall be an integral multiple of—
-
-  - **((a))** 50 kilometres, where the distance recorder fitted to the motor vehicle records in kilometres:
-
-  - **((b))** 31 miles, where the distance recorder fitted to the motor vehicle records in miles.
-
-- **((6))** In every application under this section for a time licence for a motor vehicle, the period during which the licence is to be in force shall be either a quarter or a year.
+- The original subsection (1) was amended, as from 1 October 1989, by section 5 Road User Charges Amendment Act 1989 (1989 No 79) by omitting the words Subject to sections 12 and 13 of this Act.
+- The original subsection (3) was substituted, as from 28 October 1986, by section 4(1) Road User Charges Amendment Act 1986 (1986 No 77), and was amended, as from 1 July 1987, by section 5(2) Road User Charges Amendment Act 1979 (1979 No 65) by substituting the words in kilometres by which the minimum reading was overstated by the road user charge per kilometre for that licence for the words by which the minimum reading was overstated by the appropriate rate specified in Part 1 of Schedule 3 to this Act.
+- The section was substituted, as from 1 April 1993, by section 5(1) Road User Charges Amendment Act 1992 (1992 No 114).
+- Subsection (3) was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
