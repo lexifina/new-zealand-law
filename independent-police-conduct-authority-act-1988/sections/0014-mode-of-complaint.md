@@ -1,0 +1,17 @@
+# Section 14: Mode of complaint
+
+- **(1)** A complaint may be made either orally or in writing.
+
+- **(2)** A complaint made orally shall be reduced to writing as soon as practicable.
+
+- **(3)** A complaint may be made to the Authority, to any member of the Police, to an Ombudsman, or, where the complaint is in writing, to the Registrar or Deputy Registrar of any District Court.
+
+- **(4)** Any Ombudsman or Registrar or Deputy Registrar to whom a complaint is made shall forward it to the Authority as soon as practicable.
+
+- **(5)** Notwithstanding any provision in any enactment, where any letter appearing to be written by or on behalf of—
+
+  - **(a)** A person in custody on a charge or after conviction of any offence; or
+
+  - **(b)** A patient of any hospital within the meaning of the Mental Health Act 1969,—
+
+  is addressed to the Authority, the person for the time being in charge of the place or institution where the person is in custody or is a patient shall immediately forward the letter, unopened, to the Authority.

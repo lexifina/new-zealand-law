@@ -1,0 +1,19 @@
+# Section 32: Authority and staff to maintain secrecy
+
+- **(1)** The Authority, and every person holding any office or appointment under the Authority, shall maintain secrecy in respect of all matters that come to their knowledge in the exercise of their functions, and shall not communicate any such matter to any person except for the purpose of carrying out their functions under or giving effect to this Act.
+
+- **(2)** Notwithstanding subsection (1) of this section, the Authority may disclose such matters as in the opinion of the Authority ought to be disclosed—
+
+  - **(a)** For the purposes of carrying out an investigation or other duty of the Authority under this Act; or
+
+  - **(b)** In order to establish grounds for the Authority's conclusions and recommendations,—
+
+  other than any matter which is likely to prejudice any of the interests described in subsection (1) of section 26 of this Act, whether or not any certificate has been given under that subsection.
+
+- **(3)** The Authority, and every person holding any office or appointment under the Authority, shall be deemed for the purposes of sections 105 and 105A of the Crimes Act 1961 to be officials.
+
+- **(4)** Subsection (1) applies to a person employed by Archives New Zealand (Te Rua Mahara o te Kawanatanga) or by or in a repository approved under section 26 of the Public Records Act 2005, and who has access to public records in respect of which the Authority is subject to an obligation of secrecy under this section.
+
+## History
+
+- Subsection (4) was inserted, as from 21 April 2005, by section 67(1) Public Records Act 2005 (2005 No 40).
