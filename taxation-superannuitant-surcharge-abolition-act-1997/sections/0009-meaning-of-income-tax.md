@@ -1,5 +1,7 @@
-# Section 9: Meaning of income tax
+# Section 9: Meaning of *income tax*
 
-Section OB 6(2) is replaced by:
+*[repealed]*
 
-- **(“(2))** Notwithstanding anything in subsection (1), the term ‘income tax’ does not include the taxes specified in section OZ 1(3)﻿(p) to (u) when the term is used in the provisions listed in section OZ 1(3)﻿(a) to (o).”.
+## History
+
+- Part 1 (comprising sections 2 to 10) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

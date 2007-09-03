@@ -1,5 +1,7 @@
 # Section 6: Special tax code certificates
 
-Section NC 14(2a) is replaced by:
+*[repealed]*
 
-- **(“(2a))** The Commissioner shall calculate, for the source deduction payments and the period specified in the certificate, the amount or rate of tax deductions to be specified in the certificate having regard to the amount of any tax deduction that would otherwise be required under section NC 6.”.
+## History
+
+- Part 1 (comprising sections 2 to 10) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

@@ -1,5 +1,7 @@
-# Section 10: References to particular regimes in former Act, etc.
+# Section 10: References to particular regimes in former Act, etc
 
-- **((1))** Section OZ 1(2)﻿(h) is repealed.
+*[repealed]*
 
-- **((2))** Section OZ 1(3)﻿(s) is repealed.
+## History
+
+- Part 1 (comprising sections 2 to 10) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
