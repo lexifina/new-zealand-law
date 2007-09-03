@@ -19,4 +19,4 @@
 
 ### Schedules
 
-- [Schedule : Technical amendments to principal Act](schedules/9999-technical-amendments-to-principal-act.md)
+- [Schedule: Technical amendments to principal Act](schedules/schedule-technical-amendments-to-principal-act.md)
