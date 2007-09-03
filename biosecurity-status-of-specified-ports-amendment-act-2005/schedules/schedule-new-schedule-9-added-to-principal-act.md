@@ -1,0 +1,75 @@
+# Schedule: New Schedule 9 added to principal Act
+
+*Made under s 5*
+
+### 9: Designated as approved, or approved, ports
+
+*Made under s 184A*
+
+### A
+
+### Airports
+
+Auckland International Airport
+
+Christchurch International Airport
+
+Ohakea Airport (Royal New Zealand Air Force Base)
+
+Wellington International Airport
+
+Whenuapai Airport (Royal New Zealand Air Force Base)
+
+### Other ports
+
+Auckland
+
+Bluff
+
+Dunedin
+
+Gisborne
+
+Lyttelton
+
+Napier
+
+Nelson
+
+New Plymouth
+
+Onehunga
+
+Opua
+
+Picton
+
+Port Chalmers
+
+Taharoa
+
+Timaru
+
+Wellington
+
+Westport
+
+Whangarei
+
+### B
+
+### Airports
+
+Dunedin Airport
+
+Hamilton Airport
+
+Invercargill Airport
+
+Palmerston North Airport
+
+Queenstown Airport
+
+### Other ports
+
+Tauranga

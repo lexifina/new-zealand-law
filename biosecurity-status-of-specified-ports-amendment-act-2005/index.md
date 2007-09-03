@@ -12,5 +12,4 @@
 
 ### Schedules
 
-- [Schedule : New Schedule 9 added to principal Act](schedules/9999-new-schedule-9-added-to-principal-act.md)
-- [Schedule 9: Designated as approved, or approved, ports](schedules/0009-designated-as-approved-or-approved-ports/index.md)
+- [Schedule: New Schedule 9 added to principal Act](schedules/schedule-new-schedule-9-added-to-principal-act.md)
