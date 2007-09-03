@@ -38,7 +38,7 @@
 - [Section 32: Requirements where appeal allowed](sections/0032-requirements-where-appeal-allowed.md)
 - [Section 33: New heading and sections 31L to 31X inserted](sections/0033-new-heading-and-sections-31l-to-31x-inserted.md)
 - [Section 34: Part III heading repealed and new heading inserted](sections/0034-part-iii-heading-repealed-and-new-heading-inserted.md)
-- [Section 35: Panel’s powers in respect of compliance with takeovers code](sections/0035-panels-powers-in-respect-of-compliance-with-takeovers-code.md)
+- [Section 35: Panel's powers in respect of compliance with takeovers code](sections/0035-panel-s-powers-in-respect-of-compliance-with-takeovers-code.md)
 - [Section 36: New heading and sections 33A to 33E inserted](sections/0036-new-heading-and-sections-33a-to-33e-inserted.md)
 - [Section 37: Panel may grant exemptions](sections/0037-panel-may-grant-exemptions.md)
 - [Section 38: Consequential amendments](sections/0038-consequential-amendments.md)
@@ -46,4 +46,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential amendments to Takeovers Act 1993 and other enactments](schedules/9999-consequential-amendments-to-takeovers-act-1993-and-other-enactments.md)
+- [Schedule: Consequential amendments to Takeovers Act 1993 and other enactments](schedules/schedule-consequential-amendments-to-takeovers-act-1993-and-other-enactments.md)
