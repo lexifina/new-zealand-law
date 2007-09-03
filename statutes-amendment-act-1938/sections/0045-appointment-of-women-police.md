@@ -1,3 +1,7 @@
-# Section 45: Appointment of women police.
+# Section 45: Appointment of women police
 
-The powers conferred by the Police Force Act, 1913, to appoint members of the Police Force (including temporary members) are hereby extended so as to include power to appoint women to be members of the Force, and all references in the said Act to the Force and to the members of the Force shall be deemed to include the women members thereof.
+*[repealed]*
+
+## History
+
+- Section 45 was repealed, as from 1 September 1947, by section 47(1) Police Force Act 1947.

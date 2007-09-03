@@ -1,11 +1,7 @@
-# Section 51: As to publication of by-laws made by Domain Boards.
+# Section 51: As to publication of by-laws made by Domain Boards
 
-- **((1))** Section fifty-five of the principal Act is hereby amended by adding to paragraph *(b)* of subsection two the words and a notice stating the object or purport of the proposed by-laws shall be published in some newspaper circulating in the district in which the domain is situate once in each of the four weeks immediately preceding the day on which the by-laws are made.
+*[repealed]*
 
-- **((2))** Section fifty-six of the principal Act is hereby amended as follows:—
+## History
 
-  - **((a))** By omitting from subsection one all words after the word Minister:
-
-  - **((b))** By repealing subsection two:
-
-  - **((c))** By omitting from subsection three all words after the words endorsed thereon.
+- Sections 48 to 52 were repealed, as from 1 April 1954, by section 107(1) Reserves and Domains Act 1953.

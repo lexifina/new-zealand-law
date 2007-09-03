@@ -1,5 +1,7 @@
-# Section 29: Disciplinary Committee may sanction employment by solicitor of person struck off roll or suspended from practice.
+# Section 29: Disciplinary Committee may sanction employment by solicitor of person struck off roll or suspended from practice
 
-- **((1))** Section eighteen of the principal Act is hereby amended by inserting in paragraph (b), after the word thereof, the words or of the Disciplinary Committee of the New Zealand Law Society.
+*[repealed]*
 
-- **((2))** Section nineteen of the principal Act is hereby amended by inserting in paragraph (b), after the word thereof, the words or of the Disciplinary Committee of the New Zealand Law Society.
+## History
+
+- Sections 27 to 32 were repealed, as from 1 January 1956, by section 124(1) Law Practitioners Act 1955.

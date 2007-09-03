@@ -1,5 +1,0 @@
-# Section 26: Application of section 216 of Land Act, 1924, extended.Ibid., p. 7231892, No. 371935, No. 25
-
-- **((1))** Section two hundred and sixteen of the Land Act, 1924, is hereby extended so as to apply in respect of rural land selected for occupation with right of purchase and held under a license granted under section one hundred and fifty-two of the Land Act, 1892, whether or not the term of the license has been extended under the authority of section six of the Land Laws Amendment Act, 1935, or the corresponding provisions of any former Land Act.
-
-- **((2))** Every application made for the revaluation of any land referred to in the last preceding subsection shall be submitted to the Board constituted under section thirteen of the Land Laws Amendment Act, 1927, and the Board shall deal with the same in all respects as if it were an application to which that section relates, and all the provisions of subsection seven of that section shall, with the necessary modifications, apply in respect of such application accordingly.

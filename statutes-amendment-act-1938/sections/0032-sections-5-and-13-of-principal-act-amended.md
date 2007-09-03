@@ -1,5 +1,7 @@
-# Section 32: Sections 5 and 13 of principal Act amended.
+# Section 32: Sections 5 and 13 of principal Act amended
 
-- **((1))** Section five of the principal Act is hereby amended by omitting from the proviso to subsection two the words in the opinion of the Minister of Education.
+*[repealed]*
 
-- **((2))** Section thirteen of the principal Act is hereby amended by omitting from the proviso to subsection two the words in the opinion of the Minister of Education.
+## History
+
+- Sections 27 to 32 were repealed, as from 1 January 1956, by section 124(1) Law Practitioners Act 1955.

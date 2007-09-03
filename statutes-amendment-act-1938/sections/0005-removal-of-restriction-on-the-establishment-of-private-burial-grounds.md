@@ -1,3 +1,7 @@
-# Section 5: Removal of restriction on the establishment of private burial-grounds.
+# Section 5: Removal of restriction on the establishment of private burial-grounds
 
-Section two of the Cemeteries Amendment Act, 1912, is hereby amended by omitting the words wherein the body of any deceased person has been buried prior to the commencement of this Act.
+*[repealed]*
+
+## History
+
+- This section was repealed, as from 10 November 1950, by section 6(2) Cemeteries Amendment Act 1950.

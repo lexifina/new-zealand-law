@@ -1,3 +1,7 @@
-# Section 35: This section and next three sections to form part of Magistrates’ Courts Act, 1928.Ibid., Vol. II, p. 98
+# Section 35: This section and next three sections to form part of Magistrates' Courts Act, 1928
 
-This section and the next three succeeding sections shall be read together with and deemed part of the Magistrates’ Courts Act, 1928 (hereinafter in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Sections 35 to 38 were repealed, as from 1 January 1949, by section 125(1) Magistrates Court Act 1947.

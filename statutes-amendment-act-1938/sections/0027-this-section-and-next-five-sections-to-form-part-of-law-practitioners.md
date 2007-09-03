@@ -1,3 +1,7 @@
-# Section 27: This section and next five sections to form part of Law Practitioners Act, 1931.
+# Section 27: This section and next five sections to form part of Law Practitioners Act 1931
 
-This section and the next five succeeding sections shall be read together with and deemed part of the Law Practitioners Act, 1931 (hereinafter in those sections referred to as the principal Act).
+*[repealed]*
+
+## History
+
+- Sections 27 to 32 were repealed, as from 1 January 1956, by section 124(1) Law Practitioners Act 1955.

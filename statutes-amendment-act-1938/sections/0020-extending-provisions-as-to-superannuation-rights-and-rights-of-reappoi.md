@@ -1,5 +1,7 @@
-# Section 20: Extending provisions as to superannuation rights and rights of reappointment of certain persons associated with Railway Service.
+# Section 20: Extending provisions as to superannuation rights and rights of reappointment of certain persons associated with Railway Service
 
-- **((1))** Section one hundred and eighteen of the Government Railways Act, 1926, is hereby amended by inserting in subsection one, after the words general secretary, the words or assistant general secretary.
+*[repealed]*
 
-- **((2))** Section fourteen of the Government Railways Amendment Act, 1927, is hereby amended by inserting in subsection one, after the words general secretary, the words or assistant general secretary.
+## History
+
+- Section 20 was repealed, as from 1 April 1948, by section 91(1) Superannuation Act 1947.
