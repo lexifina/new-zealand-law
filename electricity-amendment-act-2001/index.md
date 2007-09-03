@@ -6,9 +6,9 @@
 
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
-- [Section 3: Commencement of Electricity Governance Board provisions](sections/0003-commencement-of-electricity-governance-board-provisions.md)
-- [Section 4: Process to apply before Electricity Governance Board provisions may be commenced](sections/0004-process-to-apply-before-electricity-governance-board-provisions-may-be.md)
-- [Section 5: Automatic trigger of process for commencing Electricity Governance Board provisions](sections/0005-automatic-trigger-of-process-for-commencing-electricity-governance-boa.md)
+- [Section 3: Commencement of Electricity Governance Board provisions](sections/0003-commencement-of-electricity-governance-board-provisions.md) *(repealed)*
+- [Section 4: Process to apply before Electricity Governance Board provisions may be commenced](sections/0004-process-to-apply-before-electricity-governance-board-provisions-may-be.md) *(repealed)*
+- [Section 5: Automatic trigger of process for commencing Electricity Governance Board provisions](sections/0005-automatic-trigger-of-process-for-commencing-electricity-governance-boa.md) *(repealed)*
 - [Section 6: Title amended](sections/0006-title-amended.md)
 - [Section 7: Interpretation](sections/0007-interpretation.md)
 - [Section 8: New sections 4 and 4A substituted](sections/0008-new-sections-4-and-4a-substituted.md)
@@ -21,16 +21,12 @@
 - [Section 15: Repeal of section 170A](sections/0015-repeal-of-section-170a.md)
 - [Section 16: New subpart 2 and Part 15 inserted](sections/0016-new-subpart-2-and-part-15-inserted.md)
 - [Section 17: New Part 16 heading inserted](sections/0017-new-part-16-heading-inserted.md)
-
-### Part “Part 16: “Repeals, etc, and transitional provisions”.
-
 - [Section 18: New Schedule 2A inserted](sections/0018-new-schedule-2a-inserted.md)
-- [Section 19: Transitional provision for Transpower’s pricing methodology on and after 26 July 2001](sections/0019-transitional-provision-for-transpowers-pricing-methodology-on-and-afte.md)
-- [Section 20: Savings provision for Transpower’s pricing methodology before 26 July 2001](sections/0020-savings-provision-for-transpowers-pricing-methodology-before-26-july-2.md)
+- [Section 19: Transitional provision for Transpower's pricing methodology on and after 26 July 2001](sections/0019-transitional-provision-for-transpower-s-pricing-methodology-on-and-aft.md)
+- [Section 20: Savings provision for Transpower's pricing methodology before 26 July 2001](sections/0020-savings-provision-for-transpower-s-pricing-methodology-before-26-july.md)
 - [Section 21: Validations of actions by persons without electricity operator status](sections/0021-validations-of-actions-by-persons-without-electricity-operator-status.md)
 - [Section 22: Amendment to Public Audit Act 2001](sections/0022-amendment-to-public-audit-act-2001.md)
 
 ### Schedules
 
-- [Schedule : New Schedule 2A inserted](schedules/9999-new-schedule-2a-inserted.md)
-- [Schedule 2A: Further provisions for EGB and EGB’s board](schedules/0002a-further-provisions-for-egb-and-egbs-board/index.md)
+- [Schedule 1: New Schedule 2A inserted](schedules/0001-new-schedule-2a-inserted.md)

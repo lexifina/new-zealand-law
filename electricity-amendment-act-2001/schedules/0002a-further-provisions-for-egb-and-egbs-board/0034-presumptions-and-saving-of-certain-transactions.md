@@ -1,5 +1,0 @@
-# Clause 34: Presumptions and saving of certain transactions
-
-- **((1))** The validity or enforceability of any deed, agreement, right, or obligation entered into, or incurred by, EGB is not affected by a failure of EGB or its board to comply with any provision of this Act.
-
-- **((2))** A person purporting to execute any documentation on behalf of EGB under any authority is, in the absence of proof to the contrary, presumed to be acting in accordance with that authority.
