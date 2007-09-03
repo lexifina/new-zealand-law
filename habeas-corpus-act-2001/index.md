@@ -10,7 +10,7 @@
 - [Section 4: Application of Act to the Crown and Parliament](sections/0004-application-of-act-to-the-crown-and-parliament.md)
 - [Section 5: Purposes](sections/0005-purposes.md)
 
-*Application for writ of habeas corpus*
+### Part : Application for writ of habeas corpus
 
 - [Section 6: Application for writ of habeas corpus to challenge legality of detention](sections/0006-application-for-writ-of-habeas-corpus-to-challenge-legality-of-detenti.md)
 - [Section 7: Manner of application for writ](sections/0007-manner-of-application-for-writ.md)
@@ -18,7 +18,7 @@
 - [Section 9: Urgency](sections/0009-urgency.md)
 - [Section 10: Urgency where no resident Judge available](sections/0010-urgency-where-no-resident-judge-available.md)
 
-*Determination of applications*
+### Part : Determination of applications
 
 - [Section 11: Interim orders for release from detention](sections/0011-interim-orders-for-release-from-detention.md)
 - [Section 12: Power of arrest of absconder etc](sections/0012-power-of-arrest-of-absconder-etc.md)
@@ -26,12 +26,12 @@
 - [Section 14: Determination of applications](sections/0014-determination-of-applications.md)
 - [Section 15: Finality of determinations](sections/0015-finality-of-determinations.md)
 
-*Appeals by certain unsuccessful parties*
+### Part : Appeals by certain unsuccessful parties
 
 - [Section 16: Certain unsuccessful parties may appeal](sections/0016-certain-unsuccessful-parties-may-appeal.md)
 - [Section 17: Urgency in hearing appeals](sections/0017-urgency-in-hearing-appeals.md)
 
-*Miscellaneous provisions*
+### Part : Miscellaneous provisions
 
 - [Section 18: Abolition of certain writs](sections/0018-abolition-of-certain-writs.md)
 - [Section 19: Contempt of court](sections/0019-contempt-of-court.md)
@@ -41,4 +41,4 @@
 
 ### Schedules
 
-- [Schedule : Writ of habeas corpus](schedules/9999-writ-of-habeas-corpus.md)
+- [Schedule: Writ of habeas corpus](schedules/schedule-writ-of-habeas-corpus.md)
