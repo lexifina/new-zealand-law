@@ -1,7 +1,7 @@
 # Section 4: Powers of Mayor, &c in respect of land described in Schedule 2
 
-The said Mayor, Councillors, and Citizens may from time to time, at their discretion, in respect of the land described in Schedule 2, exercise all or any of the powers following, but none other—
+*[repealed]*
 
-- **(1)** May enclose lay out and plant the same or any part thereof.
+## History
 
-- **(2)** May erect any buildings for ornamental purposes, but not for making a profit therefrom.
+- Section 4: repealed, on 9 October 2001, pursuant to section 5(a) of the Auckland City Endowments and Reserves Amendment Act 2001 (2001 No 2 (L)).

@@ -4,7 +4,7 @@ The Mayor, Councillors, and Citizens, in respect of the lands described in Sched
 
 - **(1)** May raise money by mortgage or debenture, without power of sale, and subject to and with such powers covenants and stipulations as they may think fit.
 
-- **(2)** May demise or lease for any term not exceeding ninety-nine years, without fine or foregift, or let from year to year or otherwise, and with or without special conditions.
+- **(2)** May demise or lease for any term not exceeding 99 years, without fine or foregift, or let from year to year or otherwise, and with or without special conditions.
 
 - **(3)** May lay out roads through the said lands.
 
