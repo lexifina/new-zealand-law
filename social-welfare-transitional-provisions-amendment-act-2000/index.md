@@ -16,6 +16,6 @@
 
 ### Part 2: Amendments to other Acts
 
-- [Section 7: Amendments to Third Schedule of Privacy Act 1993](sections/0007-amendments-to-third-schedule-of-privacy-act-1993.md)
+- [Section 7: Amendments to Schedule 3 of Privacy Act 1993](sections/0007-amendments-to-schedule-3-of-privacy-act-1993.md)
 - [Section 8: Amendments to Social Security Act 1964](sections/0008-amendments-to-social-security-act-1964.md)
 - [Section 9: New sections 85B and 85C inserted in Tax Administration Act 1994](sections/0009-new-sections-85b-and-85c-inserted-in-tax-administration-act-1994.md)
