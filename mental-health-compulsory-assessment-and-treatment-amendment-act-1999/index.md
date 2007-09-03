@@ -6,10 +6,10 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 
-### Part 1: Amendments to Principal Act
+### Part 1: Amendments to principal Act
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of proposed patient](sections/0003-meaning-of-proposed-patient.md)
+- [Section 3: Meaning of *proposed patient*](sections/0003-meaning-of-proposed-patient.md)
 - [Section 4: General rules relating to liability to assessment or treatment](sections/0004-general-rules-relating-to-liability-to-assessment-or-treatment.md)
 - [Section 5: Powers to be exercised with proper respect for cultural identity and personal beliefs](sections/0005-powers-to-be-exercised-with-proper-respect-for-cultural-identity-and-p.md)
 - [Section 6: Interpreters to be provided](sections/0006-interpreters-to-be-provided.md)
@@ -22,7 +22,7 @@
 - [Section 13: Further assessment and treatment for 14 days](sections/0013-further-assessment-and-treatment-for-14-days.md)
 - [Section 14: Certificate of final assessment](sections/0014-certificate-of-final-assessment.md)
 - [Section 15: Documents relating to application for compulsory treatment order](sections/0015-documents-relating-to-application-for-compulsory-treatment-order.md)
-- [Section 16: Review of patient’s condition by Judge](sections/0016-review-of-patients-condition-by-judge.md)
+- [Section 16: Review of patient's condition by Judge](sections/0016-review-of-patient-s-condition-by-judge.md)
 - [Section 17: Judge to examine patient when compulsory treatment order sought](sections/0017-judge-to-examine-patient-when-compulsory-treatment-order-sought.md)
 - [Section 18: Court may call for report on patient](sections/0018-court-may-call-for-report-on-patient.md)
 - [Section 19: Power of Court to call witnesses](sections/0019-power-of-court-to-call-witnesses.md)
@@ -41,7 +41,7 @@
 - [Section 32: Application for assessment may be made in respect of persons detained in institutions](sections/0032-application-for-assessment-may-be-made-in-respect-of-persons-detained.md)
 - [Section 33: Relationship between detention in hospital and sentence](sections/0033-relationship-between-detention-in-hospital-and-sentence.md)
 - [Section 34: Absence without leave](sections/0034-absence-without-leave.md)
-- [Section 35: No compulsory treatment except as provided in this Part or in section 110a](sections/0035-no-compulsory-treatment-except-as-provided-in-this-part-or-in-section.md)
+- [Section 35: No compulsory treatment except as provided in this Part or in section 110A](sections/0035-no-compulsory-treatment-except-as-provided-in-this-part-or-in-section.md)
 - [Section 36: Treatment while undergoing assessment](sections/0036-treatment-while-undergoing-assessment.md)
 - [Section 37: Rights of proposed patients](sections/0037-rights-of-proposed-patients.md)
 - [Section 38: Further rights in case of visual or audio recording](sections/0038-further-rights-in-case-of-visual-or-audio-recording.md)
@@ -75,21 +75,21 @@
 - [Section 66: Unlawful publication of reports of proceedings before Review Tribunal](sections/0066-unlawful-publication-of-reports-of-proceedings-before-review-tribunal.md)
 - [Section 67: Matters of justification and excuse](sections/0067-matters-of-justification-and-excuse.md)
 - [Section 68: New sections inserted](sections/0068-new-sections-inserted.md)
-- [Section 69: Patient’s pocket money](sections/0069-patients-pocket-money.md)
+- [Section 69: Patient's pocket money](sections/0069-patient-s-pocket-money.md)
 - [Section 70: Transfer of patients](sections/0070-transfer-of-patients.md)
 - [Section 71: Registers and records](sections/0071-registers-and-records.md)
 - [Section 72: Notice of death](sections/0072-notice-of-death.md)
 - [Section 73: New sections substituted](sections/0073-new-sections-substituted.md)
 - [Section 74: Fees of medical practitioners](sections/0074-fees-of-medical-practitioners.md)
-- [Section 75: First Schedule amended](sections/0075-first-schedule-amended.md)
+- [Section 75: Schedule 1 amended](sections/0075-schedule-1-amended.md)
 - [Section 76: Consequential amendments](sections/0076-consequential-amendments.md)
 
-### Part 2: Amendments to Other Enactments
+### Part 2: Amendments to other enactments
 
 - [Section 77: Amendment to Summary Proceedings Act 1957](sections/0077-amendment-to-summary-proceedings-act-1957.md)
 - [Section 78: Amendment to Victims of Offences Act 1987](sections/0078-amendment-to-victims-of-offences-act-1987.md)
-- [Section 79: Amendment to Coroners Act 1988](sections/0079-amendment-to-coroners-act-1988.md)
+- [Section 79: Amendment to Coroners Act 1988](sections/0079-amendment-to-coroners-act-1988.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule : Consequential Amendments to Principal Act](schedules/9999-consequential-amendments-to-principal-act.md)
+- [Schedule: Consequential amendments to principal Act](schedules/schedule-consequential-amendments-to-principal-act.md)
