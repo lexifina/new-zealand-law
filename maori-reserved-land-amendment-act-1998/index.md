@@ -14,4 +14,4 @@
 
 ### Schedules
 
-- [Schedule : Consequential Amendments to Maori Reserved Land Amendment Act 1997](schedules/9999-consequential-amendments-to-maori-reserved-land-amendment-act-1997.md)
+- [Schedule: Consequential amendments to Maori Reserved Land Amendment Act 1997](schedules/schedule-consequential-amendments-to-maori-reserved-land-amendment-act-1997.md)
