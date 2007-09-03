@@ -1,3 +1,7 @@
 # Section 16: Amendment to Ombudsmen Act 1975
 
-The Ombudsmen Act 1975 is hereby amended by inserting in Part II of the First Schedule, in its appropriate alphabetical order, the item The Transport Accident Investigation Commission.
+*[repealed]*
+
+## History
+
+- Sections 15 and 16 were repealed, as from 10 September 1999, by section 9 Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section 8 of that Act as to the savings provisions.

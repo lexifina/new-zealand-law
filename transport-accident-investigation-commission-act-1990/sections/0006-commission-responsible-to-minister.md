@@ -1,3 +1,7 @@
 # Section 6: Commission responsible to Minister
 
-The Commission shall be responsible to the Minister for the administration of this Act and shall report directly to the Minister.
+*[repealed]*
+
+## History
+
+- Section 6 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
