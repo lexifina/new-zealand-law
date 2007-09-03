@@ -4,5 +4,5 @@
 
 ## Contents
 
-- [Section 1: Short Tide](sections/0001-short-tide.md)
+- [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Register of agricultural compounds](sections/0002-register-of-agricultural-compounds.md)
