@@ -33,6 +33,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedule 1AA inserted in principal Act](schedules/0001-new-schedule-1aa-inserted-in-principal-act.md)
-- [Schedule 1AA: Stockholm Convention on Persistent Organic Pollutants](schedules/0001aa-stockholm-convention-on-persistent-organic-pollutants.md)
 - [Schedule 2: New Schedule 2A inserted in principal Act](schedules/0002-new-schedule-2a-inserted-in-principal-act.md)
-- [Schedule 2A: Persistent organic pollutants](schedules/0002a-persistent-organic-pollutants.md)
