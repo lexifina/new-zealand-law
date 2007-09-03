@@ -44,7 +44,7 @@
 
 - [Section 15: Certain persons ineligible to be trustees](sections/0015-certain-persons-ineligible-to-be-trustees.md)
 - [Section 16: New section 103A inserted](sections/0016-new-section-103a-inserted.md)
-- [Section 17: Local Authorities (Members’ Interests) Act 1968 amended](sections/0017-local-authorities-members-interests-act-1968-amended.md)
+- [Section 17: Local Authorities (Members' Interests) Act 1968 amended](sections/0017-local-authorities-members-interests-act-1968-amended.md)
 
 *Police vetting*
 
@@ -224,8 +224,7 @@
 
 ### Schedules
 
-- [Schedule 1: New Seventh Schedule of principal Act substituted](schedules/0001-new-seventh-schedule-of-principal-act-substituted.md)
-- [Seventh Schedule: New Zealand Teachers Council and members](schedules/0007-new-zealand-teachers-council-and-members.md)
-- [Schedule 2: Consequential amendments to principal Act](schedules/0002-consequential-amendments-to-principal-act.md)
-- [Schedule 3: Further consequential amendments to principal Act](schedules/0003-further-consequential-amendments-to-principal-act.md)
-- [Schedule 4: Consequential amendments to other Acts](schedules/0004-consequential-amendments-to-other-acts.md)
+- [Schedule : New Schedule 7 of principal Act substituted](schedules/9999-new-schedule-7-of-principal-act-substituted/index.md)
+- [Schedule : Consequential amendments to principal Act](schedules/9999-consequential-amendments-to-principal-act.md)
+- [Schedule : Further consequential amendments to principal Act](schedules/9999-further-consequential-amendments-to-principal-act.md)
+- [Schedule : Consequential amendments to other Acts](schedules/9999-consequential-amendments-to-other-acts.md)

@@ -1,29 +1,31 @@
 # Section 12: National education guidelines
 
-- **((1))** Section 60A(1) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
+- **(1)** Section 60A(1) of the principal Act is amended by repealing paragraph (a), and substituting the following paragraph:
 
-  - **(“(a))** national education goals, which are—
+  - **(a)** national education goals, which are—
 
-    - **(“(i))** statements of desirable achievements by the school system, or by an element of the school system; and
+    - **(i)** statements of desirable achievements by the school system, or by an element of the school system; and
 
-    - **(“(ii))** statements of government policy objectives for the school system:”.
+    - **(ii)** statements of government policy objectives for the school system:
 
-- **((2))** Section 60A(1) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
+  .
 
-  - **(“(c))** national administration guidelines, which are guidelines relating to school administration and which may (without limitation)—
+- **(2)** Section 60A(1) of the principal Act is amended by repealing paragraph (c), and substituting the following paragraph:
 
-    - **(“(i))** set out statements of desirable codes or principles of conduct or administration for specified kinds or descriptions of person or body:
+  - **(c)** national administration guidelines, which are guidelines relating to school administration and which may (without limitation)—
 
-    - **(“(ii))** set out requirements relating to planning and reporting including—
+    - **(i)** set out statements of desirable codes or principles of conduct or administration for specified kinds or descriptions of person or body:
 
-      - **(“(A))** scope and content areas, where appropriate:
+    - **(ii)** set out requirements relating to planning and reporting including—
 
-      - **(“(B))** the timeframe for the annual update of the school charter:
+      - **(A)** scope and content areas, where appropriate:
 
-      - **(“(C))** broad requirements relating to schools’ consultation with parents, staff, school proprietors (in the case of integrated schools) and school communities, and the broad requirements to ensure that Boards take all reasonable steps to discover and consider the views and concerns of Maori communities living in the geographical area the school serves, in the development of a school charter:
+      - **(B)** the timeframe for the annual update of the school charter:
 
-      - **(“(D))** variations from the framework for school planning and reporting for certain schools or classes of schools, based on school performance:
+      - **(C)** broad requirements relating to schools' consultation with parents, staff, school proprietors (in the case of integrated schools) and school communities, and the broad requirements to ensure that Boards take all reasonable steps to discover and consider the views and concerns of Maori communities living in the geographical area the school serves, in the development of a school charter:
 
-    - **(“(iii))** communicate the Government’s policy objectives:
+      - **(D)** variations from the framework for school planning and reporting for certain schools or classes of schools, based on school performance:
 
-    - **(“(iv))** set out transitional provisions for the purposes of national administration guidelines.”
+    - **(iii)** communicate the Government's policy objectives:
+
+    - **(iv)** set out transitional provisions for the purposes of national administration guidelines.
