@@ -7,7 +7,7 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 
-### Part 1: Implementation of preferential tariffs under New Zealand-Thailand Closer Economic Partnership Agreement
+### Part 1: Implementation of preferential tariffs under New Zealand–Thailand Closer Economic Partnership Agreement
 
 - [Section 3: Purpose](sections/0003-purpose.md)
 - [Section 4: Application of Tariff](sections/0004-application-of-tariff.md)
