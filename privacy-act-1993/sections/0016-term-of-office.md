@@ -1,5 +1,7 @@
 # Section 16: Term of office
 
-- **((1))** Except as otherwise provided in section 18 of this Act, the Commissioner shall hold office for such term not exceeding 5 years as the Governor-General on the recommendation of the responsible Minister shall specify in the instrument appointing the Commissioner.
+*[repealed]*
 
-- **((2))** The Commissioner shall be eligible for reappointment from time to time.
+## History
+
+- Sections 16 to 18 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

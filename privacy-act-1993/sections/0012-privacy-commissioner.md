@@ -1,9 +1,20 @@
 # Section 12: Privacy Commissioner
 
-- **((1))** There shall be a Commissioner called the Privacy Commissioner.
+- **(1)** There shall be a Commissioner called the Privacy Commissioner.
 
-- **((2))** The Commissioner shall be appointed by the Governor-General on the recommendation of the responsible Minister.
+- **(2)** The Commissioner is—
 
-- **((3))** The Commissioner shall be a corporation sole with perpetual succession and a seal of office, and shall have and may exercise all the rights, powers, and privileges, and may incur all the liabilities and obligations, of a natural person of full age and capacity.
+  - **(a)** a corporation sole; and
 
-- **((4))** The Commissioner shall be a Crown entity for the purposes of the Public Finance Act 1989.
+  - **(b)** a Crown entity for the purposes of section 7 of the Crown Entities Act 2004; and
+
+  - **(c)** the board for the purposes of the Crown Entities Act 2004.
+
+- **(3)** The Crown Entities Act 2004 applies to the Commissioner except to the extent that this Act expressly provides otherwise.
+
+- **(4)**
+
+## History
+
+- Subsections (2) and (3) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (4) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
