@@ -1,3 +1,7 @@
 # Section 22: Presumption of acting in accordance with delegation
 
-A person who appears to act under a delegation under section 18 is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+*[repealed]*
+
+## History
+
+- Sections 21 to 25 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

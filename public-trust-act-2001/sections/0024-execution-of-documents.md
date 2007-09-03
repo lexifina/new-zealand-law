@@ -1,7 +1,7 @@
 # Section 24: Execution of documents
 
-Public Trust may—
+*[repealed]*
 
-- **((a))** in writing, authorise any 1 or more board members or employees of Public Trust to execute any deed, instrument, contract, or other document on its behalf; and
+## History
 
-- **((b))** at any time, in the same manner revoke the authority.
+- Sections 21 to 25 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

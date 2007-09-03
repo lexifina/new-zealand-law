@@ -1,3 +1,7 @@
 # Section 39: Audit Office to be auditor of Public Trust
 
-The Audit Office is the auditor of Public Trust and, for that purpose, has and may exercise all the functions, powers, and duties that it has under the Public Finance Act 1977 in respect of public moneys and public stores.
+*[repealed]*
+
+## History
+
+- Sections 39 and 40 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

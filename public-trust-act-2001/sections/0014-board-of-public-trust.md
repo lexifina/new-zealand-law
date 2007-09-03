@@ -1,5 +1,7 @@
 # Section 14: Board of Public Trust
 
-- **((1))** Public Trust is to be governed by a board consisting of at least 5, but not more than 9, members appointed by the Minister acting with the agreement of the Minister of Finance.
+The Board of the Public Trust must have no less than 5, and no more than 9, members.
 
-- **((2))** Schedule 1 applies to the board and its members.
+## History
+
+- Section 14 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

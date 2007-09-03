@@ -1,13 +1,11 @@
 # Section 46: Refusal of request to supply information
 
-- **((1))** A request for information under section 45 must be refused if the information—
+- **(1)** A request for information must be refused if the information is held by Public Trust in a fiduciary capacity.
 
-  - **((a))** is held by Public Trust in a fiduciary capacity; or
+- **(2)** Subsection (1) does not limit section 134 of the Crown Entities Act 2004.
 
-  - **((b))** relates to a particular matter in respect of which Public Trust, or any person appointed or employed by Public Trust, is required to act judicially.
+- **(3)** Subsection (1) applies despite any other enactment or law.
 
-- **((2))** Subsection (1) applies despite any other enactment or law.
+## History
 
-- **((3))** A request for information under section 45 may be refused if the withholding of the information is necessary to protect the privacy of a person (whether or not a natural person or a deceased person).
-
-- **((4))** The reason for refusal in subsection (3) applies only if it is not outweighed by the requesting Minister’s need to have the information in order to discharge that Minister’s ministerial duties.
+- Section 46 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

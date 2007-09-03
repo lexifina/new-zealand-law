@@ -1,21 +1,26 @@
 # Section 11: Powers
 
-- **((1))** Public Trust has both within and outside New Zealand—
+- **(1)**
 
-  - **((a))** full capacity to carry on or undertake any business or activity, do any act, or enter into any transaction; and
+- **(2)** Public Trust may exercise its capacity or any of its rights, powers, and privileges for the purpose of—
 
-  - **((b))** full rights, powers, and privileges.
+  - **(a)**
 
-- **((2))** Public Trust is not to exercise its capacity or any of its rights, powers, and privileges except for the purpose of—
+  - **(b)** entering into any financial transaction or financial obligation intended to—
 
-  - **((a))** performing any of its functions described in section 8; or
+    - **(i)** avoid or lessen any present or possible future risk to Public Trust's current or future income or assets; or
 
-  - **((b))** entering into any financial transaction or financial obligation intended to—
+    - **(ii)** lessen any liability of Public Trust; or
 
-    - **((i))** avoid or lessen any present or possible future risk to Public Trust’s current or future income or assets; or
+    - **(iii)** avoid or lessen any possible future liability of Public Trust; or
 
-    - **((ii))** lessen any liability of Public Trust; or
+    - **(iv)** maximise Public Trust's current or future income (whether net or gross).
 
-    - **((iii))** avoid or lessen any possible future liability of Public Trust; or
+- **(3)** Subsection (2) does not limit sections 16 and 17 of the Crown Entities Act 2004.
 
-    - **((iv))** maximise Public Trust’s current or future income (whether net or gross).
+## History
+
+- Subsection (1) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Public Trust may exercise its capacity or any of its rights, powers, and privileges for the words Public Trust is not to exercise its capacity or any of its rights, powers, and privileges except.
+- Subsection (2)(a) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsection (3) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

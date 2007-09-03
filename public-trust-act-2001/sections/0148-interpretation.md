@@ -6,21 +6,21 @@ In this Part, unless the context otherwise requires,—
 
 **existing undertaking**—
 
-- **((a))** means—
+- **(a)** means—
 
-  - **((i))** all property and estates administered, held, managed, or controlled by the Public Trustee or the Public Trust Office immediately before the appointed day; and
+  - **(i)** all property and estates administered, held, managed, or controlled by the Public Trustee or the Public Trust Office immediately before the appointed day; and
 
-  - **((ii))** all rights and liabilities of the Public Trustee and the Public Trust Office; and
+  - **(ii)** all rights and liabilities of the Public Trustee and the Public Trust Office; and
 
-- **((b))** includes any reserves of the Public Trust Office in existence immediately before the appointed day, including the following funds formerly constituted under the Public Trust Office Act 1957:
+- **(b)** includes any reserves of the Public Trust Office in existence immediately before the appointed day, including the following funds formerly constituted under the Public Trust Office Act 1957:
 
-  - **((i))** the Investment Fluctuation Reserve Fund; and
+  - **(i)** the Investment Fluctuation Reserve Fund; and
 
-  - **((ii))** the Assurance and Reserve Fund; and
+  - **(ii)** the Assurance and Reserve Fund; and
 
-  - **((iii))** the General Legal Expenses Reserve Fund; but
+  - **(iii)** the General Legal Expenses Reserve Fund; but
 
-- **((c))** does not include any amount to which section 167 applies
+- **(c)** does not include any amount to which section 167 applies
 
 **fiduciary rights and liabilities** includes all rights, capacities, authorities, discretions, duties, and liabilities of the Public Trustee as a fiduciary
 

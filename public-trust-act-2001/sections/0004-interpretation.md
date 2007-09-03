@@ -4,19 +4,23 @@ In this Act, unless the context otherwise requires,—
 
 **administration** means probate of the will of a deceased person; and includes—
 
-- **((a))** letters of administration of the estate of a deceased person, granted with or without the will annexed, for general, special, or limited purposes; and
+- **(a)** letters of administration of the estate of a deceased person, granted with or without the will annexed, for general, special, or limited purposes; and
 
-- **((b))** in the case of Public Trust, an order to administer and an election to administer
+- **(b)** in the case of Public Trust, an order to administer and an election to administer
 
 **administrator** means any person to whom administration is granted; and includes—
 
-- **((a))** an executor before and after the probate has been granted; and
+- **(a)** an executor before and after the probate has been granted; and
 
-- **((b))** Public Trust, in any case where it is deemed to be an executor or administrator by reason of having filed an election to administer
+- **(b)** Public Trust, in any case where it is deemed to be an executor or administrator by reason of having filed an election to administer
 
 **board** means the board of Public Trust established by section 14
 
 **chief executive** means the chief executive of Public Trust
+
+**Crown entity subsidiary** has the same meaning as in section 8(2) of the Crown Entities Act 2004.
+
+> Crown entity subsidiary: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
 **common fund** means the common fund constituted under section 48
 
@@ -28,7 +32,9 @@ In this Act, unless the context otherwise requires,—
 
 **fiduciary** means an administrator, trustee, guardian, committee, manager, liquidator, receiver, agent, or attorney, or a fiduciary in any other capacity
 
-**good employer** has the meaning given by section 29(2)
+**good employer**
+
+> good employer: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
 **group investment fund** means a group investment fund established under section 63 of this Act or section 42A of the Public Trust Office Act 1957
 
@@ -42,9 +48,13 @@ In this Act, unless the context otherwise requires,—
 
 **owner**, in relation to any property, includes any person having an estate or interest in the property
 
+**portfolio investment entity**
+
 **property** includes real and personal property, any estate or interest in real or personal property, any debt, any thing in action, and any other right or interest
 
-**Public Trust** means Public Trust established by section 7; and includes a subsidiary of Public Trust
+**Public Trust** means Public Trust established by section 7; and includes a Crown entity subsidiary of Public Trust
+
+> Public Trust: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiary.
 
 **related company** has the meaning set out in section 2(3) of the Companies Act 1993; and, for that purpose, Public Trust is to be treated as if it were a company registered under that Act
 
@@ -52,14 +62,14 @@ In this Act, unless the context otherwise requires,—
 
 **trust**—
 
-- **((a))** includes—
+- **(a)** includes—
 
-  - **((i))** implied and constructive trusts; and
+  - **(i)** implied and constructive trusts; and
 
-  - **((ii))** cases where the trustee has a beneficial interest in the trust property; and
+  - **(ii)** cases where the trustee has a beneficial interest in the trust property; and
 
-  - **((iii))** the duties incidental to the office of a personal representative; but
+  - **(iii)** the duties incidental to the office of a personal representative; but
 
-- **((b))** does not include the duties incidental to an estate conveyed by way of mortgage;—
+- **(b)** does not include the duties incidental to an estate conveyed by way of mortgage;—
 
 and **trustee** has a corresponding meaning.

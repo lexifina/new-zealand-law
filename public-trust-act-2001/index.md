@@ -17,44 +17,45 @@
 ### Part 2: Establishment of Public Trust
 
 - [Section 7: Establishment of Public Trust](sections/0007-establishment-of-public-trust.md)
+- [Section 7A: Application of Crown Entities Act 2004](sections/0007a-application-of-crown-entities-act-2004.md)
 - [Section 8: Functions of Public Trust](sections/0008-functions-of-public-trust.md)
 - [Section 9: Objectives of Public Trust](sections/0009-objectives-of-public-trust.md)
 - [Section 10: Independence of Public Trust in its fiduciary functions](sections/0010-independence-of-public-trust-in-its-fiduciary-functions.md)
 - [Section 11: Powers](sections/0011-powers.md)
 - [Section 12: Method of contracting](sections/0012-method-of-contracting.md)
-- [Section 13: Public Trust to be Crown entity](sections/0013-public-trust-to-be-crown-entity.md)
+- [Section 13: Application of Public Finance Act 1989](sections/0013-application-of-public-finance-act-1989.md)
 
 *Board of Public Trust*
 
 - [Section 14: Board of Public Trust](sections/0014-board-of-public-trust.md)
-- [Section 15: Board’s management duty](sections/0015-boards-management-duty.md)
-- [Section 16: Board’s powers](sections/0016-boards-powers.md)
-- [Section 17: Board may appoint committees](sections/0017-board-may-appoint-committees.md)
+- [Section 15: Board's management duty](sections/0015-board-s-management-duty.md) *(repealed)*
+- [Section 16: Board's powers](sections/0016-board-s-powers.md) *(repealed)*
+- [Section 17: Board may appoint committees](sections/0017-board-may-appoint-committees.md) *(repealed)*
 
 *Delegations by board*
 
 - [Section 18: Delegations generally](sections/0018-delegations-generally.md)
 - [Section 19: Delegation of powers to make affidavits, etc](sections/0019-delegation-of-powers-to-make-affidavits-etc.md)
 - [Section 20: Certain powers not to be delegated](sections/0020-certain-powers-not-to-be-delegated.md)
-- [Section 21: Effect of delegation](sections/0021-effect-of-delegation.md)
-- [Section 22: Presumption of acting in accordance with delegation](sections/0022-presumption-of-acting-in-accordance-with-delegation.md)
-- [Section 23: Other matters relating to delegation](sections/0023-other-matters-relating-to-delegation.md)
-- [Section 24: Execution of documents](sections/0024-execution-of-documents.md)
-- [Section 25: Presumption of authority to execute document](sections/0025-presumption-of-authority-to-execute-document.md)
+- [Section 21: Effect of delegation](sections/0021-effect-of-delegation.md) *(repealed)*
+- [Section 22: Presumption of acting in accordance with delegation](sections/0022-presumption-of-acting-in-accordance-with-delegation.md) *(repealed)*
+- [Section 23: Other matters relating to delegation](sections/0023-other-matters-relating-to-delegation.md) *(repealed)*
+- [Section 24: Execution of documents](sections/0024-execution-of-documents.md) *(repealed)*
+- [Section 25: Presumption of authority to execute document](sections/0025-presumption-of-authority-to-execute-document.md) *(repealed)*
 
 *Chief executive of Public Trust*
 
 - [Section 26: Chief executive](sections/0026-chief-executive.md)
-- [Section 27: Terms and conditions of employment of chief executive](sections/0027-terms-and-conditions-of-employment-of-chief-executive.md)
-- [Section 28: Delegations by chief executive](sections/0028-delegations-by-chief-executive.md)
+- [Section 27: Terms and conditions of employment of chief executive](sections/0027-terms-and-conditions-of-employment-of-chief-executive.md) *(repealed)*
+- [Section 28: Delegations by chief executive](sections/0028-delegations-by-chief-executive.md) *(repealed)*
 
 *Employees of Public Trust*
 
-- [Section 29: Personnel policy](sections/0029-personnel-policy.md)
-- [Section 30: Equal employment opportunities programme](sections/0030-equal-employment-opportunities-programme.md)
-- [Section 31: Appointment of employees of Public Trust](sections/0031-appointment-of-employees-of-public-trust.md)
-- [Section 32: Establishment of superannuation schemes](sections/0032-establishment-of-superannuation-schemes.md)
-- [Section 33: Employees not in service of the Crown](sections/0033-employees-not-in-service-of-the-crown.md)
+- [Section 29: Personnel policy](sections/0029-personnel-policy.md) *(repealed)*
+- [Section 30: Equal employment opportunities programme](sections/0030-equal-employment-opportunities-programme.md) *(repealed)*
+- [Section 31: Appointment of employees of Public Trust](sections/0031-appointment-of-employees-of-public-trust.md) *(repealed)*
+- [Section 32: Establishment of superannuation schemes](sections/0032-establishment-of-superannuation-schemes.md) *(repealed)*
+- [Section 33: Employees not in service of the Crown](sections/0033-employees-not-in-service-of-the-crown.md) *(repealed)*
 
 *Declaration of fidelity and secrecy*
 
@@ -69,8 +70,8 @@
 - [Section 36: Public Trust bank accounts](sections/0036-public-trust-bank-accounts.md)
 - [Section 37: Investment of funds](sections/0037-investment-of-funds.md)
 - [Section 38: Public Trust not to borrow without consent of Minister of Finance](sections/0038-public-trust-not-to-borrow-without-consent-of-minister-of-finance.md)
-- [Section 39: Audit Office to be auditor of Public Trust](sections/0039-audit-office-to-be-auditor-of-public-trust.md)
-- [Section 40: Annual report](sections/0040-annual-report.md)
+- [Section 39: Audit Office to be auditor of Public Trust](sections/0039-audit-office-to-be-auditor-of-public-trust.md) *(repealed)*
+- [Section 40: Annual report](sections/0040-annual-report.md) *(repealed)*
 
 *Public Trust and the Crown*
 
@@ -78,7 +79,7 @@
 - [Section 42: Deficiency payable out of Crown Bank Account](sections/0042-deficiency-payable-out-of-crown-bank-account.md)
 - [Section 43: Distributions to the Crown](sections/0043-distributions-to-the-crown.md)
 - [Section 44: Payment by the Crown for non-commercial activities](sections/0044-payment-by-the-crown-for-non-commercial-activities.md)
-- [Section 45: Power to request information](sections/0045-power-to-request-information.md)
+- [Section 45: Power to request information](sections/0045-power-to-request-information.md) *(repealed)*
 - [Section 46: Refusal of request to supply information](sections/0046-refusal-of-request-to-supply-information.md)
 
 ### Part 4: Investments
@@ -118,6 +119,7 @@
 - [Section 70: Reimbursement of expenses](sections/0070-reimbursement-of-expenses.md)
 - [Section 71: Management fees](sections/0071-management-fees.md)
 - [Section 72: Powers of Public Trust in respect of group investment funds](sections/0072-powers-of-public-trust-in-respect-of-group-investment-funds.md)
+- [Section 72B: Powers to adjust interest in trust property of Fund that is portfolio investment entity](sections/0072b-powers-to-adjust-interest-in-trust-property-of-fund-that-is-portfolio.md) *(repealed)*
 - [Section 73: Examination of group investment funds](sections/0073-examination-of-group-investment-funds.md)
 - [Section 74: Duties, etc, of Public Trust not affected by sections 63 to 73](sections/0074-duties-etc-of-public-trust-not-affected-by-sections-63-to-73.md)
 
@@ -127,7 +129,7 @@
 - [Section 76: Appointment of Public Trust by executors, administrators, and trustees](sections/0076-appointment-of-public-trust-by-executors-administrators-and-trustees.md)
 - [Section 77: Public Trust entitled on application to administration of intestate estates](sections/0077-public-trust-entitled-on-application-to-administration-of-intestate-es.md)
 - [Section 78: Public Trust may be appointed sole trustee where appointment of 2 or more trustees provided for](sections/0078-public-trust-may-be-appointed-sole-trustee-where-appointment-of-2-or-m.md)
-- [Section 79: Judge may consent to Public Trust’s appointment if person whose consent required refuses or unable to consent](sections/0079-judge-may-consent-to-public-trusts-appointment-if-person-whose-consent.md)
+- [Section 79: Judge may consent to Public Trust's appointment if person whose consent required refuses or unable to consent](sections/0079-judge-may-consent-to-public-trust-s-appointment-if-person-whose-consen.md)
 - [Section 80: Power of Public Trust to administer if no application for probate or administration](sections/0080-power-of-public-trust-to-administer-if-no-application-for-probate-or-a.md)
 - [Section 81: Trustees may delegate powers to Public Trust](sections/0081-trustees-may-delegate-powers-to-public-trust.md)
 - [Section 82: Powers and authorities exercisable by Public Trust pending grant of probate or administration](sections/0082-powers-and-authorities-exercisable-by-public-trust-pending-grant-of-pr.md)
@@ -203,8 +205,8 @@
 - [Section 137: Protection of Public Trust acting under power of attorney](sections/0137-protection-of-public-trust-acting-under-power-of-attorney.md)
 - [Section 138: Protection of Public Trust acting under order of court](sections/0138-protection-of-public-trust-acting-under-order-of-court.md)
 - [Section 139: Validity of acts by Public Trust under administration granted in error](sections/0139-validity-of-acts-by-public-trust-under-administration-granted-in-error.md)
-- [Section 140: Board members and employees not personally liable except for fraud or crime](sections/0140-board-members-and-employees-not-personally-liable-except-for-fraud-or.md)
-- [Section 141: Limitation of liability of Public Trust where acts jointly](sections/0141-limitation-of-liability-of-public-trust-where-acts-jointly.md)
+- [Section 140: Board members and employees not personally liable except for fraud or crime](sections/0140-board-members-and-employees-not-personally-liable-except-for-fraud-or.md) *(repealed)*
+- [Section 141: Limitation of liability](sections/0141-limitation-of-liability.md)
 - [Section 142: Liability of office solicitor in conveyancing transactions](sections/0142-liability-of-office-solicitor-in-conveyancing-transactions.md)
 - [Section 143: Costs of legal proceedings](sections/0143-costs-of-legal-proceedings.md)
 - [Section 144: Certificate by Public Trust as to its legal status in any matter](sections/0144-certificate-by-public-trust-as-to-its-legal-status-in-any-matter.md)
@@ -257,7 +259,7 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions relating to board](schedules/0001-provisions-relating-to-board/index.md)
+- [Schedule 1: Provisions relating to board](schedules/0001-provisions-relating-to-board.md) *(repealed)*
 - [Schedule 2: Amendments to other Acts](schedules/0002-amendments-to-other-acts.md)
 - [Schedule 3: Local Acts amended](schedules/0003-local-acts-amended.md)
 - [Schedule 4: Private Acts amended](schedules/0004-private-acts-amended.md)
