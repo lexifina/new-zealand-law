@@ -1,39 +1,41 @@
 # Section 49: Action if Board considers registered social worker not fit and proper
 
-- **((1))** This section applies to a registered social worker if, after being notified of a determination under section 71(1)﻿(a) that the Board should review his or her fitness, the Board—
+- **(1)** This section applies to a registered social worker if, after being notified of a determination under section 71(1)(a) that the Board should review his or her fitness, the Board—
 
-  - **((a))** has considered whether he or she is a fit and proper person to practise social work; and
+  - **(a)** has considered whether he or she is a fit and proper person to
 
-  - **((b))** determines that he or she may not be a fit and proper person to practise social work.
+  practise social work; and
 
-- **((2))** If this section applies to a registered social worker, the Board may—
+  - **(b)** determines that he or she may not be a fit and proper person to practise social work.
 
-  - **((a))** make a complaint against the social worker under section 59; or
+- **(2)** If this section applies to a registered social worker, the Board may—
 
-  - **((b))** direct the Registrar to suspend the social worker’s registration or practising certificate.
+  - **(a)** make a complaint against the social worker under section 59; or
 
-- **((3))** If the Board proposes to give a direction under subsection (2)﻿(b), it must give to the registered social worker concerned—
+  - **(b)** direct the Registrar to suspend the social worker's registration or practising certificate.
 
-  - **((a))** notice stating—
+- **(3)** If the Board proposes to give a direction under subsection (2)(b), it must give to the registered social worker concerned—
 
-    - **((i))** why the Board proposes to give the direction; and
+  - **(a)** notice stating—
 
-    - **((ii))** that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
+    - **(i)** why the Board proposes to give the direction; and
 
-  - **((b))** a copy of any information on which the Board is relying in proposing to give the direction.
+    - **(ii)** that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 
-- **((4))** The statement under subsection (3)﻿(a)﻿(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
+  - **(b)** a copy of any information on which the Board is relying in proposing to give the direction.
 
-- **((5))** The Board must not direct the Registrar to suspend the social worker’s registration or practising certificate unless—
+- **(4)** The statement under subsection (3)(a)(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
 
-  - **((a))** it has given the social worker a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
+- **(5)** The Board must not direct the Registrar to suspend the social worker's registration or practising certificate unless—
 
-  - **((b))** it is satisfied that the social worker is not a fit and proper person to practise social work.
+  - **(a)** it has given the social worker a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 
-- **((6))** The Registrar must take all reasonably practicable steps to ensure that a copy of the direction is given to the social worker as soon as is possible after it is given.
+  - **(b)** it is satisfied that the social worker is not a fit and proper person to practise social work.
 
-- **((7))** The suspension does not take effect until the social worker is given a copy of the direction.
+- **(6)** The Registrar must take all reasonably practicable steps to ensure that a copy of the direction is given to the social worker as soon as is possible after it is given.
 
-- **((8))** A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+- **(7)** The suspension does not take effect until the social worker is given a copy of the direction.
 
-- **((9))** The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (8).
+- **(8)** A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+
+- **(9)** The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (8).

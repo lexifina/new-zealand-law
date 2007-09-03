@@ -4,28 +4,19 @@
 
 ### Health and Disability Commissioner Act 1994 (1994 No 88)
 
-Insert in section 4(1), after paragraph (1):
-
-- **(“(la))** a social worker, which for the purposes of this Act means a registered social worker within the meaning of the Social Workers Registration Act 2003:”.
-
-Insert in section 38(2), after paragraph (k):
-
-- **(“(ka))** in the case of a social worker, the Social Workers Registration Board established by section 87 of the Social Workers Registration Act 2003:”.
+> The item relating to the Health and Disability Commissioner Act 1994 was repealed, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
 ### Ombudsmen Act 1975 (1975 No 9)
 
-Insert in Part II of the First Schedule, before the item relating to Solid Energy New Zealand Limited:
-
-“The Social Workers Registration Board”.
+> The item relating to the Ombudsmen Act 1975 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
 ### Privacy Act 1993 (1993 No 28)
 
-Add to the Second Schedule:
+Add to Schedule 2:
 
-“Social Workers Registration Act 2003 Part 7”.
+| Social Workers Registration Act 2003 |  | Part 7 |
+| --- | --- | --- |
 
 ### Public Finance Act 1989 (1989 No 44)
 
-Insert in the Fourth, Fifth, and Sixth Schedules, in its appropriate alphabetical order:
-
-“Social Workers Registration Board”.
+> The item relating to the Public Finance Act 1989 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

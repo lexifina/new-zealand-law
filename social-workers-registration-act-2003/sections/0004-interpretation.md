@@ -20,17 +20,19 @@ In this Act, unless the context otherwise requires,—
 
 **limited registration** means provisional or temporary registration
 
-**medical practitioner** means a person registered under the Medical Practitioners Act 1995
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+
+> medical practitioner: this definition was substituted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
-**particular condition,** in relation to a registered social worker, means a condition that is not a condition adopted under section 29 in respect of all practising certificates, or the practising certificates of all registered social workers of a description that includes the social worker
+**particular condition**, in relation to a registered social worker, means a condition that is not a condition adopted under section 29 in respect of all practising certificates, or the practising certificates of all registered social workers of a description that includes the social worker
 
-**practising certificate—**
+**practising certificate** —
 
-- **((a))** means a practising certificate issued under section 28(1) or section 33(3)﻿(b); and
+- **(a)** means a practising certificate issued under section 28(1) or section 33(3)(b); and
 
-- **((b))** includes an interim practising certificate issued under section 33(3)﻿(a) or section 37
+- **(b)** includes an interim practising certificate issued under section 33(3)(a) or section 37
 
 **recognised New Zealand qualification** means a New Zealand educational qualification for the time being recognised by the Board as appropriate for social workers working in New Zealand
 
@@ -40,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar** means the Registrar of the Register of Social Workers for the time being holding office under section 137(1)
 
-**registration** means the entry in the Register of the information stated in section 123(1) in respect of a person; and **reregistration** has a corresponding meaning
+**registration** means the entry in the Register of the information stated in section 123(1) in respect of a person; and **re-registration** has a corresponding meaning
 
 **transition day** means the day 6 months after the commencement of Parts 2 to 4
 
@@ -48,6 +50,6 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day that—
 
-- **((a))** is not Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Labour Day, or the Sovereign’s birthday; and
+- **(a)** is not Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, Labour Day, or the Sovereign's birthday; and
 
-- **((b))** does not fall in a period commencing on 20 December in one year and ending with 15 January in the next year.
+- **(b)** does not fall in a period commencing on 20 December in one year and ending with 15 January in the next year.

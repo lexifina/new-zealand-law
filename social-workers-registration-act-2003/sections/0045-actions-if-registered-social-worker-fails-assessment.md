@@ -1,39 +1,39 @@
 # Section 45: Actions if registered social worker fails assessment
 
-- **((1))** If a registered social worker fails a competence assessment, or fails or refuses to complete a competence assessment,—
+- **(1)** If a registered social worker fails a competence assessment, or fails or refuses to complete a competence assessment,—
 
-  - **((a))** the Registrar must notify the Board; and
+  - **(a)** the Registrar must notify the Board; and
 
-  - **((b))** the Board may direct the Registrar to—
+  - **(b)** the Board may direct the Registrar to—
 
-    - **((i))** make the social worker’s registration or practising certificate, or both, subject to conditions stated by the Board; or
+    - **(i)** make the social worker's registration or practising certificate, or both, subject to conditions stated by the Board; or
 
-    - **((ii))** suspend the social worker’s registration (if it is not already suspended) or practising certificate.
+    - **(ii)** suspend the social worker's registration (if it is not already suspended) or practising certificate.
 
-- **((2))** If the Board proposes to give a direction under subsection (1)﻿(b), it must give to the registered social worker concerned—
+- **(2)** If the Board proposes to give a direction under subsection (1)(b), it must give to the registered social worker concerned—
 
-  - **((a))** a copy of the proposed direction; and
+  - **(a)** a copy of the proposed direction; and
 
-  - **((b))** notice stating—
+  - **(b)** notice stating—
 
-    - **((i))** why the Board proposes to give the direction; and
+    - **(i)** why the Board proposes to give the direction; and
 
-    - **((ii))** that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
+    - **(ii)** that he or she has a reasonable opportunity to make written submissions and to be heard on the matter, either personally or by a representative; and
 
-  - **((c))** a copy of any information on which the Board is relying in proposing to give the direction.
+  - **(c)** a copy of any information on which the Board is relying in proposing to give the direction.
 
-- **((3))** The statement under subsection (2)﻿(b)﻿(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
+- **(3)** The statement under subsection (2)(b)(i) must contain enough detail to inform the person clearly of the particular grounds for the proposal to give the direction.
 
-- **((4))** A direction under subsection (1)﻿(b) remains in effect until the person concerned has—
+- **(4)** A direction under subsection (1)(b) remains in effect until the person concerned has—
 
-  - **((a))** satisfied all the requirements of the competence assessment (in the case of a failure of a competence assessment); or
+  - **(a)** satisfied all the requirements of the competence assessment (in the case of a failure of a competence assessment); or
 
-  - **((b))** undertaken a competence assessment (in the case of a failure or refusal to undertake a competence assessment).
+  - **(b)** undertaken a competence assessment (in the case of a failure or refusal to undertake a competence assessment).
 
-- **((5))** The Board may extend the period within which a social worker is required to satisfy the requirements of a competence assessment.
+- **(5)** The Board may extend the period within which a social worker is required to satisfy the requirements of a competence assessment.
 
-- **((6))** Failing a competence assessment is not in itself grounds for the taking of disciplinary action.
+- **(6)** Failing a competence assessment is not in itself grounds for the taking of disciplinary action.
 
-- **((7))** A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
+- **(7)** A person exercising his or her right to be heard personally is entitled to be accompanied by 1 person of his or her choice who agrees to attend.
 
-- **((8))** The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (7).
+- **(8)** The Board may permit a person exercising his or her right to be heard personally to be accompanied by any number of people of his or her choice who agree to attend, in addition to the person by whom he or she is entitled to be accompanied by subsection (7).

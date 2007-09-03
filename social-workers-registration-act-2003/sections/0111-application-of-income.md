@@ -1,3 +1,7 @@
 # Section 111: Application of income
 
-The Board must apply all fees, levies, fines, and other money it receives as it considers appropriate to the performance of its functions and duties and the exercise of its powers.
+*[repealed]*
+
+## History
+
+- Sections 111 and 112 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

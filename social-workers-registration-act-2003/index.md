@@ -149,7 +149,7 @@
 - [Section 89: Notice of right of appeal](sections/0089-notice-of-right-of-appeal.md)
 - [Section 90: Orders to have effect pending determination of appeal](sections/0090-orders-to-have-effect-pending-determination-of-appeal.md)
 - [Section 91: Procedure on appeal](sections/0091-procedure-on-appeal.md)
-- [Section 92: Court’s decision final](sections/0092-courts-decision-final.md)
+- [Section 92: Court's decision final](sections/0092-court-s-decision-final.md)
 - [Section 93: Court may refer matter back for reconsideration](sections/0093-court-may-refer-matter-back-for-reconsideration.md)
 - [Section 94: Orders as to costs](sections/0094-orders-as-to-costs.md)
 - [Section 95: Orders as to publication of names](sections/0095-orders-as-to-publication-of-names.md)
@@ -161,21 +161,21 @@
 *Social Workers Registration Board*
 
 - [Section 97: Social Workers Registration Board established](sections/0097-social-workers-registration-board-established.md)
-- [Section 98: Powers of Board](sections/0098-powers-of-board.md)
+- [Section 98: Powers of Board](sections/0098-powers-of-board.md) *(repealed)*
 - [Section 99: Functions of Board](sections/0099-functions-of-board.md)
-- [Section 100: Obligations of Board in relation to Māori](sections/0100-obligations-of-board-in-relation-to-maori.md)
+- [Section 100: Obligations of Board in relation to Maori](sections/0100-obligations-of-board-in-relation-to-maori.md)
 - [Section 101: Obtaining views of ethnic and cultural groups](sections/0101-obtaining-views-of-ethnic-and-cultural-groups.md)
-- [Section 102: Board may be required to give effect to Government policy](sections/0102-board-may-be-required-to-give-effect-to-government-policy.md)
-- [Section 103: Other provisions relating to requirements](sections/0103-other-provisions-relating-to-requirements.md)
+- [Section 102: Restriction on Ministerial direction](sections/0102-restriction-on-ministerial-direction.md)
+- [Section 103: Other provisions relating to requirements](sections/0103-other-provisions-relating-to-requirements.md) *(repealed)*
 - [Section 104: Review of operation of Act](sections/0104-review-of-operation-of-act.md)
 - [Section 105: Code of conduct](sections/0105-code-of-conduct.md)
 - [Section 106: Membership](sections/0106-membership.md)
-- [Section 107: Annual report](sections/0107-annual-report.md)
+- [Section 107: Additional information in annual report](sections/0107-additional-information-in-annual-report.md)
 - [Section 108: Board may set fees](sections/0108-board-may-set-fees.md)
 - [Section 109: Disciplinary levy](sections/0109-disciplinary-levy.md)
 - [Section 110: Further provisions relating to fees and levy](sections/0110-further-provisions-relating-to-fees-and-levy.md)
-- [Section 111: Application of income](sections/0111-application-of-income.md)
-- [Section 112: Directions and resolutions to be in writing](sections/0112-directions-and-resolutions-to-be-in-writing.md)
+- [Section 111: Application of income](sections/0111-application-of-income.md) *(repealed)*
+- [Section 112: Directions and resolutions to be in writing](sections/0112-directions-and-resolutions-to-be-in-writing.md) *(repealed)*
 - [Section 113: Other provisions relating to Board](sections/0113-other-provisions-relating-to-board.md)
 
 *Social Workers Complaints and Disciplinary Tribunal*
@@ -204,7 +204,7 @@
 - [Section 129: Revision of Register](sections/0129-revision-of-register.md)
 - [Section 130: Restoration of entries](sections/0130-restoration-of-entries.md)
 - [Section 131: Cancellation of registration of overseas qualified person for non-residence in New Zealand](sections/0131-cancellation-of-registration-of-overseas-qualified-person-for-non-resi.md)
-- [Section 132: Cancellation of registration on Board’s direction](sections/0132-cancellation-of-registration-on-boards-direction.md)
+- [Section 132: Cancellation of registration on Board's direction](sections/0132-cancellation-of-registration-on-board-s-direction.md)
 - [Section 133: Removal of qualifications, or cancellation of registration, overseas](sections/0133-removal-of-qualifications-or-cancellation-of-registration-overseas.md)
 - [Section 134: Cancellation or suspension not to affect existing liabilities](sections/0134-cancellation-or-suspension-not-to-affect-existing-liabilities.md)
 - [Section 135: Board to publish Register](sections/0135-board-to-publish-register.md)
@@ -213,7 +213,7 @@
 *Registrar*
 
 - [Section 137: Board to appoint Registrar](sections/0137-board-to-appoint-registrar.md)
-- [Section 138: Registrar to carry out Board’s decisions and comply with directions of Board and Tribunal](sections/0138-registrar-to-carry-out-boards-decisions-and-comply-with-directions-of.md)
+- [Section 138: Registrar to carry out Board's decisions and comply with directions of Board and Tribunal](sections/0138-registrar-to-carry-out-board-s-decisions-and-comply-with-directions-of.md)
 - [Section 139: Registrar may refuse to act if fine or costs outstanding, or fee not paid](sections/0139-registrar-may-refuse-to-act-if-fine-or-costs-outstanding-or-fee-not-pa.md)
 - [Section 140: Notice of restrictions or conditions imposed on registration or practising certificate](sections/0140-notice-of-restrictions-or-conditions-imposed-on-registration-or-practi.md)
 
@@ -224,7 +224,7 @@
 
 - [Section 141: Certificate of Registrar to be evidence](sections/0141-certificate-of-registrar-to-be-evidence.md)
 - [Section 142: Board may withhold information in certain circumstances](sections/0142-board-may-withhold-information-in-certain-circumstances.md)
-- [Section 143: Exclusion of liability](sections/0143-exclusion-of-liability.md)
+- [Section 143: Immunity of members and legal advisers of complaints assessment committees and other from civil liability to third parties](sections/0143-immunity-of-members-and-legal-advisers-of-complaints-assessment-commit.md)
 - [Section 144: Proceedings not invalid because of defect in appointment](sections/0144-proceedings-not-invalid-because-of-defect-in-appointment.md)
 - [Section 145: Notice and service of documents](sections/0145-notice-and-service-of-documents.md)
 - [Section 146: Publication of orders](sections/0146-publication-of-orders.md)
@@ -237,6 +237,6 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying to Social Workers Registration Board](schedules/0001-provisions-applying-to-social-workers-registration-board/index.md)
-- [Schedule 2: Provisions applying to Social Workers Complaints and Disciplinary Tribunal](schedules/0002-provisions-applying-to-social-workers-complaints-and-disciplinary-trib/index.md)
+- [Schedule 1: Provisions applying to Social Workers Registration Board](schedules/0001-provisions-applying-to-social-workers-registration-board.md)
+- [Schedule 2: Provisions applying to Social Workers Complaints and Disciplinary Tribunal](schedules/0002-provisions-applying-to-social-workers-complaints-and-disciplinary-trib.md)
 - [Schedule 3: Consequential amendments](schedules/0003-consequential-amendments.md)

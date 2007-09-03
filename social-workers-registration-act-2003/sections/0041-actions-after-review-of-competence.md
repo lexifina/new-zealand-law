@@ -1,15 +1,15 @@
 # Section 41: Actions after review of competence
 
-- **((1))** If, after reviewing a registered social worker’s competence to practise social work, the Board is satisfied that he or she should complete a competence assessment, it may direct the Registrar to arrange for the social worker to complete a competence assessment.
+- **(1)** If, after reviewing a registered social worker's competence to practise social work, the Board is satisfied that he or she should complete a competence assessment, it may direct the Registrar to arrange for the social worker to complete a competence assessment.
 
-- **((2))** The Board may also direct the Registrar to place conditions on his or her registration, practising certificate, or both.
+- **(2)** The Board may also direct the Registrar to place conditions on his or her registration, practising certificate, or both.
 
-- **((3))** The Board may give a direction under subsection (2)—
+- **(3)** The Board may give a direction under subsection (2)—
 
-  - **((a))** when directing the Registrar to arrange for the social worker to complete a competence assessment; or
+  - **(a)** when directing the Registrar to arrange for the social worker to complete a competence assessment; or
 
-  - **((b))** at any later time before the social worker has completed a competence assessment.
+  - **(b)** at any later time before the social worker has completed a competence assessment.
 
-- **((4))** Within 5 working days after the Board gives a direction under this section, the Registrar must ensure that the social worker concerned is given a copy.
+- **(4)** Within 5 working days after the Board gives a direction under this section, the Registrar must ensure that the social worker concerned is given a copy.
 
-- **((5))** A direction under this section takes effect on the day on which the social worker receives the copy, or on any later date stated in it.
+- **(5)** A direction under this section takes effect on the day on which the social worker receives the copy, or on any later date stated in it.

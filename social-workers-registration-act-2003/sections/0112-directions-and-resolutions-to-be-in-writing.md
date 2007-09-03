@@ -1,7 +1,7 @@
 # Section 112: Directions and resolutions to be in writing
 
-Every direction and resolution of the Board must be in writing, and—
+*[repealed]*
 
-- **((a))** signed by the person who presided at the meeting, or over the telephone conference, where the resolution to give it was passed; or
+## History
 
-- **((b))** in the case of a resolution assented to under clause 40 of Schedule 1, signed by the members who assented to it.
+- Sections 111 and 112 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
