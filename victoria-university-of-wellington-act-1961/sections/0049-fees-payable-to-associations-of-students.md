@@ -1,3 +1,7 @@
 # Section 49: Fees payable to associations of students
 
-The Council shall have power to impose and collect from time to time from students of the University or from any of them such fees as it considers reasonable for the benefit of any association or organisation of students of the University, and to dispose of those fees accordingly.
+*[repealed]*
+
+## History
+
+- Sections 22 to 55 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

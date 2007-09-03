@@ -1,11 +1,8 @@
-# Section 18: Appointment of professors, lecturers, etc.
+# Section 18: Appointment of professors, lecturers, etc
 
-The Council shall have full power—
+*[repealed]*
 
-- **((a))** To institute the offices of professor and lecturer and such other offices as it thinks fit in connection with the University and any other institution controlled by the Council:
+## History
 
-- **((b))** To appoint and remove all professors, lecturers, teachers, officers, and servants of the University and of any other institution controlled by the Council:
-
-- **((c))** To appoint and remove examiners, assessors, and moderators:
-
-  Provided that the fee or stipend which the Council may pay to any examiner, assessor, or moderator shall be in accordance with a scale fixed by the Council with the concurrence of the University Grants Committee.
+- Paragraph (b) was substituted, as from 12 October 1977, by section 4 of the Victoria University of Wellington Amendment 1977.
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

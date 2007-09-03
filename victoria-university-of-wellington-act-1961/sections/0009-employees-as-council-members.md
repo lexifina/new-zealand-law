@@ -1,9 +1,11 @@
 # Section 9: Employees as Council members
 
-- **((1))** No person in the employment of the University or of Massey College shall be eligible for office as a member of the Council, unless he is the Vice-Chancellor, a member appointed by the Professorial Board, or a member elected by the academic staff of the University:
+*[repealed]*
 
-  Provided that the Council may pay to any member for the time being of the Council who has acted, at the request of the Council, as an examiner, assessor, or moderator in any subject or examination a fee or stipend determined in accordance with paragraph (c) of section 18 of this Act; and any person to whom any such payment is made shall not be ineligible as aforesaid:
+## History
 
-  Provided also that no person shall be ineligible as aforesaid by reason of any other employment by the University if the amount paid to him in any financial year in respect of that employment does not exceed four hundred pounds.
-
-- **((2))** A member of the Council who is in the employment of the University shall not be entitled to vote on any question before the Council or any committee of the Council which directly affects his salary or in which he, either alone or in common with other members of the staff, has a direct pecuniary interest.
+- In subsection (1) the words or the Massey University College of Manawatu (as substituted by section 58(2) Massey University College of Manawatu Act 1962) were omitted by section 57(3) Massey University Act 1963.
+- In subsection (1) the words the Deputy Vice-Chancellor, were inserted, as from 20 October 1978, by section 2 Victoria University of Wellington Amendment Act 1978 (1978 No 134).
+- In subsection (1) the words such amount as the Minister of Education from time to time determines were substituted for the expression $1,500 (as substituted by section 2 Victoria University of Wellington Amendment Act 1966) by section 8(2) University of Albany Amendment Act 1973. *See* section 1(3) of that Act.
+- Subsection (2) was repealed by section 9(1) Local Authorities (Members' Interests) Act 1968.
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

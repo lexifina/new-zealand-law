@@ -1,21 +1,12 @@
 # Section 30: Constitution of Professorial Board
 
-- **((1))** There shall be a Professorial Board of the Victoria University of Wellington.
+*[repealed]*
 
-- **((2))** The Professorial Board shall consist of:
+## History
 
-  - **((a))** The Vice-Chancellor:
-
-  - **((b))** The professors of the University:
-
-  - **((c))** The heads of academic departments of the University who are not professors:
-
-  - **((d))** The librarian of the University:
-
-  - **((e))** Such lecturers of the University as the Council may from time to time appoint to be members of the Professorial Board:
-
-  - **((f))** Such other members of the staff of the University as the Council, on the recommendation of the Professorial Board, may from time to time appoint to be members of the Professorial Board:
-
-  - **((g))** The principal of the branch of the University at Palmerston North:
-
-  - **((h))** Two members of the Professorial Board of Massey College to be appointed by that Board, who shall each hold office for such term as may be specified by that Board when making the appointment and who may from time to time be reappointed.
+- Subsection (2)(aa) was inserted, as from 12 October 1977, by section 7 of the Victoria University of Wellington Amendment Act 1977.
+- Subsection (2)(i) was added by section 3(1) of the Victoria University of Wellington Amendment Act 1969.
+- Subsection (2)(g) was repealed by section 58(2) of the Massey University College of Manawatu Act 1962.
+- Subsection (2)(h) was repealed by section 57(3) of the Massey University Act 1963.
+- Subsections (3), (4), and (5) were added by section 3(2) of the Victoria University of Wellington Amendment Act 1969.
+- Sections 22 to 55 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

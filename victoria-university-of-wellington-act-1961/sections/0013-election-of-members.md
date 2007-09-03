@@ -1,5 +1,8 @@
 # Section 13: Election of members
 
-- **((1))** The Registrar of the University, or such other person as the Council appoints, shall be the Returning Officer for the purpose of conducting elections of members of the Council.
+*[repealed]*
 
-- **((2))** The elections of members of the Council shall be conducted, and rolls for the elections shall be prepared, in the manner prescribed by statutes or regulations of the University.
+## History
+
+- In subsection (2) the words and determined were inserted, as from 2 September 1966, by section 3 of the Victoria University of Wellington Amendment Act 1966, as from the commencement of this Act.
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

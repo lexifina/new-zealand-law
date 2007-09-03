@@ -1,5 +1,7 @@
 # Section 15: Special meetings of Council
 
-- **((1))** The Chancellor may at any time, of his own motion, call a special meeting of the Council, and the Chancellor shall call a special meeting on the requisition in writing of any three members.
+*[repealed]*
 
-- **((2))** Notice of any such meeting shall be posted to each member at his usual address at least three days before the date of the meeting.
+## History
+
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).

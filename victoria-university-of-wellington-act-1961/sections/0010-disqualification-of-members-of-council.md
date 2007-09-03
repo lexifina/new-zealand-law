@@ -1,9 +1,8 @@
 # Section 10: Disqualification of members of Council
 
-The following persons shall be incapable of being elected or appointed to be members of the Council:
+*[repealed]*
 
-- **((a))** A mentally defective person within the meaning of the Mental Health Act 1911:
+## History
 
-- **((b))** A bankrupt who has not obtained his order of discharge or whose order of discharge has been suspended for a term not yet expired or is subject to conditions not yet fulfilled:
-
-- **((c))** A person convicted of any offence punishable by imprisonment, unless he has received a free pardon or has served his sentence or otherwise suffered the penalty imposed on him.
+- In paragraph (a) the reference to a mentally disordered person within the meaning of the Mental Health Act 1969 was substituted for a reference to a mentally defective person within the meaning of the Mental Health Act 1911 by section 129(4) Mental Health Act 1969.
+- Sections 5 to 19 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
