@@ -1,37 +1,38 @@
 # Section 6: Requirement to register certain New Zealand-owned ships and pleasure vessels
 
-- **((1))** All New Zealand-owned ships exceeding 24 metres register length are required to be registered in Part A of the Register, except the following:
+- **(1)** All New Zealand-owned ships exceeding 24 metres register length are required to be registered in Part A of the Register, except the following:
 
-  - **((a))** Pleasure vessels:
+  - **(a)** Pleasure vessels:
 
-  - **((b))** Ships engaged solely on inland waters of New Zealand:
+  - **(b)** Ships engaged solely on inland waters of New Zealand:
 
-  - **((c))** Barges that do not proceed on voyages beyond coastal waters.
+  - **(c)** Barges that do not proceed on voyages beyond coastal waters.
 
-- **((2))** A ship is required to be registered in either Part A or Part B of the Register if—
+- **(2)** A ship is required to be registered in either Part A or Part B of the Register if—
 
-  - **((a))** The ship is a pleasure vessel or does not exceed 24 metres register length; and
+  - **(a)** The ship is a pleasure vessel or does not exceed 24 metres register length; and
 
-  - **((b))** The ship proceeds on an overseas voyage; and
+  - **(b)** The ship proceeds on an overseas voyage; and
 
-  - **((c))** Either—
+  - **(c)** The ship is a New Zealand-owned ship.
 
-    - **((i))** The ship is a New Zealand-owned ship; or
+- **(3)** Where—
 
-    - **((ii))** A majority interest in the ship is owned by a person or persons (not being a New Zealand citizen or New Zealand citizens) who is or are entitled, in terms of the Immigration Act 1987, to reside in New Zealand indefinitely.
+  - **(a)** A New Zealand-owned ship is operated by a foreign resident under a demise charter; and
 
-- **((3))** Where—
+  - **(b)** The ship is required to be registered under this section; and
 
-  - **((a))** A New Zealand-owned ship is operated by a foreign resident under a demise charter; and
+  - **(c)** The Director is satisfied that—
 
-  - **((b))** The ship is required to be registered under this section; and
+    - **(i)** The ship is registered, or is to be registered, under the law of a foreign country; and
 
-  - **((c))** The Minister is satisfied that—
+    - **(ii)** The ship is entitled, or will be entitled, to fly the flag of that country,—
 
-    - **((i))** The ship is registered, or is to be registered, under the law of a foreign country; and
+  the Director may, by written notice to the owner, exempt the ship during the term of the charter from the requirement to be registered.
 
-    - **((ii))** The ship is entitled, or will be entitled, to fly the flag of that country,—
+- **(4)** Where a ship that is required to be registered under this section is not registered, the ship may be detained until registration is effected.
 
-  the Minister may, by written notice to the owner, exempt the ship during the term of the charter from the requirement to be registered.
+## History
 
-- **((4))** Where a ship that is required to be registered under this section is not registered, the ship may be detained until registration is effected.
+- Subsection (2)(c) was substituted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+- Subsection (3) was amended, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104) by substituting the word Director for the word Minister. *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).

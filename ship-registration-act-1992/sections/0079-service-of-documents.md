@@ -1,19 +1,19 @@
 # Section 79: Service of documents
 
-- **((1))** Where for the purposes of this Act any document is to be served on any person, that document may be served,—
+- **(1)** Where for the purposes of this Act any document is to be served on any person, that document may be served,—
 
-  - **((a))** In any case, by delivering the document personally to the person to be served, or by leaving it at that person’s last known place of residence; or
+  - **(a)** In any case, by delivering the document personally to the person to be served, or by leaving it at that person's last known place of residence; or
 
-  - **((b))** If the document is to be served on the master of a ship, where there is a master, or on a person belonging to a ship, by leaving the document for the master or other person on board that ship with the person being or appearing to be in command or charge of the ship, and explaining to that person the purport of the document; or
+  - **(b)** If the document is to be served on the master of a ship, where there is a master, or on a person belonging to a ship, by leaving the document for the master or other person on board that ship with the person being or appearing to be in command or charge of the ship, and explaining to that person the purport of the document; or
 
-  - **((c))** If the document is to be served on the master of a ship, where there is no master and the ship is within New Zealand waters, by—
+  - **(c)** If the document is to be served on the master of a ship, where there is no master and the ship is within New Zealand waters, by—
 
-    - **((i))** Either—
+    - **(i)** Either—
 
-      - **((A))** Leaving the document with the person being or appearing to be in command or charge of the ship; or
+      - **(A)** Leaving the document with the person being or appearing to be in command or charge of the ship; or
 
-      - **((B))** Serving the document on the representative person appointed in respect of the ship under section 7 of this Act; or
+      - **(B)** Serving the document on the representative person appointed in respect of the ship under section 7 of this Act; or
 
-    - **((ii))** If none of the persons specified by subparagraph (i) of this paragraph can be located after taking reasonable steps to locate such a person, affixing the document to the mast of the ship.
+    - **(ii)** If none of the persons specified by subparagraph (i) of this paragraph can be located after taking reasonable steps to locate such a person, affixing the document to the mast of the ship.
 
-- **((2))** Every person commits an offence and is liable to a fine not exceeding $5,000, who obstructs the service of any document under this Act; and the owner or master of the ship commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 if the owner or master is a party to the obstruction.
+- **(2)** Every person commits an offence and is liable to a fine not exceeding $5,000, who obstructs the service of any document under this Act; and the owner or master of the ship commits an offence and is liable to imprisonment for a term not exceeding 2 years or to a fine not exceeding $10,000 if the owner or master is a party to the obstruction.
