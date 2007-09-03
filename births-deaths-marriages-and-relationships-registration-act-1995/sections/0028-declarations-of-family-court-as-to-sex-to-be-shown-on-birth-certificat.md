@@ -1,0 +1,33 @@
+# Section 28: Declarations of Family Court as to sex to be shown on birth certificates issued for adults
+
+- **(1)** Subject to subsection (3) of this section, a Family Court may, on the application of a person who has attained the age of 18 years, declare that it is appropriate that birth certificates issued in respect of the applicant should contain the information that the applicant is a person of a sex specified in the application (in subsection (3) of this section referred to as the nominated sex).
+
+- **(2)** The Court shall cause a copy of the application to be served on the Registrar-General, and any other person who, in the Court's opinion, is interested in it or might be affected by the granting of the declaration.
+
+- **(3)** The Court shall issue the declaration if, and only if,—
+
+  - **(a)** It is satisfied that there is included in the registration of the applicant's birth—
+
+    - **(i)** Information that the applicant is a person of the sex opposite to the nominated sex; or
+
+    - **(ii)** Information that the applicant is a person of indeterminate sex; or
+
+    - **(iii)** No information at all as to the applicant's sex; and
+
+  - **(b)** It is satisfied that the applicant is not a person of the nominated sex, but—
+
+    - **(i)** Has assumed and intends to maintain, or has always had and intends to maintain, the gender identity of a person of the nominated sex; and
+
+    - **(ii)** Wishes the nominated sex to appear on birth certificates issued in respect of the applicant; and
+
+  - **(c)** Either—
+
+    - **(i)** It is satisfied, on the basis of expert medical evidence, that the applicant—
+
+      - **(A)** Has assumed (or has always had) the gender identity of a person of the nominated sex; and
+
+      - **(B)** Has undergone such medical treatment as is usually regarded by medical experts as desirable to enable persons of the genetic and physical conformation of the applicant at birth to acquire a physical conformation that accords with the gender identity of a person of the nominated sex; and
+
+      - **(C)** Will, as a result of the medical treatment undertaken, maintain a gender identity of a person of the nominated sex; or
+
+    - **(ii)** It is satisfied that the applicant's sexual assignment or reassignment as a person of the nominated sex has been recorded or recognised in accordance with the laws of a state for the time being recognised for the purposes of this section by the Minister by notice in the *Gazette*.
