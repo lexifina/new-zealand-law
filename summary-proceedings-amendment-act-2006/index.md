@@ -35,7 +35,7 @@
 - [Section 29: New section 208 substituted](sections/0029-new-section-208-substituted.md)
 - [Section 30: Rules and regulations](sections/0030-rules-and-regulations.md)
 
-*Amendments to other Acts*
+### Part : Amendments to other Acts
 
 - [Section 31: Amendment to Biosecurity Act 1993](sections/0031-amendment-to-biosecurity-act-1993.md)
 - [Section 32: Amendments to Civil Aviation Act 1990](sections/0032-amendments-to-civil-aviation-act-1990.md)
@@ -46,7 +46,7 @@
 - [Section 37: Amendments to Social Security Act 1964](sections/0037-amendments-to-social-security-act-1964.md)
 - [Section 38: Amendment to Transport Act 1962](sections/0038-amendment-to-transport-act-1962.md)
 
-*Transitional and savings provisions*
+### Part : Transitional and savings provisions
 
 - [Section 39: Transitional provision relating to filing of reminder notices](sections/0039-transitional-provision-relating-to-filing-of-reminder-notices.md)
 - [Section 40: Transitional provision relating to warrants to arrest executed under section 88 of principal Act](sections/0040-transitional-provision-relating-to-warrants-to-arrest-executed-under-s.md)
