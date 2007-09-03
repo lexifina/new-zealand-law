@@ -1,9 +1,7 @@
 # Section 8: Appointee must consent to appointment and disclose interests
 
-An individual may not hold office as Commissioner unless he or she has, before being appointed to the office, given the Minister a written statement completed by him or her in which—
+*[repealed]*
 
-- **((a))** he or she consents to being the Commissioner; and
+## History
 
-- **((b))** certifies that he or she is not disqualified from holding office under section 7(4); and
-
-- **((c))** discloses the details of any interest that he or she would, if he or she were the Commissioner at the time of the completion of the statement, be required to disclose at that time under clause 1 of Schedule 1.
+- Sections 8 to 10 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

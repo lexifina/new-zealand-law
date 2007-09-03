@@ -1,27 +1,27 @@
 # Section 23: Consultation with other statutory officers
 
-- **((1))** Despite anything in section 22, the Commissioner may consult with any of the statutory officers specified in subsection (3) about any matter that relates to the functions of the Commissioner, including (without limitation) consultation—
+- **(1)** Despite anything in section 22, the Commissioner may consult with any of the statutory officers specified in subsection (3) about any matter that relates to the functions of the Commissioner, including (without limitation) consultation—
 
-  - **((a))** for the purposes of making a determination under section 19:
+  - **(a)** for the purposes of making a determination under section 19:
 
-  - **((b))** in relation to any matter that arises out of, or in the course of, an investigation conducted by the Commissioner:
+  - **(b)** in relation to any matter that arises out of, or in the course of, an investigation conducted by the Commissioner:
 
-  - **((c))** in relation to any matter that relates to the interests, rights, or welfare of children, whether or not the matter arises out of an investigation conducted by the Commissioner.
+  - **(c)** in relation to any matter that relates to the interests, rights, or welfare of children, whether or not the matter arises out of an investigation conducted by the Commissioner.
 
-- **((2))** For the purposes of any consultation under subsection (1), the Commissioner may disclose to the officer concerned any information the Commissioner considers necessary for that purpose.
+- **(2)** For the purposes of any consultation under subsection (1), the Commissioner may disclose to the officer concerned any information the Commissioner considers necessary for that purpose.
 
-- **((3))** The statutory officers referred to in subsection (1) are—
+- **(3)** The statutory officers referred to in subsection (1) are—
 
-  - **((a))** the Chief Commissioner under the Human Rights Act 1993:
+  - **(a)** the Chief Commissioner under the Human Rights Act 1993:
 
-  - **((b))** the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:
+  - **(b)** the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989:
 
-  - **((c))** the Commissioner of Police:
+  - **(c)** the Commissioner of Police:
 
-  - **((d))** the Health and Disability Commissioner:
+  - **(d)** the Health and Disability Commissioner:
 
-  - **((e))** the Chief Ombudsman exercising jurisdiction under the Ombudsmen Act 1975:
+  - **(e)** the Chief Ombudsman exercising jurisdiction under the Ombudsmen Act 1975:
 
-  - **((f))** the Police Complaints Authority:
+  - **(f)** the Police Complaints Authority:
 
-  - **((g))** the Privacy Commissioner.
+  - **(g)** the Privacy Commissioner.

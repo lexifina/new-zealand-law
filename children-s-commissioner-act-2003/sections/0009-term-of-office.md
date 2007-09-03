@@ -1,17 +1,7 @@
 # Section 9: Term of office
 
-- **((1))** An officeholder—
+*[repealed]*
 
-  - **((a))** holds office for a term not exceeding 5 years; and
+## History
 
-  - **((b))** may be reappointed; and
-
-  - **((c))** continues in office after the expiry of his or her term of office until—
-
-    - **((i))** the officeholder is reappointed; or
-
-    - **((ii))** the officeholder’s successor is appointed; or
-
-    - **((iii))** the Minister informs the officeholder in writing that the officeholder is not to be reappointed.
-
-- **((2))** Subsection (1) is subject to section 10 and to clause 4 of Schedule 1.
+- Sections 8 to 10 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
