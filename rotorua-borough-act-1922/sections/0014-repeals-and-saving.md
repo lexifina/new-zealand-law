@@ -1,5 +1,7 @@
-# Section 14: Repeals and saving.
+# Section 14: Repeals and saving
 
-- **((1.))** Section eighty of the Hospitals and Charitable Institutions Act, 1909, and the Sixth Schedule to that Act (making special provisions relating to the Town of Rotorua for the purposes of that Act) are hereby repealed.
+*[repealed]*
 
-- **((2.))** The representative appointed to the Waikato Hospital Board pursuant to paragraph three of the said Sixth Schedule shall continue in office until the election of a representative of the borough pursuant to provisions made in that behalf by the Governor-General in Council in terms of the Hospitals and Charitable Institutions Act, 1909.
+## History
+
+- Section 14 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.

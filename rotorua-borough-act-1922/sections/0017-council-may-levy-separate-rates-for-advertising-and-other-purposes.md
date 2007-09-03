@@ -1,5 +1,8 @@
-# Section 17: Council may levy separate rates for advertising and other purposes.
+# Section 17: Council may levy separate rates for advertising and other purposes
 
-- **((1.))** In addition to any powers of rating conferred on the Council by virtue of the Municipal Corporations Act, 1920, the Council may make and levy on all rateable property within the borough a uniform rate sufficient to produce a net return not exceeding the sum of one thousand pounds in any year, after providing for the cost of making, levying, and collecting the rate.
+*[repealed]*
 
-- **((2.))** The proceeds of such rate shall be available only for the purposes of advertising the district as a tourist and health resort, and for providing within the powers of the Council all such things as may be thought necessary or desirable for the maintenance and development of the thermal areas as tourist and health resorts.
+## History
+
+- Subsection 2 was amended, as from 27 November 1947, by section 58 Statutes Amendment Act 1947 (1947 No 60) by inserting the words and of meeting the cost of the reception and entertainment of distinguished visitors from overseas.
+- Section 17 was repealed, as from 22 September 1972, by section 8(1) Rotorua City Empowering (Information Centre and Public Relations Office) Act 1972 (1972 No 5(L)).
