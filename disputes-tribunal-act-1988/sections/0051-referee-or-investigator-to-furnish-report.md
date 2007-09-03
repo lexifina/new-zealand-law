@@ -1,0 +1,9 @@
+# Section 51: Referee or Investigator to furnish report
+
+- **(1)** Within 28 days after the notice of appeal has been lodged in the Tribunal's records under section 50(4) of this Act, the Referee who heard the proceedings and, where applicable, the Investigator, shall furnish to the Registrar a report on the manner in which the proceedings were, or where applicable the inquiry was, conducted and the reasons therefor.
+
+- **(2)** A Referee shall keep a record of the proceedings of a Tribunal sufficient to enable that Referee, if required, to furnish a report under subsection (1) of this section, and an Investigator shall do likewise in relation to an inquiry conducted by that Investigator.
+
+- **(3)** Where, for any reason, the Referee who heard the proceedings or, where applicable, the Investigator, is unavailable to furnish the report, the report shall be compiled by the Registrar from such information as that Registrar is able to collect from the records of the Tribunal or otherwise.
+
+- **(4)** The Registrar shall ensure that a copy of the report furnished or compiled under subsection (1) or subsection (3) of this section is made available to the appellant, and to every other party to the proceedings, a reasonable time before the hearing of the appeal.

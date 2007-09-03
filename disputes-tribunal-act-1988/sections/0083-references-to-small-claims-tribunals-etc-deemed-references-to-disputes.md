@@ -1,0 +1,3 @@
+# Section 83: References to Small Claims Tribunals, etc, deemed references to Disputes Tribunals
+
+Every reference to a Small Claims Tribunal in any enactment (other than an enactment to which sections 62 to 81 of this Act apply or an enactment specified in Schedule 2 to this Act) passed before the commencement of this section or in any document executed before that date, shall, after the commencement of this section, be deemed for all purposes to be a reference to a Disputes Tribunal established under this Act, and every reference to a Referee of a Small Claims Tribunal shall, after the commencement of this section, be deemed for all purposes to be a reference to a Referee of a Disputes Tribunal established under this Act.

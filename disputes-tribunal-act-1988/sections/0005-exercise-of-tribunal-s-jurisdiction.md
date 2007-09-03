@@ -1,0 +1,5 @@
+# Section 5: Exercise of Tribunal's jurisdiction
+
+- **(1)** The jurisdiction of a Tribunal shall be exercised by a Referee holding office under section 7 of this Act.
+
+- **(2)** If the Referee hearing any proceedings in respect of a claim dies, or becomes incapacitated, or is for any other reason unable or unavailable to complete the hearing or dispose of the proceedings, they shall be heard afresh by another Referee, unless the parties agree that the proceedings be disposed of in another way.

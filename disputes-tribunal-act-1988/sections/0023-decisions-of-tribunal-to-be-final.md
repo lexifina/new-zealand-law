@@ -1,0 +1,3 @@
+# Section 23: Decisions of Tribunal to be final
+
+Every agreed settlement approved by a Tribunal under section 18(3) of this Act, and every order made by a Tribunal under section 18(8) or section 46(2) or section 47(3)(b) of this Act, and every variation of a term of an agreed settlement under section 47(3)(a) of this Act, shall be final and binding on all parties to the proceedings in which that settlement is approved or the order or variation is made, as the case may require, and, except as provided in section 50 of this Act, no appeal shall lie in respect of any such order or variation or approved settlement.
