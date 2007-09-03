@@ -1,7 +1,7 @@
-# Section 13: Contracts of Board.
+# Section 13: Contracts of Board
 
-- **((1))** Any contract which if made between private persons must be by deed shall, if made by the Board, be in writing under the seal of the Board.
+The Board is hereby declared to be a public body for the purposes of the Public Bodies Contracts Act 1959.
 
-- **((2))** Any contract which if made between private persons must be in writing signed by the parties to be charged therewith shall, if made by the Board, be either under the seal of the Board or signed by two members of the Board on behalf of and by direction of the Board.
+## History
 
-- **((3))** Any contract which if made between private persons may be made verbally without writing may be similarly made by or on behalf of the Board by any two members acting by direction of the Board, but no verbal contract shall be made involving the payment by the Board of a sum exceeding ten pounds.
+- Section 13 was substituted, as from 21 September 1972, by section 7(1) Carter Observatory Amendment Act 1972 (1972 No 9).
