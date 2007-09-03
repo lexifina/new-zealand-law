@@ -1,3 +1,3 @@
 # Section 12: Restrictions relating to water
 
-Section 14(3)﻿(a) of the principal Act is hereby amended by inserting, after the words regional plan, the words and in any relevant proposed regional plan.
+This section amended s 14 of the principal Act.

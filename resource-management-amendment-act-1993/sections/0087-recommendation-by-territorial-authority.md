@@ -1,9 +1,7 @@
 # Section 87: Recommendation by territorial authority
 
-Section 171(1) of the principal Act is hereby amended—
+This section amended s 117 of the principal Act.
 
-- **((a))** By omitting the word When, and substituting the words Subject to Part II, when:
+## History
 
-- **((b))** By omitting from paragraph (d) the expression ; and:
-
-- **((c))** By repealing paragraph (e).
+- Section 87(b) was repealed, as from 17 December 1997, by section 36(3) Resource Management Amendment Act 1997 (1997 No 104).

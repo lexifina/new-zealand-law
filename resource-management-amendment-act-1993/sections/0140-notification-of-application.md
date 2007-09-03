@@ -1,3 +1,9 @@
 # Section 140: Notification of application
 
-Section 312(1) of the principal Act is hereby amended by inserting, after the word form, the words on the Minister and.
+*[repealed]*
+
+This section amended s 312 of the principal Act.
+
+## History
+
+- Section 140 was repealed, as from 10 August 2005, by section 116(2) Resource Management Amendment Act 2005 (2005 No 87). *See* sections 131 to 135 of that Act as to the transitional provisions.

@@ -1,15 +1,9 @@
 # Section 47: Further information may be required
 
-- **((1))** Section 92(3) of the principal Act is hereby amended by inserting, after the words information under, the expression subsection (1) or.
+*[repealed]*
 
-- **((2))** Section 92(3) of the principal Act is hereby amended by repealing paragraph (a), and substituting the following paragraph:
+This section amended s 92 of the principal Act.
 
-  - **(“(a))** It may postpone—
+## History
 
-    - **(“(i))** The notification of the application; or
-
-    - **(“(ii))** The determination of the application (if there is no hearing); or
-
-    - **(“(iii))** The hearing of the application—
-
-      until the information is received; and”.
+- Sections 46 to 49 were repealed, as from 1 August 2003, by section 96 Resource Management Amendment Act 2003 (2003 No 23). *See* sections 109 to 113 of that Act as to the transitional and savings provisions.

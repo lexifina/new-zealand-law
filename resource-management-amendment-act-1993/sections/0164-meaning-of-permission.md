@@ -1,3 +1,3 @@
-# Section 164: Meaning of permission
+# Section 164: Meaning of *permission*
 
-Section 365(d)﻿(v) of the principal Act is hereby repealed.
+This section amended s 364 of the principal Act.

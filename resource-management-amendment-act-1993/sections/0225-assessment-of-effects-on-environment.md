@@ -1,3 +1,3 @@
 # Section 225: Assessment of effects on environment
 
-The Fourth Schedule to the principal Act is hereby amended by repealing clause 1(c).
+This section amended clause 1 of Schedule 4 of the principal Act.
