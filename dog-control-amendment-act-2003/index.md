@@ -35,7 +35,7 @@
 - [Section 17: New heading and section 30A inserted](sections/0017-new-heading-and-section-30a-inserted.md)
 - [Section 18: Territorial authority to classify dangerous dogs](sections/0018-territorial-authority-to-classify-dangerous-dogs.md)
 - [Section 19: New section 32 substituted](sections/0019-new-section-32-substituted.md)
-- [Section 20: Territorial authority’s consent to disposal of dangerous dog](sections/0020-territorial-authoritys-consent-to-disposal-of-dangerous-dog.md)
+- [Section 20: Territorial authority's consent to disposal of dangerous dog](sections/0020-territorial-authority-s-consent-to-disposal-of-dangerous-dog.md)
 - [Section 21: New heading and sections 33A to 33F inserted](sections/0021-new-heading-and-sections-33a-to-33f-inserted.md)
 - [Section 22: Dogs register](sections/0022-dogs-register.md)
 - [Section 23: New sections 35A and 35B inserted](sections/0023-new-sections-35a-and-35b-inserted.md)
@@ -60,7 +60,7 @@
 - [Section 39: Owner liable for damage done by dog](sections/0039-owner-liable-for-damage-done-by-dog.md)
 - [Section 40: Procedure where order made for destruction of dog](sections/0040-procedure-where-order-made-for-destruction-of-dog.md)
 - [Section 41: Infringement notices](sections/0041-infringement-notices.md)
-- [Section 42: New section 69A inserted](sections/0042-new-section-69a-inserted.md)
+- [Section 42: New section 69A inserted](sections/0042-new-section-69a-inserted.md) *(repealed)*
 - [Section 43: Retention of dog threatening public safety](sections/0043-retention-of-dog-threatening-public-safety.md)
 - [Section 44: New section 72 substituted](sections/0044-new-section-72-substituted.md)
 - [Section 45: Regulations](sections/0045-regulations.md)
@@ -73,6 +73,4 @@
 ### Schedules
 
 - [Schedule 1: New Schedule 1 substituted](schedules/0001-new-schedule-1-substituted.md)
-- [Schedule 1: Infringement offences and fees](schedules/0001-infringement-offences-and-fees.md)
 - [Schedule 2: New Schedule 4 added](schedules/0002-new-schedule-4-added.md)
-- [Schedule 4: Breed and type of dog subject to ban on importation and muzzling](schedules/0004-breed-and-type-of-dog-subject-to-ban-on-importation-and-muzzling.md)

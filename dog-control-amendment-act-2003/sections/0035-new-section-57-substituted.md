@@ -2,40 +2,40 @@
 
 The principal Act is amended by repealing section 57, and substituting the following section:
 
-## “57: Dogs attacking persons or animals
+## 57: Dogs attacking persons or animals
 
-- **(“(1))** A person may, for the purpose of stopping an attack, seize or destroy a dog if—
+- **(1)** A person may, for the purpose of stopping an attack, seize or destroy a dog if—
 
-  - **(“(a))** the person is attacked by the dog; or
+  - **(a)** the person is attacked by the dog; or
 
-  - **(“(b))** the person witnesses the dog attacking any other person, or any stock, poultry, domestic animal, or protected wildlife.
+  - **(b)** the person witnesses the dog attacking any other person, or any stock, poultry, domestic animal, or protected wildlife.
 
-- **(“(2))** The owner of a dog that makes an attack described in subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000 in addition to any liability that he or she may incur for any damage caused by the attack.
+- **(2)** The owner of a dog that makes an attack described in subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $3,000 in addition to any liability that he or she may incur for any damage caused by the attack.
 
-- **(“(3))** If, in any proceedings under subsection (2), the Court is satisfied that the dog has committed an attack described in subsection (1) and that the dog has not been destroyed, the Court must make an order for the destruction of the dog unless it is satisfied that the circumstances of the offence were exceptional and do not warrant destruction of the dog.
+- **(3)** If, in any proceedings under subsection (2), the Court is satisfied that the dog has committed an attack described in subsection (1) and that the dog has not been destroyed, the Court must make an order for the destruction of the dog unless it is satisfied that the circumstances of the offence were exceptional and do not warrant destruction of the dog.
 
-- **(“(4))** If a person seizes a dog under subsection (1), he or she must, as soon as practicable, deliver the dog into the custody of a dog ranger or dog control officer.
+- **(4)** If a person seizes a dog under subsection (1), he or she must, as soon as practicable, deliver the dog into the custody of a dog ranger or dog control officer.
 
-- **(“(5))** If a dog control officer or dog ranger has reasonable grounds to believe that an offence has been committed under subsection (2), he or she may—
+- **(5)** If a dog control officer or dog ranger has reasonable grounds to believe that an offence has been committed under subsection (2), he or she may—
 
-  - **(“(a))** seize and take custody of the dog; or
+  - **(a)** seize and take custody of the dog; or
 
-  - **(“(b))** if seizure of the dog is not practicable, destroy the dog.
+  - **(b)** if seizure of the dog is not practicable, destroy the dog.
 
-- **(“(6))** A dog control officer or dog ranger may enter land or premises for the purposes of subsection (5), but may enter any dwellinghouse on the land or premises only if—
+- **(6)** A dog control officer or dog ranger may enter land or premises for the purposes of subsection (5), but may enter any dwellinghouse on the land or premises only if—
 
-  - **(“(a))** he or she is in fresh pursuit of a dog that—
+  - **(a)** he or she is in fresh pursuit of a dog that—
 
-    - **(“(i))** he or she has reasonable grounds to believe has committed an attack described in subsection (1); and
+    - **(i)** he or she has reasonable grounds to believe has committed an attack described in subsection (1); and
 
-    - **(“(ii))** has been identified by a witness to the attack; or
+    - **(ii)** has been identified by a witness to the attack; or
 
-  - **(“(b))** he or she is authorised in writing to do so by a Justice, who must not grant an authority unless the Justice is satisfied that there are reasonable grounds to believe that an offence has been committed under subsection (2), and, in the case of a dog control officer, he or she is accompanied by a constable.
+  - **(b)** he or she is authorised in writing to do so by a Justice, who must not grant an authority unless the Justice is satisfied that there are reasonable grounds to believe that an offence has been committed under subsection (2), and, in the case of a dog control officer, he or she is accompanied by a constable.
 
-- **(“(7))** To avoid doubt, a member of the police may exercise the powers conferred on a dog control officer or dog ranger by this section.
+- **(7)** To avoid doubt, a member of the police may exercise the powers conferred on a dog control officer or dog ranger by this section.
 
-- **(“(8))** This section, section 57A, and section 58 do not apply in respect of a dog that—
+- **(8)** This section, section 57A, and section 58 do not apply in respect of a dog that—
 
-  - **(“(a))** is kept, or is being used, or is certified for use by a specified agency; and
+  - **(a)** is kept, or is being used, or is certified for use by a specified agency; and
 
-  - **(“(b))** is being used for the purpose of carrying out in a lawful manner any function, duty, or power of that agency.
+  - **(b)** is being used for the purpose of carrying out in a lawful manner any function, duty, or power of that agency.
