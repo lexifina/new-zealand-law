@@ -2,4 +2,4 @@
 
 Section 12(3) of the principal Act is amended by adding to paragraph (d) the expression ; and, and adding the following paragraph:
 
-- **(“(e))** the certificate referred to in section 9(1)﻿(e).”
+- **(e)** the certificate referred to in section 9(1)(e).
