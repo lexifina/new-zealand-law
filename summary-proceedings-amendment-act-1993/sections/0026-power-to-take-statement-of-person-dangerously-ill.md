@@ -1,7 +1,7 @@
 # Section 26: Power to take statement of person dangerously ill
 
-Section 175 of the principal Act is hereby amended—
+*[repealed]*
 
-- **((a))** By inserting in subsection (1), before the words or Justice in both places where it occurs, the word, Registrar,:
+## History
 
-- **((b))** By inserting in subsections (2), (3), and (4), before the words or Justice, the word, Registrar,.
+- Section 26 was repealed as from 1 January 2001, by section 4(2) Summary Proceedings Amendment Act 2000 (2000 No 82).

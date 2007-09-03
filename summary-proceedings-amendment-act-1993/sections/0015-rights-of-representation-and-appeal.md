@@ -1,3 +1,7 @@
 # Section 15: Rights of representation and appeal
 
-Section 89(2) of the principal Act (as substituted by section 14 of the Summary Proceedings Amendment Act 1987) is hereby amended by inserting, after the expression section 88(3) of this Act, the words or is imprisoned pursuant to a warrant of commitment issued under that provision.
+*[repealed]*
+
+## History
+
+- Section 15 was repealed, as from 30 June 1998, by section 22(2) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
