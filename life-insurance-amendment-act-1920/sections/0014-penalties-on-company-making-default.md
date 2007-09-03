@@ -1,0 +1,7 @@
+# Section 14: Penalties on company making default
+
+- **(1)** If any company makes default in duly complying with the requirements of this Part of this Act or with any request made by the Minister under section 12 hereof, and continues in default for 7 days after notice by the Minister, or in case any company makes default in the performance of any obligation imposed on it by any regulation made under the last preceding section, then and in every such case the company, and also its attorney, general agent, or other agent, shall be severally liable to a fine not exceeding $100 for every day during which such default continues.
+
+- **(2)** If any such default as aforesaid is continued for a period of 3 months the Minister may, by notice in the *Gazette*, prohibit the defaulting company from carrying on business in New Zealand either absolutely or for such time as he thinks fit.
+
+- **(3)** If any company so prohibited under this section, or any person as attorney, general agent, or other agent of such company, or otherwise for or on behalf of such company, receives any application for industrial insurance, or accepts any premium for industrial insurance, or otherwise carries on the business of such company in New Zealand, then, in addition to and irrespective of the penalty hereinbefore provided, such company and persons shall be severally liable to a fine of $200 for each and every act done in breach of this provision.
