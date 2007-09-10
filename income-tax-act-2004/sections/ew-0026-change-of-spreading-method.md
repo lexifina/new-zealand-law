@@ -1,0 +1,34 @@
+# Section EW 26: Change of spreading method
+
+### Change of straight-line or market valuation method
+
+- **(1)** A person may change from the straight-line method or the market valuation method with the Commissioner's written authorisation.
+
+### Change of other method
+
+- **(2)** A person may change from any other spreading method if they have a sound commercial reason for doing so.
+  The advancement, deferral, or reduction of an income tax liability is not a sound commercial reason.
+
+### Spreading method adjustment
+
+- **(3)** When a person changes their spreading method under subsection (2),—
+
+  - **(a)** they must use the formula in section EW 27 to calculate a spreading method adjustment for the income year in which they change the method; and
+
+  - **(b)** their only income or expenditure under the financial arrangement for the income year to which the formula is applied is the spreading method adjustment.
+
+### Positive or negative spreading method adjustment
+
+- **(4)** A spreading method adjustment calculated under section EW 27 is,—
+
+  - **(a)** if positive, income, under section CC 3 (Financial arrangements), derived by the person in the income year for which the calculation is made:
+
+  - **(b)** if negative, expenditure incurred by the person in the income year for which the calculation is made.
+
+### Application of Tax Administration Act 1994
+
+- **(5)** Section 22A(2) of the Tax Administration Act 1994 applies to a person to whom subsection (2) applies.
+
+## History
+
+- Subsection (4)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.

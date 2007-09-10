@@ -1,0 +1,17 @@
+# Section CW 4: Annuities under life insurance policies
+
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** a person is paid an annuity under a life insurance policy offered or entered into in New Zealand by a life insurer; or
+
+  - **(b)** a person is paid an annuity under a life insurance policy offered or entered into outside New Zealand by a life insurer resident in New Zealand.
+
+### Exempt income
+
+- **(2)** The annuity is exempt income.
+
+### Excluded annuities
+
+- **(3)** An annuity that is excluded income of a superannuation fund under section CX 34 (Superannuation fund deriving amount from life insurance policy) is not also exempt income of the fund under this section.

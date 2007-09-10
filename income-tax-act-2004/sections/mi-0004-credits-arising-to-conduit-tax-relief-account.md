@@ -1,0 +1,37 @@
+# Section MI 4: Credits arising to conduit tax relief account
+
+- **(1)** In an imputation year, a company's conduit tax relief account must be credited by the following amounts:
+
+  - **(a)** an income tax rebate allowed to the company under section KH 1:
+
+  - **(b)** a dividend withholding payment reduction allowed to the company under section NH 7 for a dividend paid to the company during the imputation year:
+
+  - **(c)** a conduit tax relief credit attached to a dividend derived by the company:
+
+  - **(d)** the amount of a debit arising under section MI 5(1)(d), to the extent it is subsequently established that the relevant conduit tax relief credit was not part of an arrangement to obtain a tax advantage:
+
+  - **(e)** a credit transferred from the company's dividend withholding payment account under section MI 6(1).
+
+- **(2)** The credits arise at the following times:
+
+  - **(a)** in the case of an income tax rebate credit,—
+
+    - **(i)** on the last day of the imputation year that corresponds to the tax year, to the extent of the amount calculated under the following formula:
+
+      where—
+
+      - **(PROV)** is the amount debited on the last day of the imputation year under section ME 5(2)(l)(i)
+
+      - **(XFER)** is the total amount to be transferred from the imputation credit account to the dividend withholding payment account under section ME 5(1)(o)
+
+      - **(CTR)** is the amount of income tax rebate to be credited under subsection (1)(a); and
+
+    - **(ii)** to the extent that subparagraph (i) does not apply, on the date the company files the return of income for the tax year:
+
+  - **(b)** in the case of a dividend withholding payment reduction credit, on the date the company is required to pay the Commissioner the dividend withholding payment reduced by section NH 7:
+
+  - **(c)** in the case of a credit for a conduit tax relief credit attached to a dividend, on the date the dividend is paid:
+
+  - **(d)** in the case of the subsequent correction credit, on the date the relevant debit arose under section MI 5(1)(d):
+
+  - **(e)** in the case of a transferred credit, immediately before the end of the imputation year.

@@ -1,0 +1,9 @@
+# Section EY 22: Premium loading formula (life): when partial reinsurance exists
+
+### When this section applies
+
+- **(1)** This section applies when a life insurer has partial reinsurance.
+
+### Opening sum assured
+
+- **(2)** In using the premium loading formula (life), the life insurer must reduce opening sum assured by the claim receivable by the life insurer under the life reinsurance policy for the contingency against which the life insured is covered under the life insurance policy.

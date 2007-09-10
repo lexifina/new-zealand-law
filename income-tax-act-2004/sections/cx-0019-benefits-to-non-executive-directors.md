@@ -1,0 +1,5 @@
+# Section CX 19: Benefits to non-executive directors
+
+A transfer of value to a non-executive director that is a dividend under section CD 12(2) (Benefits of shareholderemployees or directors) is not a fringe benefit if it is made solely because of their capacity as a non-executive director.
+
+*Defined in this Act: non-executive director*

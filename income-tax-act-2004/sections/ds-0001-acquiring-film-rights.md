@@ -1,0 +1,28 @@
+# Section DS 1: Acquiring film rights
+
+### Deduction
+
+- **(1)** A person is allowed a deduction for expenditure that they incur in acquiring a film right, if the film is completed (whether it is completed before, at the time, or after the film right is acquired).
+
+### Exclusion
+
+- **(2)** This section does not apply to expenditure that a person incurs in acquiring a film right if—
+
+  - **(a)** the person operates a television station, a television network, or a cable television system, and the film right is acquired mainly to enable the film to be broadcast in New Zealand; or
+
+  - **(b)** the film is intended to be shown as an advertisement; or
+
+  - **(c)** the expenditure is film production expenditure.
+
+### Timing of deduction
+
+- **(3)** The deduction is allocated under section EJ 4 (Expenditure incurred in acquiring film rights in feature films) or EJ 5 (Expenditure incurred in acquiring film rights in films other than feature films).
+
+### No other deduction
+
+- **(4)** No other deduction for expenditure incurred in acquiring a film right is allowed under any other provision of this Act.
+
+### Link with subpart DA
+
+- **(5)** This section overrides the capital limitation.
+  The general permission must still be satisfied and the other general limitations still apply.

@@ -1,0 +1,19 @@
+# Section DZ 10: General insurance with risk period straddling 1 July 1993
+
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** a company carries on a business of providing general insurance or guarantees against loss, damage, or risk, immediately before and on 1 July 1993; and
+
+  - **(b)** the company, as insurer, enters into an insurance contract for the general insurance in the course of carrying on the business outside New Zealand; and
+
+  - **(c)** the contract covers a period of risk starting before 1 July 1993 and ending after 1 July 1993.
+
+### No deduction (with exception)
+
+- **(2)** The company is denied a deduction for an amount payable under the contract unless the event giving rise to the payment occurs on or after 1 July 1993.
+
+### Link with subpart DA
+
+- **(3)** This section overrides the general permission.

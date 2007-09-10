@@ -1,0 +1,25 @@
+# Section EX 30: Attributing interests in FIFs
+
+### Three categories
+
+- **(1)** A person has an attributing interest in a FIF if—
+
+  - **(a)** the person holds rights in 1 of the categories of rights described in subsections (2) to (4); and
+
+  - **(b)** none of the exemptions in sections EX 32 to EX 37 applies to those rights.
+
+### Category 1: direct income interest in foreign company
+
+- **(2)** The first category is a direct income interest in a foreign company, as defined in section EX 31, or in an entity described in schedule 4, part A (Foreign investment funds).
+
+### Category 2: foreign superannuation scheme entitlement
+
+- **(3)** The second category is rights to benefit from a foreign superannuation scheme, as a beneficiary or a member.
+
+### Category 3: foreign life policy entitlement
+
+- **(4)** The third category is rights to benefit from a life insurance policy in relation to which a FIF is the insurer.
+
+### Contingent rights
+
+- **(5)** The second and third categories include rights that are contingent or discretionary.

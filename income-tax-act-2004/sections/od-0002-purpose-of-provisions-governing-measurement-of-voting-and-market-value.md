@@ -1,0 +1,3 @@
+# Section OD 2: Purpose of provisions governing measurement of voting and market value interests
+
+Except where otherwise expressly provided, sections OD 3 to OD 6 are intended to provide for the measurement of a person's direct or indirect ownership in a company by reference to the percentage of voting rights which that person may directly or indirectly exercise, except where certain specified circumstances exist in relation to a company, in which event a person's direct or indirect ownership in that company is also measured by reference to the percentage of the total market value of interests in that company which that person holds.

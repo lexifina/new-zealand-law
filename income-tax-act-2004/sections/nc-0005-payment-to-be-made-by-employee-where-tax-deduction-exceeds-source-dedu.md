@@ -1,0 +1,5 @@
+# Section NC 5: Payment to be made by employee where tax deduction exceeds source deduction payment
+
+- **(1)** Where, at the time when a source deduction payment is made or deemed to be made, the amount of the source deduction payment available in money is less than the amount of the tax deduction, or there is no amount available in money, the employee must immediately pay to the employer, or to the PAYE intermediary, the amount of the deficiency in the tax deduction or, as the case may be, the amount of the tax deduction, and every amount so paid on any date is deemed to be a tax deduction made by the employer or the PAYE intermediary on that date from the source deduction payment made or deemed to be made to the employee.
+
+- **(2)** If an employee makes default in paying to the employer or the PAYE intermediary any amount payable under this section, or any part of any such amount, the amount in respect of which default has been made is deemed for the purposes of section NC 16 to be a tax deduction that should have been made and was not made, and that section applies accordingly.

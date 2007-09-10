@@ -1,0 +1,18 @@
+# Section DB 35: Restitution of stolen property
+
+### Deduction
+
+- **(1)** A person who derives income under section CB 28 (Property obtained by theft) is allowed a deduction for the amount of restitution that they make to a person who is beneficially entitled to property to which section CB 28 applies.
+
+### Timing of deduction
+
+- **(2)** The deduction is allocated to the income year in which the person makes restitution.
+
+### Meaning of restitution
+
+- **(3)** In this section, restitution includes restitution made to a person claiming through the person beneficially entitled to the property.
+
+### Link with subpart DA
+
+- **(4)** This section supplements the general permission and overrides the capital limitation and the private limitation.
+  The other general limitations still apply.

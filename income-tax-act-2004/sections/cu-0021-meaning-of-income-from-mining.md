@@ -1,0 +1,11 @@
+# Section CU 21: Meaning of income from mining
+
+### Meaning
+
+- **(1)** **Income from mining** means the part of the income of a mining company that is derived in a tax year from the company's mining operations or associated mining operations in the tax year.
+
+### Resident mining operators and non-resident mining operators
+
+- **(2)** This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
+
+*Defined in this Act: non-resident mining operator*

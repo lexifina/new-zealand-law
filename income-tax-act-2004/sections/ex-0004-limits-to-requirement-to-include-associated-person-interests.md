@@ -1,0 +1,11 @@
+# Section EX 4: Limits to requirement to include associated person interests
+
+### Non-resident relatives
+
+- **(1)** For the purposes of section EX 3, a New Zealand resident is associated with a non-resident relative only if the New Zealand resident holds a direct control interest or indirect control interest in the foreign company.
+
+### No double counting
+
+- **(2)** Despite section EX 3(b) and (d), for the purposes of determining whether a foreign company is a CFC, a direct control interest or indirect control interest may be counted only once.
+
+*Defined in this Act: non-resident*

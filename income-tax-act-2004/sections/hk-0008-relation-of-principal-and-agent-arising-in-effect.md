@@ -1,0 +1,3 @@
+# Section HK 8: Relation of principal and agent arising in effect
+
+When the Commissioner is satisfied that any person carrying on business in New Zealand (in this section referred to as the **agent**) is so far under the control of any other person carrying on business in New Zealand or elsewhere (in this section referred to as the **principal**) that the relation between them is in effect that of agent and principal, the Commissioner may treat the first-mentioned business as that of the principal, and as being carried on by the agent on the principal's behalf, and may require returns to be made, and may make assessments accordingly, and the principal and agent are liable for income tax accordingly.

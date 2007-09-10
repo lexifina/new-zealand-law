@@ -1,0 +1,21 @@
+# Section BC 4: Net income and net loss
+
+### Income more than deductions
+
+- **(1)** If, for a tax year, a person's annual gross income is more than their annual total deduction, the difference is their net income for the year.
+
+### Income equal to deductions
+
+- **(2)** If, for a tax year, a person's annual gross income equals their annual total deduction, their net income for the year is zero.
+
+### Deductions more than income
+
+- **(3)** If, for a tax year, a person's annual total deduction is more than their annual gross income, the difference is their net loss for the year, and their net income for the year is zero.
+
+### Treatment of net loss
+
+- **(4)** A person with a net loss for a tax year may, under Part I (Treatment of net losses),—
+
+  - **(a)** subtract the net loss from their net income for a future tax year; or
+
+  - **(b)** make the net loss available to another person to subtract from that other person's net income for that or a future tax year.

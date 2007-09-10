@@ -1,0 +1,113 @@
+# Section CD 28: Calculation of amount of dividend when property made available
+
+### How this section applies
+
+- **(1)** This section applies to determine the amount of a dividend that arises under section CD 3 because a company makes property available to a person.
+
+### Amounts calculated quarterly
+
+- **(2)** The amount of the dividend is calculated for each quarter during which the property is made available.
+
+### Date when amounts treated as paid
+
+- **(3)** The amount of the dividend calculated for a quarter is treated as being paid by the company to the person and as being derived by the person 6 months after the end of the company's income year.
+  However, if the company gives notice to the shareholder on an earlier date of the amount of the dividend for that quarter, the amount is treated as being paid and derived on that earlier date instead.
+
+### Using FBT rules
+
+- **(4)** Unless the property made available is a loan, the amount of the dividend for each quarter is the value of the fringe benefit for that quarter calculated under the FBT rules as if—
+
+  - **(a)** making the property available were the provision of a fringe benefit by the company to an employee in relation to employment, despite anything in sections CX 6 to CX 32 (which relate to fringe benefits); and
+
+  - **(b)** the company were not to choose to pay fringe benefit tax on an income year basis under section ND 14 (Payment of fringe benefit tax on income year basis for shareholder-employees).
+
+### Using difference from benchmark rate
+
+- **(5)** If the property made available is a loan, the amount of the dividend for each quarter is the excess (if any) of interest, calculated for the quarter on the basis of the daily balance of the loan and the benchmark rate specified in subsections (6) to (8), over the actual amount of interest accruing on the loan in the quarter.
+  However, the company may choose instead to calculate the dividend as the excess of the benchmark interest rate amount over the amount of income accruing to the company in the quarter calculated under the yield to maturity method.
+
+### Benchmark rate: fringe benefit tax rate for certain loans
+
+- **(6)** For the purposes of subsection (5), the benchmark rate of interest is the prescribed rate of interest if—
+
+  - **(a)** all amounts payable to the company for the loan are expressed in New Zealand dollars; and
+
+  - **(b)** either the borrower is not a company or, if the borrower is another company, the company making the loan notifies the Commissioner that this subsection is to apply to the loan and the quarter.
+
+### Setting benchmark rate
+
+- **(7)** For the purposes of subsection (5), the benchmark rate is the rate set by the Commissioner if—
+
+  - **(a)** all amounts payable to the company in relation to the loan are payable in a single currency other than New Zealand dollars; and
+
+  - **(b)** the Commissioner has set a benchmark rate for that currency and the quarter; and
+
+  - **(c)** either the borrower is not a company or, if the borrower is another company, the company making the loan notifies the Commissioner that this subsection is to apply to the loan and the quarter.
+
+### Default benchmark rate
+
+- **(8)** For the purposes of subsection (5), if neither subsection (6) nor (7) applies, the benchmark rate of interest is a market rate determined at the end of the quarter for a loan made on the same terms between persons at arm's length.
+
+### Daily loan balance: certain repayments backdated
+
+- **(9)** For the purposes of subsection (5), in determining the daily balance of a loan during a tax year, an amount repaid during the tax year is treated as having been applied in repayment of the loan at the start of the company's tax year or, if later, the day the loan was made, if—
+
+  - **(a)** the amount is repaid by applying any salary, wages, extra pay, dividends, or interest payable by the company to the borrower; and
+
+  - **(b)** the amount payable by the company is income of the borrower in the tax year or a previous tax year; and
+
+  - **(c)** the amount payable by the company is payable without any tax deduction under the PAYE rules, the RWT rules, or the NRWT rules.
+
+### Daily loan balance: company nominating amount
+
+- **(10)** Subject to subsection (9), for the purposes of subsection (5), the daily balance of the loan for a tax year is treated as being equal to the notional balance chosen under subsection (11) by the company making the loan if—
+
+  - **(a)** the borrower is a company; and
+
+  - **(b)** the loan is a variable principal debt instrument; and
+
+  - **(c)** the company making the loan notifies the Commissioner that this subsection applies for the loan and the tax year; and
+
+  - **(d)** the amount of the dividend calculated as a result for the loan, the borrower, and the tax year is no more than 30% greater or less than the amount that would be calculated if this section did not apply.
+
+### Notional balance options
+
+- **(11)** The notional balance referred to in subsection (10) is whichever of the following is chosen by the company making the loan and notified to the Commissioner:
+
+  - **(a)** the average of the outstanding balances of the loan at the end of each month in the company's tax year:
+
+  - **(b)** the average of—
+
+    - **(i)** the outstanding balance of the loan at the start of the tax year or the first time during the tax year at which the loan exists, whichever is later; and
+
+    - **(ii)** the outstanding balance of the loan at the end of the tax year or the last time during the tax year at which the loan exists, whichever is earlier.
+
+### Notice generally by tax returns
+
+- **(12)** Reference in this section to a company notifying the Commissioner is a reference to—
+
+  - **(a)** a notice given to the Commissioner with the company's return of income for the relevant tax year; or
+
+  - **(b)** if no return is required, a notice given by the date on which a return would be required to be filed for the tax year if a return had been required.
+
+### Attributed repatriation dividends
+
+- **(13)** No amount of dividend arises under section CD 3 as a result of any difference between the interest (if any) payable by a person to a CFC in an accounting period of the CFC under a loan and the benchmark rate of interest specified in any of subsections (6) to (8) if—
+
+  - **(a)** the outstanding balance of the loan at the end of the accounting period is taken into account under sections CD 35 to CD 41 in calculating the New Zealand repatriation amount of the CFC for the accounting period; and
+
+  - **(b)** as a result, the person derives a dividend under section CD 13.
+
+### When loan disregarded
+
+- **(14)** Subsection (13) does not apply to the extent to which the loan is a loan to which—
+
+  - **(a)** section CD 39(11) applies, meaning that the loan is disregarded for the accounting period; or
+
+  - **(b)** section CZ 10(4) (Transitional relief for calculation of attributed repatriation dividends: 2 July 1992) applies, meaning that the loan is effectively disregarded for the accounting period.
+
+*Defined in this Act: fringe benefit tax*
+
+## History
+
+- Subsection (11)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression : for ; or.

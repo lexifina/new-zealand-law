@@ -1,0 +1,17 @@
+# Section EW 13: When use of spreading method not required
+
+### Base price adjustment year
+
+- **(1)** A person does not use any of the spreading methods for a financial arrangement in the income year in which section EW 29 requires them to calculate a base price adjustment for it.
+
+### Trustee of personal injury compensation trust
+
+- **(2)** A trustee who holds a financial arrangement in trust to manage compensation paid for personal injury under the Accident Insurance Act 1998, any of the former Acts (as defined in section 13 of the Accident Insurance Act 1998), the Workers Compensation Act 1956, or a court order does not use any of the spreading methods for the financial arrangement if—
+
+  - **(a)** the trustee is a cash basis person; or
+
+  - **(b)** the trustee would be a cash basis person if the trustee were a natural person.
+
+### Cash basis person
+
+- **(3)** A cash basis person is not required to use any of the spreading methods, but may choose to do so under section EW 61.

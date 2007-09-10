@@ -1,0 +1,34 @@
+# Section EC 12: Interests in livestock
+
+### Joint election of valuation method
+
+- **(1)** When specified livestock is owned jointly by 2 or more persons, the owners must choose a valuation method.
+  For the election to be effective, it must be made jointly by all the owners.
+
+### Ineffective election
+
+- **(2)** If there is no effective election, specified livestock owned jointly is valued as follows:
+
+  - **(a)** if the owners bail or lease the livestock to another person during the income year, under the market value method; or
+
+  - **(b)** if the owners enter into a profit-sharing arrangement for the livestock, under the market value method; or
+
+  - **(c)** in any other case, under the national standard cost scheme.
+
+### Profit-sharing arrangements
+
+- **(3)** If the method used in an income year to calculate the value of livestock under a profit-sharing arrangement is the national standard cost scheme or the cost price method, all the following are treated as the single owner of the livestock:
+
+  - **(a)** the person who owns the livestock; and
+
+  - **(b)** the person who has the use of the livestock; and
+
+  - **(c)** any other person who has made livestock of the same type available to the person referred to in paragraph (b) under a profit-sharing arrangement.
+
+### Partnerships interests
+
+- **(4)** For the purpose of an election under this section, a person's interest in a partnership that owns livestock is treated separately from any other interest that the person has in livestock.
+  Separate elections are required for the person's partnership interest and for their other livestock interests.
+  The person is not required to choose the same valuation method in both cases.
+
+*Defined in this Act: profit-sharing arrangement*

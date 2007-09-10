@@ -1,0 +1,22 @@
+# Section DV 12: Group companies
+
+### When this section applies
+
+- **(1)** This section applies when,—
+
+  - **(a)** in a tax year, a company (*company A*) that is a member of a wholly-owned group of companies derives income under section CV 1 (Group companies); and
+
+  - **(b)** no other provision of this Act allows company A a deduction for the expenditure it incurs in deriving the income; and
+
+  - **(c)** if the wholly-owned group of companies were a single company, the single company would be allowed a deduction for the expenditure that company A incurs in deriving the income.
+
+### Amount, and timing, of deduction
+
+- **(2)** Company A is allowed a deduction for the expenditure in the tax year in which the income is derived.
+
+### Link with subpart DA
+
+- **(3)** This section supplements the general permission and overrides the exempt income limitation.
+  The other general limitations still apply.
+
+*Defined in this Act: wholly-owned group of companies*

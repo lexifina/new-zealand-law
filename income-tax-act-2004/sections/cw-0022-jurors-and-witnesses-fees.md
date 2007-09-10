@@ -1,0 +1,3 @@
+# Section CW 22: Jurors' and witnesses' fees
+
+Fees paid by the Crown to jurors and to witnesses, other than expert witnesses, are exempt income.

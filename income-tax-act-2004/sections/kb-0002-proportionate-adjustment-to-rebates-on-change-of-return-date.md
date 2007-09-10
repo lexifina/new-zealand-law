@@ -1,0 +1,3 @@
+# Section KB 2: Proportionate adjustment to rebates on change of return date
+
+Where, for the purposes of section 39 of the Tax Administration Act 1994, an assessment in respect of a taxpayer is made for a period of less than a year, the taxpayer is entitled, by way of rebates allowed under sections KC 1 to KC 4, only to an amount bearing to the total of such rebates to which the taxpayer would be entitled for a full year, the same proportion as the number of days in that period bears to the number of days in a year; and where an assessment is made for a period of more than a year, the total of such rebates to which the taxpayer is entitled is proportionately increased.

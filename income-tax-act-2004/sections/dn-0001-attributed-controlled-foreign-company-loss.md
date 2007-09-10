@@ -1,0 +1,10 @@
+# Section DN 1: Attributed controlled foreign company loss
+
+### Deduction
+
+- **(1)** A person is allowed a deduction for an attributed CFC loss, subject to the jurisdictional ring-fencing rule in section DN 4.
+
+### Link with subpart DA
+
+- **(2)** This section supplements the general permission and overrides the capital limitation.
+  The other general limitations still apply.

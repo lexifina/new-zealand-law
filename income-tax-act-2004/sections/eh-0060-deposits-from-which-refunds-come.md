@@ -1,0 +1,3 @@
+# Section EH 60: Deposits from which refunds come
+
+Each refund a person is given is treated as coming from the total amount of their deposits in the order in which they made the deposits.

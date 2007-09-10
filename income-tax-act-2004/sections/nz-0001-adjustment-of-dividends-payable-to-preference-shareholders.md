@@ -1,0 +1,3 @@
+# Section NZ 1: Adjustment of dividends payable to preference shareholders
+
+Any company that was entitled, under the section for which section 142A of the Land and Income Tax Act 1954 was substituted by section 3(1) of the Land and Income Tax Amendment Act (No 3) 1968, to reduce the amount of dividends payable to any shareholder by the amount specified in the section for which that section was so substituted may, notwithstanding anything in any contract with any shareholder or in the terms on which any of its shares were issued, reduce the amount of dividends payable to any shareholder by an amount calculated on the amount of the dividends at the rate of 7.5%.

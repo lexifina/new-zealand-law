@@ -1,0 +1,17 @@
+# Section BC 7: Income tax liability of person with schedular income
+
+### Modified income tax liability
+
+- **(1)** The income tax liability for a tax year of a person who has schedular income for the year is the total of—
+
+  - **(a)** their schedular income tax liability for the year calculated under subsection (2) or (3); and
+
+  - **(b)** the amount that would be their income tax liability for the year if they had no schedular income.
+
+### Schedular income tax liability
+
+- **(2)** If a person has 1 kind of schedular income for a tax year, their schedular income tax liability for the year is the amount that would be the income tax liability for the year if their only income for the year were that schedular income.
+
+### Multiple schedular income
+
+- **(3)** If a person has more than 1 kind of schedular income for a tax year, their schedular income tax liability for the year is the total of the amounts calculated for each kind of schedular income.

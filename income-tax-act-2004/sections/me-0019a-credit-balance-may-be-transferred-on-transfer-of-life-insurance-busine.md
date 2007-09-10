@@ -1,0 +1,15 @@
+# Section ME 19A: Credit balance may be transferred on transfer of life insurance business
+
+- **(1)** Where a policyholder credit account company or policyholder credit account person transfers its life insurance business to another company or person, the policyholder credit account company or person may, if—
+
+  - **(a)** the transfer meets the requirements set out in section EY 44(1); and
+
+  - **(b)** in the case of—
+
+    - **(i)** a policyholder credit account company, the company is not, following the transfer, required by section ME 15 to maintain a policyholder credit account; or
+
+    - **(ii)** a policyholder credit account person, the person is not, following the transfer, eligible to make an election under section ME 21 to maintain a policyholder credit account,—
+
+  elect to transfer the whole of the credit balance in its account at the time of transfer of the business to the policyholder credit account of the company or person to which its business is transferred.
+
+- **(2)** A policyholder credit account company or person makes an election under subsection (1) by recording a debit in its policyholder credit account accordingly.

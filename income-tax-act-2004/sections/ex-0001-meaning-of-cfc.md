@@ -1,0 +1,31 @@
+# Section EX 1: Meaning of CFC
+
+### Tests of control
+
+- **(1)** A foreign company is a CFC if any of the following tests is met:
+
+  - **(a)** there is a group of 5 or fewer New Zealand residents whose total control interests in the company are more than 50% in any one of the control interest categories:
+
+  - **(b)** a single New Zealand resident holds a control interest of 40% or more unless at the same time—
+
+    - **(i)** another person also holds a 40% or more control interest in the same control interest category; and
+
+    - **(ii)** the other person is not a New Zealand resident; and
+
+    - **(iii)** the other person is not associated with the New Zealand resident:
+
+  - **(c)** there is a group of 5 or fewer New Zealand residents who can control the exercise of the shareholder decision- making rights for the company and, as a result, control the company's affairs.
+
+### Exception
+
+- **(1B)**
+
+### Status applies for whole accounting period
+
+- **(2)** If any of the tests is met at any time in a foreign company's accounting period, the company is treated as a CFC for the whole of the accounting period.
+
+*Defined in this Act: shareholder decision-making rights*
+
+## History
+
+- Subsection (1)(a) and (b)(iii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

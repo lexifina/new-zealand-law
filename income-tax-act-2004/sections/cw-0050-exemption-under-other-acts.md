@@ -1,0 +1,3 @@
+# Section CW 50: Exemption under other Acts
+
+An amount of income expressly exempted from income tax by any other Act is exempt income.

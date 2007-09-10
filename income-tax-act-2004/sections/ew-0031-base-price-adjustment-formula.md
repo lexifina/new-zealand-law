@@ -1,0 +1,61 @@
+# Section EW 31: Base price adjustment formula
+
+### Calculation of base price adjustment
+
+- **(1)** A person calculates a base price adjustment using the formula in subsection (5).
+
+### When formula applies
+
+- **(2)** The person calculates the base price adjustment for the income year in which section EW 29 applies to them.
+
+### Positive base price adjustment
+
+- **(3)** A base price adjustment, if positive, is income, under section CC 3 (Financial arrangements), derived by the person in the income year for which the calculation is made.
+  However, it is not income to the extent to which it arises from expenditure incurred by the person under the financial arrangement in previous income years and for which a deduction was denied in those income years.
+
+### Negative base price adjustment
+
+- **(4)** A base price adjustment, if negative, is expenditure incurred by the person in the income year for which the calculation is made.
+  The person is allowed a deduction for the expenditure under section DB 9 (Negative base price adjustment).
+
+### Formula
+
+- **(5)** The formula is—
+
+> consideration – income + expenditure + amount remitted.
+
+### Definition of items in formula
+
+- **(6)** The items in the formula are defined in subsections (7) to (11).
+
+### Consideration
+
+- **(7)** Consideration is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring non-contingent fees, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring non-contingent fees.
+
+### Consideration in particular cases
+
+- **(8)** If any of sections EW 32 to EW 49 applies, the consideration referred to in subsection (7) is adjusted under the relevant section.
+
+### Income
+
+- **(9)** Income is—
+
+  - **(a)** income, under section CC 3 (Financial arrangements), derived by the person under the financial arrangement in previous income years; and
+
+  - **(b)** dividends derived by the person from the release of the obligation to repay the amount lent; and
+
+  - **(c)** income derived under section CF 2(2) and (3) (Remission of specified suspensory loans).
+
+### Expenditure
+
+- **(10)** Expenditure is expenditure incurred by the person under the financial arrangement in previous income years.
+
+### Amount remitted
+
+- **(11)** Amount remitted is an amount that is not included in the consideration paid or payable to the person because it has been remitted—
+
+  - **(a)** by the person; or
+
+  - **(b)** by law.
+
+*Defined in this Act: non-contingent fee*

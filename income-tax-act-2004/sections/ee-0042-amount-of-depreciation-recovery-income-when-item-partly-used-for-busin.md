@@ -1,0 +1,43 @@
+# Section EE 42: Amount of depreciation recovery income when item partly used for business
+
+### Item to which this section applies
+
+- **(1)** This section applies to an item of property that—
+
+  - **(a)** is an item to which this section applies, as described in section EE 39; and
+
+  - **(b)** is, at any time during the period the person owns it, dealt with in—
+
+    - **(i)** subpart DE (Motor vehicle expenditure); or
+
+    - **(ii)** any applicable paragraph in section EZ 10 (Amounts of depreciation recovery income and depreciation loss for part business use in or before 1992-93 income year); or
+
+    - **(iii)** section FB 7 (Depreciation: partial income-producing use).
+
+### Depreciation recovery income
+
+- **(2)** If the consideration referred to in section EE 37 is less than or equal to the cost of the item to the person, the amount of depreciation recovery income that the person has is an amount calculated using the formula in subsection (3).
+
+### Formula
+
+- **(3)** The formula is—
+
+### Definition of items in formula
+
+- **(4)** The items in the formula are defined in subsections (5) to (8).
+
+### All deductions
+
+- **(5)** **All deductions** is all amounts of depreciation loss for which the person has been allowed a deduction for the item in each of the income years in which the person has owned the item.
+
+### Base value
+
+- **(6)** **Base value** has the applicable one of the meanings in sections EE 48 to EE 50.
+
+### Adjusted tax value
+
+- **(7)** **Adjusted tax value** is the item's adjusted tax value on the date on which the disposal or the event occurs.
+
+### Amount of depreciation recovery income
+
+- **(8)** **Amount of depreciation recovery income** is the amount described in section EE 41(1).
