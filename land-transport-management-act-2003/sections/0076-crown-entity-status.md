@@ -1,3 +1,9 @@
 # Section 76: Crown entity status
 
-Transit is a Crown entity for the purposes of the Public Finance Act 1989.
+- **(1)** Transit is a Crown entity for the purposes of section 7 of the Crown Entities Act 2004.
+
+- **(2)** The Crown Entities Act 2004 applies to Transit except to the extent that this Act expressly provides otherwise.
+
+## History
+
+- Section 76 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

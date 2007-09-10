@@ -1,3 +1,7 @@
 # Section 79: Separate legal personality
 
-Transit is a legal entity in its own right separate from its board members and the Crown, and continues in existence until dissolved by an Act.
+*[repealed]*
+
+## History
+
+- Section 79 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

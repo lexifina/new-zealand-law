@@ -1,55 +1,77 @@
 # Section 10: National land transport account
 
-- **((1))** Transfund must operate a national land transport account through 1 or more accounts with any bank or banks selected by it under clause 51 of Schedule 4.
+- **(1)** The Authority must operate a national land transport account.
 
-- **((2))** The national land transport account may be used to provide funds as follows:
+- **(2)** The national land transport account may be used to provide funds as follows:
 
-  - **((a))** to Transit for approved activities:
+  - **(a)** to Transit for approved activities:
 
-  - **((b))** to regional councils for approved activities:
+  - **(ab)** to the Authority for approved activities:
 
-  - **((c))** to territorial authorities for approved activities (other than public transport services activities):
+  - **(b)** to regional councils for approved activities:
 
-  - **((d))** to territorial authorities for the purpose of carrying out any activity to which paragraph (b) applies, and to regional councils for the purpose of carrying out any activity to which paragraph (c) applies, if authorised to do so by a transfer of responsibility under section 17 of the Local Government Act 2002:
+  - **(c)** to territorial authorities for approved activities (other than public transport services activities):
 
-  - **((e))** to approved public organisations for any land transport purposes specified under section 23:
+  - **(d)** to territorial authorities for the purpose of carrying out any activity to which paragraph (b) applies, and to regional councils for the purpose of carrying out any activity to which paragraph (c) applies, if authorised to do so by a transfer of responsibility under section 17 of the Local Government Act 2002:
 
-  - **((f))** to any person for the purposes of any research, education, or training activity or activity class.
+  - **(e)** to approved public organisations for any land transport purposes specified under section 23:
 
-- **((3))** The following amounts must be paid each financial year into the national land transport account:
+  - **(f)** to any person for the purposes of any research, education, or training activity or activity class.
 
-  - **((a))** any amount paid to Transfund under section 9(6):
+- **(2A)** Funding under subsection (2)(ab) is subject to compliance with section 25 (procurement procedures) unless exempt by or under section 26.
 
-  - **((b))** all other money received by Transfund from any other source.
+- **(3)** The following amounts must be paid each financial year into the national land transport account:
 
-- **((4))** Each financial year, there is payable out of the national land transport account—
+  - **(a)** any amount paid to the Authority under section 9(6):
 
-  - **((a))** payments to approved organisations and persons for approved activities; and
+  - **(b)** all other money received by the Authority from any other source.
 
-  - **((b))** all other costs and expenses of Transfund arising out of the performance of its functions and duties and the exercise of its powers under this Act or any other Act; and
+- **(4)** Each financial year, there is payable out of the national land transport account—
 
-  - **((c))** all compensation or damages payable by Transfund.
+  - **(a)** payments to approved organisations and persons for approved activities; and
 
-- **((5))** The funds held by Transfund in the accounts that constituted the National Roads Account under the Transit New Zealand Act 1989 must be treated as if they were part of the national land transport account.
+  - **(b)** any costs and expenses of the Authority that—
 
-- **((6))** Transfund may reduce payments to Transit for approved activities to take account of revenue received by Transit from the following sources:
+    - **(i)** arise out of the performance of its functions and duties and the exercise of its powers under this Act or any other Act; and
 
-  - **((a))** funds invested by Transit; and
+    - **(ii)** are up to a maximum amount that has been approved by the responsible Minister; and.
 
-  - **((b))** the sale of Crown land; and
+  - **(c)** all compensation or damages payable by the Authority.
 
-  - **((c))** the management of Crown land, including revenue received for advertising on State highways; and
+- **(5)** The funds held by the Authority in the accounts that constituted the National Roads Account under the Transit New Zealand Act 1989 must be treated as if they were part of the national land transport account.
 
-  - **((d))** all other revenue derived from a source other than Transfund, except from—
+- **(6)** The Authority may reduce payments to Transit for approved activities to take account of revenue received by Transit from the following sources:
 
-    - **((i))** tolling; or
+  - **(a)** funds invested by Transit; and
 
-    - **((ii))** permits issued by Transit under the Heavy Motor Vehicle Regulations 1974 or under rules made under the Land Transport Act 1998 relating to overweight permits; or
+  - **(b)** the sale of Crown land; and
 
-    - **((iii))** the provision of advisory or related services; or
+  - **(c)** the management of Crown land, including revenue received for advertising on State highways; and
 
-    - **((iv))** financial contributions made by developers; or
+  - **(d)** all other revenue derived from a source other than the Authority, except from—
 
-    - **((v))** costs, expenses, or damages awarded to Transit; or
+    - **(i)** tolling; or
 
-    - **((vi))** Infrastructure Auckland under section 39.
+    - **(ii)** permits issued by Transit under the Heavy Motor Vehicle Regulations 1974 or under rules made under the Land Transport Act 1998 relating to overweight permits; or
+
+    - **(iii)** the provision of advisory or related services; or
+
+    - **(iv)** financial contributions made by developers; or
+
+    - **(v)** costs, expenses, or damages awarded to Transit; or
+
+    - **(vi)**
+
+## History
+
+- Subsection (1) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words The Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words through 1 or more accounts with any bank or banks selected by it under clause 51 of Schedule 4.
+- Subsection (2)(ab) was inserted, as from 1 December 2004, by section 5(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Subsection (2A) was inserted, as from 1 December 2004, by section 5(2) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Subsection (3)(a) and (b) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Subsection (4)(b) was substituted, as from 1 December 2004, by section 5(3) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Subsection (4)(b) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Subsections (4)(c) and (5) were amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund in all places they appear. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Subsection (6) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words The Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Subsection (6)(d) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Subsection (6)(d)(vi) was repealed, as from 1 December 2004, by section 45 Local Government (Auckland) Amendment Act 2004 (2004 No 57). *See* clause 2 Local Government (Auckland) Amendment Act Commencement Order 2004 (SR 2004/399).

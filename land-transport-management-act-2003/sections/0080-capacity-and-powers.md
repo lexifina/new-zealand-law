@@ -1,9 +1,7 @@
 # Section 80: Capacity and powers
 
-- **((1))** Transit has—
+*[repealed]*
 
-  - **((a))** the capacity, rights, powers, and privileges of a natural person; and
+## History
 
-  - **((b))** any additional powers conferred by this Act or any other Act.
-
-- **((2))** Transit may exercise its powers only for the purpose of carrying out its functions.
+- Section 80 was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

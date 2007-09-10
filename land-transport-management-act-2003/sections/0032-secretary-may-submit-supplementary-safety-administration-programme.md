@@ -1,17 +1,7 @@
 # Section 32: Secretary may submit supplementary safety administration programme
 
-- **((1))** The Secretary may submit to the Minister a supplementary safety administration programme for any financial year, and must give Transfund a copy of every supplementary safety administration programme submitted to the Minister.
+*[repealed]*
 
-- **((2))** A supplementary safety administration programme must,—
+## History
 
-  - **((a))** with the necessary modifications, be prepared as if it were a safety administration programme under section 28; and
-
-  - **((b))** be in the form and contain the matters and details that the Minister may require for a safety administration programme under that section.
-
-- **((3))** The Secretary must give a copy of every supplementary safety administration programme submitted to the Minister to —
-
-  - **((a))** Transfund; and
-
-  - **((b))** the Authority; and
-
-  - **((c))** the Commissioner.
+- Sections 29 to 33 were repealed, as from 1 December 2004, by section 17(b) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
