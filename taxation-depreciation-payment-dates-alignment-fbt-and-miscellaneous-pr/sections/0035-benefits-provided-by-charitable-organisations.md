@@ -1,19 +1,19 @@
 # Section 35: Benefits provided by charitable organisations
 
-- **((1))** In section CX 21, *When not fringe benefit* is inserted as a subsection heading after the section heading and the following is added as subsections (2) and (3):
+- **(1)** In section CX 21, *When not fringe benefit* is inserted as a subsection heading after the section heading and the following is added as subsections (2) and (3):
 
-### “When employer provides charge facilities
+### When employer provides charge facilities
 
-  - **(“(2))** Subsection (1) does not apply, and the benefit provided is a fringe benefit, if a charitable organisation provides a benefit to an employee by way of short-term charge facilities and the value of the benefit from the short-term charge facilities for the employee in a tax year exceeds 5% of the employee’s salary or wages for the tax year.
+  - **(2)** Subsection (1) does not apply, and the benefit provided is a fringe benefit, if a charitable organisation provides a benefit to an employee by way of short-term charge facilities and the value of the benefit from the short-term charge facilities for the employee in a tax year exceeds 5% of the employee's salary or wages for the tax year.
 
-### “Meaning of short-term charge facilities
+### Meaning of short-term charge facilities
 
-  - **(“(3))** For the purposes of the FBT rules, a *short-term charge facility* means an arrangement that—
+  - **(3)** For the purposes of the FBT rules, a **short-term charge facility** means an arrangement that
 
-    - **(“(a))** enables an employee of a charitable organisation to obtain goods or services that have no connection with the organisation or its operations by buying or hiring the goods or services or charging the cost of the goods or services to an account; and
+    - **(a)** enables an employee of a charitable organisation to obtain goods or services that have no connection with the organisation or its operations by buying or hiring the goods or services or charging the cost of the goods or services to an account; and
 
-    - **(“(b))** places the liability for some or all of the payment for the goods or services on the organisation; and
+    - **(b)** places the liability for some or all of the payment for the goods or services on the organisation; and
 
-    - **(“(c))** is not a fringe benefit under section CX 9.”
+    - **(c)** is not a fringe benefit under section CX 9.
 
-- **((2))** Subsection (1) applies for a person and a period beginning on or after 1 April 2006 for which the person or the person’s employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).
+- **(2)** Subsection (1) applies for a person and a period beginning on or after 1 April 2006 for which the person or the person's employer is required to forward a return to the Commissioner under subpart ND (Fringe benefit tax).

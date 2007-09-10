@@ -2,34 +2,34 @@
 
 After section EW 52, the following is inserted:
 
-### “Treatment of original share acquired underfinancial arrangement
+### Treatment of original share acquired under financial arrangement
 
-## “EW 52B: Share supplier under share-lending arrangement
+## EW 52B: Share supplier under share-lending arrangement
 
-### “When this section applies
+### When this section applies
 
-- **(“(1))** This section applies to a person who—
+- **(1)** This section applies to a person who
 
-  - **(“(a))** acquires a share under a financial arrangement *(original financial arrangement);* and
+  - **(a)** acquires a share under a financial arrangement (**original financial arrangement**); and
 
-  - **(“(b))** is the share supplier for a share-lending arrangement; and
+  - **(b)** is the share supplier for a share-lending arrangement; and
 
-  - **(“(c))** disposes of the share to the share user as an original share under the share-lending arrangement.
+  - **(c)** disposes of the share to the share user as an original share under the share-lending arrangement.
 
-### “Treatment of reacquisition of original share
+### Treatment of reacquisition of original share
 
-- **(“(2))** If the person reacquires the original share under the sharelending arrangement, for the purposes of applying the financial arrangements rules to the original financial arrangement—
+- **(2)** If the person reacquires the original share under the share-lending arrangement, for the purposes of applying the financial arrangements rules to the original financial arrangement
 
-  - **(“(a))** the person did not dispose of the original share to the share user; and
+  - **(a)** the person did not dispose of the original share to the share user; and
 
-  - **(“(b))** the person continued to own the original share until the time that the person reacquired the original share.
+  - **(b)** the person continued to own the original share until the time that the person reacquired the original share.
 
-### “Treatment of acquisition of replacement share
+### Treatment of acquisition of replacement share
 
-- **(“(3))** If the person acquires an identical share under the sharelending arrangement, for the purposes of the financial arrangements rules in relation to the original financial arrangement—
+- **(3)** If the person acquires an identical share under the share-lending arrangement, for the purposes of the financial arrangements rules in relation to the original financial arrangement
 
-  - **(“(a))** the identical share is the share that the person acquired under the original financial arrangement; and
+  - **(a)** the identical share is the share that the person acquired under the original financial arrangement; and
 
-  - **(“(b))** the person continued to own the identical share until the time that the person acquired the replacement share.
+  - **(b)** the person continued to own the identical share until the time that the person acquired the replacement share.
 
-*Defined in this Act: financial arrangement, financial arrangements rules, identical share, original share, share, share-lending arrangement, share supplier, share user”*
+*Defined in this Act: financial arrangement, financial arrangements rules, identical share, original share, share, share-lending arrangement, share supplier, share user.*
