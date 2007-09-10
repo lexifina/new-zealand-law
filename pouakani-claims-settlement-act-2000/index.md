@@ -12,7 +12,7 @@
 ### Part 1: Acknowledgements and apology by the Crown to the Pouakani people
 
 - [Section 5: Acknowledgements and apology](sections/0005-acknowledgements-and-apology.md)
-- [Section 6: Text in Māori](sections/0006-text-in-maori.md)
+- [Section 6: Text in Maori](sections/0006-text-in-maori.md)
 - [Section 7: Text in English](sections/0007-text-in-english.md)
 
 ### Part 2: Interpretation
@@ -47,7 +47,7 @@
 #### Subpart 1: Settlement of Pouakani historical claims
 
 
-*Transfer of Pouakani Forest*
+*Transfer of Pouakani forest*
 
 - [Section 22: Crown may sell Crown forestry assets](sections/0022-crown-may-sell-crown-forestry-assets.md)
 - [Section 23: Covenant to complete survey work](sections/0023-covenant-to-complete-survey-work.md)
@@ -86,7 +86,7 @@
 - [Section 35: Statutory acknowledgement by the Crown](sections/0035-statutory-acknowledgement-by-the-crown.md)
 - [Section 36: Purposes of statutory acknowledgement](sections/0036-purposes-of-statutory-acknowledgement.md)
 - [Section 37: Distribution of applications to Pouakani governance entity](sections/0037-distribution-of-applications-to-pouakani-governance-entity.md)
-- [Section 38: Consent authorities to have regard to statutory acknowledgement](sections/0038-consent-authorities-to-have-regard-to-statutory-acknowledgement.md)
+- [Section 38: Consent authorities must have regard to statutory acknowledgments](sections/0038-consent-authorities-must-have-regard-to-statutory-acknowledgments.md)
 - [Section 39: Environment Court to have regard to statutory acknowledgement under section 274 of Resource Management Act 1991](sections/0039-environment-court-to-have-regard-to-statutory-acknowledgement-under-se.md)
 - [Section 40: Historic Places Trust and Environment Court to have regard to statutory acknowledgement under sections 14 and 20 of Historic Places Act 1993](sections/0040-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
 - [Section 41: Use of statutory acknowledgement with submissions](sections/0041-use-of-statutory-acknowledgement-with-submissions.md)
@@ -112,6 +112,6 @@
 
 ### Schedules
 
-- [Schedule 1: The Treaty of Waitangi (The text in Māori)](schedules/0001-the-treaty-of-waitangi-the-text-in-maori.md)
+- [Schedule 1](schedules/0001.md)
 - [Schedule 2: Statement of joint aspirations for Titiraupenga](schedules/0002-statement-of-joint-aspirations-for-titiraupenga.md)
 - [Schedule 3: Statutory acknowledgement for the Crown-owned area of Titiraupenga](schedules/0003-statutory-acknowledgement-for-the-crown-owned-area-of-titiraupenga.md)

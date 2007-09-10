@@ -1,20 +1,20 @@
-# Section 6: Text in Māori
+# Section 6: Text in Maori
 
-The text of the acknowledgements and apology in Māori is as follows:
+The text of the acknowledgements and apology in Maori is as follows:
 
-- **(“1)** E rongo ana te Karauna i te mamae o ngā tāngata o Pouakani i te whakahaere o ngā Ture Whenua Māori i roto i tō rātou rohe.
+- **(1)** E rongo ana te Karauna i te mamae o nga tangata o Pouakani i te whakahaere o nga Ture Whenua Maori i roto i to ratou rohe.
 
-- **(“2)** E whakaae ana a te Karauna i hē te mahi me te pā mai o ngā Ture Whenua Māori ki ngā tāngata o Pouakani.
-  Ko ēnei hē, e pā ana ki te āhua o te whakatakoto, o te whakatikatika me te hoko i ngā taitara ki ō rātou whenua, ā, e hāngai ana ki—
+- **(2)** E whakaae ana a te Karauna i he te mahi me te pa mai o nga Ture Whenua Maori ki nga tangata o Pouakani.
+  Ko enei he, e pa ana ki te ahua o te whakatakoto, o te whakatikatika me te hoko i nga taitara ki o ratou whenua, a, e hangai ana ki—
 
-  - **(“(a))** *Te Ripa Tauārai Whakateuru o te Poraka Whenua o Pouakani:* Ko te whakatoihara i kitea i te whakataunga e te Kōti Whenua Māori i te tau 1891, i te ripa tauārai whakateuru o te Poraka o Pouakani.
-    Ko te tukunga iho o tēnei, he rahi tonu te whenua i mahue ki waho o te Poraka o Pouakani, ahakoa i whakaurua katoatia i te roherohenga e te Ture Whakarerekē i te Kōti Whenua Māori 1889.
+  - **(a)** *Te Ripa Tauarai Whakateuru o te Poraka Whenua o Pouakani:* Ko te whakatoihara i kitea i te whakataunga e te Koti Whenua Maori i te tau 1891, i te ripa tauarai whakateuru o te Poraka o Pouakani.
+    Ko te tukunga iho o tenei, he rahi tonu te whenua i mahue ki waho o te Poraka o Pouakani, ahakoa i whakaurua katoatia i te roherohenga e te Ture Whakarereke i te Koti Whenua Maori 1889.
 
-  - **(“(b))** *Te Hē o Ngā Rūri:* Ko te whakatoihara i pupū ake i te hē o ngāmahi rūri o ngā wāhanga o te Poraka o Pouakani.
-    Ko te tukunga iho o ēnei mahi, ko te riro pokanoa o ngā whenua o ētahi o ngā tāngata whai pānga, me te kore riro mai o ngā taitara o ētahi o ngā whenua.
+  - **(b)** *Te He o Nga Ruri:* Ko te whakatoihara i pupu ake i te he o ngamahi ruri o nga wahanga o te Poraka o Pouakani.
+    Ko te tukunga iho o enei mahi, ko te riro pokanoa o nga whenua o etahi o nga tangata whai panga, me te kore riro mai o nga taitara o etahi o nga whenua.
 
-- **(“3)** E whakaae ana te Karauna, nā runga i te mea kāore i tiakina e ia ngāpānga whenua e hiahiatia ana e ngā tāngata o Pouakani kia pupuritia, i takahia e ia ngā mātāpono o te Tiriti o Waitangi.
+- **(3)** E whakaae ana te Karauna, na runga i te mea kaore i tiakina e ia ngapanga whenua e hiahiatia ana e nga tangata o Pouakani kia pupuritia, i takahia e ia nga matapono o te Tiriti o Waitangi.
 
-- **(“4)** E mea ana te Karauna, kāore he ārikarika o tōna pōuri mō tana kore tiaki pai i ngā pānga whenua i hiahia nei ngā tāngata kāinga kia pupuritia.
+- **(4)** E mea ana te Karauna, kaore he arikarika o tona pouri mo tana kore tiaki pai i nga panga whenua i hiahia nei nga tangata kainga kia pupuritia.
 
-- **(“5)** Ka noho pōuri te Karauna mō ngā mahi hē e whakaaetia ana i mahia, ka mutu, ka whakataungia te take i waenganui i a ia me ngā tāngata o Pouakani, kia pai ai te ahu atu ki tētahi wā mahi tahi, mahi pai, tētahi ki tētahi.”
+- **(5)** Ka noho pouri te Karauna mo nga mahi he e whakaaetia ana i mahia, ka mutu, ka whakataungia te take i waenganui i a ia me nga tangata o Pouakani, kia pai ai te ahu atu ki tetahi wa mahi tahi, mahi pai, tetahi ki tetahi.

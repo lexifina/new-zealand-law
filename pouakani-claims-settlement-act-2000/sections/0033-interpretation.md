@@ -1,6 +1,6 @@
 # Section 33: Interpretation
 
-- **((1))** In this Part and in Schedule 2 and Schedule 3,—
+- **(1)** In this Part and in Schedule 2 and Schedule 3,—
 
   **consent authority** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
@@ -22,4 +22,4 @@
 
   **Titiraupenga** means the area identified as Titiraupenga on the map attached to the memorandum of understanding.
 
-- **((2))** The references to the plan included in Schedule 3 are included for the purposes of indicating the general location of the Crown-owned area of Titiraupenga, and are not intended to establish the precise boundaries of the Crown-owned area of Titiraupenga.
+- **(2)** The references to the plan included in Schedule 3 are included for the purposes of indicating the general location of the Crown-owned area of Titiraupenga, and are not intended to establish the precise boundaries of the Crown-owned area of Titiraupenga.

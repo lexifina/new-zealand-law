@@ -2,4 +2,6 @@
 
 Schedule 11 of the Resource Management Act 1991 is amended by adding the following item:
 
-“Pouakani Claims Settlement Act 2000”.
+Pouakani Claims Settlement Act 2000
+
+.
