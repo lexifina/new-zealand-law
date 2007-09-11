@@ -1,0 +1,16 @@
+# Section 140B: Imputation penalty tax payable where end of year debit balance
+
+- **(1)** A company that is liable to pay further income tax under section ME 9(1) of the Income Tax Act 2004 in respect of an end of year debit balance or additional income tax under section ME 9C of that Act is also liable to pay a special tax known as imputation penalty tax.
+
+- **(2)** The amount of the imputation penalty tax payable by a company is 10% of the amount of—
+
+  - **(a)** further income tax that gives rise to the liability for further imputation penalty tax:
+
+  - **(b)** additional income tax that gives rise to the liability for further imputation penalty tax.
+
+## History
+
+- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Subsection (1) was amended, as from 16 November 2004, by section 146(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by inserting the words or additional income tax under section ME 9C of that Act after the words debit balance.
+- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Subsection (2) was substituted, as from 16 November 2004, by section 146(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

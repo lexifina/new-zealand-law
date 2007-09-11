@@ -1,0 +1,10 @@
+# Section 120OD: Application of sections 120A, 120AA and 120C to 120I to intermediaries who operate tax pooling accounts
+
+- **(1)** Sections 120A, 120AA and 120C to 120I apply to an intermediary who operates a tax pooling account in accordance with subpart MBA of the Income Tax Act 2004 in their capacity as an intermediary as if references to a taxpayer were read as references to an intermediary.
+
+- **(2)** Despite subsection (1), sections 120EA, 120F(2) and 120F(3) do not apply to an intermediary.
+
+## History
+
+- Section 120OD was inserted, as from 1 April 2003, by section 111 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart MBA of the Income Tax Act 2004 for the words Part MBB of the Income Tax Act 1994.

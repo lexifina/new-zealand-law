@@ -1,0 +1,59 @@
+# Section 46: Employers to make returns as to employees
+
+- **(1)** An employer must furnish an employer monthly schedule containing particulars of the persons employed by the employer in a month and of all salaries, wages, and other emoluments received in that month by each person employed.
+
+- **(2)** The Commissioner may vary the requirements to provide particulars of the commencement or cessation of employment in an employer monthly schedule, in relation to any employer or class of employer, and in the cases and to the extent that the Commissioner considers fit, and the requirements apply as varied.
+
+- **(3)** No variation made by the Commissioner under subsection (2) may impose a more onerous requirement on an employer than is imposed by the employer monthly schedule.
+
+- **(4)** An employer must consolidate into one employer monthly schedule the particulars that must be included in an employer monthly schedule for an employee who receives, between 1 April 1999 and 31 March 2000, a payment listed under subsection (5).
+
+- **(5)** Subsection (4) applies to a payment of—
+
+  - **(a)** New Zealand superannuation; or
+
+  - **(b)** A veteran's pension; or
+
+  - **(c)** An income-tested benefit; or
+
+  - **(d)** Weekly compensation or compensation for loss of potential earning capacity payable under the Accident Rehabilitation and Compensation Insurance Act 1992; or
+
+  - **(da)** All payments of weekly compensation made by the Accident Compensation Corporation under the Accident Insurance Act 1998; or
+
+  - **(db)** Payments of compensation for loss of earnings or loss of potential earning capacity in so far as the payments relate to a work-related personal injury and are made by the Accident Compensation Corporation under a policy of personal accident or sickness insurance to which section 188(1)(a) of the Accident Insurance Act 1998 applies; or
+
+  - **(e)** An allowance paid under regulations made under section 303 of the Education Act 1989; or
+
+  - **(f)** A credit of tax paid under subpart KD of the Income Tax Act 2004.
+
+- **(5A)** The employer must furnish the Commissioner with the consolidated employer monthly schedule on or before 5 April 2000.
+
+- **(5B)** The particulars required under subsection (4) do not include the name, tax file number, or any other particular relating to child support or student loan deductions made.
+
+- **(6)** Nothing in the employer monthly schedule requires information in relation to—
+
+  - **(a)** Any period referred to in subsection (2) where no person commences or ceases in that period to be an employee of the employer; or
+
+  - **(b)** The commencement or cessation of—
+
+    - **(i)** Any class or description of employment; or
+
+    - **(ii)** The employment of any class or description of employee; or
+
+    - **(iii)** The employment of employees by any class or description of employer,—
+
+    specified by the Commissioner as not requiring to be included in a certificate under this section; or
+
+  - **(c)**
+
+- **(7)** In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for section OB 2(2) of the Income Tax Act 2004, be a source deduction payment.
+
+## History
+
+- Subsection (1) was substituted by section 19(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
+- Subsections (2) to (5) were substituted, and subsection (5A) and (5B) were inserted by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
+- Subsection (5)(da) and (db) was inserted by section 68(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 July 1999.
+- Subsection (5)(f) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD of the Income Tax Act 2004 for the words Part KD of the Income Tax Act 1994.
+- Subsection (6) was amended by section 19(3)(a) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999 by substituting the words Nothing in the employer monthly schedule requires information in relation to— for the words Nothing in subsection (2) requires a certificate to be furnished, or to contain information, in relation to—.
+- Subsection (6)(c) was repealed by section 19(3)(b) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
+- Subsection (7) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 2(2) of the Income Tax Act 2004 for the words subsection (2) or subsection (3) of section OB 2 of the Income Tax Act 1994.

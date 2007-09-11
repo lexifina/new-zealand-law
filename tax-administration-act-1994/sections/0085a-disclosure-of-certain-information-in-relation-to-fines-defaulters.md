@@ -1,0 +1,59 @@
+# Section 85A: Disclosure of certain information in relation to fines defaulters
+
+- **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Department for Courts for the purpose of establishing an information matching programme to enable the Department for Courts to locate any fines defaulter.
+
+- **(2)** For the purpose of this section, any authorised officer of the Department for Courts may from time to time supply to the Commissioner any fines defaulter information held by that Department.
+
+- **(3)** If, in relation to any fines defaulter, information is supplied by any authorised officer of the Department for Courts to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the fines defaulter.
+
+- **(4)** If the Commissioner has information relating to the fines defaulter, the Commissioner may supply to an authorised officer of the Department for Courts all or any of the following information that is held by the Commissioner in relation to that fines defaulter:
+
+  - **(a)** The last known address of the fines defaulter; and
+
+  - **(b)** If applicable, the date when that address was most recently changed; and
+
+  - **(c)** the telephone number of the fines defaulter; and
+
+  - **(d)** the name of the employer of the fines defaulter; and
+
+  - **(e)** the address of the employer of the fines defaulter; and
+
+  - **(f)** the telephone number of the employer of the fines defaulter.
+
+- **(5)** The provisions of this section apply despite any other provision of this Act.
+
+- **(6)** In this section, unless the context otherwise requires,—
+
+  **Authorised officer**, in relation to the Department for Courts, means any officer, employee, or agent of that Department who is authorised by the chief executive to supply information to or receive information from the Commissioner under this section
+
+  **Chief executive** means the chief executive of the Department for Courts
+
+  **fines defaulter** means any person who is in default in the payment of—
+
+  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
+
+  - **(b)** an amount of reparation as defined in section 145D of the Sentencing Act 2002:
+
+  - **(c)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
+
+  - **(d)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies
+
+> fines defaulter: this definition was substituted, as from 10 April 2006, by section 4(2) Tax Administration Amendment Act 2006 (2006 No 14).
+
+  **fines defaulter information**—
+
+  - **(a)** means information that identifies a fines defaulter; and
+
+  - **(b)** includes—
+
+    - **(i)** the name, address, and telephone number of the fines defaulter; and
+
+    - **(ii)** the name, address, and telephone number of the employer of the fines defaulter.
+
+> fines defaulter information: this definition was substituted, as from 10 April 2006, by section 4(2) Tax Administration Amendment Act 2006 (2006 No 14).
+
+## History
+
+- Section 85A was inserted, as from 1 November 1998, by section 30 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Subsection (4)(c) was substituted, as from 10 April 2006, by section 4(1) Tax Administration Amendment Act 2006 (2006 No 14).
+- Subsection (4)(d) to (f) was inserted, as from 10 April 2006, by section 4(1) Tax Administration Amendment Act 2006 (2006 No 14).

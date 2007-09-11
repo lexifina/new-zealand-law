@@ -1,0 +1,42 @@
+# Section 111: Commissioner to give notice of assessment to taxpayer
+
+- **(1)** As soon as conveniently may be after making an assessment the Commissioner shall cause notice of the assessment to be given to the taxpayer:
+
+  Provided that where—
+
+  - **(a)** The taxpayer has, in the taxpayer's return to which the assessment relates, calculated the amount on which tax is payable or the amount of the tax; or
+
+  - **(b)** The assessment has been made on default by the taxpayer in furnishing any return for the year to which the assessment relates; or
+
+  - **(ba)** The assessment is made after a failure by the taxpayer to comply with the taxpayer's obligations under section 80F; or
+
+  - **(bb)** An assessment is deemed to be made under Part 3A; or
+
+  - **(c)** The Commissioner causes a separate statement in relation to the assessment to be given to the taxpayer setting forth the amount on which tax is payable and the amount of the tax,—
+
+  it shall not be necessary to set forth in the notice of the assessment any particulars other than particulars as to the amount of tax to be paid by the taxpayer or the amount of tax to be refunded.
+
+- **(2)**
+
+- **(3)**
+
+- **(4)**
+
+- **(5)**
+
+- **(6)** Omitting to give a notice under this section does not invalidate the assessment or in any manner affect the operation of the assessment.
+
+- **(7)** If requested to do so, the Commissioner must give a notice of assessment to a taxpayer who accepts under section 80F an income statement as correct.
+
+- **(8)** If the Commissioner makes an assessment in relation to goods that are treated under section 5(2) of the Goods and Services Tax Act 1985 as being supplied by a person, the Commissioner must send a copy of the notice referred to in subsection (1) to whichever of the person whose goods were sold and the person selling the goods is the person who is not assessed.
+
+## History
+
+- Subsection (1)(ba) and (bb) were inserted by section 30(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Subsection (1) was amended, by section 214(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words making an assessment for the words an assessment is made, with application as from the 2002-03 income year.
+- Subsections (2), (3), (5) and (6) were amended by section 483(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net loss for the word loss, wherever it occurs, with application as from the 1997-98 income year.
+- Subsections (2) to (5) were repealed, by section 214(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
+- Subsection (6) was substituted, by section 214(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Subsection (7) was inserted by section 30(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Subsection (7) was amended, by section 214(4) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words a notice of assessment for the words an assessment, with application as from the 2002-03 income year.
+- Subsection (8) was inserted, as from 21 December 2004, by section 117(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to notices that are issued on or after 1 April 2005.

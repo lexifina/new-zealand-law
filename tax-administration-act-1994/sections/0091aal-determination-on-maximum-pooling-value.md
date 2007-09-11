@@ -1,0 +1,17 @@
+# Section 91AAL: Determination on maximum pooling value
+
+- **(1)** A person may apply, in writing, to the Commissioner for the issue of a determination allowing them a maximum pooling continued value for an item of depreciable property greater than that currently available to them.
+
+- **(2)** When determining whether or not to grant an application, the Commissioner must have regard to the following factors:
+
+  - **(a)** whether or not items of the kind concerned are relatively homogeneous in nature:
+
+  - **(b)** whether or not the person's compliance costs are likely to be materially reduced by pooling items of the kind concerned:
+
+  - **(c)** the frequency with which the person acquires and disposes of items of the kind concerned.
+
+- **(3)** The Commissioner may issue the determination after having regard to the factors in subsection (2).
+
+## History
+
+- Sections 91AAD to 91AAM were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

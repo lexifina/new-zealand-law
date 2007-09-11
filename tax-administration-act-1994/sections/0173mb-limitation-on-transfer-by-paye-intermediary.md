@@ -1,0 +1,12 @@
+# Section 173MB: Limitation on transfer by PAYE intermediary
+
+Despite sections 173L and 173M, and section NBA 6(4) of the Income Tax Act 2004, interest on a payment made by a person to the Commissioner in acting as a PAYE intermediary for an employer—
+
+- **(a)** may not be treated as tax overpaid by the person other than as a PAYE intermediary for the employer; and
+
+- **(b)** may not be transferred to the person in another capacity or to another taxpayer.
+
+## History
+
+- Section 173MB was inserted by section 145(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
+- Section 173MB, before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section NBA 6(4) of the Income Tax Act 2004 for the words section NBB 6(4) of the Income Tax Act 1994.

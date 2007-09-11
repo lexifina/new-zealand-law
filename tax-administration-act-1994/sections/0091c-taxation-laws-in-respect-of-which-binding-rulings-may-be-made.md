@@ -1,0 +1,73 @@
+# Section 91C: Taxation laws in respect of which binding rulings may be made
+
+- **(1)** The Commissioner may make a binding ruling on any provision of—
+
+  - **(a)** The Estate and Gift Duties Act 1968; or
+
+  - **(b)** The Gaming Duties Act 1971; or
+
+  - **(c)** The Goods and Services Tax Act 1985, except sections 12 and 13 of that Act; or
+
+  - **(d)** The Stamp and Cheque Duties Act 1971; or
+
+  - **(e)** The Income Tax Act 1994, on an application to which section YA 4(1)(a)(i) of the Income Tax Act 2004 applies, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
+
+    - **(i)** Sections 90 or 90AC of this Act in relation to a financial arrangement; or
+
+    - **(iA)** Section 90A of this Act in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
+
+    - **(ii)** Section 91 of this Act in relation to petroleum mining; or
+
+    - **(iii)** Section EF 1(3) of the Income Tax Act 1994 in relation to accrual expenditure; or
+
+    - **(iv)** Any of sections EG 4, EG 10, EG 11, and EG 12 of the Income Tax Act 1994 in relation to depreciable property; or
+
+    - **(v)** Section EL 4 of the Income Tax Act 1994 in relation to specified livestock; or
+
+    - **(vi)** Section EL 9(3) of the Income Tax Act 1994 in relation to non-specified livestock; or
+
+  - **(eb)** the Income Tax Act 2004, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
+
+    - **(i)** sections 90 or 90AC in relation to a financial arrangement; or
+
+    - **(ii)** section 90A in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
+
+    - **(iii)** section 91 in relation to petroleum mining; or
+
+    - **(iv)** section 91AAD or 91AAE in relation to livestock; or
+
+    - **(v)** any of sections 91AAF to 91AAM in relation to depreciation; or
+
+    - **(vi)** section EA 3(8) of the Income Tax Act 2004 in relation to accrual expenditure; or.
+
+  - **(f)** Any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (e) of this subsection, except—
+
+    - **(i)** Any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e); or
+
+    - **(ii)** Regulation 5(1A) of the Income Tax (Withholding Payments) Regulations 1979 (which relates to exemption certificates for non-resident contractors), or any successor to that regulation.
+
+- **(1A)** The Commissioner may make a binding ruling under section 91GB.
+
+- **(2)** The Commissioner may also make a binding ruling on how the Commissioner will exercise his or her discretion under a provision specified in subsection (1).
+
+- **(3)** The Commissioner may not make a binding ruling on a provision that authorises or requires the Commissioner to—
+
+  - **(a)** Impose or remit a penalty; or
+
+  - **(b)** Inquire into the correctness of any return or other information supplied by any person; or
+
+  - **(c)** Prosecute any person; or
+
+  - **(d)** Recover any debt owing by any person.
+
+## History
+
+- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+- Subsection (1)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words on an application to which section YA 4(1)(a)(i) of the Income Tax Act 2004 applies, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 for the words except to the extent that the matter in question is or could be.
+- Subsection (1)(e)(i) was amended, as from 20 May 1999, by section 76(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the expression Sections 90 or 90AC for the expression Section 90.
+- Subsection (1)(e)(iA) was inserted by section 74(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to tax on assessable income derived in the 1996-97 income year and taxable income for the 1997-98 and subsequent income years.
+- Subsection (1)(e)(v) was amended by section 74(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the words or section EL 9(3) with application as from 1 October 1996.
+- Subsection (1)(e)(vi) was inserted, as from 23 September 1997, by section 74(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Subsection (1)(e)(iA) was substituted, as from 20 May 1999, by section 76(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Subsection (1)(eb) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Subsection (1A) was inserted, as from 20 May 1999, by section 76(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

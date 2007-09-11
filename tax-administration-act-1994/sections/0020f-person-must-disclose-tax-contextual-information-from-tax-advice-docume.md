@@ -1,0 +1,60 @@
+# Section 20F: Person must disclose tax contextual information from tax advice document
+
+- **(1)** An information holder who is required to disclose information relating to a person must disclose under subsection (2) a description of tax contextual information from a book or document that the person claims, under section 20D, to be a tax advice document for the person.
+
+- **(2)** A disclosure under subsection (1) of a description of tax contextual information from a book or document must be made—
+
+  - **(a)** if the requirement to disclose information is under section 16 or under section 16 and either of sections 16B and 16C, by the date that is determined by the Commissioner:
+
+  - **(b)** if the requirement to disclose information is under section 17 and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
+
+    - **(i)** the date that is given by the Commissioner in the requirement for disclosure of the description:
+
+    - **(ii)** the date that is 28 days after the date of the requirement by the Commissioner for disclosure of the description:
+
+  - **(c)** if the requirement to disclose information is under section 17A or section 18, by the date on which the Court requires the production of information:
+
+  - **(d)** if the requirement to disclose information is under section 19, by the date on which the Commissioner requires the production of information.
+
+- **(3)** **Tax contextual information** for a tax advice document for a person is—
+
+  - **(a)** a fact or assumption relating to a transaction that has occurred or is postulated by the person creating the tax advice document:
+
+  - **(b)** a description of a step involved in the performance of a transaction that has occurred or is postulated by the person creating the tax advice document:
+
+  - **(c)** advice that does not concern the operation and effect on the person of tax laws:
+
+  - **(d)** advice that concerns the operation and effect on the person of tax laws relating to the collection by the Commissioner of debts payable to the Commissioner:
+
+  - **(e)** a fact or assumption relating to advice that is referred to in paragraph (c) or (d):
+
+  - **(f)** a fact or assumption from, or relating to the preparation of,—
+
+    - **(i)** financial statements of the person:
+
+    - **(ii)** a document containing information that the person is required to provide to the Commissioner under an Inland Revenue Act.
+
+- **(4)** A disclosure by a person or tax advisor of tax contextual information from a tax advice document for the person must be in a statutory declaration that—
+
+  - **(a)** is made by a tax advisor who has not been barred under subsection (5) from making statutory declarations under this subsection; and
+
+  - **(b)** states that the tax advisor is authorised to act on behalf of the person for the purposes of sections 20C to 20G; and
+
+  - **(c)** is in the prescribed form.
+
+- **(5)** The Commissioner may apply to a District Court Judge for an order that a tax advisor be barred from making statutory declarations under this section, if the tax advisor is convicted of an offence under—
+
+  - **(a)** section 111 of the Crimes Act 1961:
+
+  - **(b)** section 143(1)(b):
+
+  - **(c)** section 143A(1)(b) or (c):
+
+  - **(d)** section 143A(1)(b) or (c):
+
+  - **(e)** section 143H.
+
+## History
+
+- Sections 20B to 20G were inserted, as from 21 June 2005, by section 122(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application to a requirement to disclose information for which notice of the requirement is given after 21 June 2005.
+- Subsection (2)(a) was amended, as from 18 December 2006, by section 175 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words section 16 or under section 16 and either of sections 16B and 16C for the words 1 or both of sections 16 and 16B.

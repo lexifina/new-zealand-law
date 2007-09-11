@@ -1,0 +1,29 @@
+# Section 91AAI: Effect on special rate of change in circumstances
+
+- **(1)** This section applies when—
+
+  - **(a)** the Commissioner has issued a determination setting a special rate for a person's item of depreciable property; and
+
+  - **(b)** the circumstances that applied at the time the determination was issued—
+
+    - **(i)** no longer exist; or
+
+    - **(ii)** have changed materially.
+
+- **(2)** The Commissioner may—
+
+  - **(a)** revoke the determination without issuing a new determination; or
+
+  - **(b)** revoke the determination and issue a new determination setting a new special rate for the item.
+
+- **(3)** If the Commissioner revokes the determination without issuing a new determination, the person must depreciate the item applying the economic rate or an applicable provisional rate.
+
+- **(4)** A revocation takes effect—
+
+  - **(a)** if notice of the revocation is given to the person under section 91AAM(5), on the day after the date of the notice; or
+
+  - **(b)** if the notice is published in the Gazette, on the day after the date of the publication.
+
+## History
+
+- Sections 91AAD to 91AAM were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

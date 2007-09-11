@@ -1,0 +1,46 @@
+# Section 108: Time bar for amendment of income tax assessment
+
+- **(1)** Except as specified in this section or in section 108B, if—
+
+  - **(a)** a taxpayer furnishes an income tax return and an assessment has been made; and
+
+  - **(b)** 4 years have passed from the end of the tax year in which the taxpayer provides the tax return,—
+
+  the Commissioner may not amend the assessment so as to increase the amount assessed.
+
+- **(1A)** Unless subsection (2) or section 108B applies, the Commissioner must not issue an income statement under Part 3A if 4 years have passed since the end of the tax year that follows the tax year to which the income statement would apply.
+
+- **(1B)**
+
+- **(2)** If the Commissioner is of the opinion that a tax return provided by a taxpayer—
+
+  - **(a)** Is fraudulent or wilfully misleading; or
+
+  - **(b)** Does not mention income which is of a particular nature or was derived from a particular source, and in respect of which a tax return is required to be provided,—
+
+  the Commissioner may amend the assessment at any time so as to increase its amount.
+
+- **(3)** This section overrides every other provision of this Act, and any other rule or law, that limits the Commissioner's right to amend assessments.
+
+- **(3B)**
+
+- **(4)** Subsection (1) applies to all returns filed on or after 1 April 1997.
+
+## History
+
+- Section 108 was substituted, as from 1 October 1996, by section 29 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 108 was amended, by section 236(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word amend for the word alter wherever it appears, with application as from the 2002-03 income year.
+- The heading to section 108 was substituted, by section 213(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- The heading to section 108 was to be amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words income tax liability, and tax payable under Income Tax Act 2004 for the words income tax liability and tax payable under Income Tax Act 1994. However, this amendment appears to be in error as the words income tax liability and tax payable under Income Tax Act 1994 do not appear in the heading.
+- Subsection (1)(a) was substituted by section 458 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Subsection (1)(a) was substituted, by section 213(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Subsection (1A) was inserted by section 28(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to income statements issued as from the 1999-2000 income year.
+- Subsection (1A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
+- Subsection (1B) was inserted, by section 213(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Subsection (1B) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Subsection (1B) was repealed, as from 1 October 2005, by section 144(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
+- Subsection (2)(b) was amended by section 483(1) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words gross income for the word income with application as from the 1997-98 income year.
+- Subsection (2)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
+- Subsection (3B) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Subsection (3B) was repealed, as from 1 April 2005, by section 144(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.

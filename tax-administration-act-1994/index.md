@@ -1,0 +1,767 @@
+# Tax Administration Act 1994
+
+- Act 1994 No 166
+
+## Contents
+
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+
+### Part 1: Purpose and construction
+
+- [Section 2: Purpose of Act](sections/0002-purpose-of-act.md)
+- [Section 3: Interpretation](sections/0003-interpretation.md)
+- [Section 4: Construction of statutory references](sections/0004-construction-of-statutory-references.md)
+- [Section 4A: Construction of certain provisions](sections/0004a-construction-of-certain-provisions.md)
+- [Section 4B: Application of Act in relation to Australian wine producer rebate](sections/0004b-application-of-act-in-relation-to-australian-wine-producer-rebate.md)
+
+### Part 2: Commissioner and Department
+
+- [Section 5: Inland Revenue Department](sections/0005-inland-revenue-department.md)
+- [Section 6: Responsibility on Ministers and officials to protect integrity of tax system](sections/0006-responsibility-on-ministers-and-officials-to-protect-integrity-of-tax.md)
+- [Section 6A: Commissioner of Inland Revenue](sections/0006a-commissioner-of-inland-revenue.md)
+- [Section 6B: Directions to Commissioner](sections/0006b-directions-to-commissioner.md)
+- [Section 7: Delegation of powers by Commissioner](sections/0007-delegation-of-powers-by-commissioner.md)
+- [Section 7A: Authorisation to take securities](sections/0007a-authorisation-to-take-securities.md)
+- [Section 8: Deputy Commissioners of Inland Revenue](sections/0008-deputy-commissioners-of-inland-revenue.md) *(repealed)*
+- [Section 9: Regional Controllers of Inland Revenue](sections/0009-regional-controllers-of-inland-revenue.md) *(repealed)*
+- [Section 10: District Commissioners of Inland Revenue](sections/0010-district-commissioners-of-inland-revenue.md) *(repealed)*
+- [Section 11: Appointment of other officers](sections/0011-appointment-of-other-officers.md) *(repealed)*
+- [Section 12: Official seal](sections/0012-official-seal.md)
+- [Section 13: Proof of signature of Commissioner](sections/0013-proof-of-signature-of-commissioner.md)
+- [Section 14: Giving of notices by Commissioner](sections/0014-giving-of-notices-by-commissioner.md)
+- [Section 14B: Giving of notices to Commissioner](sections/0014b-giving-of-notices-to-commissioner.md)
+- [Section 14C: Giving of notices to other persons](sections/0014c-giving-of-notices-to-other-persons.md)
+- [Section 15: Annual report](sections/0015-annual-report.md)
+
+### Part 2A: Taxpayer's tax obligations
+
+> Part 2A (comprising sections 15A and 15B) was inserted by section 6 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997 *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+
+- [Section 15A: Purpose of this Part](sections/0015a-purpose-of-this-part.md)
+- [Section 15B: Taxpayer's tax obligations](sections/0015b-taxpayer-s-tax-obligations.md)
+
+### Part 3: Information, record-keeping, and returns
+
+
+*Commissioner's powers to obtain information*
+
+- [Section 16: Commissioner may access premises to obtain information](sections/0016-commissioner-may-access-premises-to-obtain-information.md)
+- [Section 16B: Power to remove and copy documents](sections/0016b-power-to-remove-and-copy-documents.md)
+- [Section 16C: Power to remove and retain documents for inspection](sections/0016c-power-to-remove-and-retain-documents-for-inspection.md)
+- [Section 17: Information to be furnished on request of Commissioner](sections/0017-information-to-be-furnished-on-request-of-commissioner.md)
+- [Section 17A: Court orders for production of information or return](sections/0017a-court-orders-for-production-of-information-or-return.md)
+- [Section 18: Inquiry before a District Court Judge](sections/0018-inquiry-before-a-district-court-judge.md)
+- [Section 19: Inquiry by Commissioner](sections/0019-inquiry-by-commissioner.md)
+- [Section 20: Privilege for confidential communication between legal practitioners and their clients](sections/0020-privilege-for-confidential-communication-between-legal-practitioners-a.md)
+- [Section 20B: No requirement to disclose tax advice document](sections/0020b-no-requirement-to-disclose-tax-advice-document.md)
+- [Section 20C: Treatment of book or document](sections/0020c-treatment-of-book-or-document.md)
+- [Section 20D: Claim that book or document is tax advice document](sections/0020d-claim-that-book-or-document-is-tax-advice-document.md)
+- [Section 20E: Book or document or part of book or document included in tax advice document](sections/0020e-book-or-document-or-part-of-book-or-document-included-in-tax-advice-do.md)
+- [Section 20F: Person must disclose tax contextual information from tax advice document](sections/0020f-person-must-disclose-tax-contextual-information-from-tax-advice-docume.md)
+- [Section 20G: Challenge to claim that book or document is tax advice document](sections/0020g-challenge-to-claim-that-book-or-document-is-tax-advice-document.md)
+- [Section 21: Information requisitions in relation to offshore payments](sections/0021-information-requisitions-in-relation-to-offshore-payments.md)
+
+*Taxpayer's obligations to keep records*
+
+- [Section 22: Keeping of business records](sections/0022-keeping-of-business-records.md)
+- [Section 22A: Records required under subpart EW of Income Tax Act 2004](sections/0022a-records-required-under-subpart-ew-of-income-tax-act-2004.md)
+- [Section 22B: Further records required](sections/0022b-further-records-required.md)
+- [Section 23: Keeping of returns where information transmitted electronically](sections/0023-keeping-of-returns-where-information-transmitted-electronically.md)
+
+*Other obligations to keep and provide records*
+
+- [Section 24: Records to be kept by employer or PAYE intermediary](sections/0024-records-to-be-kept-by-employer-or-paye-intermediary.md)
+- [Section 25: Resident withholding tax deduction certificates](sections/0025-resident-withholding-tax-deduction-certificates.md)
+- [Section 26: Records to be kept for purposes of resident withholding tax](sections/0026-records-to-be-kept-for-purposes-of-resident-withholding-tax.md)
+- [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
+- [Section 28: Recipient of resident withholding income to provide tax file number where resident withholding tax deduction not made](sections/0028-recipient-of-resident-withholding-income-to-provide-tax-file-number-wh.md)
+- [Section 28B: Investor advising portfolio tax rate entity of portfolio investor rate](sections/0028b-investor-advising-portfolio-tax-rate-entity-of-portfolio-investor-rate.md) *(repealed)*
+- [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
+- [Section 30: Statement to shareholder when dividend withholding payment credit attached to dividend](sections/0030-statement-to-shareholder-when-dividend-withholding-payment-credit-atta.md)
+- [Section 30A: Statement to shareholder when conduit tax relief credit attached to dividend](sections/0030a-statement-to-shareholder-when-conduit-tax-relief-credit-attached-to-di.md)
+- [Section 30B: Statement to share supplier when share user makes replacement payment under share-lending arrangement](sections/0030b-statement-to-share-supplier-when-share-user-makes-replacement-payment.md)
+- [Section 30C: Credit transfer notice to share supplier and Commissioner when share user transfers imputation credit under share-lending arrangement](sections/0030c-credit-transfer-notice-to-share-supplier-and-commissioner-when-share-u.md)
+- [Section 31: Maori authority to give notice of amounts distributed](sections/0031-maori-authority-to-give-notice-of-amounts-distributed.md)
+- [Section 31B: Portfolio tax rate entity to give statement to investors and request information](sections/0031b-portfolio-tax-rate-entity-to-give-statement-to-investors-and-request-i.md) *(repealed)*
+- [Section 32: Records of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0032-records-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
+- [Section 32A: Records to be provided by employer who contributes to superannuation fund](sections/0032a-records-to-be-provided-by-employer-who-contributes-to-superannuation-f.md)
+- [Section 32B: Certification requirements for withdrawals subject to section CS 1 of Income Tax Act 2004](sections/0032b-certification-requirements-for-withdrawals-subject-to-section-cs-1-of.md)
+- [Section 32C: Certification requirements for transfers from superannuation funds](sections/0032c-certification-requirements-for-transfers-from-superannuation-funds.md)
+- [Section 32D: Disclosure requirements for purpose of continuity provisions and qualifying unit trusts](sections/0032d-disclosure-requirements-for-purpose-of-continuity-provisions-and-quali.md)
+
+*Returns, etc*
+
+- [Section 33: Annual returns of income](sections/0033-annual-returns-of-income.md)
+- [Section 33A: Annual returns of income not required](sections/0033a-annual-returns-of-income-not-required.md)
+- [Section 33B: Return not required for certain scheduler gross income](sections/0033b-return-not-required-for-certain-scheduler-gross-income.md) *(repealed)*
+- [Section 33C: Return not required for certain providers of attendant care services](sections/0033c-return-not-required-for-certain-providers-of-attendant-care-services.md) *(repealed)*
+- [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
+- [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
+- [Section 36: Commissioner may approve furnishing of return information by electronic means](sections/0036-commissioner-may-approve-furnishing-of-return-information-by-electroni.md)
+- [Section 36A: Electronic format of employer monthly schedule and remittance certificate](sections/0036a-electronic-format-of-employer-monthly-schedule-and-remittance-certific.md)
+- [Section 36AB: Electronic format of returns by portfolio investment entity](sections/0036ab-electronic-format-of-returns-by-portfolio-investment-entity.md) *(repealed)*
+- [Section 36B: Other formats of employer monthly schedule](sections/0036b-other-formats-of-employer-monthly-schedule.md)
+- [Section 36BB: Electronic format for details required under subpart MBA of Income Tax Act 2004](sections/0036bb-electronic-format-for-details-required-under-subpart-mba-of-income-tax.md)
+- [Section 36BC: Electronic format for details required under subpart EK of Income Tax Act 2004](sections/0036bc-electronic-format-for-details-required-under-subpart-ek-of-income-tax.md)
+- [Section 36C: Particulars furnished in electronic format](sections/0036c-particulars-furnished-in-electronic-format.md)
+- [Section 36CA: Electronic filing exemption for new businesses](sections/0036ca-electronic-filing-exemption-for-new-businesses.md)
+- [Section 36D: Non-electronic filing of employer monthly schedule](sections/0036d-non-electronic-filing-of-employer-monthly-schedule.md)
+- [Section 36E: Election available to other employers](sections/0036e-election-available-to-other-employers.md)
+- [Section 37: Dates by which annual returns to be furnished](sections/0037-dates-by-which-annual-returns-to-be-furnished.md)
+- [Section 38: Returns to annual balance date](sections/0038-returns-to-annual-balance-date.md)
+- [Section 39: Consequential adjustments on change in balance date](sections/0039-consequential-adjustments-on-change-in-balance-date.md)
+- [Section 39B: Changes in return dates: taxpayers with provisional tax and GST liabilities](sections/0039b-changes-in-return-dates-taxpayers-with-provisional-tax-and-gst-liabili.md) *(repealed)*
+- [Section 40: General requirements for returns](sections/0040-general-requirements-for-returns.md)
+- [Section 41: Annual returns by persons who receive subpart KD credit](sections/0041-annual-returns-by-persons-who-receive-subpart-kd-credit.md)
+- [Section 41A: Returns by person claiming housekeeper or charitable rebates](sections/0041a-returns-by-person-claiming-housekeeper-or-charitable-rebates.md)
+- [Section 42: Returns by partners, co-trustees and joint venturers](sections/0042-returns-by-partners-co-trustees-and-joint-venturers.md)
+- [Section 43: Income tax returns and assessments by executors or administrators](sections/0043-income-tax-returns-and-assessments-by-executors-or-administrators.md)
+- [Section 43A: Non-active companies may be excused from filing returns](sections/0043a-non-active-companies-may-be-excused-from-filing-returns.md)
+- [Section 44: Commissioner may in certain cases demand special returns, and make special assessments](sections/0044-commissioner-may-in-certain-cases-demand-special-returns-and-make-spec.md)
+- [Section 44A: Special returns by taxpayers affected by reduced deductions under Income Tax Act 2004](sections/0044a-special-returns-by-taxpayers-affected-by-reduced-deductions-under-inco.md)
+- [Section 44B: Special returns for financial arrangements](sections/0044b-special-returns-for-financial-arrangements.md)
+- [Section 44C: Certificates about trees](sections/0044c-certificates-about-trees.md)
+- [Section 45: New Zealand superannuitant to estimate other income](sections/0045-new-zealand-superannuitant-to-estimate-other-income.md) *(repealed)*
+- [Section 46: Employers to make returns as to employees](sections/0046-employers-to-make-returns-as-to-employees.md)
+- [Section 46A: Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation](sections/0046a-accident-rehabilitation-and-compensation-insurance-corporation-to-prov.md)
+- [Section 47: Employer to furnish statement of specified superannuation contribution withholding tax](sections/0047-employer-to-furnish-statement-of-specified-superannuation-contribution.md)
+- [Section 48: Special arrangements for supply of information by employer or PAYE intermediary to Commissioner](sections/0048-special-arrangements-for-supply-of-information-by-employer-or-paye-int.md)
+- [Section 49: Non-resident withholding tax deduction certificates and annual reconciliations](sections/0049-non-resident-withholding-tax-deduction-certificates-and-annual-reconci.md)
+- [Section 50: Statement of payment of resident withholding tax](sections/0050-statement-of-payment-of-resident-withholding-tax.md)
+- [Section 51: Resident withholding tax deduction reconciliation statements](sections/0051-resident-withholding-tax-deduction-reconciliation-statements.md)
+- [Section 52: Disclosure of interest payments where no resident withholding tax deduction required](sections/0052-disclosure-of-interest-payments-where-no-resident-withholding-tax-dedu.md)
+- [Section 53: Disclosure of certain financial arrangement transactions where interest payable to exempt person, etc](sections/0053-disclosure-of-certain-financial-arrangement-transactions-where-interes.md)
+- [Section 54: Information in relation to recipients of resident withholding income](sections/0054-information-in-relation-to-recipients-of-resident-withholding-income.md)
+- [Section 55: Consequence of inability to provide tax file numbers](sections/0055-consequence-of-inability-to-provide-tax-file-numbers.md)
+- [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md)
+- [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
+- [Section 57B: Portfolio tax rate entities and portfolio investor proxies to make returns, file annual reconciliation statement](sections/0057b-portfolio-tax-rate-entities-and-portfolio-investor-proxies-to-make-ret.md) *(repealed)*
+- [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
+- [Section 59: Disclosure of trust particulars](sections/0059-disclosure-of-trust-particulars.md)
+- [Section 59B: Disclosure of foreign trust particulars](sections/0059b-disclosure-of-foreign-trust-particulars.md)
+- [Section 60: Returns of inter-related arrangements](sections/0060-returns-of-inter-related-arrangements.md) *(repealed)*
+- [Section 61: Disclosure of interest in foreign company or foreign investment fund](sections/0061-disclosure-of-interest-in-foreign-company-or-foreign-investment-fund.md)
+- [Section 62: Returns as to debentures and interest on debentures](sections/0062-returns-as-to-debentures-and-interest-on-debentures.md)
+- [Section 63: Commissioner to be notified of bonus issue](sections/0063-commissioner-to-be-notified-of-bonus-issue.md)
+- [Section 64: Co-operative company to provide particulars of deemed dividend](sections/0064-co-operative-company-to-provide-particulars-of-deemed-dividend.md)
+- [Section 65: Information to be furnished with return by petroleum mining entity making dispositions of shares or trust interests](sections/0065-information-to-be-furnished-with-return-by-petroleum-mining-entity-mak.md)
+- [Section 66: Annual and other returns for policyholder credit account persons](sections/0066-annual-and-other-returns-for-policyholder-credit-account-persons.md)
+- [Section 67: Company dividend statement when imputation credit account company declares dividend](sections/0067-company-dividend-statement-when-imputation-credit-account-company-decl.md)
+- [Section 68: Statement when dividend withholding payment credit attached to dividend](sections/0068-statement-when-dividend-withholding-payment-credit-attached-to-dividen.md)
+- [Section 68A: Statement when conduit tax relief credit attached to dividend](sections/0068a-statement-when-conduit-tax-relief-credit-attached-to-dividend.md)
+- [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md)
+- [Section 68C: Tax credit relating to KiwiSaver and complying superannuation fund members: member credit form](sections/0068c-tax-credit-relating-to-kiwisaver-and-complying-superannuation-fund-mem.md)
+- [Section 69: Annual imputation return](sections/0069-annual-imputation-return.md)
+- [Section 69B: Annual Maori authority credit account return required by Maori authority](sections/0069b-annual-maori-authority-credit-account-return-required-by-maori-authori.md)
+- [Section 70: Imputation return to be furnished if: required by Commissioner; requirement for imputation credit account ceases; or balance retrospectively reduced to debit or to less than refund](sections/0070-imputation-return-to-be-furnished-if-required-by-commissioner-requirem.md)
+- [Section 70B: Annual Maori authority credit account return to be furnished in particular cases](sections/0070b-annual-maori-authority-credit-account-return-to-be-furnished-in-partic.md)
+- [Section 71: Annual dividend withholding payment account return](sections/0071-annual-dividend-withholding-payment-account-return.md)
+- [Section 72: Dividend withholding payment account return to be furnished where Commissioner so requires, or where company ceases to be resident in New Zealand](sections/0072-dividend-withholding-payment-account-return-to-be-furnished-where-comm.md)
+- [Section 73: Dividend withholding payment account returns of consolidated groups](sections/0073-dividend-withholding-payment-account-returns-of-consolidated-groups.md)
+- [Section 74: Annual imputation return to be furnished in respect of consolidated imputation group](sections/0074-annual-imputation-return-to-be-furnished-in-respect-of-consolidated-im.md)
+- [Section 75: Notification of amalgamation to Commissioner](sections/0075-notification-of-amalgamation-to-commissioner.md)
+- [Section 76: Amalgamated company to assume rights and obligations of amalgamating company](sections/0076-amalgamated-company-to-assume-rights-and-obligations-of-amalgamating-c.md)
+- [Section 77: Company electing to maintain branch equivalent tax account to furnish amended annual imputation return](sections/0077-company-electing-to-maintain-branch-equivalent-tax-account-to-furnish.md)
+- [Section 78: Annual and other returns for branch equivalent tax account persons](sections/0078-annual-and-other-returns-for-branch-equivalent-tax-account-persons.md)
+- [Section 79: Other annual returns](sections/0079-other-annual-returns.md)
+- [Section 80: Commissioner may require other returns to be made](sections/0080-commissioner-may-require-other-returns-to-be-made.md)
+
+### Part 3A: Income statements
+
+- [Section 80A: Application](sections/0080a-application.md)
+- [Section 80B: Notification required that taxpayer not subject to this Part](sections/0080b-notification-required-that-taxpayer-not-subject-to-this-part.md)
+- [Section 80C: Natural person to request income statement](sections/0080c-natural-person-to-request-income-statement.md)
+- [Section 80D: Commissioner must issue income statement](sections/0080d-commissioner-must-issue-income-statement.md)
+- [Section 80E: Particulars to be included in income statement](sections/0080e-particulars-to-be-included-in-income-statement.md)
+- [Section 80F: Taxpayer obligations and assessment on receipt of income statement](sections/0080f-taxpayer-obligations-and-assessment-on-receipt-of-income-statement.md)
+- [Section 80G: Income statement deemed return](sections/0080g-income-statement-deemed-return.md)
+- [Section 80H: Income statement deemed assessment](sections/0080h-income-statement-deemed-assessment.md)
+- [Section 80I: Deemed matters](sections/0080i-deemed-matters.md)
+
+### Part 4: Secrecy
+
+- [Section 81: Officers to maintain secrecy](sections/0081-officers-to-maintain-secrecy.md)
+- [Section 81B: Disclosure of information concerning actions of tax advisor](sections/0081b-disclosure-of-information-concerning-actions-of-tax-advisor.md)
+- [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md)
+- [Section 82A: Disclosure of information to prevent cessation of benefit payments](sections/0082a-disclosure-of-information-to-prevent-cessation-of-benefit-payments.md)
+- [Section 83: Disclosure of information for purposes of entitlement card](sections/0083-disclosure-of-information-for-purposes-of-entitlement-card.md)
+- [Section 84: Disclosure of information for family support double payment identification](sections/0084-disclosure-of-information-for-family-support-double-payment-identifica.md)
+- [Section 85: Disclosure of address information in relation to debtors](sections/0085-disclosure-of-address-information-in-relation-to-debtors.md)
+- [Section 85A: Disclosure of certain information in relation to fines defaulters](sections/0085a-disclosure-of-certain-information-in-relation-to-fines-defaulters.md)
+- [Section 85B: Disclosure of information for purposes of mutual assistance provision contained in social security agreement](sections/0085b-disclosure-of-information-for-purposes-of-mutual-assistance-provision.md)
+- [Section 85C: Use and supply of information supplied for purposes of section 85B](sections/0085c-use-and-supply-of-information-supplied-for-purposes-of-section-85b.md)
+- [Section 85D: Ministry of Education to provide information as to study status of student loan borrowers](sections/0085d-ministry-of-education-to-provide-information-as-to-study-status-of-stu.md) *(repealed)*
+- [Section 85E: Disclosure of information for assessment of levies](sections/0085e-disclosure-of-information-for-assessment-of-levies.md)
+- [Section 85F: Disclosure of information for verification of large budget screen production grant entitlement](sections/0085f-disclosure-of-information-for-verification-of-large-budget-screen-prod.md)
+- [Section 85G: Disclosure of information in relation to family income assistance](sections/0085g-disclosure-of-information-in-relation-to-family-income-assistance.md)
+- [Section 85GB: Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006](sections/0085gb-government-actuary-to-provide-information-to-commissioner-for-purpose.md)
+- [Section 85GC: Use of information supplied under section 85GA](sections/0085gc-use-of-information-supplied-under-section-85ga.md)
+- [Section 85H: Disclosure of information for purposes of Parental Leave and Employment Protection Act 1987](sections/0085h-disclosure-of-information-for-purposes-of-parental-leave-and-employmen.md)
+- [Section 85I: Use of Parental Leave and Employment Protection Act 1987 and parental tax credit information to determine entitlement](sections/0085i-use-of-parental-leave-and-employment-protection-act-1987-and-parental.md)
+- [Section 85J: Disclosure of information for administration of Australian wine producer rebate](sections/0085j-disclosure-of-information-for-administration-of-australian-wine-produc.md)
+- [Section 85K: New Zealand Police and Ministry of Justice to provide information concerning sex offences for purposes of child support exemptions](sections/0085k-new-zealand-police-and-ministry-of-justice-to-provide-information-conc.md)
+- [Section 85L: Use of information supplied under section 85K](sections/0085l-use-of-information-supplied-under-section-85k.md)
+- [Section 86: Other persons to maintain secrecy](sections/0086-other-persons-to-maintain-secrecy.md)
+- [Section 87: Further secrecy requirements](sections/0087-further-secrecy-requirements.md)
+- [Section 88: Secrecy obligations not to prevent disclosure in arrangements for relief from double taxation and exchange of information](sections/0088-secrecy-obligations-not-to-prevent-disclosure-in-arrangements-for-reli.md)
+- [Section 89: Commissioner to inform Minister where funds of gift-exempt body applied for non-charitable purpose, etc](sections/0089-commissioner-to-inform-minister-where-funds-of-gift-exempt-body-applie.md)
+
+### Part 4A: Disputes procedures
+
+> Part 4A (comprising sections 89A to 89M) was inserted, as from 1 October 1996, by section 11 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+
+- [Section 89A: Purpose of this Part](sections/0089a-purpose-of-this-part.md)
+
+*Notices of proposed adjustment*
+
+- [Section 89B: Commissioner may issue notices of proposed adjustment](sections/0089b-commissioner-may-issue-notices-of-proposed-adjustment.md)
+- [Section 89C: Notices of proposed adjustment required to be issued by Commissioner](sections/0089c-notices-of-proposed-adjustment-required-to-be-issued-by-commissioner.md)
+- [Section 89D: Taxpayers and others with standing may issue notices of proposed adjustment](sections/0089d-taxpayers-and-others-with-standing-may-issue-notices-of-proposed-adjus.md)
+- [Section 89DA: Taxpayer may issue notice of proposed adjustment for taxpayer assessment](sections/0089da-taxpayer-may-issue-notice-of-proposed-adjustment-for-taxpayer-assessme.md)
+- [Section 89E: Election of small claims jurisdiction of Taxation Review Authority](sections/0089e-election-of-small-claims-jurisdiction-of-taxation-review-authority.md)
+- [Section 89F: Content of notice of proposed adjustment](sections/0089f-content-of-notice-of-proposed-adjustment.md)
+- [Section 89G: Issue of response notice](sections/0089g-issue-of-response-notice.md)
+- [Section 89H: Deemed acceptance](sections/0089h-deemed-acceptance.md)
+- [Section 89I: Circumstances where disputant may not challenge adjustment](sections/0089i-circumstances-where-disputant-may-not-challenge-adjustment.md)
+- [Section 89J: Where Commissioner accepts adjustment proposed by disputant](sections/0089j-where-commissioner-accepts-adjustment-proposed-by-disputant.md)
+- [Section 89K: Late actions deemed to occur within response period](sections/0089k-late-actions-deemed-to-occur-within-response-period.md)
+- [Section 89L: Application to High Court](sections/0089l-application-to-high-court.md)
+
+*Disclosure notices*
+
+- [Section 89M: Disclosure notices](sections/0089m-disclosure-notices.md)
+- [Section 89N: Completing the disputes process](sections/0089n-completing-the-disputes-process.md)
+- [Section 89O: Test cases](sections/0089o-test-cases.md)
+
+### Part 5: Determinations
+
+> This heading was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35)
+
+> This heading was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35)
+
+> This heading was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35)
+
+> This heading was inserted, as from 21 June 2005, by section 140 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+
+> This heading was inserted, as from 1 April 2007, by section 193 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+- [Section 90: Determinations in relation to financial arrangements](sections/0090-determinations-in-relation-to-financial-arrangements.md)
+- [Section 90AA: Application of determinations made under section 90](sections/0090aa-application-of-determinations-made-under-section-90.md)
+- [Section 90AB: Application for determination](sections/0090ab-application-for-determination.md)
+- [Section 90AC: Determinations relating to financial arrangements](sections/0090ac-determinations-relating-to-financial-arrangements.md)
+- [Section 90AD: Notification of determinations and notices](sections/0090ad-notification-of-determinations-and-notices.md)
+- [Section 90AE: Four-year period in which determination not required to be applied](sections/0090ae-four-year-period-in-which-determination-not-required-to-be-applied.md)
+- [Section 90A: Determinations in relation to apportionment of interest costs](sections/0090a-determinations-in-relation-to-apportionment-of-interest-costs.md)
+- [Section 91: Determinations in relation to petroleum mining operations](sections/0091-determinations-in-relation-to-petroleum-mining-operations.md)
+- [Section 91AA: Determinations in relation to standard-cost household service](sections/0091aa-determinations-in-relation-to-standard-cost-household-service.md)
+- [Section 91AAB: Determinations relating to types and diminishing values of listed horticultural plants](sections/0091aab-determinations-relating-to-types-and-diminishing-values-of-listed-hort.md)
+
+*Determinations relating to prepayments*
+
+- [Section 91AAC: Exemptions from section EA 3 of Income Tax Act 2004](sections/0091aac-exemptions-from-section-ea-3-of-income-tax-act-2004.md)
+
+*Determinations relating to livestock*
+
+- [Section 91AAD: Determination on methods for calculating value of specified livestock under national standard cost scheme](sections/0091aad-determination-on-methods-for-calculating-value-of-specified-livestock.md)
+- [Section 91AAE: Publication and revocation of determinations relating to livestock](sections/0091aae-publication-and-revocation-of-determinations-relating-to-livestock.md)
+
+*Determinations relating to depreciation*
+
+- [Section 91AAF: Determination on economic rate](sections/0091aaf-determination-on-economic-rate.md)
+- [Section 91AAG: Determination on special rates and provisional rates](sections/0091aag-determination-on-special-rates-and-provisional-rates.md)
+- [Section 91AAH: Commissioner may decline to issue special rate or provisional rate](sections/0091aah-commissioner-may-decline-to-issue-special-rate-or-provisional-rate.md)
+- [Section 91AAI: Effect on special rate of change in circumstances](sections/0091aai-effect-on-special-rate-of-change-in-circumstances.md)
+- [Section 91AAJ: Disputing or challenging determination](sections/0091aaj-disputing-or-challenging-determination.md)
+- [Section 91AAK: Notice of setting of economic rate](sections/0091aak-notice-of-setting-of-economic-rate.md)
+- [Section 91AAL: Determination on maximum pooling value](sections/0091aal-determination-on-maximum-pooling-value.md)
+- [Section 91AAM: Applications for determinations](sections/0091aam-applications-for-determinations.md)
+
+*Determinations relating to environmental restoration expenditure*
+
+- [Section 91AAN: Determinations on rates for diminishing value of environmental expenditure](sections/0091aan-determinations-on-rates-for-diminishing-value-of-environmental-expendi.md)
+
+*Determinations relating to calculation of FIF income using fair dividend rate method*
+
+- [Section 91AAO: Determination on type of interest in FIF and use of fair dividend rate method](sections/0091aao-determination-on-type-of-interest-in-fif-and-use-of-fair-dividend-rate.md)
+
+### Part 5A: Binding rulings
+
+> Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+
+> Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+
+> Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+
+> Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+
+- [Section 91A: Purpose of this Part](sections/0091a-purpose-of-this-part.md)
+- [Section 91B: Interpretation](sections/0091b-interpretation.md)
+- [Section 91C: Taxation laws in respect of which binding rulings may be made](sections/0091c-taxation-laws-in-respect-of-which-binding-rulings-may-be-made.md)
+
+*Public rulings*
+
+- [Section 91D: Commissioner may make public rulings](sections/0091d-commissioner-may-make-public-rulings.md)
+- [Section 91DA: Content and notification of a public ruling](sections/0091da-content-and-notification-of-a-public-ruling.md)
+- [Section 91DB: Effect of a public ruling](sections/0091db-effect-of-a-public-ruling.md)
+- [Section 91DC: Application of a public ruling](sections/0091dc-application-of-a-public-ruling.md)
+- [Section 91DD: Extension of a public ruling](sections/0091dd-extension-of-a-public-ruling.md)
+- [Section 91DE: Withdrawal of a public ruling](sections/0091de-withdrawal-of-a-public-ruling.md)
+
+*Private rulings*
+
+- [Section 91E: Commissioner to make private rulings on request](sections/0091e-commissioner-to-make-private-rulings-on-request.md)
+- [Section 91EA: Effect of a private ruling](sections/0091ea-effect-of-a-private-ruling.md)
+- [Section 91EB: Application of a private ruling](sections/0091eb-application-of-a-private-ruling.md)
+- [Section 91EC: Applying for a private ruling](sections/0091ec-applying-for-a-private-ruling.md)
+- [Section 91ED: Disclosure requirements](sections/0091ed-disclosure-requirements.md)
+- [Section 91EE: Commissioner may request further information](sections/0091ee-commissioner-may-request-further-information.md)
+- [Section 91EF: Assumptions in making a private ruling](sections/0091ef-assumptions-in-making-a-private-ruling.md)
+- [Section 91EG: Right to consultation](sections/0091eg-right-to-consultation.md)
+- [Section 91EH: Content and notification of a private ruling](sections/0091eh-content-and-notification-of-a-private-ruling.md)
+- [Section 91EI: Withdrawal of a private ruling](sections/0091ei-withdrawal-of-a-private-ruling.md)
+- [Section 91EJ: Disclosure of private ruling](sections/0091ej-disclosure-of-private-ruling.md) *(repealed)*
+
+*Product rulings*
+
+- [Section 91F: Commissioner may make product rulings](sections/0091f-commissioner-may-make-product-rulings.md)
+- [Section 91FA: Effect of a product ruling](sections/0091fa-effect-of-a-product-ruling.md)
+- [Section 91FB: Application of a product ruling](sections/0091fb-application-of-a-product-ruling.md)
+- [Section 91FC: Applying for a product ruling](sections/0091fc-applying-for-a-product-ruling.md)
+- [Section 91FD: Disclosure requirements](sections/0091fd-disclosure-requirements.md)
+- [Section 91FE: Commissioner may request further information](sections/0091fe-commissioner-may-request-further-information.md)
+- [Section 91FF: Assumptions in making a product ruling](sections/0091ff-assumptions-in-making-a-product-ruling.md)
+- [Section 91FG: Right to consultation](sections/0091fg-right-to-consultation.md)
+- [Section 91FH: Content and notification of a product ruling](sections/0091fh-content-and-notification-of-a-product-ruling.md)
+- [Section 91FI: Extension of a product ruling](sections/0091fi-extension-of-a-product-ruling.md) *(repealed)*
+- [Section 91FJ: Withdrawal of a product ruling](sections/0091fj-withdrawal-of-a-product-ruling.md)
+
+*Rulings generally*
+
+- [Section 91G: Effect of legislative change on binding ruling](sections/0091g-effect-of-legislative-change-on-binding-ruling.md)
+- [Section 91GA: Applying for ruling on effect of change in legislation](sections/0091ga-applying-for-ruling-on-effect-of-change-in-legislation.md)
+- [Section 91GB: Commissioner to make status rulings on request](sections/0091gb-commissioner-to-make-status-rulings-on-request.md)
+- [Section 91GC: Requirements for status ruling applications](sections/0091gc-requirements-for-status-ruling-applications.md)
+- [Section 91GD: Commissioner may request further information](sections/0091gd-commissioner-may-request-further-information.md)
+- [Section 91GE: Right to consultation](sections/0091ge-right-to-consultation.md)
+- [Section 91GF: Content of status ruling](sections/0091gf-content-of-status-ruling.md)
+- [Section 91GG: Notification of status ruling](sections/0091gg-notification-of-status-ruling.md)
+- [Section 91GH: Effect of status ruling](sections/0091gh-effect-of-status-ruling.md)
+- [Section 91GI: Effect of minor error on binding ruling](sections/0091gi-effect-of-minor-error-on-binding-ruling.md)
+- [Section 91H: Applications for rulings not to affect obligations and powers](sections/0091h-applications-for-rulings-not-to-affect-obligations-and-powers.md)
+- [Section 91I: Regulations](sections/0091i-regulations.md)
+- [Section 91J: Commissioner may not issue ruling to applicant with outstanding debts](sections/0091j-commissioner-may-not-issue-ruling-to-applicant-with-outstanding-debts.md)
+
+### Part 6: Assessments
+
+- [Section 92: Taxpayer assessment of income tax](sections/0092-taxpayer-assessment-of-income-tax.md)
+- [Section 92AAA: Determination on cost of timber](sections/0092aaa-determination-on-cost-of-timber.md)
+- [Section 92AA: Commissioner assessment for taxpayers allowed rebates under subpart KD of the Income Tax Act 2004](sections/0092aa-commissioner-assessment-for-taxpayers-allowed-rebates-under-subpart-kd.md)
+- [Section 92A: Basic rates of income tax](sections/0092a-basic-rates-of-income-tax.md)
+- [Section 92B: Taxpayer assessment of GST](sections/0092b-taxpayer-assessment-of-gst.md)
+- [Section 93: Assessment of fringe benefit tax](sections/0093-assessment-of-fringe-benefit-tax.md)
+- [Section 94: Assessment of qualifying company election tax and additional tax](sections/0094-assessment-of-qualifying-company-election-tax-and-additional-tax.md)
+- [Section 94A: Assessment of shortfall penalties](sections/0094a-assessment-of-shortfall-penalties.md)
+- [Section 94B: Liability of wholly-owned group and other bodies to pay shortfall penalties](sections/0094b-liability-of-wholly-owned-group-and-other-bodies-to-pay-shortfall-pena.md)
+- [Section 95: Assessment of withdrawal tax](sections/0095-assessment-of-withdrawal-tax.md)
+- [Section 96: Assessment of New Zealand superannuitant surcharge](sections/0096-assessment-of-new-zealand-superannuitant-surcharge.md) *(repealed)*
+- [Section 97: Assessment of imputation penalty tax](sections/0097-assessment-of-imputation-penalty-tax.md)
+- [Section 97B: Assessment of Maori authority distribution penalty tax](sections/0097b-assessment-of-maori-authority-distribution-penalty-tax.md)
+- [Section 98: Assessment of specified superannuation contribution withholding tax](sections/0098-assessment-of-specified-superannuation-contribution-withholding-tax.md)
+- [Section 99: Assessment of resident withholding tax deductions](sections/0099-assessment-of-resident-withholding-tax-deductions.md)
+- [Section 100: Assessment of non-resident withholding tax](sections/0100-assessment-of-non-resident-withholding-tax.md)
+- [Section 101: Assessment of further income tax](sections/0101-assessment-of-further-income-tax.md)
+- [Section 101B: Assessment of additional income tax](sections/0101b-assessment-of-additional-income-tax.md)
+- [Section 102: Assessment of dividend withholding payment](sections/0102-assessment-of-dividend-withholding-payment.md)
+- [Section 103: Assessment of further dividend withholding payment](sections/0103-assessment-of-further-dividend-withholding-payment.md)
+- [Section 103A: Assessment of dividend withholding payment relating to conduit tax relief](sections/0103a-assessment-of-dividend-withholding-payment-relating-to-conduit-tax-rel.md)
+- [Section 104: Assessment of dividend withholding payment penalty tax](sections/0104-assessment-of-dividend-withholding-payment-penalty-tax.md)
+- [Section 105: Assessments and determinations made by electronic means](sections/0105-assessments-and-determinations-made-by-electronic-means.md)
+- [Section 106: Assessment where default made in furnishing returns](sections/0106-assessment-where-default-made-in-furnishing-returns.md)
+- [Section 107: Amended assessment for income tax where return date between 31 March and 1 October](sections/0107-amended-assessment-for-income-tax-where-return-date-between-31-march-a.md)
+- [Section 107A: Time bar for amendment of assessments](sections/0107a-time-bar-for-amendment-of-assessments.md)
+- [Section 108: Time bar for amendment of income tax assessment](sections/0108-time-bar-for-amendment-of-income-tax-assessment.md)
+- [Section 108A: Time bar for amending GST assessment](sections/0108a-time-bar-for-amending-gst-assessment.md)
+- [Section 108B: Extension of time bars](sections/0108b-extension-of-time-bars.md)
+- [Section 109: Disputable decisions deemed correct except in proceedings](sections/0109-disputable-decisions-deemed-correct-except-in-proceedings.md)
+- [Section 109A: Transitional provision affecting assessments](sections/0109a-transitional-provision-affecting-assessments.md)
+- [Section 110: Evidence of returns and assessments](sections/0110-evidence-of-returns-and-assessments.md)
+- [Section 111: Commissioner to give notice of assessment to taxpayer](sections/0111-commissioner-to-give-notice-of-assessment-to-taxpayer.md)
+- [Section 112: Commissioner to make determination of life insurer's policyholder net loss](sections/0112-commissioner-to-make-determination-of-life-insurer-s-policyholder-net.md) *(repealed)*
+- [Section 113: Commissioner may at any time amend assessments](sections/0113-commissioner-may-at-any-time-amend-assessments.md)
+- [Section 113B: Amended assessments if dividend recovered or repaid](sections/0113b-amended-assessments-if-dividend-recovered-or-repaid.md)
+- [Section 113C: Amended assessments for attributed repatriation dividends](sections/0113c-amended-assessments-for-attributed-repatriation-dividends.md)
+- [Section 114: Validity of assessments](sections/0114-validity-of-assessments.md)
+- [Section 115: Determination of claims for foreign tax credits](sections/0115-determination-of-claims-for-foreign-tax-credits.md) *(repealed)*
+- [Section 116: Notice of foreign tax credit determination to taxpayer](sections/0116-notice-of-foreign-tax-credit-determination-to-taxpayer.md) *(repealed)*
+- [Section 117: Foreign tax credit determination deemed correct except in proceedings on objection](sections/0117-foreign-tax-credit-determination-deemed-correct-except-in-proceedings.md) *(repealed)*
+- [Section 118: Evidence of foreign tax credit determination](sections/0118-evidence-of-foreign-tax-credit-determination.md) *(repealed)*
+- [Section 119: Commissioner may determine amount of provisional tax](sections/0119-commissioner-may-determine-amount-of-provisional-tax.md)
+- [Section 119A: Amount of provisional tax based on 1997-98 or earlier income year](sections/0119a-amount-of-provisional-tax-based-on-1997-98-or-earlier-income-year.md) *(repealed)*
+
+### Part 7: Interest
+
+> Part 7 (comprising sections 120 to 124) was substituted by a new Part 7 (comprising sections 120A to 120U) by section 36(1) Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* section 36(2) of that Act as to the continued application of the original Part 7. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+
+- [Section 120: Commissioner to pay interest on certain excess tax](sections/0120-commissioner-to-pay-interest-on-certain-excess-tax.md) *(repealed)*
+- [Section 120A: Purpose of this Part and nature of interest](sections/0120a-purpose-of-this-part-and-nature-of-interest.md)
+- [Section 120AA: Application of Part](sections/0120aa-application-of-part.md)
+- [Section 120B: Persons excluded](sections/0120b-persons-excluded.md)
+
+*General provisions*
+
+- [Section 120C: Definitions](sections/0120c-definitions.md)
+- [Section 120D: Liability to pay interest](sections/0120d-liability-to-pay-interest.md)
+- [Section 120E: Amount of interest payable](sections/0120e-amount-of-interest-payable.md)
+- [Section 120EA: Amount of interest payable to or by life insurers](sections/0120ea-amount-of-interest-payable-to-or-by-life-insurers.md)
+- [Section 120F: Interest priority and rights of Commissioner](sections/0120f-interest-priority-and-rights-of-commissioner.md)
+- [Section 120G: Payment date](sections/0120g-payment-date.md)
+- [Section 120H: Setting and varying interest rates](sections/0120h-setting-and-varying-interest-rates.md)
+- [Section 120I: No right to object to interest](sections/0120i-no-right-to-object-to-interest.md)
+
+*Specific provisions*
+
+- [Section 120J: Purpose of specific provisions](sections/0120j-purpose-of-specific-provisions.md)
+- [Section 120K: Instalments of and due dates for provisional tax](sections/0120k-instalments-of-and-due-dates-for-provisional-tax.md)
+- [Section 120KB: Provisional tax instalments and due dates generally](sections/0120kb-provisional-tax-instalments-and-due-dates-generally.md) *(repealed)*
+- [Section 120KC: Residual income tax of new provisional taxpayer](sections/0120kc-residual-income-tax-of-new-provisional-taxpayer.md) *(repealed)*
+- [Section 120KD: Provisional tax instalments in transitional years](sections/0120kd-provisional-tax-instalments-in-transitional-years.md) *(repealed)*
+- [Section 120KE: Provisional tax and rules on use of money interest](sections/0120ke-provisional-tax-and-rules-on-use-of-money-interest.md) *(repealed)*
+- [Section 120L: Meaning of unpaid tax and overpaid tax for provisional tax purposes](sections/0120l-meaning-of-unpaid-tax-and-overpaid-tax-for-provisional-tax-purposes.md)
+- [Section 120M: Where provisional tax paid by company does not count as overpaid tax](sections/0120m-where-provisional-tax-paid-by-company-does-not-count-as-overpaid-tax.md)
+- [Section 120N: Variation to definition of *date interest starts* for provisional tax](sections/0120n-variation-to-definition-of-date-interest-starts-for-provisional-tax.md)
+- [Section 120O: Variation to definition of date interest starts](sections/0120o-variation-to-definition-of-date-interest-starts.md)
+- [Section 120OB: Variation to definitions for determining interest chargeable or payable to PAYE intermediaries](sections/0120ob-variation-to-definitions-for-determining-interest-chargeable-or-payabl.md)
+- [Section 120OC: Application of sections 120A, 120AA and 120D to 120I to PAYE intermediaries](sections/0120oc-application-of-sections-120a-120aa-and-120d-to-120i-to-paye-intermedia.md)
+- [Section 120OD: Application of sections 120A, 120AA and 120C to 120I to intermediaries who operate tax pooling accounts](sections/0120od-application-of-sections-120a-120aa-and-120c-to-120i-to-intermediaries.md)
+- [Section 120P: Spreading tax liability or apportioning income back over earlier income years](sections/0120p-spreading-tax-liability-or-apportioning-income-back-over-earlier-incom.md)
+- [Section 120PA: Applying foreign investor tax credit to earlier income year](sections/0120pa-applying-foreign-investor-tax-credit-to-earlier-income-year.md)
+- [Section 120Q: Due date for underestimation penalty tax](sections/0120q-due-date-for-underestimation-penalty-tax.md)
+- [Section 120R: Special provision for dividend withholding payments](sections/0120r-special-provision-for-dividend-withholding-payments.md)
+- [Section 120S: Amount in nature of interest to be added to fringe benefit tax paid on annual or income year basis](sections/0120s-amount-in-nature-of-interest-to-be-added-to-fringe-benefit-tax-paid-on.md) *(repealed)*
+- [Section 120T: Interest on deferrable tax](sections/0120t-interest-on-deferrable-tax.md)
+- [Section 120U: Bond provided in respect of tax deduction obligation](sections/0120u-bond-provided-in-respect-of-tax-deduction-obligation.md)
+- [Section 120V: Interest on excess deductions of resident withholding tax](sections/0120v-interest-on-excess-deductions-of-resident-withholding-tax.md)
+- [Section 121: Interest to be charged where residual income tax exceeds provisional tax](sections/0121-interest-to-be-charged-where-residual-income-tax-exceeds-provisional-t.md) *(repealed)*
+- [Section 122: Interest on tax overpaid](sections/0122-interest-on-tax-overpaid.md) *(repealed)*
+- [Section 123: Amount in nature of interest to be added to fringe benefit tax paid on annual or income year basis](sections/0123-amount-in-nature-of-interest-to-be-added-to-fringe-benefit-tax-paid-on.md) *(repealed)*
+- [Section 124: Interest to be charged and payable with respect to certain dividend withholding payments](sections/0124-interest-to-be-charged-and-payable-with-respect-to-certain-dividend-wi.md) *(repealed)*
+
+### Part 8: Objections
+
+- [Section 124A: Application of Part 8](sections/0124a-application-of-part-8.md)
+- [Section 125: Certain rights of objection not conferred](sections/0125-certain-rights-of-objection-not-conferred.md)
+- [Section 126: Procedure for objections to assessments](sections/0126-procedure-for-objections-to-assessments.md)
+- [Section 127: Commissioner to consider objections and may amend assessment](sections/0127-commissioner-to-consider-objections-and-may-amend-assessment.md)
+- [Section 128: Payment of disputed tax where competent objection lodged](sections/0128-payment-of-disputed-tax-where-competent-objection-lodged.md)
+- [Section 128A: Waiver of payment or security](sections/0128a-waiver-of-payment-or-security.md) *(repealed)*
+- [Section 129: Determination of objection not to affect other matters](sections/0129-determination-of-objection-not-to-affect-other-matters.md)
+- [Section 130: Objections to allowance determinations](sections/0130-objections-to-allowance-determinations.md)
+- [Section 131: Objections to determinations](sections/0131-objections-to-determinations.md) *(repealed)*
+- [Section 132: Application of this Part to objections to foreign tax credit determinations](sections/0132-application-of-this-part-to-objections-to-foreign-tax-credit-determina.md) *(repealed)*
+- [Section 133: Wrong PAYE deduction determination a ground for objection](sections/0133-wrong-paye-deduction-determination-a-ground-for-objection.md)
+
+*Case stated*
+
+- [Section 134: Objector may require that objections be submitted to Taxation Review Authority](sections/0134-objector-may-require-that-objections-be-submitted-to-taxation-review-a.md)
+- [Section 135: Powers of Taxation Review Authority on determination of objection or case stated](sections/0135-powers-of-taxation-review-authority-on-determination-of-objection-or-c.md)
+- [Section 136: When objection may be referred directly to High Court](sections/0136-when-objection-may-be-referred-directly-to-high-court.md)
+- [Section 137: Test case procedure](sections/0137-test-case-procedure.md)
+- [Section 138: Determination by Taxation Review Authority of objection in relation to allowances](sections/0138-determination-by-taxation-review-authority-of-objection-in-relation-to.md)
+
+### Part 8A: Challenges
+
+> Part 8A (comprising sections 138A to 138S) was inserted, as from 1 October 1996, by section 42 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+
+- [Section 138A: Application of this Part](sections/0138a-application-of-this-part.md)
+- [Section 138B: When disputant entitled to challenge assessment](sections/0138b-when-disputant-entitled-to-challenge-assessment.md)
+- [Section 138C: When disputant entitled to challenge disputable decision other than assessment](sections/0138c-when-disputant-entitled-to-challenge-disputable-decision-other-than-as.md)
+- [Section 138D: Challenge may in exceptional circumstances be commenced after response period](sections/0138d-challenge-may-in-exceptional-circumstances-be-commenced-after-response.md)
+- [Section 138E: Certain rights of challenge not conferred](sections/0138e-certain-rights-of-challenge-not-conferred.md)
+- [Section 138F: Challenging disputable decisions which are not assessments](sections/0138f-challenging-disputable-decisions-which-are-not-assessments.md)
+- [Section 138G: Effect of disclosure notice: exclusion of evidence](sections/0138g-effect-of-disclosure-notice-exclusion-of-evidence.md)
+- [Section 138H: Application to strike out proceedings](sections/0138h-application-to-strike-out-proceedings.md)
+- [Section 138I: Payment of disputed tax](sections/0138i-payment-of-disputed-tax.md)
+- [Section 138J: Waiver of payment or security](sections/0138j-waiver-of-payment-or-security.md) *(repealed)*
+- [Section 138K: Determination of challenge not to affect other matters](sections/0138k-determination-of-challenge-not-to-affect-other-matters.md)
+- [Section 138L: Challenging civil penalties](sections/0138l-challenging-civil-penalties.md)
+- [Section 138M: Wrong PAYE deduction determination a ground for challenge](sections/0138m-wrong-paye-deduction-determination-a-ground-for-challenge.md)
+- [Section 138N: Proceedings may be transferred to different hearing authorities](sections/0138n-proceedings-may-be-transferred-to-different-hearing-authorities.md)
+- [Section 138O: Transfer from small claims jurisdiction of Taxation Review Authority](sections/0138o-transfer-from-small-claims-jurisdiction-of-taxation-review-authority.md)
+- [Section 138P: Powers of hearing authority](sections/0138p-powers-of-hearing-authority.md)
+- [Section 138Q: Challenges designated as test cases](sections/0138q-challenges-designated-as-test-cases.md)
+- [Section 138R: Stay of proceedings for similar cases](sections/0138r-stay-of-proceedings-for-similar-cases.md)
+- [Section 138S: Challenge to be heard before Taxation Review Authority](sections/0138s-challenge-to-be-heard-before-taxation-review-authority.md)
+
+### Part 9: Penalties
+
+> Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. The previous Part title read as Additional tax. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+
+- [Section 139: Purposes of this Part](sections/0139-purposes-of-this-part.md)
+- [Section 139A: Late filing penalties](sections/0139a-late-filing-penalties.md)
+- [Section 139AA: Non-electronic filing penalty](sections/0139aa-non-electronic-filing-penalty.md)
+- [Section 139B: Late payment penalty](sections/0139b-late-payment-penalty.md)
+- [Section 139BA: Imposition of late payment penalties when financial relief sought](sections/0139ba-imposition-of-late-payment-penalties-when-financial-relief-sought.md)
+- [Section 139C: Late payment penalty and provisional tax](sections/0139c-late-payment-penalty-and-provisional-tax.md)
+- [Section 140: Where another person deducts and pays resident withholding tax](sections/0140-where-another-person-deducts-and-pays-resident-withholding-tax.md)
+- [Section 140A: Underestimation penalty where income tax underestimated as at final instalment date](sections/0140a-underestimation-penalty-where-income-tax-underestimated-as-at-final-in.md) *(repealed)*
+- [Section 140B: Imputation penalty tax payable where end of year debit balance](sections/0140b-imputation-penalty-tax-payable-where-end-of-year-debit-balance.md)
+- [Section 140C: Dividend withholding payment penalty tax payable where end of year debit balance](sections/0140c-dividend-withholding-payment-penalty-tax-payable-where-end-of-year-deb.md)
+- [Section 140CB: Maori authority distribution penalty tax payable where end of year debit balance](sections/0140cb-maori-authority-distribution-penalty-tax-payable-where-end-of-year-deb.md)
+- [Section 140D: Application of other provisions of Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0140d-application-of-other-provisions-of-act-to-imputation-penalty-tax-and-d.md)
+- [Section 140DB: Application of other provisions of Act to Maori authority distribution penalty tax](sections/0140db-application-of-other-provisions-of-act-to-maori-authority-distribution.md)
+- [Section 141: Tax shortfalls](sections/0141-tax-shortfalls.md)
+- [Section 141AA: Shortfall penalty if non-resident contractor relieved from all liability to pay tax on contract payment](sections/0141aa-shortfall-penalty-if-non-resident-contractor-relieved-from-all-liabili.md)
+- [Section 141A: Not taking reasonable care](sections/0141a-not-taking-reasonable-care.md)
+- [Section 141B: Unacceptable tax position](sections/0141b-unacceptable-tax-position.md)
+- [Section 141C: Gross carelessness](sections/0141c-gross-carelessness.md)
+- [Section 141D: Abusive tax position](sections/0141d-abusive-tax-position.md)
+- [Section 141E: Evasion or similar act](sections/0141e-evasion-or-similar-act.md)
+- [Section 141EA: Shortfall penalty and provisional tax](sections/0141ea-shortfall-penalty-and-provisional-tax.md) *(repealed)*
+- [Section 141EB: Promoter penalties](sections/0141eb-promoter-penalties.md)
+- [Section 141EC: Definition of promoter](sections/0141ec-definition-of-promoter.md)
+- [Section 141F: Commissioner to determine portions in which shortfall penalty payable by taxpayer and officers of taxpayer](sections/0141f-commissioner-to-determine-portions-in-which-shortfall-penalty-payable.md)
+- [Section 141FB: Reduction of penalties for previous behaviour](sections/0141fb-reduction-of-penalties-for-previous-behaviour.md)
+- [Section 141FC: Loss attributing qualifying companies-reduction of shortfall penalties](sections/0141fc-loss-attributing-qualifying-companies-reduction-of-shortfall-penalties.md) *(repealed)*
+- [Section 141FD: Shareholders of loss attributing qualifying companies](sections/0141fd-shareholders-of-loss-attributing-qualifying-companies.md)
+- [Section 141G: Reduction in penalty for voluntary disclosure of tax shortfall](sections/0141g-reduction-in-penalty-for-voluntary-disclosure-of-tax-shortfall.md)
+- [Section 141H: Reduction for disclosure of unacceptable tax position](sections/0141h-reduction-for-disclosure-of-unacceptable-tax-position.md)
+- [Section 141I: Reduction where temporary shortfall](sections/0141i-reduction-where-temporary-shortfall.md)
+- [Section 141J: Limitation on reduction of shortfall penalty](sections/0141j-limitation-on-reduction-of-shortfall-penalty.md)
+- [Section 141JAA: Shortfall penalty for not taking reasonable care or for taking unacceptable tax position may not be more than $50,000](sections/0141jaa-shortfall-penalty-for-not-taking-reasonable-care-or-for-taking-unaccep.md)
+- [Section 141JA: Application of Part 9 to non-filing taxpayers](sections/0141ja-application-of-part-9-to-non-filing-taxpayers.md)
+- [Section 141JB: Application of Part 9 to PAYE intermediaries](sections/0141jb-application-of-part-9-to-paye-intermediaries.md)
+- [Section 141K: Increased penalty for obstruction](sections/0141k-increased-penalty-for-obstruction.md)
+- [Section 141KB: Discretion to cancel some shortfall penalties](sections/0141kb-discretion-to-cancel-some-shortfall-penalties.md)
+- [Section 141L: Duty of Commissioner to report on application of penalties](sections/0141l-duty-of-commissioner-to-report-on-application-of-penalties.md)
+- [Section 142: Due date for payment of late filing penalty](sections/0142-due-date-for-payment-of-late-filing-penalty.md)
+- [Section 142A: New due date for payment of tax that is not a penalty](sections/0142a-new-due-date-for-payment-of-tax-that-is-not-a-penalty.md)
+- [Section 142B: Due date for shortfall penalties](sections/0142b-due-date-for-shortfall-penalties.md)
+- [Section 142C: Due date for payments by officers](sections/0142c-due-date-for-payments-by-officers.md)
+- [Section 142D: Due date for repayment of excess refund or credit of tax](sections/0142d-due-date-for-repayment-of-excess-refund-or-credit-of-tax.md)
+- [Section 142E: Due dates for payment of imputation penalty tax, dividend withholding penalty tax, and underestimation penalty tax](sections/0142e-due-dates-for-payment-of-imputation-penalty-tax-dividend-withholding-p.md)
+- [Section 142F: Due date for payment of deferrable tax](sections/0142f-due-date-for-payment-of-deferrable-tax.md)
+- [Section 142G: Due date for payment of non-electronic filing penalty](sections/0142g-due-date-for-payment-of-non-electronic-filing-penalty.md)
+
+*Criminal penalties*
+
+- [Section 143: Absolute liability offences](sections/0143-absolute-liability-offences.md)
+- [Section 143A: Knowledge offences](sections/0143a-knowledge-offences.md)
+- [Section 143B: Evasion or similar offence](sections/0143b-evasion-or-similar-offence.md)
+- [Section 143C: Offence for failure of officers of Department to maintain secrecy](sections/0143c-offence-for-failure-of-officers-of-department-to-maintain-secrecy.md)
+- [Section 143D: Offence for failure of other persons to maintain secrecy](sections/0143d-offence-for-failure-of-other-persons-to-maintain-secrecy.md)
+- [Section 143E: Secrecy requirements where information given by Department](sections/0143e-secrecy-requirements-where-information-given-by-department.md)
+- [Section 143F: Offence in relation to inquiries](sections/0143f-offence-in-relation-to-inquiries.md)
+- [Section 143G: Offence in relation to court orders](sections/0143g-offence-in-relation-to-court-orders.md)
+- [Section 143H: Obstruction](sections/0143h-obstruction.md)
+- [Section 144: Certain offences in relation to Stamp and Cheque Duties Act 1971](sections/0144-certain-offences-in-relation-to-stamp-and-cheque-duties-act-1971.md)
+- [Section 145: Penalties for offences for which no specific penalty imposed](sections/0145-penalties-for-offences-for-which-no-specific-penalty-imposed.md)
+- [Section 146: Publication of names](sections/0146-publication-of-names.md) *(repealed)*
+- [Section 147: Employees and officers](sections/0147-employees-and-officers.md)
+- [Section 147B: Directors and officers of resident foreign trustee](sections/0147b-directors-and-officers-of-resident-foreign-trustee.md)
+- [Section 148: Aiding or abetting](sections/0148-aiding-or-abetting.md)
+
+*Proceedings and evidence*
+
+- [Section 149: Imposition of civil and criminal penalties](sections/0149-imposition-of-civil-and-criminal-penalties.md)
+- [Section 149A: Standard of proof and onus of proof](sections/0149a-standard-of-proof-and-onus-of-proof.md)
+- [Section 149B: Proceedings for offences](sections/0149b-proceedings-for-offences.md)
+- [Section 150: Information may charge several offences](sections/0150-information-may-charge-several-offences.md)
+- [Section 150A: Information may be laid within 10 years for income tax and GST offences](sections/0150a-information-may-be-laid-within-10-years-for-income-tax-and-gst-offence.md)
+- [Section 150B: Information may be laid within 4 years for stamp duty and gaming duty offences](sections/0150b-information-may-be-laid-within-4-years-for-stamp-duty-and-gaming-duty.md)
+- [Section 150C: Authority to lay information](sections/0150c-authority-to-lay-information.md)
+- [Section 150D: Evidence in proceedings for failure to furnish returns or information](sections/0150d-evidence-in-proceedings-for-failure-to-furnish-returns-or-information.md)
+- [Section 150E: Evidence inconsistent with instrument not admissible to reduce stamp duty](sections/0150e-evidence-inconsistent-with-instrument-not-admissible-to-reduce-stamp-d.md) *(repealed)*
+- [Section 151: Non-presentation of instrument for stamping](sections/0151-non-presentation-of-instrument-for-stamping.md) *(repealed)*
+- [Section 152: Evidence of financial or property transactions](sections/0152-evidence-of-financial-or-property-transactions.md)
+
+*Special additional taxes*
+
+- [Section 153: Imputation penalty tax payable where end of year debit balance of imputation credit account](sections/0153-imputation-penalty-tax-payable-where-end-of-year-debit-balance-of-impu.md) *(repealed)*
+- [Section 154: Dividend withholding payment penalty tax payable where end of year debit balance](sections/0154-dividend-withholding-payment-penalty-tax-payable-where-end-of-year-deb.md) *(repealed)*
+- [Section 155: Application of other provisions of that Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0155-application-of-other-provisions-of-that-act-to-imputation-penalty-tax.md) *(repealed)*
+
+### Part 10: Recoveries
+
+
+*General*
+
+- [Section 156: Mode of recovery of unpaid tax](sections/0156-mode-of-recovery-of-unpaid-tax.md)
+- [Section 156A: Recovery of civil penalties](sections/0156a-recovery-of-civil-penalties.md)
+- [Section 157: Deduction of tax from payments due to defaulters](sections/0157-deduction-of-tax-from-payments-due-to-defaulters.md)
+- [Section 157A: Application of Parts VII and IX to defaulters](sections/0157a-application-of-parts-vii-and-ix-to-defaulters.md)
+- [Section 158: Procedure in High Court where defendant absent from New Zealand](sections/0158-procedure-in-high-court-where-defendant-absent-from-new-zealand.md)
+- [Section 159: Procedure in District Court where defendant absent from New Zealand](sections/0159-procedure-in-district-court-where-defendant-absent-from-new-zealand.md)
+- [Section 160: Commissioner may appear in legal proceedings by officer of Public Service](sections/0160-commissioner-may-appear-in-legal-proceedings-by-officer-of-public-serv.md)
+- [Section 161: Costs against Commissioner](sections/0161-costs-against-commissioner.md)
+- [Section 162: Proceedings not affected by vacancy or change in office of Commissioner](sections/0162-proceedings-not-affected-by-vacancy-or-change-in-office-of-commissione.md)
+- [Section 163: No limitation of action to recover tax](sections/0163-no-limitation-of-action-to-recover-tax.md)
+- [Section 164: Crown Proceedings Act 1950 not affected](sections/0164-crown-proceedings-act-1950-not-affected.md)
+- [Section 165: Recovery of tax paid by one person on behalf of another](sections/0165-recovery-of-tax-paid-by-one-person-on-behalf-of-another.md)
+- [Section 165AA: Recovery of tax paid by superannuation fund](sections/0165aa-recovery-of-tax-paid-by-superannuation-fund.md)
+- [Section 165A: Recovery of excess tax credits allowed](sections/0165a-recovery-of-excess-tax-credits-allowed.md)
+- [Section 166: Tax paid in excess may be set off against additional tax when assessment reopened](sections/0166-tax-paid-in-excess-may-be-set-off-against-additional-tax-when-assessme.md)
+
+*Deductions*
+
+- [Section 167: Recovery of tax deductions from employers or PAYE intermediaries](sections/0167-recovery-of-tax-deductions-from-employers-or-paye-intermediaries.md)
+- [Section 168: Employer or PAYE intermediary failing to make tax deductions](sections/0168-employer-or-paye-intermediary-failing-to-make-tax-deductions.md)
+- [Section 169: Unpaid tax deductions, etc, to constitute charge on employer's or PAYE intermediary's property](sections/0169-unpaid-tax-deductions-etc-to-constitute-charge-on-employer-s-or-paye-i.md)
+- [Section 170: Recovery of resident withholding tax deductions](sections/0170-recovery-of-resident-withholding-tax-deductions.md)
+- [Section 171: Person failing to make resident withholding tax deductions](sections/0171-person-failing-to-make-resident-withholding-tax-deductions.md)
+- [Section 172: Unpaid resident withholding tax deductions constitute charge on payer's property](sections/0172-unpaid-resident-withholding-tax-deductions-constitute-charge-on-payer.md)
+- [Section 173: Overpayment of family credit of tax, etc](sections/0173-overpayment-of-family-credit-of-tax-etc.md) *(repealed)*
+
+### Part 10A: Tax recovery agreements
+
+> Part 10A (comprising sections 173A to 173J) was inserted, as from 20 May 1999, by section 112(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+
+- [Section 173A: Application of Part](sections/0173a-application-of-part.md)
+- [Section 173B: Definitions](sections/0173b-definitions.md)
+- [Section 173C: Tax recovery agreements](sections/0173c-tax-recovery-agreements.md)
+- [Section 173D: Taxes that may be recovered](sections/0173d-taxes-that-may-be-recovered.md)
+- [Section 173E: Requests for assistance](sections/0173e-requests-for-assistance.md)
+- [Section 173F: Scope of assistance](sections/0173f-scope-of-assistance.md)
+- [Section 173G: Limitations on assistance in recovery](sections/0173g-limitations-on-assistance-in-recovery.md)
+- [Section 173H: Contested act of assistance](sections/0173h-contested-act-of-assistance.md)
+- [Section 173I: Rights of appeal](sections/0173i-rights-of-appeal.md)
+- [Section 173J: Certificates given by Commissioner](sections/0173j-certificates-given-by-commissioner.md)
+
+### Part 10B: Transfers of excess tax
+
+> Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
+
+- [Section 173K: Application](sections/0173k-application.md)
+
+*Transfer rules*
+
+- [Section 173L: Transfer of excess tax within taxpayer's accounts](sections/0173l-transfer-of-excess-tax-within-taxpayer-s-accounts.md)
+- [Section 173M: Transfer of excess tax to another taxpayer](sections/0173m-transfer-of-excess-tax-to-another-taxpayer.md)
+- [Section 173MB: Limitation on transfer by PAYE intermediary](sections/0173mb-limitation-on-transfer-by-paye-intermediary.md)
+- [Section 173N: Transfer of excess tax—rebates](sections/0173n-transfer-of-excess-taxrebates.md)
+- [Section 173O: Transfer of excess tax if no date specified by taxpayer](sections/0173o-transfer-of-excess-tax-if-no-date-specified-by-taxpayer.md)
+
+*Application of transfer rules to excess provisional tax*
+
+- [Section 173P: Transfer of excess provisional tax if provisional tax paid is more than taxpayer's provisional tax liability, determined before assessment](sections/0173p-transfer-of-excess-provisional-tax-if-provisional-tax-paid-is-more-tha.md)
+- [Section 173Q: Transfer of excess provisional tax if taxpayer estimates or revises estimate of residual income tax, determined before assessment](sections/0173q-transfer-of-excess-provisional-tax-if-taxpayer-estimates-or-revises-es.md)
+- [Section 173R: Transfer of excess tax if provisional tax is more than taxpayer's residual income tax, determined after assessment](sections/0173r-transfer-of-excess-tax-if-provisional-tax-is-more-than-taxpayer-s-resi.md)
+
+*Miscellaneous*
+
+- [Section 173S: Transfers of interest on overpaid tax](sections/0173s-transfers-of-interest-on-overpaid-tax.md)
+- [Section 173T: Application of excess tax if taxpayer has unsatisfied tax liability](sections/0173t-application-of-excess-tax-if-taxpayer-has-unsatisfied-tax-liability.md)
+- [Section 173U: Transfers of excess financial support](sections/0173u-transfers-of-excess-financial-support.md)
+
+### Part 11: Remission, relief, and refunds
+
+- [Section 174: Application of Part to tax years before 1994](sections/0174-application-of-part-to-tax-years-before-1994.md)
+- [Section 174AA: Power of Commissioner in respect of small amounts of refunds or tax payable](sections/0174aa-power-of-commissioner-in-respect-of-small-amounts-of-refunds-or-tax-pa.md)
+- [Section 174A: Partial refunds of GST](sections/0174a-partial-refunds-of-gst.md)
+- [Section 175: Small amounts of additional tax, etc, not to be charged](sections/0175-small-amounts-of-additional-tax-etc-not-to-be-charged.md) *(repealed)*
+- [Section 176: Recovery of tax by Commissioner](sections/0176-recovery-of-tax-by-commissioner.md)
+- [Section 177: Taxpayer may apply for financial relief](sections/0177-taxpayer-may-apply-for-financial-relief.md)
+- [Section 177A: Definition of serious hardship](sections/0177a-definition-of-serious-hardship.md)
+- [Section 177B: Instalment arrangements](sections/0177b-instalment-arrangements.md)
+- [Section 177C: Write-off of tax by Commissioner](sections/0177c-write-off-of-tax-by-commissioner.md)
+- [Section 177CA: Proof of debt](sections/0177ca-proof-of-debt.md)
+- [Section 177D: Relief to taxpayers to whom new start grants payable](sections/0177d-relief-to-taxpayers-to-whom-new-start-grants-payable.md)
+- [Section 178: Remission of additional tax imposed on underestimation](sections/0178-remission-of-additional-tax-imposed-on-underestimation.md) *(repealed)*
+- [Section 179: Relief from additional tax or incremental tax](sections/0179-relief-from-additional-tax-or-incremental-tax.md) *(repealed)*
+- [Section 180: Remissions and refunds of imputation penalty tax](sections/0180-remissions-and-refunds-of-imputation-penalty-tax.md)
+- [Section 181: Remissions and refunds of dividend withholding payment penalty tax](sections/0181-remissions-and-refunds-of-dividend-withholding-payment-penalty-tax.md)
+- [Section 181B: Remissions and refunds of Maori authority distribution penalty tax](sections/0181b-remissions-and-refunds-of-maori-authority-distribution-penalty-tax.md)
+- [Section 181C: Remission of late payment penalties and interest incurred due to obligation to pay further income tax](sections/0181c-remission-of-late-payment-penalties-and-interest-incurred-due-to-oblig.md)
+- [Section 181D: Remission of late payment penalties and interest incurred due to obligation by Maori authority to pay further income tax](sections/0181d-remission-of-late-payment-penalties-and-interest-incurred-due-to-oblig.md)
+- [Section 182: Relief from additional tax incurred due to default in payment of tax](sections/0182-relief-from-additional-tax-incurred-due-to-default-in-payment-of-tax.md) *(repealed)*
+- [Section 183: Obligation to pay tax on foreign investment income able to be suspended](sections/0183-obligation-to-pay-tax-on-foreign-investment-income-able-to-be-suspende.md)
+- [Section 183A: Remission for reasonable cause](sections/0183a-remission-for-reasonable-cause.md)
+- [Section 183ABA: Remission in circumstances of qualifying event](sections/0183aba-remission-in-circumstances-of-qualifying-event.md)
+- [Section 183AB: Cancellation of late payment penalties imposed before 1 April 2002](sections/0183ab-cancellation-of-late-payment-penalties-imposed-before-1-april-2002.md)
+- [Section 183B: Cancellation of late payment penalties under instalment arrangement](sections/0183b-cancellation-of-late-payment-penalties-under-instalment-arrangement.md) *(repealed)*
+- [Section 183C: Cancellation of interest](sections/0183c-cancellation-of-interest.md)
+- [Section 183CA: Cancellation of interest charged on unpaid provisional tax](sections/0183ca-cancellation-of-interest-charged-on-unpaid-provisional-tax.md)
+- [Section 183D: Remission consistent with collection of highest net revenue over time](sections/0183d-remission-consistent-with-collection-of-highest-net-revenue-over-time.md)
+- [Section 183E: Remission of interest if unpaid tax remitted](sections/0183e-remission-of-interest-if-unpaid-tax-remitted.md)
+- [Section 183F: Small amounts of penalties and interest not to be charged](sections/0183f-small-amounts-of-penalties-and-interest-not-to-be-charged.md)
+- [Section 183G: Refunds by Commissioner](sections/0183g-refunds-by-commissioner.md)
+- [Section 183H: Remission on application](sections/0183h-remission-on-application.md)
+- [Section 183I: Time when cancellation takes effect](sections/0183i-time-when-cancellation-takes-effect.md)
+- [Section 184: Refund of tax paid on income subsequently exempted by Order in Council](sections/0184-refund-of-tax-paid-on-income-subsequently-exempted-by-order-in-council.md)
+- [Section 184A: Refund of tax paid in excess made by direct credit to bank account](sections/0184a-refund-of-tax-paid-in-excess-made-by-direct-credit-to-bank-account.md)
+- [Section 184B: Tax type that may be direct credited to bank account](sections/0184b-tax-type-that-may-be-direct-credited-to-bank-account.md)
+- [Section 185: Payment out of Crown Bank Account](sections/0185-payment-out-of-crown-bank-account.md)
+- [Section 185B: Application of particular provisions in this Part to PAYE intermediaries](sections/0185b-application-of-particular-provisions-in-this-part-to-paye-intermediari.md)
+- [Section 185C: Establishment of Listed PAYE Intermediary Bank Account](sections/0185c-establishment-of-listed-paye-intermediary-bank-account.md)
+- [Section 185D: Payments into, and out of, Listed PAYE Intermediary Bank Account](sections/0185d-payments-into-and-out-of-listed-paye-intermediary-bank-account.md)
+
+### Part 12: Offences and penalties
+
+> Part 12 (comprising sections 186 to 223) was repealed by section 64 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+
+
+*Penal tax*
+
+- [Section 186: Penal tax for evasion of deficient tax](sections/0186-penal-tax-for-evasion-of-deficient-tax.md) *(repealed)*
+- [Section 187: Penal tax deemed to be of the same nature as deficient tax](sections/0187-penal-tax-deemed-to-be-of-the-same-nature-as-deficient-tax.md) *(repealed)*
+- [Section 188: Assessment of penal tax](sections/0188-assessment-of-penal-tax.md) *(repealed)*
+- [Section 189: Date for payment of penal tax](sections/0189-date-for-payment-of-penal-tax.md) *(repealed)*
+- [Section 190: Objections to assessments of penal tax](sections/0190-objections-to-assessments-of-penal-tax.md) *(repealed)*
+- [Section 191: Recovery of penal tax](sections/0191-recovery-of-penal-tax.md) *(repealed)*
+- [Section 192: Recovery of penal tax from executors or administrators](sections/0192-recovery-of-penal-tax-from-executors-or-administrators.md) *(repealed)*
+- [Section 193: Recovery of penal tax not affected by conviction of taxpayer](sections/0193-recovery-of-penal-tax-not-affected-by-conviction-of-taxpayer.md) *(repealed)*
+- [Section 194: Penal tax for default in making or paying tax deduction](sections/0194-penal-tax-for-default-in-making-or-paying-tax-deduction.md) *(repealed)*
+- [Section 195: Penal tax for failure to deduct specified superannuation contribution withholding tax](sections/0195-penal-tax-for-failure-to-deduct-specified-superannuation-contribution.md) *(repealed)*
+- [Section 196: Penal tax for default in making or paying resident withholding tax deductions](sections/0196-penal-tax-for-default-in-making-or-paying-resident-withholding-tax-ded.md) *(repealed)*
+- [Section 197: Penal tax for default in making or paying deductions of non-resident withholding tax](sections/0197-penal-tax-for-default-in-making-or-paying-deductions-of-non-resident-w.md) *(repealed)*
+
+*Offences*
+
+- [Section 198: Offences relating to obstruction of Departmental functions](sections/0198-offences-relating-to-obstruction-of-departmental-functions.md) *(repealed)*
+- [Section 199: Penalty for failure to furnish returns etc](sections/0199-penalty-for-failure-to-furnish-returns-etc.md) *(repealed)*
+- [Section 200: Offence for failure to provide information requested by Commissioner](sections/0200-offence-for-failure-to-provide-information-requested-by-commissioner.md) *(repealed)*
+- [Section 201: Offence for officers and employees of corporate bodies](sections/0201-offence-for-officers-and-employees-of-corporate-bodies.md) *(repealed)*
+- [Section 202: Further offences for officers and employees of corporate bodies](sections/0202-further-offences-for-officers-and-employees-of-corporate-bodies.md) *(repealed)*
+- [Section 203: Offence for failure of officers of Department to maintain secrecy](sections/0203-offence-for-failure-of-officers-of-department-to-maintain-secrecy.md) *(repealed)*
+- [Section 204: Offence for failure of other persons to maintain secrecy](sections/0204-offence-for-failure-of-other-persons-to-maintain-secrecy.md) *(repealed)*
+- [Section 205: Secrecy requirements where information given by Department](sections/0205-secrecy-requirements-where-information-given-by-department.md) *(repealed)*
+- [Section 206: Offences relating to tax deductions](sections/0206-offences-relating-to-tax-deductions.md) *(repealed)*
+- [Section 207: Offences for failure to deduct specified superannuation contribution withholding tax](sections/0207-offences-for-failure-to-deduct-specified-superannuation-contribution-w.md) *(repealed)*
+- [Section 208: Offences relating to resident withholding tax](sections/0208-offences-relating-to-resident-withholding-tax.md) *(repealed)*
+- [Section 209: Offences for failure to deduct non-resident withholding tax](sections/0209-offences-for-failure-to-deduct-non-resident-withholding-tax.md) *(repealed)*
+- [Section 210: Offences relating to dividend withholding payments](sections/0210-offences-relating-to-dividend-withholding-payments.md) *(repealed)*
+- [Section 211: Offences for failure to make deductions](sections/0211-offences-for-failure-to-make-deductions.md) *(repealed)*
+- [Section 212: Offences relating to family support](sections/0212-offences-relating-to-family-support.md) *(repealed)*
+- [Section 213: Offences in relation to inquiry before a District Court Judge](sections/0213-offences-in-relation-to-inquiry-before-a-district-court-judge.md) *(repealed)*
+- [Section 214: Offences in relation to inquiry by Commissioner](sections/0214-offences-in-relation-to-inquiry-by-commissioner.md) *(repealed)*
+
+*Proceedings*
+
+- [Section 215: Proceedings to be taken summarily](sections/0215-proceedings-to-be-taken-summarily.md) *(repealed)*
+- [Section 216: Information may charge several offences](sections/0216-information-may-charge-several-offences.md) *(repealed)*
+- [Section 217: Information may be laid within 10 years](sections/0217-information-may-be-laid-within-10-years.md) *(repealed)*
+- [Section 218: Authority to lay information](sections/0218-authority-to-lay-information.md) *(repealed)*
+
+*Evidence*
+
+- [Section 219: Evidence in proceedings for failure to furnish returns or information](sections/0219-evidence-in-proceedings-for-failure-to-furnish-returns-or-information.md) *(repealed)*
+- [Section 220: Evidence of financial or property transactions](sections/0220-evidence-of-financial-or-property-transactions.md) *(repealed)*
+- [Section 221: Penalties for offences](sections/0221-penalties-for-offences.md) *(repealed)*
+- [Section 222: Penalties for failure to meet various tax obligations](sections/0222-penalties-for-failure-to-meet-various-tax-obligations.md) *(repealed)*
+- [Section 223: Publication of names of tax evaders](sections/0223-publication-of-names-of-tax-evaders.md) *(repealed)*
+
+### Part 13: Miscellaneous
+
+- [Section 224: Regulations—Inland Revenue Acts generally](sections/0224-regulationsinland-revenue-acts-generally.md)
+- [Section 225: Regulations](sections/0225-regulations.md)
+- [Section 225A: Power to make interim payments of Part KD credit](sections/0225a-power-to-make-interim-payments-of-part-kd-credit.md)
+- [Section 226: Power to extend time for doing anything under Act](sections/0226-power-to-extend-time-for-doing-anything-under-act.md)
+
+### Part 14: Transitional provisions and savings
+
+- [Section 227: Transitional provisions and savings](sections/0227-transitional-provisions-and-savings.md)
+- [Section 228: Commissioner and Department](sections/0228-commissioner-and-department.md)
+- [Section 229: References to Department, etc](sections/0229-references-to-department-etc.md)
+
+### Schedules
+
+- [Schedule: Inland Revenue Acts](schedules/schedule-inland-revenue-acts.md)

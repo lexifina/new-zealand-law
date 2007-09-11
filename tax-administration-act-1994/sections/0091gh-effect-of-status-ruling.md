@@ -1,0 +1,7 @@
+# Section 91GH: Effect of status ruling
+
+If a person applies a taxation law in accordance with a status ruling, the Commissioner must also apply the taxation law in accordance with the status ruling.
+
+## History
+
+- Sections 91GA to 91GI were inserted, as from 20 May 1999, by section 96(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

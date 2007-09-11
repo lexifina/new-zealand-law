@@ -1,0 +1,43 @@
+# Section 177C: Write-off of tax by Commissioner
+
+- **(1)** The Commissioner may write off outstanding tax that cannot be recovered.
+
+- **(2)** The Commissioner must write off outstanding tax that cannot be recovered in the following situations:
+
+  - **(a)** bankruptcy:
+
+  - **(b)** liquidation:
+
+  - **(c)** a taxpayer's estate has been distributed.
+
+- **(3)** Despite subsection (1), the Commissioner must not write off outstanding tax (inclusive of any shortfall penalties), if a taxpayer is liable to pay, in relation to the outstanding tax, a shortfall penalty for an abusive tax position or evasion or a similar act.
+
+- **(4)** Despite subsection (2), the Commissioner may reinstate all or part of the outstanding tax written off if the Commissioner receives, by operation of law, additional funds in respect of a taxpayer after the taxpayer becomes bankrupt, is liquidated or if additional funds due to the taxpayer's estate are discovered after the taxpayer's estate has been distributed.
+
+- **(5)** If the Commissioner writes off outstanding tax for a taxpayer who has a net loss, the Commissioner must extinguish all or part of the taxpayer's net loss, by dividing the amount written off by 33% and reducing the net loss by that amount.
+
+- **(5B)** If the Commissioner writes off outstanding tax for a taxpayer who has a credit of tax carried forward under section LB 2(3C) of the Income Tax Act 2004, the Commissioner must extinguish all or part of the credit of tax on a dollar-for-dollar basis.
+
+- **(5C)** If a taxpayer has both a net loss to which subsection (5) applies and a credit of tax carried forward to which subsection (5B) applies, the Commissioner must extinguish the net loss under subsection (5) before extinguishing any credit of tax under subsection (5B).
+
+- **(6)** For the purpose of subsection (5), the net loss that may be extinguished is the net loss of the taxpayer at the time at which the outstanding tax is written off and the Commissioner may use a figure for that net loss based on the most recent return of income furnished by the taxpayer.
+
+- **(7)** The Commissioner may reverse a write-off if—
+
+  - **(a)** outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off—
+
+    - **(i)** declares bankruptcy within a year of the outstanding tax being written off; or
+
+    - **(ii)** is subject to bankruptcy proceedings brought by a creditor within a year of the outstanding tax being written off; or
+
+  - **(b)** outstanding tax is written off on the grounds of serious hardship, and the taxpayer for whom the debt was written off is a company which, within a year of the outstanding tax being written off, is, or is in the course of being, liquidated; or
+
+  - **(c)** the outstanding tax was written off due to false or misleading information provided by the taxpayer.
+
+- **(8)** If the Commissioner enters into an instalment arrangement that provides for some outstanding tax to be written off, the Commissioner may not reverse the write-off even if, during the term of the instalment arrangement, the taxpayer does not meet the instalment arrangement's terms.
+
+## History
+
+- Sections 177A to 177CA were inserted by section 92(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002. *See* section 92(3) and (4) of that Act as to when this amendment does not apply.
+- Subsections (5B) and (5C) were inserted, as from 1 October 2005, by section 151(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Subsection (6) was substituted, as from 21 December 2004, by section 135(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to tax that is written off on and after the date on which this Act receives the Royal assent.

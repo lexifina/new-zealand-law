@@ -1,0 +1,58 @@
+# Section 139B: Late payment penalty
+
+- **(1)** A taxpayer is liable to pay a late payment penalty if and to the extent the taxpayer does not pay on time the amount of tax (in this section referred to as **the unpaid tax**)—
+
+  - **(a)** That the taxpayer calculates as payable; or
+
+  - **(b)** For which the taxpayer has been assessed.
+
+- **(2)** The late payment penalty comprises an initial late payment penalty and an incremental late payment penalty.
+
+- **(2A)** The initial late payment penalty is—
+
+  - **(a)** 1% of the unpaid tax; and
+
+  - **(b)** 4% of the amount of tax to pay at the end of the 6th day after the day on which a penalty is imposed under paragraph (a).
+
+- **(2B)** The incremental late payment penalty is 1% of the amount of tax to pay on each day that falls one month after the day on which a penalty is imposed under subsection (2A)(a) or this subsection, or section (2) as it was before the enactment of section 51(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001.
+
+- **(3)** The part of an initial late payment penalty imposed under subsection (2A)(a) is to be added to the unpaid tax to which it relates on the day after the due date for payment of the unpaid tax.
+
+- **(3A)** The part of an initial late payment penalty imposed under subsection (2A)(b) is to be added to the tax to pay to which it relates at the end of the 6th day after the day on which an initial late payment penalty is imposed under subsection (2A)(a).
+
+- **(3B)** The part of an initial late payment penalty imposed under subsection (2A)(b) is not to be added if the Commissioner has exercised powers available under section 157 of this Act or section 43 of the Goods and Services Tax Act 1985 or any similar tax law before the end of the 6th day after the day on which an initial late payment penalty is imposed under subsection (2A)(a) and has received the tax deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers.
+
+- **(4)** An incremental late payment penalty is to be added to the tax to pay to which it relates on the day after the last day of successive monthly intervals during which the tax to pay remains unpaid.
+
+- **(5)** If an incremental late payment penalty would, apart from this subsection, be added to any tax to pay on a date that does not exist in a month, the penalty is to be added to the tax to pay on the last day of the month.
+
+- **(5A)** An incremental late payment penalty is not to be added if, for a month during which the tax to pay remains unpaid, the Commissioner has exercised powers available under section 157 of this Act or section 43 of the Goods and Services Tax Act 1985 or any similar tax law and has received the tax deducted in accordance with the requirements for the month of a notice issued as a result of the Commissioner exercising those powers.
+
+- **(6)** In this section and section 139BA—
+
+  - **(a)** The term **tax to pay** means, at any time, an amount equal to the unpaid tax together with any late payment penalty that has been imposed in whole or in part in respect of the unpaid tax, to the extent that at that time the amount remains unpaid:
+
+  - **(b)** The unpaid tax is deemed to be the last part of any tax to pay, that a taxpayer pays:
+
+  - **(c)** The term **unpaid tax**—
+
+    - **(i)** Includes a deduction of tax that must be made and paid to the Commissioner under a tax law; but
+
+    - **(ii)** Does not include a late payment penalty.
+
+## History
+
+- Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Subsection (2)(b) was amended by section 72(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression 1% for the expression 2%, with application to late payment penalties imposed as from 1 April 2001.
+- Subsection (2) was substituted, by section 51(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
+- Subsections (2A) and (2B) were inserted, by section 51(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
+- Subsection (2B) was amended by section 88(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words , or section (2) as it was before the enactment of section 51(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 after the words this subsection with application to late payment penalties imposed as from 1 April 2002.
+- Subsection (3) was substituted by section 51(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4), with application to late payment penalties imposed as from 1 April 2002.
+- Subsections (3A) and (3B) were inserted, by section 51(3) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to late payment penalties imposed as from 1 April 2002.
+- Subsection (3B)(a) was amended by section 88(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by omitting the words and complies with all of their obligations under the instalment arrangement with application to instalment arrangements entered into as from 1 April 2002.
+- Subsection (3B)(b) was amended by section 88(3) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words and has received the tax deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers with application to late payment penalties imposed as from 1 April 2002.
+- Subsection (3B) was substituted by section 88(4) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
+- Subsection (5A) was inserted by section 51(4) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to instalment arrangements entered into as from 1 April 2002.
+- Subsection (5A)(b) was amended by section 88(5) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words and has received the tax deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers with application to instalment arrangements entered into as from 1 April 2002.
+- Subsection (5A) was substituted by section 88(6) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
+- Subsection (6) was amended by section 88(7) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by inserting the words and section 139BA with application as from 1 July 2002.

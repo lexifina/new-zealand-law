@@ -1,0 +1,50 @@
+# Section 91F: Commissioner may make product rulings
+
+- **(1)** The Commissioner may make a product ruling on how any taxation law applies to a particular arrangement if—
+
+  - **(a)** The Commissioner receives an application for a product ruling on the arrangement; and
+
+  - **(b)** The Commissioner is satisfied that a private ruling cannot be made because it is not practicable to identify the taxpayers who may enter into the arrangement; and
+
+  - **(c)** The characteristics of the taxpayers who may enter into the arrangement would not affect the content of the ruling.
+
+- **(2)** The Commissioner may make a product ruling on how a taxation law applies to the arrangement described in an application whether or not reference was made to that taxation law in the application.
+
+- **(3)** The Commissioner may decline to make a product ruling if—
+
+  - **(a)** The Commissioner considers that the correctness of the ruling would depend on which assumptions were made about a future event or other matter; or
+
+  - **(b)** The matter on which the ruling is sought is subject to an objection, challenge, or appeal, whether in relation to the applicant or any other person; or
+
+  - **(c)** The applicant has outstanding debts relating to earlier binding ruling applications.
+
+- **(4)** The Commissioner may not make a product ruling if—
+
+  - **(a)** The application for the ruling would require the Commissioner to determine questions of fact; or
+
+  - **(b)** At the time the application is made or at any time before the ruling is issued, the Commissioner considers that the person to whom the ruling is to apply is not seriously contemplating the arrangement for which the ruling is sought; or
+
+  - **(c)** The application is frivolous or vexatious; or
+
+  - **(d)** The matter on which the ruling is sought is being dealt with, or in the Commissioner's opinion should be dealt with, by one or both competent authorities of the parties to a double tax agreement; or
+
+  - **(e)** A product ruling already exists on how the taxation law applies to the arrangement, and the proposed ruling would apply to a period or tax year to which the existing ruling applies; or
+
+  - **(f)** In the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
+
+  - **(g)** In the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
+
+  - **(h)** The application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
+
+## History
+
+- Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+- Subsection (3)(b) was amended, as from 1 October 1996, by section 76(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the word , challenge,.
+- Subsection (3)(b) was amended, as from 20 May 1999, by section 89(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by inserting the expression ; or.
+- Subsection (3)(c) was inserted, as from 20 May 1999, by section 89(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Subsection (4)(b) was substituted, as from 20 May 1999, by section 89(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Subsection (4)(d) was substituted, as from 23 September 1997, by section 76(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74)
+- Subsection (4)(e) was substituted, as from 20 May 1999, by section 89(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Subsection (4)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Subsection (4)(g) was amended, as from 26 November 1998, by section 30 Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the expression ; or, and subs (4)(h) was inserted.
+- Subsection (4)(h) was amended, as from 25 November 2003, by section 122 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words generally accepted accounting practice for the words generally accepted accounting principle.
