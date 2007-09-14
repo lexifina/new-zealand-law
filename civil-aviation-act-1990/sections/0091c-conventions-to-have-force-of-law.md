@@ -1,0 +1,21 @@
+# Section 91C: Conventions to have force of law
+
+- **(1)** The provisions of the Montreal Convention, the amended Convention and the Guadalajara Convention have the force of law in New Zealand in relation to any carriage by air to which the Montreal Convention, the amended Convention or the Guadalajara Convention, as the case may require, applies.
+
+- **(2)** Despite subsection (1), the provisions of the Montreal Convention, the amended Convention and the Guadalajara Convention have the force of law in New Zealand only in so far as they relate to the rights and liabilities of carriers, carriers' servants and agents, passengers, consignors, consignees, and other persons.
+
+- **(3)** The provisions of the Montreal Convention, the amended Convention and the Guadalajara Convention apply in New Zealand in accordance with subsection (1), irrespective of the nationality of the aircraft performing that carriage.
+
+- **(4)** The provisions of the amended Convention and the Guadalajara Convention apply in New Zealand subject to the provisions of the Montreal Convention, this Part.
+
+- **(5)** Each version of Article 22 of the amended Convention set out in Schedule 4 applies in the circumstances outlined in the heading of that version.
+
+## History
+
+- Part 9A (sections 91A to 91T) was inserted, as from 1 December 1999, by section 3 Civil Aviation Amendment Act 1999 (1999 No 70). *See* clause 2 Civil Aviation Amendment Act 1999 Commencement Order 1999 (1999/280).
+- Subsection (1) was amended, as from 4 November 2003, by section 26(1)(a) Civil Aviation Amendment Act 2002 (2002 No 15) by inserting the Montreal Convention, after provisions of. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
+- Subsection (1) was amended, as from 4 November 2003, by section 26(1)(b) Civil Aviation Amendment Act 2002 (2002 No 15) by inserting the Montreal Convention, after to which. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
+- Subsection (2) was amended, as from 4 November 2003, by section 26(2) Civil Aviation Amendment Act 2002 (2002 No 15) by inserting the Montreal Convention, after provisions of. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
+- Subsection (3) was amended, as from 4 November 2003, by section 26(3) Civil Aviation Amendment Act 2002 (2002 No 15) by inserting the Montreal Convention, after provisions of. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
+- Subsection (4) was amended, as from 4 November 2003, by section 26(4) Civil Aviation Amendment Act 2002 (2002 No 15) by inserting the Montreal Convention, after provisions of. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).
+- Subsection (5) was amended, as from 4 November 2003, by section 26(5) Civil Aviation Amendment Act 2002 (2002 No 15) by inserting of the amended Convention after Article 22. *See* section 38 of that Act as to amendments made by sections 25 to 37 not applying so as to affect rights or liabilities arising out of an occurrence before the commencement of those sections. See clause 2 Civil Aviation Amendment Act 2002 Commencement Order 2003 (SR 2003/287).

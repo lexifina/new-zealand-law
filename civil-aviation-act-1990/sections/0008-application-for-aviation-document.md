@@ -1,11 +1,16 @@
 # Section 8: Application for aviation document
 
-- **((1))** Every application for the grant or renewal of an aviation document shall be made to the Secretary in the prescribed form or, if there is no prescribed form, in such form as the Secretary may require.
+- **(1)** Every application for the grant or renewal of an aviation document shall be made to the Director in the prescribed form or, if there is no prescribed form, in such form as the Director may require.
 
-- **((2))** Every applicant for an aviation document shall provide his or her address for service in New Zealand including, where applicable, telephone and facsimile numbers.
+- **(2)** Every applicant for an aviation document shall include in the application the applicant's address for service in New Zealand including, where applicable, telephone and facsimile numbers.
 
-- **((3))** A record of information provided under subsection (2) of this section shall be maintained by the Secretary at the Civil Aviation Registry.
+- **(3)** It shall be the duty of every holder of an aviation document to maintain the currency of the information provided under subsection (2) of this section by promptly notifying the Director of any changes to the address, telephone number, or facsimile number.
 
-- **((4))** It shall be the duty of every holder of an aviation document to maintain the currency of the information provided under subsection (2) of this section by promptly notifying the Secretary of any changes to the address, telephone number, or facsimile number.
+- **(4)** The Director shall ensure that a record of all information provided under this section is maintained at the Civil Aviation Registry.
 
-- **((5))** Service of any notification under this Act on a holder of, or applicant for, an aviation document shall be effective service if served on the address last provided by that holder or applicant under subsection (2) of this section.
+- **(5)** Service of any notification under this Act on a holder of, or applicant for, an aviation document shall be effective service if served on the address last provided by that holder or applicant under this section.
+
+## History
+
+- Section 8 was substituted, as from 10 August 1992, by section 5 Civil Aviation Amendment Act 1992 (1992 No 75).
+- Subsection (2) was substituted, as from 13 August 1996, by section 5 Civil Aviation Amendment Act 1996 (1996 No 91).

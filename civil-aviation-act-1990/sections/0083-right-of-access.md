@@ -1,9 +1,9 @@
 # Section 83: Right of access
 
-- **((1))** Subject to subsections (2) and (3) of this section, an aviation security officer while on duty may at any time enter any security designated aerodrome or a security designated navigation installation, or any aircraft, building, or place in any part of a security designated aerodrome or security designated navigation installation, for the purpose of exercising and carrying out his or her powers, functions, and duties under this Act.
+- **(1)** Subject to subsections (2) and (3) of this section, an aviation security officer while on duty may at any time enter any security designated aerodrome or a security designated navigation installation, or any aircraft, building, or place in any part of a security designated aerodrome or security designated navigation installation, for the purpose of exercising and carrying out his or her powers, functions, and duties under this Act.
 
-- **((2))** Unless the aviation security officer is accompanied by an officer of the Police, the power of entry conferred by subsection (1) of this section shall be limited to peaceful and non-forceable entry.
+- **(2)** Unless the aviation security officer is accompanied by an officer of the Police, the power of entry conferred by subsection (1) of this section shall be limited to peaceful and non-forceable entry.
 
-- **((3))** Where the Police have taken command of any situation at an aerodrome or navigation installation, the rights of aviation security officers to enter any part thereof or any aircraft, building, or place shall be subject to such limitations as the senior member of the Police present at the aerodrome or navigation installation specifies.
+- **(3)** Where the Police have taken command of any situation at an aerodrome or navigation installation, the rights of aviation security officers to enter any part thereof or any aircraft, building, or place shall be subject to such limitations as the senior member of the Police present at the aerodrome or navigation installation specifies.
 
-- **((4))** Where an aircraft or vehicle is not being used for commercial purposes, subsection (1) of this section shall not apply unless the aviation security officer believes on reasonable grounds that there is in that vehicle or aircraft a person or thing likely to endanger the aerodrome or installation or any of its facilities or any person.
+- **(4)** Where an aircraft or vehicle is not being used for commercial purposes, subsection (1) of this section shall not apply unless the aviation security officer believes on reasonable grounds that there is in that vehicle or aircraft a person or thing likely to endanger the aerodrome or installation or any of its facilities or any person.

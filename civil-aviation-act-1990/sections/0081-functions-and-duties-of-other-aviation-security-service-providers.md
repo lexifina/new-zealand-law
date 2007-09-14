@@ -1,5 +1,5 @@
 # Section 81: Functions and duties of other aviation security service providers
 
-- **((1))** Aviation security service providers (other than the Aviation Security Service) shall have such functions and duties as may be prescribed by rules made under this Act.
+- **(1)** Aviation security service providers (other than the Aviation Security Service) shall have such functions and duties as may be prescribed by rules made under this Act.
 
-- **((2))** Such aviation security service providers shall designate employees to be aviation security officers; and every such officer shall have and may exercise, in relation to the aerodrome or navigation installation at which he or she is employed, all the powers of an aviation security officer under this Part of this Act, except the powers to arrest and detain any person.
+- **(2)** Such aviation security service providers shall designate employees to be aviation security officers; and every such officer shall have and may exercise, in relation to the aerodrome or navigation installation at which he or she is employed, all the powers of an aviation security officer under this Part of this Act, except the powers to arrest and detain any person.
