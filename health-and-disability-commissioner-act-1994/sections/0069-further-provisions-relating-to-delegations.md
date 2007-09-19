@@ -1,12 +1,12 @@
 # Section 69: Further provisions relating to delegations
 
-- **(1)** Every delegation under ~~section 9 or~~ section 68(4) or (5) of this Act shall be in writing.
+- **(1)** Every delegation under section 68(4) or (5) of this Act shall be in writing.
 
 - **(2)** The power to delegate under section 68(4) or (5) of this Act does not limit any power of delegation conferred on the Commissioner or the Director of Proceedings or the Director of Advocacy by any other Act.
 
-- **(3)** Subject to any general or special directions given or conditions imposed by the person by whom the delegation is made, the person to whom any functions or powers are delegated under ~~section 9 or~~ section 68(4) or (5) of this Act may exercise any functions or powers so delegated to that person in the same manner and with the same effect as if they had been conferred on that person directly by this section and not by delegation.
+- **(3)** Subject to any general or special directions given or conditions imposed by the person by whom the delegation is made, the person to whom any functions or powers are delegated under section 68(4) or (5) of this Act may exercise any functions or powers so delegated to that person in the same manner and with the same effect as if they had been conferred on that person directly by this section and not by delegation.
 
-- **(4)** Every person purporting to act pursuant to any delegation under ~~section 9~~ or section 68(4) or (5) of this Act shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+- **(4)** Every person purporting to act pursuant to any delegation under section 68(4) or (5) of this Act shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
 - **(5)** Any delegation under section 68(4) or (5) of this Act may be made—
 
@@ -16,7 +16,7 @@
 
   - **(c)** Either generally or in relation to any particular case or class of cases.
 
-- **(6)** No delegation under ~~section 9 or~~ section 68(4) or (5) of this Act shall affect or prevent the exercise of any function or power by the Commissioner or, as the case requires, the Director of Proceedings or the Director of Advocacy, nor shall any such delegation affect the responsibility of the Commissioner for the actions of any person acting under the delegation.
+- **(6)** No delegation under section 68(4) or (5) of this Act shall affect or prevent the exercise of any function or power by the Commissioner or, as the case requires, the Director of Proceedings or the Director of Advocacy, nor shall any such delegation affect the responsibility of the Commissioner for the actions of any person acting under the delegation.
 
 ## History
 
