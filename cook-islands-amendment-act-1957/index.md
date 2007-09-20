@@ -4,11 +4,27 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md) *(repealed)*
 
 ### Part 1: The Government of the Cook Islands
 
-- [Section 2: Interpretation](sections/0002-interpretation.md)
+> Part 1: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+> Heading: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+> Heading: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+> Heading: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+> Heading: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+> Heading: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+> Heading: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+> Heading: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+- [Section 2: Interpretation](sections/0002-interpretation.md) *(repealed)*
 
 *The Executive Government of the Cook Islands*
 
@@ -28,20 +44,20 @@
 *The public revenues of the Cook Islands*
 
 - [Section 15](sections/0015.md) *(repealed)*
-- [Section 16: Loans to Cook Islands Government Account](sections/0016-loans-to-cook-islands-government-account.md)
+- [Section 16: Loans to Cook Islands Government Account](sections/0016-loans-to-cook-islands-government-account.md) *(repealed)*
 - [Section 17](sections/0017.md) *(repealed)*
 - [Section 18](sections/0018.md) *(repealed)*
 - [Section 19](sections/0019.md) *(repealed)*
-- [Section 20: Traders' deposit accounts](sections/0020-traders-deposit-accounts.md)
+- [Section 20: Traders' deposit accounts](sections/0020-traders-deposit-accounts.md) *(repealed)*
 - [Section 21](sections/0021.md) *(repealed)*
 
 *Public health*
 
-- [Section 22: Chief Medical Officer of the Cook Islands](sections/0022-chief-medical-officer-of-the-cook-islands.md)
-- [Section 23: Qualification of Medical Officers](sections/0023-qualification-of-medical-officers.md)
-- [Section 24: Duties of Chief Medical Officer of the Cook Islands](sections/0024-duties-of-chief-medical-officer-of-the-cook-islands.md)
-- [Section 25: Hospitals and other institutions of public health](sections/0025-hospitals-and-other-institutions-of-public-health.md)
-- [Section 26: Compulsory transfer of lepers](sections/0026-compulsory-transfer-of-lepers.md)
+- [Section 22: Chief Medical Officer of the Cook Islands](sections/0022-chief-medical-officer-of-the-cook-islands.md) *(repealed)*
+- [Section 23: Qualification of Medical Officers](sections/0023-qualification-of-medical-officers.md) *(repealed)*
+- [Section 24: Duties of Chief Medical Officer of the Cook Islands](sections/0024-duties-of-chief-medical-officer-of-the-cook-islands.md) *(repealed)*
+- [Section 25: Hospitals and other institutions of public health](sections/0025-hospitals-and-other-institutions-of-public-health.md) *(repealed)*
+- [Section 26: Compulsory transfer of lepers](sections/0026-compulsory-transfer-of-lepers.md) *(repealed)*
 
 *Prisons and police*
 
@@ -78,8 +94,8 @@
 
 *Miscellaneous*
 
-- [Section 51: Island Councils](sections/0051-island-councils.md)
-- [Section 52: High Commissioner may assent to Island Council bylaws by telegram](sections/0052-high-commissioner-may-assent-to-island-council-bylaws-by-telegram.md)
+- [Section 51: Island Councils](sections/0051-island-councils.md) *(repealed)*
+- [Section 52: High Commissioner may assent to Island Council bylaws by telegram](sections/0052-high-commissioner-may-assent-to-island-council-bylaws-by-telegram.md) *(repealed)*
 - [Section 53](sections/0053.md) *(repealed)*
 - [Section 54](sections/0054.md) *(repealed)*
 
@@ -116,7 +132,7 @@
 - [Section 80](sections/0080.md) *(repealed)*
 - [Section 81](sections/0081.md) *(repealed)*
 - [Section 82](sections/0082.md) *(repealed)*
-- [Section 83: Payment of salary and allowances](sections/0083-payment-of-salary-and-allowances.md)
+- [Section 83: Payment of salary and allowances](sections/0083-payment-of-salary-and-allowances.md) *(repealed)*
 - [Section 83A](sections/0083a.md) *(repealed)*
 - [Section 84](sections/0084.md) *(repealed)*
 - [Section 84A](sections/0084a.md) *(repealed)*
@@ -142,5 +158,5 @@
 ### Schedules
 
 - [Schedule 1: Reserved enactments](schedules/0001-reserved-enactments.md) *(repealed)*
-- [Schedule 2: Sections of principal Act amended](schedules/0002-sections-of-principal-act-amended.md)
-- [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
+- [Schedule 2: Sections of principal Act amended](schedules/0002-sections-of-principal-act-amended.md) *(repealed)*
+- [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md) *(repealed)*
