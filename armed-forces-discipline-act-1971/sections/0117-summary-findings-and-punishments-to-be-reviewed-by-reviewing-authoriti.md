@@ -6,7 +6,7 @@
 
   - **(b)** An officer (including an officer of an allied force), not being the member's commanding officer, but superior in command to the officer who tried or dealt with the offence:
 
-  - **(c)** An officer (including an officer of an allied force), not inferior in rank to the officer who tried or dealt with the offence, appointed by the Chief of Staff of any service to be a reviewing authority in respect of members of the Armed Forces (including members serving in a joint force) under the command of that Chief of Staff:
+  - **(c)** An officer (including an officer of an allied force), not inferior in rank to the officer who tried or dealt with the offence, appointed by the Chief of any Service to be a reviewing authority in respect of members of the Armed Forces (including members serving in a joint force) under the command of that Chief of Service:
 
   - **(d)** An officer (including an officer of an allied force), not inferior in rank to the officer who tried or dealt with the offence, appointed by the Chief of Defence Force to be a reviewing authority in respect of members of the Armed Forces serving in a joint force.
 
@@ -16,7 +16,7 @@
 
   - **(b)** By a reviewing authority within the meaning of paragraph (b) or paragraph (c) or paragraph (d) of subsection (1) of this section at any time on its own initiative without any such application; or
 
-  - **(c)** By the Board of Review on being referred to the Board at any time by the Chief of Defence Force or the Chief of Staff of any service.
+  - **(c)** By the Board of Review on being referred to the Board at any time by the Chief of Defence Force or the Chief of any Service.
 
 - **(3)** Where any reviewing authority reviews any finding or punishment, it shall, after considering the legality and justice of the finding and punishment, either—
 
@@ -75,6 +75,7 @@
 - Subsection (1) was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28), by substituting member of the Armed Forces for serviceman.
 - Subsection (1)(b) was amended, as from 1 December 1983, by section 3 Armed Forces Discipline Amendment Act 1981 (1981 No 48) by inserting tried or.
 - Subsection (1)(b) was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting member's for serviceman's.
+- Section 117(1)(c): amended, on 20 September 2007, by section 4 of the Armed Forces Discipline Amendment Act 2007 (2007 No 40).
 - Subsection (1)(c) was amended, as from 1 December 1983, by section 3 Armed Forces Discipline Amendment Act 1981 (1981 No 48) by inserting tried or.
 - Subsection (1)(c) was amended as from 27 May 1988, by section 11(1) Armed Forces Discipline Amendment Act 1988 (1988 No 89) by inserting (including servicemen serving in a joint force).
 - Subsection (1)(c) was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting members of the Armed Forces (including members for servicemen (including servicemen.
@@ -82,6 +83,7 @@
 - Subsection (1)(d) was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting Force and member of the Armed Forces for Staff and servicemen.
 - Subsection (2) was substituted, as from 1 January 1986, by section 23(1) Armed Forces Discipline Amendment Act 1985 (1985 No 199) and was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting member of the Armed Forces for serviceman.
 - Subsection (2)(b) was amended, as from 28 July 1997, by section 4 Armed Forces Discipline Amendment Act 1997 (1997 No 34) by inserting or paragraph (d).
+- Section 117(2)(c): amended, on 20 September 2007, by section 4 of the Armed Forces Discipline Amendment Act 2007 (2007 No 40).
 - Subsection (2)(c) was substituted, as from 27 May 1988, by section 11(3) Armed Forces Discipline Amendment Act 1988 (1988 No 89).
 - Subsection (2)(c) was substituted, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28).
 - Subsection (4) was amended, as from 1 April 1990, by section 105(1) Defence Act 1990 (1990 No 28) by substituting member of the Armed Forces for serviceman.
