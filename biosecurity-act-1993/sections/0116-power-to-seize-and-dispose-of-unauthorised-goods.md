@@ -1,6 +1,6 @@
 # Section 116: Power to seize and dispose of unauthorised goods
 
-- **(1)** Any inspector lawfully exercising a power under any of sections 19(2), 31, 34(5), 109, 111, 113, 114, or 120 may seize—
+- **(1)** Any inspector lawfully exercising a power under any of sections 19(2), 30A, 31, 34(5), 109, 111, 113, 114, or 120 may seize—
 
   - **(a)** Any unauthorised goods:
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 116(1): amended, on 20 September 2007, by section 5 of the Biosecurity Amendment Act 2007 (2007 No 41).
 - Section 116 was substituted, as from 26 November 1997, by section 80 Biosecurity Amendment Act 1997 (1997 No 89).
