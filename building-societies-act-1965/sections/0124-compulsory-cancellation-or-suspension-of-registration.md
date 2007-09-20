@@ -18,6 +18,10 @@
 
 - **(5)** The Registrar shall consider any representations with respect to the proposed cancellation or suspension that may be made to him by the society within the said period of 2 months or such further period as he may allow, and, if the society so requests, shall afford to it an opportunity of being heard by him within such period or further period as aforesaid.
 
-- **(6)** The Registrar shall give public notice of any cancellation or suspension, or any extension of a suspension, under this section, and shall also notify the appropriate District Registrar of Companies.
+- **(6)** The Registrar shall give public notice of any cancellation or suspension, or any extension of a suspension, under this section and must register the cancellation, suspension, or extension of a suspension.
 
 - **(7)** Where under this section the registration of a society is cancelled, or is suspended for a period exceeding 6 months, the society may appeal to the High Court or a Judge thereof; and on any such appeal the Court or Judge, if it or he thinks fit just to do so, may set aside the cancellation or suspension.
+
+## History
+
+- Section 124(6): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

@@ -18,7 +18,7 @@
 
   - **(a)** The Registrar:
 
-  - **(b)** The Deputy Registrar.
+  - **(b)** a Deputy Registrar.
 
 - **(5)** A person who has made an inspection under subsection (1) of this section shall, upon being directed to do so by a person for the time being holding the office of Registrar or Deputy Registrar, give, divulge, or communicate any records or information that that person has acquired in the course of the inspection to such of the following persons as that Registrar or Deputy Registrar specifies, namely:
 
@@ -42,5 +42,6 @@
 
 - Sections 122A to 122D were inserted, as from 1 September 1987, by section 29 Building Societies Amendment Act 1987 (1987 No 175).
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Tax Administration Act 1994 for the words Inland Revenue Department Act 1974.
+- Section 122A(4)(b): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsection (5)(b) was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Subsection (6) was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).

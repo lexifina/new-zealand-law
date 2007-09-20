@@ -1,8 +1,15 @@
 # Section 14: Registration of rules of society
 
-- **(1)** Where copies of rules have been sent to the Registrar in accordance with section 13 of this Act he may, if he thinks fit, refer a copy to the Solicitor-General for the purpose of ensuring that the rules conform to the requirements of this Act relating to rules of building societies.
-  If the Solicitor-General is of opinion that the rules do not so conform he may notify the intended secretary or other officer of the society of the matters in respect of which, in his opinion, they do not conform.
+- **(1)** The Registrar may refer the rules sent to the Registrar under section 13 to the Solicitor-General to ensure they comply with the requirements of this Act relating to rules of building societies.
 
-- **(2)** When the Registrar is satisfied that the rules conform to such requirements as aforesaid, he shall, subject to section 21 of this Act, retain and register 2 copies and return one copy to the secretary or other officer of the society, together with a certificate of incorporation.
+- **(2)** If the Solicitor-General considers that the rules do not comply with those requirements, he or she may notify the society of the ways in which they do not comply.
 
-- **(3)** On the registration of the rules as aforesaid the Registrar shall certify under his hand and seal on the remaining copy that the rules are registered, and send that copy, together with a copy of the certificate of incorporation, to the District Registrar of Companies whose office is nearest to the registered office of the society, or to such other District Registrar of Companies as may be approved for the purpose after consultation with the society.
+- **(3)** If the Registrar is satisfied that the rules comply with those requirements, the Registrar must—
+
+  - **(a)** register the rules; and
+
+  - **(b)** send a certificate of incorporation to the building society.
+
+## History
+
+- Section 14: substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

@@ -16,10 +16,11 @@
 
   - **(b)** If there is an appeal against that determination, 30 days after the date that appeal is finally determined.
 
-- **(4)** The Registrar, on being satisfied that the requirements of section 113A of this Act have been complied with, shall retain and register the documents delivered in accordance with subsection (2) or subsection (3) of this section, as the case may be, and shall certify the registration under his or her hand or seal, which shall be conclusive evidence that the requirements of this section and section 113A of this Act have been complied with.
+- **(4)** The Registrar, on being satisfied that the requirements of section 113A of this Act have been complied with, shall retain and register the documents delivered in accordance with subsection (2) or subsection (3) of this section, as the case may be, and shall certify the registration, which shall be conclusive evidence that the requirements of this section and section 113A of this Act have been complied with.
 
 - **(5)** If a society makes default in delivering to the Registrar any document required by this section to be delivered to the Registrar, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 ## History
 
 - Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section 26 Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113C(4): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

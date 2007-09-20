@@ -11,10 +11,10 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Registrar of Building Societies](sections/0003-registrar-of-building-societies.md)
 - [Section 4: Deputy Registrar of Building Societies](sections/0004-deputy-registrar-of-building-societies.md)
-- [Section 5: Official seal](sections/0005-official-seal.md)
-- [Section 6: Registers to be kept](sections/0006-registers-to-be-kept.md)
+- [Section 5: Official seal](sections/0005-official-seal.md) *(repealed)*
+- [Section 6: Registers to be kept](sections/0006-registers-to-be-kept.md) *(repealed)*
 - [Section 7: Annual report by Registrar](sections/0007-annual-report-by-registrar.md) *(repealed)*
-- [Section 8: Information as to societies, and inspection of documents kept by Registrars](sections/0008-information-as-to-societies-and-inspection-of-documents-kept-by-regist.md)
+- [Section 8: Information as to societies, and inspection of documents kept by Registrars](sections/0008-information-as-to-societies-and-inspection-of-documents-kept-by-regist.md) *(repealed)*
 
 ### Part 2: Constitution of building societies
 
@@ -273,6 +273,19 @@
 - [Section 120: Notice of dissolution or liquidation](sections/0120-notice-of-dissolution-or-liquidation.md)
 - [Section 121: Provision as to terminating societies](sections/0121-provision-as-to-terminating-societies.md)
 
+### Part 8A: Register of building societies
+
+> Part 8A: inserted, on 20 September 2007, by section 6 of the Building Societies Amendment Act 2007 (2007 No 43).
+
+- [Section 121A: Register of building societies](sections/0121a-register-of-building-societies.md)
+- [Section 121B: Registration of documents](sections/0121b-registration-of-documents.md)
+- [Section 121C: Registrar may require document to be registrable or otherwise comply before registration](sections/0121c-registrar-may-require-document-to-be-registrable-or-otherwise-comply-b.md)
+- [Section 121D: When documents are registered](sections/0121d-when-documents-are-registered.md)
+- [Section 121E: Alterations to register](sections/0121e-alterations-to-register.md)
+- [Section 121F: Inspection of register](sections/0121f-inspection-of-register.md)
+- [Section 121G: Obtaining certified copy or extract from register](sections/0121g-obtaining-certified-copy-or-extract-from-register.md)
+- [Section 121H: Certified copy or extract is evidence](sections/0121h-certified-copy-or-extract-is-evidence.md)
+
 ### Part 9: Miscellaneous provisions
 
 - [Section 122: General control of advertisements](sections/0122-general-control-of-advertisements.md) *(repealed)*
@@ -286,7 +299,7 @@
 - [Section 126: Effect of cancellation or suspension of registration](sections/0126-effect-of-cancellation-or-suspension-of-registration.md)
 - [Section 127: Provisions as to shares held jointly](sections/0127-provisions-as-to-shares-held-jointly.md)
 - [Section 128: Land acquired by exercise of powers as mortgagee to be sold](sections/0128-land-acquired-by-exercise-of-powers-as-mortgagee-to-be-sold.md) *(repealed)*
-- [Section 129: Evidence of documents](sections/0129-evidence-of-documents.md)
+- [Section 129: Evidence of rules](sections/0129-evidence-of-rules.md)
 - [Section 130: Form in which records may be kept](sections/0130-form-in-which-records-may-be-kept.md)
 - [Section 131](sections/0131.md) *(repealed)*
 - [Section 132: Offences in relation to property of Societies](sections/0132-offences-in-relation-to-property-of-societies.md)

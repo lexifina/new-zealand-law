@@ -12,7 +12,7 @@
 
 - **(2)** A statement under subsection (1) of this section shall be sent to every member qualified to vote on the special resolution to approve the union, or to effect the transfer of engagements, as the case may be, together with the notice of meeting required to be sent to each such member.
 
-- **(3)** Where notice of the union or transfer is sent to the Registrar under section 32 or section 33 of this Act the Registrar shall, if the Registrar is satisfied that the provisions of those sections and of this section have been complied with, register the notice and give notice thereof to the appropriate District Registrars of Companies.
+- **(3)** If the Registrar receives a notice of a union or transfer under section 32 or 33 and is satisfied that those sections and this section have been complied with, the Registrar must register the notice.
 
 - **(4)** The registration by the Registrar of notice of the union or transfer shall operate, by virtue of this subsection and without further assurance, as an effectual transfer and assignment, as at the date of the registration, to the united society or, as the case may be, to the society to which the engagements are transferred, of the funds, property, and assets of the relevant society, or, as the case may be, of such part of those funds, property, and assets as are provided for by the resolution to approve the union or to effect the transfer, as the case may be.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Sections 32, 33, and 34 were substituted, and section 34A and its preceding heading inserted, as from 1 September 1987, by section 11 Building Societies Amendment Act 1987 (1987 No 175).
+- Section 34(3): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

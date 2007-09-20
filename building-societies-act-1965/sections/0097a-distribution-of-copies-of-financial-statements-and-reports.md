@@ -6,7 +6,7 @@
 
   - **(b)** subject to the society's rules and to any conditions or requirements that may be prescribed, be published in major daily newspapers circulating generally in those parts of New Zealand where the members reside.
 
-- **(2)** Except in the case of a society that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, 2 copies of the financial statements and reports referred to in subsection (1), each having been certified both by a director and the manager or secretary of the society to be a true copy, must be sent at the same time to the Registrar, who must then send 1 copy to the appropriate District Registrar of Companies.
+- **(2)** The society (unless it is an issuer within the meaning of section 4 of the Financial Reporting Act 1993) must send to the Registrar for registration at the same time a copy of those financial statements and reports, certified by a director and the manager or secretary of the society as being a true copy.
 
 - **(3)** The directors of a society that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993 must attach to the financial statements to be delivered to the Registrar of Companies under that Act any financial statements required by section 91(1)(d).
 
@@ -27,6 +27,7 @@
 ## History
 
 - Section 97A was inserted, as from 1 September 1987, by section 20 Building Societies Amendment Act 1987 (1987 No 175).
+- Section 97A(2): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Subsection (2) was amended, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106) by substituting the words Except in the case of a society that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, 2 for the word Two.
 - Subsection (2A) was inserted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106).
 - Section 97A was substituted, as from 15 April 2004, by section 6 Building Societies Amendment Act 2004 (2004 No 22).

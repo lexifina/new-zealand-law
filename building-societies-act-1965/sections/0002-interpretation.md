@@ -6,8 +6,6 @@
 
   **Annual return** means the annual return required to be made by a society pursuant to section 103 of this Act
 
-  **Appropriate District Registrar of Companies**, in relation to any society, means the District Registrar of Companies in whose office a copy of the society's registered rules is filed
-
   **Board of directors**, in relation to a society managed by a committee of management, means that committee
 
   **Bonus ballot** means a ballot, held by or on behalf of a society, of eligible bonus balloting shares for the purpose of ascertaining which of the holders of those shares are entitled to receive any prizes arising in respect of those shares
@@ -92,6 +90,7 @@
 
 ## History
 
+- Section 2(1) *appropriate District Registrar of Companies*: repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Bonus ballot and Bonus balloting shares: these definitions were inserted in the original section 2, as from 22 December 1980, by section 2 Building Societies Amendment Act 1980 (1980 No 92).
 - Land: this definition in the original section 2 was amended, as from 27 November 1970, by section 2(1) Building Societies Amendment Act 1970 (1970 No 117) by adding the words or under a deferred payment licence within the meaning of the Land Act 1948.
 - Local authority securities: this definition was inserted in the original section 2, as from 27 November 1970, by section 2(2) Building Societies Amendment Act 1970 (1970 No 117).
