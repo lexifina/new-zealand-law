@@ -70,7 +70,7 @@
 
   - **(e)** proceedings under section 37 of the Family Proceedings Act 1980 (which relates to dissolutions of marriage), or appeals in proceedings under that section:
 
-  - **(f)** any appeal to the Residence Appeal Board under section 18C of the Immigration Act 1987:
+  - **(f)** any appeal to the Residence Review Board under section 18C of the Immigration Act 1987:
 
   - **(g)** any appeal to the Removal Review Authority under Part 2 of the Immigration Act 1987:
 
@@ -78,6 +78,7 @@
 
 ## History
 
+- Section 7(4)(f): amended, on 20 September 2007, by section 4 of the Legal Services Amendment Act 2007 (2007 No 68).
 - Subsection (1)(b) was amended, as from 1 January 2004, by section 48(1) Supreme Court Act 2003 (2003 No 53) by substituting , the Court of Appeal, or the Supreme Court for or the Court of Appeal. *See* sections 50 to 55 of that Act for the transitional and savings provisions.
 - Subsection (1)(i) was amended, as from 1 July 2006, by section 5(2)(e) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting and Tenancy Matters after Restructuring.
 - Subsection (1)(p) was inserted, as from 27 November 2002, by section 64(1) Weathertight Homes Resolution Services Act 2002 (2002 No 47).
