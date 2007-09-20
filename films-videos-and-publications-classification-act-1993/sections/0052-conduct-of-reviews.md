@@ -6,4 +6,8 @@
 
 - **(3)** The Board shall examine any publication submitted to it under section 47 of this Act to determine the classification of the publication.
 
-- **(4)** In determining the classification of any publication, the Board shall take into account the matters referred to in section 3 of this Act.
+- **(4)** In determining the classification of any publication, the Board shall take into account the matters referred to in sections 3 to 3D.
+
+## History
+
+- Section 52(4): amended, on 20 September 2007, by section 4 of the Films, Videos, and Publications Classification Amendment Act 2007 (2007 No 58).
