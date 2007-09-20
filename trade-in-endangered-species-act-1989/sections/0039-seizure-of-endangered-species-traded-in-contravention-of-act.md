@@ -1,6 +1,6 @@
 # Section 39: Seizure of endangered species traded in contravention of Act
 
-- **(1)** Where an officer finds, in or on any ship or aircraft or at any port or aerodrome, any specimen of an endangered, threatened, or exploited species that—
+- **(1)** Where an officer finds, in or on any ship or aircraft or at any port, aerodrome, transitional facility, or Customs controlled area, any specimen of an endangered, threatened, or exploited species that—
 
   - **(a)** Is being traded otherwise than in accordance with this Act; or
 
@@ -29,3 +29,14 @@
   Provided that the owner or the person entitled to the possession of the items seized under this subsection may apply to the District Court at any time for the return of those items, not being items that are required for evidential purposes in a hearing of any Court, and the Court may order the retention of those items or their return on such conditions as the Court thinks fit.
 
 - **(5)** No compensation shall be payable in respect of any specimen seized under subsection (1) of this section.
+
+- **(6)** For the purposes of subsection (1),—
+
+  **Customs controlled area** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+
+  **transitional facility** has the meaning given to it in section 2(1) of the Biosecurity Act 1993.
+
+## History
+
+- Section 39(1): amended, on 20 September 2007, by section 4(1) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
+- Section 39(6): added, on 20 September 2007, by section 4(2) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
