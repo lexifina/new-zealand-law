@@ -18,7 +18,7 @@
 
 ### Ability of consumers to choose preferred gas retailer
 
-  - **(c)** requiring all gas retailers to comply with, and give effect to, a system or set of rules that will enable any consumer or class of consumer to choose, and alternate, between competing gas retailers, with the objective of promoting competition in gas retail markets:
+  - **(c)** providing for arrangements to enable consumers to switch gas retailers:
 
 ### Transition arrangements for insolvent gas retailers
 
@@ -57,3 +57,4 @@
 ## History
 
 - Subparts 1, 2, and 4 of Part 4A (comprising sections 43A to 43ZZF, and section 43ZZR) were inserted, as from 18 October 2004, by section 5 Gas Amendment Act 2004 (2004 No 83).
+- Section 43G(2)(c): substituted, on 20 September 2007, by section 4 of the Gas Amendment Act 2007 (2007 No 60).
