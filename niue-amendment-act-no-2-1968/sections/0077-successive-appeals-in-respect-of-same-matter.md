@@ -1,3 +1,7 @@
 # Section 77: Successive appeals in respect of same matter
 
-Successive appeals to the Land Appellate Court may be brought in respect of the same order at the suit of different persons, but no matter determined on appeal shall be again brought in question in any other appeal.
+*[repealed]*
+
+## History
+
+- Section 77: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

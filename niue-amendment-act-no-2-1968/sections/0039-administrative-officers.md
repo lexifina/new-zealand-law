@@ -1,3 +1,7 @@
 # Section 39: Administrative officers
 
-There shall be appointed under Part 31 of the principal Act in respect of the Land Court such clerks, interpreters, and other administrative officers as may be necessary.
+*[repealed]*
+
+## History
+
+- Section 39: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

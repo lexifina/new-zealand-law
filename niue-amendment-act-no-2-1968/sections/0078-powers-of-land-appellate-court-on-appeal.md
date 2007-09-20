@@ -1,17 +1,7 @@
 # Section 78: Powers of Land Appellate Court on appeal
 
-On any appeal, the Land Appellate Court may, in its discretion, do any one or more of the following things:
+*[repealed]*
 
-- **(a)** Affirm the order appealed from:
+## History
 
-- **(b)** Annul that order, with or without the substitution of any other order therefor:
-
-- **(c)** Vary that order:
-
-- **(d)** Direct the Land Court to make such other or additional order as the Land Appellate Court thinks fit:
-
-- **(e)** Direct a new trial or rehearing by the Land Court:
-
-- **(f)** Make any order which the Land Court might have made in the proceedings:
-
-- **(g)** Dismiss any appeal.
+- Section 78: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

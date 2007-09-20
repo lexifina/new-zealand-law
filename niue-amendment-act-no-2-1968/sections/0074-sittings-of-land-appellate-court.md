@@ -1,3 +1,7 @@
 # Section 74: Sittings of Land Appellate Court
 
-The times and places of the sittings of the Land Appellate Court shall be determined in accordance with Rules of Court.
+*[repealed]*
+
+## History
+
+- Section 74: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 5: Foreshore and seabed vested in the Crown
 
-The foreshore of Niue—that is to say, all land lying between high-water mark at mean high-water spring tides and low-water mark at mean low-water spring tides—and the seabed and subsoil of submarine areas bounded on the landward side by that low-water mark along the coast of Niue and on the seaward side by a line every point of which is distant 3 international nautical miles from the nearest point of that low-water mark shall be deemed to be and always to have been vested in the Crown, subject only to the public rights of fishing and navigation.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

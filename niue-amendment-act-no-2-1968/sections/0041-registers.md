@@ -1,3 +1,7 @@
 # Section 41: Registers
 
-Registers shall be kept by the Registrar, in which shall be recorded minutes of all applications made by the Court and of all orders and proceedings made or had thereon.
+*[repealed]*
+
+## History
+
+- Section 41: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

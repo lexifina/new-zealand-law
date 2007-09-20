@@ -1,3 +1,7 @@
 # Section 27: Land vested for Church purposes may be acquired by the Crown
 
-Where any land vested in any body corporate or persons under section 26 of this Act is no longer required for the Church purposes specified in the vesting order, the said land may be acquired by the Crown pursuant to Part 2 of this Act, and no compensation shall be payable to any person in respect thereof.
+*[repealed]*
+
+## History
+
+- Section 27: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

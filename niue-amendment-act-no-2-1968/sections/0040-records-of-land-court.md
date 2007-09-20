@@ -1,3 +1,7 @@
 # Section 40: Records of Land Court
 
-The records, plans, and documents relating to the business of the Land Court shall be kept, and the administrative work of the Court shall be carried on, at such places as the Chief Judge from time to time directs.
+*[repealed]*
+
+## History
+
+- Section 40: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

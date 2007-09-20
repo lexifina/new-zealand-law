@@ -1,5 +1,7 @@
 # Section 70: Decision of majority to be decision of Court
 
-- **(1)** The decision of the Land Appellate Court shall be in accordance with the opinion of the majority of the Judges present.
+*[repealed]*
 
-- **(2)** If the Judges present are equally divided in opinion, the order appealed from or under review shall be deemed to be confirmed.
+## History
+
+- Section 70: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

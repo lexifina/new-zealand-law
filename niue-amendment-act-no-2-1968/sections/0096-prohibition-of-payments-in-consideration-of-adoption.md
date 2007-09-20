@@ -1,3 +1,7 @@
 # Section 96: Prohibition of payments in consideration of adoption
 
-Except with the consent of the Court, it shall not be lawful for any person to give or receive or agree to give or receive any payment or reward in consideration of the making of arrangements for an adoption or proposed adoption.
+*[repealed]*
+
+## History
+
+- Section 96: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

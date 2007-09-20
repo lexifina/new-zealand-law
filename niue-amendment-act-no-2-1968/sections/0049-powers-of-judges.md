@@ -1,3 +1,7 @@
 # Section 49: Powers of Judges
 
-A Judge sitting alone or any 2 or more Judges sitting together may exercise all the powers of the Land Court.
+*[repealed]*
+
+## History
+
+- Section 49: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

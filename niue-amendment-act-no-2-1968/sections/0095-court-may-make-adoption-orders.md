@@ -1,7 +1,7 @@
 # Section 95: Court may make adoption orders
 
-- **(1)** Subject to this Part of this Act, the Land Court may, upon an application made by any person, whether domiciled in Niue or not, make an adoption order in respect of any child, whether Niuean or European, and whether domiciled in Niue or not.
+*[repealed]*
 
-- **(2)** An adoption order may be made on the application of 2 spouses jointly in respect of a child.
+## History
 
-- **(3)** An adoption order may be made in respect of the adoption of a child by the mother or father of the child, either alone or jointly with his or her spouse.
+- Section 95: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

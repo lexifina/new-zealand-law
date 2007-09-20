@@ -1,9 +1,7 @@
 # Section 76: Appeals from provisional determinations as to title to Niuean land
 
-- **(1)** By leave of the Land Court, an appeal shall lie to the Land Appellate Court from any provisional or preliminary determination of the Land Court made in the course of any proceedings for the ascertainment of any right, title, or interest in Niuean land.
+*[repealed]*
 
-- **(2)** Any such appeal may be brought at the suit of any person who is interested in the determination appealed from, or who would be bound by a partition order made in pursuance thereof.
+## History
 
-- **(3)** When leave to appeal is so given, the Land Court may either stay further proceedings in the matter or continue the proceedings, but no final order shall be made until the appeal has been finally disposed of or dismissed.
-
-- **(4)** When any such appeal has been determined by the Land Appellate Court, no further appeal shall lie as of right at the suit of any person from any final order thereafter made in those proceedings by the Land Court, so far as that order conforms to the determination of the Land Appellate Court.
+- Section 76: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

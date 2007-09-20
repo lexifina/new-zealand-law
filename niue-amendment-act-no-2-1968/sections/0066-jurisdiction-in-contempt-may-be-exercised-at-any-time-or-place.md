@@ -1,3 +1,7 @@
 # Section 66: Jurisdiction in contempt may be exercised at any time or place
 
-Notwithstanding anything in this Act, the jurisdiction hereby conferred upon the Land Court in respect of contempt of Court may be exercised by any Judge of that Court sitting at any time and place which he thinks fit.
+*[repealed]*
+
+## History
+
+- Section 66: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,7 +1,7 @@
 # Section 46: Sittings of Land Court
 
-- **(1)** The times and places of the sittings of the Land Court shall be determined by Rules of Court.
+*[repealed]*
 
-- **(2)** The dates of the commencement of the ordinary sittings of the Court for the period of 12 months commencing on the 1st day of April in each year shall be published in the Niue Island Gazette before the commencement of that period or as soon as practicable after the commencement thereof.
+## History
 
-- **(3)** Special sittings may from time to time be held at such times and places as may be appointed by the Chief Judge.
+- Section 46: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

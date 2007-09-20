@@ -1,3 +1,7 @@
 # Section 4: All land in Niue vested in the Crown
 
-All land in Niue is hereby declared to be vested in the Crown, subject to all rights lawfully held therein by any person at the commencement of this Act, whether by virtue of Niuean custom or otherwise howsoever.
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 64: Enforcement of fine
 
-If a fine imposed by the Land Court for contempt under the foregoing provisions is not paid, the Court may, by warrant under its seal, commit the offender to prison for a term not exceeding 6 months.
+*[repealed]*
+
+## History
+
+- Section 64: repealed, on 20 September 2007, by section 6 of the Niue Amendment Act 2007 (2007 No 71).
