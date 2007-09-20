@@ -26,4 +26,8 @@
 
 - **(3)** Any regulations made under this section may require any person to obtain a test certificate at any specified time certifying that any specified requirement has been met.
 
-- **(4)** Notwithstanding section 7(2) of the Building Act 1991, regulations may be made prescribing requirements for stationary containers which require a person to achieve performance criteria additional to or more restrictive in relation to any building work than the performance criteria specified in the *building code* as defined in section 2 of the Building Act 1991.
+- **(4)** Despite section 18(1) of the Building Act 2004, regulations may be made prescribing requirements for stationary containers that require a person to achieve performance criteria that are additional to or more restrictive in relation to any building work than the performance criteria specified in the building code as defined in section 7 of the Building Act 2004.
+
+## History
+
+- Section 76(4): substituted, on 20 September 2007, by section 5 of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).

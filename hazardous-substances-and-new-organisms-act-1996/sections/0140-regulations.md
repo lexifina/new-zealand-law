@@ -32,7 +32,7 @@
 
   - **(j)** Prescribing forms of infringement notices, and prescribing the infringement fees (not exceeding $1,000) for each infringement offence, which may be different fees for different offences.
 
-  - **(k)** Prescribing countries or organisations for the purposes of sections 28, 31, 34, and 40 of this Act:
+  - **(k)** Prescribing countries or organisations for the purposes of sections 28, 31, 34, 38A, and 40 of this Act:
 
   - **(l)** Prescribing information to be provided with any application for approval:
 
@@ -74,6 +74,7 @@
 - Subsection (1)(c) was amended, as from 24 March 2004, by section 13 Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7) by inserting the words , whether intrinsically hazardous or not.
 - Subsection (1)(fa) and (fb) was inserted, as from 30 October 2003, by section 53(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsection (1)(g) was substituted, as from 2 July 2001, by section 34(1) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 3 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (2001/171).
+- Section 140(1)(k): amended, on 20 September 2007, by section 8 of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
 - Subsection (1)(k) was amended, as from 7 May 1999, by section 15(f) Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35) by substituting the expression 40 for the expression 39.
 - Subsection (2A) was inserted, as from 30 October 2003, by section 53(3) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsection (4) was inserted, as from 2 July 2001, by section 34(2) Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89). *See* clause 3 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (2001/171).

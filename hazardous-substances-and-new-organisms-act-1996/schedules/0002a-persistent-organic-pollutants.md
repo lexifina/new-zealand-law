@@ -2,7 +2,7 @@
 
 *Made under s 2(1)*
 
-| *Substance* | *Use or storage* | *Manufacture* | *Expiry of permitted use or storage* |
+| *Substance* | *Use or storage* | *Manu-facture* | *Expiry of permitted use or storage* |
 | --- | --- | --- | --- |
 | Aldrin CAS No: 309-00-2 |  |  |  |
 | Chlordane CAS No: 57-74-9 |  |  |  |
