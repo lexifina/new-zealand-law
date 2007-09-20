@@ -2,12 +2,18 @@
 
 This Part of this Act applies to the following persons:
 
-- **((a))** Registered persons:
+- **(a)** Registered persons:
 
-- **((b))** Holders of a provisional licence:
+- **(b)** Holders of a provisional licence:
 
-- **((c))** Qualified engineers:
+- **(c)** Qualified engineers:
 
-- **((d))** Trainees:
+- **(d)** Trainees:
 
-- **((e))** Tradespersons.
+- **(e)** Tradespersons.
+
+- **(f)** persons who are the subject of an order under section 125 or section 127.
+
+## History
+
+- Section 117(f) was inserted, as from 15 November 2000, by section 3 Electricity Amendment Act 2000 (2000 No 61).

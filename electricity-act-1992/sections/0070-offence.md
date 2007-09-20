@@ -1,3 +1,7 @@
 # Section 70: Offence
 
-Every person commits an offence and is liable on summary conviction to a fine not exceeding $ 10,000 who fails to comply with, or acts in contravention of, the provisions of subsection (1) of section 69 of this Act, or of any licence issued under that subsection.
+*[repealed]*
+
+## History
+
+- Part 8 (comprising sections 68 to 73) expired, as from the close of 31 March 1994, and was deemed to have been repealed, as from 1 April 1994, by section 73 of this Act.

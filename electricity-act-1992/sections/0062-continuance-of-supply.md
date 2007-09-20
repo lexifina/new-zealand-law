@@ -1,27 +1,37 @@
 # Section 62: Continuance of supply
 
-- **((1))** This section applies to—
+- **(1)** In this section,—
 
-  - **((a))** Every electricity distributor that, immediately before the 1st day of April 1993, was the holder of a licence issued under section 20 of the Electricity Act 1968 and in force immediately before that date:
+  **Designated electricity distributor**, in relation to a place, means the person who is, for the time being, the operator of—
 
-  - **((b))** Every electricity distributor that is a successor to an electricity distributor to which paragraph (a) of this subsection applies.
+  - **(a)** The works used for the purposes of supplying line function services to that place on 1 April 1993; or
 
-- **((2))** Except as provided by this Act or any regulations made under section 169 of this Act or by written agreement with a particular consumer (whether entered into before or after the commencement of this section), where, at the commencement of this section, line function services are being provided to any place by any electricity distributor to which this section applies, that electricity distributor shall not cease to supply line function services to that place without the prior consent of the Minister or of every consumer who would be affected by the cessation of those services.
+  - **(b)** Any works subsequently used, including works that replace works to which paragraph (a) applies, for the purposes of supplying line function services to that place:
 
-- **((3))** Nothing in subsection (2) of this section applies where an electricity distributor ceases to supply line function services to any place in any of the following circumstances:
+  **Existing electricity distributor** means any electricity distributor that, immediately before 1 April 1993, was the holder of a licence issued under section 20 of the Electricity Act 1968 and in force immediately before that date.
 
-  - **((a))** Where the electricity distributor is entitled to cease to supply line function services by reason of the failure of any consumer to pay any money due on account of—
+- **(2)** Except as provided by this Act or any regulations made under section 169 or by written agreement with a particular consumer (whether entered into before or after 1 April 1993), where, on 1 April 1993, an existing electricity distributor was supplying line function services to any place, the person that, in relation to that place, is for the time being the designated electricity distributor must not cease to supply line function services to that place without the prior consent of the Minister or of every consumer who would be affected by the cessation of those services.
 
-    - **((i))** The supply of those line function services to that place; or
+- **(3)** Nothing in subsection (2) applies where a designated electricity distributor ceases to supply line function services to any place in any of the following circumstances:
 
-    - **((ii))** The supply of electricity to that place:
+  - **(a)** Where the designated electricity distributor is entitled to cease to supply line function services by reason of the failure of any consumer to pay any money due on account of—
 
-  - **((b))** Where cessation of supply is rendered necessary for reasons of safety or in order to carry out maintenance or upgrading work:
+    - **(i)** The supply of those line function services to that place; or
 
-  - **((c))** Where cessation of supply results from circumstances beyond the control of the electricity distributor, including (without limitation) fire, earthquake, lightning, inevitable accident, act of God, or *force majeure*.
+    - **(ii)** The supply of electricity to that place:
 
-- **((4))** Where, for any of the reasons referred to in subsection (3) of this section, an electricity distributor ceases to supply line function services to any place, that cessation of services may continue only for so long as any 1 or more of those reasons continues to exist.
+  - **(b)** Where cessation of supply is rendered necessary for reasons of safety or in order to carry out maintenance or upgrading work:
 
-- **((5))** Except as provided by subsection (3) of this section, every electricity distributor to which this section applies commits an offence and is liable on summary conviction to a fine not exceeding $10,000 and to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues who, in contravention of subsection (2) of this section, ceases to supply line function services to any place.
+  - **(c)** Where cessation of supply results from circumstances beyond the control of the designated electricity distributor, including (without limitation) fire, earthquake, lightning, inevitable accident, act of God, or *force majeure*.
 
-- **((6))** This section shall expire with the close of the 31st day of March 2013, and on the 1st day of April 2013 this section shall be deemed to have been repealed.
+- **(4)** Where, for any of the reasons referred to in subsection (3) of this section, a designated electricity distributor ceases to supply line function services to any place, that cessation of services may continue only for so long as any 1 or more of those reasons continues to exist.
+
+- **(5)** Except as provided by subsection (3) of this section, every person commits an offence and is liable on summary conviction to a fine not exceeding $10,000 and to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues who, in contravention of subsection (2) of this section, ceases to supply line function services to any place.
+
+- **(6)** This section shall expire with the close of the 31st day of March 2013, and on the 1st day of April 2013 this section shall be deemed to have been repealed.
+
+## History
+
+- Subsections (1) to (3) were substituted, as from 28 July 1997, by section 3(1) Electricity Amendment Act 1997 (1997 No 42).
+- Subsection (4) was amended, as from 28 July 1997, by section 3(2) Electricity Amendment Act 1997 (1997 No 42) by substituting the words a designated electricity distributor for the words an electricity distributor.
+- Subsection (5) was amended, as from 28 July 1997, by section 3(3) Electricity Amendment Act 1997 (1997 No 42) by substituting the word person for the words electricity distributor to which this section applies.

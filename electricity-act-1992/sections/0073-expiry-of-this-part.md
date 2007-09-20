@@ -1,3 +1,7 @@
 # Section 73: Expiry of this Part
 
-This Part of this Act shall expire with the close of the 31st day of March 1994, and on the 1st day of April 1994 this Part of this Act shall be deemed to have been repealed.
+*[repealed]*
+
+## History
+
+- Part 8 (comprising sections 68 to 73) expired, as from the close of 31 March 1994, and was deemed to have been repealed, as from 1 April 1994, by section 73 of this Act.

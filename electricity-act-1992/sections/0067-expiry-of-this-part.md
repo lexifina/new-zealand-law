@@ -1,7 +1,7 @@
 # Section 67: Expiry of this Part
 
-This Part of this Act shall expire with the close of the 31st day of March 1997, and on the 1st day of April 1997—
+*[expired]*
 
-- **((a))** This Part of this Act shall be deemed to have been repealed; and
+## History
 
-- **((b))** Any regulations made pursuant to section 63 of this Act shall be deemed to have been revoked.
+- Part 7 (comprising sections 63 to 67) expired, as from the close of 31 March 1997, and was repealed, as from 1 April 1997, by section 67 Electricity Act 1992 (1992 No 122).

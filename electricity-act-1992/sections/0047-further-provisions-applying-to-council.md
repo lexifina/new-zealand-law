@@ -1,3 +1,7 @@
 # Section 47: Further provisions applying to Council
 
-The provisions set out in the First Schedule to this Act shall apply in respect of the Council.
+*[repealed]*
+
+## History
+
+- Sections 44 to 53 were repealed, as from the close of 31 March 1997, by section 55 of this Act.

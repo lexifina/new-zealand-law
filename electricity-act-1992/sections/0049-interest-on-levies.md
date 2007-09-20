@@ -1,3 +1,7 @@
 # Section 49: Interest on levies
 
-All interest earned on the amount of money accumulated in the Crown Bank Account under section 48(5) of this Act shall be added to and form part of that money.
+*[repealed]*
+
+## History
+
+- Sections 44 to 53 were repealed, as from the close of 31 March 1997, by section 55 of this Act.

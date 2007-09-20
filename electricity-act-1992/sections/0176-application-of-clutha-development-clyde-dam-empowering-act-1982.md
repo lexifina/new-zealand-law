@@ -1,3 +1,7 @@
 # Section 176: Application of Clutha Development (Clyde Dam) Empowering Act 1982
 
-Notwithstanding the repeal, by section 173(1) of this Act, of the Electricity Operators Act 1987, the Clutha Development (Clyde Dam) Empowering Act 1982 shall continue to apply as if every reference in that Act to a Minister of the Crown were a reference to the Corporation.
+*[repealed]*
+
+## History
+
+- Section 176 was repealed, as from 14 May 1999, by section 100 Electricity Industry Reform Act 1998 (1998 No 88). *See* clause 2 Electricity Industry Reform Act (Commencement of Section 100) Order 1999 (SR 1999/115).

@@ -1,13 +1,9 @@
 # Section 172: Offences
 
-- **((1))** Every person commits an offence against this section who—
+*[repealed]*
 
-  - **((a))** Fails, without reasonable excuse, to comply with any information disclosure requirements prescribed in regulations made under section 170 of this Act; or
+## History
 
-  - **((b))** Fails, without reasonable excuse, to comply with the requirements of section 171(1)﻿(a) or section 171(1)﻿(b) or section 171(2) or section 171(3) of this Act.
-
-- **((2))** Every person commits an offence against this section who makes a false declaration when supplying any statement, report, agreement, particulars, or information pursuant to section 171 of this Act.
-
-- **((3))** Every person who commits an offence against subsection (1) of this section is liable on summary conviction to a fine not exceeding $ 200,000 and, if the offence is a continuing one, to a further fine not exceeding $ 10,000 for every day or part of a day during which the offence is continued.
-
-- **((4))** Every person who commits an offence against subsection (2) of this section is liable on summary conviction to a fine not exceeding $ 20,000.
+- Subsection (1)(a) and (b) were amended, as from 9 July 1998, by section 96(1) Electricity Industry Reform Act 1998 (1998 No 88) by omitting the words , without reasonable excuse.
+- Subsection (1)(c) was inserted, as from 9 July 1998, by section 96(2) Electricity Industry Reform Act 1998 (1998 No 88).
+- Sections 170, 171, 171A, and 172 were repealed, as from 8 August 2001, by section 14(1) Electricity Amendment Act 2001 (2001 No 40). *See* section 14(3) of that Act for sections 171, 171A, and 172 continuing in force for the purpose of the continuation of the Electricity (Information Disclosure) Regulations 1999 under subsection (2). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).

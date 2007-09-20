@@ -1,7 +1,11 @@
 # Section 30: Charging for access to road reserve
 
-- **((1))** Notwithstanding anything in this Act or in any other enactment, no local authority or other body or person having jurisdiction over any road shall require the payment, by or on behalf of any electricity operator, of any amount of or in the nature of rent in respect of any works constructed in, on, along, over, across, or under that road.
+- **(1)** Notwithstanding anything in this Act or in any other enactment, no local authority or other body or person having jurisdiction over any road shall require the payment, by or on behalf of any electricity operator, of any amount of or in the nature of rent in respect of any works constructed in, on, along, over, across, or under that road.
 
-- **((2))** Nothing in subsection (1) of this section applies in respect of any rate or charge levied under the Rating Powers Act 1988.
+- **(2)** Nothing in subsection (1) applies in respect of a rate assessed under the Local Government (Rating) Act 2002.
 
-- **((3))** In this section, the term road has the meaning given to it in section 2 of this Act, but also includes a motorway within the meaning of the Transit New Zealand Act 1989.
+- **(3)** In this section, the term **road** has the meaning given to it in section 2 of this Act, but also includes a motorway within the meaning of the Transit New Zealand Act 1989.
+
+## History
+
+- Subsection (2) was substituted, as from 1 July 2003, by section 137(1) Local Government (Rating) Act 2002 (2002 No 6).

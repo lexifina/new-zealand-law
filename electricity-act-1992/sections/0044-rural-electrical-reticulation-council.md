@@ -1,7 +1,7 @@
 # Section 44: Rural Electrical Reticulation Council
 
-- **((1))** There shall continue to be a council called the Rural Electrical Reticulation Council.
+*[repealed]*
 
-- **((2))** The Council shall consist of not more than 5 members to be appointed from time to time by the Minister.
+## History
 
-- **((3))** One member of the Council shall be appointed as the Chairperson of the Council.
+- Sections 44 to 53 were repealed, as from the close of 31 March 1997, by section 55 of this Act.
