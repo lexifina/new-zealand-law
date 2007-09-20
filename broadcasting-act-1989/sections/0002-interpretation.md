@@ -90,9 +90,7 @@
 
 > Series: this definition was inserted, as from 1 July 1996, by section 2 Broadcasting Amendment Act 1996 (1996 No 53).
 
-  **Total operating revenue** means total operating revenue as defined in Approved Financial Reporting Standard No 9
-
-> Total operating revenue: this definition was inserted, as from 1 July 1996, by section 2 Broadcasting Amendment Act 1996 (1996 No 53).
+  **total revenue** means all income classified as revenue by the applicable financial reporting standard approved under section 24 of the Financial Reporting Act 1993.
 
   **Working day** means any day of the week other than—
 
@@ -112,4 +110,6 @@
 
 ## History
 
+- Section 2(1) *total operating revenue*: repealed, on 20 September 2007, by section 4(1) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 2(1) *total revenue*: inserted, on 20 September 2007, by section 4(2) of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Subsection (2) was inserted, as from 28 August 1990, by section 3(3) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).

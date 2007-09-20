@@ -53,7 +53,7 @@
 - [Section 28: Continuation of membership](sections/0028-continuation-of-membership.md)
 - [Section 29: Delegation of functions or powers by Authority](sections/0029-delegation-of-functions-or-powers-by-authority.md) *(repealed)*
 - [Section 30: Rules in relation to retention of recordings of programmes](sections/0030-rules-in-relation-to-retention-of-recordings-of-programmes.md)
-- [Section 30A: Return on total operating revenue](sections/0030a-return-on-total-operating-revenue.md)
+- [Section 30A: Return on total revenue](sections/0030a-return-on-total-revenue.md)
 - [Section 30B: Payment of annual levy](sections/0030b-payment-of-annual-levy.md)
 - [Section 30C: Annual levy](sections/0030c-annual-levy.md)
 - [Section 30D: Rebates](sections/0030d-rebates.md)
