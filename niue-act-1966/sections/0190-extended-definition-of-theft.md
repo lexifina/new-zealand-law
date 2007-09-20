@@ -1,3 +1,7 @@
 # Section 190: Extended definition of theft
 
-Without in any way limiting the generality of the foregoing definition of theft, every person shall be deemed guilty of theft who holds, receives, or obtains any money, valuable security, or other thing whatsoever capable of being stolen, subject to any obligation (whether arising from an express or implied trust, or from an express or implied contract, or from any other source whatsoever) to deal with the money, valuable security, or thing in any manner, and who fraudulently or dishonestly deals with it in any other manner or fails to deal with it in accordance with that obligation.
+*[repealed]*
+
+## History
+
+- Section 190: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

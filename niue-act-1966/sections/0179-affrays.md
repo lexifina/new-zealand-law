@@ -1,5 +1,7 @@
 # Section 179: Affrays
 
-- **(1)** Every one who, without lawful justification or excuse, takes part in an affray is liable to imprisonment for a term not exceeding one year.
+*[repealed]*
 
-- **(2)** An affray is the act of fighting in a public highway or in any other public place.
+## History
+
+- Section 179: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

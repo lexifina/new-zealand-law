@@ -1,3 +1,7 @@
 # Section 578: Attempting to leave Niue
 
-Every person shall be deemed to attempt to leave Niue within the meaning of this Part of this Act who does any act with intent to leave Niue.
+*[repealed]*
+
+## History
+
+- Section 578: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 150: Concealment of birth
 
-Every one is liable to imprisonment for a term not exceeding 2 years who disposes of the dead body of any child in any manner with intent to conceal the fact that its mother was delivered of it, whether the child died before, or during, or after birth.
+*[repealed]*
+
+## History
+
+- Section 150: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

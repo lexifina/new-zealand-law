@@ -1,11 +1,7 @@
 # Section 233: Parties to offences
 
-Every one is a party to and guilty of an offence who—
+*[repealed]*
 
-- **(a)** Actually commits the offence; or
+## History
 
-- **(b)** Does or omits any act for the purpose of aiding any person to commit the offence; or
-
-- **(c)** Abets any person in the commission of the offence; or
-
-- **(d)** Counsels or procures any person to commit the offence.
+- Section 233: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,11 +1,7 @@
 # Section 724: Warrants of arrest
 
-- **(1)** Except where other provision is made by law in that behalf, any warrant for the arrest of any person in Niue may be directed either to any constable or other person by name, or generally to the constables of Niue.
+*[repealed]*
 
-- **(2)** When such a warrant is directed to constables generally, any such constable may execute the warrant in like manner as if it was directed specially to him by name.
+## History
 
-- **(3)** Any such warrant may be granted and executed on a Sunday, and either by day or night.
-
-- **(4)** Every such warrant shall name or otherwise describe the person against whom it is issued.
-
-- **(5)** It shall not be necessary to make any such warrant returnable at any particular time, but it may remain in full force until executed.
+- Section 724: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

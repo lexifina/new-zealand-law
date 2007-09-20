@@ -1,3 +1,7 @@
 # Section 157: Assault
 
-Every one who commits an assault on any person is liable to imprisonment for a term not exceeding one year.
+*[repealed]*
+
+## History
+
+- Section 157: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

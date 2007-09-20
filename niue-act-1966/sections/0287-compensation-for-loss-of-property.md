@@ -1,9 +1,7 @@
 # Section 287: Compensation for loss of property
 
-- **(1)** On the conviction of any person for any offence, the High Court may order the offender to pay to any person such sum as it thinks fit by way of compensation for any loss of or damage to property suffered by that person through or by means of the offence.
+*[repealed]*
 
-- **(2)** Where on the arrest of the offender any money was taken from him, the High Court may in its discretion order the whole or any part of the money to be applied to any such payment.
+## History
 
-- **(3)** Any order for payment under this section may be enforced in the same manner as a fine.
-
-- **(4)** An order under this section shall not affect the right of any person to recover by civil proceedings any sum in excess of the amount recovered under the order.
+- Section 287: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

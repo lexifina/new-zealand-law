@@ -1,3 +1,7 @@
 # Section 725: Trespass *ab initio*
 
-No lawful entry, seizure, arrest, or other act shall by reason of any unlawful act subsequent thereto be deemed to have been a trespass *ab initio*.
+*[repealed]*
+
+## History
+
+- Section 725: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

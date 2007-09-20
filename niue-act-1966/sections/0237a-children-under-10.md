@@ -1,9 +1,7 @@
 # Section 237A: Children under 10
 
-- **(1)** No person shall be convicted of an offence by reason of any act done or omitted by him when under the age of 10 years.
-
-- **(2)** The fact that by virtue of this section any person has not been or is not liable to be convicted of an offence shall not affect the question whether any other person who is alleged to be a party to that offence is guilty of that offence.
+*[repealed]*
 
 ## History
 
-- Sections 237A and 237B were inserted by section 7 Niue Amendment Act 1970.
+- Section 237A: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

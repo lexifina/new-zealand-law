@@ -1,7 +1,7 @@
 # Section 188: Definition of theft
 
-- **(1)** Theft or stealing is the act of fraudulently or dishonestly taking, or converting to the use of any person, or misappropriating or disposing of, or dealing in any other manner with, anything capable of being stolen, with intent to defraud or injure any person having any property or interest in that thing.
+*[repealed]*
 
-- **(2)** Every animate or inanimate thing whatever which is the property of any person, and is movable, is capable of being stolen.
+## History
 
-- **(3)** Every thing whatever which is the property of any person and is capable of being made movable is capable of being stolen as soon as it becomes movable, although it is made movable in order to steal it.
+- Section 188: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 63: Administrative officers
 
-There shall be appointed under the provisions of Part 31 of this Act in respect of the High Court such sheriffs, bailiffs, clerks, interpreters, or other administrative officers as may be necessary.
+*[repealed]*
+
+## History
+
+- Section 63: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

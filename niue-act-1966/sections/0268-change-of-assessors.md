@@ -1,3 +1,7 @@
 # Section 268: Change of assessors
 
-At any time after the appointment of an assessor and before he has been sworn as aforesaid, a Judge of the Court may, either of his own motion or on the application *ex parte* or otherwise of the prosecutor or the accused, if he is satisfied there is any reasonable and sufficient objection to that assessor, remove him and appoint another assessor in his place.
+*[repealed]*
+
+## History
+
+- Section 268: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

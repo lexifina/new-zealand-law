@@ -1,3 +1,7 @@
 # Section 93: Stay of execution
 
-The High Court may in any civil proceedings stay the execution of any judgment for such term as the Court thinks fit.
+*[repealed]*
+
+## History
+
+- Section 93: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 571: Order for past maintenance
 
-Any maintenance order may require the defendant, in addition to making such periodical payments as aforesaid, to pay such sum as the Court thinks reasonable, not exceeding $100, on account of the past maintenance, previous to the making of the order, of the person in respect of whose maintenance the order is made.
+*[repealed]*
+
+## History
+
+- Section 571: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

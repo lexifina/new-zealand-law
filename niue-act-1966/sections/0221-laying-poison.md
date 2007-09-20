@@ -1,3 +1,7 @@
 # Section 221: Laying poison
 
-Every one is liable to a fine not exceeding $10 who without lawful justification places any poison in any place so as to be a source of danger to human beings or to animals.
+*[repealed]*
+
+## History
+
+- Section 221: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

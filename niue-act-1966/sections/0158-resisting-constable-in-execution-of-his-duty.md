@@ -1,3 +1,7 @@
 # Section 158: Resisting constable in execution of his duty
 
-Every one is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $40 who resists or assaults or wilfully obstructs, or incites or encourages any person to resist or assault or obstruct, any constable in the execution of his duty, or any person acting in aid of any constable.
+*[repealed]*
+
+## History
+
+- Section 158: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

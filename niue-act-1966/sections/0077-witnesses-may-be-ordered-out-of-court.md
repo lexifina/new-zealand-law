@@ -1,3 +1,7 @@
-# Section 77: Witnesses may be ordered out of Court
+# Section 77: Witnesses may be ordered out of court
 
-The High Court may, if it thinks fit, at any time during any proceedings, whether civil or criminal, order all witnesses other than the witness under examination to go and remain outside the Court until required to give evidence; and any witness who disobeys any such order shall be guilty of contempt of the High Court.
+*[repealed]*
+
+## History
+
+- Section 77: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

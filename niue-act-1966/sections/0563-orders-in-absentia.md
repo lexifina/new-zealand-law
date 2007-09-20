@@ -1,3 +1,7 @@
 # Section 563: Orders *in absentia*
 
-If the High Court is satisfied that a defendant is absent from Niue, or that his residence is unknown, or that he cannot be found, the Court may hear and determine the application *ex parte* and make a maintenance order or affiliation order accordingly.
+*[repealed]*
+
+## History
+
+- Section 563: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

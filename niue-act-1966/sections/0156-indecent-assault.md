@@ -1,3 +1,7 @@
 # Section 156: Indecent assault
 
-Every one who indecently assaults any woman or girl is liable to imprisonment for a term not exceeding 5 years.
+*[repealed]*
+
+## History
+
+- Section 156: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

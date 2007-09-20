@@ -1,3 +1,7 @@
 # Section 183: Conspiracy to pervert justice
 
-Every one is liable to imprisonment for a term not exceeding 3 years who conspires or attempts to obstruct, prevent, pervert, or defeat the course of justice in any cause or matter, civil or criminal.
+*[repealed]*
+
+## History
+
+- Section 183: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

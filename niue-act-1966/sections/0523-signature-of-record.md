@@ -1,3 +1,7 @@
 # Section 523: Signature of record
 
-The aforesaid record of every marriage shall be signed by the parties thereto, and by 2 witnesses, and by the marriage officer, all being present at the same time, and when the record has been so signed the marriage shall be deemed to be fully solemnised and shall take effect.
+*[repealed]*
+
+## History
+
+- Section 523: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

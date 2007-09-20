@@ -1,3 +1,7 @@
 # Section 713: Employer's liability
 
-When in any action for damages the cause of action depends on the negligence of a servant of the defendant, it shall be no defence that the plaintiff was engaged in common employment with that servant.
+*[repealed]*
+
+## History
+
+- Section 713: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

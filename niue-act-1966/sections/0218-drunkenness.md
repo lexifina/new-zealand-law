@@ -1,3 +1,7 @@
 # Section 218: Drunkenness
 
-Every one is liable to imprisonment for a term not exceeding one month or to a fine not exceeding $20 who is found drunk in any public place.
+*[repealed]*
+
+## History
+
+- Section 218: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

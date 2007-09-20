@@ -1,3 +1,7 @@
 # Section 249: Felonies and misdemeanours
 
-There shall be no distinction between felonies and misdemeanours and between offences punishable on indictment and by way of summary conviction; and, so far as may be necessary for the purpose of any rule of the common law or of any enactment in force in Niue, all such offences shall be deemed to be misdemeanours.
+*[repealed]*
+
+## History
+
+- Section 249: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

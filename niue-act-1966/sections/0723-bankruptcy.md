@@ -1,5 +1,7 @@
 # Section 723: Bankruptcy
 
-- **(1)** Bankruptcy in New Zealand shall have the same effect with respect to property situated in Niue as if that property were situated in New Zealand.
+*[repealed]*
 
-- **(2)** Nothing in this section shall apply to the interest of a Niuean in Niuean land.
+## History
+
+- Section 723: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

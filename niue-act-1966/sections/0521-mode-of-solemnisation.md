@@ -1,3 +1,7 @@
 # Section 521: Mode of solemnisation
 
-Every marriage shall, subject to the provisions of this Part of this Act, be solemnised in such manner as the marriage officer thinks fit.
+*[repealed]*
+
+## History
+
+- Section 521: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

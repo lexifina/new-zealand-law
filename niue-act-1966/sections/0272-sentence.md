@@ -1,3 +1,7 @@
 # Section 272: Sentence
 
-The concurrence of assessors in the sentence to be passed by the Judge shall not be necessary.
+*[repealed]*
+
+## History
+
+- Section 272: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

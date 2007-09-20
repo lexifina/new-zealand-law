@@ -1,3 +1,7 @@
 # Section 528: Signature of false record by party or witness
 
-Every party or witness to a marriage who signs a record thereof containing any statement known by him or her to be false is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $40.
+*[repealed]*
+
+## History
+
+- Section 528: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

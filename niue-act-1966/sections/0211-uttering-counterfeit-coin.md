@@ -1,3 +1,7 @@
 # Section 211: Uttering counterfeit coin
 
-Every one who fraudulently utters any counterfeit coin is liable to imprisonment for a term not exceeding 6 months.
+*[repealed]*
+
+## History
+
+- Section 211: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

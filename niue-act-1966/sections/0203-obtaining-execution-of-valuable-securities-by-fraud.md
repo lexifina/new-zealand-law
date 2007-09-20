@@ -1,3 +1,7 @@
 # Section 203: Obtaining execution of valuable securities by fraud
 
-Every one is liable to imprisonment for a term not exceeding 3 years who by any false pretence causes or induces any person to execute, make, accept, endorse, or destroy the whole or any part of any valuable security.
+*[repealed]*
+
+## History
+
+- Section 203: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

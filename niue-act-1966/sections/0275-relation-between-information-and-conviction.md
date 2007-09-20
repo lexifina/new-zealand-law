@@ -1,3 +1,7 @@
 # Section 275: Relation between information and conviction
 
-On an information for any offence the accused may be convicted either of the offence charged in the information or of any offence which is included within the offence so charged and which might lawfully have been charged in the same information.
+*[repealed]*
+
+## History
+
+- Section 275: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

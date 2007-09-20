@@ -1,7 +1,7 @@
-# Section 70: Rules of Court
+# Section 70: Rules of court
 
-The practice and procedure of the High Court, whether in its civil or criminal jurisdiction, shall be as prescribed by enactment.
+*[repealed]*
 
 ## History
 
-- Section 70 was substituted by section 2(1) Niue Amendment Act 1974.
+- Section 70: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

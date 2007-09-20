@@ -1,3 +1,7 @@
 # Section 300: Absence of religious belief
 
-Where an oath has been duly made, the fact that the person making it had at the time of making it no religious belief shall not for any purpose affect the validity of the oath.
+*[repealed]*
+
+## History
+
+- Section 300: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

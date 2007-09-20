@@ -1,3 +1,7 @@
 # Section 186: Rescue
 
-Every one is liable to imprisonment for a term not exceeding 2 years who rescues any person from lawful custody, whether in a prison or elsewhere, or who assists any person to escape from such custody.
+*[repealed]*
+
+## History
+
+- Section 186: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

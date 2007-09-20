@@ -1,3 +1,7 @@
 # Section 674: Common law and equity to be administered concurrently
 
-All Courts in Niue shall within the limits of their jurisdiction administer common law and equity concurrently, and in all cases in which there is any conflict between common law and equity with reference to the same matter the rules of equity shall prevail.
+*[repealed]*
+
+## History
+
+- Section 674: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

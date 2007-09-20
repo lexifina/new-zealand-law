@@ -1,3 +1,7 @@
 # Section 304: Necessity of oath
 
-Subject to the provisions of this Act, all witnesses in any judicial proceedings, civil or criminal, shall be examined on oath.
+*[repealed]*
+
+## History
+
+- Section 304: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

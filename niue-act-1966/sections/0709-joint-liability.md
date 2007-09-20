@@ -1,3 +1,7 @@
 # Section 709: Joint liability
 
-A judgment against one or more of several persons jointly or jointly and severally liable shall not operate as a bar or defence to an action or other proceeding against any of those persons against whom judgment has not been recovered, except to the extent to which the judgment has been satisfied, any rule of law notwithstanding.
+*[repealed]*
+
+## History
+
+- Section 709: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

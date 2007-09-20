@@ -1,3 +1,7 @@
 # Section 614: Warrant for arrest of persons of unsound mind
 
-Any person against whom an application has been made for an order of medical custody may be arrested by any constable or other person under a warrant issued by a Judge or the Registrar of the High Court.
+*[repealed]*
+
+## History
+
+- Section 614: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

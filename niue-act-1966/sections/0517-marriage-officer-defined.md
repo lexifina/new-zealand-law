@@ -1,13 +1,7 @@
-# Section 517: *Marriage Officer* defined
+# Section 517: Marriage officer defined
 
-The term **marriage officer** means—
-
-- **(a)**
-
-- **(b)** Any Judge or Commissioner of the High Court or of the Land Court, the Registrar of the High Court or of the Land Court, or any Judge of the Land Appellate Court:
-
-- **(c)** Any person appointed as a marriage officer under the provisions of section 518 of this Act.
+*[repealed]*
 
 ## History
 
-- Paragraph (a) was repealed by section 2(1) Niue Amendment Act 1974.
+- Section 517: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

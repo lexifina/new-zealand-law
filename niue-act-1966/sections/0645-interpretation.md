@@ -1,3 +1,7 @@
 # Section 645: Interpretation
 
-In this Part of this Act the expression **Niuean antiquities** includes Niuean relics, articles manufactured with ancient Niuean tools and according to Niuean methods and all other articles or things of historical or scientific value or interest and relating to Niue; but does not include any botanical or mineral collections or specimens.
+*[repealed]*
+
+## History
+
+- Section 645: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

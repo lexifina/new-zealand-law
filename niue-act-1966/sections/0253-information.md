@@ -1,7 +1,7 @@
 # Section 253: Information
 
-Every prosecution in the High Court for any offence shall be commenced by an information in writing laid by a constable or any other prosecutor before a Judge or the Registrar of that Court.
+*[repealed]*
 
 ## History
 
-- In its application to Tokelau, this section was modified by adding the words or the Commissioner for Atafu or for Fakaofo or for Nukunonu by regulation 2(2)(b) of the Tokelau Crimes Regulations 1975 (SR 1975/29)
+- Section 253: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

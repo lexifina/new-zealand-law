@@ -1,3 +1,7 @@
 # Section 673: Jurisdiction of the High Court
 
-For the purposes of section 672 of this Act, all rules of common law or equity relating to the jurisdiction of the superior Courts of common law and of equity in England shall be construed as relating to the jurisdiction of the High Court of Niue.
+*[repealed]*
+
+## History
+
+- Section 673: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

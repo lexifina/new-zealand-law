@@ -1,7 +1,7 @@
 # Section 607: Treatment of person so detained
 
-Provision as to the custody, care, treatment, visitation, and discipline of all persons so committed to medical custody may be made by the Niue Assembly, by Act.
+*[repealed]*
 
 ## History
 
-- Section 607 was substituted by section 2(1) Niue Amendment Act 1974.
+- Section 607: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

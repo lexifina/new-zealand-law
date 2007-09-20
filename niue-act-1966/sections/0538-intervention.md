@@ -1,3 +1,7 @@
 # Section 538: Intervention
 
-By leave of the High Court, any person may intervene in proceedings for divorce for the purpose of opposing the making of a decree of divorce.
+*[repealed]*
+
+## History
+
+- Section 538: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 237: Punishment of accessories
 
-Every one who is accessory after the fact to any offence punishable by imprisonment, being an offence in respect of which no express provision is made by this Act or by some other enactment for the punishment of an accessory after the fact, is liable to imprisonment for a term not exceeding 7 years if the punishment for that offence is imprisonment for life, and not exceeding 5 years if that punishment is imprisonment for 10 or more years; and in any other case is liable to not more than half the maximum punishment to which he would have been liable if he had committed the offence.
+*[repealed]*
+
+## History
+
+- Section 237: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

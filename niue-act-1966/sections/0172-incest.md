@@ -1,13 +1,7 @@
 # Section 172: Incest
 
-- **(1)** Incest means sexual intercourse between—
+*[repealed]*
 
-  - **(a)** Parent and child; or
+## History
 
-  - **(b)** Brother and sister, whether of the whole blood or of the half blood, and whether the relationship is traced through lawful wedlock or not; or
-
-  - **(c)** Grandparent and grandchild, whether the relationship is traced through lawful wedlock or not,—
-
-  where the person charged knows of the relationship between the parties.
-
-- **(2)** Every one of or over the age of 15 years who commits incest is liable to imprisonment for a term not exceeding 7 years.
+- Section 172: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

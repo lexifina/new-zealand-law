@@ -1,7 +1,7 @@
 # Section 107: Jurisdiction under the Declaratory Judgments Act 1908
 
-The jurisdiction conferred upon the High Court by the Declaratory Judgments Act 1908 shall extend to declaratory judgments or orders relating to the laws of Niue in the same manner in all respects as to declaratory judgments or orders relating to the laws of New Zealand.
+*[repealed]*
 
 ## History
 
-- The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 107: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

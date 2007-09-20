@@ -1,5 +1,7 @@
 # Section 246: Cumulative sentences
 
-- **(1)** When an offender is sentenced for more offences than one at the same time, or if, when sentenced for one offence, he has already been sentenced for any other offence and has not yet completed the sentence so imposed upon him, the Court may direct that the sentences passed on him for his several offences shall take effect one after the other or concurrently.
+*[repealed]*
 
-- **(2)** Save as provided by this section, every sentence of imprisonment shall commence to take effect on the day on which the sentence is pronounced.
+## History
+
+- Section 246: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

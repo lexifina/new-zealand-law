@@ -1,3 +1,7 @@
 # Section 147: Attempted murder
 
-Every one who attempts to commit murder is liable to imprisonment for a term not exceeding 14 years.
+*[repealed]*
+
+## History
+
+- Section 147: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

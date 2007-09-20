@@ -1,3 +1,7 @@
 # Section 138: Punishment of murder
 
-Every one who commits murder shall upon conviction thereof be sentenced to imprisonment for life.
+*[repealed]*
+
+## History
+
+- Section 138: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 600: Application by Medical Officer to High Court
 
-Any Medical Officer may make application to the High Court for an order committing any person to medical custody under this Part of this Act on the ground that that person is of unsound mind.
+*[repealed]*
+
+## History
+
+- Section 600: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

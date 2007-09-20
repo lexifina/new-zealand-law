@@ -1,3 +1,7 @@
 # Section 505: Cancellation of trustee orders
 
-The Court may at any time make an order cancelling or varying a trustee order.
+*[repealed]*
+
+## History
+
+- Section 505: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

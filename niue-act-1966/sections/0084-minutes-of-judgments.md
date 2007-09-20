@@ -1,5 +1,7 @@
 # Section 84: Minutes of judgments
 
-- **(1)** Every judgment of the High Court shall be deemed to be complete when a minute thereof has been made in the record books of the Court and signed by a Judge of the Court.
+*[repealed]*
 
-- **(2)** When necessary, the judgment may at any time thereafter be drawn up under the seal of the Court.
+## History
+
+- Section 84: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

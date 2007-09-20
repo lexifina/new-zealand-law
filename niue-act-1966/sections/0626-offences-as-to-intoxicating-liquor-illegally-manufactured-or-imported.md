@@ -1,13 +1,7 @@
 # Section 626: Offences as to intoxicating liquor illegally manufactured or imported
 
-Every person is liable to imprisonment for a term not exceeding 6 months or to a fine not exceeding $100 who—
+*[repealed]*
 
-- **(a)** Carries or conceals any intoxicating liquor manufactured or imported in breach of the provisions of this Part of this Act; or
+## History
 
-- **(b)** Has any such liquor in his possession or under his control; or
-
-- **(c)** Consumes any such liquor; or
-
-- **(d)** Procures or attempts to procure, whether by purchase or not and whether for his own use or for the use of any other person, any such liquor; or
-
-- **(e)** Is the owner, lessee, or occupier of any premises in or about which any such liquor is found, unless he satisfies the High Court that the liquor was there without his knowledge or consent.
+- Section 626: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

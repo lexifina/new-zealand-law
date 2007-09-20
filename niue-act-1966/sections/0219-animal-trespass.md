@@ -1,3 +1,7 @@
 # Section 219: Animal trespass
 
-Every one is liable to a fine not exceeding $10 who permits any horse, sheep, pig, goat, or cattle to wander or be at large in any public place or to trespass upon any land.
+*[repealed]*
+
+## History
+
+- Section 219: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

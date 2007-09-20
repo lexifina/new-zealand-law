@@ -1,3 +1,7 @@
 # Section 182: Fabricating evidence
 
-Every one is liable to imprisonment for a term not exceeding 3 years who, with intent to mislead any Court of Justice or any judicial officer in the exercise of his functions as such, fabricates evidence by any means other than perjury.
+*[repealed]*
+
+## History
+
+- Section 182: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

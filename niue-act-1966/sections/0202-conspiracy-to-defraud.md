@@ -1,3 +1,7 @@
 # Section 202: Conspiracy to defraud
 
-Every one is liable to imprisonment for a term not exceeding 3 years who conspires with any other person by deceit or falsehood or other fraudulent means to defraud the public or any person ascertained or unascertained.
+*[repealed]*
+
+## History
+
+- Section 202: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 529: Misrepresentation as to facts to procure marriage
 
-Every person who, by any wilful misrepresentation made to a marriage officer, procures or attempts to procure the solemnisation by that officer of any marriage is liable to imprisonment for a term not exceeding one year.
+*[repealed]*
+
+## History
+
+- Section 529: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

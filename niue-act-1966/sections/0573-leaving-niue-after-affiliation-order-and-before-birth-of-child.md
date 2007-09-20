@@ -1,5 +1,7 @@
 # Section 573: Leaving Niue after affiliation order and before birth of child
 
-- **(1)** Every person against whom an affiliation order is made before the birth of the child is liable to imprisonment for a term not exceeding 2 years, if he leaves or attempts to leave Niue without the permission in writing of a Judge of the High Court at any time within 12 months after the making of the order.
+*[repealed]*
 
-- **(2)** In any prosecution under this section the burden of proving that the permission of a Judge was so given shall be upon the accused.
+## History
+
+- Section 573: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

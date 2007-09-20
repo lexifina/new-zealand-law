@@ -1,3 +1,7 @@
 # Section 541: Remarriage of divorced persons
 
-When a decree of divorce or of dissolution of a voidable marriage has been made by the High Court, it shall be lawful for the parties to the marriage to marry again as if the former marriage had been dissolved by death.
+*[repealed]*
+
+## History
+
+- Section 541: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

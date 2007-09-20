@@ -1,5 +1,7 @@
 # Section 682: Bills of Exchange Act in force in Niue
 
-- **(1)** The Bills of Exchange Act 1908 shall be in force in Niue.
+*[repealed]*
 
-- **(2)** In the application of that Act to Niue any reference to New Zealand shall be read as a reference to Niue.
+## History
+
+- Section 682: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

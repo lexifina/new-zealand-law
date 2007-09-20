@@ -1,9 +1,7 @@
 # Section 551: Affiliation orders
 
-- **(1)** On application made to the High Court by or by the authority of a woman who is the mother of a child or who is with child, the Court may, if it is satisfied that the defendant (not being her husband) is the father of that child, make an order (herein called an affiliation order) adjudging the defendant to be the father of that child accordingly.
+*[repealed]*
 
-- **(2)** No affiliation order shall be so made unless the application is made before or within 6 years after the birth of the child, unless the defendant has contributed to or made provision for the maintenance of the child, or has since the birth of the child cohabited with the mother as man and wife, in which case the application may be made at any time after the expiration of the said period of 6 years, if within 2 years immediately preceding the application the defendant has contributed to or provided for the maintenance of the child or has so cohabited with its mother.
+## History
 
-- **(3)** If at any time the defendant has been absent from Niue, the period of his absence shall not be counted in computing the respective periods of 6 years or 2 years.
-
-- **(4)** No such application shall be made unless the child is under 16 years of age at the time of the application.
+- Section 551: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

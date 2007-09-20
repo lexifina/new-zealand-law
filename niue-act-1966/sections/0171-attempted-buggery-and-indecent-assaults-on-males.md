@@ -1,11 +1,7 @@
 # Section 171: Attempted buggery and indecent assaults on males
 
-- **(1)** Every one is liable to imprisonment for 5 years who—
+*[repealed]*
 
-  - **(a)** Attempts to commit buggery; or
+## History
 
-  - **(b)** Assaults any person with intent to commit buggery; or
-
-  - **(c)** Being a male, indecently assaults any other male person.
-
-- **(2)** It is no defence to a charge of indecent assault on a male person of any age that he consented to the act of indecency.
+- Section 171: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 714: Liability of owners of dogs
 
-In any action for damages for the act of a dog in attacking a human being or any animal, it shall be no defence that the defendant had no knowledge of the dangerous or mischievous character of the dog.
+*[repealed]*
+
+## History
+
+- Section 714: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

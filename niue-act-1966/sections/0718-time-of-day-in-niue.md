@@ -1,3 +1,7 @@
 # Section 718: Time of day in Niue
 
-The hour of the day in Niue shall be determined as if that island were situated on the meridian 165 degrees west of Greenwich.
+*[repealed]*
+
+## History
+
+- Section 718: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

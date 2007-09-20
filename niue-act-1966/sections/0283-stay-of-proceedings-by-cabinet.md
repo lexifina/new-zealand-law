@@ -1,7 +1,7 @@
 # Section 283: Stay of proceedings by Cabinet
 
-In any criminal prosecution, the Cabinet may direct a stay of proceedings, and the proceedings shall be stayed accordingly.
+*[repealed]*
 
 ## History
 
-- The word Cabinet was substituted for the word Attorney-General by section 2(1) of the Niue Amendment Act 1974.
+- Section 283: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

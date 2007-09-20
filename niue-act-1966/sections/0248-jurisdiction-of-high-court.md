@@ -1,3 +1,7 @@
 # Section 248: Jurisdiction of High Court
 
-Except where otherwise expressly provided, all offences against the laws of Niue may be tried in the High Court in accordance with this Part of this Act.
+*[repealed]*
+
+## History
+
+- Section 248: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

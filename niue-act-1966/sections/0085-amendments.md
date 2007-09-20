@@ -1,3 +1,7 @@
 # Section 85: Amendments
 
-A Judge of the High Court may at any time amend any minute or judgment of the Court or other record of the Court, in order to give effect to the true intent of the Court in respect thereof or truly to record the course of any proceedings.
+*[repealed]*
+
+## History
+
+- Section 85: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

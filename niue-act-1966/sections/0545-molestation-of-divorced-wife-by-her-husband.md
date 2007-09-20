@@ -1,11 +1,7 @@
 # Section 545: Molestation of divorced wife by her husband
 
-If, at any time after a decree of divorce or of dissolution of a voidable marriage has been pronounced at the suit of the wife, her former husband—
+*[repealed]*
 
-- **(a)** Commits any trespass by entering or remaining upon or in any land, house, or building which is in her occupation or in which she dwells or is present; or
+## History
 
-- **(b)** Attempts or threatens to commit any such trespass; or
-
-- **(c)** Molests her by watching or besetting her dwellinghouse or place of business, employment, or residence, or by following or waylaying her in any road or other public place—
-
-he is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $40.
+- Section 545: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

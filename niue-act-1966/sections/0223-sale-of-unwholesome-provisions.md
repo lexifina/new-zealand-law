@@ -1,3 +1,7 @@
 # Section 223: Sale of unwholesome provisions
 
-Every one is liable to imprisonment for a term not exceeding one month or to a fine not exceeding $40 who sells, or exposes for sale, or has in his possession with intent to sell, any food or drink which he knows, or might by the exercise of reasonable care have known, to be unwholesome.
+*[repealed]*
+
+## History
+
+- Section 223: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

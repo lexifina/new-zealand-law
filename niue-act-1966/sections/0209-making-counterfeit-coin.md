@@ -1,3 +1,7 @@
 # Section 209: Making counterfeit coin
 
-Every one is liable to imprisonment for a term not exceeding 7 years who makes or begins to make counterfeit coin of New Zealand or of any other country, or who has in his possession any dies or other instruments or materials intended to be used in the making of such counterfeit coin.
+*[repealed]*
+
+## History
+
+- Section 209: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 79: Evidence by affidavit
 
-In any civil proceedings in the High Court evidence may be taken either orally or by affidavit, but in actions and other proceedings *inter partes* affidavits shall not be admissible without the leave of the Court.
+*[repealed]*
+
+## History
+
+- Section 79: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

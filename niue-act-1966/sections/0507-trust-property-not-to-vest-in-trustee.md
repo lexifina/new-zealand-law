@@ -1,3 +1,7 @@
 # Section 507: Trust property not to vest in trustee
 
-Notwithstanding anything to the contrary in any rule of law or equity, the trust property shall not vest in a trustee appointed by a trustee order, but shall remain vested in the beneficiary for the same estate and interest as if no such order had been made.
+*[repealed]*
+
+## History
+
+- Section 507: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

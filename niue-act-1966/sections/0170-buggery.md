@@ -1,5 +1,7 @@
 # Section 170: Buggery
 
-- **(1)** Every one is liable to imprisonment for 10 years who commits buggery either with a human being or with any other living creature.
+*[repealed]*
 
-- **(2)** This offence is complete upon penetration.
+## History
+
+- Section 170: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 191: Obtaining money or goods by false pretences to be deemed theft
 
-Every one who by means of any fraud or false pretence dishonestly obtains for himself or for any other person (whether directly or through the medium of any contract procured by the fraud or false pretence) anything capable of being stolen is guilty of stealing the thing so obtained, and shall be liable accordingly.
+*[repealed]*
+
+## History
+
+- Section 191: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

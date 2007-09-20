@@ -1,3 +1,7 @@
 # Section 224: Insanitary premises
 
-Every one is liable to a fine not exceeding $20 who permits any premises in his occupation or belonging to him to be in an insanitary or offensive condition to the danger or annoyance of the public or of his neighbours.
+*[repealed]*
+
+## History
+
+- Section 224: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -4,13 +4,13 @@
 
 - **(2)** Any person permanently employed in the Niue Public Service may be appointed to any position in the New Zealand Government Service in all respects as if he were permanently employed therein; but, until he is appointed to a position in the New Zealand Government Service, no such person shall have any right of appeal against any determination of the New Zealand controlling authority in relation to any appointment, promotion, or transfer in the New Zealand Government Service.
 
-- **(3)** Any person appointed to a position in the Niue Public Service under subsection (1) of this section or to a position in the New Zealand Government Service under subsection (2) of this section may hold positions concurrently in both services, and in such a case—
+- **(3)** Any person appointed to a position in the Niue Public Service under subsection (1) or to a position in the New Zealand Government Service under subsection (2) may hold positions concurrently in both services, and in such a case—
 
-  - **(a)** His status, rights, and liabilities in each service shall be unaffected by the fact that he holds a position in the other service; and
+  - **(a)** his status, rights, and liabilities in each service shall be unaffected by the fact that he holds a position in the other service; and
 
-  - **(b)** In respect of each position he shall be subject to the laws governing the service to which that position belongs, irrespective of his tenure of a position in the other service; and
+  - **(b)** in respect of each position he shall be subject to the laws governing the service to which that position belongs, irrespective of his tenure of a position in the other service; and
 
-  - **(c)** He shall in respect of each service be qualified for promotion, increase of salary, and appointment to any other position as if he held no position in the other service.
+  - **(c)** he shall in respect of each service be qualified for promotion, increase of salary, and appointment to any other position as if he held no position in the other service.
 
 - **(4)** So long as any person so holds positions concurrently in both services, he shall be deemed to be absent on leave without pay from the New Zealand Government Service or, as the case may be, from the Niue Public Service, unless the New Zealand controlling authority or, as the case may be, the Commission otherwise directs.
 

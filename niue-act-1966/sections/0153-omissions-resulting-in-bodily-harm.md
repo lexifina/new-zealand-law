@@ -1,3 +1,7 @@
 # Section 153: Omissions resulting in bodily harm
 
-Every one is liable to imprisonment for a term not exceeding 2 years who by any act or omission causes bodily harm to any person under such circumstances that, if death had been caused, he would have been guilty of manslaughter.
+*[repealed]*
+
+## History
+
+- Section 153: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

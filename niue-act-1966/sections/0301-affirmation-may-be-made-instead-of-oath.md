@@ -1,3 +1,7 @@
 # Section 301: Affirmation may be made instead of oath
 
-Every person shall be entitled as of right to make his solemn affirmation instead of an oath in cases in which an oath is required or allowed by law, and that affirmation shall be of the same force and effect as an oath.
+*[repealed]*
+
+## History
+
+- Section 301: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

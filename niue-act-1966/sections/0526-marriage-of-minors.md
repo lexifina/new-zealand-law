@@ -1,7 +1,7 @@
 # Section 526: Marriage of minors
 
-- **(1)** A marriage officer shall not solemnise or record the marriage of any man under the age of 21 years or of any woman under the age of 19 years without the consent of one of the parents of the man or woman, if either of those parents is alive and resident in Niue.
+*[repealed]*
 
-- **(2)** A Judge of the High Court may in any case, if he thinks fit so to do, grant exemption from the requirements of this section.
+## History
 
-- **(3)** No marriage shall be invalidated by any breach of the provisions of this section.
+- Section 526: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

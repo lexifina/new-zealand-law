@@ -1,3 +1,7 @@
 # Section 194: Receiving stolen goods
 
-Every one who receives any stolen property knowing it to have been stolen is guilty of having stolen the property, and is liable accordingly.
+*[repealed]*
+
+## History
+
+- Section 194: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

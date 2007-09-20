@@ -1,3 +1,7 @@
 # Section 290: All witnesses competent
 
-Subject to the provisions of this Part of this Act, no witness in any proceedings shall be deemed incompetent by reason of interest or on any other ground whatever.
+*[repealed]*
+
+## History
+
+- Section 290: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

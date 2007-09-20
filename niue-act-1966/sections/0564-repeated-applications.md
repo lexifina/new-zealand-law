@@ -1,3 +1,7 @@
 # Section 564: Repeated applications
 
-The dismissal of an application for a maintenance order or affiliation order shall not, unless the Court so orders, be a bar to the making of a further application in the same matter against the same defendant.
+*[repealed]*
+
+## History
+
+- Section 564: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

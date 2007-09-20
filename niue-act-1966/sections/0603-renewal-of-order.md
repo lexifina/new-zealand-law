@@ -1,3 +1,7 @@
 # Section 603: Renewal of order
 
-Any such order may at any time and from time to time, whether before or after the expiry thereof, be renewed for such further period, not exceeding 6 months, as the Court on a further application and certificate as aforesaid thinks fit.
+*[repealed]*
+
+## History
+
+- Section 603: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

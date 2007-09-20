@@ -1,3 +1,7 @@
 # Section 513: Co-trustees must act jointly
 
-When 2 or more trustees hold office under any trustee order in respect of the same property, those trustees must act jointly in the exercise of the trust, and no such powers shall be exercisable by less than the full number of trustees so appointed, notwithstanding the existence of any vacancy in that number.
+*[repealed]*
+
+## History
+
+- Section 513: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

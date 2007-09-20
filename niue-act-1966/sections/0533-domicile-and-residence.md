@@ -1,7 +1,7 @@
 # Section 533: Domicile and residence
 
-For the purposes of this Part of this Act—
+*[repealed]*
 
-- **(a)** The domicile of a married woman who is a minor shall be determined as if she were an adult:
+## History
 
-- **(b)** A domicile or residence in any part of the Cook Islands at any time before the commencement of this Act shall be deemed to have been at that time a domicile or residence in Niue.
+- Section 533: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

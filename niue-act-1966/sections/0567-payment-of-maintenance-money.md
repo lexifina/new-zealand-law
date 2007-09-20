@@ -1,3 +1,7 @@
 # Section 567: Payment of maintenance money
 
-Any maintenance order may direct the money payable thereunder to be paid either to the person in whose favour the order is made or to any other person on behalf of that person.
+*[repealed]*
+
+## History
+
+- Section 567: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

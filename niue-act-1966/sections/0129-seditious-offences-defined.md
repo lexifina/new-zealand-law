@@ -1,17 +1,7 @@
 # Section 129: Seditious offences defined
 
-- **(1)** A seditious intention is an intention to excite disaffection against Her Majesty, or against the Parliament or Government of New Zealand, or against the Government of Niue, or to excite such hostility or ill will between different classes of the inhabitants of Niue as may be injurious to the public welfare, or to incite, encourage, or procure lawlessness, violence, or disorder in Niue, or to procure otherwise than by lawful means the alteration of any matter affecting the laws, Government, or constitution of Niue:
+*[repealed]*
 
-  Provided that no one shall be deemed to have a seditious intention only because he intends in good faith—
+## History
 
-  - **(a)** To show that Her Majesty has been misled or mistaken in her measures; or
-
-  - **(b)** To point out errors or defects in the Parliament or Government of New Zealand or in the Government of Niue; or to incite the inhabitants of Niue to attempt to procure by lawful means the alteration of any matter affecting the laws, government, or constitution of Niue; or
-
-  - **(c)** To point out, with a view to their removal, matters producing or having a tendency to produce hostility or ill will between different classes of the inhabitants of Niue.
-
-- **(2)** Seditious words are words expressive of a seditious intention.
-
-- **(3)** A seditious libel is a libel expressive of a seditious intention.
-
-- **(4)** A seditious conspiracy is an agreement between 2 or more persons to carry into execution a seditious intention.
+- Section 129: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

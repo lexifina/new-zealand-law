@@ -1,11 +1,7 @@
 # Section 87: Rehearing of criminal proceedings
 
-- **(1)** Where on the hearing of any information the accused has been convicted, the High Court may, if it thinks fit, grant a rehearing of the information, either as to the whole matter or only as to the sentence, upon such terms as the Court thinks fit.
+*[repealed]*
 
-- **(2)** When a rehearing has been granted, the conviction or, as the case may be, the sentence only shall immediately cease to have effect.
+## History
 
-- **(3)** If a rehearing is granted in any case where the accused was on conviction sentenced to a term of imprisonment that has not expired, but the hearing is not proceeded with immediately, the Court may, subject to the provisions of section 257 of this Act, remand the accused in custody until the date appointed for the rehearing.
-
-- **(4)** On any rehearing the Court shall have the same powers and shall follow the same procedure as if it were the first hearing.
-
-- **(5)** If the defendant does not appear on the date set down for the rehearing of any information, the Court may, if it thinks fit, without rehearing the case direct that the original conviction or sentence, as the case may be, shall be restored.
+- Section 87: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

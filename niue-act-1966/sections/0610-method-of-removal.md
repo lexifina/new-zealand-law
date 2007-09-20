@@ -4,4 +4,4 @@ On the issue of any such warrant for the removal of any person to New Zealand, h
 
 ## History
 
-- The words Director of Health were substituted for the words Chief Medical Officer by section 18(3)(b) of the Niue Amendment Act 1971.
+- Section 610: amended, on 9 December 1971, by section 18(3)﻿(b) of the Niue Amendment Act 1971 (1971 No 143).

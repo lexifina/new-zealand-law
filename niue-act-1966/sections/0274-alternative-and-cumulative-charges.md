@@ -1,7 +1,7 @@
 # Section 274: Alternative and cumulative charges
 
-- **(1)** Subject to the provisions of this section, in any prosecution in the High Court the information of the prosecutor may relate to 2 or more distinct offences, whether alternative or cumulative.
+*[repealed]*
 
-- **(2)** No information for the offence of murder shall charge any other offence except manslaughter.
+## History
 
-- **(3)** No information for the offence of rape shall charge any other offence except indecent assault and an attempt to commit rape.
+- Section 274: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

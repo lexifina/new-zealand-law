@@ -1,3 +1,7 @@
 # Section 228: Conspiracy
 
-Every one who conspires with any other person to commit any offence punishable by imprisonment is liable to imprisonment for a term not exceeding half the longest term to which a person committing the said offence may be sentenced.
+*[repealed]*
+
+## History
+
+- Section 228: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

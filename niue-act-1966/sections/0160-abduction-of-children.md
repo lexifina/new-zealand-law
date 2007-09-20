@@ -1,9 +1,7 @@
 # Section 160: Abduction of children
 
-- **(1)** Every one is liable to imprisonment for a term not exceeding 2 years who, with intent to deprive any parent or guardian or other person having the lawful charge of any child under the age of 14 years of the possession of that child, unlawfully—
+*[repealed]*
 
-  - **(a)** Takes or entices away or detains the child; or
+## History
 
-  - **(b)** Receives the child knowing it to have been so dealt with.
-
-- **(2)** Nothing in this section shall extend to any one who gets possession of any child claiming in good faith a right to the possession of the child.
+- Section 160: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,3 +1,7 @@
 # Section 214: Provoking breach of the peace
 
-Every one is liable to a fine not exceeding $10 who uses any threatening, abusive, or insulting words or behaviour in any public place with intent to provoke a breach of the peace or whereby a breach of the peace may be occasioned.
+*[repealed]*
+
+## History
+
+- Section 214: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

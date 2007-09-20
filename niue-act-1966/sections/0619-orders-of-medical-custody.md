@@ -6,4 +6,4 @@
 
 ## History
 
-- In subsection (2) the reference to the Cabinet of Ministers was substituted for a reference to the Resident Commissioner by section 2(2)(c) of the Niue Amendment Act 1974.
+- Section 619(2): amended, at 11 pm on 19 October 1974, pursuant to section 2(2)﻿(c) of the Niue Amendment Act 1974 (1974 No 43).

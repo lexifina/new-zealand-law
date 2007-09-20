@@ -1,3 +1,7 @@
 # Section 497: Niuean land not assets for payment of debts
 
-The interest of any person in Niuean land shall not upon his death be assets available for the payment of his debts and liabilities, whether to the Crown or otherwise; but this section shall not affect the operation of any charge to which that land is subject at the death of the deceased.
+*[repealed]*
+
+## History
+
+- Section 497: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

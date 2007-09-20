@@ -1,3 +1,7 @@
-# Section 259: Constitution of Court on criminal trials
+# Section 259: Constitution of court on criminal trials
 
-Every criminal trial in the High Court shall take place before one Judge of that Court sitting with or without assessors in accordance with the provisions of this Part of this Act.
+*[repealed]*
+
+## History
+
+- Section 259: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

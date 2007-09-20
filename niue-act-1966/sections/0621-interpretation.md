@@ -1,11 +1,7 @@
 # Section 621: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+*[repealed]*
 
-**Intoxicating liquor** means alcohol and any liquor containing alcohol; but, except as may be otherwise provided by any Ordinance or regulation, does not include—
+## History
 
-- **(a)** Perfumery or medicinal preparations containing spirit:
-
-- **(b)** Methylated spirit and other preparations containing spirit but not suitable for human consumption:
-
-- **(c)** Fermented or other liquor which on analysis is found to contain 2 or fewer parts percent of proof spirit.
+- Section 621: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

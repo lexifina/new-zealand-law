@@ -1,3 +1,7 @@
 # Section 271: Concurrence of Judge
 
-If the Judge is of opinion that the accused should not be convicted, or if fewer than 4 of the assessors concur in his conviction, the accused shall be acquitted.
+*[repealed]*
+
+## History
+
+- Section 271: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

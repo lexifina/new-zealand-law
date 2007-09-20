@@ -1,11 +1,7 @@
 # Section 189: Ineffectual defences to charge of theft
 
-Without in any way limiting the generality of the foregoing definition of theft, a person shall be deemed guilty of theft notwithstanding the fact—
+*[repealed]*
 
-- **(a)** That at the time of the theft he was in lawful possession of the property stolen; or
+## History
 
-- **(b)** That he had himself a lawful interest in the property stolen, whether as a partner, co-owner, bailee, bailor, mortgagee, mortgagor, or otherwise howsoever; or
-
-- **(c)** That he was a trustee of the property stolen; or
-
-- **(d)** That the property stolen was vested in him as an executor or administrator.
+- Section 189: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

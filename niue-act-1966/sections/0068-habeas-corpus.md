@@ -1,3 +1,7 @@
 # Section 68: Habeas corpus
 
-The High Court may, on the application of any person, make an order for the release of any person from unlawful imprisonment or detention, or for the production before the Court of any person alleged to be unlawfully imprisoned or detained, and every person who disobeys any such order shall be guilty of contempt of the High Court.
+*[repealed]*
+
+## History
+
+- Section 68: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

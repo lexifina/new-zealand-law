@@ -1,7 +1,7 @@
 # Section 491: Niuean land not to vest in administrator
 
-The interest of a Niuean in Niuean land shall in no case vest in his administrator by virtue of letters of administration.
+*[repealed]*
 
 ## History
 
-- Section 491 was substituted by section 102(1) Niue Amendment Act (No 2) 1968.
+- Section 491: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

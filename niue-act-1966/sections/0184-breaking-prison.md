@@ -1,3 +1,7 @@
 # Section 184: Breaking prison
 
-Every one is liable to imprisonment for a term not exceeding 5 years who by force breaks any prison with intent to set at liberty himself or any other person confined therein.
+*[repealed]*
+
+## History
+
+- Section 184: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

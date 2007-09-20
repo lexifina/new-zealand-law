@@ -1,3 +1,7 @@
 # Section 102: Penalty for contempt
 
-Every person who commits contempt of the High Court is liable to imprisonment for a term not exceeding 6 months or a fine not exceeding $100.
+*[repealed]*
+
+## History
+
+- Section 102: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

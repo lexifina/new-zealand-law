@@ -1,3 +1,7 @@
 # Section 298: Power to administer oaths
 
-All Courts are hereby empowered to administer an oath to all such witnesses as are lawfully called or voluntarily come before them, or to take the affirmation of any such witness instead of an oath.
+*[repealed]*
+
+## History
+
+- Section 298: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

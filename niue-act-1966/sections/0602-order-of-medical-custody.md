@@ -1,3 +1,7 @@
 # Section 602: Order of medical custody
 
-If the Court is satisfied on the examination of the person so alleged to be of unsound mind, and on hearing such further evidence (if any) as the Court thinks necessary, that he is of unsound mind and that his detention in medical custody is necessary in his own interests or for the safety of other persons, the Court may make an order (hereinafter called an order of medical custody) committing him to medical custody for such period as the Court thinks fit, not exceeding 6 months.
+*[repealed]*
+
+## History
+
+- Section 602: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

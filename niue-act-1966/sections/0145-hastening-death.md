@@ -1,3 +1,7 @@
 # Section 145: Hastening death
 
-Every one who hastens the death of any person from any disease or disorder from which he is already suffering shall be deemed to have caused the death of that person.
+*[repealed]*
+
+## History
+
+- Section 145: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

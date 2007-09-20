@@ -1,3 +1,7 @@
 # Section 89: Effect of writ of possession
 
-A writ of possession shall authorise the officer to whom it is addressed to deliver to any party named in the writ possession of any land or of any chattels specified in the writ, and for that purpose to eject any other person from the land, or to seize and take possession of any such chattels.
+*[repealed]*
+
+## History
+
+- Section 89: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

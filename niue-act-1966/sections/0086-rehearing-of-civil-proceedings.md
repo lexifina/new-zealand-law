@@ -1,5 +1,7 @@
 # Section 86: Rehearing of civil proceedings
 
-On application made at any time within 14 days after the date of any judgment given by the High Court in its civil jurisdiction, the Court may, if it thinks fit, rehear the matter, and may on the rehearing either affirm, reverse, or vary the judgment:
+*[repealed]*
 
-Provided that the Court may rehear the matter on an application made more than 14 days after the date of the judgment, if the Court is satisfied that the application could not reasonably be made sooner.
+## History
+
+- Section 86: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

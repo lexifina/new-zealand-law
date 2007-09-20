@@ -1,3 +1,7 @@
 # Section 512: Enforcement of trusts
 
-The Land Court shall have jurisdiction to enforce, by injunction or otherwise, as against any trustee under this Part of this Act, the obligations of his trust, and to hear and determine as against any such trustee any pecuniary claim arising out of a breach of trust.
+*[repealed]*
+
+## History
+
+- Section 512: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

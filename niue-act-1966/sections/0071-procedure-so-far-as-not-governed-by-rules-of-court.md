@@ -1,3 +1,7 @@
-# Section 71: Procedure so far as not governed by rules of Court
+# Section 71: Procedure so far as not governed by rules of court
 
-Subject to the provisions of this Act and of rules of Court, the practice and procedure of the High Court in the exercise of its civil and criminal jurisdiction shall be such as the Court thinks in each case to be most consistent with natural justice and convenience.
+*[repealed]*
+
+## History
+
+- Section 71: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

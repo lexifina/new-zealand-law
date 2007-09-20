@@ -1,5 +1,7 @@
 # Section 552: Evidence
 
-- **(1)** The evidence of the mother of the child or of any woman who is with child as aforesaid shall not be necessary for the making of an affiliation order.
+*[repealed]*
 
-- **(2)** No person shall be adjudged to be the father of a child upon the evidence of the mother or of a woman who is with child as aforesaid, unless her evidence is corroborated in some material particular to the satisfaction of the Court.
+## History
+
+- Section 552: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

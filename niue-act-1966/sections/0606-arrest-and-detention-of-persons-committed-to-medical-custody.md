@@ -1,7 +1,7 @@
 # Section 606: Arrest and detention of persons committed to medical custody
 
-Any person against whom an order of medical custody has been so made may thereupon be arrested by any constable or Medical Officer, and shall, while the order remains in force, be detained at such hospitals or other places in Niue, and in the custody of such Medical Officer, as may from time to time be determined in that behalf by the Director of Health, either generally or in respect of any particular case or class of cases.
+*[repealed]*
 
 ## History
 
-- The words Director of Health were substituted for the words Chief Medical Officer by section 18(3)(b) of the Niue Amendment Act 1971.
+- Section 606: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,5 +1,7 @@
 # Section 82: Security for costs
 
-- **(1)** In any civil proceedings and at any stage thereof, the High Court may require a plaintiff or applicant resident out of the jurisdiction of the High Court to deposit any sum of money as security for costs, and may stay the proceedings pending the making of that deposit.
+*[repealed]*
 
-- **(2)** When any sum has been so deposited as security for costs, it shall be disposed of in such manner as the Court directs.
+## History
+
+- Section 82: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

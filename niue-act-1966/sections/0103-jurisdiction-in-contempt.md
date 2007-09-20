@@ -1,7 +1,7 @@
 # Section 103: Jurisdiction in contempt
 
-The offence of contempt of the High Court shall be punishable by the High Court either—
+*[repealed]*
 
-- **(a)** In the ordinary course of the criminal jurisdiction of that Court; or
+## History
 
-- **(b)** In accordance with the provisions of section 104 of this Act.
+- Section 103: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

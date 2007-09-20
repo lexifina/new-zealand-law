@@ -1,3 +1,7 @@
 # Section 604: Cancellation of order
 
-Any such order may be at any time cancelled by the High Court.
+*[repealed]*
+
+## History
+
+- Section 604: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

@@ -1,5 +1,7 @@
 # Section 262: Judge with or without assessors as he thinks fit
 
-- **(1)** In all other criminal trials, the Judge shall sit without assessors, unless the Court in its discretion orders otherwise, either on its own motion or on the application *ex parte* or otherwise of either the prosecutor or the accused.
+*[repealed]*
 
-- **(2)** If the Judge sits without assessors, he shall have no power to impose any term of imprisonment exceeding 12 months, whatever may be the maximum term of imprisonment otherwise provided by law for the offence.
+## History
+
+- Section 262: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).

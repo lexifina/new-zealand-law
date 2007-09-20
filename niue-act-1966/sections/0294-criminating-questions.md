@@ -1,3 +1,7 @@
 # Section 294: Criminating questions
 
-Nothing in this Part of this Act shall take away or affect the privilege of any witness to refuse to answer any question which may tend to criminate him.
+*[repealed]*
+
+## History
+
+- Section 294: repealed, on 20 September 2007, by section 5 of the Niue Amendment Act 2007 (2007 No 71).
