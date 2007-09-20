@@ -416,11 +416,9 @@
 
   **Registrar** means,—
 
-  - **(a)** In sections 7 and 67 of this Act, a person for the time being holding the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the Companies Act 1993:
+  - **(a)** In sections 67A to 68B , 68G, 68I, and 68K, a person for the time being holding the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the Companies Act 1993:
 
   - **(b)** In all other sections of this Act, the Registrar of Companies appointed in accordance with the Companies Act 1993 and, pursuant to sections 357 and 358 of that Act, includes every Deputy Registrar of Companies, District Registrar of Companies, and Assistant Registrar of Companies appointed in accordance with that Act:
-
-> Registrar: this definition was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
   **Regulations** means regulations made under section 70 of this Act
 
@@ -528,5 +526,7 @@
 
 ## History
 
+- Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Securities Amendment Act 2007 (2007 No 79).
+- Registrar: this definition was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (2) was inserted, as from 16 December 1982, by section 2(12) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (2) was repealed by section 3(22) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.

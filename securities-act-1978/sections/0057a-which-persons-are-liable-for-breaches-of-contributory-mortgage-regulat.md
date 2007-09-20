@@ -16,7 +16,7 @@
 
   - **(b)** He or she had reasonable grounds to believe and did, up to the time that he or she learned of the breach, believe that the contributory mortgage broker had complied with the regulations made under this Act; and
 
-  - **(c)** Upon becoming aware of the breach he or she forthwith gave reasonable notice of the breach to the District Registrar of Companies at Wellington and any person to whom such notice is required to be given pursuant to regulations made under this Act.
+  - **(c)** Upon becoming aware of the breach he or she forthwith gave reasonable notice of the breach to the Registrar and any person to whom such notice is required to be given pursuant to regulations made under this Act.
 
 ## History
 
@@ -25,3 +25,4 @@
 - Subsection (1) was substituted, as from 25 October 2006, by section 9(2) Securities Amendment Act 2006 (2006 No 46). *See* section 23 of that Act as to the transitional validation for small employer superannuation schemes. *See* section 24 of that Act as to the transitional provision for existing offences and contraventions.
 - Subsection (2) was amended, as from 3 May 2001, pursuant to section 5(c) Securities Amendment Act 2001 (2001 No 25), by inserting after the word he the words or she.
 - Subsection (2)(a) was amended, as from 3 May 2001, pursuant to section 5(d) Securities Amendment Act 2001 (2001 No 25), by inserting after the word his the words or her.
+- Section 57A(2)(c): amended, on 20 September 2007, by section 5 of the Securities Amendment Act 2007 (2007 No 79).
