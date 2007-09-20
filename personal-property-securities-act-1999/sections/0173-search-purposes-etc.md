@@ -34,10 +34,14 @@ A search of the register may be carried out only by the following persons for th
 
 - **(k)** Any news medium for the purpose of verifying or establishing, in relation to a particular record, a fact that relates to its news activities:
 
-- **(l)** A person for the purpose of advising another person in connection with any of the purposes referred to in paragraphs (a) to (k).
+- **(ka)** the Registrar for a purpose that relates to any of the functions, duties, and powers exercisable by the Registrar in relation to this Act:
+
+- **(l)** A person for the purpose of advising another person in connection with any of the purposes referred to in paragraphs (a) to (ka).
 
 ## History
 
 - Paragraph (c)(iia) was inserted, as from 15 April 2004, by section 25(1) Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Paragraph (c)(iv) was inserted, as from 15 April 2004, by section 25(2) Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Paragraph (j) was amended, as from 15 December 2005, by section 4 Personal Property Securities Amendment Act 2005 (2005 No 110) by substituting the words bailiff of the High Court of New Zealand or of any other court for the words court bailiff.
+- Section 173(ka): inserted, on 20 September 2007, by section 7(1) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 173(l): amended, on 20 September 2007, by section 7(2) of the Personal Property Securities Amendment Act 2007 (2007 No 72).

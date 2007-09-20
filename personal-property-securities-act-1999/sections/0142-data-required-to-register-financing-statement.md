@@ -2,13 +2,21 @@
 
 - **(1)** The following data must be contained in the financing statement in order to register it:
 
-  - **(a)** The name and address of the debtor or, if the debtor is an organisation, the name of the organisation and the name and address of the person acting on its behalf:
+  - **(a)** if the debtor is an individual, the debtor's name, address, and date of birth or, if the debtor is an organisation,—
 
-  - **(b)** The debtor's date of birth (if the debtor is an individual):
+    - **(i)** the name and address of the organisation; and
+
+    - **(ii)** the name or job title, and contact details, of the person acting on its behalf:
+
+  - **(b)**
 
   - **(c)** If the debtor is an organisation that is incorporated, the unique number assigned to it on its incorporation:
 
-  - **(d)** The name and address of the secured party or, if the secured party is an organisation, the name of the organisation and the name and address of the person acting on its behalf:
+  - **(d)** if the secured party is an individual, the secured party's name and address or, if the secured party is an organisation,—
+
+    - **(i)** the name and address of the organisation; and
+
+    - **(ii)** the name or job title, and contact details, of the person acting on its behalf:
 
   - **(e)** A description of the collateral, including its serial number if required by this Act or by the regulations:
 
@@ -20,5 +28,8 @@
 
 ## History
 
+- Section 142(1)(a): substituted, on 20 September 2007, by section 5(1) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 142(1)(b): repealed, on 20 September 2007, by section 5(1) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
+- Section 142(1)(d): substituted, on 20 September 2007, by section 5(2) of the Personal Property Securities Amendment Act 2007 (2007 No 72).
 - Subsection (1)(e) was amended, as from 15 April 2004, by section 20(1) Personal Property Securities Amendment Act 2004 (2004 No 30) by omitting the words or authorised.
 - Subsection (2) was inserted, as from 15 April 2004, by section 20(2) Personal Property Securities Amendment Act 2004 (2004 No 30).
