@@ -2,7 +2,7 @@
 
 *Made under s 89*
 
-The code of practice must specify minimum requirements to be included in any occupation right agreement in relation to the following topics:
+The code of practice must specify minimum requirements to be given effect to in any occupation right agreement in relation to the following topics:
 
 ## 1: Staffing of retirement village
 
@@ -105,3 +105,5 @@ The matters that must be addressed in the code of practice are—
 ## 10: Communication
 
 The matters that must be addressed in the code of practice are requirements in relation to communication by the operator of a retirement village with residents or intending residents for whom English is a second language or whose ability to communicate is limited.
+
+> Schedule 5: amended, on 20 September 2007, by section 4 of the Retirement Villages Amendment Act 2007 (2007 No 78).
