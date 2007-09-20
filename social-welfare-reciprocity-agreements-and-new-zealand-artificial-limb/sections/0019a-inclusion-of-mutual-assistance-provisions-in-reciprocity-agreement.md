@@ -42,5 +42,6 @@
 
 ## History
 
-- Sections 19A to 19D were inserted, as from 23 November 2000, by section 6 Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Subsections (3) and (4) were amended, as from 27 April 2002, by section 4 Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8), by substituting the words is subject to for the word contains.
+- Section 19A: inserted, on 23 November 2000, by section 6 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 19A(3): amended, on 27 April 2002, by section 4 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 19A(3): amended, on 27 April 2002, by section 4 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).

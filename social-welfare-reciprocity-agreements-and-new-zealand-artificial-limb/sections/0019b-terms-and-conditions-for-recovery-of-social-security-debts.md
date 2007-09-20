@@ -52,7 +52,7 @@
 
 ## History
 
-- Sections 19A to 19D were inserted, as from 23 November 2000, by section 6 Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Subsection (1)(a)(ii) was substituted, as from 27 April 2002, by section 5(1) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
-- Subsection (1)(fa) was inserted, as from 27 April 2002, by section 5(2) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
-- Subsection (1A) was inserted, as from 27 April 2002, by section 5(3) Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 19B: inserted, on 23 November 2000, by section 6 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 19B(1)(a)(ii): substituted, on 27 April 2002, by section 5(1) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 19B(1)(fa): inserted, on 27 April 2002, by section 5(2) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 19B(1A): inserted, on 27 April 2002, by section 5(3) of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).

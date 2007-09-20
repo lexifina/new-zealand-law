@@ -20,5 +20,4 @@
 
 ## History
 
-- Section 2 was substituted, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 2 was substituted, as from 23 November 2000, by section 4(1)Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 2: substituted, on 23 November 2000, by section 4(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).

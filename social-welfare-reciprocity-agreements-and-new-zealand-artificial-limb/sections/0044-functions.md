@@ -2,14 +2,18 @@
 
 The functions of the Board are—
 
-- **(a)** To manufacture, import, export, market, distribute, supply, fit, repair, and maintain artificial limbs and similar devices:
+- **(a)** to manufacture, import, export, market, distribute, supply, fit, repair, and maintain artificial limbs and similar devices:
 
-- **(b)** To provide rehabilitative and other services to persons in connection with artificial limbs and similar devices:
+- **(b)** to provide rehabilitative and other services to persons in connection with artificial limbs and similar devices:
 
-- **(c)** To carry out research and development in relation to artificial limbs and similar devices:
+- **(c)** to carry out research and development in relation to artificial limbs and similar devices:
 
-- **(d)** To advise the Minister on matters relating to artificial limbs and similar devices.
+- **(d)** to advise the Minister on matters relating to artificial limbs and similar devices.
 
 ## History
 
-- This was amended, as from 30 June 1993, by section 6 Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58) by inserting the words and similar devices wherever they occur, and by adding the words in connection in para (b).
+- Section 44(a): amended, on 30 June 1993, by section 6(a) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
+- Section 44(b): amended, on 30 June 1993, by section 6(a) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
+- Section 44(b): amended, on 30 June 1993, by section 6(b) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
+- Section 44(c): amended, on 30 June 1993, by section 6(a) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).
+- Section 44(d): amended, on 30 June 1993, by section 6(a) of the Social Welfare (Transitional Provisions) Amendment Act 1993 (1993 No 58).

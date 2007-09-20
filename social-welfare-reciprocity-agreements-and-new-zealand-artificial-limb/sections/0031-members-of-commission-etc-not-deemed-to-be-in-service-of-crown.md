@@ -4,4 +4,4 @@ No person, by reason only that he or she is a member of a committee appointed un
 
 ## History
 
-- Section 31 was amended, as from 1 April 1991, by section 2(2) Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4) by omitting the words of the Social Welfare Commission or of a District Executive Committee or of an Area Welfare Executive Committee or.
+- Section 31: amended, on 1 April 1991, by section 2(2) of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).

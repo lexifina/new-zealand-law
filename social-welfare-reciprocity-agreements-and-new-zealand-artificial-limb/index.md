@@ -11,11 +11,17 @@
 
 ### Part 1: Monetary benefits
 
-> The heading Transitional retirement benefit was inserted, as from 1 April 1994, by section 3(1) Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149). *See* section 3(3) of that Act as to this section being deemed to be repealed on 31 March 2004.
+> Heading: repealed, on 12 October 2001, pursuant to section 77 of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 
-> This heading was inserted, as from 1 October 1999, by section 5 Social Welfare (Transitional Provisions—Special Portability Arrangement) Amendment Act 1999 (1999 No 80).
+> Heading: repealed, on 31 March 2004, pursuant to section 3(3) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 
-> Sections 17 to 18B were repealed, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
+> Heading: repealed, on 15 April 2003, pursuant to section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+
+> Heading: repealed, on 15 April 2003, pursuant to section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+
+> Heading: repealed, on 15 April 2003, pursuant to section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+
+> Heading: repealed, on 15 April 2003, pursuant to section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 
 
 *New Zealand superannuation*
@@ -24,11 +30,11 @@
 - [Section 4: Residential qualification for New Zealand superannuation](sections/0004-residential-qualification-for-new-zealand-superannuation.md) *(repealed)*
 - [Section 5: Commencement of New Zealand superannuation](sections/0005-commencement-of-new-zealand-superannuation.md) *(repealed)*
 - [Section 6: Rates of New Zealand superannuation](sections/0006-rates-of-new-zealand-superannuation.md) *(repealed)*
-- [Section 7: Persons receiving New Zealand superannuation entitled to New Zealand superannuation](sections/0007-persons-receiving-new-zealand-superannuation-entitled-to-new-zealand-s.md) *(repealed)*
+- [Section 7: Persons receiving national superannuation entitled to New Zealand superannuation](sections/0007-persons-receiving-national-superannuation-entitled-to-new-zealand-supe.md) *(repealed)*
 
 *Transitional retirement benefit*
 
-- [Section 7A: Transitional Retirement Benefit](sections/0007a-transitional-retirement-benefit.md)
+- [Section 7A: Transitional retirement benefit](sections/0007a-transitional-retirement-benefit.md) *(repealed)*
 
 *Veterans' pensions*
 
@@ -49,7 +55,7 @@
 *Payment overseas of New Zealand superannuation and veterans' pensions*
 
 - [Section 17: Payment overseas of veteran's pension](sections/0017-payment-overseas-of-veteran-s-pension.md) *(repealed)*
-- [Section 17A: Effect of absence from New Zealand on veteran's pensions](sections/0017a-effect-of-absence-from-new-zealand-on-veteran-s-pensions.md) *(repealed)*
+- [Section 17A: Effect of absence from New Zealand on veterans' pensions](sections/0017a-effect-of-absence-from-new-zealand-on-veterans-pensions.md) *(repealed)*
 
 *Special portability arrangement with specified Pacific countries*
 
@@ -103,7 +109,7 @@
 
 *Miscellaneous amendments to Social Security Act 1964 and War Pensions Act 1954*
 
-- [Section 38: Amendments to Social Security Act 1964](sections/0038-amendments-to-social-security-act-1964.md)
+- [Section 38: Amendments to Social Security Act 1964](sections/0038-amendments-to-social-security-act-1964.md) *(repealed)*
 - [Section 39: Amendment to War Pensions Act 1954](sections/0039-amendment-to-war-pensions-act-1954.md)
 - [Section 40: Amending Ombudsmen Act 1975](sections/0040-amending-ombudsmen-act-1975.md)
 - [Section 41: Validation of exercise of Director-General's powers pursuant to a purported delegation](sections/0041-validation-of-exercise-of-director-general-s-powers-pursuant-to-a-purp.md)
@@ -126,5 +132,5 @@
 - [Schedule 1: Rates of New Zealand superannuation and veterans' pensions](schedules/0001-rates-of-new-zealand-superannuation-and-veterans-pensions.md) *(repealed)*
 - [Schedule 2: Payments on death of veteran or veteran's spouse](schedules/0002-payments-on-death-of-veteran-or-veteran-s-spouse.md) *(repealed)*
 - [Schedule 3: Provisions applying in respect of New Zealand Artificial Limb Board](schedules/0003-provisions-applying-in-respect-of-new-zealand-artificial-limb-board.md)
-- [Schedule 4: Rates of transitional retirement benefit](schedules/0004-rates-of-transitional-retirement-benefit.md)
+- [Schedule 4: Rates of transitional retirement benefit](schedules/0004-rates-of-transitional-retirement-benefit.md) *(repealed)*
 - [Schedule 5: Specified Pacific countries](schedules/0005-specified-pacific-countries.md) *(repealed)*

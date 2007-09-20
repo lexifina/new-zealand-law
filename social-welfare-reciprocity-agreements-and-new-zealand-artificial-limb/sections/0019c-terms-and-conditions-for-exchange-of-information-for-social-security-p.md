@@ -24,9 +24,9 @@
 
     - **(v)** in relation to New Zealand, has been agreed to by the Privacy Commissioner under the Privacy Act 1993, the Commissioner having had regard to the information matching guidelines in section 98 of that Act:
 
-  - **(e)** Subject to paragraphs (b) and (c), any information supplied by a party to the other party must be subject to the same privacy protections as any other personal information obtained under the social security laws of the other party:
+  - **(e)** subject to paragraphs (b) and (c), any information supplied by a party to the other party must be subject to the same privacy protections as any other personal information obtained under the social security laws of the other party:
 
-  - **(f)** No party that receives, under the agreement, personal information about any individual from the competent institution of the other party may supply that information to any other country without the prior written consent of that competent institution or the individual concerned:
+  - **(f)** no party that receives, under the agreement, personal information about any individual from the competent institution of the other party may supply that information to any other country without the prior written consent of that competent institution or the individual concerned:
 
   - **(g)** a party must supply the competent institution of the other party with any information required by that institution to answer any questions or to make any report or return required by a person or body authorised to monitor compliance with that party's privacy laws.
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Sections 19A to 19D were inserted, as from 23 November 2000, by section 6 Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Subsection (1)(b) was substituted, as from 27 April 2002, by section 6 Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
+- Section 19C: inserted, on 23 November 2000, by section 6 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 19C(1)(b): substituted, on 27 April 2002, by section 6 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).

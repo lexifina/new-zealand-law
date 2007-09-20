@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 8 to 13A were repealed, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
+- Section 13: repealed, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).

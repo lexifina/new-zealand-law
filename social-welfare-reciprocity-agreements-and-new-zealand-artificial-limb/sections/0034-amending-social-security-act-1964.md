@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 34 was repealed, as from 1 October 1998, by section 12(c) Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 34: repealed, on 1 October 1998, by section 12(c) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
