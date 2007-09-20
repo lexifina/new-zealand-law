@@ -10,8 +10,9 @@
 
 - **(3)** The Minister may require that the agreement be signed by a guarantor for the person, in which case the guarantor is jointly and severally liable with the person under the agreement.
 
-- **(4)** Agreements entered into under this section may be declared, under section 307AC, to be bonded scholarships.
+- **(4)**
 
 ## History
 
 - Sections 139C to 139E were inserted, as from 17 May 2006, by section 36 Education Amendment Act 2006 (2006 No 19).
+- Section 139E(4): repealed, on 20 September 2007, by section 4 of the Education Amendment Act 2007 (2007 No 52).
