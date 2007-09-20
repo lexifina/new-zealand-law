@@ -36,6 +36,8 @@
 
   - **(j)** the name of the provider who received any donated embryo or donated cell from the donor:
 
+  - **(ja)** the donor's reasons for donating:
+
   - **(k)** any number or other symbol used by the provider to identify the donor, if known.
 
 - **(3)** The following persons may give to the Registrar-General, on a form provided by the Registrar-General for the purpose, the information specified in subsection (4):
@@ -121,3 +123,7 @@
 - **(10)** The Registrar-General may decline to give access to information under this section if satisfied, on reasonable grounds, that the disclosure is likely to endanger any person.
 
 - **(11)** The Registrar-General, when giving access to information under this section to a person, must advise the person of the desirability of counselling.
+
+## History
+
+- Section 63(2)(ja): inserted, on 20 September 2007, by section 5 of the Human Assisted Reproductive Technology Amendment Act 2007 (2007 No 63).
