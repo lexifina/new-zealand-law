@@ -1,3 +1,0 @@
-# Section 3: Membership of the Fund, the Bank, and the Corporation
-
-Approval is hereby given to the New Zealand Government's becoming a member of the Fund and of the Bank and of the Corporation in accordance with the Fund Agreement, the Bank Agreement, and the Corporation Agreement, and in accordance with the terms and conditions set out in Schedules 4, 5, and 6 to this Act.
