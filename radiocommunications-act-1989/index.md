@@ -10,7 +10,7 @@
 
 ### Part 1: Administration
 
-- [Section 4: Appointment of Registrar and Deputy Registrar](sections/0004-appointment-of-registrar-and-deputy-registrar.md)
+- [Section 4: Appointment of Registrar and Deputy Registrars](sections/0004-appointment-of-registrar-and-deputy-registrars.md)
 - [Section 5: Register of Radio Frequencies](sections/0005-register-of-radio-frequencies.md)
 - [Section 6: Form of Register](sections/0006-form-of-register.md)
 - [Section 6A: Documents to be received in evidence](sections/0006a-documents-to-be-received-in-evidence.md)
