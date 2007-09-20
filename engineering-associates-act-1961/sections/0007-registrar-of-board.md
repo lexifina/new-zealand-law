@@ -8,9 +8,8 @@
 
 - **(4)** The Board shall operate a personnel policy that complies with the principle of being a good employer.
 
-- **(5)** For the purposes of subsection (4) of this section, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment.
+- **(5)** For the purposes of subsection (4), a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment.
 
 ## History
 
-- A reference to the State Sector Act 1988 was substituted for the repealed Public Service Act 1912 by section 90(a) State Sector Act 1988 (1988 No 20).
-- Section 7 was substituted, as from 2 September 1996, by section 2 Engineering Associates Amendment Act 1996 (1996 No 120).
+- Section 7: replaced, on 2 September 1996, by section 2 of the Engineering Associates Amendment Act 1996 (1996 No 120).

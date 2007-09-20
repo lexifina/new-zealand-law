@@ -8,4 +8,4 @@
 
 - **(4)** Every person registered under this Act who at any time changes his address as appearing in the register shall, within 3 months thereafter, send to the Registrar a notice of his new address; and the Registrar shall thereupon correct the entry in the register relating to that person accordingly.
 
-- **(5)** Every person registered under this Act who fails to comply with the provisions of subsection (4) of this section commits an offence and is liable on summary conviction to a fine not exceeding $10.
+- **(5)** Every person registered under this Act who fails to comply with the provisions of subsection (4) commits an offence and is liable on summary conviction to a fine not exceeding 5 pounds.

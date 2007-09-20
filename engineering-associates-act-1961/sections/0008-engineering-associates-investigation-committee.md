@@ -2,12 +2,12 @@
 
 - **(1)** There shall be a Committee to be called the Engineering Associates Investigation Committee.
 
-- **(2)** The Committee shall consist of 3 members to be appointed by the Minister on the joint nomination of the Councils of the Associations.
+- **(2)** The Committee shall consist of 3 members to be appointed by the Minister on the joint nomination of the Councils of the associations.
   One of the said members shall be so appointed as Chairman of the Committee.
 
-- **(3)** No person shall be appointed as a member of the Committee unless he is a member of an Association and is registered under this Act, and no member of the Board shall be appointed as a member of the Committee.
+- **(3)** No person shall be appointed as a member of the Committee unless he is a member of an association and is registered under this Act, and no member of the Board shall be appointed as a member of the Committee.
 
-- **(4)** Except as otherwise provided in section 10 of this Act, every member of the Committee shall hold office for a period of one year, but may from time to time be reappointed.
+- **(4)** Except as otherwise provided in section 10, every member of the Committee shall hold office for a period of 1 year, but may from time to time be reappointed.
 
 - **(5)** The decision of any 2 members of the Committee shall be the decision of the Committee.
 

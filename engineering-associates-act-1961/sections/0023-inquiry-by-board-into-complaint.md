@@ -7,7 +7,7 @@
 
 - **(3)** Every complaint that is referred or made to the Board by the Investigation Committee shall be prosecuted at the inquiry by such person as that Committee shall appoint.
 
-- **(4)** At any inquiry, any Association and any person so appointed by the Investigation Committee may be heard and may be represented by counsel or otherwise.
+- **(4)** At any inquiry, any association and any person so appointed by the Investigation Committee may be heard and may be represented by counsel or otherwise.
 
 - **(5)** The Board, by notice in writing under the hand of its Chairman or the Registrar, may require any person to attend and give evidence before it at any such inquiry.
 
@@ -15,12 +15,12 @@
 
 - **(7)** Every person commits an offence against this Act who without lawful justification refuses or fails to give evidence when required to do so by the Board, or to answer truly and fully any question put to him by the Board.
 
-- **(8)** Witnesses and counsel shall have the same privileges and immunities in relation to inquiries before the Board as if they were proceedings in a Court of law.
+- **(8)** Witnesses and counsel shall have the same privileges and immunities in relation to inquiries before the Board as if they were proceedings in a court of law.
 
 - **(9)** Every witness giving evidence or intending to give evidence at any inquiry before the Board shall be entitled in the discretion of the Board to such sum for his expenses and loss of time as the Board may determine, which sum shall be paid out of the funds of the Board:
 
-  Provided that the sum which may be so paid to any witness shall not exceed the amount to which he would have been entitled for expenses and loss of time if the inquiry had been a proceeding in a District Court.
+  provided that the sum which may be so paid to any witness shall not exceed the amount to which he would have been entitled for expenses and loss of time if the inquiry had been a proceeding in a District Court.
 
 ## History
 
-- Subsection (9) was amended pursuant to section 18(2) District Courts Amendment Act 1979 by substituting the words District Court for the words Magistrate's Court.
+- Section 23(9): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

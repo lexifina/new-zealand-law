@@ -8,7 +8,7 @@
 
 - **(4)** On any appeal under this section the decision of the Appeal Tribunal shall be final and conclusive.
 
-- **(5)** On any appeal under this section the Appeal Tribunal may make an order for the payment by or to the Board or an Association or the appellant, as the case may be, of the costs incurred in respect of the appeal, including the costs and expenses of the Appeal Tribunal, and in any such case the costs so awarded may be recovered in any Court of competent jurisdiction as a debt due by the party against whom they have been awarded to the party in whose favour they have been awarded.
+- **(5)** On any appeal under this section the Appeal Tribunal may make an order for the payment by or to the Board or an association or the appellant, as the case may be, of the costs incurred in respect of the appeal, including the costs and expenses of the Appeal Tribunal, and in any such case the costs so awarded may be recovered in any court of competent jurisdiction as a debt due by the party against whom they have been awarded to the party in whose favour they have been awarded.
 
 - **(6)** From the time an appeal is lodged under this section until a decision is given by the Appeal Tribunal, any appellant who was registered under the provisions of this Act shall be deemed to remain so registered.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (2) was amended pursuant to section 18(2) District Courts Amendment Act 1979 by substituting the words District Court Judge for the word Magistrate.
+- Section 25(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

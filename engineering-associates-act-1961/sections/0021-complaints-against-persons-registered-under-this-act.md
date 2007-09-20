@@ -1,6 +1,6 @@
 # Section 21: Complaints against persons registered under this Act
 
-- **(1)** Every person (other than the Investigation Committee) who seeks to make a formal complaint that any person who is registered under this Act has been guilty of any misconduct, or convicted of any offence, for which his name may be removed from the register in accordance with section 22 of this Act shall make the complaint to the Registrar.
+- **(1)** Every person (other than the Investigation Committee) who seeks to make a formal complaint that any person who is registered under this Act has been guilty of any misconduct, or convicted of any offence, for which his name may be removed from the register in accordance with section 22 shall make the complaint to the Registrar.
 
 - **(2)** Every such complaint shall be in writing and shall, if the Registrar or the Investigation Committee so requires, be supported by such statutory declarations as the Registrar or the Committee may require.
 
