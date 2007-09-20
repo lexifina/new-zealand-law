@@ -58,7 +58,7 @@
 
 *Certificate of no impediment*
 
-- [Section 25: Registrar may issue certificate of no impediment](sections/0025-registrar-may-issue-certificate-of-no-impediment.md)
+- [Section 25: Registrar-General may issue certificate of no impediment](sections/0025-registrar-general-may-issue-certificate-of-no-impediment.md)
 
 #### Subpart 2: Civil union celebrants
 
