@@ -21,6 +21,7 @@
 | Companies Act 1955 | Sections 7, 105, 111, 118, 119, 128, and 200 |
 | Marriage Act 1955 | Section 7 |
 | Electoral Act 1956 |  |
+| Building Societies Act 1965 | section 121A |
 | Land Transfer Regulations 1966 | Regulation 5 |
 | Medical Auxiliaries Act 1966 |  |
 | Insolvency Act 1967 | Section 118 |
@@ -56,7 +57,6 @@
 | Local Electoral Act 2001 | Sections 38 and 109 |
 | Chartered Professional Engineers of New Zealand Act 2002 | Sections 16 to 19 |
 | Climate Change Response Act 2002 | Sections 18, 20, 26, 27, and 28 |
-| Civil Union Act 2004 | section 29 |
 | Local Government (Rating) Act 2002 | Section 27 |
 | Trade Marks Act 2002 | Section 181 |
 | Motor Vehicle Sales Act 2003 | Sections 52 to 73 |
@@ -64,8 +64,9 @@
 | Health Practitioners Competence Assurance Act 2003 | section 137 |
 | Gambling Act 2003 | section 204 |
 | Wine Act 2003 | Sections 17, 47, and 73 |
-| Secondhand Dealers and Pawnbrokers Act 2004 | Section 78 |
 | Building Act 2004 | Sections 216, 273, and 298 |
+| Civil Union Act 2004 | section 29 |
+| Secondhand Dealers and Pawnbrokers Act 2004 | Section 78 |
 | Veterinarians Act 2005 | Section 22 |
 | Registered Architects Act 2005 | sections 18 to 23 |
 
@@ -80,6 +81,8 @@
 > The item relating to the Building Act 1991 was omitted, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72). *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 
 > The item relating to the Building Act 2004 was inserted, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72). *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+
+> Schedule 2 Part 1 Building Societies Act 1965: inserted, on 20 September 2007, by section 8(2) of the Building Societies Amendment Act 2007 (2007 No 43).
 
 > The item relating to the Chartered Professional Engineers of New Zealand Act 2002 was inserted, as from 1 January 2003, by section 72 Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 

@@ -23,9 +23,6 @@
 |  |  |  |
 |  |  |  |
 |  |  | Legal Services Agency, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter |
-| Suspended sentences | Particulars of persons subject to suspended sentence orders or sentences subsequently imposed in respect of the original offences for which suspended sentence orders were made, pursuant to section 21A of the Criminal Justice Act 1985 | Police |
-|  |  | Department of Corrections |
-|  |  |  |
 | Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under section 38(3) or section 63(3) of the Bail Act 2000. | Police |
 
 ### Police records
@@ -61,11 +58,11 @@
 | Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court) |  |  |
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
 | Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
-|  | Ministry of Economic Development (access is limited to information required for purposes of section 9 of the Motor Vehicle Securities Act 1989 by the Registrar of Motor Vehicle Securities) |  |
+|  |  |  |
 | Wanted persons | Particulars concerning persons wanted for arrest | Land Transport New Zealand |
 |  |  | Ministry of Justice (access is limited to obtaining information for the purposes of— |
 |  |  | (a) Section 24 of the Transport Services Licensing Act 1989: |
-|  |  | (b) Carrying out the functions conferred on the Authority by section 17(1) of the Land Transport Act 1993: |
+|  |  | (b) Carrying out the functions conferred on the Authority by section 69(1) of the Land Transport Management Act 2003: |
 |  |  | (c) Carrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
 |  |  | Department for Courts (access is limited to persons wanted in connection with fines enforcement) |
 | Missing persons | Particulars concerning persons missing or required to be located | Land Transport New Zealand (access is limited so as to exclude such particulars as the Police may determine in any case) |
@@ -73,12 +70,12 @@
 | Firearms licences | Particulars of persons authorised to possess firearms in accordance with the Arms Act 1983 | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the Domestic Violence Act 1995) |
 | Protection orders | Details of protection | Department of Corrections orders made under the (access is limited to Domestic Violence Act obtaining information 1995 about any offender who is subject to a protection order while also subject to— |
 |  |  | (a) a full-time custodial sentence (including while released on parole); or |
-|  |  | (b) a sentence of periodic detention, supervision, community service, community programme, or community work; or |
+|  |  | (b) a sentence of supervision or community work; or |
 |  |  | (c) a non-association order. |
 |  |  | Access is for the purpose of managing the offender's sentence in a manner consistent with any protection order.) |
 | Restraining orders | Details of restraining orders made under the Harassment Act 1997 | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to— |
 |  |  | (a) a full-time custodial sentence (including while released on parole); or |
-|  |  | (b) a sentence of periodic detention, supervision, community service, community programme, or community work; or |
+|  |  | (b) a sentence of supervision or community work; or |
 |  |  | (c) a non-association order. |
 |  |  | Access is for the purpose of managing the offender's sentence in a manner consistent with any restraining order.) |
 
@@ -108,13 +105,13 @@
 |  |  | Local authorities authorised under section 112 of this Act |
 |  |  | Serious Fraud Office |
 |  |  | Land Transport New Zealand (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |
-|  |  | (a) Section 190(1) of the Land Transport Act 1998: |
+|  |  | (a) section 69(1) of the Land Transport Management Act 2003: |
 |  |  | (b) The notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626). |
 |  |  | Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter) |
 |  |  | An enforcement authority under the Land Transport Management Act 2003. |
 | Road user charges | Details of licences issued under the Road User Charges Act 1977 and details of the corresponding licence holders | Police (access is limited to obtaining information for the purpose of enforcing the Road User Charges Act 1977) |
 |  | Land Transport New Zealand (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |  |
-|  |  | (a) Section 17(1) of the Land Transport Act 1993: |
+|  |  | (a) section 69(1) of the Land Transport Management Act 2003: |
 |  |  | (b) The notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626). |
 
 ### Department of Corrections records
@@ -126,12 +123,19 @@
 | (b) in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer) |  |  |
 |  |  |  |
 |  | Ministry of Justice |  |
-| Records of prisoners | Particulars of prisoners of prison including the date of release from the prison | Police (access is limited to the location and the date of release of the inmate) |
+| Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison | Police (access is limited to the location and the date of release of the prisoner) Ministry of Justice |
 |  |  |  |
-|  |  | Ministry of Justice |
 
 ## History
 
+- Schedule 5 *Ministry of Justice records* Suspended sentences:repealed, on 20 September 2007, by section 4(1) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Vehicles of interest: amended, on 20 September 2007, by section 4(2)(a) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Wanted persons: amended, on 20 September 2007, by section 4(2)(b) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Protection orders: amended, on 20 September 2007, by section 4(2)(c) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Police records* Restraining orders: amended, on 20 September 2007, by section 4(2)(c) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Ministry of Transport records* Motor vehicles register: amended, on 20 September 2007, by section 4(3) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Ministry of Transport records* Road user charges: amended, on 20 September 2007, by section 4(3) of the Privacy Amendment Act 2007 (2007 No 73).
+- Schedule 5 *Department of Corrections records* Records of prisoners: substituted, on 20 September 2007, by section 4(4) of the Privacy Amendment Act 2007 (2007 No 73).
 - Schedule 5 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by omitting Transport wherever it occurs in the third column and substituting Land Transport Safety Authority of New Zealand.
 - Schedule 5 was amended, as from 20 August 1993, by the same provision by omitting the heading Ministry of Transport Records and substituting the heading Land Transport Safety Authority Records, and by omitting from the second column of Schedule 5 Ministry of Transport where they occur in the part relating to Ministry of Transport Records, and substituting Land Transport Safety Authority of New Zealand.
 - Schedule 5 was amended, as from 1 September 1993, by section 55 Criminal Justice Amendment Act 1993 (1993 No 43) by inserting an item concerning suspended sentences in the part of this Schedule referring to Department of Justice Records.
