@@ -2,7 +2,7 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **AHR procedure** has the meaning given to it by section 14A
+  **AHR procedure** has the meaning given to it by section 15
 
   **de facto partner**
 
@@ -41,3 +41,4 @@
 ## History
 
 - Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section 14 Status of Children Amendment Act 2004 (2004 No 91).
+- Section 14(1) *AHR procedure*: amended, on 20 September 2007, by section 4 of the Status of Children Amendment Act 2007 (2007 No 83).
