@@ -1,3 +1,7 @@
 # Section 580: Arrest and detention of persons committed to medical custody
 
-Any person against whom an order of medical custody has been so made may thereupon be arrested by any constable or Medical Officer, and shall, while the order remains in force, be detained at such hospitals or other places in the Cook Islands, and in the custody of such Medical Officer, as may from time to time be determined in that behalf by the Chief Medical Officer, either generally or in respect of any particular case or class of cases.
+*[repealed]*
+
+## History
+
+- Section 580: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 471: Alienation of things growing on or attached to land deemed an alienation of land
 
-For the purposes of this Act a contract of sale of timber, minerals, crops, or other valuable things attached to or forming part of Native land, or being the produce thereof, shall be deemed to be an alienation of that land, unless the thing so sold or agreed to be sold has been severed from the land before the making of the contract, or is by the terms of the contract to be severed from the land within one year after the making of the contract.
+*[repealed]*
+
+## History
+
+- Section 471: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

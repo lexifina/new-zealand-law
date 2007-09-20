@@ -1,3 +1,7 @@
 # Section 462: Consent of natural parents required
 
-No order of adoption shall be made without the consent of the parents or of the surviving parent (if any) of the child, whether that child is legitimate or illegitimate, save that no such consent shall be required in the case of any parent as to whom the Court is satisfied that he has deserted the child, or that he is for any reason unfit to have the custody and care of the child.
+*[repealed]*
+
+## History
+
+- Section 462: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

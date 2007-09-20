@@ -1,5 +1,7 @@
 # Section 546: Evidence
 
-- **(1)** The evidence of the mother of an illegitimate child or of any woman who is with child as aforesaid shall not be necessary for the making of an affiliation order.
+*[repealed]*
 
-- **(2)** No person shall be adjudged to be the father of an illegitimate child upon the evidence of the mother or of a woman who is with child as aforesaid, unless her evidence is corroborated in some material particular to the satisfaction of the Court.
+## History
+
+- Section 546: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

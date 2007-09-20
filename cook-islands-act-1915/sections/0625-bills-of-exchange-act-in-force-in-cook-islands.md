@@ -1,5 +1,7 @@
 # Section 625: Bills of Exchange Act in force in Cook Islands
 
-- **(1)** The Bills of Exchange Act 1908 shall extend to and be in force in the Cook Islands.
+*[repealed]*
 
-- **(2)** In the application of that Act to the Cook Islands any reference to New Zealand shall be read as a reference to the Cook Islands.
+## History
+
+- Section 625: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

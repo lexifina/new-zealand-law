@@ -1,3 +1,7 @@
 # Section 433: Land to be partitioned into suitable areas
 
-It shall be the duty of the Court so to exercise its jurisdiction in the matter of partition as to avoid, so far as practicable, the subdivision of any land into areas which because of their smallness or their configuration or for any other reason are unsuitable for separate ownership or occupation.
+*[repealed]*
+
+## History
+
+- Section 433: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

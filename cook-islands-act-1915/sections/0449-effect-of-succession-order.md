@@ -1,3 +1,7 @@
 # Section 449: Effect of succession order
 
-A succession order shall, while it remains in force, be conclusive proof of the title of the successor therein named to succeed to the interest therein named if and so far as such interest formed part of the estate of the deceased.
+*[repealed]*
+
+## History
+
+- Section 449: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 145: Enforcement of security
 
-If after such security has been given the defendant leaves the Cook Islands or such island as aforesaid without the leave of the Court, all money so paid into Court or recovered in pursuance of the bond shall become available as the Court directs for the satisfaction of any sum recovered in the action.
+*[repealed]*
+
+## History
+
+- Section 145: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

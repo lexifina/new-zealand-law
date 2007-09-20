@@ -1,3 +1,7 @@
 # Section 512: Offence
 
-If any person acts as a marriage officer in the Cook Islands without being qualified by office or appointment so to act, he shall be guilty of an offence punishable by imprisonment for any term not exceeding 3 years.
+*[repealed]*
+
+## History
+
+- Section 512: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

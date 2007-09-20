@@ -1,3 +1,7 @@
 # Section 422: Native customs to be recognised
 
-Every title to and interest in customary land shall be determined according to the ancient custom and usage of the Natives of the Cook Islands.
+*[repealed]*
+
+## History
+
+- Section 422: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

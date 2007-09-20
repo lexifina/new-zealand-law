@@ -1,3 +1,7 @@
 # Section 522: Misrepresentation as to facts to procure marriage
 
-Every person who, by any wilful misrepresentation made to a marriage officer, procures or attempts to procure the solemnisation by that officer of any marriage shall be guilty of an offence punishable by one year's imprisonment.
+*[repealed]*
+
+## History
+
+- Section 522: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

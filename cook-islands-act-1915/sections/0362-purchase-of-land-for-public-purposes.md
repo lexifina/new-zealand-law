@@ -1,7 +1,7 @@
 # Section 362: Purchase of land for public purposes
 
-The High Commissioner may, for any public purpose, for and in the name of Her Majesty, purchase any Native freehold or European land in the Cook Islands or any undivided interest therein, or acquire by grant or assignment any lease, easement, or other limited right, title, estate, or interest in any such land.
+*[repealed]*
 
 ## History
 
-- This section was substituted for the original section 362 (as amended by section 3(1) of the Cook Islands Amendment Act 1965) by section 2(1) of the Cook Islands Amendment Act 1966.
+- Section 362: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

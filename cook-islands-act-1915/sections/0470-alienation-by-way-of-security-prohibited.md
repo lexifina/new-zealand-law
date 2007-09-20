@@ -1,7 +1,7 @@
 # Section 470: Alienation by way of security prohibited
 
-No Native or descendant of a Native shall be capable of alienating Native freehold land by way of mortgage, charge, or other form of security.
+*[repealed]*
 
 ## History
 
-- The words or descendant of a Native were inserted by section 11(3) of the Cook Islands Amendment Act 1950.
+- Section 470: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

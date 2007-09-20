@@ -1,3 +1,7 @@
 # Section 425: Tenancy in common
 
-When 2 or more persons are named in any freehold order as entitled to land they shall hold the same as tenants in common in the shares expressed in the order.
+*[repealed]*
+
+## History
+
+- Section 425: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

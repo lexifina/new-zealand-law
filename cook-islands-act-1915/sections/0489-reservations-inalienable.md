@@ -1,3 +1,7 @@
 # Section 489: Reservations inalienable
 
-Land included in a Native reservation shall be inalienable, whether to the Crown or to any other person, and whether by will or otherwise; and no freehold order, partition order, or order of exchange shall be made in respect thereof.
+*[repealed]*
+
+## History
+
+- Section 489: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

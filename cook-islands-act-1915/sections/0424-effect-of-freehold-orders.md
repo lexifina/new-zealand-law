@@ -1,3 +1,7 @@
 # Section 424: Effect of freehold orders
 
-Every freehold order shall on the sealing thereof have the effect of vesting the land therein comprised in the persons therein named as entitled thereto for a legal estate in fee simple in possession in the same manner as if the land had been then granted to those persons by the Crown; and the land shall be deemed to have been so granted accordingly, and shall thereupon cease to be customary land and shall become Native freehold land.
+*[repealed]*
+
+## History
+
+- Section 424: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

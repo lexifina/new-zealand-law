@@ -1,3 +1,7 @@
 # Section 610: Effect of freehold order on roads
 
-The making of a freehold order in respect of customary land shall in no way affect the existence of any roads existing on that land at the date of the order.
+*[repealed]*
+
+## History
+
+- Section 610: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

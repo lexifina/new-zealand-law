@@ -1,3 +1,7 @@
 # Section 532: Intervention
 
-By leave of the High Court any person may intervene in a suit for dissolution of marriage for the purpose of opposing the making of a decree for such dissolution.
+*[repealed]*
+
+## History
+
+- Section 532: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 556: Order against non-residents
 
-A maintenance or affiliation order may be made against any defendant otherwise liable although not present or resident in the Cook Islands.
+*[repealed]*
+
+## History
+
+- Section 556: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 454: Estate of Native other than land to be assets for payment of debts
 
-The estate of a Native (other than his interest in Native land) shall upon his death be assets for the payment of his debts and liabilities in the same manner and to the same extent as if he had been a European.
+*[repealed]*
+
+## History
+
+- Section 454: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 413: Pending proceedings may be continued
 
-All proceedings pending in the Cook Islands Land Titles Court at the commencement of this Act may be continued and completed under the corresponding provisions (if any) of this Act, and every order made therein after the commencement of this Act shall be made under and in pursuance of this Act and shall have effect accordingly.
+*[repealed]*
+
+## History
+
+- Section 413: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

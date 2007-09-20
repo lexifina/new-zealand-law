@@ -1,3 +1,7 @@
 # Section 414: Operation of orders heretofore made
 
-All orders made by the Cook Islands Land Titles Court and in force at the commencement of this Act shall continue in full force and effect.
+*[repealed]*
+
+## History
+
+- Section 414: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,5 +1,7 @@
 # Section 629: Demise of the Crown Act in force in Cook Islands
 
-- **(1)** The Demise of the Crown Act 1908 shall extend to and be in force in the Cook Islands.
+*[repealed]*
 
-- **(2)** The term *New Zealand* as used in that Act shall, both in New Zealand and in the Cook Islands, be construed as including the Cook Islands.
+## History
+
+- Section 629: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

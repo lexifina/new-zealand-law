@@ -1,3 +1,7 @@
 # Section 572: Attempting to leave the Cook Islands
 
-Every person shall be deemed to attempt to leave the Cook Islands within the meaning of this Part of this Act who does any act with intent to leave those islands.
+*[repealed]*
+
+## History
+
+- Section 572: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,7 +1,7 @@
 # Section 579: Discharge from custody
 
-Any person so committed to medical custody may be at any time discharged from custody by the High Commissioner, and the order of medical custody shall thereupon lapse.
+*[repealed]*
 
 ## History
 
-- The words in square brackets were substituted for the words Resident Commissioner by section 2(1) of the Cook Islands Amendment Act 1966.
+- Section 579: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

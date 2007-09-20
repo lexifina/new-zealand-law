@@ -1,3 +1,7 @@
 # Section 554: Maintenance money a debt
 
-All money due under a maintenance order shall constitute a debt due by the defendant to the person to whom the money is payable in accordance with the terms of the order.
+*[repealed]*
+
+## History
+
+- Section 554: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

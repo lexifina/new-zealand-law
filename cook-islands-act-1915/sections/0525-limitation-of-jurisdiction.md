@@ -1,3 +1,7 @@
 # Section 525: Limitation of jurisdiction
 
-No decree shall be made for a divorce *a mensa et thoro*, or for restitution of conjugal rights, nor shall any action be brought for criminal conversation.
+*[repealed]*
+
+## History
+
+- Section 525: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

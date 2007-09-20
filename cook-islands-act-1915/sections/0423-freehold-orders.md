@@ -1,7 +1,7 @@
 # Section 423: Freehold orders
 
-On any such investigation and determination the Land Court may make an order (in this Act called a freehold order) defining the area so dealt with, naming the persons found entitled thereto, and specifying their relative interests in the land.
+*[repealed]*
 
 ## History
 
-- The reference to the Land Court was substituted for a reference to the Native Land Court by section 57(4) of the Cook Islands Amendment Act 1964.
+- Section 423: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

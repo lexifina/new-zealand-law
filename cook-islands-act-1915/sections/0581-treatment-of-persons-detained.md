@@ -1,7 +1,7 @@
 # Section 581: Treatment of persons detained
 
-The custody, care, treatment, visitation, and discipline of all persons so committed to medical custody shall be as prescribed by enactment.
+*[repealed]*
 
 ## History
 
-- This section was substituted for the original section 581 by section 3(1) of the Cook Islands Amendment Act 1965.
+- Section 581: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

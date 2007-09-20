@@ -1,3 +1,7 @@
 # Section 443: Payment for equality of exchange
 
-When any money is payable by any person by way of equality of exchange in pursuance of an order of exchange the Court may, in and by the order of exchange or by a separate charging order, constitute that money a charge upon any interest owned by that person in any Native land, and the money so charged shall be payable in accordance with the tenor of the order.
+*[repealed]*
+
+## History
+
+- Section 443: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

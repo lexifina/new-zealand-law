@@ -1,7 +1,7 @@
 # Section 458: Orders of adoption
 
-The Land Court shall have jurisdiction to make an order (hereinafter called an order of adoption) for the adoption of a child by a Native.
+*[repealed]*
 
 ## History
 
-- The reference to the Land Court was substituted for a reference to the Native Land Court by section 57(4) of the Cook Islands Amendment Act 1964.
+- Section 458: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

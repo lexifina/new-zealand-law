@@ -1,3 +1,7 @@
 # Section 457: Validity of adoption heretofore registered
 
-Any adoption lawfully made and registered in the Cook Islands Land Titles Court before and subsisting at the commencement of this Act shall, as from the commencement of this Act, have the same force and effect as if lawfully made by an order of adoption under this Part of this Act.
+*[repealed]*
+
+## History
+
+- Section 457: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

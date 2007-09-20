@@ -1,3 +1,7 @@
 # Section 452: No alienation without succession order
 
-No successor shall be capable of making any alienation or disposition of the interest acquired by him as successor (other than an alienation or disposition by will in the case of a European) until and unless a succession order has been made in his favour.
+*[repealed]*
+
+## History
+
+- Section 452: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

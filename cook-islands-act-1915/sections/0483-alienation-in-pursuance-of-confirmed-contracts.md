@@ -1,3 +1,7 @@
 # Section 483: Alienation in pursuance of confirmed contracts
 
-When any valid contract to grant or renew a lease, or any other valid contract of alienation has been duly confirmed, the confirmation of any lease or other instrument of alienation in pursuance of that contract shall, if duly executed in accordance with this Act, be granted as a matter of right.
+*[repealed]*
+
+## History
+
+- Section 483: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 605: Existing roads
 
-All roads existing in the Cook Islands at the commencement of this Act shall continue to exist as if established under this Act.
+*[repealed]*
+
+## History
+
+- Section 605: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,7 +1,7 @@
 # Section 453: Native land not assets for payment of debts
 
-The interest of a Native or descendant of a Native in Native freehold land and the interest of any person in customary land shall not upon his death be assets available for the payment of his debts and liabilities, whether to the Crown or otherwise; but this section shall not affect the operation of any charge to which that land is subject at the death of the deceased.
+*[repealed]*
 
 ## History
 
-- The words or descendant of a Native were inserted by section 11(3) of the Cook Islands Amendment Act 1950.
+- Section 453: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

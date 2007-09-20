@@ -1,3 +1,7 @@
 # Section 518: Minimum age of marriage
 
-A marriage officer shall not solemnise or record any marriage unless the husband is at least 18 years of age and the wife is at least 15 years of age, but no marriage shall be invalidated by a breach of the provisions of this section.
+*[repealed]*
+
+## History
+
+- Section 518: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

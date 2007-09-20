@@ -1,3 +1,7 @@
 # Section 497: Orders restricting powers of trustees
 
-By a trustee order or by any subsequent order the Court may prohibit or restrict, in such manner as it thinks fit, the exercise by the trustee of any powers which would otherwise be vested in him under this Act, and the Court may at any time remove or vary any such prohibition or restriction.
+*[repealed]*
+
+## History
+
+- Section 497: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 481: Confirmation of inconsistent instruments
 
-If confirmation is granted of 2 or more inconsistent instruments of alienation of the same land, the priority of those instruments as against each other shall depend upon the respective dates of confirmation, and not upon the dates of the execution of the instruments.
+*[repealed]*
+
+## History
+
+- Section 481: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

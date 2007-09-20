@@ -1,7 +1,7 @@
 # Section 574: Application by Medical Officer to High Court
 
-Any Medical Officer may make application to the High Court for an order committing any person to medical custody under this Part of this Act on the ground that he is of unsound mind.
+*[repealed]*
 
 ## History
 
-- The words Any Medical Officer were substituted for the words A Chief Medical Officer by section 5(1) of the Cook Islands Amendment Act 1923.
+- Section 574: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

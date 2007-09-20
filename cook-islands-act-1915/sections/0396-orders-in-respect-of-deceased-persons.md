@@ -1,7 +1,7 @@
 # Section 396: Orders in respect of deceased persons
 
-No order of the Land Court shall be invalid because made in favour or otherwise in respect of a person who is dead at the date of that order, and in any such case the order may at any time be amended by the Court so as to conform to the facts of the case as existing at the date of the order, and any such amendment shall take effect as from the date of the order amended.
+*[repealed]*
 
 ## History
 
-- The reference to the Land Court was substituted for a reference to the Native Land Court by section 57(4) of the Cook Islands Amendment Act 1964.
+- Section 396: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,7 +1,7 @@
 # Section 468: Alienation in fee simple prohibited
 
-No Native or descendant of a Native shall be capable of alienating (otherwise than to the Crown for public purposes) Native freehold land for an estate in fee simple or for any other freehold interest whether legal or equitable.
+*[repealed]*
 
 ## History
 
-- The words in square brackets were inserted by section 11(3) of the Cook Islands Amendment Act 1950.
+- Section 468: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

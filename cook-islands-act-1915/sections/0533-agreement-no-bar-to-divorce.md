@@ -1,3 +1,7 @@
 # Section 533: Agreement no bar to divorce
 
-No covenant or agreement between the parties to a suit for dissolution of marriage shall operate as a bar to the institution or prosecution of such suit.
+*[repealed]*
+
+## History
+
+- Section 533: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

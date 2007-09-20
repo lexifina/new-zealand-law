@@ -1,3 +1,7 @@
 # Section 442: Effect of order of exchange
 
-An order of exchange shall operate according to its tenor to transfer and vest the respective interests expressed to be thereby exchanged in the same manner as if all necessary instruments of assurance had been lawfully executed by and between all persons interested, and as if they had all been fully competent in that behalf.
+*[repealed]*
+
+## History
+
+- Section 442: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 509: Marriages to take place before marriage officer
 
-Every marriage in the Cook Islands shall take place in the presence of a marriage officer as hereinafter defined, and of at least 2 other witnesses, and otherwise shall be wholly void.
+*[repealed]*
+
+## History
+
+- Section 509: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

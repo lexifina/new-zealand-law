@@ -1,3 +1,7 @@
 # Section 480: Effect of confirmation
 
-On confirmation being so granted the instrument of alienation shall (if otherwise valid) take effect according to its tenor as from the date at which it would have taken effect if no such confirmation had been required.
+*[repealed]*
+
+## History
+
+- Section 480: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

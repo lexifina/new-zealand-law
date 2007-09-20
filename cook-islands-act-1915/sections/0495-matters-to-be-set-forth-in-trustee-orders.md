@@ -1,9 +1,7 @@
 # Section 495: Matters to be set forth in trustee orders
 
-- **(1)** Every trustee order shall state the nature of the disability of the beneficiary, and if that disability consists in minority the order shall state the age of the beneficiary.
+*[repealed]*
 
-- **(2)** Except where the order states the day of the birth of the beneficiary, any such statement as to his age shall be construed as meaning that he attained that age on the date of the order, but it shall not be necessary for the Court in making any such order to make any inquiry as to the day of the birth of the beneficiary.
+## History
 
-- **(3)** Any such statement as to the age of the beneficiary may be amended, but, notwithstanding any error in that statement, every act done at any time by the trustee shall be as valid as if the statement for the time being contained in the trustee order was correct, and no act done by the beneficiary in respect of the property comprised in the order after the date therein indicated as the date of his majority shall be invalidated on the ground that the beneficiary was not in fact of the age of 21 years.
-
-- **(4)** Every trustee order shall define the nature of the property in respect of which it was made and the nature of the interest of the beneficiary therein.
+- Section 495: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

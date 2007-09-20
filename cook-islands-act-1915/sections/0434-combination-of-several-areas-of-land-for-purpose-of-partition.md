@@ -1,3 +1,7 @@
 # Section 434: Combination of several areas of land for purpose of partition
 
-When the whole or any of the owners in common of one area of land are also the whole or any of the owners in common of any other area or areas of land the Court may, for the purpose of partition as between those owners, treat those several areas as a single area owned by them in common and make an order or orders of partition thereof accordingly.
+*[repealed]*
+
+## History
+
+- Section 434: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

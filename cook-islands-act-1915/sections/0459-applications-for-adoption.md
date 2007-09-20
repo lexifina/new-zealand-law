@@ -1,5 +1,7 @@
 # Section 459: Applications for adoption
 
-- **(1)** No such order shall be made except on the application of the adopting parent.
+*[repealed]*
 
-- **(2)** Any such application may be made jointly by a husband and wife, and in such case the order of adoption may be made in favour of both or either of the applicants.
+## History
+
+- Section 459: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

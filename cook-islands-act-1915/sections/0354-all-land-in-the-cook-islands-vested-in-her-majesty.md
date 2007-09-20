@@ -1,3 +1,7 @@
 # Section 354: All land in the Cook Islands vested in Her Majesty
 
-All land in the Cook Islands except land which by this Act or before the commencement thereof is or has been vested in any person for an estate in fee simple is hereby declared to be vested in Her Majesty, subject, however, to all rights lawfully held therein by any person at the commencement of this Act, whether by virtue of Native custom and usage or otherwise howsoever.
+*[repealed]*
+
+## History
+
+- Section 354: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

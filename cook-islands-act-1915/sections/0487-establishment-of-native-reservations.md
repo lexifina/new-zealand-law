@@ -1,20 +1,7 @@
 # Section 487: Establishment of Native reservations
 
-- **(1)** The High Commissioner may, by warrant, set apart and reserve any Native land, whether freehold or customary, or any part thereof as a Native reservation for the purposes of a burial ground, fishing ground, village site, landing place, place of historical or scenic interest, source of water supply, church site, building site, recreation ground, bathing place, or any other specified purpose whatsoever.
-
-- **(2)** The High Commissioner may, by warrant, declare any other Native land to be included in any Native reservation, and thereupon the land shall form part of that reservation accordingly.
-
-- **(3)** No warrant pursuant to the provisions of subsections (1) and (2) of this section shall be made except on the recommendation of a Judge of the Land Court.
-
-- **(4)** Every such recommendation shall be accompanied by a report and a statement that the Judge has satisfied himself that the owner of the Native land, if there is only one, or both owners of the Native land, if there are 2, or, if there are more than 2 owners, a majority of the owners who are ordinarily resident in the Cook Islands have assented to the constitution of their land as a Native reservation and that those owners who are not ordinarily resident in the Cook Islands will not suffer undue hardship as a result of the operation of the proposed order.
-
-- **(5)** Every Native reservation under this section shall be held for the common use or benefit of the owners or of Natives of the class or classes specified in the warrant.
-  For the purposes of this subsection the term **Natives** includes persons who are descendants of Natives.
+*[repealed]*
 
 ## History
 
-- Ss 487 and 488 were substituted for the original sections 487 and 488 by section 92 of the Cook Islands Amendment Act 1957.
-- In subsections (1) and (2) the words in double square brackets were substituted for the words the Governor-General in the case of land situated in Niue, may, by Order in Council, and the High Commissioner, in the case of any other land, may, by warrant (as amended by section 3(1) of the Cook Islands Amendment Act 1965) by section 2(1) of the Cook Islands Amendment Act 1966.
-- In subsection (3) the word warrant was substituted for the words Order in Council or warrant (as amended by section 3(1) of the Cook Islands Amendment Act 1965) by section 2(1) of the Cook Islands Amendment Act 1966.
-- In subsection (3) the reference to the Land Court was substituted for a reference to the Native Land Court by section 57(4) of the Cook Islands Amendment Act 1964.
-- In subsection (5) the word warrant was substituted for the words Order in Council or warrant (as amended by section 3(1) of the Cook Islands Amendment Act 1965) by section 2(1) of the Cook Islands Amendment Act 1966.
+- Section 487: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

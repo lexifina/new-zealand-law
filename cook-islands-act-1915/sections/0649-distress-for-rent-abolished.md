@@ -1,5 +1,7 @@
 # Section 649: Distress for rent abolished
 
-- **(1)** Notwithstanding anything to the contrary in any Act, or in any rule of law or in any lease to the contrary, it shall not be lawful for any person to distrain for rent.
+*[repealed]*
 
-- **(2)** This section shall extend and apply to leases granted by the Crown.
+## History
+
+- Section 649: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

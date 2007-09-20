@@ -1,3 +1,7 @@
 # Section 432: Mode of partition
 
-The Court may partition land either into parcels held by single owners in severalty or into parcels held by any number of owners or tenants in common in such shares as may be expressed in the partition order, or may partition the land partly in one manner and partly in the other.
+*[repealed]*
+
+## History
+
+- Section 432: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

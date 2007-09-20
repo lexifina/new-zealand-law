@@ -1,3 +1,7 @@
 # Section 147: Enforcement of security in actions for penalties
 
-If, after such security has been given, any sum recovered in the action remains unpaid and the defendant is not rendered to prison as aforesaid, all money so paid into Court or recovered in pursuance of the bond shall become available as the Court directs for the satisfaction of the sum recovered in the action.
+*[repealed]*
+
+## History
+
+- Section 147: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

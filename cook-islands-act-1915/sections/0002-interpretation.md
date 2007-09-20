@@ -2,25 +2,13 @@
 
 - **(1)** In this Act, except where a contrary intention appears,—
 
-  **Aerodrome** and **aircraft** have the same meanings as in the Civil Aviation Act 1964
-
-> Aerodrome and aircraft: this definition was inserted by section 89(2) Cook Islands Amendment Act 1957; and the Civil Aviation Act 1964 was substituted for the repealed Civil Aviation Act 1948. *See* now the definitions of aerodrome and aircraft in section 2 of the Civil Aviation Act 1990.
-
-  **Alienation** means with respect to Native land the making or grant of any transfer, sale, gift, lease, licence, easement, profit, mortgage, charge, encumbrance, trust, or other disposition, whether absolute or limited, and whether legal or equitable, of or affecting customary land, or the legal or equitable fee simple of freehold land or of any share therein; and includes a contract to make any such alienation
-
-  **Asiatic** means a person belonging to any of the Asiatic races (other than the Jewish race), and includes a half-caste and a person intermediate in blood between a half-caste and a person of pure descent from those races
+  **aircraft** has the same meaning as in the Civil Aviation Act 1964.
 
   **Attorney-General** includes the Solicitor-General
-
-  **Bylaw** means a bylaw made by an Island Council under the authority of section 51 of the Cook Islands Amendment Act 1957; and includes an Island Ordinance enuring under the provisions of subsection (5) of that section
 
   **Collector of Customs** or **Collector** means any officer appointed as Collector of Customs at any port or in respect of any district and includes the Comptroller of Customs; and also includes the chief officer of Customs at any port or other place, and any proper officer acting for the time being in place of the Collector either generally or in respect of any of his powers or functions, whether during any vacancy in the office of Collector or otherwise
 
 > Collector of Customs: this definition was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
-
-  **Commission** means the State Services Commission constituted under the State Services Act 1962
-
-> Commission: this definition was inserted by section 95(1) of the Cook Islands Amendment Act 1957; the reference to the State Services Commission was substituted for a reference to the Public Service Commission by section 3(10) of the State Services Act 1962; and the State Services Act 1962 was substituted for the repealed Public Service Act 1912. The State Services Act 1962 was in turn repealed by the State Sector Act 1988.
 
   **Constable** means an officer of police of the Cook Islands Public Service
 
@@ -40,8 +28,6 @@
 
 > Cook Islands Treasury: this definition was repealed by section 95(1) Cook Islands Amendment Act 1957.
 
-  **Crown land** means any land which has not been alienated from the Crown for a subsisting estate in fee simple, other than Native land
-
   **Customary land** means land which, being vested in the Crown, is held by Natives or the descendants of Natives under the Native customs and usages of the Cook Islands
 
   **Enactment** includes any Act of the Legislative Assembly of the Cook Islands or of the Parliament of New Zealand, any Ordinance, any regulations, and any rules
@@ -49,8 +35,6 @@
 > Enactment: this definition was substituted by section 3(1) Cook Islands Amendment Act 1965.
 
   **European** means any person whatever other than a Native, and includes a body corporate
-
-  **European land** means any land which has been alienated from the Crown for a subsisting estate in fee simple other than Native land
 
   **High Commissioner** means the High Commissioner of the Cook Islands; and includes his Deputy lawfully acting in place of the High Commissioner
 
@@ -84,21 +68,9 @@
 
 > Medical Officer: this definition was substituted by section 2(1) Cook Islands Amendment Act 1966.
 
-  **Minister** means the Minister of Foreign Affairs
-
-> Minister: this definition was substituted by section 8(1) Maori and Island Affairs Department Act 1968.
-
-> Minister: this definition was substituted by section 2(1) Cook Islands Amendment Act 1974.
-
   **Native** means a person belonging to any of the Polynesian races (including the Maori race), and includes a half-caste and a person intermediate in blood between a half-caste and a person of pure descent from any such race
 
-  **Native custom** means the ancient custom and usage of the Natives of the Cook Islands
-
   **Native land** means customary land or Native freehold land, as herein defined
-
-  **Native freehold land** means land which, or any undivided share in which, is owned by a Native or a descendant of a Native for a beneficial estate in fee simple, whether legal or equitable
-
-> Native freehold land: In this definition the words or a descendant of a Native were inserted, and the proviso was repealed, by section 11(1)(a) and (b) Cook Islands Amendment Act 1950.
 
   **New Zealand** means the Dominion of New Zealand exclusive of the Cook Islands
 
@@ -108,23 +80,7 @@
 
   **Offence** includes all offences punishable by way of criminal proceedings under this or any other enactment
 
-  **Order** means, in respect of the Land Court, any order, judgment, decision, or determination of that Court
-
-> Order: The reference to the Land Court was substituted for a reference to the Native Land Court by section 57(4) Cook Islands Amendment Act 1964.
-
-  **Ordinance** means an Ordinance of the Legislative Assembly
-
-> Ordinance: this definition was substituted by section 95(1) Cook Islands Amendment Act 1957.
-
-> Ordinance: this definition was substituted by section 2(1) Cook Islands Amendment Act 1966.
-
   **Prescribed** means prescribed by regulations
-
-  **Public place** means any road, any place of public resort open to or used by the public as of right, any wharf or jetty, any vessel at a wharf or jetty or within one mile of the shore, any church or other building where Divine service is being publicly held, any hall or room in which any public entertainment is being held, and any market place
-
-> Public place: In this definition the words any vessel at a wharf or jetty or within one mile of the shore, were inserted by section 2 Cook Islands Amendment Act 1921.
-
-  **Registrar** includes a Deputy Registrar
 
   **Regulations** means regulations made by the Governor-General in Council
 
@@ -135,8 +91,6 @@
 > Resident Commissioner: this definition was amended by section 95(1) Cook Islands Amendment Act 1957, and substituted by section 3(1) Cook Islands Amendment Act 1965.
 
 > Resident Commissioner: this definition was repealed by section 2(1) Cook Islands Amendment Act 1966.
-
-  **Rules of Court** means rules or regulations governing the practice or procedure of the Court in question and made by the proper authority in that behalf
 
   **Secretary** means the Secretary of Foreign Affairs
 
@@ -150,8 +104,6 @@
 
 > Superannuation funds: In this definition the reference to the Government Superannuation Fund was substituted for a reference to the Public Service Superannuation Fund, the Government Railways Superannuation Fund, and the Teachers' Superannuation Fund by section 90(1) Superannuation Act 1947.
 
-  **Will** includes any testamentary instrument.
-
 - **(2)** In this Act, unless the context otherwise requires,—
 
   References to a Minister are references to a Minister of the Government of the Cook Islands:
@@ -160,5 +112,22 @@
 
 ## History
 
+- Section 2(1) *aerodrome* and *aircraft*: repealed, on 20 September 2007, by section 4(1) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *aircraft*: inserted, on 20 September 2007, by section 4(1) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *alienation*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Asiatic*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *bylaw*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Commission*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Crown land*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *European land*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Minister*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Native custom*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Native freehold land*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *order*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Ordinance*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *public place*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Registrar*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *Rules of Court*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
+- Section 2(1) *will*: repealed, on 20 September 2007, by section 4(2) of the Cook Islands Amendment Act 2007 (2007 No 49).
 - Subsection (2) was added by section 3(1) Cook Islands Amendment Act 1965.
 - Subsection (2) was substituted by section 2(1) Cook Islands Amendment Act 1966.

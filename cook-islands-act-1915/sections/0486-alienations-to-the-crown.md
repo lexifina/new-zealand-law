@@ -1,3 +1,7 @@
 # Section 486: Alienations to the Crown
 
-The provisions of this Part of this Act shall, except where otherwise expressly provided, extend to alienations of Native land to the Crown.
+*[repealed]*
+
+## History
+
+- Section 486: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

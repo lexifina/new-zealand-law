@@ -1,3 +1,7 @@
 # Section 609: Maintenance and control of roads
 
-All roads in the Cook Islands may be formed, maintained, and repaired by the Crown, and shall be deemed to be in the possession of the Crown.
+*[repealed]*
+
+## History
+
+- Section 609: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

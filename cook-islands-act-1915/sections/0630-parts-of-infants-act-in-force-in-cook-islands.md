@@ -1,5 +1,7 @@
 # Section 630: Parts of Infants Act in force in Cook Islands
 
-- **(1)** Part 1 and Part 2 of the Infants Act 1908 (relating to the guardianship, custody, contracts, and wills of infants) shall extend to and be in force in the Cook Islands.
+*[repealed]*
 
-- **(2)** Every reference in that Act to the Supreme Court shall, in its application to the Cook Islands, be construed as a reference to the High Court.
+## History
+
+- Section 630: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,3 +1,7 @@
 # Section 508: Prohibited degrees of consanguinity
 
-With respect to marriage the prohibited degrees of consanguinity and affinity shall be the same in the Cook Islands as for the time being in New Zealand, and every marriage entered into between persons within those prohibited degrees shall be wholly void.
+*[repealed]*
+
+## History
+
+- Section 508: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

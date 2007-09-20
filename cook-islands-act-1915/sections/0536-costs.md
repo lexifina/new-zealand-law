@@ -1,3 +1,7 @@
 # Section 536: Costs
 
-In any suit for the dissolution of marriage the High Court may make such order as it thinks fit for the payment of the costs of the proceedings, or of any part thereof, by or to the petitioner, respondent, co-respondent, or any person intervening in the suit.
+*[repealed]*
+
+## History
+
+- Section 536: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

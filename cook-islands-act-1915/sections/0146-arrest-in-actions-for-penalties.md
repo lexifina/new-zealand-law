@@ -1,3 +1,7 @@
 # Section 146: Arrest in actions for penalties
 
-Where the action is for a penalty at the suit of the Crown it shall not be necessary to prove that the absence of the defendant as aforesaid will materially prejudice the Crown in the prosecution of the action, and the security to be given shall be security that any sum recovered against the defendant in the action will be paid or that the defendant will be rendered to prison.
+*[repealed]*
+
+## History
+
+- Section 146: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

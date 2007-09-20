@@ -1,7 +1,7 @@
 # Section 479: Orders of confirmation
 
-- **(1)** Confirmation shall be granted by an order of confirmation endorsed or otherwise written on each duplicate of the instrument of alienation, signed by a Judge of the Court, and sealed with the seal of the Court.
+*[repealed]*
 
-- **(2)** One of such duplicates shall thereupon be retained as a record of the Court, and the other shall be delivered to the party entitled thereto.
+## History
 
-- **(3)** There shall be no appeal from any such order of confirmation or from any refusal thereof.
+- Section 479: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

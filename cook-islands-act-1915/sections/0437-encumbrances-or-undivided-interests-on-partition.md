@@ -1,3 +1,7 @@
 # Section 437: Encumbrances or undivided interests on partition
 
-When an undivided share owned by any person in Native land is subject to any right or interest vested in any other person, that right or interest shall attach to and affect any parcel which on a partition of the land is allocated to the owner of that undivided share.
+*[repealed]*
+
+## History
+
+- Section 437: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

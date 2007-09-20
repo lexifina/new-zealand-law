@@ -1,3 +1,7 @@
 # Section 652: Statutory references to time
 
-All references to time in any enactment in force or which may hereafter be in force in the Cook Islands shall in respect of the application of that enactment to the Cook Islands be construed in accordance with the calendar of the Cook Islands as established by this Act.
+*[repealed]*
+
+## History
+
+- Section 652: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

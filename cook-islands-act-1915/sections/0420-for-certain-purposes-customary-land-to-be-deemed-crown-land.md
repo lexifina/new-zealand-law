@@ -1,11 +1,7 @@
 # Section 420: For certain purposes customary land to be deemed Crown land
 
-- **(1)** For the purpose of recovering possession of customary land from any person in wrongful occupation thereof, and for the purpose of preventing any trespass or other injury thereto, or for recovering damages for any such trespass or injury, all such land shall be deemed to be Crown land.
-
-- **(2)** No action or other proceeding other than a proceeding by or on behalf of the Crown under the last preceding subsection shall be brought in any Court by any person for recovery of the possession of customary land, or for damages or an injunction in respect of any trespass or injury to such land.
-
-- **(3)** Nothing in this section shall be so construed as to take away or affect any jurisdiction conferred upon the Land Court by this Act.
+*[repealed]*
 
 ## History
 
-- In subsection (3) the reference to the Land Court was substituted for a reference to the Native Land Court by section 57(4) of the Cook Islands Amendment Act 1964
+- Section 420: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

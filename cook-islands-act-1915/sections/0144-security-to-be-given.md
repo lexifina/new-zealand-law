@@ -1,3 +1,7 @@
 # Section 144: Security to be given
 
-The security to be so given shall, as the Court directs, be either the payment into Court of a sum not exceeding the amount claimed in the action or a bond executed by the defendant with one or 2 sureties in favour of Her Majesty in the like amount.
+*[repealed]*
+
+## History
+
+- Section 144: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

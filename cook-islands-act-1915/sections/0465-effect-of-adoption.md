@@ -1,3 +1,7 @@
 # Section 465: Effect of adoption
 
-An order of adoption shall have in respect of succession to the estate of any Native the same operation and effect as that which is attributed by Native custom to adoption by Native custom.
+*[repealed]*
+
+## History
+
+- Section 465: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

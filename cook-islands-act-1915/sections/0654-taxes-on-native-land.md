@@ -1,3 +1,7 @@
 # Section 654: Taxes on Native land
 
-All taxes imposed by any Act, Ordinance, or other lawful authority upon Native land or upon any person in respect of the ownership or occupation of Native land shall constitute a charge upon that land.
+*[repealed]*
+
+## History
+
+- Section 654: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).

@@ -1,5 +1,7 @@
 # Section 660: Validation of Ordinances
 
-- **(1)** No Ordinance of the Federal Council or of any Island Council which has been consented to by the Governor-General before the passing of this Act, or which may be consented to by the Governor-General before the commencement of this Act, shall in any Court or in any proceedings (whether pending at the passing of this Act or commenced thereafter) be questioned or held invalid because of any defect in the constitution of the Federal Council or of any Island Council, or in the procedure by which the Ordinance was passed; and all such Ordinances shall be deemed to be and at all times to have been in full force and effect notwithstanding any such defect.
+*[repealed]*
 
-- **(2)** This section shall, notwithstanding anything to the contrary hereinbefore contained, come into operation on the passing of this Act.
+## History
+
+- Section 660: repealed, on 20 September 2007, by section 5 of the Cook Islands Amendment Act 2007 (2007 No 49).
