@@ -4,7 +4,7 @@ With respect to the rules of societies the following provisions shall have effec
 
 - **(a)** The rules of every society sent for registry shall contain provisions in respect of the several matters mentioned in Schedule 2 hereto:
 
-- **(b)** No amendment of a rule made by a registered society shall be valid until the same has been registered under this Act, for which purpose 3 copies of the same, signed by 3 members and the secretary, shall be sent to the Registrar:
+- **(b)** No amendment of a rule made by a registered society shall be valid until the same has been registered under this Act, for which purpose a copy of the same, signed by 3 members and the secretary, shall be sent to the Registrar:
 
 - **(c)** The provisions herein contained as to appeals from a refusal of registry shall apply to amendments of rules:
 
@@ -16,5 +16,6 @@ With respect to the rules of societies the following provisions shall have effec
 
 ## History
 
+- Section 7(b): amended, on 20 September 2007, by section 5 of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
 - Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(b) Industrial and Provident Societies Amendment Act 1957 (1957 No 28) by inserting the figure 3.
 - Paragraph (f) was amended, as from 1 January 1955, by section 40(1) Criminal Justice Act 1954 (1954 No 50) by omitting the words with or without hard labour.
