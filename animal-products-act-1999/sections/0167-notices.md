@@ -24,7 +24,7 @@
 
   - **(j)** Specifying particulars to be shown on the register of exporters under section 53(c):
 
-  - **(ja)** specifying under section 59A requirements that must be met in relation to animal material or product intended for export:
+  - **(ja)** specifying under section 60 requirements that must be met in relation to animal material or product intended for export:
 
   - **(jb)** notifying any exemption under section 60B from the requirements of any food standard:
 
@@ -68,6 +68,7 @@
 
 ## History
 
+- Section 167(1)(ja): amended, on 20 September 2007, by section 4 of the Animal Products Amendment Act 2007 (2007 No 39).
 - Subsection (1)(ba) was inserted, as from 26 September 2002, by section 48(1) Animal Products Amendment Act 2002 (2002 No 29).
 - Subsection (1)(e) was amended, as from 26 September 2002, by section 5(10) Animal Products Amendment Act 2002 (2002 No 29) by inserting the words risk management programme after the word recognised.
 - Subsection (1)(ja) was inserted, as from 26 September 2002, by section 48(2) Animal Products Amendment Act 2002 (2002 No 29).
