@@ -1,8 +1,6 @@
 # Section 10: Applications for incorporation
 
-- **(1)** Each subscriber to an application for incorporation shall add to his signature his description and address.
-  The signature of each subscriber shall be attested by a witness who is not a subscriber, and the witness shall add to his signature his description and address.
-  When any body corporate is a subscriber its seal shall be affixed to the application.
+- **(1)** Each subscriber to an application for incorporation must add the subscriber's name and address to the subscriber's signature.
 
 - **(2)** Every application for incorporation under this Part of this Act shall be accompanied by—
 
@@ -19,3 +17,7 @@
 - **(3)** If the Registrar considers that any documents accompanying an application do not disclose sufficient information regarding the trusts on which any property is held by the applicant or applicants, or regarding the purposes and constitution of any society, he may refuse to register the trustees or society as provided in this Part of this Act until such further information as he requires is supplied to him.
 
 - **(4)** Original documents may in any case accompany any such application instead of copies, and the provisions of subsection (5) of section 29 of this Act shall thereupon apply in respect of the documents.
+
+## History
+
+- Section 10(1): substituted, on 20 September 2007, by section 4 of the Charitable Trusts Amendment Act 2007 (2007 No 45).
