@@ -1,5 +1,0 @@
-# Section 36: Power of Minister to require information to be supplied as to importation, distribution, or refining of petroleum, or distribution of refined petroleum products
-
-- **(1)** The Minister may, from time to time, by notice in writing to any person engaged in the importation, distribution, or refining of petroleum, or the distribution of refined petroleum products, require that person to supply to the Minister, by a date specified in the notice, such information in relation to the price of petroleum or refined petroleum products, either in New Zealand or elsewhere, or such particulars with respect to the importation or distribution of refined petroleum products, as the Minister shall specify in the notice.
-
-- **(2)** All information and all particulars required by a notice under subsection (1) of this section shall be furnished in such form as the Minister may require and, if the Minister so requires, shall be certified by the person supplying the same as being correct to the best of that person's knowledge and belief.

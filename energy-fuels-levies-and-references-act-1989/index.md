@@ -1,10 +1,11 @@
-# Ministry of Energy (Abolition) Act 1989
+# Energy (Fuels, Levies, and References) Act 1989
 
 - Act 1989 No 140
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
+- [Section 1A: Act binds the Crown](sections/0001a-act-binds-the-crown.md)
 
 ### Part 1: Abolition of Ministry of Energy
 
@@ -55,7 +56,7 @@
 ### Part 4: Miscellaneous provisions
 
 - [Section 35: Regulations](sections/0035-regulations.md)
-- [Section 36: Power of Minister to require information to be supplied as to importation, distribution, or refining of petroleum, or distribution of refined petroleum products](sections/0036-power-of-minister-to-require-information-to-be-supplied-as-to-importat.md)
+- [Section 36: Power of Minister to require information](sections/0036-power-of-minister-to-require-information.md)
 - [Section 37: Offences](sections/0037-offences.md)
 - [Section 38: Savings](sections/0038-savings.md)
 - [Section 39: Transitional provisions in relation to levies](sections/0039-transitional-provisions-in-relation-to-levies.md)

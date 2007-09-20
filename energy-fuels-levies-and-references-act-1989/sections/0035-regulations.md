@@ -12,11 +12,11 @@
 
     - **(iv)** Changes or proposed changes in the kinds, forms, or sources of energy so used or to be used, or in the quantities so used or to be used:
 
-  - **(b)** Prescribing standards or specifications for equipment used in the dispensing of refined petroleum products to consumers:
+  - **(b)** Prescribing standards or specifications for equipment used in the dispensing of engine fuel or refined petroleum products to consumers:
 
-  - **(c)** Prescribing specifications to which refined petroleum products of the class or classes specified in the regulations must conform when supplied in New Zealand:
+  - **(c)** Prescribing specifications to which engine fuel or refined petroleum products of the class or classes specified in the regulations must conform when supplied in New Zealand:
 
-  - **(d)** Requiring persons who sell refined petroleum products to consumers to display or provide information as to the price, quality, quantity, or nature of such refined petroleum products:
+  - **(d)** Requiring persons who sell engine fuel or refined petroleum products to consumers to display or provide information as to the price, quality, quantity, or nature of such refined petroleum products:
 
   - **(e)** Prescribing standards or specifications for fuel tank inlets on motor vehicles:
 
@@ -38,5 +38,8 @@
 
 ## History
 
+- Section 35(1)(b): amended, on 20 September 2007, by section 8 of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 35(1)(c): amended, on 20 September 2007, by section 8 of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
+- Section 35(1)(d): amended, on 20 September 2007, by section 8 of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Paragraph (f) was amended, as from 28 July 1997, by section 2 Ministry of Energy (Abolition) Amendment Act 1997 (1997 No 50) by substituting the expression $10,000 for the expression $1,000.
 - Subsections (2) to (5) were inserted, as from 7 May 1999, by section 2 Ministry of Energy (Abolition) Amendment Act 1999 (1999 No 40).
