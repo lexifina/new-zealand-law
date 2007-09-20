@@ -10,7 +10,7 @@
 
   - **(a)** A copy of the rules of the society marked to show the amendments (if any) made at the meeting; and
 
-  - **(b)** Two copies of the resolution and of any such amendment of rules, a copy of each being signed by the chairman of the meeting and by the secretary of the society and countersigned by the secretary of the society or branch of which it is to become a branch.
+  - **(b)** a copy of the resolution and of any such amendment of rules, each being signed by the chairman of the meeting and by the secretary of the society and countersigned by the secretary of the society or branch of which it is to become a branch.
 
 - **(5)** If the Registrar finds that the rules of a society, with or without any such amendment, comply with the provisions of this Part of this Act, he shall—
 
@@ -23,3 +23,8 @@
 - **(6)** Notwithstanding anything to the contrary in this Act, publication of a notice of any cancellation of registration under this section shall not be required.
 
 - **(7)** The rules of a society which becomes a branch under this section shall, so far as they are not contrary to any express provision of this Part of this Act and subject to any amendment made under the preceding provisions of this section, continue in force as the rules of the branch until amended.
+
+## History
+
+- Section 88(4)(b): amended, on 20 September 2007, by section 9(a) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 88(4)(b): amended, on 20 September 2007, by section 9(b) of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
