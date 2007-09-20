@@ -14,8 +14,10 @@ An Act—
 
 - **(d)** To define the respective roles and relationships of the Minister of Defence, the Secretary of Defence, and the Chief of Defence Force; and
 
-- **(e)** To redefine the relationship of the Chief of Defence Force to the Chiefs of Staff; and
+- **(e)** To redefine the relationship of the Chief of Defence Force to the Chiefs of Service; and
 
 - **(f)** To make provision generally in respect of the establishment, control, and activities of the New Zealand Defence Force, and related matters
+
+> Title: amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 
 BE IT ENACTED by the Parliament of New Zealand as follows:

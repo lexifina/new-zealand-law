@@ -36,14 +36,16 @@
 - [Section 23A: Attachment of members of other armed forces to New Zealand Armed Forces](sections/0023a-attachment-of-members-of-other-armed-forces-to-new-zealand-armed-force.md)
 - [Section 23B: Mutual powers of command when forces acting together](sections/0023b-mutual-powers-of-command-when-forces-acting-together.md)
 
-### Part 3: Secretary of Defence, Chief of Defence Force, and Chiefs of Staff
+### Part 3: Secretary of Defence, Chief of Defence Force, and Chiefs of Service
+
+> Part 3 heading: amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 
 - [Section 24: Secretary of Defence](sections/0024-secretary-of-defence.md)
 - [Section 25: Chief of Defence Force](sections/0025-chief-of-defence-force.md)
 - [Section 26: Chief of Defence Force may be relieved of particular responsibilities in time of war or other like emergency](sections/0026-chief-of-defence-force-may-be-relieved-of-particular-responsibilities.md)
 - [Section 27: Defence Force Orders](sections/0027-defence-force-orders.md)
-- [Section 28: Chiefs of Staff](sections/0028-chiefs-of-staff.md)
-- [Section 29: Chiefs of Staff Committee](sections/0029-chiefs-of-staff-committee.md)
+- [Section 28: Chiefs of Service](sections/0028-chiefs-of-service.md)
+- [Section 29: Chiefs of Service Committee](sections/0029-chiefs-of-service-committee.md)
 - [Section 30: Delegation of functions, duties, and powers](sections/0030-delegation-of-functions-duties-and-powers.md)
 - [Section 31: Consultation between Secretary of Defence and Chief of Defence Force](sections/0031-consultation-between-secretary-of-defence-and-chief-of-defence-force.md)
 

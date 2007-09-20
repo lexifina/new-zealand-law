@@ -16,23 +16,23 @@
 
   - **(b)** Any other object of any kind that the Chief of Defence Force considers beneficial to the Armed Forces or to members of the Armed Forces.
 
-- **(3)** The Chief of Navy may from time to time establish, or authorise the establishment of, such funds under such names as that Chief of Staff thinks fit for—
+- **(3)** The Chief of Navy may from time to time establish, or authorise the establishment of, such funds under such names as the Chief of Navy thinks fit for—
 
   - **(a)** The benefit of any naval ship or naval establishment, or of members or discharged members of the Navy generally or members or discharged members of any part of the Navy, or of the dependants of any such members or discharged or deceased members; and
 
-  - **(b)** Any other object of any kind that that Chief of Staff considers will be beneficial to the Navy or to members of the Navy.
+  - **(b)** Any other object of any kind that the Chief of Navy considers will be beneficial to the Navy or to members of the Navy.
 
-- **(4)** The Chief of Army may from time to time establish, or authorise the establishment of, such funds under such names as that Chief of Staff thinks fit for—
+- **(4)** The Chief of Army may from time to time establish, or authorise the establishment of, such funds under such names as the Chief of Army thinks fit for—
 
   - **(a)** The benefit of any army camp or unit of the Army, or of members or discharged members of the Army generally or members or discharged members of any part of the Army, or of the dependants of any such members or discharged or deceased members; and
 
-  - **(b)** Any other object of any kind that that Chief of Staff considers will be beneficial to the Army or to members of the Army.
+  - **(b)** Any other object of any kind that the Chief of Army considers will be beneficial to the Army or to members of the Army.
 
-- **(5)** The Chief of Air Force may from time to time establish, or authorise the establishment of, such funds under such names as that Chief of Staff thinks fit for—
+- **(5)** The Chief of Air Force may from time to time establish, or authorise the establishment of, such funds under such names as the Chief of Air Force thinks fit for—
 
   - **(a)** The benefit of any Air Force base or unit of the Air Force, or of members or discharged members of the Air Force generally or members or discharged members of any part of the Air Force, or of the dependants of any such members or discharged or deceased members; and
 
-  - **(b)** Any other object of any kind that that Chief of Staff considers will be beneficial to the Air Force or to members of the Air Force.
+  - **(b)** Any other object of any kind that the Chief of Air Force considers will be beneficial to the Air Force or to members of the Air Force.
 
 - **(6)** Without limiting the provisions of subsections (2) to (5) of this section, money forming part of any fund established under this section may from time to time, with the prior consent of the appropriate service authority, be spent on the acquisition of any land (whether Crown land or otherwise) to be held for any of the objects of the fund.
   Notwithstanding anything in any enactment or rule of law, any land so acquired may be vested in and held in the name of Her Majesty the Queen for the purposes of this section.
@@ -60,6 +60,12 @@
 - Subsection (1)(b) was amended, as from 17 May 2005, by section 7(1)(a) Defence Amendment Act 2005 (2005 No 49) by substituting the words Chief of Navy for the words Chief of Naval Staff.
 - Subsection (1)(c) was amended, as from 17 May 2005, by section 7(1)(b) Defence Amendment Act 2005 (2005 No 49) by substituting the words Chief of Army for the words Chief of General Staff.
 - Subsection (1)(d) was amended, as from 17 May 2005, by section 7(1)(c) Defence Amendment Act 2005 (2005 No 49) by substituting the words Chief of Air Force for the words Chief of Air Staff.
+- Section 58(3): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (3) was amended, as from 17 May 2005, by section 7(2) Defence Amendment Act 2005 (2005 No 49) by substituting the words Chief of Navy for the words Chief of Naval Staff.
+- Section 58(3)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(4): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (4) was amended, as from 17 May 2005, by section 7(3) Defence Amendment Act 2005 (2005 No 49) by substituting the words Chief of Army for the words Chief of General Staff.
+- Section 50(4)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 58(5): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 - Subsection (5) was amended, as from 17 May 2005, by section 7(4) Defence Amendment Act 2005 (2005 No 49) by substituting the words Chief of Air Force for the words Chief of Air Staff.
+- Section 58(5)(b): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).

@@ -4,7 +4,7 @@
 
 - **(2)** The Chief of Defence Force may, from time to time, by writing under his or her hand, either generally or particularly, delegate to any member of the Defence Force, any of the functions, duties, and powers of the Chief of Defence Force, including any functions, duties, and powers delegated to the Chief of Defence Force by the Minister.
 
-- **(3)** Any Chief of Staff may, from time to time, by writing under his or her hand, either generally or particularly, delegate to any member of the Defence Force any of the functions, duties, or powers of the Chief of Staff, including functions, duties, and powers delegated to the Chief of Staff by the Chief of Defence Force.
+- **(3)** Any Chief of Service may, from time to time, by writing under his or her hand, either generally or particularly, delegate to any member of the Defence Force any of the functions, duties, or powers of the Chief of Service, including functions, duties, and powers delegated to the Chief of Service by the Chief of Defence Force.
 
 - **(4)** Notwithstanding any of the preceding provisions of this section, no function, duty, or power delegated to any person under this section shall be subdelegated by that person if such subdelegation was prohibited by the delegating authority.
 
@@ -19,3 +19,7 @@
 - **(9)** The fact that a person purports to exercise any function, duty, or power pursuant to a delegation made under this section shall, in the absence of proof to the contrary, be sufficient evidence that the person is acting within the scope of the authority conferred by the delegation.
 
 - **(10)** Nothing in this section applies to functions, duties, or powers of command.
+
+## History
+
+- Section 30(3): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
