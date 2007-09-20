@@ -8,7 +8,7 @@
 
   - **(a)** the person has not, with respect to a conviction for a specified serious offence, been sentenced to imprisonment for a term exceeding 12 months; and
 
-  - **(b)** the Director is, having regard to the criteria in section 29B(2)(a), satisfied that allowing the person to hold a passenger endorsement would not—
+  - **(b)** the Director is, having regard to the criteria in section 29B(2)(b), satisfied that allowing the person to hold a passenger endorsement would not—
 
     - **(i)** be contrary to the public interest; and
 
@@ -74,4 +74,5 @@
 - The heading was amended, as from 21 March 2006, by section 4(1) Land Transport Amendment Act 2006 (2006 No 2) by omitting the words or applying for..
 - Subsection (1) was amended, as from 21 March 2006, by section 4(2) Land Transport Amendment Act 2006 (2006 No 2) by omitting the words or apply for.
 - Subsection (3) was substituted, as from 21 March 2006, by section 4(3) Land Transport Amendment Act 2006 (2006 No 2).
+- Section 29A(3)(b): amended, on 20 September 2007, by section 4 of the Land Transport Amendment Act 2007 (2007 No 66).
 - Subsection (4) was inserted, as from 21 March 2006, by section 4(3) Land Transport Amendment Act 2006 (2006 No 2).
