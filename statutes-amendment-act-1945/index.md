@@ -25,7 +25,9 @@
 
 ### Part : Cook Islands
 
-- [Section 13: Leases for public purposes or church purposes](sections/0013-leases-for-public-purposes-or-church-purposes.md)
+> Heading: repealed, on 20 September 2007, by section 6 of the Cook Islands Amendment Act 2007 (2007 No 49).
+
+- [Section 13: Leases for public purposes or church purposes](sections/0013-leases-for-public-purposes-or-church-purposes.md) *(repealed)*
 - [Section 14](sections/0014.md) *(repealed)*
 - [Section 15](sections/0015.md) *(repealed)*
 - [Section 16](sections/0016.md) *(repealed)*
