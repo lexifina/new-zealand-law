@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [Section 1: Short Title. Commencement](sections/0001-short-title-commencement.md)
+- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Tokelau to form part of New Zealand](sections/0003-tokelau-to-form-part-of-new-zealand.md)
 - [Section 3A: General Fono may make rules](sections/0003a-general-fono-may-make-rules.md)
@@ -18,10 +18,10 @@
 - [Section 4AA: Making and issuing of certain Tokelau commemorative coins validated](sections/0004aa-making-and-issuing-of-certain-tokelau-commemorative-coins-validated.md)
 - [Section 4A: Existing laws to continue in force](sections/0004a-existing-laws-to-continue-in-force.md)
 - [Section 4B: Application of common law of England](sections/0004b-application-of-common-law-of-england.md)
-- [Section 5](sections/0005.md) *(repealed)*
+- [Section 5: Existing laws to continue in force](sections/0005-existing-laws-to-continue-in-force.md) *(repealed)*
 - [Section 5A: Common law and equity to be administered concurrently](sections/0005a-common-law-and-equity-to-be-administered-concurrently.md)
 - [Section 6: Statute law of New Zealand not applicable to Tokelau](sections/0006-statute-law-of-new-zealand-not-applicable-to-tokelau.md)
-- [Section 7: When Act in force in Tokelau, amendments and regulations to be in force also](sections/0007-when-act-in-force-in-tokelau-amendments-and-regulations-to-be-in-force.md)
+- [Section 7: When enactment in force in Tokelau, amendments and regulations to be in force also](sections/0007-when-enactment-in-force-in-tokelau-amendments-and-regulations-to-be-in.md)
 - [Section 7A: Other enactments in force in Tokelau to be read subject to principal Act](sections/0007a-other-enactments-in-force-in-tokelau-to-be-read-subject-to-principal-a.md)
 - [Section 8: Acts Interpretation Act in force in Tokelau](sections/0008-acts-interpretation-act-in-force-in-tokelau.md)
 - [Section 8A: Ordinances of Gilbert and Ellice Islands Colony to cease to apply in Tokelau](sections/0008a-ordinances-of-gilbert-and-ellice-islands-colony-to-cease-to-apply-in-t.md)

@@ -10,24 +10,16 @@
 
   **Elder** means the head of a Tokelauan family
 
-  **Faipule**
-
-> Section 2(3) Faipule was substituted, as from 1 August 1986, by section 19 of 1986 No 31.
-
-> Subsection (3) Faipule was repealed, as from 1 August 1996, by section 2(a) Tokelau Amendment Act 1996 (1996 No 31). *See* clause 2 Tokelau Amendment Act Commencement Order 1996 (SR 1996/180).
-
-  **General Fono**
-
-> Subsection (3) General Fono was inserted, as from 1 January 1983, by section 2(1) of 1982 No 148.
-
-> Subsection (3) General Fono was repealed, as from 1 August 1996, by section 2(a) Tokelau Amendment Act 1996 (1996 No 31). *See* clause 2 Tokelau Amendment Act Commencement Order 1996 (SR 1996/180).
-
   **Tokelauan** means a person belonging to the Polynesian race of Tokelau; and includes a person descended from a Tokelauan.
 
 ## History
 
-- In subsections (1) and (3) the word Tokelau was substituted for the words the Tokelau Islands by section 3(1)(b) of the Tokelau Amendment Act 1976.
-- In subsection (1) the word Nukunonu was substituted for the word Nukunono by section 2 of the Tokelau Amendment Act 1969.
-- Subsection (2) was added by section 13 of the Tokelau Amendment Act 1970, and in that subsection the reference to the Minister of Foreign Affairs was substituted for a reference to the Minister of Island Affairs by section 2(3)(a) of the Tokelau Amendment Act 1974.
-- Subsection (2) was amended by section 6(1) of 1993 No 48.
-- Subsection (3) was added by section 2 of the Tokelau Islands Amendment Act 1971. *See* section 1(2) of that Act.
+- Section 2(1): amended, on 9 December 1976, by section 3(1)﻿(b) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 2(1): amended, on 22 July 1969, by section 2 of the Tokelau Amendment Act 1969 (1969 No 3).
+- Section 2(2): inserted, on 13 November 1970, by section 13 of the Tokelau Amendment Act 1970 (1970 No 41).
+- Section 2(2): amended, on 1 July 1993, by section 6(1) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 2(3): inserted, on 1 December 1975, by section 2 of the Tokelau Amendment Act 1971 (1971 No 142).
+- Section 2(3) *Administrator*: amended, on 9 December 1976, by section 3(1)﻿(b) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 2(3) *Faipule*: repealed, on 1 August 1996, by section 2(a) of the Tokelau Amendment Act 1996 (1996 No 31).
+- Section 2(3) *General Fono*: repealed, on 1 August 1996, by section 2(b) of the Tokelau Amendment Act 1996 (1996 No 31).
+- Section 2(3) *Tokelauan*: amended, on 9 December 1976, by section 3(1)﻿(b) of the Tokelau Amendment Act 1976 (1976 No 122).

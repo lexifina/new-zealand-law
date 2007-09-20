@@ -4,5 +4,6 @@ Except where otherwise expressly provided, every enactment of the Parliament of 
 
 ## History
 
-- This section was inserted by section 15 of the Tokelau Amendment Act 1970.
-- The word Tokelau was substituted for the words the Tokelau Islands by section 3(1)(c) of the Tokelau Amendment Act 1976.
+- Section 7A: inserted, on 13 November 1970, by section 15 of the Tokelau Amendment Act 1970 (1970 No 41).
+- Section 7A heading: amended, on 9 December 1976, by section 3(1)﻿(c) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 7A: amended, on 9 December 1976, by section 3(1)﻿(c) of the Tokelau Amendment Act 1976 (1976 No 122).

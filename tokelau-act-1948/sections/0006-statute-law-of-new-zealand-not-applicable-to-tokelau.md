@@ -4,4 +4,5 @@ Except as otherwise expressly provided, the statute law of New Zealand, whether 
 
 ## History
 
-- The word Tokelau was substituted for the words the Tokelau Islands by section 3(1)(c) of the Tokelau Amendment Act 1976.
+- Section 6 heading: amended, on 9 December 1976, by section 3(1)﻿(c) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 6: amended, on 9 December 1976, by section 3(1)﻿(c) of the Tokelau Amendment Act 1976 (1976 No 122).

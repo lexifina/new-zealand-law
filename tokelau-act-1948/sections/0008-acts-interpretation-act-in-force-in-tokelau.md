@@ -4,11 +4,13 @@
 
 - **(2)** Notwithstanding anything to the contrary in the Acts Interpretation Act 1924, the term New Zealand as used in any Act, whether now in force in New Zealand or hereafter to be passed, shall not include Tokelau, except where a contrary intention appears.
 
-- **(2A)** No rule and no provision of any rule made under section 3A of this Act, and no law (however described) made under the authority of any such rule or under the authority of any regulations made under section 4 of this Act, shall be invalid solely on the ground that it is inconsistent with the Acts Interpretation Act 1924 as that Act applies in Tokelau.
+- **(2A)** No rule and no provision of any rule made under section 3A, and no law (however described) made under the authority of any such rule or under the authority of any regulations made under section 4, shall be invalid solely on the ground that it is inconsistent with the Acts Interpretation Act 1924 as that Act applies in Tokelau.
 
-- **(3)** This subsection amended s 4 of the Acts Interpretation Act 1924, reprinted 1966, Vol 3, p 1981.
+- **(3)** *Amendment(s) incorporated in the Act(s)*.
 
 ## History
 
-- The word Tokelau was substituted for the words the Tokelau Islands by section 3(1)(c) of the Tokelau Amendment Act 1976.
-- Subsection (2A) was inserted, as from 1 August 1996, by section 5 Tokelau Amendment Act 1996 (1996 No 31). *See* clause 2 Tokelau Amendment Act Commencement Order 1996 (SR 1996/180).
+- Section 8 heading: amended, on 9 December 1976, by section 3(1)﻿(c) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 8(1): amended, on 9 December 1976, by section 3(1)﻿(c) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 8(2): amended, on 9 December 1976, by section 3(1)﻿(c) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 8(2A): inserted, on 1 August 1996, by section 5 of the Tokelau Amendment Act 1996 (1996 No 31).

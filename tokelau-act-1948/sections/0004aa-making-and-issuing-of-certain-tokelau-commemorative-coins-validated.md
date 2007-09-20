@@ -6,7 +6,7 @@
 
   - **(b)** the Tokelau 1999 Smallest Gold Coins Commemorative Ten Dollars.
 
-- **(2)** In subsection (1)(a), **Tokelau 2000 Queen Elizabeth the Queen Mother Commemorative Five Dollars** means the coin—
+- **(2)** In subsection (1)﻿(a), **Tokelau 2000 Queen Elizabeth the Queen Mother Commemorative Five Dollars** means the coin—
 
   - **(a)** the reverse impression of which shows—
 
@@ -26,7 +26,7 @@
 
     - **(iii)** it is circular with a diameter of 38.61 millimetres.
 
-- **(3)** In subsection (1)(b), **Tokelau 1999 Smallest Gold Coins Commemorative Ten Dollars** means the coin—
+- **(3)** In subsection (1)﻿(b), **Tokelau 1999 Smallest Gold Coins Commemorative Ten Dollars** means the coin—
 
   - **(a)** the reverse impression of which shows—
 
@@ -50,10 +50,10 @@
 
   - **(c)** bear the expression,—
 
-    - **(i)** in the case of the coin referred to in subsection (1)(a), TOKELAU • 2000 in the peripheral border above the portrait; and
+    - **(i)** in the case of the coin referred to in subsection (1)﻿(a), TOKELAU • 2000 in the peripheral border above the portrait; and
 
-    - **(ii)** in the case of the coin referred to in subsection (1)(b), TOKELAU • 1999 between the border pattern and the top of the portrait.
+    - **(ii)** in the case of the coin referred to in subsection (1)﻿(b), TOKELAU • 1999 between the border pattern and the top of the portrait.
 
 ## History
 
-- Section 4AA was inserted, as from 22 October 2003, by section 3 Tokelau Amendment Act 2003 (2003 No 99).
+- Section 4AA: inserted, on 22 October 2003, by section 3 of the Tokelau Amendment Act 2003 (2003 No 99).
