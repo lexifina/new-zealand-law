@@ -5,8 +5,8 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
-- [Section 1A: Purpose](sections/0001a-purpose.md) *(repealed)*
-- [Section 1B: Principles](sections/0001b-principles.md) *(repealed)*
+- [Section 1A: Purpose](sections/0001a-purpose.md)
+- [Section 1B: Principles](sections/0001b-principles.md)
 
 ### Part 1: Monetary benefits
 
@@ -62,7 +62,7 @@
 - [Section 11A: Power to obtain information for matching purposes](sections/0011a-power-to-obtain-information-for-matching-purposes.md)
 - [Section 11B: Code of conduct applying to obtaining information under section 11](sections/0011b-code-of-conduct-applying-to-obtaining-information-under-section-11.md)
 - [Section 11C: Matters to be included in code of conduct](sections/0011c-matters-to-be-included-in-code-of-conduct.md)
-- [Section 11D: Application process for benefits](sections/0011d-application-process-for-benefits.md) *(repealed)*
+- [Section 11D: Application process for benefits](sections/0011d-application-process-for-benefits.md)
 - [Section 12: Investigation of claims and grant of benefits](sections/0012-investigation-of-claims-and-grant-of-benefits.md)
 
 *Appeal Authority*
@@ -187,7 +187,7 @@
 - [Section 43: Subsidy on earnings of blind beneficiaries](sections/0043-subsidy-on-earnings-of-blind-beneficiaries.md)
 - [Section 44: Medical examination of invalids](sections/0044-medical-examination-of-invalids.md)
 - [Section 44A: Beneficiary receiving invalid's benefit may establish whether open employment is sustainable](sections/0044a-beneficiary-receiving-invalid-s-benefit-may-establish-whether-open-emp.md)
-- [Section 45: Invalids' beneficiaries may be required to undertake activities](sections/0045-invalids-beneficiaries-may-be-required-to-undertake-activities.md)
+- [Section 45: Invalids' beneficiaries may be required to undertake activities](sections/0045-invalids-beneficiaries-may-be-required-to-undertake-activities.md) *(repealed)*
 - [Section 46: Refusal to undertake vocational training](sections/0046-refusal-to-undertake-vocational-training.md) *(repealed)*
 
 *Work capacity assessment*
@@ -249,8 +249,8 @@
 - [Section 60FD: Independent youth benefits: sickness, injury, or disability](sections/0060fd-independent-youth-benefits-sickness-injury-or-disability.md)
 - [Section 60G: Rates of independent youth benefit](sections/0060g-rates-of-independent-youth-benefit.md)
 - [Section 60GAA: Period for which independent youth benefit payable](sections/0060gaa-period-for-which-independent-youth-benefit-payable.md)
-- [Section 60GAB: Independent youth benefits: obligations](sections/0060gab-independent-youth-benefits-obligations.md) *(repealed)*
-- [Section 60GAC: Department to explain obligations to beneficiaries](sections/0060gac-department-to-explain-obligations-to-beneficiaries.md) *(repealed)*
+- [Section 60GAB: Independent youth benefits: obligations](sections/0060gab-independent-youth-benefits-obligations.md)
+- [Section 60GAC: Department to explain obligations to beneficiaries](sections/0060gac-department-to-explain-obligations-to-beneficiaries.md)
 
 *Further conditions of benefits*
 
@@ -277,7 +277,7 @@
 - [Section 60P: Purpose of sections 60Q to 60Z](sections/0060p-purpose-of-sections-60q-to-60z.md)
 - [Section 60Q: Personal development and employment plans](sections/0060q-personal-development-and-employment-plans.md)
 - [Section 60R: Developing and reviewing personal development and employment plans](sections/0060r-developing-and-reviewing-personal-development-and-employment-plans.md)
-- [Section 60S: Beneficiary must demonstrate commitment to personal development and employment plan at annual review](sections/0060s-beneficiary-must-demonstrate-commitment-to-personal-development-and-em.md)
+- [Section 60S: Beneficiary must demonstrate commitment to personal development and employment plan at review](sections/0060s-beneficiary-must-demonstrate-commitment-to-personal-development-and-em.md)
 - [Section 60T: Department must explain rights and obligations in relation to personal development and employment plans](sections/0060t-department-must-explain-rights-and-obligations-in-relation-to-personal.md)
 - [Section 60U: Failure to comply with personal development and employment plan obligations](sections/0060u-failure-to-comply-with-personal-development-and-employment-plan-obliga.md)
 - [Section 60V: Procedure for determining whether failure is without good and sufficient reason](sections/0060v-procedure-for-determining-whether-failure-is-without-good-and-sufficie.md)
@@ -447,8 +447,8 @@
 - [Section 94A: Rural practice bonuses](sections/0094a-rural-practice-bonuses.md) *(repealed)*
 - [Section 95: Job seeker contract for other beneficiaries](sections/0095-job-seeker-contract-for-other-beneficiaries.md) *(repealed)*
 - [Section 96: Community wage: not payable until job seeker contract signed](sections/0096-community-wage-not-payable-until-job-seeker-contract-signed.md) *(repealed)*
-- [Section 96A: Unemployment benefit: pre-benefit activities](sections/0096a-unemployment-benefit-pre-benefit-activities.md) *(repealed)*
-- [Section 96B: Department must explain obligations in relation to pre-benefit activities](sections/0096b-department-must-explain-obligations-in-relation-to-pre-benefit-activit.md) *(repealed)*
+- [Section 96A: Unemployment benefit: pre-benefit activities](sections/0096a-unemployment-benefit-pre-benefit-activities.md)
+- [Section 96B: Department must explain obligations in relation to pre-benefit activities](sections/0096b-department-must-explain-obligations-in-relation-to-pre-benefit-activit.md)
 - [Section 97: Unemployment benefit: obligations on beneficiaries](sections/0097-unemployment-benefit-obligations-on-beneficiaries.md)
 - [Section 97A: Immunisation benefit](sections/0097a-immunisation-benefit.md) *(repealed)*
 - [Section 98: Unemployment benefit: payment](sections/0098-unemployment-benefit-payment.md)
@@ -492,18 +492,18 @@
 - [Section 113: Procedure for imposing sanctions](sections/0113-procedure-for-imposing-sanctions.md)
 - [Section 114: Notices](sections/0114-notices.md)
 - [Section 115: Failure to comply with work test](sections/0115-failure-to-comply-with-work-test.md)
-- [Section 115A: Failure to comply with obligations under section 60GAB](sections/0115a-failure-to-comply-with-obligations-under-section-60gab.md) *(repealed)*
-- [Section 116: Failure to participate in activity under section 60HA](sections/0116-failure-to-participate-in-activity-under-section-60ha.md)
+- [Section 115A: Failure to comply with obligations under section 60GAB](sections/0115a-failure-to-comply-with-obligations-under-section-60gab.md)
+- [Section 116: Failure to participate in activity under section 60HA](sections/0116-failure-to-participate-in-activity-under-section-60ha.md) *(repealed)*
 - [Section 117: Sanctions that may be imposed for failures](sections/0117-sanctions-that-may-be-imposed-for-failures.md)
 - [Section 118: Penalties for failure to participate in organised activity to satisfaction of chief executive](sections/0118-penalties-for-failure-to-participate-in-organised-activity-to-satisfac.md) *(repealed)*
 - [Section 119: Calculation of failure rate](sections/0119-calculation-of-failure-rate.md)
-- [Section 120: Effect of sanctions on rate of benefit for persons married or in civil union or de facto relationship](sections/0120-effect-of-sanctions-on-rate-of-benefit-for-persons-married-or-in-civil.md)
+- [Section 120: Modified effect in some cases of sanctions on rate of benefit for people married or in civil union or de facto relationship](sections/0120-modified-effect-in-some-cases-of-sanctions-on-rate-of-benefit-for-peop.md)
 - [Section 121: Effect of sanctions on benefit of sole parent](sections/0121-effect-of-sanctions-on-benefit-of-sole-parent.md)
 
 *General provisions*
 
 - [Section 122: Meaning of recompliance](sections/0122-meaning-of-recompliance.md)
-- [Section 123: Effect of ceasing to be subject to obligation to comply with section 60HA or work test](sections/0123-effect-of-ceasing-to-be-subject-to-obligation-to-comply-with-section-6.md)
+- [Section 123: Effect of ceasing to be subject to obligation to comply with section 60HA or obligations under section 60GAB or work test](sections/0123-effect-of-ceasing-to-be-subject-to-obligation-to-comply-with-section-6.md)
 - [Section 123A: Effect of employment on non-entitlement period](sections/0123a-effect-of-employment-on-non-entitlement-period.md)
 - [Section 123B: Effect of participation in certain activities on non-entitlement period](sections/0123b-effect-of-participation-in-certain-activities-on-non-entitlement-perio.md)
 - [Section 123C: Application of Health and Safety in Employment Act 1992 and Human Rights Act 1993](sections/0123c-application-of-health-and-safety-in-employment-act-1992-and-human-righ.md)
@@ -542,7 +542,7 @@
 - [Section 132G: Regulations providing for remittance or suspension of debt](sections/0132g-regulations-providing-for-remittance-or-suspension-of-debt.md)
 - [Section 132H: Rules providing for determination of incomes of certain people by chief executive](sections/0132h-rules-providing-for-determination-of-incomes-of-certain-people-by-chie.md)
 - [Section 132I: Rules relating to determination by chief executive of deprivation of property or income](sections/0132i-rules-relating-to-determination-by-chief-executive-of-deprivation-of-p.md)
-- [Section 132J: Regulations stating pre-benefit activities](sections/0132j-regulations-stating-pre-benefit-activities.md) *(repealed)*
+- [Section 132J: Regulations stating pre-benefit activities](sections/0132j-regulations-stating-pre-benefit-activities.md)
 - [Section 133: Annual reports](sections/0133-annual-reports.md)
 - [Section 134](sections/0134.md) *(repealed)*
 - [Section 135: Repeals and savings](sections/0135-repeals-and-savings.md)

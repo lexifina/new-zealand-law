@@ -6,11 +6,15 @@
 
   - **(b)** A person (being a person who is under the age of 60) granted an emergency benefit under regulations made under section 155.
 
-- **(2)** A person to whom this section applies must—
+- **(2)** A person to whom this section applies—
 
-  - **(a)** Comply with a request under section 60HA; and
+  - **(a)** must comply with—
 
-  - **(b)** If he or she is a work-tested spouse or partner, comply with the work test.
+    - **(i)** a requirement under section 60Q; and
+
+    - **(ii)** any other obligation arising under any of sections 60Q to 60S; or
+
+  - **(b)** if he or she is a work-tested spouse or partner, must comply with the work test.
 
 ## History
 
@@ -20,4 +24,4 @@
 - The heading to section 61A was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
 - Subsection (1)(a) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
 - Subsection (1)(b) was amended, as from 1 July 2005, by section 13(1) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101) by substituting section 155 for section 132B. *See* sections 7 to 11 of that Act for the transitional provisions.
-- Subsection (2)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Section 61A(2): substituted, on 24 September 2007, by section 34 of the Social Security Amendment Act 2007 (2007 No 20).

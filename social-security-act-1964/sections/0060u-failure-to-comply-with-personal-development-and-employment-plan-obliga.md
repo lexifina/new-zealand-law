@@ -4,7 +4,7 @@
 
   - **(a)** failed to comply with a requirement under section 60Q(1); or
 
-  - **(ab)**
+  - **(ab)** failed to comply with a request under section 60HA; or
 
   - **(b)** failed to demonstrate commitment to the goals in the beneficiary's personal development and employment plan.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Sections 60O to 60Z were inserted, as from 10 March 2003, by section 11 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60U(1)(ab): inserted, on 24 September 2007, by section 32(1) of the Social Security Amendment Act 2007 (2007 No 20).

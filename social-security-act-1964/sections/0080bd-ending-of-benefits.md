@@ -26,21 +26,9 @@
 
     - **(ii)** On a date set by the chief executive (being a date no later than 4 weeks after the date of the beneficiary's death).
 
-- **(6)** A widow's benefit or a domestic purposes benefit, or a rate of that benefit, ends 8 weeks after the beneficiary stops caring for a dependent child or a sick or infirm person if—
+- **(6)** A benefit or a rate of benefit payable to a sole parent ends 8 weeks after the beneficiary stops caring for the dependent child concerned if the beneficiary stops caring for the child because of a sudden change of circumstances beyond the beneficiary's control.
 
-  - **(a)** The beneficiary is receiving—
-
-    - **(i)** The widow's benefit under section 21(1)(a) of this Act; or
-
-    - **(ii)** The domestic purposes benefit under section 27B or section 27G of this Act; and
-
-  - **(b)** The beneficiary—
-
-    - **(i)** Stops caring for the dependent child because of a sudden change of circumstances which was beyond the beneficiary's control; or
-
-    - **(ii)** Stops caring for the sick or infirm person because that person has died or is admitted to hospital.
-
-- **(6A)**
+- **(6A)** A domestic purposes benefit under section 27G or a rate of that benefit ends 8 weeks after the beneficiary stops caring for the sick or infirm person concerned if the beneficiary stops caring for the sick or infirm person because the person dies, or is admitted to hospital, or enters residential care.
 
 - **(7)** An orphan's benefit or unsupported child's benefit ends—
 
@@ -61,3 +49,5 @@
 - Subsection (5)(a) was repealed, as from 26 September 2002, by section 18(a) Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Subsection (5)(b) was amended, as from 26 September 2002, by section 18(b) Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28) by omitting other.
 - As from 1 October 1998, references in this section to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80BD(6): substituted, on 24 September 2007, by section 37 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80BD(6A): inserted, on 24 September 2007, by section 37 of the Social Security Amendment Act 2007 (2007 No 20).

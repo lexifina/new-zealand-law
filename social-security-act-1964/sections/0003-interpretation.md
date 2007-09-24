@@ -12,9 +12,7 @@
 
   **Applicant**, in relation to any benefit, means a person by whom or on whose behalf an application is made for the benefit; and, where the context so requires, includes a beneficiary
 
-  **Application** means an application for a benefit; and includes an application, or a signed declaration or statement indicating eligibility, for the renewal of a benefit
-
-> Application: this definition was inserted by section 2(1) Social Security Amendment Act 1979 (1979 No 14).
+  **application** means an application for a benefit
 
   **Assessable income**
 
@@ -184,7 +182,7 @@
 
 > Contract of insurance: this definition was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting chief executive for Director-General.
 
-  **date of first contact**
+  **date of first contact**, in relation to a person's application for a benefit, means the date on which the department first received from the person (or some other person acting on the person's behalf) the oral or written request for financial assistance that led to the making of the application
 
   **Debt insurance payment**, in relation to a person, means a payment made, or the value of any credit provided, on the occurrence of a contingency—
 
@@ -674,15 +672,11 @@
 
   - **(b)** Lost his or her employment, or position on a scheme, through misconduct; or
 
-  - **(c)** Failed to comply with a request under section 60HA; or
+  - **(c)**
 
   - **(d)** Failed to comply with the work test:
 
-  - **(e)**
-
-> Non-entitlement period: this definition was inserted, as from 1 April 1997, by section 2(4) Social Security Amendment Act 1996 (1996 No 20).
-
-> Non-entitlement period: this definition was substituted, as from 1 October 1998, by section 18(2) Social Security Amendment Act 1998 (1998 No 19).
+  - **(e)** failed to comply with an obligation under section 60GAB
 
   **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
@@ -742,19 +736,11 @@
 
 > Part-time work: this definition was amended, as from 1 October 1998, by section 18(8) Social Security Amendment Act 1998 (1998 No 19) by omitting , in relation to a widow's or a domestic purposes beneficiary,.
 
-  **Part-time work-tested beneficiary** means a person with a youngest dependent child aged 6 years or older, but under 14 years, who is—
+  **part-time work-tested beneficiary** means a person—
 
-  - **(a)** A work-tested spouse or partner; or
+  - **(a)** who is a work-tested spouse or partner; and
 
-  - **(b)**
-
-> Part-time work-tested beneficiary: this definition was inserted, as from 1 October 1998, by section 18(1) Social Security Amendment Act 1998 (1998 No 19).
-
-> Part-time work-tested beneficiary: this definition was substituted, as from 1 February 1999, by section 58(3) Social Security Amendment Act 1998 (1998 No 19). *See* section 78 of that Act as to the various application dates of this amendment.
-
-> Part-time work-tested beneficiary: paragraph (a) of this definition was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-
-> Part-time work-tested beneficiary: paragraph (b) of this definition was repealed, as from 10 March 2003, by section 4(2) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+  - **(b)** whose youngest dependent child is aged 6 years or older, but under 18 years
 
   **partner**, in the phrase spouse or partner and in related contexts, means a civil union partner or de facto partner
 
@@ -926,13 +912,7 @@
 
 > Student allowance: this definition was inserted, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
-  **Suitable employment**, in relation to a person, means employment that the chief executive is satisfied is suitable for the person to undertake for any number of hours a week that is less than or equal to the employment required to satisfy the work test for that person
-
-> Suitable employment: this definition was inserted, as from 1 October 1998, by section 18(1) Social Security Amendment Act 1998 (1998 No 19).
-
-> Suitable employment: this definition was substituted, as from 1 October 1998, by section 2(2) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-
-> Suitable employment: this definition was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting chief executive for Director-General.
+  **suitable employment**, in relation to a person, means employment that the chief executive is satisfied is suitable for the person to undertake for a number of hours a week that is at least the employment required to satisfy the work test for that person (or, as the case may be, the person's obligations under section 60GAB)
 
   **Temporary employment** means full employment for a period of less than 26 weeks
 
@@ -1008,19 +988,7 @@
 
   - **(d)**
 
-  - **(e)** A person granted an independent youth benefit (other than a person granted an independent youth benefit who is enrolled in a course of secondary instruction):
-
-> Work-tested beneficiary: this definition was inserted, as from 1 April 1997, by section 2(6) Social Security Amendment Act 1996 (1996 No 20).
-
-> Work-tested beneficiary: paragraph (a) of this definition was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
-
-> Work-tested beneficiary: this definition was substituted, as from 1 October 1998, by section 18(2) Social Security Amendment Act 1998 (1998 No 19).
-
-> Work-tested beneficiary: paragraph (a) of this definition was substituted, as from 1 July 2001, by section 13(5) Social Security Amendment Act 2001 (2001 No 1).
-
-> Work-tested beneficiary: paragraph (b) of this definition were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-
-> Work-tested beneficiary: paragraphs (c) and (d) of this definition were repealed, as from 10 March 2003, by section 4(4) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+  - **(e)**
 
   **Work-tested benefit** means—
 
@@ -1030,21 +998,9 @@
 
   - **(c)**
 
-  - **(d)** An independent youth benefit (other than an independent youth benefit granted to a person who is enrolled in a course of secondary instruction); or:
+  - **(d)**
 
   - **(e)** In relation to a work-tested spouse or partner, includes an emergency benefit or an invalid's benefit:
-
-> Work-tested benefit: this definition was inserted, as from 1 April 1997, by section 2(6) Social Security Amendment Act 1996 (1996 No 20).
-
-> Work-tested benefit: paragraph (a) of this definition was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
-
-> Work-tested benefit: this definition was substituted, as from 1 October 1998, by section 18(2) Social Security Amendment Act 1998 (1998 No 19).
-
-> Work-tested benefit: paragraph (b) was amended, as from 1 February 1999, by inserting ; or, and paragraph (c) was inserted, by section 58(4) Social Security Amendment Act 1998 (1998 No 19).
-
-> Work-tested benefit: paragraphs (b) and (c) of this definition were repealed, as from 10 March 2003, by section 4(5) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-
-> Work-tested benefit: paragraph (e) of this definition were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
 
   **Work-tested domestic purposes beneficiary**
 
@@ -1150,6 +1106,35 @@
 
 ## History
 
+- Section 3(1) *application*: substituted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *date of first contact*: inserted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *non-entitlement period* paragraph (c): repealed, on 24 September 2007, by section 32(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *non-entitlement period* paragraph (e): added, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *part-time work-tested beneficiary*: substituted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *suitable employment*: substituted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *work-tested beneficiary* paragraph (e): repealed, on 24 September 2007, by section 22(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *work-tested benefit* paragraph (d): repealed, on 24 September 2007, by section 22(2)(b) of the Social Security Amendment Act 2007 (2007 No 20).
+- Non-entitlement period: this definition was inserted, as from 1 April 1997, by section 2(4) Social Security Amendment Act 1996 (1996 No 20).
+- Non-entitlement period: this definition was substituted, as from 1 October 1998, by section 18(2) Social Security Amendment Act 1998 (1998 No 19).
+- Part-time work-tested beneficiary: this definition was inserted, as from 1 October 1998, by section 18(1) Social Security Amendment Act 1998 (1998 No 19).
+- Part-time work-tested beneficiary: this definition was substituted, as from 1 February 1999, by section 58(3) Social Security Amendment Act 1998 (1998 No 19). *See* section 78 of that Act as to the various application dates of this amendment.
+- Part-time work-tested beneficiary: paragraph (a) of this definition was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+- Part-time work-tested beneficiary: paragraph (b) of this definition was repealed, as from 10 March 2003, by section 4(2) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Suitable employment: this definition was inserted, as from 1 October 1998, by section 18(1) Social Security Amendment Act 1998 (1998 No 19).
+- Suitable employment: this definition was substituted, as from 1 October 1998, by section 2(2) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Suitable employment: this definition was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting chief executive for Director-General.
+- Work-tested beneficiary: this definition was inserted, as from 1 April 1997, by section 2(6) Social Security Amendment Act 1996 (1996 No 20).
+- Work-tested beneficiary: paragraph (a) of this definition was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
+- Work-tested beneficiary: this definition was substituted, as from 1 October 1998, by section 18(2) Social Security Amendment Act 1998 (1998 No 19).
+- Work-tested beneficiary: paragraph (a) of this definition was substituted, as from 1 July 2001, by section 13(5) Social Security Amendment Act 2001 (2001 No 1).
+- Work-tested beneficiary: paragraph (b) of this definition were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Work-tested beneficiary: paragraphs (c) and (d) of this definition were repealed, as from 10 March 2003, by section 4(4) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Work-tested benefit: this definition was inserted, as from 1 April 1997, by section 2(6) Social Security Amendment Act 1996 (1996 No 20).
+- Work-tested benefit: paragraph (a) of this definition was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
+- Work-tested benefit: this definition was substituted, as from 1 October 1998, by section 18(2) Social Security Amendment Act 1998 (1998 No 19).
+- Work-tested benefit: paragraph (b) was amended, as from 1 February 1999, by inserting ; or, and paragraph (c) was inserted, by section 58(4) Social Security Amendment Act 1998 (1998 No 19).
+- Work-tested benefit: paragraphs (b) and (c) of this definition were repealed, as from 10 March 2003, by section 4(5) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Work-tested benefit: paragraph (e) of this definition were amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
 - Subsection (1) was amended, as from 1 July 1998, by section 2(1) Social Security Amendment Act 1998 (1998 No 19) by substituting In this Act for In this Part of this Act and in the Schedules to this Act.
 - Subsection (2) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
 - Subsection (2A) was inserted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).

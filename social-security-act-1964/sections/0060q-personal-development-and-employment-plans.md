@@ -2,17 +2,23 @@
 
 - **(1)** The chief executive may, from time to time, require a person to whom this section applies—
 
-  - **(a)** to attend and participate in 1 or more interviews with the chief executive for the purpose of identifying the matters referred to in subsection (2), and for the purpose of carrying out any of the activities referred to in paragraph (b), paragraph (c), or paragraph (d) of this subsection:
+  - **(a)** to attend and participate in one or more interviews with the chief executive for any or all of the following purposes:
 
-  - **(ab)**
+    - **(i)** identifying the matters referred to in subsection (2):
 
-  - **(b)** to develop, in co-operation and with the assistance of the chief executive, a personal development and employment plan for the person based on the matters referred to in subsection (2):
+    - **(ii)** carrying out any of the activities referred to in any of paragraphs (ab) to (d):
 
-  - **(c)** to co-operate with the chief executive in the conduct of an annual review of the person's personal development and employment plan:
+    - **(iii)** any other purpose related to either of those purposes:
 
-  - **(ca)**
+  - **(ab)** to undertake planning for personal development and employment:
 
-  - **(cb)**
+  - **(b)** to develop, in co-operation with and with the assistance of the chief executive, a personal development and employment plan for the person based on the matters referred to in subsection (2):
+
+  - **(c)** to co-operate with the chief executive in the conduct of any review of the person's personal development and employment plan under section 60S:
+
+  - **(ca)** to undertake a work-related activity or programme included in the person's personal development and employment plan:
+
+  - **(cb)** to undertake any activity or any rehabilitation (other than an activity or rehabilitation involving participation in work, voluntary work, activity in the community, or unpaid work experience, or medical treatment) the chief executive considers suitable for the beneficiary to improve the beneficiary's work-readiness or prospects for employment:
 
   - **(d)** to develop, in co-operation with and with the assistance of the chief executive, a new plan for the person, if the chief executive considers that, because of a substantial change to the person's circumstances, the person's existing plan is inappropriate and the person requires a new plan.
 
@@ -34,24 +40,50 @@
 
   - **(c)** a personal development and employment plan developed in accordance with section 60W(3) or section 60Y(4)(b) is, unless the context otherwise requires, to be treated as a plan developed under subsection (1)(d).
 
-- **(3A)**
+- **(3A)** A person—
 
-- **(3B)**
+  - **(a)** cannot be required to include in his or her personal development and employment plan provisions relating to his or her undertaking activity in the community; and
+
+  - **(b)** cannot be required under subsection (1) to undertake activity in the community (whether or not it is included in his or her personal development and employment plan).
+
+- **(3B)** Subsection (3A)(a) does not prevent the inclusion in a person's personal development and employment plan of provisions relating to his or her undertaking activity in the community.
 
 - **(4)** A personal development and employment plan does not create any rights or obligations that are enforceable in a court or tribunal.
 
 - **(5)** Nothing in subsection (4) affects section 10A or sections 12J to 12R.
 
-- **(6)** This section applies to a person who is the recipient of—
+- **(6)** This section applies to every person (other than a person for the time being exempted under subsection (7)) who—
 
-  - **(a)** a benefit under section 21 (the widows' benefit):
+  - **(a)** is the recipient of—
 
-  - **(b)** a benefit under section 27B (the domestic purposes benefit for solo parents):
+    - **(i)** a benefit under section 21 (the widow's benefit); or
 
-  - **(c)** a benefit under s 27C (the domestic purposes benefit for women alone).
+    - **(ii)** a benefit under section 27B (the domestic purposes benefit for solo parents); or
 
-- **(7)**
+    - **(iii)** a benefit under section 27C (the domestic purposes benefit for women alone); or
+
+    - **(iv)** a benefit under section 40 (the invalid's benefit); or
+
+    - **(v)** a benefit under section 54 (the sickness benefit); or
+
+  - **(b)** is the spouse or partner of a person who—
+
+    - **(i)** is the recipient of an emergency benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit; and
+
+    - **(ii)** has a dependent child aged under 6.
+
+- **(7)** The chief executive may, on the grounds of severe disability or sickness, exempt a person receiving an invalid's benefit from the application of this section.
 
 ## History
 
 - Sections 60O to 60Z were inserted, as from 10 March 2003, by section 11 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60Q(1)(a): substituted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(ab): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(b): substituted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(c): substituted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(ca): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(1)(cb): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(3A): inserted, on 24 September 2007, by section 30(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(3B): inserted, on 24 September 2007, by section 30(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(6): substituted, on 24 September 2007, by section 30(3) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60Q(7): added, on 24 September 2007, by section 30(3) of the Social Security Amendment Act 2007 (2007 No 20).

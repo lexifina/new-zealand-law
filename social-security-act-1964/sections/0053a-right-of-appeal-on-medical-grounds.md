@@ -14,7 +14,7 @@
 
   - **(d)**
 
-  - **(da)**
+  - **(da)** under section 60Q(7), the chief executive refuses to exempt a person receiving an invalid's benefit from the application of section 60Q; or
 
   - **(e)** Any claim for a veteran's pension under section 70 of the War Pensions Act 1954, on the grounds of the applicant's mental or physical infirmity, is declined, or any such pension is cancelled on those grounds—
 
@@ -54,6 +54,7 @@
 - Subsection (1)(d) was inserted, as from 30 June 1993, by section 6(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Subsection (1)(d) was amended, as from 17 September 1997, by section 10(1)(b) Social Security Amendment Act (No 4) 1997 (1997 No 63) by substituting Act; or for Act—.
 - Subsection (1)(d) was repealed, as from 17 November 2000, by section 7(2) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
+- Section 53A(1)(da): inserted, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1)(e) was inserted, as from 17 September 1997, by section 10(1)(c) Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Subsection (1)(e) was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by substituting section 70 of the War Pensions Act 1954 for section 8 of the Social Welfare (Transitional Provisions) Act 1990.
 - Subsection (1A) was inserted, as from 1 September 1998, by section 16(3) Social Security Amendment Act 1998 (1998 No 19).

@@ -2,7 +2,11 @@
 
 - **(1)** Every claim for a benefit shall be investigated by the chief executive or by an officer of the Department acting with the authority of the chief executive, and all benefits shall (subject to any delegation of the chief executive's powers under this Act) be granted by the chief executive.
 
-- **(1AA)**
+- **(1AA)** If he or she thinks an investigation into an application for a benefit of kind A is unlikely to be completed quickly (for example, because of the need to obtain further medical evidence), the chief executive may grant the applicant a benefit of kind B to which the applicant is entitled, on the basis that a benefit of kind A will be granted retroactively if it becomes apparent that the applicant is entitled to a benefit of kind A; and in that case, if (when the investigation has been completed) it becomes apparent that the applicant is in fact entitled to a benefit of kind A, the chief executive may—
+
+  - **(a)** grant the applicant a benefit of kind A commencing on the date on which it would have commenced if the investigation had been completed before the benefit of kind B was granted; and
+
+  - **(b)** terminate the benefit of kind B on that date.
 
 - **(1A)** The chief executive or any officer of the Department acting with the authority of the chief executive may investigate the circumstances of any person who has been in receipt of a benefit as those circumstances existed immediately before the benefit was granted or during the period that the benefit was paid.
 
@@ -12,6 +16,7 @@
 
 ## History
 
+- Section 12(1AA): inserted, on 24 September 2007, by section 25 of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by omitting section 10 of.
 - Subsection (1A) was inserted, as from 24 August 1979, by section 3(1) Social Security Amendment Act 1979 (1979 No 14)
 - Subsection (2) was amended by section 3(1) Social Security Amendment Act 1969 (1969 No 46) by inserting the words or concerning the means, earning capacity, and economic circumstances of any person, for the purposes of section 8 of the Domestic Proceedings Act 1968.

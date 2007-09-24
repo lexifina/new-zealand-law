@@ -20,7 +20,7 @@
 
   - **(b)** Is capable of undertaking suitable employment and is willing to do so; and
 
-  - **(c)** Complies with the work test; and
+  - **(c)**
 
   - **(d)** Is not a full-time student.
 
@@ -46,5 +46,6 @@
 - Subsection (2)(c) was substituted, as from 2 July 2007, by section 10(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
 - Subsection (3) was substituted, as from 1 October 1998, by section 26(1) Social Security Amendment Act 1998 (1998 No 19).
 - Subsection (3)(a) was amended, as from 1 July 2001, by section 16 Social Security Amendment Act 2001 (2001 No 1) by substituting union for employees organisation.
+- Section 60F(3)(c): repealed, on 24 September 2007, by section 28(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (6) was substituted, as from 1 October 1998, by section 26(2) Social Security Amendment Act 1998 (1998 No 19).
 - As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

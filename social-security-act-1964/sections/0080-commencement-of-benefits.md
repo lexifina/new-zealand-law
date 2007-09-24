@@ -8,7 +8,7 @@
 
 - **(2)** A benefit is subject to a stand down, and commences on a date calculated in accordance with section 80BA, if—
 
-  - **(a)** the benefit is a work-tested benefit (other than an independent youth benefit granted to a person undertaking employment-related training) and the applicant is not subject to a non-entitlement period; or
+  - **(a)** the benefit is a work-tested benefit or an independent youth benefit (other than an independent youth benefit granted to a person undertaking employment-related training or who is enrolled in a course of secondary instruction) and the applicant is not subject to a non-entitlement period; or
 
   - **(b)** the benefit is a widow's benefit, a domestic purposes benefit, a sickness benefit, or an invalid's benefit.
 
@@ -94,6 +94,7 @@
 
 - Section 80 was substituted, as from 20 October 1972, by section 26(1) Social Security Amendment Act 1972 (1972 No 133).
 - Subsection (1) was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting transitional retirement benefit,.
+- Section 80(2)(a): amended, on 24 September 2007, by section 36 of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (2B) was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting or a transitional retirement benefit.
 - Subsection (5A) was inserted, as from 9 December 1994, by section 3 Social Security Amendment Act (No 2) 1994 (1994 No 142).
 - Subsection (8) proviso (a) and (b) were amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting or of a transitional retirement benefit.

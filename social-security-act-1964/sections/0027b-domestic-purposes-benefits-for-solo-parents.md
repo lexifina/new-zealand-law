@@ -16,10 +16,6 @@
 
     - **(ii)** subject to release conditions or detention conditions (as those terms are defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
 
-    - **(iii)**
-
-  - **(ea)**
-
   - **(f)** A man who is the father of 1 or more dependent children whose mother is dead or who for any other reason are not being cared for by their mother.
 
 - **(2)** Subject to the provisions of this Act, an applicant shall be entitled to receive a domestic purposes benefit if the chief executive is satisfied that—

@@ -1,6 +1,6 @@
 # Section 105A: Description of job seeker agreement and responsibilities arising from it
 
-- **(1)** A job seeker agreement is a statutory agreement in which—
+- **(1)** A job seeker agreement is a statutory agreement and plan for obtaining employment in which—
 
   - **(a)** the chief executive sets out what the department will do to assist a work-tested beneficiary to obtain employment, improve his or her employment prospects, or both; and
 
@@ -25,4 +25,5 @@
 ## History
 
 - Sections 105A to 105D were inserted, as from 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).
+- Section 105A(1): amended, on 24 September 2007, by section 41 of the Social Security Amendment Act 2007 (2007 No 20).
 - Subsection (1)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.

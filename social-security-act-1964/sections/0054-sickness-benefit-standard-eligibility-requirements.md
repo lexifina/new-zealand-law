@@ -24,7 +24,11 @@
 
 - **(6)** For the purposes of subsection (1)(b), any payment made by a person to any other person who acts as his or her substitute during a period of sickness or injury may be treated as a loss of earnings by the first-mentioned person.
 
-- **(7)**
+- **(7)** A person who is granted a benefit under this section must—
+
+  - **(a)** comply with a requirement under section 60Q; and
+
+  - **(b)** comply with any other obligation arising under any of sections 60Q to 60S.
 
 ## History
 
@@ -38,3 +42,4 @@
 - Subsection (2)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a civil union after married.
 - Subsection (2)(b) was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
 - Subsection (3) was substituted, as from 2 July 2007, by section 10(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Section 54(7): added, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).
