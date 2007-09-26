@@ -298,6 +298,8 @@ In this Act, unless the context otherwise requires,—
 
 **Security designated navigation installation** means a navigation installation for the time being designated as a security navigation installation under section 82 of this Act.
 
+**security enhanced area** means an area that the Director has declared to be a security enhanced area under section 84(1A)
+
 **Service charter** means a service charter prepared and made available to the public under section 72G of this Act.
 
 > Service charter: this definition was inserted, as from 10 August 1992, by section 2(8) Civil Aviation Amendment Act 1992 (1992 No 75).
@@ -314,6 +316,8 @@ In this Act, unless the context otherwise requires,—
 
 > specified examination: this definition was inserted, as from 1 April 2002, by section 4 Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 
+**sterile area** means the area at an aerodrome, between the passenger inspection and screening station and the aircraft, into which access is strictly controlled
+
 **unruly passenger offence** —
 
 - **(a)** means an offence against Part 5A; and
@@ -321,3 +325,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** includes an offence to which section 65C applies.
 
 > unruly passenger offence: this definition was inserted, as from 1 June 2004, by section 4(3) Civil Aviation Amendment Act 2004 (2004 No 8).
+
+## History
+
+- Section 2 *security enhanced area*: inserted, on 26 September 2007, by section 4(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2 *sterile area*: inserted, on 26 September 2007, by section 4(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).

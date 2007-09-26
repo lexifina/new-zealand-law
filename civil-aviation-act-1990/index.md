@@ -165,6 +165,7 @@
 - [Section 54: Security area offences](sections/0054-security-area-offences.md)
 - [Section 55: Personation or obstruction of aviation security officer](sections/0055-personation-or-obstruction-of-aviation-security-officer.md)
 - [Section 56: Communicating false information affecting safety](sections/0056-communicating-false-information-affecting-safety.md)
+- [Section 56A: Security check offences](sections/0056a-security-check-offences.md)
 
 *Infringement offences*
 
@@ -260,16 +261,21 @@
 - [Section 77A: Powers and duties of Minister to require screening](sections/0077a-powers-and-duties-of-minister-to-require-screening.md)
 - [Section 77B: Powers and duties of Director to require screening](sections/0077b-powers-and-duties-of-director-to-require-screening.md)
 - [Section 77C: Transitional provisions for screening](sections/0077c-transitional-provisions-for-screening.md)
+- [Section 77F: Powers and duties of Director relating to security checks](sections/0077f-powers-and-duties-of-director-relating-to-security-checks.md)
+- [Section 77G: Review procedures for security check determinations](sections/0077g-review-procedures-for-security-check-determinations.md)
+- [Section 77H: Offence to carry out activity while authorisation withdrawn or after authorisation revoked](sections/0077h-offence-to-carry-out-activity-while-authorisation-withdrawn-or-after-a.md)
+- [Section 77I: Offence to fail to comply with Director's requirement to withdraw or revoke authorisation](sections/0077i-offence-to-fail-to-comply-with-director-s-requirement-to-withdraw-or-r.md)
 - [Section 78: Aviation Security Service](sections/0078-aviation-security-service.md) *(repealed)*
 - [Section 79: Authorised aviation security service providers](sections/0079-authorised-aviation-security-service-providers.md)
 - [Section 79A: Further provisions relating to Aviation Security Service](sections/0079a-further-provisions-relating-to-aviation-security-service.md)
-- [Section 80: Functions and duties of Aviation Security Service](sections/0080-functions-and-duties-of-aviation-security-service.md)
+- [Section 80: Powers, functions, and duties of Aviation Security Service](sections/0080-powers-functions-and-duties-of-aviation-security-service.md)
 - [Section 80A: Powers and duties of aviation security officer relating to dangerous goods](sections/0080a-powers-and-duties-of-aviation-security-officer-relating-to-dangerous-g.md)
+- [Section 80B: Power of aviation security officers to search for and seize certain items or substances to be carried on aircraft or into sterile areas](sections/0080b-power-of-aviation-security-officers-to-search-for-and-seize-certain-it.md)
 - [Section 81: Functions and duties of other aviation security service providers](sections/0081-functions-and-duties-of-other-aviation-security-service-providers.md)
 - [Section 82: Security designated aerodromes and navigation installations](sections/0082-security-designated-aerodromes-and-navigation-installations.md)
 - [Section 83: Right of access](sections/0083-right-of-access.md)
 - [Section 84: Security areas](sections/0084-security-areas.md)
-- [Section 85: Powers of arrest](sections/0085-powers-of-arrest.md)
+- [Section 85: Powers of arrest and seizure of items or substances](sections/0085-powers-of-arrest-and-seizure-of-items-or-substances.md)
 - [Section 86: Arrest of persons delivered to Police](sections/0086-arrest-of-persons-delivered-to-police.md)
 - [Section 87: Powers of Police](sections/0087-powers-of-police.md)
 
