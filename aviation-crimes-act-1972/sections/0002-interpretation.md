@@ -46,6 +46,10 @@
 
 > passenger: this definition was inserted, as from 1 June 2004, by section 41(3) Civil Aviation Amendment Act 2004 (2004 No 8).
 
+  **security enhanced area** has the same meaning as in section 2 of the Civil Aviation Act 1990
+
+  **sterile area** has the same meaning as in section 2 of the Civil Aviation Act 1990
+
   **The Hague Convention** means the Convention for the Suppression of Unlawful Seizure of Aircraft, done at the Hague on the 16th day of December 1970
 
   **The Montreal Convention** means the Convention for the Suppression of Unlawful Acts against the Safety of Civil Aviation, done at Montreal on the 23rd day of September 1971
@@ -75,3 +79,8 @@
   - **(d)** The aircraft, having commenced the flight, ceases to be in flight,—
 
   whichever is the latest.
+
+## History
+
+- Section 2(1) *security enhanced area*: inserted, on 26 September 2007, by section 4(2) of the Aviation Crimes Amendment Act 2007 (2007 No 88).
+- Section 2(1) *sterile area*: inserted, on 26 September 2007, by section 4(3) of the Aviation Crimes Amendment Act 2007 (2007 No 88).

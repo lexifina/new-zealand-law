@@ -25,7 +25,7 @@
 
 ### Part : Taking firearms, explosives, etc, on to aircraft
 
-- [Section 11: Taking firearms, explosives, etc, on to aircraft](sections/0011-taking-firearms-explosives-etc-on-to-aircraft.md)
+- [Section 11: Taking firearms, explosives, etc, on to aircraft or into sterile area or security enhanced area](sections/0011-taking-firearms-explosives-etc-on-to-aircraft-or-into-sterile-area-or.md)
 
 ### Part : Search of passengers, baggage, and cargo
 
