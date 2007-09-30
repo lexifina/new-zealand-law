@@ -160,9 +160,9 @@
 
 - **(4)** Nothing in sections 6, 33(3), 37, 37A, 38C to 38F, 39 to 44, and 45 to 53 of this Act shall apply in respect of an interest in a contributory mortgage that is offered to the public for subscription by a contributory mortgage broker.
 
-- **(4A)**
+- **(4A)** Nothing in sections 33, 37, and 37A(1)(a) of this Act shall apply in respect of an adjustment under section HL 7(3) of the Income Tax Act 2004 of the portfolio investor interest of an investor by a portfolio investment entity.
 
-- **(4B)**
+- **(4B)** The exemption in subsection (4A) does not apply if the portfolio investment entity has under section HL 7(4) of the Income Tax Act 2004 offered the investor a choice of the method of adjustment.
 
 - **(5)** The Commission may, in its discretion and upon such terms and conditions (if any) as it thinks fit, by notice in the Gazette, exempt any person or class of persons or any transaction or class of transactions from compliance with any provision or provisions of—
 
@@ -216,6 +216,8 @@
 - Subsection (3)(f) was repealed, as from 9 October 1989, by section 20 Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 - Subsection (4) was substituted, as from 1 September 1983, by section 5(5) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (4) was amended, as from 1 October 1997, by section 6(5) Securities Amendment Act 1996 (1996 No 100) by inserting the expression 38C to 38F. *See* section 2 of that Act for transitional provisions relating to its application.
+- Section 5(4A): inserted, on 1 October 2007, by section 233 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 5(4B): inserted, on 1 October 2007, by section 233 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (5) was substituted, as from 21 December 1988, by section 43(2) Securities Amendment Act 1988 (1988 No 234).
 - Subsection (5) was amended, as from 15 April 2004, by section 7(4) Securities Amendment Act 2004 (2004 No 31) by inserting the words or any transaction or class of transactions after the words person or class of persons.
 - Subsection (5)(c) and (d) was repealed, as from 1 December 2002, by section 4(1) Securities Amendment Act 2002 (2002 No 43).

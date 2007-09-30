@@ -346,9 +346,9 @@
 
   **Person** includes a corporation sole, a company or other body corporate (whether incorporated in New Zealand or elsewhere), an unincorporated body of persons, a public body, and a Government department
 
-  **portfolio investment entity**
+  **portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
-  **portfolio investment interest**
+  **portfolio investment interest** means a portfolio investment interest within the meaning of the Income Tax Act 2004
 
   **Prescribed** means prescribed by regulations made under the authority of this Act
 
@@ -526,6 +526,8 @@
 
 ## History
 
+- Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2(1) *portfolio investment interest*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Securities Amendment Act 2007 (2007 No 79).
 - Registrar: this definition was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (2) was inserted, as from 16 December 1982, by section 2(12) Securities Amendment Act 1982 (1982 No 147).
