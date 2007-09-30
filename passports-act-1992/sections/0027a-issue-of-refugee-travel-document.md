@@ -18,7 +18,7 @@
 
     - **(iii)** released under subpart 2 of Part 1 of the Parole Act 2002; or
 
-    - **(iv)**
+    - **(iv)** subject to a sentence of home detention under the Sentencing Act 2002
 
   - **(e)** the applicant is subject to—
 
@@ -29,3 +29,4 @@
 ## History
 
 - Sections 27A to 27G were inserted, as from 21 April 2005, by section 21 Passports Amendment Act 2005 (2005 No 44).
+- Section 27A(2)(d)(iv): added, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

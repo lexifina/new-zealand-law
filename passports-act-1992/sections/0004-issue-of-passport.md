@@ -12,7 +12,7 @@
 
     - **(i)** There is in force a warrant issued in New Zealand for the arrest of the applicant; or
 
-    - **(ii)** the applicant is on bail or is subject to a community-based sentence under subpart 2 of Part 2 of the Sentencing Act 2002 or is released under subpart 2 of Part 1 of the Parole Act 2002; or
+    - **(ii)** the applicant is on bail or is subject to a community-based sentence under subpart 2 of Part 2 of the Sentencing Act 2002, or a sentence of home detention under subpart 2A of Part 2 of the Sentencing Act 2002, or is released under subpart 2 of Part 1 of the Parole Act 2002; or
 
     - **(iii)** the applicant is required by an order made by a New Zealand court to refrain from obtaining a passport or to surrender a passport; or
 
@@ -39,3 +39,4 @@
 - Subsection (3)(d) was amended, as from 21 April 2005, by section 6(2)(b) Passports Amendment Act 2005 (2005 No 44) by substituting this Act for section 20 or section 21.
 - Subsection (4) was inserted, as from 18 June 2002, by section 4(3) Passports Amendment Act 2002 (2002 No 24).
 - Subsection (4) was amended, as from 21 April 2005, by section 6(3) Passports Amendment Act 2005 (2005 No 44) by substituting section 32A for section 32A(1).
+- Section 4(3)(b)(ii): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
