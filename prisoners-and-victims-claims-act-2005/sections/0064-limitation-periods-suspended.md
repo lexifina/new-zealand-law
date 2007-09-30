@@ -2,7 +2,7 @@
 
 - **(1)** The limitation periods to which this subpart applies cease to run while the offender is serving a sentence of imprisonment in a penal institution, prison, or service prison.
 
-- **(2)** In this section, **serving a sentence of imprisonment in a penal institution, prison, or service prison** —
+- **(2)** In this section, **serving a sentence of imprisonment in a penal institution, prison, or service prison**—
 
   - **(a)** means serving in a penal institution, prison, or service prison—
 

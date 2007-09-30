@@ -1,10 +1,10 @@
-# Section 37: Relevant findings in criminal proceedings or proceedings of court-martial or officer to be evidence
+# Section 37: Relevant findings in criminal proceedings or proceedings of court martial or officer to be evidence
 
-- **(1)** A finding of fact is conclusive evidence of the matters to which it relates for the purposes of the determination of a victim's claim filed under section 28 if the finding—
+- **(1)** A finding of fact is conclusive evidence of the matters to which it relates for the purposes of the determination of a victim’s claim filed under section 28 if the finding—
 
   - **(a)** is recorded in a court document or record referred to in, and accessed under, section 35(1); and
 
-  - **(b)** is, in the Tribunal's opinion, relevant to the determination of the claim.
+  - **(b)** is, in the Tribunal’s opinion, relevant to the determination of the claim.
 
 - **(2)** In this section, a **finding of fact** means—
 

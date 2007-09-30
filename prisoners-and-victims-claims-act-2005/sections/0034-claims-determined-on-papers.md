@@ -1,6 +1,6 @@
 # Section 34: Claims determined on papers
 
-- **(1)** Unless the Tribunal determines under section 38 also to hear oral submissions from the parties to a victim's claim,—
+- **(1)** Unless the Tribunal determines under section 38 also to hear oral submissions from the parties to a victim’s claim,—
 
   - **(a)** neither the parties nor their representatives may appear before the Tribunal; and
 

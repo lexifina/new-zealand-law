@@ -8,4 +8,4 @@ To help to achieve its purpose, when compensation is sought from a court or trib
 
 - **(c)** encourages timely mitigation of loss or damage by the plaintiff and the defendant if that is reasonably practicable; and
 
-- **(d)** ensures the Court or Tribunal takes into account specified matters (including the extent (if any) to which effective redress has been, or could be, provided otherwise than by compensation) before awarding compensation.
+- **(d)** ensures the court or Tribunal takes into account specified matters (including the extent (if any) to which effective redress has been, or could be, provided otherwise than by compensation) before awarding compensation.

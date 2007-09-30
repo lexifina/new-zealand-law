@@ -2,7 +2,7 @@
 
 - **(1)** This subpart applies only to proceedings in or before a court or tribunal in which 1 or more specified claims are made and that—
 
-  - **(a)** have been commenced, and not determined at first instance by the Court or Tribunal, before the commencement of this Act; or
+  - **(a)** have been commenced, and not determined at first instance by the court or Tribunal, before the commencement of this Act; or
 
   - **(b)** are commenced after the commencement of this Act.
 

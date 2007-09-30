@@ -1,10 +1,10 @@
 # Section 38: Tribunal may also hear submissions in exceptional cases
 
-- **(1)** The Tribunal may also hear oral submissions from the parties to a victim's claim (or from their representatives) if satisfied that exceptional circumstances make that necessary in the interests of justice.
+- **(1)** The Tribunal may also hear oral submissions from the parties to a victim’s claim (or from their representatives) if satisfied that exceptional circumstances make that necessary in the interests of justice.
 
 - **(2)** In determining whether to hear oral submissions, the Tribunal must consider—
 
-  - **(a)** the nature of the victim's claim; and
+  - **(a)** the nature of the victim’s claim; and
 
   - **(b)** the complexity of the issues concerned; and
 

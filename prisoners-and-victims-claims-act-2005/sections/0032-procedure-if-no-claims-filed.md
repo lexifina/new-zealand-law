@@ -6,4 +6,4 @@
 
   - **(b)** the Secretary must pay to the accused or the offender promptly all amounts of money held in the account for the accused or the offender.
 
-- **(2)** Subsection (1)(b) applies subject to the prior implementation of any provision of an out-of-court final settlement of a specified claim requiring compensation to be withheld from the accused or the offender and used to satisfy the accused's or the offender's outstanding fines.
+- **(2)** Subsection (1)(b) applies subject to the prior implementation of any provision of an out-of-court final settlement of a specified claim requiring compensation to be withheld from the accused or the offender and used to satisfy the accused’s or the offender’s outstanding fines.

@@ -2,9 +2,9 @@
 
 - **(1)** A person must pay to the Secretary, immediately, all money that, after the commencement of this Act, the person becomes liable to pay as compensation and—
 
-  - **(a)** in satisfaction of a final judgment of a court or tribunal on a specified claim made before 1 July 2010; or
+  - **(a)** in satisfaction of a final judgment of a court or tribunal on a specified claim made before 1 July 2010; or
 
-  - **(b)** as, or as part of, an out-of-court final settlement of a specified claim made before 1 July 2010.
+  - **(b)** as, or as part of, an out-of-court final settlement of a specified claim made before 1 July 2010.
 
 - **(2)** For the purposes of subsection (1)(a), a judgment of a court or tribunal (whether at first instance or on appeal) is final—
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 30 June 2007, pursuant to section 5 Prisoners' and Victims' Claims Amendment Act 2007 (2007 No 29) by substituting 1 July 2010 for 1 July 2007..
-- Subsection (1)(b) was amended, as from 30 June 2007, pursuant to section 5 Prisoners' and Victims' Claims Amendment Act 2007 (2007 No 29) by substituting 1 July 2010 for 1 July 2007..
+- Section 17(1)(a): amended (with effect from 30 June 2007), on 31 July 2007, by section 5 of the Prisoners’ and Victims’ Claims Amendment Act 2007 (2007 No 29).
+- Section 17(1)(b): amended (with effect from 30 June 2007), on 31 July 2007, by section 5 of the Prisoners’ and Victims’ Claims Amendment Act 2007 (2007 No 29).

@@ -16,7 +16,7 @@
 
   - **(b)** explain in the notice that the money paid into the account must be held in trust for the accused or the offender until it is paid out in accordance with this subpart or regulations made under section 57; and
 
-  - **(c)** give in the notice general information about how victims of the person for whom money is required to be held in trust might file a victim's claim under section 28 and within the deadline fixed by section 28(2)(c).
+  - **(c)** give in the notice general information about how victims of the person for whom money is required to be held in trust might file a victim’s claim under section 28 and within the deadline fixed by section 28(2)(c).
 
 - **(2)** This section and section 21 do not permit or require a written notice in respect of a matter to be given contrary to an enactment, rule of law, or order or direction of a court or tribunal prohibiting or forbidding the publication of—
 

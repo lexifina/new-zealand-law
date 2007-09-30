@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**account** means the victims' claims trust bank account established under section 54
+**account** means the victims’ claims trust bank account established under section 54
 
 **accused**, in relation to any person who is alleged to be the victim of an offence, means a person charged (whether as a principal or party or an accessory after the fact or otherwise) with the commission of that offence
 
@@ -38,19 +38,17 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** any costs, expenses, or fees payable in respect of the enforcement of any fine as defined in paragraph (a)
 
-**home detention** has the same meaning as in section 4(1) of the Sentencing Act 2002; but also includes home detention as defined in section 2(1) of the Criminal Justice Act 1985
-
 **immediate family**, in relation to a victim,—
 
-- **(a)** means a member of the victim's family, whanau, or other culturally recognised family group, who is in a close relationship with the victim at the time of the offence; and
+- **(a)** means a member of the victim’s family, whānau, or other culturally recognised family group, who is in a close relationship with the victim at the time of the offence; and
 
 - **(b)** to avoid doubt, includes a person who is—
 
-  - **(i)** the victim's spouse, civil union partner, or de facto partner; or
+  - **(i)** the victim’s spouse, civil union partner, or de facto partner; or
 
-  - **(ii)** the victim's child or a child of a person who is, or was, the victim's spouse, civil union partner, or de facto partner; or
+  - **(ii)** the victim’s child or a child of a person who is, or was, the victim’s spouse, civil union partner, or de facto partner; or
 
-  - **(iii)** the victim's brother or sister or the child of a person who is, or was, the spouse, civil union partner, or de facto partner of a parent of the victim; or
+  - **(iii)** the victim’s brother or sister or the child of a person who is, or was, the spouse, civil union partner, or de facto partner of a parent of the victim; or
 
   - **(iv)** a parent of the victim or a person who is, or was, the spouse, civil union partner, or de facto partner of a parent of the victim; or
 
@@ -76,7 +74,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** through which, or by means of which, the victim (or a child or young person of whom the victim is a parent or legal guardian) suffered physical injury or emotional harm, or loss of, or damage to, property; or
 
-- **(c)** that resulted in the death of a member of the victim's immediate family, or in a member of the victim's immediate family being incapable
+- **(c)** that resulted in the death of a member of the victim’s immediate family, or in a member of the victim’s immediate family being incapable
 
 **offender** has the meaning given to it by section 5
 
@@ -96,19 +94,21 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a person who is subject to a community-based sentence:
 
-- **(c)** a person who is on home detention:
+- **(c)** a person who is subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002:
 
-- **(d)** a person who is subject to conditions—
+- **(d)** a person who is serving a sentence of imprisonment on home detention as defined in section 4(1) of the Sentencing Act 2002 (prior to the commencement of section 72 of the Parole Amendment Act 2007); but also includes home detention as defined in section 2(1) of the Criminal Justice Act 1985:
+
+- **(e)** a person who is subject to conditions—
 
   - **(i)** under the Parole Act 2002 (including, without limitation, conditions applying to a person who is subject to an extended supervision order under section 107I of that Act); or
 
-  - **(ii)** under section 93 of the Sentencing Act 2002; or
+  - **(ii)** under section 80N or 93 of the Sentencing Act 2002; or
 
   - **(iii)** of a similar kind under earlier corresponding enactments:
 
-- **(e)** a person who is arrested and detained under the Armed Forces Discipline Act 1971 pending release or trial:
+- **(f)** a person who is arrested and detained under the Armed Forces Discipline Act 1971 pending release or trial:
 
-- **(f)** a service detainee or a service prisoner
+- **(g)** a service detainee or a service prisoner
 
 **prison** has the same meaning as in section 3(1) of the Corrections Act 2004
 
@@ -146,7 +146,7 @@ In this Act, unless the context otherwise requires,—
 
 **service detainee** means a person who is—
 
-- **(a)** undergoing a sentence, imposed under the Aimed Forces Discipline Act 1971 by a court-martial or an officer exercising summary powers, that includes the punishment of detention; and
+- **(a)** undergoing a sentence, imposed under the Armed Forces Discipline Act 1971 by a court martial or an officer exercising summary powers, that includes the punishment of detention; and
 
 - **(b)** in accordance with that Act, for the time being in or outside New Zealand—
 
@@ -160,7 +160,7 @@ In this Act, unless the context otherwise requires,—
 
 **service prisoner** means a person who is—
 
-- **(a)** undergoing a sentence, imposed under the Armed Forces Discipline Act 1971 by a court-martial, that includes imprisonment; and
+- **(a)** undergoing a sentence, imposed under the Armed Forces Discipline Act 1971 by a court martial, that includes imprisonment; and
 
 - **(b)** in accordance with that Act, for the time being in or outside New Zealand—
 
@@ -174,12 +174,17 @@ In this Act, unless the context otherwise requires,—
 
 **Tribunal**—
 
-- **(a)** means a Victims' Special Claims Tribunal referred to in section 58; and
+- **(a)** means a Victims’ Special Claims Tribunal referred to in section 58; and
 
-- **(b)** in relation to a victim's claim filed under section 28, means the particular Victims' Special Claims Tribunal to which the claim has been referred under section 30
+- **(b)** in relation to a victim’s claim filed under section 28, means the particular Victims’ Special Claims Tribunal to which the claim has been referred under section 30
 
 **victim** has the meaning given to it in section 8
 
-**victim's claim** has the meaning given to it in section 9
+**victim’s claim** has the meaning given to it in section 9
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
+**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
+
+## History
+
+- Section 4 *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4 *person under control or supervision*: substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

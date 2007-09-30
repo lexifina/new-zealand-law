@@ -1,6 +1,6 @@
-# Section 9: Victim's claim
+# Section 9: Victim’s claim
 
-In this Act, victim's claim means a claim for damages or exemplary damages—
+In this Act, **victim’s claim** means a claim for damages or exemplary damages—
 
 - **(a)** made by or on behalf of a victim; and
 

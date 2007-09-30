@@ -1,10 +1,10 @@
 # Section 28: Filing of claims
 
-- **(1)** A victim's claim may be filed by or on behalf of a person if—
+- **(1)** A victim’s claim may be filed by or on behalf of a person if—
 
   - **(a)** a notice is given under section 20 notifying a payment into the account of money paid to the Crown in trust for an accused or an offender; and
 
-  - **(b)** in the case where the money is required to be paid in trust for an accused, the accused is an offender (whether by reason of any earlier finding of guilt or entry of a plea of guilty in relation to an offence, or by reason of a finding of guilt or entry of a plea of guilty, after the giving of the notice under section 20 but before the filing of the person's claim under this section, in relation to the offence charged); and
+  - **(b)** in the case where the money is required to be paid in trust for an accused, the accused is an offender (whether by reason of any earlier finding of guilt or entry of a plea of guilty in relation to an offence, or by reason of a finding of guilt or entry of a plea of guilty, after the giving of the notice under section 20 but before the filing of the person’s claim under this section, in relation to the offence charged); and
 
   - **(c)** the person is a victim of the offender and has not obtained, and is not seeking, a judgment—
 
@@ -30,6 +30,6 @@
 
   - **(b)** in every other case, the close of the day that is 6 months after the sending date of the notice.
 
-- **(4)** The Tribunal may permit a victim's claim to be filed within a further period it specifies if it is satisfied that the victim was prevented by factors beyond his or her control from filing the claim before the deadline.
+- **(4)** The Tribunal may permit a victim’s claim to be filed within a further period it specifies if it is satisfied that the victim was prevented by factors beyond his or her control from filing the claim before the deadline.
 
-- **(5)** The Tribunal's power under subsection (4) is exercisable on a written application for the purpose filed with the Secretary of the Tribunal before the deadline.
+- **(5)** The Tribunal’s power under subsection (4) is exercisable on a written application for the purpose filed with the Secretary of the Tribunal before the deadline.

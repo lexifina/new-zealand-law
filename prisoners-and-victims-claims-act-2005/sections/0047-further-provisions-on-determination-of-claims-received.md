@@ -8,6 +8,6 @@
 
 - **(4)** However, the Tribunal cannot give interest upon interest.
 
-- **(5)** In this section and in section 50, the **prescribed rate** means the prescribed rate as defined in section 62B(4) of the District Courts Act 1947.
+- **(5)** In this section and in section 50, **the prescribed rate** means the prescribed rate as defined in section 62B(4) of the District Courts Act 1947.
 
-- **(6)** Without limiting the Tribunal's powers, the Tribunal may dismiss a victim's claim if satisfied that it is frivolous, vexatious, or made solely for the purpose of delay.
+- **(6)** Without limiting the Tribunal’s powers, the Tribunal may dismiss a victim’s claim if satisfied that it is frivolous, vexatious, or made solely for the purpose of delay.

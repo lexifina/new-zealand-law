@@ -6,7 +6,7 @@
 
 - **(3)** An appeal must be—
 
-  - **(a)** brought by way of notice of appeal in accordance with rules of Court; and
+  - **(a)** brought by way of notice of appeal in accordance with rules of court; and
 
   - **(b)** filed within 20 working days after notice of the decision or order is communicated to the appellant, or within any further time a High Court Judge allows on application made before or after the period expires.
 

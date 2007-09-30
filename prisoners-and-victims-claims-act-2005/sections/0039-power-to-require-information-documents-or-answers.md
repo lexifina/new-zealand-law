@@ -1,12 +1,12 @@
 # Section 39: Power to require information, documents, or answers
 
-- **(1)** If it considers it necessary or desirable for the determination of a victim's claim filed under section 28, the Tribunal may, by written notice served on a person (for example, a party to the claim), require that person—
+- **(1)** If it considers it necessary or desirable for the determination of a victim’s claim filed under section 28, the Tribunal may, by written notice served on a person (for example, a party to the claim), require that person—
 
   - **(a)** to give the Tribunal any information or class of information, or to answer any questions, specified in the notice; or
 
-  - **(b)** to produce to the Tribunal, or to a person specified in the notice acting on the Tribunal's behalf in accordance with the notice, any document or class of documents specified in the notice; or
+  - **(b)** to produce to the Tribunal, or to a person specified in the notice acting on the Tribunal’s behalf in accordance with the notice, any document or class of documents specified in the notice; or
 
-  - **(c)** to appear before the Tribunal, or before a person specified in the notice acting on the Tribunal's behalf in accordance with the notice, at a time and place specified in the notice, and answer questions related to matters specified in the notice.
+  - **(c)** to appear before the Tribunal, or before a person specified in the notice acting on the Tribunal’s behalf in accordance with the notice, at a time and place specified in the notice, and answer questions related to matters specified in the notice.
 
 - **(2)** Information required by a notice under subsection (1)(a) must be given in writing and,—
 

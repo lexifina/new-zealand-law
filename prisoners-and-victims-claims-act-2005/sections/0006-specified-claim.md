@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, **specified claim** means a claim for compensation, made by or on behalf of a person (the **plaintiff**) who is or was a person under control or supervision, and based on—
 
-  - **(a)** an act or omission by or on behalf of the Crown (the **defendant**)
+  - **(a)** an act or omission by or on behalf of the Crown (the **defendant**)—
 
     - **(i)** before or after the commencement of this Act; and
 

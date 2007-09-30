@@ -8,4 +8,4 @@
 
   - **(c)** the Secretary.
 
-- **(2)** This section does not limit a Tribunal's duty under section 46 to record in a single written order its determination of a group of victims' claims filed under section 28.
+- **(2)** This section does not limit a Tribunal’s duty under section 46 to record in a single written order its determination of a group of victims’ claims filed under section 28.

@@ -4,7 +4,7 @@ If a notice required by section 20 is to be given within 6 months after the send
 
 - **(a)** be given as an addition to the previous notice; and
 
-- **(b)** indicate that, under section 28(2)(c), the deadline for filing victims' claims under this subpart is the later of the following:
+- **(b)** indicate that, under section 28(2)(c), the deadline for filing victims’ claims under this subpart is the later of the following:
 
   - **(i)** the close of the day that is 6 months after the sending date of the previous notice; and
 

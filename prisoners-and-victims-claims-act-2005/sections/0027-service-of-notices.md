@@ -4,15 +4,15 @@
 
   - **(a)** delivered personally to the person; or
 
-  - **(b)** delivered to the person at the person's usual or last known place of residence or business; or
+  - **(b)** delivered to the person at the person’s usual or last known place of residence or business; or
 
-  - **(c)** sent by fax or email to the person's fax number or email address; or
+  - **(c)** sent by fax or email to the person’s fax number or email address; or
 
-  - **(d)** posted in a letter addressed to the person at the person's usual or last known place of residence or business.
+  - **(d)** posted in a letter addressed to the person at the person’s usual or last known place of residence or business.
 
-- **(2)** If the person is absent from New Zealand, the notice or other document may be served on or given to the person's agent in New Zealand.
+- **(2)** If the person is absent from New Zealand, the notice or other document may be served on or given to the person’s agent in New Zealand.
 
-- **(3)** If the person is deceased, the notice or other document may be served on or given to the person's personal representatives.
+- **(3)** If the person is deceased, the notice or other document may be served on or given to the person’s personal representatives.
 
 - **(4)** A notice or other document sent to a person by post must, unless the contrary is shown, be treated as having been delivered to the person on the seventh day after the day on which it was posted; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
 

@@ -10,7 +10,7 @@
 
   - **(a)** the extent (if any) to which the plaintiff, the defendant, or both took, within a reasonable time, all reasonably practicable steps to mitigate loss or damage arising from the act or omission on which the claim is based; and
 
-  - **(b)** whether the defendant's breach of, or interference with, the right concerned was deliberate or in bad faith; and
+  - **(b)** whether the defendant’s breach of, or interference with, the right concerned was deliberate or in bad faith; and
 
   - **(c)** the relevant conduct of the plaintiff; and
 
@@ -22,6 +22,6 @@
 
   - **(g)** the extent (if any) to which effective redress in relation to that act or omission has been, or could be, provided otherwise than by compensation; and
 
-  - **(h)** any other matters the Court or Tribunal considers relevant.
+  - **(h)** any other matters the court or Tribunal considers relevant.
 
-- **(3)** In this section, the **right concerned** has the meaning given to it by the definition of *specified claim* in section 6.
+- **(3)** In this section, the **right concerned** has the meaning given to it by the definition of specified claim in section 6.

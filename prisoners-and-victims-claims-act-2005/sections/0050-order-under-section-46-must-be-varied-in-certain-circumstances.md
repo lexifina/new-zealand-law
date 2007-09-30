@@ -1,6 +1,6 @@
 # Section 50: Order under section 46 must be varied in certain circumstances
 
-- **(1)** This section applies if, after an order is made under section 46, the conviction of the offender to which the order relates is set aside
+- **(1)** This section applies if, after an order is made under section 46, the conviction of the offender to which the order relates is set aside—
 
   - **(a)** without an order for retrial; or
 

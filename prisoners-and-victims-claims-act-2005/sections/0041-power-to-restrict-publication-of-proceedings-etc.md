@@ -1,6 +1,6 @@
 # Section 41: Power to restrict publication of proceedings, etc
 
-- **(1)** If a victim's claim is filed under section 28, the Tribunal may, if satisfied that it is desirable to do so, make or give 1 or more of the following orders or directions:
+- **(1)** If a victim’s claim is filed under section 28, the Tribunal may, if satisfied that it is desirable to do so, make or give 1 or more of the following orders or directions:
 
   - **(a)** an order forbidding publication of a report or account of the whole or a part of—
 
@@ -16,7 +16,7 @@
 
     - **(ii)** the affairs of a person:
 
-  - **(c)** a direction forbidding inspection without the Tribunal's leave of a document filed with the Secretary of the Tribunal, or received by or on behalf of the Tribunal in connection with the claim:
+  - **(c)** a direction forbidding inspection without the Tribunal’s leave of a document filed with the Secretary of the Tribunal, or received by or on behalf of the Tribunal in connection with the claim:
 
   - **(d)** an order excluding all or any persons other than the parties to the proceedings, a lawyer engaged in the proceedings, and an officer of the Tribunal, from the whole or a part of the proceedings.
 

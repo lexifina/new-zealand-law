@@ -22,4 +22,4 @@
 
 - **(3)** The notice in the *Gazette* required by subsection (1) must identify the sum of money by reference only to the notice referred to in subsection (1)(b).
 
-- **(4)** A copy of every notice required by subsection (1) must be sent by the Secretary to the chief executive of each Government department that the Secretary believes may have an interest in the matter.
+- **(4)** A copy of every notice required by subsection (1) must be sent by the Secretary to the chief executive of each government department that the Secretary believes may have an interest in the matter.

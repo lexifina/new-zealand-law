@@ -4,7 +4,7 @@
 
   - **(a)** for a 2004 Act prisoner, the following mechanisms:
 
-    - **(i)** the relevant prison's internal complaints system, as required, defined, and facilitated by sections 151 to 155 of the Corrections Act 2004; and
+    - **(i)** the relevant prison’s internal complaints system, as required, defined, and facilitated by sections 151 to 155 of the Corrections Act 2004; and
 
     - **(ii)** investigation of a complaint by a person appointed as an inspector of corrections under section 28 of that Act, as contemplated by sections 156 to 159 of that Act; and
 
@@ -20,7 +20,7 @@
 
   - **(c)** for a 1954 Act prisoner, the following mechanisms:
 
-    - **(i)** the relevant penal institution's internal complaints system, as required, defined, and facilitated by regulations 178 to 180 of the Penal Institutions Regulations 2000 or by any earlier corresponding enactment; and
+    - **(i)** the relevant penal institution’s internal complaints system, as required, defined, and facilitated by regulations 178 to 180 of the Penal Institutions Regulations 2000 or by any earlier corresponding enactment; and
 
     - **(ii)** assistance from an outside agency (as defined in subsection (2)) for the purpose of resolving a complaint, as contemplated by regulations 181 and 182 of those regulations or by any earlier corresponding enactment; and
 
@@ -32,13 +32,13 @@
 
   - **(e)** for a service detainee or service prisoner, the following mechanisms:
 
-    - **(i)** investigation by a Service authority of a complaint made under section 49 of the Defence Act 1990; and
+    - **(i)** investigation by a service authority of a complaint made under section 49 of the Defence Act 1990; and
 
     - **(ii)** investigation (for example, by a visiting officer) of a complaint made in accordance with relevant Defence Force Orders issued pursuant to sections 175 and 206 of the Armed Forces Discipline Act 1971.
 
 - **(2)** In this section,—
 
-  **2004 Act prisoner** and **1954 Act prisoner** have the meanings given to them by the definition of *prisoner* in section 4
+  **2004 Act prisoner** and **1954 Act prisoner** have the meanings given to them by the definition of prisoner in section 4
 
   **outside agency** means—
 

@@ -15,10 +15,10 @@
 - [Section 6: Specified claim](sections/0006-specified-claim.md)
 - [Section 7: Specified internal and external complaints mechanisms](sections/0007-specified-internal-and-external-complaints-mechanisms.md)
 - [Section 8: Victim](sections/0008-victim.md)
-- [Section 9: Victim's claim](sections/0009-victim-s-claim.md)
+- [Section 9: Victim’s claim](sections/0009-victims-claim.md)
 - [Section 10: Act binds the Crown](sections/0010-act-binds-the-crown.md)
 
-### Part 2: Prisoners' and victims' claims
+### Part 2: Prisoners’ and victims’ claims
 
 
 #### Subpart 1: Compensation sought by claims by prisoners, etc
@@ -30,7 +30,7 @@
 - [Section 15: Subpart does not prevent complaints or access to assistance](sections/0015-subpart-does-not-prevent-complaints-or-access-to-assistance.md)
 - [Section 16: Expiry of subpart](sections/0016-expiry-of-subpart.md)
 
-#### Subpart 2: Victims' claims
+#### Subpart 2: Victims’ claims
 
 
 *Payment of money into account and information about filing claims*
@@ -42,23 +42,23 @@
 - [Section 21: How and to whom notice, etc, given](sections/0021-how-and-to-whom-notice-etc-given.md)
 - [Section 22: Single process for 2 or more payments in same period](sections/0022-single-process-for-2-or-more-payments-in-same-period.md)
 - [Section 23: Sending date: what it means](sections/0023-sending-date-what-it-means.md)
-- [Section 24: Secretary's duties for purposes of section 21](sections/0024-secretary-s-duties-for-purposes-of-section-21.md)
-- [Section 25: Access to records of court-martial proceedings, etc, to identify, and ascertain contact details of, victims](sections/0025-access-to-records-of-court-martial-proceedings-etc-to-identify-and-asc.md)
+- [Section 24: Secretary’s duties for purposes of section 21](sections/0024-secretarys-duties-for-purposes-of-section-21.md)
+- [Section 25: Access to records of court martial proceedings, etc, to identify, and ascertain contact details of, victims](sections/0025-access-to-records-of-court-martial-proceedings-etc-to-identify-and-asc.md)
 - [Section 26: Procedure if no victims of accused or offender](sections/0026-procedure-if-no-victims-of-accused-or-offender.md)
 - [Section 27: Service of notices](sections/0027-service-of-notices.md)
 
-*Procedure for making and determination of victims' claims*
+*Procedure for making and determination of victims’ claims*
 
 - [Section 28: Filing of claims](sections/0028-filing-of-claims.md)
 - [Section 29: No filing fees payable](sections/0029-no-filing-fees-payable.md)
 - [Section 30: Secretary of Tribunal to refer claims filed to Tribunal](sections/0030-secretary-of-tribunal-to-refer-claims-filed-to-tribunal.md)
 - [Section 31: Offender to be given copy of claim and reasonable opportunity to make written submission on it](sections/0031-offender-to-be-given-copy-of-claim-and-reasonable-opportunity-to-make.md)
 - [Section 32: Procedure if no claims filed](sections/0032-procedure-if-no-claims-filed.md)
-- [Section 33: Period to allow all claims, offender's submissions, etc](sections/0033-period-to-allow-all-claims-offender-s-submissions-etc.md)
+- [Section 33: Period to allow all claims, offender’s submissions, etc](sections/0033-period-to-allow-all-claims-offenders-submissions-etc.md)
 - [Section 34: Claims determined on papers](sections/0034-claims-determined-on-papers.md)
 - [Section 35: Access to relevant court documents or records](sections/0035-access-to-relevant-court-documents-or-records.md)
-- [Section 36: Access to records of court-martial proceedings, etc, to help to determine victims' claims](sections/0036-access-to-records-of-court-martial-proceedings-etc-to-help-to-determin.md)
-- [Section 37: Relevant findings in criminal proceedings or proceedings of court-martial or officer to be evidence](sections/0037-relevant-findings-in-criminal-proceedings-or-proceedings-of-court-mart.md)
+- [Section 36: Access to records of court martial proceedings, etc, to help to determine victims’ claims](sections/0036-access-to-records-of-court-martial-proceedings-etc-to-help-to-determin.md)
+- [Section 37: Relevant findings in criminal proceedings or proceedings of court martial or officer to be evidence](sections/0037-relevant-findings-in-criminal-proceedings-or-proceedings-of-court-mart.md)
 - [Section 38: Tribunal may also hear submissions in exceptional cases](sections/0038-tribunal-may-also-hear-submissions-in-exceptional-cases.md)
 - [Section 39: Power to require information, documents, or answers](sections/0039-power-to-require-information-documents-or-answers.md)
 - [Section 40: Power to maintain order at hearings, etc](sections/0040-power-to-maintain-order-at-hearings-etc.md)
@@ -76,14 +76,14 @@
 - [Section 52: Release of surplus money to offender](sections/0052-release-of-surplus-money-to-offender.md)
 - [Section 53: End of process to be notified publicly in certain cases](sections/0053-end-of-process-to-be-notified-publicly-in-certain-cases.md)
 
-*Victims' claims trust bank account*
+*Victims’ claims trust bank account*
 
 - [Section 54: Secretary must establish account](sections/0054-secretary-must-establish-account.md)
 - [Section 55: Payments from, and other operation of, account](sections/0055-payments-from-and-other-operation-of-account.md)
 - [Section 56: Procedure if offender or others entitled cannot be found](sections/0056-procedure-if-offender-or-others-entitled-cannot-be-found.md)
 - [Section 57: Regulations on operation and auditing of account](sections/0057-regulations-on-operation-and-auditing-of-account.md)
 
-*Victims' Special Claims Tribunals*
+*Victims’ Special Claims Tribunals*
 
 - [Section 58: Tribunals](sections/0058-tribunals.md)
 - [Section 59: Evidence](sections/0059-evidence.md)
@@ -122,7 +122,7 @@
 - [Section 74: Damages](sections/0074-damages.md)
 - [Section 75: Schedule 5 amended](sections/0075-schedule-5-amended.md)
 
-*Amendments to Victims' Rights Act 2002*
+*Amendments to Victims’ Rights Act 2002*
 
 - [Section 76: Police to give information about right to ask for notice and appointment of representative](sections/0076-police-to-give-information-about-right-to-ask-for-notice-and-appointme.md)
 - [Section 77: New section 33A inserted](sections/0077-new-section-33a-inserted.md)
