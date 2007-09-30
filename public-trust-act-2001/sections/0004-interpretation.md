@@ -48,7 +48,7 @@ In this Act, unless the context otherwise requires,—
 
 **owner**, in relation to any property, includes any person having an estate or interest in the property
 
-**portfolio investment entity**
+**portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
 **property** includes real and personal property, any estate or interest in real or personal property, any debt, any thing in action, and any other right or interest
 
@@ -73,3 +73,7 @@ In this Act, unless the context otherwise requires,—
 - **(b)** does not include the duties incidental to an estate conveyed by way of mortgage;—
 
 and **trustee** has a corresponding meaning.
+
+## History
+
+- Section 4 *portfolio investment entity*: inserted, on 1 October 2007, by section 229 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

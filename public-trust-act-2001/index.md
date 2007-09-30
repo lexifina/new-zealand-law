@@ -119,7 +119,7 @@
 - [Section 70: Reimbursement of expenses](sections/0070-reimbursement-of-expenses.md)
 - [Section 71: Management fees](sections/0071-management-fees.md)
 - [Section 72: Powers of Public Trust in respect of group investment funds](sections/0072-powers-of-public-trust-in-respect-of-group-investment-funds.md)
-- [Section 72B: Powers to adjust interest in trust property of Fund that is portfolio investment entity](sections/0072b-powers-to-adjust-interest-in-trust-property-of-fund-that-is-portfolio.md) *(repealed)*
+- [Section 72B: Powers to adjust interest in trust property of Fund that is portfolio investment entity](sections/0072b-powers-to-adjust-interest-in-trust-property-of-fund-that-is-portfolio.md)
 - [Section 73: Examination of group investment funds](sections/0073-examination-of-group-investment-funds.md)
 - [Section 74: Duties, etc, of Public Trust not affected by sections 63 to 73](sections/0074-duties-etc-of-public-trust-not-affected-by-sections-63-to-73.md)
 
