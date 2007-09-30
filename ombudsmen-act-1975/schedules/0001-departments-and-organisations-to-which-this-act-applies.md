@@ -284,8 +284,6 @@ The Arts Board.
 
 The Arts Council of New Zealand Toi Aotearoa.
 
-Asure New Zealand Limited
-
 Aviation Security Service
 
 Boards of Trustees constituted under Part 9 of the Education Act 1989
@@ -547,6 +545,8 @@ Te Waka Toi
 > Animal Control Products Limited: this item was inserted, as from 25 January 2005, by section 5 State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 
 > The Arts Council of New Zealand Toi Aotearoa and The Arts Board: this item was inserted, as from 1 July 1994, by section 34(1) Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+
+> Schedule 1 Part 2 Asure New Zealand Limited: repealed, on 1 October 2007, by clause 3 of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
 
 > Asure New Zealand Limited: this item was inserted, as from 1 November 1998, by clause 3 State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
 
