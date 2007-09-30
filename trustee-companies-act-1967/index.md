@@ -45,7 +45,7 @@
 - [Section 32: Reimbursement of expenses](sections/0032-reimbursement-of-expenses.md)
 - [Section 32A: Management fees](sections/0032a-management-fees.md)
 - [Section 33: Powers of trustee company in respect of Funds](sections/0033-powers-of-trustee-company-in-respect-of-funds.md)
-- [Section 33B: Powers of trustee company or manager to adjust interest in trust property of Fund that is portfolio investment entity](sections/0033b-powers-of-trustee-company-or-manager-to-adjust-interest-in-trust-prope.md) *(repealed)*
+- [Section 33B: Powers of trustee company or manager to adjust interest in trust property of Fund that is portfolio investment entity](sections/0033b-powers-of-trustee-company-or-manager-to-adjust-interest-in-trust-prope.md)
 - [Section 34: Examination of Group Investment Funds](sections/0034-examination-of-group-investment-funds.md)
 - [Section 35: Duties, etc, of trustee companies not affected by this Part of Act](sections/0035-duties-etc-of-trustee-companies-not-affected-by-this-part-of-act.md)
 

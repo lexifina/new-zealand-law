@@ -42,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 **Person** includes a corporation sole, and also a body of persons, whether corporate or unincorporate
 
-**portfolio investment entity**
+**portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
 **Secretary**,—
 
@@ -87,3 +87,7 @@ In this Act, unless the context otherwise requires,—
 > Trustee company Act: this definition was amended, as from 1 May 2002, by section 20(2) TOWER Trust Limited Act 2002 (2002 No 2(P)), by substituting the words TOWER Trust Limited Act 2002 for the words Trustees, Executors, and Agency Company Act 1882.
 
 > Trustee company Act: this definition was amended, as from 1 July 2006, by section 10(3) Trustees Executors Limited Amendment Act 2006 (2006 No 2(P)) by substituting the words Trustees Executors Limited Act 2002 for the words TOWER Trust Limited Act 2002.
+
+## History
+
+- Section 2 *portfolio investment entity*: inserted, on 1 October 2007, by section 243 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
