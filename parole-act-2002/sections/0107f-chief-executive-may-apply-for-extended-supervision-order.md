@@ -18,8 +18,9 @@
 
   - **(e)** any other relevant factors.
 
-- **(3)**
+- **(3)** To avoid doubt, in addressing the matters listed in subsection (2), the health assessor may take into account any statement of the offender or any other person concerning any conduct of the offender, whether or not that conduct constitutes an offence and whether or not the offender has been charged with, or convicted of, an offence in respect of that conduct.
 
 ## History
 
 - Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107F(3): added, on 1 October 2007, by section 57 of the Parole Amendment Act 2007 (2007 No 28).

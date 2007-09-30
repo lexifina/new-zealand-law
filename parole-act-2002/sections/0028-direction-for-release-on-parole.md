@@ -1,6 +1,6 @@
 # Section 28: Direction for release on parole
 
-- **(1AA)**
+- **(1AA)** In deciding whether or not to release an offender on parole, the Board must bear in mind that the offender has no entitlement to be released on parole and, in particular, that neither the offender's eligibility for release on parole nor anything else in this Act or any other enactment confers such an entitlement.
 
 - **(1)** The Board may, after a hearing at which it has considered whether to release an offender on parole, direct that the offender be released on parole.
 
@@ -19,3 +19,7 @@
 - **(4)** Despite subsection (3)(b), the Board may, in exceptional circumstances, specify a date for release that is a Thursday or a Friday.
 
 - **(5)** The Board may revoke or amend any direction under this section at any time before the offender is released on parole, but, if it does so, the Board must hold another parole hearing as soon as practicable.
+
+## History
+
+- Section 28(1AA): inserted, on 1 October 2007, by section 17 of the Parole Amendment Act 2007 (2007 No 28).

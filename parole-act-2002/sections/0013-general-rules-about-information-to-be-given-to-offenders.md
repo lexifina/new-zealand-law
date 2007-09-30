@@ -18,7 +18,7 @@
 
 - **(5)** Information withheld under subsection (3) may be provided to the offender's counsel.
 
-- **(5A)**
+- **(5A)** Subsection (1) does not apply to any information that may not be disclosed under a confidentiality order made under section 13AB.
 
 - **(6)** Information provided or shown to an offender under this section must be used only for the purpose of assisting the offender to make submissions to the Board.
 
@@ -35,4 +35,5 @@
 - Subsection (2)(a) was amended, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39) by inserting (as defined in section 4 of the Victims' Rights Act 2002) after victim.
 - Subsection (2)(a) was amended, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39) by omitting (within the meaning of section 2 of the Victims of Offences Act 1987).
 - Subsection (2)(b) was amended, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39) by inserting (as so defined) after a victim.
+- Section 13(5A): inserted, on 1 October 2007, by section 8 of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (8) was amended, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39) by inserting (as defined in section 4 of the Victims' Rights Act 2002) after victim.

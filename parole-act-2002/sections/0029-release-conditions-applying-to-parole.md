@@ -1,19 +1,25 @@
 # Section 29: Release conditions applying to parole
 
-- **(1)** The Board must specify, in respect of every offender who is released on parole,—
+- **(1)** In releasing an offender on parole, the Board—
 
-  - **(a)** how long the standard release conditions will apply to the offender; and
+  - **(a)** must impose the standard release conditions on the offender; and
 
-  - **(b)** whether any special conditions will apply and, if so, what they are and how long they will last.
+  - **(b)** may impose any special conditions on that offender that the Board specifies.
 
-- **(2)** If an offender who is released on parole is subject to 1 or more determinate sentences, the Board must impose the standard release conditions for a period of at least 6 months, but it may impose them for any period up to a maximum of 6 months beyond the offender's statutory release date.
+- **(2)** Despite subsection (1)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
-- **(2A)** Despite subsection (2), if an offender in respect of whom an extended supervision order is made is released on parole, the Board must impose the standard release conditions for the period up to, but not beyond, the offender's statutory release date.
+- **(3)** The standard release conditions imposed on an offender are in force—
 
-- **(3)** If an offender who is released on parole is subject to an indeterminate sentence, the Board must impose the standard release conditions on the offender for the rest of the offender's life.
+  - **(a)** in the case of an offender who is subject to 1 or more determinate sentences, for the period that the Board specifies; and
 
-- **(4)** If the Board imposes special conditions on an offender who is released on parole, the special conditions may apply for as long as, but no longer than, the standard release conditions apply to the offender.
+  - **(b)** in the case of an offender who is subject to an indeterminate sentence, for the rest of the offender's life.
+
+- **(4)** The period that the Board specifies under subsection (3)(a) may not be less than 6 months and may not extend for more than 6 months after the offender's statutory release date.
+
+- **(5)** If the Board imposes special conditions on an offender, the special conditions are in force for the period that the Board specifies for the conditions.
+
+- **(6)** Special conditions imposed on an offender who is subject to 1 or more determinate sentences may not be in force for a longer period than the offender's standard release conditions.
 
 ## History
 
-- Subsection (2A) was inserted, as from 8 July 2004, by section 8 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 29: substituted, on 1 October 2007, by section 18 of the Parole Amendment Act 2007 (2007 No 28).

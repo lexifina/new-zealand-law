@@ -8,7 +8,7 @@
 
   - **(b)** may impose any special conditions for a period of up to 6 months from the offender's statutory release date.
 
-- **(2AA)**
+- **(2AA)** Despite subsection (2)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
 - **(2A)** Subsection (2) applies to an offender in respect of whom an extended supervision order is made, in order to ensure that, if the offender is released early under section 52, he or she will be subject to release conditions before the extended supervision order comes into force.
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 18(2AA): inserted, on 1 October 2007, by section 14 of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (2A) was inserted, as from 8 July 2004, by section 7 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

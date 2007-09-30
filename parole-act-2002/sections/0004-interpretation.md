@@ -12,8 +12,6 @@
 
   **compassionate release** means release under section 41
 
-  **detention conditions** means the standard detention conditions and any special conditions imposed by the Board on an offender who is on home detention
-
   **determinate sentence** means a sentence of imprisonment for a fixed term
 
   **epidemic management notice** means a notice under section 8(1) of the Epidemic Preparedness Act 2006 stating that the application of this Act is modified in order to deal with the practical effects of the outbreak of the disease referred to in the notice
@@ -27,8 +25,6 @@
   **final recall order** means a final recall order made under section 66
 
   **final release date** means the final release date of a pre-cd sentence, or the final release date of an offender who is subject to a pre-cd sentence, as determined under Parts 4 and 6 of the Criminal Justice Act 1985 and varied (if applicable) under section 106 of this Act
-
-  **home detention** means detention under a sentence of imprisonment in a residence (including a marae)
 
   **hospital** means a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
@@ -78,7 +74,7 @@
 
 > release date: this definition was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
-  **residential restrictions**
+  **residential restrictions** means the special conditions described in section 33
 
   **secure facility** means a secure facility within the meaning of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003.
 
@@ -100,11 +96,9 @@
 
   - **(c)** in the case of a pre-cd sentence, a sentence of 12 months or less
 
-  **special conditions** means conditions of a type referred to in section 15(3)
+  **special conditions** means conditions of a type referred to in section 15(3), and includes residential restrictions
 
-  **standard detention conditions** means the standard conditions of detention applying to home detention, as set out in section 36(2)
-
-  **standard extended supervision conditions**
+  **standard extended supervision conditions** means the standard extended supervision conditions set out in section 107JA
 
   **standard release conditions** means the standard conditions of release set out in section 14
 
@@ -118,7 +112,7 @@
 
 > statutory release date: paragraph (b) of this definition was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
-  **variation**, in relation to the variation by the Board of release conditions or detention conditions, includes the suspension and addition of conditions, and the variation of their duration
+  **variation**, in relation to the variation by the Board of release conditions, includes the suspension and addition of conditions, and the variation of their duration
 
   **victim** means (unless provided otherwise), in relation to an offender, a person who has asked for notice or advice and copies, and has given his or her current address, under section 31 of the Victims' Rights Act 2002.
 
@@ -129,3 +123,13 @@
 - **(3)**
 
 - **(4)**
+
+## History
+
+- Section 4(1) *detention conditions*: repealed, on 1 October 2007, by section 4(4) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) *home detention*: repealed, on 1 October 2007, by section 4(4) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) *residential restrictions*: inserted, on 1 October 2007, by section 4(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) *special conditions*: amended, on 1 October 2007, by section 4(5) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) *standard detention conditions*: repealed, on 1 October 2007, by section 4(4) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) *standard extended supervision conditions*: inserted, on 1 October 2007, by section 4(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 4(1) *variation*: amended, on 1 October 2007, by section 4(6) of the Parole Amendment Act 2007 (2007 No 28).

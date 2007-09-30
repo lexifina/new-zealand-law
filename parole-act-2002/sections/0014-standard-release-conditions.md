@@ -20,6 +20,11 @@
 
   - **(i)** the offender must take part in a rehabilitative and reintegrative needs assessment if and when directed to do so by a probation officer.
 
-- **(2)** The conditions in subsection (1)(c) to (f) do not apply if, and to the extent that, they are inconsistent with any special conditions imposed by the Board.
+- **(2)**
 
-- **(3)** In this section, **probation area** means an area designated by the chief executive for the administration of release conditions, community-based sentences, or orders.
+- **(3)** In this section, **probation area** means an area designated by the chief executive for the administration of release conditions, community-based sentences,, sentences of home detention (including post-detention conditions), or orders.
+
+## History
+
+- Section 14(2): repealed, on 1 October 2007, by section 10(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 14(3): amended, on 1 October 2007, by section 10(2) of the Parole Amendment Act 2007 (2007 No 28).

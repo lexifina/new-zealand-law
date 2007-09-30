@@ -20,7 +20,7 @@
 
   - **(a)** if the offender was brought to court under section 65(3) of the Corrections Act 2004, section 65 of that Act applies; or
 
-  - **(b)** if the offender was brought to court following arrest under a warrant issued under subsection (3), the offender may be granted bail in accordance with subsection (6); but, if bail is not granted, the court must remand the offender in custody, in which case the period of the adjournment may not exceed 8 days; or
+  - **(b)** if the offender was brought to court following arrest under a warrant issued under subsection (3), the offender may be granted bail in accordance with subsection (6); but, if bail is not granted, the court must remand the offender in custody, in which case the period of the adjournment may not exceed 8 days unless the parties otherwise consent; or
 
   - **(c)** in any other case (subject to subsection (9)),—
 
@@ -59,3 +59,4 @@
 ## History
 
 - Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107G(5)(b): amended, on 1 October 2007, by section 58 of the Parole Amendment Act 2007 (2007 No 28).

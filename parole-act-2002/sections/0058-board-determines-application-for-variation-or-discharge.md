@@ -1,12 +1,12 @@
 # Section 58: Board determines application for variation or discharge
 
-- **(1)** On an application under section 56, the Board may direct the variation or discharge of any release condition or detention condition imposed by the Board that applies to an offender.
+- **(1)** On an application under section 56, the Board may direct the variation or discharge of any release condition imposed by the Board that applies to an offender.
 
 - **(2)** The Board may not—
 
   - **(a)** extend the duration of any release condition to a date that is later than 6 months after the offender's statutory release date; or
 
-  - **(b)** extend the duration of any special condition beyond the date on which the standard release or detention conditions cease to apply.
+  - **(b)** extend the duration of any special condition beyond the date on which the standard release conditions cease to apply.
 
 - **(3)** The Board may not discharge the standard release conditions with effect from a date that is less than 6 months after the date on which the offender was released, unless the offender is released on compassionate release or was, at the time of his or her release, detained in a hospital or in a secure facility.
 
@@ -20,4 +20,6 @@
 
 ## History
 
+- Section 58(1): amended, on 1 October 2007, by section 37(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 58(2)(b): amended, on 1 October 2007, by section 37(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (3) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words or in a secure facility. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).

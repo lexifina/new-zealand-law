@@ -12,18 +12,16 @@
 
   - **(b)** has not yet reached his or her statutory release date; and
 
-  - **(c)** is on parole, home detention, or compassionate release.
+  - **(c)** is on parole or compassionate release.
 
-- **(2A)**
+- **(2A)** The Commissioner of Police may make a recall application in respect of any offender described in subsection (1) or (2) on the ground stated in section 61(a).
 
 - **(3)** A recall application must specify the ground or grounds in section 61 on which the applicant relies, and the basis on which the applicant is satisfied that the ground or grounds apply.
 
-- **(4)** When a recall application is made, the sentence to which the application relates ceases to run, except for any period between the lodgement of the application and the date on which it is determined during which the offender—
-
-  - **(a)** is in custody in a prison; or
-
-  - **(b)** is serving his or her sentence by way of home detention in accordance with his or her detention conditions.
+- **(4)** When a recall application is made, the sentence to which the application relates ceases to run, except for the period (if any) between the lodgement of the application and the date of its determination during which the offender is under legal custody in accordance with the Corrections Act 2004.
 
 ## History
 
-- Subsection (4)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 60(2)(c): amended, on 1 October 2007, by section 38(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 60(2A): inserted, on 1 October 2007, by section 38(2) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 60(4): substituted, on 1 October 2007, by section 38(3) of the Parole Amendment Act 2007 (2007 No 28).

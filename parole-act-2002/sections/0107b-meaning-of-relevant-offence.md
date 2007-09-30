@@ -40,7 +40,7 @@
 
   - **(o)** section 134(3) (indecent act on young person under 16):
 
-  - **(oa)**
+  - **(oa)** section 135 (indecent assault), but only if the victim of the offence was under the age of 16 at the time of the offence:
 
   - **(p)** section 138(1) (exploitative sexual connection with person with significant impairment):
 
@@ -54,7 +54,7 @@
 
   - **(u)** section 140A (indecency with boy between 12 and 16):
 
-  - **(v)** section 142 (anal intercourse):
+  - **(v)**
 
   - **(w)** section 144A (sexual conduct with children and young people outside New Zealand):
 
@@ -98,4 +98,6 @@
 
 - Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Subsection (2) was substituted, as from 20 May 2005, by section 10 Crimes Amendment Act 2005 (2005 No 41).
+- Section 107B(2)(oa): inserted, on 1 October 2007, by section 55(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107B(2)(v): repealedd, on 1 October 2007, by section 55(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsections (2A) and (2B) were inserted, as from 20 May 2005, by section 10 Crimes Amendment Act 2005 (2005 No 41).

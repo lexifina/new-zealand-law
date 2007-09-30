@@ -1,6 +1,6 @@
 # Section 15: Special conditions
 
-- **(1)** If the Board imposes standard release conditions on an offender, or if the standard detention conditions apply to the offender, the Board may (subject to subsections (2) and (4)) impose any 1 or more special conditions on the offender.
+- **(1)** If the Board imposes standard release conditions on an offender, the Board may (subject to subsections (2) and (4)) impose any 1 or more special conditions on the offender.
 
 - **(2)** A special condition must not be imposed unless it is designed to—
 
@@ -14,7 +14,7 @@
 
   - **(a)** conditions relating to the offender's place of residence (which may include a condition that the offender reside at a particular place), or his or her finances or earnings:
 
-  - **(ab)**
+  - **(ab)** residential restrictions:
 
   - **(b)** conditions requiring the offender to participate in a programme (as defined in section 16) to reduce the risk of further offending by the offender through the rehabilitation and reintegration of the offender:
 
@@ -36,4 +36,6 @@
 
 ## History
 
+- Section 15(1): amended, on 1 October 2007, by section 11(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15(3)(ab): inserted, on 1 October 2007, by section 11(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (3)(e) and (f) were inserted, as from 8 July 2004, by section 5 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).

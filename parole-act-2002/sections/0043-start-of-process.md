@@ -1,6 +1,6 @@
 # Section 43: Start of process
 
-- **(1)** When an offender is due to be released at his or her statutory release date, or to be considered by the Board for parole or home detention, the Department of Corrections must provide the Board with—
+- **(1)** When an offender is due to be released at his or her statutory release date, or to be considered by the Board for parole, the Department of Corrections must provide the Board with—
 
   - **(a)** copies of all relevant information relating to the offender's current and previous convictions, including (for example) sentencing notes and pre-sentence reports; and
 
@@ -8,7 +8,7 @@
 
   - **(c)** in the case of an offender detained in a prison, a report by the Department of Corrections; and
 
-  - **(d)** in the case of an application for home detention, or release from home detention, a report by a probation officer; and
+  - **(d)**
 
   - **(e)** in the case of an offender currently detained in, or on leave from, a hospital, a report from the responsible clinician (or the most suitable other health professional to provide such a report) concerning the offender and any care programmes that the hospital has put, or intends to put, in place for the offender; and
 
@@ -24,7 +24,7 @@
 
   - **(c)** the manager of the prison in which the offender is detained (if applicable):
 
-  - **(d)** the offender's probation officer (in the case of an offender currently on home detention):
+  - **(d)**
 
   - **(e)** the Director of Area Mental Health Services (in the case of an offender currently detained, or on leave from in a hospital):
 
@@ -46,8 +46,11 @@
 
 ## History
 
+- Section 43(1): amended, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (1)(ea) was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) . *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
 - Subsection (1)(c) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 43(1)(d): repealed, on 1 October 2007, by section 23(1) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (2)(c) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 43(2)(d): repealed, on 1 October 2007, by section 23(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (2)(e) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words , or on leave from, after the word detained. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
 - Subsection (2)(ea) was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).

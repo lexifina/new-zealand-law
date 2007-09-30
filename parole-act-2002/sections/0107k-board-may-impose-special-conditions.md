@@ -1,22 +1,16 @@
 # Section 107K: Board may impose special conditions
 
-- **(1)** At any time before an extended supervision order expires or is cancelled, and whether or not it has come into force, the Board may, on an application by the chief executive or a probation officer, impose on the offender—
+- **(1)** At any time before an extended supervision order expires or is cancelled, and whether or not it has come into force, the Board may, on an application by the chief executive or a probation officer, impose on the offender any special condition that the Board is entitled to impose under section 15.
 
-  - **(a)** any special condition that the Board is entitled to impose under section 15; and
+- **(2)** Any residential restrictions imposed on the offender may include a requirement that the offender submit to being accompanied and monitored, for up to 24 hours a day, by an individual who has been approved, by a person authorised by the chief executive, to undertake person-to-person monitoring.
 
-  - **(b)** a special condition requiring the person to reside at a specified address and be subject to the standard detention conditions set out in section 36(2)(a), (b), and (d), as if the person were on home detention.
+- **(3)** When the Board imposes special conditions under this section,—
 
-- **(2)** If an offender is subject to a special condition referred to in subsection (1)(b)—
+  - **(a)** the Board must specify the duration of those conditions which may (subject to paragraph (b)) be for the full term of the order, or any lesser period; and
 
-  - **(a)** the condition may include a requirement that the offender submit to being accompanied and monitored, for up to 24 hours a day, by an individual who has been approved, by a person authorised by the chief executive, to undertake person-to-person monitoring; and
+  - **(b)** any residential restrictions may apply only within the first 12 months of the term of the order; and
 
-  - **(b)** the standard release conditions do not apply.
-
-- **(3)** If the Board imposes special conditions under this section, it must specify the duration of those conditions which,—
-
-  - **(a)** in the case of a condition referred to in subsection (1)(a), may be for the full term of the order, or any lesser period; and
-
-  - **(b)** in the case of the condition referred to in subsection (1)(b), may apply only within the first 12 months of the term of the order.
+  - **(c)** if the Board considers that any special conditions imposed on the offender are incompatible with all or any of the standard extended supervision conditions, the Board may (despite section 107J(1)(a)) suspend those incompatible standard extended supervision conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
 - **(4)** Subsections (2) and (4) of section 15 apply in respect of special conditions imposed under this section.
 
@@ -39,3 +33,6 @@
 ## History
 
 - Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107K(1): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107K(2): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107K(3): substituted, on 1 October 2007, by section 62 of the Parole Amendment Act 2007 (2007 No 28).

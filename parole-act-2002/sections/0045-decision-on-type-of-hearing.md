@@ -28,10 +28,18 @@
 
 - **(6)** A panel convenor may, before or during an unattended hearing, determine that the hearing must be an attended one and, in that case, a time for the attended hearing must be fixed and the people referred to in subsection (5) must be notified accordingly.
 
-- **(7)** Notification under subsections (5) or (6) must include,—
+- **(7)** Notification under subsection (5) or (6) must include,—
 
-  - **(a)** if the hearing is to be an unattended one, a summary of the reasons for deciding that the hearing will be unattended and information about the right to an interview under section 47; and
+  - **(a)** if the hearing is to be an unattended one,—
 
-  - **(b)** if the hearing is to be an attended one, the date of the hearing and relevant information about the rights of people attending; and
+    - **(i)** a summary of the reasons for deciding that the hearing will be unattended; and
 
-  - **(c)** information about the right of review given by section 46.
+    - **(ii)** advice to the offender on the offender's right to an interview under section 47; and
+
+    - **(iii)** advice to the offender on the offender's right to seek a review under section 46; and
+
+  - **(b)** if the hearing is to be an attended one, notice of the date of the hearing and relevant information about the rights of people attending.
+
+## History
+
+- Section 45(7): amended, on 1 October 2007, by section 25 of the Parole Amendment Act 2007 (2007 No 28).

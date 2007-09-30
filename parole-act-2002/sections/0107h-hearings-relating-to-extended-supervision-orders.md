@@ -20,10 +20,11 @@
 
 - **(6)** The court must provide a copy of every order made at or following any hearing, along with the reasons for the order, to the offender concerned, the chief executive, and the police.
 
-- **(6A)**
+- **(6A)** For the purposes of this section, a court may direct that the offender concerned be detained in the custody of the court for a period, not exceeding 2 hours, that may be necessary to enable the order to be drawn up and a copy given to the offender.
 
 - **(7)** The chief executive must notify every victim of the offender concerned of the outcome of every hearing.
 
 ## History
 
 - Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107H(6A): inserted, on 1 October 2007, by section 59 of the Parole Amendment Act 2007 (2007 No 28).

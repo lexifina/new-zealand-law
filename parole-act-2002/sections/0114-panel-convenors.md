@@ -6,7 +6,7 @@
 
 - **(3)** The functions of a panel convenor are—
 
-  - **(a)** to make the decision on whether to hold an attended or an unattended hearing for any decision relating to release conditions, parole, or home detention; and
+  - **(a)** to make the decision on whether to hold an attended or an unattended hearing for any decision relating to release conditions or parole; and
 
   - **(b)** at a hearing,—
 
@@ -18,7 +18,7 @@
 
   - **(c)** to make interim recall orders under section 62; and
 
-  - **(d)** to undertake reviews under section 67; and
+  - **(d)** to undertake reviews under sections 46(2) and 67; and
 
   - **(e)** to do anything else that a panel convenor is required to do under this Act or any other enactment; and
 
@@ -27,3 +27,8 @@
 - **(4)** The chairperson may appoint any member (whether or not qualified to be a panel convenor) as an acting panel convenor in respect of a particular hearing or number of hearings if, for any reason, a panel convenor is not available for that hearing or those hearings.
 
 - **(5)** If the chairperson sits on a parole panel, he or she may act as a panel convenor for the purposes of that sitting; and for that purpose the chairperson has all the functions and powers of a panel convenor.
+
+## History
+
+- Section 114(3)(a): amended, on 1 October 2007, by section 68(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 114(3)(d): amended, on 1 October 2007, by section 68(2) of the Parole Amendment Act 2007 (2007 No 28).

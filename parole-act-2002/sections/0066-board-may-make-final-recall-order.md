@@ -12,7 +12,7 @@
 
   - **(a)** the Board must direct the offender's release from custody under any warrant issued under section 63(1) (if applicable); and
 
-  - **(b)** any release conditions or detention conditions that were suspended resume (subject to paragraph (c)); and
+  - **(b)** any release conditions that were suspended resume (subject to paragraph (c)); and
 
   - **(c)** the Board may vary or discharge any conditions imposed by the Board that apply to the offender, without the need for an application under section 56.
 
@@ -23,3 +23,4 @@
 - Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Subsection (3A) was inserted, as from 8 July 2004, by section 25(2) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Subsection (3A) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 66(4)(b): amended, on 1 October 2007, by section 42 of the Parole Amendment Act 2007 (2007 No 28).

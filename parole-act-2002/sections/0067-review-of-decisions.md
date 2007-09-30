@@ -4,9 +4,9 @@
 
 - **(2)** No review under this section may be sought of—
 
-  - **(aa)**
+  - **(aa)** a decision under section 13AB to make, or refuse to make, a confidentiality order; or
 
-  - **(aab)**
+  - **(aab)** a decision under section 13AE to vary or rescind, or to refuse to vary or rescind, a confidentiality order; or
 
   - **(a)** a decision under section 45 about the type of hearing; or
 
@@ -43,3 +43,8 @@
   - **(a)** a decision to confirm, quash, or amend the decision is the final decision of the Board; and
 
   - **(b)** a decision of the Board taken following a reconsideration in accordance with a referral under subsection (5)(b) is the final decision of the Board.
+
+## History
+
+- Section 67(2)(aa): inserted, on 1 October 2007, by section 43 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 67(2)(aab): inserted, on 1 October 2007, by section 43 of the Parole Amendment Act 2007 (2007 No 28).

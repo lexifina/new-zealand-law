@@ -4,7 +4,7 @@
 
   - **(a)** an offender who was released on parole or at his or her final release date is deemed to be on parole under section 28, and any conditions to which the offender is subject are deemed to be release conditions imposed by the Board; and
 
-  - **(b)** an offender who was released to home detention is deemed to be on home detention under section 35, and any conditions to which the offender is subject are deemed to be detention conditions imposed by the Board; and
+  - **(b)** an offender who was released to home detention is deemed to be on home detention under section 35 (as in force before the commencement of section 72 of the Parole Amendment Act 2007), and any conditions to which the offender is subject are deemed to be detention conditions imposed by the Board; and
 
   - **(c)** an offender who was released under a direction by the Minister of Corrections under section 94 of the Criminal Justice Act 1985 is deemed to have been released on compassionate release under section 41, and any conditions to which the offender is subject are deemed to be release conditions imposed by the Board; and
 
@@ -25,3 +25,7 @@
 - **(8)** Every order made under section 105 of the Criminal Justice Act 1985 must be reviewed by the Board under section 107(6) of this Act as if the order had been made under that section.
 
 - **(9)** Despite subsection (1), every appeal against a decision made under Part 4 or Part 6 of the Criminal Justice Act 1985 must, whether the appeal is lodged before or after the commencement date, be lodged and dealt with as if Part 6 of that Act had not been repealed.
+
+## History
+
+- Section 97(1)(b): amended, on 1 October 2007, by section 52 of the Parole Amendment Act 2007 (2007 No 28).

@@ -32,15 +32,15 @@
 
 - **(5)** Detention that would, under subsection (2) or subsection (3), be pre-sentence detention, is not pre-sentence detention for the purposes of subsection (1) if the offender was, during that detention,—
 
-  - **(a)** serving a sentence of imprisonment in a prison or on home detention; or
+  - **(a)** under legal custody in accordance with the Corrections Act 2004 and serving a sentence of imprisonment; or
 
   - **(b)** in the case of an extradition offender, detained in custody under a sentence for an offence imposed under the law of the country from where the offender was extradited under the request for extradition.
 
-- **(6)** In subsection (5)(a), **serving a sentence of imprisonment in a prison** includes time spent in a prison following an application for a recall order, but only if—
+- **(6)** In subsection (5)(a), serving a sentence of imprisonment includes time spent in a prison following an application for a recall order, but only if—
 
   - **(a)** a final recall order is made following that application; and
 
-  - **(b)** the offender was not, immediately before the application for the recall order was made, subject to detention conditions, whether those conditions were suspended or not.
+  - **(b)** the offender was not, immediately before the application for the recall order was made, subject to conditions related to the offender's home detention under a direction of the Board given before the commencement of section 72 of the Parole Amendment Act 2007 or in accordance with that section, whether those conditions were suspended or not.
 
 ## History
 
@@ -52,5 +52,6 @@
 - Subsection (2)(ea) was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
 - Subsection (4A) was inserted,as from 1 July 2002, by section 18(1) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 - Subsection (5) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (6) was substituted, as from 8 July 2004, by section 29 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 91(5)(a): substituted, on 1 October 2007, by section 50(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 91(6): substituted, on 1 October 2007, by section 50(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (6) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution in both places they appear. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).

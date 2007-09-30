@@ -1,10 +1,14 @@
 # Section 107P: Suspension of conditions of extended supervision order
 
-- **(1)** The conditions of an offender's extended supervision order are suspended, and time ceases to run on the order, during any period that the offender is detained in a prison.
+- **(1)** The conditions of an offender's extended supervision order are suspended, and time ceases to run on the order during—
+
+  - **(a)** any period that the offender is under legal custody in accordance with the Corrections Act 2004; and
+
+  - **(b)** any subsequent period following the offender's release (if applicable) until the offender's statutory release date.
 
 - **(2)** If the conditions of an extended supervision order are suspended under subsection (1), they are reactivated,—
 
-  - **(a)** in the case of an offender who is detained under a sentence of imprisonment, on the offender's statutory release date; and
+  - **(a)** in the case of an offender who is detained under a sentence of imprisonment, on the offender's statutory release date and in place of any other release conditions that would otherwise apply; and
 
   - **(b)** in the case of an offender who is detained under a court order, on the date the offender is released.
 
@@ -19,5 +23,6 @@
 ## History
 
 - Part 1A (sections 107A to 107Z) was inserted, as from 8 July 2004, by section 11 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 107P(1): substituted, on 1 October 2007, by section 64(1) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107P(2)(a): amended, on 1 October 2007, by section 64(2) of the Parole Amendment Act 2007 (2007 No 28).
 - Subsection (3) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting or secure facility under a compulsory care order or after a hospital. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).

@@ -22,8 +22,9 @@
 
 - **(5)** None of subsection (1), subsection (2), or subsection (3) may be applied if the result would be to make the offender's final release date earlier than it was before the subsection was applied to it.
 
-- **(6)** The final release date of an offender who is subject to a long-term pre-cd sentence is cancelled, and section 104(1) there-fore ceases to apply, if the offender is recalled under a final recall order from parole, home detention, or compassionate release.
+- **(6)** The final release date of an offender who is subject to a long-term pre-cd sentence is cancelled, and section 104(1) there-fore ceases to apply, if the offender is recalled under a final recall order from parole, home detention (directed by the Board before the commencement of section 72 of the Parole Amendment Act 2007 or in accordance with that section), or compassionate release.
 
 ## History
 
-- Subsection (6) was inserted, as from 8July 2004, by section 31 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Subsection (6) was inserted, as from 8 July 2004, by section 31 Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 106(6): amended, on 1 October 2007, by section 53 of the Parole Amendment Act 2007 (2007 No 28).
