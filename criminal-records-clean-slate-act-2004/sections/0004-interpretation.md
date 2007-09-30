@@ -78,7 +78,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Department of Labour, the Inland Revenue Department, and the New Zealand Customs Service
 
-**non-custodial sentence** includes, but is not limited to, a community-based sentence, a sentence of a fine or reparation, a suspended sentence of imprisonment, and a specified order
+**non-custodial sentence** includes, but is not limited to, a community-based sentence, a sentence of home detention, a sentence of a fine or reparation, a suspended sentence of imprisonment, and a specified order
 
 **offence** means any act or omission for which a person may be punished under the Crimes Act 1961 or any other enactment, whether on conviction on indictment or on summary conviction
 
@@ -225,3 +225,7 @@ In this Act, unless the context otherwise requires,—
 - **(b)** any offence against any regulation, rule, or bylaw made under any other Act if the offence relates to the use of vehicles or parking places or transport stations
 
 **use** in relation to a criminal record, means to make a decision in relation to the record, or take any action in reliance on the record.
+
+## History
+
+- Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
