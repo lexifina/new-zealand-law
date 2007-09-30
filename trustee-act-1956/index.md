@@ -47,6 +47,8 @@
 
 ### Part 3: General powers and indemnities of trustees
 
+> Heading: inserted, on 1 October 2007, by section 241 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
 
 *General powers*
 
@@ -102,7 +104,7 @@
 
 *Special powers in respect of portfolio investment entities*
 
-- [Section 42E: Power to adjust interests in trust property of portfolio investment entity](sections/0042e-power-to-adjust-interests-in-trust-property-of-portfolio-investment-en.md) *(repealed)*
+- [Section 42E: Power to adjust interests in trust property of portfolio investment entity](sections/0042e-power-to-adjust-interests-in-trust-property-of-portfolio-investment-en.md)
 
 ### Part 4: Appointment and discharge of trustees
 

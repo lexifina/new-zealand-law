@@ -44,7 +44,7 @@
 
   **Possession** includes receipt of income or the right to receive the same, if any; and **possessed** applies to receipt of income of and to any vested estate less than a life interest, at law or in equity, in possession or in expectancy in any land
 
-  **portfolio investment entity**
+  **portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
   **Property** includes real and personal property, and any estate, share, and interest in any property, real or personal, and any debt, and any thing in action, and any other right or interest, whether in possession or not
 
@@ -108,6 +108,7 @@
 
 ## History
 
+- Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 240 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - In subsection (4) the words in the first set of square brackets were inserted by section 8(1)(a) of the Trustee Amendment Act 1960; and the words in the second set of square brackets were substituted for the words so conferred by section 8(1)(b) of that Act.
 - In subsection (5) the words in square brackets were substituted for the words so conferred by section 8(1)(b) of the Trustee Amendment Act 1960.
 - Subsection (5A) was inserted by section 2(5) of 1988 No 119.

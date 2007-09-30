@@ -1,3 +1,7 @@
 # Section 42E: Power to adjust interests in trust property of portfolio investment entity
 
-*[not-in-force]*
+Where any property is employed in an activity that the trustee is empowered or authorised to carry on as a portfolio investment entity, the trustee may adjust the interests of the beneficiaries in the property in the way required by section HL 7 of the Income Tax Act 2004 despite any other provision in this Act, in the Superannuation Schemes Act 1989, or in any instrument creating the trust under which the property is held
+
+## History
+
+- Section 42E: inserted, on 1 October 2007, by section 241 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
