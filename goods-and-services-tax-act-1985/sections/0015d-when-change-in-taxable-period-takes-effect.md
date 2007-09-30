@@ -1,3 +1,18 @@
 # Section 15D: When change in taxable period takes effect
 
-*[not-in-force]*
+- **(1)** This section applies if a registered person, who qualifies under section 15,
+
+  - **(a)** applies under section 15B(5)(b) or 15C to change the basis on which the person's taxable period is set; or
+
+  - **(b)** is required because of section 39B of the Tax Administration Act 1994 to change the basis on which the person's taxable period is set.
+
+- **(2)** A change in taxable period takes effect at the end of the taxable period in which the person applies or is required to change the basis on which the person's taxable period is set.
+
+- **(3)** Despite subsection (2), for a person to whom section 15B applies, the Commissioner must adjust the effective date of the change in taxable period if, as a result of the change, the person's taxable period is not aligned with the person's balance date.
+
+- **(4)** Sections MB 26 and MB 27 of the Income Tax Act 2004 override this section.
+
+## History
+
+- Section 15D: inserted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15D(1)(a): amended, on 1 October 2007, by section 215(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

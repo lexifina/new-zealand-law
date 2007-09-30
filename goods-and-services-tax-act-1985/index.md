@@ -35,12 +35,12 @@
 ### Part 3: Returns and payment of tax
 
 - [Section 15: Taxable periods](sections/0015-taxable-periods.md)
-- [Section 15A: Change in registered person's taxable period](sections/0015a-change-in-registered-person-s-taxable-period.md)
-- [Section 15AB: Transitional provision: alignment of taxable periods with balance dates](sections/0015ab-transitional-provision-alignment-of-taxable-periods-with-balance-dates.md)
-- [Section 15B: Taxable periods aligned with balance dates](sections/0015b-taxable-periods-aligned-with-balance-dates.md) *(repealed)*
-- [Section 15C: Changes in taxable periods](sections/0015c-changes-in-taxable-periods.md) *(repealed)*
-- [Section 15D: When change in taxable period takes effect](sections/0015d-when-change-in-taxable-period-takes-effect.md) *(repealed)*
-- [Section 15E: Meaning of end of taxable period](sections/0015e-meaning-of-end-of-taxable-period.md) *(repealed)*
+- [Section 15A: Change in registered person's taxable period](sections/0015a-change-in-registered-person-s-taxable-period.md) *(repealed)*
+- [Section 15AB: Transitional provision: alignment of taxable periods with balance dates](sections/0015ab-transitional-provision-alignment-of-taxable-periods-with-balance-dates.md) *(repealed)*
+- [Section 15B: Taxable periods aligned with balance dates](sections/0015b-taxable-periods-aligned-with-balance-dates.md)
+- [Section 15C: Changes in taxable periods](sections/0015c-changes-in-taxable-periods.md)
+- [Section 15D: When change in taxable period takes effect](sections/0015d-when-change-in-taxable-period-takes-effect.md)
+- [Section 15E: Meaning of end of taxable period](sections/0015e-meaning-of-end-of-taxable-period.md)
 - [Section 16: Taxable period returns](sections/0016-taxable-period-returns.md)
 - [Section 17: Special returns](sections/0017-special-returns.md)
 - [Section 18: Other returns](sections/0018-other-returns.md)

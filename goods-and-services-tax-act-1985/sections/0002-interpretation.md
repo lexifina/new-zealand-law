@@ -34,9 +34,7 @@
 
 > associated supply: this definition was inserted, as from 3 April 2006, by section 283(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
-  **balance date** is defined in section 15AB for the purposes of that section
-
-> balance date: this definition was inserted, as from 3 April 2006, by section 283(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for taxable periods of a registered person that begin as from the beginning of the person's 2007–08 income year.
+  **balance date** is defined in section 15B for the purposes of that section
 
   **Challenge** means—
 
@@ -172,7 +170,7 @@
 
 > Hospital: this definition was substituted, as from 1 October 2002, by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
 
-  **income year**
+  **income year** means an income year as defined in section OB 1 of the Income Tax Act 2004
 
   **Input tax**
 
@@ -308,7 +306,7 @@
 
   **Person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
-  **provisional tax**
+  **provisional tax** means provisional tax as defined in section OB 1 of the Income Tax Act 2004
 
   **Public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
@@ -350,7 +348,7 @@
 
   **Return** means any return required to be furnished under Part 3 of this Act
 
-  **return of income**
+  **return of income** means a return of income required under section 33 of the Tax Administration Act 1994
 
   **Revenue from the Crown** means any amount brought to charge from the Crown (not being revenue received from any other public authority) by any public authority for the supply of outputs (within the meaning of the Public Finance Act 1989) by that public authority; but does not include—
 
@@ -424,9 +422,9 @@
 
 > Tax payable: this definition was amended by section 2(7) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting, after the end of paragraph (c), the words ; and, for the purposes of section 57, includes interest payable under Part 7 of the Tax Administration Act 1994:, with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
 
-  **tax year**
+  **tax year** means a tax year as defined in section OB 1 of the Income Tax Act 2004
 
-  **Taxable period**, in relation to a registered person, means a taxable period determined under section 15 or section 15A of this Act
+  **Taxable period**, in relation to a registered person, means a taxable period determined under sections 15 to 15E of this Act
 
 > Taxable period: this definition was amended, as from 17 March 1988 by section 2(2) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15) by inserting the words or section 15A.
 
@@ -476,4 +474,10 @@
 
 ## History
 
+- Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *income year*: inserted, on 1 October 2007, by section 283(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *return of income*: inserted, on 1 October 2007, by section 283(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *tax year*: inserted, on 1 October 2007, by section 283(8) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *taxable period*: amended, on 1 October 2007, by section 283(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1) was amended by section 82(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section 12 for the expression sections 12 and 13, with application as from 1 October 1996.

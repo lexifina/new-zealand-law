@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, **associated persons** or persons associated with each other are—
 
-  - **(a)** two companies if a group of persons—
+  - **(a)**
 
     - **(i)** has voting interests in each of those companies of 50% or more when added together; or
 

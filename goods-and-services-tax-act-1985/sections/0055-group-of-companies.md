@@ -44,7 +44,7 @@
 
   - **(a)** Any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
 
-  - **(b)** All members of the group shall have the same taxable period pursuant to section 15 or section 15A of this Act and the same accounting basis pursuant to section 19 or section 19A of this Act; and
+  - **(b)** All members of the group shall have the same taxable period pursuant to sections 15 to 15E of this Act and the same accounting basis pursuant to section 19 or section 19A of this Act; and
 
   - **(c)** Subject to paragraphs (db) and (dc) of this subsection, any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 
@@ -98,6 +98,7 @@
 - Subsection (4A) was inserted by section 110(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
 - Subsection (5)(a) was substituted, as from 1 April 1997, by section 115 Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Subsection (7) was amended, as from 1 January 2005, by section 164(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words Subject to subsection (7B), where any companies for the word Where any companies. *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
+- Section 55(7)(b): amended, on 1 October 2007, by section 295 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (7)(b) was amended, , as from 17 March 1988, by section 2(6) Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15) by inserting the words or section 15A.
 - Subsection (7)(b) was amended, as from 1 April 1991, by section 5(7) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words or section 19A.
 - Subsection (7)(c) was substituted, as from 22 March 1989, for the original paragraph (c) (as amended from 3 December 1985 by section 29(2) Goods and Services Tax Amendment Act 1986 (1986 No 43)) by section 10(1) Goods and Services Tax Amendment Act 1989 (1989 No 8).
