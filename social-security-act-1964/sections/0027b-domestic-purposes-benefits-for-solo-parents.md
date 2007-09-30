@@ -14,7 +14,11 @@
 
     - **(i)** serving the sentence in a penal institution; or
 
-    - **(ii)** subject to release conditions or detention conditions (as those terms are defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
+    - **(ii)** subject to release conditions (as that term is defined in section 4(1) of the Parole Act 2002) that prevent him or her undertaking employment:
+
+    - **(iii)** serving the sentence on home detention, subject to detention conditions that prevent him or her undertaking employment:
+
+  - **(ea)** a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of supervision, intensive supervision, or home detention and is subject to conditions (including post-detention conditions of a sentence of home detention) that prevent him or her from undertaking employment:
 
   - **(f)** A man who is the father of 1 or more dependent children whose mother is dead or who for any other reason are not being cared for by their mother.
 
@@ -62,8 +66,11 @@
 - Subsection (1)(e) was amended, as from 1 September 1993, by section 2 Social Security Amendment Act (No 2) 1993 (1993 No 45) by inserting or of his release, following imprisonment, to a habilitation centre (as defined in section 2 of the Criminal Justice Act 1985).
 - Subsection (1)(e) was substituted, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10). *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
 - Subsection (1)(e) was substituted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
-- Subsection (1)(e)(i) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Subsection (1)(e) was substituted, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21). *See* section 6 of that Act as to the transitional provision regarding relationships in the nature of marriage.
+- Subsection (1)(e)(i) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 27B(1)(e)(ii): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 27B(1)(e)(iii): added, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 27B(1)(ea): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(f) was substituted by section 11(1) Social Security Amendment Act 1987 (1987 No 106).
 - Subsection (2) was substituted by section 11(2) Social Security Amendment Act 1987 (1987 No 106). Paragraph (a) was substituted by section 4(1)(a) Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Subsection (2) was amended, as from 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
