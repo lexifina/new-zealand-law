@@ -6,7 +6,7 @@
 
   - **(b)** on parole, home detention, or compassionate release, or is subject to release conditions, under Part 1 of the Parole Act 2002; or
 
-  - **(ba)**
+  - **(ba)** subject to a sentence of home detention imposed under section 80A of the Sentencing Act 2002; or
 
   - **(c)**
 
@@ -49,6 +49,7 @@
 - Subsection (1) was amended, as from 18 June 2002, by section 8(2) Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23) by inserting for either or both of the purposes specified in subsection (1A), after that country,.
 - Subsection (1)(b) was substituted, as from 1 July 1994, by section 2 Mutual Assistance in Criminal Matters Amendment Act 1994 (1994 No 48).
 - Subsection (1)(b) was substituted, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10). *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
+- Section 38(1)(ba): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(c) was substituted, as from 1 July 1994, by section 2 Mutual Assistance in Criminal Matters Amendment Act 1994 (1994 No 48).
 - Subsection (1)(c) was repealed, as from 30 June 2002, by section 125 Parole Act 2002 (2002 No 10). *See* clause 2 Parole Act Commencement Order 2002 (SR 2002/177).
 - Subsection (1)(d) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting section 62 of the Corrections Act 2004 for section 21 of the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
