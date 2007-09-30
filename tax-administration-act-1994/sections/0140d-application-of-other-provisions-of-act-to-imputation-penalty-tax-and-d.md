@@ -10,7 +10,7 @@
 
   - **(c)** subpart MF of the Income Tax Act 2004; or
 
-  - **(d)** Calculating a taxpayer's residual income tax liability for the purposes of section 120K of this Act.
+  - **(d)** Calculating a taxpayer's residual income tax liability for the purposes of sections 120KB to 120KE of this Act.
 
 - **(3)** Nothing in the dividend withholding payment rules is to be construed so as to include dividend withholding payment penalty tax within the meaning of *income tax* or *tax* for the purposes of—
 
@@ -20,7 +20,7 @@
 
   - **(c)** subpart MF of the Income Tax Act 2004; or
 
-  - **(d)** Section 120K of this Act.
+  - **(d)** sections 120KB to 120KE of this Act.
 
 ## History
 
@@ -29,5 +29,7 @@
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in both places they appear.
 - Subsection (2)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 6(3)(a) to (o) of the Income Tax Act 2004 for the words section OZ 1(3)(a) to (o) of the Income Tax Act 1994.
 - Subsection (2)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart MF of the Income Tax Act 2004 for the words Part MF of the Income Tax Act 1994.
+- Section 140D(2)(d): amended, on 1 October 2007, by section 248(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (3)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 6(3)(a) to (o) of the Income Tax Act 2004 for the words section OZ 1(3)(a) to (o) of the Income Tax Act 1994.
 - Subsection (3)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart MF of the Income Tax Act 2004 for the words Part MF of the Income Tax Act 1994.
+- Section 140D(3)(d): amended, on 1 October 2007, by section 248(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

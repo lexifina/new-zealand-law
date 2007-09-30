@@ -12,7 +12,7 @@
 
     - **(iii)** a reconciliation statement:
 
-    - **(iiib)**
+    - **(iiib)** a return required to be furnished under section 57B:
 
     - **(iv)** an employer monthly schedule; and
 
@@ -44,6 +44,7 @@
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (2)(a) was substituted, by section 32(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years.
 - Subsection (2)(a) was substituted, as from 1 April 2003, by section 128(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 139A(2)(a)(iiib): inserted, on 1 October 2007, by section 198 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (4) was substituted, by section 32(3) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years.
 - Subsection (4) was amended by section 128(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words an annual imputation return or for the word a.
 - Subsection (5) was inserted, as from 23 September 1997, by section 89 Taxation (Remedial Provisions) Act 1997 (1997 No 74).

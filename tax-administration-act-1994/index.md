@@ -75,14 +75,14 @@
 - [Section 26: Records to be kept for purposes of resident withholding tax](sections/0026-records-to-be-kept-for-purposes-of-resident-withholding-tax.md)
 - [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
 - [Section 28: Recipient of resident withholding income to provide tax file number where resident withholding tax deduction not made](sections/0028-recipient-of-resident-withholding-income-to-provide-tax-file-number-wh.md)
-- [Section 28B: Investor advising portfolio tax rate entity of portfolio investor rate](sections/0028b-investor-advising-portfolio-tax-rate-entity-of-portfolio-investor-rate.md) *(repealed)*
+- [Section 28B: Investor advising portfolio tax rate entity of portfolio investor rate](sections/0028b-investor-advising-portfolio-tax-rate-entity-of-portfolio-investor-rate.md)
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
 - [Section 30: Statement to shareholder when dividend withholding payment credit attached to dividend](sections/0030-statement-to-shareholder-when-dividend-withholding-payment-credit-atta.md)
 - [Section 30A: Statement to shareholder when conduit tax relief credit attached to dividend](sections/0030a-statement-to-shareholder-when-conduit-tax-relief-credit-attached-to-di.md)
 - [Section 30B: Statement to share supplier when share user makes replacement payment under share-lending arrangement](sections/0030b-statement-to-share-supplier-when-share-user-makes-replacement-payment.md)
 - [Section 30C: Credit transfer notice to share supplier and Commissioner when share user transfers imputation credit under share-lending arrangement](sections/0030c-credit-transfer-notice-to-share-supplier-and-commissioner-when-share-u.md)
 - [Section 31: Maori authority to give notice of amounts distributed](sections/0031-maori-authority-to-give-notice-of-amounts-distributed.md)
-- [Section 31B: Portfolio tax rate entity to give statement to investors and request information](sections/0031b-portfolio-tax-rate-entity-to-give-statement-to-investors-and-request-i.md) *(repealed)*
+- [Section 31B: Portfolio tax rate entity to give statement to investors and request information](sections/0031b-portfolio-tax-rate-entity-to-give-statement-to-investors-and-request-i.md)
 - [Section 32: Records of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0032-records-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 32A: Records to be provided by employer who contributes to superannuation fund](sections/0032a-records-to-be-provided-by-employer-who-contributes-to-superannuation-f.md)
 - [Section 32B: Certification requirements for withdrawals subject to section CS 1 of Income Tax Act 2004](sections/0032b-certification-requirements-for-withdrawals-subject-to-section-cs-1-of.md)
@@ -99,7 +99,7 @@
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
 - [Section 36: Commissioner may approve furnishing of return information by electronic means](sections/0036-commissioner-may-approve-furnishing-of-return-information-by-electroni.md)
 - [Section 36A: Electronic format of employer monthly schedule and remittance certificate](sections/0036a-electronic-format-of-employer-monthly-schedule-and-remittance-certific.md)
-- [Section 36AB: Electronic format of returns by portfolio investment entity](sections/0036ab-electronic-format-of-returns-by-portfolio-investment-entity.md) *(repealed)*
+- [Section 36AB: Electronic format of returns by portfolio investment entity](sections/0036ab-electronic-format-of-returns-by-portfolio-investment-entity.md)
 - [Section 36B: Other formats of employer monthly schedule](sections/0036b-other-formats-of-employer-monthly-schedule.md)
 - [Section 36BB: Electronic format for details required under subpart MBA of Income Tax Act 2004](sections/0036bb-electronic-format-for-details-required-under-subpart-mba-of-income-tax.md)
 - [Section 36BC: Electronic format for details required under subpart EK of Income Tax Act 2004](sections/0036bc-electronic-format-for-details-required-under-subpart-ek-of-income-tax.md)
@@ -110,7 +110,7 @@
 - [Section 37: Dates by which annual returns to be furnished](sections/0037-dates-by-which-annual-returns-to-be-furnished.md)
 - [Section 38: Returns to annual balance date](sections/0038-returns-to-annual-balance-date.md)
 - [Section 39: Consequential adjustments on change in balance date](sections/0039-consequential-adjustments-on-change-in-balance-date.md)
-- [Section 39B: Changes in return dates: taxpayers with provisional tax and GST liabilities](sections/0039b-changes-in-return-dates-taxpayers-with-provisional-tax-and-gst-liabili.md) *(repealed)*
+- [Section 39B: Changes in return dates: taxpayers with provisional tax and GST liabilities](sections/0039b-changes-in-return-dates-taxpayers-with-provisional-tax-and-gst-liabili.md)
 - [Section 40: General requirements for returns](sections/0040-general-requirements-for-returns.md)
 - [Section 41: Annual returns by persons who receive subpart KD credit](sections/0041-annual-returns-by-persons-who-receive-subpart-kd-credit.md)
 - [Section 41A: Returns by person claiming housekeeper or charitable rebates](sections/0041a-returns-by-person-claiming-housekeeper-or-charitable-rebates.md)
@@ -135,7 +135,7 @@
 - [Section 55: Consequence of inability to provide tax file numbers](sections/0055-consequence-of-inability-to-provide-tax-file-numbers.md)
 - [Section 56: Returns of special accounts](sections/0056-returns-of-special-accounts.md)
 - [Section 57: Maori authority to make returns of income](sections/0057-maori-authority-to-make-returns-of-income.md)
-- [Section 57B: Portfolio tax rate entities and portfolio investor proxies to make returns, file annual reconciliation statement](sections/0057b-portfolio-tax-rate-entities-and-portfolio-investor-proxies-to-make-ret.md) *(repealed)*
+- [Section 57B: Portfolio tax rate entities and portfolio investor proxies to make returns, file annual reconciliation statement](sections/0057b-portfolio-tax-rate-entities-and-portfolio-investor-proxies-to-make-ret.md)
 - [Section 58: Returns of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0058-returns-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 59: Disclosure of trust particulars](sections/0059-disclosure-of-trust-particulars.md)
 - [Section 59B: Disclosure of foreign trust particulars](sections/0059b-disclosure-of-foreign-trust-particulars.md)
@@ -421,11 +421,11 @@
 *Specific provisions*
 
 - [Section 120J: Purpose of specific provisions](sections/0120j-purpose-of-specific-provisions.md)
-- [Section 120K: Instalments of and due dates for provisional tax](sections/0120k-instalments-of-and-due-dates-for-provisional-tax.md)
-- [Section 120KB: Provisional tax instalments and due dates generally](sections/0120kb-provisional-tax-instalments-and-due-dates-generally.md) *(repealed)*
-- [Section 120KC: Residual income tax of new provisional taxpayer](sections/0120kc-residual-income-tax-of-new-provisional-taxpayer.md) *(repealed)*
-- [Section 120KD: Provisional tax instalments in transitional years](sections/0120kd-provisional-tax-instalments-in-transitional-years.md) *(repealed)*
-- [Section 120KE: Provisional tax and rules on use of money interest](sections/0120ke-provisional-tax-and-rules-on-use-of-money-interest.md) *(repealed)*
+- [Section 120K: Instalments of and due dates for provisional tax](sections/0120k-instalments-of-and-due-dates-for-provisional-tax.md) *(repealed)*
+- [Section 120KB: Provisional tax instalments and due dates generally](sections/0120kb-provisional-tax-instalments-and-due-dates-generally.md)
+- [Section 120KC: Residual income tax of new provisional taxpayer](sections/0120kc-residual-income-tax-of-new-provisional-taxpayer.md)
+- [Section 120KD: Provisional tax instalments in transitional years](sections/0120kd-provisional-tax-instalments-in-transitional-years.md)
+- [Section 120KE: Provisional tax and rules on use of money interest](sections/0120ke-provisional-tax-and-rules-on-use-of-money-interest.md)
 - [Section 120L: Meaning of unpaid tax and overpaid tax for provisional tax purposes](sections/0120l-meaning-of-unpaid-tax-and-overpaid-tax-for-provisional-tax-purposes.md)
 - [Section 120M: Where provisional tax paid by company does not count as overpaid tax](sections/0120m-where-provisional-tax-paid-by-company-does-not-count-as-overpaid-tax.md)
 - [Section 120N: Variation to definition of *date interest starts* for provisional tax](sections/0120n-variation-to-definition-of-date-interest-starts-for-provisional-tax.md)
@@ -516,7 +516,7 @@
 - [Section 141C: Gross carelessness](sections/0141c-gross-carelessness.md)
 - [Section 141D: Abusive tax position](sections/0141d-abusive-tax-position.md)
 - [Section 141E: Evasion or similar act](sections/0141e-evasion-or-similar-act.md)
-- [Section 141EA: Shortfall penalty and provisional tax](sections/0141ea-shortfall-penalty-and-provisional-tax.md) *(repealed)*
+- [Section 141EA: Shortfall penalty and provisional tax](sections/0141ea-shortfall-penalty-and-provisional-tax.md)
 - [Section 141EB: Promoter penalties](sections/0141eb-promoter-penalties.md)
 - [Section 141EC: Definition of promoter](sections/0141ec-definition-of-promoter.md)
 - [Section 141F: Commissioner to determine portions in which shortfall penalty payable by taxpayer and officers of taxpayer](sections/0141f-commissioner-to-determine-portions-in-which-shortfall-penalty-payable.md)

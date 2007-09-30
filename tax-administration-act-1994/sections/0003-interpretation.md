@@ -110,7 +110,7 @@
 
   **Bank** is defined in section 157(10) for the purposes of that section
 
-  **base amount**
+  **base amount** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
   **Basis of exemption**, in section 208(1)(f) of this Act, has the meaning given by section NF 9(2) of the Income Tax Act 2004
 
@@ -582,7 +582,7 @@
 
 > GST payable: this definition was inserted, as from 1 April 2005, by section 88(5) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
-  **GST ratio**
+  **GST ratio** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
   **Hearing authority** means—
 
@@ -640,13 +640,9 @@
 
   **Inland Revenue Acts** means the Acts specified in the Schedule to this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 to the Inland Revenue Department Act 1974
 
-  **Instalment date**, in sections 120K of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **Instalment date**, in sections 120KB to 120KE of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
 
-> Instalment date: this definition was amended by section 3(29) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression 120K for the expression 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-  **interest instalment date**
+  **interest instalment date** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
   **Instalment portion**
 
@@ -926,7 +922,7 @@
 
 > Provisional tax payable: this definition was inserted by section 3(47) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **provisional taxpayer**
+  **provisional taxpayer** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
   **Private dwelling** is defined in section 16(7) for the purposes of that section
 
@@ -948,7 +944,7 @@
 
 > Qualifying tax in dispute: this definition was repealed by section 3(48) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **ratio instalment date**
+  **ratio instalment date** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
   **Record**—
 
@@ -994,13 +990,9 @@
 
   **Residual income tax**—
 
-  - **(a)** Is defined in section 120K for the purposes of Part 7:
+  - **(a)** Is defined in section 120KB(4) for the purposes of Part 7:
 
   - **(b)** For the purposes of any other provision of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004:
-
-> Residual income tax: this definition was substituted by section 3(51) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Residual income tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 
   **response period** for a notice in response to another notice (called the **initiating notice**) means—
 
@@ -1059,12 +1051,6 @@
 > Return period: this definition was inserted by section 3(53) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
 > Return period: this definition was substituted by section 62(1)(f) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 April 1999.
-
-  **Second instalment date**, in section 120K of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Second instalment date: this definition was amended by section 3(54) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Second instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 
   **Second PAYE period**, in sections 47 and 173(1)(b) of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
 
@@ -1438,21 +1424,9 @@
 
 > Taxpayer's total tax figure: this definition was inserted by section 3(62) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **Third instalment date**, in section 120K of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Third instalment date: this definition was amended by section 3(63) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Third instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
   **Trade credit**
 
 > Trade credit: this definition was repealed, as from 20 May 1999, by section 62(1)(i) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-
-  **Trustee income**, in section 120K of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Trustee income: this definition was amended by section 3(64) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Trustee income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 
   **unacceptable tax position** is defined in section 141B.
 
@@ -1486,6 +1460,26 @@
 
 ## History
 
+- Section 3(1) *base amount*: inserted, on 1 October 2007, by section 210(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *GST ratio*: inserted, on 1 October 2007, by section 210(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *instalment date*: amended, on 1 October 2007, by section 210(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Instalment date: this definition was amended by section 3(29) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression 120K for the expression 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *interest instalment date*: inserted, on 1 October 2007, by section 210(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *provisional taxpayer*: inserted, on 1 October 2007, by section 210(8) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *ratio instalment date*: inserted, on 1 October 2007, by section 210(10) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *residual income tax* paragraph (a): amended, on 1 October 2007, by section 210(12) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Residual income tax: this definition was substituted by section 3(51) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Residual income tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *second instalment date*: repealed, on 1 October 2007, by section 210(14) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Second instalment date: this definition was amended by section 3(54) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Second instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *third instalment date*: repealed, on 1 October 2007, by section 210(17) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Third instalment date: this definition was amended by section 3(63) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Third instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *trustee income*: repealed, on 1 October 2007, by section 210(18) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Trustee income: this definition was amended by section 3(64) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Trustee income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years. However, this subsection was repealed, as from 1 April 2005, by section 210(19) of 2006 No 3.
 - Subsection (3) was repealed, as from 1 April 2005, by section 210(19) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.

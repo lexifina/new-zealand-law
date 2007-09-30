@@ -62,7 +62,7 @@
 
       - **(B)** was not resident withholding income under section NF 2(1A)(b); and
 
-    - **(xi)**
+    - **(xi)** portfolio investor allocated income that is not excluded income; and
 
   - **(c)** Does not receive income from employment from which a tax deduction is made and the amount of the tax deduction is determined in whole or in part by a special tax code certificate issued under section NC 14 of the Income Tax Act 2004; and
 
@@ -180,6 +180,7 @@
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
 - Subsection (1)(b)(ixa) was inserted by section 61(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 April 1999.
 - Subsection (1)(b)(x)(B) was substituted by section 126(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 33A(1)(b)(xi): added, on 1 October 2007, by section 53 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Subsection (1)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 - Subsection (1)(d) and (e) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
 - Subsection (1)(e) was amended, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22) by substituting is not living in a marriage, civil union, or de facto relationship between a man and a woman, with a person for does not have a spouse.

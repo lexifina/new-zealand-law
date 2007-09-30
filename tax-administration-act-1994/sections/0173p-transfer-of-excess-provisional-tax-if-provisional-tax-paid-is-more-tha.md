@@ -16,7 +16,7 @@
 
   - **(provisional tax paid)** is the provisional tax paid for a tax year on or before date A, including:
 
-    - **(a)** voluntary payments made under section MB 6 of the Income Tax Act 2004; and
+    - **(a)** voluntary payments made under section MB 12 of the Income Tax Act 2004; and
 
     - **(b)** tax transferred to the taxpayer:
 
@@ -31,4 +31,5 @@
 - Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
 - Subsections (1)(b) and (2) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 173P(2) formula item *provisional tax paid* paragraph (a): amended, on 1 October 2007, by section 258(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.

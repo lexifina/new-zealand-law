@@ -4,11 +4,11 @@
 
   - **(a)** an employer who must comply, in a prescribed electronic format, with section NC 15(1)(a) and NC 15(1)(b) of the Income Tax Act 2004; and
 
-  - **(ab)**
+  - **(ab)** a portfolio investment entity; and
 
   - **(b)** a PAYE intermediary.
 
-- **(2)** An employer or a PAYE intermediary is liable to a non-electronic filing penalty if the employer or the PAYE intermediary furnishes the employer monthly schedule in a format that is not prescribed.
+- **(2)** A person who is an employer, a portfolio investment entity, a portfolio investor proxy, or a PAYE intermediary is liable to a non-electronic filing penalty if the person furnishes a return required to be in electronic format in a format that is not prescribed.
 
 - **(3)** Subsection (2) does not apply if the employer is authorised under section 36B(1) to furnish the employer monthly schedule in a format that is not prescribed.
 
@@ -19,6 +19,8 @@
 - Section 139AA was inserted, by section 33(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to employer monthly schedules required to be furnished as from 1 April 1999.
 - Subsection (1) was substituted by section 120(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 139AA(1)(ab): inserted, on 1 October 2007, by section 199(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 139AA(2): substituted, on 1 October 2007, by section 199(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2) was substituted by section 74(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application to employer monthly schedules that must be furnished as from 8 September 1999.
 - Subsection (2) was substituted by section 120(2)(a) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words or a PAYE intermediary after the words An employer with application for pay periods beginning as from 1 April 2004.
 - Subsection (2) was substituted by section 120(2)(b) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words or the PAYE intermediary after the words if the employer with application for pay periods beginning as from 1 April 2004.

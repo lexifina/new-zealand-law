@@ -16,7 +16,7 @@
 
   - **(b)** The hard-copy transcript shall be deemed to be the return of the taxpayer or registered person, and shall be signed by the taxpayer or registered person in accordance with section 40 and held by the taxpayer or registered person on behalf of the Commissioner; and
 
-  - **(ba)** Paragraph (b) does not apply to an employer monthly schedule furnished electronically; and
+  - **(ba)** Paragraph (b) does not apply to an employer monthly schedule or annual reconciliation statement under section 57B furnished electronically; and
 
   - **(c)** The information transmitted to the Commissioner shall be treated for the purposes of this Act and the Goods and Services Tax Act 1985 as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
 
@@ -27,3 +27,4 @@
 - Section 36 was substituted, as from 12 December 1995, by section 4 Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 - Subsection (3)(ba) was inserted by section 11(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
+- Section 36(3)(ba): amended, on 1 October 2007, by section 54 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

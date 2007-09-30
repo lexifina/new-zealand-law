@@ -1,3 +1,31 @@
 # Section 31B: Portfolio tax rate entity to give statement to investors and request information
 
-*[not-in-force]*
+- **(1)** A portfolio tax rate entity must give to a zero-rated portfolio investor in the entity a notice giving information that the Commissioner considers relevant for each tax year
+
+  - **(a)**
+
+  - **(b)**
+
+- **(2)** A portfolio tax rate entity must give to an investor in the entity who has a portfolio investor exit period a notice giving information that the Commissioner considers relevant for each portfolio calculation period in which the portfolio exit period falls, if the portfolio calculation period is more than a day.
+
+- **(2B)** A notice required by subsection (2) must be given by the end of the month following the quarter in which the portfolio investor exit period ends.
+
+- **(3)** If subsections (1) and (2) do not apply to an investor in a portfolio tax rate entity, the entity must give to the investor in the entity a notice giving information that the Commissioner considers relevant—
+
+  - **(a)** for each tax year; and
+
+  - **(b)** by the 30 June after the end of the tax year.
+
+- **(4)** A portfolio tax rate entity must at least once in each tax year give a notice to an investor in the entity requesting that the investor provide the entity with the investor's prescribed investor rate.
+
+## History
+
+- Section 31B: inserted, on 1 October 2007, by section 180 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 31B(1): amended, on 1 October 2007, by section 52(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(1)(a): repealed, on 1 October 2007, by section 52(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(1)(b): repealed, on 1 October 2007, by section 52(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(2): substituted, on 1 October 2007, by section 52(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(2B): inserted, on 1 October 2007, by section 52(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(3)(a): amended, on 1 October 2007, by section 52(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(3)(b): amended, on 1 October 2007, by section 52(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(4): amended, on 1 October 2007, by section 52(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

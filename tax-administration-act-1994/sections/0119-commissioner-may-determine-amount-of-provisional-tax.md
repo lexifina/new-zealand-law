@@ -8,13 +8,13 @@
 
   - **(c)** The Commissioner has reason to believe that the person, although the person has not furnished a return, is a provisional taxpayer; or
 
-  - **(d)** The Commissioner considers that any estimate of residual income tax furnished by a taxpayer pursuant to section MB 3 of the Income Tax Act 2004 was not fair and reasonable—
+  - **(d)** The Commissioner considers that any estimate of residual income tax furnished by a taxpayer pursuant to section MB 6 of the Income Tax Act 2004 was not fair and reasonable—
 
     - **(i)** At the time the estimate was furnished; or
 
-    - **(ii)** On any instalment date.
+    - **(ii)** On any instalment date; or
 
-  - **(e)**
+  - **(e)** the person is required, under sections MB 6(5) and MB 17(5) of the Income Tax Act 2004, to estimate their residual income tax for a tax year, and fails to provide an estimation or re-estimation to the Commissioner.
 
 - **(2)** The Commissioner may at any time determine the amount that, in the opinion of the Commissioner, ought to be the provisional tax payable by a provisional taxpayer for a tax year (being an amount greater or lesser than the amount that would otherwise be payable) where—
 
@@ -38,7 +38,10 @@
 - Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years.
 - Subsection (1)(d) was substituted by section 80(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
+- Section 119(1)(d): amended, on 1 October 2007, by section 241(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 119(1)(d)(ii): amended, on 1 October 2007, by section 241(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 119(1)(e): added, on 1 October 2007, by section 241(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (2)(a) was repealed by section 80(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
 - Subsection (2)(b) was amended by section 459 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the expression section BH 1 for the expression section BB 11 with application as from the 1997-98 income year.

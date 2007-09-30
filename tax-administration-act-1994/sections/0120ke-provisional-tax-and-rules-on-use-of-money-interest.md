@@ -1,3 +1,51 @@
 # Section 120KE: Provisional tax and rules on use of money interest
 
-*[not-in-force]*
+- **(1)** A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
+
+  - **(a)** they are a natural person, other than in their capacity as trustee; and
+
+  - **(b)** their residual income tax is less than $35,000 for the tax year; and
+
+  - **(c)** they have not estimated their residual income tax under section MB 6 of the Income Tax Act 2004 for the tax year; and
+
+  - **(d)** they have not used a GST ratio under section MB 7 of the Income Tax Act 2004 in the tax year to determine the amount of provisional tax payable for the tax year; and
+
+  - **(e)** they have not at any time in the tax year held a valid certificate of exemption under section NF 9(12) of the Income Tax Act 2004.
+
+- **(2)** When subsection (1) applies, in relation to the payment of provisional tax under section MB 8(2) or (4) or MB 20, the provisional taxpayer—
+
+  - **(a)** is not liable for use of money interest under section 120D for unpaid tax until their terminal tax date:
+
+  - **(b)** is not entitled to use of money interest under section 120D for overpaid tax until their terminal tax date.
+
+- **(3)** A provisional taxpayer's residual income tax for a tax year is due and payable in 1 instalment on their terminal tax date if—
+
+  - **(a)** they use a GST ratio to determine the amount of provisional tax payable for the tax year; and
+
+  - **(b)** they use the GST ratio as the determination method for the whole of the corresponding income year.
+
+- **(4)** When subsection (3) applies, in relation to the amount of provisional tax paid or payable for the period in the corresponding income year in which the GST ratio is used, the provisional taxpayer—
+
+  - **(a)** is not liable for use of money interest under section 120D for unpaid tax until their terminal tax date:
+
+  - **(b)** is not entitled to use of money interest under section 120D for overpaid tax until their terminal tax date.
+
+- **(5)** Subsections (6) and (7) apply if, under section MB 17 of the Income Tax Act 2004, a provisional taxpayer changes the way they determine the amount of provisional tax.
+
+- **(6)** For credit interest, the taxpayer is entitled to use of money interest from the later of—
+
+  - **(a)** the day after the date set out in section MB 17(2) or (3), as applicable:
+
+  - **(b)** the day after their last ratio instalment date.
+
+- **(7)** For debit interest, the taxpayer is liable for use of money interest—
+
+  - **(a)** for the period of the tax year in which they use the GST ratio, from the later of the dates set out in subsection (6):
+
+  - **(b)** for the period of the tax year in which they estimate their provisional tax, from whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date.
+
+- **(8)** In this section, a reference to an instalment classified by the letters A to F is a reference to a date in the table in schedule 13, part A of the Income Tax Act 2004 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+
+## History
+
+- Section 120KE: inserted, on 1 October 2007, by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

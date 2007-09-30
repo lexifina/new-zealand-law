@@ -8,7 +8,7 @@
 
     - **(i)** has paid provisional tax for a tax year based on an estimate of their residual income tax and, as a result of a revised estimate for the year, the taxpayer has paid more provisional tax than the revised estimate for the year; or
 
-    - **(ii)** pays provisional tax for a tax year in accordance with section MB 2(1)(a) or section MB 2(1)(b) of the Income Tax Act 2004 and, as a result of estimating their residual income tax for the year, the taxpayer has paid more provisional tax than the estimated residual income tax for the year; and
+    - **(ii)** pays provisional tax for a tax year in accordance with section MB 4(3) of the Income Tax Act 2004 and, as a result of estimating their residual income tax for the year, the taxpayer has paid more provisional tax than the estimated residual income tax for the year; and
 
   - **(c)** the request is actioned before an assessment is made under Part 6.
 
@@ -20,10 +20,10 @@
 
 | provisional tax paid | is the provisional tax paid for a tax year on or before date A, including: |
 | --- | --- |
-| (a) voluntary payments made under section MB 6 of the Income Tax Act 2004; and |  |
+| (a) voluntary payments made under section MB 12 of the Income Tax Act 2004; and |  |
 | (b) tax transferred to the taxpayer: |  |
 | refunds | are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax: |
-| estimated RIT | is the taxpayer's estimated residual income tax or revised estimated residual income tax that would be due by date A for the purpose of calculating interest under Part 7, calculated as if the estimated residual income tax or revised estimated residual income tax were residual income tax and section 120K(4) did not apply. |
+| estimated RIT | is the taxpayer's estimated residual income tax or revised estimated residual income tax that would be due by date A for the purpose of calculating interest under Part 7, calculated as if the estimated residual income tax or revised estimated residual income tax were residual income tax and section 120KE(1) did not apply. |
 
 - **(3)** The Commissioner must not transfer an amount on date A if, as a result,—
 
@@ -41,7 +41,10 @@
 
 - Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
 - Subsection (1)(b)(i) and (ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
+- Section 173Q(1)(b)(ii): amended, on 1 October 2007, by section 259(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(b)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 173Q(2) formula item *provisional tax paid* paragraph (a): amended, on 1 October 2007, by section 259(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 173Q(2) formula item *estimated RIT*: amended, on 1 October 2007, by section 259(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (4)(a) and (b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.

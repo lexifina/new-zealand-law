@@ -1,3 +1,32 @@
 # Section 120KC: Residual income tax of new provisional taxpayer
 
-*[not-in-force]*
+- **(1)** In a tax year other than a transitional year, and for the purposes of this Part, a new provisional taxpayer's residual income tax is treated as due and payable—
+
+  - **(a)** in 3 equal instalments on the interest instalment dates B, D, and F for the taxpayer's corresponding income year, if section MB 8(8)(a) of the Income Tax Act 2004 applies:
+
+  - **(b)** in 2 equal instalments on the interest instalment dates C and F for the taxpayer's corresponding income year if section MB 8(8)(b) applies:
+
+  - **(c)** in 1 instalment on the interest instalment date F for the taxpayer's corresponding income year, if section MB 8(8)(c) applies.
+
+- **(2)** In this section, a reference to an instalment classified by the letters A to F is a reference to an instalment date in the table in schedule 13, part A of the Income Tax Act 2004 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+
+> Example:
+> Section 120KC Mr Yellow, who has a March balance date, decides to change to a May balance date.
+> The transitional year is 14 months long.
+> He starts business on 31 July, estimating provisional tax at $15,000 for the income year.
+> At the end of the year, Mr Yellow's residual income tax is $20,000.
+> He is not subject to GST.2007 2008 Transitional yearApr May Jun Jul Aug Sept Oct Nov Dec Jan Feb Mar Apr May Jun starts business (no instalment) first instalment second instalment (final instalment)Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following fmal month in transitional year (s MB 20(2) and schedule 13, part B Income Tax Act 2004).
+> But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)(a) of that Act), so no instalment is due.
+> The April instalment only is due on 7 May.
+> Amounts payable on the instalment dates are calculated under s MB 22 of that Act.
+> First instalment due 15 January: $15,000 x 4/14 = $4,285 Second instalment due 7 May: $15,000 x 8/14 - $4,285 = $4,286 Final instalment due 28 June: $15,000 - $8,571 = $6,429.
+> Three interest start dates apply: 16 January, 29 April, and 29 June (s 20KD(2)).
+> First instalment 15 January on RIT: $20,000 x 4/14 = $5,714 interest payable from 16 January on:
+> ($5,714 - $4,285) = $1,429 Second instalment 7 May on RIT: $20,000 x 4/14 = $5,714 interest payable from 8 May on:
+> ($5,714 - $4,286) = $1,428 Final instalment 28 June on RIT: $20,000 - ($5,714 + $5,714) = $8,572 interest payable from 29 June on RIT:
+> ($8,572 - $6,429) = $2,143.
+
+## History
+
+- Section 120KC: inserted, on 1 October 2007, by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KC example: substituted, on 1 October 2007, by section 196(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
