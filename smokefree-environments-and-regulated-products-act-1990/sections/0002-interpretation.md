@@ -246,7 +246,7 @@
 
 > package: this definition was substituted, as from 11 December 2003, by section 3(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
-  **Passenger service vehicle** and **small passenger service vehicle** have the same meaning as in section 2 of the Transport Services Licensing Act 1989
+  **Passenger service vehicle** and **small passenger service vehicle** have the same meaning as in section 2 of the Land Transport Act 1998
 
   **Permitted smoking area**
 
@@ -494,4 +494,5 @@
 
 ## History
 
+- Section 2(1) *passenger service vehicle* and *small passenger service vehicle*: amended, on 1 October 2007, by section 95(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subsections (2) and (3) were inserted, as from 11 December 2003, by section 3(3) Smoke-free Environments Amendment Act 2003 (2003 No 127).
