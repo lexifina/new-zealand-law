@@ -12,7 +12,7 @@
 
     - **(iv)** income tax that is paid by way of a crediting of further income tax under section MK 8(5):
 
-  - **(b)** the amount of any tax deemed to be paid by the Maori authority to another Maori authority under section MB 9(5):
+  - **(b)** the amount of any tax deemed to be paid by the Maori authority to another Maori authority under section MB 33(5)(b):
 
   - **(c)** the amount of further income tax paid by the Maori authority during the imputation year under section MK 8:
 
@@ -37,3 +37,7 @@
   - **(d)** in the case of a credit referred to in subsection (1)(g), on the date that the relevant debit arose under section MK 5(2)(h):
 
   - **(e)** in the case of a credit referred to in subsection (1)(h), on the date that the resident withholding tax is deducted from the resident withholding income.
+
+## History
+
+- Section MK 4(1)(b): amended, on 1 October 2007, by section 160(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

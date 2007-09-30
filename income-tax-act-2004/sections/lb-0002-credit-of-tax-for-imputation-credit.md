@@ -18,9 +18,9 @@
 
   - **(d)** a taxpayer whose imputation credit giving rise to the credit of tax is category A income of the trustee of a group investment fund.
 
-- **(2C)**
+- **(2C)** A taxpayer that is a portfolio tax rate entity is entitled under this section to a credit of tax of no more than the extent allowed by subpart HL (Portfolio investment entities).
 
-- **(2D)**
+- **(2D)** A taxpayer that is an investor in a portfolio tax rate entity is, to the extent allowed by subpart HL, entitled to a credit of tax to which the entity's entitlement is restricted by subsection (2C).
 
 - **(3)** For a taxpayer referred to in subsection (2B), no refund of a credit of tax under this section is available but, where the whole of the credit of the tax is not credited against the income tax liability of the taxpayer for the income year, the taxpayer is, in respect of any amount of the credit that is not so credited, deemed to have a net loss for the income year calculated in accordance with the following formula:
 
@@ -74,6 +74,8 @@
 
 - Subsections (1B) and (1C) were inserted, as from 1 July 2006, by section 124 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2B) was inserted, as from 1 October 2005, by section 69(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Section LB 2(2C): inserted, on 1 October 2007, by section 113 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section LB 2(2D): inserted, on 1 October 2007, by section 113 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (3) was amended, as from 1 October 2005, by section 69(2)(a) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting For a taxpayer referred to in subsection (2B), no refund of a credit of tax under this section is available for There is no refund to the taxpayer of any credit of tax under this section with application as from the 2005–06 income year.
 - Subsection (3), subpara (iiia) of the definition of item b of the formula, was amended, as from 1 October 2005, by section 69(2)(b)(i) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting year. for year; and with application as from the 2005–06 income year.
 - Subsection (3), subpara (iv) of the definition of item b of the formula, was omitted, as from 1 October 2005, by section 69(2)(b)(ii) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

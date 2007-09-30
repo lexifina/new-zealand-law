@@ -36,4 +36,8 @@
 
     - **(ii)** the Commissioner determines that the income tax liability of the consolidated group that is attributable to the taxable income of the other company is to be recovered from the other company:
 
-  - **(b)** section MB 7(1) does not apply to impose on any company other than the companies specified in the Commissioner's written approval joint and several liability for the amount of provisional tax payable by the consolidated group for the income year to which the approval relates.
+  - **(b)** sections MB 29 and MB 30 do not apply to impose on any company other than the companies specified in the Commissioner's written approval joint and several liability for the amount of provisional tax payable by the consolidated group for the income year to which the approval relates.
+
+## History
+
+- Section HB 1(5)(b): amended, on 1 October 2007, by section 114(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

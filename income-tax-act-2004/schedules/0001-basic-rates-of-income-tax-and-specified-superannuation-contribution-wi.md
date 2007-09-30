@@ -28,9 +28,7 @@ On all taxable income not included within any of the provisions of clause 1 or 2
 
 ## 6: Portfolio tax rate entity
 
-The basic rate of income tax on all taxable income of a portfolio tax rate entity is the effective rate of tax found by dividing the amount of the portfolio entity tax liability of the entity under section HL 20 by the number of dollars in the taxable income of the entity
-
-> Clause 6 was inserted, as from 1 April 2007, by section 160(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Schedule 1 clause 6: repealed, on 1 October 2007, by section 50(1)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 ## 7: Trustees of group investment funds
 

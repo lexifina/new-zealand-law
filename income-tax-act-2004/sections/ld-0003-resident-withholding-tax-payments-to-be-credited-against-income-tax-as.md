@@ -2,9 +2,9 @@
 
 - **(1)** Where a person derives an amount of resident withholding income other than a replacement payment, from which an amount has been deducted on account of resident withholding tax, the amount of resident withholding income, for the purposes of this Act, includes such amount deducted.
 
-- **(1B)**
+- **(1B)** A portfolio tax rate entity is allowed under this section a credit of tax of no more than the extent allowed by subpart HL (Portfolio investment entities).
 
-- **(1C)**
+- **(1C)** An investor in a portfolio tax rate entity is, to the extent allowed by subpart HL, allowed a credit of tax to which the entity's entitlement is restricted by subsection (1B).
 
 - **(2)** Subject to this section, where any resident withholding tax, not being a penalty, has been paid in relation to any amount of resident withholding income, not being a replacement payment made under a share-lending arrangement, derived by any person in any tax year, the amount of the resident withholding tax payment must be credited successively against—
 
@@ -34,6 +34,8 @@
 
 - The heading to section LD 3 was amended, as from 1 October 2005, by section 71(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting payments for the word deductions with application as from the 2005–06 income year.
 - Subsection (1) was amended, as from 1 July 2006, by section 128(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting other than a replacement payment, after the words Where a person derives an amount of resident withholding income.
+- Section LD 3(1B): inserted, on 1 October 2007, by section 115 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section LD 3(1C): inserted, on 1 October 2007, by section 115 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2) (before paragraph (a)) was amended, as from 1 October 2005, by section 71(2)(a) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting paid in relation to for deducted from with application as from the 2005–06 income year.
 - Subsection (2) (before paragraph (a)) was amended, as from 1 October 2005, by section 71(2)(b) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting payment for the word deduction with application as from the 2005–06 income year.
 - Subsection (2) (after paragraph (d)) was amended, as from 1 October 2005, by section 71(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting payments for the word deducted with application as from the 2005–06 income year.

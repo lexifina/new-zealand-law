@@ -1,6 +1,6 @@
 # Section MG 2: Company may elect to maintain dividend withholding payment account
 
-- **(1)** A company that is resident in New Zealand may at any time elect to maintain a dividend withholding payment account for an imputation year.
+- **(1)** A company that is resident in New Zealand and is not a portfolio tax rate entity may at any time elect to maintain a dividend withholding payment account for an imputation year.
 
 - **(2)** A company that so elects must notify the Commissioner of that fact within 21 days after the date of the election, or within such further time as the Commissioner may allow in any case or class of cases.
 
@@ -28,5 +28,6 @@
 
 ## History
 
+- Section MG 2(1): amended, on 1 October 2007, by section 133 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (5)(a) was amended, as from 3 April 2006, by section 151(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the word account after the words dividend withholding payment with application as from the 2005–06 imputation year.
 - Subsections (6) and (7) were inserted, as from 3 April 2006, by section 151(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the 2005–06 imputation year.

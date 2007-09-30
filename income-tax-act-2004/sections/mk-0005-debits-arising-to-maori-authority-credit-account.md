@@ -4,7 +4,7 @@
 
   - **(a)** the amount of a Maori authority credit attached to a distribution made by the Maori authority during the imputation year:
 
-  - **(b)** the amount of any provisional tax allocated by the Maori authority under section MB 9(5) to another Maori authority that is an underpaid company (as referred to in that section):
+  - **(b)** the amount of any provisional tax allocated by the Maori authority under section MB 33(5)(b) to another Maori authority that is an underpaid company (as referred to in that section):
 
   - **(c)** the amount of a refund of income tax paid to the Maori authority during the imputation year, except to the extent that—
 
@@ -50,7 +50,7 @@
 
   - **(a)** in the case of a debit referred to in subsection (1)(a), on the date the distribution is made:
 
-  - **(b)** in the case of a debit referred to in subsection (1)(b), on the date that the Maori authority gives the Commissioner notice in writing of the allocation of tax under section MB 9:
+  - **(b)** in the case of a debit referred to in subsection (1)(b), on the date that the Maori authority gives the Commissioner notice in writing of the allocation of tax under section MB 33(4):
 
   - **(c)** in the case of a debit referred to in subsection (1)(c), (e), or (g), on the date the refund is paid:
 
@@ -81,3 +81,8 @@
     - **(i)** any amount of debit may be taken into account only once for the purpose of ascertaining whether any credit has been so cancelled out; and
 
     - **(ii)** the amount of any debit is offset against the amount of any credit in the order in which the credits arise.
+
+## History
+
+- Section MK 5(1)(b): amended, on 1 October 2007, by section 161(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MK 5(2)(b): amended, on 1 October 2007, by section 161(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

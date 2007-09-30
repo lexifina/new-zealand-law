@@ -8,4 +8,8 @@
 
   - **(c)** every reference in those sections to the PAYE rules were a reference to the NRWT rules.
 
-- **(2)** Subject to the NRWT rules, the other provisions of this Act (other than section GC 18) and of the Tax Administration Act 1994 (other than sections 167 and 169), as far as they are applicable and with any necessary modifications, apply with respect to non-resident withholding tax as if it were income tax levied under section BB 1, but nothing in the NRWT rules should be construed so as to include non-resident withholding tax in the terms income tax or tax for the purposes of section 120K of the Tax Administration Act 1994.
+- **(2)** Subject to the NRWT rules, the other provisions of this Act (other than section GC 18) and of the Tax Administration Act 1994 (other than sections 167 and 169), as far as they are applicable and with any necessary modifications, apply with respect to non-resident withholding tax as if it were income tax levied under section BB 1, but nothing in the NRWT rules should be construed so as to include non-resident withholding tax in the terms income tax or tax for the purposes of sections 120KB to 120KE of the Tax Administration Act 1994.
+
+## History
+
+- Section NG 17(2): amended, on 1 October 2007, by section 190(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

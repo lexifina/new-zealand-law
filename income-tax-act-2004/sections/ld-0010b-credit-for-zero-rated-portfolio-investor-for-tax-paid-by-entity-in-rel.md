@@ -1,3 +1,9 @@
 # Section LD 10B: Credit for zero-rated portfolio investor for tax paid by entity in relation to portfolio investor allocated income
 
-*[not-in-force]*
+- **(1)** This section applies for a taxpayer and a tax year if the taxpayer is a zero-rated portfolio investor and has for the tax year portfolio investor allocated income from a portfolio tax rate entity that pays income tax in relation to the portfolio investor allocated income.
+
+- **(2)** The taxpayer is entitled to a credit of tax against the taxpayer's income tax liability for the tax year equal to the amount of income tax paid by the portfolio tax rate entity in relation to the portfolio investor allocated income referred to in subsection (1).
+
+## History
+
+- Section LD 10B: inserted, on 1 October 2007, by section 41 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

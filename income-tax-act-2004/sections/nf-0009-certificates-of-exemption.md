@@ -6,7 +6,7 @@
 
   - **(b)** any building society:
 
-  - **(c)**
+  - **(c)** any portfolio investment entity:
 
   - **(d)** any of Public Trust or any company that would be a member of the same wholly-owned group of companies as Public Trust were Public Trust a company for the purposes of this Act or the Maori Trustee or a trustee company:
 
@@ -90,4 +90,5 @@
 
 ## History
 
+- Section NF 9(1)(c): inserted, on 1 October 2007, by section 150 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(i) was amended, as from 1 October 2005, by section 85 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression CW 44 for the expression CW 43 with application as from the 2005–06 income year.

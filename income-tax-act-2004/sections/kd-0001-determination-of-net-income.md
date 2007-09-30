@@ -22,7 +22,7 @@
 
     - **(vii)** any amount of a net loss of a qualifying company that is attributed to the person as a shareholder of that company under section HG 16; and
 
-    - **(viii)**
+    - **(viii)** any amount of portfolio investor allocated income that is not excluded income of the person and would be excluded income of the person in the absence of section CX 44D(1)(b); and
 
   - **(f)** where, in the income year, a business or more than 1 business is carried on by the person, there must, in relation to that business, or each such business, be calculated under this Act, including this subpart (that calculation being referred to in this paragraph and in subsection (2) as the **specified calculation**), the amount that would be the net income or the net loss of the person for that income year if the person derived assessable income only from carrying on the business and, where that amount so calculated is a net loss, that business is deemed, for the purposes of this subpart (except for the purpose of making the specified calculation), not to have been carried on by the person during the income year; and
 
@@ -79,6 +79,7 @@
 ## History
 
 - Subsection (1)(e)(ii) was amended, as from 1 October 2005, by section 218(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting EI 1, EI 3, and EI 7 for EI 3, EI 7, and EJ 1.
+- Section KD 1(1)(e)(viii): inserted, on 1 October 2007, by section 103(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(g)(ii) formula was amended, as from 18 December 2006, by section 103(2)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting c for (c − d).
 - Subsection (1)(g)(ii) the definition of item c was amended, as from 18 December 2006, by section 103(2)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting corresponds; and for corresponds.
 - Subsection (1)(g)(ii) the definition of item d was repealed, as from 18 December 2006, by section 103(2)(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

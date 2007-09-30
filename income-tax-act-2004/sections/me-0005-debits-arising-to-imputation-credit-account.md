@@ -20,7 +20,7 @@
 
     - **(b)** is the rate of resident withholding tax, expressed as a percentage, stated in schedule 14, clause 2 and applying at the time the acquisition occurs:
 
-  - **(d)** the amount of any provisional tax allocated by the company under section MB 9 to an underpaid company (as referred to in that section):
+  - **(d)** the amount of any provisional tax allocated by the company under section MB 33 to an underpaid company (as referred to in that section):
 
   - **(e)** the amount of any refund of income tax paid to the company during the imputation year except to the extent that—
 
@@ -120,7 +120,7 @@
 
   - **(c)** in the case of a debit referred to in subsection (1)(c), on the date the acquisition occurs:
 
-  - **(d)** in the case of a debit referred to in subsection (1)(d), on the date the company gives to the Commissioner notice of the allocation of tax under section MB 9:
+  - **(d)** in the case of a debit referred to in subsection (1)(d), on the date the company gives to the Commissioner notice of the allocation of tax under section MB 33:
 
   - **(e)** in the case of a debit referred to in subsection (1)(e) or (h), on the date the refund is paid:
 
@@ -204,8 +204,10 @@
 
 - Subsection (1)(ab) to (ad) was inserted, as from 1 July 2006, by section 143(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(ac) was amended, as from 1 July 2006, by section 132(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by omitting or as a person associated with a share user, with application as from the 2005–06 income year.
+- Section ME 5(1)(d): amended, on 1 October 2007, by section 143(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(fb) was inserted, as from 1 October 2005, by section 76(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (1)(h) was amended, as from 1 April 2005, by section 76(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting section LD 8(1)(c) for section LD 8(1)(a) with application as from the 2005–06 income year.
 - Subsection (2)(ab) and (ac) was inserted, as from 1 July 2006, by section 143(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ME 5(2)(d): amended, on 1 October 2007, by section 143(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2)(fb) was inserted, as from 1 October 2005, by section 76(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (2)(ia) was amended, as from 1 April 2005, by section 143(5) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting subsection (1)(ja) for subsection (1)(jb) with application as from the income year corresponding to the 2005–06 tax year.

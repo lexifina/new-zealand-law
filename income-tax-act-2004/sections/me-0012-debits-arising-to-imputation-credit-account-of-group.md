@@ -16,7 +16,7 @@
 
   - **(b)** an amount forming all or part of a credit balance in the imputation credit account of the consolidated imputation group, if the nominated company of the consolidated imputation group elects under section ME 14(1) during the imputation year that the amount be a credit to the policyholder credit account of the consolidated imputation group or of a member of the consolidated imputation group:
 
-  - **(c)** the amount of any provisional tax allocated by the consolidated imputation group under section MB 9 during the imputation year to an underpaid company (as referred to in that section):
+  - **(c)** the amount of any provisional tax allocated by the consolidated imputation group under section MB 33 during the imputation year to an underpaid company (as referred to in that section):
 
   - **(d)** the amount of any refund of income tax paid to the consolidated imputation group during the imputation year that was applied towards the satisfaction of an income tax liability of the consolidated imputation group or that was paid as an instalment of provisional tax of the consolidated imputation group except to the extent that—
 
@@ -154,4 +154,5 @@
 
 - Subsection (1)(ab) to (ad) was inserted, as from 1 July 2006, by section 148(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(b) was substituted, as from 1 October 2005, by section 232 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section ME 12(1)(c): amended, on 1 October 2007, by section 148(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2)(ab) and (ac) was inserted, as from 1 July 2006, by section 148(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

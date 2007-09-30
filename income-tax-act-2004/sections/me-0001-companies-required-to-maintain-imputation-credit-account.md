@@ -20,9 +20,9 @@
 
   - **(i)** a subsidiary company of the Accident Compensation Corporation to which section 334(1) of the Accident Insurance Act 1998 or section 24 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies; or
 
-  - **(j)** a Maori authority.
+  - **(j)** a Maori authority; or
 
-  - **(k)**
+  - **(k)** a portfolio tax rate entity.
 
 - **(3)** Where a company that acts in the capacity of trustee is required to establish and maintain an imputation credit account by virtue of also engaging in other activities, no debits or credits arise to the account in respect of any activities of the company in its capacity as trustee.
 
@@ -31,3 +31,5 @@
 - Subsection (2)(a) was substituted, as from 1 October 2005, by section 227 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the income year corresponding to the 2005–06 income year.
 - Subsection (2)(a) was repealed, as from 1 October 2005, by section 141(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (2)(b) was substituted, as from 17 May 2006, by section 131(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application for income years beginning on or after 1 October 2007.
+- Section ME 1(2)(j): amended, on 1 October 2007, by section 131(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section ME 1(2)(k): added, on 1 October 2007, by section 131(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

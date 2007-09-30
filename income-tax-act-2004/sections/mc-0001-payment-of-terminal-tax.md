@@ -2,14 +2,22 @@
 
 - **(1)** Terminal tax payable by a person for a tax year is due on—
 
-  - **(a)** the 7th day of the month specified in schedule 13, part A for the payment of terminal tax for the tax year, unless January is specified; and
+  - **(a)** the 7th day of the month specified in schedule 13, part A, column G or H, for the person's corresponding income year, unless January is specified:
 
-  - **(b)** the 15th day of January, if January is specified in schedule 13, part A for the payment of terminal tax for the tax year.
+  - **(b)** the 15th day of January, if January is specified in schedule 13, part A, column G or H for the person's corresponding income year.
 
-- **(2)** For the purposes of subsection (1), the month specified in schedule 13, part A for the payment of terminal tax is that—
+- **(2)** For the purposes of subsection (1), the month specified in schedule 13, part A for the taxpayer's corresponding income year is—
 
-  - **(a)** specified in column E, if the person's return of income for the income year was linked to a tax agent; or
+  - **(a)** the month in column H, if—
 
-  - **(b)** specified in column E, if the person has requested an income statement under section 80C of the Tax Administration Act 1994 or has been issued an income statement under section 80D of that Act and the Commissioner has been notified that a tax agent will respond to the income statement issued to the person; or
+    - **(i)** the person's return of income for the tax year was linked to a tax agent:
 
-  - **(c)** specified in column D, in any other case.
+    - **(ii)** the Commissioner has been notified that a tax agent will respond to an income statement for the tax year that the person has requested under section 80C of the Tax Administration Act 1994 or that the Commissioner has issued under section 80D of that Act:
+
+  - **(b)** the month in column G, in any other case.
+
+## History
+
+- Section MC 1(1)(a): amended, on 1 October 2007, by section 138(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MC 1(1)(b): substituted, on 1 October 2007, by section 138(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MC 1(2): substituted, on 1 October 2007, by section 138(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

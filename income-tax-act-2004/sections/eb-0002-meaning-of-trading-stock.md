@@ -36,7 +36,7 @@
 
   - **(d)** an excepted financial arrangement that a life insurer has:
 
-  - **(db)**
+  - **(db)** an excepted financial arrangement held by a person if section CX 44C (Proceeds from disposal of certain shares by portfolio investment entities or New Zealand Superannuation Fund) applies to the income of the person from a disposal of the excepted financial arrangement:
 
   - **(e)** livestock not used in a dealing business:
 
@@ -49,3 +49,5 @@
 - Subsection (2)(a)(i) and (ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - Subsection (2)(b) and (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - Subsection (3)(a) to (f) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section EB 2(3)(db): amended, on 1 October 2007, by section 13 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section EB 2(3)(db): inserted, on 1 October 2007, by section 28 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

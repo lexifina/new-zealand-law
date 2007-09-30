@@ -2,9 +2,9 @@
 
 - **(1)** Where a person who is resident in New Zealand derives assessable income from a country or territory outside New Zealand, income tax paid in that country or territory in respect of that assessable income is allowed as a credit against the income tax liability of the person: provided that if the person so resident in New Zealand has, as a national or member of that country or territory, paid income tax in that country or territory in respect of that assessable income, there is allowed as a credit against the income tax liability of the person only such amount as does not exceed the amount of income tax that would have been paid by the person in that country or territory in respect of that assessable income if the person, being resident in New Zealand, had not been a national or member of that country or territory.
 
-- **(1B)**
+- **(1B)** A portfolio tax rate entity is allowed under this section a credit of tax of no more than the extent allowed by subpart HL (Portfolio investment entities).
 
-- **(1C)**
+- **(1C)** An investor in a portfolio tax rate entity is, to the extent allowed by subpart HL, allowed a credit of tax to which the entity's entitlement is restricted by subsection (1B).
 
 - **(2)** Where in any tax year any beneficiary of a trust who is resident in New Zealand derives a taxable distribution,—
 
@@ -37,3 +37,8 @@
 - **(6)** In this section,—
 
   **member**, in relation to a country or territory outside New Zealand, means any person who, under any law in force for the time being in the country or territory outside New Zealand, is liable to income tax in that country or territory by reason of the domicile or residence of the person in that country or territory national, in relation to any country or territory, includes a citizen of that country or territory.
+
+## History
+
+- Section LC 1(1B): inserted, on 1 October 2007, by section 114 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section LC 1(1C): inserted, on 1 October 2007, by section 114 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

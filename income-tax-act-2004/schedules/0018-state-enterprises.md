@@ -6,8 +6,6 @@ Agriquality New Zealand Limited
 
 Airways Corporation of New Zealand Limited
 
-Asure New Zealand Limited
-
 Crown Forestry Management Limited
 
 Electricity Corporation of New Zealand Limited
@@ -47,6 +45,8 @@ Timberlands West Coast Limited
 Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ) Limited
+
+> Schedule 18 Asure New Zealand Limited: repealed, on 1 October 2007, by clause 3 of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
 
 > The item At Work Insurance Limited was omitted, as from 11 May 2005, by section 62(2) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 

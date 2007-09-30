@@ -87,7 +87,7 @@
 
 - [Section CB 3: Personal property acquired for purpose of disposal](sections/cb-0003-personal-property-acquired-for-purpose-of-disposal.md)
 - [Section CB 4: Business of dealing in personal property](sections/cb-0004-business-of-dealing-in-personal-property.md)
-- [Section CB 4B: Disposals of certain shares by portfolio investment entity after declaration of dividend](sections/cb-0004b-disposals-of-certain-shares-by-portfolio-investment-entity-after-decla.md) *(repealed)*
+- [Section CB 4B: Disposals of certain shares by portfolio investment entity after declaration of dividend](sections/cb-0004b-disposals-of-certain-shares-by-portfolio-investment-entity-after-decla.md)
 
 *Land*
 
@@ -317,7 +317,9 @@
 
 #### Subpart CP: Income from portfolio investment entities
 
-- [Section CP 1: Portfolio investor allocated income](sections/cp-0001-portfolio-investor-allocated-income.md) *(repealed)*
+> Subpart CP: inserted, on 1 October 2007, by section 7 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+- [Section CP 1: Portfolio investor allocated income](sections/cp-0001-portfolio-investor-allocated-income.md)
 
 #### Subpart CQ: Attributed income from foreign equity
 
@@ -537,6 +539,8 @@
 
 > This heading was inserted, as from 1 July 2006, by section 39 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
+> Heading: inserted, on 1 October 2007, by section 15 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
 
 *Goods and services tax*
 
@@ -641,9 +645,9 @@
 
 *Portfolio investment entities*
 
-- [Section CX 44C: Proceeds from disposal of certain shares by portfolio investment entities or New Zealand Superannuation Fund](sections/cx-0044c-proceeds-from-disposal-of-certain-shares-by-portfolio-investment-entit.md) *(repealed)*
-- [Section CX 44D: Portfolio investor allocated income and distributions of income by portfolio investment entities](sections/cx-0044d-portfolio-investor-allocated-income-and-distributions-of-income-by-por.md) *(repealed)*
-- [Section CX 44E: Rebates of certain fees by portfolio tax rate entities](sections/cx-0044e-rebates-of-certain-fees-by-portfolio-tax-rate-entities.md) *(repealed)*
+- [Section CX 44C: Proceeds from disposal of certain shares by portfolio investment entities or New Zealand Superannuation Fund](sections/cx-0044c-proceeds-from-disposal-of-certain-shares-by-portfolio-investment-entit.md)
+- [Section CX 44D: Portfolio investor allocated income and distributions of income by portfolio investment entities](sections/cx-0044d-portfolio-investor-allocated-income-and-distributions-of-income-by-por.md)
+- [Section CX 44E: Rebates of certain fees by portfolio tax rate entities](sections/cx-0044e-rebates-of-certain-fees-by-portfolio-tax-rate-entities.md)
 
 *Income excluded under Parts F to I*
 
@@ -689,6 +693,8 @@
 #### Subpart DB: Specific rules for expenditure types
 
 > This heading was inserted, as from 1 July 2006, by section 41 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: inserted, on 1 October 2007, by section 21 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 > This heading was inserted, as from 1 October 2005, by section 180 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
@@ -787,8 +793,8 @@
 
 *Portfolio investment entities*
 
-- [Section DB 43B: Certain investors have deduction for portfolio investor allocated loss](sections/db-0043b-certain-investors-have-deduction-for-portfolio-investor-allocated-loss.md) *(repealed)*
-- [Section DB 43C: Certain fees charged by portfolio tax rate entities to investors not allowed as deductions](sections/db-0043c-certain-fees-charged-by-portfolio-tax-rate-entities-to-investors-not-a.md) *(repealed)*
+- [Section DB 43B: Certain investors have deduction for portfolio investor allocated loss](sections/db-0043b-certain-investors-have-deduction-for-portfolio-investor-allocated-loss.md)
+- [Section DB 43C: Certain fees charged by portfolio tax rate entities to investors not allowed as deductions](sections/db-0043c-certain-fees-charged-by-portfolio-tax-rate-entities-to-investors-not-a.md)
 
 *Exempt income*
 
@@ -1306,7 +1312,7 @@
 
 - [Section EG 1: Election to use balance date used in foreign country](sections/eg-0001-election-to-use-balance-date-used-in-foreign-country.md)
 - [Section EG 2: Adjustment for changes to accounting practice](sections/eg-0002-adjustment-for-changes-to-accounting-practice.md)
-- [Section EG 3: Allocation of income and deductions by portfolio tax rate entity](sections/eg-0003-allocation-of-income-and-deductions-by-portfolio-tax-rate-entity.md) *(repealed)*
+- [Section EG 3: Allocation of income and deductions by portfolio tax rate entity](sections/eg-0003-allocation-of-income-and-deductions-by-portfolio-tax-rate-entity.md)
 
 #### Subpart EH: Income equalisation schemes
 
@@ -2427,75 +2433,101 @@
 
 #### Subpart HL: Portfolio investment entities
 
+> Subpart HL: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Heading: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
 
 *Introductory provisions*
 
-- [Section HL 1: Intended effect on portfolio tax rate entities and investors](sections/hl-0001-intended-effect-on-portfolio-tax-rate-entities-and-investors.md) *(repealed)*
-- [Section HL 2: Scheme of subpart](sections/hl-0002-scheme-of-subpart.md) *(repealed)*
+- [Section HL 1: Intended effect on portfolio tax rate entities and investors](sections/hl-0001-intended-effect-on-portfolio-tax-rate-entities-and-investors.md)
+- [Section HL 2: Scheme of subpart](sections/hl-0002-scheme-of-subpart.md)
 
 *Eligibility requirements: portfolio investment entities and foreign investment vehicles*
 
-- [Section HL 3: Eligibility requirements for entities](sections/hl-0003-eligibility-requirements-for-entities.md) *(repealed)*
-- [Section HL 4: Effect of failure to meet eligibility requirements for entities](sections/hl-0004-effect-of-failure-to-meet-eligibility-requirements-for-entities.md) *(repealed)*
-- [Section HL 5: Foreign investment vehicles](sections/hl-0005-foreign-investment-vehicles.md) *(repealed)*
-- [Section HL 6: Investor membership requirement](sections/hl-0006-investor-membership-requirement.md) *(repealed)*
-- [Section HL 7: Investor return adjustment requirement: portfolio tax rate entity](sections/hl-0007-investor-return-adjustment-requirement-portfolio-tax-rate-entity.md) *(repealed)*
-- [Section HL 8: Imputation credit distribution requirement: portfolio listed company](sections/hl-0008-imputation-credit-distribution-requirement-portfolio-listed-company.md) *(repealed)*
-- [Section HL 9: Investor interest size requirement](sections/hl-0009-investor-interest-size-requirement.md) *(repealed)*
-- [Section HL 10: Further eligibility requirements relating to investments](sections/hl-0010-further-eligibility-requirements-relating-to-investments.md) *(repealed)*
+- [Section HL 3: Eligibility requirements for entities](sections/hl-0003-eligibility-requirements-for-entities.md)
+- [Section HL 4: Effect of failure to meet eligibility requirements for entities](sections/hl-0004-effect-of-failure-to-meet-eligibility-requirements-for-entities.md)
+- [Section HL 5: Foreign investment vehicles](sections/hl-0005-foreign-investment-vehicles.md)
+- [Section HL 6: Investor membership requirement](sections/hl-0006-investor-membership-requirement.md)
+- [Section HL 7: Investor return adjustment requirement: portfolio tax rate entity](sections/hl-0007-investor-return-adjustment-requirement-portfolio-tax-rate-entity.md)
+- [Section HL 8: Imputation credit distribution requirement: portfolio listed company](sections/hl-0008-imputation-credit-distribution-requirement-portfolio-listed-company.md)
+- [Section HL 9: Investor interest size requirement](sections/hl-0009-investor-interest-size-requirement.md)
+- [Section HL 10: Further eligibility requirements relating to investments](sections/hl-0010-further-eligibility-requirements-relating-to-investments.md)
 
 *Becoming and ceasing to be portfolio investment entity*
 
-- [Section HL 11: Election to become portfolio investment entity and cancellation of election](sections/hl-0011-election-to-become-portfolio-investment-entity-and-cancellation-of-ele.md) *(repealed)*
-- [Section HL 11B: Unlisted company may choose to become portfolio listed company](sections/hl-0011b-unlisted-company-may-choose-to-become-portfolio-listed-company.md) *(repealed)*
-- [Section HL 12: Becoming portfolio investment entity](sections/hl-0012-becoming-portfolio-investment-entity.md) *(repealed)*
-- [Section HL 13: Tax consequences from transition](sections/hl-0013-tax-consequences-from-transition.md) *(repealed)*
-- [Section HL 14: Ceasing to be portfolio investment entity](sections/hl-0014-ceasing-to-be-portfolio-investment-entity.md) *(repealed)*
+- [Section HL 11: Election to become portfolio investment entity and cancellation of election](sections/hl-0011-election-to-become-portfolio-investment-entity-and-cancellation-of-ele.md)
+- [Section HL 11B: Unlisted company may choose to become portfolio listed company](sections/hl-0011b-unlisted-company-may-choose-to-become-portfolio-listed-company.md)
+- [Section HL 12: Becoming portfolio investment entity](sections/hl-0012-becoming-portfolio-investment-entity.md)
+- [Section HL 13: Tax consequences from transition](sections/hl-0013-tax-consequences-from-transition.md)
+- [Section HL 14: Ceasing to be portfolio investment entity](sections/hl-0014-ceasing-to-be-portfolio-investment-entity.md)
 
 *Periods relevant to calculation of portfolio entity tax liability*
 
-- [Section HL 15: Portfolio allocation period and portfolio calculation period](sections/hl-0015-portfolio-allocation-period-and-portfolio-calculation-period.md) *(repealed)*
+- [Section HL 15: Portfolio allocation period and portfolio calculation period](sections/hl-0015-portfolio-allocation-period-and-portfolio-calculation-period.md)
 
 *Allocation of income in some cases*
 
-- [Section HL 16: Treatment of income from interest if no investor entitled or investor has conditional entitlement](sections/hl-0016-treatment-of-income-from-interest-if-no-investor-entitled-or-investor.md) *(repealed)*
-- [Section HL 17: Certain new investors treated as part of existing portfolio investor class](sections/hl-0017-certain-new-investors-treated-as-part-of-existing-portfolio-investor-c.md) *(repealed)*
+- [Section HL 16: Treatment of income from interest if no investor entitled or investor has conditional entitlement](sections/hl-0016-treatment-of-income-from-interest-if-no-investor-entitled-or-investor.md)
+- [Section HL 17: Certain new investors treated as part of existing portfolio investor class](sections/hl-0017-certain-new-investors-treated-as-part-of-existing-portfolio-investor-c.md)
 
 *Calculating portfolio entity tax liability*
 
-- [Section HL 18: Portfolio class net income and portfolio class net loss for portfolio allocation period](sections/hl-0018-portfolio-class-net-income-and-portfolio-class-net-loss-for-portfolio.md) *(repealed)*
-- [Section HL 19: Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period](sections/hl-0019-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-po.md) *(repealed)*
-- [Section HL 20: Portfolio entity tax liability and rebates of portfolio tax rate entity for period](sections/hl-0020-portfolio-entity-tax-liability-and-rebates-of-portfolio-tax-rate-entit.md) *(repealed)*
+- [Section HL 18: Portfolio class net income and portfolio class net loss for portfolio allocation period](sections/hl-0018-portfolio-class-net-income-and-portfolio-class-net-loss-for-portfolio.md)
+- [Section HL 19: Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period](sections/hl-0019-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-po.md)
+- [Section HL 20: Portfolio entity tax liability and rebates of portfolio tax rate entity for period](sections/hl-0020-portfolio-entity-tax-liability-and-rebates-of-portfolio-tax-rate-entit.md)
 
 *Payment by portfolio tax rate entity of tax for tax year*
 
-- [Section HL 21: Payments of tax by portfolio tax rate entity making no election](sections/hl-0021-payments-of-tax-by-portfolio-tax-rate-entity-making-no-election.md) *(repealed)*
-- [Section HL 22: Payments of tax by portfolio tax rate entity choosing to pay provisional tax](sections/hl-0022-payments-of-tax-by-portfolio-tax-rate-entity-choosing-to-pay-provision.md) *(repealed)*
-- [Section HL 23: Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves](sections/hl-0023-payments-of-tax-by-portfolio-tax-rate-entity-choosing-to-make-payments.md) *(repealed)*
-- [Section HL 23B: Optional payments of tax by portfolio tax rate entities](sections/hl-0023b-optional-payments-of-tax-by-portfolio-tax-rate-entities.md) *(repealed)*
+- [Section HL 21: Payments of tax by portfolio tax rate entity making no election](sections/hl-0021-payments-of-tax-by-portfolio-tax-rate-entity-making-no-election.md)
+- [Section HL 22: Payments of tax by portfolio tax rate entity choosing to pay provisional tax](sections/hl-0022-payments-of-tax-by-portfolio-tax-rate-entity-choosing-to-pay-provision.md)
+- [Section HL 23: Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves](sections/hl-0023-payments-of-tax-by-portfolio-tax-rate-entity-choosing-to-make-payments.md)
+- [Section HL 23B: Optional payments of tax by portfolio tax rate entities](sections/hl-0023b-optional-payments-of-tax-by-portfolio-tax-rate-entities.md)
 
 *Results for investors*
 
-- [Section HL 24: Portfolio investor allocated income and portfolio investor allocated loss](sections/hl-0024-portfolio-investor-allocated-income-and-portfolio-investor-allocated-l.md) *(repealed)*
-- [Section HL 25: Treatment of portfolio investor allocated loss for zero-rated portfolio investors and investors with portfolio investor exit period](sections/hl-0025-treatment-of-portfolio-investor-allocated-loss-for-zero-rated-portfoli.md) *(repealed)*
+- [Section HL 24: Portfolio investor allocated income and portfolio investor allocated loss](sections/hl-0024-portfolio-investor-allocated-income-and-portfolio-investor-allocated-l.md)
+- [Section HL 25: Treatment of portfolio investor allocated loss for zero-rated portfolio investors and investors with portfolio investor exit period](sections/hl-0025-treatment-of-portfolio-investor-allocated-loss-for-zero-rated-portfoli.md)
 
 *Rebate for entity*
 
-- [Section HL 26: Treatment of portfolio investor allocated loss for other investors](sections/hl-0026-treatment-of-portfolio-investor-allocated-loss-for-other-investors.md) *(repealed)*
+- [Section HL 26: Treatment of portfolio investor allocated loss for other investors](sections/hl-0026-treatment-of-portfolio-investor-allocated-loss-for-other-investors.md)
 
 *Treatment of credits received by entity*
 
-- [Section HL 27: Credits received by portfolio tax rate entity or portfolio investor proxy](sections/hl-0027-credits-received-by-portfolio-tax-rate-entity-or-portfolio-investor-pr.md) *(repealed)*
+- [Section HL 27: Credits received by portfolio tax rate entity or portfolio investor proxy](sections/hl-0027-credits-received-by-portfolio-tax-rate-entity-or-portfolio-investor-pr.md)
 
 *Treatment of losses for entity*
 
-- [Section HL 28: Portfolio entity formation loss](sections/hl-0028-portfolio-entity-formation-loss.md) *(repealed)*
-- [Section HL 29: Portfolio class taxable income and portfolio class taxable loss for tax year](sections/hl-0029-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-ta.md) *(repealed)*
-- [Section HL 30: Treatment of portfolio class taxable loss and portfolio class land loss for tax year](sections/hl-0030-treatment-of-portfolio-class-taxable-loss-and-portfolio-class-land-los.md) *(repealed)*
+- [Section HL 28: Portfolio entity formation loss](sections/hl-0028-portfolio-entity-formation-loss.md)
+- [Section HL 29: Portfolio class taxable income and portfolio class taxable loss for tax year](sections/hl-0029-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-ta.md)
+- [Section HL 30: Treatment of portfolio class taxable loss and portfolio class land loss for tax year](sections/hl-0030-treatment-of-portfolio-class-taxable-loss-and-portfolio-class-land-los.md)
 
 *Portfolio investor proxies*
 
-- [Section HL 31: Portfolio investor proxies](sections/hl-0031-portfolio-investor-proxies.md) *(repealed)*
+- [Section HL 31: Portfolio investor proxies](sections/hl-0031-portfolio-investor-proxies.md)
 
 #### Subpart HZ: Terminating provisions
 
@@ -2622,7 +2654,9 @@
 
 #### Subpart KI: Rebates for portfolio tax rate entities
 
-- [Section KI 1: Rebate for portfolio tax rate entity relating to certain investors](sections/ki-0001-rebate-for-portfolio-tax-rate-entity-relating-to-certain-investors.md) *(repealed)*
+> Subpart KI: inserted, on 1 October 2007, by section 112 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+- [Section KI 1: Rebate for portfolio tax rate entity relating to certain investors](sections/ki-0001-rebate-for-portfolio-tax-rate-entity-relating-to-certain-investors.md)
 
 #### Subpart KJ: KiwiSaver scheme and complying superannuation fund tax credits
 
@@ -2682,9 +2716,9 @@
 - [Section LD 7: Provisional tax to be credited against income tax liability](sections/ld-0007-provisional-tax-to-be-credited-against-income-tax-liability.md)
 - [Section LD 8: Credit of tax for dividend withholding payment credit in hands of shareholder](sections/ld-0008-credit-of-tax-for-dividend-withholding-payment-credit-in-hands-of-shar.md)
 - [Section LD 9: Refund to non-resident or exempt shareholders](sections/ld-0009-refund-to-non-resident-or-exempt-shareholders.md)
-- [Section LD 10: Credit for investor for tax paid by entity if portfolio investor allocated income not excluded income](sections/ld-0010-credit-for-investor-for-tax-paid-by-entity-if-portfolio-investor-alloc.md) *(repealed)*
-- [Section LD 10B: Credit for zero-rated portfolio investor for tax paid by entity in relation to portfolio investor allocated income](sections/ld-0010b-credit-for-zero-rated-portfolio-investor-for-tax-paid-by-entity-in-rel.md) *(repealed)*
-- [Section LD 11: Credit for investor for payment under section HL 21(5) by entity for portfolio investor exit period](sections/ld-0011-credit-for-investor-for-payment-under-section-hl-21-5-by-entity-for-po.md) *(repealed)*
+- [Section LD 10: Credit for investor for tax paid by entity if portfolio investor allocated income not excluded income](sections/ld-0010-credit-for-investor-for-tax-paid-by-entity-if-portfolio-investor-alloc.md)
+- [Section LD 10B: Credit for zero-rated portfolio investor for tax paid by entity in relation to portfolio investor allocated income](sections/ld-0010b-credit-for-zero-rated-portfolio-investor-for-tax-paid-by-entity-in-rel.md)
+- [Section LD 11: Credit for investor for payment under section HL 21(5) by entity for portfolio investor exit period](sections/ld-0011-credit-for-investor-for-payment-under-section-hl-21-5-by-entity-for-po.md)
 
 #### Subpart LE: Non-resident investors
 
@@ -2712,77 +2746,107 @@
 
 #### Subpart MB: Provisional tax
 
-- [Section MB 1: Outline of subpart](sections/mb-0001-outline-of-subpart.md) *(repealed)*
-- [Section MB 2: Amount of provisional tax payable](sections/mb-0002-amount-of-provisional-tax-payable.md)
-- [Section MB 2A: Election to be provisional taxpayer](sections/mb-0002a-election-to-be-provisional-taxpayer.md)
-- [Section MB 2B: Amount of provisional tax based on 1997-98 or earlier tax year](sections/mb-0002b-amount-of-provisional-tax-based-on-1997-98-or-earlier-tax-year.md)
-- [Section MB 3: Estimated provisional tax](sections/mb-0003-estimated-provisional-tax.md)
-- [Section MB 3B: Provisional taxpayer affected by self-assessed adverse event or qualifying event](sections/mb-0003b-provisional-taxpayer-affected-by-self-assessed-adverse-event-or-qualif.md)
-- [Section MB 4: Provisional tax payable in 1, 2, or 3 instalments](sections/mb-0004-provisional-tax-payable-in-1-2-or-3-instalments.md)
-- [Section MB 5: Amount of provisional tax instalments](sections/mb-0005-amount-of-provisional-tax-instalments.md)
-- [Section MB 5A: Amount of provisional tax instalments in transitional year](sections/mb-0005a-amount-of-provisional-tax-instalments-in-transitional-year.md)
-- [Section MB 6: Voluntary payments](sections/mb-0006-voluntary-payments.md)
-- [Section MB 7: Provisional tax of consolidated group members](sections/mb-0007-provisional-tax-of-consolidated-group-members.md)
-- [Section MB 8: Refund of overpaid provisional tax](sections/mb-0008-refund-of-overpaid-provisional-tax.md)
-- [Section MB 9: Payments to be set off within wholly-owned group](sections/mb-0009-payments-to-be-set-off-within-wholly-owned-group.md)
-- [Section MB 9A: Provisional tax and attribution rule for services](sections/mb-0009a-provisional-tax-and-attribution-rule-for-services.md)
-- [Section MB 10: Offset of further income tax](sections/mb-0010-offset-of-further-income-tax.md)
-- [Section MB 11: Calculation of residual income tax of amalgamated company](sections/mb-0011-calculation-of-residual-income-tax-of-amalgamated-company.md)
-- [Section MB 11B: Transitional provisions relating to alignment of dates of payment for provisional tax and GST](sections/mb-0011b-transitional-provisions-relating-to-alignment-of-dates-of-payment-for.md)
-- [Section MB 12: Application of other provisions to provisional tax](sections/mb-0012-application-of-other-provisions-to-provisional-tax.md)
+> Subpart MB: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: inserted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: inserted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: inserted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Heading: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+
+*Introductory provisions*
+
+- [Section MB 1: Outline of subpart](sections/mb-0001-outline-of-subpart.md)
+- [Section MB 2: Who pays provisional tax?](sections/mb-0002-who-pays-provisional-tax.md)
+- [Section MB 2A: Election to be provisional taxpayer](sections/mb-0002a-election-to-be-provisional-taxpayer.md) *(repealed)*
+- [Section MB 2B: Amount of provisional tax based on 1997-98 or earlier tax year](sections/mb-0002b-amount-of-provisional-tax-based-on-1997-98-or-earlier-tax-year.md) *(repealed)*
+- [Section MB 3: Becoming provisional taxpayer by election](sections/mb-0003-becoming-provisional-taxpayer-by-election.md)
+- [Section MB 3B: Provisional taxpayer affected by self-assessed adverse event or qualifying event](sections/mb-0003b-provisional-taxpayer-affected-by-self-assessed-adverse-event-or-qualif.md) *(repealed)*
+
+*Calculation of provisional tax liability*
+
+- [Section MB 4: Methods for calculating provisional tax liability](sections/mb-0004-methods-for-calculating-provisional-tax-liability.md)
+- [Section MB 5: Standard method](sections/mb-0005-standard-method.md)
+- [Section MB 5A: Amount of provisional tax instalments in transitional year](sections/mb-0005a-amount-of-provisional-tax-instalments-in-transitional-year.md) *(repealed)*
+- [Section MB 6: Estimation method](sections/mb-0006-estimation-method.md)
+- [Section MB 7: GST ratio method](sections/mb-0007-gst-ratio-method.md)
 
 *Instalments of provisional tax*
 
-- [Section MB 13: Paying 2 instalments for tax year](sections/mb-0013-paying-2-instalments-for-tax-year.md) *(repealed)*
-- [Section MB 14: Paying 1 instalment for tax year](sections/mb-0014-paying-1-instalment-for-tax-year.md) *(repealed)*
+- [Section MB 8: Provisional tax payable in instalments](sections/mb-0008-provisional-tax-payable-in-instalments.md)
+- [Section MB 9: Calculating amount of instalment under standard and estimation methods](sections/mb-0009-calculating-amount-of-instalment-under-standard-and-estimation-methods.md)
+- [Section MB 9A: Provisional tax and attribution rule for services](sections/mb-0009a-provisional-tax-and-attribution-rule-for-services.md) *(repealed)*
+- [Section MB 10: Calculating amount of instalment using GST ratio](sections/mb-0010-calculating-amount-of-instalment-using-gst-ratio.md)
+- [Section MB 11: Using GST refund to pay instalment of provisional tax](sections/mb-0011-using-gst-refund-to-pay-instalment-of-provisional-tax.md)
+- [Section MB 11B: Transitional provisions relating to alignment of dates of payment for provisional tax and GST](sections/mb-0011b-transitional-provisions-relating-to-alignment-of-dates-of-payment-for.md) *(repealed)*
+- [Section MB 12: Voluntary payments](sections/mb-0012-voluntary-payments.md)
+- [Section MB 13: Paying 2 instalments for tax year](sections/mb-0013-paying-2-instalments-for-tax-year.md)
+- [Section MB 14: Paying 1 instalment for tax year](sections/mb-0014-paying-1-instalment-for-tax-year.md)
 
 *Requirements for using GST ratio*
 
-- [Section MB 15: Who may use GST ratio?](sections/mb-0015-who-may-use-gst-ratio.md) *(repealed)*
-- [Section MB 16: Choosing to use GST ratio](sections/mb-0016-choosing-to-use-gst-ratio.md) *(repealed)*
-- [Section MB 17: Changing determination method](sections/mb-0017-changing-determination-method.md) *(repealed)*
-- [Section MB 18: Disposal of assets](sections/mb-0018-disposal-of-assets.md) *(repealed)*
+- [Section MB 15: Who may use GST ratio?](sections/mb-0015-who-may-use-gst-ratio.md)
+- [Section MB 16: Choosing to use GST ratio](sections/mb-0016-choosing-to-use-gst-ratio.md)
+- [Section MB 17: Changing determination method](sections/mb-0017-changing-determination-method.md)
+- [Section MB 18: Disposal of assets](sections/mb-0018-disposal-of-assets.md)
 
 *Transitional years*
 
-- [Section MB 19: Calculating residual income tax in transitional years](sections/mb-0019-calculating-residual-income-tax-in-transitional-years.md) *(repealed)*
-- [Section MB 20: Paying provisional tax in transitional years](sections/mb-0020-paying-provisional-tax-in-transitional-years.md) *(repealed)*
-- [Section MB 21: Calculating instalments in transitional years: standard method](sections/mb-0021-calculating-instalments-in-transitional-years-standard-method.md) *(repealed)*
-- [Section MB 22: Calculating instalments in transitional years: estimation method](sections/mb-0022-calculating-instalments-in-transitional-years-estimation-method.md) *(repealed)*
-- [Section MB 23: Calculating instalments in transitional years: GST ratio method](sections/mb-0023-calculating-instalments-in-transitional-years-gst-ratio-method.md) *(repealed)*
-- [Section MB 24: Consequences of change in balance date](sections/mb-0024-consequences-of-change-in-balance-date.md) *(repealed)*
+- [Section MB 19: Calculating residual income tax in transitional years](sections/mb-0019-calculating-residual-income-tax-in-transitional-years.md)
+- [Section MB 20: Paying provisional tax in transitional years](sections/mb-0020-paying-provisional-tax-in-transitional-years.md)
+- [Section MB 21: Calculating instalments in transitional years: standard method](sections/mb-0021-calculating-instalments-in-transitional-years-standard-method.md)
+- [Section MB 22: Calculating instalments in transitional years: estimation method](sections/mb-0022-calculating-instalments-in-transitional-years-estimation-method.md)
+- [Section MB 23: Calculating instalments in transitional years: GST ratio method](sections/mb-0023-calculating-instalments-in-transitional-years-gst-ratio-method.md)
+- [Section MB 24: Consequences of change in balance date](sections/mb-0024-consequences-of-change-in-balance-date.md)
 
 *When provisional taxpayers start or stop paying GST, or change taxable periods*
 
-- [Section MB 25: Registering for GST or cancelling registration](sections/mb-0025-registering-for-gst-or-cancelling-registration.md) *(repealed)*
-- [Section MB 26: Changing GST cycle](sections/mb-0026-changing-gst-cycle.md) *(repealed)*
-- [Section MB 27: Payment of provisional tax instalments when GST cycle changed](sections/mb-0027-payment-of-provisional-tax-instalments-when-gst-cycle-changed.md) *(repealed)*
+- [Section MB 25: Registering for GST or cancelling registration](sections/mb-0025-registering-for-gst-or-cancelling-registration.md)
+- [Section MB 26: Changing GST cycle](sections/mb-0026-changing-gst-cycle.md)
+- [Section MB 27: Payment of provisional tax instalments when GST cycle changed](sections/mb-0027-payment-of-provisional-tax-instalments-when-gst-cycle-changed.md)
 
 *Penalties and interest provisions*
 
-- [Section MB 28: Application of provisions of Tax Administration Act 1994](sections/mb-0028-application-of-provisions-of-tax-administration-act-1994.md) *(repealed)*
+- [Section MB 28: Application of provisions of Tax Administration Act 1994](sections/mb-0028-application-of-provisions-of-tax-administration-act-1994.md)
 
 *Treatment of groups of companies and amalgamated companies*
 
-- [Section MB 29: Provisional tax rules and consolidated groups](sections/mb-0029-provisional-tax-rules-and-consolidated-groups.md) *(repealed)*
-- [Section MB 30: Residual income tax of consolidated groups](sections/mb-0030-residual-income-tax-of-consolidated-groups.md) *(repealed)*
-- [Section MB 31: Consolidated groups using estimation method](sections/mb-0031-consolidated-groups-using-estimation-method.md) *(repealed)*
-- [Section MB 32: Consolidated groups using GST ratio method](sections/mb-0032-consolidated-groups-using-gst-ratio-method.md) *(repealed)*
-- [Section MB 33: Wholly-owned groups of companies](sections/mb-0033-wholly-owned-groups-of-companies.md) *(repealed)*
-- [Section MB 34: Amalgamated companies: calculating residual income tax](sections/mb-0034-amalgamated-companies-calculating-residual-income-tax.md) *(repealed)*
+- [Section MB 29: Provisional tax rules and consolidated groups](sections/mb-0029-provisional-tax-rules-and-consolidated-groups.md)
+- [Section MB 30: Residual income tax of consolidated groups](sections/mb-0030-residual-income-tax-of-consolidated-groups.md)
+- [Section MB 31: Consolidated groups using estimation method](sections/mb-0031-consolidated-groups-using-estimation-method.md)
+- [Section MB 32: Consolidated groups using GST ratio method](sections/mb-0032-consolidated-groups-using-gst-ratio-method.md)
+- [Section MB 33: Wholly-owned groups of companies](sections/mb-0033-wholly-owned-groups-of-companies.md)
+- [Section MB 34: Amalgamated companies: calculating residual income tax](sections/mb-0034-amalgamated-companies-calculating-residual-income-tax.md)
 
 *Attribution rule for services*
 
-- [Section MB 35: Attribution rule for services](sections/mb-0035-attribution-rule-for-services.md) *(repealed)*
+- [Section MB 35: Attribution rule for services](sections/mb-0035-attribution-rule-for-services.md)
 
 *Overpayments and credits*
 
-- [Section MB 36: Overpaid provisional tax](sections/mb-0036-overpaid-provisional-tax.md) *(repealed)*
-- [Section MB 37: Further income tax credited to provisional tax liability](sections/mb-0037-further-income-tax-credited-to-provisional-tax-liability.md) *(repealed)*
+- [Section MB 36: Overpaid provisional tax](sections/mb-0036-overpaid-provisional-tax.md)
+- [Section MB 37: Further income tax credited to provisional tax liability](sections/mb-0037-further-income-tax-credited-to-provisional-tax-liability.md)
 
 *Disaster relief*
 
-- [Section MB 38: Provisional taxpayer affected by self-assessed adverse event or qualifying event](sections/mb-0038-provisional-taxpayer-affected-by-self-assessed-adverse-event-or-qualif.md) *(repealed)*
+- [Section MB 38: Provisional taxpayer affected by self-assessed adverse event or qualifying event](sections/mb-0038-provisional-taxpayer-affected-by-self-assessed-adverse-event-or-qualif.md)
 
 #### Subpart MBA: Pooling of provisional tax
 
@@ -3033,11 +3097,11 @@
 - [Section MZ 5: Application of excess tax to nil period](sections/mz-0005-application-of-excess-tax-to-nil-period.md)
 - [Section MZ 6: Application of excess tax for 2001-02 tax year](sections/mz-0006-application-of-excess-tax-for-2001-02-tax-year.md)
 - [Section MZ 7: Application of allocation debit rules to certain dividends](sections/mz-0007-application-of-allocation-debit-rules-to-certain-dividends.md) *(repealed)*
-- [Section MZ 8: Certain elections to become provisional taxpayer](sections/mz-0008-certain-elections-to-become-provisional-taxpayer.md) *(repealed)*
-- [Section MZ 9: Amount of provisional tax based on 1997–98 or earlier tax year](sections/mz-0009-amount-of-provisional-tax-based-on-199798-or-earlier-tax-year.md) *(repealed)*
-- [Section MZ 10: Calculating provisional tax instalments: section MB 4](sections/mz-0010-calculating-provisional-tax-instalments-section-mb-4.md) *(repealed)*
-- [Section MZ 11: Calculating provisional tax instalments: sections MB 7 and MB 10](sections/mz-0011-calculating-provisional-tax-instalments-sections-mb-7-and-mb-10.md) *(repealed)*
-- [Section MZ 12: Calculating provisional tax instalments: section MB 9](sections/mz-0012-calculating-provisional-tax-instalments-section-mb-9.md) *(repealed)*
+- [Section MZ 8: Certain elections to become provisional taxpayer](sections/mz-0008-certain-elections-to-become-provisional-taxpayer.md)
+- [Section MZ 9: Amount of provisional tax based on 199798 or earlier tax year](sections/mz-0009-amount-of-provisional-tax-based-on-199798-or-earlier-tax-year.md)
+- [Section MZ 10: Calculating provisional tax instalments: section MB 4](sections/mz-0010-calculating-provisional-tax-instalments-section-mb-4.md)
+- [Section MZ 11: Calculating provisional tax instalments: sections MB 7 and MB 10](sections/mz-0011-calculating-provisional-tax-instalments-sections-mb-7-and-mb-10.md)
+- [Section MZ 12: Calculating provisional tax instalments: section MB 9](sections/mz-0012-calculating-provisional-tax-instalments-section-mb-9.md)
 
 ### Part N: Withholding taxes and taxes on income of others
 

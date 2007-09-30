@@ -44,9 +44,9 @@
 
     - **(viii)** dividends that are exempt income under section CW 50; or
 
-    - **(ix)** dividends that are exempt income by virtue of the application of section CW 22B:
+    - **(ix)** dividends that are exempt income by virtue of the application of section CW 22B; or
 
-    - **(x)**
+    - **(x)** dividends that are excluded income by virtue of the application of section CX 44D (Portfolio investor allocated income and distributions of income by portfolio tax rate entities):
 
   - **(c)** taxable Maori authority distributions:
 
@@ -67,7 +67,9 @@
 - Subsection (2)(a)(ivb) was inserted, as from 1 October 2005, by section 147(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 - Subsection (2)(a)(xi) was inserted, as from 1 April 2005, by section 258(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (2)(b)(viii) was amended, as from 1 October 2005, by section 147(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting CW 50; or for CW 50: with application as from the 2005–06 income year.
+- Section NF 1(2)(b)(ix): amended, on 1 October 2007, by section 147(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2)(b)(ix) was inserted, as from 1 October 2005, by section 147(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
+- Section NF 1(2)(b)(x): added, on 1 October 2007, by section 147(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2)(d) was inserted, as from 1 July 2006, by section 179(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2) proviso was amended, as from 1 July 2006, by section 179(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words paragraphs (a) to (d) for the words paragraphs (a), (b) and (c).
 - Subsection (3) was repealed, as from 1 April 2005, by section 258(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -12,4 +12,8 @@
 
   - **(b)** the provisional tax rules; or
 
-  - **(c)** section 120K of the Tax Administration Act 1994.
+  - **(c)** sections 120KB to 120KE of the Tax Administration Act 1994.
+
+## History
+
+- Section HG 12(2)(c): amended, on 1 October 2007, by section 115 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -68,7 +68,7 @@
 
   - **(j)** sections LC 4, LC 5, LC 16, and LF 2; and
 
-  - **(k)** sections MB 7, ME 11 to ME 14, ME 26, ME 28, MF 8, MF 9, and MG 15; and
+  - **(k)** sections MB 29 to MB 32, ME 11 to ME 14, ME 26, ME 28, MF 8, MF 9, and MG 15; and
 
   - **(l)** section NH 5; and
 
@@ -83,3 +83,4 @@
 - Subsection (1)(b) was amended, as from 1 October 2005, by section 262 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the expression CW 11B, after the expression CD 11, with application as from the income year corresponding to the 2005–06 income year.
 - Subsection (1)(b) was amended, as from 1 April 2006, by section 194(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression CD 10B, CD 11, CW 11B, CW 45, EG 1, EX 44, EX 45 for the expression CD 11, CW 11B, CW 45, EG 1.
 - Subsection (3)(a) was substituted, as from 1 April 2006, by section 194(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
+- Section OB 6(3)(k): amended, on 1 October 2007, by section 194(3) of theTaxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

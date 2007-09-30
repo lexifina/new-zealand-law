@@ -2,7 +2,7 @@
 
 - **(1)** Subject always to the express provisions of this section and section IG 2, the provisions of this section and section IG 2 are intended to limit the circumstances in which a company that has a net loss for an income year, or that has a net loss able to be carried forward to that income year in accordance with section IE 1 or IF 1, may offset part or the whole of that net loss against the net income of another company to those circumstances where, at all times during the income year in which the net loss arises and all succeeding income years (if any) up to and including the income year in which the net loss is offset, the company which has the net loss and the other company are, at least to the extent of 66%, commonly owned (whether or not always during that period by the same group of persons).
 
-- **(2)** For the purposes of this Act, in relation to any 2 or more companies—
+- **(2)** For the purposes of this Act, in relation to any 2 or more companies, none of which is a portfolio tax rate entity,—
 
   - **(a)** where at any time there is a group of persons—
 
@@ -49,3 +49,8 @@
     - **(i)** the percentage market value interest of the person in each of the companies at that time, if those percentages are the same in the case of each company; or
 
     - **(ii)** the lowest of the percentage market value interests of the person in each of the companies at that time, if those percentages differ as between the companies.
+
+## History
+
+- Section IG 1(2): amended, on 1 October 2007, by section 37 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section IG 1(2): amended, on 1 October 2007, by section 100 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

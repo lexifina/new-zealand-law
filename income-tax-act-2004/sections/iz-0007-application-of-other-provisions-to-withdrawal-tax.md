@@ -4,4 +4,8 @@ Subject to this subpart, the other provisions of this Act and of the Tax Adminis
 
 - **(a)** the provisions listed in section OB 6(3); or
 
-- **(b)** section 120K of the Tax Administration Act 1994.
+- **(b)** sections 120KB to 120KE of the Tax Administration Act 1994.
+
+## History
+
+- Section IZ 7(b): amended, on 1 October 2007, by section 118(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

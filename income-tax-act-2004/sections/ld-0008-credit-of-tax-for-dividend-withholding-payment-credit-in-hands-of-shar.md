@@ -8,6 +8,10 @@
 
   - **(c)** to the extent that the credit of tax is not so credited, the excess is refundable to the taxpayer in accordance with section MD 1, and the Tax Administration Act 1994, as if it were tax paid in excess.
 
+- **(1B)** A taxpayer that is a portfolio tax rate entity is entitled under this section to a credit of tax of no more than the extent allowed by subpart HL (Portfolio investment entities).
+
+- **(1C)** A taxpayer that is an investor in a portfolio tax rate entity is, to the extent allowed by subpart HL, entitled to a credit of tax to which the entity's entitlement is restricted by subsection (1B).
+
 - **(1B)** A taxpayer who receives a dividend withholding payment credit is not entitled under subsection (1) to a credit of tax if they issue a credit transfer notice in respect of the dividend withholding payment credit.
 
 - **(1C)** A taxpayer who is issued with a credit transfer notice is entitled under subsection (1) to a credit of tax equal to the amount of dividend withholding payment credit shown in the notice.
@@ -30,4 +34,6 @@
 
 ## History
 
+- First section LD 8(1B): inserted, on 1 October 2007, by section 116 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- First section LD 8(1C): inserted, on 1 October 2007, by section 116 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsections (1B) and (1C) were inserted, as from 1 July 2006, by section 129 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

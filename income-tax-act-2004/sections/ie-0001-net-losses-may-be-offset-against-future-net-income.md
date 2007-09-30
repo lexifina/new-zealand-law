@@ -20,7 +20,7 @@
 
   - **(c)** during the income year, the taxpayer derives no assessable income, whether from the activities of the special partnership or otherwise.
 
-- **(2BB)**
+- **(2BB)** If a taxpayer is a portfolio tax rate entity that does not make payments of tax under section HL 22, the taxpayer may not carry forward a net loss under this section.
 
 - **(2C)** A taxpayer may not carry forward under this section a net loss to the extent that the net loss is offset against a remitted amount of an associated person as determined by the Commissioner under section CX 41B or EW 47B.
 
@@ -29,3 +29,7 @@
   - **(a)** the aggregate amount of those net losses that may be offset against net income for that income year must not exceed the amount of that net income; and
 
   - **(b)** those net losses must be offset in the order in which they arose.
+
+## History
+
+- Section IE 1(2BB): inserted, on 1 October 2007, by section 98 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

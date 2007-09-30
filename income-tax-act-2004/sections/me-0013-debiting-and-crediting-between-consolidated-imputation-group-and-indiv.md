@@ -52,6 +52,10 @@
 
   - **(d)** any income tax liability of the group that arises at or after that time; or
 
-  - **(e)** any instalment of provisional tax in accordance with section MB 10 for which the group becomes liable at or after that time,—
+  - **(e)** any instalment of provisional tax in accordance with section MB 37 for which the group becomes liable at or after that time,—
 
   and, to the extent so credited, the further income tax is not available to be credited under section ME 9(5).
+
+## History
+
+- Section ME 13(6)(e): amended, on 1 October 2007, by section 149(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

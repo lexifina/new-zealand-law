@@ -1,6 +1,6 @@
 # Section NH 1: Liability to make deduction in respect of foreign withholding payment dividend
 
-- **(1)** Every company resident in New Zealand that is paid a dividend to which this section applies must deduct from that dividend an amount by way of dividend withholding payment calculated in accordance with section NH 2.
+- **(1)** Every company resident in New Zealand that is not a portfolio tax rate entity and is paid a dividend to which this section applies must deduct from that dividend an amount by way of dividend withholding payment calculated in accordance with section NH 2.
 
 - **(2)** This section applies to the following dividends:
 
@@ -24,5 +24,6 @@
 
 ## History
 
+- Section NH 1(1): amended, on 1 October 2007, by section 154 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2)(a) was substituted, as from 1 April 2005, by section 259(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (3) was repealed, as from 1 April 2005, by section 259(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -12,7 +12,7 @@
 
   - **(ab)** the amount of any transfer by an intermediary to the group of an entitlement to funds that are held in a tax pooling account:
 
-  - **(b)** the amount of any income tax deemed under section MB 9 to be paid during the imputation year by the consolidated imputation group:
+  - **(b)** the amount of any income tax deemed under section MB 33 to be paid during the imputation year by the consolidated imputation group:
 
   - **(c)** the amount of any further income tax paid in respect of the consolidated imputation group during the imputation year under section ME 14(3):
 
@@ -100,7 +100,7 @@
 
     - **(ii)** if the funds to which the entitlement relates are refunded to the group or the entitlement to the funds is transferred to another taxpayer, on the date of the refund or transfer:
 
-  - **(b)** in the case of the credit referred to in subsection (1)(b), on the date on which notice of the allocation of the tax referred to in section MB 9 is given to the Commissioner:
+  - **(b)** in the case of the credit referred to in subsection (1)(b), on the date on which notice of the allocation of the tax referred to in section MB 33 is given to the Commissioner:
 
   - **(c)** in the case of the credits referred to in subsection (1)(d), (e), and (j), on the date the relevant dividend or interest is paid:
 
@@ -128,9 +128,11 @@
 
 ## History
 
+- Section ME 11(1)(b): amended, on 1 October 2007, by section 147(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(eb) to (ed) was inserted, as from 1 July 2006, by section 147(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1)(fb) was inserted, as from 1 October 2005, by section 231(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (1)(jb) was inserted, as from 1 October 2005, by section 231(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section ME 11(2)(b): amended, on 1 October 2007, by section 147(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2)(cb) and (cc) was inserted, as from 1 July 2006, by section 147(4) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2)(d) was amended, as from 1 October 2005, by section 231(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting subsection (1)(fb), (g) and (k) for subsection (1)(g) and (k).
 - Subsection (2)(eb) was inserted, as from 1 October 2005, by section 231(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

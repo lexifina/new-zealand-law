@@ -361,7 +361,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **banking company** means a person carrying on in New Zealand the business of banking
 
-**base amount**
+**base amount** is defined in section MB 7(2) (GST ratio method) for the purposes of that section
 
 **base premium for the 1998-99 premium year** is defined in section EZ 28(3) (Base premium for 1998-99 premium year under Accident Insurance Act 1998) for the purposes of that section
 
@@ -885,7 +885,7 @@ commercial bill—
 
   - **(vi)** section LC 16 (Foreign tax credits of consolidated group members):
 
-  - **(vii)** section MB 7 (Provisional tax of consolidated group members):
+  - **(vii)** sections MB 29 to MB 32 (relating to provisional tax of consolidated group members):
 
   - **(viii)** sections ME 10 to ME 14 (which relate to consolidated groups):
 
@@ -2215,12 +2215,6 @@ where—
 
 - **(b)** the day following the last day in a tax year on which a provisional taxpayer derived income from employment, if the taxpayer is a natural person
 
-**first instalment date** means—
-
-- **(a)** the 7th day of the month specified in schedule 13, part A (Months for payment of provisional tax and terminal tax) for payment of the first instalment of provisional tax for a tax year, unless January is specified; and
-
-- **(b)** 15 January, if January is specified
-
 **first PAYE period** means the period starting on the 1st day of a month and ending with the 15th day of the month
 
 **first publication** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
@@ -2345,7 +2339,11 @@ where—
 
 **foreign investment fund** is defined in section EX 29 (Meaning of FIF)
 
-**foreign investment vehicle**
+**foreign investment vehicle** means an entity that—
+
+- **(a)** has become a foreign investment vehicle under section HL 5(1) (Foreign investment vehicles); and
+
+- **(b)** has not ceased to be a foreign investment vehicle under section HL 5(2)
 
 **foreign non-dividend income** means income that is—
 
@@ -2661,7 +2659,7 @@ where—
 
 - **(b)** is defined in section DB 3(3) (Determining tax liabilities) for the purposes of that section
 
-**GST ratio**
+**GST ratio** has the meaning given in section MB 7(2) (GST ratio method)
 
 **guaranteed residual value** means an amount to which both the following apply
 
@@ -2871,7 +2869,11 @@ where—
 
 **income tax liability** —
 
-- **(a)** means an income tax liability for a tax year calculated under subpart BC (Calculating and satisfying income tax liabilities); and
+- **(a)** means, for a person,—
+
+  - **(i)** an income tax liability for the person and a tax year calculated under subpart BC (Calculating and satisfying income tax liabilities), if subparagraph (ii) does not apply; or
+
+  - **(ii)** income tax for the person and a tax year calculated under subpart HL (Portfolio investment entities), if the person is a portfolio tax rate entity; and
 
 - **(b)** in sections EF 5 (Use of money interest payable by person) and EF 6 (Different tax years), includes circumstances in which a person has no tax to pay or is entitled to a refund of tax
 
@@ -2923,11 +2925,7 @@ where—
 
 - **(c)** both
 
-**instalment date** means—
-
-- **(a)** the 7th day of the month specified in schedule 13, part A (Months for payment of provisional tax and terminal tax) for payment of an instalment of provisional tax for a tax year, unless January is specified; and
-
-- **(b)** 15 January, if January is specified
+**instalment date** means a date for payment of provisional tax for a tax year that is the day and month specified for a provisional taxpayer in schedule 13 part A (Months for payment of provisional tax and terminal tax)
 
 **instalment period**, means the period—
 
@@ -2991,7 +2989,11 @@ where—
 
 > interest: paragraph (d)(ii) of this definition was amended, as from 1 April 2005, by section 87(16) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting (Taxes, other than GST, and penalties) for (Taxes, other than GST, and penalties) with application as from the 2005–06 income year.
 
-**interest instalment date**
+**interest instalment date** means an instalment date
+
+- **(a)** on which an instalment of provisional tax is due and payable under section MB 8 (Provisional tax payable in instalments); and
+
+- **(b)** after which, except in a case to which section 120KC(1) applies, an instalment amount that is overpaid or underpaid attracts use of money interest, a late payment penalty, or a shortfall penalty, as applicable
 
 **interim instalment** means the weekly or fortnightly interim instalment elected in an application made in accordance with section KD 5(2) (Credit of tax by instalments).
 
@@ -3070,7 +3072,13 @@ where—
 
   - **(ii)** some tangible or intangible benefit that a member or a shareholder receives for disposing to the society of a share in the society; the benefit may or may not be relief from an obligation and may or may not be convertible into money
 
-**investor**, for a group investment fund, means a person who is entitled, by reason of the terms of the trust under which the group investment fund is established, to the income from the investments and funds of the group investment fund
+**investor** means,—
+
+- **(a)** for a group investment fund, a person who is entitled, by reason of the terms of the trust under which the group investment fund is established, to the income from the money, investments, and other property of the group investment fund:
+
+- **(b)** for a portfolio investment entity that is a company, a shareholder in the company:
+
+- **(c)** for a portfolio investment entity that is not a company, a person who is entitled, by reason of the rules of the portfolio investment entity or the terms of the trust under which the portfolio investment entity is established, to a proportion of the funds available for distribution by the entity as if the entity were a company and the investor were a shareholder in the company
 
 **in-work payment**, means the component of the subpart KD credit given by section KD 2AAA (In-work payment)
 
@@ -3964,7 +3972,11 @@ where—
 
 > new start grant: this definition was inserted, as from 21 December 2004, by section 261(20) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
-**new tax rate person**
+**new tax rate person**—
+
+- **(a)** means a person who uses a 30% basic rate that applies for the 2008–09 and later income years:
+
+- **(b)** includes a portfolio tax rate entity
 
 **New Zealand** includes—
 
@@ -4114,7 +4126,7 @@ where—
 
 - **(a)** a credit allowed to a person under Part L (Credits) for tax paid in a country or territory outside New Zealand:
 
-- **(ab)**
+- **(ab)** a credit allowed under section HL 27(7)(a) (Credits received by portfolio investment entity or portfolio investor proxy) to an investor who is allocated a credit under subpart LC (Foreign tax) received by a portfolio investment entity or portfolio investor proxy:
 
 - **(b)** an amount in a person's branch equivalent tax account or policyholder credit account that the person elects, under Part M (Tax payments), to credit in payment of income tax
 
@@ -4668,53 +4680,137 @@ where—
 
 - **(b)** sections 17, 17BA, and 19 of the Social Welfare (Transitional Provisions) Act 1990
 
-**portfolio allocation period**
+**portfolio allocation period**, for a portfolio tax rate entity, means a period that meets the requirements of section HL 15 (Portfolio allocation period and portfolio calculation period) to which the entity allocates income
 
-**portfolio calculation period**
+**portfolio calculation period**, for a portfolio tax rate entity, means a period consisting of 1 or more portfolio allocation periods that meets the requirements of section HL 15 (Portfolio allocation period and portfolio calculation period) for the calculation of portfolio investor allocated income and portfolio investor allocated loss
 
-**portfolio class fraction**
+**portfolio class fraction**, for a portfolio tax rate entity and a portfolio investor class, means the fraction of the proceeds from a portfolio entity investment to which the investors in the portfolio investor class are entitled as a group
 
-**portfolio class investment value**
+**portfolio class investment value**, for a portfolio tax rate entity, a portfolio investor class, and a portfolio entity investment, means the portfolio class fraction of the market value of the portfolio entity investment
 
-**portfolio class net income**
+**portfolio class net income** is defined in section HL 18 (Portfolio class net income and portfolio class net loss for portfolio allocation period)
 
-**portfolio class net loss**
+**portfolio class net loss** is defined in section HL 18 (Portfolio class net income and portfolio class net loss for portfolio allocation period)
 
-**portfolio class taxable income**
+**portfolio class taxable income** is defined,—
 
-**portfolio class taxable loss**
+- **(a)** for a tax year, in section HL 29 (Portfolio class taxable income and portfolio class taxable loss for tax year):
 
-**portfolio defined benefit fund**
+- **(b)** for a portfolio allocation period, in section HL 19 (Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period)
 
-**portfolio entity formation loss**
+**portfolio class taxable loss** is defined,—
 
-**portfolio entity investment**
+- **(a)** for a tax year, in section HL 29 (Portfolio class taxable income and portfolio class taxable loss for tax year):
 
-**portfolio entity tax liability**
+- **(b)** for a portfolio allocation period, in section HL 19 (Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period)
 
-**portfolio investment entity**
+**portfolio defined benefit fund** means a defined benefit fund that—
 
-**portfolio investor allocated income**
+- **(a)** does not allocate income to investors; and
 
-**portfolio investor allocated loss**
+- **(b)** has become a portfolio investment entity under section HL 12 (Becoming portfolio investment entity); and
 
-**portfolio investor class**
+- **(c)** has not ceased to be a portfolio investment entity under section HL 14 (Ceasing to be portfolio investment entity)
 
-**portfolio investor exit period**
+**portfolio entity formation loss** is defined in section HL 28 (Portfolio entity formation loss)
 
-**portfolio investor interest**
+**portfolio entity investment** means an investment of a portfolio investment entity in an item of property of a type to which section HL 10(1) (Further eligibility requirements relating to investments) refers
 
-**portfolio investor interest fraction**
+**portfolio entity tax liability**, for a portfolio tax rate entity for a period, is defined in section HL 20 (Portfolio entity tax liability and rebates of portfolio tax rate entity for period)
 
-**portfolio investor proxy**
+**portfolio investment entity** means—
 
-**portfolio investor rate**
+- **(a)** a portfolio tax rate entity:
 
-**portfolio land company**
+- **(b)** a portfolio listed company:
 
-**portfolio listed company**
+- **(c)** a portfolio defined benefit fund
 
-**portfolio tax rate entity**
+**portfolio investor allocated income** is defined in section HL 24 (Portfolio investor allocated income and portfolio investor allocated loss)
+
+**portfolio investor allocated loss** is defined in section HL 24 (Portfolio investor allocated income and portfolio investor allocated loss)
+
+**portfolio investor class** means 1 or more investors in a portfolio investment entity, each investor having an entitlement to a distribution by the entity of proceeds from portfolio entity investments such that—
+
+- **(a)** the portfolio entity investments are the same for all the investors in the group; and
+
+- **(b)** each investor's interest in a portfolio entity investment represents a proportion (the *investment proportion*) of the value of the investor's entitlement; and
+
+- **(c)** the investment proportion for each investor and each portfolio entity investment differs from the average value of the investment proportion for the investors in the group and the portfolio entity investment by less than 2.5% of that average value
+
+**portfolio investor exit period**, for an investor in a portfolio investor class of a portfolio tax rate entity and a tax year, means,—
+
+- **(a)** for an entity that makes payments of tax under section HL 21 (Payments of tax by portfolio tax rate entity making no election), a period—
+
+  - **(i)** beginning with the beginning of a portfolio calculation period and ending with the fifth working day after the portfolio calculation period; and
+
+  - **(ii)** for which the amount of the entity's portfolio tax liability under section HL 20 (Portfolio entity tax liability and rebates of portfolio tax rate entity for period) for the investor and the portfolio investor class and any other portfolio investor classes would, if the period were not a portfolio investor exit period for the investor, equal or exceed the value of the investor's portfolio investor interest for the portfolio investor class and any other portfolio investor classes at the end of the period; and
+
+  - **(iii)** the amount of the portfolio entity tax liability referred to in subparagraph (ii) is not paid under section HL 23B (Optional payments of tax by portfolio tax rate entities); or
+
+- **(b)** for an entity that makes payments of tax under section HL 23 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves), a period—
+
+  - **(i)** beginning with the later of the beginning of the tax year and the day on which the investor last became an investor in the portfolio investor class; and
+
+  - **(ii)** ending on a day in the tax year on which the entity's portfolio entity tax liability under section HL 20 for the investor and the portfolio investor class and any other portfolio investor classes for the period equals or exceeds the value of the investor's portfolio investor interest for the portfolio investor class and any other portfolio investor classes
+
+**portfolio investor interest** means an interest in a portfolio investment entity that gives the holder an entitlement to a distribution of proceeds from a portfolio entity investment of the entity
+
+**portfolio investor interest fraction**, for an investor in a portfolio investor class of a portfolio investment entity, means the fraction to which the investor is entitled of the amount of a distribution by the entity to the investors in the portfolio investor class
+
+**portfolio investor proxy** is defined in section HL 31 (Portfolio investor proxies)
+
+**portfolio investor rate**, for an investor in a portfolio tax rate entity and a portfolio calculation period, means—
+
+- **(a)** 30%, if paragraphs (b) and (c) do not apply; or
+
+- **(b)** the rate, if paragraph (c) does not apply, that the investor notifies to the entity as the prescribed investor rate for the investor and the period—
+
+  - **(i)** before the end of the portfolio calculation period, if the entity makes payments of tax under section HL 21 (Payments of tax by portfolio tax rate entity making no election); and
+
+  - **(ii)** before the end of the tax year in which the portfolio calculation period occurs, if the entity makes payments of tax under section HL 23 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves); and
+
+  - **(iii)** before the entity has calculated the portfolio investor allocated income or portfolio investor allocated loss for the investor and the period; and
+
+  - **(iv)** by a notice satisfying section 28B of the Tax Administration Act 1994; or
+
+- **(c)** 0%, if—
+
+  - **(i)** the entity makes payments of tax under section HL 21 (Payments of tax by portfolio tax rate entity making no election); and
+
+  - **(ii)** the portfolio investor rate for the investor for the portfolio calculation period would, in the absence of this paragraph, be more than 0%; and
+
+  - **(iii)** the portfolio calculation period includes part of a portfolio investor exit period for the investor
+
+**portfolio land company** means, for a tax year, a company that—
+
+- **(a)** is not a portfolio investment entity in the tax year; and
+
+- **(b)** on 80% of the days in the corresponding income year on which the company has property with a market value equal to or more than $100,000, owns property that—
+
+  - **(i)** consists of interests in land or shares in a portfolio land company that does not own, directly or indirectly, shares in the company; and
+
+  - **(ii)** has a market value equal to or more than 90% of the market value of all the property of the company
+
+**portfolio listed company** means a company that—
+
+- **(a)** is listed on a recognised exchange in New Zealand or meets the requirements of section HL 11B (Unlisted company may choose to become portfolio listed company); and
+
+- **(b)** has become a portfolio investment entity under section HL 12 (Becoming portfolio investment entity); and
+
+- **(c)** has not ceased to be a portfolio listed company under section HL 11B; and
+
+- **(d)** has not ceased to be a portfolio investment entity under section HL 14 (Ceasing to be portfolio investment entity)
+
+**portfolio tax rate entity** means a company, superannuation fund, or group investment fund that—
+
+- **(a)** has become a portfolio tax rate entity under section HL 12 (Becoming portfolio investment entity); and
+
+- **(b)** has not ceased to be a portfolio tax rate entity under section HL 14 (Ceasing to be portfolio investment entity); and
+
+- **(c)** is not a company listed on a recognised exchange in New Zealand; and
+
+- **(d)** is not a portfolio defined benefit fund
 
 **possession** includes a use that is in fact or effect substantially exclusive, whether by virtue of a right of exclusive occupation or not
 
@@ -4760,7 +4856,33 @@ where—
 
 > prescribed interest: this definition was amended, as from 1 April 2005, by section 155(36) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting sections ND 1D (Employment-related loans: value of benefit) for sections ND 1E (Employment-related loans: repayment).
 
-**prescribed investor rate**
+**prescribed investor rate**, for a person who is an investor in a portfolio tax rate entity and a portfolio allocation period in a tax year, means—
+
+- **(a)** 30%, if—
+
+  - **(i)** none of paragraphs (b) and (c) applies to the person:
+
+  - **(ii)** the person is a resident who derives income as a trustee and chooses to be subject to this paragraph for the tax year; or
+
+- **(b)** 19.5%, unless paragraph (c) applies to the person, if the person is a resident who had, in either of the 2 income years immediately before the tax year,—
+
+  - **(i)** $38,000 or less in taxable income; and
+
+  - **(ii)** a total amount of $60,000 or less in taxable income and portfolio investor allocated income after subtraction of portfolio investor allocated loss; or
+
+- **(c)** 0%, if the person is a resident who—
+
+  - **(i)** is an organisation or trust with income that is exempt income under section CW 34 (Charities: non-business income) or CW 35 (Charities: business income):
+
+  - **(ii)** is a portfolio investment entity other than a person to whom paragraph (a)(ii) applies:
+
+  - **(iii)** is a company:
+
+  - **(iv)** is a superannuation fund other than a person to whom paragraph (a)(ii) applies:
+
+  - **(v)** derives income as a trustee and does not choose to be subject to paragraph (a) for the tax year:
+
+  - **(vi)** is a portfolio investor proxy for the portfolio allocation period
 
 **prescribed period** is defined in section CU 29 (Other definitions)
 
@@ -4912,31 +5034,15 @@ where—
 
   - **(ii)** section LD 7 (Provisional tax to be credited against income tax liability):
 
-  - **(iii)** sections MB 2 to MB 6 (which relate to provisional tax):
+  - **(iii)** sections MB 1 to MB 28 (which relate to provisional tax):
 
-  - **(iv)** sections MB 8 to MB 10 (which relate to provisional tax):
+  - **(iv)** sections MB 33, and MB 35 to 38 (which relate to provisional tax):
 
-  - **(v)** section MB 12 (Application of other provisions to provisional tax); and
+  - **(v)**
 
 - **(b)** sections 119 and 139B of the Tax Administration Act 1994
 
-**provisional taxpayer**, for a tax year,—
-
-- **(a)** means a taxpayer—
-
-  - **(i)** whose residual income tax for the tax year is $2,500 or more; or
-
-  - **(ii)** who makes an election under section MB 2A (Election to be provisional taxpayer); and
-
-- **(b)** does not include—
-
-  - **(i)** a company that does not have a fixed establishment in New Zealand and is not treated as resident in New Zealand; or
-
-  - **(ib)**
-
-  - **(ii)** a taxpayer to whom section 33A of the Tax Administration Act 1994 applies; or
-
-  - **(iii)** a non-resident contractor as defined in regulation 2 of the Income Tax (Withholding Payments) Regulations 1979 who has not been issued with an exemption certificate by the Commissioner for the tax year under regulation 5
+**provisional taxpayer** has the meaning given in section MB 2 (Who pays provisional tax?)
 
 **public authority**—
 
@@ -5108,7 +5214,7 @@ where—
 
 **quarter** means a period of 3 consecutive calendar months that ends with the last day of March, June, September, or December
 
-**ratio instalment date**
+**ratio instalment date** means an instalment date of a taxpayer who uses a GST ratio for a tax year, and is an instalment date for a payment in relation to which no amount of use of money interest or penalties apply other than a late payment penalty or a shortfall penalty
 
 **rebate** is defined in section HF 1(9) (Profits of mutual associations in respect of transactions with members) for the purposes of that section
 
@@ -5571,7 +5677,7 @@ where—
 
 - **(d)** category A income derived by a trustee of a group investment fund:
 
-- **(db)**
+- **(db)** income derived by a portfolio tax rate entity:
 
 - **(e)** income to which section FC 14 (Non-resident general insurers' income) applies:
 
@@ -5592,12 +5698,6 @@ where—
 **schedular taxable income**, for a tax year and a person who has schedular income of a particular kind for the tax year, means the amount of taxable income that arises in calculating the schedular income tax liability for the kind for the tax year
 
 **seal and abandonment** means the seal and abandonment of an exploratory well when a petroleum miner files a statutory declaration with the Commissioner stating that the miner has no intention of utilising the well in petroleum mining operations or of applying for a mining licence in relation to the area in which the well is located
-
-**second instalment date** means—
-
-- **(a)** the 7th day of the month specified in schedule 13, part A (Months for payment of provisional tax and terminal tax) for payment of the second instalment of provisional tax for a tax year, unless January is specified; and
-
-- **(b)** 15 January, if January is specified
 
 **second PAYE period** means the period starting on the 16th day of a month and ending with the last day of the month
 
@@ -5879,7 +5979,7 @@ where—
 
   - **(iii)** a person permanently employed on the premises where the shearing shed is situated
 
-**shortfall penalty**
+**shortfall penalty** is defined in section 3(1) of the Tax Administration Act 1994
 
 **short term agreement for the sale and purchase of property** is defined in section EZ 45 (Definitions) for the purposes of the old financial arrangements rules
 
@@ -6431,7 +6531,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **taxable Maori authority distribution** is defined in section HI 5(2) (Amount distributed to member by Maori authority)
 
-**taxable period** is defined in section DB 3(3) (Determining tax liabilities) for the purposes of that section
+**taxable period** has the meaning given in section 2(1) of the Goods and Services Tax Act 1985
 
 **taxable supply** is defined in section 2 of the Goods and Services Tax Act 1985
 
@@ -6499,12 +6599,6 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **thinning operations maximum deposit** is defined in section EH 80 (Meaning of thinning operations maximum deposit)
 
-**third instalment date** means—
-
-- **(a)** the 7th day of the month specified in schedule 13, part A (Months for payment of provisional tax and terminal tax) for payment of the third instalment of provisional tax for a tax year, unless January is specified; and
-
-- **(b)** 15 January, if January is specified
-
 **this Act** is defined in section AA 3(1) (Definitions)
 
 **timber** includes standing timber in—
@@ -6535,7 +6629,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **total debt** is defined in section FG 4(2) (Rules for calculating New Zealand group debt percentage) for the purposes of that section
 
-**total taxable supplies**
+**total taxable supplies** is defined in section MB 7(8) (GST ratio method) for the purposes of that section and sections MB 15, MB 18, and MB 32 (which relate to the calculation and payment of provisional tax using the GST ratio method)
 
 **tracking account** means the account described in item a of the formula in section LF 5(2) (Dividends from grey list companies)
 
@@ -6948,4 +7042,74 @@ Australian wine producer rebate) for the purposes of that section
 
 **year of determination**, in sections ME 30 to ME 34 (which relate to imputation credit accounts of statutory producer boards), and in the definition of *member* (paragraph (a)), means an income year that starts on or after 1 April 1988.
 
-**zero-rated portfolio investor**
+**zero-rated portfolio investor**, for a portfolio tax rate entity that makes payments of tax under section HL 21 (Payments of tax by portfolio tax rate entity making no election) or HL 23 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves) and a portfolio allocation period, means an investor in the entity who has a prescribed investor rate of 0% for the period.
+
+## History
+
+- Section OB 1 *base amount*: inserted, on 1 October 2007, by section 191(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *consolidation rules* paragraph (a)(vii): amended, on 1 October 2007, by section 191(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *first instalment date*: repealed, on 1 October 2007, by section 191(16) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *foreign investment vehicle*: inserted, on 1 October 2007, by section 155(20) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *GST ratio*: inserted, on 1 October 2007, by section 191(26) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *income tax liability* paragraph (a): substituted, on 1 October 2007, by section 49(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *instalment date*: substituted, on 1 October 2007, by section 191(29) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *interest instalment date*: inserted, on 1 October 2007, by section 191(30) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *investor*: substituted, on 1 October 2007, by section 155(25) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *new tax rate person*: inserted, on 1 October 2007, by section 49(10) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *non-refundable credit* paragraph (ab): inserted, on 1 October 2007, by section 155(30) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio allocation period*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfoilio calculation period*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio class fraction*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio class investment value*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio class net income*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio class net loss*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio class taxable income*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio class taxable loss*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio defined benefit fund*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio entity formation loss*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio entity investment*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio entity tax liablity*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investment entity*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor allocated income*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor allocated loss*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor class*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor exit period*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor exit period*: amended, on 1 October 2007, by section 49(12)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (a)(ii): amended, on 1 October 2007, by section 49(12)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (a)(ii): amended, on 1 October 2007, by section 49(12)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (a)(ii): amended, on 1 October 2007, by section 49(12)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (a)(iii): added, on 1 October 2007, by section 49(12)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (b)(i): amended, on 1 October 2007, by section 49(12)(e) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor exit period* paragraph (b)(ii): substituted, on 1 October 2007, by section 49(12)(f) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor interest*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor interest fraction*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor proxy*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor rate*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio investor rate* paragraph (a): amended, on 1 October 2007, by section 49(13)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (b)(i): substituted, on 1 October 2007, by section 49(13)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (b)(ii): substituted, on 1 October 2007, by section 49(13)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (b)(iii): added, on 1 October 2007, by section 49(13)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio investor rate* paragraph (b)(iv): added, on 1 October 2007, by section 49(13)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio land company*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio land company* paragraph (b): amended, on 1 October 2007, by section 49(14) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio listed company*: substituted, on 1 October 2007, by section 49(15) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *portfolio listed company*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio tax rate entity*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *portfolio tax rate entity* paragraph (d): substituted, on 1 October 2007, by section 49(16) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *prescribed investor rate*: inserted, on 1 October 2007, by section 155(37) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *prescribed investor rate* paragraph (a): amended, on 1 October 2007, by section 49(17)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *prescribed investor rate* paragraph (b)(ii): amended, on 1 October 2007, by section 49(17)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *prescribed investor rate* paragraph (c)(ii): substituted, on 1 October 2007, by section 49(17)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *prescribed investor rate* paragraph (c)(iv): substituted, on 1 October 2007, by section 49(17)(d) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *provisional tax rules* paragraph (a)(iii): amended, on 1 October 2007, by section 191(44)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *provisional tax rules* paragraph (a)(iv): amended, on 1 October 2007, by section 191(44)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *provisional tax rules* paragraph (a)(v): repealed, on 1 October 2007, by section 191(44)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *provisional taxpayer*: substituted, on 1 October 2007, by section 191(45) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *ratio instalment date*: inserted, on 1 October 2007, by section 191(50) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *schedular income* paragraph (db): inserted, on 1 October 2007, by section 155(43) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *second instalment date*: repealed, on 1 October 2007, by section 191(56) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *shortfall penalty*: inserted, on 1 October 2007, by section 191(61) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *taxable period*: substituted, on 1 October 2007, by section 191(65) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *third instalment date*: repealed, on 1 October 2007, by section 191(66) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *total taxable supplies*: inserted, on 1 October 2007, by section 191(67) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *zero-rated portfolio investor*: inserted, on 1 October 2007, by section 155(47) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
