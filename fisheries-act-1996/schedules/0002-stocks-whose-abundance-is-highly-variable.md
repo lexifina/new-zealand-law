@@ -21,7 +21,7 @@
 
 > The item relating to freshwater eel was inserted, as from 1 July 2000, by section 17(2) Fisheries Amendment Act 2000 (2000 No 20).
 
-> The item relating to freshwater eel was amended, as from 1April 2007, by clause 3 Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31) by substituting ANG13 for ANG11 to ANG16.
+> The item relating to freshwater eel was amended, as from 1 April 2007, by clause 3 Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31) by substituting ANG13 for ANG11 to ANG16.
 
 > The item relating to Northland scallops was inserted, as from 11 July 2002, by clause 3(2) Fisheries (Schedules 2, 5A, and 6) Order 2002 (SR 2002/154).
 

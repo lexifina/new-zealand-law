@@ -33,7 +33,7 @@
 | PAU5A | 1 |
 | PAU5B | 1 |
 | PAU5D | 1 |
-| PAU6 | 1 |
+| PAU6 | 0.1 |
 | PAU6A | 1 |
 | PAU7 | 1 |
 | PAU10 | 1 |
@@ -41,6 +41,8 @@
 | SCA7 | 3 |
 
 > The items relating to the minimum annual holdings of annual catch entitlement for South Island freshwater eel (ANG11 to ANG16) were inserted, as from 1 July 2000, by section 17(5) Fisheries Amendment Act 2000 (2000 No 20).
+
+> Schedule 8 PAU6: amended, on 1 October 2007, by clause 6 of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 
 > The item relating to PHC1 was omitted, as from 31 March 2003, by clause 3 Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
 
