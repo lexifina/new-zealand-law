@@ -1,3 +1,7 @@
 # Section 33: Notification of vehicles used in transport service
 
-No certificate of fitness shall be issued on or after the 1st day of June 1990 in respect of any transport service vehicle unless the person issuing the certificate of fitness has been notified of the licence under which the vehicle is being operated.
+*[repealed]*
+
+## History
+
+- Section 33: repealed, on 1 October 2007, by section 95(3) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -1,5 +1,7 @@
 # Section 45: Appeal to High Court on question of law
 
-- **(1)** Any party to an appeal under section 42 of this Act who is dissatisfied with the decision of the District Court as being erroneous in point of law may appeal to the High Court on that question of law.
+*[repealed]*
 
-- **(2)** Every appeal under this section shall be heard and determined in accordance with the rules of Court.
+## History
+
+- Section 45: repealed, on 1 October 2007, by section 95(3) of the Land Transport Amendment Act 2005 (2005 No 77).

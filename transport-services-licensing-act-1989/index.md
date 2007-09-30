@@ -11,15 +11,21 @@
 
 ### Part 1: Transport services licensing
 
+> Heading: repealed, on 1 October 2007, pursuant to section 95(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+> Heading: repealed, on 1 October 2007, pursuant to section 95(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+
 > The heading Requirements of rail service participants was inserted, as from 1 April 1993, by section 21 Transport Services Licensing Amendment Act (No 3) 1992 (1992 No 109).
 
 > This heading was repealed, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). It previously read Requirements of rail service participants
 
 > The heading Passenger Complaints Board was repealed, as from 10 April 1992, by section 2(2) Transport Services Licensing Amendment Act 1992 (1992 No 28).
 
-- [Section 4: Classes of transport service](sections/0004-classes-of-transport-service.md)
-- [Section 5: Transport services to be licensed](sections/0005-transport-services-to-be-licensed.md)
-- [Section 6: Application for transport service licence](sections/0006-application-for-transport-service-licence.md)
+> Heading: repealed, on 1 October 2007, pursuant to section 95(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 4: Classes of transport service](sections/0004-classes-of-transport-service.md) *(repealed)*
+- [Section 5: Transport services to be licensed](sections/0005-transport-services-to-be-licensed.md) *(repealed)*
+- [Section 6: Application for transport service licence](sections/0006-application-for-transport-service-licence.md) *(repealed)*
 - [Section 6A: Application for rail service licence](sections/0006a-application-for-rail-service-licence.md) *(repealed)*
 - [Section 6B: Proposed safety system](sections/0006b-proposed-safety-system.md) *(repealed)*
 - [Section 6C: Matters to be taken into account in considering proposed safety system](sections/0006c-matters-to-be-taken-into-account-in-considering-proposed-safety-system.md) *(repealed)*
@@ -29,48 +35,48 @@
 - [Section 6G: Procedure for variation of safety systems](sections/0006g-procedure-for-variation-of-safety-systems.md) *(repealed)*
 - [Section 6H: Relationship between this Act and Health and Safety in Employment Act 1992](sections/0006h-relationship-between-this-act-and-health-and-safety-in-employment-act.md) *(repealed)*
 - [Section 6I: Notice to be given to applicant](sections/0006i-notice-to-be-given-to-applicant.md) *(repealed)*
-- [Section 7: Public notice to be given of application for certain licences](sections/0007-public-notice-to-be-given-of-application-for-certain-licences.md)
-- [Section 8: Grant of licence](sections/0008-grant-of-licence.md)
-- [Section 9: Rights of existing licence holders and operators](sections/0009-rights-of-existing-licence-holders-and-operators.md)
+- [Section 7: Public notice to be given of application for certain licences](sections/0007-public-notice-to-be-given-of-application-for-certain-licences.md) *(repealed)*
+- [Section 8: Grant of licence](sections/0008-grant-of-licence.md) *(repealed)*
+- [Section 9: Rights of existing licence holders and operators](sections/0009-rights-of-existing-licence-holders-and-operators.md) *(repealed)*
 - [Section 9A: Rights of existing rail service operators](sections/0009a-rights-of-existing-rail-service-operators.md) *(repealed)*
-- [Section 10: Refusal to grant transport service licence](sections/0010-refusal-to-grant-transport-service-licence.md)
-- [Section 11: Revocation of transport service licence](sections/0011-revocation-of-transport-service-licence.md)
-- [Section 12: Demerit points system for operators and drivers](sections/0012-demerit-points-system-for-operators-and-drivers.md)
-- [Section 13: Director to give notice when 100 demerit points incurred](sections/0013-director-to-give-notice-when-100-demerit-points-incurred.md)
-- [Section 14: Disqualification of operator or driver where 200 demerit points incurred](sections/0014-disqualification-of-operator-or-driver-where-200-demerit-points-incurr.md)
-- [Section 15: Disqualification of transport service driver](sections/0015-disqualification-of-transport-service-driver.md)
-- [Section 16: Immediate suspension of driver in interests of public safety, etc](sections/0016-immediate-suspension-of-driver-in-interests-of-public-safety-etc.md)
-- [Section 17: Effect of disqualification or suspension of transport service driver](sections/0017-effect-of-disqualification-or-suspension-of-transport-service-driver.md)
-- [Section 18: Certificate of knowledge of law and practice required for transport service operations](sections/0018-certificate-of-knowledge-of-law-and-practice-required-for-transport-se.md)
-- [Section 18A: Area knowledge certificate required by taxi drivers](sections/0018a-area-knowledge-certificate-required-by-taxi-drivers.md)
-- [Section 19: Drivers of small passenger vehicles and vehicle recovery service vehicles to hold photographic driver identification card](sections/0019-drivers-of-small-passenger-vehicles-and-vehicle-recovery-service-vehic.md)
-- [Section 19A: Ambulance drivers](sections/0019a-ambulance-drivers.md)
-- [Section 20: Operator of small passenger service vehicle to be member of approved taxi organisation](sections/0020-operator-of-small-passenger-service-vehicle-to-be-member-of-approved-t.md)
-- [Section 21: Approved taxi organisations](sections/0021-approved-taxi-organisations.md)
-- [Section 22: Requirements relating to approved taxi organisations](sections/0022-requirements-relating-to-approved-taxi-organisations.md)
-- [Section 23: Revocation of approval of approved taxi organisation](sections/0023-revocation-of-approval-of-approved-taxi-organisation.md)
-- [Section 24: Criteria for fit and proper person test](sections/0024-criteria-for-fit-and-proper-person-test.md)
-- [Section 25: Rights of persons affected in relation to adverse decisions](sections/0025-rights-of-persons-affected-in-relation-to-adverse-decisions.md)
-- [Section 26: Transfer of licence prohibited](sections/0026-transfer-of-licence-prohibited.md)
-- [Section 27: Licence to continue in force until surrendered or revoked](sections/0027-licence-to-continue-in-force-until-surrendered-or-revoked.md)
-- [Section 28: Surrender of licences](sections/0028-surrender-of-licences.md)
-- [Section 29: Register of licences](sections/0029-register-of-licences.md)
+- [Section 10: Refusal to grant transport service licence](sections/0010-refusal-to-grant-transport-service-licence.md) *(repealed)*
+- [Section 11: Revocation of transport service licence](sections/0011-revocation-of-transport-service-licence.md) *(repealed)*
+- [Section 12: Demerit points system for operators and drivers](sections/0012-demerit-points-system-for-operators-and-drivers.md) *(repealed)*
+- [Section 13: Director to give notice when 100 demerit points incurred](sections/0013-director-to-give-notice-when-100-demerit-points-incurred.md) *(repealed)*
+- [Section 14: Disqualification of operator or driver where 200 demerit points incurred](sections/0014-disqualification-of-operator-or-driver-where-200-demerit-points-incurr.md) *(repealed)*
+- [Section 15: Disqualification of transport service driver](sections/0015-disqualification-of-transport-service-driver.md) *(repealed)*
+- [Section 16: Immediate suspension of driver in interests of public safety, etc](sections/0016-immediate-suspension-of-driver-in-interests-of-public-safety-etc.md) *(repealed)*
+- [Section 17: Effect of disqualification or suspension of transport service driver](sections/0017-effect-of-disqualification-or-suspension-of-transport-service-driver.md) *(repealed)*
+- [Section 18: Certificate of knowledge of law and practice required for transport service operations](sections/0018-certificate-of-knowledge-of-law-and-practice-required-for-transport-se.md) *(repealed)*
+- [Section 18A: Area knowledge certificate required by taxi drivers](sections/0018a-area-knowledge-certificate-required-by-taxi-drivers.md) *(repealed)*
+- [Section 19: Drivers of small passenger vehicles and vehicle recovery service vehicles to hold photographic driver identification card](sections/0019-drivers-of-small-passenger-vehicles-and-vehicle-recovery-service-vehic.md) *(repealed)*
+- [Section 19A: Ambulance drivers](sections/0019a-ambulance-drivers.md) *(repealed)*
+- [Section 20: Operator of small passenger service vehicle to be member of approved taxi organisation](sections/0020-operator-of-small-passenger-service-vehicle-to-be-member-of-approved-t.md) *(repealed)*
+- [Section 21: Approved taxi organisations](sections/0021-approved-taxi-organisations.md) *(repealed)*
+- [Section 22: Requirements relating to approved taxi organisations](sections/0022-requirements-relating-to-approved-taxi-organisations.md) *(repealed)*
+- [Section 23: Revocation of approval of approved taxi organisation](sections/0023-revocation-of-approval-of-approved-taxi-organisation.md) *(repealed)*
+- [Section 24: Criteria for fit and proper person test](sections/0024-criteria-for-fit-and-proper-person-test.md) *(repealed)*
+- [Section 25: Rights of persons affected in relation to adverse decisions](sections/0025-rights-of-persons-affected-in-relation-to-adverse-decisions.md) *(repealed)*
+- [Section 26: Transfer of licence prohibited](sections/0026-transfer-of-licence-prohibited.md) *(repealed)*
+- [Section 27: Licence to continue in force until surrendered or revoked](sections/0027-licence-to-continue-in-force-until-surrendered-or-revoked.md) *(repealed)*
+- [Section 28: Surrender of licences](sections/0028-surrender-of-licences.md) *(repealed)*
+- [Section 29: Register of licences](sections/0029-register-of-licences.md) *(repealed)*
 
 *Duties of licence holders*
 
-- [Section 30: Licence holder to notify changes to Director](sections/0030-licence-holder-to-notify-changes-to-director.md)
-- [Section 31: Requirements as to vehicles](sections/0031-requirements-as-to-vehicles.md)
-- [Section 32: Licence holder to disclose name of driver of vehicle](sections/0032-licence-holder-to-disclose-name-of-driver-of-vehicle.md)
-- [Section 33: Notification of vehicles used in transport service](sections/0033-notification-of-vehicles-used-in-transport-service.md)
-- [Section 34: Certificate of responsibility where person other than owner operates vehicle under licence](sections/0034-certificate-of-responsibility-where-person-other-than-owner-operates-v.md)
-- [Section 35: Goods service licence holder to display identification on vehicles](sections/0035-goods-service-licence-holder-to-display-identification-on-vehicles.md)
-- [Section 36: Licence holder to display identification on large passenger service vehicles, and maintain complaints register](sections/0036-licence-holder-to-display-identification-on-large-passenger-service-ve.md)
+- [Section 30: Licence holder to notify changes to Director](sections/0030-licence-holder-to-notify-changes-to-director.md) *(repealed)*
+- [Section 31: Requirements as to vehicles](sections/0031-requirements-as-to-vehicles.md) *(repealed)*
+- [Section 32: Licence holder to disclose name of driver of vehicle](sections/0032-licence-holder-to-disclose-name-of-driver-of-vehicle.md) *(repealed)*
+- [Section 33: Notification of vehicles used in transport service](sections/0033-notification-of-vehicles-used-in-transport-service.md) *(repealed)*
+- [Section 34: Certificate of responsibility where person other than owner operates vehicle under licence](sections/0034-certificate-of-responsibility-where-person-other-than-owner-operates-v.md) *(repealed)*
+- [Section 35: Goods service licence holder to display identification on vehicles](sections/0035-goods-service-licence-holder-to-display-identification-on-vehicles.md) *(repealed)*
+- [Section 36: Licence holder to display identification on large passenger service vehicles, and maintain complaints register](sections/0036-licence-holder-to-display-identification-on-large-passenger-service-ve.md) *(repealed)*
 
 *Transport service rules*
 
-- [Section 37: Small passenger service rules](sections/0037-small-passenger-service-rules.md)
-- [Section 38: Vehicle recovery service rules](sections/0038-vehicle-recovery-service-rules.md)
-- [Section 39: Rental service rules](sections/0039-rental-service-rules.md)
+- [Section 37: Small passenger service rules](sections/0037-small-passenger-service-rules.md) *(repealed)*
+- [Section 38: Vehicle recovery service rules](sections/0038-vehicle-recovery-service-rules.md) *(repealed)*
+- [Section 39: Rental service rules](sections/0039-rental-service-rules.md) *(repealed)*
 
 *Requirements of rail service participants*
 
@@ -98,11 +104,11 @@
 
 *Appeals*
 
-- [Section 42: Appeal to District Court](sections/0042-appeal-to-district-court.md)
-- [Section 43: Procedure](sections/0043-procedure.md)
-- [Section 44: Decision of Director to continue in force pending appeal, etc](sections/0044-decision-of-director-to-continue-in-force-pending-appeal-etc.md)
-- [Section 45: Appeal to High Court on question of law](sections/0045-appeal-to-high-court-on-question-of-law.md)
-- [Section 46: Further appeal to Court of Appeal](sections/0046-further-appeal-to-court-of-appeal.md)
+- [Section 42: Appeal to District Court](sections/0042-appeal-to-district-court.md) *(repealed)*
+- [Section 43: Procedure](sections/0043-procedure.md) *(repealed)*
+- [Section 44: Decision of Director to continue in force pending appeal, etc](sections/0044-decision-of-director-to-continue-in-force-pending-appeal-etc.md) *(repealed)*
+- [Section 45: Appeal to High Court on question of law](sections/0045-appeal-to-high-court-on-question-of-law.md) *(repealed)*
+- [Section 46: Further appeal to Court of Appeal](sections/0046-further-appeal-to-court-of-appeal.md) *(repealed)*
 
 ### Part 2: Registration of road, rail, and other passenger services
 
@@ -156,7 +162,7 @@
 
 ### Schedules
 
-- [Schedule 1: Exempt transport services and vehicles](schedules/0001-exempt-transport-services-and-vehicles.md)
-- [Schedule 2: Demerit points](schedules/0002-demerit-points.md)
-- [Schedule 3: Transport service rules](schedules/0003-transport-service-rules.md)
-- [Schedule 4: Transitional Licensing Authority](schedules/0004-transitional-licensing-authority.md)
+- [Schedule 1: Exempt transport services and vehicles](schedules/0001-exempt-transport-services-and-vehicles.md) *(repealed)*
+- [Schedule 2: Demerit points](schedules/0002-demerit-points.md) *(repealed)*
+- [Schedule 3: Transport service rules](schedules/0003-transport-service-rules.md) *(repealed)*
+- [Schedule 4: Transitional Licensing Authority](schedules/0004-transitional-licensing-authority.md) *(repealed)*

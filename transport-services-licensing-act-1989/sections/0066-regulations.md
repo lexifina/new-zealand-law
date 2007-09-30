@@ -14,11 +14,11 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(cc)**
 
-- **(cd)** Empowering the Director to prescribe tests for the purpose of the issue of an area knowledge certificate under section 18A of this Act; and authorising the Director, in such circumstances as may be specified in the regulations, to require an applicant for or the holder of an area knowledge certificate to undergo such prescribed tests as the Director may specify in writing, including (but not limited to) a second or subsequent test:
+- **(cd)**
 
 - **(d)** Providing for the furnishing by any person in relation to any transport service carried on by the person of information relating to that service, and prescribing the nature of the information and the form, manner, and time in or at which it is to be furnished:
 
-- **(e)** Prescribing the matters to be entered in any register of complaints required to be kept pursuant to section 36 of this Act or to any rule set out in Schedule 3 to this Act, and the manner in which such matters are to be entered:
+- **(e)**
 
 - **(f)** Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
@@ -27,4 +27,6 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - Paragraph (a) was repealed, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 - Paragraphs (ca) to (cd) were inserted, as from 1 April 1993, by section 26 Transport Services Licensing Amendment Act (No 3) 1992 (1992 No 109).
 - Paragraphs (ca), (cb) and (cc) were repealed, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 66(cd): repealed, on 1 October 2007, by section 95(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 66(e): repealed, on 1 October 2007, by section 95(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 66 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word Director for the words Secretary and Secretary for Transport, wherever either term occurred.

@@ -1,5 +1,7 @@
 # Section 39: Rental service rules
 
-- **(1)** The rules set out in Part 3 of Schedule 3 to this Act shall apply in respect of every rental service operated under a rental licence.
+*[repealed]*
 
-- **(2)** Every holder of a rental service licence who acts in contravention of or fails to comply with any such rule commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
+## History
+
+- Section 39: repealed, on 1 October 2007, by section 95(3) of the Land Transport Amendment Act 2005 (2005 No 77).
