@@ -209,7 +209,7 @@
 - [Section 106B: Extent to which attachment orders bind the Crown](sections/0106b-extent-to-which-attachment-orders-bind-the-crown.md)
 - [Section 106C: Statement of salary or wages paid](sections/0106c-statement-of-salary-or-wages-paid.md)
 - [Section 106D: Transfer of enforcement to another District Court](sections/0106d-transfer-of-enforcement-to-another-district-court.md)
-- [Section 106E: Restriction on imprisonment](sections/0106e-restriction-on-imprisonment.md)
+- [Section 106E: Restrictions on alternative sentences](sections/0106e-restrictions-on-alternative-sentences.md)
 - [Section 106F: Review of Registrar's decision](sections/0106f-review-of-registrar-s-decision.md)
 
 ### Part 4: Appeals

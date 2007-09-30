@@ -4,7 +4,7 @@
 
 - **(2)**
 
-- **(3)** If a defendant is, on the non-payment of a fine, subject to a sentence of community work and a probation officer receives written notice from a Registrar that the fine in respect of which the sentence was imposed has been paid, the probation officer must direct that the defendant is no longer subject to that sentence in respect of the fine.
+- **(3)** If a defendant is, on the non-payment of a fine, subject to a sentence of community work, community detention, or home detention and a probation officer receives written notice from a Registrar that the fine in respect of which the sentence was imposed has been paid, the probation officer must direct that the defendant is no longer subject to that sentence in respect of the fine.
 
 - **(4)**
 
@@ -18,6 +18,7 @@
 - Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting prison for penal institution in both places it appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting manager for Superintendent in both places it appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Subsection (2) was repealed, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 91(3): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (4) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting sentence of community work and a probation officer for community service order and the probation officer supervising the sentence. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (4) was repealed, as from 9 October 2006, by section 19 Summary Proceedings Amendment Act 2006 (2006 No 13).

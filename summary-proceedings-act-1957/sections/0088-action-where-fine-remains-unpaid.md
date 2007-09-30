@@ -78,9 +78,9 @@
 
   - **(b)** Subject to section 106E of this Act, direct that a warrant of commitment in the prescribed form be issued; or
 
-  - **(ba)**
+  - **(ba)** subject to sections 80A to 80ZM of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of home detention; or
 
-  - **(bb)**
+  - **(bb)** subject to sections 69B to 69M and sections 70 to 80 of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of community detention; or
 
   - **(c)** subject to sections 55 to 80 of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to community work; or
 
@@ -100,7 +100,7 @@
 
 - **(3AAA)** No Community Magistrate may direct, under subsection (3)(b), the issue of a warrant of commitment; but, in any case where a Community Magistrate considers the issue of such a warrant to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections 45 to 59 of this Act, so far as they are applicable and with the necessary modifications, apply.
 
-- **(3AAB)**
+- **(3AAB)** No Community Magistrate may sentence a defendant to a sentence of home detention under subsection (3)(ba); but in any case where a Community Magistrate considers such a sentence to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections 45 to 59, so far as they are applicable and with the necessary modifications, apply.
 
 - **(3AA)** Notwithstanding anything in subsection (3) of this section, where—
 
@@ -108,13 +108,13 @@
 
   - **(b)** At the date of the commission of the offence, the defendant was a young person within the meaning of that Act,—
 
-  a period of imprisonment must not be imposed under subsection (3) of this section on the defendant in respect of the fine.
+  a period of imprisonment or sentence of home detention must not be imposed under subsection (3) of this section on the defendant in respect of the fine.
 
 - **(3A)** Where a District Court Judge or Community Magistrate exercises any power conferred by subsection (3) of this section and considers it appropriate to do so, he or she may also make an order under subsection (9) of this section for the return of the defendant.
 
 - **(4)**
 
-- **(5)** A warrant of commitment, or a sentence of community work, may be issued or imposed under this section notwithstanding that the defendant was not liable to be imprisoned on the determination of the information or complaint in respect of which the fine was imposed.
+- **(5)** A warrant of commitment, or a sentence of community work, community detention, or home detention, may be issued or imposed under this section notwithstanding that the defendant was not liable to be imprisoned on the determination of the information or complaint in respect of which the fine was imposed.
 
 - **(6)** Any warrant of commitment directed to be issued under this section may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
 
@@ -149,6 +149,8 @@
 - Subsection (3) was amended, as from 8 January 1995, by section 47(1) Children, Young Persons, and their Families Amendment Act 1994 (1994 No 121) by inserting the words Subject to subsection (3AA) of this section,. *See* section 47(3) and (4) of that Act.
 - Subsection (3) was amended, as from 30 June 1998, by section 21(4) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting or Community Magistrate.
 - Subsection (3)(a) was amended, as from 1 November 1998, by section 24(2) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by substituting more for both.
+- Section 88(3)(ba): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 88(3)(bb): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3)(c) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (3)(c) was amended, as from 9 October 2006, by section 17(2) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting 55 to 80 for 56 to 77. *See* section 40 of that Act for the transitional provisions.
 - Subsection (3)(d) and (e) were repealed, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
@@ -158,11 +160,14 @@
 - Subsection (3AAA) was inserted, as from 30 June 1998, by section 21(5) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Subsection (3AAA) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by omitting or impose, under subsection (3)(e), a sentence of corrective training. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (3AAA) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by omitting the words or the imposition of such a sentence. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 88(3AAB): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 88(3AA): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3AA) was inserted, as from 8 January 1995, by section 47(2) Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121). *See* section 47(3) and (4) of that Act.
 - Subsection (3AA) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting a period of imprisonment must not for neither a period of imprisonment nor a sentence of corrective training shall. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (3A) was inserted, as from 1 September 1993, by section 14 Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Subsection (3A) was amended, as from 30 June 1998, by section 21(6) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting or Community Magistrate.
 - Subsection (4) was repealed, as from 1 November 1998, by section 24(4) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 88(5): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (5) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting or a sentence of community work for or a sentence of community service, periodic detention, or corrective training. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (8) was substituted, as from 1 September 1993, by section 14 Summary Proceedings Amendment Act 1993 (1993 No 47).
 - Subsections (9) to (12) were inserted, as from 1 September 1993, by section 14 Summary Proceedings Amendment Act 1993 (1993 No 47).

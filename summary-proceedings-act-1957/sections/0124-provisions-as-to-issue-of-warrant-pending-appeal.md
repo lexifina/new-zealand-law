@@ -4,7 +4,7 @@
 
 - **(2)** Where notice of appeal has been given and the defendant is released on bail before the warrant of commitment is executed, the warrant shall be suspended until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted or the Registrar of the High Court has certified that it has been dismissed for non-prosecution.
 
-- **(3)** Where under any determination in respect of which either party appeals the Court has sentenced the defendant to supervision, the term of the sentence specified shall cease to run on the day notice of appeal is filed.
+- **(3)** Where under any determination in respect of which either party appeals the Court has sentenced the defendant to supervision, intensive supervision, community detention, or home detention, the term of the sentence specified shall cease to run on the day notice of appeal is filed.
 
 - **(3A)** Where under any determination in respect of which either party appeals the Court has sentenced the defendant to community work, the sentence ceases to run on the day notice of appeal is filed.
 
@@ -25,6 +25,7 @@
 ## History
 
 - Subsections (1) and (3) were amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting either party appeals for the defendant appeals.
+- Section 124(3): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3) was amended by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting sentenced the defendant to supervision, the term of the sentence for released the defendant on probation, the term of probation.
 - Subsection (3A) was inserted by section 15 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Subsection (3A) was amended by section 29(1) Criminal Justice Amendment Act 1980 (1980 No 21) by inserting (including any period of probation ordered as part of the sentence).
