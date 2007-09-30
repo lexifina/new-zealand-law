@@ -19,7 +19,7 @@
 - [Section 10: Removal of trustee](sections/0010-removal-of-trustee.md)
 - [Section 11: Manager to send audited accounts annually](sections/0011-manager-to-send-audited-accounts-annually.md)
 - [Section 12: Implied provisions in trust deed](sections/0012-implied-provisions-in-trust-deed.md)
-- [Section 12A: Implied provision in trust deed of portfolio investment entity](sections/0012a-implied-provision-in-trust-deed-of-portfolio-investment-entity.md) *(repealed)*
+- [Section 12A: Implied provision in trust deed of portfolio investment entity](sections/0012a-implied-provision-in-trust-deed-of-portfolio-investment-entity.md)
 - [Section 13: Certificate of interest to be issued](sections/0013-certificate-of-interest-to-be-issued.md) *(repealed)*
 - [Section 14: Duty of manager with respect to subscriptions](sections/0014-duty-of-manager-with-respect-to-subscriptions.md)
 - [Section 15: Subscriptions, etc to become subject to trusts](sections/0015-subscriptions-etc-to-become-subject-to-trusts.md)

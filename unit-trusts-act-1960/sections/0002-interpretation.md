@@ -32,7 +32,7 @@
 
 > Nominee: this definition was inserted, as from 3 June 1998, by section 2(1) Unit Trusts Amendment Act 1998 (1998 No 64).
 
-  **portfolio investment entity**
+  **portfolio investment entity** means a portfolio investment entity within the meaning of the Income Tax Act 2004
 
   **Registrar** means the Registrar of Companies; and includes the Deputy Registrar of Companies
 
@@ -97,3 +97,7 @@
 > Unit trust: paragraph (h) was inserted, as from 1 April 1991, by section 77 National Provident Fund Restructuring Act 1990 (1990 No 126).
 
 - **(2)** Section 63 of the Companies Act 1955 shall apply to interests in a unit trust as if they were shares.
+
+## History
+
+- Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 246 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
