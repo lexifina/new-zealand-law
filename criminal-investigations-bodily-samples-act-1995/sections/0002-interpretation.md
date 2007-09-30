@@ -92,10 +92,6 @@
 
   **Forensic comparison** means the comparison of a DNA profile stored in a DNA profile databank with another DNA profile, where that comparison is undertaken for the purpose of confirming or disproving the involvement of any person in the commission of an offence
 
-  **home detention** has the same meaning as in section 4(1) of the Sentencing Act 2002
-
-> home detention: this definition was inserted, as from 15 April 2004, by section 5(6) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-
   **independent adult**, in relation to a suspect under the age of 17 years who has consented to the taking of a bodily sample as a result of a suspect request or a Part 2A request and who has elected to take a buccal sample himself or herself, means,—
 
   - **(a)** if a parent or other person having the care of the suspect is present under section 50(1)(b), that parent or person; or
@@ -217,3 +213,8 @@
 - **(2)** For the purposes of this Act, 2 offences are related to one another if the elements of the 2 offences comprise substantially the same act or omission.
 
 - **(3)**
+
+## History
+
+- Section 2(1) *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- home detention: this definition was inserted, as from 15 April 2004, by section 5(6) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).

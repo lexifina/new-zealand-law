@@ -34,7 +34,7 @@
 
   - **(a)** serving a sentence of imprisonment by way of home detention; or
 
-  - **(ab)**
+  - **(ab)** subject to residential restrictions imposed under section 15 of the Parole Act 2002
 
   - **(b)** detained in a prison subject to an interim recall order.
 
@@ -44,4 +44,5 @@
 - Subsection (1)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Subsection (1)(c) was substituted, as from 1 September 2004, by section 50(3) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
 - Subsection (1)(d) was inserted, as from 1 September 2004, by section 50(3) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 4A(3)(ab): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (3)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).

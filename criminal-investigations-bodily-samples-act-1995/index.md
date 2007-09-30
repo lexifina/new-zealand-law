@@ -169,7 +169,7 @@
 - [Section 45: Judge may issue warrant for arrest and detention](sections/0045-judge-may-issue-warrant-for-arrest-and-detention.md)
 - [Section 45A: Form and effect of warrant for arrest and detention](sections/0045a-form-and-effect-of-warrant-for-arrest-and-detention.md)
 - [Section 46: Person in custody to attend to give bodily sample](sections/0046-person-in-custody-to-attend-to-give-bodily-sample.md)
-- [Section 46A: Home detainee to attend to give bodily sample](sections/0046a-home-detainee-to-attend-to-give-bodily-sample.md)
+- [Section 46A: Person detained or required to remain at residence to attend to give bodily sample](sections/0046a-person-detained-or-required-to-remain-at-residence-to-attend-to-give-b.md)
 - [Section 47: Variation by Judge on application of place and date for taking sample](sections/0047-variation-by-judge-on-application-of-place-and-date-for-taking-sample.md)
 
 *Procedure for taking bodily samples*

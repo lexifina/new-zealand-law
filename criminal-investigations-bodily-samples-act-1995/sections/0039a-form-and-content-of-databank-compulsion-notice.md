@@ -28,18 +28,21 @@
 
   - **(l)** any other particulars that may be prescribed.
 
-- **(3)** If a databank compulsion notice is issued in relation to a person who is serving a sentence by way of home detention, the notice must contain—
+- **(3)** If a databank compulsion notice is issued in relation to a person who is serving a sentence of imprisonment by way of home detention or a sentence of home detention imposed under section 80A of the Sentencing Act 2002, or is on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002, the notice must contain—
 
   - **(a)** the particulars in subsection (2)(a) and (d) to (l); but
 
   - **(b)** instead of the particulars in subsection (2)(b) and (c), the following particulars:
 
-    - **(i)** a statement that the person must give a bodily sample at the residence at which the person is detained; and
+    - **(i)** a statement that the person must give a bodily sample at the residence at which the person is detained or is required to remain; and
 
     - **(ii)** a statement that the person and a member of the police may not agree to vary the place at which the sample is to be given, but may agree to vary the date on which the person is to attend to give the sample to a date earlier than the date specified in the notice.
 
-- **(4)** Despite subsection (3)(b)(i), a commissioned officer of the police may state in a databank compulsion notice that a person serving a sentence by way of home detention may give a bodily sample at a place other than the residence at which the person is detained, if the commissioned officer of the police issuing the notice is of the view that it is necessary to do so on account of the person's health.
+- **(4)** Despite subsection (3)(b)(i), a commissioned officer of the police may state in a databank compulsion notice that a person may give a bodily sample at a place other than the residence at which the person is detained or is required to remain, if the commissioned officer of the police issuing the notice is of the view that it is necessary to do so on account of the person's health.
 
 ## History
 
 - Sections 39A to 39D were inserted, as from 15 April 2004, by section 23 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 39A(3): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 39A(3)(b)(i): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 39A(4): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
