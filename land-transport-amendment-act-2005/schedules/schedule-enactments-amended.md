@@ -2,7 +2,7 @@
 
 *Made under s 95(5)-(12)*
 
-### 1: Acts amended when Act receives Royal assent
+### Part 1: Acts amended when Act receives Royal assent
 
 ### Crown Entities Act 2004 (2004 No 115)
 
@@ -72,7 +72,7 @@ Add to the definition of *motor vehicle* in section 2(1) the word ; or and also 
 
 Repeal paragraph (d) of the definition of *vehicle* in section 2(1).
 
-### 2: Acts amended when specified by Order in Council
+### Part 2: Acts amended when specified by Order in Council
 
 ### Education Act 1964 (1964 No 135)
 
@@ -98,7 +98,7 @@ Omit from the item relating to medical details in the third column of Schedule 5
 
 Omit from the definition of the terms *passenger service vehicle* and *small passenger service vehicle* in section 2 the expression Transport Services Licensing Act 1989 and substitute the expression Land Transport Act 1998.
 
-### 3: Regulations amended when Act receives Royal assent
+### Part 3: Regulations amended when Act receives Royal assent
 
 ### Health and Safety in Employment (Prescribed Matters) Regulations 2003 (SR 2003/90)
 
@@ -166,7 +166,7 @@ In this Part of these regulations, **motor vehicle**—
 
 - **(b)** does not include a vehicle that the Director has declared is not a motor vehicle under section 168A of the Land Transport Act 1998.
 
-### 4: Regulations amended when specified by Order in Council
+### Part 4: Regulations amended when specified by Order in Council
 
 ### Auckland International Airport By-Laws Approval Order 1989 (SR 1989/369)
 
@@ -202,7 +202,7 @@ Omit from the definition of *large passenger service vehicle* in regulation 2(1)
 
 Omit from the definition of *small passenger service vehicle* in regulation 2(1) the expression Transport Services Licensing Act 1989 and substitute the expression Land Transport Act 1998.
 
-### 5: Regulations amended on 16 January 2006 or on earlier date specified by Order in Council
+### Part 5: Regulations amended on 16 January 2006 or on earlier date specified by Order in Council
 
 ### Land Transport (Assessment Centre and Accident Report Fees) Regulations 1998 (SR 1998/448)
 
@@ -276,7 +276,7 @@ Add to clause 4(b) in Part 2 of Schedule 4:
 
 Omit from clause 13(a) in Part 2 of Schedule 4 the expression 28 and substitute the expression 10.
 
-### 6: Land Transport Rules amended when Act receives Royal assent
+### Part 6: Land Transport Rules amended when Act receives Royal assent
 
 ### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
 
@@ -706,7 +706,7 @@ Add to the definition of *motor vehicle* in Part 2:
 
 - **(h)** a mobility device.
 
-### 7: Land Transport Rules amended when specified by Order in Council
+### Part 7: Land Transport Rules amended when specified by Order in Council
 
 ### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
 
@@ -754,7 +754,7 @@ Add to clause 93:
 
 - **(f)** work time and fatigue management courses for the purposes of Part 4B of the Act.
 
-### 8: Land Transport Rules amended on 16 January 2006 or on earlier date specified in Order in Council
+### Part 8: Land Transport Rules amended on 16 January 2006 or on earlier date specified in Order in Council
 
 ### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
 

@@ -4,9 +4,9 @@
 
 - **(2)** Section 118(3) of the principal Act is amended by—
 
-  - **(a)** inserting, after the expression subsection (2), the words *or subsection (6)* ; and
+  - **(a)** inserting, after the expression subsection (2), the words or subsection (6) ; and
 
-  - **(b)** inserting, after the word hirer, the words *or licence holder*.
+  - **(b)** inserting, after the word hirer, the words or licence holder.
 
 - **(3)** Section 118 of the principal Act is amended by adding the following subsection:
 

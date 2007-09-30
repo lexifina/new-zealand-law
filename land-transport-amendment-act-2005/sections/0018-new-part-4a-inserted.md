@@ -42,7 +42,7 @@ The holder of a transport service licence under which a taxi is operated and the
 
   - **(b)** to ensure that the public is protected from serious or organised criminal activity.
 
-- **(2)** (2) For the purpose of determining whether or not a person is a fit and proper person for any of the purposes of this Part, the Director may consider, and may give any relative weight that the Director thinks fit having regard to the degree and nature of the person's involvement in any transport service, to the following matters:
+- **(2)** For the purpose of determining whether or not a person is a fit and proper person for any of the purposes of this Part, the Director may consider, and may give any relative weight that the Director thinks fit having regard to the degree and nature of the person's involvement in any transport service, to the following matters:
 
   - **(a)** the person's criminal history (if any):
 
