@@ -119,6 +119,8 @@
 
 > The heading Breath-alcohol and blood-alcohol offences were substituted, as from 11 December 1988, by section 7 Transport Amendment Act (No 2) 1988 (1988 No 170).
 
+> Heading: repealed, on 1 October 2007, pursuant to section 93 of the Land Transport Amendment Act 2005 (2005 No 77).
+
 - [Section 52: Speed limits](sections/0052-speed-limits.md) *(repealed)*
 - [Section 52A: Saving of existing speed limits](sections/0052a-saving-of-existing-speed-limits.md)
 - [Section 53: Exemption from speed limits of Police, traffic officers, and ambulance and fire-brigade drivers](sections/0053-exemption-from-speed-limits-of-police-traffic-officers-and-ambulance-a.md) *(repealed)*
@@ -183,9 +185,9 @@
 
 *Driving hours and logbooks*
 
-- [Section 70B: Driving hours](sections/0070b-driving-hours.md)
-- [Section 70C: Driver logbooks](sections/0070c-driver-logbooks.md)
-- [Section 70D: Offences and proceedings concerning logbooks and driving hours](sections/0070d-offences-and-proceedings-concerning-logbooks-and-driving-hours.md)
+- [Section 70B: Driving hours](sections/0070b-driving-hours.md) *(repealed)*
+- [Section 70C: Driver logbooks](sections/0070c-driver-logbooks.md) *(repealed)*
+- [Section 70D: Offences and proceedings concerning logbooks and driving hours](sections/0070d-offences-and-proceedings-concerning-logbooks-and-driving-hours.md) *(repealed)*
 
 *Hazardous substances*
 

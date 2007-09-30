@@ -222,16 +222,6 @@
 
 ### 9: Offences against Land Transport Act 1998
 
-> The second item in Part 9, relating to section 17 Transport (Vehicle and Driver Registration and Licensing) Act 1986, was inserted, as from 1 April 1993, by section 39(4) Transport Amendment Act (No 3) 1992 (1992 No 108).
-
-> The Infringement Fee in respect of the final item in Part 9 was amended from 50 to 500, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-
-> Parts 1, 2, 5, 7, 8, 9, and 10 were substituted, as from 1 March 1999, by section 215(2) Land Transport Act 1998 (1998 No 110).
-
-> The item relating to section 36A(1)(b) was inserted, as from 2 May 2003, by section 11 Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
-
-> The item relating to section 42(1) was inserted, as from 22 June 2005, by section 94(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
 | Section | Brief Description of Offence | Infringement Fee $ |
 | --- | --- | --- |
 | 31(1)(a) | Driving without appropriate current driver licence | 400 |
@@ -250,6 +240,19 @@
 | 52(1)(c) or (d) | Failing to comply with direction or requirement concerning off-loading of heavy motor vehicle or securing of load on heavy motor vehicle | 750 |
 | 52(1)(c) | Failing to comply with direction to stop heavy motor vehicle or to drive heavy motor vehicle to weighing device | 1000 |
 | 53(1) | Obstruction, etc, in relation to inspection of vehicle required to have evidence of vehicle inspection or certificate of loading | 370 |
+| 79M | Failure to pay passenger service fares | 150 |
+
+> The second item in Part 9, relating to section 17 Transport (Vehicle and Driver Registration and Licensing) Act 1986, was inserted, as from 1 April 1993, by section 39(4) Transport Amendment Act (No 3) 1992 (1992 No 108).
+
+> The Infringement Fee in respect of the final item in Part 9 was amended from 50 to 500, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
+
+> Parts 1, 2, 5, 7, 8, 9, and 10 were substituted, as from 1 March 1999, by section 215(2) Land Transport Act 1998 (1998 No 110).
+
+> The item relating to section 36A(1)(b) was inserted, as from 2 May 2003, by section 11 Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+
+> The item relating to section 42(1) was inserted, as from 22 June 2005, by section 94(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+
+> Schedule 2 Part 9 item 79M: added, on 1 October 2007, by section 94(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 
 ### 10: Other offences
 

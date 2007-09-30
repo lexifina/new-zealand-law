@@ -209,11 +209,7 @@
 
 > Goods: this definition was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
-  **Goods service**, and **goods service licence** have the same meanings as in section 2 of the Transport Services Licensing Act 1989
-
-> Goods service: this definition was repealed, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
-
-> Goods service and goods service licence: this definition was inserted, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
+  **Goods service**, and **goods service licence** have the same meanings as in section 2 of the Land Transport Act 1998
 
   **Goods-service vehicle** means a motor vehicle designed exclusively or principally for the carriage of goods but does not include a tractor
 
@@ -311,9 +307,7 @@
 
 > Land Transport Fund: this definition was repealed, as from 1 July 1996, by section 29 Transit New Zealand Amendment Act 1995 (1995 No 42).
 
-  **Large passenger service vehicle** has the same meaning as in section 2 of the Transport Services Licensing Act 1989
-
-> Large passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(4) Transport Amendment Act 1989 (1989 No 77).
+  **Large passenger service vehicle** has the same meaning as in section 2 of the Land Transport Act 1998
 
   **Licensing Appeal Authority**
 
@@ -459,9 +453,7 @@
 
 > Parking warden: this definition was inserted, as from 1 August 1987, by section 2(5) Transport Amendment Act 1987 (1987 No 96).
 
-  **Passenger service**, **passenger service licence**, and **passenger service vehicle** have the same meanings as in section 2 of the Transport Services Licensing Act 1989
-
-> Passenger service and Passenger service vehicle: these definitions were substituted, as from 1 November 1989, by section 2 Transport Amendment Act 1989 (1989 No 77).
+  **Passenger service**, **passenger service licence**, and **passenger service vehicle** have the same meanings as in section 2 of the Land Transport Act 1998
 
   **Pedestrian-controlled machine** means a vehicle (not designed for the carriage of persons or goods) controlled by a pedestrian and designed exclusively to perform some mechanical operation by means of machinery either forming an integral part of, or permanently attached to, the vehicle
 
@@ -497,9 +489,7 @@
 
 > Rental car: this definition was repealed, as from 1 November 1989, by section 2(6) Transport Amendment Act 1989 (1989 No 77).
 
-  **Rental service**, **rental service licence**, and **rental service vehicle** have the same meanings as in section 2 of the Transport Services Licensing Act 1989
-
-> Rental service, rental service licence, and rental service vehicle: these definitions were substituted, as from 1 November 1989, by section 2(6) Transport Amendment Act 1989 (1989 No 77) for the definitions rental service, and rental vehicle.
+  **Rental service**, **rental service licence**, and **rental service vehicle** have the same meanings as in section 2 of the Land Transport Act 1998
 
   **Road** has the same meaning as it has in section 2(1) of the Land Transport Act 1998
 
@@ -523,9 +513,7 @@
 
 > Service: this definition was substituted for the definition of Service or transport service, as from 1 November 1989, by section 2(7) Transport Amendment Act 1989 (1989 No 77).
 
-  **Small passenger service vehicle** has the same meaning as in section 2 of the Transport Services Licensing Act 1989
-
-> Small passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(7) Transport Amendment Act 1989 (1989 No 77).
+  **Small passenger service vehicle** has the same meaning as in section 2 of the Land Transport Act 1998
 
   **Speeding offence** and **speed limit** have the same meanings as they have in section 2(1) of the Land Transport Act 1998
 
@@ -611,9 +599,7 @@
 
 > Transit New Zealand: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118).
 
-  **Transport service**, **transport service licence**, and **transport service vehicle** have the same meanings as in section 2 of the Transport Services Licensing Act 1989
-
-> Transport service, transport service licence, and transport service vehicle: this definition was substituted for the definition of transport licence, as from 1 November 1989, by section 2(8) Transport Amendment Act 1989 (1989 No 77).
+  **Transport service**, **transport service licence**, and **transport service vehicle** have the same meanings as in section 2 of the Land Transport Act 1998
 
   **Trolley omnibus**
 
@@ -639,9 +625,7 @@
 
 > Vehicle: this definition was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
-  **Vehicle recovery service**, **vehicle recovery service licence**, and **vehicle recovery service vehicle** have the same meanings as in section 2 of the Transport Services Licensing Act 1989
-
-> Vehicle recovery service, vehicle recovery service licence, and vehicle recovery service vehicle: this definition was inserted, as from 1 November 1989, by section 2(9) Transport Amendment Act 1989 (1989 No 77).
+  **Vehicle recovery service**, **vehicle recovery service licence**, and **vehicle recovery service vehicle** have the same meanings as in section 2 of the Land Transport Act 1998
 
   **Waybill**
 
@@ -663,6 +647,21 @@
 
 ## History
 
+- Section 2(1) *goods service* and *goods service licence*: amended, on 1 October 2007, by section 91(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Goods service: this definition was repealed, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
+- Goods service and goods service licence: this definition was inserted, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
+- Large passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(4) Transport Amendment Act 1989 (1989 No 77).
+- Section 2(1) *large passenger service vehicle*: amended, on 1 October 2007, by section 91(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passenger service*, *passenger service licence*, and *passenger service vehicle*: amended, on 1 October 2007, by section 91(4) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Passenger service and Passenger service vehicle: these definitions were substituted, as from 1 November 1989, by section 2 Transport Amendment Act 1989 (1989 No 77).
+- Rental service, rental service licence, and rental service vehicle: these definitions were substituted, as from 1 November 1989, by section 2(6) Transport Amendment Act 1989 (1989 No 77) for the definitions rental service, and rental vehicle.
+- Section 2(1) *rental service*, *rental service licence*, and *rental service vehicle*: amended, on 1 October 2007, by section 91(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *small passenger service vehicle*: amended, on 1 October 2007, by section 91(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Small passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(7) Transport Amendment Act 1989 (1989 No 77).
+- Transport service, transport service licence, and transport service vehicle: this definition was substituted for the definition of transport licence, as from 1 November 1989, by section 2(8) Transport Amendment Act 1989 (1989 No 77).
+- Section 2(1) *transport service*, *transport service licence*, and *transport service vehicle*: amended, on 1 October 2007, by section 91(8) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Vehicle recovery service, vehicle recovery service licence, and vehicle recovery service vehicle: this definition was inserted, as from 1 November 1989, by section 2(9) Transport Amendment Act 1989 (1989 No 77).
+- Section 2(1) *vehicle recovery service*, *vehicle recovery service licence*, and *vehicle recovery service vehicle*: amended, on 1 October 2007, by section 91(9) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2 was substituted, as from 20 October 1972, by section 2(1) Transport Amendment Act 1972 (1972 No 129).
 - Subsection (2) was repealed, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 - Subsection (3) was repealed, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
