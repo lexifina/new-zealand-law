@@ -10,7 +10,15 @@
 
     - **(i)** the supervision or oversight of a complainant while the complainant carries or carried out his or her sentence or order; or
 
-    - **(ii)** the monitoring of a complainant while the complainant is or was on home detention; or
+    - **(ii)** the monitoring of a complainant while the complainant is or was—
+
+      - **(A)** serving a sentence of imprisonment by way of home detention:
+
+      - **(B)** serving a sentence of home detention imposed under section 80A of the Sentencing Act 2002:
+
+      - **(C)** serving a sentence of community detention:
+
+      - **(D)** on parole subject to residential restrictions imposed under section 15 of the Parole Act 2002; or
 
     - **(iii)** the performance of any escort or courtroom custodial duties in relation to the complainant; and
 
@@ -23,3 +31,7 @@
   - **(b)** any further action that the inspector proposes to take in respect of the complaint.
 
 - **(4)** An inspector must keep records of every complaint that the inspector receives and deals with.
+
+## History
+
+- Section 156(2)(b)(ii): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

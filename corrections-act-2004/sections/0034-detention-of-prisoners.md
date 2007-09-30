@@ -1,6 +1,6 @@
 # Section 34: Detention of prisoners
 
-- **(1)** A person who is sentenced to imprisonment (other than a person who is on home detention) must serve the sentence in a corrections prison.
+- **(1)** A person who is sentenced to imprisonment (other than a person who is serving a sentence of imprisonment on home detention) must serve the sentence in a corrections prison.
 
 - **(2)** Despite subsection (1), any person sentenced to imprisonment may be detained in a police jail on 1 or more occasions for a period not exceeding—
 
@@ -37,3 +37,7 @@
 - **(6)** The chief executive must consult with the Commissioner of Police before exercising the power conferred by subsection (5)(b).
 
 - **(7)** In this section, references to persons sentenced to imprisonment include references to persons committed to prison or otherwise liable to be detained in custody, except for the purposes of any remand pending or during trial or sentence.
+
+## History
+
+- Section 34(1): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

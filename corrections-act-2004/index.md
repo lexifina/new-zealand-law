@@ -19,6 +19,8 @@
 
 #### Subpart 1: Statutory roles and responsibilities
 
+> Heading: substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+
 
 *Minister, chief executive, and Commissioner of Police*
 
@@ -43,7 +45,7 @@
 - [Section 22: Protection of members of Armed Forces](sections/0022-protection-of-members-of-armed-forces.md)
 - [Section 23: Restrictions on exercise of certain powers](sections/0023-restrictions-on-exercise-of-certain-powers.md)
 
-*Persons with powers and functions in relation to administration of community-based sentences, conditions of release, parole, or home detention*
+*Persons with powers and functions in relation to administration of community-based sentences, sentences of home detention, conditions of release, parole, or sentences of imprisonment served on home detention*
 
 - [Section 24: Probation officers](sections/0024-probation-officers.md)
 - [Section 25: Functions of probation officers](sections/0025-functions-of-probation-officers.md)

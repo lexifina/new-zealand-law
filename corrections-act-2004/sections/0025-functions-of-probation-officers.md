@@ -2,7 +2,7 @@
 
 - **(1)** It is the function of every probation officer—
 
-  - **(a)** to supervise all persons placed under the officer's supervision under a sentence of supervision or while on home detention under subpart 2 of Part 1 of the Parole Act 2002, and to ensure that the conditions of the sentence or of the release are complied with:
+  - **(a)** to supervise all persons placed under the officer's supervision under a sentence of supervision or intensive supervision or community detention or home detention, or while serving a sentence of imprisonment on home detention, and to ensure that the conditions of the sentence or of the release are complied with:
 
   - **(ab)** to supervise all persons placed under the officer's supervision under an extended supervision order made under Part 1A of the Parole Act 2002, and to ensure that the conditions of the order are complied with:
 
@@ -10,9 +10,9 @@
 
   - **(ad)** to supervise offenders released on compassionate release under section 41 of the Parole Act 2002 and to ensure that the conditions of release (if any) are complied with:
 
-  - **(b)** to arrange and administer the sentences of supervision and community work referred to the officer for that administration, and to ensure that the sentences are carried out:
+  - **(b)** to arrange and administer community-based sentences and sentences of home detention imposed under section 80A of the Sentencing Act 2002 referred to the officer for that administration, and to ensure that the sentences are carried out:
 
-  - **(c)** to co-ordinate and arrange community involvement (including the use of volunteers) in the administration of any particular community-based sentence, or any particular release under the Parole Act 2002, where appropriate and in accordance with any instructions issued by a controlling officer:
+  - **(c)** to co-ordinate and arrange community involvement (including the use of volunteers) in the administration of any particular community-based sentence or sentence of home detention imposed under section 80A of the Sentencing Act 2002, or any particular release under the Parole Act 2002, where appropriate and in accordance with any instructions issued by a controlling officer:
 
   - **(d)** to arrange, provide, and monitor rehabilitative and reintegrative programmes or related services for offenders, where appropriate, if directed to do so by a controlling officer:
 
@@ -34,5 +34,8 @@
 
 ## History
 
+- Section 25(1)(a): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (1)(ab) was inserted, as from 8 July 2004, by section 14(3) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Subsection (1)(ac) and (ad) were inserted, as from 15 December 2005, by section 4 Corrections Amendment Act 2005 (2005 No 97).
+- Section 25(1)(b): substituted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 25(1)(c): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

@@ -216,11 +216,19 @@
 
   - **(b)** a person who is subject to a community-based sentence:
 
+  - **(a)** a prisoner:
+
+  - **(b)** a person who is subject to a community-based sentence:
+
+  - **(c)** a person who is subject to a sentence of home detention:
+
+  - **(d)** a person who is serving a sentence of imprisonment on home detention:
+
+  - **(e)** a person who is subject to conditions under the Parole Act 2002 or under section 80N or 93 of the Sentencing Act 2002
+
   - **(c)** a person who is on home detention:
 
   - **(d)** a person who is subject to conditions under the Parole Act 2002 or under section 93 of the Sentencing Act 2002
-
-  - **(e)**
 
   **Police Complaints Authority** includes any employee of the Authority
 
@@ -387,3 +395,8 @@
 ## History
 
 - Subsection (1) was amended, as from 15 December 2005, by section 3 Corrections Amendment Act 2005 (2005 No 97) by substituting Act for section where it first appears.
+- Section 3(1) *person under control or supervision* second paragraph (a): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) *person under control or supervision* second paragraph (b): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) *person under control or supervision* first paragraph (c): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) *person under control or supervision* first paragraph (d): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) *person under control or supervision* paragraph (e): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
