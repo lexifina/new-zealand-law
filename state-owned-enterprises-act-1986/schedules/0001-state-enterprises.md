@@ -8,8 +8,6 @@ Airways Corporation of New Zealand Limited
 
 Animal Control Products Limited
 
-Asure New Zealand Limited
-
 Electricity Corporation of New Zealand Limited
 
 Genesis Power Limited
@@ -52,7 +50,7 @@ Transpower New Zealand Limited
 
 > Animal Control Products Limited: this item was inserted, as from 25 January 2005, by section 4 State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 
-> Asure New Zealand Limited: this item was inserted, as from 1 November 1998, by clause 2 State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
+> Schedule 1 Asure New Zealand Limited: repealed, on 1 October 2007, by clause 3 of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
 
 > At Work Insurance Limited: this item was inserted, as from 19 March 1999, by clause 2 State-Owned Enterprises (At Work Insurance Limited) Order 1999 (SR 1999/64).
 
