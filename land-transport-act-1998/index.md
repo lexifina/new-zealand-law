@@ -72,74 +72,98 @@
 
 ### Part 4A: Transport services licensing
 
+> Part 4A: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+
 
 #### Subpart 1: Primary responsibilities of holders of transport service licences
 
-- [Section 30A: Requirements for vehicles](sections/0030a-requirements-for-vehicles.md) *(repealed)*
-- [Section 30B: Provision of identification information in Braille](sections/0030b-provision-of-identification-information-in-braille.md) *(repealed)*
+> Subpart 1 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 30A: Requirements for vehicles](sections/0030a-requirements-for-vehicles.md)
+- [Section 30B: Provision of identification information in Braille](sections/0030b-provision-of-identification-information-in-braille.md)
 
 #### Subpart 2: Fit and proper person test
+
+> Subpart 2 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+> Heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+> Heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 
 *Assessment criteria*
 
-- [Section 30C: General safety criteria](sections/0030c-general-safety-criteria.md) *(repealed)*
-- [Section 30D: Additional criteria for small passenger service vehicles and vehicle recovery service](sections/0030d-additional-criteria-for-small-passenger-service-vehicles-and-vehicle-r.md) *(repealed)*
-- [Section 30E: Additional criteria for large passenger service vehicles](sections/0030e-additional-criteria-for-large-passenger-service-vehicles.md) *(repealed)*
-- [Section 30F: Additional criteria for goods service](sections/0030f-additional-criteria-for-goods-service.md) *(repealed)*
+- [Section 30C: General safety criteria](sections/0030c-general-safety-criteria.md)
+- [Section 30D: Additional criteria for small passenger service vehicles and vehicle recovery service](sections/0030d-additional-criteria-for-small-passenger-service-vehicles-and-vehicle-r.md)
+- [Section 30E: Additional criteria for large passenger service vehicles](sections/0030e-additional-criteria-for-large-passenger-service-vehicles.md)
+- [Section 30F: Additional criteria for goods service](sections/0030f-additional-criteria-for-goods-service.md)
 
 *Information requirements*
 
-- [Section 30G: Director may require information for fit and proper person assessment](sections/0030g-director-may-require-information-for-fit-and-proper-person-assessment.md) *(repealed)*
-- [Section 30H: Director's duties concerning prejudicial information](sections/0030h-director-s-duties-concerning-prejudicial-information.md) *(repealed)*
-- [Section 30I: Non-disclosure by Director of information for safety reasons](sections/0030i-non-disclosure-by-director-of-information-for-safety-reasons.md) *(repealed)*
+- [Section 30G: Director may require information for fit and proper person assessment](sections/0030g-director-may-require-information-for-fit-and-proper-person-assessment.md)
+- [Section 30H: Director's duties concerning prejudicial information](sections/0030h-director-s-duties-concerning-prejudicial-information.md)
+- [Section 30I: Non-disclosure by Director of information for safety reasons](sections/0030i-non-disclosure-by-director-of-information-for-safety-reasons.md)
 
 #### Subpart 3: Licensing of transport services
 
-- [Section 30J: Transport service operators may not carry on certain transport services unless licensed to do so](sections/0030j-transport-service-operators-may-not-carry-on-certain-transport-service.md) *(repealed)*
-- [Section 30K: Application for transport service licence](sections/0030k-application-for-transport-service-licence.md) *(repealed)*
-- [Section 30L: Grant of licence](sections/0030l-grant-of-licence.md) *(repealed)*
-- [Section 30M: Conditions of transport service licences](sections/0030m-conditions-of-transport-service-licences.md) *(repealed)*
-- [Section 30N: Transfer, assignment, or lease of transport service licence prohibited](sections/0030n-transfer-assignment-or-lease-of-transport-service-licence-prohibited.md) *(repealed)*
-- [Section 30O: Term of transport service licence](sections/0030o-term-of-transport-service-licence.md) *(repealed)*
-- [Section 30P: Director may grant applications for approved taxi organisations](sections/0030p-director-may-grant-applications-for-approved-taxi-organisations.md) *(repealed)*
-- [Section 30Q: Circumstances in which Director must grant applications for approved taxi organisations](sections/0030q-circumstances-in-which-director-must-grant-applications-for-approved-t.md) *(repealed)*
-- [Section 30R: Director may revoke approval](sections/0030r-director-may-revoke-approval.md) *(repealed)*
+> Subpart 3 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 30J: Transport service operators may not carry on certain transport services unless licensed to do so](sections/0030j-transport-service-operators-may-not-carry-on-certain-transport-service.md)
+- [Section 30K: Application for transport service licence](sections/0030k-application-for-transport-service-licence.md)
+- [Section 30L: Grant of licence](sections/0030l-grant-of-licence.md)
+- [Section 30M: Conditions of transport service licences](sections/0030m-conditions-of-transport-service-licences.md)
+- [Section 30N: Transfer, assignment, or lease of transport service licence prohibited](sections/0030n-transfer-assignment-or-lease-of-transport-service-licence-prohibited.md)
+- [Section 30O: Term of transport service licence](sections/0030o-term-of-transport-service-licence.md)
+- [Section 30P: Director may grant applications for approved taxi organisations](sections/0030p-director-may-grant-applications-for-approved-taxi-organisations.md)
+- [Section 30Q: Circumstances in which Director must grant applications for approved taxi organisations](sections/0030q-circumstances-in-which-director-must-grant-applications-for-approved-t.md)
+- [Section 30R: Director may revoke approval](sections/0030r-director-may-revoke-approval.md)
 
 #### Subpart 4: Revocation of transport service licences
 
-- [Section 30S: When Director may revoke transport service licence](sections/0030s-when-director-may-revoke-transport-service-licence.md) *(repealed)*
-- [Section 30T: Procedure Director must follow before revoking transport service licence](sections/0030t-procedure-director-must-follow-before-revoking-transport-service-licen.md) *(repealed)*
-- [Section 30U: Suspension of transport service licence](sections/0030u-suspension-of-transport-service-licence.md) *(repealed)*
+> Subpart 4 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 30S: When Director may revoke transport service licence](sections/0030s-when-director-may-revoke-transport-service-licence.md)
+- [Section 30T: Procedure Director must follow before revoking transport service licence](sections/0030t-procedure-director-must-follow-before-revoking-transport-service-licen.md)
+- [Section 30U: Suspension of transport service licence](sections/0030u-suspension-of-transport-service-licence.md)
 
 #### Subpart 5: Adverse decisions
 
-- [Section 30V: Interpretation](sections/0030v-interpretation.md) *(repealed)*
-- [Section 30W: Director to notify proposal to make adverse decision](sections/0030w-director-to-notify-proposal-to-make-adverse-decision.md) *(repealed)*
-- [Section 30X: Procedure for consideration of information](sections/0030x-procedure-for-consideration-of-information.md) *(repealed)*
-- [Section 30Y: Director's determination](sections/0030y-director-s-determination.md) *(repealed)*
+> Subpart 5 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 30V: Interpretation](sections/0030v-interpretation.md)
+- [Section 30W: Director to notify proposal to make adverse decision](sections/0030w-director-to-notify-proposal-to-make-adverse-decision.md)
+- [Section 30X: Procedure for consideration of information](sections/0030x-procedure-for-consideration-of-information.md)
+- [Section 30Y: Director's determination](sections/0030y-director-s-determination.md)
 
 ### Part 4B: Work time and logbooks
 
-- [Section 30Z: Application of Part](sections/0030z-application-of-part.md) *(repealed)*
-- [Section 30ZA: Director may grant exemptions or approve alternative fatigue management schemes](sections/0030za-director-may-grant-exemptions-or-approve-alternative-fatigue-managemen.md) *(repealed)*
+> Part 4B: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 30Z: Application of Part](sections/0030z-application-of-part.md)
+- [Section 30ZA: Director may grant exemptions or approve alternative fatigue management schemes](sections/0030za-director-may-grant-exemptions-or-approve-alternative-fatigue-managemen.md)
 
 #### Subpart 1: Work time
 
-- [Section 30ZB: Application of subpart](sections/0030zb-application-of-subpart.md) *(repealed)*
-- [Section 30ZC: Limits on work time](sections/0030zc-limits-on-work-time.md) *(repealed)*
-- [Section 30ZD: Records must be kept](sections/0030zd-records-must-be-kept.md) *(repealed)*
+> Subpart 1 heading: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 30ZB: Application of subpart](sections/0030zb-application-of-subpart.md)
+- [Section 30ZC: Limits on work time](sections/0030zc-limits-on-work-time.md)
+- [Section 30ZD: Records must be kept](sections/0030zd-records-must-be-kept.md)
 
 #### Subpart 2: Logbooks
 
-- [Section 30ZE: Application of subpart](sections/0030ze-application-of-subpart.md) *(repealed)*
-- [Section 30ZF: Drivers must maintain logbooks](sections/0030zf-drivers-must-maintain-logbooks.md) *(repealed)*
-- [Section 30ZG: Director may approve or revoke alternative means of recording matters](sections/0030zg-director-may-approve-or-revoke-alternative-means-of-recording-matters.md) *(repealed)*
-- [Section 30ZH: Duties regarding logbooks](sections/0030zh-duties-regarding-logbooks.md) *(repealed)*
+> Subpart 2 heading: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 30ZE: Application of subpart](sections/0030ze-application-of-subpart.md)
+- [Section 30ZF: Drivers must maintain logbooks](sections/0030zf-drivers-must-maintain-logbooks.md)
+- [Section 30ZG: Director may approve or revoke alternative means of recording matters](sections/0030zg-director-may-approve-or-revoke-alternative-means-of-recording-matters.md)
+- [Section 30ZH: Duties regarding logbooks](sections/0030zh-duties-regarding-logbooks.md)
 
 #### Subpart 3: Evidence in proceedings
 
-- [Section 30ZI: Evidence in proceedings for offences against subpart 1 or subpart 2](sections/0030zi-evidence-in-proceedings-for-offences-against-subpart-1-or-subpart-2.md) *(repealed)*
+> Subpart 3 heading: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 30ZI: Evidence in proceedings for offences against subpart 1 or subpart 2](sections/0030zi-evidence-in-proceedings-for-offences-against-subpart-1-or-subpart-2.md)
 
 ### Part 5: Offences relating to driving (other than alcohol-related offences) and penalties
 
@@ -240,41 +264,57 @@
 
 ### Part 6A: Offences relating to transport services and penalties
 
-- [Section 79A: Offence to carry on transport service without licence](sections/0079a-offence-to-carry-on-transport-service-without-licence.md) *(repealed)*
-- [Section 79B: Provision of incorrect information](sections/0079b-provision-of-incorrect-information.md) *(repealed)*
-- [Section 79C: Failure to present vehicle for inspection](sections/0079c-failure-to-present-vehicle-for-inspection.md) *(repealed)*
-- [Section 79D: Contravention of section 30K](sections/0079d-contravention-of-section-30k.md) *(repealed)*
-- [Section 79E: Liability of persons who use unlicensed transport service](sections/0079e-liability-of-persons-who-use-unlicensed-transport-service.md) *(repealed)*
-- [Section 79F: Contravention of section 30M](sections/0079f-contravention-of-section-30m.md) *(repealed)*
-- [Section 79G: Contravention of section 87G](sections/0079g-contravention-of-section-87g.md) *(repealed)*
-- [Section 79H: Contravention of section 128A](sections/0079h-contravention-of-section-128a.md) *(repealed)*
-- [Section 79I: Contravention of section 128B](sections/0079i-contravention-of-section-128b.md) *(repealed)*
-- [Section 79J: Liability of employers and principal](sections/0079j-liability-of-employers-and-principal.md) *(repealed)*
-- [Section 79K: Liability of directors of bodies corporate](sections/0079k-liability-of-directors-of-bodies-corporate.md) *(repealed)*
-- [Section 79L: Court may require convicted transport service licence holder to sit examination](sections/0079l-court-may-require-convicted-transport-service-licence-holder-to-sit-ex.md) *(repealed)*
-- [Section 79M: Penalties for failure to pay passenger service fares](sections/0079m-penalties-for-failure-to-pay-passenger-service-fares.md) *(repealed)*
+> Part 6A: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 79A: Offence to carry on transport service without licence](sections/0079a-offence-to-carry-on-transport-service-without-licence.md)
+- [Section 79B: Provision of incorrect information](sections/0079b-provision-of-incorrect-information.md)
+- [Section 79C: Failure to present vehicle for inspection](sections/0079c-failure-to-present-vehicle-for-inspection.md)
+- [Section 79D: Contravention of section 30K](sections/0079d-contravention-of-section-30k.md)
+- [Section 79E: Liability of persons who use unlicensed transport service](sections/0079e-liability-of-persons-who-use-unlicensed-transport-service.md)
+- [Section 79F: Contravention of section 30M](sections/0079f-contravention-of-section-30m.md)
+- [Section 79G: Contravention of section 87G](sections/0079g-contravention-of-section-87g.md)
+- [Section 79H: Contravention of section 128A](sections/0079h-contravention-of-section-128a.md)
+- [Section 79I: Contravention of section 128B](sections/0079i-contravention-of-section-128b.md)
+- [Section 79J: Liability of employers and principal](sections/0079j-liability-of-employers-and-principal.md)
+- [Section 79K: Liability of directors of bodies corporate](sections/0079k-liability-of-directors-of-bodies-corporate.md)
+- [Section 79L: Court may require convicted transport service licence holder to sit examination](sections/0079l-court-may-require-convicted-transport-service-licence-holder-to-sit-ex.md)
+- [Section 79M: Penalties for failure to pay passenger service fares](sections/0079m-penalties-for-failure-to-pay-passenger-service-fares.md)
 
 ### Part 6B: Offences relating to work time and logbooks
+
+> Part 6B: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 
 #### Subpart 1: Work time
 
-- [Section 79N: Failure to keep or produce records or comply with conditions of exemption or approval](sections/0079n-failure-to-keep-or-produce-records-or-comply-with-conditions-of-exempt.md) *(repealed)*
-- [Section 79O: Failure to comply with prescribed work time restrictions or rest time requirements](sections/0079o-failure-to-comply-with-prescribed-work-time-restrictions-or-rest-time.md) *(repealed)*
-- [Section 79P: Defences to work time offences](sections/0079p-defences-to-work-time-offences.md) *(repealed)*
+> Subpart 1 heading: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 79N: Failure to keep or produce records or comply with conditions of exemption or approval](sections/0079n-failure-to-keep-or-produce-records-or-comply-with-conditions-of-exempt.md)
+- [Section 79O: Failure to comply with prescribed work time restrictions or rest time requirements](sections/0079o-failure-to-comply-with-prescribed-work-time-restrictions-or-rest-time.md)
+- [Section 79P: Defences to work time offences](sections/0079p-defences-to-work-time-offences.md)
 
 #### Subpart 2: Logbooks
 
-- [Section 79Q: Failure to discharge duties regarding logbooks](sections/0079q-failure-to-discharge-duties-regarding-logbooks.md) *(repealed)*
-- [Section 79R: Offences and proceedings concerning logbooks](sections/0079r-offences-and-proceedings-concerning-logbooks.md) *(repealed)*
-- [Section 79S: Defences to logbook offences](sections/0079s-defences-to-logbook-offences.md) *(repealed)*
+> Subpart 2 heading: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 79Q: Failure to discharge duties regarding logbooks](sections/0079q-failure-to-discharge-duties-regarding-logbooks.md)
+- [Section 79R: Offences and proceedings concerning logbooks](sections/0079r-offences-and-proceedings-concerning-logbooks.md)
+- [Section 79S: Defences to logbook offences](sections/0079s-defences-to-logbook-offences.md)
 
 ### Part 6C: Offences relating to chain of responsibility
 
-- [Section 79T: Offence to cause or require driver to breach speed limits, maximum work time, or rest time requirements](sections/0079t-offence-to-cause-or-require-driver-to-breach-speed-limits-maximum-work.md) *(repealed)*
+> Part 6C: inserted, on 1 October 2007, by section 40 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+- [Section 79T: Offence to cause or require driver to breach speed limits, maximum work time, or rest time requirements](sections/0079t-offence-to-cause-or-require-driver-to-breach-speed-limits-maximum-work.md)
 - [Section 79U: Offence to cause or require driver to breach maximum gross weight limits](sections/0079u-offence-to-cause-or-require-driver-to-breach-maximum-gross-weight-limi.md)
 
 ### Part 7: Disqualification, demerit points, licence suspension, and vehicle impoundment
+
+> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
+
+> Heading: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 
 *Disqualification*
@@ -290,19 +330,19 @@
 
 *Disqualification of transport service driver and other persons*
 
-- [Section 87A: Disqualification of transport service driver](sections/0087a-disqualification-of-transport-service-driver.md) *(repealed)*
-- [Section 87B: Disqualification of holder of transport service licence from holding transport service licence](sections/0087b-disqualification-of-holder-of-transport-service-licence-from-holding-t.md) *(repealed)*
-- [Section 87C: Procedure for disqualifying person under section 87A or section 87B](sections/0087c-procedure-for-disqualifying-person-under-section-87a-or-section-87b.md) *(repealed)*
+- [Section 87A: Disqualification of transport service driver](sections/0087a-disqualification-of-transport-service-driver.md)
+- [Section 87B: Disqualification of holder of transport service licence from holding transport service licence](sections/0087b-disqualification-of-holder-of-transport-service-licence-from-holding-t.md)
+- [Section 87C: Procedure for disqualifying person under section 87A or section 87B](sections/0087c-procedure-for-disqualifying-person-under-section-87a-or-section-87b.md)
 
 *Suspension of transport service driver and other persons*
 
-- [Section 87D: Immediate suspension of transport service driver and other persons in interests of public safety](sections/0087d-immediate-suspension-of-transport-service-driver-and-other-persons-in.md) *(repealed)*
-- [Section 87E: Procedure for suspending a person under section 87D](sections/0087e-procedure-for-suspending-a-person-under-section-87d.md) *(repealed)*
-- [Section 87F: Term of suspension](sections/0087f-term-of-suspension.md) *(repealed)*
+- [Section 87D: Immediate suspension of transport service driver and other persons in interests of public safety](sections/0087d-immediate-suspension-of-transport-service-driver-and-other-persons-in.md)
+- [Section 87E: Procedure for suspending a person under section 87D](sections/0087e-procedure-for-suspending-a-person-under-section-87d.md)
+- [Section 87F: Term of suspension](sections/0087f-term-of-suspension.md)
 
 *Effect of disqualification or suspension of transport service driver and other persons*
 
-- [Section 87G: Effect of disqualification or suspension of transport service driver and other persons](sections/0087g-effect-of-disqualification-or-suspension-of-transport-service-driver-a.md) *(repealed)*
+- [Section 87G: Effect of disqualification or suspension of transport service driver and other persons](sections/0087g-effect-of-disqualification-or-suspension-of-transport-service-driver-a.md)
 
 *Demerit points system*
 
@@ -324,7 +364,7 @@
 *Impoundment of vehicles*
 
 - [Section 96: Vehicle seized and impounded for 28 days in certain circumstances](sections/0096-vehicle-seized-and-impounded-for-28-days-in-certain-circumstances.md)
-- [Section 96A: Impoundment of vehicle used in transport service](sections/0096a-impoundment-of-vehicle-used-in-transport-service.md) *(repealed)*
+- [Section 96A: Impoundment of vehicle used in transport service](sections/0096a-impoundment-of-vehicle-used-in-transport-service.md)
 - [Section 97: Storage of impounded vehicles](sections/0097-storage-of-impounded-vehicles.md)
 - [Section 98: Release of vehicle after 28 days](sections/0098-release-of-vehicle-after-28-days.md)
 
@@ -356,8 +396,8 @@
 - [Section 109: Appeal against refusal of Director to remove suspension of driver licence](sections/0109-appeal-against-refusal-of-director-to-remove-suspension-of-driver-lice.md)
 - [Section 110: Appeal against refusal of Police to direct release of impounded vehicle](sections/0110-appeal-against-refusal-of-police-to-direct-release-of-impounded-vehicl.md)
 - [Section 111: Procedure](sections/0111-procedure.md)
-- [Section 111A: Appeal to High Court on question of law](sections/0111a-appeal-to-high-court-on-question-of-law.md) *(repealed)*
-- [Section 111B: Further appeal to Court of Appeal](sections/0111b-further-appeal-to-court-of-appeal.md) *(repealed)*
+- [Section 111A: Appeal to High Court on question of law](sections/0111a-appeal-to-high-court-on-question-of-law.md)
+- [Section 111B: Further appeal to Court of Appeal](sections/0111b-further-appeal-to-court-of-appeal.md)
 
 *Demerit points*
 
@@ -369,12 +409,12 @@
 *General enforcement powers*
 
 - [Section 113: Enforcement officers may enforce transport legislation](sections/0113-enforcement-officers-may-enforce-transport-legislation.md)
-- [Section 113A: Power to inspect records](sections/0113a-power-to-inspect-records.md) *(repealed)*
+- [Section 113A: Power to inspect records](sections/0113a-power-to-inspect-records.md)
 - [Section 114: Power to require driver to stop and give name and address, etc](sections/0114-power-to-require-driver-to-stop-and-give-name-and-address-etc.md)
 - [Section 115: Enforcement officers may give directions prohibiting driving of vehicles](sections/0115-enforcement-officers-may-give-directions-prohibiting-driving-of-vehicl.md)
 - [Section 116: Enforcement of directions](sections/0116-enforcement-of-directions.md)
 - [Section 117: Moved vehicle not to be damaged and to be returned to person entitled to possession](sections/0117-moved-vehicle-not-to-be-damaged-and-to-be-returned-to-person-entitled.md)
-- [Section 118: Owner or hirer to give information as to identity of driver or passenger](sections/0118-owner-or-hirer-to-give-information-as-to-identity-of-driver-or-passeng.md)
+- [Section 118: Owner or hirer or licence holder to give information as to identity of driver or passenger](sections/0118-owner-or-hirer-or-licence-holder-to-give-information-as-to-identity-of.md)
 
 *Powers of entry, arrest, immobilisation, and impoundment*
 
@@ -391,8 +431,8 @@
 - [Section 126: Off-loading of overweight vehicle](sections/0126-off-loading-of-overweight-vehicle.md)
 - [Section 127: Protection against claims resulting from action under section 125 or section 126](sections/0127-protection-against-claims-resulting-from-action-under-section-125-or-s.md)
 - [Section 128: Enforcement officer to order heavy vehicle to stop until load secured](sections/0128-enforcement-officer-to-order-heavy-vehicle-to-stop-until-load-secured.md)
-- [Section 128A: Enforcement officer's powers in respect of non-complying small passenger service vehicles](sections/0128a-enforcement-officer-s-powers-in-respect-of-non-complying-small-passeng.md) *(repealed)*
-- [Section 128B: Enforcement officer's powers in respect of non-complying vehicle recovery service vehicles](sections/0128b-enforcement-officer-s-powers-in-respect-of-non-complying-vehicle-recov.md) *(repealed)*
+- [Section 128A: Enforcement officer's powers in respect of non-complying small passenger service vehicles](sections/0128a-enforcement-officer-s-powers-in-respect-of-non-complying-small-passeng.md)
+- [Section 128B: Enforcement officer's powers in respect of non-complying vehicle recovery service vehicles](sections/0128b-enforcement-officer-s-powers-in-respect-of-non-complying-vehicle-recov.md)
 
 *Dangerous goods*
 
@@ -428,7 +468,7 @@
 - [Section 143: Evidence of driver licence](sections/0143-evidence-of-driver-licence.md)
 - [Section 144: Evidence in certain proceedings](sections/0144-evidence-in-certain-proceedings.md)
 - [Section 145: Evidence of approved vehicle surveillance equipment](sections/0145-evidence-of-approved-vehicle-surveillance-equipment.md)
-- [Section 145A: Evidence and proof](sections/0145a-evidence-and-proof.md) *(repealed)*
+- [Section 145A: Evidence and proof](sections/0145a-evidence-and-proof.md)
 - [Section 146: Evidence of testing and accuracy of speed-measuring devices, etc](sections/0146-evidence-of-testing-and-accuracy-of-speed-measuring-devices-etc.md)
 - [Section 147: Evidence of accuracy of weighing devices and sites](sections/0147-evidence-of-accuracy-of-weighing-devices-and-sites.md)
 - [Section 148: Presumptions relating to axle weights and dangerous goods](sections/0148-presumptions-relating-to-axle-weights-and-dangerous-goods.md)
@@ -526,7 +566,7 @@
 - [Section 197: Functions and powers of Director](sections/0197-functions-and-powers-of-director.md)
 - [Section 198: Inspections and audits](sections/0198-inspections-and-audits.md)
 - [Section 199: Authority to maintain register of driver licences](sections/0199-authority-to-maintain-register-of-driver-licences.md)
-- [Section 199A: Register of transport service licences](sections/0199a-register-of-transport-service-licences.md) *(repealed)*
+- [Section 199A: Register of transport service licences](sections/0199a-register-of-transport-service-licences.md)
 - [Section 200: Restrictions on access to photographic images of driver licence holders](sections/0200-restrictions-on-access-to-photographic-images-of-driver-licence-holder.md)
 
 *Use of outside agencies in performance of functions*
@@ -548,7 +588,7 @@
 - [Section 209: Taking of blood specimens for statistical or research purposes](sections/0209-taking-of-blood-specimens-for-statistical-or-research-purposes.md)
 - [Section 210: Service of notices](sections/0210-service-of-notices.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)
-- [Section 211A: Payment of fees](sections/0211a-payment-of-fees.md) *(repealed)*
+- [Section 211A: Payment of fees](sections/0211a-payment-of-fees.md)
 - [Section 212: Authority to pay sum to Assessment Centres](sections/0212-authority-to-pay-sum-to-assessment-centres.md)
 - [Section 213: Customs control over imported vehicles](sections/0213-customs-control-over-imported-vehicles.md)
 - [Section 213A: Public right of way at level crossings](sections/0213a-public-right-of-way-at-level-crossings.md)

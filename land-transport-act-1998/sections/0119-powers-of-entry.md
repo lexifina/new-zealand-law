@@ -16,7 +16,7 @@
 
   - **(b)** Exercising or completing the exercise of any such power in respect of that person (as if the person were in a motor vehicle on a road).
 
-- **(3)** An enforcement officer may without warrant enter, by force if necessary, a building or place where a vehicle to which section 96 or section 123 applies is being stored or kept, and seize and impound the vehicle, if—
+- **(3)** An enforcement officer may without warrant enter, by force if necessary, a building or place where a vehicle to which section 96 or section 96A or section 123 applies is being stored or kept, and seize and impound the vehicle, if—
 
   - **(a)** An enforcement officer has been freshly pursuing the vehicle; or
 
@@ -26,9 +26,9 @@
 
   - **(d)** Because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do any thing referred to in paragraph (b) or subparagraph (c).
 
-- **(4)** For the purposes of seizing and impounding a vehicle under section 96 or section 123 in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5) of this section.
+- **(4)** For the purposes of seizing and impounding a vehicle under section 96 or section 96A or section 123 in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5) of this section.
 
-- **(5)** An enforcement officer may apply on oath to a District Court Judge for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which section 96 or section 123 applies is being stored or kept in the building or place, the Judge may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
+- **(5)** An enforcement officer may apply on oath to a District Court Judge for a warrant to enter a place referred to in subsection (4) and, if satisfied that there is reasonable ground for believing that a vehicle to which section 96 or section 96A or section 123 applies is being stored or kept in the building or place, the Judge may issue a warrant authorising an enforcement officer to enter, by force if necessary, any part of the building or place, and seize and impound the vehicle.
 
 - **(6)** It is the duty of every enforcement officer exercising a power conferred by subsection (2) or subsection (3) or under subsection (5)—
 
@@ -39,3 +39,9 @@
   - **(c)** If the enforcement officer is not in uniform, to produce to the pursued person and the occupant of the premises entered on initial entry, and, if requested, at any subsequent time, evidence that he or she is an enforcement officer.
 
 - **(7)** An enforcement officer who enters any premises under this section may not exercise on those premises any power of arrest conferred by this Act other than a power of arrest conferred by any of sections 68(3), 69(6), and 120.
+
+## History
+
+- Section 119(3): amended, on 1 October 2007, by section 67(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(4): amended, on 1 October 2007, by section 67(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(5): amended, on 1 October 2007, by section 67(3) of the Land Transport Amendment Act 2005 (2005 No 77).

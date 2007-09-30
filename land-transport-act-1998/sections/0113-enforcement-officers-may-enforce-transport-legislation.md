@@ -24,9 +24,9 @@
 
   - **(d)** Direct the driver or person in charge of a vehicle on a road to remove the vehicle from the road or a specified part of a road, if the officer believes on reasonable grounds that it causes an obstruction in the road or to a vehicle entrance to any property or its removal is desirable in the interests of road safety or for the convenience or in the interests of the public:
 
-  - **(e)** Forbid an unlicensed driver to drive a motor vehicle.
+  - **(e)** Forbid an unlicensed driver to drive a motor vehicle:
 
-  - **(f)**
+  - **(f)** forbid a person who is operating a transport service without a licence to operate that transport service.
 
 - **(3)** An enforcement officer in uniform or wearing a distinctive cap, hat, or helmet, with a badge of authority affixed to it, who is for the time being engaged in the regulation of traffic on a road, may—
 
@@ -41,3 +41,4 @@
 - Subsection (1)(a) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by inserting the words the Local Government Act 2002, after the words Local Government Act 1974,. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 - Subsection (1)(a) was amended, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118) by inserting the words the Land Transport Management Act 2003, after the words the Railway Safety and Corridor Management Act 1992,. *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 - Subsection (1)(a) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the expression Railways Act 2005 for the expression Railway Safety and Corridor Management Act 1992. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 113(2)(f): added, on 1 October 2007, by section 62 of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -28,7 +28,7 @@
 
   - **(c)** In determining the appropriate sentence to be imposed on the offender in respect of the offence, the court must take into account the gravity of the offence and the fact that the offender would otherwise have been liable to disqualification from holding or obtaining a driver licence.
 
-- **(3A)** For the purposes of subsection (3)(a), the court may impose a sentence of supervision as a community-based sentence if—
+- **(3A)** For the purposes of subsection (3)(a), the court may impose a sentence of supervision or intensive supervision as a community-based sentence if—
 
   - **(a)** that sentence is appropriate; and
 
@@ -47,4 +47,5 @@
 - Subsection (1)(c) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9) by substituting Part 2 of the Sentencing Act 2002 for Part 3 of the Criminal Justice Act 1985. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176)
 - Subsection (3)(b) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9) by substituting Sentencing Act 2002 for Criminal Justice Act 1985. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (3A) was inserted, as from 16 January 2006, by section 48(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 94(3A): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Subsection (4) was substituted, as from 16 January 2006, by section 48(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

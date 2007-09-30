@@ -8,10 +8,14 @@
 
   - **(a)** An offence against section 32 involving driving while disqualified or contrary to the conditions of a licence or limited licence; or
 
-  - **(b)** An offence against this Act or the Transport Act 1962 concerning—
+  - **(b)** an offence against this Act concerning—
 
-    - **(i)** Driving hours; or
+    - **(i)** work time under subpart 1 of Part 6B; or
 
-    - **(ii)** The keeping of logbooks by certain drivers; or
+    - **(ii)** logbooks under subpart 2 of Part 6B; or
 
-    - **(iii)** The issue of installation certificates and inspection certificates for alternative fuel systems.
+    - **(iii)** the issue of installation certificates and inspection certificates for alternative fuel systems.
+
+## History
+
+- Section 136(3)(b): substituted, on 1 October 2007, by section 72 of the Land Transport Amendment Act 2005 (2005 No 77).

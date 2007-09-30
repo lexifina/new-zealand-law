@@ -1,3 +1,17 @@
 # Section 30D: Additional criteria for small passenger service vehicles and vehicle recovery service
 
-*[not-in-force]*
+Without in any way limiting the matters that the Director may consider under section 30C(2), when the Director is assessing whether or not a person is a fit and proper person in relation to any passenger service involving the use of small passenger service vehicles, or to any vehicle recovery service, the Director must consider, in particular,—
+
+- **(a)** any history of serious behavioural problems:
+
+- **(b)** any offending in respect of offences of violence, sexual offences, drugs offences, arms offences, or offences involving organised criminal activities:
+
+- **(c)** any offending in respect of major transport-related offences, particularly offences relating to safety or to road user charges:
+
+- **(d)** any persistent offending of any kind:
+
+- **(e)** any complaints in respect of the person or any transport service operated by the person that are of a persistent or serious nature.
+
+## History
+
+- Section 30D: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Land Transport Act 1998.
-It incorporates all the amendments to the Land Transport Act 1998 as at 20 September 2007.
+It incorporates all the amendments to the Land Transport Act 1998 as at 1 October 2007.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -24,4 +24,8 @@ For more information about officialisation, please see "Making online legislatio
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Land Transport Amendment Act 2007 (2007 No 66): sections 4 and 5
+Land Transport Amendment Act 2007
+
+Sentencing Amendment Act 2007 (2007 No 27): section 58
+
+Land Transport Amendment Act 2005

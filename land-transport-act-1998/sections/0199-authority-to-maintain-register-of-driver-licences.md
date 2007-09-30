@@ -26,7 +26,7 @@
 
   - **(k)** Information about any suspension of any licence held by the holder or any disqualification from holding or obtaining a licence imposed on the holder under this Act or any former enactment:
 
-  - **(l)** Information about any revocation or suspension of a driver licence entitling the holder to drive a transport service vehicle, or a prohibition placed on the holder from driving any such vehicle, under section 17 of the Transport Services Licensing Act 1989:
+  - **(l)** Information about any revocation or suspension of a driver licence entitling the holder to drive a transport service vehicle, or a prohibition placed on the holder from driving any such vehicle, under Part 4A:
 
   - **(m)** Information about any order of disqualification made against the holder under section 83 of the Criminal Justice Act 1985 or section 124 of the Sentencing Act 2002:
 
@@ -61,6 +61,7 @@
 ## History
 
 - Subsection (2)(c) was substituted, as from 16 January 2006, by section 82(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 199(2)(l): amended, on 1 October 2007, by section 82(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subsection (2)(m) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9) by inserting the words or section 124 of the Sentencing Act 2002 after the words Criminal Justice Act 1985. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (5) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
 - Subsection (6)(b) was amended, as from 16 January 2006, by section 82(3) Land Transport Amendment Act 2005 (2005 No 77) by substituting the word application for the word certificate. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

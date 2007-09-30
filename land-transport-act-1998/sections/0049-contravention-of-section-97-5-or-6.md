@@ -2,8 +2,13 @@
 
 - **(1)** A person commits an offence if—
 
-  - **(a)** The person, without reasonable excuse and acting without authority under this Act, removes or releases from storage a motor vehicle impounded under any of sections 96, 122, and 123; or
+  - **(a)** The person, without reasonable excuse and acting without authority under this Act, removes or releases from storage a motor vehicle impounded under any of sections 96, 96A, 122, and 123; or
 
-  - **(b)** The person is a storage provider and fails or refuses, without reasonable excuse, to comply immediately with a direction under this Act to release a vehicle impounded under any of sections 96, 122, and 123 to the owner or a person authorised by the owner.
+  - **(b)** The person is a storage provider and fails or refuses, without reasonable excuse, to comply immediately with a direction under this Act to release a vehicle impounded under any of sections 96, 96A, 122, and 123 to the owner or a person authorised by the owner.
 
 - **(2)** The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $5,000.
+
+## History
+
+- Section 49(1)(a): amended, on 1 October 2007, by section 29(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 49(1)(b): amended, on 1 October 2007, by section 29(2) of the Land Transport Amendment Act 2005 (2005 No 77).

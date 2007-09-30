@@ -1,3 +1,43 @@
 # Section 30V: Interpretation
 
-*[not-in-force]*
+In sections 30W to 30Y, unless the context otherwise requires,—
+
+**adverse decision** means any decision of the Director—
+
+- **(a)** that a person is not a fit and proper person under subpart 2; or
+
+- **(b)** to refuse to grant—
+
+  - **(i)** a transport service licence under section 30L; or
+
+  - **(ii)** approval as an approved taxi organisation under section 30Q(1); or
+
+- **(c)** to grant a licence on conditions under section 30M; or
+
+- **(d)** to revoke—
+
+  - **(i)** a transport service licence under section 30S; or
+
+  - **(ii)** approval of an approved taxi organisation under section 30R(1); or
+
+- **(e)** to suspend—
+
+  - **(i)** a transport service licence under section 30U; or
+
+  - **(ii)** a transport service driver or other person under section 87D; or
+
+- **(f)** to disqualify—
+
+  - **(i)** a transport service driver under section 87A; or
+
+  - **(ii)** a transport service licence holder or person in control of a transport service under section 87B
+
+**affected licence holder**, in relation to any person directly affected by an adverse decision, means the holder of or the applicant for the transport service licence for the transport service in which that person has or is to have control or is or will be involved, whether as a driver or otherwise
+
+**person directly affected**, in relation to any adverse decision, means the person who would be entitled under section 106 to appeal against that adverse decision
+
+**person on the basis of whose character the adverse decision arises**, in relation to any adverse decision made or proposed to be made on the ground that any person is not a fit and proper person for the purposes of the relevant service, licence, or other matter to which the decision relates, means the person whom the Director assesses as not being a fit and proper person.
+
+## History
+
+- Section 30V: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).

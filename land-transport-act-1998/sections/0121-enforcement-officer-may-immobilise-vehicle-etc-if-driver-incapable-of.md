@@ -6,7 +6,7 @@
 
     - **(i)** A person who is for the time being in charge of a motor vehicle is, because of his or her physical or mental condition (however arising), incapable of having proper control of the vehicle; or
 
-    - **(ii)** The requirements of any enactment concerning driving hours are not being complied with; and
+    - **(ii)** The requirements of any enactment concerning work time or rest time are not being complied with; and
 
   - **(b)** In all the circumstances, the direction or prohibition or action is necessary in the interests of that person or of any other person or of the public.
 
@@ -23,3 +23,7 @@
 - **(3)** The period for which an enforcement officer forbids a person to drive under subsection (2)(a) must, where the result of an evidential breath test undergone by the person indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath, be a period of 12 hours, unless the enforcement officer is satisfied that there is good reason for imposing a shorter prohibition.
 
 - **(4)** An enforcement officer may arrest without warrant a person who fails to comply with a direction given under this section or does or attempts to do any act that is for the time being forbidden under this section.
+
+## History
+
+- Section 121(1)(a)(ii): amended, on 1 October 2007, by section 68 of the Land Transport Amendment Act 2005 (2005 No 77).

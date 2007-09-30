@@ -62,9 +62,9 @@
 
     - **(vi)** The arrangements for the payment of fees and charges in respect of impounded vehicles:
 
-  - **(ma)**
+  - **(ma)** exempting any service or class or category of service from being a transport service for the purposes of Part 4A and Part 6A:
 
-  - **(mb)**
+  - **(mb)** exempting any vehicle or class or category of vehicle from being a transport service vehicle for the purposes of Part 4A and Part 6A:
 
   - **(n)** Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
@@ -87,3 +87,5 @@
 - Subsection (1)(e)(iii) was amended, as from 22 June 2005, by section 78(1) Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (1)(e)(iv) was inserted, as from 22 June 2005, by section 78(1) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (1)(fa) was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+- Section 167(1)(ma): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 167(1)(mb): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -20,7 +20,7 @@
 
   **Approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
 
-  **approved taxi organisation**
+  **approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Director under this Act, the regulations, or the rules
 
   **Approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
 
@@ -74,13 +74,21 @@
 
 > Conclusive evidential breath-testing device: this definition was repealed, as from 29 December 2001, by section 4(2) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 
-  **control**
+  **control**, in relation to a transport service or a proposed or approved taxi organisation, means direct or indirect control of the management of the whole or part of the transport service or taxi organisation by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service or taxi organisation that gives the person a significant influence on the operation of the whole or part of the service or organisation (whether or not other persons are also involved)
 
   **Court** means a District Court
 
-  **cumulative work day**
+  **cumulative work day** means a period—
 
-  **cumulative work period**
+  - **(a)** during which work occurs; and
+
+  - **(b)** that—
+
+    - **(i)** does not exceed 24 hours; and
+
+    - **(ii)** begins after a continuous period of rest time of at least 10 hours
+
+  **cumulative work period** means a set of cumulative work days between continuous periods of rest time of at least 24 hours
 
   **Dangerous goods** means goods declared by rules made under this Act to be dangerous goods
 
@@ -154,13 +162,35 @@
 
   **Goods** means all kinds of movable personal property; and includes articles sent by post, and animals
 
-  **Goods service**, **goods service licence**, and **goods service vehicle** have the same meanings as they have in section 2 of the Transport Services Licensing Act 1989
+  **goods service**—
 
-  **goods service**
+  - **(a)** means the carriage of goods on any road, whether or not for hire or reward, by means of a motor vehicle whose gross laden weight is 6 000 kg or more; and
 
-  **goods service licence**
+  - **(b)** includes the letting on hire of a motor vehicle whose gross laden weight is 6 000 kg or more by a person who drives the vehicle or provides a driver for the vehicle, where the motor vehicle is used for the carriage of goods; but
 
-  **goods service vehicle**
+  - **(c)** does not include—
+
+    - **(i)** a vehicle recovery service; or
+
+    - **(ii)** a service involving the carriage of goods for personal domestic purposes where the service is not operated for more than a total of 7 days in any 12-month period; or
+
+    - **(iii)** any carriage of goods by a passenger service vehicle where the carriage is part of a contract for the carriage of passengers or where the carriage is of such small amounts of goods, or occurs so infrequently, that it does not form a significant part of the overall operations of the vehicle; or
+
+    - **(iv)** the use of trucks by licensed motor vehicle dealers to carry goods for demonstration and sale purposes; or
+
+    - **(v)** the use of vintage vehicles to carry goods for display purposes; or
+
+    - **(vi)** the use of trailers towed by small passenger service vehicles to carry passengers' luggage; or
+
+    - **(vii)** any service specified as an exempt goods service in the regulations or the rules
+
+  **goods service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on a goods service
+
+  **goods service vehicle**—
+
+  - **(a)** means a motor vehicle used or capable of being used in a goods service for the carriage of goods; but
+
+  - **(b)** does not include a vehicle specified as an exempt goods service vehicle in the regulations or the rules
 
   **Gross laden weight**, in relation to a motor vehicle, means—
 
@@ -190,15 +220,13 @@
 
   - **(b)** An overloading offence:
 
-  - **(ba)**
+  - **(ba)** an offence against this Act concerning logbooks that is committed by a transport service driver:
 
   - **(c)** An infringement offence specified in Schedule 2 of the Transport Act 1962:
 
   - **(ca)** a toll offence:
 
   - **(d)** Any other offence against this Act or any other enactment that is specified as an infringement offence against this Act (other than an offence that carries a penalty of imprisonment or mandatory disqualification from holding or obtaining a driver licence):
-
-> Infringement offence: paragraph (ca) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 
   **Invalid carriage**
 
@@ -210,13 +238,11 @@
 
   **Land Transport Register** includes—
 
-  - **(a)** Registers kept under this Act, the Railways Act 2005, or the Transport Services Licensing Act 1989; and
+  - **(a)** Registers kept under this Act, the Railways Act 2005, ; and
 
   - **(b)** Other information and records relating to vehicle and operator licensing kept by the Authority:
 
-> Land Transport Register: this definition was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words , the Railways Act 2005, after the words this Act. *See* sections 105 to 111 of that Act as to the transitional provisions.
-
-  **large passenger service vehicle**
+  **large passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry more than 12 persons (including the driver)
 
   **Licensed** means,—
 
@@ -246,7 +272,7 @@
 
 > Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  **Logbook** means a logbook that is in a form, or of a type, approved under the Transport Act 1962 or under rules made under this Act
+  **Logbook** means a logbook that is in a form approved by the Director in accordance with the rules, and includes any alternative means approved under section 30ZG
 
   **Mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
 
@@ -356,7 +382,11 @@
 
 > optometrist: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-  **organised criminal activity**
+  **organised criminal activity** means an activity that—
+
+  - **(a)** involves 2 or more persons; and
+
+  - **(b)** has the acquisition of income or assets by means of a continuing course of criminal conduct as one of its objects
 
   **Outputs** means the goods and services that are produced by the Authority
 
@@ -372,13 +402,45 @@
 
   **Participant**, in relation to the land transport system, means a person who does anything for which a land transport document is required
 
-  **Passenger service**, **passenger service licence**, and **passenger service vehicle** have the same meanings as in section 2(1) of the Transport Services Licensing Act 1989
+  **passenger service**—
 
-  **passenger service**
+  - **(a)** means—
 
-  **passenger service licence**
+    - **(i)** the carriage of passengers on any road for hire or reward by means of a motor vehicle; and
 
-  **passenger service vehicle**
+    - **(ii)** the carriage of passengers on any road, whether or not for hire or reward, by means of a large passenger service vehicle; and
+
+  - **(b)** includes the carriage of passengers on any road—
+
+    - **(i)** that involves a specific charge on passengers for transport, including part payments to cover fuel and donations (which are expected as a condition of carriage); or
+
+    - **(ii)** by a person or an organisation that is funded by another person or organisation specifically for the provision of transport; or
+
+    - **(iii)** in which the carriage of passengers is an integral part of, or reasonably necessary to provide, another service or activity (other than a transport service) for which payment is made
+
+    - **(iv)** in which the carriage of passengers is made using the vehicle provided by one of the passengers and the driver is paid for the carriage; or
+
+    - **(v)** that involves the letting on hire of a vehicle by a person who drives the vehicle or provides a driver for the vehicle if, during the hiring, the vehicle is used for the carriage of passengers; but
+
+  - **(c)** does not include—
+
+    - **(i)** private ambulance services provided by organisations primarily for their employees, being ambulance services that are available to the general public in an emergency only when public ambulance services cannot provide a service; or
+
+    - **(ii)** any service using a vehicle that is specified as an exempt passenger service vehicle in the regulations or the rules; or
+
+    - **(iii)** any service specified as an exempt passenger service in the regulations or the rules
+
+  **passenger service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on a passenger service
+
+  **passenger service vehicle**—
+
+  - **(a)** means a vehicle used or available for use in a passenger service for the carriage of passengers; but
+
+  - **(b)** does not include—
+
+    - **(i)** a vehicle designed or adapted to carry 12 or fewer persons (including the driver) provided by one of the passengers being carried; or
+
+    - **(ii)** a vehicle specified as an exempt passenger service vehicle in the regulations or the rules
 
   **Passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
 
@@ -448,17 +510,27 @@
 
   **The regulations** means regulations made under this Act and the regulations referred to in section 218
 
-  **Rental service** and **rental service vehicle** have the same meanings as they have in section 2(1) of the Transport Services Licensing Act 1989
+  **rental service** means the letting of a motor vehicle on hire for the carriage of passengers (including the driver) or of goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include—
 
-  **rental service**
+  - **(a)** the letting of a motor vehicle under a hire purchase agreement or a bailment that is for a period exceeding 6 months; or
 
-  **rental service licence**
+  - **(b)** the hiring of trailers with a gross laden weight not exceeding 3 500 kg; or
 
-  **rental service vehicle**
+  - **(c)** any service specified as an exempt rental service in the regulations or the rules
+
+  **rental service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on a rental service
+
+  **rental service vehicle** means a vehicle used or available for use in a rental service for letting on hire for the carriage of passengers or goods, or both, to a person who drives the vehicle or provides a driver for the vehicle; but does not include a vehicle specified as an exempt vehicle in this Act or the regulations or the rules
 
   **Responsible clinician** has the same meaning as it has in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-  **rest time**
+  **rest time** means all time that—
+
+  - **(a)** is not work time; and
+
+  - **(b)** is at least 30 minutes in duration; and
+
+  - **(c)** is not spent in a moving vehicle associated with work
 
   **Road** includes—
 
@@ -486,7 +558,11 @@
 
   **Secretary** means the chief executive of the Ministry
 
-  **service**
+  **service**, in Part 4A, includes—
+
+  - **(a)** an operation carried out on 1 occasion only; and
+
+  - **(b)** an operation carried out solely for the benefit of the persons carrying it out
 
   **Service charter**
 
@@ -494,7 +570,7 @@
 
   **Site**, in section 147, means a site where a dynamic axle weigher is used
 
-  **small passenger service vehicle**
+  **small passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry 12 or fewer persons (including the driver)
 
   **special vehicle lane** has the meaning given to it in clause 1.6 of the Land Transport (Road User) Rule 2004.
 
@@ -508,9 +584,15 @@
 
   **Storage provider** means a person who stores vehicles impounded under this Act
 
-  **taxi**
+  **taxi** means a motor vehicle that is—
 
-  **taxi service**
+  - **(a)** a small passenger service vehicle; and
+
+  - **(b)** fitted with a sign on its roof displaying the word taxi and any other signs required by the regulations or the rules; and
+
+  - **(c)** in use or available for use for hire or reward for the carriage of passengers other than on defined routes
+
+  **taxi service** means a passenger service carried on by means of a taxi or taxis
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
@@ -552,17 +634,49 @@
 
 > Transit and Transit New Zealand: this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 
-  **Transport service**, **transport service licence**, and **transport service vehicle** have the same meanings as they have in section 2(1) of the Transport Services Licensing Act 1989
+  **transport service**—
 
-  **transport service**
+  - **(a)** means any goods service, passenger service, rental service, or vehicle recovery service; but
 
-  **transport service driver**
+  - **(b)** does not include—
 
-  **transport service licence**
+    - **(i)** a rail service within the meaning of section 2(1) of the Transport Services Licensing Act 1989; and
 
-  **transport service operator**
+    - **(ii)** any service specified as an exempt transport service in the regulations or the rules
 
-  **transport service vehicle**
+  **transport service driver** means any person who is, or is from time to time, employed or engaged in driving a vehicle being used in a transport service other than a rental service, whether or not that person is licensed or required to hold a licence to drive such a vehicle
+
+  **transport service licence** means any of the following licences granted or deemed to be granted under subpart 3 of Part 4A:
+
+  - **(a)** a goods service licence:
+
+  - **(b)** a passenger service licence:
+
+  - **(c)** a rental service licence:
+
+  - **(d)** a vehicle recovery service licence
+
+  **transport service operator** means a person who carries on a transport service, whether or not that person employs personnel to assist in doing so on its behalf; but does not include those personnel
+
+  **transport service vehicle** means any goods service vehicle, passenger service vehicle, rental service vehicle, or vehicle recovery service vehicle; but does not include—
+
+  - **(a)** a rail service vehicle within the meaning of section 2(1) of the Transport Services Licensing Act 1989; or
+
+  - **(b)** a vehicle running on self-laying tracks or rollers; or
+
+  - **(c)** a vehicle that operates solely on or in areas to which the public does not have access as of right (whether or not that vehicle is used on a road in connection with that vehicle's inspection, servicing, or repair, or for the purposes of a practical driving test required under any enactment); or
+
+  - **(d)** a vehicle used as a place of abode to the extent that it is not used in a rental service; or
+
+  - **(e)** a vehicle listed as a farm vehicle in Part 1 of the Schedule to the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998 or in any provisions made in substitution for that schedule; or
+
+  - **(f)** a tractor (being a motor vehicle designed principally for traction at speeds not exceeding 50 km per hour; or
+
+  - **(g)** a forklift (being a motor vehicle designed principally for lifting and stacking goods by means of 1 or more forks, tines, platens, or clamps); or
+
+  - **(h)** a hearse; or
+
+  - **(i)** a traction engine
 
   **Unladen weight**, in relation to a vehicle, means the weight of the vehicle together with the fuel in its fuel system (if any) and the equipment and accessories on it that are necessary for its operation for the purpose for which it was designed
 
@@ -604,23 +718,67 @@
 
 > Vehicle: paragraph (c)(x) of this definition was inserted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
-  **Vehicle recovery service**, **vehicle recovery service licence**, and **vehicle recovery service vehicle** have the same meanings as they have in section 2(1) of the Transport Services Licensing Act 1989
+  **vehicle recovery service**—
 
-  **vehicle recovery service**
+  - **(a)** means the towing or carrying on any road of a motor vehicle, irrespective of the size or design of the towing or carrying vehicle, and whether or not the towing or carrying of the vehicle is carried out by a person intending to carry out repairs on the vehicle; but
 
-  **vehicle recovery service licence**
+  - **(b)** does not include—
 
-  **vehicle recovery service vehicle**
+    - **(i)** the towing or carrying of any motorcycle or moped; or
+
+    - **(ii)** the towing or carrying of one motor vehicle by another where—
+
+      - **(A)** the towing or carrying is not carried out directly or indirectly for reward; and
+
+      - **(B)** the towing or carrying vehicle is not designed or adapted for the purpose of towing or carrying motor vehicles; or
+
+    - **(iii)** the towing or carrying of a vehicle by a person who owns the vehicle; or
+
+    - **(iv)** the towing of disabled vehicles using a rope or flat tow by—
+
+      - **(A)** a person employed by, or contracted to, a motoring association or insurance company where the towing is limited to removal of the vehicle to a place of safety; or
+
+      - **(B)** the owner or employee of a garage or workshop who intends to carry out repairs to the vehicle; or
+
+    - **(v)** the removal of vehicles by New Zealand Defence Force tow trucks at the request of an enforcement officer; or
+
+    - **(vi)** routine towing services operated by New Zealand Defence Force personnel in areas where there is no suitable and available commercial towing service nearby; or
+
+    - **(vii)** any service where the Director has provided the transport service operator with a written notice that—
+
+      - **(A)** must be carried in the vehicle used in the service; and
+
+      - **(B)** specifies that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
+
+    - **(viii)** any service specified as an exempt vehicle recovery service in the regulations or the rules
+
+  **vehicle recovery service licence** means a licence granted or deemed to be granted under subpart 3 of Part 4A that authorises its holder to carry on a vehicle recovery service
+
+  **vehicle recovery service vehicle**—
+
+  - **(a)** means a vehicle used or available for use in a vehicle recovery service for towing or carrying on a road any motor vehicle; but
+
+  - **(b)** does not include any vehicle specified as an exempt vehicle recovery service vehicle in the regulations or the rules
 
   **Weight**,—
 
   - **(a)** In relation to a wheel, an axle, a group of axles, or a vehicle, means the weight, or, as the case may be, the sum of the weights, recorded or displayed on a weighing device of a type approved for the purpose by the Minister of Police, by notice in the *Gazette*, and used in a manner prescribed by the Minister of Police, by notice in the *Gazette*:
 
-  - **(b)** In relation to the load on a vehicle, means the gross weight of the vehicle less its unladen weight.
+  - **(b)** In relation to the load on a vehicle, means the gross weight of the vehicle less its unladen weight
 
-  **work time**
+  **work time** means all time spent performing work-related duties, including, but not limited to,—
 
-- **(1A)**
+  - **(a)** driving vehicles to which subpart 1 of Part 4B applies:
+
+  - **(b)** loading and unloading:
+
+  - **(c)** maintenance and cleaning of vehicles (other than unpaid cleaning outside working hours):
+
+  - **(d)** administration or recording:
+
+  - **(e)** any paid employment (other than paid leave or paid breaks of at least 30 minutes duration), whether or not related to transport activities.
+
+- **(1A)** If a transport service includes the use of vehicles that are specified as exempt vehicles in the regulations or the rules, the operation of those vehicles is not to be treated as part of the operation of the service.
 
 - **(2)** A notice given by any Minister in the *Gazette* for any purpose specified in subsection (1) or in section 75A(5), and a corresponding notice given under any former enactment and continued in force by this Act, is a regulation for the purposes of the Acts and Regulations Publication Act 1989 and may be amended from time to time, or revoked, by the responsible Minister in the same manner.
 
@@ -646,4 +804,39 @@
 
 ## History
 
+- Section 2(1) *approved taxi organisation*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *goods service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *infringement offence* paragraph (ba): inserted, on 1 October 2007, by section 4(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Infringement offence: paragraph (ca) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+- Section 2(1) *Land Transport Register* paragraph (a): amended, on 1 October 2007, by section 4(7) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Land Transport Register: paragraph (a) of this definition was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words , the Railways Act 2005, after the words this Act. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 2(1) *large passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passenger service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passenger service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *rental service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *rental service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *taxi*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *taxi service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *transport service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *transport service operator*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *transport service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle recovery service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle recovery service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle recovery service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *work time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1A): inserted, on 1 October 2007, by section 4(13) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subsection (2) was amended, as from 29 December 2001, by section 4(4) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by inserting, after the words for any purpose specified in subsection (1), the words or in section 75A(5).
