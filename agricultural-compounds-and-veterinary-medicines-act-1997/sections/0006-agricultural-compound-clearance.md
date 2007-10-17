@@ -1,6 +1,6 @@
 # Section 6: Agricultural compound clearance
 
-- **(1)** In this section and section 7, **goods** means any of the following that is capable of being used as an agricultural compound:
+- **(1)** In this section and sections 7 and 7A, **goods** means any of the following that is capable of being used as an agricultural compound:
 
   - **(a)** an agricultural compound:
 
@@ -10,7 +10,7 @@
 
   - **(d)** a biological compound.
 
-- **(2)** An inspector may give a clearance for entry into New Zealand for any goods if the circumstances described in subsection (3) exist.
+- **(2)** An ACVM officer may give a clearance for entry into New Zealand for any goods if the circumstances described in subsection (3) exist.
 
 - **(3)** The circumstances are—
 
@@ -20,9 +20,9 @@
 
     - **(ii)** the goods are a registered trade name product, and the product complies with the conditions imposed on its registration under section 23 or its provisional registration under section 27; or
 
-    - **(iii)** the goods are an agricultural compound and are exempt from registration as a trade name product by regulations made under section 75; or
+    - **(iii)** the goods are an agricultural compound and are exempt from registration as a trade name product under section 8A; and
 
-    - **(iv)** the goods are an agricultural compound that complies with Part 8; and
+    - **(iv)**
 
   - **(b)** that there are no discrepancies that suggest that it may be unwise to rely on the documentation accompanying the goods, either—
 
@@ -35,3 +35,7 @@
 ## History
 
 - Sections 6 and 7 were substituted, as from 15 November 2000, by section 3 Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 6(1): amended, on 18 October 2007, by section 8(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 6(2): amended, on 18 October 2007, by section 8(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 6(3)(iii): substituted, on 18 October 2007, by section 8(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 6(3)(iv): repealed, on 18 October 2007, by section 8(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

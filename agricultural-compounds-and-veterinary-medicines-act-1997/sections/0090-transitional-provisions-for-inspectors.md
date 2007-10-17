@@ -1,3 +1,7 @@
 # Section 90: Transitional provisions for inspectors
 
-Every person who, immediately before the commencement of this Act, held office as an inspector under the Animal Remedies Act 1967 or the Pesticides Act 1979 is deemed to have been appointed as an inspector under section 60.
+*[repealed]*
+
+## History
+
+- Section 90: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

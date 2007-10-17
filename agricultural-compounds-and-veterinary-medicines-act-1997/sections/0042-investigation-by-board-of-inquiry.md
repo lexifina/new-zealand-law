@@ -12,4 +12,8 @@
 
 - **(2)** The provisions of sections 17 to 23 apply with all necessary modifications to an inquiry into an application made under section 9 as if the conduct of the inquiry were the consideration of that application.
 
-- **(3)** The provisions of sections 17, 18, 19(a), (b), and (c), and 27 apply with all necessary modifications to an inquiry into an application made under section 26 as if the conduct of the inquiry were the consideration of that application.
+- **(3)** The provisions of sections 17, 18, 19(a), (ab), (b), and (c), and 27 apply with all necessary modifications to an inquiry into an application made under section 26 as if the conduct of the inquiry were the consideration of that application.
+
+## History
+
+- Section 42(3): amended, on 18 October 2007, by section 28 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

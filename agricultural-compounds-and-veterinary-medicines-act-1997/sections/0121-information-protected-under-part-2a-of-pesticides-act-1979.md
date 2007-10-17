@@ -1,3 +1,7 @@
 # Section 121: Information protected under Part 2A of Pesticides Act 1979
 
-The protection accorded to information by Part 2A of the Pesticides Act 1979 continues for the period specified in that Part of that Act, as though that Act had not been repealed, and during that period that information must not be used for the purposes of determining whether to grant an application under this Act.
+*[repealed]*
+
+## History
+
+- Section 121: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

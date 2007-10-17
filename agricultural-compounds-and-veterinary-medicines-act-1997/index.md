@@ -11,8 +11,13 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Purpose of Act](sections/0004-purpose-of-act.md)
+- [Section 4A: Scheme of Act](sections/0004a-scheme-of-act.md)
 
 ### Part 2: Importation, manufacture, and sale of agricultural compounds
+
+> Heading: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+> Heading: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 
 *Importation*
@@ -20,7 +25,11 @@
 - [Section 5: Imported agricultural compounds to be cleared for entry into New Zealand](sections/0005-imported-agricultural-compounds-to-be-cleared-for-entry-into-new-zeala.md)
 - [Section 6: Agricultural compound clearance](sections/0006-agricultural-compound-clearance.md)
 - [Section 7: Declaration](sections/0007-declaration.md)
-- [Section 8: Prohibition of sale or use](sections/0008-prohibition-of-sale-or-use.md)
+- [Section 7A: Uncleared or unauthorised goods](sections/0007a-uncleared-or-unauthorised-goods.md)
+- [Section 8: Prohibition on sale, use, manufacture, or import of agricultural compound](sections/0008-prohibition-on-sale-use-manufacture-or-import-of-agricultural-compound.md)
+- [Section 8A: Exemptions from requirement to register](sections/0008a-exemptions-from-requirement-to-register.md)
+- [Section 8B: Director-General may list as exempt substances generally recognised as safe](sections/0008b-director-general-may-list-as-exempt-substances-generally-recognised-as.md)
+- [Section 8C: Director-General may approve agricultural compound as exempt in special circumstances](sections/0008c-director-general-may-approve-agricultural-compound-as-exempt-in-specia.md)
 
 *Registration of agricultural compounds*
 
@@ -43,19 +52,33 @@
 - [Section 25: Certificate of registration](sections/0025-certificate-of-registration.md)
 - [Section 26: Application for provisional registration](sections/0026-application-for-provisional-registration.md)
 - [Section 27: Decision on application for provisional registration](sections/0027-decision-on-application-for-provisional-registration.md)
-- [Section 28: Codes of practice](sections/0028-codes-of-practice.md)
+- [Section 28: Director-General may approve operating plans](sections/0028-director-general-may-approve-operating-plans.md)
 - [Section 29: Reassessment of trade name products](sections/0029-reassessment-of-trade-name-products.md)
 - [Section 30: Reassessment of provisional registration](sections/0030-reassessment-of-provisional-registration.md)
+- [Section 30A: Suspension of registration](sections/0030a-suspension-of-registration.md)
 - [Section 31: Director-General may prohibit or restrict product](sections/0031-director-general-may-prohibit-or-restrict-product.md)
 - [Section 32: Meaning of **new information**](sections/0032-meaning-of-new-information.md)
-- [Section 33: No compensation following reassessment](sections/0033-no-compensation-following-reassessment.md)
+- [Section 33: No compensation or damages following reassessment of trade name product or revocation or amendment of approval](sections/0033-no-compensation-or-damages-following-reassessment-of-trade-name-produc.md)
 - [Section 34: Transfer and surrender of registration](sections/0034-transfer-and-surrender-of-registration.md)
 - [Section 35: Rights of registrant](sections/0035-rights-of-registrant.md)
+
+*Certificates of compliance for agricultural compounds*
+
+- [Section 35A: Director-General may issue certificates of compliance](sections/0035a-director-general-may-issue-certificates-of-compliance.md)
+- [Section 35B: Form and content of certificate of compliance](sections/0035b-form-and-content-of-certificate-of-compliance.md)
+- [Section 35C: Obtaining of certificate of compliance](sections/0035c-obtaining-of-certificate-of-compliance.md)
+- [Section 35D: Certificate of compliance may be withdrawn, and reissued](sections/0035d-certificate-of-compliance-may-be-withdrawn-and-reissued.md)
+- [Section 35E: Persons authorised to issue certificates of compliance](sections/0035e-persons-authorised-to-issue-certificates-of-compliance.md)
+- [Section 35F: No Crown liability](sections/0035f-no-crown-liability.md)
+
+*Recall of agricultural compound*
+
+- [Section 35G: Recall of agricultural compound](sections/0035g-recall-of-agricultural-compound.md)
 
 ### Part 3: Powers of Director-General and Minister
 
 - [Section 36: Powers and functions of Director-General](sections/0036-powers-and-functions-of-director-general.md)
-- [Section 37: Delegation by Director-General](sections/0037-delegation-by-director-general.md)
+- [Section 37: Delegation by Director-General](sections/0037-delegation-by-director-general.md) *(repealed)*
 - [Section 38: Policy directions](sections/0038-policy-directions.md)
 - [Section 39: Minister's power to call in applications with significant effects](sections/0039-minister-s-power-to-call-in-applications-with-significant-effects.md)
 - [Section 40: Notification of Minister's direction](sections/0040-notification-of-minister-s-direction.md)
@@ -81,17 +104,18 @@
 
 - [Section 55: Offences](sections/0055-offences.md)
 - [Section 56: Penalties](sections/0056-penalties.md)
-- [Section 57: Revocation of registration](sections/0057-revocation-of-registration.md)
+- [Section 57: Revocation of registration or approval](sections/0057-revocation-of-registration-or-approval.md)
+- [Section 57A: Power to prohibit person from importing, manufacturing, selling, or using trade name product or agricultural compound](sections/0057a-power-to-prohibit-person-from-importing-manufacturing-selling-or-using.md)
 - [Section 58: Liability of employers and principals](sections/0058-liability-of-employers-and-principals.md)
 - [Section 59: Liability of directors and officers of bodies corporate](sections/0059-liability-of-directors-and-officers-of-bodies-corporate.md)
-- [Section 60: Appointment of inspectors](sections/0060-appointment-of-inspectors.md)
-- [Section 61: Appointment of authorised persons](sections/0061-appointment-of-authorised-persons.md)
-- [Section 62: Appointment of accredited persons](sections/0062-appointment-of-accredited-persons.md)
-- [Section 63: Protection of inspectors, authorised persons, and accredited persons](sections/0063-protection-of-inspectors-authorised-persons-and-accredited-persons.md)
+- [Section 60: Appointment of ACVM officers](sections/0060-appointment-of-acvm-officers.md)
+- [Section 61: Appointment of authorised persons](sections/0061-appointment-of-authorised-persons.md) *(repealed)*
+- [Section 62: Appointment of recognised persons](sections/0062-appointment-of-recognised-persons.md)
+- [Section 63: Protection of ACVM officers and recognised persons](sections/0063-protection-of-acvm-officers-and-recognised-persons.md)
 - [Section 64: Powers of entry for inspection](sections/0064-powers-of-entry-for-inspection.md)
-- [Section 65: Inspectors or authorised persons may issue prohibition notices](sections/0065-inspectors-or-authorised-persons-may-issue-prohibition-notices.md)
+- [Section 65: ACVM officers may issue prohibition notices](sections/0065-acvm-officers-may-issue-prohibition-notices.md)
 - [Section 66: Compliance with prohibition notices](sections/0066-compliance-with-prohibition-notices.md)
-- [Section 67: Matters may be completed by different inspectors or authorised persons](sections/0067-matters-may-be-completed-by-different-inspectors-or-authorised-persons.md)
+- [Section 67: Matters may be completed by different ACVM officers](sections/0067-matters-may-be-completed-by-different-acvm-officers.md)
 - [Section 68: Appeals against prohibition notices](sections/0068-appeals-against-prohibition-notices.md)
 - [Section 69: Issue of search warrants](sections/0069-issue-of-search-warrants.md)
 - [Section 70: Powers of entry with warrant](sections/0070-powers-of-entry-with-warrant.md)
@@ -105,66 +129,98 @@
 
 ### Part 7: Miscellaneous provisions
 
+> Heading: inserted, on 18 October 2007, by section 51 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+> Heading: inserted, on 18 October 2007, by section 52 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
 - [Section 75: Regulations](sections/0075-regulations.md)
+- [Section 76A: Director-General may set specifications and other detailed requirements](sections/0076a-director-general-may-set-specifications-and-other-detailed-requirement.md)
 - [Section 76: Recommendation of Order in Council](sections/0076-recommendation-of-order-in-council.md)
 - [Section 77: Warranties](sections/0077-warranties.md)
+- [Section 77A: Right of review of registration decisions made under delegated authority](sections/0077a-right-of-review-of-registration-decisions-made-under-delegated-authori.md)
 - [Section 78: Consultation before making of Orders in Council](sections/0078-consultation-before-making-of-orders-in-council.md)
 - [Section 79: Relationship to other Acts](sections/0079-relationship-to-other-acts.md)
 - [Section 80: Correction of errors](sections/0080-correction-of-errors.md)
-- [Section 81: Regulations prescribing fees and charges](sections/0081-regulations-prescribing-fees-and-charges.md)
-- [Section 82: Prohibition of importation or manufacture by registrant for non-payment of fees](sections/0082-prohibition-of-importation-or-manufacture-by-registrant-for-non-paymen.md)
-- [Section 83: Debt due to the Crown](sections/0083-debt-due-to-the-crown.md)
+
+*Cost recovery*
+
+- [Section 81: Principles of cost recovery](sections/0081-principles-of-cost-recovery.md)
+- [Section 81A: Methods of cost recovery](sections/0081a-methods-of-cost-recovery.md)
+- [Section 81B: Cost recovery to relate generally to financial year](sections/0081b-cost-recovery-to-relate-generally-to-financial-year.md)
+- [Section 81C: Three-yearly review of cost recovery](sections/0081c-three-yearly-review-of-cost-recovery.md)
+- [Section 81D: Fees and charges to be prescribed by regulations](sections/0081d-fees-and-charges-to-be-prescribed-by-regulations.md)
+- [Section 81E: Regulations may impose levies](sections/0081e-regulations-may-impose-levies.md)
+- [Section 81F: Trust accounts required to be kept by persons collecting levies](sections/0081f-trust-accounts-required-to-be-kept-by-persons-collecting-levies.md)
+- [Section 81G: Other charges not requiring to be prescribed](sections/0081g-other-charges-not-requiring-to-be-prescribed.md)
+- [Section 81H: Exemptions, waivers, and refunds](sections/0081h-exemptions-waivers-and-refunds.md)
+- [Section 81I: Fees, levies, and charges to constitute debt due to Director-General](sections/0081i-fees-levies-and-charges-to-constitute-debt-due-to-director-general.md)
+- [Section 81J: Penalties for failure to pay fee, levy, or charge](sections/0081j-penalties-for-failure-to-pay-fee-levy-or-charge.md)
+- [Section 81K: Obligation to pay fee, levy, or charge not suspended by dispute](sections/0081k-obligation-to-pay-fee-levy-or-charge-not-suspended-by-dispute.md)
+- [Section 81L: Levy regulations to be confirmed](sections/0081l-levy-regulations-to-be-confirmed.md)
+- [Section 82: Prohibition of importation or manufacture by registrant for non-payment of fees](sections/0082-prohibition-of-importation-or-manufacture-by-registrant-for-non-paymen.md) *(repealed)*
+- [Section 83: Debt due to the Crown](sections/0083-debt-due-to-the-crown.md) *(repealed)*
+
+*Amendments, repeals, and revocations*
+
 - [Section 84: Amendment of Schedule 1](sections/0084-amendment-of-schedule-1.md)
 - [Section 85: Amendments to other Acts](sections/0085-amendments-to-other-acts.md)
 - [Section 86: Repeals and revocations](sections/0086-repeals-and-revocations.md)
 
 ### Part 8: Transitional provisions
 
+> Part 8: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
+> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+
 
 *General*
 
-- [Section 87: Interpretation](sections/0087-interpretation.md)
-- [Section 88: Regulations relating to transitional provisions](sections/0088-regulations-relating-to-transitional-provisions.md)
-- [Section 89: Transitional provisions for certain agricultural compounds in use at commencement of Act](sections/0089-transitional-provisions-for-certain-agricultural-compounds-in-use-at-c.md)
-- [Section 90: Transitional provisions for inspectors](sections/0090-transitional-provisions-for-inspectors.md)
-- [Section 91: Application for registration made before commencement of Act](sections/0091-application-for-registration-made-before-commencement-of-act.md)
-- [Section 92: Continuation of registration](sections/0092-continuation-of-registration.md)
+- [Section 87: Interpretation](sections/0087-interpretation.md) *(repealed)*
+- [Section 88: Regulations relating to transitional provisions](sections/0088-regulations-relating-to-transitional-provisions.md) *(repealed)*
+- [Section 89: Transitional provisions for certain agricultural compounds in use at commencement of Act](sections/0089-transitional-provisions-for-certain-agricultural-compounds-in-use-at-c.md) *(repealed)*
+- [Section 90: Transitional provisions for inspectors](sections/0090-transitional-provisions-for-inspectors.md) *(repealed)*
+- [Section 91: Application for registration made before commencement of Act](sections/0091-application-for-registration-made-before-commencement-of-act.md) *(repealed)*
+- [Section 92: Continuation of registration](sections/0092-continuation-of-registration.md) *(repealed)*
 
 *Animal remedies*
 
-- [Section 93: Applications for licences made before commencement of Act](sections/0093-applications-for-licences-made-before-commencement-of-act.md)
-- [Section 94: Continuation of licences](sections/0094-continuation-of-licences.md)
-- [Section 95: Exemption from Act](sections/0095-exemption-from-act.md)
-- [Section 96: Continuation of Animal Remedies Board](sections/0096-continuation-of-animal-remedies-board.md)
-- [Section 97: Registrar of Animal Remedies](sections/0097-registrar-of-animal-remedies.md)
-- [Section 98: Prescription animal remedies](sections/0098-prescription-animal-remedies.md)
-- [Section 99: Labelling](sections/0099-labelling.md)
-- [Section 100: Containers for animal remedies](sections/0100-containers-for-animal-remedies.md)
-- [Section 101: Warranties](sections/0101-warranties.md)
-- [Section 102: Advertisements](sections/0102-advertisements.md)
-- [Section 103: Register of licences](sections/0103-register-of-licences.md)
-- [Section 104: Correction of errors](sections/0104-correction-of-errors.md)
-- [Section 105: Loss or destruction of licence](sections/0105-loss-or-destruction-of-licence.md)
-- [Section 106: Reissue of licence](sections/0106-reissue-of-licence.md)
-- [Section 107: Revocation or suspension of licences](sections/0107-revocation-or-suspension-of-licences.md)
-- [Section 108: Variation of particulars](sections/0108-variation-of-particulars.md)
-- [Section 109: Information protected under Part 2A of Animal Remedies Act 1967](sections/0109-information-protected-under-part-2a-of-animal-remedies-act-1967.md)
-- [Section 110: Regulations to continue to apply](sections/0110-regulations-to-continue-to-apply.md)
-- [Section 111: Transfer of assets of Animal Remedies Board](sections/0111-transfer-of-assets-of-animal-remedies-board.md)
+- [Section 93: Applications for licences made before commencement of Act](sections/0093-applications-for-licences-made-before-commencement-of-act.md) *(repealed)*
+- [Section 94: Continuation of licences](sections/0094-continuation-of-licences.md) *(repealed)*
+- [Section 95: Exemption from Act](sections/0095-exemption-from-act.md) *(repealed)*
+- [Section 96: Continuation of Animal Remedies Board](sections/0096-continuation-of-animal-remedies-board.md) *(repealed)*
+- [Section 97: Registrar of Animal Remedies](sections/0097-registrar-of-animal-remedies.md) *(repealed)*
+- [Section 98: Prescription animal remedies](sections/0098-prescription-animal-remedies.md) *(repealed)*
+- [Section 99: Labelling](sections/0099-labelling.md) *(repealed)*
+- [Section 100: Containers for animal remedies](sections/0100-containers-for-animal-remedies.md) *(repealed)*
+- [Section 101: Warranties](sections/0101-warranties.md) *(repealed)*
+- [Section 102: Advertisements](sections/0102-advertisements.md) *(repealed)*
+- [Section 103: Register of licences](sections/0103-register-of-licences.md) *(repealed)*
+- [Section 104: Correction of errors](sections/0104-correction-of-errors.md) *(repealed)*
+- [Section 105: Loss or destruction of licence](sections/0105-loss-or-destruction-of-licence.md) *(repealed)*
+- [Section 106: Reissue of licence](sections/0106-reissue-of-licence.md) *(repealed)*
+- [Section 107: Revocation or suspension of licences](sections/0107-revocation-or-suspension-of-licences.md) *(repealed)*
+- [Section 108: Variation of particulars](sections/0108-variation-of-particulars.md) *(repealed)*
+- [Section 109: Information protected under Part 2A of Animal Remedies Act 1967](sections/0109-information-protected-under-part-2a-of-animal-remedies-act-1967.md) *(repealed)*
+- [Section 110: Regulations to continue to apply](sections/0110-regulations-to-continue-to-apply.md) *(repealed)*
+- [Section 111: Transfer of assets of Animal Remedies Board](sections/0111-transfer-of-assets-of-animal-remedies-board.md) *(repealed)*
 
 *Pesticides*
 
-- [Section 112: Application of sections 113 to 122](sections/0112-application-of-sections-113-to-122.md)
-- [Section 113: Continuation of sale and use of pesticide](sections/0113-continuation-of-sale-and-use-of-pesticide.md)
-- [Section 114: Registration subject to restricted use](sections/0114-registration-subject-to-restricted-use.md)
-- [Section 115: Experimental use permits](sections/0115-experimental-use-permits.md)
-- [Section 116: Labelling](sections/0116-labelling.md)
-- [Section 117: Advertisements](sections/0117-advertisements.md)
-- [Section 118: Review of registration](sections/0118-review-of-registration.md)
-- [Section 119: Warranties](sections/0119-warranties.md)
-- [Section 120: Pesticides register](sections/0120-pesticides-register.md)
-- [Section 121: Information protected under Part 2A of Pesticides Act 1979](sections/0121-information-protected-under-part-2a-of-pesticides-act-1979.md)
-- [Section 122: Regulations to continue to apply](sections/0122-regulations-to-continue-to-apply.md)
+- [Section 112: Application of sections 113 to 122](sections/0112-application-of-sections-113-to-122.md) *(repealed)*
+- [Section 113: Continuation of sale and use of pesticide](sections/0113-continuation-of-sale-and-use-of-pesticide.md) *(repealed)*
+- [Section 114: Registration subject to restricted use](sections/0114-registration-subject-to-restricted-use.md) *(repealed)*
+- [Section 115: Experimental use permits](sections/0115-experimental-use-permits.md) *(repealed)*
+- [Section 116: Labelling](sections/0116-labelling.md) *(repealed)*
+- [Section 117: Advertisements](sections/0117-advertisements.md) *(repealed)*
+- [Section 118: Review of registration](sections/0118-review-of-registration.md) *(repealed)*
+- [Section 119: Warranties](sections/0119-warranties.md) *(repealed)*
+- [Section 120: Pesticides register](sections/0120-pesticides-register.md) *(repealed)*
+- [Section 121: Information protected under Part 2A of Pesticides Act 1979](sections/0121-information-protected-under-part-2a-of-pesticides-act-1979.md) *(repealed)*
+- [Section 122: Regulations to continue to apply](sections/0122-regulations-to-continue-to-apply.md) *(repealed)*
 
 ### Schedules
 
@@ -172,4 +228,4 @@
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Regulations and orders revoked](schedules/0004-regulations-and-orders-revoked.md)
-- [Schedule 5: Regulations and orders continued in force](schedules/0005-regulations-and-orders-continued-in-force.md)
+- [Schedule 5: Regulations and orders continued in force](schedules/0005-regulations-and-orders-continued-in-force.md) *(repealed)*

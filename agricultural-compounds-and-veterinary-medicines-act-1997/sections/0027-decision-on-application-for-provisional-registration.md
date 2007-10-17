@@ -1,6 +1,6 @@
 # Section 27: Decision on application for provisional registration
 
-- **(1)** The Director-General must consider any application made under section 26 and must identify, in accordance with section 19(a), (b), (c), and (d), the risks likely to be caused by provisionally registering the trade name product.
+- **(1)** The Director-General must consider any application made under section 26 and must identify, in accordance with section 19(a), (ab), (b), (c), and (d), the risks likely to be caused by provisionally registering the trade name product.
 
 - **(2)** The Director-General must provisionally register the trade name product if—
 
@@ -28,5 +28,6 @@
 
 ## History
 
+- Section 27(1): amended, on 18 October 2007, by section 20 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Subsection (2) was substituted, as from 15 November 2000, by section 4(1) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
 - Subsection (5) was amended, as from 15 November 2000, by section 4(2) Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50) by substituting the words the provisional registration for the expression subsection 2(a) and (b).

@@ -1,11 +1,7 @@
 # Section 92: Continuation of registration
 
-Where, before the date of commencement of this Act, a fertiliser was registered under the Fertilisers Act 1960, that fertiliser may continue to be sold or used as a fertiliser—
+*[repealed]*
 
-- **(a)** For a period of 3 years from the date of commencement of this Act; or
+## History
 
-- **(b)** Until the fertiliser is deemed to be registered in accordance with regulations made under section 88; or
-
-- **(c)** Until the fertiliser is exempt from registration in accordance with regulations made under section 75,—
-
-whichever is the earliest.
+- Section 92: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
