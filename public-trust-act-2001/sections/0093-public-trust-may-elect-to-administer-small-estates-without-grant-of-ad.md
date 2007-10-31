@@ -40,5 +40,9 @@
 
   - **(b)** then proceed in the ordinary manner to obtain a grant of administration in New Zealand (for which purpose Public Trust may uplift from the Court any will or exemplification filed with the election).
 
-- **(8)** An election may be filed under this section in respect of an informal will made in writing in accordance with the provisions of the Wills Amendment Act 1955.
-  This section does not however apply to any other informal will within the meaning of that Act.
+- **(8)** An election may be filed under this section relating to a written informal will to which subpart 3 of Part 2 of the Wills Act 2007 or the Wills Amendment Act 1955 applies.
+  This section does not apply to any other informal will.
+
+## History
+
+- Section 93(8): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).
