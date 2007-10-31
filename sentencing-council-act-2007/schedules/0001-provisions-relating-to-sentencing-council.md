@@ -16,7 +16,7 @@ It is considered desirable that any person put forward for appointment under sec
 
 - **(e)** the promotion of the rights and welfare of victims of crime:
 
-- **(f)** the effect of the criminal justice system on Maori and people from minority cultures:
+- **(f)** the effect of the criminal justice system on Māori and people from minority cultures:
 
 - **(g)** community issues affecting the courts and the corrections system:
 
@@ -30,9 +30,9 @@ It is considered desirable that any person put forward for appointment under sec
 
 ## 3: Term of office of members
 
-- **(1)** Except as otherwise provided in this Act, a member of the Council holds office for a term of up to 5 years as specified in the notice of appointment.
+- **(1)** Except as otherwise provided in this Act, a member of the Council holds office for a term of up to 5 years as specified in the notice of appointment.
 
-- **(2)** A member may be reappointed for 1 further term, but the total of the further term together with the initial term must not exceed 7 years.
+- **(2)** A member may be reappointed for 1 further term, but the total of the further term together with the initial term must not exceed 7 years.
 
 - **(3)** A member continues in office despite the expiry of his or her term of office until—
 
@@ -52,21 +52,21 @@ It is considered desirable that any person put forward for appointment under sec
 
 - **(1)** A non-judicial member of the Council may at any time be removed or suspended from office by the Governor-General, on address from the House of Representatives, for inability to perform the functions of office, neglect of duty, or misconduct.
 
-- **(2)** At any time when Parliament is not in session, any non-judicial member of the Council may be suspended from office by the Governor-General in Council for inability to perform the functions of the office, neglect of duty, or misconduct proved to the satisfaction of the Governor-General in Council; but any such suspension must not continue in force beyond 2 months after the beginning of the next session of Parliament.
+- **(2)** At any time when Parliament is not in session, any non-judicial member of the Council may be suspended from office by the Governor-General in Council for inability to perform the functions of the office, neglect of duty, or misconduct proved to the satisfaction of the Governor-General in Council; but any such suspension must not continue in force beyond 2 months after the beginning of the next session of Parliament.
 
 ## 6: Removal of judicial members
 
-A judicial member may be removed as a member at any time under the general law that applies to removal from office as a judge.
+A judicial member may be removed as a member at any time under the general law that applies to removal from office as a Judge.
 
 ## 7: Replacement of judicial members
 
-- **(1)** A member appointed under section 10(1)(a), (b), or (c) may be replaced as a member before the expiry of his or her term,—
+- **(1)** A member appointed under section 10(1)(a), (b), or (c) may be replaced as a member before the expiry of his or her term,—
 
-  - **(a)** in the case of a member appointed under section 10(1)(a), by the President of the Court of Appeal in consultation with the Chief Justice; and
+  - **(a)** in the case of a member appointed under section 10(1)(a), by the President of the Court of Appeal in consultation with the Chief Justice; and
 
-  - **(b)** in the case of a member appointed under section 10(1)(b), by the Chief High Court Judge in consultation with the Chief Justice; and
+  - **(b)** in the case of a member appointed under section 10(1)(b), by the Chief High Court Judge in consultation with the Chief Justice; and
 
-  - **(c)** in the case of a member appointed under section 10(1)(c), by the Chief District Court Judge in consultation with the Chief Justice.
+  - **(c)** in the case of a member appointed under section 10(1)(c), by the Chief District Court Judge in consultation with the Chief Justice.
 
 - **(2)** The replacement must be made by written notice to the member (with a copy to the Council).
 
@@ -88,13 +88,13 @@ A member of the Council is not entitled to compensation or other payment or bene
 
 - **(1)** A member of the Council may resign from office by written notice to—
 
-  - **(a)** in the case of a member appointed under section 10(1)(a), the President of the Court of Appeal; and
+  - **(a)** in the case of a member appointed under section 10(1)(a), the President of the Court of Appeal; and
 
-  - **(b)** in the case of a member appointed under section 10(1)(b), the Chief High Court Judge; and
+  - **(b)** in the case of a member appointed under section 10(1)(b), the Chief High Court Judge; and
 
-  - **(c)** in the case of a member appointed under section 10(1)(c), the Chief District Court Judge; and
+  - **(c)** in the case of a member appointed under section 10(1)(c), the Chief District Court Judge; and
 
-  - **(d)** in the case of a member appointed under section 10(1)(e), the Minister.
+  - **(d)** in the case of a member appointed under section 10(1)(e), the Minister.
 
 - **(2)** The notice under subclause (1) must be signed by the member and the member must provide a copy of it to the Council.
 
@@ -114,7 +114,7 @@ A member of the Council is not entitled to compensation or other payment or bene
 
 - **(2)** The Minister must notify in the *Gazette* the fact that a person has ceased to hold office.
 
-### Remuneration and expenses
+### *Remuneration and expenses*
 
 ## 12: Remuneration of members
 
@@ -128,7 +128,7 @@ A member of the Council is not entitled to compensation or other payment or bene
 
 - **(3)** A member of the Council is entitled, in accordance with the fees framework, to be reimbursed out of the funds of the Council for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
 
-### Delegation
+### *Delegation*
 
 ## 13: Ability to delegate
 
@@ -146,7 +146,7 @@ A member of the Council is not entitled to compensation or other payment or bene
 
   - **(b)** the general power of delegation.
 
-### Procedure for meetings of Council
+### *Procedure for meetings of Council*
 
 ## 14: Procedure generally
 
@@ -166,7 +166,7 @@ Except as otherwise provided in this Act, the Council may regulate its own proce
 
 - **(3)** All decisions of the Council are decided by a majority of the votes cast by the members present.
 
-### Protection of members from liability
+### *Protection of members from liability*
 
 ## 17: Protection from liability
 
@@ -178,7 +178,7 @@ Except as otherwise provided in this Act, the Council may regulate its own proce
 
 - **(2)** No person to whom this section applies is personally liable for any act done or omitted to be done by the Council in good faith in the performance or intended performance of the functions or powers of the Council.
 
-### Application of State Sector Act 1988
+### *Application of State Sector Act 1988*
 
 ## 18: Application of sections 84 to 84B of State Sector Act 1988
 
@@ -186,13 +186,13 @@ Except as otherwise provided in this Act, the Council may regulate its own proce
 
 - **(2)** Sections 84 to 84B of the State Sector Act 1988 apply to the officers and employees of the Council.
 
-### Official observers on Council
+### *Official observers on Council*
 
 ## 19: Official observers
 
 The chief executives of the Ministry of Justice and the Department of Corrections may, if either chief executive thinks fit or at the request of the Council, appoint an employee each as an official observer to the Council.
 
-### Application of Crown Entities Act 2004
+### *Application of Crown Entities Act 2004*
 
 ## 20: Application of certain provisions of Crown Entities Act 2004
 

@@ -16,7 +16,7 @@
 
   - **(c)** specify how a copy of the draft guideline or group of guidelines may be obtained, which may include, but must not be limited to, obtaining the draft guidelines from an Internet website; and
 
-  - **(d)** specify the closing date for the receipt by the Council of submissions on the draft guideline or group of guidelines, which may be a date no earlier than 6 weeks after the date on which the notice is first published in a daily newspaper under subsection (1)(a); and
+  - **(d)** specify the closing date for the receipt by the Council of submissions on the draft guideline or group of guidelines, which may be a date no earlier than 6 weeks after the date on which the notice is first published in a daily newspaper under subsection (1)(a); and
 
   - **(e)** specify the address of the place to which submissions on the draft guideline or group of guidelines may be delivered or sent.
 

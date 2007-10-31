@@ -1,6 +1,6 @@
 # Section 22: Council must reconsider guidelines if guidelines disapplied
 
-- **(1)** If a guideline or group of guidelines is disapplied under section 18 or 19, the Council must—
+- **(1)** If a guideline or group of guidelines is disapplied under section 18 or 19, the Council must—
 
   - **(a)** reconsider the guideline or group of guidelines; and
 
