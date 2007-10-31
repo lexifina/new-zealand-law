@@ -234,15 +234,13 @@
 
     - **(ii)** on a proposal that affects rights attached to the security that confers the voting right:
 
-    - **(iii)** on a proposal to put the body into liquidation:
+    - **(iii)** on a proposal to put the body into liquidation or voluntary administration:
 
     - **(iv)** on a proposal for the disposal of the whole, or a material part, of the property, business, or undertaking of the body:
 
-    - **(v)** during the liquidation, receivership, bankruptcy, or statutory management of the body; and
+    - **(v)** during the liquidation, receivership, voluntary administration, bankruptcy, or statutory management of the body; and
 
   - **(c)** does not include a right to vote that is exercisable only for a special, immaterial, or remote matter that is inconsequential to the control of the body
-
-> voting right: this definition was inserted, as from 21 August 2003, by section 3(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
 
   **voting security**, in relation to any body, means a specified security that confers a voting right.
 
@@ -276,6 +274,9 @@
 
 ## History
 
+- Section 2(1) *voting right* paragraph (b)(iii): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) *voting right* paragraph (b)(v): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- voting right: this definition was inserted, as from 21 August 2003, by section 3(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
 - Subsection (2) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (2) was substituted, as from 21 August 2003, by section 3(2) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
 - Subsections (3) and (4) were inserted, as from 21 August 2003, by section 3(2) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.

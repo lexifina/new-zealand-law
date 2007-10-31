@@ -6,7 +6,7 @@
 
   - **(b)** Issue any execution, attach any debt, or otherwise enforce or seek to enforce any judgment or order obtained in respect of that registered bank:
 
-  - **(c)** Take any steps to put that registered bank into liquidation:
+  - **(c)** Take any steps to put that registered bank into liquidation or voluntary administration:
 
   - **(d)** Foreclose, enter into possession, sell, or appoint a receiver of the property of that registered bank or property in respect of which the registered bank has an equity of redemption:
 
@@ -55,6 +55,7 @@
 ## History
 
 - Subsection (1)(c) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 122(1)(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (5) was amended, as from 26 April 1999, by section 3(1) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words , and the time at which,.
 - Subsection (5) was substituted, as from 21 August 2003, by section 35(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
 - Subsection (6) was amended, as from 26 April 1999, by section 3(1) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words , and the time at which,.
