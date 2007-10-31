@@ -22,6 +22,8 @@
 
   - **(gc)** The Family Protection Act 1955:
 
+  - **(gd)** the Wills Act 2007:
+
   - **(gd)** the Civil Union Act 2004:
 
   - **(h)** Any other enactment for the time being in force.
@@ -39,6 +41,7 @@
 - Subsection (1)(g) was substituted, as from 1 July 1992, by section 247 Child Support Act 1991 (1991 No 142).
 - Subsection (1)(ga) was inserted, as from 1 November 1989, by section 449 Children, Young Persons, and Their Families Act 1989 (1989 No 24).
 - Subsection (1)(gb) and (gc) was inserted, as from 1 July 1992, by section 2(1) Family Courts Amendment Act 1991 (1991 No 66).
-- Section 11(1)(gd): inserted, on 20 September 2007, by section 4 of the Family Courts Amendment Act 2007 (2007 No 56).
+- First section 11(1)(gd): inserted, on 1 November 2007, by section 41 of the Wills Amendment Act 2007 (2007 No 36).
+- Second section 11(1)(gd): inserted, on 20 September 2007, by section 4 of the Family Courts Amendment Act 2007 (2007 No 56).
 - Subsection (1A) was inserted, as from 1 July 1992, by 2(2) Family Courts Amendment Act 1991 (1991 No 66).
 - Subsection (1A) was repealed, as from 1 February 2002, by section 64(2) Property (Relationships) Amendment Act 2001 (2001 No 5).
