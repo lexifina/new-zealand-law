@@ -8,7 +8,7 @@
 
     - **(ii)** Give discharges for the money payable under the policy:
 
-    - **(iii)** Dispose of the policy by will in accordance with the provisions of section 6 of the Wills Amendment Act 1955 or section 2 of the Wills Amendment Act 1969:
+    - **(iii)** dispose of the policy by will in accordance with section 9 or 10 of the Wills Act 2007 or section 2 of the Wills Amendment Act 1969 or section 6 of the Wills Amendment Act 1955:
 
     - **(iv)** Dispose of the policy or interest therein or deal with the same in any manner authorised by this Act:
 
@@ -31,4 +31,5 @@
 ## History
 
 - Sections 66A to 66D were inserted, as from 1 April 1986, by section 9 Insurance Law Reform Act 1985 (1985 No 117).
+- Section 66C(1)(a)(iii): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).
 - Subsection (5) was repealed, as from 26 April 2005, by section 4(2) Minors' Contracts Amendment Act 2005.
