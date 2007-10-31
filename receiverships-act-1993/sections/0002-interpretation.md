@@ -68,7 +68,7 @@
 
   **Overseas company** means a company incorporated outside New Zealand
 
-  **Preferential claims** means the claims referred to in Schedule 7 to the Companies Act 1993 (except clause 1 of that Schedule)
+  **Preferential claims** means the claims referred to in Schedule 7 to the Companies Act 1993 (except clause 1(1) of that Schedule)
 
   **proceeds** has the same meaning as in section 16(1) of the Personal Property Securities Act 1999
 
@@ -131,3 +131,7 @@
 > security interest : this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 
 - **(2)** In this Act, unless the context otherwise requires, a reference to a person by whom, or in whose interests, a receiver was appointed, as the case may be, includes a reference to a person to whom the rights and interests under any deed or agreement by or under which the receiver was appointed have been transferred or assigned.
+
+## History
+
+- Section 2(1) *preferential claims*: amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
