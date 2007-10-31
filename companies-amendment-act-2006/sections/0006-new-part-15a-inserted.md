@@ -1192,7 +1192,7 @@ This subpart applies when the creditors, at the watershed meeting, have resolved
 
   - **(a)** must not do anything inconsistent with the deed, except with the permission of the Court; and
 
-  - **(b)** must not take a step that is prohibited under section 239ACQ.
+  - **(b)** must not take a step that is prohibited under section 239ACU.
 
 ## 239ACR: Company's failure to execute deed
 
