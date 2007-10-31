@@ -14,10 +14,26 @@
 
   - **(c)** Sealed with the seal of the Court.
 
-- **(5)** Any testamentary disposition authorised and executed in accordance with this section shall be valid notwithstanding section 10 of the Wills Act 1837 (UK), and shall have the same effect for all purposes as it would have had if the person to whom the testamentary disposition relates had had testamentary capacity and had executed the testamentary disposition in the manner required by that section.
+- **(5)** The following provisions apply to a testamentary disposition authorised and executed under this section:
+
+  - **(a)** it is valid despite—
+
+    - **(i)** section 11 of the Wills Act 2007; and
+
+    - **(ii)** sections 9 and 10 of the Wills Act 1837 of the United Kingdom Parliament; and
+
+  - **(b)** it has the same effect for all purposes as it would have had if the person subject to the property order—
+
+    - **(i)** had had testamentary capacity; and
+
+    - **(ii)** had executed the testamentary disposition in the manner required by the applicable section.
 
 - **(6)** The Law Reform (Testamentary Promises) Act 1949, the Family Protection Act 1955, and all other enactments and rules of law relating to the estates of deceased persons shall apply in respect of any testamentary disposition executed under this section as if the person to whom it relates had had testamentary capacity and had executed the testamentary disposition in accordance with law.
 
 - **(7)** Notwithstanding paragraph (c) of subsection (4) of this section, a testamentary disposition that is signed in accordance with paragraph (a) of that subsection, and attested and subscribed in accordance with paragraph (b) of that subsection, shall be valid notwithstanding that the person to whom the testamentary disposition relates dies before it is sealed with the seal of the Court so long as the terms of the testamentary disposition accord with the directions of the Court.
 
 - **(8)** A testamentary disposition authorised and executed in accordance with this section shall continue to have effect, until it is revoked, notwithstanding that the person to whom it relates has ceased to be subject to a property order.
+
+## History
+
+- Section 55(5): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).
