@@ -94,8 +94,12 @@
 
 (1828) 9 Geo 4, c 14—The Statute of Frauds Amendment Act 1828: section 6.
 
-(1837) 7 Will 4 and 1 Vict, c 26—The Wills Act 1837: sections 1, 3, 6, 9, 10, 13 to 31, and 33.
+(1837) 7 Will 4 and 1 Vict, c 26—The Wills Act 1837: sections 1, 3, 6, 9, 10, 13 to 31, and 33, for persons who die before 1 November 2007..
 
-(1852) 15 and 16 Vict, c 24—The Wills Act Amendment Act 1852: sections 1, 3, and 4.
+(1852) 15 and 16 Vict, c 24—The Wills Act Amendment Act 1852: sections 1, 3, and 4, for persons who die before 1 November 2007..
+
+> Schedule *Other enactments* *Wills Act 1837*: amended, on 1 November 2007, by section 39(1) of the Wills Act 2007 (2007 No 36).
+
+> Schedule *Other enactments* *Wills Act Amendment Act 1852*: amended, on 1 November 2007, by section 39(2) of the Wills Act 2007 (2007 No 36).
 
 > Items relating to the Fugitive Offenders Act 1881 and the Fugitive Offenders (Protected States) Act 1915 were repealed, as from 1 September 1999, by section 111 Extradition Act 1999 (1999 No 55).
