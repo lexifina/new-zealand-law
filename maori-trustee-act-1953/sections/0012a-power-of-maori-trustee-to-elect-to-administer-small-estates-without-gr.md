@@ -12,8 +12,8 @@
 
 - **(6)** If after filing any such election as aforesaid the gross value of the property situated in New Zealand to be administered is found to exceed the sum of $60,000, the Maori Trustee shall, as soon as practicable thereafter, file in the registry of the High Court in which the election to administer was filed a memorandum under seal stating the fact; and shall thereupon proceed in the ordinary manner to obtain a grant of administration in New Zealand; and for that purpose may uplift from the Court any will or exemplification filed with the election.
 
-- **(7)** An election may be filed under this section in respect of any informal will made in writing in accordance with the provisions of the Wills Amendment Act 1955.
-  Nothing in this section shall apply to any other informal will within the meaning of that Act.
+- **(7)** An election may be filed under this section relating to a written informal will to which subpart 3 of Part 2 of the Wills Act 2007 or the Wills Amendment Act 1955 applies.
+  This section does not apply to any other informal will.
 
 ## History
 
@@ -23,3 +23,4 @@
 - Subsection (6) was amended by section 7 of the Maori Purposes Act 1971 and by section 3(1)(b) of the Maori Purposes Act 1978.
 - Subsection (6) was amended by section 15(1)(b) of 1982 No 124. Omit the expression $20,000 and substitute $60,000.
 - The words Supreme Court have been changed to High Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 12A(7): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).
