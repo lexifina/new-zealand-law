@@ -1,0 +1,33 @@
+# Section 33: New section 57A inserted
+
+The following section is inserted after section 57:
+
+## 57A: Power to prohibit person from importing, manufacturing, selling, or using trade name product or agricultural compound
+
+- **(1)** This section applies where—
+
+  - **(a)** a person is convicted of an offence under section 55(1) and either—
+
+    - **(i)** the person has been convicted of a previous offence against section 55(1); or
+
+    - **(ii)** the Court is of the opinion that by reason of the serious nature of the offence the person's activities relating to agricultural compounds should be restricted; or
+
+  - **(b)** a person is convicted of breaching a restriction order issued under this section.
+
+- **(2)** The Court may, in addition to or substitution for any other penalty imposed on a person convicted of an offence to which this section applies, issue an order prohibiting the person from importing, manufacturing, selling, or using any trade name product or agricultural compound.
+
+- **(3)** A person who is the subject of an order under subsection (2) may, at any time after the expiration of 12 months from the date of the order, apply to the Court for the cancellation of the order.
+
+- **(4)** At the hearing of the application the Court may, if it thinks fit, having regard to—
+
+  - **(a)** the character of the applicant; and
+
+  - **(b)** the applicant's conduct since the order was made; and
+
+  - **(c)** the nature of the offence of which the applicant was convicted; and
+
+  - **(d)** any other circumstances of the case,—
+
+  order that, as from a date to be specified in the order, the prohibition be removed or the order be varied, or refuse the application.
+
+- **(5)** If the Court has, under subsection (4), ordered that the order be varied or has refused the application, the person may not make a further application under subsection (3) within 12 months after the date of the order of variation or the refusal.
