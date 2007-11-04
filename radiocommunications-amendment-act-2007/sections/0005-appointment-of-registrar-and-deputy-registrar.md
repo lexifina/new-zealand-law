@@ -1,0 +1,17 @@
+# Section 5: Appointment of Registrar and Deputy Registrar
+
+Section 4 is repealed and the following section substituted:
+
+## 4: Appointment of Registrar and Deputy Registrars
+
+- **(1)** There must be—
+
+  - **(a)** a Registrar of Radio Frequencies; and
+
+  - **(b)** 1 or more Deputy Registrars of Radio Frequencies.
+
+- **(2)** Each Registrar and Deputy Registrar must be appointed under the State Sector Act 1988 by the Secretary.
+
+- **(3)** Subject to the control of the Registrar, a Deputy Registrar has and may exercise or perform all the powers, duties, and functions of the Registrar.
+
+- **(4)** The fact that a Deputy Registrar exercises or performs any of the powers, duties, or functions of the Registrar is conclusive evidence of the Deputy Registrar's authority to do so.
