@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Tariff Act 1988.
-It incorporates all the amendments to the Tariff Act 1988 as at 1 September 2007.
+It incorporates all the amendments to the Tariff Act 1988 as at 15 November 2007.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 31 August 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -23,5 +23,7 @@ This eprint has not been officialised.
 For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Tariff (Concession) Amendment Order (No 2) 2007
 
 Tariff (Concession) Amendment Order 2007
