@@ -15,6 +15,7 @@
 *Grant of administration*
 
 - [Section 5: Probate jurisdiction of High Court](sections/0005-probate-jurisdiction-of-high-court.md)
+- [Section 5A: Killer not competent to be granted administration](sections/0005a-killer-not-competent-to-be-granted-administration.md)
 - [Section 6: Discretion of Court as to person to whom administration is granted](sections/0006-discretion-of-court-as-to-person-to-whom-administration-is-granted.md)
 - [Section 7: Administration pending legal proceedings](sections/0007-administration-pending-legal-proceedings.md)
 - [Section 8: Grant of special administration where administrator is out of New Zealand](sections/0008-grant-of-special-administration-where-administrator-is-out-of-new-zeal.md)
