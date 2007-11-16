@@ -27,6 +27,8 @@
 
   Provided that nothing in this section shall prevent alternative claims in respect of those remedies from being made in the one action.
 
+- **(9)** Subsection (3) is subject to section 10(3) to (5) of the Succession (Homicide) Act 2007.
+
 ## History
 
 - Subsection (1) was substituted, as from 1 January 1962, by section 2(1) Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
@@ -34,3 +36,4 @@
 - Subsection (2)(b) was amended by section 5(2) Contracts Enforcement Act 1956 by inserting the words or section 2 of the Contracts Enforcement Act 1956. Section 4 Statute of Frauds 1677 was repealed in New Zealand by section 2(6) of that 1956 Act.
 - Subsection (6) was substituted, as from 1 January 1962, by section 2(2) Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
 - Subsection (8) was inserted, as from 1 January 1962, by section 2(3) Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
+- Section 3(9): added, on 17 November 2007, by section 17 of the Succession (Homicide) Act 2007 (2007 No 95).
