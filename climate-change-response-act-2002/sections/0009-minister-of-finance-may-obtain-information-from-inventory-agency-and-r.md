@@ -1,6 +1,6 @@
 # Section 9: Minister of Finance may obtain information from inventory agency and Registrar
 
-For the purposes of managing the Crown's holding of units, the Minister of Finance may, as and when he or she thinks fit,—
+For the purposes of managing the Crown's holding of units and discharging New Zealand's obligations under section 32(1)(b), the Minister of Finance may, as and when he or she thinks fit,—
 
 - **(a)** direct the inventory agency to provide information estimating New Zealand's human-induced emissions of greenhouse gases by sources and removals by sink activities:
 
@@ -8,4 +8,10 @@ For the purposes of managing the Crown's holding of units, the Minister of Finan
 
   - **(i)** how many units the Crown holds; and
 
-  - **(ii)** how many units the Crown has acquired, transferred, retired, cancelled, and carried over.
+  - **(ii)** how many units the Crown has issued or acquired, transferred, retired, replaced, cancelled, and carried over.
+
+## History
+
+- Section 9: amended, on 19 November 2007, by section 8(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 9(b)(ii): amended, on 19 November 2007, by section 8(2)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 9(b)(ii): amended, on 19 November 2007, by section 8(2)(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).

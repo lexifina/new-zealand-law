@@ -1,3 +1,35 @@
 # Section 18B: Closing holding accounts
 
-*[not-in-force]*
+- **(1)** An account holder may submit a request to the Registrar to close 1 or more of that account holder's holding accounts in the unit register by using the form and paying the fee (if any) prescribed in regulations made under this Act.
+
+- **(2)** The Minister responsible for the Registry may give a direction to the Registrar to close an account holder's holding account—
+
+  - **(a)** if the Minister responsible for the Registry has the written consent of the account holder; or
+
+  - **(b)** where written consent is not given,—
+
+    - **(i)** if the Minister responsible for the Registry has given the account holder reasonable notice; and
+
+    - **(ii)** if—
+
+      - **(A)** the closure is required to comply with New Zealand's obligations under the Protocol; or
+
+      - **(B)** the account holder has failed to comply with this Act or any regulations made under this Act; or
+
+      - **(C)** the Minister responsible for the Registry is satisfied that the account holder no longer requires the account.
+
+- **(3)** If there are any units remaining in a holding account when it is closed,—
+
+  - **(a)** the units are forfeited to the Crown; and
+
+  - **(b)** the Registrar must, as soon as practicable, transfer the units to a Crown holding account.
+
+- **(4)** If a request is incomplete, the Registrar must, as soon as practicable, ask the account holder to provide the information or fee (if any) that is required to make the request complete.
+
+- **(5)** The Registrar may not close a holding account if the account holder provides an incomplete request.
+
+- **(6)** For the purposes of subsection (2)(b)(i), **reasonable notice** means sufficient opportunity in the circumstances to transfer the units to another account before the holding account that is the subject of the closure direction is closed.
+
+## History
+
+- Section 18B: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).

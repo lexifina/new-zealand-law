@@ -21,7 +21,7 @@
 - [Section 6: Minister of Finance may carry out trading activities with respect to units](sections/0006-minister-of-finance-may-carry-out-trading-activities-with-respect-to-u.md)
 - [Section 7: Minister of Finance may give directions to Registrar regarding accounts and units](sections/0007-minister-of-finance-may-give-directions-to-registrar-regarding-account.md)
 - [Section 8: Registrar must give effect to directions of Minister of Finance](sections/0008-registrar-must-give-effect-to-directions-of-minister-of-finance.md)
-- [Section 8A: Minister of Finance must publish directions](sections/0008a-minister-of-finance-must-publish-directions.md) *(repealed)*
+- [Section 8A: Minister of Finance must publish directions](sections/0008a-minister-of-finance-must-publish-directions.md)
 - [Section 9: Minister of Finance may obtain information from inventory agency and Registrar](sections/0009-minister-of-finance-may-obtain-information-from-inventory-agency-and-r.md)
 
 #### Subpart 2: Registry
@@ -46,16 +46,16 @@
 *Unit register*
 
 - [Section 18: Form and content of unit register](sections/0018-form-and-content-of-unit-register.md)
-- [Section 18A: Opening holding accounts](sections/0018a-opening-holding-accounts.md) *(repealed)*
-- [Section 18B: Closing holding accounts](sections/0018b-closing-holding-accounts.md) *(repealed)*
-- [Section 18C: Transfer of units](sections/0018c-transfer-of-units.md) *(repealed)*
-- [Section 18D: Succession](sections/0018d-succession.md) *(repealed)*
-- [Section 18E: Trusts, representatives, and assignees of bankrupts](sections/0018e-trusts-representatives-and-assignees-of-bankrupts.md) *(repealed)*
+- [Section 18A: Opening holding accounts](sections/0018a-opening-holding-accounts.md)
+- [Section 18B: Closing holding accounts](sections/0018b-closing-holding-accounts.md)
+- [Section 18C: Transfer of units](sections/0018c-transfer-of-units.md)
+- [Section 18D: Succession](sections/0018d-succession.md)
+- [Section 18E: Trusts, representatives, and assignees of bankrupts](sections/0018e-trusts-representatives-and-assignees-of-bankrupts.md)
 - [Section 19: Offset of units](sections/0019-offset-of-units.md)
 - [Section 20: Transactions must be registered](sections/0020-transactions-must-be-registered.md)
 - [Section 21: Registration procedure](sections/0021-registration-procedure.md)
-- [Section 21A: Electronic registration](sections/0021a-electronic-registration.md) *(repealed)*
-- [Section 21B: Defective applications](sections/0021b-defective-applications.md) *(repealed)*
+- [Section 21A: Electronic registration](sections/0021a-electronic-registration.md)
+- [Section 21B: Defective applications](sections/0021b-defective-applications.md)
 - [Section 22: Transactions take effect when registered](sections/0022-transactions-take-effect-when-registered.md)
 - [Section 23: Receiving units from overseas registries](sections/0023-receiving-units-from-overseas-registries.md)
 - [Section 24: Priority of registration](sections/0024-priority-of-registration.md)

@@ -1,21 +1,37 @@
 # Section 25: Correction of unit register
 
-If the Registrar is satisfied that the unit register is inaccurate in any respect, the Registrar must—
+- **(1)** An account holder who has registered a transaction or the Minister of Finance may submit a request to the Registrar to correct any inaccuracy recorded in the unit register in relation to that transaction.
 
-- **(a)** correct the unit register accordingly; and
+- **(2)** The request—
 
-- **(b)** record on the unit register—
+  - **(a)** may be made at any time; and
 
-  - **(i)** the nature of the correction; and
+  - **(b)** must specify—
 
-  - **(ii)** the time that the correction was made; and
+    - **(i)** the inaccuracy; and
 
-- **(c)** give notification of the correction, as soon as practicable, to—
+    - **(ii)** the correction required; and
 
-  - **(i)** any person whom the Registrar considers to be affected by the correction; and
+  - **(c)** must be in the form, and accompanied by the fees (if any), prescribed in regulations made under this Act.
 
-  - **(ii)** the independent transaction log; and
+- **(3)** If the Registrar is satisfied that the unit register is inaccurate in any respect, the Registrar must—
 
-  - **(iii)** any overseas registry that the Registrar considers to be affected by the correction; and
+  - **(a)** correct the unit register accordingly; and
 
-  - **(iv)** any other persons, by posting on the Registry website.
+  - **(b)** record on the unit register—
+
+    - **(i)** the nature of the correction; and
+
+    - **(ii)** the time that the correction was made; and
+
+  - **(c)** give notification of the correction, as soon as practicable, to—
+
+    - **(i)** any person whom the Registrar considers to be affected by the correction; and
+
+    - **(ii)** the independent transaction log; and
+
+    - **(iii)** any other persons, by posting it on the Registry's Internet site.
+
+## History
+
+- Section 25: substituted, on 19 November 2007, by section 20 of the Climate Change Response Amendment Act 2006 (2006 No 59).
