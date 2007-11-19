@@ -1,12 +1,16 @@
-# Section 9: Prohibition on dealing with property of, or derived or generated from property of, terrorist and associated entities
+# Section 9: Prohibition on dealing with property of, or derived or generated from property of, designated terrorist entity
 
 - **(1)** A person commits an offence who, without lawful justification or reasonable excuse, deals with any property knowing that the property is—
 
-  - **(a)** property owned or controlled, directly or indirectly, by an entity for the time being designated under this Act as a terrorist entity or as an associated entity; or
+  - **(a)** property owned or controlled, directly or indirectly, a designated terrorist entity; or
 
   - **(b)** property derived or generated from any property of the kind specified in paragraph (a).
 
-- **(2)** An example of dealing with property with a reasonable excuse, for the purposes of subsection (1), is where the dealing with the property occurs in an act that does no more than satisfy essential human needs of (or of a dependant of) an individual designated under this Act.
+- **(2)** For the purposes of subsection (1), examples of a reasonable excuse for dealing with property referred to in those provisions are—
+
+  - **(a)** where the dealing with the property comprises an act that does no more than satisfy essential human needs of (or of a dependant of) an individual designated under this Act:
+
+  - **(b)** where a financial institution acts to freeze assets of a designated terrorist entity.
 
 - **(3)** Subsection (1) does not apply—
 
@@ -16,10 +20,14 @@
 
 - **(4)** A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 7 years.
 
-- **(5)** In this section, **deal with**, in relation to any property,—
+- **(5)**
 
-  - **(a)** means to use or deal with the property, in any way and by any means (for example, to acquire possession of, or a legal or an equitable interest in, transfer, pay for, sell, assign, or dispose of (including by way of gift) the property); and
+- **(6)** A reference in the definition of *deal with* in section 4 to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
 
-  - **(b)** includes allowing the property to be used or dealt with, or facilitating the use of it or dealing with it.
+## History
 
-- **(6)** A reference in subsection (5) to the transfer of property that is a security includes a reference to a transfer of the security by way of loan, mortgage, pledge, or bailment, whether in respect of a legal or an equitable interest.
+- Section 9 heading: amended, on 20 November 2007, by section 8(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(1)(a): amended, on 20 November 2007, by section 8(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(2): substituted, on 20 November 2007, by section 8(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(5): repealed, on 20 November 2007, by section 8(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 9(6): amended, on 20 November 2007, by section 8(5) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

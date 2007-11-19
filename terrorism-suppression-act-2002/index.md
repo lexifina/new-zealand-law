@@ -16,14 +16,22 @@
 
 ### Part 2: Suppression of terrorism
 
+> Heading: inserted, on 20 November 2007, by section 6 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
 > This heading was inserted, as from 18 January 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
 
 > This heading was inserted, as from 17 February 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 5 Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
 
 > This heading was inserted, as from 18 January 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
 
+> Heading: inserted, on 20 November 2007, by section 13 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
 > This heading was inserted, as from 12 December 2003 by section 9(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
 
+
+*Terrorist act*
+
+- [Section 6A: Terrorist act](sections/0006a-terrorist-act.md)
 
 *Terrorist bombing*
 
@@ -35,11 +43,11 @@
 
 *Dealing with property*
 
-- [Section 9: Prohibition on dealing with property of, or derived or generated from property of, terrorist and associated entities](sections/0009-prohibition-on-dealing-with-property-of-or-derived-or-generated-from-p.md)
+- [Section 9: Prohibition on dealing with property of, or derived or generated from property of, designated terrorist entity](sections/0009-prohibition-on-dealing-with-property-of-or-derived-or-generated-from-p.md)
 
 *Making property, or financial or related services, available*
 
-- [Section 10: Prohibition on making property, or financial or related services, available to terrorist and associated entities](sections/0010-prohibition-on-making-property-or-financial-or-related-services-availa.md)
+- [Section 10: Prohibition on making property, or financial or related services, available to designated terrorist entity](sections/0010-prohibition-on-making-property-or-financial-or-related-services-availa.md)
 
 *Authorisations to deal with property, or to make property, or financial or related services, available*
 
@@ -65,6 +73,10 @@
 *Importation, acquisition, possession, or control of radioactive material*
 
 - [Section 13D: Importation, acquisition, etc, of radioactive material](sections/0013d-importation-acquisition-etc-of-radioactive-material.md)
+
+*Offences involving radioactive material and radioactive devices*
+
+- [Section 13E: Offences involving radioactive material and radioactive devices](sections/0013e-offences-involving-radioactive-material-and-radioactive-devices.md)
 
 *Extraterritorial jurisdiction*
 
@@ -98,25 +110,25 @@
 *Material on which designations may be based*
 
 - [Section 30: Information available to Prime Minister](sections/0030-information-available-to-prime-minister.md)
-- [Section 31: United Nations Security Council information](sections/0031-united-nations-security-council-information.md)
+- [Section 31: United Nations Security Council information](sections/0031-united-nations-security-council-information.md) *(repealed)*
 - [Section 32: Classified security information defined](sections/0032-classified-security-information-defined.md)
 
 *Review, revocation, and expiry of designations*
 
 - [Section 33: Judicial review of designations](sections/0033-judicial-review-of-designations.md)
 - [Section 34: Revocation of designations](sections/0034-revocation-of-designations.md)
-- [Section 35: Designations under section 22 to expire after 3 years unless extended by order of High Court](sections/0035-designations-under-section-22-to-expire-after-3-years-unless-extended.md)
-- [Section 36: Applications under section 35 and related proceedings](sections/0036-applications-under-section-35-and-related-proceedings.md)
-- [Section 37: Grounds for orders under section 35(2)](sections/0037-grounds-for-orders-under-section-35-2.md)
-- [Section 38: Procedure on applications (and on appeals from decisions) under section 35 or section 55](sections/0038-procedure-on-applications-and-on-appeals-from-decisions-under-section.md)
-- [Section 39: Procedure in other cases involving classified security information](sections/0039-procedure-in-other-cases-involving-classified-security-information.md)
+- [Section 35: Designations under section 22 to expire after 3 years unless renewed by Prime Minister](sections/0035-designations-under-section-22-to-expire-after-3-years-unless-renewed-b.md)
+- [Section 36: Applications under section 35 and related proceedings](sections/0036-applications-under-section-35-and-related-proceedings.md) *(repealed)*
+- [Section 37: Grounds for orders under section 35(2)](sections/0037-grounds-for-orders-under-section-35-2.md) *(repealed)*
+- [Section 38: Procedure in proceedings involving classified security information](sections/0038-procedure-in-proceedings-involving-classified-security-information.md)
+- [Section 39: Procedure in other cases involving classified security information](sections/0039-procedure-in-other-cases-involving-classified-security-information.md) *(repealed)*
 - [Section 40: Ancillary general practices and procedures to protect classified security information](sections/0040-ancillary-general-practices-and-procedures-to-protect-classified-secur.md)
-- [Section 41: Appeal against decision on application under section 35](sections/0041-appeal-against-decision-on-application-under-section-35.md)
+- [Section 41: Appeal against decision on application under section 35](sections/0041-appeal-against-decision-on-application-under-section-35.md) *(repealed)*
 - [Section 42: Notification of revocation, expiry, or invalidity of designations](sections/0042-notification-of-revocation-expiry-or-invalidity-of-designations.md)
 
 *Duty to report suspicions relating to property*
 
-- [Section 43: Suspicions that property owned or controlled by designated entities, etc, to be reported](sections/0043-suspicions-that-property-owned-or-controlled-by-designated-entities-et.md)
+- [Section 43: Suspicions that property owned or controlled by designated terrorist entities to be reported](sections/0043-suspicions-that-property-owned-or-controlled-by-designated-terrorist-e.md)
 - [Section 44: Nature of suspicious property report](sections/0044-nature-of-suspicious-property-report.md)
 - [Section 45: Privileged communication defined](sections/0045-privileged-communication-defined.md)
 - [Section 46: Protection of persons](sections/0046-protection-of-persons.md)
@@ -148,11 +160,13 @@
 - [Section 56: Notice of application under section 55](sections/0056-notice-of-application-under-section-55.md)
 - [Section 57: Further provisions relating to orders under section 55](sections/0057-further-provisions-relating-to-orders-under-section-55.md)
 - [Section 58: Appeal against decision on application under section 55](sections/0058-appeal-against-decision-on-application-under-section-55.md)
-- [Section 59: Discharge of order under section 55 on appeal or by quashing of related order under section 35(2)](sections/0059-discharge-of-order-under-section-55-on-appeal-or-by-quashing-of-relate.md)
+- [Section 59: Discharge of order under section 55 on appeal](sections/0059-discharge-of-order-under-section-55-on-appeal.md)
 - [Section 60: Attorney-General may apply for directions](sections/0060-attorney-general-may-apply-for-directions.md)
 - [Section 61: Double benefit not permitted](sections/0061-double-benefit-not-permitted.md)
 
 ### Part 3: Miscellaneous provisions
+
+> Heading: repealed, on 20 November 2007, by section 38 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 
 *Evidence that States are, or are not, Parties to Conventions*
@@ -174,7 +188,7 @@
 
 *Review of provisions to implement Anti-terrorism Resolution*
 
-- [Section 70: Review of operation of certain provisions of this Act](sections/0070-review-of-operation-of-certain-provisions-of-this-act.md)
+- [Section 70: Review of operation of certain provisions of this Act](sections/0070-review-of-operation-of-certain-provisions-of-this-act.md) *(repealed)*
 
 *Relationship with other enactments*
 
@@ -188,7 +202,7 @@
 *Revocations and saving and transitional provision*
 
 - [Section 74: Revocations](sections/0074-revocations.md)
-- [Section 75: Saving and transitional provision relating to specified entities](sections/0075-saving-and-transitional-provision-relating-to-specified-entities.md)
+- [Section 75: Saving and transitional provision relating to specified entities](sections/0075-saving-and-transitional-provision-relating-to-specified-entities.md) *(repealed)*
 
 *Amendment to Extradition Act 1999*
 
@@ -215,8 +229,12 @@
 
 - [Schedule 1](schedules/0001.md)
 - [Schedule 2: International Convention for the Suppression of the Financing of Terrorism](schedules/0002-international-convention-for-the-suppression-of-the-financing-of-terro.md)
-- [Schedule 2A: Convention on the Physical Protection of Nuclear Material](schedules/0002a-convention-on-the-physical-protection-of-nuclear-material.md)
+- [Schedule 2A: CONVENTION ON THE PHYSICAL PROTECTION OF NUCLEAR MATERIAL AND NUCLEAR FACILITIES](schedules/0002a-convention-on-the-physical-protection-of-nuclear-material-and-nuclear.md)
 - [Schedule 2B: Convention on the Marking of Plastic Explosives for the Purpose of Detection](schedules/0002b-convention-on-the-marking-of-plastic-explosives-for-the-purpose-of-det.md)
+- [Schedule 2C: Nuclear Terrorism Convention](schedules/0002c-nuclear-terrorism-convention.md)
 - [Schedule 3: Specified terrorism conventions](schedules/0003-specified-terrorism-conventions.md)
 - [Schedule 4: United Nations Security Council Resolution 1373 (2001)](schedules/0004-united-nations-security-council-resolution-1373-2001.md)
+- [Schedule 4A: United Nations Security Council Resolution 1267 (1999)](schedules/0004a-united-nations-security-council-resolution-1267-1999.md)
+- [Schedule 4B: United Nations Security Council Resolution 1333 (2000)](schedules/0004b-united-nations-security-council-resolution-1333-2000.md)
+- [Schedule 4C: United Nations Security Council Resolution 1390 (2002)](schedules/0004c-united-nations-security-council-resolution-1390-2002.md)
 - [Schedule 5: Details to be included in suspicious property reports](schedules/0005-details-to-be-included-in-suspicious-property-reports.md)

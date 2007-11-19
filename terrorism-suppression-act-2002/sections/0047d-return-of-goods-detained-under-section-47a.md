@@ -20,8 +20,9 @@
 
   - **(a)** that the goods are property of any kind owned or controlled, directly or indirectly, by an entity; and
 
-  - **(b)** that the entity is an entity designated under section 20 or section 22 as a terrorist or associated entity.
+  - **(b)** that the entity is a designated terrorist entity.
 
 ## History
 
 - Sections 47A to 47G were inserted, as from 12 December 2003 by section 9(1) Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 3(2) Terrorism Suppression Amendment Act Commencement Order 2003 (SR 2003/317).
+- Section 47D(3)(b): amended, on 20 November 2007, by section 26 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

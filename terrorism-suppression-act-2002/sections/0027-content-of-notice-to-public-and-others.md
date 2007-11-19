@@ -12,8 +12,14 @@
 
   - **(b)** may describe the entity concerned by reference to any name or names or associates or other details by which the entity may be identified:
 
-  - **(c)** must state the maximum period for which the designation may have effect or, if it is made under section 22, the maximum period for which it may have effect without being extended:
+  - **(ba)** must state that any person who deals with the entity's property may be liable to prosecution for an offence under section 9:
+
+  - **(c)** must state the maximum period for which the designation may have effect or, if it is made under section 22, the maximum period for which it may have effect without being renewed under section 35:
 
   - **(d)** must include any other information specified for the purposes of this paragraph by regulations made under this Act:
 
   - **(e)** may include details of all earlier designations under this Act that have not yet expired or been revoked, so as to provide details of all entities currently designated under this Act.
+
+> Section 27(2)(ba): inserted, on 20 November 2007, by section 18(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+> Section 27(2)(c): amended, on 20 November 2007, by section 18(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

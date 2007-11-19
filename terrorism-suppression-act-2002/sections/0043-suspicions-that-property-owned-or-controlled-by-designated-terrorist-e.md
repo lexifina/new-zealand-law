@@ -1,8 +1,8 @@
-# Section 43: Suspicions that property owned or controlled by designated entities, etc, to be reported
+# Section 43: Suspicions that property owned or controlled by designated terrorist entities to be reported
 
 - **(1)** This section applies to—
 
-  - **(a)** property owned or controlled, directly or indirectly, by an entity designated under this Act as a terrorist or associated entity; and
+  - **(a)** property owned or controlled, directly or indirectly, by a designated terrorist entity; and
 
   - **(b)** property derived or generated from any property of the kind specified in paragraph (a).
 
@@ -13,3 +13,8 @@
 - **(4)** Every person who knowingly contravenes subsection (2) commits an offence, and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year.
 
 - **(5)** In this section, **financial institution** has the meaning referred to in section 44(5).
+
+## History
+
+- Section 43 heading: amended, on 20 November 2007, by section 24(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 43(1)(a): amended, on 20 November 2007, by section 24(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

@@ -8,6 +8,8 @@
 
     - **(ii)** with intent to cause, or being reckless as to whether it causes death, injury, or disease to any person or substantial damage to property; or
 
+    - **(iii)** that causes, or is likely to cause, substantial damage to the environment; or
+
   - **(b)** commits theft, as defined in section 219 of the Crimes Act 1961, of nuclear material knowing that it was nuclear material; or
 
   - **(c)** fraudulently obtains nuclear material, knowing that it was nuclear material; or
@@ -20,10 +22,15 @@
 
     - **(ii)** substantial damage to any property; or
 
-  - **(f)** with intent to compel any person, international organisation, or State to do, or refrain from doing, any act, threatens to steal nuclear material.
+  - **(f)** with intent to compel any person, international organisation, or State to do, or refrain from doing, any act, threatens to steal nuclear material; or
+
+  - **(g)** without lawful authority, commits an act, or threatens to commit an act against a nuclear facility, or interferes with the operation of a nuclear facility with intent to cause, or being reckless as to whether it causes, death or serious injury to any person or substantial damage to property or to the environment by exposure to radiation or release of radioactive substances.
 
 - **(2)** A person who commits an offence against subsection (1) is liable on conviction on indictment to imprisonment for a term not exceeding 10 years, or a fine not exceeding $500,000, or both.
 
 ## History
 
 - Sections 13C and 13D were inserted, as from 18 January 2004, by section 5 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+- Section 13C(1)(a)(iii): added, on 20 November 2007, by section 12(1) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(1)(f): amended, on 20 November 2007, by section 12(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(1)(g): added, on 20 November 2007, by section 12(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

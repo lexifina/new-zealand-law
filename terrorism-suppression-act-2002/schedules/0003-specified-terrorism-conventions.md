@@ -39,3 +39,9 @@ International Convention for the Suppression of Terrorist Bombings, adopted by t
 Convention on the Physical Protection of Nuclear Material, done at New York and Vienna, 3 March 1980.
 
 > Paragraph 9 was inserted, as from 18 January 2004, by section 17 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+
+## 10
+
+Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations at New York on 13 April 2005.
+
+> Schedule 3 clause 10: added, on 20 November 2007, by section 42 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

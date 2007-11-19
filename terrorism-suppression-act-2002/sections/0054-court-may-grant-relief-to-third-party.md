@@ -24,8 +24,13 @@
 
 - **(3)** The Court may, if it thinks fit, refuse to make an order under subsection (2), because it is satisfied that—
 
-  - **(a)** the applicant was knowingly involved in any way in the carrying out of the terrorist acts that are the basis of the designation of the entity concerned, or is wholly owned or effectively controlled, directly or indirectly, by that entity; or
+  - **(a)** the applicant was knowingly involved in any way in the carrying out of the terrorist acts that are the basis of the designation of the entity as a designated terrorist entity, or is wholly owned or effectively controlled, directly or indirectly, by that entity; or
 
-  - **(b)** if the applicant acquired the interest at the time of or after the designation of the entity concerned, the applicant did not acquire the interest in the property in good faith and for value, without knowing or having reason to believe that the property was, at the time of the acquisition, property subject to the prohibition in section 9.
+  - **(b)** if the applicant acquired the interest at the time of or after the designation of the entity as a designated terrorist entity, the applicant did not acquire the interest in the property in good faith and for value, without knowing or having reason to believe that the property was, at the time of the acquisition, property subject to the prohibition in section 9.
 
 - **(4)** However, nothing in subsection (3) requires a refusal to make an order under subsection (2), or limits the circumstances in which the Court may refuse to make an order of that kind.
+
+## History
+
+- Section 54(3)(a): amended, on 20 November 2007, by section 29 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 54(3)(b): amended, on 20 November 2007, by section 29 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

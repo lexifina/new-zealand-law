@@ -10,13 +10,16 @@ The purpose of this Act is—
 
   - **(ii)** the Financing Convention; and
 
-  - **(iii)** the Anti-terrorism Resolution.
+  - **(iii)** the Anti-terrorism Resolution; and
 
-- **(iv)** the Nuclear Material Convention; and
+  - **(iv)** the Nuclear Material Convention; and
 
-- **(v)** the Plastic Explosives Convention.
+  - **(v)** the Plastic Explosives Convention; and
+
+  - **(vi)** the Nuclear Terrorism Convention; and
+
+- **(c)** to make further provision to implement, in part, the Al-Qaida and the Taliban Sanctions Resolutions.
 
 ## History
 
-- Paragraph (b)(iv) was inserted, as from 18 January 2004, by section 3 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 4(1) Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
-- Paragraph (b)(v) was inserted, as from 17 February 2004, by section 3 Terrorism Suppression Amendment Act 2003 (2003 No 106). *See* clause 5 Terrorism Suppression Amendment Act 2003 Commencement Order (No 2) 2003 (SR 2003/353).
+- Section 3: substituted, on 20 November 2007, by section 4 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).

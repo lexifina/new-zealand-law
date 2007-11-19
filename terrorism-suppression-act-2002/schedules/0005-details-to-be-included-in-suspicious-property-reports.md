@@ -4,7 +4,9 @@
 
 ## 1
 
-The name, and (if available) the last known address, of the designated entity concerned.
+The name, and (if available) the last known address, of the designated terrorist entity concerned.
+
+> Schedule 5 paragraph 1: amended, on 20 November 2007, by section 44 of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 ## 2
 

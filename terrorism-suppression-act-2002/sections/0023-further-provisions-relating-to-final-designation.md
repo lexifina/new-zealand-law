@@ -28,10 +28,11 @@ A designation under section 22—
 
   - **(ii)** by a notice indicating that it has been made being given to any other persons or bodies, as the Prime Minister directs under section 28(2):
 
-- **(g)** expires, under section 35, 3 years after the date on which it took effect, unless it has earlier been—
+- **(g)**
 
-  - **(i)** revoked, by the Prime Minister, under section 34; or
+- **(h)** operates until it expires or is revoked but, if it is made the subject of any judicial review (whether under Part I of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under section 34, continues to operate until those proceedings are withdrawn or finally determined.
 
-  - **(ii)** extended by an order of the High Court made under section 35(2), or by an application for an order of that kind having been made, but not withdrawn or finally determined:
+## History
 
-- **(h)** operates until it expires or is revoked but (and without limiting section 35(1) or section 36(1)), if it is made the subject of any judicial review (whether under Part I of the Judicature Amendment Act 1972 or otherwise) or other proceedings before a court and is not sooner revoked under section 34, continues to operate until those proceedings are withdrawn or finally determined.
+- Section 23(g): repealed, on 20 November 2007, by section 16(a) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 23(h): amended, on 20 November 2007, by section 16(b) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
