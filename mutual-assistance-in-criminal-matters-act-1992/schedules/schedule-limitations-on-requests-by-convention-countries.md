@@ -150,6 +150,9 @@
 |  |  | section | subject matter |
 |  |  | 209(1A) | knowing importation or exportation of objectionable publications; and |
 |  | (b) | that involves child pornography (as defined section 145A(1) of the Films, Videos, and Publications Classification Act 1993) |  |
+| 30 The Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations at New York on 13 April 2005 | An offence against the following section of the Terrorism Suppression Act 2002 |  |  |
+|  | *section* | *subject matter* |  |
+|  | 13E | offences involving radioactive material and radioactive devices |  |
 
 > Article 4 was amended, as from 22 June 2005, by section 23 Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the item relating to section 12AB Misuse of Drugs Act 1975.
 
@@ -166,6 +169,8 @@
 > Article 28 was inserted, as from 22 October 2004, by section 23 Mercenary Activities (Prohibition) Act 2004 (2004 No 69). *See* clause 2 Mercenary Activities (Prohibition) Act Commencement Order 2004 (SR 2004/270).
 
 > Article 29 was inserted, as from 22 February 2005, by section 45 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+> Schedule Article 30: added, on 20 November 2007, by section 48(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 ## History
 
