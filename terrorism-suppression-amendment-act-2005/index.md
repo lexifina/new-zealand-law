@@ -13,12 +13,18 @@
 - [Section 4: Financing of terrorism](sections/0004-financing-of-terrorism.md)
 - [Section 5: Procedure on applications (and on appeals from decisions) under section 35 or section 55](sections/0005-procedure-on-applications-and-on-appeals-from-decisions-under-section.md)
 
-### Part 2: Extension of existing designations and consequential amendments
+### Part 2: Consequential amendments
+
+> Part 2 heading: amended, on 20 November 2007, by section 45(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+> Heading: repealed, on 20 November 2007, by section 45(3) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+
+> Heading: repealed, on 20 November 2007, by section 45(4) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 
 *Extension of existing designations under section 22 of principal Act*
 
-- [Section 6: Extension of certain designations under principal Act](sections/0006-extension-of-certain-designations-under-principal-act.md)
+- [Section 6: Extension of certain designations under principal Act](sections/0006-extension-of-certain-designations-under-principal-act.md) *(repealed)*
 
 *Consequential amendments*
 
