@@ -21,7 +21,7 @@
 - [Section 12B: Functions of Authority in relation to judicial salaries and superannuation](sections/0012b-functions-of-authority-in-relation-to-judicial-salaries-and-superannua.md)
 - [Section 12C: Allowances](sections/0012c-allowances.md)
 - [Section 13: Amendment of Schedules 1, 2, 3, and 4](sections/0013-amendment-of-schedules-1-2-3-and-4.md)
-- [Section 14: Implementation of determinations of Commission](sections/0014-implementation-of-determinations-of-commission.md)
+- [Section 14: Implementation of determinations](sections/0014-implementation-of-determinations.md)
 - [Section 15: Release of determinations](sections/0015-release-of-determinations.md)
 - [Section 16: Publication of determinations fixing Parliamentary salary and allowances](sections/0016-publication-of-determinations-fixing-parliamentary-salary-and-allowanc.md)
 - [Section 17: Provisions relating to Parliamentary and judicial superannuation](sections/0017-provisions-relating-to-parliamentary-and-judicial-superannuation.md)

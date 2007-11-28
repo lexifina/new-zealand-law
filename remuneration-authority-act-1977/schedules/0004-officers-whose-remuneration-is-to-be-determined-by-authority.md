@@ -42,7 +42,7 @@ The Chief Parliamentary Counsel.
 
 The Commissioner of Police and the Deputy Commissioner of Police.
 
-The Police Complaints Authority and the Deputy Police Complaints Authority.
+The members of the Independent Police Conduct Authority.
 
 The Privacy Commissioner and the Deputy Privacy Commissioner.
 
@@ -79,6 +79,10 @@ The Chief of Army.
 The Chief of Air Force.
 
 The adjudicator of the Motor Vehicle Disputes Tribunal appointed under section 83 of the Motor Vehicle Sales Act 2003.
+
+> Schedule 4 The Police Complaints Authority and the Deputy Police Complaints Authority: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+> Schedule 4 The members of the Independent Police Conduct Authority: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 ## History
 
