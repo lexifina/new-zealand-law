@@ -5,7 +5,7 @@
 Note:
 A tick alongside the name of a statutory entity means that the statutory entity is granted an exemption from the section of this Act that appears above the tick.
 
-### 1: Crown agents
+### Part 1: Crown agents
 
 | *Name* | *Exemption from acquisition of securities, borrowing, guarantee, and derivative rules* | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Residual Health Management Unit was repealed, as from 17 May 2005, by section 5(2) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
-### 2: Autonomous Crown entities
+### Part 2: Autonomous Crown entities
 
 | *Name* | *Exemption from acquisition of securities, borrowing, guarantee, and derivative rules* | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -73,7 +73,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Charities Commission: this item was inserted, as from 1 July 2005, by section 76 Charities Act 2005 (2005 No 39).
 
-### 3: Independent Crown entities
+### Part 3: Independent Crown entities
 
 | *Name* | *Exemption from acquisition of securities, borrowing, guarantee, and derivative rules* | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -86,10 +86,9 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Electoral Commission |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |
 | Human Rights Commission |  |  |  |  |  |
+| Independent Police Conduct Authority |  |  |  |  |  |
 | Law Commission |  |  |  |  |  |
-|  |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |
-| Police Complaints Authority |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |
 | Securities Commission |  |  |  |  |  |
 | Takeovers Panel |  |  |  |  |  |
@@ -97,4 +96,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Drug Free Sport New Zealand: this item was inserted, as from 1 July 2007, by section 61 Sports Anti-Doping Act 2006 (2006 No 58).
 
+> Schedule 1 Part 3 Independent Police Conduct Authority: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
 > New Zealand Sports Drug Agency: this item was omitted, as from 1 July 2007, by section 61 Sports Anti-Doping Act 2006 (2006 No 58).
+
+> Schedule 1 Part 3 Police Complaints Authority: revoked, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
