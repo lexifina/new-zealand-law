@@ -2,7 +2,7 @@
 
 *Made under Section 13*
 
-### 1: Government departments
+### Part 1: Government departments
 
 Archives New Zealand
 
@@ -262,15 +262,13 @@ The Treasury.
 
 > The Valuation Department: this item was omitted, as from 1 July 1998, by section 14(1) Valuation Department (Restructuring) Act 1998 (1998 No 70).
 
-### 2: Organisations other than local organisations
+### Part 2: Organisations other than local organisations
 
 The Accident Compensation Corporation.
 
 Accounting Standards Review Board
 
 The Agricultural Pests Destruction Council.
-
-AgriQuality Limited
 
 Airways Corporation of New Zealand Limited.
 
@@ -283,6 +281,8 @@ The Animal Remedies Board.
 The Arts Board.
 
 The Arts Council of New Zealand Toi Aotearoa.
+
+AsureQuality Limited
 
 Aviation Security Service
 
@@ -310,7 +310,7 @@ Commerce Commission
 
 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994
 
-Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Police Complaints Authority)
+Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
 Crown Health Financing Agency
 
@@ -532,6 +532,8 @@ Te Waka Toi
 
 > Agricultural Pests Destruction Council: substituted for an item relating to the Pests Destruction Council, as from 1 July 1983, by section 7(2) Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
 
+> Schedule 1 Part 2 AgriQuality Limited: repealed, on 29 November 2007, by clause 4 of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
+
 > AgriQuality Limited: this item was inserted, as from 6 May 2004, by clause 4 State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
 
 > Agriquality New Zealand Limited: this item was inserted, as from 1 November 1998, by clause 3 State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
@@ -549,6 +551,8 @@ Te Waka Toi
 > Schedule 1 Part 2 Asure New Zealand Limited: repealed, on 1 October 2007, by clause 3 of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
 
 > Asure New Zealand Limited: this item was inserted, as from 1 November 1998, by clause 3 State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
+
+> Schedule 1 Part 2 AsureQuality Limited: inserted, on 29 November 2007, by clause 4 of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 
 > At Work Insurance Limited: this item was inserted, as from 19 March 1999, by clause 3 State-Owned Enterprises (At Work Insurance Limited) Order 1999 (SR 1999/64).
 
@@ -621,6 +625,8 @@ Te Waka Toi
 > Contact Energy Limited: this item was inserted, as from 18 November 1995, by clause 4 State-Owned Enterprises Order 1995 (SR 1995/250).
 
 > Contact Energy Limited: this item was omitted, as from 18 June 1999, by section 3(7) State-owned Enterprises (Contact Energy Limited) Amendment Act 1998 (1998 No 99). *See* section 3(2) of that Act as to the savings provisions. *See* clause 2 State-Owned Enterprises (Contact Energy Limited) Commencement Order (No 2) 1999 (SR 1999/184).
+
+> Schedule 1 Part 2 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 
 > Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Police Complaints Authority): this item was inserted, as from 25 January 2005, by section 131(2) Crown Entities Act 2004 (2004 No 115).
 
@@ -1098,7 +1104,7 @@ Te Waka Toi
 
 > Works and Development Services Corporation (NZ) Limited: this item was omitted, as from 1 January 2003, by clause 4(1) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 
-### 3: Local organisations
+### Part 3: Local organisations
 
 Airport Authorities.
 
