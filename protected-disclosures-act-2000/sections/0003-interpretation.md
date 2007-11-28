@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(vi)** the Parliamentary Commissioner for the Environment:
 
-  - **(vii)** the Police Complaints Authority:
+  - **(vii)** the Independent Police Conduct Authority:
 
   - **(viii)** the Solicitor-General:
 
@@ -115,3 +115,7 @@ whether the wrongdoing occurs before or after the commencement of this Act
 - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
 - **(b)** a day in the period beginning on 25 December in any year and ending on 15 January (both dates inclusive) in the following year.
+
+## History
+
+- Section 3 *appropriate authority* paragraph (a)(vii): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
