@@ -32,7 +32,7 @@
 
   - **(b)** Nothing in paragraph (a) of this subsection—
 
-    - **(i)** Prevents the Police Complaints Authority from publishing under section 34(1)(b) of the Police Complaints Authority Act 1988 a report that includes any particular of the death; or
+    - **(i)** Prevents the Independent Police Conduct Authority from publishing under section 34(1)(b) of the Independent Police Conduct Authority Act 1988 a report that includes any particular of the death; or
 
     - **(ii)** Prevents the Commissioner of Police from publishing under section 34(2) of that Act an opinion or recommendation under section 27 or 28 of that Act, or any part of any such opinion or recommendation, that includes any particular of the death; or
 
@@ -42,6 +42,6 @@
 
 ## History
 
-- This Act was repealed, as from 1 July 2007, by section 143 Coroners Act 2006 (2006 No 38). *See* section 144 of that Act for the transitional provisions.
-- Subsection (3) was amended, as from 1 February 1993, by section 56(1) Defamation Act 1992 (1992 No 105) by substituting within the meaning of the Defamation Act 1992, or by means other than by broadcasting within the meaning of the Broadcasting Act 1989 for or broadcasting station within the meaning of the Defamation Act 1954.
 - Section 29 was substituted, as from 2 September 1996, by section 4(1) Coroners Amendment Act 1996 (1996 No 117).
+- Section 29(3)(b)(i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Subsection (3) was amended, as from 1 February 1993, by section 56(1) Defamation Act 1992 (1992 No 105) by substituting within the meaning of the Defamation Act 1992, or by means other than by broadcasting within the meaning of the Broadcasting Act 1989 for or broadcasting station within the meaning of the Defamation Act 1954.
