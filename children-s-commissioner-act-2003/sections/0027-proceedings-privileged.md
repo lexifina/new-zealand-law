@@ -22,9 +22,10 @@
 
 - **(6)** Anything said or any information supplied or any document, paper, or thing produced by a person in the course of an investigation by the Commissioner under this Act is privileged in the same manner as if the investigation were a proceeding in a court.
 
-- **(7)** For the purposes of clause 3 of Part 2 of Schedule 1 the Defamation Act 1992, any report made by the Commissioner under this Act is to be taken to be an official report.
+- **(7)** For the purposes of clause 3 of Part 2 of Schedule 1 of the Defamation Act 1992, any report made by the Commissioner under this Act is to be taken to be an official report.
 
 ## History
 
-- Subsection (1) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (5A) and (5B) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 27(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 27(5A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 27(5B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -18,6 +18,8 @@
 
 ## History
 
-- Subsections (1) and (2) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Before recommending the appointment of a Commissioner under section 28(1)(b) of the Crown Entities Act 2004 for the words Before advising the appointment of a Commissioner.
-- Subsections (4) and (6) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 7(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 7(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

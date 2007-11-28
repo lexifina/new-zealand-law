@@ -18,6 +18,10 @@
 
   - **(e)** the Chief Ombudsman exercising jurisdiction under the Ombudsmen Act 1975:
 
-  - **(f)** the Police Complaints Authority:
+  - **(f)** the Independent Police Conduct Authority:
 
   - **(g)** the Privacy Commissioner.
+
+## History
+
+- Section 19(4)(f): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

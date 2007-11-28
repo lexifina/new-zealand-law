@@ -68,6 +68,6 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying to Commissioner](schedules/0001-provisions-applying-to-commissioner.md)
+- [Schedule 1: Provisions applying to Commissioner](schedules/0001-provisions-applying-to-commissioner/index.md)
 - [Schedule 2: United Nations Convention on the Rights of the Child](schedules/0002-united-nations-convention-on-the-rights-of-the-child.md)
 - [Schedule 3: Consequential amendments](schedules/0003-consequential-amendments.md)

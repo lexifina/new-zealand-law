@@ -4,4 +4,4 @@ Despite anything in this Act or the Crown Entities Act 2004, the Commissioner mu
 
 ## History
 
-- Section 25 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Despite anything in this Act or the Crown Entities Act 2004 for the words Despite anything in this Act.
+- Section 25: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

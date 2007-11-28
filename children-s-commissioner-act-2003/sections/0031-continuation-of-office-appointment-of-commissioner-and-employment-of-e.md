@@ -16,6 +16,6 @@
 
 ## History
 
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words under this Act for the words under section 7(1).
-- Subsection (2)(c) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the expression section 47 of the Crown Entities Act 2004 for the expression clause 5 of Schedule 1.
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the expression section 47 of the Crown Entities Act 2004 for the expression clause 5 of Schedule 1.
+- Section 31(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 31(2)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 31(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
