@@ -24,7 +24,7 @@
 
     - **(v)** a member of the Human Rights Commission continued by section 4 of the Human Rights Act 1993, or an employee of the Commission; or
 
-    - **(vi)** a member of the Police Complaints Authority; or
+    - **(vi)** a member of the Independent Police Conduct Authority; or
 
     - **(vii)** the Children's Commissioner; or
 
@@ -39,3 +39,7 @@
     - **(ii)** is acting for a purpose specified in the order; or
 
   - **(f)** a call between a prisoner and a person (other than a prisoner) for the time being exempted from monitoring under this Act by the chief executive.
+
+## History
+
+- Section 114(2)(c)(vi): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

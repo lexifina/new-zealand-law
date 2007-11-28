@@ -136,6 +136,8 @@
 
   **hearing adjudicator** means a person designated as a hearing adjudicator under section 15
 
+  **Independent Police Conduct Authority** includes any employee of the Authority.
+
   **inspector of corrections** or **inspector** means a person appointed as an inspector of corrections under section 28
 
   **investigating officer** means an officer (within the meaning of section 2(1) of the Defence Act 1990) or other duly authorised person investigating a complaint under section 49 of that Act
@@ -204,7 +206,7 @@
 
   - **(h)** the Human Rights Commission; or
 
-  - **(i)** the Police Complaints Authority; or
+  - **(i)** the Independent Police Conduct Authority; or
 
   - **(j)** the Privacy Commissioner
 
@@ -229,8 +231,6 @@
   - **(c)** a person who is on home detention:
 
   - **(d)** a person who is subject to conditions under the Parole Act 2002 or under section 93 of the Sentencing Act 2002
-
-  **Police Complaints Authority** includes any employee of the Authority
 
   **police jail** means a prison established or deemed to be established as a police jail under section 32(l)(b)
 
@@ -395,8 +395,11 @@
 ## History
 
 - Subsection (1) was amended, as from 15 December 2005, by section 3 Corrections Amendment Act 2005 (2005 No 97) by substituting Act for section where it first appears.
+- Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *person under control or supervision* second paragraph (a): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* second paragraph (b): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* first paragraph (c): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* first paragraph (d): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* paragraph (e): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 3(1) *Police Complaints Authority*: repealed, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
