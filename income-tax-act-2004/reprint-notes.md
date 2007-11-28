@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2004.
-It incorporates all the amendments to the Income Tax Act 2004 as at 1 October 2007.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007.
+It incorporates all the amendments to the Income Tax Act 2004 as at 29 November 2007.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2: About this eprint
@@ -24,10 +24,15 @@ For more information about officialisation, please see "Making online legislatio
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): clause 4
+
 State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273): clause 3
 
-Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007
+Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19):
+Part 1
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81):
+Part 1
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3):
+Part 1

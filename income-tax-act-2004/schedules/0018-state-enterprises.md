@@ -2,9 +2,9 @@
 
 *Made under s OB 1*
 
-Agriquality New Zealand Limited
-
 Airways Corporation of New Zealand Limited
+
+AsureQuality Limited
 
 Crown Forestry Management Limited
 
@@ -46,7 +46,11 @@ Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ) Limited
 
+> Schedule 18 Agriquality New Zealand Limited: repealed, on 29 November 2007, by clause 4 of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
+
 > Schedule 18 Asure New Zealand Limited: repealed, on 1 October 2007, by clause 3 of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
+
+> Schedule 18 AsureQuality Limited: inserted, on 29 November 2007, by clause 4 of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 
 > The item At Work Insurance Limited was omitted, as from 11 May 2005, by section 62(2) Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 
