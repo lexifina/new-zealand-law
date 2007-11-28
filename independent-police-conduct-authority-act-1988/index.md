@@ -1,4 +1,4 @@
-# Police Complaints Authority Act 1988
+# Independent Police Conduct Authority Act 1988
 
 - Act 1988 No 2
 
@@ -8,15 +8,20 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part : Police Complaints Authority
+### Part : Independent Police Conduct Authority
 
-- [Section 4: Police Complaints Authority](sections/0004-police-complaints-authority.md)
+> Heading: substituted, on 29 November 2007, by section 7 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
+- [Section 4: Independent Police Conduct Authority established](sections/0004-independent-police-conduct-authority-established.md)
 - [Section 4A: Crown entity](sections/0004a-crown-entity.md)
 - [Section 4AB: Independence](sections/0004ab-independence.md)
-- [Section 5: Term of office of Authority](sections/0005-term-of-office-of-authority.md)
-- [Section 6: Power to remove or suspend Authority](sections/0006-power-to-remove-or-suspend-authority.md)
+- [Section 5: Membership of Authority](sections/0005-membership-of-authority.md)
+- [Section 5A: Chairperson of Authority](sections/0005a-chairperson-of-authority.md)
+- [Section 5B: Appointment of Judge as member of Authority](sections/0005b-appointment-of-judge-as-member-of-authority.md)
+- [Section 5C: Resignation of member](sections/0005c-resignation-of-member.md)
+- [Section 6: Power to remove or suspend members](sections/0006-power-to-remove-or-suspend-members.md)
 - [Section 7: Filling of vacancy](sections/0007-filling-of-vacancy.md)
-- [Section 8: Deputy Police Complaints Authority](sections/0008-deputy-police-complaints-authority.md)
+- [Section 8: Deputy Police Complaints Authority](sections/0008-deputy-police-complaints-authority.md) *(repealed)*
 - [Section 9: Salaries and allowances](sections/0009-salaries-and-allowances.md) *(repealed)*
 - [Section 10: Staff](sections/0010-staff.md) *(repealed)*
 - [Section 11: Superannuation or retiring allowances](sections/0011-superannuation-or-retiring-allowances.md)
@@ -58,6 +63,8 @@
 
 ### Part : Miscellaneous provisions
 
+> Heading: inserted, on 29 November 2007, by section 25 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+
 - [Section 32: Authority and staff to maintain secrecy](sections/0032-authority-and-staff-to-maintain-secrecy.md)
 - [Section 33: Proceedings privileged](sections/0033-proceedings-privileged.md)
 - [Section 34: Publication of reports by Authority and by Commissioner](sections/0034-publication-of-reports-by-authority-and-by-commissioner.md)
@@ -67,4 +74,15 @@
 - [Section 38: Money to be appropriated by Parliament for purposes of this Act](sections/0038-money-to-be-appropriated-by-parliament-for-purposes-of-this-act.md) *(repealed)*
 - [Section 38A: Crimes of Torture Act 1989 not limited](sections/0038a-crimes-of-torture-act-1989-not-limited.md)
 - [Section 39: Amendments to other Acts](sections/0039-amendments-to-other-acts.md) *(repealed)*
-- [Section 40: Savings and transitional](sections/0040-savings-and-transitional.md)
+
+*Transitional provisions*
+
+- [Section 40: Complaints made to Police Complaints Authority](sections/0040-complaints-made-to-police-complaints-authority.md)
+- [Section 41: Police Complaints Authority is chairperson](sections/0041-police-complaints-authority-is-chairperson.md)
+- [Section 42: Deputy Police Complaints Authority is member of Authority](sections/0042-deputy-police-complaints-authority-is-member-of-authority.md)
+- [Section 43: Employees and officers transferred to Authority](sections/0043-employees-and-officers-transferred-to-authority.md)
+- [Section 44: References to Police Complaints Authority](sections/0044-references-to-police-complaints-authority.md)
+- [Section 45: Proceedings to which Police Complaints Authority party](sections/0045-proceedings-to-which-police-complaints-authority-party.md)
+- [Section 46: Assets and liabilities vest in Authority](sections/0046-assets-and-liabilities-vest-in-authority.md)
+- [Section 47: Authority must arrange annual report and accounts](sections/0047-authority-must-arrange-annual-report-and-accounts.md)
+- [Section 48: Obligations and rights concerning Commission of Inquiry into Police Conduct unchanged](sections/0048-obligations-and-rights-concerning-commission-of-inquiry-into-police-co.md)

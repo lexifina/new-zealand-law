@@ -2,9 +2,9 @@
 
 - **(1)** Subject to subsection (2) of this section,—
 
-  - **(a)** No proceedings, civil or criminal, shall lie against the Authority, or against any person holding any office or appointment under the Authority, for anything done or reported or said by the Authority or person in the course of the exercise or intended exercise of their functions under this Act, unless it is shown that the Authority or person acted in bad faith:
+  - **(a)** no proceedings, whether civil or criminal, may lie against the Authority, any member of the Authority, or any person holding any office or appointment under the Authority, for anything done or said by them in the course of the exercise or intended exercise of their functions under this Act, unless it is shown that they acted in bad faith:
 
-  - **(b)** Neither the Authority, nor any person holding any office or appointment under the Authority, shall be called to give evidence in any Court, or in any proceedings of a judicial nature, in respect of anything coming to their knowledge in the exercise of their functions under this Act.
+  - **(b)** the Authority, members of the Authority, and any person holding office or appointment under the Authority must not be called to give evidence in any court, or in any proceedings of a judicial nature, in respect of anything coming to their knowledge in the exercise of their functions under this Act.
 
 - **(2)** Nothing in subsection (1) of this section applies in respect of proceedings for—
 
@@ -32,5 +32,7 @@
 
 ## History
 
+- Section 33(1)(a): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 33(1)(b): substituted, on 29 November 2007, by section 23 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Subsection (4) was amended (as from 1 February 1993) by section 56(1) Defamation Act 1992 (1992 No 105) by substituting the words clause 3 of Part 2 Act 1992 for the words clause 5 of Schedule 1 to the Defamation Act 1954.
 - Subsections (5) and (6) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

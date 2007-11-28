@@ -4,9 +4,13 @@
 
   - **(a)** Investigate the complaint itself, whether or not the Police have commenced a Police investigation:
 
-  - **(b)** Defer action until the receipt of a report from the Commissioner on a Police investigation of the complaint:
+  - **(ab)** refer the complaint to the police for investigation by the police:
+
+  - **(b)** Defer action until the receipt of a report from the Commissioner on a Police investigation of the complaint undertaken on behalf of the Authority:
 
   - **(c)** Oversee a Police investigation of the complaint:
+
+  - **(ca)** defer action until the receipt of a report from the Commissioner following a criminal investigation or a disciplinary investigation, or both, initiated and undertaken by the police:
 
   - **(d)** Decide, in accordance with section 18 of this Act, to take no action on the complaint.
 
@@ -16,7 +20,7 @@
 
   - **(a)** A complaint is made to the Police; and
 
-  - **(b)** The Authority decides to adopt the procedure provided for in paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) of this section; and
+  - **(b)** The Authority decides to adopt the procedure provided for in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (ca) of subsection (1) of this section; and
 
   - **(c)** The Authority is satisfied that the Police will inform the complainant of the procedure to be followed,—
 
@@ -26,4 +30,8 @@
 
 ## History
 
+- Section 17(1)(ab): inserted, on 29 November 2007, by section 17(1) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 17(1)(b): amended, on 29 November 2007, by section 17(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 17(1)(ca): inserted, on 29 November 2007, by section 17(3) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Subsection (2) was substituted, and subsection (2A) was inserted, as from 1 July 1994, by section 2 Police Complaints Authority Amendment Act 1994 (1994 No 53).
+- Section 17(2A)(b): amended, on 29 November 2007, by section 17(4) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

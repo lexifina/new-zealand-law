@@ -12,6 +12,10 @@
 
   - **(a)** A person in custody on a charge or after conviction of any offence; or
 
-  - **(b)** A patient of any hospital within the meaning of the Mental Health Act 1969,—
+  - **(b)** A patient of any hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992,—
 
   is addressed to the Authority, the person for the time being in charge of the place or institution where the person is in custody or is a patient shall immediately forward the letter, unopened, to the Authority.
+
+## History
+
+- Section 14(5)(b): amended, on 29 November 2007, by section 15 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

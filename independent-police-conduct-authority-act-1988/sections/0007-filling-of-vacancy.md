@@ -1,13 +1,11 @@
 # Section 7: Filling of vacancy
 
-- **(1)** Where any vacancy occurs in the office of Authority, the vacancy shall, subject to subsection (2) of this section, be filled by the appointment of a successor by the Governor-General on the recommendation of the House of Representatives.
+- **(1)** If a vacancy occurs in the membership of the Authority, the Governor-General, on the recommendation of the House of Representatives, may appoint a successor.
 
-- **(2)** Where—
+- **(2)** Despite subsection (1), if the vacancy exists at the close of a session, or the vacancy occurs while Parliament is not in session, and the House of Representatives has not recommended an appointment to fill the vacancy, the Governor-General in Council may appoint a successor at any time before the commencement of the next ensuing session of Parliament.
 
-  - **(a)** A vacancy occurs while Parliament is not in session, or exists at the close of a session; and
+- **(3)** An appointment made under subsection (2) lapses, and the office again becomes vacant, unless the appointment is confirmed by the House of Representatives before the end of the 24th sitting day following the date of the appointment.
 
-  - **(b)** The House of Representatives has not recommended an appointment to fill the vacancy,—
+## History
 
-  the vacancy may, at any time before the commencement of the next ensuing session of Parliament, be filled by the appointment of a successor by the Governor-General in Council.
-
-- **(3)** Any appointment made under subsection (2) of this section shall lapse and the office shall again become vacant unless, before the end of the 24th sitting day of the House of Representatives following the date of the appointment, the House confirms the appointment.
+- Section 7: substituted, on 29 November 2007, by section 10 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

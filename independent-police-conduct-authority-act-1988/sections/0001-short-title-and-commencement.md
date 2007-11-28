@@ -1,5 +1,9 @@
 # Section 1: Short Title and commencement
 
-- **(1)** This Act may be cited as the Police Complaints Authority Act 1988.
+- **(1)** This Act may be cited as the Independent Police Conduct Authority Act 1988.
 
 - **(2)** This Act shall come into force on a date to be fixed by the Governor-General by Order in Council.
+
+## History
+
+- Section 1(1): amended, on 29 November 2007, by section 5(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
