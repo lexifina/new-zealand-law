@@ -4,7 +4,7 @@ Section 32 of the principal Act must be read as if, after subsection (2), the fo
 
 - **(2A)** Subsection (1) does not prevent—
 
-  - **(a)** the Authority, or any person holding any office or appointment under the Authority, from disclosing any matter (other than a restricted matter) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908:
+  - **(a)** the Authority, a member of the Authority, or any person holding any office or appointment under the Authority, from disclosing any matter (other than a restricted matter) in order to comply with any requirement, order, or direction of the Commission under section 4C of the Commissions of Inquiry Act 1908:
 
   - **(b)** any member of the police who was involved in investigating a complaint or other matter that was received by or notified to or otherwise came to the attention of the Authority from disclosing any matter (other than a restricted matter)—
 
@@ -23,3 +23,7 @@ Section 32 of the principal Act must be read as if, after subsection (2), the fo
     - **(ii)** excluding persons from hearings.
 
 - **(2C)** Steps or restrictions referred to in subsection (2B)(b) may be waived with the informed consent of any person to whom this Act extends the benefit of confidentiality in respect of any matter but for subsection (2A).
+
+## History
+
+- Section 6 new subsection (2A)(a): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
