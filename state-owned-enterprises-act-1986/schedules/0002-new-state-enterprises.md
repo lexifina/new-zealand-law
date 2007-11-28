@@ -2,11 +2,11 @@
 
 *Made under Section 10*
 
-AgriQuality Limited
-
 Airways Corporation of New Zealand Limited
 
 Animal Control Products Limited
+
+AsureQuality Limited
 
 Electricity Corporation of New Zealand Limited
 
@@ -38,7 +38,7 @@ Timberlands West Coast Limited
 
 Transpower New Zealand Limited
 
-> AgriQuality Limited: this item was inserted, as from 6 May 2004, by clause 3 State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87).
+> Schedule 2 AgriQuality Limited: revoked, on 29 November 2007, by clause 3(1) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 
 > Agriquality New Zealand Limited and Asure New Zealand Limited: these items were inserted, as from 1 November 1998, by clause 2 State-Owned Enterprises (Agriquality New Zealand Limited and Asure New Zealand Limited) Order 1998 (SR 1998/322).
 
@@ -47,6 +47,8 @@ Transpower New Zealand Limited
 > Animal Control Products Limited: this item was inserted, as from 25 January 2005, by section 4 State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 
 > Schedule 1 Asure New Zealand Limited: repealed, on 1 October 2007, by clause 3 of the State-Owned Enterprises (Asure New Zealand Limited) Order 2007 (SR 2007/273).
+
+> Schedule 2 AsureQuality Limited: inserted, on 29 November 2007, by clause 3(2) of the State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330).
 
 > At Work Insurance Limited: this item was inserted, as from 19 March 1999, by clause 2 State-Owned Enterprises (At Work Insurance Limited) Order 1999 (SR 1999/64).
 
