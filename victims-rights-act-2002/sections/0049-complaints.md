@@ -12,6 +12,10 @@
 
   - **(b)** an Ombudsman, in accordance with the Ombudsmen Act 1975, if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, may be the subject of a complaint under that Act:
 
-  - **(c)** the Police Complaints Authority, in accordance with the Police Complaints Authority Act 1988, if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, is a member of the police:
+  - **(c)** the Independent Police Conduct Authority, in accordance with the Independent Police Conduct Authority Act 1988, if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, is a member of the police:
 
   - **(d)** the Privacy Commissioner, in accordance with the Privacy Act 1993, if the matter involves, or may involve, an action that is, or appears to be, an interference with the privacy of the victim or person.
+
+## History
+
+- Section 49(2)(c): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
