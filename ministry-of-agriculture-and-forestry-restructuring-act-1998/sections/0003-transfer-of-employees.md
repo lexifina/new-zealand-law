@@ -2,11 +2,11 @@
 
 - **(1)** Every person—
 
-  - **(a)** Who is employed in the Ministry immediately before the date of commencement of this Act; and
+  - **(a)** who is employed in the Ministry immediately before the date of commencement of this Act; and
 
-  - **(b)** Who is carrying out duties that on or after that date are to be carried out, in whole or in part, by a new company; and
+  - **(b)** who is carrying out duties that on or after that date are to be carried out, in whole or in part, by a new company; and
 
-  - **(c)** Whose transfer to the relevant new company is agreed to by the company and the chief executive of the Ministry—
+  - **(c)** whose transfer to the relevant new company is agreed to by the company and the chief executive of the Ministry—
 
   is deemed to have transferred to the relevant new company on the date of commencement of this Act.
 
