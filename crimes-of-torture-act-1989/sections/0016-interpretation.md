@@ -14,7 +14,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** an Ombudsman holding office under the Ombudsmen Act 1975:
 
-- **(b)** the Police Complaints Authority:
+- **(b)** the Independent Police Conduct Authority:
 
 - **(c)** the Children's Commissioner:
 
@@ -47,3 +47,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Part 2 (comprising sections 15 to 37) was inserted, as from 5 December 2006, by section 7 Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 16 *National Preventive Mechanism* paragraph (b): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
