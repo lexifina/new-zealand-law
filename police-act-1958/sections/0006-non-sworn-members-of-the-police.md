@@ -24,7 +24,7 @@
 
   - **(c)** section 8(g) of the Juries Act 1981:
 
-  - **(d)** the Police Complaints Authority Act 1988:
+  - **(d)** the Independent Police Conduct Authority Act 1988:
 
   - **(e)** section 24 of the Summary Offences Act 1981.
 
@@ -37,3 +37,4 @@
 - Subsection (4)(aa) was inserted, as from 15 December 1994, by section 2(1) Police Amendment Act 1994 (1994 No 157).
 - Subsection (4) was substituted, as from 22 October 2003, by section 3(2) Police Amendment Act 2003 (2003 No 93).
 - Subsection (5) was inserted, as from 22 October 2003, by section 3(2) Police Amendment Act 2003 (2003 No 93).
+- Section 6(5)d): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
