@@ -10,7 +10,7 @@ Section 175(3): omit Coroners Act 1988 and substitute Coroners Act 2006.
 
 Schedule: repeal so much as relates to section 175 of the Armed Forces Discipline Act 1971.
 
-### Births, Deaths, and Marriages Registration Act 1995 (1995 No 16)
+### Births, Deaths, and Marriages Registration Act 1995 (1995 No 16)
 
 Definition of *coroner's order* in section 2: omit order by and substitute authorisation by.
 
@@ -20,7 +20,7 @@ Section 37(3): repeal and substitute:
 
 - **(3)** If a death must under section 14(2) of the Coroners Act 2006 be reported to the New Zealand Police because it is one to which section 13 (except subsection (1)(b)) of that Act applies, or has been reported to a coroner under section 15(2)(a) or section 16(2)(b) of that Act, a doctor must not give a doctor's certificate for the death under subsection (1) unless a coroner has decided not to open an inquiry into the death.
 
-Section 38(1): omit Notwithstanding that a death may have been reported to the Police under section 4 of the Coroners Act 1988, and substitute Even though a death may have been reported to the New Zealand Police under section 14 of the Coroners Act 2006,.
+Section 38(1): omit Notwithstanding that a death may have been reported to the police under section 4 of the Coroners Act 1988, and substitute Even though a death may have been reported to the New Zealand Police under section 14 of the Coroners Act 2006,.
 
 Section 38(1)(f): omit Coroners Act 1988 requires an inquest to be held and substitute Coroners Act 2006 requires an inquiry to be conducted.
 

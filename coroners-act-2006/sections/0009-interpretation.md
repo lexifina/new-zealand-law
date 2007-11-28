@@ -14,7 +14,7 @@ In this Act, unless the context otherwise requires,—
 
 **body** means a dead person, but—
 
-- **(a)** includes a part of a person (whether or not the person's identity is known when the part is discovered or is later determined)
+- **(a)** includes a part of a person (whether or not the person's identity is known when the part is discovered or is later determined)—
 
   - **(i)** without which no person can live; or
 
@@ -50,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 **immediate family**, in relation to a dead person,—
 
-- **(a)** means members of the dead person's family, whanau, or other culturally recognised family group, who—
+- **(a)** means members of the dead person's family, whānau, or other culturally recognised family group, who—
 
   - **(i)** were in a close relationship with the person; or
 
@@ -90,7 +90,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes the Ross Dependency
 
-**other investigating authority**, in relation to a death, means an authority (other than a coroner) permitted or required by law to investigate the death; and includes, without limitation, any of the following authorities
+**other investigating authority**, in relation to a death, means an authority (other than a coroner) permitted or required by law to investigate the death; and includes, without limitation, any of the following authorities:
 
 - **(a)** the Commissioner as defined in section 4(1) of the Children's Commissioner Act 2003:
 
@@ -114,7 +114,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(k)** the authority known as Maritime New Zealand continued by section 429 of the Maritime Transport Act 1994:
 
-- **(l)** the Police Complaints Authority established under section 4 of the Police Complaints Authority Act 1988:
+- **(l)** the Independent Police Conduct Authority established under section 4 of the Independent Police Conduct Authority Act 1988:
 
 - **(m)** the Transport Accident Investigation Commission established by section 3 of the Transport Accident Investigation Commission Act 1990:
 
@@ -124,7 +124,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a doctor who is competent to perform post-mortems because his or her scope of practice (as defined in section 5(1) of the Health Practitioners Competence Assurance Act 2003) includes the branch of medicine of pathology; and
 
-- **(b)** in relation to a post-mortem directed under section 31, means the pathologist directed to perform the post-mortem; and includes another pathologist who, with a coroner's authorisation under section 38(1)(b), is attending, participating in, and helping with, the post-mortem
+- **(b)** in relation to a post-mortem directed under section 31, means the pathologist directed to perform the post-mortem; and includes another pathologist who, with a coroner's authorisation under section 38(1)(b), is attending, participating in, and helping with, the post-mortem
 
 **post-mortem** means a post-mortem examination
 
@@ -136,10 +136,14 @@ In this Act, unless the context otherwise requires,—
 
 **Secretary** means the chief executive of the responsible department
 
-**specified recommendations or comments** means, in relation to a death, recommendations or comments by the designated coroner on either or both of the following
+**specified recommendations or comments** means, in relation to a death, recommendations or comments by the designated coroner on either or both of the following:
 
 - **(a)** the avoidance of circumstances similar to those in which the death occurred:
 
 - **(b)** the way in which any people should act in circumstances of that kind
 
-**vehicle means** a conveyance for use on land, whether or not it is also capable of being used on or over water.
+**vehicle** means a conveyance for use on land, whether or not it is also capable of being used on or over water.
+
+## History
+
+- Section 9 *other investigating authority* paragraph (l): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

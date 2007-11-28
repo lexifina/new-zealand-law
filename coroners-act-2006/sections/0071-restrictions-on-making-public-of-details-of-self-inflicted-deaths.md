@@ -8,7 +8,7 @@
 
   - **(c)** no inquiry into the death has been completed.
 
-- **(2)** If a coroner has found a death to be self-inflicted, no person may, without a coroner's authority or permission under section 72, make public a particular of the death other than—
+- **(2)** If a coroner has found a death to be self-inflicted, no person may, without a coroner's authority or permission under section 72, make public a particular of the death other than—
 
   - **(a)** the name, address, and occupation of the person concerned; and
 

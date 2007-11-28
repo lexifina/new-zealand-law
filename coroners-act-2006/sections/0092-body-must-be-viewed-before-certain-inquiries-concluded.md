@@ -10,4 +10,4 @@
 
     - **(ii)** became irrecoverable or lost.
 
-- **(2)** Subsection (1) does not apply to an inquiry the opening of which was authorised by the Solicitor-General under section 59(c) (jurisdiction of coroners to open inquiries).
+- **(2)** Subsection (1) does not apply to an inquiry the opening of which was authorised by the Solicitor-General under section 59(c) (jurisdiction of coroners to open inquiries).

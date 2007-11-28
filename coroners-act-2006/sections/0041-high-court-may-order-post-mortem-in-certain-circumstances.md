@@ -18,7 +18,7 @@
 
     - **(i)** give any directions under section 20 relating to the removal of the body; or
 
-    - **(ii)** authorise the release of the body under section 42.
+    - **(ii)** authorise the release of the body under section 42.
 
 - **(5)** The following sections apply to a direction under subsection (4)(a) as if it were a direction by a coroner under section 20:
 

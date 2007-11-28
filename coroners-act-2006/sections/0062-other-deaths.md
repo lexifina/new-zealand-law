@@ -1,6 +1,6 @@
 # Section 62: Other deaths
 
-- **(1)** The coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) must decide whether or not to open and conduct an inquiry into it.
+- **(1)** The coroner to whom a death has been reported under section  15(2)(a) or section 16(2)(b) must decide whether or not to open and conduct an inquiry into it.
 
 - **(2)** This section is subject to the following sections:
 

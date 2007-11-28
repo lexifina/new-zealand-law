@@ -192,7 +192,7 @@
 - [Section 135: False or misleading statements and omissions in certain documents](sections/0135-false-or-misleading-statements-and-omissions-in-certain-documents.md)
 - [Section 136: Non-compliance with direction about removal of body](sections/0136-non-compliance-with-direction-about-removal-of-body.md)
 - [Section 137: Failure or refusal to give report required](sections/0137-failure-or-refusal-to-give-report-required.md)
-- [Section 138: False or misleading statement for purposes of section 64(3)](sections/0138-false-or-misleading-statement-for-purposes-of-section-64-3.md)
+- [Section 138: False or misleading statement for purposes of section 64(3)](sections/0138-false-or-misleading-statement-for-purposes-of-section-64-3.md)
 - [Section 139: Publication of information in contravention of section 71 or prohibition under section 74](sections/0139-publication-of-information-in-contravention-of-section-71-or-prohibiti.md)
 
 *Technical provisions*
@@ -201,14 +201,14 @@
 - [Section 141: Transitional provisions: amendments to Coroners Act 1988 effective day after assent are in Schedule 1](sections/0141-transitional-provisions-amendments-to-coroners-act-1988-effective-day.md)
 - [Section 142: Transitional provisions: functions or powers available day after assent are in Schedule 2](sections/0142-transitional-provisions-functions-or-powers-available-day-after-assent.md)
 - [Section 143: Coroners Act 1988 repealed](sections/0143-coroners-act-1988-repealed.md)
-- [Section 144: Transitional provisions: arrangements effective on and after 1 July 2007 are in Schedule 3](sections/0144-transitional-provisions-arrangements-effective-on-and-after-1-july-200.md)
+- [Section 144: Transitional provisions: arrangements effective on and after 1 July 2007 are in Schedule 3](sections/0144-transitional-provisions-arrangements-effective-on-and-after-1-july-200.md)
 - [Section 145: Amendments relating to complaints against coroners are in Schedule 4](sections/0145-amendments-relating-to-complaints-against-coroners-are-in-schedule-4.md)
 - [Section 146: Consequential amendments are in Schedule 5](sections/0146-consequential-amendments-are-in-schedule-5.md)
 
 ### Schedules
 
 - [Schedule 1: Amendments to Coroners Act 1988 effective day after assent](schedules/0001-amendments-to-coroners-act-1988-effective-day-after-assent.md)
-- [Schedule 2: Functions or powers available day after assent](schedules/0002-functions-or-powers-available-day-after-assent.md)
-- [Schedule 3: Arrangements effective on and after 1 July 2007](schedules/0003-arrangements-effective-on-and-after-1-july-2007.md)
+- [Schedule 2: Functions or powers available day after assent](schedules/0002-functions-or-powers-available-day-after-assent/index.md)
+- [Schedule 3: Arrangements effective on and after 1 July 2007](schedules/0003-arrangements-effective-on-and-after-1-july-2007/index.md)
 - [Schedule 4: Amendments to Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](schedules/0004-amendments-to-judicial-conduct-commissioner-and-judicial-conduct-panel.md)
 - [Schedule 5: Consequential amendments](schedules/0005-consequential-amendments.md)

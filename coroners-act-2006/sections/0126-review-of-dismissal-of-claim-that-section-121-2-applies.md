@@ -2,7 +2,7 @@
 
 - **(1)** A person may, within 5 working days of the dismissal, apply to a High Court Judge for a review of the dismissal if—
 
-  - **(a)** the person made a claim of the kind specified in section 121(1)(a) or section 125(a) or section 127(4); and
+  - **(a)** the person made a claim of the kind specified in section 121(1)(a) or section 125(a) or section 127(4); and
 
   - **(b)** the claim was dismissed by a coroner or a District Court Judge, as provided in section 121(1)(b) or section 125(b) or section 127(4)(a)(i) or (ii).
 

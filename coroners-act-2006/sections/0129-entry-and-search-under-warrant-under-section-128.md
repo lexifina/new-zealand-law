@@ -2,7 +2,7 @@
 
 A warrant under section 128 authorises a member of the police executing the warrant—
 
-- **(a)** to enter and search the specified place, craft, or vehicle on one occasion within 2 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the District Court Judge under section 128(3); and
+- **(a)** to enter and search the specified place, craft, or vehicle on 1 occasion within 2 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the District Court Judge under section 128(3); and
 
 - **(b)** to use any assistance that is reasonable in the circumstances; and
 

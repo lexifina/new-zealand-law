@@ -18,4 +18,4 @@
 
 - **(7)** The basis on which a coroner acts must not be altered during the term of the coroner's appointment without the coroner's consent, but consent under this subsection is not necessary if the alteration is required by subsection (6).
 
-- **(8)** Nothing in this section applies to a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.
+- **(8)** Nothing in this section applies to a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.

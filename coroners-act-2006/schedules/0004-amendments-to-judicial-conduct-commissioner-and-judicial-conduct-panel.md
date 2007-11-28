@@ -2,9 +2,9 @@
 
 *Made under s 145*
 
-*Section 5*
+### Section 5
 
-after the definition of complaint or complaint about a Judge:
+Insert after the definition of *complaint* or *complaint about a Judge*:
 
 **coroner** means a person who is not a District Court Judge, but holds office as the chief coroner or acting chief coroner, or as a coroner or relief coroner, under the Coroners Act 2006
 
@@ -32,7 +32,7 @@ Paragraph (a)(viii) of the definition of *Judge*: repeal and substitute:
 
 .
 
-*Section 17*
+### Section 17
 
 Add:
 

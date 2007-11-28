@@ -8,4 +8,4 @@
 
   - **(b)** the coroner has been convicted of a criminal offence punishable by imprisonment for 2 or more years and the Attorney-General takes steps independently of that Act to initiate the removal of the coroner.
 
-- **(3)** Nothing in this section applies to a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.
+- **(3)** Nothing in this section applies to a person who (under section 8(d) of the District Courts Act 1947) is a coroner by virtue of holding office as a District Court Judge.

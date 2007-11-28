@@ -2,7 +2,7 @@
 
 - **(1)** A warrant under section 122 authorises a member of the police executing the warrant, except as provided in subsection (2),—
 
-  - **(a)** to enter and search the specified place, craft, or vehicle on one occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the District Court Judge under section 122(4); and
+  - **(a)** to enter and search the specified place, craft, or vehicle on 1 occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the District Court Judge under section 122(4); and
 
   - **(b)** to use any assistance that is reasonable in the circumstances; and
 

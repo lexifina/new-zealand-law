@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a body if—
 
-  - **(a)** a death has been reported to a coroner under section 15(2)(a) or section 16(2)(b); and
+  - **(a)** a death has been reported to a coroner under section 15(2)(a) or section 16(2)(b); and
 
   - **(b)** the coroner's exclusive right to custody of the body, under section 19, is being exercised by him or her or on his or her behalf; and
 

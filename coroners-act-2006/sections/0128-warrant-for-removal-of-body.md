@@ -2,7 +2,7 @@
 
 - **(1)** A District Court Judge may issue a warrant for the removal of a body from a specified place (including, without limitation, a dwellinghouse or marae), craft, or vehicle if satisfied on an application in writing made on oath by a member of the police that—
 
-  - **(a)** a coroner (other than the District Court Judge) has given directions about the removal of the body under section 20; and
+  - **(a)** a coroner (other than the District Court Judge) has given directions about the removal of the body under section 20; and
 
   - **(b)** there are reasonable grounds to believe that the body is being held in or on that place, craft, or vehicle contrary to the directions; and
 

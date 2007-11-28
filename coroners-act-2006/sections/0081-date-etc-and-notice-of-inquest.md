@@ -22,7 +22,7 @@
 
   - **(c)** will or may give evidence, or cross-examine witnesses giving evidence, at the inquest; or
 
-  - **(d)** may be required to be heard, in accordance with section 58(2) or (3), in relation to a proposed adverse comment by the coroner in the course, or as part of the findings, of the inquiry concerned.
+  - **(d)** may be required to be heard, in accordance with section 58(2) or (3), in relation to a proposed adverse comment by the coroner in the course, or as part of the findings, of the inquiry concerned.
 
 - **(4)** A failure to comply with subsection (1) or subsection (2) does not affect the validity of any action taken by or on behalf, or at the direction, of a coroner.
 

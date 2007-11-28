@@ -6,13 +6,13 @@
 
 - **(3)** Practice notes under this section may specify matters to which coroners must have regard in—
 
-  - **(a)** determining whether to authorise the making public of certain details of self-inflicted deaths (see section 71(4)(b)):
+  - **(a)** determining whether to authorise the making public of certain details of self-inflicted deaths (*see* section 71(4)(b)):
 
-  - **(b)** recommending to the chief coroner that a specialist adviser be appointed to sit with and help the coroner at an inquest (see section 83(2)):
+  - **(b)** recommending to the chief coroner that a specialist adviser be appointed to sit with and help the coroner at an inquest (*see* section 83(2)):
 
-  - **(c)** holding joint inquests (see section 84(3)):
+  - **(c)** holding joint inquests (*see* section 84(3)):
 
-  - **(d)** calling for investigations or examinations, or commissioning reports (see section 118(2)).
+  - **(d)** calling for investigations or examinations, or commissioning reports (*see* section 118(2)).
 
 - **(4)** Subsection (3) does not limit subsection (1).
 

@@ -20,6 +20,6 @@
 
 - **(4)** Subsections (1) to (3) apply to the following (but, for the purposes of this subsection, the references in subsection (3) to sections 74 and 71 must be read as references to sections 25(2)(b) and 29 of the Coroners Act 1988 respectively):
 
-  - **(a)** depositions transmitted to the Secretary under section 24(2) of the Coroners Act 1951; and
+  - **(a)** depositions transmitted to the Secretary under section 24(2) of the Coroners Act 1951; and
 
   - **(b)** any document that is not a certificate or notice specified in section 28(3) but was given by a coroner to the Secretary under the Coroners Act 1988.

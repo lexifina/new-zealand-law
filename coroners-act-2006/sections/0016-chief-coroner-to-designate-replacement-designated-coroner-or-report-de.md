@@ -8,4 +8,4 @@
 
   - **(b)** report that death to that coroner.
 
-- **(3)** However, if the designated coroner referred to in section 15(2)(a) has, since the report under section 15(2)(b), become available, then instead of acting under subsection (2) of this section the chief coroner may cause the death concerned to be reported under section 15(2)(a) to that designated coroner.
+- **(3)** However, if the designated coroner referred to in section 15(2)(a) has, since the report under section 15(2)(b), become available, then instead of acting under subsection (2) of this section the chief coroner may cause the death concerned to be reported under section 15(2)(a) to that designated coroner.

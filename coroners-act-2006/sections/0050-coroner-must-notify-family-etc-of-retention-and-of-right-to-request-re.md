@@ -1,6 +1,6 @@
 # Section 50: Coroner must notify family, etc, of retention, and of right to request return, of retained parts and samples
 
-- **(1)** If a part or sample has been, or is to be, retained under section 48(2)(a) or (b), the coroner must, on or before releasing the body,—
+- **(1)** If a part or sample has been, or is to be, retained under section 48(2)(a) or (b) , the coroner must, on or before releasing the body,—
 
   - **(a)** notify the family members or other people to whom the body is or is to be released of the retention or proposed retention of the part or sample; and
 

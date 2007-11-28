@@ -6,4 +6,4 @@
 
   - **(b)** no person attending the inquest who is entitled to cross-examine the witness objects.
 
-- **(2)** A witness who gives evidence at an inquest under subsection (1) may be cross-examined as if it had been given orally; and the written statement concerned forms part of the depositions of the inquest.
+- **(2)** A witness who gives evidence at an inquest under subsection (1) may be cross-examined as if it had been given orally; and the written statement concerned forms part of the depositions of the inquest.

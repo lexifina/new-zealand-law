@@ -16,7 +16,7 @@
 
   - **(a)** taking all reasonable steps to notify the person, corporation, or body of the proposed comment; and
 
-  - **(b)** giving the person, corporation, or body a reasonable opportunity to be heard, either personally or by-counsel, in relation to the proposed comment.
+  - **(b)** giving the person, corporation, or body a reasonable opportunity to be heard, either personally or by counsel, in relation to the proposed comment.
 
 - **(4)** Notifications, or opportunities to be heard, required to be given to a body corporate or unincorporated body must be given to an officer or other representative of the body who is, or appears to be, authorised by the body for the purpose.
 

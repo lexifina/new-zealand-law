@@ -20,5 +20,5 @@
 
 ## History
 
-- Subsection (5) was amended, as from 1 July 2007, by section 5(1) Coroners Act 2006 Amendment Act 2007 (2007 No 6) by substituting 70 for 68.
-- Subsection (6) was amended, as from 1 July 2007, by section 5(2) Coroners Act 2006 Amendment Act 2007 (2007 No 6) by substituting 70 for 68.
+- Section 104(5): amended, on 1 July 2007, by section 5(1) of the Coroners Act 2006 Amendment Act 2007 (2007 No 6).
+- Section 104(6): amended, on 1 July 2007, by section 5(2) of the Coroners Act 2006 Amendment Act 2007 (2007 No 6).

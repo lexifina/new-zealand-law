@@ -1,6 +1,6 @@
 # Section 10: Coroner defined
 
-- **(1)** In this Act, coroner **means** a person appointed under section 103 and, except as provided in this section, includes—
+- **(1)** In this Act, **coroner** means a person appointed under section 103 and, except as provided in this section, includes—
 
   - **(a)** the chief coroner; and
 

@@ -1,6 +1,6 @@
 # Section 45: Release of still-born children
 
-A coroner may authorise the release of a child under section 42 (and references in this Act to the body must be taken to include a reference to the child) if—
+A coroner may authorise the release of a child under section 42 (and references in this Act to the body must be taken to include a reference to the child) if—
 
 - **(a)** the coroner directed a pathologist to perform a post-mortem of the child under section 31; and
 

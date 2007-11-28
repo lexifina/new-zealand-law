@@ -1,6 +1,6 @@
 # Section 23: Coroner must give family representative, immediate family, and certain others notice of significant matters
 
-- **(1)** A coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) must take all reasonable steps to give the following notice, as soon as practicable, of significant matters in the carrying out of the duties and processes required by law to be performed or followed in relation to the death:
+- **(1)** A coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) must take all reasonable steps to give the following notice, as soon as practicable, of significant matters in the carrying out of the duties and processes required by law to be performed or followed in relation to the death:
 
   - **(a)** any representatives recognised under section 22 of the immediate family of the person who is, or of a person who is suspected to be, the dead person concerned:
 

@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to the following deaths if, and only if, they are deaths to which subsection (2) applies:
 
-### Without known cause, suicide, or unnatural or violent—
+### Without known cause, suicide, or unnatural or violent
 
   - **(a)** every death that appears to have been without known cause, or suicide, or unnatural or violent:
 

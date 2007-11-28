@@ -24,4 +24,4 @@
 
 - **(6)** Evidence given by a person (whether at an inquest or otherwise) on oath or affirmation administered by a coroner under this section must, for the purposes of section 108 of the Crimes Act 1961 (which relates to perjury), be treated as having been given as evidence in a judicial proceeding on oath.
 
-- **(7)** Nothing in this section limits any power of a coroner under any other enactment or the application of the Inferior Courts Procedure Act 1909 (which makes further provision for the validity of the judicial proceedings of inferior Courts notwithstanding technical or formal errors) in respect of the exercise by a coroner of any judicial authority conferred on the coroner by this Act.
+- **(7)** Nothing in this section limits any power of a coroner under any other enactment or the application of the Inferior Courts Procedure Act 1909 (which makes further provision for the validity of the judicial proceedings of inferior courts notwithstanding technical or formal errors) in respect of the exercise by a coroner of any judicial authority conferred on the coroner by this Act.

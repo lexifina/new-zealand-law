@@ -10,7 +10,7 @@
 
   - **(d)** a doctor, nurse, or funeral director attending as the representative of the family of the person who is, or of a person who is suspected to be, the dead person concerned, if authorised to attend by a coroner on an application for the purpose by or on behalf of that family:
 
-  - **(e)** a doctor attending as the representative of a person (A) who has been, or may be, charged with a criminal offence relating to the death concerned or its circumstances, if authorised to attend by a coroner on an application for the purpose by or on behalf of A:
+  - **(e)** a doctor attending as the representative of a person (*A*) who has been, or may be, charged with a criminal offence relating to the death concerned or its circumstances, if authorised to attend by a coroner on an application for the purpose by or on behalf of A:
 
   - **(f)** any other doctor, or person training to be a doctor, if authorised to attend (for training purposes, or for any other purposes specified) by a coroner on an application for the purpose by or on behalf of the pathologist directed to perform the post-mortem:
 

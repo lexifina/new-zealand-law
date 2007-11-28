@@ -18,7 +18,7 @@
 
   - **(e)** all risks of visitors to that mortuary or morgue being contaminated, infected, or otherwise harmed by exposure to or contact with the body:
 
-  - **(f)** whether suitable rooms and facilities for family or whanau are available at that mortuary or morgue:
+  - **(f)** whether suitable rooms and facilities for family or whānau are available at that mortuary or morgue:
 
   - **(g)** the need to ensure compliance with all applicable legal requirements relating to health and safety:
 

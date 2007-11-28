@@ -1,12 +1,12 @@
 # Section 61: Deaths where coroner may decide not to open inquiries
 
-- **(1)** The coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) may decide not to open an inquiry into it if satisfied that—
+- **(1)** The coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) may decide not to open an inquiry into it if satisfied that—
 
   - **(a)** the death occurred outside New Zealand, or was caused by matters arising outside New Zealand; and
 
   - **(b)** an inquiry or investigation into it has been or will be conducted outside New Zealand.
 
-- **(2)** The coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) may decide not to open an inquiry into it if satisfied that the death occurred outside New Zealand, and otherwise than on or from—
+- **(2)** The coroner to whom a death has been reported under section 15(2)(a) or section 16(2)(b) may decide not to open an inquiry into it if satisfied that the death occurred outside New Zealand, and otherwise than on or from—
 
   - **(a)** an aircraft registered in New Zealand under the Civil Aviation Act 1990; or
 

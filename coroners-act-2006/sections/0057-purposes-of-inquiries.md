@@ -1,6 +1,6 @@
 # Section 57: Purposes of inquiries
 
-- **(1)** A coroner opens and conducts an inquiry (including any related inquest) for the 3 purposes stated in this section, and not to determine civil, criminal, or disciplinary liability.
+- **(1)** A coroner opens and conducts an inquiry (including any related inquest) for the 3 purposes stated in this section, and not to determine civil, criminal, or disciplinary liability.
 
 - **(2)** The first purpose is to establish, so far as possible,—
 
