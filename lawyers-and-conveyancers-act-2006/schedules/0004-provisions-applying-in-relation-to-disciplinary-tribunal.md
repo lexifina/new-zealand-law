@@ -26,7 +26,7 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 
 - **(2)** A member of the Disciplinary Tribunal who holds office under section 228(d) or (e) and who was, in accordance with section 233(2) or (3) appointed by a council, may, at any time, be removed from office by that council for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of that council.
 
-- **(3)** A member of the Disciplinary Tribunal is deemed to have vacated his or her office if he or she is, under the Insolvency Act 1967, adjudged bankrupt.
+- **(3)** A member of the Disciplinary Tribunal is deemed to have vacated his or her office if he or she is, under the Insolvency Act 2006, adjudged bankrupt.
 
 - **(4)** A member of the Disciplinary Tribunal may, at any time, resign his or her office by giving notice in writing to that effect—
 
@@ -41,6 +41,8 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 - **(6)** Despite subclause (1), if at any time the chairperson or deputy chairperson of the Disciplinary Tribunal holds any other judicial office, he or she may not be removed from office as chairperson or deputy chairperson, except for inability to perform the functions of the office, unless he or she is removed or suspended from his or her other judicial office.
 
 - **(7)** The powers of the Disciplinary Tribunal are not affected by any vacancy in its membership.
+
+> Schedule 4 clause 3(3): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 ## 4: Remuneration of chairperson, deputy chairperson, and lay members
 
