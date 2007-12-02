@@ -30,8 +30,12 @@
 
   - **(b)** By the executor of the will or the administrator of the estate, of the deceased caveator; or
 
-  - **(c)** By a trustee or official receiver or other person in whom the interest claimed by the caveator is vested pursuant to the Insolvency Act 1967; or
+  - **(c)** By a trustee or official receiver or other person in whom the interest claimed by the caveator is vested pursuant to the Insolvency Act 2006; or
 
   - **(d)** By any person in whom by an order of the High Court there is entrusted, by reason of the mental incapacity of the caveator, the management and care or the interest claimed by the caveator.
 
 - **(7)** Where there is lodged for entry in the Register an instrument relating to a dealing with a ship, or a share in a ship, in respect of which a caveat has been lodged and the Registrar is satisfied that, upon entry of that instrument in the Register there will vest in the caveator the interest claimed by the caveator in the caveat, the Registrar may, notwithstanding the caveat and the provisions of sections 54 and 55 of this Act, enter the dealing in the Register and may record on the caveat or in the Register that the caveat has lapsed.
+
+## History
+
+- Section 51(6)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
