@@ -2,9 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Bankruptcy** includes administration under Part 17 of the Insolvency Act 1967, and any other Act or proceeding in law having, under any Act for the time being in force, effects or results similar to those of bankruptcy; and **bankrupt** has a corresponding meaning
-
-> Bankruptcy: the reference to Part 17 of the Insolvency Act 1967 (1967 No 54) was substituted, as from 1 January 1971, for a reference to Part 4 of the Administration Act 1952 by section 171(1) Insolvency Act 1967 (1967 No 54).
+**Bankruptcy** includes administration under Part 6 of the Insolvency Act 2006, and any other Act or proceeding in law having, under any Act for the time being in force, effects or results similar to those of bankruptcy; and **bankrupt** has a corresponding meaning
 
 **Conveyance** includes any deed of assignment, appointment, lease, settlement, or other assurance by deed of any property; and **convey** has a corresponding meaning
 
@@ -49,3 +47,8 @@ In this Act, unless the context otherwise requires,—
 **Rent** includes yearly or other rent, toll, duty, royalty, or other reservation by the acre, the ton, or otherwise; and **fine** includes premium or foregift, and any payment, consideration, or benefit in the nature of a fine, premium, or foregift
 
 **Will** includes codicil.
+
+## History
+
+- Section 2 *bankruptcy*: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Bankruptcy: the reference to Part 17 of the Insolvency Act 1967 (1967 No 54) was substituted, as from 1 January 1971, for a reference to Part 4 of the Administration Act 1952 by section 171(1) Insolvency Act 1967 (1967 No 54).
