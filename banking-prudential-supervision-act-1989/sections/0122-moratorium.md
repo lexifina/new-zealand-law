@@ -28,7 +28,7 @@
 
 - **(6)**
 
-- **(7)** In the case of a netting agreement to which sections 310A to 310O of the Companies Act 1993 or sections 93A to 93I of the Insolvency Act 1967 apply,—
+- **(7)** In the case of a netting agreement to which sections 310A to 310O of the Companies Act 1993 or sections 255 to 263 of the Insolvency Act 2006 apply,—
 
   - **(a)** Nothing in subsection (1)(h) applies to any right of set-off provided for in the netting agreement; and
 
@@ -61,5 +61,6 @@
 - Subsection (6) was amended, as from 26 April 1999, by section 3(1) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words , and the time at which,.
 - Subsection (6) was repealed, as from 21 August 2003, by section 35(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
 - Subsection (7) was inserted, as from 26 April 1999, by section 3(2) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 122(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Subsection (7)(c) was substituted, as from 21 August 2003, by section 35(2) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
 - Subsections (8) and (9) were inserted, as from 21 August 2003, by section 35(3) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.

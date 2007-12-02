@@ -20,7 +20,7 @@ In this Part, unless the context otherwise requires,—
 
   - **(iv)** liquidation, winding up, voluntary administration, statutory management, or other similar process under any other enactment or rule of law (whether of New Zealand or of another country); and
 
-- **(b)** in the case of an individual, being adjudged a bankrupt under the Insolvency Act 1967 or any corresponding enactment (whether of New Zealand or of another country)
+- **(b)** in the case of an individual, being adjudged a bankrupt under the Insolvency Act 2006 or any corresponding enactment (whether of New Zealand or of another country)
 
 **netted balance** means any amount calculated under the netting provisions of the rules of a designated payment system as the net debit payable by, or on behalf of, a participant in the designated payment system to, or on behalf of, another participant in that system for all or any claims or obligations to which those rules apply
 
@@ -76,4 +76,5 @@ In this Part, unless the context otherwise requires,—
 
 - Section 156L *insolvency* paragraph (a)(ia): inserted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 156L *insolvency* paragraph (a)(iv): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 156L *insolvency* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section 42 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.

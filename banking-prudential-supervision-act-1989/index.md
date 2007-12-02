@@ -352,7 +352,7 @@
 - [Section 156P: Settlements must not be reversed, etc](sections/0156p-settlements-must-not-be-reversed-etc.md)
 - [Section 156Q: Limits on application of section 156P(1)](sections/0156q-limits-on-application-of-section-156p-1.md)
 - [Section 156R: Netting is valid and enforceable](sections/0156r-netting-is-valid-and-enforceable.md)
-- [Section 156S: Certain provisions of Companies Act 1993 and of Insolvency Act 1967 not to apply to netting](sections/0156s-certain-provisions-of-companies-act-1993-and-of-insolvency-act-1967-no.md)
+- [Section 156S: Certain provisions of Companies Act 1993 and of Insolvency Act 2006 not to apply to netting](sections/0156s-certain-provisions-of-companies-act-1993-and-of-insolvency-act-2006-no.md)
 - [Section 156T: Limits on effect of section 156O or section 156P or section 156R](sections/0156t-limits-on-effect-of-section-156o-or-section-156p-or-section-156r.md)
 - [Section 156U: Certain enactments prevail over sections 156O, 156P, and 156R](sections/0156u-certain-enactments-prevail-over-sections-156o-156p-and-156r.md)
 

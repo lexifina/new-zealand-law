@@ -22,9 +22,9 @@
 
   - **(a)** is over all or any part of the bank's or body corporate's (as the case may be) accounts receivable and inventory or all or any part of either of them; and
 
-  - **(b)** is not a purchase money security interest; and
+  - **(b)** is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999; and
 
-  - **(c)** does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
+  - **(c)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time the registered bank was declared to be subject to statutory management and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation).
 
 - **(7)** In this section, **account receivable**, **inventory**, **new value**, **purchase money security interest**, **proceeds**, and *security interest* have the same meanings as in the Personal Property Securities Act 1999.
 
@@ -32,3 +32,5 @@
 
 - Subsections (2), (4) and (5) were substituted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
 - Subsections (6) and (7) were inserted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
+- Section 134(6)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 134(6)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
