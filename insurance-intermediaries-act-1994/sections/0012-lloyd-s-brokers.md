@@ -2,9 +2,9 @@
 
 - **(1)** Where—
 
-  - **(a)** A broker is required by any provision of section 8 or section 10 of this Act to pay an amount to, or to notify, an insurer; and
+  - **(a)** a broker is required by any provision of section 8 or section 10 to pay an amount to, or to notify, an insurer; and
 
-  - **(b)** Under the contract of insurance concerned, the insurer is an underwriting member of Lloyd's,—
+  - **(b)** under the contract of insurance concerned, the insurer is an underwriting member of Lloyd's,—
 
   it shall be sufficient compliance with that provision if the broker pays the amount to, or notifies, as the case may be, the Lloyd's broker concerned.
 

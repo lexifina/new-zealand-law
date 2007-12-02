@@ -1,6 +1,6 @@
 # Section 15: Investment of broking money
 
-- **(1)** Subject to subsection (2) of this section, money in an insurance broking client account may be invested in accordance with the provisions of The Trustee Act 1956 as to the investment of trust funds, except that no money may be invested in equity securities within the meaning of that term in section 2 of The Securities Act 1978.
+- **(1)** Subject to subsection (2), money in an insurance broking client account may be invested in accordance with the provisions of the Trustee Act 1956 as to the investment of trust funds, except that no money may be invested in equity securities within the meaning of that term in section 2 of the Securities Act 1978.
 
 - **(2)** No money paid by or on behalf of an insured by way of premium in connection with a contract of insurance that is to be arranged or effected shall be invested until the risk to which the contract relates is accepted by or on behalf of the insurer.
 
@@ -14,6 +14,6 @@
 
 - **(7)** Every broker commits an offence who, without reasonable excuse, fails to comply with this section and is liable on summary conviction,—
 
-  - **(a)** In the case of an individual, to a fine not exceeding $10,000:
+  - **(a)** in the case of an individual, to a fine not exceeding $10,000:
 
-  - **(b)** In the case of a body corporate, to a fine not exceeding $20,000.
+  - **(b)** in the case of a body corporate, to a fine not exceeding $20,000.
