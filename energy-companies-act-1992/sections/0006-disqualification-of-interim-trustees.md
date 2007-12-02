@@ -6,7 +6,7 @@
 
   - **(b)** A bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired, or is subject to conditions not yet fulfilled:
 
-  - **(c)** A person to whom an order made under section 111 of the Insolvency Act 1967 applies:
+  - **(c)** A person to whom an order made under section 299 of the Insolvency Act 2006 applies:
 
   - **(d)** A person in respect of whom a composition or arrangement with that person's creditors is in force:
 
@@ -40,4 +40,5 @@
 
 ## History
 
+- Section 6(1)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Subsection (1)(h) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
