@@ -11,8 +11,9 @@
 
 - **(5)** Notwithstanding anything in the foregoing provisions of this section, a District Court may in any case make an order directing the manner in which any notice or other document is to be served or given, or dispensing with the service or giving thereof.
 
-- **(6)** This section does not apply to notices or other documents served in any proceedings in any Court.
+- **(6)** This section does not apply to notices or other documents served in any proceedings in any court.
 
 ## History
 
-- Subsections (3) and (5) were amended, as from 1 April 1980, pursuant to section 18(2) District Courts Amendment Act 1979 (1979 No 125), by substituting the references to the District Court for references to the Magistrates' Court.
+- Section 12(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 12(5): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

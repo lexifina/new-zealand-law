@@ -5,15 +5,17 @@
 - **(2)** If there are not enough goods to satisfy all buyers, priority shall be governed by the date of the sale so that goods shall be available to earlier buyers in preference to later buyers.
   Where 2 or more buyers agreed to purchase on the same day priority between them shall be determined by lot.
 
-- **(3)** No buyer shall be entitled to exercise the right conferred by subsection (1) of this section if—
+- **(3)** No buyer shall be entitled to exercise the right conferred by subsection (1) if—
 
-  - **(a)** In breach of his agreement with the seller, he has made no payment to the seller on account of the purchase price during the 3 months immediately preceding the filing of the petition on which the seller is adjudged bankrupt, the commencement of the winding up, or the appointment; or
+  - **(a)** in breach of his agreement with the seller, he has made no payment to the seller on account of the purchase price during the 3 months immediately preceding the filing of the petition on which the seller is adjudged bankrupt, the commencement of the winding up, or the appointment; or
 
-  - **(b)** He is an officer or employee of the seller or the spouse, civil union partner, or de facto partner of such an officer or employee.
+  - **(b)** he is an officer or employee of the seller or the spouse, civil union partner, or de facto partner of such an officer or employee.
 
-- **(4)** If any buyer makes any payment on account of the purchase price after the commencement of the bankruptcy or liquidation or the appointment he shall be entitled to have that payment refunded in full unless the purchase is completed in accordance with subsection (1) of this section.
+- **(4)** If any buyer makes any payment on account of the purchase price after the commencement of the bankruptcy or liquidation or the appointment he shall be entitled to have that payment refunded in full unless the purchase is completed in accordance with subsection (1).
 
 ## History
 
-- Subsections (1) and (4) were amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the word liquidation for the words winding up.
-- Subsection (3)(b) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words , civil union partner, or de facto partner for the word spouse.
+- Section 10 heading: amended, on 1 July 1994, pursuant to section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 10(1): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 10(3)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 10(4): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
