@@ -12,13 +12,15 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 - **(1)** Any member of the Tribunal appointed under section 4(2)(b) of this Act may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-- **(2)** A member of the Tribunal appointed under section 4(2)(b) of this Act shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 1967, adjudged bankrupt.
+- **(2)** A member of the Tribunal appointed under section 4(2)(b) of this Act shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
 
 - **(3)** Any member of the Tribunal appointed under section 4(2)(b) of this Act may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
 - **(4)** The powers and functions of the Tribunal shall not be affected by any vacancy in its membership.
 
 > Clauses 1 to 3 were substituted, as from 1 January 1989, by section 6(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+
+> Schedule 2 clause 2(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 > Subclause (3) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
 
