@@ -10,4 +10,8 @@
 
   - **(b)** the person has not been convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; and
 
-  - **(c)** the person has not been adjudged bankrupt under the Insolvency Act 1967.
+  - **(c)** the person has not been adjudged bankrupt under the Insolvency Act 2006.
+
+## History
+
+- Section 55(3)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
