@@ -2,4 +2,4 @@
 
 - **(1)** This Act may be cited as the Joint Family Homes Act 1964.
 
-- **(2)** This Act shall come into force on the 1st day of April 1965.
+- **(2)** This Act shall come into force on 1 April 1965.

@@ -17,7 +17,7 @@
 - [Section 11: Vesting of property and proceeds](sections/0011-vesting-of-property-and-proceeds.md)
 - [Section 12: Cancellation of settlement as to shares](sections/0012-cancellation-of-settlement-as-to-shares.md)
 - [Section 12A: Portability of registration in certain cases](sections/0012a-portability-of-registration-in-certain-cases.md)
-- [Section 13: Power of Court to rectify share register](sections/0013-power-of-court-to-rectify-share-register.md)
+- [Section 13: Power of court to rectify share register](sections/0013-power-of-court-to-rectify-share-register.md)
 - [Section 14: Home not relieved from being taken compulsorily](sections/0014-home-not-relieved-from-being-taken-compulsorily.md)
 - [Section 15: Home not relieved from certain liabilities](sections/0015-home-not-relieved-from-certain-liabilities.md)
 - [Section 16: Rights of creditors](sections/0016-rights-of-creditors.md)
@@ -35,4 +35,4 @@
 
 ### Schedules
 
-- [Schedule: Enactments repealed](schedules/schedule-enactments-repealed.md)
+- [Schedule : Enactments repealed](schedules/9999-enactments-repealed.md)

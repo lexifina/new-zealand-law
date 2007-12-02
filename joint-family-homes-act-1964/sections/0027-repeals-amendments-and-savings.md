@@ -1,6 +1,6 @@
 # Section 27: Repeals, amendments, and savings
 
-- **(1)** The enactments specified in the Schedule to this Act are hereby repealed.
+- **(1)** The enactments specified in the Schedule are hereby repealed.
 
 - **(2)**
 
@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (2) was repealed by section 14(2)(c) of the Maori Affairs Amendment Act 1967.
+- Section 27(2): repealed, on 1 April 1968, by section 14(2)(c) of the Maori Affairs Amendment Act 1967 (1967 No 124).
