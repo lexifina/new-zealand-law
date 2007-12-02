@@ -28,7 +28,7 @@
 
 - **(6)** Nothing in paragraph (b) of subsection (1) of this section limits or prevents any person issuing any execution, attaching any debt, or otherwise enforcing or seeking to enforce any judgment or order obtained against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
 
-- **(7)** In the case of a netting agreement to which sections 310A to 310O of the Companies Act 1993 or sections 93A to 93I of the Insolvency Act 1967 apply,—
+- **(7)** In the case of a netting agreement to which sections 310A to 310O of the Companies Act 1993 or sections 255 to 263 of the Insolvency Act 2006 apply,—
 
   - **(a)** Nothing in subsection (1)(h) applies to any right of set-off provided for in the netting agreement; and
 
@@ -58,4 +58,5 @@
 - Section 42(1)(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Subsections (5) and (6) were amended, as from 26 April 1999, by section 3(1) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20) by inserting the words , and the time at which,.
 - Subsection (7) was inserted, as from 26 April 1999, by section 3(2) Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
+- Section 42(7): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Subsections (8) and (9) were inserted, as from 21 August 2003, by section 48(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
