@@ -28,4 +28,8 @@
 
 - **(3)** In calculating, for the purposes of a pecuniary penalty order, the value of benefits derived by a person from the commission of an offence or offences, any expenses or outgoings of that person in connection with the commission of the offence or offences shall be disregarded.
 
-- **(4)** For the purposes of this section and section 28 of this Act, where property of a person vests in the Assignee under the Insolvency Act 1967 by reason of a person's bankruptcy, the property shall continue to be treated as the property of that person.
+- **(4)** For the purposes of this section and section 28 of this Act, where property of a person vests in the Assignee under the Insolvency Act 2006 by reason of a person's bankruptcy, the property shall continue to be treated as the property of that person.
+
+## History
+
+- Section 27(4): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
