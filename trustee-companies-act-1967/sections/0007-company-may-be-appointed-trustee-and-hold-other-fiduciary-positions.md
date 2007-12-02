@@ -44,7 +44,7 @@
 
   - **(s)** Trustee or assignee for the benefit of creditors:
 
-  - **(t)** Trustee under Part 15 of the Insolvency Act 1967.
+  - **(t)** Trustee under subpart 2 of Part 5 of the Insolvency Act 2006:
 
   - **(u)** prudential supervisor under Part 10 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
@@ -53,6 +53,7 @@
 - Subsection (2)(bb) was inserted, as from 13 December 1968, by section 2 Trustee Companies Amendment Act 1968 (1968 No 111).
 - Subsection (2)(g) was amended, as from 1 April 1970, pursuant to section 129(4) Mental Health Act 1969 (1969 No 16) by substituting the words mentally disordered person for the words mentally defective person.
 - Subsection (2)(o) was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
+- Section 7(2)(t): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Subsection (2)(u) was inserted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Subsection (2)(u) was substituted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
 - The reference to the Protection of Personal and Property Rights Act 1988 in paragraph (i) was substituted, as from 1 October 1988, for a reference to the Aged and Infirm Persons Protection Act 1912 pursuant to section 113 Protection of Personal and Property Rights Act 1988 (1988 No 4).

@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Trustee Companies Act 1967.
-It incorporates all the amendments to the Trustee Companies Act 1967 as at 1 November 2007.
+It incorporates all the amendments to the Trustee Companies Act 1967 as at 3 December 2007.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -27,3 +27,5 @@ For more information about officialisation, please see "Making online legislatio
 Wills Act 2007 (2007 No 36): section 41
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 243 and 244
+
+Insolvency Act 2006 (2006 No 55): section 445
