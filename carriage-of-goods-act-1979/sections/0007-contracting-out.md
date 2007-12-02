@@ -1,3 +1,3 @@
 # Section 7: Contracting out
 
-The parties to a contract of carriage are free to make their own terms in respect of any matter to which any of sections 10, and 18 to 27 of this Act apply; and, where they do so, the relevant section or sections shall, in relation to that matter, have effect subject to those express terms.
+The parties to a contract of carriage are free to make their own terms in respect of any matter to which any of sections 10, and 18 to 27 apply; and, where they do so, the relevant section or sections shall, in relation to that matter, have effect subject to those express terms.

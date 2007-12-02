@@ -1,13 +1,11 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 31(2)*
+*Made under s 31(2)*
 
-1940, No 31—The Sea Carriage of Goods Act 1940:
-Part 1.
-(1957 Reprint, Vol 13 p 709.)
+### Carriers Act 1948 (1948 No 66) (Reprinted 1979, RS Vol 1, p 423)
 
-1948, No 66—The Carriers Act 1948.
-(Reprinted 1979, RS Vol 1, p 423.)
+### Carriers Amendment Act 1962 (1962 No 14) (Reprinted 1979, RS Vol 1, p 427)
 
-1962, No 14—The Carriers Amendment Act 1962.
-(Reprinted 1979, RS Vol 1, p 427.)
+### Sea Carriage of Goods Act 1940 (1940 No 31) (1957 Reprint, Vol 13, p 709)
+
+*Amendment(s) incorporated in the Act(s)*.

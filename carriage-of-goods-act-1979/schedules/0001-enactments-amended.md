@@ -1,13 +1,27 @@
 # Schedule 1: Enactments amended
 
-*Made under Section 31(1)*
+*Made under s 31(1)*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1950, No 34-The Harbours Act 1950 (Reprinted 1966, Vol 3, p 2395) | By inserting, after section 262A (as inserted by section 3 of the Harbours Amendment Act 1962), the following section:262BApplication of Carriage of Goods Act 19791Where the Board performs the carriage of any goods, the provisions of the Carriage of Goods Act 1979 shall apply notwithstanding anything to the contrary in this Act or in any regulations or bylaws made under this Act.2For the purposes of subsection (1) of this section, **carriage** includes any service (such as that performed by consolidators, packers, stevedores, and warehousemen) the performance of which is necessary for the carriage of any goods pursuant to a contract of carriage. |
-| 1952, No 49-The Shipping and Seamen Act 1952 (Reprinted 1965, Vol 3, p 1631) | By adding to section 460 the following subsection:7Nothing in this section applies to any carriage of goods to which the Carriage of Goods Act 1979 applies. |
-| 1962, No 13-The Government Railways Amendment Act 1962 (Reprinted 1973, Vol 2, p 1516) | By repealing sections 2 and 3. |
-| 1963, No 124-The Government Railways Amendment Act 1963 (Reprinted 1973, Vol 2, p 1517) | By repealing section 2. |
-| 1967, No 151-The Carriage by Air Act 1967 | By omitting from subsection (1) of section 18 the definition of the term *air transport service*, and substituting the following definition:**Air transport service** means any service by aircraft, whether regular or casual, for the carriage of passengers for hire or reward. By omitting from that subsection the definitions of the terms *animal*, *baggage*, *cargo*, and *checked baggage*. By omitting from the definition of the term *contracting carrier* in that subsection the words or consignor in both places where they occur. By omitting from section 19(1) the words or cargo. By omitting from paragraph (a) of section 20 the words or consignor. By omitting from paragraph (d) of that section the words or any special declaration of the nature and value of checked baggage or cargo contemplated by subsection (2) of section 28 of this Act. By omitting from paragraph (a) of section 21 the words or of damage to or loss of baggage other than checked baggage. By repealing paragraph (b) of that section. By repealing sections 23 and 24. By omitting from section 25(1) the words , baggage, or cargo. By omitting from section 27 the words the consignor, or the consignee,. By repealing subsections (2) and (3) of section 28. By repealing subsection (2) of section 30. By repealing section 38. By repealing the proviso to section 40. By repealing sections 41 to 43. By omitting from paragraph (a) of section 44 the words , consignors; and also by omitting from that paragraph the words , baggage, and cargo. By omitting from paragraph (b) of that section the words , baggage, or cargo. |
+### Carriage by Air Act 1967 (1967 No 151)
 
-> This Schedule was amended, as from 1 April 1982, by section 120(1) New Zealand Railways Corporation Act 1981 (1981 No 119) by omitting as much as relates to the Government Railways Act 1949.
+*Amendment(s) incorporated in the Act(s)*.
+
+### Government Railways Act 1949 (1949 No 40) (Reprinted 1973, Vol 2, p 1403)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Government Railways Amendment Act 1962 (1962 No 13) (Reprinted 1973, Vol 2, p 1516)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Government Railways Amendment Act 1963 (1963 No 124) (Reprinted 1973, Vol 2, p 1517)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Harbours Act 1950 (1950 No 34) (Reprinted 1966, Vol 3, p 2395)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Shipping and Seamen Act 1962 (1952 No 49) (Reprinted 1965, Vol 3, p 1631)
+
+*Amendment(s) incorporated in the Act(s)*.
