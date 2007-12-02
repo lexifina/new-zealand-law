@@ -14,7 +14,7 @@
 
     - **(ii)** been convicted of an offence punishable by imprisonment; or
 
-    - **(iii)** been adjudged bankrupt under the Insolvency Act 1967; or
+    - **(iii)** been adjudged bankrupt under the Insolvency Act 2006; or
 
     - **(iv)** become the subject of an order under section 383 of the Companies Act 1993; or
 
@@ -47,3 +47,7 @@
   - **(b)** why it was served; and
 
   - **(c)** if it was served because the Director-General was satisfied that health care services of the kind concerned were being provided otherwise than in compliance with section 9, describing in general terms the alleged failures to comply with section 9 on which the Director-General relied.
+
+## History
+
+- Section 48(1)(b)(iii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

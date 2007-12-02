@@ -16,7 +16,7 @@
 
     - **(ii)** convicted of an offence punishable by imprisonment; or
 
-    - **(iii)** adjudged bankrupt under the Insolvency Act 1967; or
+    - **(iii)** adjudged bankrupt under the Insolvency Act 2006; or
 
   - **(d)** there is in force in respect of the provider or a person providing health care services in the place under the provider's control an order under the Protection of Personal and Property Rights Act 1988.
 
@@ -49,3 +49,7 @@
   - **(b)** why it was served; and
 
   - **(c)** if it was served because the Director-General was satisfied that health care services were being provided in an unsafe or insanitary manner, or because the Director-General was satisfied that the place concerned was unsafe or insanitary, describing in general terms the alleged deficiencies on which the Director-General relied.
+
+## History
+
+- Section 49(1)(c)(iii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
