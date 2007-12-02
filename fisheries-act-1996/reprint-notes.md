@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Fisheries Act 1996.
-It incorporates all the amendments to the Fisheries Act 1996 as at 1 October 2007.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+It incorporates all the amendments to the Fisheries Act 1996 as at 3 December 2007.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2: About this eprint
@@ -27,3 +27,5 @@ For more information about officialisation, please see "Making online legislatio
 Fisheries (Amalgamation of Quota Management Areas) Order 2007
 
 Fisheries (Schedules 2, 5, 6, and 8) Order 2007
+
+Insolvency Act 2006 (2006 No 55): section 445

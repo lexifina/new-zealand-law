@@ -677,7 +677,7 @@
 - [Section 267: Payment of levies](sections/0267-payment-of-levies.md)
 - [Section 268: Caveats on quota](sections/0268-caveats-on-quota.md)
 - [Section 269: Suspension of permit, licence, or registration where levies unpaid](sections/0269-suspension-of-permit-licence-or-registration-where-levies-unpaid.md)
-- [Section 270: Priority of debts](sections/0270-priority-of-debts.md)
+- [Section 270: Priority of debts](sections/0270-priority-of-debts.md) *(repealed)*
 - [Section 271: Records and returns](sections/0271-records-and-returns.md)
 - [Section 272: Levies to be separately accounted for](sections/0272-levies-to-be-separately-accounted-for.md) *(repealed)*
 - [Section 273: Caveats on quota](sections/0273-caveats-on-quota.md) *(repealed)*
