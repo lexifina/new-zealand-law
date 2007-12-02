@@ -2,7 +2,7 @@
 
 - **(1)** Unpaid duty to which this section applies shall be paid in accordance with the following provisions of this section.
 
-- **(2)** In the case of an individual who is declared bankrupt, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section 104 of the Insolvency Act 1967.
+- **(2)** In the case of an individual who is declared bankrupt, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section 274(5) of the Insolvency Act 2006.
 
 - **(3)** In the case of a company that is in liquidation, the amount of any duty to which this section applies shall be paid in accordance with the requirements of section 286 of, and Schedule 8C to, the Companies Act 1955, or section 312 of, and Schedule 7 to the Companies Act 1993, as the case may be.
 
@@ -15,3 +15,7 @@
 - **(7)** This section applies notwithstanding anything in any other Act.
 
 - **(8)** Nothing in this section or in section 97 or section 99 of this Act derogates from section 102 of this Act.
+
+## History
+
+- Section 101(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
