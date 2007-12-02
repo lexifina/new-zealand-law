@@ -37,4 +37,4 @@
 - Subsection (1) second proviso was repealed by section 103(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application on 10 October 2000.
 - Subsections (1AA) and (1AB) were inserted by section 103(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
 - Subsection (1A) was inserted, as from 3 December 1985, by section 21(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- In subsection (1A)(a) the reference to the New Zealand Fire Service Commission was substituted for a reference to the Fire Service Commission by section 4(5) of the Fire Service Act 1975 (1986 No 43)).
+- In subsection (1A)(a) the reference to the New Zealand Fire Service Commission was substituted for a reference to the Fire Service Commission by section 4(5) of the Fire Service Act 1975 (1975 No 42)).

@@ -52,7 +52,7 @@
 
   - **(d)** To the extent that that value exceeds the aggregate of the consideration in money for all supplies in respect of the sale of those goods which, pursuant to section 9(1) or section 9(3)(aa)(ii) of this Act, took place before the 1st day of October 1986, the consideration in money for the first supply in respect of the sale of those goods which, pursuant to section 9(1) or section 9(3)(aa)(ii) of this Act, takes place on or after the 1st day of October 1986 shall be deemed to be reduced by the amount of that excess:
 
-    Provided that any part of the amount of that excess remaining, in any case where that consideration is reduced to nil as a result of the application of this paragraph, shall be carried forward and the consideration for any subsequent such supply shall be deemed to be reduced to that extent, and so on.:
+  Provided that any part of the amount of that excess remaining, in any case where that consideration is reduced to nil as a result of the application of this paragraph, shall be carried forward and the consideration for any subsequent such supply shall be deemed to be reduced to that extent, and so on.:
 
   Provided that this subsection shall only apply to the extent that that value has been determined on or before the 1st day of December 1986 in a manner acceptable to the Commissioner by a competent independent valuer, or by any other competent valuer that the Commissioner may, in the Commissioner's discretion approve:
 

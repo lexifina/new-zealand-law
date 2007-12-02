@@ -16,7 +16,19 @@
 
   the Commissioner may remit, in whole or in part, any amount of tax payable by that registered person that relates to that new start grant and that taxable activity.
 
-- **(3)**
+- **(3)** Where, in relation to a taxable activity in respect of which a person has received a new start grant,—
+
+  - **(a)** Any registered person is a person or entity associated with the person who received the new start grant within the meaning of section CX 41B(4) or EW 47B(4) of the Income Tax Act 2004; and
+
+  - **(b)** That registered person is liable for tax in respect of—
+
+    - **(i)** The taxable activity, including its ending, whether premature or otherwise; or
+
+    - **(ii)** Land on which the taxable activity was carried on (including its sale or other disposal); and
+
+  - **(c)** That registered person has furnished all returns required under this Act,—
+
+  the Commissioner may, having regard to the matters referred to in section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004, remit in whole or in part any amount of tax payable by that registered person that relates to that taxable activity on that land.
 
 ## History
 
@@ -29,4 +41,4 @@
 - Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section EZ 9(3) of the Income Tax Act 1994 for the words section 64FB(3) of the Income Tax Act 1976.
 - Subsection (3)(b)(i) was amended by section 108(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words , including its ending, whether premature or otherwise for the words (including its termination), with application as from 10 October 2000.
 - Subsection (3) was amended, as from 1 February 2004, by section 156(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section EZ 9(3) and (4) for the words section EZ 9(3) with application as from the 2003–04 income year.
-- Subsection (3) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004 for section EZ 9(3) and (4) of the Income Tax Act 1994.

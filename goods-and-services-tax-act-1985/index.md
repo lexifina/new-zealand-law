@@ -80,11 +80,11 @@
 
 ### Part 4: Assessment of tax
 
-> Part 4 (comprising sections 27 to 31) was substituted, as from 21 December 2004, by section 154(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
+> Part 4 (comprising sections 27 to 31) was repealed, as from 21 December 2004, by section 154(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application for taxable periods beginning on or after 1 April 2005.
 
 - [Section 27: Assessment of tax](sections/0027-assessment-of-tax.md) *(repealed)*
 - [Section 28: Validity of assessments not affected by failure to comply with Act](sections/0028-validity-of-assessments-not-affected-by-failure-to-comply-with-act.md) *(repealed)*
-- [Section 29: Assessments deemed correct except in proceedings on objection](sections/0029-assessments-deemed-correct-except-in-proceedings-on-objection.md)
+- [Section 29: Assessments deemed correct except in proceedings on objection](sections/0029-assessments-deemed-correct-except-in-proceedings-on-objection.md) *(repealed)*
 - [Section 30: Evidence of returns and assessments](sections/0030-evidence-of-returns-and-assessments.md) *(repealed)*
 - [Section 31: Application of Parts 4A and 8A of Tax Administration Act 1994](sections/0031-application-of-parts-4a-and-8a-of-tax-administration-act-1994.md) *(repealed)*
 

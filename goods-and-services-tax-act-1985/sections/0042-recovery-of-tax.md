@@ -18,9 +18,9 @@
 
       - **(A)** is over all or any part of the unincorporated body's accounts receivable and inventory or all or any part of either of them; and
 
-      - **(B)** is not a purchase money security interest; and
+      - **(B)** is not a purchase money security interest that has been perfected at the time specified in section 74 of the Personal Property Securities Act 1999; and
 
-      - **(C)** does not arise from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
+      - **(C)** is not a security interest that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver’s appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
 
     - **(iii)** must be paid accordingly out of any accounts receivable and inventory that are subject to the security interest (or their proceeds).
 
@@ -40,4 +40,6 @@
 - Subsection (2)(c) was amended by section 69(1)(a) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words pursuant to any order by the Court for the words a body (as defined in section 57(1)), with application as from 10 October 2000. It would appear that the intention was to replace the words a body (as defined in section 57(1) of this Act).
 - Subsection (2)(c) was amended by section 69(1)(b) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by omitting the words pursuant to any order by the Court, with application as from 10 October 2000.
 - Subsection (2)(c) was substituted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
+- Section 42(2)(c)(ii)(B): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 42(2)(c)(ii)(C): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Subsection (4) was substituted, and subsection (5) was inserted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
