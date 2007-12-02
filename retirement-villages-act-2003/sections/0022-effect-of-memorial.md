@@ -4,7 +4,7 @@
 
   - **(a)** dispose of the retirement village other than as a going concern; or
 
-  - **(b)** disclaim any occupation right agreement relating to the retirement village as onerous property under section 269 of the Companies Act 1993 or section 75 of the Insolvency Act 1967; or
+  - **(b)** disclaim any occupation right agreement relating to the retirement village as onerous property under section 269 of the Companies Act 1993 or section 117 of the Insolvency Act 2006; or
 
   - **(c)** evict any resident or exclude any resident from the use of any facilities or any part of the retirement village to which that resident is ordinarily entitled.
 
@@ -31,3 +31,7 @@
     - **(iii)** has failed or refused to consent to the registration of the village.
 
 - **(5)** In subsection (4)(b), **specified right** means any right conferred by the security interest referred to in subsection (4)(b)(i) (being a right provided in that security interest as at 31 December 2002).
+
+## History
+
+- Section 22(1)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
