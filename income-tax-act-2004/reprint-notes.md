@@ -34,5 +34,7 @@ Part 1
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81):
 Part 1
 
+Insolvency Act 2006 (2006 No 55): section 445
+
 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3):
 Part 1

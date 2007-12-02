@@ -82,7 +82,7 @@
 
   - **(a)** a person has been released from the obligation to make payment of an amount—
 
-    - **(i)** under a financial arrangement by operation of section 114 of the Insolvency Act 1967; or
+    - **(i)** under a financial arrangement by operation of section 304 of the Insolvency Act 2006; or
 
     - **(ii)** under any of the Inland Revenue Acts (and whether the relief arises through remission, waiver, or cancellation); or
 
@@ -116,10 +116,15 @@
 
     - **(i)** the issuer has been discharged from making all remaining payments under that financial arrangement without fully adequate consideration; or
 
-    - **(ii)** the issuer has been released from making all remaining payments under that financial arrangement by the operation of the Insolvency Act 1967 or the Companies Act 1955 or the Companies Act 1993 or the laws of any country or territory other than New Zealand, or by any deed or agreement of composition with its creditors; or
+    - **(ii)** the issuer has been released from making all remaining payments under that financial arrangement by the operation of the Insolvency Act 2006 or the Companies Act 1955 or the Companies Act 1993 or the laws of any country or territory other than New Zealand, or by any deed or agreement of composition with its creditors; or
 
     - **(iii)** all of the remaining payments under the financial arrangement have become irrecoverable or unenforceable by action through the lapse of time; or
 
     - **(iv)** the financial arrangement is a debt that is sold at a discount to a person associated with the debtor under the circumstances described in section EZ 38; and
 
   - **(e)** where a person ceases to be a New Zealand resident any financial arrangement in relation to which that person is an issuer or a holder is deemed, in relation to the person, to have been transferred for its market value at that date.
+
+## History
+
+- Section EZ 35(6)(a)(i): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section EZ 35(8)(d)(ii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

@@ -8,7 +8,7 @@
 
   - **(b)** the release occurs under—
 
-    - **(i)** section 114 of the Insolvency Act 1967; or
+    - **(i)** section 304 of the Insolvency Act 2006; or
 
     - **(ii)** any of the Inland Revenue Acts; or
 
@@ -31,3 +31,7 @@
 ### Consideration
 
 - **(4)** The person is treated as having paid the amount owing on the date on which they are released from the obligation to pay it.
+
+## History
+
+- Section EW 47(1)(b)(i): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

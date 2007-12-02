@@ -43,7 +43,7 @@
 
 ### Operation of law
 
-- **(10)** A party to a financial arrangement must calculate a base price adjustment as at the date on which a party to the arrangement is released from making all remaining payments under the arrangement under the Insolvency Act 1967 or the Companies Act 1993 or the laws of a country or territory other than New Zealand.
+- **(10)** A party to a financial arrangement must calculate a base price adjustment as at the date on which a party to the arrangement is released from making all remaining payments under the arrangement under the Insolvency Act 2006 or the Companies Act 1993 or the laws of a country or territory other than New Zealand.
 
 ### Composition with creditors
 
@@ -57,5 +57,6 @@
 
 ## History
 
+- Section EW 29(10): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Subsection (13) was repealed, as from 1 October 2005, by section 43(a) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - The list of defined terms was amended, as from 1 October 2005, by section 43(b) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting New Zealand resident for New Zealand resident, trustee with application as from the 2005–06 income year.
