@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Privacy Act 1993.
-It incorporates all the amendments to the Privacy Act 1993 as at 1 October 2007.
+It incorporates all the amendments to the Privacy Act 1993 as at 3 December 2007.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -29,5 +29,7 @@ Privacy Amendment Act 2007
 Building Societies Amendment Act 2007 (2007 No 43): section 8(2)
 
 Sentencing Amendment Act 2007 (2007 No 27): section 58
+
+Insolvency Act 2006 (2006 No 55): section 445
 
 Land Transport Amendment Act 2005 (2005 No 77): section 95(6)

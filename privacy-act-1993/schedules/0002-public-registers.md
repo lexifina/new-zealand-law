@@ -24,7 +24,7 @@
 | Building Societies Act 1965 | section 121A |
 | Land Transfer Regulations 1966 | Regulation 5 |
 | Medical Auxiliaries Act 1966 |  |
-| Insolvency Act 1967 | Section 118 |
+| Insolvency Act 2006 | Sections 62, 368 |
 | Pharmacy Act 1970 |  |
 | Local Government Act 1974 |  |
 | Local Elections and Polls Act 1976 |  |
@@ -123,6 +123,10 @@
 > The item relating to the Health Practitioners Competence Assurance Act 2003 was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
 > The item relating to the Industrial and Provident Societies Amendment Act 1952 was repealed, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* Part 12 of that Act for transitional provisions. *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
+
+> Schedule 2 Part 1 Insolvency Act 1967: repealed, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+
+> Schedule 2 Part 1 Insolvency Act 2006: inserted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 > The item relating to the Land Transfer Regulations 1966 was inserted, as from 19 November 1998, by clause 2(2) Privacy (Second Schedule) Order 1998 (SR 1998/327).
 
