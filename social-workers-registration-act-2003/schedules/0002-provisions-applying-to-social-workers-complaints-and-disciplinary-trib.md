@@ -44,7 +44,7 @@
 
 - **(2)** The chairperson or a deputy chairperson of the Tribunal vacates office if he or she—
 
-  - **(a)** is adjudged bankrupt under the Insolvency Act 1967; or
+  - **(a)** is adjudged bankrupt under the Insolvency Act 2006; or
 
   - **(b)** becomes a member of the Board.
 
@@ -53,6 +53,8 @@
   - **(a)** because, in the Board's opinion, he or she is unable to perform his or her duties adequately; or
 
   - **(b)** for neglect of duty, or misconduct, proved to the Board's satisfaction.
+
+> Schedule 2 clause 3(2)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 ## 4: Expenses of Tribunal
 
