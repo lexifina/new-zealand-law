@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
 **assessor** means an assessor appointed under section 31
 
-**assessor's** report means an eligibility assessor's report or a full assessor's report
+**assessor's report** means an eligibility assessor's report or a full assessor's report
 
 **chair** means the member appointed under section 103(4)
 
@@ -52,9 +52,11 @@ In this Act, unless the context otherwise requires,—
 
 **cross-lease complex** means a complex containing dwellinghouses held under the arrangement commonly referred to as a cross-lease title
 
+**damages** means any form of monetary compensation or damages (however described)
+
 **deficiency**, in relation to a building, means any aspect of its design, construction, or alteration, or of materials used in its construction or alteration, that has enabled (or, as the case requires, is likely in future to enable) water to penetrate it
 
-**Department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
+**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
 
 **Disputes Tribunal** means a Disputes Tribunal established under section 4 of the Disputes Tribunals Act 1988
 
@@ -79,6 +81,12 @@ In this Act, unless the context otherwise requires,—
 **eligible claim** means a claim by the owner of a dwellinghouse that has been evaluated under section 48 by the chief executive, or reconsidered under section 49 by the chair, as meeting the eligibility criteria
 
 **full assessor's report** means a report of the kind described in section 42
+
+**general damages** means damages that—
+
+- **(a)** cannot be objectively quantified in monetary terms; and therefore
+
+- **(b)** are assessed and quantified in broader terms
 
 **invasive testing**—
 
@@ -106,7 +114,7 @@ In this Act, unless the context otherwise requires,—
 
 **leaky building** means a dwellinghouse into which water has penetrated as a result of any aspect of the design, construction, or alteration of the dwellinghouse, or materials used in its construction or alteration
 
-**lower-value ceiling** means the value prescribed under section 123(b)
+**lower-value ceiling** means the value prescribed under section 123(b)
 
 **lower-value claim** means a claim—
 
@@ -120,7 +128,7 @@ In this Act, unless the context otherwise requires,—
 
     - **(B)** the total of the payments for which the owner holds receipts is not above the lower-value ceiling; or
 
-- **(b)** where the owner of the dwellinghouse concerned has obtained an eligibility assessor's report, the claim has been declared eligible; and—
+- **(b)** where the owner of the dwellinghouse concerned has obtained an eligibility assessor's report, the claim has been declared eligible; and
 
   - **(i)** the owner holds receipts for all payments required to be made for the work needed to be done to make the dwellinghouse weathertight and repair the damage in respect of which the claim is brought; and
 
@@ -131,6 +139,12 @@ In this Act, unless the context otherwise requires,—
 **mediator** means a person appointed to provide mediation services under section 77
 
 **member** means a person appointed under section 103 to be a member of the tribunal
+
+**mental distress** means all or any of the following:
+
+- **(a)** emotional or mental anxiety:
+
+- **(b)** distress or stress
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act (except any justice provisions)
 
@@ -144,11 +158,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** is a company-share complex, cross-lease complex, or unit title complex
 
-**owner**, in relation to a dwellinghouse, includes a shareholder of a company, the principal purpose of which is to own the dwellinghouse or the dwellinghouses within the company share complex concerned
+**owner**, in relation to a dwellinghouse, includes a shareholder of a company, the principal purpose of which is to own the dwellinghouse or the dwellinghouses within the company-share complex concerned
 
 **parties**, in relation to a claim, means the claimant and any 1 or more respondents in relation to that claim
 
 **prescribed** means prescribed by regulations under this Act
+
+**relevant mental distress**, in relation to a claim, means mental distress suffered as a consequence of all or any of the damage, deficiencies, loss of value, and penetration of water specified in section 50(1)(a) to (e)
 
 **representative**,—
 
@@ -178,7 +194,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** 1 or more buildings consisting of 1 or more dwellinghouses and 1 or more common areas
 
-**transition date** means 1 May 2007 unless an earlier date is appointed under section 2(2), in which case it means that earlier date so appointed
+**transition date** means 1 May 2007 unless an earlier date is appointed under section 2(2), in which case it means that earlier date so appointed
 
 **tribunal** means the Weathertight Homes Tribunal established by section 101
 
@@ -186,8 +202,15 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means any day other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
-- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
+- **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
+
+## History
+
+- Section 8 *damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
+- Section 8 *general damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
+- Section 8 *mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
+- Section 8 *relevant mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).

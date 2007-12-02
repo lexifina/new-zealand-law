@@ -1,6 +1,6 @@
 # Section 23: How administrative decisions relating to representative claims in respect of multi-unit complexes to be made
 
-- **(1)** In this section, administrative decision means a decision relating to a claim under section 19 or 20 made after the claim has been brought.
+- **(1)** In this section, **administrative decision** means a decision relating to a claim under section 19 or 20 made after the claim has been brought.
 
 - **(2)** If the representative bringing a claim under section 19 or 20 is a body corporate, every administrative decision relating to the claim must be made in accordance with its rules or constitution, but as modified by subsections (3), (4), and (7).
 

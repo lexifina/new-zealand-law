@@ -14,7 +14,7 @@
 
   - **(c)** is the chief executive; or
 
-  - **(d)** is a person employed or engaged by the Department; or
+  - **(d)** is a person employed or engaged by the department; or
 
   - **(e)** is a person who assists either a mediator or a person to whom mediation services are provided.
 
@@ -32,6 +32,6 @@
 
   - **(a)** prevents the discovery or affects the admissibility of any evidence (being evidence that is otherwise discoverable or admissible and that existed independently of the mediation process) merely because the evidence was presented in the course of the provision of mediation services; or
 
-  - **(b)** prevents the gathering of information by the Department for research or educational purposes so long as the parties and the specific matters in issue between them are not identifiable; or
+  - **(b)** prevents the gathering of information by the department for research or educational purposes so long as the parties and the specific matters in issue between them are not identifiable; or
 
   - **(c)** prevents the disclosure by any person employed or engaged by the chief executive to any other person employed or engaged by the chief executive of matters that need to be disclosed for the purposes of giving effect to this Act.

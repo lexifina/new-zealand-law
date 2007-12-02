@@ -30,7 +30,7 @@
 - [Section 15: Claim in respect of single dwellinghouse in multi-unit complex that is not stand-alone complex](sections/0015-claim-in-respect-of-single-dwellinghouse-in-multi-unit-complex-that-is.md)
 - [Section 16: Multi-unit complex claim](sections/0016-multi-unit-complex-claim.md)
 - [Section 17: Common areas only claim](sections/0017-common-areas-only-claim.md)
-- [Section 18: Claim in respect of 1 or more dwellinghouses in standalone complex](sections/0018-claim-in-respect-of-1-or-more-dwellinghouses-in-standalone-complex.md)
+- [Section 18: Claim in respect of 1 or more dwellinghouses in stand-alone complex](sections/0018-claim-in-respect-of-1-or-more-dwellinghouses-in-stand-alone-complex.md)
 
 #### Subpart 3: Procedure for representative claims in respect of multi-unit complexes
 
@@ -114,7 +114,7 @@
 - [Section 60: Right to apply for adjudication of claims](sections/0060-right-to-apply-for-adjudication-of-claims.md)
 - [Section 61: Effect on other dispute resolution procedures](sections/0061-effect-on-other-dispute-resolution-procedures.md)
 
-*Procedure for, and effect of initiating adjudication*
+*Procedure for, and effect of, initiating adjudication*
 
 - [Section 62: How to initiate adjudication](sections/0062-how-to-initiate-adjudication.md)
 - [Section 63: Status and effect of adjudication proceedings under other enactments](sections/0063-status-and-effect-of-adjudication-proceedings-under-other-enactments.md)
@@ -260,6 +260,7 @@
 
 - [Section 147: Claims to which this subpart applies](sections/0147-claims-to-which-this-subpart-applies.md)
 - [Section 148: Claim may continue under former Act or be withdrawn](sections/0148-claim-may-continue-under-former-act-or-be-withdrawn.md)
+- [Section 148A: How former Act modified for section 148(1)](sections/0148a-how-former-act-modified-for-section-148-1.md)
 - [Section 149: Who deals with claims to which section 148 applies](sections/0149-who-deals-with-claims-to-which-section-148-applies.md)
 
 *How matters may proceed if claim under former Act withdrawn*
@@ -284,3 +285,4 @@
 - [Schedule 1: Overview of types of claims by owners of dwellinghouses](schedules/0001-overview-of-types-of-claims-by-owners-of-dwellinghouses.md)
 - [Schedule 2: Overview of types of claims by representatives of multi-unit complexes](schedules/0002-overview-of-types-of-claims-by-representatives-of-multi-unit-complexes.md)
 - [Schedule 3: Members and adjudications](schedules/0003-members-and-adjudications.md)
+- [Schedule 4: Modifications to former Act for section 148(1)](schedules/0004-modifications-to-former-act-for-section-148-1.md)

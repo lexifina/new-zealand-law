@@ -8,7 +8,7 @@
 
   - **(b)** the making of an arbitral award as a condition precedent to the pursuit of any other proceedings or remedy.
 
-- **(3)** **Existing agreement or contract**, in subsection (2), means one entered into before 27 November 2002.
+- **(3)** **Existing agreement or contract**, in subsection (2), means one entered into before 27 November 2002.
 
 - **(4)** However, the right referred to in subsection (1), and its exercise, are restricted by subsections (5), (7), and (8).
 

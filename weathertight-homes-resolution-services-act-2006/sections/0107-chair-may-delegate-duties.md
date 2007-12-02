@@ -2,7 +2,7 @@
 
 - **(1)** The chair may delegate to another member all or any of the chair's duties under the following sections:
 
-  - **(a)** section 27(2)(a) (approval of foam of application for tribunal's consent under section 26(2)):
+  - **(a)** section 27(2)(a) (approval of form of application for tribunal's consent under section 26(2)):
 
   - **(b)** section 49 (reconsideration of chief executive's decision on whether claim meets eligibility criteria):
 

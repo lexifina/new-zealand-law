@@ -4,7 +4,7 @@ This Act does not limit or affect the exercise, in accordance with section 11 of
 
 - **(a)** appoint members of the tribunal under section 103(1):
 
-- **(b)** appoint a registrar under section 108(1):
+- **(b)** appoint a Registrar under section 108(1):
 
 - **(c)** designate or provide employees of the Ministry to act as other officers of the tribunal under section 108(2) or (4):
 

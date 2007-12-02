@@ -18,7 +18,7 @@
 
     - **(ii)** the other parties to the adjudication; and
 
-    - **(iii)** the Department; and
+    - **(iii)** the department; and
 
   - **(b)** section 66 then applies to the person joined as a respondent.
 

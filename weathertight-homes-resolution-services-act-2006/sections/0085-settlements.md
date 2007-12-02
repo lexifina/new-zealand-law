@@ -14,7 +14,7 @@
 
   - **(b)** be satisfied that, knowing the effect of that subsection, the parties affirm their request.
 
-- **(4)** A person who signs the agreed terms of settlement must give a statutory declaration in the approved form in (if any) that the requirements of this section have been complied with.
+- **(4)** A person who signs the agreed terms of settlement must give a statutory declaration in the approved form (if any) that the requirements of this section have been complied with.
 
 - **(5)** If, following the affirmation referred to in subsection (3) of a request made under subsection (1), the agreed terms of settlement to which the request relates are signed by the person empowered to do so,—
 

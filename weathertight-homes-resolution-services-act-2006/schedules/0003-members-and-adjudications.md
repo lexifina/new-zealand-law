@@ -2,7 +2,7 @@
 
 *Made under ss 73(4), 76, 103(5)*
 
-### 1: Appointment of members
+### Part 1: Appointment of members
 
 ## 1: Appointment
 
@@ -34,7 +34,9 @@ A member may at any time resign from office by written notice given to the Minis
 
 - **(1)** A member may at any time be removed from office by the Governor-General for incapacity affecting performance of duty, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
-- **(2)** A member is deemed to have vacated his or her office if he or she is adjudged bankrupt under the Insolvency Act 1967.
+- **(2)** A member is deemed to have vacated his or her office if he or she is adjudged bankrupt under the Insolvency Act 2006.
+
+> Schedule 3 clause 5(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 ## 6: Salaries and allowances
 
@@ -44,9 +46,9 @@ A member may at any time resign from office by written notice given to the Minis
 
   - **(b)** allowances (if any) determined by the Remuneration Authority.
 
-- **(2)** There is to be paid to each member other than the chair remuneration by way of fees, salary, and allowances (including travelling allowances and expenses) in accordance with the Fees and Travelling Allowances Act 1951; and that Act applies accordingly as if he or she were a member of a statutory Board within the meaning of that Act.
+- **(2)** There is to be paid to each member other than the chair remuneration by way of fees, salary, and allowances (including travelling allowances and expenses) in accordance with the Fees and Travelling Allowances Act 1951; and that Act applies accordingly as if he or she were a member of a statutory board within the meaning of that Act.
 
-### 2: Provisions having effect in relation to adjudications
+### Part 2: Provisions having effect in relation to adjudications
 
 ## 7: Privileged communications
 

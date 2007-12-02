@@ -2,7 +2,7 @@
 
 The criteria are that the claimant owns the dwellinghouse to which the claim relates; and—
 
-- **(a)** it was built (or alterations giving rise to the claim were made to it) before 1 January 2012 and within the period of 10 years immediately before the day on which the claim is brought; and
+- **(a)** it was built (or alterations giving rise to the claim were made to it) before 1 January 2012 and within the period of 10 years immediately before the day on which the claim is brought; and
 
 - **(b)** it is not part of a multi-unit complex; and
 

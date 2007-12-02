@@ -24,7 +24,7 @@
 
   - **(b)** every reference in it to the owner of a dwellinghouse included a reference to the representative of the owners of the dwellinghouses in the multi-unit complex or stand-alone complex concerned; and
 
-  - **(c)** every reference in it to a party or parties included a reference to the representative of the owners of the dwellinghouses in the multi-unit complex or standalone complex concerned.
+  - **(c)** every reference in it to a party or parties included a reference to the representative of the owners of the dwellinghouses in the multi-unit complex or stand-alone complex concerned.
 
 - **(7)** Section 24 ensures that, except for the voting relief in sections 22 and 23, nothing in the Act limits any obligations of a body corporate or the obligations of any person under the rules or constitution of a body corporate or under any lease.
 

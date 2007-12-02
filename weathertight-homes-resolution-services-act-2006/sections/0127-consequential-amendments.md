@@ -16,7 +16,7 @@
 
 - **(3)** The item relating to the former Act in Part 1 of Schedule 2 of the Insolvency Act 2006 is amended—
 
-  - **(a)** by omitting *2002 (2002 No 47)* and substituting *2006 (2006 No 84)*; and
+  - **(a)** by omitting *2002 (2002 No 47)* and substituting *2006 (2006 No 84)*; and
 
   - **(b)** by omitting 55(2)(a) and substituting 63(a); and
 
