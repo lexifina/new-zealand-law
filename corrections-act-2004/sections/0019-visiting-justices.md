@@ -44,8 +44,12 @@
 
   - **(b)** ceases to hold office if he or she dies:
 
-  - **(c)** ceases to hold office if he or she is, under the Insolvency Act 1967, adjudged bankrupt:
+  - **(c)** ceases to hold office if he or she is, under the Insolvency Act 2006, adjudged bankrupt:
 
   - **(d)** may, at any time, be removed from the office by the Governor-General for inability to perform the functions of office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General:
 
   - **(e)** has and enjoys, in the performance of his or her duties under this Act, the same protection as a Justice of the Peace acting in his or her criminal jurisdiction has and enjoys under Part 7 of the Summary Proceedings Act 1957.
+
+## History
+
+- Section 19(7)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
