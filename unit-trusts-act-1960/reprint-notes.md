@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Unit Trusts Act 1960.
-It incorporates all the amendments to the Unit Trusts Act 1960 as at 1 October 2007.
+It incorporates all the amendments to the Unit Trusts Act 1960 as at 3 December 2007.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,3 +25,5 @@ For more information about officialisation, please see "Making online legislatio
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 246, 247
+
+Insolvency Act 2006 (2006 No 55): section 445
