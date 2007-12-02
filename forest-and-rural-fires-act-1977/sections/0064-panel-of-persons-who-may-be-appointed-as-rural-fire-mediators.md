@@ -8,7 +8,7 @@
 
 - **(4)** A person shall be removed from the panel if—
 
-  - **(a)** The person dies or is, under the Insolvency Act 1967, adjudged bankrupt; or
+  - **(a)** The person dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
 
   - **(b)** The Minister directs that the person be removed from the panel for inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Minister; or
 
@@ -20,4 +20,5 @@
 
 - Subsections (1) and (2) were amended, as from 1 April 1987, by section 2(1)(a) Forest and Rural Fires Amendment 1987 (1987 No 119) by inserting the words of Forestry after the word Minister.
 - Section 64 was substituted and section 64A was inserted, as from 1 January 1991, by section 32 Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 64(4)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Subsection (4)(b) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
