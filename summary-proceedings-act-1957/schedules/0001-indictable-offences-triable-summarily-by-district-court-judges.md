@@ -241,7 +241,7 @@
 |  |  | 142(1)(eb) | Assisting person to enter New Zealand unlawfully |
 |  |  | 142(1)(ec) | Assisting completion of arrival card in false or misleading manner |
 |  |  | 142(2) | Modifying form after completion and signing |
-|  | The Insolvency Act 1967 | 126, 127(2) | Crimes by bankrupt |
+|  | Insolvency Act 2006 | 419 to 428, 430 | Offences by bankrupt |
 |  | The Inspector-General of Intelligence and Security Act 1996 | 28 | Unauthorised making or disclosure of records. |
 |  | The Intelligence and Security Committee Act 1996 | 20 | Unauthorised making or disclosure of records |
 |  | The Land Agents Act 1953 |  |  |
@@ -441,7 +441,9 @@
 
 > The reference to the Immigration Act 1987 (1987 No 74) was inserted by section 17(2) of the Immigration Amendment Act 2002 (2002 No. 22).
 
-> The reference to the Insolvency Act 1967 (1967 No 54) was inserted by section 170(1) of that Act.
+> Schedule 1 Part 2 Insolvency Act 1967: repealed, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+
+> Schedule 1 Part 2 Insolvency Act 2006: inserted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 > The reference to the Intelligence and Security Committee Act 1996 was inserted, as from 2 July 1996, by section 20(4) of that Act.
 
