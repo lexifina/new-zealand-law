@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Protection of Personal and Property Rights Act 1988.
-It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 1 November 2007.
+It incorporates all the amendments to the Protection of Personal and Property Rights Act 1988 as at 3 December 2007.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -27,3 +27,5 @@ For more information about officialisation, please see "Making online legislatio
 Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90): section 24
 
 Wills Act 2007 (2007 No 36): section 41
+
+Insolvency Act 2006 (2006 No 55): section 445

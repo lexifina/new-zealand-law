@@ -10,7 +10,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
   - **(i)** To institute or defend in the manager's own name or in the name of the person subject to a property order any action, suit, or other proceeding (either civil or criminal) concerning the property of the person and to suffer judgment to go by default; or to consent to any judgment, decree, or order in the action, suit, or proceeding on such terms as the manager thinks fit:
 
-  - **(ii)** To take proceedings to cause to be adjudicated a bankrupt or placed in liquidation any person or company indebted to the person subject to a property order, or to make any application for or in relation to a summary instalment order in respect of any such person under Part 16 of the Insolvency Act 1967; and to vote and act either personally or by proxy at all meetings of creditors and in all other matters relating to the bankruptcy or liquidation or summary instalment order:
+  - **(ii)** To take proceedings to cause to be adjudicated a bankrupt or placed in liquidation any person or company indebted to the person subject to a property order, or to make any application for or in relation to a summary instalment order in respect of any such person under subpart 3 of Part 5 of the Insolvency Act 2006; and to vote and act either personally or by proxy at all meetings of creditors and in all other matters relating to the bankruptcy or liquidation or summary instalment order:
 
   - **(iii)** In the name and on behalf of the person subject to a property order, to lodge a caveat under the Land Transfer Act 1952 or a notice of claim under section 42 of the Property (Relationships) Act 1976:
 
@@ -121,6 +121,8 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 - **(x)** Grant powers of attorney to any person in or out of New Zealand to do any act or thing with respect to the property of the person subject to a property order that the manager of the estate of the person can do, during any temporary period of absence or incapacity of the manager or in any other circumstances specified by the Court:
 
 - **(y)** Concur or join with any other person or persons in doing any one or more of the foregoing things.
+
+> Schedule 1 clause 1(a)(ii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 > Clause 1(a)(iii) was amended, as from 1 February 2002, by section 64(2) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression Property (Relationships) Act 1976 for the expression Matrimonial Property Act 1976.
 
