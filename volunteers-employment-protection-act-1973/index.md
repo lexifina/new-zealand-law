@@ -106,7 +106,7 @@
 
 - [Section 14ZW: Regulations](sections/0014zw-regulations.md)
 - [Section 14ZX: Compensation for employers](sections/0014zx-compensation-for-employers.md)
-- [Section 15: Priority in bankruptcy or winding up of compensation ordered to be paid by employer](sections/0015-priority-in-bankruptcy-or-winding-up-of-compensation-ordered-to-be-pai.md)
+- [Section 15: Priority in bankruptcy or winding up of compensation ordered to be paid by employer](sections/0015-priority-in-bankruptcy-or-winding-up-of-compensation-ordered-to-be-pai.md) *(repealed)*
 - [Section 16: Cancellation of existing liability for service](sections/0016-cancellation-of-existing-liability-for-service.md)
 - [Section 17: Consequential repeals and amendments](sections/0017-consequential-repeals-and-amendments.md)
 
