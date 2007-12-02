@@ -16,7 +16,7 @@
 
 - **(4)** However, the name of a person must be removed from the panel if—
 
-  - **(a)** the person dies or is adjudged bankrupt under the Insolvency Act 1967; or
+  - **(a)** the person dies or is adjudged bankrupt under the Insolvency Act 2006; or
 
   - **(b)** the Minister directs that the name of the person be removed from the panel for inability to perform the duties of an assessor; or
 
@@ -25,3 +25,7 @@
   - **(d)** the person requests by writing addressed to the Minister that the person's name be removed.
 
 - **(5)** If subsection (4)(c) or (d) applies, the name of the person must not be removed from the panel until any hearings in respect of which that person was appointed to the Disputes Tribunal have concluded.
+
+## History
+
+- Section 88(4)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
