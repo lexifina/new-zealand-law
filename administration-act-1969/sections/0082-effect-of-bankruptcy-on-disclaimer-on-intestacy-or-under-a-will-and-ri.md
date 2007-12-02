@@ -1,6 +1,6 @@
 # Section 82: Effect of bankruptcy on disclaimer on intestacy or under a will and right of administrator to distribute
 
-- **(1)** Where a successor disclaims the interest as a beneficiary to which he is entitled under this Act in any real or personal property which passes on the intestacy of any person, or disclaims any interest as a beneficiary in any real or personal property to which he is entitled under the will of a deceased person, then, for the purposes of the Insolvency Act 1967 and of any other Act or rule of law relating to the protection of creditors,—
+- **(1)** Where a successor disclaims the interest as a beneficiary to which he is entitled under this Act in any real or personal property which passes on the intestacy of any person, or disclaims any interest as a beneficiary in any real or personal property to which he is entitled under the will of a deceased person, then, for the purposes of the Insolvency Act 2006 and of any other Act or rule of law relating to the protection of creditors,—
 
   - **(a)** The successor shall be deemed to have accepted the disclaimed interest; and
 
@@ -15,3 +15,7 @@
   - **(c)** The administrator has no reason to believe that the disclaimer is void or voidable or is about to become void or voidable by reason of its being deemed to be a transfer of the disclaimed interest.
 
 - **(3)** No action shall lie against any such administrator by reason of his distributing any disclaimed interest as aforesaid or by reason of his having failed to make any inquiry as to whether the successor was about to become bankrupt or as to whether the disclaimer was void or voidable or about to become void or voidable by reason of its being deemed to be a transfer of the disclaimed interest; but nothing in this subsection or in subsection (2) of this section shall affect any right which any person may have to follow and recover any property to which the disclaimer relates.
+
+## History
+
+- Section 82(1): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
