@@ -22,7 +22,7 @@
 
   - **(a)** an administrator of the estate of a deceased pharmacist:
 
-  - **(b)** an assignee, within the meaning of the Insolvency Act 1967, carrying on a pharmacy in his or her capacity as assignee of the estate of a pharmacist:
+  - **(b)** an assignee, within the meaning of the Insolvency Act 2006, carrying on a pharmacy in his or her capacity as assignee of the estate of a pharmacist:
 
   - **(c)** a liquidator carrying on a pharmacy under the authority of section 260 and Schedule 6 of the Companies Act 1993:
 
@@ -39,3 +39,4 @@
 ## History
 
 - Sections 55A to 55G were inserted, as from 18 September 2004, by section 17 Medicines Amendment Act 2003 (2003 No 50).
+- Section 55E(3) *pharmacist* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

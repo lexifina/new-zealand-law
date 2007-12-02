@@ -16,7 +16,7 @@
 
 - **(3)** Subsection (2)(e) ceases to apply to a company if there is or are a change or changes in the ownership of shares representing 25% of the share capital of the company after the commencement of this section.
 
-- **(4)** For the purposes of subsection (2), **pharmacist** includes an administrator of the estate of a deceased pharmacist, and an assignee within the meaning of the Insolvency Act 1967 of the estate of a pharmacist, until—
+- **(4)** For the purposes of subsection (2), **pharmacist** includes an administrator of the estate of a deceased pharmacist, and an assignee within the meaning of the Insolvency Act 2006 of the estate of a pharmacist, until—
 
   - **(a)** the expiry of the period of 1 year after the date of the death of the deceased pharmacist, or the date on which the pharmacist was adjudicated bankrupt, has expired; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Sections 55A to 55G were inserted, as from 18 September 2004, by section 17 Medicines Amendment Act 2003 (2003 No 50).
+- Section 55D(4): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
