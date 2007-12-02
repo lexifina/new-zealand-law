@@ -34,7 +34,7 @@
 
   - **(k)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Securities Act 1978, or the Securities Markets Act 1988, or the Takeovers Act 1993:
 
-  - **(l)** A person who is prohibited under section 111(1)(c) of the Insolvency Act 1967 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
+  - **(l)** A person who is prohibited under section 299(1)(b) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
 
   - **(m)** A person who is disqualified from acting as a receiver by the instrument that confers the power to appoint a receiver.
 
@@ -48,3 +48,4 @@
 - Subsection (1)(j) was amended, as from 1 July 1994, by section 3(2) Receiverships Amendment Act 1994 (1994 No 14) by inserting the words or would be so prohibited but for the repeal of that Act.
 - Subsection (1)(j) was repealed, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).
 - Subsection (1)(k) was substituted, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).
+- Section 5(1)(l): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

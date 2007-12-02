@@ -64,7 +64,7 @@
 
 > new value : this definition was inserted, as from 1 May 2002, by section 3 Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 
-  **Official Assignee** means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the Insolvency Act 1967 and having charge of that estate
+  **Official Assignee** means, in relation to the estate of a bankrupt, any Official Assignee or Deputy Assignee appointed under the Insolvency Act 2006 and having charge of that estate
 
   **Overseas company** means a company incorporated outside New Zealand
 
@@ -134,4 +134,5 @@
 
 ## History
 
+- Section 2(1) *Official Assignee*: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 2(1) *preferential claims*: amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
