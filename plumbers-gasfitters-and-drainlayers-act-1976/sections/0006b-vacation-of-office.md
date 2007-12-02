@@ -6,7 +6,7 @@
 
   - **(a)** He or she dies; or
 
-  - **(b)** He or she is adjudged bankrupt under the Insolvency Act 1967.
+  - **(b)** He or she is adjudged bankrupt under the Insolvency Act 2006.
 
 - **(3)** Any member of the Board may be removed from office by the Minister, by notice given to the member, on the grounds of a mental or physical condition affecting performance of duty, or for neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Sections 6A and 6B were inserted, as from 21 October 1999, by section 3 Plumbers, Gasfitters, and Drainlayers Amendment Act 1999 (1999 No 138). *See* section 14 of that Act for transitional provisions relating to membership of the Board.
+- Section 6B(2)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
