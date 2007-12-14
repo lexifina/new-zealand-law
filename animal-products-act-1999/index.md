@@ -222,6 +222,7 @@
 - [Section 113: Principles of cost recovery](sections/0113-principles-of-cost-recovery.md)
 - [Section 114: Methods of cost recovery](sections/0114-methods-of-cost-recovery.md)
 - [Section 115: Cost recovery to relate generally to a financial year](sections/0115-cost-recovery-to-relate-generally-to-a-financial-year.md)
+- [Section 115A: Application of section 115(1) to assurances in respect of export licences issued under Dairy Industry Restructuring Act 2001](sections/0115a-application-of-section-115-1-to-assurances-in-respect-of-export-licenc.md)
 - [Section 116: Three-yearly review of cost recovery](sections/0116-three-yearly-review-of-cost-recovery.md)
 - [Section 117: Fees and charges to be prescribed by regulations](sections/0117-fees-and-charges-to-be-prescribed-by-regulations.md)
 - [Section 118: Regulations may impose levies](sections/0118-regulations-may-impose-levies.md)
