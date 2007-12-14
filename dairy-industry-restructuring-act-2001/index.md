@@ -54,6 +54,16 @@
 
 #### Subpart 3: International trade with designated markets
 
+> Heading: inserted, on 15 December 2007, by section 12 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+> Heading: inserted, on 15 December 2007, by section 13 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+> Heading: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+> Heading: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
+> Heading: inserted, on 15 December 2007, by section 14 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+
 
 *Access to designated markets*
 
@@ -64,11 +74,44 @@
 *Export licences conferred on Board*
 
 - [Section 24: Licences during initial period](sections/0024-licences-during-initial-period.md)
-- [Section 25: Continuation and reduction of licences in respect of designated markets in European Communities after initial period](sections/0025-continuation-and-reduction-of-licences-in-respect-of-designated-market.md)
+- [Section 25: Reduction of licences in respect of designated markets in European Communities during the interim period](sections/0025-reduction-of-licences-in-respect-of-designated-markets-in-european-com.md)
+- [Section 25A: Export licence conferred on Board by section 24 or 25 must be recorded in register of export licence holders](sections/0025a-export-licence-conferred-on-board-by-section-24-or-25-must-be-recorded.md)
 - [Section 26: Later allocation of export licences](sections/0026-later-allocation-of-export-licences.md)
 - [Section 27: Increases in rights to export to designated markets during initial period](sections/0027-increases-in-rights-to-export-to-designated-markets-during-initial-per.md)
+- [Section 27A: Increases or reductions in rights to export to designated markets after initial period](sections/0027a-increases-or-reductions-in-rights-to-export-to-designated-markets-afte.md)
 - [Section 28: Restriction on transfer of initial licences](sections/0028-restriction-on-transfer-of-initial-licences.md)
+
+*Transferring export licences*
+
+- [Section 28A: Transferring export licences](sections/0028a-transferring-export-licences.md)
+
+*Revocation of initial licences*
+
 - [Section 29: Revocation of initial licences](sections/0029-revocation-of-initial-licences.md)
+
+*Quota trade completed before trade at normal tariff*
+
+- [Section 29A: Quota trade completed before trade at normal tariff](sections/0029a-quota-trade-completed-before-trade-at-normal-tariff.md)
+
+*Maintaining register of licence holders*
+
+- [Section 29B: Register of export licence holders](sections/0029b-register-of-export-licence-holders.md)
+
+*Powers of chief executive*
+
+- [Section 29C: Power to authorise persons](sections/0029c-power-to-authorise-persons.md)
+- [Section 29D: Power to require assistance](sections/0029d-power-to-require-assistance.md)
+- [Section 29E: Power of entry without search warrant](sections/0029e-power-of-entry-without-search-warrant.md)
+- [Section 29F: Power to examine, etc](sections/0029f-power-to-examine-etc.md)
+- [Section 29G: Power to require information](sections/0029g-power-to-require-information.md)
+- [Section 29H: Power to audit milk collection data](sections/0029h-power-to-audit-milk-collection-data.md)
+
+*Search warrants*
+
+- [Section 29I: Issue of search warrant](sections/0029i-issue-of-search-warrant.md)
+- [Section 29J: Entry and search powers when executing warrant](sections/0029j-entry-and-search-powers-when-executing-warrant.md)
+- [Section 29K: Requirements when executing warrant](sections/0029k-requirements-when-executing-warrant.md)
+- [Section 29L: Disposal of property seized under search warrant](sections/0029l-disposal-of-property-seized-under-search-warrant.md)
 
 *Enforcement*
 
@@ -132,6 +175,7 @@
 - [Section 63: Regulations relating to access to core database](sections/0063-regulations-relating-to-access-to-core-database.md)
 - [Section 64: General regulations relating to herd testing and core database](sections/0064-general-regulations-relating-to-herd-testing-and-core-database.md)
 - [Section 65: Regulations requiring disclosure of information by LIC](sections/0065-regulations-requiring-disclosure-of-information-by-lic.md)
+- [Section 65A: Regulations relating to dairy industry entity other than LIC](sections/0065a-regulations-relating-to-dairy-industry-entity-other-than-lic.md)
 - [Section 66: Information to be supplied to chief executive](sections/0066-information-to-be-supplied-to-chief-executive.md)
 - [Section 67: Offences](sections/0067-offences.md)
 - [Section 68: Database if LIC wound up](sections/0068-database-if-lic-wound-up.md)
@@ -309,7 +353,11 @@
 - [Schedule 2: Amendments to Dairy Board Act 1961 taking effect on amalgamation date](schedules/0002-amendments-to-dairy-board-act-1961-taking-effect-on-amalgamation-date.md)
 - [Schedule 3: Provisions applying in relation to conversion of board](schedules/0003-provisions-applying-in-relation-to-conversion-of-board.md)
 - [Schedule 4: Default procedure for compulsory buy-out of exiting companies before conversion of Board into company](schedules/0004-default-procedure-for-compulsory-buy-out-of-exiting-companies-before-c.md)
-- [Schedule 5: Designated markets](schedules/0005-designated-markets.md)
+- [Schedule 5: Designated markets for initial and interim licences](schedules/0005-designated-markets-for-initial-and-interim-licences.md)
+- [Schedule 5A: Designated markets following expiry of initial and interim licences](schedules/0005a-designated-markets-following-expiry-of-initial-and-interim-licences.md)
+- [Schedule 5B: Rules for allocation of export licences to multiple participants for designated markets in Schedule 5A](schedules/0005b-rules-for-allocation-of-export-licences-to-multiple-participants-for-d.md)
+- [Schedule 5C: Form of statutory declaration](schedules/0005c-form-of-statutory-declaration.md)
+- [Schedule 5D: Search warrant](schedules/0005d-search-warrant.md)
 - [Schedule 6: Orders revoked](schedules/0006-orders-revoked.md)
 - [Schedule 7: Enactments amended](schedules/0007-enactments-amended.md)
 - [Schedule 8: Orders amended](schedules/0008-orders-amended.md)

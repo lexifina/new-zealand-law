@@ -1,4 +1,4 @@
-# Schedule 5: Designated markets
+# Schedule 5: Designated markets for initial and interim licences
 
 *Made under ss 5, 23*
 
@@ -18,3 +18,7 @@
 |  |  | (b) mascarpone, ricotta, feta, blue mould cheeses, and white mould cheeses, in each case in immediate packages having a net content not exceeding 12 kilograms; and |
 |  |  | (c) all other cheese in immediate packages having a net content not exceeding 3 kilograms (prepared for immediate consumption, not for further processing). |
 | Dominican Republic | Milk powder | Product which falls within the product description provided in Schedule XXIII /Dominican Republic of the World Trade Organization for entry under the tariff quota for milk powder of New Zealand origin, even if the product is destined for import into the Dominican Republic other than under the terms of that tariff quota. |
+
+## History
+
+- Schedule 5 heading: substituted, on 15 December 2007, by section 19 of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).

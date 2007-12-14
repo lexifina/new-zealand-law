@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **allocation period** means the quota year or years for which export licences are allocated in accordance with section 26
+
   **amalgamation date** means the date on which the new co-op amalgamation becomes effective
 
   **application period** means a period set by new co-op as an application period under section 75
@@ -16,9 +18,11 @@
 
   **capital notes** means the notes issued or to be issued by new co-op (or a wholly-owned subsidiary of new co-op) and defined as capital notes in the constitution of new co-op
 
-  **chief executive** means the chief executive of the Ministry of Agriculture and Forestry or any other Ministry that has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
+  **chief executive** means the chief executive of the Ministry
 
   **Commission** means the Commerce Commission established by section 8 of the Commerce Act 1986
+
+  **competent authority** means the department of State that is for the time being responsible for the administration of the Animal Products Act 1999
 
   **control** has the meaning given by sections 5 to 7 of the Companies Act 1993
 
@@ -56,7 +60,17 @@
 
   - **(c)** the published price on the date that an application is made or a notice of withdrawal is given less 7.5% if the June price referred to in paragraph (a) is less than the lowest price in the price range
 
-  **designated market** means a market for the time being listed in Schedule 5 for a particular class or classes of dairy product in a particular jurisdiction or geographical area
+  **designated market** means,—
+
+  - **(a)** for the initial and interim licences, a market listed in Schedule 5; and
+
+  - **(b)** for the licences that apply following the initial and interim licences, a market listed in Schedule 5A
+
+  **eligible participant** means a person who—
+
+  - **(a)** is eligible to hold an export licence; and
+
+  - **(b)** collects at least 0.1% of total milk solids collected from farmers in New Zealand based on the most representative data of total milk solids collected in New Zealand in the latest year that data is available prior to an allocation period
 
   **export** means any shipment in any craft for transportation to a point outside New Zealand
 
@@ -64,7 +78,7 @@
 
   - **(a)** the initial licences of the Board:
 
-  - **(b)** a licence allocated by an Order in Council made under section 26 or section 29
+  - **(b)** a licence allocated under section 25, 26, or 29
 
   **exiting company** means any of—
 
@@ -74,7 +88,11 @@
 
   - **(c)** New Zealands Premier Dairy Cooperative Limited
 
+  **general export licence** means an export licence allocated under section 26(5)
+
   **herd testing** means the testing of milk cows for the purpose of recording the production of individual cows in respect of milk or components of milk
+
+  **holder**, in respect of an export licence, means the person recorded in the register of export licence holders kept under section 29B
 
   **independent processor**—
 
@@ -82,7 +100,7 @@
 
   - **(b)** includes New Zealand Dairy Foods Limited and any associated person of that company other than new co-op
 
-  **initial licence** means each licence conferred on the Board by section 24 and continued under section 25
+  **initial licence** means each licence conferred on the Board by section 24
 
   **initial period** has the meaning given by section 24
 
@@ -98,13 +116,35 @@
 
   **interconnected body corporate** has the meaning given by section 2(7) of the Commerce Act 1986
 
+  **interim licence** means, in respect of exports to designated markets in—
+
+  - **(a)** Canada, the licence for the period beginning on the commencement of the Dairy Industry Restructuring Amendment Act 2007 and ending on 31 December 2007 for a quantity of butter not exceeding 2 000 tonnes; and
+
+  - **(b)** the Dominican Republic, a licence for the period beginning on the commencement of the Dairy Industry Restructuring Amendment Act 2007 and ending on 31 December 2007 for a quantity of milk powder not exceeding 4 800 tonnes; and
+
+  - **(c)** the European Communities—
+
+    - **(i)** as described in section 25(2)(a), a licence for the period beginning on 1 January 2008 and ending on 31 December 2008 for the quantities described in that section; and
+
+    - **(ii)** as described in section 25(2)(b), a licence for the period beginning on 1 January 2009 and ending on 31 December 2009 for the quantities described in that section; and
+
+    - **(iii)** as described in section 25(2)(c), a licence for the period beginning on 1 January 2010 and ending on 31 December 2010 for the quantities described in that section
+
+  **interim period** means the period for which an interim licence is valid
+
   **June price** means the price of a co-operative share determined as at 1 June by new co-op's board under its constitution
 
   **LIC** means Livestock Improvement Corporation Limited
 
   **LIC board** means the board of directors of LIC
 
+  **marae** includes the area of land on which all buildings such as wharenui (meeting houses), wharekai (dining rooms), ablution blocks, and any other associated buildings are situated
+
+  **milksolids** means the milk-fat and protein components of raw milk
+
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+  **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **new co-op** means the amalgamated company under the new co-op amalgamation; and includes any company resulting from a further amalgamation involving new co-op
 
@@ -120,6 +160,8 @@
 
   **peak notes** means the notes issued or to be issued by new co-op and defined as peak notes in the first constitution of new co-op
 
+  **person eligible to hold an export licence** means a natural person, unincorporated body, or body corporate who is registered to export under Part 5 of the Animal Products Act 1999
+
   **price range**, in relation to an application under section 73 or a notice of withdrawal under section 97, means the range of prices from 7.5% more than the published price at the time that the application is made or the notice is given to 7.5% less than the published price at that time
 
   **published price** means the price of a co-operative share set under section 77(1) or amended under section 77(2) as published by new co-op
@@ -127,6 +169,12 @@
   **qualifying company** has the meaning given by section 2A of the Dairy Board Act 1961
 
   **qualifying products or services** means Premier Sires, all nominated semen options, Sire Proving Scheme, contract mating scheme, AB Technician Services, MINDA, MINDA Herd Testing, GeneMark, identification tags, and FarmWise products and services, provided by LIC
+
+  **quota year** means, for designated markets in—
+
+  - **(a)** the European Communities, the United States of America, and the Dominican Republic, a period of 12 months beginning on 1 January and ending on 31 December; and
+
+  - **(b)** Japan, a period of 12 months beginning on 1 April and ending on 31 March in the following year
 
   **season** means a period of 12 months beginning on 1 June in a year and ending on 31 May in the following year
 
@@ -153,3 +201,22 @@
   - **(c)** one is a director of the other; or
 
   - **(d)** either of them is able, directly or indirectly, to exert a substantial degree of influence over the activities of the other.
+
+## History
+
+- Section 5(1) *allocation period*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *chief executive*: substituted, on 15 December 2007, by section 4(2) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *competent authority*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *designated market*: substituted, on 15 December 2007, by section 4(3) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *eligible participant*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *export licence* paragraph (b): substituted, on 15 December 2007, by section 4(4) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *general export licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *holder*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *initial licence*: amended, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *interim licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *interim period*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *marae*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *milksolids*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *Ministry*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *person eligible to hold an export licence*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
+- Section 5(1) *quota year*: inserted, on 15 December 2007, by section 4(1) of the Dairy Industry Restructuring Amendment Act 2007 (2007 No 107).
