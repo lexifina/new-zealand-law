@@ -156,7 +156,7 @@
 - [Section 72: Offences relating to obstructing Medical Officer of Health or people assisting Medical Officer of Health](sections/0072-offences-relating-to-obstructing-medical-officer-of-health-or-people-a.md)
 - [Section 73: Medical Officer of Health may cause sanitary works to be undertaken](sections/0073-medical-officer-of-health-may-cause-sanitary-works-to-be-undertaken.md)
 - [Section 74: Medical practitioners to give notice of cases of notifiable disease](sections/0074-medical-practitioners-to-give-notice-of-cases-of-notifiable-disease.md)
-- [Section 74AA: Medical laboratories to give notice of cases of notifiable disease](sections/0074aa-medical-laboratories-to-give-notice-of-cases-of-notifiable-disease.md) *(repealed)*
+- [Section 74AA: Medical laboratories to give notice of cases of notifiable disease](sections/0074aa-medical-laboratories-to-give-notice-of-cases-of-notifiable-disease.md)
 - [Section 74A: National Cervical Screening Register](sections/0074a-national-cervical-screening-register.md) *(repealed)*
 - [Section 74B: Medical laboratories may be required to give notice of cases of disease during epidemic](sections/0074b-medical-laboratories-may-be-required-to-give-notice-of-cases-of-diseas.md)
 - [Section 74C: Priorities for medicines](sections/0074c-priorities-for-medicines.md)
