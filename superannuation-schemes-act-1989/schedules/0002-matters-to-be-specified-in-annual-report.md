@@ -38,7 +38,7 @@ The following matters must be specified in the annual report:
 
 - **(n)** the registration date of the most recent prospectus for the scheme if a prospectus is required by the Securities Act 1978:
 
-- **(o)** If the registered scheme is a complying superannuation fund for the purposes of the Income Tax Act 2004,—
+- **(o)** If the registered scheme is a complying superannuation fund,—
 
   - **(i)** the market value of assets subject to complying fund rules; and
 
@@ -55,6 +55,8 @@ The following matters must be specified in the annual report:
 > Clause 1(l) to (n) was inserted, as from 15 April 2004, by section 9(4) Superannuation Schemes Amendment Act 2004 (2004 No 33).
 
 > Clause 1(n) was amended, as from 18 December 2006, by section 238 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the expression 1978: for the expression 1978..
+
+> Schedule 2 clause 1(o): amended, on 19 December 2007, by section 111(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 > Clause 1(o) was inserted, as from 18 December 2006, by section 238 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 

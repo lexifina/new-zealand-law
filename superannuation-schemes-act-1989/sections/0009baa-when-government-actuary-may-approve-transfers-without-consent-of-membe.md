@@ -1,6 +1,8 @@
 # Section 9BAA: When Government Actuary may approve transfers without consent of members and beneficiaries
 
-- **(1)** The requirement in section 9B to obtain the written consent of all the members and beneficiaries of a scheme does not apply if the Government Actuary approves the transfer under this section.
+- **(1)** The requirement in section 9B to obtain the written consent of all or any of the members and beneficiaries of a scheme does not apply if the Government Actuary approves the transfer under this section.
+
+- **(1B)** This section applies despite anything to the contrary in a scheme's trust deed.
 
 - **(2)** The Government Actuary may approve the transfer if, and only if, the Government Actuary is satisfied that—
 
@@ -18,8 +20,17 @@
 
   - **(b)** have regard to any other matter that the Government Actuary considers relevant.
 
+- **(4B)** For a transfer that the Government Actuary has approved,—
+
+  - **(a)** each relevant member of the old scheme is treated as offering to be a member of the new scheme on the terms and conditions for that new scheme; and
+
+  - **(b)** the trustee of the new scheme is treated as accepting the member's offer.
+
 - **(5)** The Government Actuary may publish, in any form that the Government Actuary considers fit, guidance as to matters that the Government Actuary considers relevant under this section (including principles that the Government Actuary may use to decide whether to approve the transfer).
 
 ## History
 
 - Sections 9BAA and 9BAB were inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 9BAA(1): amended, on 19 December 2007, by section 106(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 9BAA(1B): inserted, on 19 December 2007, by section 106(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 9BAA(4B): inserted, on 19 December 2007, by section 106(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

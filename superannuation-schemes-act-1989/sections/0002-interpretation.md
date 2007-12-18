@@ -44,6 +44,8 @@
 
 > Member: this definition was substituted, as from 1 August 1990, by section 2(1) and (2) respectively, Superannuation Schemes Amendment Act 1990 (1990 No 67).
 
+  **participation agreement** has the meaning given to it in section 4(1) of the KiwiSaver Act 2006
+
   **Registered superannuation scheme** or **registered scheme** means a superannuation scheme that, for the time being, is registered under this Act
 
   **Solicitor** means a person enrolled as a barrister and solicitor of the Court under or by virtue of the Law Practitioners Act 1982
@@ -63,3 +65,7 @@
   **Trust deed** means the trust deed that sets out the trusts governing a superannuation scheme, as amended from time to time.
 
 - **(2)** For the purposes of this Act and any regulations made under this Act, a superannuation scheme shall be deemed to operate on the principle of unallocated funding if the contributions to the scheme are not allocated on a defined basis to individual members.
+
+## History
+
+- Section 2(1) *participation agreement*: inserted, on 19 December 2007, by section 105 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -26,6 +26,7 @@
 - [Section 9BAB: How approval under section 9BAA may be granted](sections/0009bab-how-approval-under-section-9baa-may-be-granted.md)
 - [Section 9BA: Government Actuary may exempt trustees from requirement to obtain written consent of all members and beneficiaries](sections/0009ba-government-actuary-may-exempt-trustees-from-requirement-to-obtain-writ.md)
 - [Section 9C: Implied provisions as to deferred benefits](sections/0009c-implied-provisions-as-to-deferred-benefits.md)
+- [Section 9D: Implied term as to reduction of scheme insurance upon transfer out of complying superannuation fund](sections/0009d-implied-term-as-to-reduction-of-scheme-insurance-upon-transfer-out-of.md)
 - [Section 10: Implied provision as to reversion of scheme assets to employer](sections/0010-implied-provision-as-to-reversion-of-scheme-assets-to-employer.md)
 - [Section 11: Application and enforcement of implied provisions](sections/0011-application-and-enforcement-of-implied-provisions.md)
 - [Section 12: Amendment of trust deeds](sections/0012-amendment-of-trust-deeds.md)
@@ -87,6 +88,7 @@
 - [Section 34: Complying superannuation funds](sections/0034-complying-superannuation-funds.md)
 - [Section 35: Dealing with applications for complying superannuation funds](sections/0035-dealing-with-applications-for-complying-superannuation-funds.md)
 - [Section 36: Revocation of approval](sections/0036-revocation-of-approval.md)
+- [Section 41: Transitional provision relating to lodging of participation agreements](sections/0041-transitional-provision-relating-to-lodging-of-participation-agreements.md)
 
 ### Part 3: Transitional provisions relating to reduction of benefits as result of changes in taxation
 
