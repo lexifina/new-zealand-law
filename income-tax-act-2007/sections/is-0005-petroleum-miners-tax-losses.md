@@ -1,0 +1,26 @@
+# Section IS 5: Petroleum miners’ tax losses
+
+### When this section applies
+
+- **(1)** This section applies in a tax year in which a petroleum miner with a tax loss for the tax year—
+
+  - **(a)** relinquishes a petroleum permit for which they have a deduction under section DT 7 (Exploratory well expenditure); or
+
+  - **(b)** incurs expenditure on removal or restoration operations for which they have a deduction under section DT 16 (Removal or restoration operations).
+
+### Net losses reduced
+
+- **(2)** The petroleum miner’s tax loss is reduced by the amount of the deduction but only to the extent of the amount of the tax loss.
+  The petroleum miner is then allowed a deduction for the amount of the reduction in an earlier tax year allocated under section EJ 14 (Spreading deduction backwards).
+
+### Petroleum mining activities outside New Zealand
+
+- **(3)** This section applies to a petroleum miner who undertakes petroleum mining activities that are—
+
+  - **(a)** outside New Zealand and undertaken through a branch or a controlled foreign company (CFC); and
+
+  - **(b)** substantially the same as the petroleum mining activities governed by this Act.
+
+### Using tax loss components
+
+- **(4)** A shareholder company may use a tax loss component referred to in section IZ 2(2) (Petroleum mining companies: treatment of payments from shareholders) but only in the way described in section IZ 2(3) to (6).

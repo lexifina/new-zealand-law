@@ -1,0 +1,21 @@
+# Section GB 16: FIF income or loss: arrangements for measurement day concessions
+
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** an attributing interest in a foreign investment fund (FIF) is transferred by a person to an associated person; and
+
+  - **(b)** the associated persons make an arrangement for making or not making—
+
+    - **(i)** an election under section EX 26(3) (Use of quarterly measurement); or
+
+    - **(ii)** an election under section EX 49(6) (Accounting profits method); or
+
+    - **(iii)** a combination of those elections; and
+
+  - **(c)** the arrangement has an effect of defeating the intent and application of the international tax rules.
+
+### Treatment of election
+
+- **(2)** The Commissioner may treat an election as having been made or not made, as applicable, to the extent appropriate to prevent the effect of the arrangement.

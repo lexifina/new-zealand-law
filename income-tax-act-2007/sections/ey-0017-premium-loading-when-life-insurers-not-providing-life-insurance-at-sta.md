@@ -1,0 +1,15 @@
+# Section EY 17: Premium loading: when life insurers not providing life insurance at start of income year
+
+### Calculation of premium loading
+
+- **(1)** If a life insurer has started to carry on a business of providing life insurance in an income year, the life insurer calculates the life insurer’s **premium loading** for the income year by following the steps in subsection (2).
+
+### Steps
+
+- **(2)** The steps are,—
+
+  - **(a)** first, use the relevant premium loading formula, adjusted as described in section EY 19, to calculate an amount for each life insured under each life insurance policy existing at some time in the income year:
+
+  - **(b)** second, for each such life insurance policy, add together the amounts for the lives insured under it:
+
+  - **(c)** third, add together the totals reached under paragraph (b).

@@ -1,0 +1,40 @@
+# Section OB 4: ICA payment of tax
+
+### Credit
+
+- **(1)** An ICA company has an imputation credit for an amount of income tax or provisional tax paid.
+  Subsection (3) overrides this subsection.
+
+### Table reference
+
+- **(2)** The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 2 (payment of tax).
+
+### No credit
+
+- **(3)** An ICA company does not have an imputation credit for an amount of—
+
+  - **(a)** a transfer from a tax pooling account to a tax account with the Commissioner; or
+
+  - **(b)** income tax paid on income derived when the company is not an ICA company; or
+
+  - **(c)** income tax paid by a life insurer subject to section EY 48 (Non-resident life insurers with life insurance policies in New Zealand) to satisfy its policyholder base income tax liability; or
+
+  - **(d)** income tax paid under sections LA 2 and LE 1 (which relate to tax credits for imputation credits and their use) by crediting an imputation credit; or
+
+  - **(e)** income tax paid under sections LA 2 and LF 1 (which relate to tax credits for FDP credits and their use) by crediting a foreign dividend payment (FDP) credit; or
+
+  - **(f)** income tax paid by a tax credit under subpart LP (Tax credits for supplementary dividends); or
+
+  - **(g)** further income tax applied under section OB 69 to pay income tax or provisional tax; or
+
+  - **(h)** income tax paid under section OE 7 (BETA payment of income tax) by crediting a branch equivalent tax credit; or
+
+  - **(i)** income tax paid as a trustee, unless paid on category A income of the type described in paragraph (c) of the definition of **company** in section YA 1 (Definitions).
+
+### Credit date
+
+- **(4)** The credit date is the day the tax is paid.
+
+### Limitation on credits
+
+- **(5)** No amount may give rise to more than 1 imputation credit.

@@ -1,0 +1,141 @@
+# Schedule 32: Recipients of charitable or other public benefit gifts
+
+*Made under ss DB 41, DV 12, LD 3, YA 1*
+
+Adventist Development and Relief Agency
+
+African Enterprise (New Zealand) Aid and Development Fund
+
+Akha Rescue Ministry Charitable Trust
+
+Alhay Buhay Foundation Trust
+
+Amnesty International
+
+Bangladesh Flood Appeal Trust
+
+Books for Africa
+
+Bright Hope International Trust
+
+Caritas Aotearoa-New Zealand
+
+Channel 2 Cyclone Aid for Samoa
+
+Cheboche Area Trust Incorporated
+
+Children on the Edge (NZ) Trust
+
+Christian Blind Mission International (New Zealand)
+
+Christian Children’s Fund of New Zealand Limited (CCFNZ)
+
+Christian World Service
+
+Community Action Overseas (Oxfam NZ)
+
+CORSO (Incorporated)
+
+Cry for the World Foundation New Zealand Humanitarian Aid Fund
+
+Cyclone Ofa Relief Fund
+
+Cyclone Val Relief Fund
+
+DIPS’N Charitable Trust (International)
+
+Four Sherpa Trust
+
+Greater Mekong Subregion Tertiary Education Consortium Trust
+
+Habitat for Humanity New Zealand Limited
+
+Help a Child Foundation New Zealand
+
+International Christian Aid (ICA)
+
+Karunai Illam Trust
+
+Medicine Mondiale
+
+Mission Without Borders (NZ), Humanitarian Aid Account
+
+Mobility Equipment for the Needs of Disabled Trust
+
+Nelson Mandela Trust (New Zealand)
+
+New Zealand Jesuits in India Trust
+
+New Zealand Sports Foundation (Incorporated)
+
+New Zealand Viet Nam Health Trust
+
+Open Home Foundation International Trust
+
+Operation Hope (Aid Ship to Africa)
+
+Operation Vanuatu Charitable Trust
+
+Plan New Zealand
+
+Raphael (The Ryder-Cheshire Foundations of New Zealand)
+
+Register of Engineers for Disaster Relief New Zealand
+
+Sampoerna Foundation Limited
+
+Save the Children New Zealand (and its branches)
+
+Sport and Recreation New Zealand
+
+St Stanislas Charitable Trust of New Zealand
+
+Surf Aid International Incorporated
+
+The Commonwealth Foundation
+
+The Evangelical Alliance Relief Fund (TEAR Fund)
+
+The Fred Hollows Foundation (NZ)
+
+The Food Bank of New Zealand
+
+The Hillary Himalayan Foundation
+
+The Leprosy Mission New Zealand Incorporated
+
+The New Zealand Council of the Ramabai Mukti Mission Trust Board
+
+The New Zealand Rotary Clubs Charitable Trust
+
+The New Zealand Society for the Intellectually Handicapped (Incorporated)
+
+The Norman Kirk Memorial Trust Fund
+
+The Pacific Leprosy Foundation
+
+The Red Cross Society Incorporated
+
+The Serious Road Trip Charitable Trust
+
+The Sir Edmund Hillary Trust
+
+The Sir Walter Nash Vietnam Appeal
+
+The United Nations International Children’s Emergency Fund (UNICEF)
+
+The Volunteer Service Abroad (Incorporated)
+
+The Winston Churchill Memorial Trust
+
+Together for Uganda
+
+Valehead Community Health Centre Trust
+
+Water for Survival
+
+Waterharvest Trust
+
+World Vision of New Zealand (Incorporated)
+
+Zonta International District 16 (New Zealand) Charitable Trust

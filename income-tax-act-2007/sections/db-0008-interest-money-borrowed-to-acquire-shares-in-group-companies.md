@@ -1,0 +1,34 @@
+# Section DB 8: Interest: money borrowed to acquire shares in group companies
+
+### Deduction: borrowing to acquire group company shares
+
+- **(1)** A company is allowed a deduction for interest incurred on money borrowed to acquire shares in another company that is part of the same group of companies.
+
+### Exclusion: group not in existence at year end
+
+- **(2)** Subsection (1) does not apply if the 2 companies are not part of the same group of companies at the end of the tax year that corresponds to the income year in which the deduction is allowed.
+
+### Deduction: interest after resident’s restricted amalgamation
+
+- **(3)** A company is allowed a deduction for interest incurred on money borrowed to acquire shares in another company that has ended its existence on a resident’s restricted amalgamation.
+
+### Exclusion: group not in existence immediately before resident’s restricted amalgamation
+
+- **(4)** Subsection (3) does not apply if the 2 companies were not part of the same group of companies immediately before the resident’s restricted amalgamation.
+
+### Application from income year of resident’s restricted amalgamation
+
+- **(5)** Subsection (3) applies in the income year in which the resident’s restricted amalgamation occurs and in later income years.
+
+### Consolidated groups
+
+- **(6)** Section FM 12 (Expenditure when deduction would be denied to consolidated group) may apply to allow a deduction under this section to a company that is part of a consolidated group.
+
+### Conduit financing arrangements
+
+- **(7)** Section LL 7 (Conduit financing arrangements) may apply to limit a deduction under this section.
+
+### Link with subpart DA
+
+- **(8)** This section supplements the general permission and overrides the capital limitation, the exempt income limitation, and the withholding tax limitation.
+  The other general limitations still apply.

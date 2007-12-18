@@ -1,0 +1,60 @@
+# Section HA 15: Fully imputed distributions
+
+### When this section applies
+
+- **(1)** This section applies when a qualifying company with an imputation credit account or foreign dividend payment (FDP) account pays a dividend other than to a person resident in New Zealand.
+  However, this section does not apply to a non-cash dividend other than a taxable bonus issue.
+
+### Calculating amount of fully imputed distribution
+
+- **(2)** The amount of a fully imputed distribution is calculated using the formula—
+
+### Definition of items in formula
+
+- **(3)** In the formula in subsection (2), —
+
+  - **(a)** **attached imputation credit** is the amount determined under subsection (4), and the amount is zero if no imputation credit is attached:
+
+  - **(b)** **attached FDP credit** is the amount determined under subsection (5), and the amount is zero if no FDP credit is attached:
+
+  - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the income year of the shareholder in which the dividend is derived.
+
+### ICA companies
+
+- **(4)** A qualifying company that is an imputation credit account (ICA) company is treated as having attached an imputation credit to the dividend.
+  The amount of the imputation credit is the lesser of—
+
+  - **(a)** the maximum imputation credit that may be attached to the dividend under section OA 18 (Calculation of maximum permitted ratios); and
+
+  - **(b)** an amount calculated using the formula in subsection (6).
+
+### FDPA companies
+
+- **(5)** A qualifying company that is a foreign dividend payment account (FDPA) company is treated as having attached a FDP credit to the dividend.
+  The amount of the FDP credit is the lesser of—
+
+  - **(a)** the maximum FDP credit that may be attached to the dividend under section OA 18, taking into account any imputation credit attached to the dividend under subsection (4); and
+
+  - **(b)** an amount calculated using the formula in subsection (6).
+
+### Formula
+
+- **(6)** The formula referred to in subsections (4) and (5) is—
+
+### Definition of items in formula
+
+- **(7)** In the formula in subsection (6),—
+
+  - **(a)** **attached credits** is the balance in the company’s imputation credit account or FDP account, as applicable, on the last day of the tax year in which the dividend is paid before a debit is made for any imputation credits or FDP credits, as applicable, that are attached:
+
+  - **(b)** **amount of the dividend** is the amount before any imputation credits or FDP credits, as applicable, are attached:
+
+  - **(c)** **amount paid before credits attached** is the total amount of dividends, excluding non-cash dividends other than taxable bonus issues, paid by the company during the tax year before any imputation credits or FDP credits, as applicable, are attached.
+
+### Relationship with imputation rules and FDP rules
+
+- **(8)** An imputation credit or an FDP credit may not be attached to a dividend by a qualifying company except under this section.
+
+### Relationship with section HA 16
+
+- **(9)** If part of the dividend is exempt income under section HA 16, an imputation credit or FDP credit is treated as attached to the part that is not exempt income.

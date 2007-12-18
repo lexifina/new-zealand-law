@@ -1,0 +1,19 @@
+# Section HC 7: Trustee income
+
+### Meaning
+
+- **(1)** To the extent to which it is not beneficiary income, an amount of income derived by a trustee of a trust is **trustee income**.
+
+### Minors’ beneficiary income
+
+- **(2)** An amount of beneficiary income to which section HC 33 applies that is derived in an income year by a person who is a minor is treated as if it were trustee income for the purposes of—
+
+  - **(a)** determining the tax rate that applies; and
+
+  - **(b)** paying the tax; and
+
+  - **(c)** providing returns of income.
+
+### Exclusions from corpus
+
+- **(3)** The amount that is the market value of a property settlement referred to in section HC 4(3) to (5) is treated as trustee income of the trustee of the recipient trust derived in the income year of settlement.

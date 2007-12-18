@@ -1,0 +1,177 @@
+# Schedule 1: Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits
+
+### A: Basic income tax rates
+
+## 1: Taxable income: general
+
+To the extent to which a person does not have a basic rate under clauses 2 to 8, the basic rate of income tax for the person on each dollar of the person’s taxable income is calculated using the formula—
+
+- **(a)** **tax under table 1** means the total tax, calculated for each dollar in the person’s taxable income, using table 1:
+
+- **(b)** **taxable income** means the number of dollars in the person’s taxable income.
+
+| *Row* | *Tax rate* | *Range of dollars in taxable income* |
+| --- | --- | --- |
+| 1 | 0.195 | $0 – $38,000 |
+| 2 | 0.330 | $38,001 – $60,000 |
+| 3 | 0.390 | $60,001 upwards |
+
+| *How to use this table* |
+| --- |
+| Apply a tax rate in the second column to each dollar in the person’s taxable income, according to the range for the dollar in the third column. |
+
+## 2: Taxable income: companies
+
+To the extent to which a company does not have a basic rate under clauses 3 to 8, the basic rate of income tax for the company on each dollar of the company’s taxable income is 0.30.
+
+## 3: Taxable income: trustees
+
+To the extent to which a trustee does not have a basic rate under clause 4, 5 or 6, the basic rate of income tax for the trustee on each dollar of the trustee’s taxable income is 0.33.
+
+## 4: Taxable distribution: non-complying trust
+
+The basic rate of income tax on each dollar of a taxable distribution made by a non-complying trust is 0.45.
+
+## 5: Schedular taxable income: category A income
+
+The basic rate of income tax for a trustee on each dollar of the trustee’s schedular taxable income that is for category A income is 0.30.
+
+## 6
+
+To the extent to which a trustee does not have a basic rate under clause 4 or 5, the basic rate of income tax on each dollar of taxable income is 0.30 if the income is of a trustee of—
+
+- **(a)** an approved unit trust to which the Income Tax Act (Exempt Unit Trusts) Order 1990 applies:
+
+- **(b)** a widely-held GIF:
+
+- **(c)** a widely-held superannuation fund.
+
+## 7: Taxable income: Maori authorities
+
+The basic rate of income tax for a Maori authority on each dollar of the Maori authority’s taxable income is 0.195.
+
+## 8: Schedular taxable income: policyholder income
+
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for policyholder income is 0.30.
+
+### B: Low income amount
+
+| *Row* | *Range of amount* | *Term* |
+| --- | --- | --- |
+| 1 | Not more than $9,500 | *low income amount* |
+| 2 | More than $9,500 and not more than $38,000 | *low income abatement range* |
+
+| *How to use this table* |
+| --- |
+| Find the range in the second column for an amount in order to find the relevant term in the third column. |
+
+### C: Basic rates for attributed fringe benefits
+
+| *Row* | *Tax rate* | *Range of dollars in all-inclusive pay* |
+| --- | --- | --- |
+| 1 | 0.1765 | $0 – $8,075 |
+| 2 | 0.2658 | $8,076 – $30,590 |
+| 3 | 0.4925 | $30,591 – $45,330 |
+| 4 | 0.6393 | $45,331 upwards |
+
+| *How to use this table* |
+| --- |
+| Apply a tax rate in the second column to each dollar in the person’s all-inclusive pay, according to the range for the dollar in the third column. |
+
+### D: Basic rates for withholding
+
+### Basic rates for ESCT
+
+## 1: Amount of tax for section RD 67(a)
+
+If section RD 67(a) applies, the amount of tax is determined by applying the relevant rate given by table 1 to each dollar of an employer’s superannuation contribution.
+
+| *Row* | *ESCT rate threshold amount* | *Tax rate* |
+| --- | --- | --- |
+| 1 | $0 – $11,400 | 0.15 |
+| 2 | $9,501 – $45,600 | 0.21 |
+| 3 | $45,600 upwards | 0.33 |
+
+| *How to use this table* |
+| --- |
+| Find the range, in the second column, for the last dollar of the amount of salary or wages under section RD 69(2) in order to find the relevant rate to apply, in the third column. |
+
+## 2: Amount of tax for section RD 67(b)
+
+If section RD 67(b) applies, the amount of tax is determined by applying the rate of 0.33 to each dollar of an employer’s superannuation contribution.
+
+### Basic Rates for RWT
+
+## 3: Interest: general
+
+If clause 5 does not apply, the payment rate for a payment of passive resident income that consists of interest is set out in table 2.
+
+| *Row* | *Conditions* | *Payment rate* |  |
+| --- | --- | --- | --- |
+| 1 | The payer of the interest: |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has not received a payment rate election from the recipient of the interest. | 0.195 |
+| 2 | The payer of the interest: |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.195 payment rate. | 0.195 |
+| 3 | The payer of the interest: |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.330 |
+| 4 | The payer of the interest: |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.39 payment rate. | 0.390 |
+| 5 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.390 |  |
+
+| *How to use this table* |
+| --- |
+| Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |
+
+## 4: Interest: most companies
+
+The payment rate for a payment of passive resident income that consists of interest is set out in table 3 if the recipient of the payment is a company that is not:
+
+- **(a)** a trustee:
+
+- **(b)** a Maori authority.
+
+| *Row* | *Conditions* | *Payment rate* |  |
+| --- | --- | --- | --- |
+| 1 | The payer of the interest: |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has not received a payment rate election from the recipient of the interest. | 0.33 |
+| 2 | The payer of the interest: |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.33 |
+| 3 | The payer of the interest: |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.39 payment rate. | 0.39 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.39 |  |
+
+| *How to use this table* |
+| --- |
+| Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |
+
+## 5: Dividends and replacement payments
+
+The payment rate for a payment of passive resident income that consists of a dividend, or a replacement payment under a share-lending arrangement, is 0.33.
+
+## 6: Taxable Maori authority distributions
+
+The payment rate for a payment of passive resident income that consists of a taxable Maori authority distribution is set out in table 4.
+
+| *Row* | *Conditions* | *Payment rate* |  |
+| --- | --- | --- | --- |
+| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.39 payment rate in row 2. | 0.195 |  |
+| 2 | The Maori authority: |  |  |
+|  | (a) | makes a taxable Maori authority distribution that is more than $200; and |  |
+|  | (b) | does not have a record of the tax file number of the member to whom the distribution is made. | 0.390 |
+
+| *How to use this table* |
+| --- |
+| Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |
+
+### E: Shoulder references
+
+The shoulder references for this schedule are the following sections:
+
+CB 28, CD 53, CS 1, EK 8, EK 12, EK 23, EX 20, EX 50, EY 43, FE 22, FF 6, FF 7, FM 26, FM 28, HA 15, HA 24, HC 22, HC 34, HF 1, HL 29, LC 1, LC 2, LE 2, LJ 5, LL 2, LL 6, LP 8, LP 10, LQ 1, OA 18, OB 19, OB 42, OB 46, OB 69, OB 73, OB 75, OB 78, OB 80, OC 36, OC 38, OE 6–OE 8, OP 100, OP 102, RD 50, RD 51, RD 66, RD 67, RD 69, RD 70, RD 72, RE 11–RE 19, RF 9, RF 12, RG 4, RG 6, RM 21, YA 1.

@@ -1,0 +1,69 @@
+# Section RA 15: Payment dates for interim and other tax payments
+
+### When this section applies
+
+- **(1)** This section applies when a person is required—
+
+  - **(a)** to withhold under section RA 5 an amount of tax for a payment and pay it to the Commissioner; or
+
+  - **(b)** to withhold and pay, or pay, under section RA 6 an amount to the Commissioner for a payment received or benefit provided by them.
+
+### When payment due
+
+- **(2)** The person must pay the amount to the Commissioner by the following dates:
+
+  - **(a)** when the period for which the payment is made is shorter than a month, by the 5th day after the relevant end date:
+
+  - **(b)** when the period for which the payment is made is a month or a period that is longer than a month, by the 20th day after the relevant end date:
+
+  - **(c)** when the period for which the payment is made is a tax year or income year or both, or the last quarter of a year, by 31 May:
+
+  - **(d)** for a close company that pays FBT on a tax year basis, by terminal tax date.
+
+### Relevant end dates
+
+- **(3)** In this section, an **end date** means 1 of the following, as applicable:
+
+  - **(a)** for PAYE and ESCT payable for 2 payment periods in a month under section RD 4(1)(b) or RD 65(3) (which set out the basis for payment of PAYE and ESCT),—
+
+    - **(i)** for the first payment period, the 15th day of the month; and
+
+    - **(ii)** for the second payment period, the last day of the month:
+
+  - **(b)** for PAYE, RWT, and NRWT payable monthly under sections RD 4(1)(a), RE 21(2) and (7), or RF 13(3) (which set out the basis for payment of PAYE, RWT, and NRWT), as applicable, the last day of a month:
+
+  - **(c)** for FBT and FDP payable quarterly under sections RD 58 to RD 59 and RD 62, or RG 3 (which set out the basis for payment of FBT and FDP), as applicable, the last day of a quarter:
+
+  - **(d)** for RWT and NRWT payable by instalment under section RE 21(3) or RF 13(2) (which set out the basis for payment of RWT and NRWT)—
+
+    - **(i)** for the first instalment, the last day of September; and
+
+    - **(ii)** for the second instalment, the last day of March.
+
+### When payment due in December
+
+- **(4)** Despite subsection (2), for the purposes of this section and the payment of PAYE and ESCT to the Commissioner, if the month referred to in subsection (3) is December, the payment is due by 15 January.
+
+### Discrepancies
+
+- **(5)** Subsection (6)—
+
+  - **(a)** applies when a discrepancy arises in the information that a person is required to provide under,—
+
+    - **(i)** for resident passive income, section 51(1), (4), or (5) of the Tax Administration Act 1994:
+
+    - **(ii)** for non-resident passive income, section 49(1) or (2) of that Act:
+
+  - **(b)** does not apply to an unpaid amount that the Commissioner assesses for a particular return period.
+
+### Payment dates
+
+- **(6)** If an amount of RWT or NRWT remains unpaid, the person required to withhold the amount must pay it to the Commissioner no later than—
+
+  - **(a)** 20 April after the end of the tax year in relation to information provided under section 49(1) or 51(1) of the Tax Administration Act 1994:
+
+  - **(b)** the last date for providing the information, in relation to information provided under section 49(2) or 51(4) or (5) of that Act.
+
+### Non-resident passive income
+
+- **(7)** The Commissioner may extend the time for payment of NRWT.

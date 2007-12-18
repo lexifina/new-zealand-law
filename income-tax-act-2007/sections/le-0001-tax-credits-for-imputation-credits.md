@@ -1,0 +1,28 @@
+# Section LE 1: Tax credits for imputation credits
+
+### Amount of credit
+
+- **(1)** A person whose assessable income for an income year includes an imputation credit has a tax credit for the tax year corresponding to the income year of an amount equal to the sum of the amount of the imputation credit and any credit carried forward from an earlier tax year.
+
+### Exclusion
+
+- **(2)** For a returning share transfer, a share user does not have a tax credit for an imputation credit attached to a dividend derived in a period in which they hold a share acquired under the transfer.
+  However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see*section LE 7.
+
+### When amount altered
+
+- **(3)** The amount of the person’s credit in subsection (1) may be reduced or increased if any of sections LE 4 to LE 10 apply.
+
+### Portfolio tax rate entities and investors in entities
+
+- **(4)** For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart HL (Portfolio investment entities).
+
+### Arrangements for tax advantage
+
+- **(5)** A person’s credit under this section is extinguished if any of the following sections apply:
+
+  - **(a)** section GB 36 (Reconstruction of imputation arrangements to obtain tax advantage):
+
+  - **(b)** section GB 37 (Arrangements for payment of dividend by other companies):
+
+  - **(c)** section GB 38 (When sections GB 35 to GB 37 apply to consolidated groups).

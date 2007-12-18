@@ -1,0 +1,39 @@
+# Section RC 10: Calculating amount of instalment under standard and estimation methods
+
+### When this section applies
+
+- **(1)** This section applies for the purposes of—
+
+  - **(a)** section RC 5(2), (3), and (5) (which relates to the calculation of a provisional tax liability); and
+
+  - **(b)** section RC 9(3) and (7) (which relates to payment of instalments); and
+
+  - **(c)** sections RC 13 and RC 14 (which relate to persons with an initial provisional tax liability and those with an extension of time for providing a return); and
+
+  - **(d)** sections RC 26 and RC 27 (which relate to changes in taxable periods).
+
+### Calculation
+
+- **(2)** The amount of an instalment of provisional tax is calculated using the formula—
+
+### Definition of items in formula
+
+- **(3)** In the formula,—
+
+  - **(a)** **residual income tax** is a person’s residual income tax, as applicable—
+
+    - **(i)** for the preceding tax year, uplifted by 5% (modified as applicable by section RZ 5 (Calculating amounts under standard method: 2008–09 and 2009–10 income years); or
+
+    - **(ii)** for the tax year before the preceding tax year, uplifted by 10% (modified as applicable by section RZ 5); or
+
+    - **(iii)** the amount estimated by them:
+
+  - **(b)** **instalment number** is the number of the instalment for the tax year, whether first, second, or third:
+
+  - **(c)** **total instalments** is the total number of instalments for the tax year:
+
+  - **(d)** **provisional tax** is the amount of a person’s provisional tax liabilities for the tax year to date.
+
+### Instalment amounts after change in balance date or taxable period
+
+- **(4)** If a change occurs to the balance date or cycle of a person’s taxable periods, the calculation of the amount of an instalment is made under this section, applying the updated figures to the items in the formula.

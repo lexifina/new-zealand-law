@@ -1,0 +1,21 @@
+# Section MF 2: When person not entitled to payment by instalment
+
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** a person—
+
+    - **(i)** expects that in a relationship period they will be entitled to receive an income-tested benefit; or
+
+    - **(ii)** applies under section 80KP of the Tax Administration Act 1994 to the chief executive for payment of a tax credit for a period after an income-tested benefit has ended; and
+
+  - **(b)** the chief executive—
+
+    - **(i)** is authorised by section 80KN of that Act to pay a family assistance credit to the person; and
+
+    - **(ii)** does not ask the Commissioner under section 80KQ of that Act to accept from the person an application for a notice of entitlement.
+
+### No entitlement
+
+- **(2)** The person is not entitled to apply under section MF 1 for the payment of the tax credit by instalment for the relationship period, and section 80KN applies.

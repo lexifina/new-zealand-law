@@ -1,0 +1,17 @@
+# Section RE 11: Notification by companies
+
+### When this section applies
+
+- **(1)** This section applies when a company that is not a trustee or a Maori authority is entitled to receive a payment of resident passive income other than a replacement payment under a share-lending arrangement.
+
+### Notification required
+
+- **(2)** The company must notify the person making the payment that they are a company.
+
+### Withholding rate
+
+- **(3)** The person making the payment must withhold RWT for the payment at the relevant rate set out in schedule 1, part D, clause 5 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for a payment made on or after the date of notification.
+
+### Consequence of failure to notify
+
+- **(4)** If the company does not notify the person making the payment, the person must apply the higher withholding rate set out in section RE 19(3).

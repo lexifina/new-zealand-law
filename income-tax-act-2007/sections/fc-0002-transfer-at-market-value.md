@@ -1,0 +1,14 @@
+# Section FC 2: Transfer at market value
+
+### Market value
+
+- **(1)** The transfer of property under section FC 1(1) is treated as a disposal by the transferor and an acquisition by the transferee at the market value of the item for the transferor.
+  The disposal is treated as occurring on the date of the transaction.
+
+### Date of transfer of estate of deceased person
+
+- **(2)** For property referred to in section FC 1(1)(b), the disposal and acquisition is treated as occurring immediately before the death of the person.
+
+### Exceptions to general rule
+
+- **(3)** Sections FC 3 to FC 6 override this subsection.

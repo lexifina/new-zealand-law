@@ -1,0 +1,59 @@
+# Section HC 25: Foreign-sourced amounts: non-resident trustees
+
+### When this section applies
+
+- **(1)** This section applies when a non-resident trustee derives in an income year a foreign-sourced amount that would be assessable income if derived by a person resident in New Zealand.
+
+### Trustee income
+
+- **(2)** Despite section BD 1(4)(a), (b), and (5)(c) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income), the amount is assessable income of the trustee if, at any time in the income year,—
+
+  - **(a)** a settlor of the trust is a New Zealand resident who is not a transitional resident; or
+
+  - **(b)** the trust is a superannuation fund; or
+
+  - **(c)** the trust is a testamentary trust or an inter vivos trust, of which—
+
+    - **(i)** a trustee is resident in New Zealand; and
+
+    - **(ii)** a settlor died resident in New Zealand (whether or not they died in the income year).
+
+### First exception
+
+- **(3)** Subsection (2) does not apply if—
+
+  - **(a)** the trustee is resident outside New Zealand at all times in the income year; and
+
+  - **(b)** no settlement has been made on the trust after 17 December 1987 and, if an election has been made under section HZ 2 (Trusts that may become complying trusts), the election has not been made by the trustee.
+
+### Second exception
+
+- **(4)** Subsection (2) does not apply if—
+
+  - **(a)** the trustee is resident outside New Zealand at all times in the income year; and
+
+  - **(b)** when a settlement has been made on the trust after 17 December 1987, it was made only by a settlor who is not resident in New Zealand—
+
+    - **(i)** at the date of the settlement; and
+
+    - **(ii)** at any time between 17 December 1987 and the date of settlement.
+
+### Extent to which subsections (3) and (4) apply
+
+- **(5)** Subsections (3) and (4) do not—
+
+  - **(a)** affect a settlor’s income tax liability under the trust rules:
+
+  - **(b)** apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)(a)(ii) and meeting the requirements for a complying trust.
+
+### Treatment of non-resident trustee in other provisions
+
+- **(6)** For the purpose only of calculating the taxable income of a trustee referred to in subsection (2), and not otherwise, the trustee is treated as resident in New Zealand for the purposes of—
+
+  - **(a)** sections EW 9 and EW 11 (which relate to financial arrangements):
+
+  - **(b)** section LJ 2 (Tax credits for foreign income tax):
+
+  - **(c)** section OE 1 (General rules for companies and other persons with branch equivalent tax accounts):
+
+  - **(d)** the international tax rules.

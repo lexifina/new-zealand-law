@@ -1,0 +1,55 @@
+# Schedule 2: Basic tax rates for PAYE income payments
+
+*Made under ss RD 9–RD 11, RD 13, RD 14, RD 17, YA 1*
+
+### A: Salary or wages
+
+## 1: M and ML tax codes: payments for weekly pay periods
+
+The basic tax rate amount for a payment of salary or wages is set by applying the Commissioner’s weekly PAYE table to the amount, using the employee’s tax code, if—
+
+- **(a)** the payment is for a weekly pay period (including the case of section RD 3 applying); and
+
+- **(b)** the employee has notified their employer that the employee’s tax code is M or ML under section 24B(3) of the Tax Administration Act 1994.
+
+## 2: M and ML tax codes: payments for pay periods longer than a week
+
+If an employee has notified their employer that the employee’s tax code is M or ML under section 24B(3) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
+
+- **(a)** **total payment** means the payment of salary or wages to which this clause applies:
+
+- **(b)** **weekly portion of the payment** means the portion of the payment that is attributable to the part of the pay period that is for a week if it is assumed that the payment accrued at a uniform daily rate throughout the pay period:
+
+- **(c)** **weekly PAYE table amount** means the amount that results from applying the Commissioner’s weekly PAYE table to the weekly portion of the payment (described in paragraph (b)) using the employee’s tax code, as if the weekly portion is a payment for a weekly pay period.
+
+## 3: No notification tax code
+
+If an employee’s tax code under section 24B(3) of the Tax Administration Act 1994 is no notification, the basic tax rate amount for a payment of salary or wages is set by applying the rate of 0.45 for each dollar of the payment.
+
+## 4: S tax code
+
+If an employee has notified their employer that the employee’s tax code is S under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.21 for each dollar of the payment.
+
+## 5: SH tax code
+
+If an employee has notified their employer that the employee’s tax code is SH under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.33 for each dollar of the payment.
+
+## 6: ST tax code
+
+If an employee has notified their employer that the employee’s tax code is ST under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.39 for each dollar of the payment.
+
+## 7: CAE or EDW tax code
+
+If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural worker or an election day worker (as applicable) is set by applying the rate of 0.21 for each dollar of the payment.
+
+### B: Extra pays
+
+| *Row* | *Condition* | *Payment rate* |
+| --- | --- | --- |
+| 1 | Rows 2 and 3 do not apply | 0.21 |
+| 2 | Section RD 10(2)(a) or RD 17(2) applies | 0.33 |
+| 3 | Section RD 11(2)(b) or RD 18(3) applies | 0.39 |
+
+| *How to use this table* |
+| --- |
+| Find the applicable condition, in the middle column, in order to find the relevant rate to apply to each dollar of an extra pay, in the right column. |

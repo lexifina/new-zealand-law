@@ -1,0 +1,51 @@
+# Section CD 53: Prevention of double taxation of share cancellation dividends
+
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** a person derives an amount from the cancellation of a share in a company; and
+
+  - **(b)** the amount is income of the person under 1 of the following provisions (the **other rules**):
+
+    - **(i)** section CB 1 (Amounts derived from business); or
+
+    - **(ii)** section CB 3 (Profit-making undertaking or scheme); or
+
+    - **(iii)** section CB 4 (Personal property acquired for purpose of disposal); or
+
+    - **(iv)** section CB 5 (Business of dealing in personal property); or
+
+    - **(v)** any other provision of this Act outside this subpart.
+
+### Treatment of amount
+
+- **(2)** For the purposes of the other rules, the amount derived by the person from the company is treated as if it were reduced, but not below zero, by the amount of any dividend derived by the person in relation to the cancellation, excluding any attached imputation credit or FDP credit.
+
+### Non-taxable dividends
+
+- **(3)** Subsection (2) does not apply to the extent to which—
+
+  - **(a)** the dividend is exempt income of the person under sections CW 9 to CW 11 (which relate to income from equity); and
+
+  - **(b)** section RG 3 (Obligation to pay FDP) does not require the person to withhold FDP from the dividend.
+
+### Subsection (3)(b): formula
+
+- **(4)** For the purposes of subsection (3)(b), the extent to which a person is required to withhold FDP is calculated using the formula—
+
+### Definition of items in formula
+
+- **(5)** In the formula,—
+
+  - **(a)** **FDP withheld** is any FDP that must be withheld from the dividend under section RG 4 (Calculating amount of FDP):
+
+  - **(b)** **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits), that applies for the tax year in which the dividend is paid.
+
+### Relationship of dividend exclusions to other provisions
+
+- **(6)** Subject to subsection (2), the amount derived by the person from the company may be income of the person despite the fact that the amount is excluded from being a dividend by any of sections CD 22 to CD 27.
+
+### Relationship with section FA 3
+
+- **(7)** This section is overridden by section FA 3 (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).

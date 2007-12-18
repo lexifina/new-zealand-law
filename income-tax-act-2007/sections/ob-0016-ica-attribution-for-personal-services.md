@@ -1,0 +1,13 @@
+# Section OB 16: ICA attribution for personal services
+
+### Credit
+
+- **(1)** An ICA company that is not a qualifying company has an imputation credit for an amount equal to 49.25% of the personal services attribution under section GB 29 (Attribution rule: calculation).
+
+### Table reference
+
+- **(2)** The imputation credit in subsection (1) is referred to in table O1: imputation credits, row 14 (attribution for personal services).
+
+### Credit date
+
+- **(3)** The credit date is the last day of the tax year for which the attribution is made.

@@ -1,0 +1,28 @@
+# Section HC 4: Corpus of trust
+
+### Meaning
+
+- **(1)** In the trust rules, **corpus** means an amount that is equal to the market value of a settlement of property on the trust measured at the date of the settlement.
+  Subsection (2) overrides this subsection.
+
+### Settlements excluded from corpus
+
+- **(2)** Corpus does not include an amount equal to the market value of the property settlements described in subsections (3) to (5).
+
+### Settlements on other trusts
+
+- **(3)** A property settlement by a trustee of another trust is excluded from corpus to the extent to which, if the property were distributed to a beneficiary of the other trust, and the beneficiary was resident in New Zealand, the distribution would be beneficiary income or a taxable distribution to that beneficiary.
+
+### Deductions
+
+- **(4)** A property settlement for which the settlor is allowed a deduction is excluded from corpus.
+
+### Income or dividend
+
+- **(5)** A property settlement is excluded from corpus if, but for the fact of the settlement,—
+
+  - **(a)** it would be income of the settlor; or
+
+  - **(b)** it would be a dividend liable to a foreign dividend payment (FDP) under section RG 2 (Foreign dividends); or
+
+  - **(c)** it would fall under paragraph (a) or (b) if the settlor were resident in New Zealand at the time of the settlement.

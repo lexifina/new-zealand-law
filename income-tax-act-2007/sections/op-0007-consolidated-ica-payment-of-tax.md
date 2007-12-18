@@ -1,0 +1,36 @@
+# Section OP 7: Consolidated ICA payment of tax
+
+### Credit
+
+- **(1)** A consolidated imputation group has an imputation credit for a payment of income tax.
+  Subsection (3) overrides this subsection.
+
+### Table reference
+
+- **(2)** The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 2 (payment of tax).
+
+### No credit
+
+- **(3)** A consolidated imputation group does not have an imputation credit for an amount of—
+
+  - **(a)** income tax paid as a trustee, unless paid on category A income; or
+
+  - **(b)** a transfer from a tax pooling account to a tax account with the Commissioner; or
+
+  - **(c)** income tax paid on income derived by a company that is not an imputation credit account (ICA) company; or
+
+  - **(d)** income tax paid by a life insurer subject to section EY 48 (Non-resident life insurers with life insurance policies in New Zealand) to satisfy the tax year’s policyholder base income tax liability; or
+
+  - **(e)** income tax paid under section LE 1 (Tax credits for imputation credits) by crediting an imputation credit; or
+
+  - **(f)** income tax paid under section LF 1 (Tax credits for FDP credits) by crediting a foreign dividend payment (FDP) credit; or
+
+  - **(g)** income tax paid by crediting an amount under subpart LP (Tax credits for supplementary dividends); or
+
+  - **(h)** further income tax applied under section OB 65 or OB 66 (which relate to further income tax) to pay income tax or provisional tax; or
+
+  - **(i)** income tax paid by crediting further income tax under section OB 69(3) (Further income tax paid satisfying liability for income tax).
+
+### Credit date
+
+- **(4)** The credit date is the day the tax is paid.

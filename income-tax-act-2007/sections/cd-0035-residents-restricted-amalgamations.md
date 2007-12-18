@@ -1,0 +1,7 @@
+# Section CD 35: Resident’s restricted amalgamations
+
+An amount derived by an amalgamated company on a resident’s restricted amalgamation from an amalgamating company that ends its existence on the amalgamation is not a dividend if it arises from—
+
+- **(a)** the amalgamated company acquiring property of the amalgamating company; or
+
+- **(b)** the amalgamated company being relieved of an obligation owed to the amalgamating company.

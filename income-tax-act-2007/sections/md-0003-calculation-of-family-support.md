@@ -1,0 +1,49 @@
+# Section MD 3: Calculation of family support
+
+### Entitlement
+
+- **(1)** A person who qualifies under section MC 2 (Who qualifies for entitlements under family scheme?) is entitled to an amount of family support calculated using the formula in subsection (2).
+
+### Formula
+
+- **(2)** The formula is—
+
+### Definition of items in formula
+
+- **(3)** The items in the formula are defined in subsections (4) and (5).
+
+### Prescribed amount
+
+- **(4)** **Prescribed amount** is the sum of the following amounts:
+
+  - **(a)** for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
+
+    - **(i)** $4,264, if the child is younger than 16:
+
+    - **(ii)** $4,940, if the child is 16 or older:
+
+    - **(iii)** a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
+
+  - **(b)** for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
+
+    - **(i)** $2,964, if the child is younger than 13:
+
+    - **(ii)** $3,380, if the child is 13, 14, or 15:
+
+    - **(iii)** $4,420, if the child is 16 or older:
+
+    - **(iv)** a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
+
+    - **(v)** a weighted average of the amounts in subparagraphs (ii) and (iii) that reflects the proportion of the entitlement period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period.
+
+### Days
+
+- **(5)** **Days** is the number of days in the entitlement period.
+
+### Order in Council increasing amount
+
+- **(6)** In subsection (4)(a)(i) and (ii), and (b)(i) to (iii), the amount referred to may be increased as prescribed by the Governor-General by Order in Council under section MF 7 (Orders in Council).
+
+### When another person cares for dependent child
+
+- **(7)** Family support must be reduced in proportion to the time in the entitlement period that a dependent child spends in the exclusive care of another person who qualifies under section MC 2.

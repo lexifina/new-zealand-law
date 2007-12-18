@@ -1,0 +1,19 @@
+# Section RC 11: Calculating amount of instalment using GST ratio
+
+### Calculation
+
+- **(1)** For a person who uses a GST ratio, the amount of provisional tax payable on an instalment date for a tax year is calculated using the formula—
+
+> GST ratio for tax year × total taxable supplies.
+
+### Definition of item in formula
+
+- **(2)** In the formula, **total taxable supplies** is the amount of the person’s total taxable supplies in the taxable period that matches the instalment period.
+
+### Taxable supplies when person pays on monthly basis
+
+- **(3)** For the purposes of subsection (1), a person who pays GST on a 1-month cycle under section 15 of the Goods and Services Tax Act 1985 must apply the GST ratio to the sum of their taxable supplies in the current taxable period and the preceding taxable period, that is, the taxable supplies in the 2-month period matching the instalment period.
+
+### Modification
+
+- **(4)** Section RZ 4 (GST ratio method: 2008–09 and 2009–10 income years) modifies this section.

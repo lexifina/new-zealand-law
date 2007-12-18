@@ -1,0 +1,33 @@
+# Section EE 6: What is depreciable property?
+
+### Description
+
+- **(1)** **Depreciable property** is property that, in normal circumstances, might reasonably be expected to decline in value while it is used or available for use—
+
+  - **(a)** in deriving assessable income; or
+
+  - **(b)** in carrying on a business for the purpose of deriving assessable income.
+
+  Subsections (2) to (4) expand on this subsection.
+
+### Property: tangible
+
+- **(2)** An item of tangible property is depreciable property if—
+
+  - **(a)** it is described by subsection (1); and
+
+  - **(b)** it is not described by section EE 7.
+
+### Property: intangible
+
+- **(3)** An item of intangible property is depreciable property if—
+
+  - **(a)** it is within the definition of **depreciable intangible property**; and
+
+  - **(b)** it is described by subsection (1); and
+
+  - **(c)** it is not described by section EE 7.
+
+### Property: geothermal wells
+
+- **(4)** For the purposes of this subpart, a person who owns a geothermal well is, for the geothermal energy proving period, treated as acquiring the well as property that declines in value and is to be available for use in carrying on a business for the purpose of deriving assessable income.

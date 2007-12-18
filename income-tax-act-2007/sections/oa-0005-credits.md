@@ -1,0 +1,97 @@
+# Section OA 5: Credits
+
+### What this section does
+
+- **(1)** This section defines the credits that arise under this Part in a memorandum account.
+
+### Imputation credits
+
+- **(2)** A credit is an **imputation credit** if it is an amount—
+
+  - **(a)** set out in any of sections OA 7, OB 4 to OB 29, and OP 7 to OP 27:
+
+  - **(b)** described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups.
+
+### FDP credits
+
+- **(3)** A credit is an **FDP credit** if it is an amount—
+
+  - **(a)** set out in any of sections OA 7, OC 6 to OC 12, and OP 56 to OP 63:
+
+  - **(b)** described in a row of table O3:
+    FDP credits or table O21:
+    FDP credits of consolidated FDP groups.
+
+### CTR credits
+
+- **(4)** A credit is a **CTR credit** if it is an amount—
+
+  - **(a)** set out in any of sections OA 7, OD 5 to OD 9, and OP 81 to OP 86:
+
+  - **(b)** described in a row of table O5:
+    CTR credits or table O23:
+    CTR credits of consolidated groups.
+
+### Branch equivalent tax credits
+
+- **(5)** A credit is a **branch equivalent tax credit** if it is an amount,—
+
+  - **(a)** for a branch equivalent tax account (BETA) company,—
+
+    - **(i)** set out in any of sections OA 7 and OE 6 to OE 11:
+
+    - **(ii)** described in a row of table O7: branch equivalent tax credits:
+
+  - **(b)** for a BETA person,—
+
+    - **(i)** set out in section OA 7 or OE 19:
+
+    - **(ii)** described in a row of table O9: person’s branch equivalent tax credits:
+
+  - **(c)** for a consolidated BETA group,—
+
+    - **(i)** set out in any of sections OA 7 and OP 100 to OP 104:
+
+    - **(ii)** described in a row of table O25: branch equivalent tax credits of consolidated BETA groups.
+
+### ASC credits
+
+- **(6)** A credit is an **ASC credit** if it is an amount—
+
+  - **(a)** set out in section OA 7 or OF 4:
+
+  - **(b)** described in a row of table O11:
+    ASC credits.
+
+### Policyholder credits
+
+- **(7)** A credit is a **policyholder credit** if it is an amount,—
+
+  - **(a)** for a policyholder credit account (PCA) company,—
+
+    - **(i)** set out in any of sections OA 7 and OJ 3 to OJ 7:
+
+    - **(ii)** described in a row of table O13: policyholder credits:
+
+  - **(b)** for a PCA person,—
+
+    - **(i)** set out in any of sections OA 7, OJ 14, and OJ 15:
+
+    - **(ii)** described in a row of table O15: person’s policyholder credits:
+
+  - **(c)** for a consolidated group with a policyholder credit account,—
+
+    - **(i)** set out in any of sections OA 7 and OP 110 to OP 114:
+
+    - **(ii)** described in a row of table O27: policyholder credits of consolidated groups.
+
+### Maori authority credits
+
+- **(8)** A credit is a **Maori authority credit** if it is an amount—
+
+  - **(a)** set out in any of sections OA 7 and OK 2 to OK 9:
+
+  - **(b)** described in a row of table O17:
+    Maori authority credits.
+
+*Defined in this Act: consolidated FDP group*

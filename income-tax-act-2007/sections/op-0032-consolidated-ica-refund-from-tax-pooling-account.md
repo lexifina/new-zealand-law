@@ -1,0 +1,24 @@
+# Section OP 32: Consolidated ICA refund from tax pooling account
+
+### When this section applies
+
+- **(1)** This section applies in a tax year when a consolidated imputation group pays an intermediary an amount that gives rise to an imputation credit under sections OP 8 and OP 9, and the amount is later refunded by the intermediary from the tax pooling account.
+
+### Debit
+
+- **(2)** The consolidated imputation group has an imputation debit for the tax year for the amount of the refund.
+
+### Table references
+
+- **(3)** The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 3 (deposit in tax pooling account) or row 4 (transfer from tax pooling account).
+  The imputation debit in subsection (2) is referred to in table O20: imputation debits of consolidated imputation groups, row 6 (refund from tax pooling account).
+
+### Debit date
+
+- **(4)** The debit date for the debit is—
+
+  - **(a)** the last day of the previous tax year to the extent of the amount of the debit that is no more than the credit balance in the imputation credit account on that date:
+
+  - **(b)** the day the refund is made to the extent of the remaining amount of the debit that is no more than the credit balance in the imputation credit account on the day of refund:
+
+  - **(c)** the last day of the previous tax year for the remainder of the imputation debit.

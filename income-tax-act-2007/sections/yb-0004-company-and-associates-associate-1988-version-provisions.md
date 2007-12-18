@@ -1,0 +1,17 @@
+# Section YB 4: Company and associate’s associate: 1988 version provisions
+
+### Company and associate’s associate
+
+- **(1)** A company and a person are associated persons if the person is associated with another person who is associated, other than under this section, with the company.
+
+### Exception for international tax rules
+
+- **(2)** In the international tax rules, except sections CD 45 to CD 52 and CZ 10 (which relate to calculation of attributed repatriation dividends), 2 companies are not associated persons if 1, but not both, is a non-resident.
+
+### Application: 1988 version provisions
+
+- **(3)** This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+
+### Meaning of associated
+
+- **(4)** In this section, the term **associated** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).

@@ -1,0 +1,41 @@
+# Section LC 4: Tax credits for transitional circumstances
+
+### When this section applies
+
+- **(1)** This section applies in a tax year to a person who is engaged in full-time work other than a person who—
+
+  - **(a)** is a child younger than 18, other than a child older than 15 who has stopped going to a school of any of the kinds referred to in section LC 3(1)(b):
+
+  - **(b)** is treated under section YD 1 (Residence of natural persons) as not resident in New Zealand throughout the tax year:
+
+  - **(c)** has a tax credit for the tax year under subpart MB (Adjustment of net income for family scheme):
+
+  - **(d)** is throughout the tax year, the spouse, civil union partner, or de facto partner of a person who has a tax credit for the tax year under subpart MB.
+
+### Amount of credit
+
+- **(2)** The person has a tax credit equal to an amount calculated using the formula—
+
+### Definition of items in formula
+
+- **(3)** In the formula in subsection (2),—
+
+  - **(a)** **person’s net income** is—
+
+    - **(i)** $728, if the net income of the person for the tax year is less than $6,241; or
+
+    - **(ii)** an amount calculated using the formula in subsection (4), if the net income of the person for the tax year is $6,241 or more:
+
+  - **(b)** **weekly periods** is the number of periods of 1 week for which the person is engaged in full-time work.
+
+### Formula
+
+- **(4)** The formula referred to in subsection (3)(a)(ii) is—
+
+> $728 &#8722; ((person’s net income &#8722; $6,240) × 0.020).
+
+### Definition of item in formula
+
+- **(5)** In the formula in subsection (4), **person’s net income** means the person’s net income for the tax year in complete dollars.
+
+*Defined in this Act: engaged in fulltime work*

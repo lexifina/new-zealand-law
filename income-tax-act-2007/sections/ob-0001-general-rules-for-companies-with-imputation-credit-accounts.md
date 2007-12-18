@@ -1,0 +1,36 @@
+# Section OB 1: General rules for companies with imputation credit accounts
+
+### New Zealand resident
+
+- **(1)** A company that is resident in New Zealand (the **imputation credit account (ICA) company**) must establish and maintain an imputation credit account for a tax year.
+  Subsections (2) and (3) override this subsection.
+
+### Exclusions
+
+- **(2)** A company that is resident in New Zealand is excluded from being an ICA company if it is—
+
+  - **(a)** a company that—
+
+    - **(i)** is also resident in another country, except for a company referred to in subsection (3); or
+
+    - **(ii)** is acting in the capacity of trustee, not being a company that is a trustee, of a group investment fund to which paragraph (c) of the definition of **company** in YA 1 (Definitions) applies; or
+
+    - **(iii)** has a constitution that prohibits a distribution to a shareholder; or
+
+    - **(iv)** derives only exempt income other than income exempt under sections CW 9 to CW 11 (which relate to income from equity); or
+
+    - **(v)** under a double tax agreement, is treated as not being resident in New Zealand; or
+
+  - **(b)** a Maori authority; or
+
+  - **(c)** a local authority; or
+
+  - **(d)** a Crown Research Institute; or
+
+  - **(e)** a subsidiary of the Accident Compensation Corporation affected by section 266 of the Injury Prevention, Rehabilitation, and Compensation Act 2001, or section 334(1) of the Accident Insurance Act 1998; or
+
+  - **(f)** a portfolio tax rate entity.
+
+### Exception to subsection (2): Australian resident
+
+- **(3)** Despite being excluded under subsection (2)(a)(i) and (v), a company that is resident in Australia may choose to be an Australian ICA company if it meets the requirements of section OB 2.

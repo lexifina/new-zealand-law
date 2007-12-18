@@ -1,0 +1,17 @@
+# Section LZ 7: Maximum amount of credit under section LZ 6
+
+### Maximum amount: 1 person
+
+- **(1)** If only 1 person has provided the loan secured by a home vendor mortgage, the maximum amount of tax credit that the person is entitled to under section LZ 6 in a tax year is $500.
+
+### Maximum amount: 2 or more persons
+
+- **(2)** When 2 or more persons have provided the loan secured by a home vendor mortgage, for each person who has provided the loan, the maximum amount of tax credit under section LZ 6 in a tax year is calculated using the formula—
+
+### Definition of items in formula
+
+- **(3)** In the formula,—
+
+  - **(a)** **loan provided** is the amount of the loan provided by the persons:
+
+  - **(b)** **loan secured** is the total amount of the loan secured by the home vendor mortgage.

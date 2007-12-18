@@ -1,0 +1,23 @@
+# Section LC 6: Tax credits for housekeeping
+
+### Amount of credit
+
+- **(1)** A person who makes housekeeping payments in a tax year for the services of a housekeeper and who meets the requirements of section 41A of the Tax Administration Act 1994, has a tax credit equal to the lesser of—
+
+  - **(a)** $310; and
+
+  - **(b)** an amount calculated using the formula in subsection (2).
+
+### Formula
+
+- **(2)** The formula referred to in subsection (1)(b) is—
+
+> housekeeping payments × 0.33.
+
+### Definition of item in formula
+
+- **(3)** In the formula, **housekeeping payments** is the amount of housekeeping payments that the person makes during the tax year in complete dollars.
+
+### Refundable credits
+
+- **(4)** A credit under this section is a refundable tax credit under section LA 7 (Remaining refundable credits: family scheme income) and excluded from the application of sections LA 2 to LA 6 (which relate to a person’s income tax liability).

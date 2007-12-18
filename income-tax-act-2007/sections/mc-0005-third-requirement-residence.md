@@ -1,0 +1,19 @@
+# Section MC 5: Third requirement: residence
+
+### Third requirement
+
+- **(1)** The third requirement is that the person referred to in section MC 2 and child referred to in section MC 4 meets the residence requirements of subsections (2) and (3).
+
+### When person meets residence requirements
+
+- **(2)** The person meets the residence requirements of subsection (1) if the person—
+
+  - **(a)** is a New Zealand resident who has been both resident and present in New Zealand for a continuous period of 12 months at any time, and is tax resident and resident in New Zealand on the date on which a tax credit arises under section MD 1 (Family assistance credit) or ME 1 (Family tax credit); and
+
+  - **(b)** is not a transitional resident, and has not made an election under section HR 8(4) (Transitional residents), and is not the spouse, civil union partner, or de facto partner of a transitional resident.
+
+### When child meets residence requirements
+
+- **(3)** The child meets the residence requirements of subsection (1) if the child is both resident and present in New Zealand for the entitlement period.
+
+*Defined in this Act: resident*

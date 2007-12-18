@@ -1,0 +1,52 @@
+# Section OC 18: FDPA transfer to imputation credit account
+
+### Election
+
+- **(1)** An FDPA company may choose for a tax year to transfer some or all of a closing credit balance in the company’s FDP account to the imputation credit account of—
+
+  - **(a)** the company; or
+
+  - **(b)** an imputation group of which the company is part.
+
+### Debit and credit
+
+- **(2)** The amount transferred is—
+
+  - **(a)** an FDP debit in the company’s FDP account; and
+
+  - **(b)** an imputation credit under, as applicable,—
+
+    - **(i)** section OB 12 (ICA transfer from FDP account) in the company’s imputation credit account; or
+
+    - **(ii)** section OP 18 (Consolidated ICA transfer from group company’s FDP account) in the imputation credit account of the consolidated imputation group.
+
+### Table references
+
+- **(3)** The table references are as follows:
+
+  - **(a)** the FDP debit in subsection (2)(a) is referred to in table O4:
+    FDP debits, row 7 (transfer to imputation credit account):
+
+  - **(b)** the imputation credit in subsection (2)(b)(i) is referred to in table O1: imputation credits, row 10 (transfer from FDP account):
+
+  - **(c)** the imputation credit in subsection (2)(b)(ii) is referred to in table O19: imputation credits of consolidated imputation groups, row 13 (transfer from group company’s FDP account).
+
+### Method of election
+
+- **(4)** The company makes the election by recording the credit balance transferred as—
+
+  - **(a)** a debit in the company’s FDP account; and
+
+  - **(b)** a credit in the imputation credit account of—
+
+    - **(i)** the company; or
+
+    - **(ii)** the imputation group.
+
+### CTR companies
+
+- **(5)** Despite subsection (1), an FDPA company that is also a CTR company may not choose to make the transfer.
+
+### Debit date
+
+- **(6)** The debit date is the last day of the tax year.

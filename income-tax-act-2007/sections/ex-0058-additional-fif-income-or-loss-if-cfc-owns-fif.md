@@ -1,0 +1,45 @@
+# Section EX 58: Additional FIF income or loss if CFC owns FIF
+
+### Application of this section
+
+- **(1)** This section applies when—
+
+  - **(a)** a person has an income interest of 10% or more in a CFC for an accounting period under sections EX 8 to EX 17; and
+
+  - **(b)** because section EX 21(33) applies, FIF income and FIF loss is not taken into account in calculating the branch equivalent income or loss of the CFC for the period for the person.
+
+### Calculation of FIF income or loss
+
+- **(2)** The person instead has FIF income or loss, for the income year in which the period ends, calculated using the formula—
+
+> income interest × CFC’s FIF income or loss.
+
+### Definition of items in formula
+
+- **(3)** In the formula,—
+
+  - **(a)** **income interest** is the person’s income interest in the CFC for the period under sections EX 8 to EX 13:
+
+  - **(b)** **CFC’s FIF income or loss** is the CFC’s FIF income or loss for the period calculated under subsections (4) and (5).
+
+### Application of FIF rules to choice of method
+
+- **(4)** The person must—
+
+  - **(a)** choose, under sections EX 44 to EX 48, the calculation method for calculating the CFC’s FIF income or loss; and
+
+  - **(b)** otherwise apply the calculation rules in sections EX 44 to EX 61 as if the person directly held the attributing interest; and
+
+  - **(c)** apply the FIF loss ring-fencing rules in section DN 8 (Ring-fencing cap on deduction: branch equivalent method) as if the person directly held the attributing interest.
+
+### Exclusion of policyholders’ entitlements
+
+- **(5)** Despite subsection (4), the CFC’s FIF income or loss does not include any amount actuarially determined to be attributable to policyholders in the CFC or another company as a result of applying section EX 21(25) and (26) to the CFC.
+
+### Unqualified grey list CFCs
+
+- **(6)** This section applies whether or not the CFC is an unqualified grey list CFC under section EX 22 for the period.
+
+### Disclosure restrictions on grey list CFCs
+
+- **(7)** No FIF income or loss arises under this section to the extent to which section EZ 31 (Disclosure restrictions on grey list CFCs before 2011–12) applies.

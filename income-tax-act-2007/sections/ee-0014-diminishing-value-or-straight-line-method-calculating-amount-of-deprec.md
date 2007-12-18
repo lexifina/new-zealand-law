@@ -1,0 +1,9 @@
+# Section EE 14: Diminishing value or straight-line method: calculating amount of depreciation loss
+
+### Most depreciable property
+
+- **(1)** The amount of depreciation loss that the person has for an income year for an item of depreciable property is the lesser of the amounts dealt with in sections EE 15 and EE 16.
+
+### Exclusion: petroleum-related depreciable property
+
+- **(2)** The amount of depreciation loss that the person has for an income year for an item of petroleum-related depreciable property is the lesser of the amounts dealt with in sections EE 15 and EE 17.

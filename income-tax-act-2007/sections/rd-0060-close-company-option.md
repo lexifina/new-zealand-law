@@ -1,0 +1,38 @@
+# Section RD 60: Close company option
+
+### When this section applies
+
+- **(1)** This section applies in an income year when an employer that is a close company provides a fringe benefit to a shareholder-employee if, in the preceding income year,—
+
+  - **(a)** the gross amounts of tax for both PAYE income payments and employer’s superannuation contributions for the tax year were no more than $100,000; or
+
+  - **(b)** the employer did not employ any employees.
+
+### Income year basis
+
+- **(2)** The employer may choose to pay their FBT liability on an income year basis, informing the Commissioner of their decision in writing or by telephone no later than—
+
+  - **(a)** the last day of the first quarter of the relevant income year; or
+
+  - **(b)** the last day of the quarter in which the employer first starts employing employees, if subsection (1)(b) applies.
+
+### Rate or calculation
+
+- **(3)** The employer must pay FBT on the taxable value of fringe benefits in the income year in which they make their election and in later income years either—
+
+  - **(a)** at the rate of 64% of the taxable value of a fringe benefit; or
+
+  - **(b)** by calculating for the relevant income year the total pay of each employee under sections RD 50 and RD 53.
+
+### Replacing rate with calculated liability
+
+- **(4)** Despite subsection (3), the employer may ask the Commissioner to replace the FBT liability determined under subsection (3)(a) with a calculation under subsection (3)(b).
+  The employer must provide the information necessary for the calculation.
+
+### Part-periods
+
+- **(5)** If an income year for which an employer chooses to pay FBT on an income year basis does not start on the same day as the first day of a quarter, the employer must treat the period between the first day of the quarter in which the first day of the income year falls and the first day of the income year as if it were a quarter.
+
+### More than 1 business
+
+- **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax referred to in subsection (1) must be aggregated.

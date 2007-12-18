@@ -1,0 +1,47 @@
+# Section IA 2: Tax losses
+
+### What is a tax loss?
+
+- **(1)** A person’s tax loss for a tax year is found by adding together the amounts referred to in subsections (2) to (4).
+
+### Loss balances carried forward
+
+- **(2)** If the person has a loss balance carried forward to the tax year, the amount is included in their tax loss for the tax year to the extent to which it is not subtracted from their net income for the tax year.
+
+### Net losses
+
+- **(3)** If the person has a net loss under section BC 4 (Net income and net loss) for the tax year, the amount is a tax loss component included in their tax loss for the tax year.
+
+### Additional amounts
+
+- **(4)** If the person is described in 1 or more of the following paragraphs and has the amount described in the paragraph, the amount is included as a tax loss component in their tax loss for the tax year:
+
+  - **(a)** a member fund that incurs excess expenditure:
+
+    - **(i)** the amount that is included in the tax loss under section DV 5(4)(b) (Investment funds: transfer of expenditure to master funds); and
+
+    - **(ii)** the amount that the fund chooses under section DV 7(2) (Carry forward of expenditure) to treat as an amount added to the tax loss under this section:
+
+  - **(b)** a person whose imputation credits are included in their annual gross income for the tax year: the amount of converted imputation credits arising under section LE 1 (Tax credits for imputation credits) for the tax year:
+
+  - **(c)** a person who has an unallocated deduction for the payment of a supplementary dividend in the corresponding income year: the amount referred to in section LP 10 (Limitation on deductions) for the tax year:
+
+  - **(d)** a company (**company A**) if an Australian ICA company has chosen under section OB 69(5) (Further income tax paid satisfying liability for income tax) to have a payment treated as a tax loss component of company A: the payment referred to in section OB 69(5) for the tax year:
+
+  - **(e)** a person who has an unused attributed controlled foreign company (CFC) net loss for the corresponding income year: the amount referred to in section IQ 2(3) (Ring-fencing cap on attributed CFC net losses) for the corresponding income year:
+
+  - **(f)** a person who has an unused foreign investment fund (FIF) net loss for the corresponding income year: the amount referred to in section IQ 3 (Ring-fencing cap on FIF net losses) for the corresponding income year:
+
+  - **(g)** a person with a specified activity net loss for the corresponding income year: the amount referred to in section IZ 1(1) (Use of specified activity net losses) for the corresponding income year.
+
+### Ring-fenced amounts
+
+- **(5)** This section, and sections IA 3 and IA 4, do not apply to the amounts referred to in section IA 7, which are subject to particular rules in other Parts or subparts that limit the way in which a person may use them.
+
+### Exclusion: net losses from schedular income
+
+- **(6)** When a person with a schedular income tax liability for a tax year has an amount that would be a net loss for the tax year, if their only income for the tax year were schedular income, the amount is not a net loss under subsection (3) that is included in a tax loss for the tax year.
+
+### Meaning of tax loss component
+
+- **(7)** For the purposes of this Part, a **tax loss component** means an amount included in a tax loss for a tax year under subsection (3) or (4).

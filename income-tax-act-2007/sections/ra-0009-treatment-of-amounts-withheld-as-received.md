@@ -1,0 +1,19 @@
+# Section RA 9: Treatment of amounts withheld as received
+
+### Payments treated as received or derived
+
+- **(1)** An amount withheld from a payment under this Part, unless a provision in this Part states otherwise,—
+
+  - **(a)** is treated as received—
+
+    - **(i)** by the person to whom the payment is made; and
+
+    - **(ii)** at the time the payment is made; and
+
+  - **(b)** is treated for the purposes of this Act as derived by the person at the same time and in the same way as they derive the payment from which the amount is withheld; and
+
+  - **(c)** includes a combined tax and earner-related payment.
+
+### Exclusion
+
+- **(2)** Subsection (1) does not apply to a replacement payment under a share-lending arrangement.

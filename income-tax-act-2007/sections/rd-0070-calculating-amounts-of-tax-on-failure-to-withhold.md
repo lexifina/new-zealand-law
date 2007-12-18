@@ -1,0 +1,21 @@
+# Section RD 70: Calculating amounts of tax on failure to withhold
+
+### When this section applies
+
+- **(1)** This section applies if an employer or PAYE intermediary does not withhold an amount of tax for an employer’s superannuation contribution under section RD 65(3).
+
+### Calculation of amount of tax
+
+- **(2)** The amount of tax is calculated using the formula—
+
+### Definition of items in formula
+
+- **(3)** In the formula,—
+
+  - **(a)** **tax rate** is the basic rate set out in schedule 1, part D (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) at the time the contribution was made:
+
+  - **(b)** **contribution to fund** is the amount of the contribution received by the superannuation fund excluding the amount of tax:
+
+  - **(c)** **tax already paid** is any amount of tax for the contribution that has already been paid.
+
+*Defined in this Act: basic rate*

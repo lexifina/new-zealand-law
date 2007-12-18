@@ -1,0 +1,51 @@
+# Section HC 15: Taxable distributions from non-complying and foreign trusts
+
+### When subsection (2) applies
+
+- **(1)** Subsection (2) applies for a trust that is a non-complying trust at the time a distribution to a beneficiary is made.
+
+### Taxable distributions: non-complying trusts
+
+- **(2)** The distribution is a **taxable distribution** to the extent to which it is not a distribution of—
+
+  - **(a)** beneficiary income; or
+
+  - **(b)** a part of the corpus of the trust; or
+
+  - **(c)** a payment or a transaction that represents a distribution of the corpus of the trust.
+
+### When subsection (4) applies
+
+- **(3)** Subsection (4) applies for a trust that is a foreign trust at the time a distribution to a beneficiary is made.
+
+### Taxable distributions: foreign trusts
+
+- **(4)** The distribution is a **taxable distribution** to the extent to which it is not a distribution of—
+
+  - **(a)** beneficiary income; or
+
+  - **(b)** a part of the corpus of the trust; or
+
+  - **(c)** a profit from the realisation of a capital asset or another capital gain; or
+
+  - **(d)** a payment or a transaction that represents a distribution of either the corpus of the trust referred to in paragraph (b) or a capital gain referred to in paragraph (c).
+
+### Determining amount of gain
+
+- **(5)** For the purposes of subsection (4)(c),—
+
+  - **(a)** the profit does not include—
+
+    - **(i)** a gain that must be taken into account for the purposes of determining an income tax liability; or
+
+    - **(ii)** a capital gain derived by the trustee through a transaction or series of transactions between the trustee and a person associated with them under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act, excluding the 1973 and 1990 version provisions, or the 1988 version provisions:
+
+  - **(b)** the amount of the profit is determined after subtracting any capital loss that the trustee incurs in the income year in which the amount was derived.
+
+### Amounts not subject to ordering rule
+
+- **(6)** To the extent to which a distribution is made from a trust that is not a complying trust by disposing of property at less than market value or providing services to a beneficiary at less than market value, the distribution is a taxable distribution and is not subject to the ordering rule in section HC 16.
+
+### Inadequate records
+
+- **(7)** If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under section HC 16, the distribution is a taxable distribution.

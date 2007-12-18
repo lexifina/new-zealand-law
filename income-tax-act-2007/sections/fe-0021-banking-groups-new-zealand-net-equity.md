@@ -1,0 +1,143 @@
+# Section FE 21: Banking group’s New Zealand net equity
+
+### Formula
+
+- **(1)** A reporting bank must calculate the New Zealand net equity of its New Zealand banking group for an income year using the formula—
+
+> equity value &#8722; adjustments 1 to 11.
+
+### Definition of items in formula
+
+- **(2)** The items in the formula are defined in subsections (3) to (14).
+
+### Equity value
+
+- **(3)** **Equity value** is the total financial value of—
+
+  - **(a)** the shareholders’ equity for the group; and
+
+  - **(b)** the branch equity relating to fixed establishments of the group; and
+
+  - **(c)** any shares issued by a member of the group whose value is not included under paragraph (a) or (b); and
+
+  - **(d)** any financial arrangement that is a loan or provision of funds—
+
+    - **(i)** that is not taken into account in calculating the group’s funding debt for the tax year corresponding to the income year; and
+
+    - **(ii)** that is made by a non-resident who is not a member of the New Zealand banking group or associated with a member of the group under the parts of subpart YB (Associated persons and nominees) that apply for the purposes of the whole Act, excluding the 1973, 1988, and 1990 version provisions; and
+
+    - **(iii)** that is made to a member of the group; and
+
+    - **(iv)** that does not give rise to interest expenditure other than as a result of a fluctuation in the value of a currency of a country relative to the value of a currency of another country; and
+
+    - **(v)** whose value is not included under paragraph (a) or (b); and
+
+    - **(vi)** that does not relate to a supply of goods or services; and
+
+  - **(e)** an instrument specified by the Governor-General by Order in Council under section FE 24 as included in equity value, but excluding an instrument specified under that section as not being an item of equity value.
+
+### Fixed-rate shares
+
+- **(4)** **Adjustment 1** is the financial value of fixed-rate shares that are—
+
+  - **(a)** issued by a member of the group on or after 1 January 2005, or before that date if the measurement period starts on or after 1 January 2010; and
+
+  - **(b)** owned by a person resident in New Zealand; and
+
+  - **(c)** included in equity value under subsection (3).
+
+### Tax debts
+
+- **(5)** **Adjustment 2** is the financial value of a tax debt that is a financial arrangement—
+
+  - **(a)** included in equity value under subsection (3)(a) to (c); and
+
+  - **(b)** in relation to which a member of the group is allowed a deduction for the corresponding tax year for interest to which any of sections DB 6 to DB 8 (which relate to interest expenditure) applies.
+
+### Policyholder liabilities and retained profits
+
+- **(6)** **Adjustment 3** is the financial value of unvested policyholder benefit liabilities and policyholder retained profits included in equity value under subsection (3).
+
+### Intangible assets
+
+- **(7)** **Adjustment 4** is the financial value of intangible assets, but does not include the value of—
+
+  - **(a)** the goodwill of a business that is not a banking, financing, leasing, or life insurance business—
+
+    - **(i)** acquired from a person who, at the time of acquisition, is not associated under subpart YB with a member of the group; or
+
+    - **(ii)** relating to an entity that is acquired from a person who is not associated under subpart YB with a member of the group:
+
+  - **(b)** a film or film right:
+
+  - **(c)** property that is depreciable property or is expected to become depreciable property.
+
+### Capital gains
+
+- **(8)** **Adjustment 5** is the total amount of capital gain arising for the 2004–05 income year or a later income year from a transfer of an intangible asset between a member of the group and a person who is associated under subpart YB with a member of the group.
+
+### Asset revaluation reserves
+
+- **(9)** **Adjustment 6** is the financial value of revaluation reserves included in equity value under subsection (3).
+
+### Future tax benefits
+
+- **(10)** **Adjustment 7** is the financial value of net future tax benefits included in equity value under subsection (3) that arise from—
+
+  - **(a)** a tax loss for the tax year corresponding to the income year referred to in subsection (1):
+
+  - **(b)** a loss balance carried forward from an earlier tax year:
+
+  - **(c)** a timing or temporary difference to the extent to which the item giving rise to the difference would contribute to the amount of a tax loss for the tax year corresponding to the income year referred to in subsection (1) if allowed as a deduction.
+
+### Prudential deductions
+
+- **(11)** **Adjustment 8** is the financial value of a credit enhancement or advance that is, for the purposes of the Capital Adequacy Framework described in section FE 20(2),—
+
+  - **(a)** a credit enhancement that a member of the group provides to—
+
+    - **(i)** an associated funds management and securitisation scheme of a non-member:
+
+    - **(ii)** an affiliated insurance group that is a non-member when the credit has not been expensed:
+
+  - **(b)** an advance by a member of the group of a capital nature to a connected person who is a non-member.
+
+### Offshore assets
+
+- **(12)** **Adjustment 9** is the financial value of shares in a non-resident company that—
+
+  - **(a)** are held by—
+
+    - **(i)** a member or potential member of the group; or
+
+    - **(ii)** a company resident in New Zealand in which a member or potential member of the group holds a direct voting interest of 10% or more and that, in the income year, pays to the member or potential member a dividend to which a conduit tax relief (CTR) credit is attached; and
+
+  - **(b)** are not interests in a foreign investment fund (FIF) for which the FIF income or FIF loss is calculated using the comparative value method, the deemed rate of return method, the fair dividend rate method, or the cost method; and
+
+  - **(c)** are not shares in a grey list company that—
+
+    - **(i)** are listed on the official list of a recognised exchange; and
+
+    - **(ii)** are revenue account property; and
+
+    - **(iii)** would not be a sufficient interest in the company if the class of shares were the only class of share issued by the company.
+
+### Cross holdings
+
+- **(13)** **Adjustment 10** is the financial value of—
+
+  - **(a)** interests included in equity value under subsection (3) held by a person who—
+
+    - **(i)** is not a member of the group because of an exclusion under section FE 35; and
+
+    - **(ii)** is resident in New Zealand or holds the interest through a fixed establishment in New Zealand:
+
+  - **(b)** shares in or loans (other than on an arm’s length basis) to a person who is not a member of the group because of an exclusion under section FE 35.
+
+### Notional offshore investments
+
+- **(14)** **Adjustment 11** is the amount of notional offshore investment for the group for the income year under section FE 22.
+
+### Components of adjustment items counted once
+
+- **(15)** For the purposes of this section, if a component of an item described in adjustments 1 to 10 is a component of 1 or more other adjustment items, the value of the component is counted once only at its highest value.

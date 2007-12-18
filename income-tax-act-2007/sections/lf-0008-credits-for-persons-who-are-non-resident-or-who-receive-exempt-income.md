@@ -1,0 +1,29 @@
+# Section LF 8: Credits for persons who are non-resident or who receive exempt income
+
+### When this section applies
+
+- **(1)** This section applies for a tax year when a person is a shareholder of a company resident in New Zealand that pays a dividend to the person with an FDP credit attached and the person is non-resident.
+
+### Amount of tax credit
+
+- **(2)** The person has a tax credit for the tax year equal to the amount of the FDP credit attached to the dividend.
+
+### When amount altered
+
+- **(3)** The amount of the person’s credit in subsection (2) may be reduced or increased to the extent to which—
+
+  - **(a)** any of sections LF 2 to LF 7 apply:
+
+  - **(b)** an FDP credit is used for a tax year to reduce the person’s liability under section RF 14 (Treatment of FDP credits).
+
+### Arrangements for tax advantage
+
+- **(4)** A person’s tax credit under this section is extinguished if sections GB 35 (Imputation arrangements to obtain tax advantage) and GB 36 (Reconstruction of imputation arrangements to obtain tax advantage) apply.
+
+### Refunds
+
+- **(5)** To obtain a refund of the credit, the person must—
+
+  - **(a)** ask the Commissioner for the refund after the 31 May that follows the end of the tax year; and
+
+  - **(b)** meet the requirements of section 78D of the Tax Administration Act 1994.

@@ -1,0 +1,19 @@
+# Section MK 8: Treatment of tax credits on permanent emigration
+
+### When this section applies
+
+- **(1)** This section applies in the case of a permanent emigration from New Zealand when a person for whom a tax credit has been paid asks their fund provider after their emigration to withdraw or transfer from their KiwiSaver scheme or complying superannuation fund under schedule 1, clause 14 of the KiwiSaver Act 2006 or an equivalent provision.
+
+### Payment to Commissioner
+
+- **(2)** The fund provider must pay to the Commissioner as soon as practicable the lesser of—
+
+  - **(a)** the amount of the tax credit for the person:
+
+  - **(b)** the amount of member’s accumulation, as defined in the KiwiSaver Act 2006 for the person for a KiwiSaver scheme:
+
+  - **(c)** the amount of employee’s superannuation accumulation for the person for a complying superannuation fund.
+
+### Recovery
+
+- **(3)** If the fund provider does not pay the amount under subsection (2) as soon as practicable, they are treated as having an amount of tax credit paid in excess of that properly payable.

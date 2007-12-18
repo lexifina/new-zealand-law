@@ -1,0 +1,30 @@
+# Section RD 10: Amounts of tax for PAYE income payments
+
+### PAYE income payments other than schedular payments
+
+- **(1)** The amount of tax for a PAYE income payment that a person must withhold and pay to the Commissioner under section RA 5 (Tax obligations for employment-related taxes) is the relevant amount under schedule 2 (Basic tax rates for PAYE income payments).
+  Subsections (2) and (3) and sections RD 12 to RD 20 override this subsection.
+
+### Choosing rate for extra pay
+
+- **(2)** An employee who notifies their employer of their tax code may choose to have the amount of tax for an extra pay fixed as follows
+
+  - **(a)** for an employee whose taxable income for the income year is expected to be no more than $60,000, the rate set out in schedule 2, part B, table 1, row 2; or
+
+  - **(b)** for other employees, the rate set out in schedule 2, part B, table 1, row 3.
+
+### Schedular payments
+
+- **(3)** The amount of tax for a schedular payment is determined—
+
+  - **(a)** at the relevant rate set out in schedule 4 (Rates of tax for schedular payments); and
+
+  - **(b)** on the basis of the gross amount of the payment, whether—
+
+    - **(i)** some or all of the payment is income; and
+
+    - **(ii)** the full income tax liability lies with the person receiving the payment, or lies partly with an employee or subcontractor of the person.
+
+### Tax tables
+
+- **(4)** The Commissioner may provide tables for the calculation of an amount of tax for a PAYE income payment that may incorporate other relevant information.

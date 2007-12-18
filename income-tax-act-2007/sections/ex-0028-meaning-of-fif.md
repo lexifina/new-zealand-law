@@ -1,0 +1,11 @@
+# Section EX 28: Meaning of FIF
+
+A **foreign investment fund**, or **FIF**, is any of the following
+
+- **(a)** a foreign company:
+
+- **(b)** a foreign superannuation scheme:
+
+- **(c)** an insurer under a life insurance policy, but not if the policy is offered or entered into in New Zealand (in which case the insurer must comply with the life insurance rules in relation to the policy):
+
+- **(d)** an entity described in schedule 25, part A (Foreign investment funds).

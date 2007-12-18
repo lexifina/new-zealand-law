@@ -1,0 +1,23 @@
+# Section MA 7: Meaning of full-time earner for family scheme
+
+### Weekly employment
+
+- **(1)** In subparts MB to MF and MZ, a **full-time earner** means a person who, for a week,—
+
+  - **(a)** is employed for 20 hours or more and does not have a spouse, civil union partner, or de facto partner during the week; or
+
+  - **(b)** has a spouse, civil union partner, or de facto partner (the **partner**) during the week, and either the person or the partner or both of them in total are employed for 30 hours or more.
+
+### Modifications to weekly employment
+
+- **(2)** For the purposes of subsection (1)(a),—
+
+  - **(a)** a person who is employed in a pay period that is longer than 1 week is treated as undertaking the employment activities to a uniform daily extent for the period:
+
+  - **(b)** a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)(a) to (c) or to the extent described in subsection (1)(d) is treated as having been employed for the hours referred to:
+
+  - **(c)** a person who is taking parental leave under the Parental Leave and Employment Protection Act 1987 for which a parental leave payment under Part 7A of that Act is payable, is treated as employed in the week for the number of hours for which they would have worked but for the period of parental leave.
+
+### Incapacity
+
+- **(3)** The incapacity referred to in subsection (2)(b) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid.

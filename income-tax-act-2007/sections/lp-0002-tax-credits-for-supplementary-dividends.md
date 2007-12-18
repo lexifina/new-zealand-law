@@ -1,0 +1,34 @@
+# Section LP 2: Tax credits for supplementary dividends
+
+### When this section applies
+
+- **(1)** This section applies when a company resident in New Zealand pays a dividend and a related supplementary dividend to—
+
+  - **(a)** a non-resident; or
+
+  - **(b)** a supplementary dividend holding company that is not part of the same consolidated group as the company.
+
+### Amount of credit
+
+- **(2)** For the year of payment, the company has a tax credit equal to an amount calculated using the formula—
+
+### Definition of item in formula
+
+- **(3)** In the formula, **attached imputation credit** is the imputation credit that would, in the absence of this subpart, be attached to the dividend.
+
+### Limitation on use of credit
+
+- **(4)** A company that is a supplementary dividend holding company may choose under section LA 2 or LA 4 (which relate to the satisfaction of the company’s income tax liability) to limit the amount of a tax credit for a tax year.
+  The reduced amount must not be less than the amount of supplementary dividends that the company derives for the income year corresponding to the tax year.
+
+### Meaning of year of payment
+
+- **(5)** In this subpart, **year of payment** means—
+
+  - **(a)** unless paragraph (b) applies, the tax year corresponding to the income year in which the company pays the dividend:
+
+  - **(b)** if the company and the supplementary dividend holding company are associated and, because their balance dates do not match, the supplementary dividend holding company derives the dividend in an income year that is later than the income year of the company in which it pays the dividend, the tax year corresponding to the income year in which the supplementary dividend holding company derives the dividend.
+
+### Associated persons test
+
+- **(6)** For the purposes of the definition of **year of payment** in subsection (5), the test of association for the company and the supplementary dividend holding company is set out in subpart YB (Associated persons and nominees) but on the basis that a reference there to 50% or more is treated as a reference to more than 50%.

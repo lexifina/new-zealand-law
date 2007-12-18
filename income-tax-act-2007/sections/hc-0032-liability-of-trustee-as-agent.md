@@ -1,0 +1,17 @@
+# Section HC 32: Liability of trustee as agent
+
+### When this section applies
+
+- **(1)** This section applies in an income year when a beneficiary of a trust derives an amount of beneficiary income or a taxable distribution.
+
+### Exclusion
+
+- **(2)** Subsection (1) does not apply to a beneficiary of a community trust.
+
+### Agency
+
+- **(3)** In their capacity as agent, the trustee must satisfy the income tax liability of the beneficiary for their beneficiary income and taxable distributions derived.
+
+### Relationship to other provisions
+
+- **(4)** Section HD 4(b) (Treatment of principals) overrides this section.

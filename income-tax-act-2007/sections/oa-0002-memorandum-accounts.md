@@ -1,0 +1,43 @@
+# Section OA 2: Memorandum accounts
+
+### Types of account in this Part
+
+- **(1)** The following accounts are dealt with in this Part
+
+  - **(a)** an imputation credit account, *see*subparts OB and OP:
+
+  - **(b)** a foreign dividend payment (FDP) account, *see*subparts OC and OP:
+
+  - **(c)** a conduit tax relief (CTR) account, *see*subparts OD and OP:
+
+  - **(d)** a branch equivalent tax account, *see*subparts OE and OP:
+
+  - **(e)** an available subscribed capital (ASC) account, *see*subpart OF:
+
+  - **(f)** a policyholder credit account, *see*subparts OJ and OP:
+
+  - **(g)** a Maori authority credit account, *see*subpart OK.
+
+### Role of accounts
+
+- **(2)** A memorandum account is an account listed in subsection (1) that provides a record of the credits and debits arising in the account.
+
+### Tax year
+
+- **(3)** A memorandum account is maintained for a tax year unless a provision in this Part expressly states otherwise.
+
+### Tables
+
+- **(4)** The credits and debits that arise in a memorandum account are listed in tables in each of the subparts.
+  The tables—
+
+  - **(a)** state the credits and the debits; and
+
+  - **(b)** provide the credit dates and the debit dates; and
+
+  - **(c)** refer to the section that fully defines the credits and debits, and their credit dates and debit dates.
+
+### Determination
+
+- **(5)** The Commissioner may issue a determination under section 104B of the Tax Administration Act 1994 adjusting the amount of a credit or debit, or a credit date or debit date recorded in a memorandum account if the Commissioner considers the amount or date is not correct.
+  The determination may be reviewed in challenge proceedings under Part 8A of that Act.

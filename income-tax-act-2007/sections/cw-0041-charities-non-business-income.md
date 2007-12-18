@@ -1,0 +1,25 @@
+# Section CW 41: Charities: non-business income
+
+### Exempt income
+
+- **(1)** The following are exempt income:
+
+  - **(a)** an amount of income derived by a trustee in trust for charitable purposes:
+
+  - **(b)** an amount of income derived by a society or institution established and maintained exclusively for charitable purposes and not carried on for the private pecuniary profit of any individual.
+
+### Exclusion: trustees, society, or institution not registered
+
+- **(2)** This section does not apply to an amount of income if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
+
+### Exclusion: business income
+
+- **(3)** This section does not apply to an amount of income derived from a business carried on by, or for, or for the benefit of a trust, society, or institution of a kind referred to in subsection (1).
+
+### Exclusion: council-controlled organisation income
+
+- **(4)** This section does not apply to income derived by—
+
+  - **(a)** a council-controlled organisation; or
+
+  - **(b)** a local authority from a council-controlled organisation.

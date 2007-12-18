@@ -1,0 +1,62 @@
+# Section YA 2: Meaning of income tax varied
+
+### DTA and time bar provisions: ancillary tax
+
+- **(1)** The term **income tax** includes ancillary tax in—
+
+  - **(a)** section BB 3(2) (Overriding effect of certain matters):
+
+  - **(b)** section BH 1 (Double tax agreements):
+
+  - **(c)** sections 107A to 108B of the Tax Administration Act 1994.
+
+### DTA provisions: tax recovery agreements
+
+- **(2)** The term **income tax** includes a tax that is prescribed in a tax recovery agreement made under Part 10A of the Tax Administration Act 1994 in—
+
+  - **(a)** section BB 3(2):
+
+  - **(b)** section BH 1.
+
+### General tax avoidance provisions: ancillary tax
+
+- **(3)** The term **income tax** includes ancillary tax, but not excluded ancillary tax, in—
+
+  - **(a)** section BB 3(1):
+
+  - **(b)** sections BG 1 (Tax avoidance) and GA 1 (Commissioner’s power to adjust):
+
+  - **(c)** the definition of **tax avoidance**.
+
+### Modified application of section GA 1
+
+- **(4)** When section GA 1 is applied in the case of an ancillary tax,—
+
+  - **(a)** the words *taxable income* in section GA 1(2) are treated as replaced by the words liability to the ancillary tax; and
+
+  - **(b)** the following paragraph is treated as added to section GA 1(5):
+    (e) an amount subject to the ancillary tax.
+
+### Tax of other countries
+
+- **(5)** The term **income tax**, when specifically used in relation to tax imposed by another country,—
+
+  - **(a)** means a tax of substantially the same nature as income tax imposed under section BB 1 (Imposition of income tax); and
+
+  - **(b)** includes a tax, imposed as a collection mechanism for the foreign tax, that is of substantially the same nature as provisional tax, pay-as-you-earn (PAYE), resident withholding tax (RWT), or non-resident withholding tax (NRWT).
+
+### UFTC rules
+
+- **(6)** The term **income tax** includes capital gains tax and branch repatriation tax in subpart LL (Underlying foreign tax credits (UFTC)), except for the definition of **fixed-rate share** in section LL 9 (Some definitions) and the definition of **after-income tax earnings**.
+
+### FDP, imputation, and BETA rules
+
+- **(7)** The term **income tax**, in relation to tax that has been paid by a person, includes provisional tax in—
+
+  - **(a)** the FDP rules:
+
+  - **(b)** the imputation rules:
+
+  - **(c)** subpart OE (Branch equivalent tax accounts (BETA)).
+
+*Defined in this Act: ancillary tax*

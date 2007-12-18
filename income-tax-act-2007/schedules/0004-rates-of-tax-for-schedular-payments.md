@@ -1,0 +1,267 @@
+# Schedule 4: Rates of tax for schedular payments
+
+*Made under ss RD 8, YA 1*
+
+### A: Payments to non-resident contractors
+
+## 1
+
+A contract payment that relates to a non-resident contractor’s contract activity or service has a 0.15 rate of tax for each dollar of the payment, if the payment is—
+
+- **(a)** to the non-resident contractor:
+
+- **(b)** to an agent of the non-resident contractor:
+
+- **(c)** to a person acting on behalf of the non-resident contractor.
+
+### B: Payments of company directors’ fees, examiners’ fees, or honoraria
+
+## 1
+
+A payment of a company director’s fee, or an examiner’s fee, or an honorarium, has a 0.33 rate of tax for each dollar of the payment.
+
+## 2
+
+In this part, **examiner’s fee** means fees or remuneration for work or services that relate to examining an examination candidate, if the work or services have the following nature:
+
+- **(a)** setting an examination paper or question:
+
+- **(b)** marking a candidate’s answer:
+
+- **(c)** examining a candidate orally:
+
+- **(d)** examining a candidate’s practical work or performance.
+
+### C: Payments for work or services relating to primary production
+
+## 1
+
+A payment for work or services referred to in the following paragraphs has a 0.15 rate of tax for each dollar of the payment:
+
+- **(a)** farming contract work:
+
+- **(b)** horticultural contract work:
+
+- **(c)** shearing:
+
+- **(d)** droving:
+
+- **(e)** planting, sowing, or gathering vegetables:
+
+- **(f)** forestry or bush work (including bush felling, road and tramway work, removal of timber, undergrowth cutting, burning, or clearing):
+
+- **(g)** planting or cutting flax:
+
+- **(h)** work described in section DO 1 or DO 2 that is related to land that is used or intended to be used for farming or agriculture.
+
+## 2
+
+In this part,—
+
+**farming contract work** means work that is related to land that is used or intended to be used for farming or agriculture, if the work has the following nature
+
+- **(a)** firewood cutting, or post or rail splitting:
+
+- **(b)** cutting down trees incidental to work under paragraph (a):
+
+- **(c)** grass or grass seed cutting:
+
+- **(d)** hedge cutting:
+
+- **(e)** planting trees:
+
+- **(f)** planting or cutting flax:
+
+- **(g)** threshing, chaffcutting, hay making, hay baling, or harvesting or gathering crops
+
+**horticultural contract work** means work or services (including the supply of labour) that are related to land that is used or intended to be used for agriculture, horticulture, or viticulture, if the work or services have the following nature
+
+- **(a)** pruning fruit trees or vines:
+
+- **(b)** thinning fruit trees or vines:
+
+- **(c)** picking fruit or grapes:
+
+- **(d)** packing fruit or grapes.
+
+### D: Payments for commercial cleaning and maintenance work, or for general contracting
+
+## 1
+
+A payment for commercial cleaning or maintenance work has a 0.20 rate of tax for each dollar of the payment.
+
+## 2
+
+A payment for work or services referred to in the following paragraphs has a 0.15 rate of tax for each dollar of the payment:
+
+- **(a)** mail delivery or collection:
+
+- **(b)** transporting school children:
+
+- **(c)** milk delivery:
+
+- **(d)** refuse removal:
+
+- **(e)** caretaking or acting as a guard:
+
+- **(f)** street or road cleaning.
+
+## 3
+
+In this part,—
+
+**commercial cleaning or maintenance work** means work or services that are related to schedular commercial land, if the work or services have the following nature
+
+- **(a)** cleaning all or part of premises:
+
+- **(b)** cleaning or laundering plant, vehicles, furniture, furnishings, fittings, or equipment:
+
+- **(c)** gardening (including grass cutting and hedge cutting):
+
+- **(d)** destroying vermin:
+
+- **(e)** destroying weeds
+
+**schedular commercial land** means land that—
+
+- **(a)** is not used for farming or agriculture purposes:
+
+- **(b)** is not a dwellinghouse:
+
+- **(c)** is not premises that are used exclusively for residential purposes.
+
+### E: Payments for labour-only building work, or for labour-only fishing boat operating
+
+## 1
+
+A payment for labour-only building work, or for labour-only fishing boat work, has a 0.20 rate of tax for each dollar of the payment.
+
+## 2
+
+In this part,—
+
+**labour-only fishing boat work** means work or services under a contract, arrangement, or agreement for profit-sharing which is exclusively or substantially for the supply of labour in connection with operating or maintaining a fishing boat that is required to be registered under section 103 of the Fisheries Act 1996
+
+**labour-only building work** means work or services under a contract or arrangement which is exclusively or substantially for the supply of labour in connection with a building or a construction (including pre-fabrication and pre-cutting for the relevant building or construction), if the work or services have the following nature
+
+- **(a)** work or services that, customarily, may form part of the work or services of a carpenter under a building contract:
+
+- **(b)** work or services connected with roof-fixing, steel-fixing, erecting fences, or laying concrete, bricks, blocks, tiles, slabs, or stones, if the relevant building or construction is not land that is used or intended to be used for farming or agriculture:
+
+- **(c)** work or services connected with hanging wallpaper, hanging decorative wall coverings or furnishings, or painting or decorating (including plastering):
+
+- **(d)** work or services connected with installing fibrous plaster, wallboard, insulating material, interior tiles, interior lining, floor tiles, carpet, linoleum, or floor coverings.
+
+### F: Payments in relation to media, advertising, and entertainment
+
+## 1
+
+A payment of a media contribution fee, or of a promotional appearance fee, has a 0.25 rate of tax for each dollar of the payment.
+
+## 2
+
+A payment that relates to media production work has a 0.20 rate of tax for each dollar of the payment, if part A of this schedule, and clauses 4 and 5 of this part do not apply to the payment.
+
+## 3
+
+A payment of a modelling fee has a 0.20 rate of tax for each dollar of the payment.
+
+## 4
+
+A payment for services connected with a non-resident entertainer providing or performing schedular entertainment activities has a 0.20 rate of tax for each dollar of the payment, if the payment is—
+
+- **(a)** to the non-resident entertainer:
+
+- **(b)** to an agent of the non-resident entertainer:
+
+- **(c)** to a person acting on behalf of the non-resident entertainer.
+
+## 5
+
+A payment for services connected with a New Zealand resident providing or performing schedular entertainment activities has a 0.20 rate for each dollar of the payment, if clause 6 does not apply to the payment and it is—
+
+- **(a)** to the New Zealand resident:
+
+- **(b)** to an agent of the resident:
+
+- **(c)** to a person acting on behalf of the resident.
+
+## 6
+
+A payment for services connected with a New Zealand resident providing or performing schedular entertainment activities has a 0.15 rate for each dollar of the payment, if the payment relates to shares of riding or driving fees and it is—
+
+- **(a)** to the New Zealand resident, and the resident is an apprentice jockey or an apprentice driver:
+
+- **(b)** to an agent of the apprentice jockey or apprentice driver:
+
+- **(c)** to a person acting on behalf of the apprentice jockey or apprentice driver.
+
+## 7
+
+In this part,—
+
+**media contribution fee** means fees or remuneration, paid to a contributor, that relate to a contribution for television, radio, theatre, stage, or printed media
+
+**media production work** means work or services that relate to television, videos, or films, if the work or services have the following nature
+
+- **(a)** on-set and off-set pre-production work or services:
+
+- **(b)** on-set and off-set production work or services:
+
+- **(c)** on-set and off-set post-production work or services
+
+**modelling fee** means fees or remuneration that relate to modelling, including a personal attendance for any promotional purpose, for photography, for supplying personal photographs, or for supplying personal endorsements or statements
+
+**promotional appearance fee** means fees or remuneration that relate to a personal attendance for exhibiting or demonstrating goods
+
+**schedular entertainment activities** means activities or performances that meet the requirements of paragraphs (b) and (c) of the definition of **non-resident entertainer** in section YA 1.
+
+### G: Sales commission
+
+## 1
+
+A payment of commission or remuneration to an insurance agent or sub-agent, or to a salesperson has a 0.20 rate of tax for each dollar of the payment.
+
+### H: Payments to purchase natural products
+
+## 1
+
+A payment that relates to a purchase of schedular natural products has a 0.25 rate of tax for each dollar of the payment, if the payment is made to the seller and it is not an exempt natural products payment.
+
+## 2
+
+A payment that relates to a purchase of game has a 0.25 rate of tax for each dollar of the payment, if the payment is made to the seller.
+
+## 3
+
+In this part,—
+
+**exempt natural products payment** means a payment that relates to the purchase of schedular natural products, if the payment is made—
+
+- **(a)** to a natural products dealer:
+
+- **(b)** on a purchase that occurs after a disposal by a natural products dealer:
+
+- **(c)** to an auctioneer or a dealer acting as agent for the seller:
+
+- **(d)** at retail, in a shop
+
+**game** means all or part of a wild deer, wild pig, or wild goat, whether dead or alive
+
+**natural products dealer** means a person who—
+
+- **(a)** is registered under any Act or regulation as a broker, dealer, or trader in relation to schedular natural products:
+
+- **(b)** holds a natural product dealer certificate, issued by the Commissioner under section 44D of the Tax Administration Act 1994:
+
+- **(c)** holds an unrevoked certificate from the Commissioner showing that the person would be a licensed dealer for purposes of the Income Tax (Withholding Payments) Regulations 1979 if those regulations had not been revoked by this Act
+
+**schedular natural products** means—
+
+- **(a)** greenstone (nephrite):
+
+- **(b)** eel:
+
+- **(c)** whitebait:
+
+- **(d)** sphagnum moss.

@@ -1,0 +1,87 @@
+# Section EW 46: Consideration when debtor released as condition of new start grant
+
+### When this section applies
+
+- **(1)** This section applies when, in an income year of a person,—
+
+  - **(a)** the person carries on a business of—
+
+    - **(i)** animal husbandry:
+
+    - **(ii)** poultry-keeping:
+
+    - **(iii)** beekeeping:
+
+    - **(iv)** breeding horses other than bloodstock:
+
+    - **(v)** horticulture:
+
+    - **(vi)** cropping; and
+
+  - **(b)** the person is paid a new start grant for the business for an event that is a qualifying event; and
+
+  - **(c)** the person incurs a liability to make a payment under a financial arrangement—
+
+    - **(i)** in carrying on the business; and
+
+    - **(ii)** before the declaration of the state of emergency that relates to the qualifying event; and
+
+  - **(d)** the liability referred to in paragraph (c)(i) is forgiven or otherwise remitted—
+
+    - **(i)** as a prerequisite for the payment of the new start grant; and
+
+    - **(ii)** before the date that is 18 months after the end of the state of emergency; and
+
+  - **(e)** in the absence of this section, the amount of the remitted liability would be income of the person.
+
+### Consideration
+
+- **(2)** The person is treated as having paid, on the date on which the liability is forgiven or remitted, the part of the amount owing that is the greater of zero and the amount calculated using the formula—
+
+> remitted amount &#8722; current loss &#8722; loss balance &#8722; other loss.
+
+### Definition of items in formula
+
+- **(3)** In the formula,—
+
+  - **(a)** **remitted amount** is the amount of the remitted liability:
+
+  - **(b)** **current loss** is the tax loss that the person would have for the income year in which the liability is remitted in the absence of this section:
+
+  - **(c)** **loss balance** is the amount of loss balance that the person may subtract from their net income for the income year in which the liability is remitted:
+
+  - **(d)** **other loss** is a loss that—
+
+    - **(i)** is incurred by a person associated with the person who receives the new start grant; and
+
+    - **(ii)** meets the requirements of subsection (4).
+
+### Loss incurred by associated person from business or land
+
+- **(4)** The loss referred to in subsection (3)(d)—
+
+  - **(a)** is incurred by a person who—
+
+    - **(i)** carries on or has carried on the business for which the new start grant is paid or owns or has owned an estate in fee simple or leasehold estate in land used in the business; and
+
+    - **(ii)** in the opinion of the Commissioner, is under a substantial degree of control by the person; and
+
+    - **(iii)** in the opinion of the Commissioner, has a substantial identity of interests with the person; and
+
+  - **(b)** is incurred in relation to—
+
+    - **(i)** the business referred to in paragraph (a)(i):
+
+    - **(ii)** land that is used in the business; and
+
+  - **(c)** is, for the income year in which the liability is remitted,—
+
+    - **(i)** a tax loss of the associated person:
+
+    - **(ii)** a loss balance for the associated person; and
+
+  - **(d)** is included in the calculation in subsection (3) to an extent to which the Commissioner determines, having regard to the interests of the associated person that are separate from those of the person.
+
+### Notice to associated person
+
+- **(5)** The Commissioner must give the associated person notice of a determination under subsection (4)(d).

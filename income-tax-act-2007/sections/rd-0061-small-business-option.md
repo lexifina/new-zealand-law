@@ -1,0 +1,38 @@
+# Section RD 61: Small business option
+
+### When this section applies
+
+- **(1)** This section applies when an employer provides a fringe benefit to an employee who is not a shareholder-employee in a tax year if, for the preceding tax year,—
+
+  - **(a)** the gross amounts of tax for both PAYE income payments and employer’s superannuation contributions for the tax year were no more than $100,000; or
+
+  - **(b)** the employer did not employ any employees.
+
+### Annual basis
+
+- **(2)** The employer may choose to pay their FBT liability on an annual basis, informing the Commissioner of their decision in writing or by telephone no later than—
+
+  - **(a)** 30 June in the relevant tax year; or
+
+  - **(b)** the last day of the quarter in which the employer first starts employing employees, if subsection (1)(b) applies.
+
+### Rate or calculation
+
+- **(3)** The employer must pay FBT on the taxable value of fringe benefits in the tax year in which they make their election and in later tax years either—
+
+  - **(a)** at the rate of 64% of the taxable value of a fringe benefit; or
+
+  - **(b)** by calculating for the relevant tax year the total pay of each employee under sections RD 50 and RD 53.
+
+### Replacing rate with calculated amount
+
+- **(4)** Despite subsection (3), the employer may ask the Commissioner to replace the FBT liability determined under subsection (3)(a) with a calculation under subsection (3)(b).
+  The employer must provide the information necessary for the calculation.
+
+### Quarters in year
+
+- **(5)** For the purposes of subsection (3), the tax year is treated as if it were 4 consecutive quarters.
+
+### More than 1 business
+
+- **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax referred to in subsection (1) must be aggregated.

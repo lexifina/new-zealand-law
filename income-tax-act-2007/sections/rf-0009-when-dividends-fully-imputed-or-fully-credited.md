@@ -1,0 +1,39 @@
+# Section RF 9: When dividends fully imputed or fully credited
+
+### When this section applies
+
+- **(1)** This section applies for the purposes of section RF 8(1)(d) to (f) to determine the extent to which a dividend is fully imputed or fully credited for FDP or conduit tax relief.
+
+### Fully imputed
+
+- **(2)** The extent to which a dividend is fully imputed is calculated using the formula—
+
+### Definition of items in formula
+
+- **(3)** In the formula in subsection (2),—
+
+  - **(a)** **imputation credit amount** is the amount of an imputation credit attached to the dividend:
+
+  - **(b)** **supplementary dividend amount** is the amount of a supplementary dividend payable under subpart LP (Tax credits for supplementary dividends) for the dividend:
+
+  - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2, (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
+
+### Fully credited for FDP
+
+- **(4)** The extent to which a dividend is fully credited for FDP is calculated using the formula—
+
+### Definition of items in formula
+
+- **(5)** In the formula in subsection (4),—
+
+  - **(a)** **FDP credit amount** is the amount of FDP credit attached to the dividend:
+
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2.
+
+### Fully credited for conduit tax relief
+
+- **(6)** The extent to which a dividend is fully credited for conduit tax relief is calculated using the formula—
+
+### Definition of item in formula
+
+- **(7)** In the formula in subsection (6), **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 for the income year in which the dividend is paid.

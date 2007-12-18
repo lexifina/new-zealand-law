@@ -1,0 +1,122 @@
+# Section EX 56: Cost method
+
+### Cost method formula
+
+- **(1)** If a person is using the cost method to calculate FIF income or loss from an attributing interest in a FIF for an income year, the person’s total FIF income from their attributing interests in the FIF for the income year is calculated using the formula—
+
+> (0.05 × opening value) + quick sale adjustment.
+
+### Definition of items in formula
+
+- **(2)** The items in the formula in subsection (1) are defined in subsections (3) to (18).
+
+### Opening value
+
+- **(3)** **Opening value** is the total of the market values of the person’s attributing interests in the FIF, being—
+
+  - **(a)** zero, if the relevant income year is the year in which the person acquires an attributing interest in the FIF; or
+
+  - **(b)** the amount of an independent valuation of the market value of the interest at the start of the relevant income year, if the person holds the interest at the start of the relevant income year, and—
+
+    - **(i)** the interest was not an attributing interest for the income year before the relevant income year:
+
+    - **(ii)** the person has used the cost method for the interest for a period of 4 or more income years ending before the relevant income year and has not applied this paragraph to the interest for any of those income years; or
+
+  - **(c)** the amount calculated using the formula in subsection (4), if the person’s shareholding (the **current opening shareholding**) at the start of the relevant income year is the same as the person’s shareholding (the **preceding opening shareholding**) at the start of the preceding income year; or
+
+  - **(d)** the amount calculated using the formula in subsection (5), if the person’s current opening shareholding is more than the preceding opening shareholding; or
+
+  - **(e)** the amount calculated using the formula in subsection (6), if the person’s current opening shareholding is less than the preceding opening shareholding.
+
+### Opening value formula: no shareholding change
+
+- **(4)** The formula referred to in subsection (3)(c) is—
+
+> preceding opening + FIF income.
+
+### Opening value formula: shareholding increase
+
+- **(5)** The formula referred to in subsection (3)(d) is—
+
+> preceding opening + FIF income + (increase × average cost).
+
+### Opening value formula: shareholding decrease
+
+- **(6)** The formula referred to in subsection (3)(e) is—
+
+### Definition of items in formulas
+
+- **(7)** The items in the formula in subsections (4) to (6) are defined in subsections (8) to (13).
+
+### Preceding opening
+
+- **(8)** **Preceding opening** is the opening value for the income year before the relevant income year.
+
+### FIF income
+
+- **(9)** **FIF income** is the FIF income under subsection (1) for the attributing interest for the income year before the relevant income year.
+
+### Increase
+
+- **(10)** **Increase** is,—
+
+  - **(a)** if no share reorganisation occurs in the preceding income year, the difference between the person’s shareholding at the start of the relevant income year and the person’s shareholding at the start of the preceding income year:
+
+  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
+
+### Average cost
+
+- **(11)** **Average cost** is,—
+
+  - **(a)** if no share reorganisation occurs in the preceding income year, the total amount of expenditure that the person incurs during the preceding income year in acquiring or increasing the attributing interest in the FIF divided by the total for the preceding income year of the increase in the attributing interest in the FIF for each acquisition or increase; or
+
+  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
+
+### Opening shareholding
+
+- **(12)** **Opening shareholding** is the amount of the person’s shareholding at the start of the relevant income year.
+
+### Preceding shareholding
+
+- **(13)** **Preceding shareholding** is the amount of the person’s shareholding at the start of the preceding income year.
+
+### When quick sale adjustment required
+
+- **(14)** The quick sale adjustment is required only if, in the relevant income year, the person disposes of or reduces their attributing interest in the FIF after acquiring it or increasing it.
+  The quick sale adjustment is zero in any other case.
+
+### Quick sale adjustment
+
+- **(15)** **Quick sale adjustment** is calculated using the formula—
+
+> peak holding differential × average cost.
+
+### Definition of items in formula
+
+- **(16)** The items in the formula in subsection (15) are defined in subsections (17) and (18).
+
+### Peak holding differential
+
+- **(17)** **Peak holding differential** is,—
+
+  - **(a)** if no share reorganisation occurs in the relevant income year, the lesser of—
+
+    - **(i)** the difference between the greatest shareholding in the year and the shareholding at the start of the year:
+
+    - **(ii)** the difference between the greatest shareholding in the year and the shareholding at the end of the year; or
+
+  - **(b)** if a share reorganisation occurs in the relevant income year, the amount calculated under section EX 54 for the year.
+
+### Average cost
+
+- **(18)** **Average cost** is,—
+
+  - **(a)** if no share reorganisation occurs in the relevant income year, the total amount of expenditure that the person incurs during the year in acquiring or increasing the attributing interest in the FIF divided by the total for the year of the shareholding increase in the attributing interest in the FIF for each acquisition or increase; or
+
+  - **(b)** if a share reorganisation occurs in the relevant income year, the amount calculated under section EX 54 for the year.
+
+### Meaning of shareholding
+
+- **(19)** In this section, **shareholding** means the number of shares or units in an attributing interest.
+
+*Defined in this Act: unit valuation period*

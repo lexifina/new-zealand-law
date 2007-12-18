@@ -1,0 +1,24 @@
+# Section DB 53: Portfolio investment entities: zero-rated portfolio investors and allocated losses
+
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** an investor in a portfolio investment class of a portfolio tax rate entity that pays tax under section HL 22 (Payments of tax by portfolio tax rate entity making no election) exits from the entity during a portfolio calculation period; and
+
+  - **(b)** the investor is a zero-rated portfolio investor for the period; and
+
+  - **(c)** the period includes a portfolio allocation period for which the investor is allocated an amount of portfolio investor allocated loss under subpart HL (Portfolio investment entities).
+
+### Deduction
+
+- **(2)** The investor is allowed a deduction for the income year for the amount of portfolio investor allocated loss if—
+
+  - **(a)** the portfolio tax rate entity pays tax under section HL 22 or HL 23 (Payments of tax by portfolio tax rate entity choosing to pay provisional tax) and the investor’s income year includes the end of the portfolio calculation period:
+
+  - **(b)** the portfolio tax rate entity pays tax under section HL 24 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves) and the investor’s income year includes the end of the tax year in which the portfolio calculation period occurs.
+
+### Link with subpart DA
+
+- **(3)** This section supplements the general permission.
+  The general limitations still apply.
