@@ -28,13 +28,19 @@ The following thresholds are prescribed for the purposes of paragraphs (a) and (
 
 The proportion of 50% is prescribed for the purposes of section 46(2)(b).
 
-## 4: Proportion of family support
+## 4: Proportion of family tax credit
 
 The proportion of 25% is prescribed for the purposes of sections 46(2)(c) and 46(3)(b).
 
-## 5: Prescribed amount of family support
+> Schedule 2 clause 4 heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-The maximum rate of child support payable under subpart KD of the Income Tax Act 2004 in respect of an eldest dependent child who is under 16 is prescribed for the purposes of sections 46(2)(c)(ii) and 46(3)(b)(ii).
+## 5: Prescribed amount of family tax credit
+
+The maximum rate of family tax credit payable under subpart KD of the Income Tax Act 2004 in respect of an eldest dependent child who is under 16 is prescribed for the purposes of sections 46(2)(c)(ii) and 46(3)(b)(ii).
+
+> Schedule 2 clause 5 heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 2 clause 5: amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Clause 5 was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 
@@ -78,15 +84,17 @@ For the purposes of section 49(1)(a), a person's weekly income includesâ€”
 
 - **(b)** amounts received from the Corporation or an insurer under the Injury Prevention, Rehabilatation, and Compensation Act 2001 as weekly compensation for loss of earnings or potential earning capacity; and
 
-- **(c)** any family tax credit the person is eligible for under subpart KD of the Income Tax Act 2004.
+- **(c)** any minimum family tax credit the person is eligible for under subpart KD of the Income Tax Act 2004.
 
 > Clause 9(a)(ii) was substituted, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84).
 
 > Clause 9(b) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilatation, and Compensation Act 2001 (2001 No 49), by substituting the words the Corporation or an insurer under the Injury Prevention, Rehabilatation, and Compensation Act 2001 for the words an insurer under the Accident Insurance Act 1998. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
 
+> Clause 9(a)(ii) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words New Zealand Superannuation and Retirement Income Act 2001 for the words New Zealand Superannuation Act 2001.
+
 > Clause 9(c) was substituted, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
 
-> Clause 9(a)(ii) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words New Zealand Superannuation and Retirement Income Act 2001 for the words New Zealand Superannuation Act 2001.
+> Schedule 2 clause 9(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Clause 9(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 
@@ -98,7 +106,7 @@ For the purposes of section 49(1)(b), a person's weekly income does not includeâ
 
   - **(i)** received as a benefit, allowance, or other payment under the Social Security Act 1964 not referred to in clause 9(a); or
 
-  - **(ii)** received as a parental tax credit, child tax credit, or in-work payment under subpart KD of the Income Tax Act 2004; or
+  - **(ii)** received as a parental tax credit, child tax credit, or in-work tax credit under subpart KD of the Income Tax Act 2004; or
 
   - **(iii)** of a kind stated in any of subparagraphs (ii) to (xv) of paragraph (f) of the definition of income in section 3(1) of the Social Security Act 1964; or
 
@@ -109,6 +117,8 @@ For the purposes of section 49(1)(b), a person's weekly income does not includeâ
   - **(i)** is residing in the HNZ housing concerned; and
 
   - **(ii)** is a person with a disability.
+
+> Schedule 2 clause 10(a)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Paragraph (a)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 

@@ -12,9 +12,9 @@
 
   - **(b)** the prescribed proportion of any amount by which that sum is greater than that threshold; and
 
-  - **(c)** if any of the applicable persons is eligible to receive family support under subpart KD of the Income Tax Act 2004, the prescribed proportion of the lesser of—
+  - **(c)** if any of the applicable persons is eligible to receive family tax credits under subpart KD of the Income Tax Act 2004, the prescribed proportion of the lesser of—
 
-    - **(i)** the total of the amounts that the applicable persons are eligible to receive as family support under that Subpart; and
+    - **(i)** the total of the amounts that the applicable persons are eligible to receive as family tax credits under that Subpart; and
 
     - **(ii)** a prescribed amount (or an amount calculated by a prescribed means).
 
@@ -22,9 +22,9 @@
 
   - **(a)** the prescribed proportion of the rate (before abatement) stated in paragraphs (a) to (j) of clause 1 of Schedule 9 of the Social Security Act 1964 that would be appropriate if the tenant were a beneficiary; and
 
-  - **(b)** if any of the applicable persons is eligible to receive family support under subpart KD of the Income Tax Act 2004, the prescribed proportion of the lesser of—
+  - **(b)** if any of the applicable persons is eligible to receive family tax credits under subpart KD of the Income Tax Act 2004, the prescribed proportion of the lesser of—
 
-    - **(i)** the total of the amounts that the applicable persons are eligible to receive as family support under that Subpart; and
+    - **(i)** the total of the amounts that the applicable persons are eligible to receive as family tax credits under that Subpart; and
 
     - **(ii)** a prescribed amount (or an amount calculated by a prescribed means).
 
@@ -37,8 +37,12 @@
 ## History
 
 - Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 46(2)(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 46(2)(c)(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 46(3)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 46(3)(b)(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 295 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6) was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting and the New Zealand Superannuation Act 2001 after Social Welfare (Transitional Provisions) Act 1990.
 - Subsection (6) was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting and Part 6 of the War Pensions Act 1954 after Social Welfare (Transitional Provisions) Act 1990.
 - Subsection (6) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
