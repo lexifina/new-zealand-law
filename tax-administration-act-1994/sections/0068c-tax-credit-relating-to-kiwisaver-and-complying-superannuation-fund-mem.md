@@ -17,13 +17,15 @@
 - **(3)** The fund provider must claim a tax credit for the person for the member credit year by furnishing to the Commissioner a member credit claim in relation to the person, in the form prescribed by the Commissioner.
   The member credit claim must—
 
-  - **(a)** contain the person's name, address, and tax file number, the amount of the person's member credit contributions for the member credit year, and any other information that the Commissioner may require; and
+  - **(a)** contain the person's name, address, and (if known) tax file number, the amount of the person's member credit contributions for the member credit year, and any other information that the Commissioner may require; and
 
   - **(b)** be furnished on a date determined by the Commissioner.
 
-- **(4)** The fund provider may claim a tax credit under section KJ 1 for the person for an earlier member credit year, if, for the year, the provider meets the requirements of subsection (2)(b) and (c), and is satisfied that a tax credit has not previously been claimed for the same period as their claim.
-  The claim must be in the form prescribed under subsection (3), and contain the information required in subsection (3)(a).
+- **(4)** The fund provider may claim an amount of a tax credit under section KJ 1 of the Income Tax Act 2004 for the person if the provider meets the requirements of subsections (2)(b) and (c), and is satisfied that the amount of tax credit has not previously been claimed.
+  A claim under this subsection may be supplementary to or included in a claim under subsection (3), and must be in the form prescribed under subsection (3).
 
 ## History
 
 - Section 68C was inserted, as from 1 July 2007, by section 56 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 68C(3)(a): amended (with effect from 1 July 2007), on 19 December 2007, by section 18(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 68C(4): substituted (with effect from 1 July 2007), on 19 December 2007, by section 18(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
