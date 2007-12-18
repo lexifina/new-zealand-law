@@ -26,7 +26,7 @@
 *Automatic enrolment rules*
 
 - [Section 10: Who automatic enrolment rules apply to](sections/0010-who-automatic-enrolment-rules-apply-to.md)
-- [Section 11: Meaning of new employment](sections/0011-meaning-of-new-employment.md)
+- [Section 11: Meaning of new employment and secondee](sections/0011-meaning-of-new-employment-and-secondee.md)
 - [Section 12: Temporary employment](sections/0012-temporary-employment.md)
 - [Section 13: Employment in schools](sections/0013-employment-in-schools.md)
 - [Section 14: Other situations when automatic enrolment rules do not apply](sections/0014-other-situations-when-automatic-enrolment-rules-do-not-apply.md)
@@ -42,6 +42,7 @@
 
 - [Section 22: Employees must give information to employers](sections/0022-employees-must-give-information-to-employers.md)
 - [Section 23: Employers must give information to Commissioner](sections/0023-employers-must-give-information-to-commissioner.md)
+- [Section 23A: PAYE intermediaries](sections/0023a-paye-intermediaries.md)
 
 *Exempt employers*
 
@@ -117,6 +118,15 @@
 - [Section 58: Information if employee ceases to be eligible to be member of employer's chosen KiwiSaver scheme](sections/0058-information-if-employee-ceases-to-be-eligible-to-be-member-of-employer.md)
 - [Section 59: Commissioner must send information to involuntary transferees](sections/0059-commissioner-must-send-information-to-involuntary-transferees.md)
 
+#### Subpart 4: Initial and confirmed back-dated validation of invalid membership
+
+> Subpart 4: added (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+- [Section 59A: When this subpart applies](sections/0059a-when-this-subpart-applies.md)
+- [Section 59B: Initial back-dated validation](sections/0059b-initial-back-dated-validation.md)
+- [Section 59C: Confirmed back-dated validation](sections/0059c-confirmed-back-dated-validation.md)
+- [Section 59D: What happens when initial back-dated validation ends, with no confirmed back-dated validation?](sections/0059d-what-happens-when-initial-back-dated-validation-ends-with-no-confirmed.md)
+
 ### Part 3: KiwiSaver contributions
 
 
@@ -129,6 +139,7 @@
 - [Section 61: Commissioner may give notice](sections/0061-commissioner-may-give-notice.md)
 - [Section 62: When subpart does not apply](sections/0062-when-subpart-does-not-apply.md)
 - [Section 63: Part also applies to PAYE intermediaries](sections/0063-part-also-applies-to-paye-intermediaries.md)
+- [Section 63A: How subpart applies to private domestic workers](sections/0063a-how-subpart-applies-to-private-domestic-workers.md)
 
 *Deduction rules*
 
@@ -173,6 +184,7 @@
 #### Subpart 3: Contributions other than deductions from salary or wages
 
 - [Section 92: Application of this subpart](sections/0092-application-of-this-subpart.md)
+- [Section 92A: How subpart applies to private domestic workers](sections/0092a-how-subpart-applies-to-private-domestic-workers.md)
 - [Section 93: Contributions from employer may only be paid via Commissioner](sections/0093-contributions-from-employer-may-only-be-paid-via-commissioner.md)
 - [Section 94: Employer must give notice that employer contributions to be paid via Commissioner](sections/0094-employer-must-give-notice-that-employer-contributions-to-be-paid-via-c.md) *(repealed)*
 - [Section 95: Contributions from persons other than employers may be paid via Commissioner](sections/0095-contributions-from-persons-other-than-employers-may-be-paid-via-commis.md)
@@ -230,6 +242,7 @@
 - [Section 123: Requirement for annual report](sections/0123-requirement-for-annual-report.md)
 - [Section 124: Annual report in case of KiwiSaver scheme established under umbrella trust](sections/0124-annual-report-in-case-of-kiwisaver-scheme-established-under-umbrella-t.md)
 - [Section 125: Requirement for annual return](sections/0125-requirement-for-annual-return.md)
+- [Section 125A: Requirement for annual personalised statement of contributions and accumulations for members](sections/0125a-requirement-for-annual-personalised-statement-of-contributions-and-acc.md)
 
 *Other implied provisions*
 
@@ -237,10 +250,11 @@
 - [Section 127: Exercise of functions by Government Actuary relating to clause 2 of KiwiSaver scheme rules](sections/0127-exercise-of-functions-by-government-actuary-relating-to-clause-2-of-ki.md)
 - [Section 128: Participation agreements executed before registration](sections/0128-participation-agreements-executed-before-registration.md)
 - [Section 128A: Terms relating to members' tax credits implied into trust deed](sections/0128a-terms-relating-to-members-tax-credits-implied-into-trust-deed.md)
+- [Section 128B: Terms relating to back-dated validation implied into trust deed](sections/0128b-terms-relating-to-back-dated-validation-implied-into-trust-deed.md)
 
 *Amending trust deed in relation to KiwiSaver scheme*
 
-- [Section 129: Amendment of trust deed governing KiwiSaver scheme](sections/0129-amendment-of-trust-deed-governing-kiwisaver-scheme.md)
+- [Section 129: Amendment of trust deed or participation agreement governing KiwiSaver scheme](sections/0129-amendment-of-trust-deed-or-participation-agreement-governing-kiwisaver.md)
 - [Section 130: Consent to reversion of assets to employer](sections/0130-consent-to-reversion-of-assets-to-employer.md)
 
 #### Subpart 3: Registration of KiwiSaver schemes
@@ -390,9 +404,11 @@
 - [Section 228: Regulations](sections/0228-regulations.md)
 - [Section 229: Regulations relating to mortgage diversion facility](sections/0229-regulations-relating-to-mortgage-diversion-facility.md)
 - [Section 230: Regulations relating to default KiwiSaver providers](sections/0230-regulations-relating-to-default-kiwisaver-providers.md)
+- [Section 230A: Regulations relating to compulsory employer contributions](sections/0230a-regulations-relating-to-compulsory-employer-contributions.md)
 - [Section 231: Amendments to other Acts](sections/0231-amendments-to-other-acts.md)
 - [Section 232: Transitional provision requiring all KiwiSaver contributions to be paid to Commissioner in first 3 months](sections/0232-transitional-provision-requiring-all-kiwisaver-contributions-to-be-pai.md)
 - [Section 233: Transitional provision: pre-1 July 2007 securities law documentation](sections/0233-transitional-provision-pre-1-july-2007-securities-law-documentation.md)
+- [Section 234: Protection from non-compliance: Taxation (KiwiSaver) Act 2007](sections/0234-protection-from-non-compliance-taxation-kiwisaver-act-2007.md)
 
 ### Schedules
 

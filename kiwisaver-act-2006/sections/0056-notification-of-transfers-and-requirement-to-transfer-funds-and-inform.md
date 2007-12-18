@@ -34,9 +34,9 @@
 
     - **(iii)** of any contribution holidays in force:
 
-    - **(iv)** of any written evidence provided to a provider of the old scheme by the member under section KJ 2(f) of the Income Tax Act 2004; and
+    - **(iv)** as to whether the Crown contribution under section 226 is included in the member's accumulation transferred to the new scheme.
 
-    - **(v)** of the amounts of tax credits received by a provider of the old scheme under subpart KJ of that Act; and
+    - **(v)**
 
     - **(vi)** of any information held by a provider of the old scheme that would be relevant to a provider of the new scheme making a claim under section 68C of the Tax Administration Act 1994, including information as to the periods for which claims have already been made.
 
@@ -46,4 +46,6 @@
 
 - Subsection (3)(c)(i) was amended, as from 1 July 2007, by section 225 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting KiwiSaver scheme, if the old scheme is a KiwiSaver scheme for KiwiSaver scheme.
 - Subsection (3)(c)(iii) was amended, as from 1 July 2007, by section 63 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting in force; and for in force..
+- Section 56(3)(c)(iv): substituted, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Subsection (3)(c)(iv) to (vi) was inserted, as from 1 July 2007, by section 63 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 56(3)(c)(v): repealed, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

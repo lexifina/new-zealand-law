@@ -8,4 +8,11 @@ A person to whom subpart 1 (deductions of contributions from salary or wages) ap
 
   - **(i)** the date that the Commissioner received the first contribution in respect of that person; or
 
-  - **(ii)** the date that a provider received the first contribution in respect of that person's membership of a KiwiSaver scheme.
+  - **(ii)** the date that a provider received the first contribution in respect of that person's membership of a KiwiSaver scheme; or
+
+  - **(iii)** the date that the person is first a member of a complying superannuation fund.
+
+## History
+
+- Section 102(b)(ii): amended, on 19 December 2007, by section 67 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 102(b)(iii): added, on 19 December 2007, by section 67 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

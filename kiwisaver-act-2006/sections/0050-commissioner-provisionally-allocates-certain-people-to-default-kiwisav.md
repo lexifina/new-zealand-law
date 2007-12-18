@@ -1,6 +1,6 @@
 # Section 50: Commissioner provisionally allocates certain people to default KiwiSaver schemes and sends investment statement
 
-- **(1)** This section applies to a person at the time when the Commissioner receives—
+- **(1)** This section applies, in respect of a person who is an employee of an employer and their employment with that employer, when the Commissioner has received from the employer,—
 
   - **(a)** notice under section 23 of the person's automatic enrolment; or
 
@@ -14,7 +14,7 @@
 
   - **(c)** if the Commissioner has been notified by a provider that the person has become a member of a KiwiSaver scheme.
 
-- **(3)** The Commissioner must, as soon as practicable,—
+- **(3)** As soon as practicable, the Commissioner must, in respect of the person's employment with the employer,—
 
   - **(a)** provisionally allocate, on a sequential basis, the person to a default investment product of a default KiwiSaver scheme that is nominated by the Commissioner; and
 
@@ -33,3 +33,8 @@
   - **(c)** notice under section 210(2); or
 
   - **(d)** notice of any other situation where a person is not, or is no longer, eligible to become or be a member of a certain KiwiSaver scheme and needs to be allocated to a KiwiSaver scheme under this section in order to comply with this Act.
+
+## History
+
+- Section 50(1): substituted (with effect from 1 July 2007), on 19 December 2007, by section 43(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 50(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 43(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

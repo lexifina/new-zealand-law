@@ -20,19 +20,21 @@ The KiwiSaver scheme rules are enforceable by the trustees or any member of the 
 
   - **(e)** any other person who charges a fee for services in relation to the provision of a KiwiSaver scheme.
 
-- **(2)** If the Court is satisfied, on the application of a member, that any of the persons referred to in subclause (1) have charged a fee that is unreasonable, it may order that the fee be annulled or reduced.
+- **(2)**
 
-- **(3)** The Court may make any other order it thinks fit for the purpose of giving effect to an order under subclause (2).
+- **(3)**
 
-- **(4)** An application for an order may be made within 1 year of the day that the fee is imposed or debited.
+- **(4)**
 
-- **(5)** In determining whether a fee is unreasonable for the purposes of this clause, a Court—
+- **(5)**
 
-  - **(a)** must have regard to any prescribed matter; and
+> Schedule 1 clause 2(2): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-  - **(b)** may, to the extent it thinks fit, have regard to any guidelines published by the Government Actuary under section 127; and
+> Schedule 1 clause 2(3): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-  - **(c)** may have regard to any other matter it thinks fit.
+> Schedule 1 clause 2(4): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+> Schedule 1 clause 2(5): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 3: Minimum contribution for employee member
 
@@ -58,7 +60,7 @@ The KiwiSaver scheme rules are enforceable by the trustees or any member of the 
 
   - **(c)** the date on which the member has been a member of a complying superannuation fund (or of a complying superannuation fund and a KiwiSaver scheme) for 5 years.
 
-- **(3)** A member is entitled to withdraw an amount equal to that member's accumulation on the later date referred to in subclause (2).
+- **(3)** A member is entitled to withdraw an amount not more than the member's accumulation on the later date referred to in subclause (2).
 
 - **(4)** Nothing in this clause requires a member to withdraw from the KiwiSaver scheme on the date specified in subclause (2).
 
@@ -71,6 +73,8 @@ The KiwiSaver scheme rules are enforceable by the trustees or any member of the 
 > Subclause (2)(b) was amended, as from 1 July 2007, by section 227(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting years; or for years.
 
 > Subclause (2)(c) was inserted, as from 1 July 2007, by section 227(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+> Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 5: Trustees must pay permitted withdrawal as lump sum
 
@@ -184,19 +188,25 @@ If a member dies, the trustees must, on application by the member's personal rep
 
 - **(1)** In addition to a withdrawal on the grounds of serious illness under clause 11(1)(g), if the trustees are reasonably satisfied that a member is suffering from serious illness, the member may, on application to the trustees in accordance with clause 13, make a serious illness withdrawal in accordance with this clause.
 
-- **(2)** The amount of that serious illness withdrawal may be up to the value of the member's accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution, and disregarding any part of that contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004) on the date of withdrawal.
+- **(2)** The amount of that serious illness withdrawal may be up to the value of the member's accumulation.
 
 - **(3)** In this clause, **serious illness** means an injury, illness, or disability—
 
-  - **(a)** that results in the member being unable to engage in work for which he or she is suited by reason of experience, education, or training, or any combination of those things; or
+  - **(a)** that results in the member being totally and permanently unable to engage in work for which he or she is suited by reason of experience, education, or training, or any combination of those things; or
 
   - **(b)** that poses a serious and imminent risk of death.
 
+> Schedule 1 clause 12(2): amended, on 19 December 2007, by section 102(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
 > Subclause (2) was amended, as from 1 July 2007, by section 69(1) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting calculating the amount of the Crown contribution, and disregarding any part of that contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 for calculating the amount of the Crown contribution.
+
+> Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 13: Application for withdrawal for significant financial hardship or serious illness
 
-- **(1)** The application for a withdrawal under clause 10 or 12 must be in the form required by the trustees and must include a completed statutory declaration in respect of the member's assets and liabilities.
+- **(1)** The application for a withdrawal under clause 10 or 12 must be in the form required by the trustees.
+
+- **(1B)** The application for a withdrawal under clause 10 must include a completed statutory declaration in respect of the member's assets and liabilities.
 
 - **(2)** The trustees—
 
@@ -204,11 +214,15 @@ If a member dies, the trustees must, on application by the member's personal rep
 
   - **(b)** may require that any other documents, things, or information produced in support of the application be verified by oath, statutory declaration, or otherwise.
 
+> Schedule 1 clause 13(1): amended, on 19 December 2007, by section 102(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+> Schedule 1 clause 13(1B): inserted, on 19 December 2007, by section 102(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
 ## 14: Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
 - **(1)** A member may, on application to the trustees, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the value of the member's accumulation less the amount of the Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) on the date of withdrawal.
 
-- **(2)** A member may, on application to the trustees, at any time after the member's permanent emigration from New Zealand, have the trustees transfer the member's accumulation to a foreign superannuation scheme authorised for that purpose under regulations made under section 228.
+- **(2)** A member may, on application to the trustees, at any time after the member's permanent emigration from New Zealand, have the trustees transfer the member's accumulation less the amount of Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) to a foreign superannuation scheme authorised for that purpose under regulations made under section 228.
 
 - **(3)** An application under subclause (1) or (2) must be in the form required by the trustees and must include—
 
@@ -223,6 +237,8 @@ If a member dies, the trustees must, on application by the member's personal rep
 - **(4)** The trustees may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
 
 > Subclause (1) was amended, as from 1 July 2007, by section 69(2) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting accumulation less the amount of the Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) for accumulation.
+
+> Schedule 1 clause 14(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 102(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 15: Contributions holiday
 

@@ -48,7 +48,13 @@
 
   **employee** means a natural person who receives, or is entitled to receive, salary or wages
 
-  **employer**, in relation to a person (A), means a person who pays, or is liable to pay, salary or wages to A
+  **employer** means,—
+
+  - **(a)** in relation to a person (*person A*) who is not a private domestic worker, the person (*person B*) who pays, or is liable to pay, salary or wages to person A:
+
+  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section NC 16 of the Income Tax Act 2004, the private domestic worker, not person B:
+
+  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section NC 16 of the Income Tax Act 2004, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
 
   **employer contributor**, in relation to a KiwiSaver scheme, means an employer who—
 
@@ -94,11 +100,11 @@
 
   - **(a)** a trustee, including a corporate trustee that is not a trustee corporation, that—
 
-    - **(i)** is not a promoter, administration manager, or investment manager of the scheme; and
+    - **(i)** is not a promoter of the scheme; and
 
-    - **(ii)** is not a related company of a corporate trustee that is an investment manager, administration manager, promoter, or another trustee of the scheme, or a related company of any other corporate trustee that has a role in the provision of the scheme to members; and
+    - **(ii)** is not a related company of a corporate trustee that is an investment manager, promoter, or another trustee of the scheme; and
 
-    - **(iii)** is not an employer contributor of the scheme or a related company of an employer contributor of the scheme; and
+    - **(iii)**
 
     - **(iv)** is not a director of, employee of, or shareholder in, any of the persons referred to in subparagraphs (i) to (iii); and
 
@@ -108,9 +114,9 @@
 
     - **(vii)** is not a representative in any capacity of an organisation that represents the interests of 1 or more employer contributors to the scheme; and
 
-    - **(viii)** in the case of a corporate trustee, does not have a director to whom any of subparagraphs (i) to (vii) would apply if that person were a trustee; or
+    - **(viii)** in the case of a corporate trustee, has no director that would fail to meet any of the requirements described in subparagraphs (i) to (vii) if that person were a trustee; or
 
-  - **(b)** a trustee corporation that does not have a director to whom any of paragraph (a)(i) to (vii) would apply if that person were a trustee
+  - **(b)** a trustee corporation that has a director that would meet any of the requirements described in paragraph (a)(i) to (vii) if that person were a trustee
 
   **information pack** means an information pack that is supplied by the Commissioner under section 40 and contains the matters required by section 41
 
@@ -180,6 +186,8 @@
 
   **personal representative**, in relation to a deceased person, means a person to whom probate of the will of the deceased person, letters of administration of the estate of the deceased person, or any other similar grant, has been granted, whether in New Zealand or anywhere else
 
+  **private domestic worker** has the same meaning as in section OB 1 of the Income Tax Act 2004
+
   **promoter** has the same meaning as in the Securities Act 1978
 
   **provider** has the meaning given by section 5
@@ -194,7 +202,11 @@
 
   **salary or wages**, in relation to any person, means salary or wages as defined in paragraphs (a) to (c) of the definition of *salary or wages* in section OB 1 of the Income Tax Act 2004 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
-  - **(a)** it excludes salary or wages of a type referred to in any of subparagraphs (iv), (v), (viii), (ix), or (xi) of paragraph (b) of that definition in that Act:
+  - **(a)** it excludes—
+
+    - **(i)** salary or wages described in subparagraphs (iv), (v), (ix), or (xi) of paragraph (b) of that definition in that Act; and
+
+    - **(ii)** payments that are income under section CF (1)(b) to (e), (g), or (h) of that Act:
 
   - **(b)** it includes extra pay (as defined in section OB 1 of the Income Tax Act 2004)
 
@@ -227,3 +239,14 @@
 - **(3)** References in this Act to **3 months** are references to a period of 92 days.
 
 - **(4)** An outline provision in this Act is only a guide to the general scheme and effect of the part of the Act that it describes.
+
+## History
+
+- Section 4(1) *employer*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (a)(i): amended, on 19 December 2007, by section 27(8)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (a)(ii): substituted, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (a)(iii): repealed, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *private domestic worker*: inserted (with effect from 1 July 2007), on 19 December 2007, by section 27(11) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *salary or wages* paragraph (a): substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(13)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

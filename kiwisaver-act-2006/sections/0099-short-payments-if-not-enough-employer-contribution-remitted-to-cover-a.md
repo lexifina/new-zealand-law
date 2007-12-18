@@ -6,7 +6,7 @@
 
   - **(b)** the total amount received by the Commissioner for that PAYE period in respect of employer contribution under this subpart is less than the amounts shown on the remittance certificate and employer monthly schedule in respect of all of those employees.
 
-- **(2)** The amount of employer contribution (gross of any specified superannuation contribution withholding tax payable under the SSCWT rules) that is treated as received by the Commissioner in respect of any 1 employee for the purpose of this subpart must be calculated by the Commissioner in accordance with the following formula:
+- **(2)** For the purposes of this subpart, the amount of employer contribution (gross of any specified superannuation contribution withholding tax payable under the SSCWT rules) that the Commissioner is treated as receiving for any 1 employee is given by the following formula:
 
   where—
 
@@ -17,3 +17,7 @@
   - **(c)** is the total employer contributions shown on either or both of the remittance certificate or employer monthly schedule for all of the employer's employees for the month to which the employer monthly schedule relates.
 
 - **(3)** Subsection (2) does not prevent the provider of a KiwiSaver scheme from crediting amounts on the basis provided for in the trust deed or other document governing employer contributions, rather than in accordance with the calculation under subsection (2).
+
+## History
+
+- Section 99(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 63(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

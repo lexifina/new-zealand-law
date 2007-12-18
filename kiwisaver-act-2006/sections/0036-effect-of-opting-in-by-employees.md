@@ -1,14 +1,16 @@
 # Section 36: Effect of opting in by employees
 
-- **(1)** An employee who opts in—
+- **(1)** An employee who opts in under section 34(1)(a) or (b)—
 
-  - **(a)** becomes liable in accordance with subpart 1 of Part 3 to automatic deduction of contributions—
+  - **(a)** is liable in accordance with subpart 1 of Part 3 to deduction of contributions—
 
-    - **(i)** from the salary or wages paid by the employer to whom the opting in relates; and
+    - **(i)** from the salary or wages paid by the employee's employer; and
 
     - **(ii)** from the salary or wages paid in respect of any other new employment that the employee starts after opting in; and
 
   - **(b)** must become a member of a KiwiSaver scheme under subpart 2 of this Part.
+
+- **(1B)** If an employee to whom subsection (1)(a)(i) applies has more than 1 employer who pays salary or wages to them, then, despite subsection (1)(a)(i), they may choose 1 or more employers who must make deductions of contributions from salary or wages in accordance with subpart 1 of Part 3.
 
 - **(2)** The employee must continue to be a member of a KiwiSaver scheme until the earliest of—
 
@@ -23,3 +25,11 @@
   - **(a)** the dates referred to in subsection (2); or
 
   - **(b)** the date on which section 62 (other than section 62(a)) otherwise applies to that payment of salary or wages.
+
+## History
+
+- Section 36(1): amended, on 19 December 2007, by section 39(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(i) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(ii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a)(i): amended, on 19 December 2007, by section 39(b)(iii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1B): inserted, on 19 December 2007, by section 39(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

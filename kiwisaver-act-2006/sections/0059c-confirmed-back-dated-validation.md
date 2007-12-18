@@ -1,0 +1,23 @@
+# Section 59C: Confirmed back-dated validation
+
+- **(1)** This section applies if, during the period of initial back-dated validation under section 59B, the person described in section 59A—
+
+  - **(a)** is a person to whom this Act has been applied because of a mistake described in section 59A(a), and they meet the requirements of section 6 or become a person who meets the requirements of section 6:
+
+  - **(b)** is a person to whom the automatic enrolment rules were applied because of the mistake described in section 59A(b), and—
+
+    - **(i)** they meet the requirements of section 6 or become a person who meets the requirements of section 6; and
+
+    - **(ii)** they are less than the New Zealand superannuation qualification age; and
+
+    - **(iii)** they do not opt out.
+
+- **(2)** The person is treated as a person in relation to whom no mistake described in section 59A was made, and, at that time, met the requirements of section 6 or the requirements of the automatic enrolment rules.
+
+- **(3)** The Commissioner must notify the provider that this section applies.
+
+- **(4)** The relevant provider does not pay the member's accumulation for the person to the Commissioner.
+
+## History
+
+- Section 59C: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -18,8 +18,12 @@
 
     - **(i)** the application of the relevant section or sections of the Securities Act 1978 in respect of the allotment of securities to that member; and
 
-    - **(ii)** if all or part of the consideration for the allotment of securities to that member was the transfer of the member's interest from another KiwiSaver scheme, the name of that scheme from which the member's interest was transferred; and
+    - **(ii)** if all or part of the consideration for the allotment of securities to that member was the transfer of the member's accumulation from another KiwiSaver scheme, the name of that scheme from which the member's accumulation was transferred; and
 
     - **(iii)** the name, address, and tax file number of the member.
 
 - **(3)** If subsection (2) applies, a process for a person to be allocated to a new scheme (see sections 50 to 52, and section 211) and a process for a person to be transferred to a new scheme (*see* section 57) both apply.
+
+## History
+
+- Section 210(2)(b)(ii): amended, on 19 December 2007, by section 89 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

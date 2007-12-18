@@ -12,7 +12,7 @@
 
 - **(2)** However, this section does not apply if section 9BAA of the Superannuation Schemes Act 1989 applies.
 
-- **(3)** The person must be allocated to a new scheme in accordance with the principles in section 44.
+- **(3)** The person must be allocated to a new scheme in accordance with the principles in section 44, but excluding section 44(b) (which relates to allocation to an employer's chosen KiwiSaver scheme).
 
 - **(4)** The Commissioner must take whatever steps the Commissioner thinks appropriate to ensure that, so far as practicable, the process for an involuntary transfer follows the process for a voluntary transfer under section 56.
 
@@ -27,3 +27,4 @@
 - Subsection (1) was amended, as from 1 July 2007, by section 226(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting transfer KiwiSaver schemes or from a complying superannuation fund to a KiwiSaver scheme for transfer KiwiSaver schemes.
 - Subsection (1)(c) was amended, as from 1 July 2007, by section 226(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting section 210(2); or for section 210(2).
 - Subsection (1)(d) was inserted, as from 1 July 2007, by section 226(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 57(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 46 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

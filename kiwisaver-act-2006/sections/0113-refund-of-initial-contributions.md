@@ -16,8 +16,21 @@
 
   - **(d)** any other information that the Commissioner requires.
 
-- **(5)** The Commissioner must refund the contributions to which the application relates if the Commissioner is satisfied that the person and the application meet the requirements of this section.
+- **(5)** The Commissioner must refund the contributions to which the application relates, if the Commissioner is reasonably satisfied that—
 
-- **(6)** However, the Commissioner must not refund under this section any employer contributions that were made under section 93.
+  - **(a)** the person and the application meet the requirements of this section; and
+
+  - **(b)** reasonable alternative sources of funding have been explored and have been exhausted.
+
+- **(6)** However, the Commissioner—
+
+  - **(a)** must not refund under this section any employer contributions that were made under section 93; and
+
+  - **(b)** may direct that, despite subsection (5), the amount to be refunded under this section is limited to a specified amount that, in the Commissioner's opinion, is required to alleviate the particular hardship.
 
 - **(7)** The Commissioner must give notice of the refund to the provider of the relevant KiwiSaver scheme (if any).
+
+## History
+
+- Section 113(5): substituted, on 19 December 2007, by section 68 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 113(6): substituted, on 19 December 2007, by section 68 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

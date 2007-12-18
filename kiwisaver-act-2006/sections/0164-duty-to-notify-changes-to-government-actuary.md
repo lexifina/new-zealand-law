@@ -6,4 +6,8 @@
 
   - **(b)** any information required to be contained in the register under section 161.
 
-- **(2)** This section does not apply if the change has been notified in an annual report sent or delivered under section 14 of the Superannuation Schemes Act 1989 (as applied by section section 120) before the notice is required to be given under this section.
+- **(2)** This section does not apply if the change has been notified in an annual report sent or delivered under section 123 before the notice is required to be given under section 165(d).
+
+## History
+
+- Section 164(2): substituted, on 19 December 2007, by section 83 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -1,11 +1,17 @@
 # Section 86: Interest rate
 
-The interest rate at which interest is payable under sections 84 to 91 is—
+- **(1)** The interest rate at which interest is payable under sections 84 to 91 is—
 
 > Commissioner's paying rate × (1 − lowest tax rate)
 
-where—
+  where—
 
-**Commissioner's paying rate** is the rate of interest established and notified as the Commissioner's paying rate by an Order in Council made under section 120H of the Tax Administration Act 1994 as the Commissioner's paying rate applying on the day on which the contribution is received or treated as received
+  **Commissioner's paying rate** is the rate of interest established and notified as the Commissioner's paying rate by an Order in Council made under section 120H of the Tax Administration Act 1994 as the Commissioner's paying rate applying on the day on which the contribution is received or treated as received
 
-**lowest tax rate** is the basic rate of tax stated in Part B of Schedule 1 of the Income Tax Act 2004 in respect of taxable income that is not more than $38,000 for a tax year (expressed as a decimal).
+  **lowest tax rate** is the basic rate of tax stated in Part B of Schedule 1 of the Income Tax Act 2004 in respect of taxable income that is not more than $38,000 for a tax year (expressed as a decimal).
+
+- **(2)** The interest rate calculated using the formula is expressed as a percentage, rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
+
+## History
+
+- Section 86(2): added, on 19 December 2007, by section 58 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -18,7 +18,7 @@
 
 - **(5)** The annual report must also specify—
 
-  - **(a)** the number of members of the scheme who during the year have made a withdrawal for the purchase of a first home under clause 8 of the KiwSaver scheme rules and the total amount withdrawn by all of those members:
+  - **(a)** the number of members of the scheme who during the year have made a withdrawal for the purchase of a first home under clause 8 of the KiwiSaver scheme rules and the total amount withdrawn by all of those members:
 
   - **(b)** the number of members of the scheme who during the year have made a withdrawal on the grounds of significant financial hardship under clause 10 of the KiwiSaver scheme rules and the total amount withdrawn by all of those members:
 
@@ -26,4 +26,21 @@
 
   - **(d)** the number of members of the scheme who during the year have made a withdrawal on the grounds of permanent emigration under clause 14 of the KiwiSaver scheme rules and the total amount withdrawn by all of those members:
 
-  - **(e)** the total amount of fees that have been charged in the period subsequent to the last annual report.
+  - **(e)** the total amount of fees that have been charged in the period subsequent to the last annual report:
+
+  - **(f)** the total amount of each type of contribution received by the provider for the year, and the number of members credited with each type:
+
+  - **(g)** the total amount of members' accumulations at the end of the year, and the number of members with accumulations:
+
+  - **(h)** the total amounts of fee subsidies credited to members for the year, and the number of members credited.
+
+- **(6)** The trustees must send to the Government Actuary a copy of the completed report within 28 days after its completion, and, if only abridged accounts are contained in the report, a copy of the annual accounts.
+
+## History
+
+- Section 123(5)(a): amended, on 19 December 2007, by section 71(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(e): amended, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(f): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(g): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(h): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(6): added, on 19 December 2007, by section 71(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
