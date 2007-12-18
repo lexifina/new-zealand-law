@@ -2,7 +2,7 @@
 
 *Made under ss 61DB, 61DD, 61EA(3), 69C(1), 124(1A)*
 
-### 1: Asset limits
+### Part 1: Asset limits
 
 | 1 | For a single person without dependent children | $892.69 |
 | --- | --- | --- |
@@ -10,7 +10,7 @@
 | 3 | For a sole parent with 1 dependent child | $1172.13 |
 | 4 | For any other sole parent | $1259.12 |
 
-### 2: Per week Income limits
+### Part 2: Per week Income limits
 
 |  |  | Per week |
 | --- | --- | --- |
@@ -20,7 +20,7 @@
 | 8 | For a sole parent with 1 dependent child | $568.66 |
 | 9 | For any other sole parent | $599.11 |
 
-### 3: Per week Disability allowance income limits
+### Part 3: Per week Disability allowance income limits
 
 |  |  | Per week |
 | --- | --- | --- |
