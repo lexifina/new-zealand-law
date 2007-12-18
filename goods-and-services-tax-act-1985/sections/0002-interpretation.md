@@ -402,7 +402,7 @@
 
   - **(a)** is the rate of tax specified in section 8(1) of this Act:
 
-  **Tax invoice** means a document provided pursuant to section 24 of this Act
+  **Tax invoice** means a document provided pursuant to sections 24 and 24BA of this Act
 
   **Tax payable** means an amount of tax calculated in accordance with section 19C and section 20 of this Act; and includes—
 
@@ -478,6 +478,7 @@
 - Section 2(1) *income year*: inserted, on 1 October 2007, by section 283(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *return of income*: inserted, on 1 October 2007, by section 283(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *tax invoice*: amended, on 19 December 2007, by section 271(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 2(1) *tax year*: inserted, on 1 October 2007, by section 283(8) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *taxable period*: amended, on 1 October 2007, by section 283(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1) was amended by section 82(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section 12 for the expression sections 12 and 13, with application as from 1 October 1996.

@@ -4,7 +4,7 @@
 
 - **(2)** Notwithstanding any other provision in this Act, no deduction of and no deduction calculated under section 25(2)(b) or (5) input tax shall be made in respect of a supply, unless—
 
-  - **(a)** A tax invoice or debit note or credit note, in relation to that supply, has been provided in accordance with sections 24 and 25 of this Act and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished; or
+  - **(a)** A tax invoice or debit note or credit note, in relation to that supply, has been provided in accordance with sections 24, 24BA, and 25 of this Act and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished; or
 
   - **(b)** A tax invoice is not required to be issued pursuant to section 24(5) or section 24(6) of this Act, or a debit note or credit note is not required to be issued pursuant to section 25 of this Act; or
 
@@ -111,6 +111,7 @@
 ## History
 
 - Subsection (2) (that part before paragraph (a)) was amended, as from 25 November 2003, by section 154(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words and no deduction calculated under section 25(2)(b) or (5) after the words input tax.
+- Section 20(2)(a): amended, on 19 December 2007, by section 276 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(a) was amended, as from 3 December 1985, by section 17(1) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words and is held by the registered person making that deduction at the time that any return in respect of that supply is furnished
 - Subsection (2)(b) was amended, as from 3 December 1985, by section 17(2) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words section 25 of this Act; or for the words section 25 of this Act:
 - Subsection (2)(c) was inserted, as from 3 December 1985, by section 17(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).

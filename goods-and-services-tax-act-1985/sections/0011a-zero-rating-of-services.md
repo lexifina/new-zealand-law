@@ -54,7 +54,7 @@
 
   - **(m)** the services are supplied—
 
-    - **(i)** directly in connection with goods, the supply of which was subject to any one of section 11(1)(a) to (e); and
+    - **(i)** directly in connection with goods, the supply of which was subject to any one of section 11(1)(a) to (eb); and
 
     - **(ii)** to a recipient who, when the services are performed, is a non-resident and outside New Zealand; or
 
@@ -125,6 +125,7 @@
 - Subsection (1)(d) was amended by section 149(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words paragraphs (a) to (cb) for the words paragraphs (a) to (c) with application to supplies made as from 25 November 2003.
 - Subsection (1)(k) and (l) were amended, as from 25 November 2003, by section 149(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words a non-resident for the words not resident in New Zealand.
 - Subsection (1)(m) was substituted, as from 25 November 2003, by section 149(4) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(m)(i): amended (with effect from 17 May 2007), on 19 December 2007, by section 274 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(ma) was inserted by section 100(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 August 2002.
 - Subsection (1)(ma)(ii) was amended, as from 25 November 2003, by section 149(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words a non-resident for the words not resident in New Zealand.
 - Subsection (1)(p) was amended, as from 1 January 2005 by section 149(5) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words New Zealand; or for the words New Zealand. *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).

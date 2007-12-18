@@ -1,10 +1,20 @@
 # Section 55: Group of companies
 
-- **(1)** For the purposes of this Act, 2 or more companies (the **companies**) are eligible to be members of a group of companies at a time, if the companies are a group of companies, or are part of a group of companies, under section IG 1 of the Income Tax Act 2004 at that time, and—
+- **(1)** For the purposes of this Act, 2 or more companies (the **companies**) are eligible to be a group of companies at a time if,—
 
-  - **(a)** each of the companies is a registered person:
+  - **(a)** at the time and under section IG 1 of the Income Tax Act 2004, the companies—
 
-  - **(b)** the total value of taxable supplies made by the companies, in any 12-month period which includes that time, to persons other than the companies, is at least 75% of the total value of supplies made by the companies to persons other than the companies in that period.
+    - **(i)** are a group of companies:
+
+    - **(ii)** are part of a group of companies:
+
+    - **(iii)** would be a group of companies or part of a group of companies but for 1 or more of the companies being a portfolio tax rate entity; and
+
+  - **(b)** the companies,—
+
+    - **(i)** at the time, are each a registered person:
+
+    - **(ii)** in a 12-month period that includes the time, make a total value of taxable supplies to persons other than the companies that is at least 75% of the total value of all supplies made in that period by the companies to persons other than the companies.
 
 - **(2)** Where 2 or more companies apply to be members of a group of companies for the purposes of this section, and the Commissioner is satisfied that they are eligible to be members of a group of companies pursuant to subsection (1) of this section, they shall be members of a group of companies from the beginning of such taxable period as is determined by the Commissioner.
 
@@ -82,6 +92,7 @@
 
 ## History
 
+- Section 55(1): substituted (with effect from 1 October 2007), on 19 December 2007, by section 279(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) proviso was inserted from 3 December 1985 by section 29(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (1) was substituted, as from 1 April 1992, by section 65(1) Income Tax Amendment Act (No 2) 1992 (1992 No 14)). *See* section 65(2) of that Act as to the application of that section with respect to supplies made on or after the 1 April 1992 and, for this purpose only, section 25 of this Act shall be deemed to apply also with effect from such date.
 - Subsection (1) was amended by section 10(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by omitting the words and, are, with application with respect to supplies made on or after 1 April 1992.

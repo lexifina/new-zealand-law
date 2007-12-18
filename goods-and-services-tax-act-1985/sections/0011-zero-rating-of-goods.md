@@ -12,6 +12,22 @@
 
   - **(e)** subject to subsection (4), the goods will be deemed to be entered for export under the Customs and Excise Act 1996 and will be exported by the supplier in the course of, or as a condition of, making the supply; or
 
+  - **(eb)** subject to subsection (4), the goods supplied—
+
+    - **(i)** are supplied to a recipient who is a non-resident; and
+
+    - **(ii)** have been entered for export under the Customs and Excise Act 1996 by the supplier or will be entered for export by the supplier in the course of or as a condition of making the supply; and
+
+    - **(iii)** are exported by the recipient; and
+
+    - **(iv)** are not intended by the recipient for later importation into New Zealand for use other than in making taxable supplies or exempt supplies, with the absence of such an intention being confirmed by the recipient in a document retained by the supplier; and
+
+    - **(v)** are not used or altered by the recipient before being exported, except to the extent necessary to prepare the goods for export; and
+
+    - **(vi)** leave New Zealand under an arrangement agreed by the supplier and the recipient at or before the time of the supply; and
+
+    - **(vii)** do not leave New Zealand in the possession of a passenger or crew member of an aircraft or ship; or
+
   - **(f)** goods that would otherwise have been exported are destroyed, die or cease to exist in circumstances beyond the control of both the supplier and the recipient; or
 
   - **(g)** subject to subsection (6), the goods are supplied by a supplier who is licensed under section 12 of the Customs and Excise Act 1996, if—
@@ -50,11 +66,13 @@
 
   - **(ka)** the goods are supplied for use on, or the use of, a pleasure craft, being a temporary import within the meaning of section 116 of the Customs and Excise Act 1996, that cause or enable the craft to sail, or that ensure the safety of passengers and crew on the craft; or
 
-  - **(l)** the goods are supplied as consumable stores for use outside New Zealand on—
+  - **(l)** the goods supplied are consumable stores intended for use on—
 
-    - **(i)** an aircraft going to a destination outside New Zealand; or
+    - **(i)** an aircraft on a flight, or going, to a destination outside New Zealand; or
 
-    - **(ii)** a fishing ship going outside New Zealand fisheries waters; or
+    - **(ii)** a fishing ship outside, or going outside, New Zealand fisheries waters; or
+
+    - **(iib)** a ship, other than a pleasure craft, carrying consumable stores to a foreign-going ship or to a fishing ship that meets the requirements in subparagraph (ii); or
 
     - **(iii)** a foreign-going ship; or
 
@@ -76,7 +94,7 @@
 
   - **(b)** the goods have been or will be reimported into New Zealand by the supplier.
 
-- **(4)** If subsection (1)(d) or (1)(e) applies and the goods are not exported by the supplier within 28 days beginning on the day of the time of supply or a longer period that the Commissioner has allowed under subsection (5), the supply of the goods must be charged with tax at the rate specified in section 8 despite subsection (1)(d) and (1)(e) but subject to subsection (1)(a), (1)(b) and subsection (5).
+- **(4)** If subsection (1)(d), (e), or (eb) applies and the person required to export the goods does not do so within 28 days beginning on the day of the time of supply or a longer period that the Commissioner has allowed under subsection (5), the supply of the goods must be charged with tax at the rate specified in section 8 despite subsection (1)(d), (e), and (eb) but subject to subsection (1)(a), (1)(b) and subsection (5).
 
 - **(5)** The Commissioner may extend the 28-day period before a supply of goods is charged with tax at the rate specified in section 8 if the Commissioner has determined, after the supplier has applied in writing, that—
 
@@ -106,13 +124,13 @@
 
   **consumable stores** means—
 
-  - **(a)** goods that passengers and crew on board an aircraft or a ship intend to consume; and
+  - **(a)** goods that passengers and crew on board an aircraft or a ship have available to consume; and
 
   - **(b)** goods necessary to operate or maintain an aircraft or a ship, including fuel and lubricants but excluding spare parts and equipment.
 
   **fishing ship** has the meaning set out in section 2 of the Maritime Transport Act 1994
 
-  **foreign-going ship** means a ship, other than a **pleasure craft** or a **fishing ship**, going to a destination outside New Zealand
+  **foreign-going ship** means a ship on a voyage, or going, to a destination outside New Zealand, other than a pleasure craft or a fishing ship.
 
   **New Zealand fisheries waters** has the meaning set out in section 2 of the Fisheries Act 1996
 
@@ -181,11 +199,20 @@
 - Subsection (3) was repealed, as from 1 October 1989, by section 116(4) Transit New Zealand Act 1989 (1989 No 75).
 - Subsections (4) and (5) were inserted, as from 3 December 1985, by section 9(10) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 11 was substituted, by section 90(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
+- Section 11(1)(eb): inserted (with effect from 17 May 2007), on 19 December 2007, by section 273(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(f) was amended by section 62(4) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words both the supplier and the recipient for the words either the supplier or the recipient, with application as from 24 October 2001.
 - Subsection (1)(j) was substituted, as from 3 April 2006, by section 288(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for supplies made as from 19 May 2005.
 - Subsection (1)(ka) was inserted, by section 240(1) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from 24 October 2001.
 - Subsection (1)(l) was substituted, by section 240(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from 24 October 2001.
+- Section 11(1)(l): amended (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(i): substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(ii): substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(iib): inserted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by section 273(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by section 273(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (9) was amended, by section 240(3) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting the definition consumable stores, with application as from 24 October 2001.
+- Section 11(9) *consumable stores* paragraph (a): amended (with effect from 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(9) *foreign-going ship*: substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (9) was amended, by section 240(4) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by amending the definition foreign-going ship by omitting the words as those terms are defined in section 2 of the Maritime Transport Act 1994,, with application as from 24 October 2001.
 - Subsection (9) was amended, by section 240(5) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting the definition pleasure craft, with application as from 24 October 2001.
 - Subsection (9) was amended, by section 240(6) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by inserting the definition ship, with application as from 24 October 2001.

@@ -71,6 +71,7 @@
 - [Section 23: Payment of tax](sections/0023-payment-of-tax.md)
 - [Section 23A: Payment of tax relating to fringe benefits](sections/0023a-payment-of-tax-relating-to-fringe-benefits.md)
 - [Section 24: Tax invoices](sections/0024-tax-invoices.md)
+- [Section 24BA: Shared tax invoices](sections/0024ba-shared-tax-invoices.md)
 - [Section 24B: Records to be kept by recipient of imported services](sections/0024b-records-to-be-kept-by-recipient-of-imported-services.md)
 - [Section 25: Credit and debit notes](sections/0025-credit-and-debit-notes.md)
 - [Section 25AA: Consequences of change in contract for imported services](sections/0025aa-consequences-of-change-in-contract-for-imported-services.md)
