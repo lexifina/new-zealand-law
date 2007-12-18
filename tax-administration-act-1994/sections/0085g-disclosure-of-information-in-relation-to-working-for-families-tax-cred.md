@@ -1,8 +1,8 @@
-# Section 85G: Disclosure of information in relation to family income assistance
+# Section 85G: Disclosure of information in relation to Working for Families tax credits
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the department currently responsible for administering the Social Security Act 1964 for the purpose of providing to the Commissioner information that the chief executive of that department considers necessary to enable the Commissioner to—
 
-  - **(a)** commence paying family support credit payments to a qualifying person who has ceased to be entitled to a specified benefit, or as the case may be, ceased to be entitled to be paid a subpart KD credit under section KD 6(1) of the Income Tax Act 2004:
+  - **(a)** commence paying family tax credit payments to a qualifying person who has ceased to be entitled to a specified benefit, or as the case may be, ceased to be entitled to be paid a subpart KD credit under section KD 6(1) of the Income Tax Act 2004:
 
   - **(b)** contact a person in order to invite the person to—
 
@@ -41,3 +41,5 @@
 ## History
 
 - Section 85G was inserted, as from 1 April 2005, by section 27(1) Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 85G heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 224(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(1)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 224(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

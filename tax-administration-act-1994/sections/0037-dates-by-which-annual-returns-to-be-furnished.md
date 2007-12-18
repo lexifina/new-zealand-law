@@ -26,6 +26,8 @@
 
   - **(c)** Cancel any existing extension of time arrangement granted under subsection (4) for one or more returns, but not necessarily all returns, for the tax years for which the tax agent has not furnished the required number of tax returns by the dates specified by the Commissioner.
 
+- **(4B)** If the Commissioner extends under subsection (4) the time for a person listed as a tax agent to furnish a return of income for a taxpayer and the person ceases to be a tax agent before the extension of time would have expired, the Commissioner must extend the taxpayer's time for furnishing the return to a date of 31 March on or after the date that would have applied if the person had continued to be a tax agent.
+
 - **(5)** For the purposes of subsections (3) and (4),—
 
   - **(a)** Where the return required to be furnished by any taxpayer is a return for a year ending on 31 March, the time for furnishing that return shall not be extended or further extended to a time later than the 31 March that immediately succeeds that 31 March:
@@ -47,5 +49,6 @@
 - Subsection (4A) was substituted, as from 20 May 1999, by section 66(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Subsection (4A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (4A)(b) and (c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years wherever they appear.
+- Section 37(4B): inserted, on 19 December 2007, by section 200 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6) was substituted by section 435 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (6) was repealed by section 14(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.

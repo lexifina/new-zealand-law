@@ -32,9 +32,13 @@
 
 - **(5)** Subsections (6) and (7) apply if, under section MB 17 of the Income Tax Act 2004, a provisional taxpayer changes the way they determine the amount of provisional tax.
 
-- **(6)** For credit interest, the taxpayer is entitled to use of money interest from the later of—
+- **(6)** A taxpayer is not entitled to use of money interest for overpaid tax under section 120D until the later of—
 
-  - **(a)** the day after the date set out in section MB 17(2) or (3), as applicable:
+  - **(a)** the day after the date—
+
+    - **(i)** on which they notify the Commissioner under section RC 18(2); or
+
+    - **(ii)** set out in section RC 18(3) (as the case may be):
 
   - **(b)** the day after their last ratio instalment date.
 
@@ -49,3 +53,4 @@
 ## History
 
 - Section 120KE: inserted, on 1 October 2007, by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KE(6): substituted (with effect from 1 October 2007), on 19 December 2007, by section 240(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -63,7 +63,7 @@
 
 *Taxpayer's obligations to keep records*
 
-- [Section 22: Keeping of business records](sections/0022-keeping-of-business-records.md)
+- [Section 22: Keeping of business and other records](sections/0022-keeping-of-business-and-other-records.md)
 - [Section 22A: Records required under subpart EW of Income Tax Act 2004](sections/0022a-records-required-under-subpart-ew-of-income-tax-act-2004.md)
 - [Section 22B: Further records required](sections/0022b-further-records-required.md)
 - [Section 23: Keeping of returns where information transmitted electronically](sections/0023-keeping-of-returns-where-information-transmitted-electronically.md)
@@ -75,7 +75,8 @@
 - [Section 26: Records to be kept for purposes of resident withholding tax](sections/0026-records-to-be-kept-for-purposes-of-resident-withholding-tax.md)
 - [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
 - [Section 28: Recipient of resident withholding income to provide tax file number where resident withholding tax deduction not made](sections/0028-recipient-of-resident-withholding-income-to-provide-tax-file-number-wh.md)
-- [Section 28B: Investor advising portfolio tax rate entity of portfolio investor rate](sections/0028b-investor-advising-portfolio-tax-rate-entity-of-portfolio-investor-rate.md)
+- [Section 28B: Investor advising portfolio tax rate entity of portfolio investor rate](sections/0028b-investor-advising-portfolio-tax-rate-entity-of-portfolio-investor-rate.md) *(repealed)*
+- [Section 28C: Person advising retirement savings scheme of retirement scheme prescribed rate](sections/0028c-person-advising-retirement-savings-scheme-of-retirement-scheme-prescri.md)
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
 - [Section 30: Statement to shareholder when dividend withholding payment credit attached to dividend](sections/0030-statement-to-shareholder-when-dividend-withholding-payment-credit-atta.md)
 - [Section 30A: Statement to shareholder when conduit tax relief credit attached to dividend](sections/0030a-statement-to-shareholder-when-conduit-tax-relief-credit-attached-to-di.md)
@@ -91,11 +92,12 @@
 
 *Returns, etc*
 
-- [Section 33: Annual returns of income](sections/0033-annual-returns-of-income.md)
+- [Section 33: Returns of income](sections/0033-returns-of-income.md)
 - [Section 33A: Annual returns of income not required](sections/0033a-annual-returns-of-income-not-required.md)
 - [Section 33B: Return not required for certain scheduler gross income](sections/0033b-return-not-required-for-certain-scheduler-gross-income.md) *(repealed)*
 - [Section 33C: Return not required for certain providers of attendant care services](sections/0033c-return-not-required-for-certain-providers-of-attendant-care-services.md) *(repealed)*
 - [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
+- [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md)
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
 - [Section 36: Commissioner may approve furnishing of return information by electronic means](sections/0036-commissioner-may-approve-furnishing-of-return-information-by-electroni.md)
 - [Section 36A: Electronic format of employer monthly schedule and remittance certificate](sections/0036a-electronic-format-of-employer-monthly-schedule-and-remittance-certific.md)
@@ -114,6 +116,7 @@
 - [Section 40: General requirements for returns](sections/0040-general-requirements-for-returns.md)
 - [Section 41: Annual returns by persons who receive subpart KD credit](sections/0041-annual-returns-by-persons-who-receive-subpart-kd-credit.md)
 - [Section 41A: Returns by person claiming housekeeper or charitable rebates](sections/0041a-returns-by-person-claiming-housekeeper-or-charitable-rebates.md)
+- [Section 41B: Return by person claiming rebate on redundancy payment](sections/0041b-return-by-person-claiming-rebate-on-redundancy-payment.md)
 - [Section 42: Returns by partners, co-trustees and joint venturers](sections/0042-returns-by-partners-co-trustees-and-joint-venturers.md)
 - [Section 43: Income tax returns and assessments by executors or administrators](sections/0043-income-tax-returns-and-assessments-by-executors-or-administrators.md)
 - [Section 43A: Non-active companies may be excused from filing returns](sections/0043a-non-active-companies-may-be-excused-from-filing-returns.md)
@@ -126,6 +129,7 @@
 - [Section 46A: Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation](sections/0046a-accident-rehabilitation-and-compensation-insurance-corporation-to-prov.md)
 - [Section 47: Employer to furnish statement of specified superannuation contribution withholding tax](sections/0047-employer-to-furnish-statement-of-specified-superannuation-contribution.md)
 - [Section 48: Special arrangements for supply of information by employer or PAYE intermediary to Commissioner](sections/0048-special-arrangements-for-supply-of-information-by-employer-or-paye-int.md)
+- [Section 48B: Reconciliation statement for retirement scheme contribution withholding tax](sections/0048b-reconciliation-statement-for-retirement-scheme-contribution-withholdin.md)
 - [Section 49: Non-resident withholding tax deduction certificates and annual reconciliations](sections/0049-non-resident-withholding-tax-deduction-certificates-and-annual-reconci.md)
 - [Section 50: Statement of payment of resident withholding tax](sections/0050-statement-of-payment-of-resident-withholding-tax.md)
 - [Section 51: Resident withholding tax deduction reconciliation statements](sections/0051-resident-withholding-tax-deduction-reconciliation-statements.md)
@@ -151,6 +155,8 @@
 - [Section 68A: Statement when conduit tax relief credit attached to dividend](sections/0068a-statement-when-conduit-tax-relief-credit-attached-to-dividend.md)
 - [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md)
 - [Section 68C: Tax credit relating to KiwiSaver and complying superannuation fund members: member credit form](sections/0068c-tax-credit-relating-to-kiwisaver-and-complying-superannuation-fund-mem.md)
+- [Section 68D: Statements in relation to research and development tax credits: single persons](sections/0068d-statements-in-relation-to-research-and-development-tax-credits-single.md)
+- [Section 68E: Statements in relation to research and development tax credits: internal software development groups and partnerships](sections/0068e-statements-in-relation-to-research-and-development-tax-credits-interna.md)
 - [Section 69: Annual imputation return](sections/0069-annual-imputation-return.md)
 - [Section 69B: Annual Maori authority credit account return required by Maori authority](sections/0069b-annual-maori-authority-credit-account-return-required-by-maori-authori.md)
 - [Section 70: Imputation return to be furnished if: required by Commissioner; requirement for imputation credit account ceases; or balance retrospectively reduced to debit or to less than refund](sections/0070-imputation-return-to-be-furnished-if-required-by-commissioner-requirem.md)
@@ -181,7 +187,7 @@
 ### Part 4: Secrecy
 
 - [Section 81: Officers to maintain secrecy](sections/0081-officers-to-maintain-secrecy.md)
-- [Section 81B: Disclosure of information concerning actions of tax advisor](sections/0081b-disclosure-of-information-concerning-actions-of-tax-advisor.md)
+- [Section 81B: Disclosure of information concerning tax advisor or person acting as tax agent](sections/0081b-disclosure-of-information-concerning-tax-advisor-or-person-acting-as-t.md)
 - [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md)
 - [Section 82A: Disclosure of information to prevent cessation of benefit payments](sections/0082a-disclosure-of-information-to-prevent-cessation-of-benefit-payments.md)
 - [Section 83: Disclosure of information for purposes of entitlement card](sections/0083-disclosure-of-information-for-purposes-of-entitlement-card.md)
@@ -193,9 +199,9 @@
 - [Section 85D: Ministry of Education to provide information as to study status of student loan borrowers](sections/0085d-ministry-of-education-to-provide-information-as-to-study-status-of-stu.md) *(repealed)*
 - [Section 85E: Disclosure of information for assessment of levies](sections/0085e-disclosure-of-information-for-assessment-of-levies.md)
 - [Section 85F: Disclosure of information for verification of large budget screen production grant entitlement](sections/0085f-disclosure-of-information-for-verification-of-large-budget-screen-prod.md)
-- [Section 85G: Disclosure of information in relation to family income assistance](sections/0085g-disclosure-of-information-in-relation-to-family-income-assistance.md)
+- [Section 85G: Disclosure of information in relation to Working for Families tax credits](sections/0085g-disclosure-of-information-in-relation-to-working-for-families-tax-cred.md)
 - [Section 85GB: Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006](sections/0085gb-government-actuary-to-provide-information-to-commissioner-for-purpose.md)
-- [Section 85GC: Use of information supplied under section 85GA](sections/0085gc-use-of-information-supplied-under-section-85ga.md)
+- [Section 85GC: Use of information supplied under section 85GB](sections/0085gc-use-of-information-supplied-under-section-85gb.md)
 - [Section 85H: Disclosure of information for purposes of Parental Leave and Employment Protection Act 1987](sections/0085h-disclosure-of-information-for-purposes-of-parental-leave-and-employmen.md)
 - [Section 85I: Use of Parental Leave and Employment Protection Act 1987 and parental tax credit information to determine entitlement](sections/0085i-use-of-parental-leave-and-employment-protection-act-1987-and-parental.md)
 - [Section 85J: Disclosure of information for administration of Australian wine producer rebate](sections/0085j-disclosure-of-information-for-administration-of-australian-wine-produc.md)
@@ -367,6 +373,7 @@
 - [Section 97: Assessment of imputation penalty tax](sections/0097-assessment-of-imputation-penalty-tax.md)
 - [Section 97B: Assessment of Maori authority distribution penalty tax](sections/0097b-assessment-of-maori-authority-distribution-penalty-tax.md)
 - [Section 98: Assessment of specified superannuation contribution withholding tax](sections/0098-assessment-of-specified-superannuation-contribution-withholding-tax.md)
+- [Section 98B: Assessment of retirement scheme contribution withholding tax](sections/0098b-assessment-of-retirement-scheme-contribution-withholding-tax.md)
 - [Section 99: Assessment of resident withholding tax deductions](sections/0099-assessment-of-resident-withholding-tax-deductions.md)
 - [Section 100: Assessment of non-resident withholding tax](sections/0100-assessment-of-non-resident-withholding-tax.md)
 - [Section 101: Assessment of further income tax](sections/0101-assessment-of-further-income-tax.md)
@@ -390,6 +397,7 @@
 - [Section 113: Commissioner may at any time amend assessments](sections/0113-commissioner-may-at-any-time-amend-assessments.md)
 - [Section 113B: Amended assessments if dividend recovered or repaid](sections/0113b-amended-assessments-if-dividend-recovered-or-repaid.md)
 - [Section 113C: Amended assessments for attributed repatriation dividends](sections/0113c-amended-assessments-for-attributed-repatriation-dividends.md)
+- [Section 113D: Amended assessments for research and development tax credits](sections/0113d-amended-assessments-for-research-and-development-tax-credits.md)
 - [Section 114: Validity of assessments](sections/0114-validity-of-assessments.md)
 - [Section 115: Determination of claims for foreign tax credits](sections/0115-determination-of-claims-for-foreign-tax-credits.md) *(repealed)*
 - [Section 116: Notice of foreign tax credit determination to taxpayer](sections/0116-notice-of-foreign-tax-credit-determination-to-taxpayer.md) *(repealed)*
@@ -497,7 +505,7 @@
 > Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. The previous Part title read as Additional tax. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
 - [Section 139: Purposes of this Part](sections/0139-purposes-of-this-part.md)
-- [Section 139A: Late filing penalties](sections/0139a-late-filing-penalties.md)
+- [Section 139A: Late filing penalty for certain returns](sections/0139a-late-filing-penalty-for-certain-returns.md)
 - [Section 139AA: Non-electronic filing penalty](sections/0139aa-non-electronic-filing-penalty.md)
 - [Section 139B: Late payment penalty](sections/0139b-late-payment-penalty.md)
 - [Section 139BA: Imposition of late payment penalties when financial relief sought](sections/0139ba-imposition-of-late-payment-penalties-when-financial-relief-sought.md)
@@ -505,7 +513,9 @@
 - [Section 140: Where another person deducts and pays resident withholding tax](sections/0140-where-another-person-deducts-and-pays-resident-withholding-tax.md)
 - [Section 140A: Underestimation penalty where income tax underestimated as at final instalment date](sections/0140a-underestimation-penalty-where-income-tax-underestimated-as-at-final-in.md) *(repealed)*
 - [Section 140B: Imputation penalty tax payable where end of year debit balance](sections/0140b-imputation-penalty-tax-payable-where-end-of-year-debit-balance.md)
+- [Section 140BB: Imputation penalty tax payable in some circumstances](sections/0140bb-imputation-penalty-tax-payable-in-some-circumstances.md)
 - [Section 140C: Dividend withholding payment penalty tax payable where end of year debit balance](sections/0140c-dividend-withholding-payment-penalty-tax-payable-where-end-of-year-deb.md)
+- [Section 140CA: FDP penalty tax payable in some circumstances](sections/0140ca-fdp-penalty-tax-payable-in-some-circumstances.md)
 - [Section 140CB: Maori authority distribution penalty tax payable where end of year debit balance](sections/0140cb-maori-authority-distribution-penalty-tax-payable-where-end-of-year-deb.md)
 - [Section 140D: Application of other provisions of Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0140d-application-of-other-provisions-of-act-to-imputation-penalty-tax-and-d.md)
 - [Section 140DB: Application of other provisions of Act to Maori authority distribution penalty tax](sections/0140db-application-of-other-provisions-of-act-to-maori-authority-distribution.md)
@@ -519,6 +529,7 @@
 - [Section 141EA: Shortfall penalty and provisional tax](sections/0141ea-shortfall-penalty-and-provisional-tax.md)
 - [Section 141EB: Promoter penalties](sections/0141eb-promoter-penalties.md)
 - [Section 141EC: Definition of promoter](sections/0141ec-definition-of-promoter.md)
+- [Section 141ED: Not paying employer monthly schedule amount](sections/0141ed-not-paying-employer-monthly-schedule-amount.md)
 - [Section 141F: Commissioner to determine portions in which shortfall penalty payable by taxpayer and officers of taxpayer](sections/0141f-commissioner-to-determine-portions-in-which-shortfall-penalty-payable.md)
 - [Section 141FB: Reduction of penalties for previous behaviour](sections/0141fb-reduction-of-penalties-for-previous-behaviour.md)
 - [Section 141FC: Loss attributing qualifying companies-reduction of shortfall penalties](sections/0141fc-loss-attributing-qualifying-companies-reduction-of-shortfall-penalties.md) *(repealed)*
@@ -755,6 +766,7 @@
 - [Section 225: Regulations](sections/0225-regulations.md)
 - [Section 225A: Power to make interim payments of Part KD credit](sections/0225a-power-to-make-interim-payments-of-part-kd-credit.md)
 - [Section 226: Power to extend time for doing anything under Act](sections/0226-power-to-extend-time-for-doing-anything-under-act.md)
+- [Section 226B: Business group amnesties](sections/0226b-business-group-amnesties.md)
 
 ### Part 14: Transitional provisions and savings
 

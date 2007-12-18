@@ -96,6 +96,8 @@
 
   - **(d)**
 
+  - **(db)** has an amount of tax credit under section LH 2 of the Income Tax Act 2007; or
+
   - **(e)**
 
   - **(f)**
@@ -201,6 +203,7 @@
 - Subsection (2)(cb)(ii) was repealed by section 126(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Subsection (2)(d) was substituted by section 75(3) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2001-02 income year.
 - Subsection (2)(d), (e) and (g) were repealed by section 107(5) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2002-03 income year.
+- Section 33A(2)(db): inserted, on 19 December 2007, by section 197(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(f) was repealed by section 126(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Subsection (2)(h) was repealed by section 107(6) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2003-04 income year.
 - Subsection (2)(i) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

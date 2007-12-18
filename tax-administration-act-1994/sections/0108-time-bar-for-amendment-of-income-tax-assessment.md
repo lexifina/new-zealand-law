@@ -10,6 +10,14 @@
 
 - **(1A)** Unless subsection (2) or section 108B applies, the Commissioner must not issue an income statement under Part 3A if 4 years have passed since the end of the tax year that follows the tax year to which the income statement would apply.
 
+- **(1B)** Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit under section LH 2 of the Income Tax Act 2007 if—
+
+  - **(a)** a taxpayer furnishes an income tax return for the 2008–09 or a later tax year; and
+
+  - **(b)** 1 year has passed from the end of the tax year in which the taxpayer provides the tax return; and
+
+  - **(c)** the taxpayer has not issued a notice of proposed adjustment to the Commissioner for an amount of research and development tax credit for the relevant tax year within the relevant response period.
+
 - **(1B)**
 
 - **(2)** If the Commissioner is of the opinion that a tax return provided by a taxpayer—
@@ -37,6 +45,8 @@
 - Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (1A) was inserted by section 28(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to income statements issued as from the 1999-2000 income year.
 - Subsection (1A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.
+- Section 108 first subsection (1B): inserted, on 19 December 2007, by section 232(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 108 first subsection (1B)(b): amended, on 19 December 2007, by section 232(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1B) was inserted, by section 213(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
 - Subsection (1B) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (1B) was repealed, as from 1 October 2005, by section 144(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.

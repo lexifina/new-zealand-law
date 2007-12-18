@@ -40,9 +40,9 @@
 
     - **(vi)** section EA 3(8) of the Income Tax Act 2004 in relation to accrual expenditure; or.
 
-  - **(f)** Any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (e) of this subsection, except—
+  - **(f)** Any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (eb) of this subsection, except—
 
-    - **(i)** Any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e); or
+    - **(i)** Any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e) or (eb); or
 
     - **(ii)** Regulation 5(1A) of the Income Tax (Withholding Payments) Regulations 1979 (which relates to exemption certificates for non-resident contractors), or any successor to that regulation.
 
@@ -60,6 +60,14 @@
 
   - **(d)** Recover any debt owing by any person.
 
+- **(4)** Despite subsection (1), the Commissioner may not make a binding ruling on the following provisions and matters:
+
+  - **(a)** whether a person meets the eligibility requirements in section LH 3 of the Income Tax Act 2007:
+
+  - **(b)** whether expenditure or depreciation loss meets the requirements of the definition of *eligible expenditure* in section LH 4 of that Act:
+
+  - **(c)** whether an activity meets the requirements of the definition of research and development activities in section LH 7 of that Act.
+
 ## History
 
 - Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
@@ -70,4 +78,7 @@
 - Subsection (1)(e)(vi) was inserted, as from 23 September 1997, by section 74(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Subsection (1)(e)(iA) was substituted, as from 20 May 1999, by section 76(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Subsection (1)(eb) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 91C(1)(f): amended (with effect from 1 April 2005), on 19 December 2007, by section 230(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91C(1)(f)(i): amended (with effect from 1 April 2005), on 19 December 2007, by section 230(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1A) was inserted, as from 20 May 1999, by section 76(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91C(4): added, on 19 December 2007, by section 230(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

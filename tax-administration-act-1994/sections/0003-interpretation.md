@@ -160,6 +160,8 @@
 
 > Business: this definition was amended by section 3(5) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 152(18) for the expression section 220(18). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
+  **business group amnesty** means an amnesty declared by the Commissioner under section 226B
+
   **Cardholder** is defined in section 83(7) for the purposes of that section
 
   **Cardholder information** is defined in section 83(7) for the purposes of that section
@@ -616,11 +618,7 @@
 
 > Income year: this definition was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 
-  **Incremental late payment penalty** means a late payment penalty imposed under section 139B(2B)
-
-> Incremental late payment penalty: this definition was inserted by section 3(26) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act
-
-> Incremental late payment penalty: this definition was amended by section 44(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression section 139B(2B) for the expression section 139B(2)(b), with application in respect of late payment penalties imposed on and after 1 April 2002.
+  **Incremental late payment penalty** means a late payment penalty imposed under section 139B(2)(b)
 
   **information holder** is defined in section 20B(1) for the purposes of sections 20B to 20F
 
@@ -632,11 +630,7 @@
 
   **Information requisition** is defined in section 21(8) for the purposes of that section
 
-  **Initial late payment penalty** means a late payment penalty imposed under section 139B(2A)
-
-> Initial late payment penalty: this definition was inserted by section 3(28) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Initial late payment penalty: this definition was amended by section 44(3) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression section 139B(2A) for the expression section 139B(2)(a), with application in respect of late payment penalties imposed on and after 1 April 2002.
+  **Initial late payment penalty** means a late payment penalty imposed under section 139B(2)(a)
 
   **Inland Revenue Acts** means the Acts specified in the Schedule to this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 to the Inland Revenue Department Act 1974
 
@@ -1010,23 +1004,19 @@
 
   - **(b)** the 2-month period starting on the date of issue of the initiating notice, if the initiating notice is a disputant's statement of position:
 
-  - **(c)** the 4-month period starting on the date of issue of the initiating notice, if—
+  - **(c)** if the notice is a notice of proposed adjustment that is issued by a disputant and the initiating notice is either a notice of disputable decision issued by the Commissioner or a notice revoking or varying a disputable decision that is not an assessment,—
 
-    - **(i)** the initiating notice is a notice of disputable decision issued by the Commissioner and the notice is a notice of proposed adjustment issued by a disputant:
+    - **(i)** the 4-month period starting on the date of issue of the initiating notice, unless subparagraph (ii) applies; or
 
-    - **(ii)** the initiating notice is a notice revoking or varying a disputable decision that is not an assessment and the notice is a notice of proposed adjustment issued by a disputant:
+    - **(ii)** the 1-year period starting on the date of issue of the initiating notice, if the notice of proposed adjustment relates solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007:
 
-  - **(d)** the 4-month period starting on the date on which the initiating notice is received at an office of the department, if the initiating notice is a notice of assessment issued by the taxpayer and the notice is a notice of proposed adjustment issued by the taxpayer under section 89DA
+  - **(d)** if the notice is a notice of proposed adjustment not relating solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007 that is issued by a taxpayer under section 89DA and the initiating notice is a notice of assessment issued by the taxpayer, the 4-month period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department:
 
-> Response period: this definition was inserted by section 3(52) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+  - **(e)** if the notice is a notice of proposed adjustment relating solely to a claim for an amount of tax credit under section LH 2 of the Income Tax Act 2007 that is issued by a taxpayer under section 89DA and the initiating notice is a notice of assessment issued by the taxpayer,—
 
-> Response period: paragraph (ba) of this definition was inserted, by section 189(6) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+    - **(i)** the 1-year period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department, if the taxpayer is not a member of an internal software development group and not a partner in a partnership to which section 68E applies; or
 
-> Response period: this definition was substituted, as from 21 December 2004, by section 88(7) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application: for notices issued in relation to GST return periods that commence on or after 1 April 2005; and for notices that are not issued in relation to GST return periods and that are issued on or after 1 April 2005.
-
-> Response period: paragraph (a) of this definition was substituted, as from 3 April 2006, by section 210(13)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
-
-> Response period: paragraphs (c) and (d) of this definition were substituted, as from 3 April 2006, by section 210(13)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
+    - **(ii)** the period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department and ending on the day that is 1 year after the latest day for any member of the taxpayer's internal software development group or for the taxpayer's partnership to furnish a return of income or joint return of income for the relevant tax year under section 37
 
   **responsible department**, in sections 81(4)(f) and (o), 82 and 85, means—
 
@@ -1242,15 +1232,17 @@
 
 > tax advisor: this definition was inserted, as from 21 June 2005, by section 120(5) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
-  **Tax agent** means a person who prepares the returns of income required to be furnished for 10 or more taxpayers and who—
+  **tax agent** means a person who—
 
-  - **(a)** Carries on a professional public practice; or
+  - **(a)** is eligible under section 34B(2) to be a tax agent; and
 
-  - **(b)** Carries on any business in which returns of income are prepared; or
+  - **(b)** is listed by the Commissioner as a tax agent—
 
-  - **(c)** Is the Maori Trustee:
+    - **(i)** before the date on which the Taxation (Business Taxation and Remedial Matters) Act 2007 receives the Royal assent:
 
-> Tax agent: this definition was inserted by section 39(1) Taxation (Remedial Provisions) Act 1998 (1998 No 7) with application as from the 1997-98 income year.
+    - **(ii)** on or after the date on which that Act receives the Royal assent, after the person applies under section 34B to be listed by the Commissioner; and
+
+  - **(c)** is not later removed by the Commissioner from the list of tax agents
 
   **tax contextual information** is defined in section 20F(3)
 
@@ -1461,7 +1453,14 @@
 ## History
 
 - Section 3(1) *base amount*: inserted, on 1 October 2007, by section 210(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *business group amnesty*: inserted, on 19 December 2007, by section 188(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *GST ratio*: inserted, on 1 October 2007, by section 210(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *incremental late payment penalty*: amended, on 19 December 2007, by section 188(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Incremental late payment penalty: this definition was inserted by section 3(26) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act
+- Incremental late payment penalty: this definition was amended by section 44(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression section 139B(2B) for the expression section 139B(2)(b), with application in respect of late payment penalties imposed on and after 1 April 2002.
+- Section 3(1) *initial late payment penalty*: amended, on 19 December 2007, by section 188(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Initial late payment penalty: this definition was inserted by section 3(28) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Initial late payment penalty: this definition was amended by section 44(3) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression section 139B(2A) for the expression section 139B(2)(a), with application in respect of late payment penalties imposed on and after 1 April 2002.
 - Section 3(1) *instalment date*: amended, on 1 October 2007, by section 210(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Instalment date: this definition was amended by section 3(29) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression 120K for the expression 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
@@ -1471,9 +1470,21 @@
 - Section 3(1) *residual income tax* paragraph (a): amended, on 1 October 2007, by section 210(12) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Residual income tax: this definition was substituted by section 3(51) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Residual income tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *response period* paragraph (c): substituted, on 19 December 2007, by section 188(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) *response period* paragraph (d): substituted, on 19 December 2007, by section 188(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) *response period* paragraph (e): inserted, on 19 December 2007, by section 188(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) *response period* paragraph (e)(i): amended, on 19 December 2007, by section 188(5)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) *response period* paragraph (e)(ii): amended, on 19 December 2007, by section 188(5)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Response period: this definition was inserted by section 3(52) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Response period: paragraph (ba) of this definition was inserted, by section 189(6) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Response period: this definition was substituted, as from 21 December 2004, by section 88(7) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application: for notices issued in relation to GST return periods that commence on or after 1 April 2005; and for notices that are not issued in relation to GST return periods and that are issued on or after 1 April 2005.
+- Response period: paragraph (a) of this definition was substituted, as from 3 April 2006, by section 210(13)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
+- Response period: paragraphs (c) and (d) of this definition were substituted, as from 3 April 2006, by section 210(13)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
 - Section 3(1) *second instalment date*: repealed, on 1 October 2007, by section 210(14) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Second instalment date: this definition was amended by section 3(54) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Second instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *tax agent*: substituted, on 19 December 2007, by section 188(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Tax agent: this definition was inserted by section 39(1) Taxation (Remedial Provisions) Act 1998 (1998 No 7) with application as from the 1997-98 income year.
 - Section 3(1) *third instalment date*: repealed, on 1 October 2007, by section 210(17) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Third instalment date: this definition was amended by section 3(63) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Third instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

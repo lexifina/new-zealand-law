@@ -26,6 +26,9 @@ For more information about officialisation, please see "Making online legislatio
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): section 18(1) and (2)
 
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109):
+Part 2
+
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): sections 52–55
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 176, 180, 182, 184, 185, 188, 196, 197, 198, 199

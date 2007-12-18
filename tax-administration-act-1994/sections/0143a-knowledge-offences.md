@@ -36,7 +36,9 @@
 
   - **(e)** A deduction of specified superannuation contribution withholding tax.
 
-  - **(f)** a deduction of contribution that was payable under subpart 1 of Part 3 of the KiwiSaver Act 2006.
+  - **(f)** a deduction of contribution that was payable under subpart 1 of Part 3 of the KiwiSaver Act 2006:
+
+  - **(g)** a deduction of retirement scheme contribution withholding tax.
 
 - **(6)** No company is to be treated as having committed an offence under subsection (1)(e) for knowingly not making a deduction of dividend withholding payment in respect of a dividend derived, if—
 
@@ -77,5 +79,7 @@
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Subsection (2) was substituted, as from 25 November 2003, by section 134 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2003-04 income year.
 - Subsection (5)(b) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by adding the words or a combined tax and earner levy deduction. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 143A(5)(f): amended (with effect from 1 April 2007), on 19 December 2007, by section 262(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (5)(f) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 143A(5)(g): added (with effect from 1 April 2007), on 19 December 2007, by section 262(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6)(b)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

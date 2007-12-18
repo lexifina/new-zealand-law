@@ -6,18 +6,38 @@
 
   - **(b)** a type of attributing interest in a FIF for which a person may not use the fair dividend rate method to calculate FIF income from the interest.
 
-- **(2)** In making a determination, the Commissioner must take into account the economic relationships created by the arrangement and the principles that—
+- **(2)** In making a determination, the Commissioner may take into account the following:
 
-  - **(a)** the fair dividend rate method may be used to calculate FIF income from an arrangement giving an investor an interest in the business profits and losses of a FIF:
+  - **(a)** the principle that the fair dividend rate method should not be used for an attributing interest in a FIF that is economically equivalent to a loan denominated in New Zealand dollars:
 
-  - **(b)** the fair dividend rate method should not be used to calculate FIF income from an arrangement giving an investor a return that is not dependent on the business profits and losses of a FIF.
+  - **(b)** the extent to which the assets of a FIF—
 
-- **(3)** A determination made by the Commissioner under this section may be made for tax years that are specified in the determination but may not apply to a taxpayer for a date before the date of the determination unless the taxpayer would, in the absence of the determination, be subject to a shortfall penalty relating to the date and a tax position that is affected by the determination.
+    - **(i)** are loans, fixed rate shares as defined in section LF 2 of the Income Tax Act 2004, or arrangements with a fixed economic return:
+
+    - **(ii)** are denominated in New Zealand dollars:
+
+    - **(iii)** have a value in New Zealand dollars that is substantially unaffected by variations in currency exchange rates:
+
+  - **(c)** the compliance costs incurred by a person required to use the fair dividend rate method:
+
+  - **(d)** arrangements affecting the assets of a FIF and interests held directly or indirectly in a FIF.
+
+- **(3)** A determination may be made for income years specified in the determination.
+
+- **(3B)** A determination does not apply for a person and an income year beginning before the date of the determination unless the person chooses that the determination apply for the income year.
 
 - **(4)** A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
 
-- **(5)** A determination made by the Commissioner under this section must be published in the *Gazette* within 30 days of the making of the determination.
+- **(5)** The Commissioner must:
+
+  - **(a)** notify the making of a determination in the *Gazette* within 30 days of the date of the determination; and
+
+  - **(b)** publish the determination in a publication of the department as soon as possible.
 
 ## History
 
 - Section 91AAO was inserted, as from 1 April 2007, by section 193 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 91AAO(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -41,6 +41,12 @@
 
     - **(ii)** the amount calculated as payable under sections MB 9 and MB 20 of that Act if the taxpayer's residual income tax is substituted for item *residual income tax* in the formula in section MB 9(2) of that Act.
 
+  - **(ab)** for an instalment date and a taxpayer to whom section RC 11 of the Income Tax Act 2007 applies, means the lesser of—
+
+    - **(i)** the amount calculated under section RC 11 of that Act:
+
+    - **(ii)** the amount calculated as payable under section RC 11 of that Act, if the GST ratio is substituted for a GST ratio which is calculated using the taxpayer's residual income tax for the tax year and taxable supplies for the corresponding income year:
+
   - **(b)** In respect of a Commissioner-set instalment date, means the provisional tax payable on the Commissioner-set instalment date in accordance with section 119(4)(a).
 
 ## History
@@ -66,3 +72,4 @@
 - Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 October 2007, by section 247(3)(d) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 October 2007, by section 247(3)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - provisional tax payable: paragraph (aa)(ii) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words of that Act after the words section MB 5A and after the words MB 5A(7).
+- Section 139C(2) *provisional tax payable* paragraph (ab): inserted (with effect from 1 October 2007), on 19 December 2007, by section 245(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

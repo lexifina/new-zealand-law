@@ -44,6 +44,24 @@
 
   the Commissioner may, for the purpose of imposing a penalty, treat an amount up to the refund, or increased refund, of tax as though it were tax paid by the taxpayer referred to in paragraph (a) in the return period, and in so doing reduce that taxpayer's tax shortfall.
 
+- **(7C)** Subsection (7D) applies if—
+
+  - **(a)** the Commissioner makes an adjustment to a taxpayer's tax position (**taxpayer A**) for a tax credit under section LH 2 of the Income Tax Act 2007 relating to internal software development as that term is defined in section LH 17 of that Act; and
+
+  - **(b)** the adjustment described in paragraph (a) results in a tax shortfall; and
+
+  - **(c)** the Commissioner makes an adjustment to another taxpayer's tax position (**taxpayer B**) for a tax credit under section LH 2 of that Act relating to internal software development as defined in section LH 17 of that Act; and
+
+  - **(d)** the adjustment described in paragraph (c) is for the same tax year as the adjustment described in paragraph (a); and
+
+  - **(e)** for taxpayer B, an entitlement to an amount of refund or increased refund of tax (the **refund amount**) results from the adjustment described in paragraph (c); and
+
+  - **(f)** for the period to which the adjustments described in paragraphs (a) and (c) relate, taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in section LH 17 of that Act; and
+
+  - **(g)** the tax credits described in paragraphs (a) and (c) relate to expenditure or depreciation loss under subpart LH incurred while taxpayer A and taxpayer B are members of the same internal software development group, as that term is defined in section LH 17 of that Act.
+
+- **(7D)** If this subsection applies because of subsection (7C) of this Act, then, for the purposes of imposing a penalty, the Commissioner may treat an amount that is less than or equal to taxpayer B's refund amount, described in subsection (7C)(e), as an amount of tax paid by taxpayer A. Treating the amount as tax paid by taxpayer A for the purposes of imposing a penalty reduces taxpayer A's shortfall.
+
 - **(8)** The Commissioner may treat the companies in a wholly-owned group as if they were a single taxpayer for the purposes of determining a tax shortfall.
 
 - **(9)** If, in the application of subsection (6), 2 types of tax have different return periods, the Commissioner may, for the purpose of determining a tax shortfall, specify that part of one or more return periods for one of the tax types is to be treated as the same return period for the other tax type.
@@ -94,6 +112,8 @@
 - Subsection (5) was substituted by section 92(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (7)(c) was amended by section 74(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section OD 8(1) for the expression section OD 8, with application as from 10 October 2000.
 - Subsection (7)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 141(7C): inserted, on 19 December 2007, by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141(7D): inserted, on 19 December 2007, by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (9) was amended by section 92(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by substituting the words If, in the application of subsection (6), for the word If. *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (11) was substituted by section 474(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (11) was repealed, by section 227 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.

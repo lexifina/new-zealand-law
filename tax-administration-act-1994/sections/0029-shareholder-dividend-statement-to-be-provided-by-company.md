@@ -22,6 +22,14 @@
 
   - **(ia)** When a conduit tax relief credit is attached to the dividend, the information required to be included in the shareholder dividend statement in accordance with section 30A:
 
+  - **(ib)** the amount, if any, of the dividend paid to a retirement savings scheme as a retirement scheme contribution for the shareholder:
+
+  - **(ic)** the name of the retirement savings scheme to which any retirement scheme contribution was paid:
+
+  - **(id)** the amount, if any, of imputation credit used to satisfy a liability of the company for retirement scheme contribution withholding tax:
+
+  - **(ie)** the amount, if any, of imputation credit remaining after the company has used an imputation credit in satisfying a liability for retirement scheme contribution withholding tax:
+
   - **(j)** Such other information as may be required by the Commissioner.
 
 - **(1B)** An Australian imputation credit account company must use, in a shareholder dividend statement, the term *New Zealand imputation credit* to describe the quantity referred to in subsection (1)(g).
@@ -49,6 +57,10 @@
 - Subsection (1) was amended by section 59(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words conduit tax relief credit for the words conduit tax relief amount, with application to dividends paid as from 1 April 1998.
 - Subsection (1) was amended by section 59(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) by substituting the words conduit tax relief credit for the words conduit tax relief amount, with application to dividends paid as from 1 April 1998.
 - Subsection (1)(ia) was inserted by section 59(2) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application to dividends paid as from 1 April 1998.
+- Section 29(1)(ib): inserted (with effect from 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 29(1)(ic): inserted (with effect from 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 29(1)(id): inserted (with effect from 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 29(1)(ie): inserted (with effect from 1 April 2007), on 19 December 2007, by section 193(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1B) was inserted, as from 1 April 2003, by section 106 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Subsection (1C) was inserted, as from 3 April 2006, by section 213(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (1C)(b) was amended, as from 3 April 2006, by section 177(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the words date of the emigration time for the words emigration date with application as from the 2005–06 income year.

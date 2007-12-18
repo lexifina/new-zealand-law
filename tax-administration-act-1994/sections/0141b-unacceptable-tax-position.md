@@ -4,6 +4,22 @@
 
 - **(1B)** A taxpayer does not take an unacceptable tax position merely by making a mistake in the calculation or recording of numbers in a return.
 
+- **(1C)** A taxpayer does not take an unacceptable tax position if—
+
+  - **(a)** the taxpayer adopts IFRSs for the purposes of financial reporting before the 2007–08 income year; and
+
+  - **(b)** the taxpayer's tax position relates to a period—
+
+    - **(i)** starting on and including the first day of the first income year for which a person adopts IFRSs for the purposes of financial reporting; and
+
+    - **(ii)** finishing on and including the last day of the 2006–07 income year; and
+
+  - **(c)** a tax shortfall for a return period in the period described in paragraph (b) arises from actual or potential accounting under IFRSs; and
+
+  - **(d)** the tax shortfall is due to an application of IFRSs which, if viewed objectively, passes the standard of being about as likely as not to represent acceptable accounting practice under IFRSs; and
+
+  - **(e)** the taxpayer has fully-disclosed the IFRS-related tax position.
+
 - **(2)** A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position and the tax shortfall arising from the taxpayer's tax position is more than both—
 
   - **(a)** $20,000; and
@@ -63,6 +79,7 @@
 - Subsection (1) was substituted by section 94(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (1) was substituted by section 125(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Subsection (1B) was inserted by section 125(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B(1C): inserted (with effect from 1 April 2007), on 19 December 2007, by section 252(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) was substituted by section 125(4) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Subsection (3) was amended by section 475(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words that is shown as tax paid or payable, or as net losses of the taxpayer, or as a refund to which the taxpayer is entitled, in a tax return provided on time by the taxpayer for the return period. for the words after paragraph (b) with application as from the 1997-98 income year.
 - Subsection (3) was amended by section 94(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the words on time. *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.

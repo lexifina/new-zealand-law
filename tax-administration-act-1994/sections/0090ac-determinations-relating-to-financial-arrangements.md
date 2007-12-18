@@ -6,6 +6,8 @@
 
   - **(b)** How the straight line method applies to a financial arrangement or class of financial arrangements under section EW 17 of the Income Tax Act 2004:
 
+  - **(bb)** the method that may be applied to determine the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under section EW 15B(5)(c) or EW 15D(2)(d) of the Income Tax Act 2004:
+
   - **(c)** The market, the method, and the source of information, that a person may use to determine market value under section EW 18 of the Income Tax Act 2004:
 
   - **(d)** The method for determining the income derived or expenditure incurred for a financial arrangement or class of financial arrangements under section EW 20 of the Income Tax Act 2004:
@@ -44,6 +46,7 @@
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words financial arrangements rules in subpart EW of the Income Tax Act 2004 for the words accrual rules in Part EH Division 2 of the Income Tax Act 1994.
 - Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 16 of the Income Tax Act 2004 for the words section EH 34(1).
 - Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 17 of the Income Tax Act 2004 for the words section EH 35.
+- Section 90AC(1)(bb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 227(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 18 of the Income Tax Act 2004 for the words section EH 36.
 - Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 20 of the Income Tax Act 2004 for the words section EH 38(1).
 - Subsection (1)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section EW 16(2) or EW 20(2) of the Income Tax Act 2004 for the words section EH 34(2) or EH 38(2).

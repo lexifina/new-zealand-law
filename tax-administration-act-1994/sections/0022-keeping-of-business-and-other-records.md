@@ -1,4 +1,4 @@
-# Section 22: Keeping of business records
+# Section 22: Keeping of business and other records
 
 - **(1)** Without limiting the generality of subsection (7), the records required to be kept and retained under subsection (2) in respect of any business carried on during any income year by any person, shall contain—
 
@@ -30,9 +30,15 @@
 
   - **(c)** Is a person to whom the SSCWT rules apply and who makes any specified superannuation contribution to a superannuation fund:
 
+  - **(cb)** is a person to whom the RSCT rules apply and who makes a retirement scheme contribution to a retirement savings scheme:
+
   - **(d)** Makes, holds, or disposes of, for the purpose of deriving assessable income, any investment:
 
   - **(e)** Is an employer to whom the FBT rules apply or is a person who provides any fringe benefit to any person who, in relation to any employer to whom the FBT rules apply, is an employee:
+
+  - **(eb)** has a tax credit under section LH 2 of the Income Tax Act 2007:
+
+  - **(ec)** is a listed research provider under section LH 15 of that Act:
 
   - **(f)** Is a company that is an imputation credit account company or a dividend withholding payment account company or a branch equivalent tax account company or a branch equivalent tax account person or a policyholder credit account company or a policyholder credit account person:
 
@@ -52,7 +58,17 @@
 
   - **(kb)** Every credit and debit to the Maori authority credit account of the person and the amount of the Maori authority credit attached to taxable Maori authority distributions and dividends paid by the person; and
 
+  - **(kc)** the amount of the person's tax credit under section LH 2 of the Income Tax Act 2007; and
+
+  - **(kd)** the person's compliance with section LH 15(1) of that Act, if the person is a listed research provider under section LH 15 of that Act, to show—
+
+    - **(i)** they meet the start-up requirements and the other continuing requirements; and
+
+    - **(ii)** the amounts derived and incurred by them in performing the research and development activities on behalf of other persons; and
+
   - **(l)** Every specified superannuation contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the specified superannuation contribution and the occasion of making it; and
+
+  - **(lb)** every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 
   - **(m)** the financial position of the foreign trust,—
 
@@ -104,10 +120,13 @@
 
       - **(B)** all entries from day to day of all sums of money received and expended by the trustee in relation to the foreign trust and the matters in respect of which the receipt and expenditure takes place; and
 
-      - **(C)** if the trust carries on a business, the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the administration of the trust.
+      - **(C)** if the trust carries on a business, the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the administration of the trust:
+
+  - **(e)** for the purposes of subsection (2)(kc), other documents evidencing research and development activities.
 
 ## History
 
+- Section 22 heading: amended, on 19 December 2007, by section 189(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) (before paragraph (a)) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (1) (before paragraph (a)) was amended, as from 1 April 2005, by section 211(1)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words income year for the words tax year with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (1)(c)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
@@ -126,11 +145,17 @@
 - Subsection (2) (before paragraph (a)) was amended, as from 1 April 2005, by section 211(2)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the expression (2B), after the word subsections.
 - Subsection (2)(b), (d), (g) and (h) was substituted by section 432(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (2)(b), (d) and (g) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the word assessable for the word gross.
+- Section 22(2)(cb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 189(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(eb): inserted, on 19 December 2007, by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(ec): inserted, on 19 December 2007, by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(f) was amended, as from 1 April 2005, by section 211(2)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words credit account person: for the words credit account person,—.
 - Subsection (2)(fb) was inserted, as from 1 April 2005, by section 211(2)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2)(h) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word allowable.
 - Subsection (2)(kb) was inserted by section 86(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
+- Section 22(2)(kc): inserted, on 19 December 2007, by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(kd): inserted, on 19 December 2007, by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(l) was amended, as from 1 April 2005, by section 211(2)(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words making it; and for the words making it,—.
+- Section 22(2)(lb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 189(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(m) was inserted, as from 1 April 2005, by section 211(2)(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2) (after the paragraphs) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (2) (after the paragraphs) was amended, as from 1 April 2005, by section 211(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words income year, or (for paragraphs (k) and (kb)) imputation year, for the words tax year with application as from the income year corresponding to the 2005-06 tax year.
@@ -151,3 +176,5 @@
 - Subsection (7)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart MF or sections ME 15 to ME 24 of the Income Tax Act 2004 for the words Part MF or sections ME 15 to ME 24 of the Income Tax Act 1994.
 - Subsection (7)(c) was amended, as from 1 October 2006, by section 211(9) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words this Act: for the words this Act..
 - Subsection (7)(d) was inserted, as from 1 October 2006, by section 211(9) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(7)(d)(iii)(C): amended, on 19 December 2007, by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(7)(e: added, on 19 December 2007, by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

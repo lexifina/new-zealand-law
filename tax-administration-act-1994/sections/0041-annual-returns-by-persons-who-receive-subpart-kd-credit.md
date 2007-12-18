@@ -8,7 +8,7 @@
 
   - **(a)** For the whole or part of the tax year the person is issued with a family certificate of entitlement under subpart KD of the Income Tax Act 2004; or
 
-  - **(b)** After the end of the income year, the person applies to the Commissioner for a subpart KD credit or a family tax credit for that tax year.
+  - **(b)** After the end of the income year, the person applies to the Commissioner for a subpart KD credit or a minimum family tax credit for that tax year.
 
 - **(4)** A person must furnish a return to the Commissioner for the income year, whether or not the person derived income in the tax year, together with—
 
@@ -29,6 +29,7 @@
 - Subsection (3), before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year wherever they appear.
 - Subsection (3)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (3)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD of the Income Tax Act 2004 for the words Part KD of the Income Tax Act 1994.
+- Section 41(3)(b): amended (with effect from 1 April 2007), on 19 December 2007, by section 202(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (3)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD for the words Part KD.
 - Subsection (4), before the paragraphs, was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
