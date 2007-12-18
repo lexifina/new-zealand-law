@@ -18,7 +18,7 @@
 
   - **(d)** in the dividend withholding payment rules (other than subpart LF), the imputation rules, subparts HG and MF, and sections MD 3, ME 15 to ME 24, and NH 5, means income tax levied under section BB 1; but does not include—
 
-    - **(i)** a civil penalty (as defined in section 3(1) of the Tax Administration Act 1994), any specified superannuation contribution withholding tax, or fringe benefit tax; or
+    - **(i)** a civil penalty (as defined in section 3(1) of the Tax Administration Act 1994), any specified superannuation contribution withholding tax, retirement scheme contribution withholding tax, or fringe benefit tax; or
 
     - **(ii)** any interest payable under Part 7 of the Tax Administration Act 1994:
 
@@ -76,11 +76,13 @@
 
   - **(n)** the definitions of corpus, eligible company, qualifying trust, tax avoidance, and taxable distribution in section OB 1; and
 
-  - **(o)** sections 31 and 183 of the Tax Administration Act 1994.
+  - **(o)** sections 31, 141B, and 183 of the Tax Administration Act 1994.
 
 ## History
 
 - Subsection (1)(b) was amended, as from 1 October 2005, by section 262 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the expression CW 11B, after the expression CD 11, with application as from the income year corresponding to the 2005–06 income year.
 - Subsection (1)(b) was amended, as from 1 April 2006, by section 194(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression CD 10B, CD 11, CW 11B, CW 45, EG 1, EX 44, EX 45 for the expression CD 11, CW 11B, CW 45, EG 1.
+- Section OB 6(1)(d)(i): amended (with effect from 1 April 2007), on 19 December 2007, by section 184(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(a) was substituted, as from 1 April 2006, by section 194(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 - Section OB 6(3)(k): amended, on 1 October 2007, by section 194(3) of theTaxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 6(3)(o): amended (with effect from 1 April 2007), on 19 December 2007, by section 184(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

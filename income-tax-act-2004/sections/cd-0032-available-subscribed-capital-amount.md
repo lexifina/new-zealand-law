@@ -198,7 +198,7 @@
 
   - **(a)** **dividend excluding credits** is the dividend excluding any attached imputation credit or dividend withholding payment credit:
 
-  - **(b)** **actual ratio** is the total of the imputation ratio and dividend withholding payment ratio of the dividend:
+  - **(b)** **actual ratio** is the total of the imputation ratio and dividend withholding payment ratio of the dividend (section MZ 18 (Fully credited: modifying the actual ratio) modifies this paragraph):
 
   - **(c)** **maximum ratio** is the maximum imputation ratio specified in section ME 8(1) (Allocation rules for imputation credits).
 
@@ -216,3 +216,4 @@
 
 - Subsection (15) (excluding the heading) was substituted, as from 1 April 2005, by section 11(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (15B) was inserted, as from 3 April 2006, by section 11(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
+- Section CD 32(26)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 12 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

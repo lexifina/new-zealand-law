@@ -2,7 +2,7 @@
 
 ### No change unless allowed
 
-- **(1)** Once a person uses a particular calculation method to calculate FIF income or loss for an attributing interest in a FIF for a particular period, they must use the same method for interests in the FIF for the next period unless they are allowed to change under subsections (2) to (7).
+- **(1)** Once a person uses a particular calculation method to calculate FIF income or loss for an attributing interest in a FIF for a particular period, they must use the same method for interests in the FIF for the next period unless they are allowed to change under subsections (2) to (8).
 
 ### Change on practical grounds
 
@@ -78,22 +78,27 @@
 
 - **(8)** A person may change more than once from the fair dividend rate method to the comparative value method and from the comparative value method to the fair dividend rate method if the person is a natural person or the trustee of a trust that—
 
-  - **(a)** is a qualifying trust; and
+  - **(a)** has no gifting settlor who is not a natural person or deceased person; and
 
-  - **(b)** is established mainly for the benefit of—
+  - **(b)** at all times in the income year, would be a qualifying trust for a distribution made at the time; and
 
-    - **(i)** a natural person for whom the settlor has natural love or affection:
+  - **(c)** is mainly for the benefit of—
 
-    - **(ii)** an organisation or trust with income that is exempt income under section CW 34 (Charities: non-business income) or CW 35 (Charities: business income); and
+    - **(i)** an organisation or trust with income that is exempt income under section CW 34 or CW 35 (which relate to the income of charities):
 
-  - **(c)** has no settlor who is not a natural person; and
+    - **(ii)** at all times in the income year, a natural person for whom the gifting settlors of the trust have natural love and affection or had natural love and affection when alive; and
 
   - **(d)** is not a superannuation scheme.
 
 ## History
 
+- Section EX 50(1): amended (with effect from 1 April 2007), on 19 December 2007, by section 94(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Subsection (2)(f) and (g) was inserted, as from 1 April 2007, by section 75(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 75(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsection (6)(a)(ii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Subsection (8) was inserted, as from 1 April 2007, by section 75(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 75(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 50(8)(a): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(8)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(8)(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 50(8)(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 94(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 1 April 2007, by section 75(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method, exempt income, fair dividend rate method, qualifying trust, settlor, superannuation scheme, and trustee.

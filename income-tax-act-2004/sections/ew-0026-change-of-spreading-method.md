@@ -29,6 +29,27 @@
 
 - **(5)** Section 22A(2) of the Tax Administration Act 1994 applies to a person to whom subsection (2) applies.
 
+### Exception: fair value method
+
+- **(6)** Despite subsection (3), that subsection, subsection (4), and section EW 27 do not apply to the extent to which the person's spreading method change involves, for a financial arrangement, a change from the fair value method under the IFRS method described in section EW 15C.
+  Instead, section EW 29(13) applies.
+
+### Sound commercial reason
+
+- **(7)** In this section, **sound commercial reason** includes—
+
+  - **(a)** starting to use or ceasing to use IFRSs to prepare financial statements:
+
+  - **(b)** starting to use, for the first time, the IFRS taxpayer method for a financial arrangement.
+
 ## History
 
 - Subsection (4)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Section EW 26(6) heading: added (with effect from 1 April 2007), on 19 December 2007, by section 71(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26(6): added (with effect from 1 April 2007), on 19 December 2007, by section 71(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26(7) heading: added (with effect from 1 April 2007), on 19 December 2007, by section 71(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26(7): added (with effect from 1 April 2007), on 19 December 2007, by section 71(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *fair value method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 71(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *financial statements*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 71(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *IFRS*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 71(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *sound commercial reason*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 71(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

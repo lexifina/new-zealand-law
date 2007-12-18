@@ -44,7 +44,7 @@
 
   - **(SD)** is the amount of the supplementary dividend
 
-  - **(T)** is the basic rate of income tax for companies, expressed as a percentage, stated in schedule 1, part A, clause 5, and applying in respect of the income year—
+  - **(T)** is the basic rate of income tax for companies, expressed as a percentage, stated in schedule 1, part A, clause 5, and applying in respect of the income year (section MZ 17 (Credits for non-resident investors) modifies this item)—
 
   and the imputation credit is deemed, for the purposes of section LB 2, to be included in the part of the dividend that is assessable income.
 
@@ -65,3 +65,4 @@
 ## History
 
 - Subsection (3)(e) was amended, as from 1 April 2005, by section 72 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting are exempt income other than for are exempt income with application as from the 2005–06 income year.
+- Section LE 3(6) item T: amended (with effect from 1 October 2007), on 19 December 2007, by section 142 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

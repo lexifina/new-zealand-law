@@ -2,7 +2,7 @@
 
 *Made under ss EF 3, MB 4, MB 5A, MC 1, OB 1*
 
-### A: Dates for payment of provisional tax and terminal tax
+### Part A: Dates for payment of provisional tax and terminal tax
 
 | *Month of balance date* | *A* | *B* | *C* | *D* | *E* | *F* | *G* | *H* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ For the purposes of this schedule, **balance date**, in relation to provisional 
 
 > Schedule 13 part A: substituted, on 1 October 2007, by section 204(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
-### B: Months for payment under sections MB 8 and MB 21 to MB 24
+### Part B: Months for payment under sections MB 8 and MB 21 to MB 24
 
 | *Monthly and 2-monthly non-ratio and non-GST provisional taxpayers* |  |  |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ For the purposes of this schedule, **balance date**, in relation to provisional 
 | 0-2 mths | 1 | month following final month |
 | 3-4 mths | 2 | 3rd, month, month following final month |
 | 5-6 mths | 3 | 3rd, 5th months, month following final month |
-| 7- mths | 4 | 3rd, 5th, 7th months, month following final month |
+| 7-8mths | 4 | 3rd, 5th, 7th months, month following final month |
 | 9-10 mths | 5 | 3rd, 5th, 7th, 9th months, month following final month |
 | 11-12 mths | 6 | 3rd, 5th,7th, 9th, 11th months, month following final month |
 | 13-14 mths | 7 | 3rd, 5th, 7th, 9th, 11th, 13th months, month following final month |
@@ -82,6 +82,8 @@ For the purposes of this schedule, **balance date**, in relation to provisional 
 For the purposes of counting months under this schedule, the number is reckoned as set out in section MB 20(5).
 
 > Schedule 13 part B: substituted, on 1 October 2007, by section 204(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+
+> Schedule 13 part B GST ratio provisional taxpayers: amended (with effect from 1 October 2007), on 19 December 2007, by section 186(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 ## History
 

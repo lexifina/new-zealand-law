@@ -17,3 +17,9 @@
     - **(i)** a credit arising to the account where the closing balance is a credit balance:
 
     - **(ii)** a debit arising to the account where the closing balance is a debit balance.
+
+- **(3)** Section MZ 21 modifies this section.
+
+## History
+
+- Section MF 3(3): added (with effect from 1 October 2007), on 19 December 2007, by section 163 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -26,7 +26,7 @@
 
 ### Persons complying with generally accepted accounting practice
 
-- **(3)** A person who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of Financial Reporting Standard No 1 (Disclosure of Accounting Policies) approved under the Financial Reporting Act 1993 or an equivalent standard issued in its place.
+- **(3)** A person who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of NZIAS 8 or an equivalent standard issued in its place.
 
 ### Other persons
 
@@ -55,13 +55,13 @@
 
   - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 40 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-*Defined in this Act: share-lending arrangement, share-lending right*
-
 ## History
 
 - The heading to subsection (1) was substituted, as from 1 July 2006, by section 66(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsections (1B) to (1D) were inserted, as from 1 July 2006, by section 66(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ED 1(3): amended (with effect from 1 April 2007), on 19 December 2007, by section 49(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 1 July 2006, by section 66(3)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting identical share..
+- Section ED 1 list of defined terms *NZIAS 8*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 49(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 1 July 2006, by section 66(3)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting original share..
 - The list of defined terms was amended, as from 1 July 2006, by section 66(3)(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share-lending arrangement..
 - The list of defined terms was amended, as from 1 July 2006, by section 66(3)(d) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share-lending right..

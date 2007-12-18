@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person who—
 
-  - **(a)** is entitled to a subpart KD credit or family tax credit for the whole or part of a tax year; and
+  - **(a)** is entitled to a subpart KD credit or minimum family tax credit for the whole or part of a tax year; and
 
   - **(b)** receives in the tax year—
 
@@ -24,7 +24,7 @@
 
     - **(a)** section KD 2, if the person is entitled to a subpart KD credit of tax:
 
-    - **(b)** section KD 3, if the person is entitled to the family tax credit
+    - **(b)** section KD 3, if the person is entitled to the minimum family tax credit
 
   - **(b)** is the amount of the final interim instalment received by the person in the tax year
 
@@ -38,6 +38,12 @@
 
     - **(a)** section KD 2, if the person is entitled to a subpart KD credit of tax:
 
-    - **(b)** section KD 3, if the person is entitled to the family tax credit
+    - **(b)** section KD 3, if the person is entitled to the minimum family tax credit
 
   - **(b)** is the total amount of the interim instalments received by the person in the tax year.
+
+## History
+
+- Section KD 7A(1)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KD 7A(2) item a paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KD 7A(3) item a paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

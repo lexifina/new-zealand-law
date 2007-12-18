@@ -8,11 +8,15 @@
 
 - **(2)** The portfolio calculation period of the entity for the tax year must be a quarter.
 
+### Income tax liability
+
+- **(2B)** The income tax liability of the entity for a tax year is equal to the total portfolio entity tax liability of the entity for the portfolio calculation periods in the tax year.
+
 ### Amount of payments
 
 - **(3)** After each portfolio calculation period for the tax year, the entity must make a payment to the Commissioner—
 
-  - **(a)** of an amount of income tax equal to the part of the portfolio entity tax liability of the entity for the portfolio calculation period that does not relate to a payment by the entity under section HL 23B; and
+  - **(a)** of an amount of income tax for the tax year equal to the part of the portfolio entity tax liability of the entity for the portfolio calculation period that does not relate to a payment by the entity under section HL 23B; and
 
   - **(b)** within the period of 1 month beginning from the end of the portfolio calculation period.
 
@@ -27,4 +31,7 @@
 ## History
 
 - Section HL 21: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section HL 21(2B) heading: inserted (with effect from 1 October 2007), on 19 December 2007, by section 120(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 21(2B): inserted (with effect from 1 October 2007), on 19 December 2007, by section 120(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 21(3)(a): substituted, on 1 October 2007, by section 28 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 21(3)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 120(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

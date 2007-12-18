@@ -24,7 +24,11 @@
 
 ### Date of cancellation
 
-- **(5)** For the purposes of subsection (4) and the provisional tax rules, the date of cancellation is the date on which the cancellation of GST registration is notified.
+- **(5)** For the purposes of subsection (4) and the provisional tax rules, the date of the cancellation is the later of—
+
+  - **(a)** the date on which the cancellation of GST registration is notified:
+
+  - **(b)** the date on which the taxpayer ceases under section 52 of the Goods and Services Act 1985 to be liable to be registered.
 
 ### Formula for amount of instalment
 
@@ -33,3 +37,5 @@
 ## History
 
 - Section MB 25: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MB 25(5) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 152(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 25(5): substituted (with effect from 1 October 2007), on 19 December 2007, by section 152(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

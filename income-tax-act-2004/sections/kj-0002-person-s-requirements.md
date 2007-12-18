@@ -2,7 +2,7 @@
 
 For the purposes of section KJ 1(1), the requirements are that the person—
 
-- **(a)** is a member of a complying superannuation fund or a KiwiSaver scheme for which there are member credit contributions; and
+- **(a)** has creditable membership of a complying superannuation fund or a KiwiSaver scheme; and
 
 - **(b)** is 18 years or older; and
 
@@ -21,3 +21,5 @@ For the purposes of section KJ 1(1), the requirements are that the person—
 ## History
 
 - Subpart KJ (sections KJ 1 to KJ 5) was inserted, as from 1 July 2007, by section 39 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section KJ 2(a): substituted (with effect from 1 July 2007), on 19 December 2007, by section 6(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section KJ 2 list of defined terms *creditable membership*: inserted (with effect from 1 July 2007), on 19 December 2007, by section 6(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

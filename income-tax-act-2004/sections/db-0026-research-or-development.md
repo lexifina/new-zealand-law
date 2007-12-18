@@ -7,23 +7,19 @@
 
 ### Person recognising expenditure as expense
 
-- **(2)** Subsection (1) applies to a person who recognises the expenditure as an expense for financial reporting purposes under paragraph 5.1 or 5.2 of the reporting standard.
+- **(2)** Subsection (1) applies to a person who recognises the expenditure as an expense for financial reporting purposes under paragraph 68(a) of the reporting standard, applying, for the purposes of that paragraph, paragraphs 54 to 67 of the reporting standard.
 
 ### Person not recognising expenditure as asset
 
-- **(3)** Subsection (1) also applies to a person who does not recognise the expenditure as an asset for financial reporting purposes because of paragraph 5.4 of the reporting standard.
+- **(3)**
 
 ### Person recognising expenditure otherwise
 
 - **(4)** Subsection (1) also applies to a person who—
 
-  - **(a)** recognises the expenditure as an expense for financial reporting purposes because of paragraph 2.3 of the reporting standard; and
+  - **(a)** recognises the expenditure as an expense for financial reporting purposes because it is an amount written off due to its being an immaterial amount for financial reporting purposes; and
 
-  - **(b)** would be required to recognise the expenditure as an expense for financial reporting purposes under paragraph 5.1 or 5.2, or because of paragraph 5.4, of the standard if—
-
-    - **(i)** any 1 of those paragraphs were applied to the expenditure; and
-
-    - **(ii)** the expenditure were material.
+  - **(b)** would be required, if the expenditure were material, to recognise it for financial reporting purposes under paragraph 68(a) of the reporting standard, applying, for the purposes of that paragraph, paragraphs 54 to 67 of the reporting standard.
 
 ### Person with minor expenditure
 
@@ -31,7 +27,7 @@
 
   - **(a)** incurs expenditure of $10,000 or less, in total, on research and development in an income year; and
 
-  - **(b)** has not treated the expenditure as material, as described in paragraph 2.3 of the reporting standard; and
+  - **(b)** has written off the expenditure due to its being an immaterial amount for financial reporting purposes; and
 
   - **(c)** has recognised the expenditure as an expense for financial reporting purposes.
 
@@ -78,7 +74,13 @@
 
 ## History
 
+- Section DB 26(2): amended (with effect from 1 April 2007), on 19 December 2007, by section 31(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 26(3) heading: repealed (with effect from 1 April 2007), on 19 December 2007, by section 31(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 26(3): repealed (with effect from 1 April 2007), on 19 December 2007, by section 31(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 26(4)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 31(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 26(4)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 31(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (5) was amended, as from 1 April 2005, by section 16(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting in an income year for for a tax year with application as from the 2005–06 income year.
+- Section DB 26(5)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 31(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6B) was inserted, as from 1 October 2006, by section 42(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (7) was amended, as from 1 April 2005, by section 16(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting income year for tax year with application as from the 2005–06 income year.
 - The defined terms were amended, as from 1 April 2005, by section 16(3)(a)Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by inserting the words income year, with application as from the 2005–06 income year.

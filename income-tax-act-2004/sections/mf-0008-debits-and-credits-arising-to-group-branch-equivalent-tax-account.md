@@ -66,9 +66,12 @@
 
 - **(6)** Section MF 6 applies, with any necessary modifications, in the case of a branch equivalent tax account of a consolidated group as if the group were a single company.
 
+- **(7)** Section MZ 21 modifies this section.
+
 ## History
 
-- Subsection (2)a), definition of item d, was amended, as from 1 October 2005, by section 238(1)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting , LC 5 or LC 16 for or LC 5.
-- Subsection (2)a), definition of item e, was amended, as from 1 October 2005, by section 238(1)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting other companies for companies that are members of the consolidated group.
+- Subsection (2)(a), definition of item d, was amended, as from 1 October 2005, by section 238(1)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting , LC 5 or LC 16 for or LC 5.
+- Subsection (2)(a), definition of item e, was amended, as from 1 October 2005, by section 238(1)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting other companies for companies that are members of the consolidated group.
 - Subsection (3)(a), definition of item e, was amended, as from 1 October 2005, by section 238(2)(a) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting a credit referred to in subsection (2)(a) for the credits referred to in subsection (2)(a) and (b).
 - Subsection (3)(a), definition of item e, was amended, as from 1 October 2005, by section 238(2)(b) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting that paragraph for those paragraphs.
+- Section MF 8(7): added (with effect from 1 October 2007)), on 19 December 2007, by section 166 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

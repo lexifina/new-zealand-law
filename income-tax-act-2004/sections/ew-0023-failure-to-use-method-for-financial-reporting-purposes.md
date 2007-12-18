@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person would be allowed to use a method but for the fact that the person does not comply with whichever is relevant of sections EW 16(2)(d), EW 18(f), EW 20(2)(f), and EW 21(e).
+- **(1)** This section applies when a person would be allowed to use a method but for the fact that the person does not comply with whichever is relevant of sections EW 16(2)(d), EW 18(f), and EW 20(2)(f).
 
 ### Person treated as complying
 
-- **(2)** The person is treated as complying with whichever is relevant of sections EW 16(2)(d), EW 18(f), EW 20(2)(f), and EW 21(e) if the method that the person uses for each financial arrangement—
+- **(2)** The person is treated as complying with whichever is relevant of sections EW 16(2)(d), EW 18(f), and EW 20(2)(f) if the method that the person uses for each financial arrangement—
 
   - **(a)** is used for the financial arrangement, and each financial arrangement that are the same as, or similar to, the arrangements, for every income year over its term for the purposes of the financial arrangements rules; and
 
@@ -19,3 +19,14 @@
 ### Qualification on subsection (2)(a)
 
 - **(3)** A method complies with subsection (2)(a), even if it is a change from a previous method, as long as the Commissioner approves the change in method under the circumstances or conditions specified in a determination under section 90AC(1)(g) of the Tax Administration Act 1994.
+
+### Relationship with subject matter: transitional rule for IFRS financial reporting
+
+- **(4)** This section is modified by section EZ 50 (Transitional rule for IFRS financial reporting method).
+
+## History
+
+- Section EW 23(1): amended (with effect from 1 April 2007), on 19 December 2007, by section 68(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(2): amended (with effect from 1 April 2007), on 19 December 2007, by section 68(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(4) heading: added (with effect from 1 April 2007), on 19 December 2007, by section 68(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(4): added (with effect from 1 April 2007), on 19 December 2007, by section 68(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -8,7 +8,11 @@
 
   - **(b)** the deemed rate of return method:
 
-  - **(c)** the fair dividend rate method:
+  - **(c)** the fair dividend rate method, if—
+
+    - **(i)** the FIF is not a grey list company:
+
+    - **(ii)** the person does not hold a direct income interest of 10% or more in the FIF at the beginning of the income year of the period:
 
   - **(d)** the cost method.
 
@@ -28,4 +32,5 @@
 
 - The heading to section EX 47 was substituted, as from 1 April 2007, by section 74(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 74(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsection (1) other than the heading was substituted, as from 1 April 2007, by section 74(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 74(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 47(1)(c): substituted, on 19 December 2007, by section 93 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 1 April 2007, by section 74(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method and fair dividend rate method.

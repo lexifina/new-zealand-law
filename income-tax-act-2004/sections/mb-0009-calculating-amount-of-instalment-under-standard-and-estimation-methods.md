@@ -6,7 +6,7 @@
 
   - **(a)** section MB 4(3) and (5) (which relates to the calculation of a provisional tax liability):
 
-  - **(b)** section MB 8(2) and (4) (which relates to payment of instalments):
+  - **(b)** section MB 8(2), (4), (6), and (7) (which relates to payment of instalments):
 
   - **(c)** sections MB 13 and MB 14 (which relate to new provisional taxpayers and taxpayers with an extension of time for providing a return):
 
@@ -43,5 +43,6 @@
 ## History
 
 - Section MB 9: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MB 9(1)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 146(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 9(3)(a)(i): amended, on 1 October 2007, by section 45(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section MB 9(3)(a)(ii): amended, on 1 October 2007, by section 45(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

@@ -22,12 +22,14 @@
 
     - **(i)** the accounting profits method, if section EX 40(2) allows the use of that method and it is practical to use that method; or
 
-    - **(ii)** the comparative value method, if section EX 40(2) does not allow the use of the accounting profits method and it is practical to use the comparative value method; or
+    - **(ii)** the comparative value method, if subparagraph (i) does not apply and it is practical to use the comparative value method; or
 
-    - **(iii)** the deemed rate of return method, if section EX 40(2) does not allow the use of the accounting profits method and it is not practical to use the comparative value method.
+    - **(iii)** the deemed rate of return method, if subparagraph (i) does not apply and it is not practical to use the comparative value method.
 
 ## History
 
 - Subection (1)(b) was amended, as from 1 April 2007, by section 67(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81 by inserting , EX 40B, after EX 40.
 - Subsection (2) was substituted, as from 1 April 2007, by section 67(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81. *See* section 67(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 41(2)(b)(ii): substituted, on 19 December 2007, by section 86 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 41(2)(b)(iii): substituted, on 19 December 2007, by section 86 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 18 December 2006, by section 67(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method and fair dividend rate method. *See* section 67(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

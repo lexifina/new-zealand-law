@@ -4,9 +4,33 @@
 
 - **(1)** The eligibility of an entity to be a portfolio investment entity is determined by sections HL 3 to HL 10.
 
-### Election to be portfolio investment entity
+### Election to be type of portfolio investment entity
 
-- **(2)** An entity who is eligible to be a portfolio investment entity may choose under section HL 11 to be a portfolio investment entity.
+- **(2)** An entity may choose under section HL 11 to be a portfolio investment entity that is a—
+
+  - **(a)** portfolio tax rate entity if the entity is—
+
+    - **(i)** a company, superannuation fund, or group investment fund; and
+
+    - **(ii)** eligible under section HL 3(1) to make an election; or
+
+  - **(b)** portfolio listed company if the entity is—
+
+    - **(i)** a company listed on a recognised exchange in New Zealand; and
+
+    - **(ii)** eligible under section HL 3(3) to make an election; or
+
+  - **(c)** portfolio defined benefit fund if the entity is—
+
+    - **(i)** a defined benefit fund; and
+
+    - **(ii)** eligible under section HL 3(5) to make an election; or
+
+  - **(d)** portfolio investment-linked life fund if the entity is—
+
+    - **(i)** a separate identifiable fund, forming part of a life insurer, holding investments subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund; and
+
+    - **(ii)** eligible under section HL 3(7) to make an election.
 
 ### Becoming a portfolio investment entity
 
@@ -48,7 +72,13 @@
 
     - **(i)** for each portfolio investor class of the entity and each portfolio allocation period in the tax year:
 
-    - **(ii)** from the portfolio class taxable income for the period, the portfolio investor interest fraction and portfolio investor rate for each investor in the class for the period.
+    - **(ii)** from the portfolio class taxable income for the period, the portfolio investor interest fraction and portfolio investor rate for each investor in the class for the period:
+
+  - **(d)** the amount of fees paid to the entity by the investor on the day:
+
+  - **(e)** the amount of rebates of fees credited to the investor by the entity on the day:
+
+  - **(f)** the amount of expenditure, for the income year ending with the day, transferred under subpart DV to the entity by the investor.
 
 ### Payments of tax by portfolio tax rate entity
 
@@ -81,3 +111,9 @@
 ## History
 
 - Section HL 2: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section HL 2(2) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 106(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(2): substituted (with effect from 1 October 2007), on 19 December 2007, by section 106(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(7)(c)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(7)(d): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(7)(e): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 2(7)(f): added (with effect from 1 October 2007), on 19 December 2007, by section 106(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

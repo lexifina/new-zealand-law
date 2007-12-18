@@ -20,12 +20,13 @@
 
 - **(3)** This section does not apply to income derived by—
 
-  - **(a)** a council-controlled organisation; or
+  - **(a)** a council-controlled organisation, other than a council-controlled organisation operating a hospital as a charitable activity:
 
-  - **(b)** a local authority from a council-controlled organisation.
+  - **(b)** a local authority from a council-controlled organisation, other than from a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority.
 
 *Defined in this Act: council-controlled organisation*
 
 ## History
 
 - Subsection (1)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Section CW 34(3): substituted (with effect from 1 April 2005), on 19 December 2007, by section 23 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

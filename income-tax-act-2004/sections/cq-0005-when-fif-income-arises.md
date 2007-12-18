@@ -34,13 +34,13 @@
 
     - **(vi)** the non-resident's annuity or pension exemption in section EX 37 (Non-resident's pension or annuity exemption); and
 
-  - **(d)** if the person is a natural person and not acting as a trustee, the person holds, at any time during the income year when the person is a New Zealand resident, attributing interests in FIFs for which the total of the following amounts is more than $50,000:
+  - **(d)** if the person is a natural person and not acting as a trustee, the person holds, at any time in the year when the person is a New Zealand resident, attributing interests in FIFs for which the total of the following amounts is more than $50,000:
 
     - **(i)** if subparagraph (ii) does not apply to the interest, the cost of the interest calculated under section EX 56 (Measurement of cost):
 
     - **(ii)** if the person acquired the interest before 1 January 2000 and chooses, for the year or an earlier year, that this subparagraph and section DN 6(1)(d)(ii) (When FIF loss arises) apply to all interests acquired before 1 January 2000, half of the market value of the interest on 1 April 2007; and
 
-  - **(db)** if the person is acting as a trustee of a trust that meets the requirements of subsection (5), the person holds attributing interests in FIFs for which the total of the following amounts is more than $50,000:
+  - **(db)** if the person is acting as a trustee of a trust that meets the requirements of subsection (5), the person holds, at any time in the year, attributing interests in FIFs for which the total of the following amounts is more than $50,000:
 
     - **(i)** if subparagraph (ii) does not apply to the interest, the cost of the interest calculated under section EX 56 (Measurement of cost):
 
@@ -48,7 +48,11 @@
 
   - **(e)** at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
 
-  - **(f)** under the relevant calculation method chosen by the person, an income amount is calculated for the year under sections EX 38 to EX 45B (which relate to the calculation of FIF income or loss).
+  - **(f)** under the relevant calculation method chosen by the person, an income amount is calculated for the year under sections EX 38 to EX 45B (which relate to the calculation of FIF income or loss), EX 48 (Top-up FIF income: deemed rate of return method), or EX 49 (Top-up FIF income: 1 April 1993 uplift interests).
+
+### Treatment of deemed transaction under section EX 51, EX 53, or EX 54B
+
+- **(1B)** If a person is treated under section EX 51(5) (Consequences of changes in method), EX 53 (Changes in application of FIF exemptions), or EX 54B (FIF rules first applying to interest for income year beginning on or after 1 April 2007) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)(d) and (db).
 
 ### Look-through calculation methods
 
@@ -95,9 +99,14 @@
 - Subsection (1)(c)(iib) to (iie) was inserted, as from 18 December 2006, by section 8(1)(b) Taxation (Savings Investment and Miscellaneous Provisions Act 2006 (2006 No 81) with application as from the 2006–07 income year.
 - Subsection (1)(c)(iv) was substituted, as from 1 October 2005, by section 22(1)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 22(3) and (4) of that Act as to the application of this amendment.
 - Subsection (1)(d) was substituted, as from 1 April 2007, by section 8(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) . *See* section 8(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Section CQ 5(1)(d): amended (with effect from 1 April 2007), on 19 December 2007, by section 16(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(db) was inserted, as from 1 April 2007, by section 8(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) . *See* section 8(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Section CQ 5(1)(db): amended (with effect from 1 April 2007), on 19 December 2007, by section 16(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(e) was substituted, as from 1 October 2005, by section 22(1)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 22(3) and (4) of that Act as to the application of this amendment.
 - Subsection (1)(f) was substituted, as from 1 April 2007, by section 8(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) . *See* section 8(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Section CQ 5(1)(f): amended (with effect from 1 April 2007), on 19 December 2007, by section 16(1)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CQ 5(1B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 16(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CQ 5(1B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 16(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (5) and the preceding heading were inserted, as from 1 April 2007, by section 8(4) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) . *See* section 8(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 - The list of defined terms was amended, as from 1 October 2005, by section 22(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting transitional resident with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 22(3) and (4) of that Act as to the application of this amendment.
 - The list of defined terms was amended, as from 1 April 2007, by section 8(5) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting associated person and relative.

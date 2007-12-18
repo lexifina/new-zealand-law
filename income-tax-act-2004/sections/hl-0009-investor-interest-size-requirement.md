@@ -6,13 +6,21 @@
 
 ### No investor interest size requirement for entities similar to unit trusts and certain superannuation finds
 
-- **(2)** There is no investor interest size requirement for an entity that,—
+- **(2)** There is no investor interest size requirement for an investor in a portfolio investor class that,—
 
   - **(a)** if treated as a unit trust, would meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of qualifying unit trust:
 
   - **(b)** is a superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the National Provident Fund Restructuring Act 1990:
 
-  - **(c)** is the fund established by the Government Superannuation Fund Act 1956.
+  - **(c)** is the fund established by the Government Superannuation Fund Act 1956:
+
+  - **(d)** is a superannuation fund that—
+
+    - **(i)** existed before 17 May 2006; and
+
+    - **(ii)** on or after 17 May 2006, if treated as a unit trust, would have met the requirements of 1 or more paragraphs (a) and (c) to (e) of the definition of *qualifying unit trust*; and
+
+    - **(iii)** has no investor, other than the fund's manager or trustee, that can control the investment decisions relating to that class.
 
 ### Exception for certain investors
 
@@ -48,7 +56,9 @@
 
   - **(i)** the Earthquake Commission:
 
-  - **(j)** a person who meets the requirements of subsection (5).
+  - **(j)** a person who meets the requirements of subsection (5):
+
+  - **(k)** Auckland Regional Holdings.
 
 ### Exception for shares in portfolio listed company held from 17 May 2006
 
@@ -67,4 +77,9 @@
 ## History
 
 - Section HL 9: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section HL 9(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 112(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(2)(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 112(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(2)(d): added (with effect from 1 October 2007), on 19 December 2007, by section 112(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 9(4)(c): repealed, on 1 October 2007, by section 19 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 9(4)(j): amended (with effect from 1 October 2007), on 19 December 2007, by section 112(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(4)(k): added (with effect from 1 October 2007), on 19 December 2007, by section 112(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -1,8 +1,12 @@
 # Section HL 6: Investor membership requirement
 
-### Investor membership requirement for entity other than listed company
+### General investor membership requirement
 
-- **(1)** The investor membership requirement for a portfolio investor class of an entity that is not a company listed on a recognised exchange in New Zealand and does not meet the requirements of subsection (3) is that the portfolio investor class must include—
+- **(1A)** The investor membership requirement for an entity that is not a company listed on a recognised exchange in New Zealand and does not meet the requirements of subsection (3) is that each portfolio investor class of the entity must meet the requirements of subsection (1).
+
+### Investor membership requirement for portfolio investor class
+
+- **(1)** The investor membership requirement for a portfolio investor class is that the class must include—
 
   - **(a)** 20 persons, treating all interests held by persons associated under section OD 8(3) (Further definitions of associated persons) and included by subsection (4) as being held by 1 person:
 
@@ -32,7 +36,9 @@
 
     - **(ii)** no investor in the class, other than the entity's manager or trustee, can control the investment decisions relating to that class; and
 
-    - **(iii)** investors for which the entity would not meet the investor membership requirement in the absence of this paragraph have portfolio investor interests with a total value of less than 10% of the total value of portfolio investor interests in the entity.
+    - **(iii)** investors for which the entity would not meet the investor membership requirement in the absence of this paragraph have portfolio investor interests with a total value of less than 10% of the total value of portfolio investor interests in the entity:
+
+  - **(k)** Auckland Regional Holdings.
 
 ### Investor membership requirement for listed company
 
@@ -46,13 +52,21 @@
 
 ### No investor membership requirement for entities similar to unit trusts and certain superannuation funds
 
-- **(3)** There is no investor membership requirement for an entity that,—
+- **(3)** There is no investor membership requirement for a portfolio investor class, of an entity other than a company listed on a recognised exchange in New Zealand, that,—
 
   - **(a)** if treated as a unit trust, would meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of qualifying unit trust:
 
   - **(b)** is a superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the National Provident Fund Restructuring Act 1990:
 
-  - **(c)** is the fund established by the Government Superannuation Fund Act 1956.
+  - **(c)** is the fund established by the Government Superannuation Fund Act 1956:
+
+  - **(d)** is a superannuation fund that—
+
+    - **(i)** existed before 17 May 2006; and
+
+    - **(ii)** on or after 17 May 2006, if treated as a unit trust, would have met the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of *qualifying unit trust*; and
+
+    - **(iii)** has no investor, other than the fund's manager or trustee, that can control the investment decisions relating to that class.
 
 ### Interests of some associated investors included with interests of investor for some purposes
 
@@ -67,4 +81,13 @@
 ## History
 
 - Section HL 6: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section HL 6(1A) heading: inserted (with effect from 1 October 2007), on 19 December 2007, by section 110(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(1A): inserted (with effect from 1 October 2007), on 19 December 2007, by section 110(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(1) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 110(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 6(1)(a): substituted, on 1 October 2007, by section 16 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 6(1)(j)(iii): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(1)(k): added (with effect from 1 October 2007), on 19 December 2007, by section 110(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(3): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(3)(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 110(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 6(3)(d): added (with effect from 1 October 2007), on 19 December 2007, by section 110(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -75,3 +75,9 @@
 - **(6)** A debit arises under subsection (1)(e) if it would have arisen but for an arrangement that affects the shares in the company, if a purpose or effect of the arrangement is to defeat the intent and application of subsection (1)(e).
 
 - **(7)** The rules for determining residence in sections OE 7 and OE 8 apply for the purposes of subsections (1)(f) and (2).
+
+- **(8)** Section MZ 22 modifies this section.
+
+## History
+
+- Section MI 5(8): added (with effect from 1 October 2007), on 19 December 2007, by section 172 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

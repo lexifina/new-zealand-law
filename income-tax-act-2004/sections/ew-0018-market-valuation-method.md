@@ -22,8 +22,16 @@
 
   - **(e)** the person complies with section EW 25(4); and
 
-  - **(f)** the method is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements (although section EW 23 may apply if the method is not used in this way).
+  - **(f)** the method is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements (although section EW 23 may apply if the method is not used in this way); and
+
+  - **(g)** the person is not required to use the IFRS taxpayer method by section EW 15B.
 
 ### Application of Tax Administration Act 1994
 
 - **(2)** Section 22A(1) of the Tax Administration Act 1994 applies to a person to whom subsection (1)(c)(ii) applies.
+
+## History
+
+- Section EW 18(1)(f): amended (with effect from 1 April 2007), on 19 December 2007, by section 63(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 18(1)(g): added (with effect from 1 April 2007), on 19 December 2007, by section 63(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 18 list of defined terms *IFRS taxpayer method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 63(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

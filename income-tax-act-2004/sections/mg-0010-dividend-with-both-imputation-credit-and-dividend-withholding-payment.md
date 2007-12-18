@@ -4,7 +4,7 @@
 
   where—
 
-  - **(a)** is the basic rate of income tax for companies, expressed as a percentage, stated in schedule 1, part A, clause 5, and applying in respect of the income year that is concurrent with the imputation year in which the dividend is paid.
+  - **(a)** is the basic rate of income tax for companies, expressed as a percentage, stated in schedule 1, part A, clause 5, and applying in respect of the income year in which the dividend is paid.
 
 - **(2)** Where a company pays a dividend with a combined imputation and dividend withholding payment ratio exceeding the ratio stated in subsection (1), there is an *excess credit amount* in relation to the dividend of an amount calculated in accordance with the following formula:
 
@@ -17,3 +17,10 @@
   - **(b)** is the combined imputation and dividend withholding payment ratio of the dividend
 
   - **(c)** is the combined imputation and dividend withholding payment ratio calculated in accordance with the formula stated in subsection (1).
+
+- **(3)** Section MZ 13 modifies this section.
+
+## History
+
+- Section MG 10(1) item a: amended (with effect from 1 October 2007), on 19 December 2007, by section 169(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MG 10(3): added (with effect from 1 October 2007), on 19 December 2007, by section 169(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

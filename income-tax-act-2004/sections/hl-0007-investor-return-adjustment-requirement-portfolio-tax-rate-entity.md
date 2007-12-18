@@ -20,11 +20,13 @@
 
     - **(i)** before the end of the second month after the portfolio calculation period, if the entity has made an election under section HL 21; or
 
-    - **(ii)** within 3 months of the end of the tax year, if the entity has made an election under section HL 22; or
+    - **(ii)** before the end of the third month after the end of the income year, if the entity has made an election under section HL 22; or
 
-    - **(iii)** within 2 months of the end of the tax year, if the entity has made an election under section HL 23:
+    - **(iii)** before the end of the second month after the end of the tax year, if the entity has made an election under section HL 23:
 
-  - **(b)** the amount of each distribution to the investor as a member of the portfolio investor class or another portfolio investor class.
+  - **(b)** the amount of each distribution to the investor as a member of the portfolio investor class or another portfolio investor class:
+
+  - **(c)** the amount of each payment required from the investor as a member of the portfolio investor class towards satisfying the entity's portfolio entity tax liability.
 
 ### Investor may be offered choice of method
 
@@ -36,5 +38,6 @@
 - Section HL 7(2): amended, on 1 October 2007, by section 17(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 7(2)(a): amended, on 1 October 2007, by section 17(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 7(2)(b): amended, on 1 October 2007, by section 17(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 7(3): substituted (with effect from 1 October 2007), on 19 December 2007, by section 111 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 7(3)(a): substituted, on 1 October 2007, by section 17(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 7(3)(b): substituted, on 1 October 2007, by section 17(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

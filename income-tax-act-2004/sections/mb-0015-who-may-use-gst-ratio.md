@@ -6,11 +6,11 @@
 
 ### Requirements for preceding tax year
 
-- **(2)** For the purposes of determining their eligibility for a tax year, the taxpayer must meet the following requirements in the preceding tax year:
+- **(2)** For the purposes of determining their eligibility for a tax year, the taxpayer must meet the following requirements in the preceding tax year and corresponding income year:
 
   - **(a)** their residual income tax, as assessed, was more than $2,500 but no more than $150,000; and
 
-  - **(b)** they were a person registered under section 51 of the Goods and Services Tax Act 1985 for the whole tax year, and provided returns under that Act for an entity whose business or taxable activity did not begin operations in that tax year; and
+  - **(b)** they were a person registered under section 51 of the Goods and Services Tax Act 1985 for the whole income year, and provided returns under that Act for an entity whose business or taxable activity did not begin operations in that tax year; and
 
   - **(c)** the ratio of their residual income tax to total taxable supplies, as calculated under section MB 7(2) and expressed as a percentage, is between zero and 100%.
 
@@ -53,7 +53,7 @@
 
 - **(8)** A taxpayer who would otherwise be prohibited by subsection (6) from using a GST ratio for a determination method for an instalment period referred to in subsection (7)(a) may nevertheless use that determination method for the instalment period if the taxpayer
 
-  - **(a)** applies in writing for the Commissioner to issue a notice under this subsection; and
+  - **(a)** applies in writing or by telephone for the Commissioner to issue a notice under this subsection; and
 
   - **(b)** satisfies the Commissioner that
 
@@ -81,8 +81,12 @@
 
 ### References to preceding tax year
 
-- **(11)** In this section, a reference to a preceding tax year includes a reference to the tax year immediately before the preceding tax year if that earlier tax year is used for the purposes of calculating a GST ratio.
+- **(11)** In this section, a reference to a preceding tax year includes a reference to a tax year earlier than the preceding tax year if that earlier tax year is used for the purposes of calculating a GST ratio.
 
 ## History
 
 - Section MB 15: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MB 15(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 15(2)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 15(8)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 15(11): amended (with effect from 1 October 2007), on 19 December 2007, by section 147(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

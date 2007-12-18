@@ -1,4 +1,4 @@
-# Section EC 41: Reduction: bloodstock not previously used for breeding in New Zealand
+# Section EC 41: Reduction: bloodstock not previously used for breeding in New Zealand other than as shuttle stallions
 
 ### Bloodstock to which this section applies
 
@@ -6,11 +6,23 @@
 
   - **(a)** was not used for breeding in New Zealand before 16 December 1991; and
 
-  - **(b)** before a person (**person A**) acquired it, was not used for breeding in New Zealand by any other person, unless—
+  - **(b)** before a person (*person A*) acquired it, was not used for breeding in New Zealand by any other person.
 
-    - **(i)** the other person transferred the bloodstock to person A under a matrimonial agreement to which section FF 12 (Bloodstock) applies; or
+### Further bloodstock to which this section applies
 
-    - **(ii)** the other person and person A were companies in the same wholly-owned group at the time person A acquired the bloodstock from the other person.
+- **(1B)** This section also applies to bloodstock that, before person A acquired it, was used by another person for breeding in New Zealand if—
+
+  - **(a)** the other person transferred the bloodstock to person A under a matrimonial agreement to which section FF 12 (Bloodstock) applies:
+
+  - **(b)** the other person was a company in the same wholly-owned group as person A at the time person A acquired the bloodstock from the other person:
+
+  - **(c)** the bloodstock is a stallion that, for each year in which the stallion was used for breeding in New Zealand before being acquired by person A, was—
+
+    - **(i)** owned by a non-resident; and
+
+    - **(ii)** removed from New Zealand after the breeding season; and
+
+    - **(iii)** not subject to a reduction under this section.
 
 ### Stallion
 
@@ -47,6 +59,10 @@
 
 ## History
 
+- Section EC 41 heading: amended, on 19 December 2007, by section 48(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EC 41(1)(b): substituted, on 19 December 2007, by section 48(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EC 41(1B) heading: inserted, on 19 December 2007, by section 48(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EC 41(1B): inserted, on 19 December 2007, by section 48(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) was amended, as from 1 August 2006, by section 63(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting 50% for 25%.
 - Subsection (3) was amended, as from 1 August 2006, by section 63(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting 75% for 37.5% in both places it appears.
 - Subsections (4) and (5) were repealed, as from 1 August 2006, by section 63(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

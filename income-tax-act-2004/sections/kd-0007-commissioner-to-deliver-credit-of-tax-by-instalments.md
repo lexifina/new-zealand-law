@@ -20,7 +20,7 @@
 
   - **(b)** on the same date that the Commissioner issues the person with an income statement for the tax year in which the payment is made for persons to whom section 33A(5) of the Tax Administration Act 1994 applies.
 
-- **(2B)** If the Commissioner considers, on the basis of information provided under section 85G of the Tax Administration Act 1994 by the chief executive of the department currently responsible for administering the Social Security Act 1964, that a person is entitled to a family support credit, the Commissioner must make payments by way of interim instalments without abatement of the credit to the person for the period that—
+- **(2B)** If the Commissioner considers, on the basis of information provided under section 85G of the Tax Administration Act 1994 by the chief executive of the department currently responsible for administering the Social Security Act 1964, that a person is entitled to a family tax credit, the Commissioner must make payments by way of interim instalments without abatement of the credit to the person for the period that—
 
   - **(a)** commences on the day following the day that the chief executive specifies as being the last day for which the person is entitled to the specified benefit, or as the case may be, a subpart KD credit paid under section KD 6(1); and
 
@@ -75,6 +75,7 @@
 - Subsection (1) was amended by section 10(1) Taxation (Working for Families) Act 2004 (2004 No 52) by omitting the word fortnightly with application as from the 2005-06 income year.
 - Subsection (2) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner, or de facto partner for spouse.
 - Subsections (2B) and (2C) were inserted by section 10(2) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2005-06 income year.
+- Section KD 7(2B): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3A) was amended, as from 18 December 2006, by section 111(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting any person a credit of tax with an income-tested benefit for any person a credit of tax.
 - Subsection (3C) was repealed, as from 18 December 2006, by section 111(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (4) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner, or de facto partner for spouse in both places that it occurs.

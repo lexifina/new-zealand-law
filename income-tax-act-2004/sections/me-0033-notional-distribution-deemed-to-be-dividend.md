@@ -15,3 +15,9 @@
   - **(a)** furnish, with the return furnished under section 33 of the Tax Administration Act 1994 for the income year in which the determination is made, particulars of the dividend deemed to have been paid; and
 
   - **(b)** retain such particulars as will enable the Commissioner to determine whether any subsequent distribution in respect of the deemed dividend is not a dividend under section CD 18(3) or CD 24(1).
+
+- **(4)** Section MZ 20 modifies subsection (1).
+
+## History
+
+- Section ME 33(4): added (with effect from 1 October 2007), on 19 December 2007, by section 160 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

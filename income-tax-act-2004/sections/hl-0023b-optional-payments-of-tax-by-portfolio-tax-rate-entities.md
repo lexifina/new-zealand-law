@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a portfolio tax rate entity that makes payments of tax under section HL 21 or HL 23 if an investor reduces the investor's portfolio investor interest in the entity.
+- **(1)** This section applies to a portfolio tax rate entity that makes payments of tax under section HL 21 or HL 23 if an investor reduces the portfolio investor interest for which the investor is a member of a portfolio investor class of the entity.
 
 ### Optional payment during tax year of income tax relating to investor
 
@@ -10,12 +10,15 @@
 
 ### Time of optional payment
 
-- **(3)** A payment under this section must be made by the end of the month after—
+- **(3)** A payment under this section must be made by—
 
-  - **(a)** the portfolio calculation period in which the reduction of the investor's portfolio investor interest occurs, if the entity makes payments of tax under section HL 21; or
+  - **(a)** the end of the month beginning from the end of the month in which the portfolio calculation period ends, if paragraph (b) does not apply; or
 
-  - **(b)** the month in which the reduction of the investor's portfolio investor interest occurs, if the entity makes payments of tax under section HL 23.
+  - **(b)** the 15 January following the end of the portfolio calculation period, if the portfolio calculation period ends in November.
 
 ## History
 
 - Section HL 23B: inserted, on 1 October 2007, by section 30 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 23B(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 122(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 23B(3) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 122(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 23B(3): substituted (with effect from 1 October 2007), on 19 December 2007, by section 122(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

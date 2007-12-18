@@ -6,7 +6,7 @@
 
   - **(a)** the person has an income interest under sections EX 8 to EX 13 (which relate to the calculation of a person's income interest) in the CFC in 1 of the CFC's accounting periods; and
 
-  - **(b)** the person's income interest is 10% or more for the accounting period, under sections EX 14 to EX 16 (which relate to the 10% threshold); and
+  - **(b)** the person's income interest is 10% or more for the accounting period, under sections EX 14 to EX 17 (which relate to the 10% threshold); and
 
   - **(bb)** at any time in the accounting period, the person is a New Zealand resident who is not a transitional resident; and
 
@@ -30,6 +30,7 @@
 
 ## History
 
+- Section CD 34(1)(b): amended (with effect from 1 April 2005), on 19 December 2007, by section 13(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(bb) was inserted, as from 1 October 2005, by section 13(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 13(5) and (6) of that Act as to the application of this amendment.
 - Subsection (2) formula was substituted, as from 1 October 2005, by section 13(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 13(5) and (6) of that Act as to the application of this amendment.
 - Subsection (3) was inserted, as from 1 October 2005, by section 13(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for: a person who becomes a transitional resident as from 1 April 2006; and as from the income year corresponding to the 2005–06 tax year. *See* section 13(5) and (6) of that Act as to the application of this amendment.

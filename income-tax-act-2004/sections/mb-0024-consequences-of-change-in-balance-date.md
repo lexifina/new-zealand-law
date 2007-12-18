@@ -26,8 +26,17 @@
 
 ### Adjustment to liability
 
-- **(5)** The taxpayer must adjust their provisional tax liability for the income year for the part period of 1 month before the start of the new income year.
-  The part period is their final taxable period, and the instalment of provisional tax is due 28 days after the end of that period.
+- **(5)** The taxpayer must—
+
+  - **(a)** adjust their provisional tax liability for the part period of 1 month before the start of the new income year; and
+
+  - **(b)** pay the instalment of provisional tax for the part period, as their final taxable period, by—
+
+    - **(i)** the day that is 28 days after the end of the part period, if subparagraphs (ii) and (iii) do not apply; or
+
+    - **(ii)** 15 January, if the part period is November; or
+
+    - **(iii)** 7 May, if the part period is March.
 
 ### Aligning taxable periods
 
@@ -47,4 +56,6 @@
 ## History
 
 - Section MB 24: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MB 24(5) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 151(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 24(5): substituted (with effect from 1 October 2007), on 19 December 2007, by section 151(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 24 example: substituted, on 1 October 2007, by section 126(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

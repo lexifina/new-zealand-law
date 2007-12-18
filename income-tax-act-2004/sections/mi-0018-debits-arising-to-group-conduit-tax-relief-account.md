@@ -43,3 +43,9 @@
   - **(d)** a debit is offset against credits in the order in which the credits arise.
 
 - **(4)** A debit arises under subsection (1)(e) if it would have arisen but for an arrangement that affects the shares of a company in the consolidated group, if a purpose or effect of the arrangement is to defeat the intent and application of subsection (1)(e).
+
+- **(5)** Section MZ 22 modifies this section.
+
+## History
+
+- Section MI 18(5): added (with effect from 1 October 2007), on 19 December 2007, by section 175 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

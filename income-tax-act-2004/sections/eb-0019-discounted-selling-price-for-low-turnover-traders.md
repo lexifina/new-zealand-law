@@ -16,7 +16,7 @@
 
 - **(4)** For the purposes of subsection (3), the low-turnover trader must—
 
-  - **(a)** calculate the normal gross profit margin for the department or category of goods under Financial Reporting Standard No 4 (Accounting for Inventories) approved under the Financial Reporting Act 1993 or an equivalent standard issued in its place; and
+  - **(a)** calculate the normal gross profit margin for the department or category of goods under NZIAS 2 or an equivalent standard issued in its place; and
 
   - **(b)** calculate the normal gross profit margin for each income year for each department or category of goods; and
 
@@ -34,4 +34,7 @@
 
   - **(b)** include all costs that sections EB 16 to EB 18 require to be included.
 
-*Defined in this Act: low-turnover trader*
+## History
+
+- Section EB 19(4)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 46(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 19 list of defined terms *NZIAS 2*: inserted (with effect from 1 April 2007), on 19 December 2007, pursuant to section 46(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

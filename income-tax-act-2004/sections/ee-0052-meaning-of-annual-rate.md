@@ -55,7 +55,13 @@
 
 - **(6)** The rate is the rate set by section EZ 14 (Annual rate for excluded depreciable property: 1992-93 tax year) if the item is an item of excluded depreciable property.
 
+### Exception
+
+- **(7)** This section is subject to section FC 8I(8) (Adjustment required for certain operating leases entered before 20 June 2007).
+
 ## History
 
 - Subsections (4B) to (4E) were inserted, as from 1 October 2005, by section 35 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsections (4C) to (4E) were repealed, as from 1 October 2005, by section 49 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section EE 52(7) heading: added (with effect from 20 June 2007), on 19 December 2007, by section 52 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 52(7): added (with effect from 20 June 2007), on 19 December 2007, by section 52 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -2,7 +2,7 @@
 
 ### Exclusion: developing or dividing land for residential use
 
-- **(1)** Section CB 10 does not apply if—
+- **(1)** Sections CB 10 and CB 11 do not apply if—
 
   - **(a)** the work involved in the undertaking or scheme is to create or effect a development, division, or improvement; and
 
@@ -19,3 +19,7 @@
     - **(i)** was 4,500 square metres or less immediately before it was divided; and
 
     - **(ii)** was occupied by the person mainly as residential land for themselves and a member of their family living with them.
+
+## History
+
+- Section CB 15(1): amended (with effect from 1 April 2005), on 19 December 2007, by section 8 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

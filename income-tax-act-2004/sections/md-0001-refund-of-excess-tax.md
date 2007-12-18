@@ -42,7 +42,7 @@
 
 - **(4)** Nothing in subsection (3) authorises the Commissioner to apply in satisfaction of any tax or other amount due the amount of any refund that arises in terms of—
 
-  - **(a)** subpart KD (which relates to family support and family plus); or
+  - **(a)** subpart KD (which relates to tax credits for families); or
 
   - **(b)** section NF 7 (which relates to refunds of excess resident withholding tax); or
 
@@ -53,3 +53,4 @@
 - Subsection (1) was substituted, as from 1 October 2005, by section 225(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (2) was substituted, as from 1 October 2005, by section 225(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (2B) was inserted, as from 1 October 2005, by section 225(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section MD 1(4)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 153(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

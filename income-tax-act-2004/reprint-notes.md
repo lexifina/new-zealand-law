@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2004.
-It incorporates all the amendments to the Income Tax Act 2004 as at 29 November 2007.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+It incorporates all the amendments to the Income Tax Act 2004 as at 19 December 2007.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2: About this eprint
@@ -23,6 +23,11 @@ This eprint has not been officialised.
 For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 3–12
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109):
+Part 1
 
 State-Owned Enterprises (AsureQuality Limited) Order 2007 (SR 2007/330): clause 4
 

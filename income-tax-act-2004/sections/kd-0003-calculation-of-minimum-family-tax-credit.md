@@ -1,4 +1,4 @@
-# Section KD 3: Calculation of family tax credit
+# Section KD 3: Calculation of minimum family tax credit
 
 - **(1)** In this section and section KD 3A,—
 
@@ -66,6 +66,7 @@
 
 ## History
 
+- Section KD 3 heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1) was amended, as from 18 December 2006, by section 107(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting In this section and section KD 3A for In this section.
 - Subsection (2) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner, or de facto partner for spouse.
 - Subsection (3) the item amount was substituted, as from 1 April 2005, by section 5(1) Taxation (Working for Families) Act 2004 (2004 No 52).

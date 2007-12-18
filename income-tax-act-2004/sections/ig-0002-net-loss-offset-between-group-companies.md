@@ -198,7 +198,7 @@
 
 - **(8)** For the purposes of subsection (2)(c)(iii) and (iv), a company is treated as being a member of the same group of companies as another company in respect of the 1991-92 income year or any earlier income year if those 2 companies were, in respect of that income year, members of the same group of companies for the purposes of section 191(5) and (7) of the Income Tax Act 1976 as in force before its repeal by section 25 of the Income Tax Amendment Act (No 2) 1992 by virtue of the provisions of that section 191, as modified by section IG 3.
 
-- **(9)** Section IE 1(4) applies as if any deduction allowed under subsection (2) were relief afforded by section IE 1.
+- **(9)** Sections CG 2 and DB 38 apply as if any deduction allowed under subsection (2) were relief afforded by section IE 1.
 
 - **(10)** For the purposes of this section, where adequate accounts are required to be prepared and furnished to the Commissioner in respect of part of the net loss or taxable income for any income year of any company which is reasonably and fairly attributable to a period which is part only of that income year of that company, those accounts must be prepared, to the extent to which reasonable and fair, by applying the provisions of this Act to that period as if it were an income year.
 
@@ -215,3 +215,4 @@
 ## History
 
 - Subsection (2)(a)(i) was substituted, as from 1 October 2005, by section 215 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section IG 2(9): amended (with effect from 1 April 2005), on 19 December 2007, by section 128(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

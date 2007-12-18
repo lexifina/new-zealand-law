@@ -20,8 +20,21 @@
 
 - **(5)** A person who makes a specified superannuation contribution to a superannuation fund must pay specified superannuation contribution withholding tax under the SSCWT rules.
 
+### Retirement scheme contributions
+
+- **(5B)** A person who makes a retirement scheme contribution to a retirement savings scheme must pay retirement scheme contribution withholding tax under the RSCWT rules.
+
 ### Dividend withholding payments
 
 - **(6)** A person who receives dividends must make dividend withholding payments under the dividend withholding payment rules.
 
 *Defined in this Act: fringe benefit tax, non-resident withholding income*
+
+## History
+
+- Section BE 1(5B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 4(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1(5B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 4(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms *retirement savings scheme*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 4(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms *retirement scheme contribution*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 4(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms *retirement scheme contribution withholding tax*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 4(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms *RSCWT rules*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 4(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

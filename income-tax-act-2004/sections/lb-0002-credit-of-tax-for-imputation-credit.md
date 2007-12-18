@@ -6,7 +6,7 @@
 
 - **(1C)** A taxpayer who is issued with a credit transfer notice is entitled under subsection (1) to a credit of tax equal to the amount of imputation credit shown in the notice.
 
-- **(2)** Any such credit of tax is credited, in so far as it extends, against the income tax liability of the taxpayer for the income year.
+- **(2)** Any such credit of tax is credited, in so far as it extends, against the income tax liability of the taxpayer for the income year (section MZ 16 (Credit of tax for imputation credits and dividend withholding payment credits: modifying amount) modifies this subsection).
 
 - **(2B)** Subsection (3) applies to a taxpayer that is—
 
@@ -70,9 +70,12 @@
 
 - **(7)** Where the Commissioner is satisfied that the amount of any credit of tax claimed under this section is in excess of the proper amount, the credit of tax is not allowed to the extent of the excess.
 
+- **(8)** An amount is treated as if it were assessable income for the purpose of determining a taxpayer's entitlement to a credit under this section if the amount would but for section EX 47 be assessable income of the taxpayer from an interest in an attributing interest in a foreign investment fund.
+
 ## History
 
 - Subsections (1B) and (1C) were inserted, as from 1 July 2006, by section 124 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section LB 2(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 135(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2B) was inserted, as from 1 October 2005, by section 69(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Section LB 2(2C): inserted, on 1 October 2007, by section 113 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section LB 2(2D): inserted, on 1 October 2007, by section 113 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -80,3 +83,4 @@
 - Subsection (3), subpara (iiia) of the definition of item b of the formula, was amended, as from 1 October 2005, by section 69(2)(b)(i) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting year. for year; and with application as from the 2005–06 income year.
 - Subsection (3), subpara (iv) of the definition of item b of the formula, was omitted, as from 1 October 2005, by section 69(2)(b)(ii) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsections (3B) and (3C) were inserted, as from 1 October 2005, by section 69(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Section LB 2(8): added (with effect from 1 April 2007), on 19 December 2007, by section 135(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

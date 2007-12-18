@@ -40,7 +40,7 @@
 
 ### Average cost
 
-- **(4)** Under this section, the item **average cost** for a person and an affected period is the total amount of expenditure that the person incurs during the affected period in acquiring or increasing the attributing interest in the FIF divided by the total for the affected period of the equivalent acquired interest for each acquisition or increase.
+- **(4)** Under this section, the item **average cost** for a person and an affected period is the total amount of expenditure that the person incurs in acquiring or increasing during the affected period the attributing interest in the FIF divided by the total for the affected period of the equivalent acquired interest for each acquisition or increase.
 
 ### Change
 
@@ -53,3 +53,4 @@
 ## History
 
 - Sections EX 44B to EX 44E were inserted, as from 1 April 2007, by section 70(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 70(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 44E(4): amended (with effect from 1 April 2007), on 19 December 2007, by section 91 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

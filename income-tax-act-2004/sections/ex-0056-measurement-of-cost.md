@@ -14,9 +14,9 @@ When this section applies
 
   - **(e)** the cost method.
 
-### Cost flow using average cost
+### FIFO cost flow identification
 
-- **(2)** The cost of an attributing interest in a FIF acquired by a person in an income year is treated as being the amount calculated using the formula—
+- **(2)** If sections EX 44C(12) and EX 44D(14) do not apply and it is not possible to specifically identify the cost of the interest because of multiple acquisitions or dispositions or both by the person, the first-in-first-out (the **FIFO**) method of identifying cost flows is applied.
 
 ### Definition of items in formula
 
@@ -65,6 +65,8 @@ When this section applies
 - Subsection (1)(a) was amended, as from 1 April 2007, by section 80(1)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting or (db) after DN 6(1)(d). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsection (1)(b) was amended, as from 1 April 2005, by section 80(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting method: for method; and with application as from the 2005–06 income year.
 - Subsection (1)(d) and (e) was inserted, as from 1 April 2007, by section 80(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 56(2) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 97 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 97 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) and the preceding heading were substituted, as from 1 April 2007, by section 80(4) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsection (2B) and the preceding heading were inserted, as from 1 April 2007, by section 80(4) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 80(7) of that Act as to the application of this amendment for income years beginning on or after 1 April 2007.
 - The list of defined terms was amended, as from 1 April 2007, by section 80(5) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method and fair dividend rate method.

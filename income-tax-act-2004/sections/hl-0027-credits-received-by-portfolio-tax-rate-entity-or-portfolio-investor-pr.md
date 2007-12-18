@@ -40,27 +40,33 @@
 
 ### Application of subsections (7) to (11)
 
-- **(6)** For an investor in a portfolio tax rate entity who is allocated under subsection (3) a credit for a portfolio allocation period in a portfolio calculation period,—
+- **(6)** For an investor in a portfolio tax rate entity who is allocated under subsection (3) credits for a portfolio calculation period in an income year of the entity,—
 
-  - **(a)** subsections (7) and (8) apply—
+  - **(a)** subsections (7) and (8) apply to the credits, and the credits are allocated to the income year in which the entity's income year ends, if—
 
-    - **(i)** to the income year in which the tax year ends, if the investor is a zero-rated portfolio investor; or
+    - **(i)** the investor is a zero-rated portfolio investor:
 
-    - **(ii)** to the income year corresponding to the tax year, if the entity makes payments of tax under section HL 21 and the portfolio allocation period includes part of a portfolio investor exit period for the investor.
+    - **(ii)** the investor is not a zero-rated portfolio investor and the entity makes payments of tax under section HL 21 and the portfolio calculation period includes part of a portfolio investor exit period:
 
-  - **(b)** subsection (9) applies to credits that are allocated to a portfolio allocation period in a portfolio investor exit period and are not treated as a credit against tax payable by the entity, if the entity makes payments of tax under section HL 23 and the investor is not a zero-rated portfolio investor:
+  - **(b)** subsections (10) and (11) apply to the credits if paragraph (a) does not apply.
 
-  - **(c)** subsections (10) and (11) apply if subsections (7) and (9) do not apply.
+### Zero-rated portfolio investors and certain investors having portfolio investor exit period: credit
 
-### Zero-rated portfolio investor or investor with portfolio investor exit period for interest in entity that makes payments under section HL 21
+- **(7)** The investor is treated as receiving for the allocated credits, for the tax year corresponding to the investor's income year,—
 
-- **(7)** The investor is treated as receiving for the tax year corresponding to the income year for the allocated credits,—
+  - **(a)** a credit against income tax payable by the investor of the amount given by subsection (8) if—
 
-  - **(a)** if the investor is not a portfolio tax rate entity and the credits are under subpart LC (Foreign tax), a credit against income tax payable by the investor of the amount given by subsection (8):
+    - **(i)** the credits are under subpart LC (Foreign tax); and
 
-  - **(b)** if the investor is a portfolio tax rate entity or the credits are not under subpart LC, the allocated amount of each type of credit.
+    - **(ii)** the investor is not a portfolio tax rate entity or portfolio investor proxy; or
 
-### Amount of credit for foreign tax — zero-rated portfolio investors, other than portfolio investment entities, and investors having portfolio investor exit period
+  - **(b)** the allocated amount of each type of credit if—
+
+    - **(i)** the credits are not under subpart LC:
+
+    - **(ii)** the investor is a portfolio tax rate entity or portfolio investor proxy.
+
+### Amount of credit for foreign tax — zero-rated portfolio investors, other than portfolio tax rate entities, portfolio investor proxies, and investors having portfolio investor exit period
 
 - **(8)** An investor to whom subsection (7)(a) applies is treated as receiving for the tax year, for credits under subpart LC, a credit that is the lesser of—
 
@@ -74,7 +80,7 @@
 
 ### Investor with portfolio investor exit period for interest in entity that makes payments under section HL 23
 
-- **(9)** The investor is treated as receiving for the tax year of the portfolio calculation period, for credits other than under subpart LC, the unused allocated amount of each type of credit.
+- **(9)**
 
 ### Other investor: credit for entity for foreign tax credits
 
@@ -88,9 +94,13 @@
 
     - **(i)** later in the tax year, if the entity makes payments of tax under section HL 21; or
 
-    - **(ii)** earlier or later in the tax year, if the entity makes payments of tax under section HL 22 or HL 23; and
+    - **(ii)** earlier or later in the tax year, if the entity makes payments of tax under section HL 23; and
 
-  - **(b)** the investor as a member of the portfolio investor class or another portfolio investor class.
+  - **(b)** the investor as a member of—
+
+    - **(i)** the portfolio investor class:
+
+    - **(ii)** another portfolio investor class, if the entity chooses such a use for the credit.
 
 ### Amount of credit
 
@@ -118,7 +128,7 @@
 
     - **(i)** the amount of the credits:
 
-    - **(ii)** the amount referred to in subsection (10B)(b), reduced by the amount of the credit given by subsection (10B):
+    - **(ii)** the amount referred to in subsection (10C)(b), reduced by the amount of the credit given subsection (10C):
 
   - **(b)** a rebate of tax under section KI 1 (Rebate for portfolio tax rate entity relating to certain investors), for the entity and the portfolio calculation period, of the amount of the credits that is not used under paragraph (a).
 
@@ -126,19 +136,29 @@
 
 - Section HL 27: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section HL 27(3): amended, on 1 October 2007, by section 33(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(6) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(6): substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(6): amended, on 1 October 2007, by section 33(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(6)(a): substituted, on 1 October 2007, by section 33(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(7) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(7): substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(7): amended, on 1 October 2007, by section 33(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(7)(a): substituted, on 1 October 2007, by section 33(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(7)(b): amended, on 1 October 2007, by section 33(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(8) heading: substituted, on 1 October 2007, by section 33(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(8) heading: amended (with effect from 1 October 2007), on 19 December 2007, by section 125(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(8): substituted, on 1 October 2007, by section 33(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(9): repealed (with effect from 1 October 2007), on 19 December 2007, by section 125(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(10) heading: substituted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(10): substituted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(10B) heading: inserted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(10B): inserted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(10B)(a)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(10B)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 125(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(10C) heading: inserted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(10C): inserted, on 1 October 2007, by section 33(8) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(11): amended, on 1 October 2007, by section 33(9) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 27(11)(a)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(7)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 27(11)(a)(ii): amended (with effect from 1 October 2007), on 19 December 2007, by section 125(7)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 27(11)(a)(ii): amended, on 1 October 2007, by section 33(10)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 27(11)(a)(ii): amended, on 1 October 2007, by section 33(10)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

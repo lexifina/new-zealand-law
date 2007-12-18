@@ -30,7 +30,9 @@
 
 - **(4)** The formula is—
 
-  investor fraction income loss rate days in allocation period fees rebates
+| investor fraction × (income – loss) × rate | – (expenses – rebates) × rate. |
+| --- | --- |
+| days in allocation period |  |
 
 ### Definition of items in formula
 
@@ -60,9 +62,13 @@
 
 - **(10)** Days in allocation period is the number of days in the portfolio allocation period.
 
-### Fees
+### Expenses
 
-- **(11)** **Fees** is the amount of fees for ongoing management and administration services paid from or charged to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
+- **(11)** **Expenses** is the total amount for the day in the portfolio allocation period of—
+
+  - **(a)** fees for ongoing management and administration services paid from or charged to the account of the investor as a member of the portfolio investor class:
+
+  - **(b)** expenditure of the investor transferred under subpart DV to the entity.
 
 ### Rebates
 
@@ -77,9 +83,12 @@
 - Section HL 20(3)(b): amended, on 1 October 2007, by section 27(3)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(3)(c): repealed, on 1 October 2007, by section 27(3)(c) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(4) formula: substituted, on 1 October 2007, by section 27(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(4) formula: amended (with effect from 1 October 2007), on 19 December 2007, by section 119(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(5): amended, on 1 October 2007, by section 27(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(9)(b): amended, on 1 October 2007, by section 27(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(11) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 119(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(11) heading: added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(11): substituted (with effect from 1 October 2007), on 19 December 2007, by section 119(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 20(11): added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12) heading: added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12): added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

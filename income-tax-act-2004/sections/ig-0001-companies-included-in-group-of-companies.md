@@ -20,6 +20,12 @@
 
   those companies are treated as a *group of companies* for that income year or other period.
 
+- **(2B)** For the purposes of this Act, in relation to any 2 or more companies of which 1 is a portfolio tax rate entity, the companies are treated as being a group of companies for an income year or other period if—
+
+  - **(a)** a portfolio tax rate entity owns 100% of the voting interests in the other companies; and
+
+  - **(b)** each company that is not a portfolio tax rate entity is a portfolio land company.
+
 - **(3)** For the purposes of this Act, references to any 2 or more companies being at any time or for any period a **wholly-owned group of companies** mean any 2 or more companies which would be a group of companies at that time or for that period if—
 
   - **(a)** the references in subsection (2) to 66% were instead references to 100%; or
@@ -54,3 +60,4 @@
 
 - Section IG 1(2): amended, on 1 October 2007, by section 37 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section IG 1(2): amended, on 1 October 2007, by section 100 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section IG 1(2B): inserted (with effect from 1 October 2007), on 19 December 2007, by section 127 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -61,3 +61,9 @@
   that would otherwise prohibit the payment by the company at the time of dividends of different amounts in relation to shares of the class.
 
 - **(12)** If a trustee derives the dividend and is required under the terms of the trust to distribute it as beneficiary income to a beneficiary, the distribution by the trustee of the supplementary dividend to the same beneficiary is not to be treated as contravening any term of the trust.
+
+- **(13)** Section MZ 17 (Credits for non-resident investors) modifies subsections (2), (9) and (10).
+
+## History
+
+- Section LE 2(13): added (with effect from 1 October 2007), on 19 December 2007, by section 141 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

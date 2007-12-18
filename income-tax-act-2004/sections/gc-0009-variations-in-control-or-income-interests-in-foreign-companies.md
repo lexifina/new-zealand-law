@@ -36,7 +36,7 @@
 
   - **(b)** is required to include as assessable income any attributed CFC income which that person might derive; and
 
-  - **(c)** has immediately prior to the acquisition or immediately after the disposition (as the case may be) an income interest of 10% or greater in that controlled foreign company.
+  - **(c)** has immediately prior to the acquisition or immediately after the disposition (as the case may be) an income interest of 10% or greater in that controlled foreign company under sections EX 14 to EX 17.
 
 - **(5)** Nothing in this section is to be construed as limiting the circumstances in which a person is regarded as being entitled to acquire anything under section EX 6.
 
@@ -67,3 +67,7 @@
   - **(c)** a reduction in any of the foreign company aggregates; or
 
   - **(d)** an increase in any of the foreign company aggregates.
+
+## History
+
+- Section GC 9(4)(c): amended (with effect from 1 April 2005), on 19 December 2007, by section 102(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

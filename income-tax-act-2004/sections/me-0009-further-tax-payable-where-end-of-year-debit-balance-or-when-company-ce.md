@@ -8,7 +8,11 @@
 
 - **(3)** Where there is a debit balance in a company's imputation credit account immediately before the company ceases to be an imputation credit account company, then, subject to subsection (7), the company is liable to pay to the Commissioner an amount of tax by way of further income tax of an amount equal to that debit balance.
 
-- **(4)** A company must pay any further income tax to which it is liable under subsection (3) not later than the last day on which it is still an imputation credit account company.
+- **(4)** A company must pay any further income tax to which it is liable under subsection (3)—
+
+  - **(a)** not later than the last day on which the company is still an imputation credit account company, if paragraph (b) does not apply; or
+
+  - **(b)** by the end of the imputation year in which the company ceases to be an imputation credit account company, if the company ceases to be an imputation credit account company because it becomes a portfolio investment entity.
 
 - **(5)** If a company pays an amount of further income tax for which the company is liable under this section, the company may elect that the amount of the payment be also credited—
 
@@ -59,3 +63,7 @@
   - **(a)** the debit balance in the company's imputation credit account at the end of the immediately preceding imputation year; and
 
   - **(b)** the total of the credits that have arisen in the company's imputation credit account during the imputation year.
+
+## History
+
+- Section ME 9(4): substituted (with effect from 1 October 2007), on 19 December 2007, by section 158 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

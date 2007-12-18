@@ -1,6 +1,6 @@
 # Section EX 40B: Use of particular calculation methods required
 
-A person who is not allowed to use the fair dividend rate method to calculate FIF income from an attributing interest in a FIF for an income year but would be allowed to use the method in the absence of section EX 40(8)(a) must calculate FIF income from the interest for the income year using—
+A person who is not allowed to use the fair dividend rate method to calculate FIF income from an attributing interest in a FIF for an income year but would be allowed to use the method in the absence of section EX 40(8)(a)(ii) must calculate FIF income from the interest for the income year using—
 
 - **(a)** the comparative value method; or
 
@@ -9,3 +9,4 @@ A person who is not allowed to use the fair dividend rate method to calculate FI
 ## History
 
 - Section EX 40B was inserted, as from 1 April 2007, by section 66(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 66(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 40B: amended (with effect from 1 April 2007), on 19 December 2007, by section 85 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

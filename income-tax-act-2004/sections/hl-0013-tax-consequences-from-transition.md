@@ -1,12 +1,16 @@
 # Section HL 13: Tax consequences from transition
 
+### When subsection (1B) applies
+
+- **(1)** Subsection (1B) applies when an entity chooses to become a portfolio investment entity in an income year and has an increased liability for provisional tax for the income year because of the election.
+
 ### No penalty or interest arising from transition
 
-- **(1)** An entity that becomes a portfolio investment entity is not liable to pay any penalty or interest for which the entity would otherwise be liable for an inaccuracy in an estimate, or shortfall in the payment, of provisional tax to the extent that the inaccuracy or shortfall arises because of—
+- **(1B)** The entity is not liable to pay any penalty or interest for which the entity would otherwise be liable for an inaccuracy, arising from the increased liability for provisional tax, in—
 
-  - **(a)** the effect of the election on the length of the entity's income year under section HL 12(2):
+  - **(a)** an estimate of provisional tax made before the entity chooses to become a portfolio investment entity:
 
-  - **(b)** the disposal and acquisition referred to in section HL 12(3).
+  - **(b)** a payment of provisional tax due before the end of the 2-month period beginning after the entity becomes a portfolio investment entity.
 
 ### Payment of tax liability arising from transition
 
@@ -21,3 +25,7 @@
 ## History
 
 - Section HL 13: inserted, on 1 October 2007, by section 97 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section HL 13(1) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 117 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 13(1): substituted (with effect from 1 October 2007), on 19 December 2007, by section 117 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 13(1B) heading: inserted (with effect from 1 October 2007), on 19 December 2007, by section 117 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 13(1B): inserted (with effect from 1 October 2007), on 19 December 2007, by section 117 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

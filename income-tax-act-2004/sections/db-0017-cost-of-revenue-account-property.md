@@ -12,7 +12,7 @@
 
 - **(3)** Subsection (2) does not apply to the expenditure if—
 
-  - **(a)** the person is a portfolio investment entity; and
+  - **(a)** the person is a portfolio investment entity or a life insurer in relation to that part of the life insurer that is a portfolio investment-linked life fund; and
 
   - **(b)** section CX 44C (Proceeds from disposal of certain shares by portfolio investment entities or New Zealand Superannuation Fund) applies to income derived by the person from the disposal of the revenue account property.
 
@@ -28,10 +28,12 @@
 
 ## History
 
-- Section DB 17(1): amended, on 1 October 2007, by section 10(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section DB 17(1): substituted, on 1 October 2007, by section 18(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section DB 17(1): amended, on 1 October 2007, by section 10(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section DB 17(2): substituted, on 1 October 2007, by section 18(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section DB 17(3): added, on 1 October 2007, by section 18(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section DB 17(3)(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 30(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 17(3)(b): amended, on 1 October 2007, by section 10(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section DB 17(4): added, on 1 October 2007, by section 18(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section DB 17 list of defined terms *portfolio investment entity*: inserted, on 1 October 2007, by section 18(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section DB 17 list of defined terms *portfolio investment-linked life fund*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 30(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

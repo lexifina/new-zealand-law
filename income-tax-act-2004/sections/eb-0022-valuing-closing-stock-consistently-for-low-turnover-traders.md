@@ -2,7 +2,7 @@
 
 ### Traders complying with generally accepted accounting practice
 
-- **(1)** In determining the value of closing stock at cost, discounted selling price, or replacement price, a low-turnover trader who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of Financial Reporting Standard No 1 (Disclosure of Accounting Policies) approved under the Financial Reporting Act 1993 an equivalent standard issued in its place.
+- **(1)** In determining the value of closing stock at cost, discounted selling price, or replacement price, a low-turnover trader who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of NZIAS 8 an equivalent standard issued in its place.
 
 ### Other traders
 
@@ -31,4 +31,7 @@
 
 - **(4)** A low-turnover trader who makes a change as described in subsection (3) must keep sufficient details of the change, and the reasons for the change, under section 22 of the Tax Administration Act 1994.
 
-*Defined in this Act: low-turnover trader*
+## History
+
+- Section EB 22(1): amended (with effect from 1 April 2007), on 19 December 2007, by section 47(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EB 22 list of defined terms *NZIAS 8*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 47(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

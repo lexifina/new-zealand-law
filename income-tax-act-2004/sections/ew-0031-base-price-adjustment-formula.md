@@ -30,7 +30,11 @@
 
 ### Consideration
 
-- **(7)** Consideration is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring non-contingent fees, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring non-contingent fees.
+- **(7)** Consideration is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring non-contingent fees, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring—
+
+  - **(i)** non-contingent fees, if the relevant method is not the IFRS method described in section EW 15C:
+
+  - **(ii)** non-integral fees, if the relevant method is the IFRS method described in section EW 15C.
 
 ### Consideration in particular cases
 
@@ -58,4 +62,9 @@
 
   - **(b)** by law.
 
-*Defined in this Act: non-contingent fee*
+## History
+
+- Section EW 31(7): amended (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(7)(i): added (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(7)(ii): added (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31 list of defined terms *non-integral fee*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 73(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -18,7 +18,7 @@
 ### Gains
 
 - **(4)** Gains is the total of all amounts that the person derives during the income year from holding or disposing of the interest.
-  The amounts include any foreign withholding tax or other tax that the person is allowed as a credit under section LC 1 (Credits in respect of tax paid in country or territory outside New Zealand).
+  The amounts include any foreign withholding tax or other amount that the person is allowed as a credit under section LB 2 (Credit of tax for imputation credit) or LC 1 (Credits in respect of tax paid in country or territory outside New Zealand).
 
 ### Opening value
 
@@ -43,7 +43,7 @@
 
   - **(a)** that is a direct income interest in a foreign company of less than 10% at a time in the relevant income year; and
 
-  - **(b)** that is not a right of a type referred to in section EX 40(8)(a)(i) to (v).
+  - **(b)** that meets the requirements of section EX 40(8)(a).
 
 ### Reduction of total FIF loss from direct income interests of less than 10%
 
@@ -59,7 +59,9 @@
 
 ## History
 
+- Section EX 44(4): amended (with effect from 1 April 2007), on 19 December 2007, by section 87(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6) was amended, as from 1 April 2006, by section 97(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the definition of costs with application as from the income year corresponding to the 2006–07 tax year.
 - Subsections (6B) and (6C) were inserted, as from 1 April 2007, by section 69(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 69(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 44(6B)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 87(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (7) was substituted, as from 1 April 2007, by section 69(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 69(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - The list of defined terms was amended, as from 1 April 2007, by section 69(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting direct income interest and FIF loss *See* section 69(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.

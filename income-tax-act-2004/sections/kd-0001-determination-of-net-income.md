@@ -22,7 +22,9 @@
 
     - **(vii)** any amount of a net loss of a qualifying company that is attributed to the person as a shareholder of that company under section HG 16; and
 
-    - **(viii)** any amount of portfolio investor allocated income that is not excluded income of the person and would be excluded income of the person in the absence of section CX 44D(1)(b); and
+    - **(viii)** any amount of portfolio investor allocated income that is not excluded income of the person and would be excluded income of the person in the absence of section CX 44D(1)(b) and (c); and
+
+    - **(ix)** any amount of retirement scheme contribution that is not excluded income of the person and would be excluded income of the person in the absence of section CX 42B(2); and
 
   - **(f)** where, in the income year, a business or more than 1 business is carried on by the person, there must, in relation to that business, or each such business, be calculated under this Act, including this subpart (that calculation being referred to in this paragraph and in subsection (2) as the **specified calculation**), the amount that would be the net income or the net loss of the person for that income year if the person derived assessable income only from carrying on the business and, where that amount so calculated is a net loss, that business is deemed, for the purposes of this subpart (except for the purpose of making the specified calculation), not to have been carried on by the person during the income year; and
 
@@ -43,6 +45,12 @@
       - **(d)**
 
   - **(h)** where any person receives any distribution from a superannuation scheme, and an employer of that person (being an employer by whom the person continues to be employed 1 month after the date of receipt of the distribution) has made contributions to that superannuation scheme in the income year in which the distribution was received or in the immediately preceding 2 income years, that distribution is, unless the Commissioner in the Commissioner's discretion determines otherwise, assessable income of the person and is deemed to be derived in the income year or years determined by the Commissioner as being the income year or years for which the contributions were appropriate, less an amount that the Commissioner determines is attributable to the member's contributions for any such year: provided that this paragraph does not apply to any person who receives any distribution from a superannuation scheme as a result of and on or after the person's retirement from employment with an employer who was a contributor to the scheme; and
+
+  - **(hb)** where the person receives a distribution from a retirement savings scheme of a retirement scheme contribution, the distribution is treated as assessable income derived by the person in the income year of the distribution if retirement scheme contribution withholding tax has been deducted from the contribution and, at the time of the distribution, the person is—
+
+    - **(i)** not eligible to receive New Zealand superannuation; and
+
+    - **(ii)** eligible to receive a retirement scheme contribution from a retirement scheme contributor; and
 
   - **(i)** the Commissioner must have regard to the gross amounts of all income sources known to the Commissioner and, if the person has been issued an income statement under Part 3A of the Tax Administration Act 1994, the sum of all amounts of assessable income included in an income statement issued to the person.
 
@@ -80,7 +88,10 @@
 
 - Subsection (1)(e)(ii) was amended, as from 1 October 2005, by section 218(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting EI 1, EI 3, and EI 7 for EI 3, EI 7, and EJ 1.
 - Section KD 1(1)(e)(viii): inserted, on 1 October 2007, by section 103(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section KD 1(1)(e)(viii): amended (with effect from 1 April 2007), on 19 December 2007, by section 132(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KD 1(1)(e)(ix): added (with effect from 1 April 2007), on 19 December 2007, by section 132(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(g)(ii) formula was amended, as from 18 December 2006, by section 103(2)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting c for (c − d).
 - Subsection (1)(g)(ii) the definition of item c was amended, as from 18 December 2006, by section 103(2)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting corresponds; and for corresponds.
 - Subsection (1)(g)(ii) the definition of item d was repealed, as from 18 December 2006, by section 103(2)(c) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section KD 1(1)(hb): added (with effect from 1 April 2007), on 19 December 2007, by section 132(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(c)(ii) was amended, as from 1 October 2005, by section 218(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting assessable income for counted income.

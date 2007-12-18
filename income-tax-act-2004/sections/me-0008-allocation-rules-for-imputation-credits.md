@@ -4,7 +4,7 @@
 
   where—
 
-  - **(a)** is the basic rate of income tax for companies, expressed as a percentage, stated in schedule 1, part A, clause 5 and applying in respect of the income year that is concurrent with the imputation year in which the dividend is paid.
+  - **(a)** is the basic rate of income tax for companies, expressed as a percentage, stated in schedule 1, part A, clause 5 and applying in respect of the income year in which the dividend is paid.
 
 - **(2)** Where an imputation credit account company has paid a benchmark dividend in any imputation year, the company must, unless it makes a ratio change declaration in accordance with subsection (3), ensure that the imputation ratio of every subsequent dividend paid by the company during that imputation year is the same as the imputation ratio of the benchmark dividend; and for the purposes of this subsection any benchmark dividend with an imputation ratio exceeding the ratio specified in subsection (1) is deemed to have the ratio so specified.
 
@@ -36,6 +36,10 @@
 
 - **(6)** Nothing in subsections (2) to (4) applies to an imputation credit account company in relation to a dividend to which the imputation credit account company is not allowed to attach an imputation credit.
 
+- **(7)** Sections MZ 13 and MZ 14 modify this section.
+
 ## History
 
+- Section ME 8(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 157(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6) was inserted, as from 21 July 2005, by section 146 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ME 8(7): added (with effect from 1 October 2007), on 19 December 2007, by section 157(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

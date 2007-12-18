@@ -53,10 +53,17 @@
 
 - **(12)** A party to a financial arrangement must calculate a base price adjustment as at the date on which all remaining payments under the arrangement become irrecoverable or unenforceable through the lapse of time.
 
+### Change from fair value method under IFRS method
+
+- **(13)** A party to a financial arrangement who, for the financial arrangement, changes from the fair value method under the IFRS method described in section EW 15C to any other method must calculate a base price adjustment as at the date of the change.
+
 - **(13)**
 
 ## History
 
 - Section EW 29(10): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Subsection (13) was repealed, as from 1 October 2005, by section 43(a) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- First section EW 29(13) heading: added (with effect from 1 April 2007), on 19 December 2007, by section 72(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- First section EW 29(13): added (with effect from 1 April 2007), on 19 December 2007, by section 72(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Second subsection (13) was repealed, as from 1 October 2005, by section 43(a) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
+- Section EW 29 list of defined terms *fair value method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 72(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 1 October 2005, by section 43(b) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting New Zealand resident for New Zealand resident, trustee with application as from the 2005–06 income year.

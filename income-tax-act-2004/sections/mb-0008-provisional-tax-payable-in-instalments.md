@@ -46,7 +46,7 @@
 ### Changing determination method
 
 - **(6)** A provisional taxpayer who is unable or decides not to use a GST ratio, changing their determination method under section MB 17, must pay the provisional tax payable for the tax year on the relevant instalment dates under the replacement method.
-  The amount of each instalment is calculated under section MB 6 or MB 9, as applicable.
+  The amount of each instalment is calculated under section MB 9.
 
 ### Changing cycle of taxable periods
 
@@ -55,7 +55,7 @@
 
 ### New provisional taxpayers
 
-- **(8)** A new provisional taxpayer who starts a taxable activity in a tax year in relation to which they pay GST must pay provisional tax for the tax year
+- **(8)** A new provisional taxpayer who starts a taxable activity in a tax year is liable to pay interest calculated under section 120KC of the Tax Administration Act 1994 as if the person were liable to pay provisional tax for the tax year—
 
   - **(a)** in 3 instalments under subsection (2) if they start a taxable activity at some time in the period that starts at the beginning of the corresponding income year and ends 30 days before the date of instalment B:
 
@@ -63,7 +63,7 @@
 
     - **(i)** in a case to which section MB 13 applies; or
 
-    - **(ii)** if they start a taxable activity at some time in the period that starts at the beginning of the corresponding income year and ends 30 days before the date of instalment C:
+    - **(ii)** if they pay GST on a 6-monthly basis and start a taxable activity at some time in the period that starts at the beginning of the corresponding income year and ends 30 days before the date of instalment C:
 
   - **(c)** in 1 instalment in a case to which section MB 14 applies.
 
@@ -101,3 +101,6 @@
 
 - Section MB 8: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section MB 8(1): amended, on 1 October 2007, by section 120(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section MB 8(6): amended (with effect from 1 October 2007), on 19 December 2007, by section 145(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 8(8): amended (with effect from 1 October 2007), on 19 December 2007, by section 145(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 8(8)(b)(ii): substituted (with effect from 1 October 2007), on 19 December 2007, by section 145(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

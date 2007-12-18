@@ -35,3 +35,9 @@
   - **(d)** in the case of the subsequent correction credit, on the date the relevant debit arose under section MI 5(1)(d):
 
   - **(e)** in the case of a transferred credit, immediately before the end of the imputation year.
+
+- **(3)** Section MZ 22 modifies this section.
+
+## History
+
+- Section MI 4(3): added (with effect from 1 October 2007), on 19 December 2007, by section 171 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

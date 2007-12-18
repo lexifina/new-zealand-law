@@ -42,7 +42,7 @@
 
   - **(b)** the FIF is a grey list company that is not an entity described in schedule 4 part B,; and
 
-  - **(c)** the person acquired the shares when—
+  - **(c)** the person has held shares in the company at all times after a time when—
 
     - **(i)** the company was resident in New Zealand; and
 
@@ -50,7 +50,7 @@
 
   - **(d)** the company became a grey list company immediately after having, for 12 months or more,—
 
-    - **(i)** been resident in New Zealand; and
+    - **(i)** carried on a business in New Zealand; and
 
     - **(ii)** had in New Zealand more than 50% of its assets and employees; and
 
@@ -60,9 +60,9 @@
 
   - **(g)** the company through the fixed establishment—
 
-    - **(i)** incurs in the year expenditure, other than interest, of $1,000,000:
+    - **(i)** incurs in the year expenditure, other than interest, equal to or more than the lesser of $1,000,000 and 25% of the total expenditure, other than interest, incurred by the company in the year:
 
-    - **(ii)** at all times in the year, engages 10 or more fulltime employees or contractors.
+    - **(ii)** at all times in the year, engages a number of fulltime employees or contractors equal to or more than the lesser of 10 and 25% of the total number engaged by the company.
 
 ### Shares acquired when FIF unlisted, FIF owns resident company
 
@@ -72,11 +72,11 @@
 
   - **(b)** the FIF is a grey list company that is not an entity described in schedule 4, part B; and
 
-  - **(c)** the person acquired the shares when the shares were not listed on a recognised exchange; and
+  - **(c)** the person has held shares in the grey list company at all times after a time when the shares were not listed on a recognised exchange; and
 
-  - **(d)** at all times in the year, the grey list company directly or indirectly owns a company (the **resident company**) that, for 12 months or more, has—
+  - **(d)** at all times in the year, the grey list company holds more than 50% of the voting interests in a company (the **resident company**) that, for 12 months or more, has—
 
-    - **(i)** been resident in New Zealand; and
+    - **(i)** carried on a business in New Zealand; and
 
     - **(ii)** had in New Zealand more than 50% of the resident company's assets and employees; and
 
@@ -84,9 +84,17 @@
 
   - **(f)** the resident company through a fixed establishment in New Zealand—
 
-    - **(i)** incurs in the year expenditure, other than interest, of $1,000,000:
+    - **(i)** incurs in the year expenditure, other than interest, equal to or more than the lesser of $1,000,000 and 25% of the total expenditure, other than interest, incurred by the company in the year:
 
-    - **(ii)** at all times in the year, engages 10 or more fulltime employees or contractors.
+    - **(ii)** at all times in the year, engages a number of fulltime employees or contractors equal to or more than the lesser of 10 and 25% of the total number engaged by the company.
+
+### Shares acquired under venture investment agreement
+
+- **(4B)** A person's rights in a FIF that is a grey list company at a time in an income year are not an attributing interest at the time if the person first acquires a share or option to buy a share in the company—
+
+  - **(a)** under a venture investment agreement; and
+
+  - **(b)** at the same time and on the same terms as an acquisition of an interest in the FIF by the Venture Investment Fund or a company owned by the Venture Investment Fund.
 
 ### Shares acquired under share purchase agreement
 
@@ -106,7 +114,7 @@
 
   - **(e)** the person acquires the shares under a share purchase agreement; and
 
-  - **(f)** the share purchase agreement includes a restriction on the disposal of the shares that affects the value under section CE 3 (Restrictions on disposal of shares under share purchase agreements) of the benefit to the person under the agreement; and
+  - **(f)** the share purchase agreement includes a restriction on the disposal of the shares; and
 
   - **(g)** at the beginning of the year, the period of the restriction has not expired or has expired for a period of less than 6 months.
 
@@ -119,3 +127,15 @@
 - Subsection (1) (excluding the heading) was substituted, as from 1 April 2006, by section 92(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2006–07 tax year.
 - Subsections (1B) and (1C) were inserted, as from 1 April 2006, by section 92(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2006–07 tax year.
 - Section EX 33 was substituted, as from 1 April 2007, by section 61(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 61(2) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 33(3)(c): amended (with effect from 1 April 2007), on 19 December 2007, by section 80(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(3)(d)(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(3)(g)(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(3)(g)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)(f)(i): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4)(f)(ii): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(4B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33(5)(f): substituted (with effect from 1 April 2007), on 19 December 2007, by section 80(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 33 list of defined terms *non-resident*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 80(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

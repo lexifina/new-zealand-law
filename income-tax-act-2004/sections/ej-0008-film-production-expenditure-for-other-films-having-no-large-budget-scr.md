@@ -1,8 +1,12 @@
-# Section EJ 8: Film production expenditure for films other than New Zealand films
+# Section EJ 8: Film production expenditure for other films having no large budget screen production grant
 
 ### Films other than New Zealand films
 
-- **(1)** A deduction under section DS 2 (Film production expenditure) is allocated under this section, if the film does not have a final certificate under section EJ 6.
+- **(1)** A deduction under section DS 2 (Film production expenditure) for film production expenditure is allocated under this section if—
+
+  - **(a)** the film is not one for which a large budget screen production grant is made; and
+
+  - **(b)** the film does not have a final certificate under section EJ 6.
 
 ### Timing of deduction: up to completion of film
 
@@ -29,3 +33,9 @@
 - **(5)** In this section, remaining deduction means, for an income year, the amount of the deduction for film production expenditure that has not been allocated to a previous income year.
 
 *Defined in this Act: film income*
+
+## History
+
+- Section EJ 8 heading: substituted, on 19 December 2007, by section 57(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EJ 8(1) heading: substituted, on 19 December 2007, by section 57(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EJ 8(1): substituted, on 19 December 2007, by section 57(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

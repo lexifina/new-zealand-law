@@ -62,7 +62,7 @@
 
   - **(bd)** International Christian Aid (ICA):
 
-  - **(be)** Christian Children's Fund of New Zealand Limited (CCFNZ):
+  - **(be)** Childfund New Zealand Limited:
 
   - **(bf)** Cyclone Val Relief Fund:
 
@@ -146,7 +146,21 @@
 
   - **(ct)** Waterharvest Trust:
 
-  - **(cu)** Zonta International District 16 (New Zealand) Charitable Trust.
+  - **(cu)** Zonta International District 16 (New Zealand) Charitable Trust:
+
+  - **(cv)** Hamlin Charitable Fistula Hospitals Trust:
+
+  - **(cw)** Hope Foundation Development Trust:
+
+  - **(cx)** Hope International Charitable Trust:
+
+  - **(cy)** Limbs 4 All Charitable Trust:
+
+  - **(cz)** New Zealand Disaster Assistance Response Team Trust:
+
+  - **(da)** Operation Restore Hope Charitable Trust:
+
+  - **(db)** The World Swim for Malaria Foundation (New Zealand).
 
 - **(2)** The rebates provided for in this section must not, in the case of any taxpayer, in any tax year exceed in the aggregate the smaller of—
 
@@ -168,6 +182,7 @@
 
 ## History
 
+- Section KC 5(1)(be): substituted (with effect from 1 July 2005), on 19 December 2007, by section 129(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(cl) was amended, as from 1 October 2005, by section 217 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the word Zealand: for Zealand. with application as from the 2005–06 income year.
 - Subsection (1)(cm) to (co) were inserted, as from 1 October 2005, by section 217 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2005–06 income year.
 - Subsection (1)(co) was amended, as from 21 June 2005, by section 67 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting Trust: for the expression Trust. with application as from the 2005–06 income year.
@@ -176,3 +191,11 @@
 - Subsection (1)(cp) was to be inserted, as from 1 October 2005, by section 120(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year. However, this amendment appears to be redundant as this amendment had already been made with application as from the 2005–06 income year, see above.
 - Subsection (1)(cp) was amended, as from 1 October 2005, by section 102(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting Limited: for Limited. with application as from the 2006–07 income year.
 - Subsection (1)(cq) to (cu) was inserted, as from 1 October 2005, by section 102(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006–07 income year.
+- Section KC 5(1)(cu): amended, on 19 December 2007, by section 129(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KC 5(1)(cv): added, on 19 December 2007, by section 129(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KC 5(1)(cw): added, on 19 December 2007, by section 129(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KC 5(1)(cx): added, on 19 December 2007, by section 129(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KC 5(1)(cy): added, on 19 December 2007, by section 129(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KC 5(1)(cz): added, on 19 December 2007, by section 129(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KC 5(1)(da): added, on 19 December 2007, by section 129(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KC 5(1)(db): added, on 19 December 2007, by section 129(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

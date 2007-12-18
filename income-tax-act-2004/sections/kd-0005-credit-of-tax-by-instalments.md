@@ -70,15 +70,15 @@
 
     - **(i)** the amount of the interim instalment by way of credits of tax (as calculated under paragraph (b)) to which the person is entitled:
 
-    - **(ii)** the amount (if any) after abatement contributed by the family support credit to the interim instalment:
+    - **(ii)** the amount (if any) after abatement contributed by the family tax credit to the interim instalment:
 
-    - **(iib)** the amount of credit (if any) after abatement contributed by the in-work payment to the interim instalment:
+    - **(iib)** the amount of credit (if any) after abatement contributed by the in-work tax credit to the interim instalment:
 
     - **(iii)** the amount (if any) after abatement contributed by the child tax credit to the interim instalment:
 
     - **(iiia)** the amount (if any) after abatement contributed by the parental tax credit to the instalment:
 
-    - **(iv)** the amount (if any) contributed by the family tax credit to the interim instalment.
+    - **(iv)** the amount (if any) contributed by the minimum family tax credit to the interim instalment.
 
 - **(5)** Where a certificate of entitlement has been issued to a person under this section,—
 
@@ -108,7 +108,7 @@
 
     - **(i)** a value for specified income as directed by subsection (6)(c); and
 
-    - **(ii)** the amounts of family support credit, in-work payment, child tax credit, parental tax credit, family credit abatement, and family tax credit given by sections KD 2, KD 2AAA, and KD 3.
+    - **(ii)** the amounts of family tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, and minimum family tax credit given by sections KD 2, KD 2AAA, and KD 3.
 
 - **(7)** The amount of any interim instalment by way of credit of tax under section KD 2 or, as the case may be, sections KD 2 and KD 3, in relation to any part of any elected period, that is shown in any certificate of entitlement issued to any person under subsection (4) is the amount that, but for this subsection, would be shown in that certificate of entitlement as the whole dollars comprised in that last-mentioned amount.
 
@@ -174,8 +174,12 @@
 - Subsection (2AB) was amended by section 6(3) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting Subsection (2AAA)(d) for the expression Subsection (2)(d) with application as from the 2005-06 income year.
 - Subsection (3A) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner, or de facto partner for spouse.
 - Subsection (4)(b) and (c)(i) to (iv) was amended by section 6(4) Taxation (Working for Families) Act 2004 (2004 No 52) by omitting the word fortnightly with application as from the 2005-06 income year.
+- Section KD 5(4)(c)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (4)(c)(iib) was inserted, as from 4 June 2004, by section 17(1) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
+- Section KD 5(4)(c)(iib): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KD 5(4)(c)(iv): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6) was amended by section 6(5) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting for the purpose of subsection (4) for under subsection (4) with application as from the 2005-06 income year.
+- Section KD 5(6A)(b)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (6A)(b)(ii) was amended by section 6(6) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting sections KD 2 and KD 3 for the expression section KD 5B with application as from the 2005-06 income year.
 - Subsection (6A)(b)(ii) was amended, as from 18 December 2006, by section 109(1)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting amounts of family support credit, in-work payment for rates of family support credit with application as from the 2006–07 income year.
 - Subsection (6A)(b)(ii) was amended, as from 18 December 2006, by section 109(1)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting KD 2, KD 2AAA, for KD 2 with application as from the 2006–07 income year.

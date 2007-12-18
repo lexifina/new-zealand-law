@@ -9,6 +9,16 @@
 
 - **(2)** Section EW 25 sets out particular consistency requirements for the straight-line method and a market valuation method.
 
+### IFRS taxpayer method
+
+- **(2B)** Section EW 25B sets out a particular consistency requirement for the IFRS taxpayer method.
+
 ### Change of spreading method
 
 - **(3)** Section EW 26 sets out the circumstances in which a person may change their spreading method.
+
+## History
+
+- Section EW 24(2B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 69(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 24(2B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 69(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 24 list of defined terms *IFRS taxpayer method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 69(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

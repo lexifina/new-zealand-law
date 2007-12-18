@@ -2,11 +2,11 @@
 
 ### Meaning
 
-- **(1)** **Petroleum miner** means a person who undertakes an activity described in subsection (3) in a permit area for which the person has a petroleum permit.
+- **(1)** **Petroleum miner**, for a permit area, means a person who undertakes petroleum mining operations in the permit area.
 
 ### Exclusion
 
-- **(2)** **Petroleum miner** does not include a person who undertakes an activity described in subsection (3) for consideration that is not in the form of, or contingent on,—
+- **(2)** **Petroleum miner** does not include a person who undertakes petroleum mining operations for consideration that is not in the form of, or contingent on,—
 
   - **(a)** the production of petroleum from the permit area; or
 
@@ -16,34 +16,20 @@
 
 ### Activities: inclusions
 
-- **(3)** The activities are those carried out in connection with—
-
-  - **(a)** prospecting or exploring for petroleum:
-
-  - **(b)** developing a permit area for producing petroleum:
-
-  - **(c)** producing petroleum:
-
-  - **(d)** processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user:
-
-  - **(e)** removal or restoration operations.
+- **(3)**
 
 ### Activities: exclusions
 
-- **(4)** The activities do not include further treatment to which all the following apply:
-
-  - **(a)** it occurs after the well stream has been separated and stabilised into crude oil, condensate, or natural gas; and
-
-  - **(b)** it is done—
-
-    - **(i)** by liquefaction or compression; or
-
-    - **(ii)** for the extraction of constituent products; or
-
-    - **(iii)** for the production of derivative products; and
-
-  - **(c)** it is not treatment at the production facilities.
+- **(4)**
 
 ## History
 
+- Section CT 6(1): substituted (with effect from 1 April 2005), on 19 December 2007, by section 18(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6(2): amended (with effect from 1 April 2005), on 19 December 2007, by section 18(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6(3) heading: repealed (with effect from 1 April 2005), on 19 December 2007, by section 18(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6(3): repealed (with effect from 1 April 2005), on 19 December 2007, by section 18(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(a) to (d) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
+- Section CT 6(4) heading: repealed (with effect from 1 April 2005), on 19 December 2007, by section 18(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6(4): repealed (with effect from 1 April 2005), on 19 December 2007, by section 18(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6 list of defined terms *petroleum mining operations*: inserted (with effect from 1 April 2005), on 19 December 2007, by section 18(4)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6 list of defined terms *removal or restoration operations*: omitted (with effect from 1 April 2005), on 19 December 2007, by section 18(4)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

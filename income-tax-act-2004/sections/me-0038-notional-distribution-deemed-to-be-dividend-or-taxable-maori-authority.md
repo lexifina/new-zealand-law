@@ -13,3 +13,9 @@
     - **(b)** schedule 1, part A, clause 2 if the co-operative company is a Maori authority.
 
 - **(2)** Any notional distribution that is deemed by subsection (1) to be a dividend is, for the purposes of this Act, deemed to have been derived on the date of the determination made in relation to the distribution under section ME 35(1)(b).
+
+- **(3)** Section MZ 20 modifies subsection (1).
+
+## History
+
+- Section ME 38(3): added (with effect from 1 October 2007), on 19 December 2007, by section 162 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

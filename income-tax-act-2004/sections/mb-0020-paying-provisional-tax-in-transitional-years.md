@@ -8,9 +8,11 @@
 
 - **(2)** Instalments other than a final instalment of provisional tax are due on
 
-  - **(a)** the 28th day of the months set out in schedule 13, part B (Months for payment of provisional tax and terminal tax), reflecting the instalment dates set out in part A of the schedule, unless paragraph (b) applies:
+  - **(a)** the 28th day of the months given by schedule 13, part B, if paragraphs (b) and (c) do not apply:
 
-  - **(b)** the 15th day of January, when the month set out in schedule 13, part A is December.
+  - **(b)** the 15th day of January, when the month given by schedule 13, part B is December and the year is a transitional year:
+
+  - **(c)** the 7th day of May, when the month given by schedule 13, part B is April and the year is a transitional year.
 
 ### When final instalment due
 
@@ -18,7 +20,9 @@
 
   - **(a)** the 28th day of the month following the final month in the transitional year; or
 
-  - **(b)** the 15th day of January, when November is the final month.
+  - **(b)** the 15th day of January, when November is the final month; or
+
+  - **(c)** the 7th day of May, when March is the final month and the year is a transitional year.
 
 ### Modifications to instalment dates
 
@@ -47,3 +51,8 @@
 ## History
 
 - Section MB 20: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MB 20(2)(a): substituted (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(2)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(2)(c): added (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(3)(b): amended (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 20(3)(c): added (with effect from 1 October 2007), on 19 December 2007, by section 150(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

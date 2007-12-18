@@ -48,7 +48,15 @@
 
     - **(x)** dividends that are excluded income by virtue of the application of section CX 44D (Portfolio investor allocated income and distributions of income by portfolio tax rate entities):
 
-  - **(c)** taxable Maori authority distributions:
+    - **(xi)** dividends that are excluded income by virtue of the application of section CX 42B or would be excluded income under that section in the absence of section CX 42B(2)(a) and (b):
+
+    - **(xii)** dividends that are not non-cash dividends and that—
+
+      - **(A)** have an imputation ratio, dividend withholding payment ratio, or combined imputation and dividend ratio, of 30/70 or greater; and
+
+      - **(B)** are paid by a unit trust or a group investment fund, and the unit trust, the group investment fund, or an RWT proxy for them, has not deducted resident withholding tax from any previous dividend.
+
+  - **(c)** taxable Maori authority distributions not being retirement scheme contributions:
 
   - **(d)** a replacement payment, paid to a person under a share-lending arrangement:
 
@@ -70,6 +78,9 @@
 - Section NF 1(2)(b)(ix): amended, on 1 October 2007, by section 147(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (2)(b)(ix) was inserted, as from 1 October 2005, by section 147(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 - Section NF 1(2)(b)(x): added, on 1 October 2007, by section 147(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section NF 1(2)(b)(xi): added (with effect from 1 April 2007), on 19 December 2007, by section 179(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section NF 1(2)(b)(xii): added (with effect from 1 October 2007), on 19 December 2007, by section 179(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section NF 1(2)(c): substituted (with effect from 1 April 2007), on 19 December 2007, by section 179(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(d) was inserted, as from 1 July 2006, by section 179(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (2) proviso was amended, as from 1 July 2006, by section 179(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words paragraphs (a) to (d) for the words paragraphs (a), (b) and (c).
 - Subsection (3) was repealed, as from 1 April 2005, by section 258(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

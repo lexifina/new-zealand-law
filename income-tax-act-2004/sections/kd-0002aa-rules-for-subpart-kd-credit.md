@@ -20,9 +20,9 @@
 
 - **(2D)** A person who is a principal caregiver under subsection (2) or (2B) must inform the Commissioner forthwith upon the occurrence of a change in the arrangements for the care of the child which has, or will have, the effect of ending the person's status as a principal caregiver.
 
-- **(3)** A family support credit or a parental tax credit must be reduced in proportion to the amount of time a dependent child spends in the exclusive care of another qualifying person during the eligible period.
+- **(3)** A family tax credit or a parental tax credit must be reduced in proportion to the amount of time a dependent child spends in the exclusive care of another qualifying person during the eligible period.
 
-- **(3A)** If 2 persons are eligible for a child tax credit or an in-work payment in relation to a child for an eligible period, the amount of the credit of tax to which each is entitled is not affected by the eligibility of the other person for a credit of tax.
+- **(3A)** If 2 persons are eligible for a child tax credit or an in-work tax credit in relation to a child for an eligible period, the amount of the credit of tax to which each is entitled is not affected by the eligibility of the other person for a credit of tax.
 
 - **(4)** Subsection (5) applies if a person has a spouse, civil union partner, or de facto partner throughout an eligible period and during the eligible period—
 
@@ -59,6 +59,8 @@
 - Subsection (2B) was inserted, as from 4 June 2004, by section 15(2) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
 - Subsection (2B) was substituted, as from 18 December 2006, by section 106(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006–07 income year.
 - Subsections (2C) and (2D) were inserted, as from 4 June 2004, by section 15(2) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
+- Section KD 2AA(3): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3) was amended, as from 4 June 2004, by section 15(3) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting A family support credit or a parental tax credit for A subpart KD credit with application as from the 2006–07 income year.
 - Subsection (3A) was inserted, as from 4 June 2004, by section 15(4) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
+- Section KD 2AA(3A): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (5) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner, or de facto partner for spouse.

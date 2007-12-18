@@ -2,7 +2,7 @@
 
 - **(1)** Where the assessable income of a taxpayer for an income year includes any dividend withholding payment credit, then, subject to this section and section LB 1,—
 
-  - **(a)** the taxpayer is entitled to a credit of tax equal to the dividend withholding payment credit so included in assessable income; and
+  - **(a)** the taxpayer is entitled to a credit of tax equal to the dividend withholding payment credit so included in assessable income (section MZ 16 (Credit of tax for imputation credits and dividend withholding payment credits: modifying amount) modifies this paragraph); and
 
   - **(b)** the credit of tax is credited, so far as it extends, against the taxpayer's income tax liability for the income year; and
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section LD 8(1)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 139 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - First section LD 8(1B): inserted, on 1 October 2007, by section 116 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - First section LD 8(1C): inserted, on 1 October 2007, by section 116 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsections (1B) and (1C) were inserted, as from 1 July 2006, by section 129 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

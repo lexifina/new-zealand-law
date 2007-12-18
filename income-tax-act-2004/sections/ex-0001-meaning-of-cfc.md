@@ -18,7 +18,7 @@
 
 ### Exception
 
-- **(1B)** Even if 1 of the tests in subsection (1) is met, a foreign company is not a CFC if—
+- **(1B)** Even if a test in subsection (1) is met, a foreign company is not a CFC if—
 
   - **(a)** the foreign company is a foreign investment vehicle; and
 
@@ -38,4 +38,5 @@
 
 - Subsection (1)(a) and (b)(iii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Section EX 1(1B): inserted, on 1 October 2007, by section 14(1) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section EX 1(1B): amended (with effect from 1 October 2007), on 19 December 2007, by section 75 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 1(2): substituted, on 1 October 2007, by section 14(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

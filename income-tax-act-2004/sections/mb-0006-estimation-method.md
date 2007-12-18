@@ -19,7 +19,11 @@
 
 ### Changing determination method from GST ratio
 
-- **(5)** If, under section MB 17(5), a taxpayer changes they way they determine the amount of provisional tax after the date of an instalment, they must estimate their residual income tax for the income year, and must pay provisional tax on whichever of instalment dates B, D, and F for their corresponding income year occur after 30 days from their last ratio instalment date.
+- **(5)** If, under section MB 17(5), a taxpayer changes the way they determine the amount of provisional tax after the date of an instalment, they must estimate their residual income tax for their corresponding income year, and must pay provisional tax on whichever of the following relevant instalment dates for the income year occur after 30 days from their last ratio instalment date—
+
+  - **(a)** C and F for changes to a 6-monthly GST taxable period:
+
+  - **(b)** B, D, and F for other changes.
 
 ### Disaster relief
 
@@ -28,4 +32,5 @@
 ## History
 
 - Section MB 6: substituted, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MB 6(5): substituted (with effect from 1 October 2007), on 19 December 2007, by section 143(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 6 was substituted, as from 1 October 2005, by section 74 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.

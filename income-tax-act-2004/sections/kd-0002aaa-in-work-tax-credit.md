@@ -1,6 +1,6 @@
-# Section KD 2AAA: In-work payment
+# Section KD 2AAA: In-work tax credit
 
-- **(1)** A principal caregiver is entitled to the in-work payment for an eligible period in relation to a child if, for the eligible period,—
+- **(1)** A principal caregiver is entitled to the in-work tax credit for an eligible period in relation to a child if, for the eligible period,—
 
   - **(a)** the principal caregiver is aged 16 years or over; and
 
@@ -22,7 +22,7 @@
 
   - **(e)** neither the principal caregiver nor the principal caregiver's spouse, civil union partner, or de facto partner receives an income-tested benefit, or a payment of the kind described in paragraph (xi) of the definition of *salary or wages*, or a parent's allowance under section 32(2) of the War Pensions Act 1954.
 
-- **(2)** The amount of the in-work payment for a principal caregiver for an eligible period is calculated using the formula:
+- **(2)** The amount of the in-work tax credit for a principal caregiver for an eligible period is calculated using the formula:
 
   where—
 
@@ -40,7 +40,7 @@
 
   - **(a)** 3:
 
-  - **(b)** the number of children in relation to whom the principal caregiver is entitled to the in-work payment.
+  - **(b)** the number of children in relation to whom the principal caregiver is entitled to the in-work tax credit.
 
 - **(3)** A principal caregiver satisfies subsection (1)(c) if—
 
@@ -81,8 +81,12 @@
 ## History
 
 - Sections KD 2AAA and KD 2AAAB were inserted, as from 4 June 2004, by section 14(1) Taxation (Working for Families) Act 2004 (2004 No 52) with application as from the 2006–07 income year.
+- Section KD 2AAA heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KD 2AAA(1): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(d) and (e) was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner, or de facto partner for spouse.
 - Subsection (1)(d) was amended, as from 18 December 2006, by section 105(1)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting subsection (8) for subsection (7) with application as from the 2006–07 income year.
+- Section KD 2AAA(2): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section KD 2AAA(2) item children paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by section 131(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) the definition of weeks was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting spouse, civil union partner, or de facto partner for spouse.
 - Subsection (2) the definition of weeks was substituted, as from 18 December 2006, by section 105(1)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2006–07 income year.
 - Subsection (5)(a)(i) was amended, as from 18 December 2006, by section 105(1)(c)(i) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting (xi), (xii), (xiii), (xiv), and (xv) for (x), (xi), (xii), (xiii), (xiv), (xv), and (xvi) with application as from the 2006–07 income year.

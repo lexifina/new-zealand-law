@@ -11,7 +11,7 @@
 ### Notifying Commissioner of decision to change
 
 - **(2)** The taxpayer must notify the Commissioner of their decision under subsection (1)(a), and may do this either in writing or by telephone.
-  Subsection (3) or (4) then applies for the remaining instalments for the income year.
+  Subsection (4) or (5) then applies for the remaining instalments for the income year.
 
 ### Date on which use of GST ratio discontinued
 
@@ -27,7 +27,8 @@
 
 ### Changing method before date of instalment A
 
-- **(4)** If the taxpayer is unable or decides not to use a GST ratio before the date of instalment A, they may choose to determine the amount of provisional tax payable under section MB 4(3) or (5), as if the election to use the GST ratio had not been made.
+- **(4)** If the taxpayer is unable or decides not to use a GST ratio before the date of instalment A, they may choose to determine the amount of provisional tax payable under section MB 4(3) or (5).
+  They are treated as never electing to use the GST ratio method and, for the purposes of section 120KE(5) of the Tax Administration Act 1994, as never changing the way they determine an amount of provisional tax under this section.
 
 ### Changing method after instalment date
 
@@ -59,4 +60,6 @@
 ## History
 
 - Section MB 17: added, on 1 October 2007, by section 137(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MB 17(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 148(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MB 17(4) heading: amended, on 1 October 2007, by section 124(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section MB 17(4): amended (with effect from 1 October 2007), on 19 December 2007, by section 148(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

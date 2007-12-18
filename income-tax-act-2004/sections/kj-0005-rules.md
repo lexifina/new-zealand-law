@@ -10,7 +10,7 @@
 
 ### Treatment of tax credit
 
-- **(3)** The fund provider must credit the amount of the tax credit on a pro rata basis across the investment products to which the person has subscribed or has been allocated as a member of the relevant KiwiSaver scheme or complying superannuation fund.
+- **(3)** The fund provider must use the contribution allocation for a member to credit the amount of tax credit across the investment products to which the person has subscribed or has been allocated as a member of the relevant KiwiSaver scheme or complying superannuation fund.
 
 ### Vesting of tax credit
 
@@ -26,7 +26,7 @@
 
   - **(a)** the relevant fund provider must pay to the Commissioner the lesser of—
 
-    - **(i)** the amounts of the tax credit that have been paid for the person:
+    - **(i)** the amounts of the tax credit that have been paid for the person and are held by the fund provider:
 
     - **(ii)** the amount of employee's superannuation accumulation for the person, for a complying superannuation fund:
 
@@ -38,8 +38,8 @@
 
 - **(7)** A fund provider has an amount of tax credit paid in excess of that properly payable to the extent to which they fail to comply with subsection (6)(b).
 
-*Defined in this Act: employee's superannuation accumulation*
-
 ## History
 
 - Subpart KJ (sections KJ 1 to KJ 5) was inserted, as from 1 July 2007, by section 39 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section KJ 5(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 9(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section KJ 5(6)(a)(i): amended (with effect from 1 July 2007), on 19 December 2007, by section 9(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

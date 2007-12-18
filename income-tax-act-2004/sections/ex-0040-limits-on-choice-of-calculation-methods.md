@@ -86,17 +86,17 @@
 
   - **(a)** the person's direct income interest in the FIF, increased for the purposes of this paragraph by each direct income interest of a person associated with the person, is 10% or more at any time in the income year:
 
-  - **(b)** the attributing interest is a right of a type referred to in subsection (8)(a)(i) to (v):
+  - **(b)** the attributing interest does not meet the requirements of subsection (8)(a):
 
   - **(c)** the person is a natural person:
 
   - **(d)** the person is the trustee of a trust that—
 
-    - **(i)** is a qualifying trust; and
+    - **(i)** has no gifting settlor who is not a natural person or deceased person; and
 
-    - **(ii)** is established mainly for the benefit of a natural person for whom the settlor has natural love or affection or mainly for the benefit of an organisation or trust with income that is exempt income under section CW 34 (Charities: non-business income) or CW 35 (Charities: business income); and
+    - **(ii)** at all times in the income year, would be a qualifying trust for a distribution made at the time; and
 
-    - **(iii)** has no settlor who is not a natural person; and
+    - **(iii)** is mainly for the benefit of an organisation or trust with income that is exempt income under section CW 34 or CW 35 (which relate to the income of charities) or, at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection or had natural love and affection when alive; and
 
     - **(iv)** is not a superannuation scheme.
 
@@ -116,29 +116,45 @@
 
 - **(8)** The further requirements under this subsection for a share in a foreign company are—
 
-  - **(a)** the attributing interest is none of the following:
+  - **(a)** the attributing interest is—
 
-    - **(i)** a fixed rate share under section LF 2(3) (Granting of underlying foreign tax credit):
+    - **(i)** of a type that the Commissioner has determined under section 91AAO of the Tax Administration Act 1994 to be an interest for which the fair dividend rate method may be used:
 
-    - **(ii)** a non-participating redeemable share:
-
-    - **(iii)** an interest in a non-resident having assets of which 80% by value consist of financial arrangements denominated in New Zealand dollars:
-
-    - **(iv)** an interest meeting the requirements of subsection (9) that the Commissioner has not determined under section 91AAO of the Tax Administration Act 1994 to be an interest for which the fair dividend rate method is applicable;
-
-    - **(v)** an interest of a type that the Commissioner has deter mined under section 91AAO of the Tax Administration Act 1994 to be an interest for which the fair dividend rate method is not applicable; and
+    - **(ii)** not of a type that is listed in subsection (9); and
 
   - **(b)** the person uses the comparative value method for no other attributing interest that is a share in a foreign company and for which the person would be allowed, in the absence of this paragraph, to use the fair dividend rate method.
 
-### Fair dividend rate method: other interests for which method not applicable
+### Fair dividend rate method: interests for which method not applicable
 
-- **(9)** To meet the requirements of this subsection, an attributing interest of a person (the **investor**) in a FIF must be a share and involve an obligation—
+- **(9)** An attributing interest of a person (the **investor**) for which the Commissioner has not made a determination referred to in subsection (8)(a)(i) does not meet the requirements of subsection (8) if the interest is—
 
-  - **(a)** of another person to provide to the investor an amount exceeding the issue price of the share; and
+  - **(a)** of a type that the Commissioner has determined under section 91AAO of the Tax Administration Act 1994 to be an interest for which the fair dividend rate method may not be used:
 
-  - **(b)** that is direct to the investor or indirect through an arrangement; and
+  - **(b)** a fixed rate share under section LF 2(3) (Granting of underlying foreign tax credit):
 
-  - **(c)** that is non-contingent or subject to a contingency that is sufficiently remote to be immaterial.
+  - **(c)** a non-participating redeemable share:
+
+  - **(d)** an interest in a non-resident having assets of which 80% or more by value consist of financial arrangements denominated in New Zealand dollars:
+
+  - **(e)** a share that involves an obligation—
+
+    - **(i)** of another person to provide to the investor an amount exceeding the issue price of the share; and
+
+    - **(ii)** that is direct to the investor or indirect through an arrangement; and
+
+    - **(iii)** that is non-contingent or subject to a contingency that is sufficiently remote to be immaterial.
+
+### Meaning of gifting settlor
+
+- **(9B)** A **gifting settlor**, for a trust (the **relevant trust**), is a person who is—
+
+  - **(a)** a settlor, under section HH 1(1) (Interpretation) or paragraph (a)(i) of the definition of the term, of—
+
+    - **(i)** the relevant trust:
+
+    - **(ii)** a trust with a trustee who settles property on the relevant trust, directly or through the trustees of other trusts; and
+
+  - **(b)** not the trustee of a trust.
 
 ### Cost method for share in foreign company
 
@@ -157,4 +173,11 @@
 - Subsection (4)(b)(i) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Subsection (4)(bb) was inserted, as from 1 April 2007, by section 65(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 65(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
 - Subsections (5) to (10) were inserted, as from 1 April 2007, by section 65(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81). *See* section 65(4) of that Act for the application of this amendment for income years beginning on or after 1 April 2007.
+- Section EX 40(6)(b): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(6)(d): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(8)(a): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(9) heading: substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(9): substituted (with effect from 1 April 2007), on 19 December 2007, by section 84(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(9B) heading: inserted (with effect from 1 April 2007), on 19 December 2007, by section 84(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 40(9B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 84(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - The list of defined terms was amended, as from 1 April 2007, by section 65(3) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting cost method, direct income interest, exempt income, fair dividend rate method, income, qualifying trust, superannuation scheme and trustee.

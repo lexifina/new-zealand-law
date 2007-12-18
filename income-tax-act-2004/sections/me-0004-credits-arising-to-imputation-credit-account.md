@@ -32,6 +32,8 @@
 
   - **(ad)** the amount of any transfer by an intermediary to the company of an entitlement to funds that are held in a tax pooling account:
 
+  - **(ae)** the amount of any qualifying company election tax paid by the company for the imputation year:
+
   - **(b)** the amount of any tax deemed to be paid by the company under section MB 9(5):
 
   - **(c)** the amount of any further income tax paid by the company during the imputation year under section ME 9:
@@ -112,6 +114,8 @@
 
     - **(ii)** if the funds to which the entitlement relates are refunded to the company or the entitlement to the funds is transferred to another taxpayer, on the date of the refund or transfer:
 
+  - **(ae)** in the case of a credit referred to in subsection (1)(ae), on the date the qualifying company election tax is paid:
+
   - **(b)** in the case of a credit referred to in subsection (1)(b), on the date on which notice of the allocation of the tax referred to in section MB 9(4) is given to the Commissioner:
 
   - **(bb)** in the case of a credit referred to in subsection (1)(cb), on the date on which the leaving company ceases to be a member of the wholly-owned group of companies:
@@ -156,7 +160,9 @@
 
 ## History
 
+- Section ME 4(1)(ae): inserted (with effect from 17 May 2007), on 19 December 2007, by section 156(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(cb) to (cd) was inserted, as from 1 October 2005, by section 75(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (1)(eb) to (ed) was inserted, as from 1 July 2006, by section 142(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section ME 4(2)(ae): inserted (with effect from 17 May 2007), on 19 December 2007, by section 156(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2)(bb) to (bd) was inserted, as from 1 October 2005, by section 75(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (2)(cc) and (cd) was inserted, as from 1 July 2006, by section 142(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

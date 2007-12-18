@@ -2,7 +2,13 @@
 
 ### Formula
 
-- **(1)** The policyholder income formula is—
+- **(1)** The **policyholder income formula** is—
+
+| claim due + (closing actuarial reserves – opening actuarial reserves) |
+| --- |
+| – (FDR adjustment + PIE adjustment) |
+| – (premium – underwriting result) |
+| (1 – tax rate). |
 
 ### Definition of items in formula
 
@@ -29,6 +35,14 @@
 
 - **(5)** Opening actuarial reserves is the life insurer's actuarial reserves, determined at the start of the income year.
   A variation to opening actuarial reserves is in section EY 44(3).
+
+### FDR adjustment
+
+- **(5B)** **FDR adjustment** is the amount given by section EY 42B to the extent to which it applies.
+
+### PIE adjustment
+
+- **(5C)** **PIE adjustment** is the amount given by section EY 42C to the extent to which it applies.
 
 ### Premium
 
@@ -57,3 +71,12 @@
 ### Negative result
 
 - **(10)** A negative result from using the policyholder income formula is policyholder net loss for the income year, and is dealt with under sections II 1 (Policyholder net losses) and II 2 (Policyholder net loss for tax year preceding 1990-91).
+
+## History
+
+- Section EY 42(1) heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 98(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 42(1): substituted (with effect from 1 October 2007), on 19 December 2007, by section 98(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 42(5B) heading: inserted (with effect from 1 October 2007), on 19 December 2007, by section 98(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 42(5B): inserted (with effect from 1 October 2007), on 19 December 2007, by section 98(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 42(5C) heading: inserted (with effect from 1 October 2007), on 19 December 2007, by section 98(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 42(5C): inserted (with effect from 1 October 2007), on 19 December 2007, by section 98(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

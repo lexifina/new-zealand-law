@@ -2,7 +2,7 @@
 
 - **(1)** Where any resident withholding tax deduction is made by a company in accordance with the RWT rules from a dividend (not being a specified dividend) paid in relation to shares issued by that company, that deduction is deemed to be a dividend withholding payment credit attached to that dividend by the company and that company is deemed to be a dividend withholding payment account company for the purposes of the following provisions:
 
-  - **(a)** sections LB 1 and LD 9:
+  - **(a)** sections LB 1, excluding subsection (1)(d) and (e), and LD 9:
 
   - **(b)** section 185 of the Tax Administration Act 1994.
 
@@ -23,3 +23,7 @@
   **dividend withholding payment account return** means an annual dividend withholding payment account return required to be furnished in accordance with section 71 of the Tax Administration Act 1994
 
   **imputation return** means an annual imputation return required to be furnished in accordance with section 69 of the Tax Administration Act 1994.
+
+## History
+
+- Section NF 8(1)(a): amended (with effect from 1 October 2007), on 19 December 2007, by section 180(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
