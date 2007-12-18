@@ -40,7 +40,11 @@
 
     - **(ii)** any income derived from or capital gain arising on such proceeds, if that income or gain is paid to that community trust before a date set by the Governor-General by Order in Council for the purposes of this subparagraph either in relation to that community trust or to community trusts generally:
 
-  - **(l)** Any gift to the New Zealand Antarctic Institute for the purposes of the New Zealand Antarctic Institute Act 1996.
+  - **(l)** Any gift to the New Zealand Antarctic Institute for the purposes of the New Zealand Antarctic Institute Act 1996:
+
+  - **(m)** any gift to the trustee of the Tokelau International Trust Fund, as defined in section OB 1 of the Income Tax Act 2004, for the purposes of that trust:
+
+  - **(n)** any gift to the trustee of the Niue International Trust Fund, as defined in section OB 1 of the Income Tax Act 2004, for the purposes of that trust.
 
 ## History
 
@@ -66,3 +70,7 @@
 - Subsection (2)(k) was inserted, with application in respect of gifts made as from 10 April 1995, by section 2 Estate and Gift Duties Amendment Act 1995 (1995 No 23).
 - Subsection (2)(ka) was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 - Subsection (2)(l) was inserted, as from 1 July 1996, by section 18 New Zealand Antarctic Institute Act 1996 (1996 No 38).
+- Section 73(2)(l): amended (with effect from 1 April 1999), on 19 December 2007, by section 269(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): added (with effect from 1 April 1999), on 19 December 2007, by section 269(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): amended (with effect from 1 April 2003), on 19 December 2007, by section 269(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(n): added (with effect from 1 April 2003), on 19 December 2007, by section 269(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
