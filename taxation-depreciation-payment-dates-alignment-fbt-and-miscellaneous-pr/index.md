@@ -24,15 +24,15 @@
 - [Section 15: Value and timing of benefits under share purchase agreements](sections/0015-value-and-timing-of-benefits-under-share-purchase-agreements.md)
 - [Section 16: Meaning of expenditure on account of an employee](sections/0016-meaning-of-expenditure-on-account-of-an-employee.md)
 - [Section 17: New heading and section CE 11 inserted](sections/0017-new-heading-and-section-ce-11-inserted.md)
-- [Section 18: New heading and section CE 12 inserted](sections/0018-new-heading-and-section-ce-12-inserted.md)
-- [Section 19: Benefits, pensions, compensation, and government grants](sections/0019-benefits-pensions-compensation-and-government-grants.md)
+- [Section 18: New heading and section CE 12 inserted](sections/0018-new-heading-and-section-ce-12-inserted.md) *(repealed)*
+- [Section 19: Benefits, pensions, compensation, and government grants](sections/0019-benefits-pensions-compensation-and-government-grants.md) *(repealed)*
 - [Section 20: Adjustment for closing values of trading stock, livestock, and excepted financial arrangements](sections/0020-adjustment-for-closing-values-of-trading-stock-livestock-and-excepted.md)
 - [Section 21: When attributed CFC income arises](sections/0021-when-attributed-cfc-income-arises.md)
 - [Section 22: When FIF income arises](sections/0022-when-fif-income-arises.md)
 - [Section 23: Exclusion of withdrawal when member ends employment](sections/0023-exclusion-of-withdrawal-when-member-ends-employment.md)
 - [Section 24: New section CW 11C inserted](sections/0024-new-section-cw-11c-inserted.md)
 - [Section 25: New heading and section CW 22B inserted](sections/0025-new-heading-and-section-cw-22b-inserted.md)
-- [Section 26: New section CW 28B inserted](sections/0026-new-section-cw-28b-inserted.md)
+- [Section 26: New section CW 28B inserted](sections/0026-new-section-cw-28b-inserted.md) *(repealed)*
 - [Section 27: New section CW 40B inserted](sections/0027-new-section-cw-40b-inserted.md)
 - [Section 28: Private use of motor vehicle](sections/0028-private-use-of-motor-vehicle.md)
 - [Section 29: New section CX 6B inserted](sections/0029-new-section-cx-6b-inserted.md)
@@ -53,9 +53,9 @@
 - [Section 44: Adjustment for opening values of trading stock, livestock, and excepted financial arrangements](sections/0044-adjustment-for-opening-values-of-trading-stock-livestock-and-excepted.md)
 - [Section 45: New heading and section DB 45 added](sections/0045-new-heading-and-section-db-45-added.md)
 - [Section 46: Deductions for business use](sections/0046-deductions-for-business-use.md)
-- [Section 47: Heading to subpart DF](sections/0047-heading-to-subpart-df.md)
+- [Section 47: Heading to subpart DF](sections/0047-heading-to-subpart-df.md) *(repealed)*
 - [Section 48: Government grants to businesses](sections/0048-government-grants-to-businesses.md)
-- [Section 49: New section DF 4 added](sections/0049-new-section-df-4-added.md)
+- [Section 49: New section DF 4 added](sections/0049-new-section-df-4-added.md) *(repealed)*
 - [Section 50: When attributed CFC loss arises](sections/0050-when-attributed-cfc-loss-arises.md)
 - [Section 51: When FIF loss arises](sections/0051-when-fif-loss-arises.md)
 - [Section 52: Enhancements to land, except trees](sections/0052-enhancements-to-land-except-trees.md)
@@ -133,7 +133,7 @@
 - [Section 124: Credit of tax for imputation credit](sections/0124-credit-of-tax-for-imputation-credit.md)
 - [Section 125: Foreign tax credits: CFCs](sections/0125-foreign-tax-credits-cfcs.md)
 - [Section 126: Tax deductions to be credited against tax assessed](sections/0126-tax-deductions-to-be-credited-against-tax-assessed.md)
-- [Section 127: New section LD 1B inserted](sections/0127-new-section-ld-1b-inserted.md)
+- [Section 127: New section LD 1B inserted](sections/0127-new-section-ld-1b-inserted.md) *(repealed)*
 - [Section 128: Resident withholding tax payments to be credited against income tax assessed](sections/0128-resident-withholding-tax-payments-to-be-credited-against-income-tax-as.md)
 - [Section 129: Credit of tax for dividend withholding payment credit in hands of shareholder](sections/0129-credit-of-tax-for-dividend-withholding-payment-credit-in-hands-of-shar.md)
 - [Section 130: Refund to non-resident or exempt shareholders](sections/0130-refund-to-non-resident-or-exempt-shareholders.md)
@@ -198,7 +198,7 @@
 - [Section 189: Payment of deductions of non-resident withholding tax to Commissioner](sections/0189-payment-of-deductions-of-non-resident-withholding-tax-to-commissioner.md)
 - [Section 190: Application of other provisions to non-resident withholding tax](sections/0190-application-of-other-provisions-to-non-resident-withholding-tax.md)
 - [Section 191: Definitions](sections/0191-definitions.md)
-- [Section 192: Meaning of source deduction payment: shareholder-employees of close companies](sections/0192-meaning-of-source-deduction-payment-shareholder-employees-of-close-com.md)
+- [Section 192: Meaning of source deduction payment: shareholder-employees of close companies](sections/0192-meaning-of-source-deduction-payment-shareholder-employees-of-close-com.md) *(repealed)*
 - [Section 193: Meaning of qualifying company](sections/0193-meaning-of-qualifying-company.md)
 - [Section 194: Meaning of income tax](sections/0194-meaning-of-income-tax.md)
 - [Section 195: Modifications to measurement of voting and market value interests in case of continuity provisions](sections/0195-modifications-to-measurement-of-voting-and-market-value-interests-in-c.md)
@@ -224,8 +224,8 @@
 - [Section 212: Keeping of returns where information transmitted electronically](sections/0212-keeping-of-returns-where-information-transmitted-electronically.md)
 - [Section 213: Shareholder dividend statement to be provided by company](sections/0213-shareholder-dividend-statement-to-be-provided-by-company.md)
 - [Section 214: New sections 30B and 30C inserted](sections/0214-new-sections-30b-and-30c-inserted.md)
-- [Section 215: Annual returns of income not required](sections/0215-annual-returns-of-income-not-required.md)
-- [Section 216: New section 33C inserted](sections/0216-new-section-33c-inserted.md)
+- [Section 215: Annual returns of income not required](sections/0215-annual-returns-of-income-not-required.md) *(repealed)*
+- [Section 216: New section 33C inserted](sections/0216-new-section-33c-inserted.md) *(repealed)*
 - [Section 217: Consequential adjustments on change in balance date](sections/0217-consequential-adjustments-on-change-in-balance-date.md)
 - [Section 218: New section 39B inserted](sections/0218-new-section-39b-inserted.md)
 - [Section 219: Non-resident withholding tax deduction certificates and annual reconciliations](sections/0219-non-resident-withholding-tax-deduction-certificates-and-annual-reconci.md)
