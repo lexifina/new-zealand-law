@@ -4,7 +4,13 @@
 
   - **(a)** To receive and determine complaints from persons who are dissatisfied with the outcome of complaints made to broadcasters under section 6(1)(a) of this Act; and
 
-  - **(b)** To receive and determine complaints from persons where the complaint constitutes an allegation that a broadcaster has failed to comply with section 4(1)(c) of this Act, and the complainant has elected to refer the complaint to the Authority in the first instance; and
+  - **(b)** to receive and determine complaints that election programmes did not meet 1 or more of the standards in section 4(1)(a) to (c) and (e); and
+
+  - **(ba)** to receive and determine complaints when—
+
+    - **(i)** the complaint is that a broadcaster failed to comply with section 4(1)(c); and
+
+    - **(ii)** the complainant has chosen to refer the complaint directly to the Authority; and
 
   - **(c)** To publicise its procedures in relation to complaints; and
 
@@ -46,6 +52,8 @@
 
 ## History
 
+- Section 21(1)(b): substituted, on 20 December 2007, by section 7 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 21(1)(ba): inserted, on 20 December 2007, by section 7 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Subsection (1)(e)(vii) was inserted, as from 1 July 2000, by section 4(1) Broadcasting Amendment Act 2000 (2000 No 3).
 - Subsection (3) was inserted, as from 1 July 1993, by section 5 Broadcasting Amendment Act 1993 (1993 No 69).
 - Subsection (4) was inserted, as from 1 July 2000, by section 4(2) Broadcasting Amendment Act 2000 (2000 No 3).

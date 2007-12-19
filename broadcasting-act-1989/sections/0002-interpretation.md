@@ -56,6 +56,12 @@
 
   **Commission** means the Broadcasting Commission established by section 35 of this Act
 
+  **election programme**,—
+
+  - **(a)** in the definition of *advertising programme* and in sections 8 and 21, means a programme broadcast under Part 6; and
+
+  - **(b)** in Part 6, has the meaning given to it by section 69
+
   **Individual** has the same meaning as in section 2(1) of the Privacy Act 1993
 
 > Individual: this definition was inserted, as from 1 July 2000, by section 3(1) Broadcasting Amendment Act 2000 (2000 No 3).
@@ -110,6 +116,7 @@
 
 ## History
 
+- Section 2(1) *election programme*: inserted, on 20 December 2007, by section 4 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 2(1) *total operating revenue*: repealed, on 20 September 2007, by section 4(1) of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 2(1) *total revenue*: inserted, on 20 September 2007, by section 4(2) of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Subsection (2) was inserted, as from 28 August 1990, by section 3(3) Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
