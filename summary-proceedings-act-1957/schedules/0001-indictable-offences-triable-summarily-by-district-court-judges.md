@@ -2,7 +2,7 @@
 
 *Made under Section 6*
 
-### 1: Indictable offences under the Crimes Act 1961
+### Part 1: Indictable offences under the Crimes Act 1961
 
 | Section of Act | Offence |
 | --- | --- |
@@ -126,7 +126,7 @@
 
 > Part 1 was amended, as from 5 December 2006, by section 4 Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75) by inserting the items relating to ss 216H, 216I, and 216J of the Crimes Act 1961.
 
-### 2: Indictable offences under other enactments
+### Part 2: Indictable offences under other enactments
 
 |  | Title of Act | Section of Act | Offence |
 | --- | --- | --- | --- |
@@ -206,11 +206,14 @@
 |  |  | 216 | Bribery |
 |  |  | 217 | Treating |
 |  |  | 218 | Undue influence |
-|  |  | 219 | Payments for exhibition of election notices |
+|  |  |  |  |
 |  |  | 220 | Providing money for illegal purposes |
-|  |  | 221 | Advertisements for candidates and political parties |
+|  |  |  |  |
 |  |  | 221A | Electoral advertisements |
 |  |  | 222 | Procurement of voting by unqualified voters |
+|  | Electoral Finance Act 2007 | 65 | Requirements for election advertisements that promote parties or candidates |
+|  |  | 68 | Payment for exhibition of election advertisement |
+|  |  | 138 | Providing money for illegal purposes |
 |  | The Estate and Gift Duties Act 1968 |  |  |
 |  | The Films, Videos, and Publications Classification Act 1993 | 124(1) | Offences involving knowledge in relation to objectionable publications |
 |  |  | 127(4) | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
@@ -412,6 +415,12 @@
 > The reference to the Domestic Violence Act 1995 was inserted, as from 1 July 1996, by section 6 Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87). *See* clause 2 Summary Proceedings Amendment Act Commencement Order (No 2) 1996 (SR 1996/147).
 
 > The reference to the Electoral Act 1956 was substituted, as from 15 November 2000, by section 81 Referenda (Postal Voting) Act 2000 (2000 No 48) for the reference to the Electoral Act 1993.
+
+> Schedule 1 Part 2 Electoral Act 1993 section 219: repealed, on 20 December 2007, by section 150 of the Electoral Finance Act 2007 (2007 No 111).
+
+> Schedule 1 Part 2 Electoral Act 1993 section 221: repealed, on 20 December 2007, by section 150 of the Electoral Finance Act 2007 (2007 No 111).
+
+> Schedule 1 Part 2 Electoral Finance Act 2007: inserted, on 20 December 2007, by section 150 of the Electoral Finance Act 2007 (2007 No 111).
 
 > The reference to the Estate and Gift Duties Act 1968 (1968 No 35) was inserted, as from 1 January 1969, by section 95(6) of that Act. This reference was repealed by section 2(1)(b) Summary Proceedings Amendment Act 1996 (1996 No 66) with application as from the 1997-98 income year.
 
