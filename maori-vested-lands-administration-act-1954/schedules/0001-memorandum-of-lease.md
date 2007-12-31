@@ -82,9 +82,11 @@ That the lessee will not allow pigs to roam at large over the said land but will
 
 ## 18
 
-That the lessee will pay all costs and expenses incurred in the preparation and completion of these presents and all costs and expenses incurred by the lessor in relation to any notice or any proceeding under the provisions of the Property Law Act 1952 relating to forfeiture and relief against forfeiture (notwithstanding that, and whatever the means by which, such forfeiture may be avoided):
+That the lessee will pay all costs and expenses incurred in the preparation and completion of these presents and all costs and expenses incurred by the lessor in relation to any notice or any proceeding under the provisions of the Property Law Act 2007 relating to cancellation of leases (despite that, and whatever the means by which, such cancellation may be avoided):
 
 Provided that in relation to any proceedings as aforesaid the costs and expenses shall be borne as the Court may order.
+
+> Schedule 1 clause 18: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 
 ## 19
 
@@ -157,7 +159,9 @@ The amount of any such compensation shall in default of agreement be determined 
 
 ## 31
 
-That if the lessee shall at any time make default in the performance of any of the covenants conditions or provisions on the part of the lessee herein expressed or implied it shall be lawful for the lessor (without prejudice to any right of re-entry or other right) to perform any such covenant condition or provision on behalf of the lessee (and if necessary for so doing to enter upon the said premises) and all money paid and expenses incurred in so doing and also all costs incurred by the lessor in connection therewith shall be forthwith repaid to the lessor by the lessee together with interest thereon at the rate of $10 percent per annum and shall be recoverable by distress under the Distress and Replevin Act 1908 or otherwise as if the same were rent in arrear hereby reserved and it shall be lawful for the lessor or the agent of the lessor at all times for the purpose aforesaid and for the purpose of viewing the demised premises to enter upon the said premises with such workmen and other persons as the lessor or the agent of the lessor shall think fit and to remain there for such time as in the circumstances shall be reasonable and proper.
+That if the lessee shall at any time make default in the performance of any of the covenants conditions or provisions on the part of the lessee herein expressed or implied it shall be lawful for the lessor (without prejudice to any right of re-entry or other right) to perform any such covenant condition or provision on behalf of the lessee (and if necessary for so doing to enter upon the said premises) and all money paid and expenses incurred in so doing and also all costs incurred by the lessor in connection therewith shall be forthwith repaid to the lessor by the lessee together with interest thereon at the rate of $10 percent per annum and it shall be lawful for the lessor or the agent of the lessor at all times for the purpose aforesaid and for the purpose of viewing the demised premises to enter upon the said premises with such workmen and other persons as the lessor or the agent of the lessor shall think fit and to remain there for such time as in the circumstances shall be reasonable and proper.
+
+> Schedule 1 clause 31: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 
 ## 32
 
@@ -165,7 +169,9 @@ That in case the rent payable hereunder or any part thereof shall be unpaid on a
 
 ## 33
 
-It is hereby declared that the covenants powers and conditions implied in leases by the Property Law Act 1952 shall be implied herein except in so far as the same are hereby modified or negatived.
+It is hereby declared that the covenants powers and conditions implied in leases by sections 218 and 219 of the Property Law Act 2007 shall be implied herein except in so far as the same are hereby modified or negatived.
+
+> Schedule 1 clause 33: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 
 ## 34
 
