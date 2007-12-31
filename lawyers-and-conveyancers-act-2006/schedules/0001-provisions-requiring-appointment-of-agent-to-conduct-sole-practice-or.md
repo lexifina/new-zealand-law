@@ -186,9 +186,13 @@ Nothing in this Act prevents—
 
 - **(b)** the grant by a lawyer or conveyancing practitioner of a power of attorney otherwise than under this Act.
 
-## 18: Property Law Act 1952 and Companies Act 1993 overridden
+## 18: Property Law Act 2007 and Companies Act 1993 overridden
 
-Clauses 2 to 17 apply despite anything to the contrary in the Property Law Act 1952 or the Companies Act 1993 or any rule of law.
+Clauses 2 to 17 apply despite anything to the contrary in the Property Law Act 2007 or the Companies Act 1993 or any rule of law.
+
+> Schedule 1 clause 18 heading: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+
+> Schedule 1 clause 18: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 
 ## 19: Powers of manager or administrator of estate of mentally disordered or deceased practitioner
 

@@ -166,7 +166,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** lawyers of the kind described in paragraph (b); or
 
-  - **(ii)** persons who are relatives of lawyers of the kind described in paragraph (b); or
+  - **(ii)** persons who are relatives of lawyers of the kind described in paragraph (; or
 
   - **(iii)** persons who are administrators of the estates of persons who, at the time of their death, were shareholders of the kind described in subparagraph (i) or subparagraph (ii)
 
