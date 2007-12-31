@@ -2,7 +2,7 @@
 
 - **(1)** An industry training organisation that proposes to impose a levy must take reasonable steps to ensure that it identifies all potential members of the levy group, including—
 
-  - **(a)** obtaining from that organisation's records, and from records that may be available from other organisations, information that is able to be used to identify potential members; and
+  - **(a)** obtaining from that organisation’s records, and from records that may be available from other organisations, information that is able to be used to identify potential members; and
 
   - **(b)** giving adequate notice of the ballot in public newspapers and industry-specific publications, and inviting members of the relevant industry to register to receive information about the ballot and ballot papers.
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Part 5 (comprising sections 24 to 52) was inserted, as from 1 January 2003, by section 16 Industry Training Amendment Act 2002 (2002 No 51).
+- Section 32: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).

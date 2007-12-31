@@ -1,10 +1,11 @@
 # Schedule 3: Consequential revocations
 
-*Made under Section 14(3)*
+*Made under s 14(3)*
 
-| Title | Gazette Reference |
-| --- | --- |
-| The Building Industry Technician Training Council Order 1969 | 1969, Vol I, p 739 |
-| The Dental Technician Training Council Order 1973 | 1973, Vol I, p 683 |
-| The Dental Technician Training Council Order 1973, Amendment No 1 | 1979, Vol I, p 973 |
-| The Dental Technician Training Council Order 1973, Amendment No 2 | 1980, Vol III, p 4113 |
+### Building Industry Technician Training Council Order 1969 (*Gazette* Vol I 1969, p 739)
+
+### Dental Technician Training Council Order 1973 (*Gazette* Vol I 1973, p 683)
+
+### Dental Technician Training Council Order 1973, Amendment No 1 (*Gazette* Vol I 1979, p 973)
+
+### Dental Technician Training Council Order 1973, Amendment No 2 (*Gazette* Vol III 1980, p 4113)

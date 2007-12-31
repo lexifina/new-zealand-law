@@ -1,17 +1,17 @@
 # Section 15: Transitional
 
-Notwithstanding section 14 of this Act,—
+Notwithstanding section 14,—
 
-- **(a)** Every apprenticeship contract shall continue in existence until the day on which it is expressed to expire or an earlier day specified for the purpose under section 17(b) of this Act:
+- **(a)** every apprenticeship contract shall continue in existence until the day on which it is expressed to expire or an earlier day specified for the purpose under section 17(b):
 
-- **(b)** Every apprenticeship order shall continue in existence, and have effect according to its tenor, until every apprenticeship contract to which it applies has expired, and shall then expire:
+- **(b)** every apprenticeship order shall continue in existence, and have effect according to its tenor, until every apprenticeship contract to which it applies has expired, and shall then expire:
 
-- **(c)** Every technician's contract shall continue in existence until determined according to law:
+- **(c)** every technician’s contract shall continue in existence until determined according to law:
 
-- **(d)** Every technicians' determination shall continue in existence, and have effect according to its tenor, until every technician's contract to which it applies has expired, and shall then expire:
+- **(d)** every technicians’ determination shall continue in existence, and have effect according to its tenor, until every technician’s contract to which it applies has expired, and shall then expire:
 
-- **(e)** subject to section 16 of this Act and to paragraph (b) of this section and sections 80 to 252 of the Employment Relations Act 2000 apply to every technician's contract and apprenticeship contract as if it were an employment agreement within the meaning of that Act.
+- **(e)** subject to section 16 of this Act and to paragraph (b) of this section and sections 80 to 252 of the Employment Relations Act 2000 apply to every technician’s contract and apprenticeship contract as if it were an employment agreement within the meaning of that Act.
 
 ## History
 
-- Paragraph (e) was substituted, as from 2 October 2000 by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 15(e): substituted, on 2 October 2000 by section 240 of the Employment Relations Act 2000 (2000 No 24).

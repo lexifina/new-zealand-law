@@ -4,4 +4,4 @@ If a levy order is made, the levy specified in the order is payable by every qua
 
 ## History
 
-- Part 5 (comprising sections 24 to 52) was inserted, as from 1 January 2003, by section 16 Industry Training Amendment Act 2002 (2002 No 51).
+- Section 39: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).

@@ -4,7 +4,7 @@
 
   - **(a)** was a member of the industry at the time of the ballot held in relation to that levy; and
 
-  - **(b)** was, through no fault or neglect on that person's part, not included in the ballot.
+  - **(b)** was, through no fault or neglect on that person’s part, not included in the ballot.
 
 - **(2)** The chief executive may revoke a certificate of exemption if—
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Part 5 (comprising sections 24 to 52) was inserted, as from 1 January 2003, by section 16 Industry Training Amendment Act 2002 (2002 No 51).
+- Section 40: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).

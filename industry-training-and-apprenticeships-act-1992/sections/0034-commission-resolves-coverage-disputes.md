@@ -4,4 +4,4 @@ If the returning officer is notified by a person under section 33(2)(d) that the
 
 ## History
 
-- Part 5 (comprising sections 24 to 52) was inserted, as from 1 January 2003, by section 16 Industry Training Amendment Act 2002 (2002 No 51).
+- Section 34: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).

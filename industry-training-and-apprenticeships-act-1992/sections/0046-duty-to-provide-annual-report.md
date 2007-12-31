@@ -14,7 +14,7 @@
 
 - **(2)** The organisation must ensure that the financial statements prepared under subsection (1) are audited within 90 days of the end of that financial year.
 
-- **(3)** Financial statements prepared under subsection (1) must be included in the organisation's annual report for that year.
+- **(3)** Financial statements prepared under subsection (1) must be included in the organisation’s annual report for that year.
 
 - **(4)** An industry training organisation that is required by subsection (3) to include financial statements in its annual report must, as soon as that report has been completed, give a copy to the Minister, and the Minister must present a copy to the House of Representatives not later than 6 sitting days after receiving it.
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Part 5 (comprising sections 24 to 52) was inserted, as from 1 January 2003, by section 16 Industry Training Amendment Act 2002 (2002 No 51).
+- Section 46: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).

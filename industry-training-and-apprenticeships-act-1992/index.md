@@ -15,13 +15,13 @@
 ### Part 2: Recognition of industry training organisations and funding of training activities
 
 - [Section 5: Minister may recognise certain organisations](sections/0005-minister-may-recognise-certain-organisations.md)
-- [Section 6: Minister must be satisfied of organisation's abilities](sections/0006-minister-must-be-satisfied-of-organisation-s-abilities.md)
+- [Section 6: Minister must be satisfied of organisation’s abilities](sections/0006-minister-must-be-satisfied-of-organisations-abilities.md)
 - [Section 7: Matters to which Minister must have regard before recognising organisations](sections/0007-matters-to-which-minister-must-have-regard-before-recognising-organisa.md)
 - [Section 8: Provisional recognition](sections/0008-provisional-recognition.md)
 - [Section 9: Expiry and cancellation of recognition](sections/0009-expiry-and-cancellation-of-recognition.md)
-- [Section 10: Industry training organisation's profile must identify activities for which it seeks funding](sections/0010-industry-training-organisation-s-profile-must-identify-activities-for.md)
+- [Section 10: Industry training organisation’s proposed plan must identify activities for which it seeks funding](sections/0010-industry-training-organisations-proposed-plan-must-identify-activities.md)
 - [Section 10A: Power to fund if employer switches industry training organisation](sections/0010a-power-to-fund-if-employer-switches-industry-training-organisation.md)
-- [Section 11: Matters to which Commission must have regard in determining whether to approve profile for funding purposes](sections/0011-matters-to-which-commission-must-have-regard-in-determining-whether-to.md)
+- [Section 11: Matters to which Commission must have regard in determining whether to give funding approval to proposed plan](sections/0011-matters-to-which-commission-must-have-regard-in-determining-whether-to.md)
 - [Section 12: Commission may require industry training organisation to provide information](sections/0012-commission-may-require-industry-training-organisation-to-provide-infor.md) *(repealed)*
 - [Section 13: Additional functions of Commission](sections/0013-additional-functions-of-commission.md)
 
@@ -36,7 +36,7 @@
 
 ### Part 4: Industrial Training Levies Act 1978 and Vocational Training Act 1982
 
-> Part 4 (comprising sections 20 to 23) was repealed, as from 1 January 2003, by section 18 Industry Training Amendment Act 2002 (2002 No 51).
+> Part 4: repealed, on 1 January 2003, by section 18 of the Industry Training Amendment Act 2002 (2002 No 51).
 
 - [Section 20: Commencement of provisions deferred for 2 years](sections/0020-commencement-of-provisions-deferred-for-2-years.md) *(repealed)*
 - [Section 21: Repeals](sections/0021-repeals.md) *(repealed)*
@@ -45,7 +45,19 @@
 
 ### Part 5: Training levies
 
-> Part 5 (comprising sections 24 to 52) was inserted, as from 1 January 2003, by section 16 Industry Training Amendment Act 2002 (2002 No 51).
+> Part 5: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
+
+> Heading: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
+
+> Heading: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
+
+> Heading: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
+
+> Heading: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
+
+> Heading: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
+
+> Heading: added, on 1 January 2003, by section 16 of the Industry Training Amendment Act 2002 (2002 No 51).
 
 - [Section 24: Purpose](sections/0024-purpose.md)
 - [Section 25: Interpretation](sections/0025-interpretation.md)
