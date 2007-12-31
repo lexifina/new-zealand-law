@@ -10,7 +10,7 @@
 
   - **(c)** Petition for the winding up of that trustee company or associated company; or
 
-  - **(d)** Foreclose, enter into possession, distrain for rent, sell, appoint a receiver, or exercise or continue the exercise of any power or right under or in pursuance of any mortgage, charge, debenture, instrument, or other security relating to his investment:
+  - **(d)** enter into possession, sell, appoint a receiver, or exercise or continue the exercise of any power or right under or in pursuance of any mortgage, charge, debenture, instrument, or other security relating to his investment:
 
   Provided that, with the consent of the Board, an action or proceeding may be brought against the trustee company or associated company for the purpose of determining whether any right or liability exists.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Subsection (1) was amended, as from 9 December 1976, by section 2 Trustee Companies Management Amendment Act 1976 (1976 No 127) by inserting the words for the time being.
+- Section 4(2)(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
