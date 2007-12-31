@@ -24,9 +24,9 @@
 
   - **(c)** Acting through a solicitor, or through a person acting under the supervision of a solicitor, draw or prepare for or on behalf of any other person—
 
-    - **(i)** Any conveyance within the meaning of the Property Law Act 1952 of any real or personal property; or
+    - **(i)** Any conveyance within the meaning of the Property Law Act 2007 of any real or personal property; or
 
-    - **(ii)** Any deed within the meaning of the Property Law Act 1952 relating to any real or personal property; or
+    - **(ii)** Any deed within the meaning of the Property Law Act 2007 relating to any real or personal property; or
 
     - **(iii)** Any tenancy agreement or lease, or any agreement evidencing any tenancy or lease—
 
@@ -47,5 +47,7 @@
 - Subsection (4)(b) was amended, as from 29 April 1987, by section 3 Housing Corporation Amendment Act 1987 (1987 No 68) by inserting the word ; and.
 - Subsection (4)(b) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 - Subsection (4)(c) was inserted, as from 29 April 1987, by section 3 Housing Corporation Amendment Act 1987 (1987 No 68).
+- Section 19(4)(c)(i): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 19(4)(c)(ii): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Subsection (6) was inserted, as from 1 July 2001, by section 8(2) Housing Corporation Amendment Act 2001 (2001 No 37).
 - Subsection (6) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
