@@ -96,7 +96,7 @@
 
     - **(i)** By or for a mortgagee pursuant to a power of sale contained in a mortgage; and
 
-    - **(ii)** After the mortgagee has given to the lessor, not less than 20 working days before the auction, notice in writing of the public auction and of the terms and conditions of sale and, where the sale is to be conducted under section 99 of the Property Law Act 1952 by a Registrar of the High Court, of the redemption price stated by the mortgagee in the application for sale:
+    - **(ii)** After the mortgagee has given to the lessor, not less than 20 working days before the auction, notice in writing of the public auction and of the terms and conditions of sale and, where the sale is to be conducted under sections 187 to 198 of the Property Law Act 2007 by a Registrar of the High Court, of the discharge sum nominated by the mortgagee in the application for sale:
 
   - **(j)** A person who purchases the lessee's interest in the lease at a public auction (not being a public auction of the kind described in paragraph (i)) on that interest being knocked down to that person at that auction after the lessee has given to the lessor, not less than 20 working days before the auction, notice in writing of the public auction and of the terms and conditions of sale:
 
@@ -117,6 +117,8 @@
   - **(b)** In relation to a beneficiary or a shareholder, existing on 21 August 1996:
 
   - **(c)** In relation to a person that does not come within paragraph (a) or paragraph (b), existing at the commencement of the Maori Reserved Land Amendment Act 1997.
+
+> Schedule 1 clause 2(1)(i)(ii): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 
 ### Review of annual rent
 
