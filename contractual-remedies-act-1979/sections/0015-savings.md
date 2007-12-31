@@ -14,7 +14,7 @@ Except as provided in sections 4(3), 6(2), and 14 of this Act, nothing in this A
 
 - **(f)** The Limitation Act 1950:
 
-- **(g)** Sections 117 to 119 of the Property Law Act 1952 (which relate to relief against forfeiture under leases):
+- **(g)** sections 253 to 260 of the Property Law Act 2007 (which relate to relief against cancellation of leases for breach of covenant or condition):
 
 - **(ga)** The Consumer Guarantees Act 1993:
 
@@ -22,4 +22,5 @@ Except as provided in sections 4(3), 6(2), and 14 of this Act, nothing in this A
 
 ## History
 
+- Section 15(g): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Paragraph (ga) was inserted, as from 1 April 1994, by section 54 Consumer Guarantees Act 1993 (1993 No 91).

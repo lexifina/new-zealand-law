@@ -12,7 +12,7 @@
 
 - **(4)** This section shall be read subject—
 
-  - **(a)** In the case of a mortgage of land, to section 104 of the Property Law Act 1952:
+  - **(a)** In the case of a mortgage of land, to subpart 8 of Part 3 of the Property Law Act 2007:
 
   - **(b)**
 
@@ -22,5 +22,6 @@
 
 ## History
 
+- Section 11(4)(a): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Subsection (4)(b) was repealed, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections 141 to 143 of that Act as to the transitional provisions.
 - Subsection (4)(c) was inserted, as from 1 April 1994, by section 53 Consumer Guarantees Act 1993 (1993 No 91).
