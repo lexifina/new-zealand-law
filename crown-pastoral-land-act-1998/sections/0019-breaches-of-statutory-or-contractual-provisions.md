@@ -30,7 +30,7 @@
 
   - **(b)** Has an adequate opportunity to appear and be heard in relation to it.
 
-- **(4)** Section 118 of the Property Law Act 1952 is not available in respect of a forfeiture under subsection (2)(c) of this section.
+- **(4)** Sections 244 to 257 of the Property Law Act 2007 is not available in respect of a forfeiture under subsection (2)(c) of this section.
 
 - **(5)** Section 105 of the Land Act 1948 does not apply to a breach of a reviewable instrument committed after the commencement of this Act.
 
@@ -39,3 +39,7 @@
   - **(a)** In contravention of section 100 of the Land Act 1948 or section 15(1) or section 16(1) of this Act, in its application to the land; or
 
   - **(b)** In contravention of any provision of or covenant contained in the instrument.
+
+## History
+
+- Section 19(4): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
