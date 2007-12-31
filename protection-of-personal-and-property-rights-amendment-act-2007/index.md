@@ -35,4 +35,4 @@
 - [Section 23: New sections 108AA and 108AAB inserted](sections/0023-new-sections-108aa-and-108aab-inserted.md)
 - [Section 24: Regulations](sections/0024-regulations.md)
 - [Section 25: Schedule 3 repealed](sections/0025-schedule-3-repealed.md)
-- [Section 26: Consequential amendment to section 135 of Property Law Act 1952](sections/0026-consequential-amendment-to-section-135-of-property-law-act-1952.md)
+- [Section 26: Consequential amendment to section 20 of Property Law Act 2007](sections/0026-consequential-amendment-to-section-20-of-property-law-act-2007.md)

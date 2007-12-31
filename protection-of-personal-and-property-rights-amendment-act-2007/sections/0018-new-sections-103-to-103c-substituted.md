@@ -48,7 +48,7 @@ A person dealing with an attorney acting under an enduring power of attorney in 
 
 ## 103C: Effect of attorney's actions, etc, before notice of revocation or suspension received
 
-- **(1)** This section applies, instead of section 135(1) to (5) of the Property Law Act 1952, to enduring powers of attorney executed before or after the commencement of section 18 of the Protection of Personal and Property Rights Amendment Act 2007, but subject to section 135(6)(b) of the Property Law Act 1952.
+- **(1)** This section applies, instead of section 20(1) to (4) of the Property Law Act 2007, to enduring powers of attorney executed before or after the commencement of section 18 of the Protection of Personal and Property Rights Amendment Act 2007, but subject to section 20(5)(b) of the Property Law Act 2007.
 
 - **(2)** An enduring power of attorney continues in force until notice of an event revoking the power is received by the attorney.
 
@@ -75,3 +75,7 @@ A person dealing with an attorney acting under an enduring power of attorney in 
 - **(7)** A person who knowingly gives a false certificate commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
 - **(8)** **An event revoking the power of attorney** means any event described in section 106(1) in which the enduring power of attorney ceases to have effect.
+
+## History
+
+- Section 18: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
