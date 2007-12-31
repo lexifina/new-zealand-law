@@ -24,8 +24,9 @@
 
 - **(3)** A person notified under subsection (2)(b) must replace the affected long-term certified emission reduction unit within 30 days of receiving the notice.
 
-- **(4)** Section 152 of the Property Law Act 1952 applies, with all necessary modifications, to any notice required under subsection (2)(b).
+- **(4)** Sections 354 to 361 of the Property Law Act 2007 apply, with all necessary modifications, to any notice required under subsection (2)(b).
 
 ## History
 
 - Sections 30A to 30D were inserted, as from 14 November 2006, by section 24 Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 30C(4): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
