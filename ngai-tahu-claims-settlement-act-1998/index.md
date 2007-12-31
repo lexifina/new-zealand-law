@@ -594,7 +594,7 @@
 *Claim 112 (Tautaku)*
 
 - [Section 410: Application of Conservation Act 1987 to access granted by the Crown](sections/0410-application-of-conservation-act-1987-to-access-granted-by-the-crown.md)
-- [Section 411: Application of Property Law Act 1952 to access granted by the Crown](sections/0411-application-of-property-law-act-1952-to-access-granted-by-the-crown.md)
+- [Section 411: Application of Property Law Act 2007 to access granted by the Crown](sections/0411-application-of-property-law-act-2007-to-access-granted-by-the-crown.md)
 
 *Claim 56 (Maranuku)*
 
