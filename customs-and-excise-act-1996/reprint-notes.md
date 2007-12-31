@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Customs and Excise Act 1996.
-It incorporates all the amendments to the Customs and Excise Act 1996 as at 3 December 2007.
+It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 January 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -23,5 +23,7 @@ This eprint has not been officialised.
 For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345): clause 3
 
 Insolvency Act 2006 (2006 No 55): section 445

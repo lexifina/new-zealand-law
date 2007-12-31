@@ -2,6 +2,9 @@
 
 *Made under Sections 68, 70, 73, 75*
 
+| *The complete“Schedule 3” is not available on this website. For the latest version of “Schedule 3” see www.customs.govt.nz.* |
+| --- |
+
 | Notes— |  |
 | --- | --- |
 | 1. | Subject to these Notes, interpretation of this Schedule shall be governed by the same General Rules of Interpretation applicable to Schedule 1 to the Tariff Act 1988. |
@@ -13,6 +16,8 @@
 ### A: Goods manufactured in New Zealand
 
 ### B: Imported goods
+
+> Schedule 3: amended, on 1 January 2008, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345).
 
 > Schedule 3 was amended, as from 15 May 1998, by section 2(1) Customs and Excise Amendment Act 1998 (1998 No 18).
 
