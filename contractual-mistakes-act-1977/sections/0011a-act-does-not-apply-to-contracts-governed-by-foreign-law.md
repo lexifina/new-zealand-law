@@ -4,4 +4,4 @@ This Act does not apply to any contract, or any part of any contract, that is go
 
 ## History
 
-- Section 11A was inserted, as from 19 December 2002, by section 7 Contractual Mistakes Amendment Act 2002 (2002 No 78).
+- Section 11A: inserted, on 19 December 2002, by section 7 of the Contractual Mistakes Amendment Act 2002 (2002 No 78).
