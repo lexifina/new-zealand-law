@@ -4,4 +4,4 @@ This Act does not apply to any promise, contract, or deed, or any part of any pr
 
 ## History
 
-- Section 13A was inserted, as from 19 December 2002, by section 7 Contracts (Privity) Amendment Act 2002 (2002 No 77).
+- Section 13A: inserted, on 19 December 2002, by section 7 of the Contracts (Privity) Amendment Act 2002 (2002 No 77).
