@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 2 was repealed, as from 24 October 1969, by section 10(2) Reserves and Other Lands Disposal Act 1969 (1969 No 131).
+- Section 2: repealed (with effect on 16 December 1968), on 24 October 1969, by section 10(2) of the Reserves and Other Lands Disposal Act 1969 (1969 No 131).

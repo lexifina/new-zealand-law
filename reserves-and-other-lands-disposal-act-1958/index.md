@@ -1,4 +1,4 @@
-# Reserves and other Lands Disposal Act 1958
+# Reserves and Other Lands Disposal Act 1958
 
 - Act 1958 No 108
 
@@ -16,7 +16,7 @@
 - [Section 10: Revoking the reservation over certain land in the Waitakere and Titirangi Survey Districts and vesting it in the Auckland Centennial Memorial Park Board](sections/0010-revoking-the-reservation-over-certain-land-in-the-waitakere-and-titira.md)
 - [Section 11: Validating a lease in favour of the Colonial Ammunition Company Limited](sections/0011-validating-a-lease-in-favour-of-the-colonial-ammunition-company-limite.md)
 - [Section 12: Section 24 of the Reserves and Other Lands Disposal Act 1949 (as to certain abandoned lands in the Coromandel County) amended](sections/0012-section-24-of-the-reserves-and-other-lands-disposal-act-1949-as-to-cer.md)
-- [Section 13: Provision with respect to acceptance of surrender of lease by Public Trustee](sections/0013-provision-with-respect-to-acceptance-of-surrender-of-lease-by-public-t.md)
+- [Section 13: Provision with respect to acceptance of surrender of lease by Public Trust](sections/0013-provision-with-respect-to-acceptance-of-surrender-of-lease-by-public-t.md)
 - [Section 14: Vesting certain land in the Christchurch City Council](sections/0014-vesting-certain-land-in-the-christchurch-city-council.md)
 - [Section 15: Authorising the Governor-General to proclaim certain lands in the Westland County and Fiord County to be Crown land](sections/0015-authorising-the-governor-general-to-proclaim-certain-lands-in-the-west.md)
 - [Section 16: Declaring certain land in the Whakatane County to be vested in Her Majesty as Crown land subject to the provisions of the Land Act 1948](sections/0016-declaring-certain-land-in-the-whakatane-county-to-be-vested-in-her-maj.md)
