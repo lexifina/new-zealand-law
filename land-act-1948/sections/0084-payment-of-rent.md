@@ -6,4 +6,8 @@
 
 - **(3)** The rent for the period elapsing between the date of the lease or licence (or other date on which the rent begins to accrue) and the due date of the first half-yearly payment shall be payable, at the option of the Board, either with the first half-yearly payment or at the due date of the next succeeding half-yearly payment, or on such other date as the Board determines.
 
-- **(4)** The rent may be recovered in like manner as any rent is recoverable by law, and, in case the same is levied by distress, an order by the Commissioner shall be a sufficient warrant and authority to distrain, any law or enactment to the contrary notwithstanding.
+- **(4)** The rent may be recovered in like manner as any rent is recoverable by law.
+
+## History
+
+- Section 84(4): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
