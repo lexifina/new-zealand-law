@@ -8,6 +8,11 @@
 
   - **(c)** If the applicant so agrees, the caveat shall be deemed to have lapsed and the Registrar shall mark it as having lapsed under this subsection; and any certificate of title issued to the applicant shall be made subject to every such estate or interest as aforesaid.
 
-- **(2)** Where any land in respect of which an application has been lodged is subject to a registered mortgage, the applicant shall be deemed to be the registered proprietor of the land for the purposes of section 112 of the principal Act and to be the owner of the land and the mortgagor for the purposes of section 92 of the Property Law Act 1952.
+- **(2)** Where any land in respect of which an application has been lodged is subject to a registered mortgage, the applicant shall be deemed to be the registered proprietor of the land for the purposes of section 112 of the principal Act and to be the owner of the land and the mortgagor for the purposes of subpart 5 of Part 3 of the Property Law Act 2007.
 
-- **(3)** Where under this section the applicant agrees to take title subject to any mortgage and a certificate of title is issued to him under section 15 of this Act subject to that mortgage, the provisions of section 96 of the principal Act and of section 104 of the Property Law Act 1952 shall not, in relation to that mortgage, apply with respect to any transfer of the land, whether by the applicant or by any person deriving title through or under him.
+- **(3)** Where under this section the applicant agrees to take title subject to any mortgage and a certificate of title is issued to him under section 15 of this Act subject to that mortgage, the provisions of section 96 of the principal Act and of subpart 8 of Part 3 of the Property Law Act 2007 shall not, in relation to that mortgage, apply with respect to any transfer of the land, whether by the applicant or by any person deriving title through or under him.
+
+## History
+
+- Section 11(2): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 11(3): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
