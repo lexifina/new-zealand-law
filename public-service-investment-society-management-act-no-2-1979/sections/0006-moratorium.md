@@ -8,9 +8,9 @@
 
   - **(c)** Petition for the winding up of any body corporate to which this Act applies:
 
-  - **(d)** Foreclose, enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any body corporate to which this Act applies:
+  - **(d)** enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any body corporate to which this Act applies:
 
-  - **(e)** Determine or forfeit any tenancy, distrain for rent, re-take or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any body corporate to which this Act applies.
+  - **(e)** Determine or forfeit any tenancy, re-take or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any body corporate to which this Act applies.
 
 - **(2)** Notwithstanding the provisions of subsection (1) of this section, an action or any proceedings may be brought against any body corporate to which this Act applies for the purpose of determining whether any right or liability exists if the leave of the statutory manager of that body corporate or of the Court has first been obtained.
 
@@ -26,4 +26,6 @@
 
 ## History
 
+- Section 6(1)(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 6(1)(e): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Subsection (1)(e) was amended, as from 13 January 1981, by section 3 Public Service Investment Society Management (No 2) Amendment Act 1980 (1980 No 91) by inserting the words , against any body corporate to which this Act applies.
