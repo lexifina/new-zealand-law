@@ -24,4 +24,8 @@
 
 - **(8)** Nothing in this Act shall require the Trust to negotiate or agree with any person to enter into or execute any heritage covenant.
 
-- **(9)** Nothing in section 126G of the Property Law Act 1952 applies to any heritage covenant entered into in accordance with this Act.
+- **(9)** Nothing in sections 316 to 318 of the Property Law Act 2007 applies to any heritage covenant entered into in accordance with this Act.
+
+## History
+
+- Section 6(9): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
