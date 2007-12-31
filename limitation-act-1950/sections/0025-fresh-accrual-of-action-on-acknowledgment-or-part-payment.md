@@ -1,12 +1,6 @@
 # Section 25: Fresh accrual of action on acknowledgment or part payment
 
-- **(1)** Where there has accrued any right of action to recover land or any right of a mortgagee of personal property to bring a foreclosure action in respect of the property, and—
-
-  - **(a)** The person in possession of the land or personal property acknowledges the title of the person to whom the right of action has accrued; or
-
-  - **(b)** In the case of a foreclosure or other action by a mortgagee, the person in possession as aforesaid or the person liable for the mortgage debt makes any payment in respect thereof, whether of principal or interest,—
-
-  the right shall be deemed to have accrued on and not before the date of the acknowledgment or the last payment.
+- **(1)** If a right of action to recover land has accrued, and the person in possession of the land acknowledges the title of the person to whom the right of action has accrued, the right is deemed to have accrued on, and not before, the date of the acknowledgment.
 
 - **(2)** The last preceding subsection shall apply to a right of action to recover land accrued to a person entitled to an estate or interest taking effect on the determination of an entailed interest against whom time is running under section 15 of this Act, and on the making of the acknowledgment that section shall cease to apply to the land.
 
@@ -18,4 +12,5 @@
 
 ## History
 
+- Section 25(1): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - The reference to the Land Transfer Act 1952 in subsection (3) was substituted, as from 1 January 1953, for a reference to the repealed Land Transfer Act 1915 pursuant to section 245(1) Land Transfer Act 1952 (1952 No 52).

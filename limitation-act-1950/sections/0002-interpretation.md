@@ -34,7 +34,7 @@
 
   Provided that a person becoming entitled to any estate or interest by virtue of a special power of appointment shall not be deemed to claim through the appointor.
 
-- **(5)** References in this Act to a right of action to recover land shall include references to a right to enter into possession of the land or, in the case of rentcharges, to distrain for arrears of rent; and references to the bringing of such an action shall include references to the making of such an entry or distress.
+- **(5)** References in this Act to a right of action to recover land shall include references to a right to enter into possession of the land or distress and references to the bringing of such an action shall include references to the making of such an entry or distress.
 
 - **(6)** References in this Act to the possession of land shall, in the case of rentcharges, be construed as references to the receipt of rent; and references to the date of dispossession or discontinuance of possession of land shall, in the case of rentcharges, be construed as references to the date of the last receipt of rent.
 
@@ -51,3 +51,4 @@
 ## History
 
 - A reference to the Mental Health Act 1969 in subsection (3) was substituted, as from 1 April 1970, for a reference to the Mental Health Act 1911 pursuant to section 129(1) Mental Health Act 1969 (1969 No 16). That reference was in turn substituted, as from 1 November 1992, for a reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 pursuant to section 137(1) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 2(5): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

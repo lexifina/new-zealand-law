@@ -2,7 +2,7 @@
 
 - **(1)** An acknowledgment of the title to any land or mortgaged personalty by any person in possession thereof shall bind all other persons in possession during the ensuing period of limitation.
 
-- **(2)** A payment in respect of a mortgage debt by the mortgagor or any person in possession of the mortgaged property shall, so far as any right of the mortgagee to foreclose or otherwise to recover the property is concerned, bind all other persons in possession of the mortgaged property during the ensuing period of limitation.
+- **(2)** A payment in respect of a mortgage debt by the mortgagor or any person in possession of the mortgaged property shall, so far as any right of the mortgagee to recover the property is concerned, bind all other persons in possession of the mortgaged property during the ensuing period of limitation.
 
 - **(3)** Where 2 or more mortgagees are by virtue of the mortgage in possession of the mortgaged land, an acknowledgment of the mortgagor's title or of his equity of redemption by one of the mortgagees shall bind only him and his successors and shall not bind any other mortgagee or his successors, and, where the mortgagee by whom the acknowledgment is given is entitled to a part of the mortgaged land and not to any ascertained part of the mortgage debt, the mortgagor shall be entitled to redeem that part of the land on payment, with interest, of the part of the mortgage debt which bears the same proportion to the whole of the debt as the value of the part of the land bears to the whole of the mortgaged land.
 
@@ -19,3 +19,7 @@
 - **(7)** An acknowledgment by one of several personal representatives of any claim to the personal estate of a deceased person, or to any share or interest therein, or a payment by one of several personal representatives in respect of any such claim shall bind the estate of the deceased person.
 
 - **(8)** In this section the expression **successor** in relation to any mortgagee or person liable in respect of any debt or claim means his personal representatives and any other person on whom the rights under the mortgage or, as the case may be, the liability in respect of the debt or claim devolve, whether on death or bankruptcy or the disposition of property or the determination of a limited estate or interest in settled property or otherwise.
+
+## History
+
+- Section 27(2): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
