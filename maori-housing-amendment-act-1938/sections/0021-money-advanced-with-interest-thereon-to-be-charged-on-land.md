@@ -18,7 +18,7 @@
   Where any orders of Court which constitute the title of or confer title on the person whose interest is charged are not so registered, the memorial of charge may be deposited with the Registrar of the Maori Land Court for filing with the orders of the Court.
   If the said orders or subsequent orders which affect the interest charged are subsequently registered it shall be the duty of the Registrar of the Maori Land Court to send the memorial of charge with the orders for registration and to notify the chief executive that he has done so.
 
-- **(8)** When so registered or deposited a memorial of charge under this section shall have the same force and effect as if it were a valid mortgage to Her Majesty the Queen of all the land therein described to secure the repayment of the principal money and the payment of interest thereon; and the power of sale and all other powers conferred under by the Land Transfer Act 1952 and the Property Law Act 1952 in respect of mortgages shall be implied in the memorial of charge.
+- **(8)** When so registered or deposited a memorial of charge under this section shall have the same force and effect as if it were a valid mortgage to Her Majesty the Queen of all the land therein described to secure the repayment of the principal money and the payment of interest thereon; and the power of sale and all other powers implied in mortgages over land by the Property Law Act 2007 shall be implied in the memorial of charge.
   The production of any certificate of title shall not be necessary for the purpose of registering a memorial of charge under this section against the land in that title.
 
 - **(9)** Any encumbrance registered before the registration of a memorial of charge under this section shall have priority over the memorial of charge:
@@ -38,3 +38,4 @@
 - Subsections (2) and (3) were substituted, and subsections (4) to (11) were inserted, as from 22 October 1959, by section 33(1)(a) Maori Purposes Act 1959 (1959 No 90).
 - Subsections (2), (3), (5), (7), (10) and (11) were amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words General Manager for the word Board.
 - Subsections (2), (3), (5), (7), (10) and (11) were further amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.
+- Section 21(8): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
