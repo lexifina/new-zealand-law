@@ -8,13 +8,13 @@
 
   - **(c)** Take any steps to put that registered bank into liquidation or voluntary administration:
 
-  - **(d)** Foreclose, enter into possession, sell, or appoint a receiver of the property of that registered bank or property in respect of which the registered bank has an equity of redemption:
+  - **(d)** enter into possession, sell, or appoint a receiver of the property of that registered bank or property in respect of which the registered bank has an equity of redemption:
 
   - **(e)** Exercise or continue any power or rights under, or in pursuance of, any mortgage, charge, debenture, instrument, or other security over the property of that registered bank:
 
   - **(f)** Claim or recover, pursuant to any retention of title clause, hire purchase agreement, mortgage, lease, or security, any property in the possession of the registered bank:
 
-  - **(g)** Determine or forfeit any tenancy, distrain for rent, retake or re-enter any premises, or exercise or continue any power or rights under or in pursuance of any lease, against that registered bank:
+  - **(g)** Determine or forfeit any tenancy, retake or re-enter any premises, or exercise or continue any power or rights under or in pursuance of any lease, against that registered bank:
 
   - **(h)** Exercise any right of set-off against that registered bank.
 
@@ -56,6 +56,8 @@
 
 - Subsection (1)(c) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 122(1)(c): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 122(1)(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 122(1)(g): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Subsection (5) was amended, as from 26 April 1999, by section 3(1) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words , and the time at which,.
 - Subsection (5) was substituted, as from 21 August 2003, by section 35(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
 - Subsection (6) was amended, as from 26 April 1999, by section 3(1) Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22) by inserting the words , and the time at which,.
