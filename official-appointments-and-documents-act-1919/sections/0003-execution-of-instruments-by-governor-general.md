@@ -6,8 +6,9 @@
 
 - **(3)** No proof shall be required of the handwriting or official status of the Clerk or Acting Clerk of the Executive Council certifying in pursuance of this section.
 
-- **(4)** Notwithstanding anything to the contrary in the Property Law Act 1952 or the Land Transfer Act 1952 or any other Act, it shall not be necessary that the signature of the Minister of the Crown executing any deed or other instrument or approving or consenting to the same in pursuance of this section, or of the Clerk or Acting Clerk of the Executive Council certifying as provided by this section, be attested by a witness.
+- **(4)** Notwithstanding anything to the contrary in the Property Law Act 2007 or the Land Transfer Act 1952 or any other Act, it shall not be necessary that the signature of the Minister of the Crown executing any deed or other instrument or approving or consenting to the same in pursuance of this section, or of the Clerk or Acting Clerk of the Executive Council certifying as provided by this section, be attested by a witness.
 
 ## History
 
+- Section 3(4): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - In subsection (4) the Property Law Act 1952 and the Land Transfer Act 1952, being the corresponding enactments in force, have been substituted for the repealed Property Law Act 1908 and the repealed Land Transfer Act 1915.
