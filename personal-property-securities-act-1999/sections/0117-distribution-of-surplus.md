@@ -15,3 +15,9 @@
 - **(2)** The security interests to which subsection (1)(a) applies must be paid in the order of their priority as determined by Part 7 or by Part 8.
 
 - **(3)** Subsection (1) applies despite the extinguishment of a security interest under section 115.
+
+- **(4)** This section is subject to sections 153 and 154 of the Property Law Act 2007.
+
+## History
+
+- Section 117(4): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

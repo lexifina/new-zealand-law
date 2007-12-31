@@ -24,6 +24,8 @@ For more information about officialisation, please see "Making online legislatio
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Property Law Act 2007 (2007 No 91): section 364(1)
+
 Personal Property Securities Amendment Act 2007
 
 Insolvency Act 2006 (2006 No 55): section 445
