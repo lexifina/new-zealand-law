@@ -14,8 +14,9 @@
 
 - **(2)** Priority as between persons referred to in subsection (1)(a), and as between persons referred to in subsection (1)(b), must be determined according to the applicable law (including Part 7 or Part 8 of the Personal Property Securities Act 1999) as if, in the case of persons referred to in subsection (1)(a), their security interests had not been extinguished.
 
-- **(3)** If, in the case of a distribution of the surplus to a grantor, the grantor cannot be found after reasonable inquiry by the receiver, the provisions of section 102A(2) to (5) of the Property Law Act 1952 apply with all necessary modifications as if references in that section to the mortgagee and the mortgagor were references to the receiver and the grantor respectively.
+- **(3)** If, in the case of a distribution of the surplus to a grantor, the grantor cannot be found after reasonable inquiry by the receiver, the provisions of section 186(2) to (5) of the Property Law Act 2007 apply with all necessary modifications as if references in that section to the mortgagee and the mortgagor were references to the receiver and the grantor respectively.
 
 ## History
 
 - Sections 30B to 30D were inserted, as from 15 December 2005, by section 4 Receiverships Amendment Act 2005 (2005 No 112). *See* section 5 of that Act for the transitional provisions.
+- Section 30B(3): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

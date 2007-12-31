@@ -22,6 +22,20 @@
 
 - **(2A)** The receiver must apply the accounts receivable and inventory as set out in subsection (2) before paying the claims of any person under a security interest, other than a security interest referred to in subsection (2)(b).
 
+- **(2B)** For the purposes of subsection (2)(a), if an amount of an expense or of remuneration—
+
+  - **(a)** is payable partly in relation to the accounts receivable or inventory concerned and partly in relation to other property,—
+
+    - **(i)** the amount must be fairly and equitably apportioned between the accounts receivable or inventory and the other property; and
+
+    - **(ii)** the proportion relating to the accounts receivable or inventory must be taken into account; and
+
+    - **(iii)** the proportion relating to the other property must be disregarded:
+
+  - **(b)** is payable only in relation to property other than the accounts receivable or inventory concerned, the amount must be disregarded:
+
+  - **(c)** is not payable in relation to any particular property, only a fair and equitable proportion of the amount must be taken into account.
+
 - **(3)** In the application of Schedule 7 to the Companies Act 1993 in accordance with subsection (2) of this section,—
 
   - **(a)** References to a liquidator are to be read as references to a receiver:
@@ -52,6 +66,7 @@
 - Subsection (2) was amended, as from 1 May 2002, by section 5(2)(b) Receiverships Amendment Act 2001 (2001 No 24) by inserting the words from those assets before the words any claim. *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 - Subsection (2) was amended, as from 1 May 2002, by section 5(2)(c) Receiverships Amendment Act 2001 (2001 No 24) by inserting the word interest after the word security. *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).
 - Section 30(2A): inserted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 30(2B): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 30(3)(d): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(3)(e): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Subsection (5) was inserted, as from 1 May 2002, by section 5(3) Receiverships Amendment Act 2001 (2001 No 24). *See* clause 2 Receiverships Amendment Act Commencement Order 2002 (SR 2002/62).

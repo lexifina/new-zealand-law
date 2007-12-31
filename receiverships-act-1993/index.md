@@ -12,7 +12,7 @@
 - [Section 6: Appointment of receivers under deeds and agreements](sections/0006-appointment-of-receivers-under-deeds-and-agreements.md)
 - [Section 7: Extent of power to appoint receiver](sections/0007-extent-of-power-to-appoint-receiver.md)
 - [Section 8: Notice of appointment](sections/0008-notice-of-appointment.md)
-- [Section 9: Application of section 92 of Property Law Act 1952 to receivers](sections/0009-application-of-section-92-of-property-law-act-1952-to-receivers.md)
+- [Section 9: Application of section 92 of Property Law Act 1952 to receivers](sections/0009-application-of-section-92-of-property-law-act-1952-to-receivers.md) *(repealed)*
 - [Section 10: Notice of receivership](sections/0010-notice-of-receivership.md)
 - [Section 11: Vacancy in office of receiver](sections/0011-vacancy-in-office-of-receiver.md)
 - [Section 12: Obligations of grantor](sections/0012-obligations-of-grantor.md)

@@ -100,13 +100,11 @@
 
   whether or not the person appointed is empowered to sell any of the property in receivership; but does not include—
 
-  - **(c)** A mortgagee who, whether personally or through an agent, exercises a power—
+  - **(c)** a mortgagee who, whether personally or through an agent, exercises a power to—
 
-    - **(i)** To receive income from mortgaged property; or
+    - **(i)** enter into possession of mortgaged property in a manner referred to in section 137 of the Property Law Act 2007; or
 
-    - **(ii)** To enter into possession or assume control of mortgaged property; or
-
-    - **(iii)** To sell or otherwise alienate mortgaged property; or
+    - **(ii)** sell or otherwise alienate mortgaged property; or
 
   - **(d)** An agent of any such mortgagee:
 
@@ -136,3 +134,4 @@
 
 - Section 2(1) *Official Assignee*: amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 - Section 2(1) *preferential claims*: amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
+- Section 2(1) *receiver* paragraph (c): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
