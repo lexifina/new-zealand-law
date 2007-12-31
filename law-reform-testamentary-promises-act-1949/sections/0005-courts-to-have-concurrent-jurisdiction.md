@@ -7,8 +7,8 @@
 - **(3)** If a Family Court Judge is of the opinion that any proceedings under this Act, or any question in any such proceedings, would be more appropriately dealt with in the High Court, the Judge may, upon application by any party to the proceedings or without any such application, refer the proceedings or the question to the High Court.
 
 - **(4)** The High Court, upon application by any party to any proceedings pending under this Act in a Family Court, shall order that the proceedings be removed into the High Court unless it is satisfied that the proceedings would be more appropriately dealt with in a Family Court.
-  Where the proceedings are so removed, they shall be continued in the High Court as if they had been properly and duly commenced in that Court.
+  Where the proceedings are so removed, they shall be continued in the High Court as if they had been properly and duly commenced in that court.
 
 ## History
 
-- Section 5 was substituted by section 3 Law Reform (Testamentary Promises) Amendment Act 1991 (1991 No 64).
+- Section 5: replaced, on 1 July 1992, by section 3 of the Law Reform (Testamentary Promises) Amendment Act 1991 (1991 No 64).
