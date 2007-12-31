@@ -6,6 +6,7 @@
 
 ## History
 
-- Section 12A was inserted section 31 Maori Purposes Act 1959.
-- Section 12A was amended, as from 1 October 1989, by section 13(1) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words General Manager for the word Board. A reference to its discretion following the reference to Board has been consequentially changed to his or her discretion
-- Section 12A was amended, as from 1 January 1992, by section 9(1) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words chief executive for the words General Manager.
+- Section 12A: inserted, on 22 October 1959, by section 31 of the Maori Purposes Act 1959 (1959 No 90).
+- Section 12A heading: amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 12A(1): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 12A(2): amended, on 1 January 1992, by section 9(1) of the Ministry of Maori Development Act 1991 (1991 No 145).
