@@ -6,4 +6,4 @@
 
 ## History
 
-- This section was substituted for the original section 4 by section 5 of the Forestry Encouragement Amendment Act 1965.
+- Section 4: replaced, on 28 October 1965, by section 5 of the Forestry Encouragement Amendment Act 1965 (1965 No 118).
