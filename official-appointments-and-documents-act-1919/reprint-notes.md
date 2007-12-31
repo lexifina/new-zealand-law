@@ -1,27 +1,22 @@
 # Official Appointments and Documents Act 1919: reprint notes
 
-### Contents
-
-- **(1)** General
-
-- **(2)** About this eprint
-
-- **(3)** List of amendments incorporated in this eprint (most recent first)
-
-### Notes
+### Reprints notes
 
 ### 1: General
 
-This is an eprint of the Official Appointments and Documents Act 1919.
-It incorporates all the amendments to the Official Appointments and Documents Act 1919 as at 1 January 2008.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is a reprint of the Official Appointments and Documents Act 1919 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2: About this eprint
+### 2: Legal status
 
-This eprint has not been officialised.
-For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+### 3: Editorial and format changes
 
-Property Law Act 2007 (2007 No 91): section 364(1)
+Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
+See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4: Amendments incorporated in this reprint
+
+Property Law Act 2007 (2007 No 91): section 364(1)
