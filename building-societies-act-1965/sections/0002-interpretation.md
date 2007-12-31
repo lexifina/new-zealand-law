@@ -30,9 +30,15 @@
 
   - **(b)** Any judgment, order, or process of a court:
 
-  **Land** has the same meaning as in the Property Law Act 1952; and includes a licensee's interest under any licence to occupy within the meaning of Part 7A of the Land Transfer Act 1952 or under a deferred payment licence within the meaning of the Land Act 1948
+  **land** includes—
 
-> Land: this definition was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words Part 7A of the Land Transfer Act 1952 for the words Part 1 of the Companies Amendment Act 1964.
+  - **(a)** all estates or interests, whether freehold or chattel, in real property; and
+
+  - **(b)** a licensee's interest under—
+
+    - **(i)** a licence to occupy (within the meaning of section 121A of the Land Transfer Act 1952); or
+
+    - **(ii)** a deferred payment licence (within the meaning of section 2 of the Land Act 1948)
 
   **Liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
@@ -92,7 +98,7 @@
 
 - Section 2(1) *appropriate District Registrar of Companies*: repealed, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
 - Bonus ballot and Bonus balloting shares: these definitions were inserted in the original section 2, as from 22 December 1980, by section 2 Building Societies Amendment Act 1980 (1980 No 92).
-- Land: this definition in the original section 2 was amended, as from 27 November 1970, by section 2(1) Building Societies Amendment Act 1970 (1970 No 117) by adding the words or under a deferred payment licence within the meaning of the Land Act 1948.
+- Section 2(1) *land*: substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Local authority securities: this definition was inserted in the original section 2, as from 27 November 1970, by section 2(2) Building Societies Amendment Act 1970 (1970 No 117).
 - New Zealand Government securities: this definition was inserted in the original section 2, as from 27 November 1970, by section 2(2) Building Societies Amendment Act 1970 (1970 No 117), and repealed, as from 17 December 1982, by section 2(3) Building Societies Amendment Act 1982 (1982 No 169).
 - Public security: this definition was inserted in the original section 2, as from 17 December 1982, by section 2(1) Building Societies Amendment Act 1982 (1982 No 169).
