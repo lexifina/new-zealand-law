@@ -59,7 +59,7 @@
 - [Section 40: No right of retainer by administrator](sections/0040-no-right-of-retainer-by-administrator.md)
 - [Section 41: Rights and liabilities of administrator](sections/0041-rights-and-liabilities-of-administrator.md)
 - [Section 42: Liability of agent of administrator](sections/0042-liability-of-agent-of-administrator.md)
-- [Section 43: Administrator's right to distrain](sections/0043-administrator-s-right-to-distrain.md)
+- [Section 43: Administrator's right to distrain](sections/0043-administrator-s-right-to-distrain.md) *(repealed)*
 - [Section 44: Administrator may be required to exhibit inventory](sections/0044-administrator-may-be-required-to-exhibit-inventory.md)
 - [Section 45: Protection of persons acting on administration](sections/0045-protection-of-persons-acting-on-administration.md)
 - [Section 46: Interpretation of sections 47 to 50](sections/0046-interpretation-of-sections-47-to-50.md)
