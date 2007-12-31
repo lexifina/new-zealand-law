@@ -2,10 +2,10 @@
 
 The Regulations (Disallowance) Act 1989 applies to—
 
-- **(a)** The rules that relate to the matters referred to in sections 5(d), 6(1)(a), (b), and (f) to (j), and 19 of this Act; and
+- **(a)** the rules that relate to the matters referred to in sections 5(d), 6(1)(a), (b), and (f) to (j), and 19; and
 
-- **(b)** Rules that relate to the entitlement of members to use the designation *chartered accountant*; and
+- **(b)** rules that relate to the entitlement of members to use the designation chartered accountant; and
 
-- **(c)** The code of ethics required by section 7 of this Act—
+- **(c)** the code of ethics required by section 7—
 
 as if they were regulations within the meaning of that Act.

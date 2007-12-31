@@ -4,12 +4,12 @@
 
 - **(2)** Every person who—
 
-  - **(a)** Provides documents, things, or information to the Professional Conduct Committee; or
+  - **(a)** provides documents, things, or information to the Professional Conduct Committee; or
 
-  - **(b)** Produces documents or things to a disciplinary body; or
+  - **(b)** produces documents or things to a disciplinary body; or
 
-  - **(c)** Gives evidence or answers questions at a hearing of a disciplinary body—
+  - **(c)** gives evidence or answers questions at a hearing of a disciplinary body—
 
-  has the same privileges as witnesses have in a Court.
+  has the same privileges as witnesses have in a court.
 
-- **(3)** Every counsel appearing before a disciplinary body has the same privileges and immunities as counsel in a Court.
+- **(3)** Every counsel appearing before a disciplinary body has the same privileges and immunities as counsel in a court.
