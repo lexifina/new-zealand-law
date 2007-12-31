@@ -14,9 +14,9 @@
 
   - **(c)** Petition for the winding up of any company to which this section applies:
 
-  - **(d)** Foreclose, enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any company to which this section applies:
+  - **(d)** enter into possession, sell, appoint a receiver, or take or continue any power or rights whatsoever under or in pursuance of any mortgage, charge, debenture, instrument, or other security over the property of any company to which this section applies:
 
-  - **(e)** Determine or forfeit any tenancy, distrain for rent, re-take, or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any company to which this section applies.
+  - **(e)** Determine or forfeit any tenancy, re-take, or re-enter any premises or take or continue any power or rights whatsoever under or in pursuance of any lease, tenancy, or agreement to let or lease, against any company to which this section applies.
 
 - **(3)** Notwithstanding the provisions of subsection (2) of this section, an action or any proceedings may be brought against any company to which this section applies for the purpose of determining whether any right or liability exists if the leave of the judicial manager of that company or of the Court has first been obtained.
 
@@ -27,3 +27,5 @@
 ## History
 
 - Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section 18 Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40B(2)(d): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 40B(2)(e): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
