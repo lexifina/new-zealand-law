@@ -4,7 +4,7 @@
 
   - **(a)** a general description of the things that the Commission proposes to do, achieve, or work towards during the period covered by the statement of intent, which—
 
-    - **(i)** must be consistent with the statement of tertiary education priorities and the Commission's functions; and
+    - **(i)** must be consistent with the tertiary education strategy and the Commission's functions; and
 
     - **(ii)** must include a summary of the nature and scope of the Commission's proposed operations; and
 
@@ -33,3 +33,4 @@
 ## History
 
 - Sections 159KA to 159KG were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 159KE(1)(a)(i): amended, on 1 January 2008, by section 18 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

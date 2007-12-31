@@ -24,7 +24,7 @@
 
   - **(d)** The appropriate proportion of any amounts by which the Council has decided to subsidise students of a kind or description that include the student in respect of courses of a kind or description that include the course,—
 
-  out of the general revenue of the Council (not being funds provided under section 159ZC) or out of any special supplementary grant under that section that may be used for the purpose.
+  out of the general revenue of the Council (not being funds provided under section 159YA or 159ZC) or out of any special supplementary grant under that section that may be used for the purpose.
 
 - **(2B)** Nothing in subsection (2) of this section prevents a Council's accepting by instalments any fee required by that subsection to be paid.
 
@@ -65,8 +65,10 @@
 ## History
 
 - Part 16, comprising sections 223 to 229, was inserted, as from 1 January 1991, by section 38 Education Amendment Act 1990 (1990 No 60).
-- Subsection (2) was substituted, as from 1 January 1992, and subsections (2A) and (2B) were inserted, as from 1 January 1992, by section 25(1) Education Amendment Act (No 4) 1991 (1991 No 136).
-- Subsections (2A) and (2B) were inserted, as from 1 January 1992 by section 25(1) Education Amendment Act (No 4) 1991 (1991 No 136).
+- Subsection (2) was substituted, as from 1 January 1992by section 25(1) Education Amendment Act (No 4) 1991 (1991 No 136).
+- Subsection (2A) was inserted, as from 1 January 1992 by section 25(1) Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 228(2A): amended, on 1 January 2008, by section 32 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Subsection (2A) was amended, as from 1 January 2004, by section 17(2) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50) by substituting the expression section 159ZC for the words section 199 of this Act.
+- Subsection (2B) was inserted, as from 1 January 1992 by section 25(1) Education Amendment Act (No 4) 1991 (1991 No 136).
 - Subsection (3) was amended, as from 1 January 1992, by section 25(2) Education Amendment Act (No 4) 1991 (1991 No 136) by substituting the words amounts required by paragraphs (a) and (b) of subsection (2) for the words amount required by subsection (2)(a).
 - Subsections (8) and (9) were inserted, as from 1 January 1992, by section 25(3) Education Amendment Act (No 4) 1991 (1991 No 136).

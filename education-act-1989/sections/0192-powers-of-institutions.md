@@ -38,7 +38,7 @@
 
   - **(a)** Selling or otherwise disposing of, or mortgaging or otherwise charging, an asset or an interest in an asset, where the value of the asset or interest does not exceed an amount determined by the Minister or an amount ascertained in accordance with a formula determined by the Minister:
 
-  - **(b)** Granting a lease for a term that does not exceed, and when added to any term for which the lease may be renewed does not exceed, 5 years:
+  - **(b)** Granting a lease for a term that does not exceed, and when added to any term for which the lease may be renewed does not exceed, 15 years:
 
   - **(c)** Borrowing, issuing debentures, or otherwise raising money, where the amount to be borrowed, the amount of the debentures, or the amount to be raised, does not exceed an amount determined by the Minister or ascertained in accordance with a formula determined by the Minister.
 
@@ -67,3 +67,4 @@
 - Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section 37 Education Amendment Act 1990 (1990 No 60).
 - Subsection (2)(aa) was inserted, as from 23 May 1998, by section 4(1) Education Amendment Act 1998 (1998 No 21).
 - Subsection (2)(b)(ii) was amended, as from 23 May 1998, by section 4(2) Education Amendment Act 1998 (1998 No 21) by inserting the words or, in the case of an institution that incorporates another institution or other institutions under section 164(4), are appropriate for institutions of the classes represented in the institution.
+- Section 192(5)(b): amended, on 1 January 2008, by section 24 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

@@ -2,7 +2,7 @@
 
 - **(1)** The Council of an institution may fix, or specify a means by which there may be calculated or ascertained, a tuition fee for any course of study or training at the institution.
 
-- **(1A)** The Council of an institution that receives funding under section 159ZC must not fix, in relation to domestic students, a fee (or a fee of a particular kind) that exceeds any maximum specified in a condition imposed under section 159ZD(2) as being the maximum fee (or fee of that kind) that can be charged to a domestic student.
+- **(1A)** The Council of an institution that receives funding under section 159YA or 159ZC must not fix, in relation to domestic students, a fee (or a fee of a particular kind) that exceeds any maximum specified in a condition imposed under section 159YC or 159ZD(2) (whichever is applicable) as being the maximum fee (or fee of that kind) that can be charged to a domestic student.
 
 - **(2)** No domestic student shall be or continue to be enrolled in a course of study or training at an institution unless there have been paid to the Council in respect of the student—
 
@@ -27,3 +27,5 @@
 - Part 16, comprising sections 223 to 229, was inserted, as from 1 January 1991, by section 38 Education Amendment Act 1990 (1990 No 60).
 - Section 227 was substituted, as from 1 January 1992, by section 24 Education Amendment Act (No 4) 1991 (1991 No 136).
 - Subsection (1A) was inserted, as from 1 January 2003, by section 20 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 227(1A): amended, on 1 January 2008, by section 31(a) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 227(1A): amended, on 1 January 2008, by section 31(b) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

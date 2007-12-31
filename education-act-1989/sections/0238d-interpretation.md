@@ -26,14 +26,13 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** a private training establishment holding a current registration under Part 18; or
 
-- **(d)** an organisation that provides adult and community education and receives funding under section 159ZC
-
-> provider: paragraph (c) of this definition was amended, as from 17 May 2006, by section 46(a) Education Amendment Act 2006 (2006 No 19) by adding the expression ; or.
-
-> provider: paragraph (d) of this definition was inserted, as from 17 May 2006, by section 46(b) Education Amendment Act 2006 (2006 No 19).
+- **(d)** an organisation that provides adult and community education and receives funding under section 159YA or 159ZC
 
 **review panel** means the review panel established by the code.
 
 ## History
 
 - Part 18A (comprising sections 238D to 238H) was inserted, as from 25 October 2001, by section 48 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+- provider: paragraph (c) of this definition was amended, as from 17 May 2006, by section 46(a) Education Amendment Act 2006 (2006 No 19) by adding the expression ; or.
+- provider: paragraph (d) of this definition was inserted, as from 17 May 2006, by section 46(b) Education Amendment Act 2006 (2006 No 19).
+- Section 238D *provider* paragraph (d): amended, on 1 January 2008, by section 34 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

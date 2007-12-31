@@ -1,0 +1,37 @@
+# Section 159YK: Organisation may seek approval for significant amendment, or replacement, of plan
+
+- **(1)** In this section and sections 159YL to 159YN, **significant amendment** means an amendment to a plan that relates to—
+
+  - **(a)** a tertiary education programme or an activity in relation to which funding has been given under section 159YA; or
+
+  - **(b)** any of the performance indicators that an organisation uses to measure whether proposed outcomes for tertiary education programmes or activities in relation to which funding has been given under section 159YA are being or have been achieved.
+
+- **(2)** An organisation may, at any time, ask the Commission to approve a significant amendment to, or the replacement of, a plan.
+
+- **(3)** An organisation that proposes to make a significant amendment to, or to replace, a plan must consult with—
+
+  - **(a)** the stakeholders that the organisation considers ought to be consulted; and
+
+  - **(b)** any other person or group that the Commission stipulates.
+
+- **(4)** An organisation that proposes a significant amendment to, or replacement of, a plan must prepare the significant amendment or replacement in collaboration with the Commission, including collaborating with the Commission about ways in which the organisation can implement the matters prescribed by the Commission under subsection (5).
+
+- **(5)** The Commission may prescribe the requirements for the following in relation to a significant amendment to, or a replacement of, a plan:
+
+  - **(a)** the content of the significant amendment or replacement (which may be the same as the matters prescribed by the Commission under section 159R):
+
+  - **(b)** criteria for assessing the significant amendment or replacement (which may be the same as those prescribed by the Commission under section 159Y).
+
+- **(6)** In applying the requirements in subsection (5) in order to determine whether or not to approve a significant amendment to, or replacement of, a plan, the Commission must take into account—
+
+  - **(a)** the extent of the significant amendment or replacement; and
+
+  - **(b)** the impact of the significant amendment or replacement on the needs of the stakeholders and any other persons consulted by the organisation under subsection (3).
+
+- **(7)** The Commission may, at any time, require an organisation to review a plan with a view to amending or replacing it.
+
+- **(8)** Nothing in this section prohibits an organisation from making an amendment to a plan that is not a significant amendment.
+
+## History
+
+- Section 159YK: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

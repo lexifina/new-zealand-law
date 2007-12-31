@@ -10,7 +10,7 @@
 
   on any terms and conditions the Minister agrees with the institution's chief executive.
 
-- **(2)** The Minister shall, within 12 sitting days after taking any action under subsection (1) of this section, lay before the House of Representatives a copy of the document by which the action was taken.
+- **(2)** The Minister shall, within 12 sitting days after taking any action under subsection (1)(a) and (b), lay before the House of Representatives a copy of the document by which the action was taken.
 
 - **(3)** Assets that are fixed to, or are under or over, any land may be transferred to an institution pursuant to this section whether or not any interest in the land is also transferred; but, where any such asset is so transferred, the asset and the land shall be regarded as separate assets each capable of separate ownership.
 
@@ -49,4 +49,5 @@
 ## History
 
 - Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section 37 Education Amendment Act 1990 (1990 No 60).
+- Section 206(2): amended, on 1 January 2008, by section 29 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Subsections (8) and (9) were repealed, as from 23 July 1993, by section 2 Education Amendment Act (No 2) 1993 (1993 No 77).

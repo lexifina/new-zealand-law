@@ -492,7 +492,7 @@
 - [Section 159: Interpretation](sections/0159-interpretation.md)
 - [Section 159AA: Tertiary education strategy](sections/0159aa-tertiary-education-strategy.md)
 - [Section 159AB: Importance of tertiary education strategy](sections/0159ab-importance-of-tertiary-education-strategy.md)
-- [Section 159AC: Statement of tertiary education priorities](sections/0159ac-statement-of-tertiary-education-priorities.md)
+- [Section 159AC: Revocation and replacement or amendment of tertiary education strategy](sections/0159ac-revocation-and-replacement-or-amendment-of-tertiary-education-strategy.md)
 - [Section 159AD: Roles within tertiary education sector](sections/0159ad-roles-within-tertiary-education-sector.md)
 - [Section 159AE: Ministry may hold and disseminate information](sections/0159ae-ministry-may-hold-and-disseminate-information.md)
 - [Section 159AF: Secretary may delegate certain powers and functions to Commission](sections/0159af-secretary-may-delegate-certain-powers-and-functions-to-commission.md)
@@ -501,10 +501,35 @@
 
 > Part 13A (comprising sections 159A to 159ZF) was inserted, as from 1 January 2003, by section 9 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
+> Heading: substituted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: repealed, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: repealed, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
+> Heading: inserted, on 1 January 2008, by section 21 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+
 
 *Preliminary provisions*
 
 - [Section 159A: Purpose of Part](sections/0159a-purpose-of-part.md)
+- [Section 159ABA: Outline of framework for planning, funding, and monitoring in tertiary education sector](sections/0159aba-outline-of-framework-for-planning-funding-and-monitoring-in-tertiary-e.md)
 - [Section 159B: Definition of organisation](sections/0159b-definition-of-organisation.md)
 
 *Establishment of Commission*
@@ -523,41 +548,86 @@
 - [Section 159K: Application of Commerce Act 1986](sections/0159k-application-of-commerce-act-1986.md)
 - [Section 159KA: Chief executive](sections/0159ka-chief-executive.md)
 - [Section 159KB: Responsibilities of chief executive](sections/0159kb-responsibilities-of-chief-executive.md)
+- [Section 159KBA: Monitoring and reporting function of chief executive in relation to institutions](sections/0159kba-monitoring-and-reporting-function-of-chief-executive-in-relation-to-in.md)
 - [Section 159KC: Declaration of interests](sections/0159kc-declaration-of-interests.md)
 - [Section 159KD: Superannuation](sections/0159kd-superannuation.md)
 - [Section 159KE: Statement of intent](sections/0159ke-statement-of-intent.md)
 - [Section 159KF: Annual report](sections/0159kf-annual-report.md)
 - [Section 159KG: Certain powers must not be delegated](sections/0159kg-certain-powers-must-not-be-delegated.md)
 
-*Charters*
+*Funding mechanisms*
 
-- [Section 159L: What is a charter?](sections/0159l-what-is-a-charter.md)
-- [Section 159M: Content of charters, and assessment criteria](sections/0159m-content-of-charters-and-assessment-criteria.md)
-- [Section 159N: Organisations that must or may have a charter](sections/0159n-organisations-that-must-or-may-have-a-charter.md)
-- [Section 159O: Preparing charters](sections/0159o-preparing-charters.md)
-- [Section 159P: Minister's approval of charters](sections/0159p-minister-s-approval-of-charters.md)
-- [Section 159Q: Minister's special powers in relation to charters of institutions](sections/0159q-minister-s-special-powers-in-relation-to-charters-of-institutions.md)
-- [Section 159R: Minister may approve interim charters for institutions](sections/0159r-minister-may-approve-interim-charters-for-institutions.md)
-- [Section 159S: Amendments to, and review of, charters](sections/0159s-amendments-to-and-review-of-charters.md)
-- [Section 159T: Expiry of charters](sections/0159t-expiry-of-charters.md)
-- [Section 159U: Charter may lapse if organisation does not receive funding](sections/0159u-charter-may-lapse-if-organisation-does-not-receive-funding.md)
-- [Section 159V: Charters must be available](sections/0159v-charters-must-be-available.md)
+- [Section 159L: Minister determines design of funding mechanisms](sections/0159l-minister-determines-design-of-funding-mechanisms.md)
+- [Section 159M: Restrictions on design of funding mechanisms](sections/0159m-restrictions-on-design-of-funding-mechanisms.md)
+- [Section 159N: Funding mechanisms consistent with quality assurance principle](sections/0159n-funding-mechanisms-consistent-with-quality-assurance-principle.md)
+- [Section 159O: Commission to implement funding mechanisms](sections/0159o-commission-to-implement-funding-mechanisms.md)
+
+*Requirements for, and content of proposed plans*
+
+- [Section 159P: Requirements for proposed plans](sections/0159p-requirements-for-proposed-plans.md)
+- [Section 159Q: Exemption from certain requirements for proposed plans](sections/0159q-exemption-from-certain-requirements-for-proposed-plans.md)
+- [Section 159R: Content of, and processes for submitting, proposed plans prescribed by Commission](sections/0159r-content-of-and-processes-for-submitting-proposed-plans-prescribed-by-c.md)
+- [Section 159S: Commission may exempt organisation from complying with certain matters](sections/0159s-commission-may-exempt-organisation-from-complying-with-certain-matters.md)
+
+*Submitting proposed plan*
+
+- [Section 159T: Who must submit proposed plan](sections/0159t-who-must-submit-proposed-plan.md)
+- [Section 159U: Exemption from requirement to submit proposed plan](sections/0159u-exemption-from-requirement-to-submit-proposed-plan.md)
+- [Section 159V: Frequency of submitting proposed plans](sections/0159v-frequency-of-submitting-proposed-plans.md)
 
 *Profiles*
 
-- [Section 159W: What is a profile?](sections/0159w-what-is-a-profile.md)
-- [Section 159X: Content of profiles and criteria for approval](sections/0159x-content-of-profiles-and-criteria-for-approval.md)
-- [Section 159Y: Organisations that must have a profile](sections/0159y-organisations-that-must-have-a-profile.md)
-- [Section 159Z: Profiles must be publicly available](sections/0159z-profiles-must-be-publicly-available.md)
+- [Section 159W: Submitting combined proposed plan](sections/0159w-submitting-combined-proposed-plan.md)
+
+*Preparing and consulting on proposed plans*
+
+- [Section 159X: Preparing and consulting on proposed plans](sections/0159x-preparing-and-consulting-on-proposed-plans.md)
+
+*Assessment of proposed plans and giving of funding approval*
+
+- [Section 159Y: Criteria for assessing proposed plans](sections/0159y-criteria-for-assessing-proposed-plans.md)
+- [Section 159YA: Commission's assessment of proposed plans, giving of funding approval, and payment of funding](sections/0159ya-commission-s-assessment-of-proposed-plans-giving-of-funding-approval-a.md)
+- [Section 159YB: Commission may decline to assess proposed plan](sections/0159yb-commission-may-decline-to-assess-proposed-plan.md)
+- [Section 159YC: Conditions on receiving funding under section 159YA](sections/0159yc-conditions-on-receiving-funding-under-section-159ya.md)
+- [Section 159YD: Accountability for funding received under section 159YA](sections/0159yd-accountability-for-funding-received-under-section-159ya.md)
+
+*Expiry of funding approval*
+
+- [Section 159YE: Expiry of funding approval](sections/0159ye-expiry-of-funding-approval.md)
+- [Section 159YF: Effect of expiry of funding approval](sections/0159yf-effect-of-expiry-of-funding-approval.md)
+
+*Suspension or revocation of funding given under section 159YA*
+
+- [Section 159YG: Commission may suspend or revoke funding given under section 159YA](sections/0159yg-commission-may-suspend-or-revoke-funding-given-under-section-159ya.md)
+- [Section 159YH: Extending suspension of funding](sections/0159yh-extending-suspension-of-funding.md)
+- [Section 159YI: Effect of suspending or revoking funding given under section 159YA](sections/0159yi-effect-of-suspending-or-revoking-funding-given-under-section-159ya.md)
+- [Section 159YJ: Review of decision by delegate to suspend or revoke funding given under section 159YA](sections/0159yj-review-of-decision-by-delegate-to-suspend-or-revoke-funding-given-unde.md)
+
+*Amending or replacing plans*
+
+- [Section 159YK: Organisation may seek approval for significant amendment, or replacement, of plan](sections/0159yk-organisation-may-seek-approval-for-significant-amendment-or-replacemen.md)
+- [Section 159YL: Effect of significant amendment or replacement of plan under section 159YK](sections/0159yl-effect-of-significant-amendment-or-replacement-of-plan-under-section-1.md)
+- [Section 159YM: Commission may make significant amendment to plan](sections/0159ym-commission-may-make-significant-amendment-to-plan.md)
+- [Section 159YN: Effect of significant amendment made to plan under section 159YM](sections/0159yn-effect-of-significant-amendment-made-to-plan-under-section-159ym.md)
+
+*Plan summary*
+
+- [Section 159YO: Summary of plans](sections/0159yo-summary-of-plans.md)
+- [Section 159Z: Profiles must be publicly available](sections/0159z-profiles-must-be-publicly-available.md) *(repealed)*
 
 *Funding by Commission*
 
-- [Section 159ZA: Minister must determine design of funding mechanisms](sections/0159za-minister-must-determine-design-of-funding-mechanisms.md)
-- [Section 159ZB: Approval of profiles for funding purposes](sections/0159zb-approval-of-profiles-for-funding-purposes.md)
-- [Section 159ZC: Payment of funding](sections/0159zc-payment-of-funding.md)
-- [Section 159ZD: Conditions on funding](sections/0159zd-conditions-on-funding.md)
+- [Section 159ZA: Minister must determine design of funding mechanisms](sections/0159za-minister-must-determine-design-of-funding-mechanisms.md) *(repealed)*
+- [Section 159ZB: Approval of profiles for funding purposes](sections/0159zb-approval-of-profiles-for-funding-purposes.md) *(repealed)*
+
+*Funding under this Part other than via plans*
+
+- [Section 159ZC: Funding other than via plans](sections/0159zc-funding-other-than-via-plans.md)
+- [Section 159ZD: Conditions on funding received under section 159ZC](sections/0159zd-conditions-on-funding-received-under-section-159zc.md)
 - [Section 159ZE: Accountability for funding received under section 159ZC](sections/0159ze-accountability-for-funding-received-under-section-159zc.md)
-- [Section 159ZF: Commission may suspend funding](sections/0159zf-commission-may-suspend-funding.md)
+- [Section 159ZF: Commission may suspend or revoke funding given under section 159ZC](sections/0159zf-commission-may-suspend-or-revoke-funding-given-under-section-159zc.md)
+- [Section 159ZG: Extending suspension of funding](sections/0159zg-extending-suspension-of-funding.md)
+- [Section 159ZH: Review of decision made by delegate to suspend or revoke funding under section 159ZC](sections/0159zh-review-of-decision-made-by-delegate-to-suspend-or-revoke-funding-under.md)
 
 ### Part 14: Establishment and disestablishment of tertiary institutions
 
@@ -574,6 +644,8 @@
 > Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section 37 Education Amendment Act 1990 (1990 No 60).
 
 > This heading was repealed, as from 1 January 2004, by section 15 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+
+> Heading: repealed, on 1 January 2008, by section 23 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 
 > The heading Institutions at risk was inserted, as from 25 October 2001, by section 47 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
 
@@ -622,7 +694,7 @@
 
 *Profiles*
 
-- [Section 191A: Each institution to have a profile](sections/0191a-each-institution-to-have-a-profile.md)
+- [Section 191A: Each institution to have a profile](sections/0191a-each-institution-to-have-a-profile.md) *(repealed)*
 
 *Powers of institutions and Councils*
 
@@ -637,6 +709,7 @@
 - [Section 195B: Institutions to provide information if required](sections/0195b-institutions-to-provide-information-if-required.md)
 - [Section 195C: Minister may appoint Crown observer](sections/0195c-minister-may-appoint-crown-observer.md)
 - [Section 195D: Minister may dissolve Council and appoint commissioner](sections/0195d-minister-may-dissolve-council-and-appoint-commissioner.md)
+- [Section 195DA: Protection of commissioners](sections/0195da-protection-of-commissioners.md)
 - [Section 195E: Powers and functions of commissioner](sections/0195e-powers-and-functions-of-commissioner.md)
 - [Section 195F: Minister to appoint advisory committee](sections/0195f-minister-to-appoint-advisory-committee.md)
 - [Section 195G: Review of operation of sections 195A to 195F](sections/0195g-review-of-operation-of-sections-195a-to-195f.md)
@@ -844,7 +917,7 @@
 > The heading to Part 22 was amended, as from 1 August 2000, by regulation 4(1) Education (Change of Name of Education Entities) Order 2000 (SR 2000/117), by substituting the words Career Services for the words Careers Service.
 
 - [Section 278: Definitions](sections/0278-definitions.md)
-- [Section 279: Service continued for purposes of Part 22](sections/0279-service-continued-for-purposes-of-part-22.md)
+- [Section 279: Career Services is service for purposes of this Part](sections/0279-career-services-is-service-for-purposes-of-this-part.md)
 - [Section 280: Functions of Service](sections/0280-functions-of-service.md)
 - [Section 281: Continuation of Board](sections/0281-continuation-of-board.md)
 - [Section 282: Duties of Board](sections/0282-duties-of-board.md)

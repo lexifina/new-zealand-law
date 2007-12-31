@@ -26,10 +26,6 @@
 
   **Award** includes a degree, diploma, certificate, or qualification
 
-  **charter** means a document of the kind described in section 159L or, in the case of an institution that has a charter approved under Part 15, a document of the kind described in section 184
-
-> charter: this definition was inserted, as from 1 January 2003, by section 7(3) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-
   **Chief executive**, in relation to an institution, means the person who, by whatever name the person is called, is the chief executive of the institution and includes a person for the time being performing the duties of the chief executive of the institution
 
   **Chief Review Officer**
@@ -77,6 +73,8 @@
   **Foreign student**, at any time, means a person who is not then a domestic student
 
   **Functions**, except where the expression occurs in a provision setting out the functions of a body, includes duties
+
+  **funding approval** means a decision made by the Commission under section 159YA to fund (in whole or in part) some or all of the tertiary education programmes and activities described in an organisation's proposed plan under section 159P(d)(i) and (ii)
 
   **give public notice** means to publish a notice in the *Gazette* that—
 
@@ -140,6 +138,8 @@
 
   **Personal property** includes money
 
+  **plan** means a plan in relation to which funding approval has been given
+
   **Polytechnic** means, subject to subsection (3) of this section,—
 
   - **(a)** A body that was established immediately before the day on which the Education Amendment Act 1990 received the Royal assent, or is established on or after that day and before the 1st day of January 1991, as a polytechnic, institute of technology, technical institute or community college under the Education Act 1964; or
@@ -150,9 +150,7 @@
 
   **Proceeding** means any legal or administrative proceeding, and includes an arbitration
 
-  **profile** means a document of the kind described in section 159W
-
-> profile: this definition was inserted, as from 1 January 2003, by section 7(3) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+  **proposed plan** means a proposed plan in relation to which an organisation is seeking funding approval
 
   **Qualifications Authority** means the New Zealand Qualifications Authority established by Part 20 of this Act
 
@@ -168,10 +166,6 @@
 
   **Staff**, in relation to an institution, does not include the chief executive of the institution
 
-  **statement of tertiary education priorities** means the latest statement issued by the Minister under section 159AC
-
-> statement of tertiary education priorities: this definition was inserted, as from 1 January 2003, by section 7(3) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-
   **Student member**, in relation to the Council of an institution, means a member of that Council referred to in section 171(2)(e) of this Act
 
   **tertiary education provider** means all or any of the following, but does not include an industry training organisation
@@ -186,9 +180,7 @@
 
 > tertiary education provider: this definition was inserted, as from 1 January 2003, by section 7(3) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
-  **tertiary education strategy** means the latest strategy document approved under section 159AA.
-
-> tertiary education strategy: this definition was inserted, as from 1 January 2003, by section 7(3) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+  **tertiary education strategy** means the latest strategy document issued under section 159AA.
 
   **University** means, subject to subsection (3) of this section, a body referred to in section 162(1)(a) of this Act or a body established as a university under section 162(2) of this Act
 
@@ -224,6 +216,14 @@
 
 - Part 13, comprising section 159, was inserted, as from 23 July 1990, by section 35 Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 January 2003, by section 7(1) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50) by substituting the words Part 13A to Part 24, and in Schedules 13 to 17 for the words Parts 14 to 24 of this Act, and in Schedules 13 to 18 to this Act.
+- Section 159(1) *charter*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *funding approval*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *profile*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *proposed plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *statement of tertiary education priorities*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- *tertiary education strategy*: this definition was inserted, as from 1 January 2003, by section 7(3) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *tertiary education strategy*: amended, on 1 January 2008, by section 6(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - In subsection (2)(a) the reference to the Ministry of Foreign Affairs and Trade replaced an earlier reference to the Ministry of External Relations and Trade pursuant to section 9(2) Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Subsection (3) was amended, as from 1 January 2003, by section 7(6) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50) by inserting the words specialist college, after the word polytechnic,.
 - Subsections (4) to (6) were inserted, as from 1 January 2003, by section 7(7) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

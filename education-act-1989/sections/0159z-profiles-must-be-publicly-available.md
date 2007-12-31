@@ -1,7 +1,7 @@
 # Section 159Z: Profiles must be publicly available
 
-An organisation that has a profile must ensure that the profile is available for inspection by the public, and that copies may be obtained at no more than a reasonable cost.
+*[repealed]*
 
 ## History
 
-- Part 13A (comprising sections 159A to 159ZF) was inserted, as from 1 January 2003, by section 9 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159Z: repealed, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
