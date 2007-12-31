@@ -12,8 +12,12 @@
 
   - **(c)** Enter a memorial of the expiry of the term upon the lease and upon the outstanding duplicate thereof and upon the lessor's certificate of title; and for this purpose the outstanding copy of the lease and of the lessor's certificate of title shall be delivered to the Registrar when the certificate of expiry is lodged with him.
 
-- **(4)** Where the body corporate has applied to the Court for any relief under section 120 of the Property Law Act 1952, it may serve a copy of the application on the Registrar.
+- **(4)** Where the body corporate has applied to the Court for any relief under section 264 of the Property Law Act 2007, it may serve a copy of the application on the Registrar.
 
 - **(5)** Notwithstanding the provisions of subsection (3) of this section, where a copy of an application has been served on the Registrar under subsection (4) of this section he shall not register a certificate of expiry without an order from the Court:
 
   Provided that he may register such a certificate if the proprietors who are together entitled to exercise more than one-third of the votes on an ordinary resolution request him in writing to do so.
+
+## History
+
+- Section 29(4): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
