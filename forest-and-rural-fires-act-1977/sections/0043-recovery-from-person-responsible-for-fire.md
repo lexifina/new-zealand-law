@@ -6,20 +6,17 @@
 
   - **(b)** Any loss in, or diminution of, value of that property, and any consequential loss or damage not too remote in law, may be recovered from that person by the owner of the property.
 
-- **(1A)** To avoid doubt, section 86 of the Fires Prevention (Metropolis) Act 1774 (Imp) does not apply—
-
-  - **(a)** in determining, for the purposes of this section, responsibility for the outbreak or threat of outbreak of fire; or
-
-  - **(b)** to a recovery made under this section.
+- **(1A)**
 
 - **(2)** The amount of the costs so recoverable may be wholly or partially established by agreement, or by a Rural Fire Mediator, or by proceedings under section 48(4) of this Act.
 
 - **(3)** This section shall be deemed to be supplementary to and not in substitution for any other rights of recovery that may exist in law or by enactment or otherwise howsoever.
 
-- **(4)** Before imposing any levy under section 46 or section 46A of this Act, a Fire Authority shall reasonably endeavour to recovery its costs pursuant to this section.
+- **(4)** Before imposing any levy under section 46 or section 46A of this Act, a Fire Authority shall reasonably endeavour to recover its costs pursuant to this section.
 
 ## History
 
+- Section 43(1A): repealed, on 1 January 2008, by section 365(4)(b) of the Property Law Act 2007 (2007 No 91).
 - Subsection (1A) was inserted, as from 17 May 2005, by section 8 Forest and Rural Fires Amendment Act 2005 (2005 No 53).
 - Subsection (4) was amended, as from 1 July 1986, by section 18 Fire Service Amendment Act 1986 (1986 No 18) by omitting the words or section 47.
 - Subsection (4) was amended, as from 2 September 1996, by section 11 Forest and Rural Fires Amendment Act 1996 (1996 No 123) by inserting the words or section 46A.
