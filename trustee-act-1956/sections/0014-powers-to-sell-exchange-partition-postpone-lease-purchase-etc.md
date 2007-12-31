@@ -58,9 +58,11 @@
 
   - **(b)** In the case of an exchange, it is prudent for the trustee to make the exchange, having regard to the respective values (as so ascertained) of the pieces of land being exchanged, the interests of the beneficiaries to whom he is responsible, and all the circumstances of the case.
 
-- **(6A)** Where a person dies intestate as to any personal chattels within the meaning of the Administration Act 1969 and leaves a husband or wife, or a surviving de facto partner (as defined in section 2(1) of that Act) entitled to succeed on the intestacy, the trustee of the intestate's estate must not, without the consent of the Court or of the husband or wife or partner, sell those chattels, unless a sale is required for purposes of administration owing to want of other assets.
+- **(6A)** Where a person dies intestate as to any personal chattels within the meaning of the Administration Act 1969 and leaves a husband or wife, or civil union partner, or a surviving de facto partner (as defined in section 2(1) of that Act) entitled to succeed on the intestacy, the trustee of the intestate's estate must not, without the consent of the Court or of the husband or wife, civil union partner, or surviving de facto partner, sell those chattels, unless a sale is required for purposes of administration owing to want of other assets.
 
 - **(6AA)** If there is more than 1 person whose consent would be required under subsection (6A), the consent of each of them is required.
+
+- **(6AB)** If, under a marriage settlement of land, there is a tenant for life in possession, a trustee may exercise a power conferred by subsection (1)(a) or (b) only at the request in writing of the tenant for life.
 
 - **(6B)** Where upon inquiry the Court is satisfied that a partition of the real estate of a deceased person would be advantageous to the parties interested therein, the Court may order a partition or may appoint one or more arbitrators to effect a partition, and to exercise in regard thereto, under its directions and control, such powers as it thinks fit; and if the report and final award of the arbitrator are approved by the Court, the trustee shall, by conveyance or transfer, give effect to the same accordingly.
 
@@ -79,5 +81,7 @@
 - Subsections (6A) and (6B) were inserted by section 6(2) of the Trustee Amendment Act 1968.
 - In subsection (6A), the Administration Act 1969 has been substituted for the repealed Administration Act 1952.
 - Subsection (6A) was substituted, and subsection (6AA) was inserted, as from 1 February 2002, by section 12 Administration Amendment Act 2001 (2001 No 6).
+- Section 14(6A): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 14(6AB): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Subsection (7) was added by section 5 of the Trustee Amendment Act 1957.
 - Subsection (7) (that part before the proviso) was amended by section 4 of 1988 No 119.
