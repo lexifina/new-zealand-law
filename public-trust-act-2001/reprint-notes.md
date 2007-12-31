@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Public Trust Act 2001.
-It incorporates all the amendments to the Public Trust Act 2001 as at 1 November 2007.
+It incorporates all the amendments to the Public Trust Act 2001 as at 1 January 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -24,6 +24,8 @@ For more information about officialisation, please see "Making online legislatio
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 230, 231
+Property Law Act 2007 (2007 No 91): section 364(1)
 
 Wills Act 2007 (2007 No 36): section 41
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 230, 231

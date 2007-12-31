@@ -8,9 +8,10 @@
 
 - **(4)**
 
-- **(5)** Section 5(1)(a) of the Property Law Act 1952 does not apply to a deed made by Public Trust.
+- **(5)**
 
 ## History
 
 - Subsection (1) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 - Subsections (2) to (4) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 12(5): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
