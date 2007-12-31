@@ -159,7 +159,7 @@
 - [Section 67Z: Content of forest sink covenants](sections/0067z-content-of-forest-sink-covenants.md)
 - [Section 67ZA: Landowner must obtain written consent of interested persons to enter into, vary, or cancel forest sink covenants](sections/0067za-landowner-must-obtain-written-consent-of-interested-persons-to-enter-i.md)
 - [Section 67ZB: Nothing in Part makes Crown liable](sections/0067zb-nothing-in-part-makes-crown-liable.md)
-- [Section 67ZC: Section 126G of Property Law Act 1952 does not apply to forest sink covenants](sections/0067zc-section-126g-of-property-law-act-1952-does-not-apply-to-forest-sink-co.md)
+- [Section 67ZC: Sections 316 to 318 of Property Law Act 2007 do not apply to forest sink covenants](sections/0067zc-sections-316-to-318-of-property-law-act-2007-do-not-apply-to-forest-si.md)
 - [Section 67ZD: Registrar-General of Land to register forest sink covenants](sections/0067zd-registrar-general-of-land-to-register-forest-sink-covenants.md)
 - [Section 67ZE: The Crown may register charges with respect to land subject to forest sink covenants in certain circumstances](sections/0067ze-the-crown-may-register-charges-with-respect-to-land-subject-to-forest.md)
 - [Section 67ZF: Liability to the Crown of persons who have or had landholding subject to registered forest sink covenants](sections/0067zf-liability-to-the-crown-of-persons-who-have-or-had-landholding-subject.md)
