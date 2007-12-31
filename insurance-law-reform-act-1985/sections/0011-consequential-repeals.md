@@ -1,13 +1,7 @@
 # Section 11: Consequential repeals
 
-The following enactments are hereby consequentially repealed:
+- **((a)–(c))** *Amendment(s) incorporated in the Act(s).*
 
-- **(a)** Sections 75 and 75A(1) of the Life Insurance Act 1908:
+- **(d)** Life Insurance Amendment Act 1967:
 
-- **(b)** Section 3 of the Life Insurance Amendment Act 1921-22:
-
-- **(c)** Section 4(5) of the Administration Amendment Act 1964:
-
-- **(d)** The Life Insurance Amendment Act 1967:
-
-- **(e)** Section 17 of the Minors' Contracts Act 1969.
+- **(e)** *Amendment(s) incorporated in the Act(s).*
