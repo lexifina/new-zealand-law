@@ -1,0 +1,30 @@
+# Section 343: Accident compensation payment for attendant care
+
+Section DF 4 is replaced by the following:
+
+## DF 4: Payments for social rehabilitation
+
+### When this section applies
+
+- **(1)** This section applies when a person is paid under the Injury Prevention, Rehabilitation, and Compensation Act 2001 a personal service rehabilitation payment for an income year and the amount is assessable income of the person.
+
+### Deduction
+
+- **(2)** The person is allowed a deduction for an amount calculated using the formula—
+
+### Definitions of items in formula
+
+- **(3)** In the formula,—
+
+  - **(a)** **amount paid** is the amount paid by the person for a key aspect of social rehabilitation provided to them for the income year, to the extent to which the amount is less than the amount of personal service rehabilitation payment paid to them for the income year after taking into account any amount of tax withheld:
+
+  - **(b)** **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part H, clause 1 (Rates of tax for schedular payments).
+
+### Link with subpart DA
+
+- **(4)** This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2).
+  The other general limitations still apply.
+
+*Defined in this Act: amount, amount of tax, assessable income, capital limitation, general limitation, general permission, income year, pay, personal service rehabilitation payment, private limitation, tax*
+
+.
