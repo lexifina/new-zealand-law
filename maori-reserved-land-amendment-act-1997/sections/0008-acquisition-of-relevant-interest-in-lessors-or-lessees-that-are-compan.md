@@ -22,7 +22,7 @@
 
   - **(b)** **Preferred alienee** means a person that comes within the preferred classes of alienees under Te Ture Whenua Maori Act 1993:
 
-  - **(c)** **Relevant interest** has the meaning assigned to that term by section 5 of the Securities Markets Act 1988:
+  - **(c)** **Relevant interest** has the meaning assigned to that term by sections 5 to 5B of the Securities Markets Act 1988:
 
   - **(d)** **Specified assignee** has the same meaning as in clause 2 of Schedule 1, as if reference in that definition to an interest in a lease were reference to a relevant interest in the voting securities of a lessee that is a company:
 
@@ -30,4 +30,5 @@
 
 ## History
 
+- Section 8(5)(c): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (5)(c) and (e) was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word Markets for the word Amendment.
