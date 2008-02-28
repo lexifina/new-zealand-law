@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Summary Proceedings Act 1957 as at 20 December 2007.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+It incorporates all the amendments to the Summary Proceedings Act 1957 as at 29 February 2008.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2: About this eprint
@@ -29,3 +29,5 @@ Electoral Finance Act 2007 (2007 No 111): section 150
 Sentencing Amendment Act 2007 (2007 No 27): section 58
 
 Insolvency Act 2006 (2006 No 55): section 445
+
+Securities Markets Amendment Act 2006 (2006 No 47): section 14

@@ -312,6 +312,15 @@
 |  | Securities Act 1978 | 60C | offence of contravening management banning order |
 |  |  | 60E | persons automatically banned from management |
 |  |  | 60K | offence of contravening order to preserve assets |
+|  | Securities Markets Act 1988 | 8F | criminal liability for insider conduct |
+|  |  | 11A | criminal liability for false or misleading statement or information |
+|  |  | 11D | criminal liability for false or misleading appearance of trading, etc |
+|  |  | 39 | dealers in futures contracts must be authorised |
+|  |  | 43H | offence of contravening management banning order |
+|  |  | 43I | persons automatically banned from management |
+|  |  | 43M | offence of contravening investment adviser or broker banning order |
+|  |  | 43N | persons automatically banned from investment adviser or broker activities |
+|  |  | 43T | offence of contravening order to preserve assets |
 |  | The Serious Fraud Office Act 1990 | 45 | Offences as to obstructing investigation, etc |
 |  |  | 46 | Offence to destroy, alter, or conceal records, etc |
 |  | The Shipping and Seamen Act 1952 |  |  |
@@ -541,6 +550,8 @@
 > The reference to section 68 of the Sales Tax Act 1974 has been substituted for section 46 of the Sales Tax Act 1932-33.
 
 > The reference to the Securities Act 1978 was substituted, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).
+
+> Schedule 1 Part 2 *Securities Markets Act 1988*: inserted, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > The reference to the Serious Fraud Office Act 1990 (1990 No 51) was inserted by section 54 of that Act.
 
