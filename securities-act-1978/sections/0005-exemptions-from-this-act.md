@@ -118,7 +118,7 @@
 
   - **(c)** the receiving of investment property
 
-  **investment advice** has the same meaning as in section 2(1) of the Investment Advisers (Disclosure) Act 1996
+  **investment advice** has the same meaning as in section 2(1) of the Securities Markets Act 1988
 
   **investment money** means any money received from, or on account of, a member of the public in relation to buying or selling securities
 
@@ -207,6 +207,7 @@
 - A new subsection (2C) was inserted, as from 1 July 1996, by section 181(8) Reserve Bank of New Zealand Amendment Act 1989 (1989 No 157) (as substituted by section 11 Reserve Bank of New Zealand Amendment Act 1995). *See* clause 3 Reserve Bank of New Zealand Commencement Order 1995 (SR 1995/249).
 - Subsection (2C) was substituted, as from 1 October 1997, by section 6(3) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
 - Subsections (2CA) to (2CG) were inserted, as from 15 April 2004, by section 7(2) Securities Amendment Act 2004 (2004 No 31).
+- Section 5(2CF) *investment advice*: amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsections (2D) to (2F) were inserted, as from 1 October 1997, by section 6(3) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
 - Subsections (2E) and (2F) were repealed, as from 15 April 2004, by section 7(3) Securities Amendment Act 2004 (2004 No 31).
 - Subsection (3) was amended, as from 1 September 1983, by section 5(4) Securities Amendment Act 1982 (1982 No 147) by substituting the expression sections 33(2), 33(3), 34 to 37, 37A, 39 to 44, 44B to 54, and 57A to 69 for the expression sections 33 to 35 and 37 to 69.
