@@ -9,3 +9,8 @@
   - **(b)** section 29.
 
 - **(3)** For the purposes of subsection (2), 1 or more orders may be made bringing different provisions into force on different dates.
+
+## History
+
+- Section 2(2)(a): sections 44B to 44E of the Takeovers Act 1993 as inserted by section 24 brought into force, on 29 February 2008, by clause 2(1) of the Takeovers Amendment Act 2006 Commencement Order 2007 (SR 2007/368).
+- Section 2(2)(b): section 29 brought into force, on 29 February 2008, by clause 2(2) of the Takeovers Amendment Act 2006 Commencement Order 2007 (SR 2007/368).
