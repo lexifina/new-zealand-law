@@ -6,7 +6,7 @@
 
     - **(i)** A director of that body corporate; or
 
-    - **(ii)** A related body corporate of that body corporate (within the meaning of section 5(7) of the Securities Markets Act 1988); or
+    - **(ii)** A related body corporate of that body corporate (within the meaning of section 5B(2) of the Securities Markets Act 1988); or
 
     - **(iii)** A director of a related body corporate of that body corporate (within that same meaning); or
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 12(1)(a)(ii): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (1)(a)(ii) was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word Markets for the word Amendment.
 - Subsection (1)(b) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words civil union partner, de facto partner, after the word spouse,.
 - Subsection (1)(c) was repealed, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).

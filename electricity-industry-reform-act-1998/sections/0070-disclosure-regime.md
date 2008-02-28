@@ -24,10 +24,11 @@
 
   - **(g)** A method of ascertaining percentages for the purpose of the 10% and 20% thresholds:
 
-  - **(h)** The consequences of any failure to make disclosure in accordance with the regulations, including providing for any matter currently referred to in sections 30 to 35A of the Securities Markets Act 1988.
+  - **(h)** The consequences of any failure to make disclosure in accordance with the regulations, including providing for the Court to make orders directing disclosure, compensatory orders, or other orders described in section 42ZF of the Securities Markets Act 1988, who may apply for the orders, and related matters.
 
 - **(3)** Subsection (2) does not limit the generality of section 87(2)(f).
 
 ## History
 
+- Section 70(2)(h): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (2)(h) was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word Markets for the word Amendment.
