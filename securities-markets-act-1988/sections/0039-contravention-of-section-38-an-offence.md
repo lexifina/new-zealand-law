@@ -1,7 +1,7 @@
 # Section 39: Contravention of section 38 an offence
 
-Every person who contravenes section 38 of this Act commits an offence and is liable on summary conviction—
+Every person who contravenes section 38 commits an offence (*see* section 43C for the maximum penalties of 3 years imprisonment and a $100,000 fine for an individual and a $300,000 fine for a body corporate).
 
-- **(a)** In the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
+## History
 
-- **(b)** In the case of a body corporate, to a fine not exceeding $300,000.
+- Section 39: substituted, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).

@@ -1,3 +1,19 @@
 # Section 42S: What are civil remedy provisions
 
-*[not-in-force]*
+In this subpart, a **civil remedy provision** is—
+
+- **(a)** an insider conduct prohibition or exemption:
+
+- **(b)** a market manipulation prohibition or exemption:
+
+- **(c)** the general dealing misconduct prohibition:
+
+- **(d)** a continuous disclosure obligation or exemption:
+
+- **(e)** a substantial holding disclosure obligation or exemption:
+
+- **(f)** an investment advisers' or brokers' obligation or exemption.
+
+## History
+
+- Section 42S: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).

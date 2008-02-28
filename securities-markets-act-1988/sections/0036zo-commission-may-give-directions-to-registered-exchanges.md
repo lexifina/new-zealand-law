@@ -10,8 +10,9 @@
 
 - **(3)** For the avoidance of doubt, the Commission may not use its power to direct the registered exchange to amend the conduct rules or direct the registered exchange on the making of a determination on the conduct rules.
 
-- **(4)** The direction is subject to appeal only in accordance with Part 3 of the Securities Act 1978.
+- **(4)** The direction is subject to appeal only in accordance with section 69P of the Securities Act 1978.
 
 ## History
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36ZO(4): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).

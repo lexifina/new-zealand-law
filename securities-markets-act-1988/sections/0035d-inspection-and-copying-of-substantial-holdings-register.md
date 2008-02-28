@@ -1,3 +1,17 @@
 # Section 35D: Inspection and copying of substantial holdings register
 
-*[not-in-force]*
+- **(1)** The register required under section 35C must be kept open for inspection by any person.
+
+- **(2)** The register must be open for inspection between the hours of 9 am and 5 pm on each working day during the inspection period.
+
+- **(3)** In subsection (2), **inspection period** means the period commencing on the third working day after the day on which notice of intention to inspect is served on the public issuer by the person concerned and ending with the eighth working day after the day of service.
+
+- **(4)** A person may require a copy of, or extract from, a register to be sent to that person—
+
+  - **(a)** within 5 working days after the person has made a request in writing for the copy or extract; and
+
+  - **(b)** if the person has paid a reasonable copy and administration fee determined by the public issuer.
+
+## History
+
+- Section 35D: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).

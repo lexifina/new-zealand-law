@@ -6,10 +6,11 @@
 
   - **(b)** while he or she contravenes that subsection, not exercise or control the exercise of any voting rights that exceed the control limit.
 
-- **(2)** Every person who contravenes subsection (1)(a) commits an offence and is liable on summary conviction to a fine not exceeding $1,000 for each day or part of a day during which the contravention continues.
+- **(2)** Every person who contravenes subsection (1)(a) commits an offence (*see* section 43B for the maximum penalty of a $1,000 fine per day).
 
 - **(3)** An exercise of voting rights by or under the control of a person in contravention of subsection (1)(b) is of no effect, and must be disregarded by the person responsible for counting the votes concerned.
 
 ## History
 
 - Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36U(2): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).

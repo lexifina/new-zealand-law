@@ -1,7 +1,5 @@
 # Section 42ZF: Terms of other civil remedy orders
 
-*[not-in-force]*
-
 A civil remedy order under section 42ZE may—
 
 - **(a)** restrain the exercise of rights attaching to securities, or the exercise of relevant interests, or declare an exercise of those rights or relevant interests to be void and of no effect:
@@ -15,3 +13,7 @@ A civil remedy order under section 42ZE may—
 - **(e)** require securities to be forfeited and require the public issuer to cancel the forfeited securities:
 
 - **(f)** cancel an agreement for the acquisition or disposal of securities or relevant interests.
+
+## History
+
+- Section 42ZF: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
