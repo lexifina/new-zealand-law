@@ -1,6 +1,6 @@
 # Section 74: Defendant may oppose entry as judgment
 
-- **(1)** If the defendant wishes to oppose the application under section 73, the defendant must, within 15 working days after the date on which the defendant is served a copy of the application, apply to the District Court for an order that entry of the adjudicator's determination as a judgment be refused.
+- **(1)** If the defendant wishes to oppose the application under section 73, the defendant must, within 15 working days after the date on which the defendant is served a copy of the application, apply to the District Court for an order that entry of the adjudicator's determination as a judgment be refused.
 
 - **(2)** The application for an order referred to in subsection (1) may be made only on the following grounds:
 

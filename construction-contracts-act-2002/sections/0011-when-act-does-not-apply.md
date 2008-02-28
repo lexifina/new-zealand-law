@@ -10,8 +10,8 @@ This Act does not apply to—
 
   - **(ii)** provisions under which a party undertakes—
 
-  - **(A)** to lend money or to repay money lent; or
+    - **(A)** to lend money or to repay money lent; or
 
-  - **(B)** to guarantee payment of money owing or repayment of money lent; or
+    - **(B)** to guarantee payment of money owing or repayment of money lent; or
 
-  - **(C)** to provide an indemnity for construction work carried out under the construction contract.
+    - **(C)** to provide an indemnity for construction work carried out under the construction contract.

@@ -8,4 +8,4 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
 
   - **(i)** the time required by the relevant construction contract; or
 
-  - **(ii)** if the contract does not provide for the matter, 20 working days after the payment claim is served.
+  - **(ii)** if the contract does not provide for the matter, 20 working days after the payment claim is served.

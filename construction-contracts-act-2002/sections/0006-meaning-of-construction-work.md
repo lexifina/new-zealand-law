@@ -10,7 +10,7 @@
 
     - **(ii)** any canal, inland waterway, pipeline, reservoir, aqueduct, water main, well, or sewer:
 
-    - **(iii)** any electricity, water, gas, or telephone reti- culation:
+    - **(iii)** any electricity, water, gas, or telephone reticulation:
 
     - **(iv)** any telecommunication apparatus or industrial plant:
 

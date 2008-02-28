@@ -10,6 +10,8 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 2007, by section 127(2)(a) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting a member for an adjudicator. *See* sections 128 to 160 of that Act for the transitional provisions. *See* clause 2 Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).
-- Subsection (2) was amended, as from 1 April 2007, by section 127(2)(b) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting 2006 for 2002. *See* sections 128 to 160 of that Act for the transitional provisions. *See* clause 2 Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).
-- Subsection (2) was amended, as from 1 April 2007, by section 127(2)(c) Weathertight Homes Resolution Services Act 2006 (2006 No 84) by substituting or member for or adjudicator in each place where it appears. *See* sections 128 to 160 of that Act for the transitional provisions. *See* clause 2 Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).
+- Section 27(2): amended, on 1 April 2007, by section 127(2)(a) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 27(2): amended, on 1 April 2007, by section 127(2)(b) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 27(2): amended, on 1 April 2007, by section 127(2)(c) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 27(2)(a): amended, on 1 April 2007, by section 127(2)(c) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
+- Section 27(2)(b): amended, on 1 April 2007, by section 127(2)(c) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).

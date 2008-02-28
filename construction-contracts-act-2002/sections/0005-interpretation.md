@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 **commercial construction contract** means a contract for carrying out construction work in which none of the parties is a residential occupier of the premises that are the subject of the contract
 
-**construction contract** —
+**construction contract**—
 
 - **(a)** means a commercial construction contract or a residential construction contract; and
 
@@ -34,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **construction site** means the land on which the claimant has been carrying out construction work under the relevant construction contract
 
-**construction work or work** has the meaning set out in section 6
+**construction work** or **work** has the meaning set out in section 6
 
 **contract price**, in relation to a construction contract,—
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **dispute** means a dispute or difference that arises under a construction contract
 
-**dwellinghouse** —
+**dwellinghouse**—
 
 - **(a)** means any building that is occupied as a residence; and
 
@@ -72,7 +72,7 @@ In this Act, unless the context otherwise requires,—
 
 **nominating body** means a person (whether incorporated or not) who nominates adjudicators for the purposes of this Act
 
-**notice of adjudication** means the notice referred to in section 28
+**notice of adjudication** means the notice referred to in section 28
 
 **owner** means an owner of a construction site
 
@@ -92,7 +92,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** who seeks enforcement of the determination
 
-**progress payment** —
+**progress payment**—
 
 - **(a)** means a payment for construction work carried out under a construction contract that is in the nature of an instalment (whether or not of equal value) of the contract price for the contract (other than an amount that is, or is in the nature of, a deposit under the contract); and
 
@@ -114,10 +114,10 @@ In this Act, unless the context otherwise requires,—
 
 **working day** means a day of the week (irrespective of whether or not work is actually carried out on that day) other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
-- **(c)** for the purposes of sections 18, 22, 33, 35 to 37, 46, 59, 66, and 72, a day in the period commencing on 24 December in any year and ending with the close of 5 January in the following year; and
+- **(c)** for the purposes of sections 18, 22, 33, 35 to 37, 46, 59, 66, and 72, a day in the period commencing on 24 December in any year and ending with the close of 5 January in the following year; and
 
-- **(d)** for the purposes of sections 53, 74, and 75, a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year.
+- **(d)** for the purposes of sections 53, 74, and 75, a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year.

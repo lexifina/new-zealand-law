@@ -6,7 +6,7 @@
 
     - **(i)** a director of that body corporate; or
 
-    - **(ii)** a related body corporate of that body corporate (within the meaning of section 5(7) of the Securities Markets Act 1988); or
+    - **(ii)** a related body corporate of that body corporate (within the meaning of section 5B(2) of the Securities Markets Act 1988); or
 
     - **(iii)** a director of a related body corporate of that body corporate (within that same meaning); or
 
@@ -58,13 +58,16 @@
 
   **person** includes the trustees of a trust acting in that capacity.
 
-- **(3)** For the purposes of this section, a person has a control right if the person would have a relevant interest, under section 5 of the Securities Markets Act 1988, in the voting securities that confer that right,—
+- **(3)** For the purposes of this section, a person has a control right if the person would have a relevant interest, under sections 5 to 5B of the Securities Markets Act 1988, in the voting securities that confer that right,—
 
   - **(a)** if **voting security**, in relation to a body, meant a security of the body that confers a right to vote at meetings of members (whether or not there is any restriction or limitation on the number of votes that may be cast by, or on behalf of, the holder of the security); and includes a security that, in accordance with the terms of the security, is convertible into a security of that kind; and
 
-  - **(b)** if references in that section to a number or percentage of voting securities were a reference to the number or percentage of the votes conferred by those securities.
+  - **(b)** if references in those sections to a number or percentage of voting securities were a reference to the number or percentage of the votes conferred by those securities.
 
 ## History
 
-- Subsection (1)(b) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words civil union partner, de facto partner, after the word spouse,.
-- Subsection (1)(c) was repealed, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 7(1)(a)(ii): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 7(1)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 7(1)(c): repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 7(3): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 7(3)(b): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).

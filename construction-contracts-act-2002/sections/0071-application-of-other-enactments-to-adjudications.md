@@ -12,5 +12,4 @@
 
 ## History
 
-- Section 71(2)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Subsection (2)(a) was amended, as from 22 October 2003, by section 3 Construction Contracts Amendment Act 2003 (2003 No 66) by substituting the expression 32 for the expression 24.
+- Section 71(2)(a): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

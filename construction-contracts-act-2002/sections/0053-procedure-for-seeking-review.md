@@ -4,6 +4,6 @@
 
 - **(2)** The notice must be filed—
 
-  - **(a)** within 20 working days after the date of the determination to which the application for review relates; or
+  - **(a)** within 20 working days after the date of the determination to which the application for review relates; or
 
   - **(b)** within any further time that the District Court may allow on application made before or after the expiration of the period referred to in paragraph (a).

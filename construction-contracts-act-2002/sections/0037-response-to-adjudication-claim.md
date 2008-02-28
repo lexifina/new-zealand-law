@@ -2,7 +2,7 @@
 
 - **(1)** A respondent may serve on the adjudicator a written response to the adjudication claim—
 
-  - **(a)** within 5 working days after receiving that claim; or
+  - **(a)** within 5 working days after receiving that claim; or
 
   - **(b)** within any further time that the parties to the adjudication agree; or
 

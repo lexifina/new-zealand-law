@@ -2,7 +2,7 @@
 
 - **(1)** A claimant may take the actions set out in subsection (2) if either—
 
-  - **(a)** the claimant has not received any notice of acceptance from an adjudicator within 5 working days of the person referred to in section 33 receiving a request to act as an adjudicator; or
+  - **(a)** the claimant has not received any notice of acceptance from an adjudicator within 5 working days of the person referred to in section 33 receiving a request to act as an adjudicator; or
 
   - **(b)** an adjudicator who accepts an adjudication—
 
