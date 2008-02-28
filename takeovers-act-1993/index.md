@@ -217,10 +217,10 @@
 
 *False or misleading statement or information*
 
-- [Section 44B: False or misleading statement or information](sections/0044b-false-or-misleading-statement-or-information.md) *(repealed)*
-- [Section 44C: Criminal liability for false or misleading statement or information](sections/0044c-criminal-liability-for-false-or-misleading-statement-or-information.md) *(repealed)*
-- [Section 44D: Exception for disclosure by investment advisers or brokers](sections/0044d-exception-for-disclosure-by-investment-advisers-or-brokers.md) *(repealed)*
-- [Section 44E: Fair Trading Act 1986 excluded](sections/0044e-fair-trading-act-1986-excluded.md) *(repealed)*
+- [Section 44B: False or misleading statement or information](sections/0044b-false-or-misleading-statement-or-information.md)
+- [Section 44C: Criminal liability for false or misleading statement or information](sections/0044c-criminal-liability-for-false-or-misleading-statement-or-information.md)
+- [Section 44D: Exception for disclosure by investment advisers or brokers](sections/0044d-exception-for-disclosure-by-investment-advisers-or-brokers.md)
+- [Section 44E: Fair Trading Act 1986 excluded](sections/0044e-fair-trading-act-1986-excluded.md)
 
 #### Subpart 4: Other Court orders
 

@@ -1,7 +1,19 @@
 # Section 44B: False or misleading statement or information
 
-*[not-in-force]*
+- **(1)** A person must not make a statement or disseminate information, in relation to any transaction or event regulated by the takeovers code or incidental or preliminary to a transaction or event that is or is likely to be regulated by the takeovers code, if—
+
+  - **(a)** a material aspect of the statement or information is false or the statement or information is materially misleading; and
+
+  - **(b)** the statement or information is likely to—
+
+    - **(i)** induce a person to trade, or hold, the securities of a specified company; or
+
+    - **(ii)** have the effect of increasing, reducing, maintaining, or stabilising the price for trading in those securities; or
+
+    - **(iii)** induce a person to vote for, or to vote against, a transaction that is or is likely to be regulated by the takeovers code, or to abstain from voting in respect of that transaction.
+
+- **(2)** In this section, **trade** means to acquire or dispose of securities.
 
 ## History
 
-- Subpart 3 (comprising sections 44-44E) was inserted by section 24 Takeovers Amendment Act 2006 (2006 No 48).
+- Section 44B: inserted, on 29 February 2008, by section 24 of the Takeovers Amendment Act 2006 (2006 No 48).
