@@ -1,0 +1,37 @@
+# Section 74: Records of limited partnership
+
+- **(1)** A limited partnership must keep the following records at its registered office:
+
+  - **(a)** the partnership agreement and all amendments to it:
+
+  - **(b)** minutes of all meetings and resolutions of the partners within the last 7 years:
+
+  - **(c)** a list of the names and last known business, residential, or mailing addresses of each current partner and of each person who has ceased to be a partner within the last 7 years:
+
+  - **(d)** the capital accounts of each current and former partner for—
+
+    - **(i)** the last 7 completed accounting periods of the limited partnership; or
+
+    - **(ii)** if 7 completed accounting periods have not elapsed since the limited partnership was first registered, the completed accounting periods since registration:
+
+  - **(e)** accounting records that—
+
+    - **(i)** correctly record and explain the limited partnership’s transactions; and
+
+    - **(ii)** at any time enable the financial position of the limited partnership to be determined with reasonable accuracy:
+
+  - **(f)** the limited partnership’s financial statements prepared in accordance with section 75 for—
+
+    - **(i)** the last 7 completed accounting periods of the limited partnership; or
+
+    - **(ii)** if 7 completed accounting periods have not elapsed since the limited partnership was first registered, the completed accounting periods since registration.
+
+- **(2)** The references in subsection (1)(b) and (c) to 7 years and the references in subsection (1)(d) and (f) to 7 completed accounting periods include any lesser period that the Registrar may approve by notice in writing to the limited partnership.
+
+- **(3)** The documents in subsection (1) must, subject to the partnership agreement, be available for inspection by any partner during ordinary business hours.
+
+- **(4)** If the limited partnership fails to comply with the requirements of this section,—
+
+  - **(a)** the limited partnership commits an offence and is liable on summary conviction to a fine not exceeding $10,000; and
+
+  - **(b)** each general partner commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
