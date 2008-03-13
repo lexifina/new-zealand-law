@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 9: substituted, on 20 December 2007, by section 6 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 9: substituted, on 20 December 2007, by section 6 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).

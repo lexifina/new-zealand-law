@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 69A was inserted, as from 7 December 2004, by section 5 Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 69A: inserted, on 7 December 2004, by section 5 of the Broadcasting Amendment Act 2004 (2004 No 100).

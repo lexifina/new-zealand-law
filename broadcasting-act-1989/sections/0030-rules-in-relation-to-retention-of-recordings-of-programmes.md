@@ -8,9 +8,10 @@
 
 - **(4)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who fails to comply with any rules made under this section.
 
-- **(5)** Rules made under this section shall be deemed to be regulations for the purposes of the Regulations Act 1936.
+- **(5)** Rules made under this section shall be deemed to be regulations for the purposes of the Regulations (Disallowance) Act 1989.
 
 ## History
 
-- Subsection (1) was substituted, as from 1 July 2000, by section 5(1) Broadcasting Amendment Act 2000 (2000 No 3).
-- Subsection (3) was substituted, as from 1 July 2000, by section 5(2) Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 30(1): substituted, on 1 July 2000, by section 5(1) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 30(3): substituted, on 1 July 2000, by section 5(2) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 30(5): amended, on 19 December 1989, pursuant to section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

@@ -14,7 +14,7 @@
 
 ### Part 2: Complaints
 
-> This heading was inserted, as from 28 August 1990, by section 4 Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
+> Heading: inserted, on 28 August 1990, by section 4 of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
 - [Section 5: Principles](sections/0005-principles.md)
 - [Section 6: Formal complaints about programmes](sections/0006-formal-complaints-about-programmes.md)
@@ -90,10 +90,10 @@
 
 ### Part 4A: Te Reo Whakapuaki Irirangi
 
-> Part 4A (comprising sections 53A to 53R) was inserted, as from 1 July 1993, by section 8 Broadcasting Amendment Act 1993 (1993 No 69).
+> Part 4A: inserted, on 1 July 1993, by section 8 of the Broadcasting Amendment Act 1993 (1993 No 69).
 
 - [Section 53A: Establishment of Te Reo Whakapuaki Irirangi](sections/0053a-establishment-of-te-reo-whakapuaki-irirangi.md)
-- [Section 53B: Function of Te Reo Whakapuaki Irirangi](sections/0053b-function-of-te-reo-whakapuaki-irirangi.md)
+- [Section 53B: Functions of Te Reo Whakapuaki Irirangi](sections/0053b-functions-of-te-reo-whakapuaki-irirangi.md)
 - [Section 53C: Consultation](sections/0053c-consultation.md)
 - [Section 53D: Powers of Te Reo Whakapuaki Irirangi](sections/0053d-powers-of-te-reo-whakapuaki-irirangi.md) *(repealed)*
 - [Section 53E: Matters to be taken into account in relation to funding proposals](sections/0053e-matters-to-be-taken-into-account-in-relation-to-funding-proposals.md)
@@ -114,6 +114,8 @@
 
 ### Part 5: Restrictions on broadcasting by overseas persons
 
+> Part 5: repealed, on 7 May 1991, by section 2(1) of the Broadcasting Amendment Act 1991 (1991 No 21).
+
 - [Section 54: Interpretation](sections/0054-interpretation.md) *(repealed)*
 - [Section 55: Shareholding interests](sections/0055-shareholding-interests.md) *(repealed)*
 - [Section 56: Control of voting rights](sections/0056-control-of-voting-rights.md) *(repealed)*
@@ -128,23 +130,26 @@
 - [Section 65: Special provision in respect of ownership by life insurance company of shareholding interest in company that broadcasts programmes](sections/0065-special-provision-in-respect-of-ownership-by-life-insurance-company-of.md) *(repealed)*
 - [Section 66: Offence](sections/0066-offence.md) *(repealed)*
 - [Section 67: Exception in relation to broadcasting outside New Zealand](sections/0067-exception-in-relation-to-broadcasting-outside-new-zealand.md) *(repealed)*
-- [Section 68: Exception in respect of shareholding interests held immediately before 17 May 1989](sections/0068-exception-in-respect-of-shareholding-interests-held-immediately-before.md) *(repealed)*
+- [Section 68: Exception in respect of shareholding interests held immediately before 17 May 1989](sections/0068-exception-in-respect-of-shareholding-interests-held-immediately-before.md) *(repealed)*
 
 ### Part 6: Parliamentary election programmes
 
-> Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section 8 Broadcasting Amendment Act (No 2) 1990 (1990 No 103). Note: there is no section 78 in the new provisions.
+> Part 6: substituted, on 28 August 1990, by section 8 of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 
 - [Section 69: Interpretation](sections/0069-interpretation.md)
 - [Section 69A: Limited application of this Part to by-elections](sections/0069a-limited-application-of-this-part-to-by-elections.md)
 - [Section 70: Prohibition on paid election programmes](sections/0070-prohibition-on-paid-election-programmes.md)
 - [Section 70A: Obligation of political parties to give notice to Electoral Commission](sections/0070a-obligation-of-political-parties-to-give-notice-to-electoral-commission.md)
 - [Section 70B: Time by which notice must be given](sections/0070b-time-by-which-notice-must-be-given.md)
-- [Section 70C: Contents of notice](sections/0070c-contents-of-notice.md)
+- [Section 70C: Particulars of notice](sections/0070c-particulars-of-notice.md)
 - [Section 70D: Persons deemed to be candidates](sections/0070d-persons-deemed-to-be-candidates.md) *(repealed)*
 - [Section 71: Opening addresses and closing addresses to be broadcast free](sections/0071-opening-addresses-and-closing-addresses-to-be-broadcast-free.md)
 - [Section 71A: Electoral Commission to ascertain time available for opening addresses and closing addresses](sections/0071a-electoral-commission-to-ascertain-time-available-for-opening-addresses.md)
 - [Section 72: Electoral Commission to refer statements to political parties](sections/0072-electoral-commission-to-refer-statements-to-political-parties.md)
+- [Section 72A: Limits on amount of time](sections/0072a-limits-on-amount-of-time.md) *(repealed)*
+- [Section 72B: Radio election programmes confined to broadcasting stations that broadcast advertising programmes](sections/0072b-radio-election-programmes-confined-to-broadcasting-stations-that-broad.md) *(repealed)*
 - [Section 73: Allocation of time to political parties](sections/0073-allocation-of-time-to-political-parties.md)
+- [Section 73A: Obligation of political parties to give notice to Authority](sections/0073a-obligation-of-political-parties-to-give-notice-to-authority.md) *(repealed)*
 - [Section 74: Amount of public money to be allocated to political parties](sections/0074-amount-of-public-money-to-be-allocated-to-political-parties.md)
 - [Section 74A: Allocation of money to political parties](sections/0074a-allocation-of-money-to-political-parties.md)
 - [Section 74B: Application and payment of allocation](sections/0074b-application-and-payment-of-allocation.md)
@@ -157,6 +162,7 @@
 - [Section 76D: Modifications to application of this Part if section 76C applies](sections/0076d-modifications-to-application-of-this-part-if-section-76c-applies.md)
 - [Section 77: Broadcasting of opening addresses and closing addresses](sections/0077-broadcasting-of-opening-addresses-and-closing-addresses.md)
 - [Section 77A: Opening addresses and closing addresses](sections/0077a-opening-addresses-and-closing-addresses.md)
+- [Section 77B: Duration of television programmes](sections/0077b-duration-of-television-programmes.md) *(repealed)*
 - [Section 78: Simulcasting of free-to-air television programmes](sections/0078-simulcasting-of-free-to-air-television-programmes.md) *(repealed)*
 - [Section 79: Programme standards in relation to election programmes](sections/0079-programme-standards-in-relation-to-election-programmes.md)
 - [Section 79A: Hours during which election programmes prohibited](sections/0079a-hours-during-which-election-programmes-prohibited.md)
@@ -174,22 +180,22 @@
 - [Section 84: Amendment to State-Owned Enterprises Amendment Act 1987](sections/0084-amendment-to-state-owned-enterprises-amendment-act-1987.md)
 - [Section 85: Amendment to State-Owned Enterprises Act 1986](sections/0085-amendment-to-state-owned-enterprises-act-1986.md) *(repealed)*
 - [Section 86: Amendment to Telecommunications Act 1987](sections/0086-amendment-to-telecommunications-act-1987.md)
-- [Section 87: Amendment to State-Owned Enterprises Amendment Act (No 4) 1988](sections/0087-amendment-to-state-owned-enterprises-amendment-act-no-4-1988.md)
+- [Section 87: Amendment to State-Owned Enterprises Amendment Act (No 4) 1988](sections/0087-amendment-to-state-owned-enterprises-amendment-act-no-4-1988.md)
 - [Section 88: Consequential amendments](sections/0088-consequential-amendments.md)
 - [Section 89: Repeals and savings](sections/0089-repeals-and-savings.md)
 - [Section 90: Revocations](sections/0090-revocations.md)
 - [Section 91: Savings and transitional provisions in relation to public broadcasting fee](sections/0091-savings-and-transitional-provisions-in-relation-to-public-broadcasting.md) *(repealed)*
-- [Section 92: Transitional provision in relation to broadcasting station levies](sections/0092-transitional-provision-in-relation-to-broadcasting-station-levies.md)
-- [Section 93: Transitional provisions in relation to Broadcasting Tribunal](sections/0093-transitional-provisions-in-relation-to-broadcasting-tribunal.md)
-- [Section 94: Transitional provisions in relation to appeals under Broadcasting Act 1976](sections/0094-transitional-provisions-in-relation-to-appeals-under-broadcasting-act.md)
-- [Section 95: Transitional provision in relation to radio apparatus licences](sections/0095-transitional-provision-in-relation-to-radio-apparatus-licences.md)
-- [Section 96: Final Report of Broadcasting Tribunal](sections/0096-final-report-of-broadcasting-tribunal.md)
+- [Section 92: Transitional provision in relation to broadcasting station levies](sections/0092-transitional-provision-in-relation-to-broadcasting-station-levies.md) *(repealed)*
+- [Section 93: Transitional provisions in relation to Broadcasting Tribunal](sections/0093-transitional-provisions-in-relation-to-broadcasting-tribunal.md) *(repealed)*
+- [Section 94: Transitional provisions in relation to appeals under Broadcasting Act 1976](sections/0094-transitional-provisions-in-relation-to-appeals-under-broadcasting-act.md) *(repealed)*
+- [Section 95: Transitional provision in relation to radio apparatus licences](sections/0095-transitional-provision-in-relation-to-radio-apparatus-licences.md) *(repealed)*
+- [Section 96: Final Report of Broadcasting Tribunal](sections/0096-final-report-of-broadcasting-tribunal.md) *(repealed)*
 - [Section 97: Transitional provision relating to funding of New Zealand Symphony Orchestra Limited](sections/0097-transitional-provision-relating-to-funding-of-new-zealand-symphony-orc.md) *(repealed)*
 - [Section 98: Transitional provision in relation to restrictions on broadcasting by overseas persons](sections/0098-transitional-provision-in-relation-to-restrictions-on-broadcasting-by.md)
 
 ### Schedules
 
-- [Schedule 1: Provisions applying in respect of Broadcasting Standards Authority and Broadcasting Commission](schedules/0001-provisions-applying-in-respect-of-broadcasting-standards-authority-and.md)
+- [Schedule 1: Provisions applying in respect of Broadcasting Standards Authority and Broadcasting Commission](schedules/0001-provisions-applying-in-respect-of-broadcasting-standards-authority-and/index.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md) *(repealed)*
 - [Schedule 3: Repeals](schedules/0003-repeals.md)
 - [Schedule 4: Regulations and orders revoked](schedules/0004-regulations-and-orders-revoked.md)

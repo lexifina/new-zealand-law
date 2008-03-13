@@ -6,6 +6,5 @@
 
 ## History
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section 8 Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section 19 Broadcasting Amendment Act 1996 (1996 No 53). *See* section 24 of that Act as to the transitional provisions.
-- Subsection (1) was amended, as from 7 December 2004, by section 16 Broadcasting Amendment Act 2004 (2004 No 100) by omitting the words , whether by way of a reply under section 71A of this Act or otherwise,.
+- Section 79B: substituted, on 1 July 1996, by section 19 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 79B(1): amended, on 7 December 2004, by section 16 of the Broadcasting Amendment Act 2004 (2004 No 100).

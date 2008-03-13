@@ -18,7 +18,4 @@
 
 ## History
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section 8 Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
-- Section 79C was amended, as from 8 July 1993, by section 19 Broadcasting Amendment Act 1993 (1993 No 69) by substituting the expression 10 for the expression 5.
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section 19 Broadcasting Amendment Act 1996 (1996 No 53). *See* section 24 of that Act as to the transitional provisions.
-- Section 79C was substituted, as from 7 December 2004, by section 17 Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 79C: substituted, on 7 December 2004, by section 17 of the Broadcasting Amendment Act 2004 (2004 No 100).

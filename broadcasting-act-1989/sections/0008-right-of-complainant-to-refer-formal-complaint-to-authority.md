@@ -42,18 +42,18 @@
 
   - **(b)** stating the reasons why the broadcaster will be unable to do so; and
 
-  - **(c)** stating that the broadcaster will tell the complainant about its decision or action on the complaint within 40 working days after the broadcaster received the complaint.
+  - **(c)** stating that the broadcaster will tell the complainant about its decision or action on the complaint within 40 working days after the broadcaster received the complaint.
 
 - **(2)** Subsections (1) to (1D) shall apply in respect of a complaint about an advertising programme only where neither the broadcaster nor the advertiser recognise, in relation to that complaint, the jurisdiction of the Advertising Standards Complaints Board (a board appointed by the Advertising Standards Authority Incorporated).
 
-- **(3)** Except as provided in subsection (2) of this section, nothing in this section entitles a complainant to refer a complaint about an advertising programme to the Authority.
+- **(3)** Except as provided in subsection (2), nothing in this section entitles a complainant to refer a complaint about an advertising programme to the Authority.
 
 ## History
 
-- Section 8 was substituted, as from 1 July 1993, by section 4(1) Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 8(1): substituted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 8(1A): substituted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 8(1B): inserted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 8(1C): inserted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 8(1D): inserted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
-- Section 8(2): amended, on 20 December 2007, by section 5(2) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8: substituted, on 1 July 1993, by section 4(1) of the Broadcasting Amendment Act 1993 (1993 No 69).
+- Section 8(1): substituted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(1A): substituted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(1B): inserted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(1C): inserted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(1D): inserted, on 20 December 2007, by section 5(1) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
+- Section 8(2): amended, on 20 December 2007, by section 5(2) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).

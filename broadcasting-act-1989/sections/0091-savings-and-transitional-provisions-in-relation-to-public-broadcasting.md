@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 91 was repealed, as from 1 July 2000, by section 11(j) Broadcasting Amendment Act 1999 (1999 No 63).
+- Section 91: repealed, on 1 July 2000, by section 11(j) of the Broadcasting Amendment Act 1999 (1999 No 63).

@@ -1,6 +1,6 @@
 # Section 77A: Opening addresses and closing addresses
 
-- **(1)** Opening addresses and closing addresses for which time has been allocated to political parties under section 73 must be broadcast between 7 pm and 9 pm.
+- **(1)** Opening addresses and closing addresses for which time has been allocated to political parties under section 73 must be broadcast between 7 pm and 9 pm.
 
 - **(2)** All closing addresses must be broadcast on the same night in the last week of the election period.
 
@@ -32,7 +32,4 @@
 
 ## History
 
-- Part 6 (comprising sections 69 to 80) was substituted, as from 28 August 1990, by section 8 Broadcasting Amendment Act (No 2) 1990 (1990 No 103). The amending authority did not insert a new section 78.
-- Section 77A was substituted, as from 8 July 1993, by section 18 Broadcasting Amendment Act 1993 (1993 No 69).
-- Sections 77 to 80 were substituted, as from 1 July 1996, by section 19 Broadcasting Amendment Act 1996 (1996 No 53). *See* section 24 of that Act as to the transitional provisions.
-- Sections 77 and 77A were substituted, as from 7 December 2004, by section 15 Broadcasting Amendment Act 2004 (2004 No 100).
+- Section 77A: substituted, on 7 December 2004, by section 15 of the Broadcasting Amendment Act 2004 (2004 No 100).
