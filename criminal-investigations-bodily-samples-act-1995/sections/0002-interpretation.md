@@ -210,6 +210,8 @@
 
   **Venous sample** means a sample of venous blood taken in accordance with normal medical procedures.
 
+  **video record** has the same meaning as in section 4 of the Evidence Act 2006
+
 - **(2)** For the purposes of this Act, 2 offences are related to one another if the elements of the 2 offences comprise substantially the same act or omission.
 
 - **(3)**
@@ -218,3 +220,4 @@
 
 - Section 2(1) *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - home detention: this definition was inserted, as from 15 April 2004, by section 5(6) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 2(1) *video record*: inserted, on 27 March 2008, by section 4 of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
