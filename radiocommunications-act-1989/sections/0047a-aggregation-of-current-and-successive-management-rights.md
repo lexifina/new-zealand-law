@@ -14,7 +14,7 @@
 
     - **(iii)** the same adjacent frequencies emission limits; and
 
-    - **(iv)** spectrum licences relating to the same range of frequencies, with the same conditions applying to those spectrum licences; and
+    - **(iv)** the same conditions applying to spectrum licences created in relation to those records; and
 
   - **(d)** the commencement date of the record of management rights relating to the successive management rights is no more than 1 day after the expiry date applying to the record of management rights relating to the current management rights.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Sections 47A and 47B were inserted, as from 31 October 2006, by section 21 Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 47A(1)(c)(iv): substituted, on 27 March 2008, by section 4 of the Radiocommunications Amendment Act 2008 (2008 No 16).
