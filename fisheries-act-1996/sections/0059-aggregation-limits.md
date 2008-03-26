@@ -60,7 +60,7 @@
 
   - **(c)** any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004:
 
-  - **(d)** any person who would be an associated person under the test provided in section OD 7 of the Income Tax Act 2004, except that paragraph (e) of the definition of **market value circumstance** in section OB 1 of that Act does not apply:
+  - **(d)** any person who would be an associated person under the test provided in section OD 7 of the Income Tax Act 2004, except that paragraph (e) of the definition of “market value circumstance” in section OB 1 of that Act does not apply:
 
   - **(e)** any beneficiary or trustee of any trust of which the person is a trustee or beneficiary.
 

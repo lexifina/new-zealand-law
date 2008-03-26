@@ -36,7 +36,7 @@
 
 - **(3)** Within 10 working days after the date specified in subsection (2)(e), the chief executive must publicly notify—
 
-  - **(a)** that provisional catch history has been allocated for the stock; and
+  - **(a)** that eligibility for provisional catch history for the stock has been determined and notified under subsection (2); and
 
   - **(b)** the location where information on the criteria of eligibility for an allocation of provisional catch history and quota can be found; and
 
@@ -79,6 +79,7 @@
 - Subsection (3) was amended, as from 23 June 1998, by section 10(2) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by substituting the words and the notice under this subsection must be published a second time at least 10 working days but not more than 20 working days after the date of its first public notification. for the words within 10 working days after the date specified in the notice under subsection (2)(e) of this section, and the notice under this section shall be published a second time not less than 10 working days but not more than 20 working days after the date of that first public notification.
 - Subsection (3)(c) was amended, as from 1 October 2001, by section 5 Fisheries Amendment Act 2001 (2001 No 65) by substituting the expression subsection (2)(ea) for the expression subsection (2)(e).
 - Subsection (3) was substituted, as from 1 October 2004, by section 14(2) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
+- Section 35(3)(a): substituted, on 27 March 2008, by section 6 of the Fisheries Amendment Act 2008 (2008 No 11).
 - Subsection (4)(b) was amended, as from 1 October 2004, by section 14(3) Fisheries Amendment Act (No 3) 2004 (2004 No 76) by omitting the words If paragraph (b) or paragraph (c) of section 33 of this Act applies,. *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
 - Subsection (6) was amended, as from 23 June 1998, by section 10(3) Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67) by inserting the words (excluding provisional catch history held or likely to be held by the Crown).
 - Subsection (6) was substituted, as from 1 July 2000, by section 6 Fisheries Amendment Act 2000 (2000 No 20).

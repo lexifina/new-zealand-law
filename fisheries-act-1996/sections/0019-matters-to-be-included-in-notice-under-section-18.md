@@ -34,7 +34,7 @@
 
   - **(c)** Any amendment to a notice under section 18 of this Act that involves a minor or technical correction only.
 
-- **(5A)** Without limiting subsection (5)(c), the Minister may amend a declaration under section 18 at any time before the allocation of provisional catch history under section 36 or section 41, if the declaration was made on the basis of incorrect or misleading information, or as a result of a mistake.
+- **(5A)** Without limiting subsection (5)(c), the Minister may amend a declaration under section 18 at any time before the allocation of provisional catch history under section 36, if the declaration was made on the basis of incorrect or misleading information, or as a result of a mistake.
 
 - **(6)** A provision in a regulation made under this Act, or in a notice given under section 15 or section 16 or a regulation made under section 186(2)(b) of this Act, shall not be construed as altering a quota management area merely because it prohibits, limits, or restricts fishing in the quota management area.
 
@@ -49,6 +49,7 @@
 - Subsection (4) was amended, as from 1 May 2001, by section 9(2) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by substituting the words subsections (5), (5A), and (6) for the words subsections (5) and (6) of this section. *See* clause 3(1)(a) Fisheries Act Commencement Order 2001 (SR 2001/38).
 - Subsection (5)(b) was amended, as from 1 May 2001, by section 9(3) Fisheries Act 1996 Amendment Act 1999 (1999 No 101) by omitting the words of a quota management area. *See* clause 3(1)(a) Fisheries Act Commencement Order 2001 (SR 2001/38).
 - Subsection (5A) was inserted, as from 1 May 2001, by section 9(4) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(1)(a) Fisheries Act Commencement Order 2001 (SR 2001/38).
+- Section 19(5A): amended, on 27 March 2008, by section 5 of the Fisheries Amendment Act 2008 (2008 No 11).
 - Subsection (7) was substituted, as from 1 May 2001, by section 9(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(1)(a) Fisheries Act Commencement Order 2001 (SR 2001/38).
 - Subsection (8) was inserted, as from 1 May 2001, by section 9(5) Fisheries Act 1996 Amendment Act 1999 (1999 No 101). *See* clause 3(1)(a) Fisheries Act Commencement Order 2001 (SR 2001/38).
 - Subsection (8) was repealed, as from 1 October 2004, by section 6(2) Fisheries Amendment Act (No 3) 2004 (2004 No 76). *See* section 67 of that Act as to the retention of individual catch entitlement provisions for certain seaweeds.
