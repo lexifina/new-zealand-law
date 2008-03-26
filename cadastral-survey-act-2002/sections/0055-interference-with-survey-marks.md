@@ -26,6 +26,6 @@
 
 ## History
 
-- The heading to section 55 was amended, as from 15 December 2005, by section 5(1) Cadastral Survey Amendment Act 2005 (2005 No 92) by omitting the word cadastral.
-- Subsection (3) was amended, as from 15 December 2005, by section 5(2) Cadastral Survey Amendment Act 2005 (2005 No 92) by substituting the words survey mark for the words cadastral survey mark.
-- Section (6)(a) was amended, as from 15 December 2005, by section 5(3) Cadastral Survey Amendment Act 2005 (2005 No 92) by omitting the word cadastral.
+- Section 55 heading: amended, on 15 December 2005, by section 5(1) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 55(3): amended, on 15 December 2005, by section 5(2) of the Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 55(6)(a): amended, on 15 December 2005, by section 5(3) of the Cadastral Survey Amendment Act 2005 (2005 No 92).

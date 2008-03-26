@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 15 December 2005, by section 3 Cadastral Survey Amendment Act 2005 (2005 No 92).
+- Section 8(4): substituted, on 15 December 2005, by section 3 of the Cadastral Survey Amendment Act 2005 (2005 No 92).

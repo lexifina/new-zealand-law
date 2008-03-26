@@ -1,10 +1,10 @@
-# Schedule 1: Further provisions applying to board
+# Schedule 1: Further provisions applying to Board
 
 *Made under s 14*
 
 ## 1: Term of appointment
 
-- **(1)** A member of the Board appointed by the Minister holds office for the term, not exceeding 3 years, specified in his or her notice of appointment.
+- **(1)** A member of the Board appointed by the Minister holds office for the term, not exceeding 3 years, specified in his or her notice of appointment.
 
 - **(2)** A member of the Board appointed by the Minister may be reappointed to the Board.
 
@@ -48,15 +48,15 @@
 
 - **(8)** The chairperson must preside at all meetings of the Board at which he or she is present.
 
-- **(9)** In the absence of the chairperson from any meeting of the Board, the members present must elect 1 of their number to preside at the meeting, and the member presiding has all the powers of the chairperson for the purposes of the meeting.
+- **(9)** In the absence of the chairperson from any meeting of the Board, the members present must elect one of their number to preside at the meeting, and the member presiding has all the powers of the chairperson for the purposes of the meeting.
 
 - **(10)** Subject to this Act and any regulations made under this Act, the Board may regulate its procedure as it thinks fit.
 
 ## 4: Substitute for members
 
-- **(1)** The Minister may appoint, for a term not exceeding 3 years, 1 licensed cadastral surveyor as a substitute member of the Board, who is entitled, in the absence from any meeting of the Board of a member appointed under section 13(2)(a) or (b), to attend the meeting in his or her place.
+- **(1)** The Minister may appoint, for a term not exceeding 3 years, 1 licensed cadastral surveyor as a substitute member of the Board, who is entitled, in the absence from any meeting of the Board of a member appointed under section 13(2)(a) or (b), to attend the meeting in his or her place.
 
-- **(2)** The Minister may appoint, for a term not exceeding 3 years, a suitably qualified person as a substitute member of the Board, who is entitled, in the absence from any meeting of the Board of a member appointed under section 13(2)(c), to attend the meeting in his or her place.
+- **(2)** The Minister may appoint, for a term not exceeding 3 years, a suitably qualified person as a substitute member of the Board, who is entitled, in the absence from any meeting of the Board of a member appointed under section 13(2)(c), to attend the meeting in his or her place.
 
 - **(3)** A person appointed under this clause who attends a meeting of the Board is to be treated for the purposes of this Act as a member of the Board, except that he or she must not act as chairperson of the Board.
 

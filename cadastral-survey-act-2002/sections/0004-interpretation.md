@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** interests in or over land
 
-**licensed cadastral surveyor or cadastral surveyor** means a person—
+**licensed cadastral surveyor** or **cadastral surveyor** means a person—
 
 - **(a)** licensed as a cadastral surveyor under Part 3; or
 

@@ -4,6 +4,8 @@
 
 - **(2)** The Minister must not make a recommendation under subsection (1) unless the Minister has consulted the body or bodies representing cadastral surveyors.
 
+- **(2A)** A cadastral surveyor must comply with regulations made under subsection (1) unless the chief executive has determined that it is impractical or unreasonable to provide or receive a cadastral survey dataset, or specified parts or classes of cadastral survey datasets, as digital cadastral survey datasets for the purposes of subsection (1).
+
 - **(3)** The Governor-General may, by Order in Council, make regulations prescribing—
 
   - **(a)** the matters in respect of which fees or charges are payable for—
@@ -27,3 +29,7 @@
   - **(a)** continue in force as if they had been made under subsection (3); and
 
   - **(b)** may be amended or revoked as if they had been made under subsection (3).
+
+## History
+
+- Section 48(2A): inserted, on 27 March 2008, by section 6 of the Cadastral Survey Amendment Act 2008 (2008 No 7).

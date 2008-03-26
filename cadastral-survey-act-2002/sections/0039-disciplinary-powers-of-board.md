@@ -10,9 +10,9 @@
 
   - **(a)** order that the cadastral surveyor's licence be cancelled and the name of the cadastral surveyor be removed from the register:
 
-  - **(b)** order that the cadastral surveyor's licence, and his or her entitlement to obtain a renewal of the licence, be suspended for a period not exceeding 3 years:
+  - **(b)** order that the cadastral surveyor's licence, and his or her entitlement to obtain a renewal of the licence, be suspended for a period not exceeding 3 years:
 
-  - **(c)** order that the cadastral surveyor may, for a period not exceeding 3 years, practise but only subject to any conditions as to employment, supervision, relevant training or education, or otherwise that the Board may specify in the order.
+  - **(c)** order that the cadastral surveyor may, for a period not exceeding 3 years, practise but only subject to any conditions as to employment, supervision, relevant training or education, or otherwise that the Board may specify in the order.
 
 - **(3)** The Board may order the cadastral surveyor concerned to pay any costs and expenses of, and incidental to, the hearing or any investigation conducted under section 35 in relation to a complaint forming the subject of any hearing, including the costs of any field inspections undertaken for the purpose of testing the accuracy of any cadastral survey and the costs of remedying any defect in any such cadastral survey.
 
@@ -22,6 +22,6 @@
 
 - **(6)** In an order under this section directing the name of any person to be removed from the register, or in any subsequent order of the Board, the Board may fix a time after which the person whose name has been removed may apply for a licence.
 
-- **(7)** The Board, on hearing the application, may order that the name of the applicant be restored to the register, and may order that the person may, for a period not exceeding 3 years, practise but only subject to any conditions as to employment, supervision, or otherwise that the Board may specify in the order.
+- **(7)** The Board, on hearing the application, may order that the name of the applicant be restored to the register, and may order that the person may, for a period not exceeding 3 years, practise but only subject to any conditions as to employment, supervision, or otherwise that the Board may specify in the order.
 
 - **(8)** All costs and expenses payable, under this section are recoverable as debts due to the Board.

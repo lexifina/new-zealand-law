@@ -6,7 +6,7 @@
 
   - **(b)** had applied to the Survey Board of New Zealand to sit the examinations.
 
-- **(2)** The person may continue to sit the examinations and to complete, before 30 June 2003, the other requirements for a certificate of competency under the Surveyors Professional Regulations 1977.
+- **(2)** The person may continue to sit the examinations and to complete, before 30 June 2003, the other requirements for a certificate of competency under the Surveyors Professional Regulations 1977.
 
 - **(3)** The members of the Survey Board of New Zealand holding office at the commencement of this Act must—
 

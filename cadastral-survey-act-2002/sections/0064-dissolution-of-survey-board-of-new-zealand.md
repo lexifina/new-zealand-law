@@ -1,4 +1,4 @@
-# Section 64: Dissolution of survey board of New Zealand
+# Section 64: Dissolution of Survey Board of New Zealand
 
 - **(1)** In this section,—
 

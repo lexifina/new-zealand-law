@@ -40,4 +40,4 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 15 December 2005, by section 4 Cadastral Survey Amendment Act 2005 (2005 No 92) by substituting the words survey marks for the words cadastral survey marks.
+- Section 49(1)(a): amended, on 15 December 2005, by section 4 of the Cadastral Survey Amendment Act 2005 (2005 No 92).

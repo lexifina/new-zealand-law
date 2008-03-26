@@ -2,19 +2,19 @@
 
 *Made under s 68(2), (3)*
 
-### 1: Enactments repealed
+### Part 1: Enactments repealed
 
 ### Crown Minerals Act 1991 (1991 No 70)
 
-Repeal so much of Schedule 3 as relates to the Survey Act 1986.
+*Amendment(s) incorporated in the Act(s)*.
 
 ### Survey Act 1986 (1986 No 123)
 
 ### Trustee Amendment Act 1988 (1988 No 119)
 
-Repeal so much of Schedule 2 as relates to the Survey Act 1986.
+*Amendment(s) incorporated in the Act(s)*.
 
-### 2: Regulations revoked
+### Part 2: Regulations revoked
 
 ### Survey Regulations 1998 (SR 1998/441)
 

@@ -58,7 +58,7 @@
 
 ### Part 4: Discipline
 
-- [Section 34: Professional Misconduct](sections/0034-professional-misconduct.md)
+- [Section 34: Interpretation](sections/0034-interpretation.md)
 - [Section 35: Complaints of professional misconduct](sections/0035-complaints-of-professional-misconduct.md)
 - [Section 36: Vexatious or trivial complaints](sections/0036-vexatious-or-trivial-complaints.md)
 - [Section 37: Procedure if Board accepts complaint](sections/0037-procedure-if-board-accepts-complaint.md)
@@ -100,7 +100,7 @@
 
 ### Part 7: Dissolution of Survey Board of New Zealand and New Zealand Institute of Surveyors
 
-- [Section 64: Dissolution of survey board of New Zealand](sections/0064-dissolution-of-survey-board-of-new-zealand.md)
+- [Section 64: Dissolution of Survey Board of New Zealand](sections/0064-dissolution-of-survey-board-of-new-zealand.md)
 - [Section 65: Dissolution of New Zealand Institute of Surveyors](sections/0065-dissolution-of-new-zealand-institute-of-surveyors.md)
 
 ### Part 8: Miscellaneous
@@ -112,8 +112,8 @@
 
 ### Schedules
 
-- [Schedule 1: Further provisions applying to board](schedules/0001-further-provisions-applying-to-board.md)
+- [Schedule 1: Further provisions applying to Board](schedules/0001-further-provisions-applying-to-board.md)
 - [Schedule 2: Professional misconduct](schedules/0002-professional-misconduct.md)
-- [Schedule 3: Amendments to Survey Act 1986 and Survey Regulations 1998 for purposes of section 50(1)(a)(II)](schedules/0003-amendments-to-survey-act-1986-and-survey-regulations-1998-for-purposes.md)
+- [Schedule 3: Amendments to Survey Act 1986 and Survey Regulations 1998 for purposes of section 50(1)(a)(ii)](schedules/0003-amendments-to-survey-act-1986-and-survey-regulations-1998-for-purposes.md)
 - [Schedule 4: Acts amended](schedules/0004-acts-amended.md)
 - [Schedule 5: Enactments repealed or revoked](schedules/0005-enactments-repealed-or-revoked.md)
