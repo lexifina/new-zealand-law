@@ -7,7 +7,7 @@
 - **(3)** The quorum at any meeting of the Authority shall be 3 members.
 
 - **(4)** The Chairman shall preside at all meetings of the Authority at which the Chairman is present.
-  In the absence of the Chairman, or of the Chairman's deputy appointed under section 10 of this Act, from any meeting, the members present shall appoint one of their number to preside for the purposes of that meeting.
+  In the absence of the Chairman, or of the Chairman's deputy appointed under section 10, from any meeting, the members present shall appoint one of their number to preside for the purposes of that meeting.
 
 - **(5)** All questions arising at any meeting of the Authority shall be decided by a majority of votes of the members present and voting.
   The presiding member shall have a deliberative vote and, in the event of an equality of votes, shall also have a casting vote.
@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 19 December 2002, by section 5 New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70) by substituting the word Minister for the word Ministers.
-- Subsection (3) was amended, as from 27 October 1992, by section 3(2) New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100) by substituting the expression 3 for the expression 6.
+- Section 14(1): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 14(3): amended, on 27 October 1992, by section 3(2) of the New Zealand Horticulture Export Authority Amendment Act 1992 (1992 No 100).

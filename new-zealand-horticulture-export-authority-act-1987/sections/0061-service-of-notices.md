@@ -2,11 +2,11 @@
 
 - **(1)** Any notice or other document to be given to or served on any person for the purposes of this Act may be given or served—
 
-  - **(a)** By causing it to be delivered to that person personally; or
+  - **(a)** by causing it to be delivered to that person personally; or
 
-  - **(b)** By causing it to be left at that person's usual or last known place of residence or business or at the address stated by that person in any application or other document under this Act; or
+  - **(b)** by causing it to be left at that person's usual or last known place of residence or business or at the address stated by that person in any application or other document under this Act; or
 
-  - **(c)** By causing it to be sent by registered letter addressed to that person at that place of residence or business.
+  - **(c)** by causing it to be sent by registered letter addressed to that person at that place of residence or business.
 
 - **(2)** Where any notice or document is sent to any person by registered letter, the notice or document shall be deemed to be given or served at the time when the letter would have been delivered in the ordinary course of post.
 

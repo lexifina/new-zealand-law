@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 41A was inserted, as from 31 October 2003, by section 11 New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).
+- Section 41A: inserted, on 31 October 2003, by section 11 of the New Zealand Horticulture Export Authority Amendment Act 2003 (2003 No 117).

@@ -8,4 +8,5 @@
 
 ## History
 
-- Section 13 was amended, as from 19 December 2002, by section 5 New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70) by substituting the word Minister for the word Ministers in both places where it occurs.
+- Section 13(1): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
+- Section 13(2): amended, on 19 December 2002, by section 5 of the New Zealand Horticulture Export Authority Amendment Act 2002 (2002 No 70).
