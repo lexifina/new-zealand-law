@@ -106,7 +106,7 @@
 - [Section 60: Powers in respect of Government purpose reserves](sections/0060-powers-in-respect-of-government-purpose-reserves.md)
 - [Section 61: Powers (including leasing) in respect of local purpose reserves](sections/0061-powers-including-leasing-in-respect-of-local-purpose-reserves.md)
 - [Section 61A: Leases in respect of reserves for aerodrome purposes](sections/0061a-leases-in-respect-of-reserves-for-aerodrome-purposes.md)
-- [Section 62: Powers of Commissioner of Crown Lands](sections/0062-powers-of-commissioner-of-crown-lands.md)
+- [Section 62: Powers of Commissioner](sections/0062-powers-of-commissioner.md)
 - [Section 63: Reserves not vested in the Crown](sections/0063-reserves-not-vested-in-the-crown.md)
 - [Section 64: Administering body may purchase land on deferred payments](sections/0064-administering-body-may-purchase-land-on-deferred-payments.md)
 

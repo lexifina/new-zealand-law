@@ -1,4 +1,4 @@
-# Section 62: Powers of Commissioner of Crown Lands
+# Section 62: Powers of Commissioner
 
 - **(1)** The powers, functions, and duties conferred and imposed on an administering body by this Act shall, with respect to any reserve which is not under the control and management of an administering body, be exercised and performed by the Commissioner, who shall have and may exercise over the reserve all the powers of an administering body.
 
@@ -12,4 +12,5 @@
 
 ## History
 
+- Section 62 heading: amended, on 27 March 2008, by section 4 of the Reserves Amendment Act 2008 (2008 No 17).
 - Subsections (3) and (4) were amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by substituting the word Conservation for the word Lands..
