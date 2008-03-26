@@ -36,11 +36,9 @@
 
   - **(b)** a member of the New Zealand Army Military Police:
 
-  - **(c)** a member of the Air Security Branch of the Royal New Zealand Air Force:
+  - **(c)** a member of the Senior Air Security Specialist trade, or of the Air Security Specialist trade, of the Royal New Zealand Air Force:
 
-  - **(d)** an officer of the Air Security specialisation of the Administrative Branch of the Royal New Zealand Air Force.
-
-> Subsection (5) member of the police: this definition was substituted, as from 22 October 2003, by section 5 Misuse of Drugs Amendment Act 2003 (2003 No 86).
+  - **(d)** an officer of the Air Security specialisation of the Operational Support Branch of the Royal New Zealand Air Force
 
   **Served** means served in accordance with sections 24 to 29 of the Summary Proceedings Act 1957.
 
@@ -53,4 +51,7 @@
 - Subsection (2) was amended, as from 12 May 1998, by section 8 Misuse of Drugs Amendment Act 1998 (1998 No 14) by inserting the words or precursor substance.
 - Subsection (2A) was inserted, as from 13 January 1988, by section 6(1) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193) and substituted, as from 1 July 1992, by section 5(3) Misuse of Drugs Amendment Act 1992 (1992 No 49).
 - Subsection (5) was inserted, as from 7 January 1981, by section 3(2) Misuse of Drugs Amendment Act 1980 (1980 No 64).
+- Subsection (5) member of the police: this definition was substituted, as from 22 October 2003, by section 5 Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 31(5) *member of the police* paragraph (c): substituted, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
+- Section 31(5) *member of the police* paragraph (d): substituted, on 27 March 2008, by section 4 of the Misuse of Drugs Amendment Act 2008 (2008 No 13).
 - Subsection (6) was inserted, as from 1 July 1992, by section 5(4) Misuse of Drugs Amendment Act 1992 (1992 No 49).
