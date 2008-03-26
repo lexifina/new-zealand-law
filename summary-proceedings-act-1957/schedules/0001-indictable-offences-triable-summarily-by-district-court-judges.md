@@ -87,7 +87,7 @@
 | 231 | Burglary |
 | 233 | Being disguised or in possession of instrument for burglary |
 | 234 | Robbery |
-| 236 | Assault with intent to rob |
+| 236(2) | Assault with intent to rob |
 | 239 | Demanding with intent to steal, etc |
 | 240 | Obtaining by deception |
 | 242 | False statement by promoter, etc |
@@ -117,6 +117,8 @@
 | 307 | Threatening to destroy property |
 | 308 | Threatening acts |
 | 309 | Conspiring to prevent collection of rates or taxes |
+
+> Schedule 1 Part 1 section 236(2): item substituted, on 27 March 2008, by section 4(1) of the Summary Proceedings Amendment Act 2008 (2008 No 18).
 
 > Part 1 was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
 
@@ -228,8 +230,7 @@
 |  |  | 296ZC(3)(b) or (c) | Approved service delivery organisation knowingly supplying false or misleading information, or knowingly omitting material particular in information supplied to Minister |
 |  | The Food Act 1981 | 11AA | Contravention of Act, etc, knowing that will create risk to human health |
 |  | The Friendly Societies Act 1909 | 75 | Wrongful supply of rules of society or branch |
-|  | The Gambling Act 2003 | 351 | Cheating |
-|  |  | 353 | Offences involving counterfeit chips |
+|  | The Gambling Act 2003 | 353 | Offences involving counterfeit chips |
 |  | The Harbours Act 1950 |  |  |
 |  | Human Assisted Reproductive Technology Act 2004 | 8(1) | Taking an action described in Schedule 1 |
 |  |  | 8(2) | Importing or exporting an in vitro gamete, any kind of in vitro embryo or in vitro foetus, or in vitro being formed by an action described in Schedule 1 |
@@ -448,6 +449,8 @@
 > The reference to the Food Act 1981 was inserted, as from 1 July 1996, by section 28 Food Amendment Act 1996 (1996 No 41).
 
 > The reference to the Gambling Act 2003 (2003 No 51) was inserted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
+
+> Schedule 1 Part 2 Gambling Act 2003 section 351: item repealed, on 27 March 2008, by section 4(2) of the Summary Proceedings Amendment Act 2008 (2008 No 18).
 
 > The reference to the Harbours Act 1950 was impliedly repealed by section 10 Local Government Amendment Act (No 2) 1999 (1999 No 24).
 
