@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004.
-It incorporates all the amendments to the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004 as at 29 November 2007.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+It incorporates all the amendments to the Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004 as at 27 March 2008.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2: About this eprint
