@@ -6,6 +6,8 @@
 
   - **(a)** is appropriately qualified to practise within the scope or scopes of practice in the notice; and
 
+  - **(ab)** is a fit and proper person to be registered; and
+
   - **(b)** can communicate in and understand English to an appropriate standard for practising as a veterinarian in New Zealand; and
 
   - **(c)** has paid the prescribed application fee.
@@ -31,3 +33,7 @@
     - **(i)** its decision (with reasons); and
 
     - **(ii)** his or her right of appeal against the decision.
+
+## History
+
+- Section 14(2)(ab): inserted, on 27 March 2008, by section 8 of the Veterinarians Amendment Act 2008 (2008 No 19).

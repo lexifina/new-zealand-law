@@ -36,8 +36,20 @@
 
   - **(b)** recommending what, if any, further action the Council should take under this Part in relation to the specified person who was the subject of the complaint.
 
+- **(2A)** Despite subsections (1) and (2), the complaints assessment committee may make a recommendation to the Council without investigating, or fully investigating, a complaint or referral if the committee considers that the complaint or referral—
+
+  - **(a)** relates to the competence of the specified person; or
+
+  - **(b)** relates to a medical issue; or
+
+  - **(c)** requires urgent action by the Council.
+
 - **(3)** The Council may determine a matter referred to it under this section—
 
   - **(a)** in accordance with the committee's statement; or
 
   - **(b)** if it thinks fit, in any other way using its powers under this Part.
+
+## History
+
+- Section 43(2A): inserted, on 27 March 2008, by section 10 of the Veterinarians Amendment Act 2008 (2008 No 19).

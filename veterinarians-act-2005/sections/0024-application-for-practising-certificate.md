@@ -6,8 +6,14 @@
 
   - **(b)** a veterinarian or a specialist who wishes to renew his or her practising certificate.
 
-- **(2)** An application under subsection (1) must be—
+- **(2)** An application under subsection (1) must—
 
-  - **(a)** in the prescribed form; and
+  - **(a)** be made in a form determined by the Council; and
 
-  - **(b)** accompanied by the prescribed fee.
+  - **(b)** contain the information determined by the Council; and
+
+  - **(c)** be accompanied by the prescribed fee.
+
+## History
+
+- Section 24(2): substituted, on 27 March 2008, by section 9 of the Veterinarians Amendment Act 2008 (2008 No 19).

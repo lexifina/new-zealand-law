@@ -14,7 +14,11 @@ The Council's functions are—
 
   - **(i)** to determine the institutions and the degrees and diplomas offered by those institutions that are recognised for the purposes of section 6(1)(a); and
 
-  - **(ii)** to approve assessment programmes, post-graduate study, and post-graduate training for the purposes of section 6(1)(b)(ii) and (iii):
+  - **(ii)** to approve assessment programmes, post-graduate study, and post-graduate training for the purposes of section 6(1)(b)(ii) and (iii); and
+
+  - **(iii)** to designate branches of veterinary science as branches in which veterinarians may practise as specialists for the purposes of section 7(1); and
+
+  - **(iv)** to determine the form and content of applications for the purposes of sections 10(a) and (b) and 24(2)(a) and (b):
 
 - **(f)** to keep and maintain the register and carry out the other functions relating to the register in accordance with Part 2:
 
@@ -32,10 +36,18 @@ The Council's functions are—
 
   - **(i)** examinations for the purposes of section 6(1)(b)(i):
 
-  - **(ii)** the form of application for registration under section 10(a):
+  - **(ii)**
 
   - **(iii)** the form of the register and the information to be contained in the register under section 22:
 
-  - **(iv)** the form of application for a practising certificate under section 24(2)(a):
+  - **(iv)**
 
 - **(k)** to prescribe fees payable for the matters referred to in section 97 in accordance with sections 98 to 100.
+
+## History
+
+- Section 75(e)(ii): amended, on 27 March 2008, by section 12(1) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)(iii): inserted, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)(iv): inserted, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(j)(ii): repealed, on 27 March 2008, by section 12(3) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(j)(iv): repealed, on 27 March 2008, by section 12(4) of the Veterinarians Amendment Act 2008 (2008 No 19).
