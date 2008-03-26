@@ -1,6 +1,6 @@
 # Section 32: Provisions relating to wahi tapu areas
 
-- **(1)** Any person may propose to the Maori Heritage Council that any wahi tapu area be entered on the Register.
+- **(1)** Any person may propose to the Maori Heritage Council that any wahi tapu area be entered on the register.
 
 - **(2)** Every proposal for registration shall contain a legal description of the general area of land affected and specify the general nature of the wahi tapu included in the area.
 
@@ -18,7 +18,7 @@
 
     - **(ii)** the relevant territorial authority and regional council; and
 
-    - **(iii)** the appropriate iwi
+    - **(iii)** the appropriate iwi.
 
 - **(4)** Despite subsection (3)(b), the Council is not required to give notice under subsection (3)(b)(i) if—
 
@@ -38,7 +38,7 @@
 
 - **(6)** Failure to give notice under subsection (5) does not invalidate the registration process.
 
-- **(7)** In the case of an application affecting Maori land, the Trust must give notice of the application to the appropriate Registrar of the Maori Land Court, who must record the notice in the Court records.
+- **(7)** In the case of an application affecting Maori land, the Trust must give notice of the application to the appropriate Registrar of the Maori Land Court, who must record the notice in the court records.
 
 - **(8)** For the purposes of this section, **address** means usual or last known place of—
 
@@ -48,5 +48,9 @@
 
 ## History
 
-- Subsections (3) to (6) were substituted, as from 1 August 2006, by section 13 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
-- Subsections (7) and (8) were inserted, as from 1 August 2006, by section 13 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Section 32(3): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(4): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(5): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(6): substituted, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(7): added, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 32(8): added, on 1 August 2006, by section 13 of the Historic Places Amendment Act 2006 (2006 No 33).

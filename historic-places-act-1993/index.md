@@ -65,7 +65,7 @@
 - [Section 33: Proposals affecting registered wahi tapu areas](sections/0033-proposals-affecting-registered-wahi-tapu-areas.md)
 - [Section 34: Records to be supplied to territorial authorities](sections/0034-records-to-be-supplied-to-territorial-authorities.md)
 - [Section 35: Notification to territorial authorities for land information memorandum and project information memorandum purposes](sections/0035-notification-to-territorial-authorities-for-land-information-memorandu.md)
-- [Section 36: Availability of Register](sections/0036-availability-of-register.md)
+- [Section 36: Availability of register](sections/0036-availability-of-register.md)
 - [Section 37: Review, variation, or removal of registration](sections/0037-review-variation-or-removal-of-registration.md)
 - [Section 37A: Removal of registration in cases of destruction or demolition](sections/0037a-removal-of-registration-in-cases-of-destruction-or-demolition.md)
 
@@ -80,6 +80,7 @@
 - [Section 41: Board has functions and powers of Trust](sections/0041-board-has-functions-and-powers-of-trust.md) *(repealed)*
 - [Section 42: Membership of Board](sections/0042-membership-of-board.md)
 - [Section 43: Term of office of elected members of Board](sections/0043-term-of-office-of-elected-members-of-board.md)
+- [Section 43A: Extraordinary vacancies](sections/0043a-extraordinary-vacancies.md)
 - [Section 44: Deputy Chairperson of Board](sections/0044-deputy-chairperson-of-board.md) *(repealed)*
 - [Section 45: Resignation or removal from office](sections/0045-resignation-or-removal-from-office.md) *(repealed)*
 - [Section 46: Leave of absence](sections/0046-leave-of-absence.md) *(repealed)*

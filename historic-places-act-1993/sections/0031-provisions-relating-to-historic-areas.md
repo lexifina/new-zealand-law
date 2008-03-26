@@ -36,7 +36,7 @@
 
 - **(6)** Failure to give notice under subsection (5) does not invalidate the registration process.
 
-- **(7)** In the case of an application affecting Maori land, the Trust must give notice of the application to the appropriate Registrar of the Maori Land Court, who must record the notice in the Court records.
+- **(7)** In the case of an application affecting Maori land, the Trust must give notice of the application to the appropriate Registrar of the Maori Land Court, who must record the notice in the court records.
 
 - **(8)** For the purposes of this section, **address** means usual or last known place of—
 
@@ -46,5 +46,9 @@
 
 ## History
 
-- Subsections (3) to (6) were substituted, as from 1 August 2006, by section 12 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
-- Subsections (7) and (8) were inserted, as from 1 August 2006, by section 12 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Section 31(3): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(4): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(5): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(6): substituted, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(7): added, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).
+- Section 31(8): added, on 1 August 2006, by section 12 of the Historic Places Amendment Act 2006 (2006 No 33).

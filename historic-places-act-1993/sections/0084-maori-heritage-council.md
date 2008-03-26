@@ -1,6 +1,6 @@
 # Section 84: Maori Heritage Council
 
-- **(1)** There is hereby established a Council to be called the Maori Heritage Council.
+- **(1)** There is hereby established a council to be called the Maori Heritage Council.
 
 - **(2)** The membership of the Council consists of—
 
@@ -20,8 +20,8 @@
 
 - **(4)** Members of the Council shall hold office for a term of not more than 3 years and may from time to time be reappointed.
 
-- **(5)** Unless a member of the Council vacates or is removed from his or her office under section 88 of this Act, or (in the case of a member appointed under subsection (2)(a) of this section) who ceases to be a member of the Board, he or she shall continue in office until his or her successor comes into office.
+- **(5)** Unless a member of the Council vacates or is removed from his or her office under section 88, or (in the case of a member appointed under subsection (2)(a)) who ceases to be a member of the Board, he or she shall continue in office until his or her successor comes into office.
 
 ## History
 
-- Subsection (2) was substituted, as from 1 August 2006, by section 24 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Section 84(2): substituted, on 1 August 2006, by section 24 of the Historic Places Amendment Act 2006 (2006 No 33).

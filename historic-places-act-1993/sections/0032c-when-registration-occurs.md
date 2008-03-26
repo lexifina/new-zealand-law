@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 32A to 32D were inserted, as from 1 August 2006, by section 14 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Section 32C: inserted, on 1 August 2006, by section 14 of the Historic Places Amendment Act 2006 (2006 No 33).

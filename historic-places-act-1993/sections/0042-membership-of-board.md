@@ -16,7 +16,4 @@
 
 ## History
 
-- Paragraph (d) was substituted, as from 3 June 1998, by section 2 Historic Places Amendment Act 1998 (1998 No 49).
-- Paragraph (a) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words by the Minister.
-- Subsection (2) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Section 42 was substituted, as from 1 August 2006, by section 19 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Section 42: substituted, on 1 August 2006, by section 19 of the Historic Places Amendment Act 2006 (2006 No 33).

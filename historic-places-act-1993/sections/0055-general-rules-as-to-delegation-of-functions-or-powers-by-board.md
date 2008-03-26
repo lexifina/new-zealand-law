@@ -24,8 +24,8 @@
 
   - **(j)** adopt any conservation plan under section 58.
 
-- **(3)** Also, the Board must not delegate the power to give notice of requirement for a heritage order, or to grant interim registration under section 26, unless the delegation is one that must be jointly exercised by any 2 of the following persons, namely, the Chairperson, 1 of the members appointed by the Minister, or the chief executive officer.
+- **(3)** Also, the Board must not delegate the power to give notice of requirement for a heritage order, or to grant interim registration under section 26, unless the delegation is one that must be jointly exercised by any 2 of the following persons, namely, the Chairperson, one of the members appointed by the Minister, or the chief executive officer.
 
 ## History
 
-- Section 55 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 55: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

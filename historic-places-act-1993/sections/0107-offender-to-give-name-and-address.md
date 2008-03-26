@@ -6,8 +6,8 @@
 
 - **(3)** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
 
-- **(4)** The Trust may apply to the Court for a writ of injunction to restrain any person from breach of any duty or obligation imposed upon him or her by this Act, if he or she has threatened or already commenced to commit the breach or the Trust has reasonable cause to believe that such a breach is likely to occur.
+- **(4)** The Trust may apply to the court for a writ of injunction to restrain any person from breach of any duty or obligation imposed upon him or her by this Act, if he or she has threatened or already commenced to commit the breach or the Trust has reasonable cause to believe that such a breach is likely to occur.
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 2000, by section 12 Archives, Culture, and Heritage Reform Act 2000 (2000 No 32) by substituting the words department for the time being responsible for the administration of this Act and chief executive for the words Department of Conservation and Director-General respectively.
+- Section 107(1): amended, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).

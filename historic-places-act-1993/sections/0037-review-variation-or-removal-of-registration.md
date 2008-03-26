@@ -24,7 +24,7 @@
 
   - **(b)** must notify the applicant of its decision in writing.
 
-- **(7)** If the Trust or the Council decides to review a registration (whether on its own initiative or as a result of an application), the Trust or the Council (as the case may be) must conduct the review in the same manner as if it were a proposal for registration or an application to enter on the Register (as appropriate) under this Act.
+- **(7)** If the Trust or the Council decides to review a registration (whether on its own initiative or as a result of an application), the Trust or the Council (as the case may be) must conduct the review in the same manner as if it were a proposal for registration or an application to enter on the register (as appropriate) under this Act.
 
 - **(8)** When its review is completed, the Trust or the Council (as the case may be) may—
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 37 was substituted, as from 1 August 2006, by section 17 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Section 37: substituted, on 1 August 2006, by section 17 of the Historic Places Amendment Act 2006 (2006 No 33).

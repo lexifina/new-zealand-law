@@ -1,6 +1,6 @@
 # Section 28: Procedure if registration of historic place or wahi tapu proposed
 
-- **(1)** The following persons may make written submissions on a proposal under section 24 to register an historic place or on an application under section 25 to enter a wahi tapu on the Register:
+- **(1)** The following persons may make written submissions on a proposal under section 24 to register an historic place or on an application under section 25 to enter a wahi tapu on the register:
 
   - **(a)** the owner of the historic place or wahi tapu:
 
@@ -16,7 +16,7 @@
 
 - **(2)** Submissions may be made on a proposal or application whether or not interim registration of the historic place that the proposal relates to or of the wahi tapu that the application relates to has been granted.
 
-- **(3)** In the case of an interim registration, submissions must be made to the Trust or Council, as the case may require, within 20 working days after the date of the public notification of the grant of interim registration
+- **(3)** In the case of an interim registration, submissions must be made to the Trust or Council, as the case may require, within 20 working days after the date of the public notification of the grant of interim registration.
 
 - **(4)** In all other cases, submissions must be made to the Trust or Council, as the case may require, within—
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 28 was substituted, as from 1 August 2006, by section 10 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Section 28: substituted, on 1 August 2006, by section 10 of the Historic Places Amendment Act 2006 (2006 No 33).

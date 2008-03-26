@@ -1,6 +1,6 @@
 # Section 32A: Procedure if registration of historic area or wahi tapu area proposed
 
-- **(1)** The following persons may make written submissions on a proposal under section 31 to register an historic area or on a proposal under section 32 to enter a wahi tapu area on the Register:
+- **(1)** The following persons may make written submissions on a proposal under section 31 to register an historic area or on a proposal under section 32 to enter a wahi tapu area on the register:
 
   - **(a)** every owner of the historic area or wahi tapu area, or part of the historic area or wahi tapu area:
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Sections 32A to 32D were inserted, as from 1 August 2006, by section 14 Historic Places Amendment Act 2006 (2006 No 33). *See* section 26 of that Act as to the transitional provisions.
+- Section 32A: inserted, on 1 August 2006, by section 14 of the Historic Places Amendment Act 2006 (2006 No 33).

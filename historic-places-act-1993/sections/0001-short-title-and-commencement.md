@@ -2,4 +2,4 @@
 
 - **(1)** This Act may be cited as the Historic Places Act 1993.
 
-- **(2)** This Act shall come into force on the 1st day of July 1993.
+- **(2)** This Act shall come into force on 1 July 1993.
