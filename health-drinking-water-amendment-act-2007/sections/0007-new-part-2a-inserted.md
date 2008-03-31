@@ -396,7 +396,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(3)** A person who wishes to rely on subsection (1)(a)(ii) as a reason for not taking any step or steps to achieve a result—
 
-  - **(a)** must keep a full and complete record of that person's financial position and those of any associated person (as defined in section OB 1 of the Income Tax Act 2004); and
+  - **(a)** must keep a full and complete record of that person's financial position and those of any associated person (as defined in section YA 1 of the Income Tax Act 2007); and
 
   - **(b)** if a drinking-water assessor or designated officer asks why the person has failed to take that step or steps, must, as soon as practicable and in any event not more than 28 days later,—
 
@@ -1893,3 +1893,7 @@ This Part does not apply to any water—
 - **(a)** supplied for food preparation use that is regulated under the Food Act 1981; or
 
 - **(b)** that is subject to regulations or specifications made or issued under the Animal Products Act 1999 or the Wine Act 2003.
+
+## History
+
+- Section 7: amended, on 1 April 2008, by section 294 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
