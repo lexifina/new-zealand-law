@@ -2,4 +2,4 @@
 
 *Made under s 31, s 33(1)*
 
-BZP (1-benzylpiperazine or A2 benzylpiperazine or N-benzylpiperazine) (1-Benzyl-1, 4-diazacyclohexane)
+> Schedule 4 BZP: repealed, on 1 April 2008, by section 8 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).

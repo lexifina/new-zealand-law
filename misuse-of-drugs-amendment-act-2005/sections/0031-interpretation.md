@@ -14,7 +14,7 @@ In this Part, unless the context otherwise requires,—
 
 **enforcement officer** means an officer appointed under section 55
 
-manufacturer includes any company with which a manufacturer is associated within the meaning of section OD 7 of the Income Tax Act 2004
+**manufacturer** includes any company with which a manufacturer is associated within the meaning of subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)
 
 **restricted substance** means a substance specified or described in Schedule 4 that is not in a preparation, concentration, form, or use exempted from being a restricted substance by regulations made under this Part
 
@@ -53,3 +53,7 @@ manufacturer includes any company with which a manufacturer is associated within
   - **(viii)** tobacco product or herbal smoking product (as defined in section 2(1) of the Smoke-free Environments Act 1990)
 
 **supply** means distribute or give, but does not include sell.
+
+## History
+
+- Section 31 *manufacturer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
