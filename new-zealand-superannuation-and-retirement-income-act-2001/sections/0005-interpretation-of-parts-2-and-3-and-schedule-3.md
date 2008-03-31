@@ -26,9 +26,7 @@
 
   **Minister** means the Minister of Finance, or other Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of Parts 2 and 3 or particular provisions of this Act
 
-  **net cost** is the cost of New Zealand superannuation entitlements net of any tax deduction made or required to be made under the PAYE rules in the Income Tax Act 2004
-
-> net cost: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **net cost** is the cost of New Zealand superannuation entitlements net of any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the Income Tax Act 2007
 
   **New Zealand superannuation**—
 
@@ -48,4 +46,6 @@
 
 ## History
 
+- Section 5(1) *net cost*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- net cost: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (2) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by omitting the words contingent liability,.
