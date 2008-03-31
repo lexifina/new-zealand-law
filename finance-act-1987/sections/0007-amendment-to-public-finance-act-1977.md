@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 7 was repealed, as from 1 July 1989, by section 87 Public Finance Act 1989 (1989 No 44).
+- Section 7: repealed (with effect on 1 July 1989), on 26 July 1989, by section 87 of the Public Finance Act 1989 (1989 No 44).

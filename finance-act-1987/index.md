@@ -21,7 +21,7 @@
 
 ### Part 2: Validations and repeals
 
-> Part 2 was repealed, as from 30 June 1988, by section 20(1) Finance Act 1988 (1988 No 107).
+> Part 2: repealed, on 30 June 1988, by section 20(1) of the Finance Act 1988 (1988 No 107).
 
 - [Section 12: Air New Zealand Limited](sections/0012-air-new-zealand-limited.md) *(repealed)*
 - [Section 13: Repeal of Liquid Fuels Trust Act 1978](sections/0013-repeal-of-liquid-fuels-trust-act-1978.md) *(repealed)*
@@ -35,4 +35,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/schedule.md) *(repealed)*
+- [Schedule : Enactments repealed](schedules/9999-enactments-repealed.md) *(repealed)*

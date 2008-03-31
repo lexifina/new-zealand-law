@@ -2,8 +2,8 @@
 
 - **(1)** This Act may be cited as the Finance Act 1987.
 
-- **(2)** Sections 2 and 13 of this Act shall come into force on the 1st day of January 1988.
+- **(2)** Sections 2 and 13 shall come into force on 1 January 1988.
 
-- **(3)** Sections 8, 11, and 14 of this Act shall come into force on the 1st day of April 1988.
+- **(3)** Sections 8, 11, and 14 shall come into force on 1 April 1988.
 
-- **(4)** Subject to subsections (2) and (3) of this section, this Act shall come into force on the day on which it receives the Governor-General's assent.
+- **(4)** Subject to subsections (2) and (3), this Act shall come into force on the day on which it receives the Governor-General's assent.

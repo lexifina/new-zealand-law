@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 11 was repealed, as from 8 August 1991, by section 9(2) Finance Act 1991 (1991 No 93).
+- Section 11: repealed, on 8 August 1991, by section 9(2) of the Finance Act 1991 (1991 No 93).
