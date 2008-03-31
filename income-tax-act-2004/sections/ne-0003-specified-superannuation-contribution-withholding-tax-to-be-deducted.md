@@ -66,8 +66,6 @@
 
 > KiwiSaver scheme: this definition was repealed, as from 1 July 2007, by section 145(6) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
-  **salary or wages** means salary or wages, as defined in section 4 of the KiwiSaver Act 2006.
-
 ## History
 
 - Section NE 3 was amended, as from 1 April 2007, by section 145(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting section NE 2 or NE 2B for sections NE 2, NE 2AA, and NE 2AB.
@@ -80,3 +78,4 @@
 - Subsection (5)(b)(ii) was amended, as from 1 July 2007, by section 145(5)(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting subsection (2) or (2B) for subsection (2).
 - Subsection (5)(c) was amended, as from 1 July 2007, by section 145(5)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting period: for period.
 - Subsection (5)(d) was inserted, as from 1 July 2007, by section 145(5)(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section NE 3(6) *salary or wages*: repealed, on 1 April 2008, by section 11 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

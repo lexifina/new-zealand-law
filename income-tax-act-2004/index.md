@@ -2703,6 +2703,13 @@
 - [Section KJ 3: Tax credit amount](sections/kj-0003-tax-credit-amount.md)
 - [Section KJ 4: Payment](sections/kj-0004-payment.md)
 - [Section KJ 5: Rules](sections/kj-0005-rules.md)
+- [Section KJ 6: Tax credits relating to employers contributing to KiwiSaver schemes and complying superannuation funds](sections/kj-0006-tax-credits-relating-to-employers-contributing-to-kiwisaver-schemes-an.md)
+- [Section KJ 7: Employer requirements](sections/kj-0007-employer-requirements.md)
+- [Section KJ 8: Tax credit amount](sections/kj-0008-tax-credit-amount.md)
+- [Section KJ 9: Using the tax credit](sections/kj-0009-using-the-tax-credit.md)
+- [Section KJ 10: Treatment when short payment and unpaid amount of compulsory employer contributions found after tax credit used](sections/kj-0010-treatment-when-short-payment-and-unpaid-amount-of-compulsory-employer.md)
+- [Section KJ 11: Employees who opt out](sections/kj-0011-employees-who-opt-out.md)
+- [Section KJ 12: Group of persons 1 employer](sections/kj-0012-group-of-persons-1-employer.md)
 
 #### Subpart KZ: Terminating provisions
 
