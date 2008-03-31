@@ -88,6 +88,10 @@
 - [Section 34: Complying superannuation funds](sections/0034-complying-superannuation-funds.md)
 - [Section 35: Dealing with applications for complying superannuation funds](sections/0035-dealing-with-applications-for-complying-superannuation-funds.md)
 - [Section 36: Revocation of approval](sections/0036-revocation-of-approval.md)
+- [Section 37: Duty to notify changes about complying superannuation funds to Government Actuary](sections/0037-duty-to-notify-changes-about-complying-superannuation-funds-to-governm.md)
+- [Section 38: Form of notice under section 37](sections/0038-form-of-notice-under-section-37.md)
+- [Section 39: Duty to give notice to Government Actuary about fee increases](sections/0039-duty-to-give-notice-to-government-actuary-about-fee-increases.md)
+- [Section 40: Powers of High Court in relation to unreasonable fees](sections/0040-powers-of-high-court-in-relation-to-unreasonable-fees.md)
 - [Section 41: Transitional provision relating to lodging of participation agreements](sections/0041-transitional-provision-relating-to-lodging-of-participation-agreements.md)
 
 ### Part 3: Transitional provisions relating to reduction of benefits as result of changes in taxation

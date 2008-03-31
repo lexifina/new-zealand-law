@@ -1,6 +1,6 @@
 # Section 23: Objections and appeals against decisions of Government Actuary
 
-- **(1)** Any person who is dissatisfied with a decision made by the Government Actuary in the exercise of his or her powers, functions, and discretions under this Act or under section GD 8 of the Income Tax Act 2004 may object to that decision by notice in writing to the Government Actuary.
+- **(1)** Any person who is dissatisfied with a decision made by the Government Actuary in the exercise of his or her powers, functions, and discretions under this Act or under section EY 11 of the Income Tax Act 2007 may object to that decision by notice in writing to the Government Actuary.
 
 - **(2)** Every such objection shall be made within 28 days after notice of the decision is given, or within such extended time as the Government Actuary may allow on application made either before or after the expiration of the 28 day period.
 
@@ -24,6 +24,7 @@
 
 ## History
 
+- Section 23(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 1993, by section 89 Income Tax Amendment Act (No 2) 1993 (1993 No 17), by inserting the words or under section 204Q of the Income Tax Act 1976.
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section GD 8 of the Income Tax Act 2004 for the words section 204Q of the Income Tax Act 1976.
 - Subsection (4) was repealed, as from 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60).
