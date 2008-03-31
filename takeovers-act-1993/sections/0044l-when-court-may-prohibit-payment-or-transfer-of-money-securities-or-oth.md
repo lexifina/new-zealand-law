@@ -16,7 +16,7 @@
 
   **associated persons** are—
 
-  - **(a)** persons who are relatives within the meaning of the Income Tax Act 2004 or de facto partners; or
+  - **(a)** persons who are relatives within the meaning of the Income Tax Act 2007 or de facto partners; or
 
   - **(b)** persons who are partners to whom the Partnership Act 1908 applies; or
 
@@ -33,3 +33,4 @@
 ## History
 
 - Subpart 4 (comprising sections 44F to 44P) was inserted, as from 25 October 2006, by section 24 Takeovers Amendment Act 2006 (2006 No 48). *See* sections 31 and 32 of that Act for the transitional provisions.
+- Section 44L(3) *associated persons* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
