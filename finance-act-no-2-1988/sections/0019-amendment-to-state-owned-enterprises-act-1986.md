@@ -8,10 +8,11 @@
 
 - **(4)**
 
-- **(5)** The State Sector Act 1988 is hereby amended by inserting in Schedule 2, in its appropriate alphabetical order, the item Government Supply Brokerage Corporation (NZ) Limited.
-
-- **(6)** Section 4 of the Finance Act 1988 is hereby consequentially repealed.
+- **((5), (6))** *Amendment(s) incorporated in the Act(s)*.
 
 ## History
 
-- Subsections (1)-(4) were repealed, as from 17 March 1992, by sections 10(6), 11(2), 12(2) and 13(2) Finance Act 1991 (1991 No 93).
+- Section 19(1): repealed, on 17 March 1992, by section 10(6) of the Finance Act 1991 (1991 No 93).
+- Section 19(2): repealed, on 17 March 1992, by section 11(2) of the Finance Act 1991 (1991 No 93).
+- Section 19(3): repealed, on 17 March 1992, by section 13(2) of the Finance Act 1991 (1991 No 93).
+- Section 19(4): repealed, on 17 March 1992, by section 12(2) of the Finance Act 1991 (1991 No 93).

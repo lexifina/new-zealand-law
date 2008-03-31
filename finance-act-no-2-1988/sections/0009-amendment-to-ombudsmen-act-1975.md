@@ -4,4 +4,4 @@ The Ombudsmen Act 1975 is hereby amended by omitting from Part 2 of Schedule 1 (
 
 ## History
 
-- Section 9 was amended, as from 24 October 1997, by clause 3 State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277) by substituting the words Solid Energy New Zealand Limited for the words Coal Corporation of New Zealand Limited.
+- Section 9: amended, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).

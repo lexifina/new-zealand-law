@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 2 was repealed, as from 31 March 1992, by section 4(3) Land Tax Abolition Act 1990 (1990 No 92). *See* section 5(b) of that Act for the savings provisions.
+- Section 2: repealed, on 31 March 1992, by section 4(3) of the Land Tax Abolition Act 1990 (1990 No 92).

@@ -8,6 +8,12 @@
 
 ### Part 1: Substantive provisions
 
+> Heading: repealed, on 31 March 1992, pursuant to section 4(3) of the Land Tax Abolition Act 1990 (1990 No 92).
+
+> Heading: repealed, on 23 March 1989, pursuant to section 39(2) of the Finance Act 1989 (1989 No 13).
+
+> Heading: repealed, on 31 July 1989, pursuant to section 10(2) of the Finance Act (No 2) 1989 (1989 No 51).
+
 
 *Land tax*
 
@@ -27,9 +33,9 @@
 
 ### Part 2: Other substantive provisions
 
-> This heading was substituted, as from 24 October 1997, by clause 3 State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277). The previous heading read as Coal Corporation of New Zealand Limited.
+> Heading: substituted, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 
-> This heading was substituted for the previous heading New Zealand Forestry Corporation Limited, as from 31 May 1996, by clause 3 State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+> Heading: substituted, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 
 - [Section 6: Commencement](sections/0006-commencement.md)
 
@@ -60,7 +66,7 @@
 - [Section 20: Amendment to State-Owned Enterprises Act 1986](sections/0020-amendment-to-state-owned-enterprises-act-1986.md)
 - [Section 21: Amendment to Official Information Act 1982](sections/0021-amendment-to-official-information-act-1982.md)
 - [Section 22: Amendment to Ombudsmen Act 1975](sections/0022-amendment-to-ombudsmen-act-1975.md)
-- [Section 23: Amendment to Income Tax Act 2004](sections/0023-amendment-to-income-tax-act-2004.md)
+- [Section 23: Amendment to Income Tax Act 2007](sections/0023-amendment-to-income-tax-act-2007.md)
 - [Section 24: Amendment to State Sector Act 1988](sections/0024-amendment-to-state-sector-act-1988.md) *(repealed)*
 
 *Air New Zealand Limited*
@@ -68,11 +74,11 @@
 - [Section 25: Amendment to Official Information Act 1982](sections/0025-amendment-to-official-information-act-1982.md)
 - [Section 26: Repeal](sections/0026-repeal.md)
 
-*Airport authorities*
+*Airport Authorities*
 
 - [Section 27: Amendment to Airport Authorities Act 1966](sections/0027-amendment-to-airport-authorities-act-1966.md)
 
-*Auckland airport*
+*Auckland Airport*
 
 - [Section 28: Amendments to Auckland Airport Act 1987](sections/0028-amendments-to-auckland-airport-act-1987.md)
 
