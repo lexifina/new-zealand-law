@@ -4,7 +4,7 @@
 
 - **(1)** An amount of FDP is calculated using the formula—
 
-> ((dividend amount + foreign tax + underlying credit) × tax rate) &#8722; foreign tax &#8722; underlying credit.
+> ((dividend amount + foreign tax + underlying credit) × tax rate) – foreign tax – underlying credit.
 
 ### Definition of items in formula
 
@@ -22,6 +22,10 @@
 
   - **(d)** **tax rate** is the basic rate of income tax set out in—
 
-    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits), if the company is not a Maori authority; or
+    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), if the company is not a Maori authority; or
 
     - **(ii)** schedule 1, part A, clause 7, if the company is a Maori authority.
+
+## History
+
+- Section RG 4(2)(d)(i) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

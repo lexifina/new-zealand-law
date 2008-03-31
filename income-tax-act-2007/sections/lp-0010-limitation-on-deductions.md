@@ -14,7 +14,7 @@
 
   - **(c)** **supplementary amount** is the total amount of supplementary dividends derived by the supplementary dividend holding company for the income year that corresponds to the tax year:
 
-  - **(d)** **tax rate** is the basic rate of income tax set out in schedule 1, part A (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+  - **(d)** **tax rate** is the basic rate of income tax set out in schedule 1, part A (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 ### Tax loss components
 
@@ -23,3 +23,7 @@
 ### Calculating credits under this Part
 
 - **(4)** Subsection (1) does not affect the calculation of the amount of a supplementary dividend holding company’s tax credit under this Part.
+
+## History
+
+- Section LP 10(2)(d): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

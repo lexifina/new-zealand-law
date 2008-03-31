@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person would be allowed to use a method but for the fact that the person does not comply with whichever is relevant of sections EW 16(2)(d), EW 18(1)(f), EW 20(2)(f), and EW 21(e).
+- **(1)** This section applies when a person would be allowed to use a method but for the fact that the person does not comply with whichever is relevant of sections EW 16(2)(d), EW 18(1)(f), and EW 20(2)(f).
 
 ### Person treated as complying
 
-- **(2)** The person is treated as complying with whichever is relevant of sections EW 16(2)(d), EW 18(1)(f), EW 20(2)(f), and EW 21(e) if the method that the person uses for each financial arrangement—
+- **(2)** The person is treated as complying with whichever is relevant of sections EW 16(2)(d), EW 18(1)(f), and EW 20(2)(f) if the method that the person uses for each financial arrangement—
 
   - **(a)** is used for the financial arrangement, and each financial arrangement that is the same as, or similar to, the arrangements, for every income year over its term for the purposes of the financial arrangements rules; and
 
@@ -19,3 +19,15 @@
 ### Qualification on subsection (2)(a)
 
 - **(3)** A method complies with subsection (2)(a), even if it is a change from a previous method, as long as the Commissioner approves the change in method under the circumstances or conditions specified in a determination under 90AC(1)(g) of the Tax Administration Act 1994.
+
+### IFRS financial reporting
+
+- **(4)** This section is modified by section EZ 32B (Transitional rule for IFRS reporting).
+
+## History
+
+- Section EW 23(1): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(2): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(4) heading: added, on 1 April 2008, by section 374(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23(4): added, on 1 April 2008, by section 374(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 23 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 374(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

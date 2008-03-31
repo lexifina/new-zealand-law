@@ -638,9 +638,6 @@ Section 99(2): specified superannuation contribution withholding tax payable und
 
 Section 144(3)(a): definition of **settlement** in section OB 1 of the Income Tax Act 2004 is replaced by definition of **settlement** in section YA 1 of the Income Tax Act 2007.
 
-Section 153(d):
-Income Tax Act 2004 is replaced by Income Tax Act 2007.
-
 Section 215(4)(a): tax deductions payable and specified superannuation contribution withholding tax payable is replaced by tax deductions or withholdings payable and ESCT payable.
 
 Section 215(4)(b): specified superannuation contribution withholding tax is replaced by ESCT.
@@ -1087,6 +1084,8 @@ Section 38(1) and (2): section OC 3 of the Income Tax Act 2004 is replaced by se
 
 Section 39(2) and (3): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007 in each place where it appears.
 
+> Schedule 49 *KiwiSaver Act 2006* section 153(d): item repealed (with effect from 1 November 2007), on 19 December 2007, by section 137 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
 ### Private Acts
 
 ### ANZ Banking Group (New Zealand) Act 1979 (1979 No 1)
@@ -1334,11 +1333,15 @@ In clause 2: sections EW 47 and EZ 35 of the Income Tax Act 2004 is replaced by 
 
 ### Injury Prevention, Rehabilitation, and Compensation (Earners’ Levy) Regulations 2006 (SR 2006/16)
 
+### Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007 (SR 2007/71)
+
 Regulation 3, definition of *tax year*: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
 ### Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006 (SR 2006/62)
 
-Regulation 3(1), definition of *tax year*: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
+### Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007 (SR 2007/70)
+
+Regulation 3, definition of *tax year*: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
 ### Parental Leave and Employment Protection Regulations 2002 (SR 2002/98)
 
@@ -1414,3 +1417,11 @@ Regulation 1(2)(a): after 2004, insert or the Income Tax Act 2007.
 ### Telecommunications (Information Disclosure) Regulation 1999 (SR 1999/383)
 
 Regulation 2, definition of *subvention payment*: section IG 1 of the Income Tax Act 2004 is replaced by sections IA 6 and IC 1 to IC 6 of the Income Tax Act 2007.
+
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners’ Levy) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

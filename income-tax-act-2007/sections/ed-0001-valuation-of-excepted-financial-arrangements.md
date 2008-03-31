@@ -26,7 +26,7 @@
 
 ### Persons complying with generally accepted accounting practice
 
-- **(6)** A person who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of Financial Reporting Standard No 1 (Disclosure of Accounting Policies) approved under the Financial Reporting Act 1993 or an equivalent standard issued in its place.
+- **(6)** A person who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of NZIAS 8 or an equivalent standard issued in its place.
 
 ### Other persons
 
@@ -53,3 +53,8 @@
   - **(a)** the closing value of the excepted financial arrangement for the purposes of section CH 1 (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
 
   - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
+
+## History
+
+- Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1 list of defined terms *NZIAS 8*: amended, on 1 April 2008, by section 355(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

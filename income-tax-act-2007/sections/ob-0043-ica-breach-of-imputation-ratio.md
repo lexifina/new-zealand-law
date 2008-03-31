@@ -4,7 +4,7 @@
 
 - **(1)** An ICA company has an imputation debit for a breach of the benchmark dividend rules in section OB 61(5) for an amount calculated using the formula—
 
-> (net dividends × imputation ratio) &#8722; attached credits.
+> (net dividends × imputation ratio) – attached credits.
 
 ### Definition of items in formula
 

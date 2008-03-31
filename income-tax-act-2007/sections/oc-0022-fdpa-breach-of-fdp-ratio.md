@@ -4,7 +4,7 @@
 
 - **(1)** An FDPA company has an FDP debit for a breach of the benchmark dividend rules in section OC 28(4) for an amount calculated using the formula—
 
-> net dividends × FDP ratio &#8722; credits attached.
+> net dividends × FDP ratio – credits attached.
 
 ### Definition of items in formula
 

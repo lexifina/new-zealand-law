@@ -13,11 +13,11 @@
 
 ### Exclusion
 
-- **(2)** This section does not apply to income derived by—
+- **(2)** This section does not apply to an amount of income derived by—
 
-  - **(a)** a council-controlled organisation; or
+  - **(a)** a council-controlled organisation, other than a council-controlled organisation operating a hospital as a charitable activity:
 
-  - **(b)** a local authority from a council-controlled organisation.
+  - **(b)** a local authority from a council-controlled organisation, other than from a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority.
 
 ### Carrying on a business: trustee
 
@@ -115,3 +115,7 @@
 ### Non-exempt business income
 
 - **(9)** If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection (1)(b), the amount is trustee income.
+
+## History
+
+- Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -14,4 +14,13 @@
 
 - **(2)** The person’s credit for the dividend is reduced by an amount calculated using the formula—
 
-> excess credit amount for dividend &#8722; attached FDP credit.
+> excess credit amount for dividend − attached FDP credit.
+
+### Relationship with section OZ 10
+
+- **(3)** Section OZ 10 (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
+
+## History
+
+- Section LE 9(3) heading: added, on 1 April 2008, by section 444 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 9(3): added, on 1 April 2008, by section 444 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

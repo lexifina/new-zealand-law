@@ -10,14 +10,15 @@ A person who is a party to a financial arrangement may use a default method if�
 
   - **(ii)** may use the straight-line method or a market valuation method but chooses not to do so; and
 
-- **(c)** the person may not use a determination method or an alternative, or a financial reporting method; and
+- **(c)** the person may not use a determination method or an alternative; and
 
-- **(d)** the person—
-
-  - **(i)** does not prepare financial accounts; or
-
-  - **(ii)** does not report the income derived or expenditure incurred under a financial arrangement for financial reporting purposes; and
+- **(d)**
 
 - **(e)** the method conforms with commercially acceptable practice; and
 
 - **(f)** the method allocates a reasonable amount to each income year over the financial arrangement’s term.
+
+## History
+
+- Section EW 22(c): amended, on 1 April 2008, by section 373(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 22(d): repealed, on 1 April 2008, by section 373(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

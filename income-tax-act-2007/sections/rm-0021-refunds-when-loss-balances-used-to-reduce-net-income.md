@@ -10,7 +10,7 @@
 
   - **(a)** the amount of FDP that the company pays in the income year in which the foreign dividend is paid; or
 
-  - **(b)** the amount of the loss balance multiplied by the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the income year in which the foreign dividend is paid; or
+  - **(b)** the amount of the loss balance multiplied by the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year in which the foreign dividend is paid; or
 
   - **(c)** the credit balance of the company’s FDP account at the end of the tax year that has just ended.
 
@@ -49,3 +49,7 @@
 ### Late payment penalties
 
 - **(7)** Group company A is entitled to a refund of a late payment penalty imposed under section 139B of the Tax Administration Act 1994 in relation to the failure to pay the amount that is refunded.
+
+## History
+
+- Section RM 21(2)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

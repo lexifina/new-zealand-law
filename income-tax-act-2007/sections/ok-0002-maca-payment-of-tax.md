@@ -20,8 +20,14 @@
 
   - **(c)** income tax paid by a credit under section LE 1 (Tax credits for imputation credits); or
 
+  - **(cb)** income tax paid by a tax credit under sections LA 2 and LH 2 (which relate to tax credits for research and development and their use); or
+
   - **(d)** further income tax applied under section OK 23 to pay income tax or provisional tax.
 
 ### Credit date
 
 - **(4)** The credit date is the day the tax is paid.
+
+## History
+
+- Section OK 2(3)(cb): inserted, on 1 April 2008, by section 510 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -4,7 +4,7 @@
 
 - **(1)** A CTR company has a CTR debit for a tax year for a breach of the benchmark dividend rules in section OD 21 for an amount calculated using the formula—
 
-> (net dividends × CTR ratio) &#8722; credits attached.
+> (net dividends × CTR ratio) – credits attached.
 
 ### Definition of items in formula
 

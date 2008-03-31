@@ -28,3 +28,26 @@
 ### Application of Tax Administration Act 1994
 
 - **(5)** Section 22A(2) of the Tax Administration Act 1994 applies to a person to whom subsection (2) applies.
+
+### Exception for fair value method
+
+- **(6)** Subsection (3) and (4) and section EW 27 do not apply to a financial arrangement if the person's change of spreading method involves a change from the fair value method, in which case section EW 29(13) applies.
+
+### Meaning of sound commercial reason
+
+- **(7)** In this section, **sound commercial reason** includes—
+
+  - **(a)** starting or stopping the use of IFRSs to prepare financial statements:
+
+  - **(b)** starting to use a method for IFRS under section EW 15B for a financial arrangement for the first time.
+
+## History
+
+- Section EW 26(6) heading: added, on 1 April 2008, by section 377(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26(6): added, on 1 April 2008, by section 377(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26(7) heading: added, on 1 April 2008, by section 377(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26(7): added, on 1 April 2008, by section 377(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *fair value method*: inserted, on 1 April 2008, by section 377(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *financial statements*: inserted, on 1 April 2008, by section 377(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 377(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms *sound commercial reason*: inserted, on 1 April 2008, by section 377(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

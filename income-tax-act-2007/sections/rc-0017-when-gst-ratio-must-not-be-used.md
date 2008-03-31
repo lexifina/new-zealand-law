@@ -26,7 +26,7 @@
 
 - **(4)** Despite subsections (2) and (3), a person may use a GST ratio for an instalment period referred to in subsection (3) if—
 
-  - **(a)** they apply to the Commissioner; and
+  - **(a)** they apply in writing or by telephone to the Commissioner; and
 
   - **(b)** the Commissioner considers—
 
@@ -49,3 +49,7 @@
   - **(a)** the person fails to file a return due after the date of the notice unless the failure is anticipated and referred to in the notice; and
 
   - **(b)** the instalment period begins on or after the due date of the return described in paragraph (a).
+
+## History
+
+- Section RC 17(4)(a): amended, on 1 April 2008, by section 532 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

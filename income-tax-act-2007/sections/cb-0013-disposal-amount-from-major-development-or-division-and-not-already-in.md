@@ -18,8 +18,13 @@
 
 ### Exclusions
 
-- **(2)** Subsection (1) is overridden by the exclusions for residential land in section CB 17 and for farm land in section CB 21.
+- **(2)** Subsection (1) is overridden by the exclusions for residential land in section CB 17, for business premises in section CB 20, for farm land in section CB 21, and for investment land in section CB 23.
 
 ### Relationship with section DB 27
 
 - **(3)** Section DB 27 (Amount from major development or division and not already in income) deals with a deduction for the value of the land.
+
+## History
+
+- Section CB 13(2) heading: substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 13(2): substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

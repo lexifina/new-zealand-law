@@ -18,6 +18,10 @@
 
   - **(e)** section RM 22 to RM 27 (which relate to limits on refunds of tax in relation to Maori authorities):
 
-  - **(f)** schedule 1, part A, clause 6 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits):
+  - **(f)** schedule 1, part A, clause 6 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 
   - **(g)** sections 31, 57, 68B, 69B, 70B, 97B, 140CB, 140DB, and 181B of the Tax Administration Act 1994.
+
+## History
+
+- Section HF 1(2)(f): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

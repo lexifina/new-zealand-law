@@ -1,0 +1,33 @@
+# Section HG 9: Disposal of short-term agreements for the sale and purchase of property or services
+
+### When this section applies
+
+- **(1)** This section applies when a person (the **exiting partner**) disposes of some or all of their partner’s interests in a partnership, to the extent to which those interests include a short-term agreement for the sale and purchase of property or services.
+
+### Exiting partner: excluded payment
+
+- **(2)** The amount of consideration paid or payable to the exiting partner for the short-term agreement for the sale and purchase of property or services is excluded income of the exiting partner.
+
+### Exiting partner: no deduction
+
+- **(3)** The exiting partner is denied any deduction in relation to the short-term agreement for the sale and purchase of property or services, to the extent to which the entering partner is allowed a deduction because of subsection (5).
+
+### Entering partner: no deduction
+
+- **(4)** The entering partner is denied any deduction for the amount of consideration paid or payable to the exiting partner for the short-term agreement for the sale and purchase of property or services.
+
+### Entering partner: stepping in
+
+- **(5)** For the purposes of calculating the income tax liability of an entering partner for the part of the income year after the disposal of the short-term agreement for the sale and purchase of property or services occurs and later income years (the **post-disposal periods**), the entering partner is treated for the post-disposal periods as if they had originally acquired and held the short-term agreement for the sale and purchase of property or services, not the exiting partner.
+
+### Exclusion by election
+
+- **(6)** This section does not apply for the partners of a small partnership if they choose that it does not apply, by the small partnership furnishing a joint return of income that ignores sections HG 5 to HG 9.
+
+### Relationship with section HG 4
+
+- **(7)** Section HG 4 overrides this section.
+
+## History
+
+- Section HG 9: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

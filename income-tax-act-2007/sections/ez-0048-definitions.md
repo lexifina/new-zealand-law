@@ -6,7 +6,7 @@ For the purposes of the old financial arrangements rules, each of the following 
 
 - **(a)** in relation to a financial arrangement and a holder of the financial arrangement, means an amount calculated in accordance with the following formula:
 
-> y &#8722; z
+> y - z
 
   where—
 

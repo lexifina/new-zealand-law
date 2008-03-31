@@ -4,7 +4,7 @@
 
 - **(1)** If a person is using the **comparative value method** to calculate FIF income or loss from an attributing interest in a FIF, the FIF income or loss from that interest for the relevant income year is calculated using the formula—
 
-> (closing value + gains) &#8722; (opening value + costs).
+> (closing value + gains) - (opening value + costs).
 
 ### Definition of items in formula
 
@@ -18,7 +18,7 @@
 ### Gains
 
 - **(4)** **Gains** is the total of all amounts that the person derives during the income year from holding or disposing of the interest.
-  The amounts include any foreign withholding tax or other tax that the person is allowed as a credit under section LJ 2 (Tax credits for foreign income tax).
+  The amounts include any foreign withholding tax or other amount that the person is allowed as a credit under section LE 1 (Tax credits for imputation credits) or LJ 2 (Tax credits for foreign income tax).
 
 ### Opening value
 
@@ -48,3 +48,7 @@
 ### No total FIF loss from portfolio interests
 
 - **(8)** If, in the absence of this subsection, the person would have under subsection (1) a total FIF loss for the income year from all the person’s portfolio interests, the FIF loss for the income year for the person from the portfolio interest is reduced to the extent necessary so that the total FIF loss from the portfolio interest is zero.
+
+## History
+
+- Section EX 51(4): amended, on 1 April 2008, by section 393 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

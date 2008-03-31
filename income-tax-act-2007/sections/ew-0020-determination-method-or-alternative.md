@@ -10,7 +10,9 @@
 
     - **(i)** may not use the straight-line method or a market valuation method; or
 
-    - **(ii)** may use the straight-line method or a market valuation method but chooses not to do so.
+    - **(ii)** may use the straight-line method or a market valuation method but chooses not to do so; and
+
+  - **(c)** the person is not required to use a method under section EW 15B.
 
 ### Who may use alternative
 
@@ -24,6 +26,8 @@
 
     - **(ii)** may use the straight-line method or a market valuation method but chooses not to do so; and
 
+  - **(bb)** the person is not required to use a method under section EW 15B; and
+
   - **(c)** the alternative has regard to the principles of accrual accounting; and
 
   - **(d)** the alternative conforms with commercially acceptable practice; and
@@ -31,3 +35,10 @@
   - **(e)** the alternative results in the allocation to each income year of amounts that are not materially different from those that would have been allocated using the determination method; and
 
   - **(f)** the alternative is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements although section EW 23 may apply if the alternative is not used in this way.
+
+## History
+
+- Section EW 20(1)(b)(ii): amended, on 1 April 2008, by section 371(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 20(1)(c): added, on 1 April 2008, by section 371(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 20(2)(bb): inserted, on 1 April 2008, by section 371(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 20 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 371(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

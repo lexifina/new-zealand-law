@@ -13,6 +13,14 @@
 - **(2)** A company is treated as part of a group of companies at a particular time or for a particular period if the minimum common interests referred to in subsection (1) exist at the relevant time or are kept for the whole of the relevant period.
   But it is not necessary that the group of persons holding the interests stays the same for the whole of the relevant period.
 
+### When portfolio tax rate entities included in group
+
+- **(2B)** In relation to 2 or more companies of which 1 is a portfolio tax rate entity, the companies are treated as a group of companies at a particular time or for a particular period if—
+
+  - **(a)** the portfolio tax rate entity owns 100% of the voting interests in the other companies; and
+
+  - **(b)** the other companies in the group are portfolio land companies.
+
 ### Measuring common voting interests
 
 - **(3)** In subsection (1)(a), if the percentage interests are the same for each company, a person’s common voting interest in the relevant companies at a particular time is the percentage of their voting interests under section YC 2 (Voting interests) in each of the companies at that time.
@@ -22,3 +30,9 @@
 
 - **(4)** In subsection (1)(b), if the percentage interests are the same for each company, a person’s common market value interest in the relevant companies at a particular time is the percentage of their market value interests under section YC 3 (Market value interests) in each of the companies at that time.
   If the percentage interests in the companies differ, the percentage that counts is the lowest percentage market value interest in each of the companies for the period.
+
+## History
+
+- Section IC 3(2B) heading: inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section IC 3(2B): inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section IC 3 list of defined terms *portfolio land company*: inserted, on 1 April 2008, by section 432(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

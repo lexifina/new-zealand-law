@@ -12,10 +12,14 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **tax rate** is the basic rate set out in schedule 1, part D (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) at the time the contribution was made:
+  - **(a)** **tax rate** is the basic rate set out in schedule 1, part D (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the contribution was made:
 
   - **(b)** **contribution to fund** is the amount of the contribution received by the superannuation fund excluding the amount of tax:
 
   - **(c)** **tax already paid** is any amount of tax for the contribution that has already been paid.
 
 *Defined in this Act: basic rate*
+
+## History
+
+- Section RD 70(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -32,7 +32,11 @@
 
 ### Portfolio investor allocated income
 
-- **(5)** For the purposes of subsection (1), an amount of portfolio investor allocated income that is not excluded income of the person and would be their excluded income in the absence of section CX 56(1)(b) (Portfolio investor allocated income and distributions of income by portfolio investment entities) is not included in family scheme income.
+- **(5)** For the purposes of subsection (1), an amount of portfolio investor allocated income that is not excluded income of the person and would be their excluded income in the absence of section CX 56(1)(b) and (c) (Portfolio investor allocated income and distributions of income by portfolio investment entities) is not included in family scheme income.
+
+### Retirement scheme contributions
+
+- **(5B)** For the purposes of subsection (1), an amount of retirement scheme contribution that is not excluded income of the person and would be their excluded income in the absence of section CX 50B(2) (Contributions to retirement savings schemes) is not included in family scheme income.
 
 ### All known income sources
 
@@ -45,3 +49,10 @@
 ### Transitional adjustments
 
 - **(7)** The amounts described in section MZ 2 (Calculation of child tax credit) are not included in the person’s family scheme income.
+
+## History
+
+- Section MB 1(5): amended, on 1 April 2008, by section 456(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1(5B) heading: inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1(5B): inserted, on 1 April 2008, by section 456(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 1 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 456(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

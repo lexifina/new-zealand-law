@@ -8,7 +8,7 @@
 
 - **(2)** In using the policyholder income formula, the life insurer must reduce **premium** by an amount calculated using the formula—
 
-> reinsurance premium &#8722; reinsurance claim.
+> reinsurance premium - reinsurance claim.
 
 ### Definition of items in formula
 

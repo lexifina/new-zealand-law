@@ -4,7 +4,7 @@
 
 - **(1)** A reporting bank must calculate the New Zealand net equity of its New Zealand banking group for an income year using the formula—
 
-> equity value &#8722; adjustments 1 to 11.
+> equity value − adjustments 1 to 11.
 
 ### Definition of items in formula
 

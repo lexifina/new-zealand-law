@@ -2,13 +2,13 @@
 
 ### Definitions
 
-- **(1)** In this section, and in sections DB 34, EE 1, EJ 22, and EJ 23 (which relate to expenditure on research and development),—
+- **(1)** In this section, and in section DB 34,—
 
-  **development** is defined in paragraphs 4.1 and 4.2 of the reporting standard as interpreted by paragraphs 4.3 to 4.7
+  **development** is defined in paragraph 8 of the reporting standard
 
-  **reporting standard** means Financial Reporting Standard No 13 1995 (Accounting for Research and Development Activities) or an equivalent standard issued in its place, that applies in the income year in which the expenditure is incurred
+  **reporting standard** means the New Zealand Equivalent to International Accounting Standard 38, approved by the Accounting Standards Review Board, as amended from time to time, or an equivalent standard issued in its place
 
-  **research** is defined in paragraphs 4.1 and 4.2 of the reporting standard, as interpreted by paragraphs 4.3 to 4.7.
+  **research** is defined in paragraph 8 of the reporting standard.
 
 ### Meaning of research or development: modification by Order in Council
 
@@ -19,3 +19,7 @@
   - **(b)** an activity that is neither research nor development for the purposes of section DB 34:
 
   - **(c)** the date from which the expenditure or the activity is excluded from being research or development.
+
+## History
+
+- Section DB 35(1): substituted, on 1 April 2008, by section 339 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

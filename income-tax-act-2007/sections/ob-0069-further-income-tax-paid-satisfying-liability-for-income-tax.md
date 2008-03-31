@@ -35,7 +35,7 @@
 
   - **(a)** **further income tax paid** is the amount of further income tax paid that is not credited against an income tax liability:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) at the time the further income tax is paid.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the further income tax is paid.
 
 ### Benefit of the loss
 
@@ -46,3 +46,7 @@
 - **(10)** The tax loss referred to in subsection (5) is a loss for the income year corresponding to the tax year in which the company paid the further income tax.
 
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OB 69(8)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

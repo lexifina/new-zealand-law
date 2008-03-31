@@ -28,7 +28,7 @@
 
 - **(2)** For the purposes of subsection (1)(c), and despite sections DB 6 to DB 8 (which relate to deductions for interest expenditure), the company is allowed a deduction for the expenditure for a tax year only to the extent to which the expenditure is greater than an amount calculated using the formula—
 
-> grey list UFTC dividends &#8722; (earlier expenditure + financial arrangements income).
+> grey list UFTC dividends − (earlier expenditure + financial arrangements income).
 
 ### Definition of items in formula
 

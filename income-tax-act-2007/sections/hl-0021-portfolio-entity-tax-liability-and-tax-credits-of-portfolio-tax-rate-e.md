@@ -28,6 +28,10 @@
 
 - **(4)** The formula is—
 
+| investor fraction × (income – loss) × rate | – (expenses – credits) × rate. |
+| --- | --- |
+| days in allocation period |  |
+
 ### Definition of items in formula
 
 - **(5)** The items in the formula are defined in subsections (6) to (12).
@@ -56,10 +60,20 @@
 
 - **(10)** **Days in allocation period** is the number of days in the portfolio allocation period.
 
-### Fees
+### Expenses
 
-- **(11)** **Fees** is the amount of fees for ongoing management and administration services paid from or charged to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
+- **(11)** **Expenses** is the total amount for the day in the portfolio allocation period of—
+
+  - **(a)** fees for ongoing management and administration services paid from or charged to the account of the investor as a member of the portfolio investor class:
+
+  - **(b)** expenditure of the investor transferred under subpart DV (Expenditure specific to certain entities) to the entity.
 
 ### Credits
 
 - **(12)** **Credits** is the amount of credits for fees paid or credited by the entity to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
+
+## History
+
+- Section HL 21(4) formula: amended, on 1 April 2008, by section 424(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 21(11) heading: substituted, on 1 April 2008, by section 424(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 21(11): substituted, on 1 April 2008, by section 424(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

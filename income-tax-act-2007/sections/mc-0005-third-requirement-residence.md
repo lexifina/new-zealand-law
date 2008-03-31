@@ -8,7 +8,7 @@
 
 - **(2)** The person meets the residence requirements of subsection (1) if the person—
 
-  - **(a)** is a New Zealand resident who has been both resident and present in New Zealand for a continuous period of 12 months at any time, and is tax resident and resident in New Zealand on the date on which a tax credit arises under section MD 1 (Family assistance credit) or ME 1 (Family tax credit); and
+  - **(a)** is a New Zealand resident who has been both resident and present in New Zealand for a continuous period of 12 months at any time, and is tax resident and resident in New Zealand on the date on which a tax credit arises under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit); and
 
   - **(b)** is not a transitional resident, and has not made an election under section HR 8(4) (Transitional residents), and is not the spouse, civil union partner, or de facto partner of a transitional resident.
 
@@ -17,3 +17,7 @@
 - **(3)** The child meets the residence requirements of subsection (1) if the child is both resident and present in New Zealand for the entitlement period.
 
 *Defined in this Act: resident*
+
+## History
+
+- Section MC 5(2)(a): amended, on 1 April 2008, by section 459 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

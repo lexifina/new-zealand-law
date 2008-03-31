@@ -10,6 +10,15 @@ To receive entitlements and tax credits under the family scheme, a person who me
 
 - **(d)** a child for whom the person is the principal caregiver does not stop being a dependent child other than on the first or, as applicable, the last day; and
 
-- **(e)** the composition of a family assistance credit does not change, other than on the first, or as applicable, the last day; and
+- **(e)** the composition of a WFF tax credit does not change, other than on the first, or as applicable, the last day; and
 
-- **(f)** the person does not start or stop being a person receiving protected family support, other than on the first, or as applicable, the last day.
+- **(f)** the person does not start or stop being a person receiving protected family tax credit, other than on the first, or as applicable, the last day.
+
+## History
+
+- Section MC 8(e): amended, on 1 April 2008, by section 462(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8(f): amended, on 1 April 2008, by section 462(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 462(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8 list of defined terms *protected family support*: repealed, on 1 April 2008, by section 462(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8 list of defined terms *protected family tax credit*: inserted, on 1 April 2008, by section 462(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 8 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 462(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

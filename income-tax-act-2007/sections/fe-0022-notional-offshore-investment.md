@@ -26,7 +26,7 @@
 
   - **(iii)** $5,000,000 if no threshold amount is set under subparagraph (i) or (ii):
 
-  - **(c)** **tax rate** is the rate of tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the tax year corresponding to the income year referred to in subsection (1):
+  - **(c)** **tax rate** is the rate of tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year corresponding to the income year referred to in subsection (1):
 
   - **(d)** **interest rate of return** is—
 
@@ -35,3 +35,7 @@
     - **(ii)** 7%, if no interest rate of return is set under subparagraph (i):
 
   - **(e)** **months** is the number of months beginning on or after 1 July 2005 in the corresponding income year.
+
+## History
+
+- Section FE 22(3)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

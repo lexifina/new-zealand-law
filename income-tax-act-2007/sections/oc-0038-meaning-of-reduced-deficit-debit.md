@@ -24,8 +24,12 @@
 
   - **(f)** **tax rate** is the basic rate of income tax set out in—
 
-    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
+    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
 
     - **(ii)** schedule 1, part A, clause 7 if the company is a Maori authority.
 
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OC 38(3)(f)(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

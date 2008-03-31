@@ -22,7 +22,7 @@
 
 - **(5)** The formula is—
 
-> consideration &#8722; income + expenditure + amount remitted.
+> consideration - income + expenditure + amount remitted.
 
 ### Definition of items in formula
 
@@ -30,7 +30,11 @@
 
 ### Consideration
 
-- **(7)** **Consideration** is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring non-contingent fees, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring non-contingent fees.
+- **(7)** **Consideration** is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring non-contingent fees, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring—
+
+  - **(a)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
+
+  - **(b)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D.
 
 ### Consideration in particular cases
 
@@ -57,3 +61,11 @@
   - **(a)** by the person; or
 
   - **(b)** by law.
+
+## History
+
+- Section EW 31(7): amended, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(7)(a): added, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(7)(b): added, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 379(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31 list of defined terms *non-integral fee*: inserted, on 1 April 2008, by section 379(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

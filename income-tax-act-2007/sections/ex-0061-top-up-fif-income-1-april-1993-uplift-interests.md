@@ -18,7 +18,7 @@
 
 - **(2)** The gain is FIF income to the extent to which the amount calculated using the following formula is positive:
 
-> total income gains &#8722; total FIF income.
+> total income gains - total FIF income.
 
 ### Definition of items in formula
 

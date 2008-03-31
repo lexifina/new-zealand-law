@@ -6,7 +6,7 @@
 
   - **(a)** section RC 5(2), (3), and (5) (which relates to the calculation of a provisional tax liability); and
 
-  - **(b)** section RC 9(3) and (7) (which relates to payment of instalments); and
+  - **(b)** section RC 9(3) and (5) (which relates to payment of instalments); and
 
   - **(c)** sections RC 13 and RC 14 (which relate to persons with an initial provisional tax liability and those with an extension of time for providing a return); and
 
@@ -37,3 +37,7 @@
 ### Instalment amounts after change in balance date or taxable period
 
 - **(4)** If a change occurs to the balance date or cycle of a person’s taxable periods, the calculation of the amount of an instalment is made under this section, applying the updated figures to the items in the formula.
+
+## History
+
+- Section RC 10(1)(b): amended, on 1 April 2008, by section 530 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

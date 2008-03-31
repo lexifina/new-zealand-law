@@ -22,4 +22,8 @@ This subpart establishes and measures an employer’s liability under—
 
   - **(iv)** providing options for the payment of FBT to the Commissioner:
 
-- **(c)** the ESCT rules by setting out the payments to which the rules apply and calculating the amounts of tax that must be withheld and paid to the Commissioner under the rules.
+- **(c)** the ESCT rules and RSCT rules by setting out the payments to which the rules apply and calculating the amounts of tax that must be withheld and paid to the Commissioner under the rules.
+
+## History
+
+- Section RD 1(c): amended, on 1 April 2008, by section 538 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

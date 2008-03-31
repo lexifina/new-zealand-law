@@ -30,9 +30,22 @@
 
 ### Adjustment to liability
 
-- **(6)** The person must adjust their provisional tax liability for the income year for the part-period of 1 month before the start of the new income year.
-  The part-period is their final taxable period, and the instalment of provisional tax is payable 28 days after the end of that period.
+- **(6)** The person must—
+
+  - **(a)** adjust their provisional tax liability for the part-period of 1 month before the start of the new income year; and
+
+  - **(b)** pay the instalment of provisional tax for the part-period as their final taxable period—
+
+  - **(i)** 28 days after the end of the part period, unless subparagraph (ii) or (iii) applies; or
+
+  - **(ii)** by 15 January if the part-period falls in November; or
+
+  - **(iii)** by 7 May if the part period falls in March.
 
 ### Aligning taxable periods
 
 - **(7)** For a registered person, if a change in balance date means that their taxable period is not aligned with the balance date, an adjustment must be made to their taxable period under section 15B(3) or 15C of the Goods and Services Tax Act 1985.
+
+## History
+
+- Section RC 25(6): substituted, on 1 April 2008, by section 536 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

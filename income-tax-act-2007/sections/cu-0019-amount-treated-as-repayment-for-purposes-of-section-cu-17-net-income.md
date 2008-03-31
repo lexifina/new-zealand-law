@@ -48,7 +48,7 @@
 
   - **(b)** a reference to an asset includes a reference to a share or interest in the asset:
 
-  - **(c)** a partner’s share or interest in each asset of the partnership is the same as the partner’s interest in the totality of the assets of the partnership:
+  - **(c)**
 
   - **(d)** every member of any other association of persons who receive income jointly or carry on activities jointly has a share or interest in each asset of the association that is the same as the member’s interest in the totality of the assets of the association.
 
@@ -56,3 +56,7 @@
 
 - **(7)** For the purposes of section CU 17, the prescribed proportion of the amount that would have been the net income of the mining company is treated as repayment by the mining company of the amount written off.
   The repayment is treated as having been made on the day following the end of the income year in which the mining company would have had net income.
+
+## History
+
+- Section CU 19(6)(c): repealed, on 1 April 2008, by section 7(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

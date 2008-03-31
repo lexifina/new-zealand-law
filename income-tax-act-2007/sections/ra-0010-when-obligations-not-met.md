@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person liable to withhold an amount of tax for a PAYE income payment, an employer’s superannuation contribution, a payment of resident passive income, or a payment of non-resident passive income, does not withhold and pay the amount to the Commissioner; or
+  - **(a)** a person liable to withhold an amount of tax for a PAYE income payment, an employer’s superannuation contribution, a retirement scheme contribution, a payment of resident passive income, or a payment of non-resident passive income, does not withhold and pay the amount to the Commissioner; or
 
   - **(b)** a person liable to pay an amount of tax to the Commissioner for a fringe benefit does not pay the amount; or
 
@@ -21,3 +21,8 @@
 ### Premiums and levies
 
 - **(4)** The amount includes a combined tax and earner-related payment.
+
+## History
+
+- Section RA 10(1)(a): amended, on 1 April 2008, by section 523(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 10 compare note: amended, on 1 April 2008, by section 523(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

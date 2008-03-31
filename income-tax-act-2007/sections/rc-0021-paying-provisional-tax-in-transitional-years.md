@@ -8,9 +8,11 @@
 
 - **(2)** The person must pay an instalment other than a final instalment on—
 
-  - **(a)** the 28th day of the months set out in schedule 3, part B (Payment of provisional tax and terminal tax) unless paragraph (b) applies:
+  - **(a)** the 28th day of the months set out in schedule 3 part B (Payment of provisional tax and terminal tax) unless paragraph (b) or (c) applies:
 
-  - **(b)** the 15th day of January, when the month set out in schedule 3, part A is December.
+  - **(b)** 15 January, when the month set out in schedule 3, part B is December and the year is a transitional year:
+
+  - **(c)** 7 May, when the month set out in schedule 3, part B is April and the year is a transitional year.
 
 ### When final instalment payable
 
@@ -18,7 +20,9 @@
 
   - **(a)** the 28th day of the month following the final month in the transitional year; or
 
-  - **(b)** the 15th day of January, when November is the final month.
+  - **(b)** the 15th day of January, when November is the final month; or
+
+  - **(c)** 7 May, when March is the final month and the year is a transitional year.
 
 ### Modifications to instalment dates
 
@@ -43,3 +47,11 @@
   - **(b)** the final month in a person’s transitional year is the month in which their new balance date under section 39 of the Tax Administration Act 1994 occurs:
 
   - **(c)** each month falling between the first and final months must be included in determining the length of the transitional year.
+
+## History
+
+- Section RC 21(2)(a): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(2)(b): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(2)(c): added, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(3)(b): amended, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 21(3)(c): added, on 1 April 2008, by section 535(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

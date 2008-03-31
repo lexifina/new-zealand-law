@@ -23,3 +23,12 @@
   - **(a)** section OP 105, row 2 (payment of FDP); and
 
   - **(b)** section OP 107, row 4 (refund of income tax).
+
+### Relationship with section OZ 16
+
+- **(5)** Section OZ 16 (BETA reductions) may apply to modify the application of sections OP 100 to OP 108.
+
+## History
+
+- Section OP 99(5) heading: added, on 1 April 2008, by section 518 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 99(5): added, on 1 April 2008, by section 518 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

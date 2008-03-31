@@ -12,7 +12,7 @@
 
 - **(2)** The formula referred to in subsection (1)(a) is—
 
-> (acquisition cost + improvement cost) &#8722; item’s depreciation.
+> (acquisition cost + improvement cost) - item’s depreciation.
 
 ### Definition of items in formula
 
@@ -35,7 +35,7 @@
 
 - **(7)** The formula referred to in subsection (1)(b) is—
 
-> capital expenditure &#8722; improvement’s depreciation.
+> capital expenditure - improvement’s depreciation.
 
 ### Definition of items in formula
 

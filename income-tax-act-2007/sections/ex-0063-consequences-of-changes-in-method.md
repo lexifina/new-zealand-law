@@ -41,3 +41,18 @@
     - **(i)** for a person changing from the cost method, what would have been the interest’s opening value under section EX 56 if the person had applied the cost method for the income year; or
 
     - **(ii)** for a person changing from the deemed rate of return method, the interest’s closing book value under section EX 55(7) for the preceding income year.
+
+### Changes between comparative value method and fair dividend rate method
+
+- **(5)** If a person holding an attributing interest in a FIF changes from either of the comparative value method and the fair dividend rate method to the other of the comparative value method and the fair dividend rate method for calculating the FIF income or loss from the interest, the person is treated as having—
+
+  - **(a)** disposed of the interest to an unrelated person immediately before the start of the first income year to which the new method applies; and
+
+  - **(b)** reacquired the interest at the start of the income year; and
+
+  - **(c)** received for the disposal and paid for the reacquisition an amount equal to the market value of the interest at the time of the disposal.
+
+## History
+
+- Section EX 63(5) heading: added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 63(5): added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

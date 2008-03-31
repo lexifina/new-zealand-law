@@ -8,7 +8,7 @@
 
 - **(2)** The amount treated as the seller’s purchase price in section FA 15(2) is reduced by an amount for accrued but unpaid interest on the hire purchase agreement calculated using the formula—
 
-> accrual income &#8722; income.
+> accrual income − income.
 
 ### Definition of items in formula
 

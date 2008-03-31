@@ -42,3 +42,12 @@
 ### Excluded depreciable property
 
 - **(7)** The rate is the rate set by section EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year) if the item is an item of excluded depreciable property.
+
+### Exception
+
+- **(8)** Section FA 11B(7) (Adjustments for certain operating leases) overrides this section.
+
+## History
+
+- Section EE 61(8) heading: inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 61(8): inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

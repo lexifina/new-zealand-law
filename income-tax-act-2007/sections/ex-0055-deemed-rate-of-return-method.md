@@ -54,7 +54,7 @@
 
 - **(7)** The book value, at the end of an income year or, in a case in which subsection (5) applies, a part of an income year, of an attributing interest of a person in a FIF under the deemed rate of return method is, unless subsection (9) applies, calculated using the formula (the **closing book value formula**)—
 
-> (opening book value + costs + deemed income + top-up amounts) &#8722; gains.
+> (opening book value + costs + deemed income + top-up amounts) - gains.
 
 ### Definition of items in closing book value formula
 

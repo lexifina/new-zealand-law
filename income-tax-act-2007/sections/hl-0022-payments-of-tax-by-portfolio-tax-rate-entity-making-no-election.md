@@ -8,11 +8,15 @@
 
 - **(2)** The portfolio calculation period of the entity for the tax year must be a quarter.
 
+### Income tax liability
+
+- **(2B)** The income tax liability of the entity for a tax year is equal to the total portfolio entity tax liability of the entity for the portfolio calculation periods in the tax year.
+
 ### Amount of payments
 
 - **(3)** After each portfolio calculation period for the tax year, the entity must make a payment to the Commissioner—
 
-  - **(a)** of an amount of income tax equal to the part of the portfolio entity tax liability of the entity for the portfolio calculation period that does not relate to a payment by the entity under section HL 25; and
+  - **(a)** of an amount of income tax for the tax year equal to the part of the portfolio entity tax liability of the entity for the portfolio calculation period that does not relate to a payment by the entity under section HL 25; and
 
   - **(b)** within the period of 1 month beginning from the end of the portfolio calculation period.
 
@@ -23,3 +27,9 @@
 ### Payment to Commissioner of residual value of investor’s interest
 
 - **(5)** If an investor in the entity has, at the end of the investor’s portfolio investor exit period, a portfolio investor interest with a value of more than zero, the entity must pay an amount equal to the value of the interest to the Commissioner at the same time as the payment referred to in subsection (3) for the portfolio calculation period in which the portfolio investor exit period ends.
+
+## History
+
+- Section HL 22(2B) heading: inserted, on 1 April 2008, by section 425(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 22(2B): inserted, on 1 April 2008, by section 425(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 22(3)(a): amended, on 1 April 2008, by section 425(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

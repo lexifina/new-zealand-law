@@ -38,7 +38,7 @@
 
 - **(2)** The remitted liability is excluded income of the person to the extent to which it is the greater of zero and the amount calculated using the formula—
 
-> remitted amount &#8722; current loss &#8722; loss balance &#8722; other loss.
+> remitted amount − current loss − loss balance − other loss.
 
 ### Definition of items in formula
 

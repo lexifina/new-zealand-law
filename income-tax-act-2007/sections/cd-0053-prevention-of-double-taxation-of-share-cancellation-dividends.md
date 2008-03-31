@@ -40,7 +40,7 @@
 
   - **(a)** **FDP withheld** is any FDP that must be withheld from the dividend under section RG 4 (Calculating amount of FDP):
 
-  - **(b)** **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits), that applies for the tax year in which the dividend is paid.
+  - **(b)** **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), that applies for the tax year in which the dividend is paid.
 
 ### Relationship of dividend exclusions to other provisions
 
@@ -49,3 +49,8 @@
 ### Relationship with section FA 3
 
 - **(7)** This section is overridden by section FA 3 (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).
+
+## History
+
+- Section CD 53(5)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CD 53(5)(b): amended, on 1 April 2008, by section 318 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

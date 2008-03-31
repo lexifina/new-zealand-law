@@ -20,7 +20,7 @@
 
 - **(3)** The amount calculated under this subsection for the portfolio investor class and the portfolio allocation period is calculated using the formula—
 
-> class net income &#8722; class net loss × other loss used.
+> class net income − class net loss × other loss used.
 
 ### Definition of items in formulas
 

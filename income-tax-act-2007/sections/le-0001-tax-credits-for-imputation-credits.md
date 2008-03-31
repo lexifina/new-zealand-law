@@ -17,6 +17,10 @@
 
 - **(4)** For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart HL (Portfolio investment entities).
 
+### FIF income
+
+- **(4B)** For the purposes of this section, an amount that would, in the absence of section EX 59 (Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method), be income of a person from an attributing interest in a FIF is treated as if it were assessable income of the person.
+
 ### Arrangements for tax advantage
 
 - **(5)** A person’s credit under this section is extinguished if any of the following sections apply:
@@ -26,3 +30,11 @@
   - **(b)** section GB 37 (Arrangements for payment of dividend by other companies):
 
   - **(c)** section GB 38 (When sections GB 35 to GB 37 apply to consolidated groups).
+
+## History
+
+- Section LE 1(4B) heading: inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 1(4B): inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 1 list of defined terms *attributing interest*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 1 list of defined terms *FIF*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LE 1 list of defined terms *income*: inserted, on 1 April 2008, by section 441(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

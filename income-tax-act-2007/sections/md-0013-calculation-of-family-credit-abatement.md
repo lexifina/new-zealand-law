@@ -18,7 +18,7 @@
 
     - **(ii)** if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $35,000, 20 cents for each complete dollar of the excess:
 
-  - **(b)** **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family support as described in section MD 14.
+  - **(b)** **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in section MD 14.
 
 ### When 56-day period includes 31 March
 
@@ -31,3 +31,9 @@
 ### Order in Council increasing amount
 
 - **(5)** In subsection (3)(a), the amounts referred to may be increased as prescribed by the Governor-General by Order in Council under section MF 7 (Orders in Council).
+
+## History
+
+- Section MD 13(3)(b): amended, on 1 April 2008, by section 476(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 13 list of defined terms *protected family support*: repealed, on 1 April 2008, by section 476(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 13 list of defined terms *protected family tax credit*: inserted, on 1 April 2008, by section 476(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

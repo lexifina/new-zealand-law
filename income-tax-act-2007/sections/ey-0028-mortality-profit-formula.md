@@ -4,7 +4,7 @@
 
 - **(1)** The **mortality profit formula** is—
 
-> claim probability × (opening sum assured &#8722; opening actuarial reserves) &#8722; (closing sum assured &#8722; opening actuarial reserves).
+> claim probability × (opening sum assured - opening actuarial reserves) - (closing sum assured - opening actuarial reserves).
 
 ### Definition of items in formula
 

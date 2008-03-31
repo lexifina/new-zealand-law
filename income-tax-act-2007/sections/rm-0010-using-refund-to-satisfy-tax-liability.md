@@ -14,4 +14,8 @@
 
 ### Exclusion
 
-- **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7 (Remaining refundable credits: family scheme income) or RM 8 to satisfy a liability of the person.
+- **(4)** Despite subsection (3), the Commissioner must not apply the amount of a refund under section LA 7 (Remaining refundable credits: tax credits for families) or RM 8 to satisfy a liability of the person.
+
+## History
+
+- Section RM 10(4): amended, on 1 April 2008, by section 546 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

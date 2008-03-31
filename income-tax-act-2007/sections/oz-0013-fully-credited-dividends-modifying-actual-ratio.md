@@ -1,0 +1,13 @@
+# Section OZ 13: Fully credited dividends: modifying actual ratio
+
+### What this section applies to
+
+- **(1)** This section applies in the transitional period to a dividend for which, in the absence of this section, the actual ratio under section CD 43(26) (Available subscribed capital (ASC) amount) is greater than 30/70 and less than or equal to 33/67.
+
+### Ratio for calculation
+
+- **(2)** In the calculation under section CD 43(26), the part of the dividend that is fully credited, the actual ratio is treated as 30/70.
+
+## History
+
+- Section OZ 13: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

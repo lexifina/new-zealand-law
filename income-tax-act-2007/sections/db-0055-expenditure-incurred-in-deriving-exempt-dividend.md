@@ -8,7 +8,7 @@
 
   - **(b)** the amount calculated using the following formula, if the company is a CTR company:
 
-> expenditure × (1 &#8722; non-resident shareholding).
+> expenditure × (1 − non-resident shareholding).
 
 ### Definition of items in formula
 

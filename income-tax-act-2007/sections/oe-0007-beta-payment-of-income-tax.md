@@ -18,16 +18,20 @@
 
 ### Group companies
 
-- **(2)** This section also applies in relation to a BETA company if another company (**company B**) that is part of the same consolidated group has a debit balance in its branch equivalent tax account that arises in the circumstances set out in subsection (1).
+- **(2)** This section also applies in relation to a BETA company if another company (**company B**) that is part of the same group of companies has a debit balance in its branch equivalent tax account that arises in the circumstances set out in subsection (1).
 
 ### Election
 
 - **(3)** The company or company B may choose to apply some or all of the debit balance under section BC 8 (Satisfaction of income tax liability) to satisfy an income tax liability in relation to the attributed CFC income.
   The election is made by recording a credit in the branch equivalent tax account with the debit balance.
 
+### Maximum amount
+
+- **(3B)** Despite subsection (3) and section OP 101(2) (Consolidated BETA payment of income tax), the amount that may be applied to satisfy the income tax liability must be no more than the amount calculated for the company that has the attributed CFC income under section OE 6(1), treating the item *debit balances* as zero.
+
 ### Credit
 
-- **(4)** The amount that is applied to satisfy the income tax liability is a branch equivalent tax credit in the company’s branch equivalent tax account.
+- **(4)** The amount that is applied to satisfy the income tax liability is a branch equivalent tax credit in the branch equivalent tax account of the company that made the election under subsection (3).
 
 ### Table reference
 
@@ -41,7 +45,7 @@
 
 - **(7)** In the formula, **tax rate** is the basic rate of income tax set out in—
 
-  - **(a)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits), if the company is not a Maori authority; or
+  - **(a)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), if the company is not a Maori authority; or
 
   - **(b)** schedule 1, part A, clause 7, if the company is a Maori authority.
 
@@ -58,3 +62,11 @@
 - **(9)** The credit date is the day of election.
 
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OE 7(2): amended, on 1 April 2008, by section 508(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 7(3B) heading: inserted, on 1 April 2008, by section 508(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 7(3B): inserted, on 1 April 2008, by section 508(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 7(4): amended, on 1 April 2008, by section 508(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 7(7)(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -2,9 +2,9 @@
 
 ### When this section applies
 
-- **(1)** This section applies to the calculation of a portfolio tax rate entity’s provisional tax liability for the 2008–09 and 2009–10 income years when—
+- **(1)** This section applies to the calculation of a persons provisional tax liability for the 2008–09 and 2009–10 income years when—
 
-  - **(a)** the entity uses a 30% basic tax rate:
+  - **(a)** the person is a new tax rate person:
 
   - **(b)** section RC 8 (GST ratio method) applies and requires an amount of residual income tax or an assessment of income tax for the calculation of the GST ratio:
 
@@ -13,3 +13,10 @@
 ### GST ratio method modified
 
 - **(2)** In the application of the GST ratio method under section RC 8, the amount of residual income tax or the amount of an assessment of income tax are reduced by multiplying the amounts by 0.9.
+
+## History
+
+- Section RZ 4(1): amended, on 1 April 2008, by section 548(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RZ 4(1)(a): amended, on 1 April 2008, by section 548(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RZ 4 list of defined terms *new tax rate person*: inserted, on 1 April 2008, by section 548(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RZ 4 compare note: amended, on 1 April 2008, by section 548(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

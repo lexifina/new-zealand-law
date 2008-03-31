@@ -14,7 +14,7 @@
 
 ### Partner’s share or interest in asset
 
-- **(2)** For the purposes of sections DU 1 to DU 7, a partner’s share or interest in each asset of the partnership is the same as the partner’s interest in the totality of the assets of the partnership.
+- **(2)**
 
 ### Replaced or repaired asset
 
@@ -23,3 +23,8 @@
   - **(a)** an asset that a mining company acquires by incurring expenditure in replacing or repairing the asset is the same asset as the one that was lost, destroyed, or damaged; and
 
   - **(b)** part of an asset that a mining company acquires by incurring expenditure in repairing the asset is part of the asset that was damaged.
+
+## History
+
+- Section DU 8(2) heading: repealed, on 1 April 2008, pursuant to section 12(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section DU 8(2): repealed, on 1 April 2008, by section 12(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

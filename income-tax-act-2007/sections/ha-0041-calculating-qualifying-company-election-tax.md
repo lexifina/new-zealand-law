@@ -36,7 +36,7 @@
 
 ### Tax rate
 
-- **(6)** **Tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the relevant income year of the company.
+- **(6)** **Tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the relevant income year of the company.
 
 ### Relevant date
 
@@ -51,3 +51,7 @@
   - **(b)** a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under section OB 30 to OB 59 (which relate to imputation debits):
 
   - **(c)** if the company pays income tax or FDP with a purpose or intention of reducing the amount of election tax, the amount of credit in the imputation credit account or FDP account is reduced by the amount of the credit arising from the company’s action, unless that purpose is merely incidental.
+
+## History
+
+- Section HA 41(6): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

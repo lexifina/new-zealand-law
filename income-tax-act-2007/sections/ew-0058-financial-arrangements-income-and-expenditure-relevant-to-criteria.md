@@ -11,12 +11,7 @@
 
 ### Natural person who is partner
 
-- **(2)** This subsection applies when a partnership required to make a joint return of income under section 42(1) of the Tax Administration Act 1994 is a party to a financial arrangement.
-  A natural person who is a partner in the partnership—
-
-  - **(a)** is a party to the arrangement to the extent of the partner’s share in the arrangement; and
-
-  - **(b)** derives income or incurs expenditure under the arrangement to the extent of the partner’s share in the income or expenditure of the partnership.
+- **(2)**
 
 ### Natural person who is beneficiary of bare trust
 
@@ -48,3 +43,8 @@
   - **(c)** the value of the arrangement, if expenditure is incurred under it; and
 
   - **(d)** expenditure incurred under the arrangement.
+
+## History
+
+- Section EW 58(2) heading: repealed, on 1 April 2008, by section 13(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section EW 58(2): repealed, on 1 April 2008, by section 13(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

@@ -4,7 +4,7 @@
 
 - **(1)** The **premium loading formula** (life) is—
 
-> 0.2 × claim probability × (opening sum assured &#8722; opening actuarial reserves).
+> 0.2 × claim probability × (opening sum assured - opening actuarial reserves).
 
 ### Premium loading formula (active annuities)
 

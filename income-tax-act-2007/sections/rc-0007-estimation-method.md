@@ -24,8 +24,16 @@
 
 ### Changing calculation method from GST ratio
 
-- **(6)** If, under section RC 18(5), a person changes the way they determine the amount of provisional tax after the date of an instalment, they must estimate their residual income tax for the corresponding income year, and must pay provisional tax on whichever of instalment dates B, D, and F for their income year occur after 30 days from their last ratio instalment date.
+- **(6)** If, under section RC 18(5), a person changes the way they determine the amount of provisional tax after the date of an instalment, they must estimate their residual income tax for their corresponding income year, and must pay provisional tax on whichever of the following instalment dates for the income year occur after 30 days from their last ratio instalment date:
+
+  - **(a)** C and F for changes to a 6-monthly GST taxable period:
+
+  - **(b)** B, D, and F for other changes.
 
 ### Disaster relief
 
 - **(7)** A person who is significantly affected by a self-assessed adverse event or qualifying event may make an estimate of their provisional tax under section RC 36, and that section overrides this section.
+
+## History
+
+- Section RC 7(6): substituted, on 1 April 2008, by section 527 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

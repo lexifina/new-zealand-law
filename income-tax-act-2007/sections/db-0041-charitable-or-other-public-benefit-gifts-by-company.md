@@ -2,21 +2,25 @@
 
 ### Who this section applies to
 
-- **(1)** This section applies to—
-
-  - **(a)** a company that is not a close company:
-
-  - **(b)** a close company that has its shares quoted on the official list of a recognised exchange.
+- **(1)**
 
 ### Deduction
 
-- **(2)** The company is allowed a deduction for a charitable or other public benefit gift that it makes to a society, institution, association, organisation, trust, or fund of any of the kinds set out in schedule 32 (Recipients of charitable or other public benefit gifts).
+- **(2)** A company is allowed a deduction for a charitable or other public benefit gift that it makes to a society, institution, association, organisation, trust, or fund of any of the kinds described in section LD 3(2) (Meaning of charitable or other public benefit gift) or set out in schedule 32 (Recipients of charitable or other public benefit gifts).
 
 ### Amount of deduction
 
-- **(3)** The deduction for the total of all gifts made in an income year is limited to 5% of the amount that would be the company’s net income in the corresponding tax year in the absence of this section.
+- **(3)** The deduction for the total of all gifts made in an income year is limited to the amount that would be the company’s net income in the corresponding tax year in the absence of this section.
 
 ### Link with subpart DA
 
 - **(4)** This section supplements the general permission.
   The general limitations still apply.
+
+## History
+
+- Section DB 41(1) heading: repealed, on 1 April 2008, pursuant to section 340(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(1): repealed, on 1 April 2008, by section 340(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(2): amended, on 1 April 2008, by section 340(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(2): amended, on 1 April 2008, by section 340(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 41(3): amended, on 1 April 2008, by section 340(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

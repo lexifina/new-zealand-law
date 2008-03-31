@@ -38,7 +38,7 @@
 
   - **(b)** the person has additional attributed CFC income calculated by multiplying the taxable distribution by the person’s income interest in the FIF; and
 
-  - **(c)** the person is liable for income tax on the additional attributed CFC income at the rate in schedule 1 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) that applies to amounts under section HC 22 (Use of tax losses to reduce taxable distributions from non-complying trusts).
+  - **(c)** the person is liable for income tax on the additional attributed CFC income at the rate in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) that applies to amounts under section HC 22 (Use of tax losses to reduce taxable distributions from non-complying trusts).
 
 ### Calculation of additional FIF income or loss
 
@@ -86,3 +86,7 @@
 ### Application of subsection (10): FIF loss excessive
 
 - **(12)** Subsection (10) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person’s income interest or any other reason.
+
+## History
+
+- Section EX 50(5)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -1274,9 +1274,6 @@ Section 33: add the following:
 
 ### Section 33A
 
-Section 33A(1)(a)(iiic): a tax deduction has been made in accordance with the Income Tax (Withholding Payments) Regulations 1979 is replaced by an amount of tax has been withheld under section RD 10(3) of the Income Tax Act 2007.
-Section 33A(1)(b)(iii): deducted is replaced by withheld or deducted.
-
 Section 33A(1)(b)(iv): replace by the following:
 
 - **(iv)** interest or a dividend that is resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under section 25(7)), from which RWT has been withheld at a rate other than that specified in—
@@ -1326,14 +1323,6 @@ Section 33A(2)(cb) to (m): replace by the following:
 - **(g)** has carried forward to the income year a tax credit under section LE 3 of the Income Tax Act 2007; or
 
 - **(h)** held an RWT exemption certificate under section 32E at any time in the tax year; or
-
-.
-
-### Section 33C
-
-Section 33C(1)(b): replace by the following:
-
-- **(b)** under section RD 10(3) of the Income Tax Act 2007, an amount of tax was withheld by the Corporation from each payment referred to in paragraph (a); and
 
 .
 
@@ -3089,8 +3078,6 @@ Section 120KE(2): section MB 8(2) or (4) or MB 20 is replaced by section RC 9(3)
 
 Section 120KE(5): section MB 17 of the Income Tax Act 2004 is replaced by section RC 18 of the Income Tax Act 2007.
 
-Section 120KE(6)(a): section MB 17(2) or (3), as applicable is replaced by section RC 18(3) of the Income Tax Act 2007.
-
 Section 120KE(8): schedule 13, part A of the Income Tax Act 2004 is replaced by schedule 3, part A of the Income Tax Act 2007.
 
 ### Section 120M
@@ -3326,13 +3313,6 @@ Section 141AA(1): for the purposes of the Income Tax (Withholding Payments) Regu
 Section 141AA(1)(b): make a required tax deduction is replaced by withhold an amount of tax that is required.
 
 Section 141AA(2): required tax deduction is replaced by amount of tax required to be withheld.
-
-### Section 141B
-
-Section 141B(3)(b)(i)(A): net loss is replaced by tax loss.
-
-Section 141B(3)(b)(i)(A):
-Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Section 141D
 
@@ -3824,3 +3804,11 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it ap
 ### Schedule
 
 Schedule: add Income Tax Act 2007.
+
+> Schedule 50 section 33A(1)(a)(iiic): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 50 section 33C(1)(b): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 50 section 120KE(6)(a): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 50 section 141B: item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

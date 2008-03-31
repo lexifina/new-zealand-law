@@ -4,7 +4,7 @@
 
 - **(1)** A BETA company has a branch equivalent tax credit for an amount calculated using the formula—
 
-> ((CFC income for year &#8722; deductions for year) × tax rate) &#8722; foreign tax credits &#8722; debit balances.
+> ((CFC income for year – deductions for year) × tax rate) – foreign tax credits – debit balances.
 
 ### Definition of items in formula
 
@@ -24,7 +24,7 @@
 
   - **(c)** **tax rate** is the basic rate of income tax set out in—
 
-    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
+    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
 
     - **(ii)** schedule 1, part A, clause 7 if the company is a Maori authority:
 
@@ -41,3 +41,7 @@
 - **(4)** The credit date is the day the company files the return of income for the tax year.
 
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OE 6(2)(c)(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

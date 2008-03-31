@@ -18,8 +18,12 @@
 
 ### Exclusion: council-controlled organisation income
 
-- **(4)** This section does not apply to income derived by—
+- **(4)** This section does not apply to an amount of income derived by—
 
-  - **(a)** a council-controlled organisation; or
+  - **(a)** a council-controlled organisation, other than a council-controlled organisation operating a hospital as a charitable activity:
 
-  - **(b)** a local authority from a council-controlled organisation.
+  - **(b)** a local authority from a council-controlled organisation, other than from a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority.
+
+## History
+
+- Section CW 41(4): substituted, on 1 April 2008, by section 331 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

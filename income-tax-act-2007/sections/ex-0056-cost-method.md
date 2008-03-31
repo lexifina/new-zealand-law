@@ -16,17 +16,31 @@
 
   - **(a)** zero, if the relevant income year is the year in which the person acquires an attributing interest in the FIF; or
 
-  - **(b)** the amount of an independent valuation of the market value of the interest at the start of the relevant income year, if the person holds the interest at the start of the relevant income year, and—
+  - **(ab)** the amount that is shown as the net asset value of the interest in audited financial statements of the person for the relevant income year made available to the general public, if—
 
-    - **(i)** the interest was not an attributing interest for the income year before the relevant income year:
+    - **(i)** paragraph (a) does not apply; and
+
+    - **(ii)** the FIF makes available to the general public audited financial statements for its accounting year ending in the relevant income year; and
+
+    - **(iii)** the person chooses that this paragraph applies; or
+
+  - **(ac)** the amount of the cost of the interest, if—
+
+    - **(i)** paragraphs (a) and (ab) do not apply; and
+
+    - **(ii)** the person acquires the interest in the 2005–06 or 2006–07 income year; or
+
+  - **(b)** the amount of an independent valuation of the market value of the interest at the start of the relevant income year, if paragraphs (a), (ab) and (ac) do not apply and the person holds the interest at the start of the relevant income year, and—
+
+    - **(i)** the interest was not an attributing interest for which the person has FIF income or loss for the income year before the relevant income year:
 
     - **(ii)** the person has used the cost method for the interest for a period of 4 or more income years ending before the relevant income year and has not applied this paragraph to the interest for any of those income years; or
 
-  - **(c)** the amount calculated using the formula in subsection (4), if the person’s shareholding (the **current opening shareholding**) at the start of the relevant income year is the same as the person’s shareholding (the **preceding opening shareholding**) at the start of the preceding income year; or
+  - **(c)** the amount calculated using the formula in subsection (4), if paragraphs (a), (ab), (ac), and (b) do not apply and the person’s shareholding (the **current opening shareholding**) at the start of the relevant income year is the same as the person’s shareholding (the **preceding opening shareholding**) at the start of the preceding income year; or
 
-  - **(d)** the amount calculated using the formula in subsection (5), if the person’s current opening shareholding is more than the preceding opening shareholding; or
+  - **(d)** the amount calculated using the formula in subsection (5), if paragraphs (a), (ab), (ac), and (b) do not apply and the person’s current opening shareholding is more than the preceding opening shareholding; or
 
-  - **(e)** the amount calculated using the formula in subsection (6), if the person’s current opening shareholding is less than the preceding opening shareholding.
+  - **(e)** the amount calculated using the formula in subsection (6), if paragraphs (a), (ab), (ac), and (b) do not apply and the person’s current opening shareholding is less than the preceding opening shareholding.
 
 ### Opening value formula: no shareholding change
 
@@ -68,7 +82,7 @@
 
 - **(11)** **Average cost** is,—
 
-  - **(a)** if no share reorganisation occurs in the preceding income year, the total amount of expenditure that the person incurs during the preceding income year in acquiring or increasing the attributing interest in the FIF divided by the total for the preceding income year of the increase in the attributing interest in the FIF for each acquisition or increase; or
+  - **(a)** if no share reorganisation occurs in the preceding income year, the total amount of expenditure that the person incurs in acquiring or increasing during the preceding income year the attributing interest in the FIF divided by the total for the preceding income year of the increase in the attributing interest in the FIF for each acquisition or increase; or
 
   - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
 
@@ -111,7 +125,7 @@
 
 - **(18)** **Average cost** is,—
 
-  - **(a)** if no share reorganisation occurs in the relevant income year, the total amount of expenditure that the person incurs during the year in acquiring or increasing the attributing interest in the FIF divided by the total for the year of the shareholding increase in the attributing interest in the FIF for each acquisition or increase; or
+  - **(a)** if no share reorganisation occurs in the relevant income year, the total amount of expenditure that the person incurs in acquiring or increasing during the relevant income year the attributing interest in the FIF divided by the total for the year of the shareholding increase in the attributing interest in the FIF for each acquisition or increase; or
 
   - **(b)** if a share reorganisation occurs in the relevant income year, the amount calculated under section EX 54 for the year.
 
@@ -120,3 +134,15 @@
 - **(19)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
 *Defined in this Act: unit valuation period*
+
+## History
+
+- Section EX 56(3)(ab): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(ac): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(b): amended, on 1 April 2008, by section 396(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(b)(i): amended, on 1 April 2008, by section 396(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(c): amended, on 1 April 2008, by section 396(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(d): amended, on 1 April 2008, by section 396(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(3)(e): amended, on 1 April 2008, by section 396(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(11)(a): amended, on 1 April 2008, by section 396(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 56(18)(a): amended, on 1 April 2008, by section 396(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

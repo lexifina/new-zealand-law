@@ -32,7 +32,7 @@
 
 - **(4)** The formula referred to in subsection (3)(a)(ii) is—
 
-> $728 &#8722; ((person’s net income &#8722; $6,240) × 0.020).
+> $728 − ((person’s net income − $6,240) × 0.020).
 
 ### Definition of item in formula
 

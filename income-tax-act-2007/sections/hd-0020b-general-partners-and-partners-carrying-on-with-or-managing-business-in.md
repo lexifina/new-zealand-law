@@ -1,0 +1,13 @@
+# Section HD 20B: General partners and partners carrying on with or managing business involving absentees
+
+- **(1)** This section applies to a person who—
+
+  - **(a)** in New Zealand carries on a business in a partnership that is not a limited partnership:
+
+  - **(b)** is a general partner of a limited partnership that carries on a business in New Zealand ignoring section HG 2 (Partnerships are transparent).
+
+- **(2)** If the person carries on the business with an absentee or, as a general partner, is responsible for the management of a limited partnership in which a limited partner is an absentee, the person is treated as the agent of the relevant absentee in relation to the absentee’s partnership share of the partnership’s income under section HG 2.
+
+## History
+
+- Section HD 20B: inserted, on 1 April 2008, by section 18(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

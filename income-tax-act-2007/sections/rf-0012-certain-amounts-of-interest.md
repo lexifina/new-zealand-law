@@ -4,7 +4,7 @@
 
 - **(1)** If a person makes a payment of non-resident passive income that consists of interest derived by 2 or more persons jointly and at least 1 person is a New Zealand resident, the amount of tax for the payment is calculated using the formula—
 
-> (tax rate × (interest paid + foreign withholding tax)) &#8722; foreign withholding tax.
+> (tax rate × (interest paid + foreign withholding tax)) – foreign withholding tax.
 
 ### Definition of items in formula
 

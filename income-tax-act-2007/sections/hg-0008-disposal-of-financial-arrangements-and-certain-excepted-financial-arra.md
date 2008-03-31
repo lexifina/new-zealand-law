@@ -1,0 +1,38 @@
+# Section HG 8: Disposal of financial arrangements and certain excepted financial arrangements
+
+### When this section applies
+
+- **(1)** This section applies when a person (the **exiting partner**) disposes of some or all of their partner’s interests in a partnership, to the extent to which those interests include a financial arrangement or an excepted financial arrangement described in section EW 5(10) (What is an excepted financial arrangement?) and, ignoring section HG 2—
+
+  - **(a)** the purpose for which the financial arrangement or excepted financial arrangement was entered into was necessary and incidental to the business of the partnership; and
+
+  - **(b)** the partnership does not derive income from a business of holding financial arrangements.
+
+### Exiting partner: excluded payment
+
+- **(2)** The amount of consideration paid or payable to the exiting partner for the relevant financial arrangement or excepted financial arrangement is excluded income of the exiting partner.
+  The exiting partner is, for the relevant financial arrangement, a party that is not required to calculate a base price adjustment, despite section EW 29 (When calculation of base price adjustment required).
+
+### Exiting partner: no deduction
+
+- **(3)** The exiting partner is denied any deduction in relation to the relevant financial arrangement or excepted financial arrangement for the income year in which the disposal of the financial arrangement or excepted financial arrangement occurs and later income years.
+
+### Entering partner: no deduction
+
+- **(4)** The entering partner is denied any deduction for the amount of consideration paid or payable to the exiting partner for the relevant financial arrangement or excepted financial arrangement.
+
+### Entering partner: stepping in
+
+- **(5)** For the purposes of calculating the income tax liability of an entering partner for the part of the income year after the disposal of the relevant financial arrangement or excepted financial arrangement occurs and later income years (the *post-disposal periods*), the entering partner is treated for the post-disposal periods as if they had acquired and held the financial arrangement or excepted financial arrangement, not the exiting partner.
+
+### Exclusion by election
+
+- **(6)** This section does not apply for the partners of a small partnership if they choose that it does not apply, by the small partnership furnishing a joint return of income that ignores sections HG 5 to HG 9.
+
+### Relationship with section HG 4
+
+- **(7)** Section HG 4 overrides this section.
+
+## History
+
+- Section HG 8: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

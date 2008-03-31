@@ -1,49 +1,69 @@
 # Section HL 3: Eligibility requirements for entities
 
-### Eligibility requirements for portfolio tax rate entity and entity
+### Eligibility requirements for entity electing to be portfolio tax rate entity
 
-- **(1)** A portfolio tax rate entity and an entity that is choosing under section HL 11 to be a portfolio investment entity and a portfolio tax rate entity must meet the eligibility requirements described in subsections (7), (8), and (10).
+- **(1)** An entity that is choosing under section HL 11 to be a portfolio investment entity and portfolio tax rate entity must meet the eligibility requirements described in subsections (9), (10), and (11).
 
-### Further eligibility requirements for portfolio tax rate entity
+### Eligibility requirements for portfolio tax rate entity
 
-- **(2)** A portfolio tax rate entity must meet the further eligibility requirements described in subsection (9) and sections HL 6, HL 7, HL 9, and HL 10.
+- **(2)** A portfolio tax rate entity must meet—
 
-### Eligibility requirements for portfolio listed company and entity
+  - **(a)** the eligibility requirements described in subsections (9), (10), and (11); and
 
-- **(3)** A portfolio listed company and an entity that is choosing under section HL 11 to be a portfolio investment entity and a portfolio listed company must meet the eligibility requirements described in subsections (7), (8), and (10).
+  - **(b)** the further eligibility requirements described in sections HL 5C, HL 6, HL 7, HL 9, and HL 10.
 
-### Further eligibility requirements for portfolio listed company
+### Eligibility requirements for entity electing to be portfolio listed company
 
-- **(4)** A portfolio listed company must meet the further eligibility requirements described in subsection (9) and sections HL 6, HL 8, HL 9, and HL 10.
+- **(3)** An entity that is choosing under section HL 11 to be a portfolio investment entity and portfolio listed company must meet the eligibility requirements described in subsections (9), (10), and (11).
 
-### Eligibility requirements for portfolio defined benefit fund and entity
+### Eligibility requirements for portfolio listed company
 
-- **(5)** A portfolio defined benefit fund and an entity that is choosing under section HL 11 to be a portfolio investment entity and a portfolio defined benefit fund must meet the eligibility requirements described in subsections (7), (8), and (10).
+- **(4)** A portfolio listed company must meet—
 
-### Further eligibility requirements for portfolio defined benefit fund
+  - **(a)** the eligibility requirements described in subsections (9), (10), and (11); and
 
-- **(6)** A portfolio defined benefit fund must meet the further eligibility requirements described in sections HL 6, HL 9, and HL 10.
+  - **(b)** the further eligibility requirements described in sections HL 5C, HL 6, HL 8, HL 9, and HL 10.
 
-### Form and business requirement
+### Eligibility requirements for entity electing to be portfolio defined benefit fund
 
-- **(7)** The form and business requirement is that the entity—
+- **(5)** An entity that is choosing under section HL 11 to be a portfolio investment entity and portfolio defined benefit fund must meet the eligibility requirements described in subsections (9), (10), and (11).
 
-  - **(a)** must be a company, superannuation fund, or group investment fund; and
+### Eligibility requirements for portfolio defined benefit fund
 
-  - **(b)** must not carry on a business of life insurance.
+- **(6)** A portfolio defined benefit fund must meet—
+
+  - **(a)** the eligibility requirements described in subsections (9), (10), and (11); and
+
+  - **(b)** the further eligibility requirements described in sections HL 5C, HL 6, HL 9, and HL 10.
+
+### Eligibility requirements for separate identifiable fund electing to be portfolio investment-linked life fund
+
+- **(7)** An entity that is choosing under section HL 11 to be a portfolio investment entity and portfolio investment-linked life fund must meet the eligibility requirements described in subsections (10) and (11).
+
+### Eligibility requirements for portfolio investment-linked life fund
+
+- **(8)** A portfolio investment-linked life fund must meet—
+
+  - **(a)** the eligibility requirements described in subsections (10) and (11); and
+
+  - **(b)** the further eligibility requirements described in sections HL 6, HL 9, and HL 10.
+
+### Business requirement
+
+- **(9)** The business requirement is that the entity must not carry on a business of life insurance.
 
 ### Residence requirement
 
-- **(8)** The residence requirement is that the entity must be—
+- **(10)** The residence requirement is that the entity must be—
 
   - **(a)** resident in New Zealand; and
 
   - **(b)** not treated under a double tax agreement as not being resident in New Zealand.
 
-### Income interest requirement
-
-- **(9)** The income interest requirement is that all portfolio investor interests in the entity that give rights in relation to proceeds from a portfolio entity investment give the rights in relation to all the proceeds from the investment that are not category B income.
-
 ### Entity history requirement
 
-- **(10)** The entity history requirement is that the entity must not, before the day on which the election to be a portfolio investment entity is to be effective, have ceased to be a portfolio investment entity under section HL 15(1), unless the cessation occurred more than 5 years before the day on which the election is to be effective.
+- **(11)** The entity history requirement is that the entity must not, before the day on which the election to be a portfolio investment entity is to be effective, have ceased to be a portfolio investment entity under section HL 14(1), unless the cessation occurred more than 5 years before the day on which the election is effective.
+
+## History
+
+- Section HL 3: substituted, on 1 April 2008, by section 411 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

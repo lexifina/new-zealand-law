@@ -78,14 +78,21 @@
 
 - **(8)** A person may change more than once from the fair dividend rate method to the comparative value method and from the comparative value method to the fair dividend rate method if the person is a natural person or the trustee of a trust that—
 
-  - **(a)** is a complying trust; and
+  - **(a)** has no gifting settlor who is not a natural person or deceased person; and
 
-  - **(b)** is established mainly for the benefit of—
+  - **(b)** at all times in the income year, is a complying trust for a distribution made at the time; and
 
-    - **(i)** a natural person for whom the settlor has natural love or affection:
+  - **(c)** is—
 
-    - **(ii)** an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to charitable trusts); and
+    - **(i)** at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection, or had natural love and affection when alive:
 
-  - **(c)** has no settlor who is not a natural person; and
+    - **(ii)** mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
 
   - **(d)** is not a superannuation scheme.
+
+## History
+
+- Section EX 62(8)(a): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 62(8)(b): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 62(8)(c): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 62(8)(d): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -4,7 +4,7 @@
 
 - **(1)** If a person is using the **accounting profits method** to calculate FIF income or loss from an attributing interest in a FIF, the total FIF income or loss from all their attributing interests in the FIF for the relevant accounting period is calculated using the formula—
 
-> (accounting profits or losses &#8722; foreign tax) × income interest.
+> (accounting profits or losses - foreign tax) × income interest.
 
 ### Definition of items in formula
 

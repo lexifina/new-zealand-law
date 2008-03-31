@@ -1,7 +1,18 @@
 # Section EE 55: Meaning of adjusted tax value
 
-**Adjusted tax value** means,—
+- **(1)**
 
-- **(a)** for an item of depreciable property, the amount calculated using the formula in section EE 56:
+  **Adjusted tax value** means,—
 
-- **(b)** for a pool, the total of the adjusted tax values of the items in the pool.
+  - **(a)** for an item of depreciable property, the amount calculated using the formula in section EE 56:
+
+  - **(b)** for a pool, the total of the adjusted tax values of the items in the pool.
+
+### Exception
+
+- **(2)** Section FA 11B(6) (Adjustments for certain operating leases) overrides this section.
+
+## History
+
+- Section EE 55(2) heading: inserted, on 1 April 2008, by section 357 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EE 55(2): inserted, on 1 April 2008, by section 357 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -12,7 +12,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **tax rate** is the basic rate set out in schedule 1, part D, clause 5 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits):
+  - **(a)** **tax rate** is the basic rate set out in schedule 1, part D, clause 5 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 
   - **(b)** **dividend paid** is the amount of the dividend paid before the amount of tax is determined:
 
@@ -27,3 +27,7 @@
 ### Treatment as if amount of tax withheld
 
 - **(4)** For the purposes of subsection (2), the person must pay to the Commissioner the amount calculated as if it were the amount of tax required to be withheld and paid under the RWT rules.
+
+## History
+
+- Section RE 14(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

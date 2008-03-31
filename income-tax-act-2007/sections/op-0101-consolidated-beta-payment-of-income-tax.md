@@ -22,9 +22,13 @@
 
 - **(2)** The nominated company of the consolidated BETA group may choose to apply some or all of the debit balance to satisfy an income tax liability of the group or of group company B for a tax year that corresponds to the income year referred to in subsection (1).
 
+### Maximum amount
+
+- **(2B)** Despite subsection (2) and section OE 7(3) (BETA payment of income tax), the amount that may be applied to satisfy the income tax liability must be no more than the amount calculated under section OE 6(1) for the company that has the attributed CFC income or under section OP 100(1) for the consolidated group, in both cases treating the item *debit balances* as zero.
+
 ### Credit
 
-- **(3)** The amount that is applied to satisfy the income tax liability referred to in subsection (2) is a branch equivalent tax credit in the group’s branch equivalent tax account.
+- **(3)** The amount that is applied to satisfy the income tax liability referred to in subsection (2) is a branch equivalent tax credit in the branch equivalent tax account of the group or group company B, as applicable.
 
 ### Table reference
 
@@ -59,3 +63,10 @@
 ### Credit date
 
 - **(8)** The credit date is the day of election.
+
+## History
+
+- Section OP 101(2B) heading: inserted, on 1 April 2008, by section 519(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 101(2B): inserted, on 1 April 2008, by section 519(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 101(3): amended, on 1 April 2008, by section 519(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OP 101 compare note: amended, on 1 April 2008, by section 519(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

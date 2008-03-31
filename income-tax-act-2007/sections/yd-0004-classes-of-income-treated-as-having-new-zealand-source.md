@@ -104,8 +104,20 @@
 
 - **(17)** Income of a non-resident life insurer calculated under section EY 48 (Non-resident life insurers with life insurance policies in New Zealand) has a source in New Zealand.
 
+### Income from New Zealand partnerships
+
+- **(17B)** Income has a source in New Zealand if, treating all of the partners of a New Zealand partnership as resident in New Zealand, the income is treated as having a source in New Zealand under another provision of this section.
+  The application of the other provisions of this section is unaffected if this subsection does not apply.
+
 ### Any other source in New Zealand
 
 - **(18)** Income derived directly or indirectly from any other source in New Zealand has a source in New Zealand.
 
 *Defined in this Act: debentures*
+
+## History
+
+- Section YD 4(17B) heading: inserted, on 1 April 2008, by section 26(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YD 4(17B): inserted, on 1 April 2008, by section 26(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YD 4 list of defined terms *New Zealand partnership*: inserted, on 1 April 2008, by section 26(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YD 4 list of defined terms *partner*: inserted, on 1 April 2008, by section 26(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

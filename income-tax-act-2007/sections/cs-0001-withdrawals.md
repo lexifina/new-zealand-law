@@ -36,7 +36,7 @@
 
 ### Tax rate
 
-- **(6)** **Tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 3 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+- **(6)** **Tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 3 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 ### Reduction of income
 
@@ -57,3 +57,8 @@
 ### Application of Tax Administration Act 1994
 
 - **(9)** Sections 32A to 32C of the Tax Administration Act 1994 apply when this section applies.
+
+## History
+
+- Section CS 1(6) *Tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CS 1(6) *Tax rate*: amended, on 1 April 2008, by section 324 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

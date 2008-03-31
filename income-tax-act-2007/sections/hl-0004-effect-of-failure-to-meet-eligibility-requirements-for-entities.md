@@ -12,7 +12,7 @@
 
 - **(2)** An entity ceases under this section to be eligible to be a portfolio investment entity if—
 
-  - **(a)** the entity fails to meet a requirement under section HL 6, HL 9, or HL 10 on the last day of a quarter—
+  - **(a)** a portfolio investor class of the entity fails to meet a requirement of section HL 6 or HL 9, or the entity fails to meet a requirement of section HL 10 on the last day of a quarter—
 
     - **(i)** beginning 6 months or more after the date on which the entity becomes a portfolio investment entity; and
 
@@ -23,3 +23,7 @@
     - **(i)** is significant and would not have occurred but for an event or circumstance within the control of the entity:
 
     - **(ii)** is repeated on the last day of the quarter following the quarter referred to in paragraph (a) and ending more than 3 months before the announcement referred to in paragraph (a)(ii).
+
+## History
+
+- Section HL 4(2)(a): amended, on 1 April 2008, by section 412 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

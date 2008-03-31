@@ -2,25 +2,29 @@
 
 ### Portfolio investor allocated income
 
-- **(1)** Portfolio investor allocated income derived in an income year under section CP 1 (Portfolio investor allocated income) by an investor in a portfolio tax rate entity is excluded income of the investor if—
+- **(1)** Portfolio investor allocated income derived under section CP 1 (Portfolio investor allocated income) in a portfolio calculation period in an income year by an investor in a portfolio tax rate entity is excluded income of the investor if—
 
-  - **(a)** the prescribed investment rate for the investor is more than 0%; and
+  - **(a)** the prescribed investor rate for the investor and the portfolio calculation period is more than zero; and
 
-  - **(b)** the investor does not, before the last day of the income year, provide a portfolio investor rate for the income year that is less than the prescribed investor rate for the income year; and
+  - **(b)** the prescribed investor rate for the investor and the portfolio calculation period is not more than the portfolio investor rate for the investor and the portfolio calculation period when the entity calculates in relation to the portfolio investor allocated income—
 
-  - **(c)** for a portfolio tax rate entity paying tax under section HL 22 (Payments of tax by portfolio tax rate entity making no election), the portfolio investor allocated income is not allocated to a portfolio allocation period that includes part of a portfolio investor exit period for the investor.
+    - **(i)** the portfolio entity tax liability of the entity; or
+
+    - **(ii)** the amount of a payment under section HL 25 (Optional payments of tax by portfolio tax rate entities) that the entity intends to be a final payment of the portfolio entity tax liability of the entity in relation to the portfolio investor allocated income; and
+
+  - **(c)** for a portfolio tax rate entity making payments of tax under section HL 22 (Payments of tax by portfolio tax rate entity making no election), the portfolio investor allocated income is not allocated to a portfolio allocation period that includes part of a portfolio investor exit period for the investor.
 
 ### Distribution by portfolio tax rate entities
 
-- **(2)** An amount of income derived by an investor as a distribution by a portfolio tax rate entity is excluded income of the investor.
+- **(2)** An amount of income derived by an investor as a distribution or dividend of a portfolio tax rate entity is excluded income of the investor.
 
 ### Distribution by portfolio investment entity that is not portfolio tax rate entity
 
-- **(3)** An amount of income derived in an income year by an investor as a distribution by a portfolio listed company is—
+- **(3)** An amount of income derived in an income year by an investor as a distribution or dividend of a portfolio listed company is—
 
   - **(a)** excluded income of the investor, if the investor is a New Zealand resident who—
 
-    - **(i)** is a natural person other than a trustee; and
+    - **(i)** is a natural person or a trustee; and
 
     - **(ii)** does not include the amount as income in a return of income for the income year:
 
@@ -31,3 +35,12 @@
     - **(ii)** the amount of the distribution that is fully credited for FDP as described in section RF 9(4).
 
 *Defined in this Act: portfolio rate, prescribed investment rate, zero-rated investor*
+
+## History
+
+- Section CX 56(1) heading: substituted, on 1 April 2008, by section 336(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 56(1): substituted, on 1 April 2008, by section 336(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 56(2): amended, on 1 April 2008, by section 336(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 56(3): amended, on 1 April 2008, by section 336(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 56(3)(a)(i): substituted, on 1 April 2008, by section 336(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CX 56 list of defined terms *dividend*: substituted, on 1 April 2008, by section 336(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

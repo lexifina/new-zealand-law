@@ -12,6 +12,10 @@
 
 - **(2)** For the year of payment, the company has a tax credit equal to an amount calculated using the formula—
 
+| attached imputation credit × | 7 |
+| --- | --- |
+| 10. |  |
+
 ### Definition of item in formula
 
 - **(3)** In the formula, **attached imputation credit** is the imputation credit that would, in the absence of this subpart, be attached to the dividend.
@@ -32,3 +36,10 @@
 ### Associated persons test
 
 - **(6)** For the purposes of the definition of **year of payment** in subsection (5), the test of association for the company and the supplementary dividend holding company is set out in subpart YB (Associated persons and nominees) but on the basis that a reference there to 50% or more is treated as a reference to more than 50%.
+
+- **(7)** Section OZ 12 (Tax credits for non-resident investors) may apply to modify subsection (2).
+
+## History
+
+- Section LP 2(2) formula: amended, on 1 April 2008, by section 450(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LP 2(7): added, on 1 April 2008, by section 450(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

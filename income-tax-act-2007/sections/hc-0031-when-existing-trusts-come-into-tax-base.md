@@ -29,7 +29,7 @@
 
   - **(b)** the value calculated using the formula—
 
-> consideration paid to person + expenditure &#8722; consideration paid by person &#8722; income.
+> consideration paid to person + expenditure − consideration paid by person − income.
 
 ### Definition of items in formula
 

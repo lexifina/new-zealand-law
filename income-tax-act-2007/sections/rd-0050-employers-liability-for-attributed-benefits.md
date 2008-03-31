@@ -8,13 +8,13 @@
 
 - **(2)** The employer’s FBT liability in relation to the employee is the amount calculated using the formula—
 
-> tax on all-inclusive pay &#8722; tax on cash pay.
+> tax on all-inclusive pay – tax on cash pay.
 
 ### Definition of items in formula
 
 - **(3)** In the formula,—
 
-  - **(a)** **tax on all-inclusive pay** is the amount determined at the rate set out in schedule 1, part C, table 1 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in section RD 51(2):
+  - **(a)** **tax on all-inclusive pay** is the amount determined at the rate set out in schedule 1, part C, table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in section RD 51(2):
 
   - **(b)** **tax on cash pay** is the amount calculated under section RD 51(3)(b) or (4)(b).
 
@@ -25,3 +25,7 @@
 ### Further option
 
 - **(5)** Instead of calculating FBT under subsections (2) and (4), an employer may choose to pay FBT at the rate of 63.93% on the taxable value of the attributed fringe benefits.
+
+## History
+
+- Section RD 50(3)(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

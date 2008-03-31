@@ -4,7 +4,7 @@
 
 - **(1)** An ASC account company has an ASC credit when the company redeems a share in the company for an amount calculated using the formula—
 
-> ASC amount &#8722; redemption proceeds.
+> ASC amount – redemption proceeds.
 
 ### Definition of items in formula
 

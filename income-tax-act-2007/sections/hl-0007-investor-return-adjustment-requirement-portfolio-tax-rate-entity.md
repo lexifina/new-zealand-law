@@ -14,18 +14,24 @@
 
 ### Nature of adjustment
 
-- **(3)** An adjustment reflecting the effect of the investor’s portfolio investor rate must be made to—
+- **(3)** An adjustment reflecting the effect of the investor's portfolio investor rate must be made to—
 
-  - **(a)** the investor’s portfolio investor interest in the portfolio investor class or another portfolio investor class—
+  - **(a)** the investor's portfolio investor interest in the portfolio investor class or another portfolio investor class—
 
-    - **(i)** before the end of the 2nd month after the portfolio calculation period, if the entity has made an election under section HL 22; or
+    - **(i)** before the end of the second month after the portfolio calculation period, if the entity has made an election under section HL 22; or
 
-    - **(ii)** within 3 months of the end of the tax year, if the entity has made an election under section HL 23; or
+    - **(ii)** before the end of the third month after the end of the income year, if the entity has made an election under section HL 23; or
 
-    - **(iii)** within 2 months of the end of the tax year, if the entity has made an election under section HL 24:
+    - **(iii)** before the end of the second month after the end of the tax year, if the entity has made an election under section HL 24:
 
-  - **(b)** the amount of each distribution to the investor as a member of the portfolio investor class or another portfolio investor class.
+  - **(b)** the amount of each distribution to the investor as a member of the portfolio investor class or another portfolio investor class:
+
+  - **(c)** the amount of each payment required from the investor as a member of the portfolio investor class towards satisfying the entity's portfolio entity tax liability.
 
 ### Investor may be offered choice of method
 
 - **(4)** A portfolio tax rate entity may offer an investor a choice of the method of adjustment.
+
+## History
+
+- Section HL 7(3): substituted, on 1 April 2008, by section 415 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

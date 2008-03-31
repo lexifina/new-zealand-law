@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when the Commissioner considers that the amount of a tax credit under section MD 1 (Family assistance credit) or ME 1 (Family tax credit) set off or refunded to a person for a tax year is more than the proper amount.
+- **(1)** This section applies when the Commissioner considers that the amount of a tax credit under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit) set off or refunded to a person for a tax year is more than the proper amount.
 
 ### Recovery of overpayment
 
@@ -21,3 +21,7 @@
   - **(b)** was eligible to be a transitional resident at the time of the application; and
 
   - **(c)** notified the Commissioner before 1 June 2007 that they did not wish the application to be treated under section HR 8(5) (Transitional residents) as an election under section HR 8(4).
+
+## History
+
+- Section MF 5(1): amended, on 1 April 2008, by section 487 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

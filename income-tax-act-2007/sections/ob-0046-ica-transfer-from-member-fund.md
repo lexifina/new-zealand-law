@@ -12,7 +12,7 @@
 
   - **(a)** **expenditure transferred** is the amount of expenditure transferred under sections DV 5 to DV 7 (which relate to expenditure related to investment funds) by the company, as a member fund, to a master fund:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 ### Table reference
 
@@ -23,3 +23,7 @@
 - **(4)** The debit date is the last day of the tax year corresponding to the income year in which the expenditure is deducted.
 
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OB 46(2)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

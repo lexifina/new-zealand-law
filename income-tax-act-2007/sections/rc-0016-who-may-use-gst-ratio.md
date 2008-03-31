@@ -6,11 +6,11 @@
 
 ### Requirements for preceding tax year
 
-- **(2)** For the purposes of determining their eligibility for a tax year, the person must meet the following requirements in the preceding tax year:
+- **(2)** For the purposes of determining their eligibility for a tax year, the person must meet the following requirements in the preceding tax year and corresponding income year::
 
   - **(a)** their residual income tax, as calculated, was more than $2,500 but no more than $150,000; and
 
-  - **(b)** they were a registered person for the whole tax year, and provided a return under the Goods and Services Tax Act 1985 for an entity whose taxable activity did not begin operations in that tax year; and
+  - **(b)** they were a registered person for the whole income year, and provided a return under the Goods and Services Tax Act 1985 for an entity whose taxable activity did not begin operations in that tax year; and
 
   - **(c)** the ratio of their residual income tax to total taxable supplies, as calculated under section RC 11 and expressed as a percentage, is between zero and 100%.
 
@@ -24,4 +24,10 @@
 
 ### References to preceding tax year
 
-- **(5)** In this section, a reference to a preceding tax year includes a reference to the tax year before the preceding tax year if that earlier tax year is used for the purposes of calculating a GST ratio.
+- **(5)** In this section, a reference to a preceding tax year includes a reference to a tax year earlier than the preceding tax year if that earlier tax year is used for the purposes of calculating a GST ratio.
+
+## History
+
+- Section RC 16(2): amended, on 1 April 2008, by section 531(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 16(2)(b): amended, on 1 April 2008, by section 531(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 16(5): amended, on 1 April 2008, by section 531(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

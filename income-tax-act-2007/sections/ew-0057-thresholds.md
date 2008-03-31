@@ -23,7 +23,7 @@
 
 - **(4)** The formula is—
 
-> (accrual income &#8722; cash basis income) + (cash basis expenditure &#8722; accrual expenditure).
+> (accrual income - cash basis income) + (cash basis expenditure - accrual expenditure).
 
 ### Definition of items in formula
 

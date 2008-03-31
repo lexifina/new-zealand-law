@@ -20,8 +20,21 @@
 
 - **(5)** A person who makes an employer's superannuation contribution to a superannuation fund must pay ESCT under the ESCT rules.
 
+### Retirement scheme contributions
+
+- **(5B)** A person who makes a retirement scheme contribution to a retirement savings scheme must pay RSCT under the RSCT rules.
+
 ### FDP
 
 - **(6)** A person who receives dividends must pay FDP under the FDP rules.
 
 *Defined in this Act: employer's superannuation contribution, PAYE payment*
+
+## History
+
+- Section BE 1(5B) heading: inserted, on 1 April 2008, by section 308(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1(5B): inserted, on 1 April 2008, by section 308(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms *retirement savings scheme*: inserted, on 1 April 2008, by section 308(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 308(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms *RSCT*: inserted, on 1 April 2008, by section 308(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms *RSCT rules*: inserted, on 1 April 2008, by section 308(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

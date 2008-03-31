@@ -31,8 +31,12 @@
 
   - **(a)** **amount of refund** is the amount of the refund paid to the company:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the tax year that corresponds to the income year.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year that corresponds to the income year.
 
 ### Relationship with section RM 21
 
 - **(5)** This section overrides section RM 21 (Refunds when loss balances used to reduce net income).
+
+## History
+
+- Section FM 28(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

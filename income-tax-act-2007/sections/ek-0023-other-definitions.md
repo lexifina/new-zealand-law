@@ -22,10 +22,14 @@
 
   - **(b)** **tax rate** is the highest rate of income tax on taxable income that—
 
-    - **(i)** is set out in schedule 1 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits); and
+    - **(i)** is set out in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits); and
 
     - **(ii)** would apply to the person for the tax year if the person had sufficient taxable income.
 
 ### Meaning of environmental restoration account
 
 - **(3)** In this subpart, **environmental restoration account**, for a person, means the account that the Commissioner keeps in the person’s name under section EK 4.
+
+## History
+
+- Section EK 23(2)(b)(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -23,6 +23,8 @@
 
   - **(e)** income tax paid under sections LA 2 and LF 1 (which relate to tax credits for FDP credits and their use) by crediting a foreign dividend payment (FDP) credit; or
 
+  - **(eb)** income tax paid by a tax credit under LA 2 and LH 2 (which relate to tax credits for research and development and their use); or
+
   - **(f)** income tax paid by a tax credit under subpart LP (Tax credits for supplementary dividends); or
 
   - **(g)** further income tax applied under section OB 69 to pay income tax or provisional tax; or
@@ -38,3 +40,7 @@
 ### Limitation on credits
 
 - **(5)** No amount may give rise to more than 1 imputation credit.
+
+## History
+
+- Section OB 4(3)(eb): inserted, on 1 April 2008, by section 494 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

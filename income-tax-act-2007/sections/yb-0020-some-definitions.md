@@ -44,6 +44,8 @@
 
   - **(o)** sections HL 6 (Investor membership requirement) and HL 9 (Investor interest size requirement):
 
+  - **(ob)** subpart LH (Tax credits for expenditure on research and development):
+
   - **(p)** sections LJ 1 to LJ 3, LJ 6, and LJ 7 (which relate to tax credits for tax paid outside New Zealand):
 
   - **(q)** subpart LL (Underlying foreign tax credits (UFTC)):
@@ -51,6 +53,8 @@
   - **(r)** section LP 2 (Tax credits for supplementary dividends):
 
   - **(s)** sections LQ 3, LQ 4, RG 7, YD 7, and YD 8 (which relate to conduit tax relief):
+
+  - **(sb)** sections ML 1 to ML 3 (which relates to tax credits for redundancy payments):
 
   - **(t)** the definitions in section YA 1 (Definitions) of **returning share transfer** and **share-lending arrangement**:
 
@@ -65,3 +69,8 @@
   - **(b)** section DP 10(3) to (5) (Cost of acquiring timber or right to take timber: other cases):
 
   - **(c)** sections DT 9 to DT 11, DT 15, EJ 16, and GB 20 (which relate to petroleum mining).
+
+## History
+
+- Section YB 20(2)(ob): inserted, on 1 April 2008, by section 553(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YB 20(2)(sb): inserted, on 1 April 2008, by section 553(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -25,8 +25,12 @@
 
   - **(a)** **payment** is the amount determined under section RG 4 (Calculating amount of FDP):
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
 
 ### Relationship with section RG 6
 
 - **(4)** For the purposes of this section, section RG 6(6) (Using loss balances) applies, modified as necessary.
+
+## History
+
+- Section FM 26(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

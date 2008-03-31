@@ -4,7 +4,7 @@
 
 - **(1)** The **discontinuance profit formula** (new policies) is—
 
-> premium &#8722; termination payment.
+> premium - termination payment.
 
 ### Definition of items in formula
 

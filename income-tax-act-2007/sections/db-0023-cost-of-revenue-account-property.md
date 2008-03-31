@@ -8,7 +8,7 @@
 
 - **(2)** Despite subsection (1), a person is denied a deduction for expenditure incurred as the cost of revenue account property if—
 
-  - **(a)** the person is a portfolio investment entity; and
+  - **(a)** the person is a portfolio investment entity or a life insurer in relation to that part of the life insurer that is a portfolio investment-linked life fund; and
 
   - **(b)** section CX 55 (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) applies to income derived by the person from the disposal of the revenue account property.
 
@@ -17,3 +17,7 @@
 - **(3)** Subsection (1) overrides the capital limitation but the general permission must still be satisfied.
   Subsection (2) overrides the general permission.
   The other general limitations still apply.
+
+## History
+
+- Section DB 23(2)(a): substituted, on 1 April 2008, by section 337(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

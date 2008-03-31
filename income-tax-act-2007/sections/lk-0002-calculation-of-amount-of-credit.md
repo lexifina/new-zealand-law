@@ -4,7 +4,7 @@
 
 - **(1)** For the purposes of section LK 1(1), the amount of a tax credit for a tax year for a person is equal to an amount calculated using the formula—
 
-> section EX 18 income interest × (tax paid &#8722; excluded foreign tax).
+> section EX 18 income interest × (tax paid − excluded foreign tax).
 
 ### Definition of items in formula
 

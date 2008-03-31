@@ -20,7 +20,7 @@
 
 - **(3)** The amount calculated under this subsection for the portfolio investor class and the tax year is the total of the amounts calculated for each portfolio allocation period in the tax year using the formula—
 
-> class tax income &#8722; class tax loss.
+> class tax income − class tax loss.
 
 ### Definition of items in formula
 

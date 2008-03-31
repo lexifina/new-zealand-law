@@ -14,7 +14,7 @@
 
   - **(a)** **credit attached** is the amount of imputation credit attached to the member’s distribution:
 
-  - **(b)** **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the income year.
+  - **(b)** **tax rate** is the basic rate of income tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 ### When derived
 
@@ -28,4 +28,14 @@
 
   - **(b)** retain relevant information to enable the Commissioner to determine whether a later distribution is not a dividend under section CD 26(3) or CD 33(1) (which relate to capital distributions on liquidation or emigration and payments that correspond to notional distributions).
 
+### Relationship with section OZ 15
+
+- **(6)** Section OZ 15 (Attaching imputation credits and notional distributions: modifying amounts) may apply to modify subsection (2).
+
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OB 75(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 75(6) heading: added, on 1 April 2008, by section 501 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 75(6): added, on 1 April 2008, by section 501 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

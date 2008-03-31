@@ -4,7 +4,7 @@
 
 - **(1)** If a person’s pool consists solely of items of depreciable property accounted for at the end of the person’s 1992–93 income year using, with the Commissioner’s permission, the globo accounting method, the amount of income under section EE 22(5)(a) (Cases affecting pool) is no more than the amount calculated using the formula—
 
-> depreciation allowed &#8722; income.
+> depreciation allowed - income.
 
 ### Definition of items in formula
 

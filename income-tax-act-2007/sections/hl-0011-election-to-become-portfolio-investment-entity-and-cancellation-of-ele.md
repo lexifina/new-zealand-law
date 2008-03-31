@@ -16,6 +16,16 @@
 
   - **(d)** the date 30 days before the day of receipt.
 
+### Exception to when election effective: certain elections relating to portfolio investment-linked life funds
+
+- **(2B)** Despite subsection (2), an election received by the Commissioner is effective on 1 October 2007 if—
+
+  - **(a)** the election is in relation to an electing entity choosing to be a portfolio investment-linked life fund; and
+
+  - **(b)** the date of receipt is before 1 April 2008; and
+
+  - **(c)** 1 October 2007 is nominated in the notice.
+
 ### Notice of cancellation
 
 - **(3)** An entity may choose at any time to cease being a portfolio investment entity by giving a notice in the prescribed form to the Commissioner.
@@ -29,3 +39,9 @@
   - **(b)** the date nominated in the notice:
 
   - **(c)** the date of receipt.
+
+## History
+
+- Section HL 11(2B) heading: inserted, on 1 April 2008, by section 419(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 11(2B): inserted, on 1 April 2008, by section 419(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 11 list of defined terms *portfolio investment-linked life fund*: inserted, on 1 April 2008, by section 419(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

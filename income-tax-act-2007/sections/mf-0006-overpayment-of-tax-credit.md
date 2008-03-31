@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** an entitlement to a tax credit arises under section MD 1 (Family assistance credit) or ME 1 (Family tax credit) in a tax year; and
+  - **(a)** an entitlement to a tax credit arises under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit) in a tax year; and
 
   - **(b)** the instalment of the estimated tax credit, or the total of those instalments, is more than the tax credit, or the total of all tax credits, to which the person is entitled for the tax year under the family scheme; and
 
@@ -21,3 +21,7 @@
   - **(a)** added to the tax payable by the person for the tax year; and
 
   - **(b)** recoverable by the Commissioner as if it were tax payable by the person for the tax year.
+
+## History
+
+- Section MF 6(1)(a): amended, on 1 April 2008, by section 488 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -19,7 +19,7 @@
 
 - **(3)** The outstanding balance is the amount calculated using the formula—
 
-> net balance due on termination &#8722; buyer’s termination payment + seller’s termination payment.
+> net balance due on termination − buyer’s termination payment + seller’s termination payment.
 
 ### Definition of items in formula
 

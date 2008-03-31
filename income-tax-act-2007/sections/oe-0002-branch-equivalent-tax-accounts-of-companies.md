@@ -24,3 +24,12 @@
 ### Shareholder continuity requirement
 
 - **(6)** The carrying forward of a credit or a debit in the company’s branch equivalent tax account is subject to the shareholder continuity requirement of section OA 8 (Shareholder continuity requirements for memorandum accounts).
+
+### Relationship with section OZ 16
+
+- **(7)** Section OZ 16 (BETA reductions) may apply to modify the application of sections OE 6 to OE 16.
+
+## History
+
+- Section OE 2(7) heading: added, on 1 April 2008, by section 507 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 2(7): added, on 1 April 2008, by section 507 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

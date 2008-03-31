@@ -4,7 +4,7 @@
 
 - **(1)** The **discontinuance profit formula** (existing policies) is—
 
-> pre-termination actuarial reserves &#8722; post-termination actuarial reserves &#8722; termination payment.
+> pre-termination actuarial reserves - post-termination actuarial reserves - termination payment.
 
 ### Definition of items in formula
 

@@ -16,7 +16,7 @@
 
 - **(3)** The total deductions must be reduced to an amount equal to the greater of zero and the amount calculated using the formula—
 
-> total deductions &#8722; total consideration.
+> total deductions − total consideration.
 
 ### Definition of items in formula
 

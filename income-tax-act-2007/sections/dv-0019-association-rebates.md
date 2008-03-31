@@ -29,7 +29,7 @@
 
 - **(5)** The amount is calculated using the formula—
 
-> assessable income &#8722; (deductions + amount distributed).
+> assessable income − (deductions + amount distributed).
 
 ### Definition of items in formula
 

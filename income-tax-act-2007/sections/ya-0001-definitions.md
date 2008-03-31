@@ -8,6 +8,8 @@ In this Act, unless the context requires otherwise,—
 
 **1990 version provisions** is defined in section YB 20 (Some definitions) for the purposes of sections YB 1 to YB 19 (which relate to associated persons)
 
+**abating WFF tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+
 **absentee**—
 
 - **(a)** means a person other than a person who is resident in New Zealand during any part of the tax year:
@@ -236,9 +238,9 @@ In this Act, unless the context requires otherwise,—
 
 **amount of all consideration** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
-**amount of tax**, for a payment, means the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RWT rules, or NRWT rules
+**amount of tax**, for a payment, means the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RSCT rules, RWT rules, or NRWT rules
 
-**ancillary tax means**—
+**ancillary tax** means—
 
 - **(a)** provisional tax:
 
@@ -261,6 +263,8 @@ In this Act, unless the context requires otherwise,—
 - **(j)** FBT:
 
 - **(k)** ESCT:
+
+- **(kb)** RSCT:
 
 - **(l)** RWT:
 
@@ -332,6 +336,8 @@ In this Act, unless the context requires otherwise,—
 
 - **(e)** section YB 17(3) (Partnerships: partnership and associate of partner) for the purposes of that section
 
+**associated internal software developer** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+
 **associated mining operations** is defined in section CU 29 (Other definitions)
 
 **association**, in subpart HE (Mutual associations), and sections CB 33, CB 34, and DV 19, (which relate to mutual associations), means a body or association of persons, whether incorporated or not
@@ -389,7 +395,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **basic tax rate**, for a person,—
 
-- **(a)** means the basic rate of income tax for the person set out in schedule 1 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) and schedule 2 (Basic tax rates for PAYE income payments); and
+- **(a)** means the basic rate of income tax for the person set out in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) and schedule 2 (Basic tax rates for PAYE income payments); and
 
 - **(b)** in the case of a transitional year, resulting from a change in a person’s balance date, has the meaning given in section 39(5) of the Tax Administration Act 1994
 
@@ -479,6 +485,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **cancellation**, for a company and for a share, means the acquisition, redemption, or other cancellation of the whole share by the company, including on the liquidation of the company
 
+**capital contribution** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+
 **capital limitation** is defined in section DA 2(1) (General limitations)
 
 **capital property** is defined in section CD 44(18) (Available capital distribution amount) for the purposes of that section
@@ -525,7 +533,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **charitable organisation**—
 
-- **(a)** means, for a quarter or an income year, an association, fund, institution, organisation, society, or trust listed in schedule 32 (Recipients of charitable or other public benefit gifts)—
+- **(a)** means, for a quarter or an income year, an association, fund, institution, organisation, society, or trust to which section LD 3(2) (Meaning of charitable or other public benefit gift) or schedule 32 (Recipients of charitable or other public benefit gifts) applies—
 
   - **(i)** in the quarter; or
 
@@ -559,7 +567,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** is aged 16 or 17 years and is not financially independent; or
 
-- **(c)** is aged 18 years and is a person for whom a tax credit is allowed under section MD 1 (Family assistance credit) or both sections MD 1 and ME 1 (Family tax credit)
+- **(c)** is aged 18 years and is a person for whom a tax credit is allowed under section MD 1 (Abating WFF tax credit) or both sections MD 1 and ME 1 (Minimum family tax credit)
 
 **child tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
@@ -695,6 +703,12 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(a)** means a body corporate or other entity that has a legal existence separate from that of its members, whether it is incorporated or created in New Zealand or elsewhere:
 
+- **(ab)** does not include a partnership:
+
+- **(ac)** includes a listed limited partnership:
+
+- **(ad)** includes a foreign corporate limited partnership:
+
 - **(b)** includes a unit trust:
 
 - **(c)** includes a group investment fund that is not a designated group investment fund, but only to the extent to which the fund results from investments made into it that are—
@@ -736,6 +750,8 @@ Australian wine producer rebate) for the purposes of that section
 **complying superannuation fund** means a superannuation fund that is approved as a complying superannuation fund by the Government Actuary under section 35 of the Superannuation Schemes Act 1989
 
 **complying trust** is defined in section HC 10 (Complying trusts)
+
+**compulsory employer contribution** has the same meaning as in the KiwiSaver Act 2006
 
 **conduct** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
@@ -981,6 +997,18 @@ Australian wine producer rebate) for the purposes of that section
 
 **credit transfer notice** means a credit transfer notice issued under section 30C of the Tax Administration Act 1994
 
+**creditable membership**, for a person,—
+
+- **(a)** means membership of a KiwiSaver scheme or a complying superannuation fund; and
+
+- **(b)** includes the following periods:
+
+  - **(i)** the period beginning on the first day of a month in which a KiwiSaver contribution for the person is first deducted or first received by the Commissioner and ending on the day on which securities are first allotted by the scheme for the person:
+
+  - **(ii)** the days in the month in which securities are first allotted by the scheme or fund for the person:
+
+  - **(iii)** for the period beginning on 1 July 2007 and ending on the day on which securities are first allotted by the scheme for the person, and for a person who contributes to the scheme before 1 November 2007, the days in the month on which the scheme receives a valid application for membership from the person and the days remaining in the period
+
 **Crown Research Institute** is defined in section 2 of the Crown Research Institutes Act 1992
 
 **CTR** means conduit tax relief
@@ -1073,6 +1101,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** includes income that a person had under the corresponding provision of an earlier Act
 
+**derivative instrument** is defined in section EW 15F (Expected value method) for the purposes of that section and section EW 15G (Modified fair value method)
+
 **derived from New Zealand** means having a source in New Zealand described in sections YD 4 (Classes of income treated as having New Zealand source) and YZ 1 (Source rule for interest)
 
 **designated group investment fund** is defined in section HR 3(6) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
@@ -1081,7 +1111,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **designated sources** is defined in section HR 3(5) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**development** is defined in section DB 35 (Some definitions) for the purposes of sections DB 34, EE 1, EJ 22, and EJ 23 (which relate to deductions and allocation of deductions for development expenditure)
+**development** is defined in section DB 35 (Some definitions) for the purposes of that section and section DB 34 (Research or development)
 
 **development investments** is defined in section LZ 5 (Some definitions) for the purposes of sections LZ 2 to LZ 4 (which relate to credits for certain development projects)
 
@@ -1171,7 +1201,13 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** for a geothermal well, have the well stop being available for use because section EE 6(4) (What is depreciable property) no longer applies:
 
-- **(g)** in subpart FC (Distribution, transmission, and gifts of property) means a disposal of property in the manner provided for in that subpart
+- **(g)** in subpart FC (Distribution, transmission, and gifts of property) means a disposal of property in the manner provided for in that subpart:
+
+- **(h)** for a partner,—
+
+  - **(i)** includes surrendering or extinguishing some or all of their partner’s interests:
+
+  - **(ii)** does not include when their partner’s interests may be treated as disposed of by operation of law because another partner disposes of that partner’s interests, unless section HG 4 (Disposal upon final dissolution) applies
 
 **disposition of property** in the trust rules, and in the definition of **superannuation contribution**, but not for a unit trust,—
 
@@ -1198,6 +1234,8 @@ Australian wine producer rebate) for the purposes of that section
 **distinctive work clothing** is defined in section CX 30(2) (Distinctive work clothing) for the purposes of that section
 
 **distribution** is defined in section HC 14 (Distributions from trusts) for the purposes of the trust rules
+
+**district health board** means a district health board established by or under section 19 of the New Zealand Public Health and Disability Act 2000
 
 **dividend**—
 
@@ -1275,7 +1313,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(c)** in the FBT rules, and in the definition of **shareholder-employee** (paragraph (b)), does not include a person if the only PAYE income payment received or receivable is—
 
-  - **(i)** a payment referred to in section RD 5(1)(b)(iii), (2), (6)(b) and (c) and (7) (Salary or wages):
+  - **(i)** a payment referred to in section RD 5(1)(b)(iii), (3), (6)(b) and (c) and (7) (Salary or wages):
 
   - **(ii)** a schedular payment referred to in schedule 4 (Rates of tax for schedular payments) for which the person is liable for income tax under section BB 1 (Imposition of income tax):
 
@@ -1287,7 +1325,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **employee’s superannuation accumulation** means the total superannuation contributions, together with any return on them, to which the complying fund rules apply, and are—
 
-- **(a)** employer’s superannuation contributions vested in an employee:
+- **(a)** employer contributions:
 
 - **(b)** the amount of a tax credit under section MK 3 (Payment of tax credits) that is treated as a Crown contribution for an employee under section MK 5 (Crown contributions for members):
 
@@ -1316,6 +1354,8 @@ Australian wine producer rebate) for the purposes of that section
 - **(d)** is defined in section RD 45(6) (Unclassified benefits) for the purposes of that section:
 
 - **(e)** for an employee, means the employer of the employee
+
+**employer contribution** has the same meaning as in the KiwiSaver Act 2006
 
 **employer monthly schedule** means a form that an employer must provide to the Commissioner in manual format or in electronic format, or that a PAYE intermediary must provide to the Commissioner in electronic format, showing—
 
@@ -1363,13 +1403,11 @@ Australian wine producer rebate) for the purposes of that section
 
 **employing company** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 14 (which relate to share purchase schemes)
 
-**employment** has a meaning corresponding to the meaning of
-
-**employee**, and—
+**employment** has a meaning corresponding to the meaning of**employee** , and—
 
 - **(a)** includes the activities performed by a member of Parliament or a judicial officer that give rise to an entitlement to receive a PAYE income payment for the activities:
 
-- **(b)** is defined in section ME 2(1) (Meaning of employment for this subpart) for the purposes of subpart ME (Family tax credit) and the definition of **full-time earner**
+- **(b)** is defined in section ME 2(1) (Meaning of employment for this subpart) for the purposes of subpart ME (Minimum family tax credit) and the definition of **full-time earner**
 
 **employment income** means an amount that is income under section CE 1 (Amounts derived in connection with employment)
 
@@ -1381,9 +1419,17 @@ Australian wine producer rebate) for the purposes of that section
 
 **engaged in full-time work** is defined in section LC 5 (Meaning of engaged in full-time work) for the purposes of section LC 4 (Tax credits for transitional circumstances)
 
+**entering partner**—
+
+- **(a)** means a person who acquires a partner’s interests in a partnership:
+
+- **(b)** includes a person who is already a partner in the partnership when they acquire another partner’s interests
+
 **entitlement period** is defined in section MC 11(1) (Relationship periods and entitlement periods) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **environmental restoration account** is defined in section EK 23(3) (Other definitions) for the purposes of subpart EK (Environmental restoration accounts)
+
+**equity instrument** is defined in section EW 15I(3) (Mandatory use of yield to maturity method for some arrangements) for the purposes of that section
 
 **ESCT** means **employer’s superannuation contribution tax** and refers to an amount payable as income tax under the ESCT rules
 
@@ -1575,17 +1621,13 @@ Australian wine producer rebate) for the purposes of that section
 
 **fair dividend rate method** means the method of calculating FIF income or FIF loss under section EX 52 (Fair dividend rate method: usual method)
 
-**family assistance credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**fair value method** means a method of calculating income or expenditure for an income year that takes into account movements in fair value as determined under IFRSs
 
 **family credit abatement** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
-
-**family plus** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **family scheme** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **family scheme income** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
-
-**family support** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **family tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
@@ -1727,7 +1769,15 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(iii)** a right of an associate of the lessee to acquire the asset, or a right of the lessor to require an associate of the lessee to acquire the asset, during the term of the lease under an arrangement that does not entitle the associate to receive all of the personal property lease payments that may fall due after the acquisition:
 
-- **(b)** when the person enters the lease or from a later time, involves a term of the lease that is more than 75% of the asset’s estimated useful life as defined in section EE 63 (Meaning of estimated useful life)
+- **(b)** when the person enters the lease or from a later time, involves a term of the lease that is more than 75% of the asset’s estimated useful life as defined in section EE 63 (Meaning of estimated useful life):
+
+- **(c)** the person enters on or after 20 June 2007 and is, or is part of, an arrangement that, when the person enters the lease or when a change in the terms of the arrangement changes the allocation or size of the risks and rewards incidental to ownership of the lease asset,—
+
+  - **(i)** involves the use of the asset outside New Zealand for all or most of the term of the lease; and
+
+  - **(ii)** involves income of any person who is not the lessor, arising from the use of the asset by any person, that is exempt income, or excluded income, or non-residents' foreign sourced income; and
+
+  - **(iii)** is a finance lease under NZIAS 17 for the lessor, or for a company that is in the same group of companies as the lessor and derives assessable income from the arrangement, or is an arrangement under which persons who do not include the lessor bear substantially all the risks and rewards incidental to ownership of the lease asset, determined as at the time the person enters the lease and taking into account later changes to the arrangement
 
 **finance-related deduction** means a deduction of a company that is part of a consolidated group, calculated as if the company were not part of the group and determined under section FM 3 (Liability of consolidated groups and group companies) for an amount, other than an amount that arises only from movement in currency exchange rates, of—
 
@@ -1745,7 +1795,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **financial assistance** is defined in section HC 36(5) (Trusts and minor beneficiary rule) for the purposes of that section
 
-**financial statements**, in subpart EB (Valuation of trading stock (including dealer’s livestock)) and sections EG 3 (Allocation of income and deductions by portfolio tax rate entity) and OB 40 (ICA attribution for personal services), is defined in section 8 of the Financial Reporting Act 1993, but the references in the definition to an **entity** and to a **reporting entity** are to be read as references to a person
+**financial statements**, in subparts EB (Valuation of trading stock (including dealer's livestock)) and EW (Financial arrangements rules) and sections EG 3 (Allocation of income and deductions by portfolio tax rate entity) and OB 40 (ICA attribution for personal services), is defined in section 8 of the Financial Reporting Act 1993, but the references in the definition to an **entity** and to a **reporting entity** are to be read as references to a person
 
 **financial value** is defined in section FE 20(1) (Financial value and regulatory value) for the purposes of sections FE 7, FE 19, and FE 21 to FE 23 (which relate to a New Zealand banking group’s equity threshold)
 
@@ -1859,6 +1909,12 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** is treated under a double tax agreement as not being resident in New Zealand
 
+**foreign corporate limited partnership** means an entity or group of persons that—
+
+- **(a)** meets the definition of **overseas limited partnership** in section 4 of the Limited Partnerships Act 2008; and
+
+- **(b)** is treated as a separate legal entity under the laws (other than taxation laws) of the country, territory, or jurisdiction where it is established
+
 **foreign country** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
 
 **foreign dividend** is defined in section RG 2(1) (Foreign dividends)
@@ -1969,6 +2025,12 @@ Australian wine producer rebate) for the purposes of that section
 
 **general limitation** means a rule described in any of section DA 2(1) to (6) (General limitations)
 
+**general partner**—
+
+- **(a)** means a general partner of a limited partnership:
+
+- **(b)** includes a general partner of an **overseas limited partnership** as defined in section 4 of the Limited Partnerships Act 2008
+
 **general permission** is defined in section DA 1(1) (General permission)
 
 **general power of appointment**—
@@ -2000,6 +2062,8 @@ Australian wine producer rebate) for the purposes of that section
   - **(ii)** carrying on a business for the purposes of deriving assessable income
 
 **geothermal well** means a bore or well solely for the purpose of investigating or exploiting geothermal energy in New Zealand
+
+**gifting settlor** is defined in section EX 46(12) (Limits on choice of calculation methods)
 
 **goods**, in sections CX 1 (Goods and services tax), DB 2 (Goods and services tax), and EA 3 (Prepayments), and in the definition of **services**, is defined in section 2 of the Goods and Services Tax Act 1985
 
@@ -2051,7 +2115,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(c)** Public Trust Office Act 1957
 
-**group of companies** is defined in section IC 3(1) (Common ownership: group of companies)
+**group of companies** is defined in section IC 3 (Common ownership: group of companies)
 
 **group of persons** includes 1 person
 
@@ -2177,6 +2241,10 @@ Australian wine producer rebate) for the purposes of that section
 
 **identical share** means a share that confers the same rights and imposes the same obligations on a holder as an original share
 
+**IFRS** means a New Zealand Equivalent to International Financial Reporting Standard, approved by the Accounting Standards Review Board, and as amended from time to time or an equivalent standard issued in its place
+
+**impaired credit adjustment** is defined in section EW 15D(3) (IFRS financial reporting method) for the purposes of that section.
+
 **implementation date** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
 **improvement**, for an item of depreciable property, is defined in section EE 67 (Other definitions)
@@ -2285,6 +2353,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **indirect income interest** is defined in section EX 10 (Indirect income interests)
 
+**industry research co-operative** means a person who is an industry research co-operative under section LH 16 (Industry research co-operatives).
+
 **initial period** is defined in section FZ 3(4) (Income of lessor under specified lease) for the purposes of that section
 
 **initial provisional tax liability**, means—
@@ -2377,6 +2447,12 @@ Australian wine producer rebate) for the purposes of that section
 
 **intermediary** means a person described in section RP 2 or RP 17 (which relate to PAYE intermediaries and tax pooling intermediaries) for the purposes of subpart RP (Intermediaries)
 
+**internal software development** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+
+**internal software development controller** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+
+**internal software development group** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+
 **international aircraft** is defined in section EE 67 (Other definitions)
 
 **international organisation** is defined in section CW 22(3) (Amounts derived by overseas experts and trainees in New Zealand by government arrangement) for the purposes of that section
@@ -2435,11 +2511,11 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(a)** for a group investment fund, a person who is entitled, by reason of the terms of the trust under which the group investment fund is established, to the income from the money, investments, and other property of the group investment fund:
 
-- **(b)** for a portfolio investment entity that is a company, a shareholder in the company:
+- **(b)** for a portfolio investment entity is defined in section HL 5B (Meaning of investor and portfolio investor class)
 
-- **(c)** for a portfolio investment entity that is not a company, a person who is entitled, by reason of the rules of the portfolio investment entity or the terms of the trust under which the portfolio investment entity is established, to a proportion of the funds available for distribution by the entity as if the entity were a company and the investor were a shareholder in the company
+- **(c)**
 
-**in-work payment** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**in-work tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **issue**,—
 
@@ -2631,6 +2707,18 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(e)** a foreign company that is not a closely-held company
 
+**limited partner** means a limited partner of a limited partnership or an **overseas limited partnership** as defined in section 4 of the Limited Partnerships Act 2008
+
+**limited partnership**—
+
+- **(a)** means a limited partnership registered under the Limited Partnerships Act 2008; and
+
+- **(b)** includes an **overseas limited partnership** as defined in section 4 of that Act; and
+
+- **(c)** despite paragraph (a) or (b), does not include a listed limited partnership or a foreign corporate limited partnership
+
+**limited partnership net deduction** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+
 **limited-recourse amount** is defined in section GB 48(2) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
 
 **limited-recourse loan** is defined in section GB 48(3) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
@@ -2663,7 +2751,15 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(iii)** a vine planted mainly for the purposes of producing grapes for wine production
 
+**listed limited partnership** means an entity or group of persons that is listed on a recognised exchange, and that entity or group of persons—
+
+- **(a)** is a limited partnership registered under the Limited Partnerships Act 2008; or
+
+- **(b)** meets the definition of **overseas limited partnership** in section 4 of that Act
+
 **listed PAYE intermediary** means a person which the Commissioner may list as an intermediary under section 15G of the Tax Administration Act 1994
+
+**listed research provider** means a person who is listed as a listed research provider under section LH 15 (Listed research providers).
 
 **livestock on the Chatham Islands** means livestock that are on hand on the Chatham Islands at the end of an income year
 
@@ -2911,6 +3007,22 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** a beneficiary of a Maori authority that is the trustees of a trust
 
+**member credit contribution**, for a person, means the total of the following amounts
+
+- **(a)** an amount of a superannuation contribution to the person's KiwiSaver scheme or complying superannuation fund that is subject to the KiwiSaver scheme rules or complying fund rules, as applicable, other than—
+
+  - **(i)** an employer's superannuation contribution for the person:
+
+  - **(ii)** a contribution withdrawn under a mortgage diversion facility provided for in regulations made under section 229 of the KiwiSaver Act 2006:
+
+  - **(iii)** an amount accounted for under paragraph (b):
+
+- **(b)** an amount received and held for the person by the Commissioner to which section 73, 74, or 75 of the KiwiSaver Act 2006 applies, other than—
+
+  - **(i)** an employer's superannuation contribution for the person:
+
+  - **(ii)** an amount never paid by the Commissioner to the provider of the person's KiwiSaver scheme unless the amounts are not paid because of the person's death or because of a refund under section 113 of the KiwiSaver Act 2006
+
 **member’s contribution**, in relation to a superannuation fund,—
 
 - **(a)** means a member’s contribution to the fund; and
@@ -2942,6 +3054,8 @@ Australian wine producer rebate) for the purposes of that section
   - **(ii)** permanently affixed to the motor vehicle; and
 
   - **(iii)** neither collapsible nor capable of being folded down
+
+**minimum family tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **minimum market value interest**—
 
@@ -3071,7 +3185,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(k)** a right to or interest in an item referred to in any of the preceding paragraphs
 
-**net family scheme income** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**net family scheme income** is defined in section ME 3 (Meaning of net family scheme income) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **net gambling proceeds** means net proceeds as defined in section 4 of the Gambling Act 2003
 
@@ -3086,6 +3200,12 @@ Australian wine producer rebate) for the purposes of that section
 - **(a)** an adverse event:
 
 - **(b)** an event that is a qualifying event
+
+**new tax rate person**,—
+
+- **(a)** means a person who uses a 30% basic tax rate for 2008–09 and later income years:
+
+- **(b)** includes a portfolio tax rate entity
 
 **New Zealand** includes—
 
@@ -3104,6 +3224,14 @@ Australian wine producer rebate) for the purposes of that section
 **New Zealand net equity**, for a New Zealand banking group is the amount referred to in section FE 21 (Banking group’s New Zealand net equity) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
 **New Zealand-new asset** is defined in section EZ 25 (Meaning of New Zealand-new asset)
+
+**New Zealand partnership** means a partnership that—
+
+- **(a)** is a limited partnership registered under the Limited Partnerships Act 2008; or
+
+- **(b)** has 50% or more of its partners’ interests in capital, by value, held by New Zealand residents; or
+
+- **(c)** has its centre of management in New Zealand ignoring section HG 2
 
 **New Zealand repatriation amount** is defined in section CD 46 (New Zealand repatriation amount)
 
@@ -3146,6 +3274,8 @@ Australian wine producer rebate) for the purposes of that section
   - **(ii)** schedule 1, clause 2 of the Social Welfare (Transitional Provisions) Act 1990
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
+
+**Niue International Trust Fund** means the trust governed by the Deed concerning the Niue International Trust Fund dated 25 October 2006 and signed by Her Majesty the Queen in right of New Zealand and the Governments of Niue and Australia
 
 **nominated company**,—
 
@@ -3190,6 +3320,8 @@ Australian wine producer rebate) for the purposes of that section
 - **(b)** a person who chooses not to file a return for a tax year for specified payments derived in the person’s capacity as a non-resident entertainer; or
 
 - **(c)** a person who, in the relevant tax year, derives only non-resident passive income to which section RB 3 (Schedular income tax liability for filing taxpayers for non-resident passive income) applies
+
+**non-integral fee** means a fee or transaction cost that, for the purposes of financial reporting under IFRSs, is not an integral part of the effective interest rate of a financial arrangement
 
 **non-listed horticultural plant**, in section DO 4 (Improvements to farm land) and schedule 20, part A, item 8 (Expenditure on farming, horticultural, aquacultural, and forestry improvements)—
 
@@ -3303,9 +3435,23 @@ Australian wine producer rebate) for the purposes of that section
 
 **notional sale price** is defined in section FA 10(2) (Treatment when lease ends: lessor acquiring asset) for the purposes of that section
 
+**novelty** is defined in section LH 7(4) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+
 **NRWT** means non-resident withholding tax and refers to an amount payable as income tax under the NRWT rules
 
 **NRWT rules** means the provisions listed in section RF 1 (NRWT rules and their application)
+
+**NZIAS 2** means New Zealand Equivalent to International Accounting Standard 2, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+
+**NZIAS 8** means New Zealand Equivalent to International Accounting Standard 8, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+
+**NZIAS 17** means New Zealand Equivalent to International Accounting Standard 17, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+
+**NZIAS 32** means New Zealand Equivalent to International Accounting Standard 32, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+
+**NZIAS 39** means New Zealand Equivalent to International Accounting Standard 39, approved by the Accounting Standards Review Board and as amended from time to time, or an equivalent standard issued in its place
+
+**NZIAS 41** is defined in section EB 6(3) (Cost) for the purposes of that section
 
 **offered or entered into in New Zealand**, for an insurance contract, a reinsurance contract, and a life insurance policy, means a contract or policy offered or entered into in New Zealand, whether or not—
 
@@ -3326,6 +3472,8 @@ Australian wine producer rebate) for the purposes of that section
 **offshore development** is defined in section EJ 19 (Meaning of offshore development) for the purposes of section EJ 12 (Petroleum development expenditure)
 
 **offshore permit area** is defined in section CW 57 (Non-resident company involved in exploration and development activities) for the purposes of that section
+
+**old company tax rate** means a 33% basic tax rate applying before the 2008–09 income year
 
 **old financial arrangements rules** means—
 
@@ -3381,6 +3529,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** is defined in section FZ 2(9) (Effect of specified lease on lessor and lessee) for the purposes of sections FZ 2 and FZ 3 (which relate to specified leases)
 
+**overseas eligible expenditure is** defined in section LH 6(5) (Research and development activities outside New Zealand) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+
 **overseas pension** is defined in section CW 28(2) (Pensions) for the purposes of that section
 
 **own**,—
@@ -3401,9 +3551,33 @@ Australian wine producer rebate) for the purposes of that section
 
 **participating share** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
-**partner** is defined in section RE 30(10) (When unincorporated bodies hold certificates) for the purposes of that section
+**partner**, in relation to a partnership,—
 
-**partnership** is defined in section RE 30(10) (When unincorporated bodies hold certificates) for the purposes of that section
+- **(a)** means a person who is a member of the partnership:
+
+- **(b)** includes—
+
+  - **(i)** a limited partner of a limited partnership:
+
+  - **(ii)** a general partner of a limited partnership:
+
+  - **(iii)** a joint venturer or a co-owner, if they make the relevant choice to be treated as partnership:
+
+**partner’s associate** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+
+**partner’s interests** means the relevant interests in rights and obligations and other property, status, and things that a partner has as a result of applying section HG 2 (Partnerships are transparent)
+
+**partnership** means—
+
+- **(a)** a group of 2 or more persons who have, between themselves, the relationship described in section 4(1) of the Partnership Act 1908:
+
+- **(b)** a joint venture, if the joint venturers all choose to be treated as a partnership for the purposes of this Act and the Tax Administration Act 1994:
+
+- **(c)** co-owners of property, other than persons who are co-owners only because they are shareholders of the same company, or settlors, trustees, or beneficiaries of the same trust, if the co-owners all choose to be treated as a partnership for the purposes of this Act and the Tax Administration Act 1994:
+
+- **(d)** a limited partnership
+
+**partnership share** means, for a particular right, obligation, or other property, status, or thing, the share that a partner has in respect of it
 
 **patent right** means the right to do or authorise anything that would, but for the right, be an infringement of a patent
 
@@ -3511,6 +3685,18 @@ Australian wine producer rebate) for the purposes of that section
 
 **personal property lease payment** means a payment made by a lessee to a lessor, in money or money’s worth, in relation to, or in consideration for, a personal property lease asset
 
+**personal service rehabilitation payment**, for a person, means an amount paid for the person's benefit—
+
+- **(a)** under section 81(3) of the Injury Prevention, Rehabilitation, and Compensation Act 2001; and
+
+- **(b)** by the Accident Compensation Corporation or an employer that is an accredited employer as defined in section 181 of that Act; and
+
+- **(c)** in providing to the person a key aspect of social rehabilitation referred to in—
+
+  - **(i)** section 81(1)(b), (c), (e), or (g) (relating to attendant care, child care, home help, and training for independence) of that Act:
+
+  - **(ii)** section 81(1)(h) (relating to transport for independence) of that Act to the extent provided by paragraph (a)(i) of the definition of *transport for independence* in schedule 1, clause 12 of that Act
+
 **petroleum** is defined in section 2 of the Crown Minerals Act 1991
 
 **petroleum development expenditure**—
@@ -3553,25 +3739,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **petroleum mining development expenditure** is defined in section DZ 3(4) (Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991) for the purposes of that section
 
-**petroleum mining operations**—
-
-- **(a)** means any of the following activities:
-
-  - **(i)** developing a permit area for producing petroleum:
-
-  - **(ii)** producing petroleum:
-
-  - **(iii)** processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user:
-
-  - **(iv)** removal or restoration operations; and
-
-- **(b)** does not include further treatment to which all the following apply:
-
-  - **(i)** it occurs after the well stream has been separated and stabilised into crude oil, condensate, or natural gas; and
-
-  - **(ii)** it is done by liquefaction or compression or for the extraction of constituent products or for the production of derivative products; and
-
-  - **(iii)** it is not treatment at the production facilities
+**petroleum mining operations** is defined in section CT 6B (Meaning of petroleum mining operations)
 
 **petroleum mining permit** is defined in section 2 of the Crown Minerals Act 1991
 
@@ -3665,7 +3833,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **portfolio entity formation loss** is defined in section HL 30 (Portfolio entity formation loss)
 
-**portfolio entity investment** means an investment of a portfolio investment entity in an item of property of a type to which section HL 10(1) (Further eligibility requirements relating to investments) refers
+**portfolio entity investment** means an investment of an entity in an item of property of a type to which section HL 10(1) (Further eligibility requirements relating to investments) refers
 
 **portfolio entity tax liability**, for a portfolio tax rate entity for a period, is defined in section HL 21 (Portfolio entity tax liability and tax credits of portfolio tax rate entity for period)
 
@@ -3675,19 +3843,15 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** a portfolio listed company:
 
-- **(c)** a portfolio defined benefit fund
+- **(c)** a portfolio defined benefit fund:
+
+- **(d)** portfolio investment-linked life fund
 
 **portfolio investor allocated income** is defined in section HL 26 (Portfolio investor allocated income and portfolio investor allocated loss)
 
 **portfolio investor allocated loss** is defined in section HL 26 (Portfolio investor allocated income and portfolio investor allocated loss)
 
-**portfolio investor class** means 1 or more investors in a portfolio investment entity, each investor having an entitlement to a distribution by the entity of proceeds from portfolio entity investments such that—
-
-- **(a)** the portfolio entity investments are the same for all the investors in the group; and
-
-- **(b)** each investor’s interest in a portfolio entity investment represents a proportion (the **investment proportion**) of the value of the investor’s entitlement; and
-
-- **(c)** the investment proportion for each investor and each portfolio entity investment differs from the average value of the investment proportion for the investors in the group and the portfolio entity investment by less than 2.5% of that average value
+**portfolio investor class** is defined in section HL 5B (Meaning of investor and portfolio investor class)
 
 **portfolio investor exit period**, for an investor in a portfolio investor class of a portfolio tax rate entity and a tax year, means,—
 
@@ -3703,7 +3867,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(i)** beginning with the later of the beginning of the tax year and the day on which the investor last became an investor in the portfolio investor class; and
 
-  - **(ii)** ending on a day in the tax year on which the entity’s portfolio entity tax liability under section HL 21 for the investor and the portfolio investor class and any other portfolio investor classes for the period equals or is more than the value of the investor’s portfolio investor interest for the portfolio investor class and any other portfolio investor classes
+  - **(ii)** ending on a day in the tax year on which the amount of the entity's portfolio tax liability under section HL 21 reduced by any tax credits allocated to the investor, for the investor for the period equals or is more than the value of the investor's portfolio investor interest; and
 
 **portfolio investor interest** means an interest in a portfolio investment entity that gives the holder an entitlement to a distribution of proceeds from a portfolio entity investment of the entity
 
@@ -3711,19 +3875,15 @@ Australian wine producer rebate) for the purposes of that section
 
 **portfolio investor proxy** is defined in section HL 33 (Portfolio investor proxies)
 
-**portfolio investor rate**, for an investor in a portfolio tax rate entity and a portfolio calculation period, means—
+**portfolio investor rate**, for an investor in a portfolio tax rate entity and for a portfolio calculation period, means—
 
-- **(a)** 30%, if paragraphs (b) and (c) do not apply; or
+- **(a)** 33%, if paragraphs (b) and (c) do not apply; or
 
-- **(b)** the rate, if paragraph (c) does not apply, that the investor notifies to the entity as the prescribed investor rate for the investor and the period—
+- **(b)** the rate, if paragraph (c) does not apply, that the investor notifies—
 
-  - **(i)** before the end of the portfolio calculation period, if the entity makes payments of tax under section HL 22 (Payments of tax by portfolio tax rate entity making no election); and
+  - **(i)** to the entity as the prescribed investor rate for the investor and the period; and
 
-  - **(ii)** before the end of the tax year in which the portfolio calculation period occurs, if the entity makes payment of tax under section HL 24 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves); and
-
-  - **(iii)** before the entity has calculated the portfolio investor allocated income or portfolio investor allocated loss for the investor and the period; and
-
-  - **(iv)** by a notice meeting the requirements of section 28B of the Tax Administration Act 1994; or
+  - **(ii)** in the latest notice before the time; or
 
 - **(c)** 0%, if—
 
@@ -3737,11 +3897,13 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(a)** is not a portfolio investment entity in the tax year; and
 
-- **(b)** on 80% of the days in the corresponding income year on which the 78 company has property with a market value equal to or more than $100,000, owns property that—
+- **(b)** on 80% or more of the days in the corresponding income year on which the company has property with a market value equal to or more than $100,000, owns property that—
 
   - **(i)** consists of interests in land or shares in a portfolio land company that does not own, directly or indirectly, shares in the company; and
 
-  - **(ii)** has a market value equal to or more than 90% of the market value of all the property of the company
+  - **(ii)** has a market value equal to or more than 90% of the market value of all the property of the company; and
+
+- **(c)** meets the requirements of section HL 10(2) (Further eligibility requirements relating to investments) for the tax year
 
 **portfolio listed company** means a company that—
 
@@ -3751,7 +3913,9 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(c)** has not ceased to be a portfolio listed company under section HL 12; and
 
-- **(d)** has not ceased to be a portfolio investment entity under section HL 15 (Ceasing to be portfolio investment entity)
+- **(d)** has not ceased to be a portfolio investment entity under section HL 15 (Ceasing to be portfolio investment entity); and
+
+- **(e)** is not a portfolio investment-linked life fund
 
 **portfolio tax rate entity** means a company, superannuation fund, or group investment fund that—
 
@@ -3761,7 +3925,9 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(c)** is not a company listed on a recognised exchange in New Zealand; and
 
-- **(d)** is not a portfolio defined benefit fund
+- **(d)** is not a portfolio defined benefit fund; and
+
+- **(e)** is not a portfolio investment-linked life fund
 
 **possession** includes a use that is in fact or effect substantially exclusive
 
@@ -3851,7 +4017,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **primary producer co-operative company** is defined in section CZ 7(4) (Primary producer co-operative companies: 1987–88 income year) for the purposes of that section
 
-**principal caregiver** is defined in section MC 10 (Principal caregiver) for the purposes of the child tax credit, family assistance credit, family support, in-work payment, and parental tax credit
+**principal caregiver** is defined in section MC 10 (Principal caregiver) for the purposes of the child tax credit, WFF tax credit, in-work tax credit, and parental tax credit
 
 **private domestic worker** means a person employed by any other person if—
 
@@ -3935,7 +4101,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **prospecting permit** is defined in section 2 of the Crown Minerals Act 1991
 
-**protected family support**, for a person, means an amount of family scheme income derived in the way set out in section MD 14 (Person receiving protected family support)
+**protected family tax credit**, for a person, means an amount of family scheme income derived in the way set out in section MD 14 (Person receiving protected family tax credit)
 
 **protective right** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -4081,11 +4247,19 @@ Australian wine producer rebate) for the purposes of that section
 
 **reduced deficit debit** is defined in section OC 38 (Meaning of reduced deficit debit) for the purposes of section OC 23 (FDPA breach of FDP ratio by PCA company)
 
+**redundancy payment** means a PAYE income payment paid—
+
+- **(a)** to a person whose employment is terminated because their employer no longer needs an employee to perform the duties performed by the person as an employee; and
+
+- **(b)** in compensation for the loss of the employment
+
 **refundable tax credit** means—
 
-- **(a)** a tax credit under subpart LB (Tax credits for payments, deductions, and family income assistance):
+- **(a)** a tax credit under subpart LB (Tax credits for payments, deductions, and family payments):
 
 - **(b)** a tax credit under subpart LF (Tax credits for foreign dividend payment (FDP) credits), excluding section LF 8 (Credits for persons who are non-resident or who receive exempt income):
+
+- **(bb)** a tax credit under subpart LH (Tax credits for expenditure on research and development)
 
 - **(c)** a tax credit under subpart LO (Tax credits for Maori authority credits):
 
@@ -4129,7 +4303,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **relative**,—
 
-- **(a)** in sections CX 19 (Benefits provided instead of allowances), EX 4 (Limits to requirement to include associated person interests), GB 27 (Attribution rule for income from personal services), and the 1988 version provisions, means a person connected with another person by—
+- **(a)** in sections CX 19 (Benefits provided instead of allowances), EX 4 (Limits to requirement to include associated person interests), GB 27 (Attribution rule for income from personal services), HG 11(12) (Limitation on deductions by partners in limited partnerships), and the 1988 version provisions, means a person connected with another person by—
 
   - **(i)** being within the second degree of blood relationship to the other:
 
@@ -4195,11 +4369,15 @@ Australian wine producer rebate) for the purposes of that section
 
 **reporting bank** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
-**reporting standard** is defined in section DB 35 (Some definitions) for the purposes of section DB 34 (Research or development)
+**reporting standard** is defined in section DB 35 (Some definitions) for the purposes of that section and section DB 34 (Research or development)
 
 **required interest** is defined in section LL 9 (Some definitions) for the purposes of subpart LL (Underlying foreign tax credits (UFTC))
 
-**research** is defined in section DB 35 (Some definitions) for the purposes of sections DB 34, EE 1, EJ 22, and EJ 23 (which relate to deductions and allocation of deductions for development expenditure)
+**research** is defined in section DB 35 (Some definitions) for the purposes of that section and section DB 34 (Research or development)
+
+**research and development activities** is defined in section LH 7(1) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+
+**research and development project** is defined in section LH 6(3) (Research and development activities outside New Zealand)
 
 **resident foreign trustee** is defined in section 3(1) of the Tax Administration Act 1994
 
@@ -4253,9 +4431,13 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(iii)** section LB 5 (Tax credits for non-resident withholding tax):
 
+  - **(iiib)** section LB 6 (Tax credits for RSCT):
+
   - **(iv)** section LE 1 (Tax credits for imputation credits):
 
   - **(v)** section LF 1 (Tax credits for FDP credits):
+
+  - **(vb)** section LH 2 (Tax credits relating to expenditure on research and development):
 
   - **(vi)** section LJ 2 (Tax credits for foreign income tax):
 
@@ -4276,6 +4458,28 @@ Australian wine producer rebate) for the purposes of that section
 **restitution** is defined in section DB 44(3) (Restitution of stolen property) for the purposes of that section
 
 **retained earnings** is defined in section LL 9 (Some definitions) for the purposes of subpart LL (Underlying foreign tax credits (UFTC))
+
+**retirement savings scheme** for a person means an entity eligible under section RH 3 (Retirement savings schemes)
+
+**retirement scheme contribution** is defined in section RH 2 (Retirement scheme contributions)
+
+**retirement scheme contributor** means an entity eligible under section RH 4 (Retirement scheme contributors)
+
+**retirement scheme prescribed rate**, for a person and a retirement scheme contribution made for the person at a time in an income year, means a rate of—
+
+- **(a)** 0% if the person is a non-resident at the time and the contribution is non-resident passive income; or
+
+- **(b)** 19.5% if the person—
+
+  - **(i)** has, in either of the 2 income years immediately before the year in which the contribution is made, taxable income of $38,000 or less:
+
+  - **(ii)** is a non-resident and the retirement scheme contributor is a Maori authority, and the distribution is $200 or less:
+
+  - **(iii)** is a non-resident and the retirement scheme contributor is a Maori authority and the person supplies the Maori authority with a notice under section 28C of the Tax Administration Act 1994; or
+
+- **(c)** 33% if the person has, in either of the 2 income years immediately before the year in which the contribution is made, taxable income of $60,000 or less; or
+
+- **(d)** 39%
 
 **return**, for a person’s income, has the same meaning as **return of income**
 
@@ -4329,6 +4533,10 @@ Australian wine producer rebate) for the purposes of that section
 
 **royalty** is defined in section CC 9(2) and (3) (Royalties)
 
+**RSCT** means retirement scheme contribution tax
+
+**RSCT rules** is defined in section RH 1 (RSCT rules and their application)
+
 **RWT** means resident withholding tax and refers to an amount payable as income tax under the RWT rules
 
 **RWT exemption certificate** means a certificate described in section 32E of the Tax Administration Act 1994
@@ -4370,6 +4578,8 @@ Australian wine producer rebate) for the purposes of that section
 **schedular payment** is defined in section RD 8 (Schedular payments)
 
 **schedular taxable income**, for a tax year and a person who has schedular income of a particular kind for the tax year, means the amount of taxable income that the person has in calculating the schedular income tax liability for the kind for the tax year
+
+**scientific or technological uncertainty** is defined in section LH 7(3) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
 
 **seal and abandonment** means the seal and abandonment of an exploratory well when a petroleum miner files a statutory declaration with the Commissioner stating that the miner has no intention of utilising the well in petroleum mining operations or of applying for a petroleum mining permit in relation to the area in which the well is located
 
@@ -4517,7 +4727,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** does not include a holder of a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
 
-- **(c)** in subparts HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)) and OE (Branch equivalent tax accounts (BETA)) and OJ (Policyholder credit accounts (PDA)), in the FDP rules and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in section 2 of the Sharemilking Agreements Act 1937), to the extent to which the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
+- **(c)** in subparts HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)) and OE (Branch equivalent tax accounts (BETA)) and OJ (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in section 2 of the Sharemilking Agreements Act 1937), to the extent to which the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
 
 **shareholder decision-making right** means a right, carried by a share issued by a company or an option over a share issued by a company, to vote or participate in any decision-making concerning—
 
@@ -4629,9 +4839,13 @@ Australian wine producer rebate) for the purposes of that section
 
 **small-business person** is defined in section RC 40 (Some definitions) for the purposes of subpart RC (Provisional tax)
 
+**small partnership** means a partnership that is not a limited partnership and has 5 or less partners, none of whom are companies or partnerships
+
 **social assistance payment** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **social assistance suspensory loan** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+
+**sound commercial reason** is defined in section EW 26(7) (Change of spreading method) for the purposes of that section.
 
 **sound recording** is defined in the Copyright Act 1994
 
@@ -4847,7 +5061,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(i)** a trust or unit trust established by its trust deed mainly for the purposes of providing retirement benefits to beneficiaries who are natural persons or paying benefits to superannuation funds; or
 
-  - **(ii)** a KiwiSaver scheme that is registered under the KiwiSaver Act 2006; or
+  - **(ii)**
 
   - **(iii)** a company that is not a unit trust, is not resident in New Zealand, and is established mainly for the purpose of providing retirement benefits to members or relatives of members who are natural persons; or
 
@@ -4882,6 +5096,8 @@ Australian wine producer rebate) for the purposes of that section
 - **(e)** that derives dividends that are not excluded income or exempt income other than income under sections CW 9 to CW 11 (which relate to income from equity)
 
 **supply** is defined in section GC 14 (Definitions for sections GC 6 to GC 13) for the purposes of sections GC 6, GC 9 and GC 10 (which relate to transfer pricing arrangements)
+
+**systematic, investigative, and experimental activities** is defined in section LH 7(2) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
 
 **tax** means income tax, but in the provisions in which the term income tax has an extended or limited meaning, tax has a corresponding meaning
 
@@ -5001,6 +5217,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **taxpayer** means a person who is, or may be, liable to perform or comply with an obligation imposed by this Act
 
+**technology** is defined in section LH 7(5) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+
 **temporary building** means—
 
 - **(a)** a building that—
@@ -5043,6 +5261,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** on the attainment of a result specified on the issue of the shares
 
+**tertiary institution** means a body established under section 162 of the Education Act 1989
+
 **thinning operations** is defined in section EH 79 (Other definitions)
 
 **thinning operations deposit** is defined in section EH 79 (Other definitions)
@@ -5072,6 +5292,8 @@ Australian wine producer rebate) for the purposes of that section
 **time of emigration** for an emigrating company, is the time at which the emigrating company becomes a non-resident for the purposes of subpart FL (Emigration of resident companies)
 
 **time of the sale**, in sections DC 10 (Sale of business: transferred employment income obligations) and EA 4 (Deferred payment of employment income), means the date on which the agreement for sale of the business or part of the business is settled by the exchange of the seller’s business or the part for the buyer’s consideration
+
+**Tokelau International Trust Fund** means the trust governed by the Deed concerning the Tokelau International Trust Fund dated 10 November 2004 and signed by Her Majesty the Queen in right of New Zealand and the Government of Tokelau
 
 **total group assets**, for a New Zealand group, is defined in section FE 16 (Total group assets) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
@@ -5143,6 +5365,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(c)** in subpart FB (Transfers of relationship property), for property transferred under a relationship agreement, means the person from whom the property is transferred under the agreement
 
+**transitional period** is defined in section OZ 7 (Memorandum accounts in transitional period) for the purposes of sections OZ 8 to OZ 15
+
 **transitional resident** is defined in section HR 8(2) (Transitional residents)
 
 **transitional year**, in relation to provisional tax, means the period for which a person files a return under section 39 of the Tax Administration Act 1994
@@ -5189,7 +5413,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **trustee income** is defined in section HC 7 (Trustee income)
 
-**turnover**, in subpart EB (Valuation of trading stock (including dealer’s livestock)),—
+**turnover**, in subpart EB (Valuation of trading stock (including dealer’s livestock)) and section HG 6 (Disposal of trading stock),—
 
 - **(a)** means the total income that a business derives in an income year as a result of trading by that business; and
 
@@ -5265,7 +5489,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
 
-**venture investment agreement** is defined in section CW 13(6) (Proceeds from share or option acquired under venture investment agreement) for the purposes of that section
+**venture investment agreement** is defined in section CW 13(6) (Proceeds from share or option acquired under venture investment agreement)
 
 **Venture Investment Fund** means the company called New Zealand Venture Investment Fund Limited that is listed in schedules 4, 5, and 6 of the Public Finance Act 1989
 
@@ -5284,6 +5508,8 @@ Australian wine producer rebate) for the purposes of that section
 - **(b)** in subpart HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)), and in the definition of **effective interest**, is described in section HA 44 (Measuring effective interests):
 
 - **(c)** in section YC 13(4) and (5) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under section YC 2 (Voting interests), as modified by section YC 13(7)
+
+**WFF tax credit** means Working for Families tax credit and is defined in section MA 8 (Some definitions for family scheme)
 
 **wholly-owned group** has the same meaning as **wholly-owned group of companies**
 
@@ -5363,3 +5589,125 @@ Australian wine producer rebate) for the purposes of that section
 **year of transfer**, for a relationship agreement, means the income year in which the date of transfer falls
 
 **zero-rated portfolio investor**, for a portfolio tax rate entity that makes payments of tax under section HL 22 (Payments of tax by portfolio tax rate entity making no election) or HL 24 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves) and a portfolio allocation period, means an investor in the entity who has a prescribed investor rate of 0% for the period.
+
+## History
+
+- Section YA 1 *abating WFF tax credit*: inserted, on 1 April 2008, by section 550(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *amount of tax*: amended, on 1 April 2008, by section 550(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *ancillary tax* paragraph (kb): inserted, on 1 April 2008, by section 550(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *associated internal software developer*: inserted, on 1 April 2008, by section 550(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *basic tax rate* paragraph (a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *basic tax rate* paragraph (a): amended, on 1 April 2008, by section 550(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *capital contribution*: inserted, on 1 April 2008, by section 23(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *charitable organisation* paragraph (a): amended, on 1 April 2008, by section 550(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *child* paragraph (c): amended, on 1 April 2008, by section 550(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *company* paragraph (ab): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *company* paragraph (ac): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *company* paragraph (ad): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *compulsory employer contribution*: inserted, on 1 April 2008, by section 135(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 *creditable membership*: inserted, on 1 April 2008, by section 135(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 *derivative instrument*: inserted, on 1 April 2008, by section 550(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *development*: amended, on 1 April 2008, by section 550(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *dispose* paragraph (g): amended, on 1 April 2008, by section 23(4) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *dispose* paragraph (h): added, on 1 April 2008, by section 23(4) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *district health board*: inserted, on 1 April 2008, by section 550(11) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *employee* paragraph (c)(i): amended, on 1 April 2008, by section 550(12) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *employee's superannuation accumulation* paragraph (a): substituted, on 1 April 2008, by section 135(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 *employer contribution*: inserted, on 1 April 2008, by section 135(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 *employment* paragraph (b): amended, on 1 April 2008, by section 550(13) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *entering partner*: inserted, on 1 April 2008, by section 23(5) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *equity instrument*: inserted, on 1 April 2008, by section 550(14) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *fair value method*: inserted, on 1 April 2008, by section 550(15) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *family assistance credit*: repealed, on 1 April 2008, by section 550(16) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *family plus*: repealed, on 1 April 2008, by section 550(17) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *family support*: repealed, on 1 April 2008, by section 550(18) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *finance lease* paragraph (b): amended, on 1 April 2008, by section 550(19) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *finance lease* paragraph (c): added, on 1 April 2008, by section 550(19) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *financial statements*: amended, on 1 April 2008, by section 550(20) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *foreign corporate limited partnership*: inserted, on 1 April 2008, by section 23(6) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *general partner*: inserted, on 1 April 2008, by section 23(7) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *gifting settlor*: inserted, on 1 April 2008, by section 550(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *group of companies*: amended, on 1 April 2008, by section 550(22) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *IFRS*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *impaired credit adjustment*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *industry research co-operative*: inserted, on 1 April 2008, by section 550(24) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *internal software development*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *internal software development controller*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *internal software development group*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *investor* paragraph (b): substituted, on 1 April 2008, by section 550(26) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *investor* paragraph (c): repealed, on 1 April 2008, by section 550(26) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *in-work payment*: repealed, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *in-work tax credit*: inserted, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *limited partner*: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *limited partnership*: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *limited partnership net deduction*: inserted, on 1 April 2008, by section 23(8) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *listed limited partnership*: inserted, on 1 April 2008, by section 23(9) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *listed research provider*: inserted, on 1 April 2008, by section 550(28) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *member credit contribution*: inserted, on 1 April 2008, by section 135(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 *minimum family tax credit*: inserted, on 1 April 2008, by section 550(29) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *net family scheme income*: amended, on 1 April 2008, by section 550(30) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *new tax rate person*: inserted, on 1 April 2008, by section 550(31) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *New Zealand partnership*: inserted, on 1 April 2008, by section 23(10) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *Niue International Trust Fund*: inserted, on 1 April 2008, by section 550(32) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *non-integral fee*: inserted, on 1 April 2008, by section 550(33) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *novelty*: inserted, on 1 April 2008, by section 550(34) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *NZIAS 2*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *NZIAS 8*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *NZIAS 17*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *NZIAS 32*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *NZIAS 39*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *NZIAS 41*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *old company tax rate*: inserted, on 1 April 2008, by section 550(36) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *overseas eligible expenditure*: inserted, on 1 April 2008, by section 550(37) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *partner*: substituted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *partner’s associate*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *partner’s interests*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *partnership*: substituted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *partnership share*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *personal service rehabilitation payment*: inserted, on 1 April 2008, by section 550(38) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *petroleum mining operations*: substituted, on 1 April 2008, by section 550(39) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio entity investment*: amended, on 1 April 2008, by section 550(40) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio investment entity* paragraph (c): amended, on 1 April 2008, by section 550(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio investment entity* paragraph (d): inserted, on 1 April 2008, by section 550(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio investor class*: substituted, on 1 April 2008, by section 550(43) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio investor exit period* paragraph (b)(ii): substituted, on 1 April 2008, by section 550(44) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio investor rate*: substituted, on 1 April 2008, by section 550(45) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio land company* paragraph (b): amended, on 1 April 2008, by section 550(46)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio land company* paragraph (b)(ii): amended, on 1 April 2008, by section 550(46)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio land company* paragraph (c): added, on 1 April 2008, by section 550(46)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio listed company* paragraph (d): amended, on 1 April 2008, by section 550(47) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio listed company* paragraph (e): added, on 1 April 2008, by section 550(47) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio tax rate entity* paragraph (d): amended, on 1 April 2008, by section 550(48) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio tax rate entity* paragraph (e): added, on 1 April 2008, by section 550(48) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *principal caregiver*: amended, on 1 April 2008, by section 550(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *protected family support*: repealed, on 1 April 2008, by section 550(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *protected family tax credit*: inserted, on 1 April 2008, by section 550(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *redundancy payment*: inserted, on 1 April 2008, by section 550(51) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *refundable tax credit* paragraph (a): amended, on 1 April 2008, by section 550(52) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *refundable tax credit* paragraph (bb): inserted, on 1 April 2008, by section 550(52) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *relative* paragraph (a): amended, on 1 April 2008, by section 23(12) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *reporting standard*: amended, on 1 April 2008, by section 550(53) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *research*: amended, on 1 April 2008, by section 550(54) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *research and development activities*: inserted, on 1 April 2008, by section 550(55) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *research and development project*: inserted, on 1 April 2008, by section 550(55) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *residual income tax* paragraph (b)(iiib): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *residual income tax* paragraph (b)(vb): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *retirement savings scheme*: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *retirement scheme contribution*: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *retirement scheme contributor*: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *retirement scheme prescribed rate*: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *RSCT*: inserted, on 1 April 2008, by section 550(58) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *RSCT rules*: inserted, on 1 April 2008, by section 550(58) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *scientific or technological uncertainty*: inserted, on 1 April 2008, by section 550(59) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *shareholder* paragraph (c): amended, on 1 April 2008, by section 550(60) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *small partnership*: inserted, on 1 April 2008, by section 23(13) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *sound commercial reason*: inserted, on 1 April 2008, by section 550(61) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *superannuation scheme* paragraph (ii): repealed, on 1 April 2008, by section 135(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 *systematic, investigative, and experimental activities*: inserted, on 1 April 2008, by section 550(62) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *technology*: inserted, on 1 April 2008, by section 550(63) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *tertiary institution*: inserted, on 1 April 2008, by section 550(64) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *Tokelau International Trust Fund*: inserted, on 1 April 2008, by section 550(65) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *transitional period*: inserted, on 1 April 2008, by section 550(66) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *turnover*: amended, on 1 April 2008, by section 23(14) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *venture investment agreement*: amended, on 1 April 2008, by section 550(67) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *WFF tax credit*: inserted, on 1 April 2008, by section 550(68) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -24,7 +24,7 @@
 
 - **(5)** A breach of the maximum ratio referred to in subsection (4) gives rise to an excess credit amount that is calculated using the formula—
 
-> net dividends × (combined ratio &#8722; maximum ratio).
+> net dividends × (combined ratio – maximum ratio).
 
 ### Definition of items in formula
 
@@ -36,4 +36,13 @@
 
   - **(c)** **maximum ratio** is the maximum combined imputation and FDP ratio permitted under subsection (4).
 
+### Relationship with section OZ 8
+
+- **(7)** Section OZ 8 (Attaching imputation credits and FDP credits: maximum permitted ratio) may apply to modify this section.
+
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OC 29(7) heading: added, on 1 April 2008, by section 504 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OC 29(7): added, on 1 April 2008, by section 504 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

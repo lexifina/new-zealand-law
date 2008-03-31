@@ -8,7 +8,7 @@
 
 - **(2)** The amount treated as the buyer’s sale price in section FA 15(2) is reduced by an amount for accrued but unpaid interest on the hire purchase agreement calculated using the formula—
 
-> prepaid expenditure &#8722; expenditure.
+> prepaid expenditure − expenditure.
 
 ### Definition of items in formula
 

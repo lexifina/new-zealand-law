@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2), where, in relation to any person, a financial arrangement matures or is remitted (other than by way of being written off as a bad debt), sold, or otherwise transferred by the person in any income year, the amount of the base price adjustment in relation to that income year, that person, and that financial arrangement is an amount calculated in accordance with the following formula:
 
-> a &#8722; (b + c)
+> a - (b + c)
 
   where—
 
@@ -38,7 +38,7 @@
 
 - **(2)** Where, in relation to a financial arrangement, a person is a cash basis holder, and the financial arrangement matures or is remitted (other than by way of being written off as a bad debt), sold, or otherwise transferred by that person in any income year, the amount of the cash base price adjustment in relation to that income year, that person, and that financial arrangement is an amount calculated in accordance with the following formula:
 
-> a &#8722; (b + c)
+> a - (b + c)
 
   where—
 

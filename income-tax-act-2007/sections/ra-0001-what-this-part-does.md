@@ -23,6 +23,14 @@ The Part provides for—
 
 - **(g)** the payment of a foreign dividend payment (FDP), *see*subpart RG; and
 
+- **(gb)** the payment of retirement scheme contribution tax (RSCT), *see* subpart RH; and
+
 - **(h)** the treatment of refunds by the Commissioner, *see*subpart RM; and
 
 - **(i)** the use of intermediaries in the tax system, *see*subpart RP.
+
+## History
+
+- Section RA 1(gb): inserted, on 1 April 2008, by section 521(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 1 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 521(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 1 list of defined terms *RSCT*: inserted, on 1 April 2008, by section 521(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

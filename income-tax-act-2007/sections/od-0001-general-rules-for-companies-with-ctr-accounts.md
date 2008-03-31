@@ -25,3 +25,12 @@
 ### Resident shareholder continuity requirements
 
 - **(6)** The carrying forward of a credit in the company’s CTR account is subject to the resident shareholder continuity requirements of section OD 16.
+
+### Relationship with section OZ 17
+
+- **(7)** Section OZ 17 (CTRA reductions) may apply to modify the credits and debits arising under this subpart.
+
+## History
+
+- Section OD 1(7) heading: added, on 1 April 2008, by section 505 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OD 1(7): added, on 1 April 2008, by section 505 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

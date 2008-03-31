@@ -34,13 +34,13 @@
 
 - **(5)** The amount referred to in subsection (4)(b)(i) is calculated using the formula—
 
-> 0.04 × total salary or wages &#8722; previous exempt contributions.
+> 0.04 × total salary or wages – previous exempt contributions.
 
 ### Formula: subsection (4)(b)(ii)
 
 - **(6)** The amount referred to in subsection (4)(b)(ii) is calculated using the formula—
 
-> total KiwiSaver contributions &#8722; previous exempt KiwiSaver contributions.
+> total KiwiSaver contributions – previous exempt KiwiSaver contributions.
 
 ### Definition of items in formulas
 
@@ -80,13 +80,13 @@
 
 - **(9)** The amount referred to in subsection (8)(c)(i) is calculated using the formula—
 
-> 0.04 × total salary or wages &#8722; previous exempt contributions.
+> 0.04 × total salary or wages – previous exempt contributions.
 
 ### Formula: subsection (8)(c)(ii)
 
 - **(10)** The amount referred to in subsection (8)(c)(ii) is calculated using the formula—
 
-> total complying fund contributions &#8722; previous exempt complying fund contributions.
+> total complying fund contributions – previous exempt complying fund contributions.
 
 ### Definition of items in formulas
 

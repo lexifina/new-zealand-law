@@ -10,8 +10,12 @@
 
 ### Withholding rate
 
-- **(3)** The person making the payment must withhold RWT for the payment at the relevant rate set out in schedule 1, part D, clause 5 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for a payment made on or after the date of notification.
+- **(3)** The person making the payment must withhold RWT for the payment at the relevant rate set out in schedule 1, part D, clause 5 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for a payment made on or after the date of notification.
 
 ### Consequence of failure to notify
 
 - **(4)** If the company does not notify the person making the payment, the person must apply the higher withholding rate set out in section RE 19(3).
+
+## History
+
+- Section RE 11(3): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section OE 7 when an income tax liability of a BETA company is satisfied by applying a debit balance in the company’s branch equivalent tax account, or in the account of another company in the same consolidated group, and an unused portion of the debit balance remains after the income tax liability is satisfied.
+- **(1)** This section applies for the purposes of section OE 7 when an income tax liability of a BETA company is satisfied by applying a debit balance in the company’s branch equivalent tax account, or in the account of another company in the same group of companies, and an unused portion of the debit balance remains after the income tax liability is satisfied.
 
 ### Conversion to tax loss
 
@@ -17,7 +17,7 @@
 
   - **(b)** **tax rate** is the basic rate of income tax set out in—
 
-    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
+    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
 
     - **(ii)** schedule 1, part A, clause 7 if the company is a Maori authority.
 
@@ -26,3 +26,8 @@
 - **(4)** The company that has the tax loss is the company whose income tax liability is satisfied as set out in section OE 7(3).
 
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OE 8(1): amended, on 1 April 2008, by section 509 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 8(3)(b)(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

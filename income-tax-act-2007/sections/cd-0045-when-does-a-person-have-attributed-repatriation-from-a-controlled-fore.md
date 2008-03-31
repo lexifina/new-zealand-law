@@ -6,7 +6,7 @@
 
   - **(a)** the person has an income interest under sections EX 8 to EX 13 (which relate to the calculation of a person’s income interest) in the CFC in 1 of the CFC’s accounting periods; and
 
-  - **(b)** the person’s income interest is 10% or more for the accounting period, under sections EX 14 to EX 16 (which relate to the 10% threshold); and
+  - **(b)** the person’s income interest is 10% or more for the accounting period, under sections EX 14 to EX 17 (which relate to the 10% threshold); and
 
   - **(c)** at any time in the accounting period, the person is a New Zealand resident who is not a transitional resident; and
 
@@ -27,3 +27,7 @@
   - **(c)** **days** is the number of days in the accounting period during which the person is a New Zealand resident who is not a transitional resident:
 
   - **(d)** **days in accounting period** is the number of days in the accounting period.
+
+## History
+
+- Section CD 45(1)(b): amended, on 1 April 2008, by section 317 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

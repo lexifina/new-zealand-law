@@ -4,7 +4,7 @@
 
 - **(1)** The formula referred to in section DV 5(7) is—
 
-> taxable income &#8722; non-resident passive income.
+> taxable income − non-resident passive income.
 
 ### Definition of items in formula
 

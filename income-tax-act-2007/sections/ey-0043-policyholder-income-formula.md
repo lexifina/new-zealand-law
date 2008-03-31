@@ -4,6 +4,10 @@
 
 - **(1)** The **policyholder income formula** is—
 
+| claim due + (closing actuarial reserves – opening actuarial reserves) – (FDR adjustment + PILF adjustment) – (premium – underwriting result) |
+| --- |
+| (1 – tax rate). |
+
 ### Definition of items in formula
 
 - **(2)** The items in the formula are defined in subsections (3) to (8).
@@ -30,6 +34,14 @@
 - **(5)** **Opening actuarial reserves** is the life insurer’s actuarial reserves, determined at the start of the income year.
   A variation to **opening actuarial reserves** is in section EY 45(3).
 
+### FDR adjustment
+
+- **(5B)** **FDR adjustment** is the amount set out in section EY 43B to the extent to which it applies.
+
+### PILF adjustment
+
+- **(5C)** **PILF adjustment** is the amount set out in section EY 43C to the extent to which it applies.
+
 ### Premium
 
 - **(6)** **Premium** is all the premiums due and payable to the life insurer in the income year. **Premium** does not include a premium due and payable to the life insurer in an earlier income year.
@@ -47,7 +59,7 @@
 
 ### Tax rate
 
-- **(8)** **Tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 8 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+- **(8)** **Tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 8 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 ### Positive result
 
@@ -56,3 +68,13 @@
 ### Negative result
 
 - **(10)** A negative result from using the policyholder income formula is policyholder net loss for the income year, and is dealt with under section IT 1 (Life insurers’ policyholder net losses).
+
+## History
+
+- Section EY 43(1) heading: substituted, on 1 April 2008, by section 402(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43(1): substituted, on 1 April 2008, by section 402(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43(5B) heading: inserted, on 1 April 2008, pursuant to section 402(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43(5B): inserted, on 1 April 2008, pursuant to section 402(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43(5C) heading: inserted, on 1 April 2008, pursuant to section 402(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43(5C): inserted, on 1 April 2008, pursuant to section 402(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EY 43(8): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

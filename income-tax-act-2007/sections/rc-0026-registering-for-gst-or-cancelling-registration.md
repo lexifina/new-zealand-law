@@ -24,8 +24,16 @@
 
 ### Date of cancellation
 
-- **(5)** For the purposes of subsection (4) and the provisional tax rules, the date of cancellation is the date on which the cancellation of GST registration is notified.
+- **(5)** For the purposes of subsection (4) and the provisional tax rules, the date of cancellation is the later of the date on which—
+
+  - **(a)** the cancellation of GST registration is notified:
+
+  - **(b)** the person's liability under section 52 of the Goods and Services Tax Act 1985 stops.
 
 ### Formula for amount of instalment
 
 - **(6)** The amount of each instalment is calculated under section RC 10.
+
+## History
+
+- Section RC 26(5): substituted, on 1 April 2008, by section 537 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

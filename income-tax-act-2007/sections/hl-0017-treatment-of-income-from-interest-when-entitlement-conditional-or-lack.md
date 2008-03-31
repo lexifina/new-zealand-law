@@ -16,8 +16,15 @@
 
   - **(d)** the vesting period ends after the portfolio allocation period; and
 
-  - **(e)** the vesting period,—
+  - **(e)** for an entity that exists on 17 May 2006, the vesting period does not exceed the longest vesting period allowed by the entity on 17 May 2006 for an interest created on that date; and
 
-    - **(i)** if the entity exists on 17 May 2006, does not exceed the longest vesting period allowed by the entity on 17 May 2006 for an interest created on 17 May 2006; or
+  - **(f)** for an entity that does not exist on 17 May 2006,—
 
-    - **(ii)** if the entity does not exist on 17 May 2006, does not exceed 5 years.
+    - **(i)** the portfolio investor interest is transferred to the entity by a superannuation scheme that exists on 17 May 2006 and without significant change to the portfolio investor interest; or
+
+    - **(ii)** the vesting period does not exceed 5 years, if subparagraph (i) does not apply.
+
+## History
+
+- Section HL 17(2)(e): substituted, on 1 April 2008, by section 423 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 17(2)(f): added, on 1 April 2008, by section 423 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

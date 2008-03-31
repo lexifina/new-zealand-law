@@ -8,20 +8,27 @@ A person’s rights in a FIF in an income year are not an attributing interest i
 
 - **(c)** the FIF is not an entity described in schedule 25, part B (Foreign investment funds); and
 
-- **(d)** the person acquired the shares when the shares were not listed on a recognised exchange; and
+- **(d)** the person has held shares in the grey list company at all times after a time when the shares were not listed on a recognised exchange; and
 
-- **(e)** at all times in the year, the grey list company directly or indirectly owns a company (the **resident company**) that, for 12 months or more, has—
+- **(e)** at all times in the year, the grey list company holds more than 50% of the voting interests in a company (the **resident company**) that, for 12 months or more, has—
 
-  - **(i)** been resident in New Zealand; and
+  - **(i)** carried on a business in New Zealand; and
 
-  - **(ii)** had in New Zealand more than 50% of its assets; and
+  - **(ii)** had in New Zealand more than 50% of the resident company's assets; and
 
-  - **(iii)** had in New Zealand more than 50% of its employees; and
+  - **(iii)** had in New Zealand more than 50% of the resident company's employees; and
 
 - **(f)** the year begins less than 10 years after the grey list company first owned the resident company; and
 
 - **(g)** the resident company through a fixed establishment in New Zealand—
 
-  - **(i)** incurs expenditure other than interest of $1,000,000 in the year:
+  - **(i)** incurs in the year expenditure, other than interest, of at least $1,000,000 or, if less than $1,000,000, at least 25% of the total expenditure, other than interest, incurred by the company in the year:
 
-  - **(ii)** at all times in the year, engages 10 or more fulltime employees or contractors.
+  - **(ii)** at all times in the year, engages at least 10 fulltime employees or contractors or, if less than 10, at least 25% of the total number engaged by the company.
+
+## History
+
+- Section EX 37(d): substituted, on 1 April 2008, by section 388(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37(e): substituted, on 1 April 2008, by section 388(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37(g)(i): substituted, on 1 April 2008, by section 388(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 37(g)(ii): substituted, on 1 April 2008, by section 388(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

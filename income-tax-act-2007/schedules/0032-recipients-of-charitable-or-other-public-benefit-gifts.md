@@ -24,11 +24,11 @@ Channel 2 Cyclone Aid for Samoa
 
 Cheboche Area Trust Incorporated
 
+Childfund New Zealand Limited
+
 Children on the Edge (NZ) Trust
 
 Christian Blind Mission International (New Zealand)
-
-Christian Children’s Fund of New Zealand Limited (CCFNZ)
 
 Christian World Service
 
@@ -50,11 +50,19 @@ Greater Mekong Subregion Tertiary Education Consortium Trust
 
 Habitat for Humanity New Zealand Limited
 
+Hamlin Charitable Fistula Hospitals Trust
+
 Help a Child Foundation New Zealand
+
+Hope Foundation Development Trust
+
+Hope International Charitable Trust
 
 International Christian Aid (ICA)
 
 Karunai Illam Trust
+
+Limbs 4 All Charitable Trust
 
 Medicine Mondiale
 
@@ -63,6 +71,8 @@ Mission Without Borders (NZ), Humanitarian Aid Account
 Mobility Equipment for the Needs of Disabled Trust
 
 Nelson Mandela Trust (New Zealand)
+
+New Zealand Disaster Assistance Response Team Trust
 
 New Zealand Jesuits in India Trust
 
@@ -73,6 +83,8 @@ New Zealand Viet Nam Health Trust
 Open Home Foundation International Trust
 
 Operation Hope (Aid Ship to Africa)
+
+Operation Restore Hope Charitable Trust
 
 Operation Vanuatu Charitable Trust
 
@@ -110,6 +122,8 @@ The New Zealand Rotary Clubs Charitable Trust
 
 The New Zealand Society for the Intellectually Handicapped (Incorporated)
 
+The World Swim for Malaria Foundation (New Zealand)
+
 The Norman Kirk Memorial Trust Fund
 
 The Pacific Leprosy Foundation
@@ -139,3 +153,21 @@ Waterharvest Trust
 World Vision of New Zealand (Incorporated)
 
 Zonta International District 16 (New Zealand) Charitable Trust
+
+> Schedule 32 *Childfund New Zealand Limited*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Christian Children's Fund of New Zealand Limited (CCFNZ)*: repealed, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Hamlin Charitable Fistula Hospitals Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Hope Foundation Development Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Hope International Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Limbs 4 All Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *New Zealand Disaster Assistance Response Team Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Operation Restore Hope Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *The World Swim for Malaria Foundation (New Zealand)*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

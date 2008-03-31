@@ -42,13 +42,17 @@
 
     - **(xiv)** the non-resident’s annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exemption); and
 
-  - **(d)** if the person is a natural person and not acting as a trustee, the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time during the year when the person is a New Zealand resident is more than $50,000; and
+  - **(d)** if the person is a natural person and not acting as a trustee, the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000; and
 
-  - **(e)** if the person is acting as trustee of a trust that meets the requirements of subsection (5), the total cost, calculated under section EX 68, of attributing interests in FIFs that the person holds at any time during the year is more than $50,000; and
+  - **(e)** if the person is acting as trustee of a trust that meets the requirements of subsection (5), the total cost, calculated under section EX 68, of attributing interests in FIFs that the person holds at any time in the year is more than $50,000; and
 
   - **(f)** at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
 
   - **(g)** under the relevant calculation method chosen by the person, an income amount is calculated for the year under sections EX 44 to EX 56 (which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
+
+### Treatment of transaction under section EX 63, EX 65, or EX 67
+
+- **(1B)** If a person is treated under section EX 63(5), EX 65, or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)(d) and (e).
 
 ### Look-through calculation methods
 
@@ -85,3 +89,10 @@
     - **(ii)** is required by a court order to settle on the trust the proceeds of damages or compensation for the beneficiaries of the trust:
 
   - **(d)** the settlor of the trust is the Accident Compensation Corporation.
+
+## History
+
+- Section CQ 5(1)(d): amended, on 1 April 2008, by section 322(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CQ 5(1)(e): amended, on 1 April 2008, by section 322(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CQ 5(1B) heading: inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CQ 5(1B): inserted, on 1 April 2008, by section 322(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

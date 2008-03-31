@@ -26,7 +26,7 @@
 
   - **(a)** **total net dividend** is the total amount of the distribution excluding the amount of imputation credit:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the income year.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 ### Shareholder’s credit
 
@@ -47,4 +47,14 @@
 - **(7)** If a co-operative company chooses to treat a distribution as a dividend, it is denied a deduction under section DV 18 (Statutory producer boards and co-operative companies).
   The company must notify the Commissioner of an election under this subsection under section OB 82(3) for the election to be effective.
 
+### Relationship with section OZ 15
+
+- **(8)** Section OZ 15 (Attaching imputation credits and notional distributions: modifying amounts) may apply to modify subsection (3).
+
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OB 78(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 78(8) heading: added, on 1 April 2008, by section 502 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 78(8): added, on 1 April 2008, by section 502 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

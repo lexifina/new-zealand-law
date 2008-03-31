@@ -8,7 +8,7 @@
 
 - **(2)** The fund provider must pay to the Commissioner as soon as practicable the lesser of—
 
-  - **(a)** the amount of the tax credit for the person:
+  - **(a)** the amount of the tax credit paid for the person and held by the provider:
 
   - **(b)** the amount of member’s accumulation, as defined in the KiwiSaver Act 2006 for the person for a KiwiSaver scheme:
 
@@ -17,3 +17,7 @@
 ### Recovery
 
 - **(3)** If the fund provider does not pay the amount under subsection (2) as soon as practicable, they are treated as having an amount of tax credit paid in excess of that properly payable.
+
+## History
+
+- Section MK 8(2)(a): amended, on 1 April 2008, by section 131 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

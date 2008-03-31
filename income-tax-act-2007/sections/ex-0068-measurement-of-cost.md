@@ -14,17 +14,13 @@
 
   - **(e)** the cost method.
 
-### Cost flow using average cost
+### FIFO cost flow identification
 
-- **(2)** The cost of an attributing interest in a FIF acquired by a person in an income year is treated as being the amount calculated using the formula—
+- **(2)** If sections EX 52(14) and EX 53(16) do not apply and it is not possible to specifically identify the cost of the interest because of multiple acquisitions or dispositions or both by the person, the first-in-first-out (the **FIFO**) method of identifying cost flows is applied.
 
 ### Definition of items in formula
 
-- **(3)** In the formula,—
-
-  - **(a)** **total cost** is the total cost of all attributing interests in the FIF acquired by the person in the income year of the same class as the attributing interest:
-
-  - **(b)** **number of interests** is the number of the attributing interests referred to in paragraph (a).
+- **(3)**
 
 ### Share splits or similar
 
@@ -67,3 +63,10 @@
 ### Cost treated as half 1 April 2007 value
 
 - **(11)** Despite subsections (1) to (9), the cost of the interest is treated as equal to half the market value of the interest on 1 April 2007.
+
+## History
+
+- Section EX 68(2) heading: substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 68(2): substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 68(3) heading: repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 68(3): repealed, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

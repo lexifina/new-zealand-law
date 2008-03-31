@@ -4,7 +4,7 @@
 
 - **(1)** The **New Zealand repatriation amount** of a CFC for an accounting period is calculated using the formula—
 
-> closing New Zealand property &#8722; opening New Zealand property.
+> closing New Zealand property − opening New Zealand property.
 
 ### Definition of items in formula
 

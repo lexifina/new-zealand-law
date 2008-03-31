@@ -2,21 +2,17 @@
 
 ### When this section applies
 
-- **(1)** This section applies when—
+- **(1)** This section applies when a person has rights in a FIF that—
 
-  - **(a)** a person has rights in a FIF—
+  - **(a)** for the period ending on a day (the **preceding day**) are—
 
-    - **(i)** on the day (the **preceding day**) before an income year; and
+    - **(i)** not an attributing interest:
 
-    - **(ii)** on the day (the **application day**) that begins the income year; and
+    - **(ii)** an attributing interest for which the person does not have FIF income or loss:
 
-  - **(b)** for the period ending on the preceding day,—
+    - **(iii)** rights for which the person is a share supplier in a returning share transfer; and
 
-    - **(i)** the rights are not an attributing interest:
-
-    - **(ii)** the rights are an attributing interest for which the person does not have FIF income or loss; and
-
-  - **(c)** for the period beginning on the application day, the rights are an attributing interest for which the person has FIF income or loss.
+  - **(b)** for the period beginning on the day (the **application day**) following the preceding day are an attributing interest for which the person has FIF income or loss.
 
 ### Treatment as disposal and acquisition
 
@@ -30,14 +26,24 @@
 
 ### Payment of tax liability arising from transition
 
-- **(3)** A person who is liable to pay an amount of income tax (the **amount of tax**) because of the disposal and acquisition referred to in subsection (2)—
+- **(3)** A person who is liable to pay an amount of income tax (the **amount of tax**) because of the disposals in an income year, and related acquisitions, treated as occurring under this section—
 
   - **(a)** may satisfy the liability by paying the Commissioner at least—
 
-    - **(i)** one third of the amount of tax in the income year following the income year in which the disposal is treated as occurring; and
+    - **(i)** one third of the amount of tax in the income year following the income year in which the disposals are treated as occurring; and
 
-    - **(ii)** one half of the balance of the amount of tax remaining owing after payment made under subparagraph (i), in the second income year following the income year in which the disposal is treated as occurring; and
+    - **(ii)** one half of the balance of the amount of tax remaining owing after payment made under subparagraph (i), in the second income year following the income year in which the disposals are treated as occurring; and
 
-    - **(iii)** the balance of the amount of tax remaining owing after payments made under subparagraphs (i) and (ii), in the third income year following the income year in which the disposal is treated as occurring:
+    - **(iii)** the balance of the amount of tax remaining owing after payments made under subparagraphs (i) and (ii), in the third income year following the income year in which the disposals are treated as occurring:
 
-  - **(b)** is not liable to pay any penalty or interest for which the person would otherwise be liable for an inaccuracy in an estimate, or shortfall in the payment, of provisional tax to the extent to which the inaccuracy or shortfall arises because of the disposal.
+  - **(b)** is not liable to pay any penalty or interest for which the person would otherwise be liable for an inaccuracy in an estimate, or shortfall in the payment, of provisional tax to the extent to which the inaccuracy or shortfall arises because of the disposals.
+
+## History
+
+- Section EX 67(1) heading: substituted, on 1 April 2008, by section 400(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(1): substituted, on 1 April 2008, by section 400(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3): amended, on 1 April 2008, by section 400(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3)(a)(i): amended, on 1 April 2008, by section 400(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3)(a)(ii): amended, on 1 April 2008, by section 400(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3)(a)(iii): amended, on 1 April 2008, by section 400(2)(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 67(3)(b): amended, on 1 April 2008, by section 400(2)(e) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

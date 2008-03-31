@@ -18,7 +18,7 @@
 
 ### Exception
 
-- **(2)** Even if 1 of the tests in subsection (1) is met, a foreign company is not a CFC if—
+- **(2)** Even if a test in subsection (1) is met, a foreign company is not a CFC if—
 
   - **(a)** the foreign company is a foreign investment vehicle; and
 
@@ -33,3 +33,7 @@
 ### Status applies for whole accounting period
 
 - **(3)** If any of the tests in subsection (1) is met at any time in a foreign company’s accounting period and the exception in subsection (2) does not apply at the time, the company is treated as a CFC for the whole of the accounting period.
+
+## History
+
+- Section EX 1(2): amended, on 1 April 2008, by section 381 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

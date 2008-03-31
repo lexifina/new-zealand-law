@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an employer has valued the motor vehicle using schedule 5, clause 5 (Fringe benefit values for motor vehicles).
+- **(1)** This section applies when an employer has valued the motor vehicle using schedule 5, clause 9 (Fringe benefit values for motor vehicles).
 
 ### Reduction
 
@@ -23,3 +23,7 @@
 ### Schedule 5 rate
 
 - **(3)** In the formulas, **schedule 5 rate** is the rate of GST specified in schedule 5, clause 6(b), (c), (d), or (e) for the employer and the relevant quarter and relevant income year, as applicable.
+
+## History
+
+- Section RD 57(1): amended, on 1 April 2008, by section 541 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -20,7 +20,7 @@
 
 - **(3)** The amount calculated under this subsection for the portfolio allocation period is the amount calculated using the formula—
 
-> class assessable income &#8722; class deductions.
+> class assessable income − class deductions.
 
 ### Definition of items in formula
 

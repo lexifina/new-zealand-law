@@ -8,7 +8,11 @@
 
   - **(b)** the deemed rate of return method:
 
-  - **(c)** the fair dividend rate method:
+  - **(c)** the fair dividend rate method, if—
+
+    - **(i)** the FIF is not a grey list company:
+
+    - **(ii)** the person does not hold a direct income interest of 10% or more in the FIF at the beginning of the income year of the period:
 
   - **(d)** the cost method.
 
@@ -23,3 +27,7 @@
 ### Application of trading stock rules
 
 - **(4)** The interest is not trading stock in the period and accordingly subpart EB (Valuation of trading stock (including dealer’s livestock)) does not apply.
+
+## History
+
+- Section EX 59(1)(c): substituted, on 1 April 2008, by section 397 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -50,7 +50,7 @@
 ### Changing calculation method
 
 - **(7)** A person who is unable or who decides not to use a GST ratio, changing their calculation method under section RC 18, must pay the provisional tax payable for the tax year on the relevant instalment dates under the replacement method.
-  The amount of each instalment is calculated under section RC 7 or RC 10, as applicable.
+  The amount of each instalment is calculated under section RC 10.
 
 ### Changing cycle of taxable periods
 
@@ -59,7 +59,7 @@
 
 ### Persons with initial provisional tax liability
 
-- **(9)** A person with an initial provisional tax liability who starts a taxable activity in a tax year in relation to which they pay GST must pay provisional tax for the tax year—
+- **(9)** A person with a new provisional tax liability who starts a taxable activity in a tax year is liable to pay interest calculated under section 120KC of the Tax Administration Act 1994 as if they were liable to pay provisional tax for the tax year—
 
   - **(a)** in 3 instalments under subsection (3) if they start a taxable activity at some time in the period that starts at the beginning of the corresponding income year and ends 30 days before the date of instalment B:
 
@@ -67,7 +67,7 @@
 
     - **(i)** in a case to which section RC 13 applies; or
 
-    - **(ii)** if they start a taxable activity at some time in the period that starts at the beginning of the corresponding income year and ends 30 days before the date of instalment C:
+    - **(ii)** if they pay GST on a 6-monthly basis and start a taxable activity at some time in the period that starts at the beginning of the corresponding income year and ends 30 days before the date of instalment C:
 
   - **(c)** in 1 instalment in a case to which section RC 14 applies.
 
@@ -82,3 +82,9 @@
 ### Voluntary payments
 
 - **(12)** A person liable to pay provisional tax may pay an instalment under section RC 12 at any time.
+
+## History
+
+- Section RC 9(7): amended, on 1 April 2008, by section 529(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 9(9): amended, on 1 April 2008, by section 529(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 9(9)(b)(ii): substituted, on 1 April 2008, by section 529(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -30,7 +30,7 @@
 
 - **(6)** If the lease is terminated before the end of its term and the lessee does not acquire the lease asset, the lessor is treated as acquiring it for an amount calculated using the formula—
 
-> outstanding balance &#8722; release payment.
+> outstanding balance − release payment.
 
 ### Definition of items in formula
 

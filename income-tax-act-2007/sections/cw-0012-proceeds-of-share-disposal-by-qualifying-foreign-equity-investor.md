@@ -66,7 +66,7 @@
 
   - **(b)** has persons (the **members**) who hold interests in the capital of the legal entity and who are entitled to shares of the income of the legal entity; and
 
-  - **(c)** is treated by the taxation laws of the territory referred to in paragraph (a), or by the taxation laws of the part of the territory, as not being subject to a tax on income other than as a body that handles income of the members; and
+  - **(c)** under the laws of the territory, or part of the territory, is not subject to a tax on income other than as a body that handles income of the members; and
 
   - **(d)** is resident in no territory that has laws that treat the legal entity as being subject to a tax on income other than as a body that handles income of the members; and
 
@@ -82,7 +82,13 @@
 
     - **(ii)** would receive an amount referred to in subparagraph (i) that, in the absence of this section, would have been reduced by a tax imposed by the Act on the amount or on the proceeds of the disposal in the hands of the legal entity; and
 
-    - **(iii)** would in any circumstances, under the taxation laws of the territory in which the member is resident or under the taxation laws of part of the territory, be entitled to receive from the government of the territory or of the part of the territory a financial benefit in the form of a payment, credit, rebate, forgiveness or other compensation for the reduction referred to in subparagraph (ii)
+    - **(iii)** would in any circumstances, under the laws of the territory in which the member is resident or under the laws of part of the territory, be entitled to receive from the government of the territory or of the part of the territory a financial benefit in the form of a payment, credit, rebate, forgiveness or other compensation for the reduction referred to in subparagraph (ii); and
+
+  - **(g)** does not have a holder of a direct or indirect interest in the capital of the legal entity who,—
+
+    - **(i)** is resident in New Zealand:
+
+    - **(ii)** when treated as holding the voting interests of a person associated under the 1990 version provisions with the resident, holds a voting interest of 10% or more
 
   **foreign exempt partnership** means an unincorporated body that—
 
@@ -90,7 +96,7 @@
 
   - **(b)** consists of persons (the **partners**); and
 
-  - **(c)** is treated by the taxation laws of the territory, or by the taxation laws of the part of the territory, as not being subject to a tax on income other than as a body that handles income of the partners; and
+  - **(c)** under the laws of the territory, or part of the territory, is not subject to a tax on income other than as a body that handles income of the members; and
 
   - **(d)** has at least 1 partner (the **general partner**) who is liable for all debts of the unincorporated body and who has significant involvement in, and control of, the business activities of the unincorporated body; and
 
@@ -108,7 +114,13 @@
 
     - **(i)** would, under the Act in the absence of this section, be subject to tax on an amount derived from a disposal to which this section would apply; and
 
-    - **(ii)** would in any circumstances, under the taxation laws of the territory in which the partner is resident or under the taxation laws of part of the territory, be entitled to receive from the government of the territory or of the part of the territory a financial benefit in the form of a payment, credit, rebate, forgiveness or other compensation for a payment of the tax referred to in subparagraph (i)
+    - **(ii)** would in any circumstances, under the laws of the territory in which the partner is resident or under the laws of part of the territory, be entitled to receive from the government of the territory or of the part of the territory a financial benefit in the form of a payment, credit, rebate, forgiveness or other compensation for a payment of the tax referred to in subparagraph (i); and
+
+  - **(i)** does not have a holder of a direct or indirect interest in the capital of the legal entity who,—
+
+    - **(i)** is resident in New Zealand:
+
+    - **(ii)** when treated as holding the voting interests of a person associated under the 1990 version provisions with the resident, holds a voting interest of 10% or more
 
   **foreign exempt person** means a person who—
 
@@ -118,13 +130,19 @@
 
   - **(c)** is not a legal entity that meets the requirements of paragraphs (a) to (c) of the definition of **foreign exempt entity**; and
 
-  - **(d)** is treated by the taxation laws of the territory, or by the taxation laws of a part of the territory, as the person who derives the proceeds from a disposal of shares or options that are held by the person; and
+  - **(d)** under the laws of the territory, or part of the territory, derives the proceeds from a disposal of shares or options that are held by the person; and
 
   - **(e)** is not a person who—
 
     - **(i)** would, under the Act in the absence of this section, be subject to tax on an amount derived from a disposal to which this section would apply; and
 
-    - **(ii)** would in any circumstances, under the taxation laws of the territory in which the person is resident or under the taxation laws of part of the territory, be entitled to receive from the government of the territory or of the part of the territory a financial benefit in the form of a payment, credit, rebate, forgiveness or other compensation for a payment of the tax referred to in subparagraph (i)
+    - **(ii)** would in any circumstances, under the laws of the territory in which the person is resident or under the laws of part of the territory, be entitled to receive from the government of the territory or of the part of the territory a financial benefit in the form of a payment, credit, rebate, forgiveness or other compensation for a payment of the tax referred to in subparagraph (i); and
+
+  - **(f)** does not have a holder of a direct or indirect interest in the capital of the legal entity who,—
+
+    - **(i)** is resident in New Zealand:
+
+    - **(ii)** when treated as holding the voting interests of a person associated under the 1990 version provisions with the resident, holds a voting interest of 10% or more
 
   **qualifying foreign equity investor** means a person who is not resident in New Zealand and who is 1 or more of the following
 
@@ -138,9 +156,9 @@
 
 - **(5)** For the purpose of this section, whether a person is resident in a territory other than New Zealand is determined—
 
-  - **(a)** in the presence of a double tax agreement between New Zealand and the territory that is in force under the terms of the double tax agreement, under the double tax agreement:
+  - **(a)** under a double tax agreement that is in force between New Zealand and the territory, if there is an agreement and it provides for the residency of the person; or
 
-  - **(b)** in the absence of a double tax agreement between New Zealand and the territory that is in force under the terms of the double tax agreement, under the laws of the territory.
+  - **(b)** otherwise, under the laws of the territory.
 
 ### Approval and withdrawal of approval for territory
 
@@ -149,3 +167,20 @@
   - **(a)** approve a territory for the purpose of this section:
 
   - **(b)** withdraw the approval of a territory for the purpose of this section.
+
+## History
+
+- Section CW 12(4) *foreign exempt entity* paragraph (c): substituted, on 1 April 2008, by section 328(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt entity* paragraph (f)(iii): amended, on 1 April 2008, by section 328(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt entity* paragraph (f)(iii): amended, on 1 April 2008, by section 328(1)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt entity* paragraph (g): added, on 1 April 2008, by section 328(1)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt partnership* paragraph (c): substituted, on 1 April 2008, by section 328(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt partnership* paragraph (h)(ii): amended, on 1 April 2008, by section 328(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt partnership* paragraph (h)(ii): amended, on 1 April 2008, by section 328(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt partnership* paragraph (i): added, on 1 April 2008, by section 328(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt person* paragraph (d): substituted, on 1 April 2008, by section 328(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt person* paragraph (e)(ii): amended, on 1 April 2008, by section 328(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt person* paragraph (e)(ii): amended, on 1 April 2008, by section 328(3)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(4) *foreign exempt person* paragraph (f): added, on 1 April 2008, by section 328(3)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(5)(a): substituted, on 1 April 2008, by section 328(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 12(5)(b): substituted, on 1 April 2008, by section 328(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

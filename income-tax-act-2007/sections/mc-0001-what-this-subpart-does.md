@@ -2,26 +2,46 @@
 
 ### Rules about entitlements under family scheme
 
-- **(1)** This subpart provides the rules for determining whether a person and their spouse, civil union partner, or de facto partner are entitled to family support and family plus as entitlements and tax credits under the family scheme.
+- **(1)** This subpart provides the rules for determining whether a person and their spouse, civil union partner, or de facto partner are entitled to WFF tax credits as entitlements and tax credits under the family scheme.
 
-### Family support
+### WFF tax credits
 
-- **(2)** Family support is the amount of a person’s entitlement and tax credit calculated under section MD 3 (Calculation of family support).
+- **(2)** The WFF tax credit is the amount of a person's entitlement and tax credit made up of—
 
-### Family plus
+  - **(a)** the family tax credit calculated under section MD 3 (Calculation of family tax credit):
 
-- **(3)** Family plus is made up of—
+  - **(b)** the in-work tax credit, *see* sections MD 4 to MD 10 (which relate to the entitlement to and calculation of the in-work tax credit), or the child tax credit continued under section MZ 1 (Entitlement to child tax credit):
 
-  - **(a)** the in-work payment, *see*sections MD 4 to MD 10 (which relate to the entitlement to and calculation of the in-work payment), or the child tax credit continued under section MZ 1 (Entitlement to child tax credit); and
+  - **(c)** the parental tax credit, *see* sections MD 11 and MD 12 (which relate to the entitlement to and calculation of the parental tax credit):
 
-  - **(b)** the parental tax credit, *see*sections MD 11 and MD 12 (which relate to the entitlement to and calculation of the parental tax credit); and
-
-  - **(c)** the family tax credit, *see*section ME 1 (Family tax credit).
+  - **(d)** the minimum family tax credit, *see* section ME 1 (Minimum family tax credit).
 
 ### Classification of credits
 
-- **(4)** For the purposes of the calculation of the amount of a tax credit, entitlements and tax credits under the family scheme are divided into—
+- **(3)** For the purposes of the calculation of an amount of a WFF tax credit, entitlements and tax credits under the family scheme are divided into—
 
-  - **(a)** family assistance credits, made up of family support, the in-work payment or child tax credit, and the parental tax credit; and
+  - **(a)** abating WFF tax credits, made up of the family tax credit, in-work tax credit or child tax credit, and the parental tax credit:
 
-  - **(b)** family tax credits.
+  - **(b)** the minimum family tax credit.
+
+### Classification of credits
+
+- **(4)**
+
+## History
+
+- Section MC 1(1): amended, on 1 April 2008, by section 458(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1(2) heading: substituted, on 1 April 2008, by section 458(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1(2): substituted, on 1 April 2008, by section 458(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1(3) heading: substituted, on 1 April 2008, by section 458(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1(3): substituted, on 1 April 2008, by section 458(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1(4) heading: repealed, on 1 April 2008, by section 458(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1(4): repealed, on 1 April 2008, by section 458(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 458(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *family plus*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *family support*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *in-work payment,*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 458(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 458(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 458(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

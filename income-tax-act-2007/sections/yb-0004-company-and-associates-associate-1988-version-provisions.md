@@ -12,6 +12,15 @@
 
 - **(3)** This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
 
+### Exclusion: subpart LH
+
+- **(3B)** Despite subsection (3), this section does not apply for the purposes of section LH 1(2) (Who this subpart applies to).
+
 ### Meaning of associated
 
 - **(4)** In this section, the term **associated** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+
+## History
+
+- Section YB 4(3B) heading: inserted, on 1 April 2008, by section 551 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YB 4(3B): inserted, on 1 April 2008, by section 551 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

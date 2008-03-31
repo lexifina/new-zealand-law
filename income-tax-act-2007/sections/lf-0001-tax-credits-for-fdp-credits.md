@@ -3,6 +3,7 @@
 ### Amount of credit
 
 - **(1)** A person whose assessable income for an income year includes a foreign dividend payment (FDP) credit has a tax credit equal to the amount of the FDP credit for the tax year corresponding to the income year.
+  Section OZ 11 (Tax credits for imputation credits and FDP credits) may apply to modify this section.
 
 ### Exclusion
 
@@ -28,3 +29,7 @@
 ### Relationship of sections in this subpart
 
 - **(6)** Sections LF 1 to LF 7, LF 9, and LF 10 do not apply in relation to a non-resident or a person who receives exempt income as set out in section LF 8.
+
+## History
+
+- Section LF 1(1): amended, on 1 April 2008, by section 445 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

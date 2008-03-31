@@ -1,12 +1,16 @@
 # Section HL 14: Tax consequences from transition
 
+### When subsection (1B) applies
+
+- **(1)** Subsection (1B) applies when an entity chooses to become a portfolio investment entity in an income year and has an increased liability for provisional tax for the income year because of the election.
+
 ### No penalty or interest arising from transition
 
-- **(1)** An entity that becomes a portfolio investment entity is not liable to pay any penalty or interest for which the entity would otherwise be liable for an inaccuracy in an estimate, or shortfall in the payment, of provisional tax to the extent that the inaccuracy or shortfall arises because of—
+- **(1B)** The entity is not liable to pay any penalty or interest for which the entity would otherwise be liable for an inaccuracy, arising from the increased liability for provisional tax, in—
 
-  - **(a)** the effect of the election on the length of the entity’s income year under section HL 13(2):
+  - **(a)** an estimate of provisional tax made before the entity chooses to become a portfolio investment entity:
 
-  - **(b)** the disposal and acquisition referred to in section HL 13(3).
+  - **(b)** a payment of provisional tax due before the end of the 2-month period beginning after the entity becomes a portfolio investment entity.
 
 ### Payment of tax liability arising from transition
 
@@ -17,3 +21,11 @@
   - **(b)** one half of the balance of the tax amount remaining owing after the payments made under paragraph (a), in the tax year following the tax year in which the entity becomes a portfolio investment entity; and
 
   - **(c)** the balance of the tax amount remaining owing after the payments made under paragraphs (a) and (b), in the second tax year following the tax year in which the entity becomes a portfolio investment entity.
+
+## History
+
+- Section HL 14(1) heading: substituted, on 1 April 2008, by section 422(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 14(1): substituted, on 1 April 2008, by section 422(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 14(1B) heading: inserted, on 1 April 2008, by section 422(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 14(1B): inserted, on 1 April 2008, by section 422(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 14 list of defined terms *pay*: inserted, on 1 April 2008, by section 422(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

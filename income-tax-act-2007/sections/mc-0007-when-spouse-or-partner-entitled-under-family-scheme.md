@@ -20,4 +20,8 @@
 
     - **(ii)** the other person does not meet the qualifying criteria in relation to any of the children; and
 
-  - **(b)** the Commissioner must determine which of the persons referred to in paragraph (a) meets the qualifying criteria.
+  - **(b)** for all WFF tax credits other than the in-work tax credit, the Commissioner must determine which of the persons referred to in paragraph (a) meets the qualifying criteria.
+
+## History
+
+- Section MC 7(2)(b): amended, on 1 April 2008, by section 461 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

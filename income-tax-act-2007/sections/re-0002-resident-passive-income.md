@@ -8,7 +8,7 @@
 
   - **(b)** a dividend:
 
-  - **(c)** a taxable Maori authority distribution:
+  - **(c)** a taxable Maori authority distribution other than a retirement scheme contribution:
 
   - **(d)** a replacement payment paid to a person under a share-lending arrangement.
 
@@ -74,8 +74,32 @@
 
   - **(f)** a dividend derived by a non-resident other than a dividend derived from New Zealand:
 
-  - **(g)** a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment.
+  - **(g)** a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment:
+
+  - **(h)** a dividend that is excluded income under section CX 50B (Contributions to retirement savings schemes) or would be excluded income under that section in the absence of subsection (2)(a) and (b):
+
+  - **(i)** a dividend other than a non-cash dividend that—
+
+    - **(i)** has an imputation ratio, FDP ratio, or combined imputation and FDP ratio of 30/70 or more; and
+
+    - **(ii)** is paid by a unit trust or group investment fund (or RWT proxy on their behalf) that has not withheld RWT from any earlier dividend.
 
 ### Beneficiary income
 
 - **(6)** If a person derives an amount described in this section in their capacity as trustee and the amount is beneficiary income, the amount is treated as not derived by the trustee.
+
+## History
+
+- Section RE 2(1)(c): amended, on 1 April 2008, by section 542(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2(5)(g): amended, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2(5)(h): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2(5)(i): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *combined imputation and FDP ratio*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *excluded income*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *FDP ratio*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *group investment fund*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *imputation ratio*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *non-cash dividend*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *RWT*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *RWT proxy*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *unit trust*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

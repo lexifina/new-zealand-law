@@ -16,7 +16,7 @@
 
 - **(2)** The amount of the dividend is reduced by the greater of zero and the amount calculated using the formula—
 
-> total tax paid &#8722; earlier reductions.
+> total tax paid − earlier reductions.
 
 ### Definition of items in formula
 

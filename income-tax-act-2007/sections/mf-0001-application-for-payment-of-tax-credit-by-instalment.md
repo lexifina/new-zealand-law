@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person who is a principal caregiver expects to be entitled, throughout a selected period, to a tax credit under section MD 1 (Family assistance credit) or, as applicable, sections MD 1 and ME 1 (Family tax credit); and
+  - **(a)** a person who is a principal caregiver expects to be entitled, throughout a selected period, to a tax credit under section MD 1 (Abating WFF tax credit) or, as applicable, sections MD 1 and ME 1 (Minimum family tax credit); and
 
   - **(b)** section MF 2 does not apply to the person; and
 
@@ -17,3 +17,7 @@
 ### Meaning of selected period
 
 - **(3)** **Selected period** is a relationship period chosen by the person for the purposes of this section and sections 80KA to 80KG of the Tax Administration Act 1994.
+
+## History
+
+- Section MF 1(1)(a): amended, on 1 April 2008, by section 483 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

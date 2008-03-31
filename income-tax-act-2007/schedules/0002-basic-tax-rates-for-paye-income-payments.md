@@ -2,7 +2,7 @@
 
 *Made under ss RD 9–RD 11, RD 13, RD 14, RD 17, YA 1*
 
-### A: Salary or wages
+### Part A: Salary or wages
 
 ## 1: M and ML tax codes: payments for weekly pay periods
 
@@ -42,14 +42,16 @@ If an employee has notified their employer that the employee’s tax code is ST 
 
 If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural worker or an election day worker (as applicable) is set by applying the rate of 0.21 for each dollar of the payment.
 
-### B: Extra pays
+### Part B: Extra pays
 
 | *Row* | *Condition* | *Payment rate* |
 | --- | --- | --- |
 | 1 | Rows 2 and 3 do not apply | 0.21 |
 | 2 | Section RD 10(2)(a) or RD 17(2) applies | 0.33 |
-| 3 | Section RD 11(2)(b) or RD 18(3) applies | 0.39 |
+| 3 | Section RD 10(2)(b) or RD 17(3) applies | 0.39 |
 
 | *How to use this table* |
 | --- |
 | Find the applicable condition, in the middle column, in order to find the relevant rate to apply to each dollar of an extra pay, in the right column. |
+
+> Schedule 2 Part B table 1 row 3: amended, on 1 April 2008, by section 555 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

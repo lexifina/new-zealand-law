@@ -24,7 +24,7 @@
 
 - **(3)** The extent to which the rights have accrued during a period referred to in subsection (2) is calculated using the formula—
 
-> closing value &#8722; opening value.
+> closing value - opening value.
 
 ### Definition of items in formula
 

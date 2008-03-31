@@ -16,7 +16,7 @@
 
 - **(2)** The formula referred to in subsection (1)(a) is—
 
-> after-tax earnings &#8722; after-tax losses &#8722; excluded dividends.
+> after-tax earnings − after-tax losses − excluded dividends.
 
 ### Definition of items in formula
 

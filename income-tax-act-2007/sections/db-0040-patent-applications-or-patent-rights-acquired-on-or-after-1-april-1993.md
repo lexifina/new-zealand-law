@@ -12,7 +12,7 @@
 
 - **(3)** The amount is calculated using the formula—
 
-> total cost &#8722; total amounts of depreciation loss.
+> total cost − total amounts of depreciation loss.
 
 ### Definition of items in formula
 

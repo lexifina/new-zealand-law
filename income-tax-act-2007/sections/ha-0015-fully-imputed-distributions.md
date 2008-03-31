@@ -17,14 +17,14 @@
 
   - **(b)** **attached FDP credit** is the amount determined under subsection (5), and the amount is zero if no FDP credit is attached:
 
-  - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the income year of the shareholder in which the dividend is derived.
+  - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the shareholder derives the dividend, modified as applicable by section OZ 14 (Dividends from qualifying companies).
 
 ### ICA companies
 
 - **(4)** A qualifying company that is an imputation credit account (ICA) company is treated as having attached an imputation credit to the dividend.
   The amount of the imputation credit is the lesser of—
 
-  - **(a)** the maximum imputation credit that may be attached to the dividend under section OA 18 (Calculation of maximum permitted ratios); and
+  - **(a)** the maximum imputation credit that may be attached to the dividend under section OA 18 (Calculation of maximum permitted ratios) modified as applicable by section OZ 14; and
 
   - **(b)** an amount calculated using the formula in subsection (6).
 
@@ -33,7 +33,7 @@
 - **(5)** A qualifying company that is a foreign dividend payment account (FDPA) company is treated as having attached a FDP credit to the dividend.
   The amount of the FDP credit is the lesser of—
 
-  - **(a)** the maximum FDP credit that may be attached to the dividend under section OA 18, taking into account any imputation credit attached to the dividend under subsection (4); and
+  - **(a)** the maximum FDP credit that may be attached to the dividend under section OA 18, taking into account any imputation credit attached to the dividend under subsection (4) modified as applicable by section OZ 14; and
 
   - **(b)** an amount calculated using the formula in subsection (6).
 
@@ -58,3 +58,10 @@
 ### Relationship with section HA 16
 
 - **(9)** If part of the dividend is exempt income under section HA 16, an imputation credit or FDP credit is treated as attached to the part that is not exempt income.
+
+## History
+
+- Section HA 15(3)(c): amended, on 1 April 2008, by section 409(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(3)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(4)(a): amended, on 1 April 2008, by section 409(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HA 15(5)(a): amended, on 1 April 2008, by section 409(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

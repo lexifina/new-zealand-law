@@ -2,45 +2,23 @@
 
 In subparts MB to MF and MZ,—
 
+**abating WFF tax credit** means a tax credit under section MD 1 (Abating WFF tax credit)
+
 **chief executive** means the chief executive of the department currently responsible for administering the Social Security Act 1964
 
-**child tax credit** means the component of the family assistance credit that is calculated using the formula in section MZ 2 (Calculation of child tax credit)
+**child tax credit** means the component of the WFF tax credit that is calculated using the formula in section MZ 2 (Calculation of child tax credit)
 
-**family assistance credit** means a tax credit under section MD 1 (Family assistance credit)
-
-**family credit abatement** means the component of the family assistance credit that is calculated using the formula in section MD 13 (Calculation of family credit abatement)
-
-**family plus** means the total of—
-
-- **(a)** the amount for an entitlement period, after abatement, if any, under section MD 13, of whichever is appropriate of—
-
-  - **(i)** the in-work payment calculated using the formula in section MD 10 (Calculation of in-work payment):
-
-  - **(ii)** the child tax credit calculated using the formula in section MZ 2; and
-
-- **(b)** the parental tax credit for an entitlement period calculated using the formula in section MD 12 (Calculation of parental tax credit) after abatement, if any, under section MD 13; and
-
-- **(c)** the family tax credit calculated using the formula in section ME 1 (Family tax credit)
+**family credit abatement** means the component of the abating WFF tax credit that is calculated using the formula in section MD 13 (Calculation of family credit abatement)
 
 **family scheme** means all the entitlements and tax credits arising under subparts MB to MF and MZ
 
 **family scheme income** means an amount calculated under subpart MB (Adjustment of net income for family scheme) on which an entitlement and a tax credit under the family scheme is based
 
-**family support** means the component of the family assistance credit calculated using the formula in section MD 3 (Calculation of family support)
+**family tax credit** means the component of the abating WFF tax credit calculated using the formula in section MD 3 (Calculation of family tax credit)
 
-**family tax credit** means a tax credit under section ME 1
+**in-work tax credit** means the component of the abating WFF tax credit calculated using the formula in section MD 10 (Calculation of in-work tax credit)
 
-**in-work payment** means the component of the family assistance credit calculated using the formula in section MD 10
-
-**net family scheme income** means the amount of the difference between—
-
-- **(a)** the amount of a person’s net income for the tax year in which the relationship period falls that is attributable to the weeks in the relationship period in which the person is a full-time earner multiplied by the fraction that is the number of weeks in the year divided by the number of weeks in the relationship period in which the person is a full-time earner; and
-
-- **(b)** the amount that would be the person’s income tax liability,—
-
-  - **(i)** treating the amount under paragraph (a) as if it were the person’s net income:
-
-  - **(ii)** taking into account any tax credit under section LC 1 or LC 2 (which relate to tax credits for persons on low incomes)
+**minimum family tax credit** means a tax credit under section ME 1 (Minimum family tax credit)
 
 **New Zealand resident**—
 
@@ -56,7 +34,7 @@ In subparts MB to MF and MZ,—
 
   - **(iii)** a permit to be in New Zealand for the purposes of study at a New Zealand school or university or other tertiary educational establishment
 
-**parental tax credit** means the component of the family assistance credit calculated using the formula in section MD 12
+**parental tax credit** means the component of the abating WFF tax credit calculated using the formula in section MD 12
 
 **social assistance payment** means—
 
@@ -74,4 +52,24 @@ In subparts MB to MF and MZ,—
 
   - **(ii)** the last day of the third calendar month after the first day of the continuous period of eligibility for compensation.
 
-*Defined in this Act: veterans pension*
+**WFF tax credit** means a tax credit under either section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit)
+
+## History
+
+- Section MA 8 *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *child tax credit*: amended, on 1 April 2008, by section 455(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family assistance credit*: repealed, on 1 April 2008, by section 455(1)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family credit abatement*: amended, on 1 April 2008, by section 455(1)(d) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family plus*: repealed, on 1 April 2008, by section 455(1)(e) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family support*: repealed, on 1 April 2008, by section 455(1)(f) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *family tax credit*: substituted, on 1 April 2008, by section 455(1)(g) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *in-work payment*: repealed, on 1 April 2008, by section 455(1)(h) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *in-work tax credit*: inserted, on 1 April 2008, by section 455(1)(h) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *minimum family tax credit*: inserted, on 1 April 2008, by section 455(1)(i) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *net family scheme income*: repealed, on 1 April 2008, by section 455(1)(j) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *parental tax credit*: amended, on 1 April 2008, by section 455(1)(k) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *WFF tax credit*: added, on 1 April 2008, by section 455(1)(l) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 455(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -16,7 +16,7 @@
 
   - **(a)** if the associated entity is a trustee of a trust, the trustees are treated as not having made a distribution of beneficiary income out of the year’s income:
 
-  - **(b)** if the associated entity is a partnership, the associated entity is treated as a taxpayer and section HR 1 (Partnerships and joint ventures) does not apply.
+  - **(b)** if the associated entity is a partnership, the associated entity is treated as a taxpayer and section HG 2 (Partnerships are transparent) does not apply.
 
 ### Salary paid or fringe benefits treated as deductions
 
@@ -59,3 +59,7 @@
 ### Attribution to more than 1 working person
 
 - **(7)** If the amount attributable is to be attributed to more than 1 working person, the share attributed to each working person must reflect the respective value of the services personally performed by each working person.
+
+## History
+
+- Section GB 29(2)(b): amended, on 1 April 2008, by section 16(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

@@ -6,7 +6,9 @@
 
   - **(a)** the total value of all the financial arrangements to which the person is a party in an income year has been $1,500,000 or less on every day in the income year; and
 
-  - **(b)** the person complies with section EW 25(1).
+  - **(b)** the person complies with section EW 25(1); and
+
+  - **(c)** the person is not required to use a method under section EW 15B.
 
 ### Calculation of total value of financial arrangements
 
@@ -25,3 +27,9 @@
 ### Increase in specified sum
 
 - **(3)** The Governor-General may make an Order in Council increasing the sum specified in subsection (1).
+
+## History
+
+- Section EW 17(1)(b): amended, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 17(1)(c): added, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 17 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 368(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

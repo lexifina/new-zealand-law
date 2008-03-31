@@ -26,7 +26,9 @@
 
     - **(v)** an employer’s superannuation contribution:
 
-    - **(vi)** a payment excluded by regulations made under this Act.
+    - **(vi)** a payment excluded by regulations made under this Act; and
+
+  - **(d)** is defined in section RD 65(13) for the purposes of that section.
 
 ### Employees’ expenditure on account
 
@@ -69,3 +71,8 @@
 ### Parental leave payments
 
 - **(7)** A parental leave payment made under Part 7A of the Parental Leave and Employment Protection Act 1987 is included in salary or wages.
+
+## History
+
+- Section RD 5(1)(c)(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section RD 5(1)(d): added, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

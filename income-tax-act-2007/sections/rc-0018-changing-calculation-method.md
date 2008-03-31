@@ -11,7 +11,7 @@
 ### Informing Commissioner of decision to change
 
 - **(2)** The person must inform the Commissioner of their decision under subsection (1)(a), and may do this either in writing or by telephone.
-  Subsection (3) or (4) then applies for the remaining instalments of provisional tax for the tax year.
+  Subsection (4) or (5) then applies for the remaining instalments of provisional tax for the tax year.
 
 ### Date on which use of GST ratio stopped
 
@@ -27,7 +27,8 @@
 
 ### Changing method before date of instalment A
 
-- **(4)** If the person is unable or decides not to use a GST ratio before the date of instalment A, they may choose to determine the amount of provisional tax payable under section RC 5(2), (3) or (5), as if the election to use the GST ratio had not been made.
+- **(4)** If the person is unable or decides not to use a GST ratio before the date of instalment A, they may choose to determine the amount of provisional tax payable under section RC 5(2), (3) or (5).
+  The person is treated as never having chosen to use the GST ratio method and, for the purposes of section 120KE(5) of the Tax Administration Act 1994, as never having changed the way they determine an amount of provisional tax under this section.
 
 ### Changing method after instalment date
 
@@ -55,3 +56,8 @@
     - **(ii)** their 6-month taxable period is aligned with their balance date under section 15B of the Goods and Services Tax Act 1985:
 
   - **(c)** section 120KE(5) to (7) of the Tax Administration Act 1994 applies in deciding whether use of money interest is payable in relation to instalments under the new method.
+
+## History
+
+- Section RC 18(2): amended, on 1 April 2008, by section 533(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 18(4): amended, on 1 April 2008, by section 533(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

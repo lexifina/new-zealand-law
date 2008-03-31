@@ -36,29 +36,37 @@
 
   - **(d)** **days in period** is the number of days in the portfolio allocation period.
 
-### Application of subsections (7) to (13)
+### Application of subsections (7) to (11)
 
-- **(6)** For an investor in a portfolio tax rate entity who is allocated under subsection (3) a credit for a portfolio allocation period in a portfolio calculation period,—
+- **(6)** For an investor in a portfolio tax rate entity who is allocated under subsection (3) credits for a portfolio calculation period in an income year of the entity,—
 
-  - **(a)** subsections (7) and (8) apply—
+  - **(a)** subsections (7) and (8) apply to the credits, and the credits are allocated to the income year in which the entity's income year ends, if—
 
-    - **(i)** to the income year in which the tax year ends, if the investor is a zero-rated portfolio investor; or
+    - **(i)** the investor is a zero-rated portfolio investor:
 
-    - **(ii)** to the income year corresponding to the tax year, if the entity pays tax under section HL 22 and the portfolio allocation period includes part of a portfolio investor exit period for the investor:
+    - **(ii)** the investor is not a zero-rated portfolio investor and the entity makes payments of tax under section HL 21 and the portfolio calculation period includes part of a portfolio investor exit period:
 
-  - **(b)** subsection (9) applies to credits that are allocated to a portfolio allocation period in a portfolio investor exit period and are not treated as a credit against tax payable by the entity, if the entity makes payments of tax under section HL 24 and the investor is not a zero-rated portfolio investor:
+  - **(b)** subsections (10) and (11) apply to the credits if paragraph—
 
-  - **(c)** subsections (10) and (13) apply if subsections (7) and (9) do not apply.
+  - **(a)** does not apply.
 
-### Zero-rated portfolio investor or investor with portfolio investor exit period for interest in entity that makes payments under section HL 22
+### Zero-rated portfolio investors and certain investors having portfolio investor exit period: credit
 
-- **(7)** The investor is treated as receiving for the tax year corresponding to the income year for the allocated credits,—
+- **(7)** The investor is treated as receiving for the allocated credits, for the tax year corresponding to the investor's income year,—
 
-  - **(a)** if the investor is not a portfolio tax rate entity and the credits are under subpart LJ (Tax credits for foreign income tax), a credit against income tax payable by the investor of the amount set out in subsection (8):
+  - **(a)** a credit against income tax payable by the investor of the amount given by subsection (8) if—
 
-  - **(b)** if the investor is a portfolio tax rate entity or the credits are not under subpart LJ, the allocated amount of each type of credit.
+    - **(i)** the credits are under subpart LJ (Tax credits for foreign income tax); and
 
-### Amount of credit for foreign tax: certain zero-rated portfolio investors and withdrawing investors
+    - **(ii)** the investor is not a portfolio tax rate entity or portfolio investor proxy; or
+
+  - **(b)** the allocated amount of each type of credit if—
+
+    - **(i)** the credits are not under subpart LJ:
+
+    - **(ii)** the investor is a portfolio tax rate entity or portfolio investor proxy.
+
+### Amount of credit for foreign tax: zero-rated portfolio investors, other than portfolio tax rate entities and portfolio investor proxies, and investors having portfolio investor exit period
 
 - **(8)** An investor to whom subsection (7)(a) applies is treated as receiving for the tax year, for credits under subpart LJ, a credit that is the lesser of—
 
@@ -68,11 +76,11 @@
 
     - **(i)** for an investor other than a zero-rated portfolio investor, the investor’s portfolio investor rate for the portfolio allocation period ending before the investor’s portfolio investor exit period; or
 
-    - **(ii)** for a zero-rate portfolio investor, the basic rate of tax for the investor for the tax year under schedule 1 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+    - **(ii)** for a zero-rate portfolio investor, the basic rate of tax for the investor for the tax year under schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 ### Investor with portfolio investor exit period for interest in entity that makes payments under section HL 24
 
-- **(9)** The investor is treated as receiving for the tax year of the portfolio calculation period, for credits other than under subpart LJ, the unused allocated amount of each type of credit.
+- **(9)**
 
 ### Other investors: credit for entity for foreign tax credits
 
@@ -86,9 +94,13 @@
 
     - **(i)** late in the tax year, if the entity pays tax under section HL 22; or
 
-    - **(ii)** earlier or later in the tax year, if the entity pays tax under section HL 23 or HL 24; and
+    - **(ii)** earlier or later in the tax year, if the entity pays tax under section HL 24; and
 
-  - **(b)** the investor as a member of the portfolio investor class or another portfolio investor class.
+  - **(b)** the investor as a member of—
+
+    - **(i)** the portfolio investor class:
+
+    - **(ii)** another portfolio investor class, if the entity chooses such a use for the credit.
 
 ### Amount of credit
 
@@ -116,6 +128,21 @@
 
     - **(i)** the amount of the credits:
 
-    - **(ii)** the amount referred to in subsection (11)(b), reduced by the amount of the credit given by subsection (11):
+    - **(ii)** the amount referred to in subsection (12)(b):, reduced by the amount of the credit given by subsection (12):
 
   - **(b)** a tax credit under section LS 1 (Tax credits for portfolio tax rate entities relating to certain investors), for the entity and the portfolio calculation period, of the amount of the credits that is not used under paragraph (a).
+
+## History
+
+- Section HL 29(6) heading: substituted, on 1 April 2008, by section 430(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(6): substituted, on 1 April 2008, by section 430(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(7) heading: substituted, on 1 April 2008, by section 430(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(7): substituted, on 1 April 2008, by section 430(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(8) heading: substituted, on 1 April 2008, by section 430(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(8)(b)(ii): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(9) heading: repealed, on 1 April 2008, by section 430(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(9): repealed, on 1 April 2008, by section 430(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(11)(a)(ii): amended, on 1 April 2008, by section 430(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(11)(b): substituted, on 1 April 2008, by section 430(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(13)(a)(ii): amended, on 1 April 2008, by section 430(7)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 29(13)(a)(ii): amended, on 1 April 2008, by section 430(7)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

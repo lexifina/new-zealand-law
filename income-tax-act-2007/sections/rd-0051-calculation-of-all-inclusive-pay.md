@@ -8,7 +8,7 @@
 
 - **(2)** The amount of an employee’s all-inclusive pay is calculated using the formula—
 
-> cash pay &#8722; tax on cash pay + taxable value of all fringe benefits.
+> cash pay – tax on cash pay + taxable value of all fringe benefits.
 
 ### Definition of items in formula for major shareholder
 
@@ -20,7 +20,7 @@
 
     - **(ii)** a dividend and interest derived by the employee from a related employer:
 
-  - **(b)** **tax on cash pay** is the tax on the cash pay of the employee calculated using the basic rate of income tax set out in schedule 1, part A, clause 1 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits),—
+  - **(b)** **tax on cash pay** is the tax on the cash pay of the employee calculated using the basic rate of income tax set out in schedule 1, part A, clause 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits),—
 
     - **(i)** treating the cash pay as if it were the only taxable income of the employee; and
 
@@ -67,3 +67,7 @@
   - **(e)** a schedular payment
 
   **related employer** means a branch or division of an employer, or a person associated with the employer.
+
+## History
+
+- Section RD 51(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

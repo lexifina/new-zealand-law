@@ -24,7 +24,7 @@
 
   - **(b)** an amount calculated using the formula—
 
-> ((relevant standard dividend + lower tier UFTC + tax withheld) × company rate) &#8722; tax withheld.
+> ((relevant standard dividend + lower tier UFTC + tax withheld) × company rate) − tax withheld.
 
 ### Definition of items in formula
 
@@ -36,4 +36,8 @@
 
   - **(c)** **tax withheld** means the tax withheld and paid in relation to the standard dividend:
 
-  - **(d)** **company rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the tax year in which the standard dividend is paid.
+  - **(d)** **company rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the standard dividend is paid.
+
+## History
+
+- Section LL 6(4)(d): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

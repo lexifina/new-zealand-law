@@ -22,7 +22,7 @@
 
 - **(4)** The liability of the qualifying company for further income tax at the end of the tax year referred to in subsection (3) is reduced by an amount calculated using the formula—
 
-> refunds &#8722; credits.
+> refunds – credits.
 
 ### Definition of items in formula
 

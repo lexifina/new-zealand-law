@@ -4,9 +4,17 @@
 
 - **(1)** A person using a spreading method must include, for the purpose of calculating and allocating income and expenditure under the financial arrangement,—
 
-  - **(a)** all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring non-contingent fees; and
+  - **(a)** all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, ignoring—
 
-  - **(b)** all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring non-contingent fees; and
+    - **(i)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
+
+    - **(ii)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D; and
+
+  - **(b)** all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement, ignoring—
+
+    - **(i)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
+
+    - **(ii)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D; and
 
   - **(c)** all amounts that have been remitted, and all amounts that are to be remitted, by the person under the financial arrangement; and
 
@@ -15,3 +23,14 @@
 ### Consideration in particular cases
 
 - **(2)** If any of sections EW 32 to EW 48 applies, the consideration referred to in subsection (1)(a) and (b) is adjusted under the relevant section.
+
+## History
+
+- Section EW 15(1)(a): amended, on 1 April 2008, by section 365(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)(a)(i): added, on 1 April 2008, by section 365(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)(a)(ii): added, on 1 April 2008, by section 365(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)(b): amended, on 1 April 2008, by section 365(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)(b)(i): added, on 1 April 2008, by section 365(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15(1)(b)(ii): added, on 1 April 2008, by section 365(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 365(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 15 list of defined terms *non-integral fee*: inserted, on 1 April 2008, by section 365(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

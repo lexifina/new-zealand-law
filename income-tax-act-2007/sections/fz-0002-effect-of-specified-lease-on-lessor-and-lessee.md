@@ -52,7 +52,7 @@
 
 - **(9)** In this section, and in section FZ 3, **outstanding balance** means the amount calculated using the formula—
 
-> (loans advanced + interest payable) &#8722; instalments.
+> (loans advanced + interest payable) − instalments.
 
 ### Definition of items in formula
 

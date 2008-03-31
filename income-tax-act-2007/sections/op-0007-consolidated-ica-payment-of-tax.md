@@ -25,6 +25,8 @@
 
   - **(f)** income tax paid under section LF 1 (Tax credits for FDP credits) by crediting a foreign dividend payment (FDP) credit; or
 
+  - **(fb)** income tax paid by a tax credit under sections LA 2 and LH 2 (which relate to tax credits for research and development and their use); or
+
   - **(g)** income tax paid by crediting an amount under subpart LP (Tax credits for supplementary dividends); or
 
   - **(h)** further income tax applied under section OB 65 or OB 66 (which relate to further income tax) to pay income tax or provisional tax; or
@@ -34,3 +36,7 @@
 ### Credit date
 
 - **(4)** The credit date is the day the tax is paid.
+
+## History
+
+- Section OP 7(3)(fb): inserted, on 1 April 2008, by section 514 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

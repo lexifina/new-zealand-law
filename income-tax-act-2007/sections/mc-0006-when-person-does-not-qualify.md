@@ -2,12 +2,23 @@
 
 Despite sections MC 3 to MC 5, a person does not qualify for—
 
-- **(a)** a family assistance credit if, during the relationship period, they receive a parent’s allowance under section 32(2) of the War Pensions Act 1954:
+- **(a)** an abating WFF tax credit if, during the relationship period, they receive a parent’s allowance under section 32(2) of the War Pensions Act 1954:
 
-- **(b)** a family tax credit if, during the relationship period, they receive—
+- **(b)** an in-work tax credit, parental tax credit, or minimum family tax credit if, during the relationship period, they receive—
 
   - **(i)** an income-tested benefit; or
 
   - **(ii)** a veteran’s pension; or
 
   - **(iii)** a parent’s allowance.
+
+## History
+
+- Section MC 6(a): amended, on 1 April 2008, by section 460(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6(b): amended, on 1 April 2008, by section 460(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 460(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 460(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *family tax credit*: repealed, on 1 April 2008, by section 460(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 460(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 460(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms *parental tax credit*: inserted, on 1 April 2008, by section 460(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -2,7 +2,7 @@
 
 ### Investment type requirement
 
-- **(1)** The investment type requirement is that the entity must use, or have available to use, 90% or more by value of the entity’s assets in deriving income from the owning or trading of—
+- **(1)** The investment type requirement is that 90% or more by value of the entity's assets must be—
 
   - **(a)** an interest in land:
 
@@ -22,11 +22,13 @@
 
     - **(i)** dividends:
 
+    - **(ib)** replacement payments:
+
     - **(ii)** income treated under subpart EW (Financial arrangements rules) as being derived by the entity:
 
-    - **(iii)** rent from an interest in land:
+    - **(iii)** income under a lease of land:
 
-    - **(iv)** proceeds from the disposal of property:
+    - **(iv)** proceeds from the disposal of property referred to in subsection (1)(a) to (d):
 
     - **(v)** foreign investment fund (FIF) income:
 
@@ -52,7 +54,7 @@
 
 ### Investments not affected by shareholding investment requirement
 
-- **(4)** The investments referred to in subsection (3) do not include shares in—
+- **(4)** The requirements of subsection (3)(a) and (b) do not apply to an investment consisting of shares in—
 
   - **(a)** a portfolio investment entity:
 
@@ -81,3 +83,11 @@
     - **(i)** shares in a company that is not a unit trust that carry voting interests of more than 20% in the company:
 
     - **(ii)** shares in a company that is a unit trust that have a market value of more than 20% of the total market value of all shares in the company.
+
+## History
+
+- Section HL 10(1): amended, on 1 April 2008, by section 418(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 10(2)(b)(ib): inserted, on 1 April 2008, by section 418(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 10(2)(b)(iii): substituted, on 1 April 2008, by section 418(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 10(2)(b)(iv): amended, on 1 April 2008, by section 418(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 10(4): amended, on 1 April 2008, by section 418(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

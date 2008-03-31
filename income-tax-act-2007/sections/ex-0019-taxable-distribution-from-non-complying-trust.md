@@ -20,8 +20,12 @@
 
 ### Non-complying trust tax rate
 
-- **(4)** The person is liable for income tax on the additional attributed CFC income at the rate in schedule 1 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) that applies to amounts under HC 19 (Taxable distributions from non-complying trusts).
+- **(4)** The person is liable for income tax on the additional attributed CFC income at the rate in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) that applies to amounts under HC 19 (Taxable distributions from non-complying trusts).
 
 ### Disclosure restrictions on grey list CFCs
 
 - **(5)** No additional attributed CFC income arises under this section to the extent to which section EZ 31 (Disclosure restrictions on grey list CFCs before 2011–12) applies.
+
+## History
+
+- Section EX 19(4): amended, on 1 April 2008, by section 384 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

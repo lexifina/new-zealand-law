@@ -71,6 +71,8 @@
 
 #### Subpart CB: Income from business or trade-like activities
 
+> Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+
 
 *Business generally*
 
@@ -108,7 +110,7 @@
 *Exclusions for business premises*
 
 - [Section CB 19: Business exclusion from sections CB 6 to CB 11](sections/cb-0019-business-exclusion-from-sections-cb-6-to-cb-11.md)
-- [Section CB 20: Business exclusion from section CB 12](sections/cb-0020-business-exclusion-from-section-cb-12.md)
+- [Section CB 20: Business exclusion from sections CB 12 and CB 13](sections/cb-0020-business-exclusion-from-sections-cb-12-and-cb-13.md)
 
 *Exclusions for farm land*
 
@@ -117,7 +119,8 @@
 
 *Exclusion for investment land*
 
-- [Section CB 23: Investment exclusion from section CB 12](sections/cb-0023-investment-exclusion-from-section-cb-12.md)
+- [Section CB 23: Investment exclusion from sections CB 12 and CB 13](sections/cb-0023-investment-exclusion-from-sections-cb-12-and-cb-13.md)
+- [Section CB 23B: Land partially sold or sold with other land](sections/cb-0023b-land-partially-sold-or-sold-with-other-land.md)
 
 *Timber*
 
@@ -131,6 +134,7 @@
 *Farming, forestry, or fishing*
 
 - [Section CB 27: Income equalisation schemes](sections/cb-0027-income-equalisation-schemes.md)
+- [Section CB 27B: Entering partners’ livestock income](sections/cb-0027b-entering-partners-livestock-income.md)
 
 *Environmental restoration*
 
@@ -156,6 +160,10 @@
 
 - [Section CB 33: Amounts derived by mutual associations](sections/cb-0033-amounts-derived-by-mutual-associations.md)
 - [Section CB 34: Amounts derived by members from mutual associations](sections/cb-0034-amounts-derived-by-members-from-mutual-associations.md)
+
+*Partners and partnerships*
+
+- [Section CB 35: Amounts of income for partners](sections/cb-0035-amounts-of-income-for-partners.md)
 
 #### Subpart CC: Income from holding property (excluding equity)
 
@@ -333,7 +341,7 @@
 
 *Finance leases*
 
-- [Section CH 6: Adjustments under consecutive or successive finance leases](sections/ch-0006-adjustments-under-consecutive-or-successive-finance-leases.md)
+- [Section CH 6: Adjustments for certain finance and operating leases](sections/ch-0006-adjustments-for-certain-finance-and-operating-leases.md)
 
 *Avoidance and non-market transactions*
 
@@ -363,6 +371,7 @@
 - [Section CQ 4: Foreign investment fund income](sections/cq-0004-foreign-investment-fund-income.md)
 - [Section CQ 5: When FIF income arises](sections/cq-0005-when-fif-income-arises.md)
 - [Section CQ 6: Calculation of FIF income](sections/cq-0006-calculation-of-fif-income.md)
+- [Section CQ 7: Treatment of attributing interests subject to returning share transfer](sections/cq-0007-treatment-of-attributing-interests-subject-to-returning-share-transfer.md)
 
 #### Subpart CR: Income from life insurance
 
@@ -388,6 +397,7 @@
 - [Section CS 8: Exclusion of withdrawal when member ends employment: lock-in rule](sections/cs-0008-exclusion-of-withdrawal-when-member-ends-employment-lock-in-rule.md)
 - [Section CS 9: Exclusion of withdrawal from defined benefit fund when member ends employment](sections/cs-0009-exclusion-of-withdrawal-from-defined-benefit-fund-when-member-ends-emp.md)
 - [Section CS 10: When member treated as not ending employment](sections/cs-0010-when-member-treated-as-not-ending-employment.md)
+- [Section CS 10B: Exclusion of permitted withdrawals from KiwiSaver schemes and complying superannuation funds](sections/cs-0010b-exclusion-of-permitted-withdrawals-from-kiwisaver-schemes-and-complyin.md)
 
 *Transfers to or from superannuation funds and superannuation schemes*
 
@@ -420,6 +430,7 @@
 *Definitions*
 
 - [Section CT 6: Meaning of petroleum miner](sections/ct-0006-meaning-of-petroleum-miner.md)
+- [Section CT 6B: Meaning of petroleum mining operations](sections/ct-0006b-meaning-of-petroleum-mining-operations.md)
 - [Section CT 7: Meaning of petroleum mining asset](sections/ct-0007-meaning-of-petroleum-mining-asset.md)
 
 #### Subpart CU: Income from mineral mining
@@ -484,6 +495,8 @@
 - [Section CV 17: Non-resident film renters](sections/cv-0017-non-resident-film-renters.md)
 
 #### Subpart CW: Exempt income
+
+> Heading: inserted, on 1 April 2008, by section 8(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 
 *Income from business or trade-like activities*
@@ -562,12 +575,17 @@
 - [Section CW 54: Foreign-sourced amounts derived by trustees](sections/cw-0054-foreign-sourced-amounts-derived-by-trustees.md)
 - [Section CW 55: Maori authority distributions](sections/cw-0055-maori-authority-distributions.md)
 
+*Partners and partnerships*
+
+- [Section CW 55B: Amounts of exempt income for partners](sections/cw-0055b-amounts-of-exempt-income-for-partners.md)
+
 *Income from certain activities*
 
 - [Section CW 56: Non-resident aircraft operators](sections/cw-0056-non-resident-aircraft-operators.md)
 - [Section CW 57: Non-resident company involved in exploration and development activities](sections/cw-0057-non-resident-company-involved-in-exploration-and-development-activitie.md)
 - [Section CW 58: Disposal of companies’ own shares](sections/cw-0058-disposal-of-companies-own-shares.md)
 - [Section CW 59: New Zealand companies operating in Niue](sections/cw-0059-new-zealand-companies-operating-in-niue.md)
+- [Section CW 59B: Income of and distributions by certain international funds](sections/cw-0059b-income-of-and-distributions-by-certain-international-funds.md)
 - [Section CW 60: Stake money](sections/cw-0060-stake-money.md)
 - [Section CW 61: Providing standard-cost household service](sections/cw-0061-providing-standard-cost-household-service.md)
 - [Section CW 62: Interest paid under the KiwiSaver Act 2006](sections/cw-0062-interest-paid-under-the-kiwisaver-act-2006.md)
@@ -575,6 +593,8 @@
 - [Section CW 64: Exemption under other Acts](sections/cw-0064-exemption-under-other-acts.md)
 
 #### Subpart CX: Excluded income
+
+> Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 
 *Goods and services tax*
@@ -659,6 +679,7 @@
 
 - [Section CX 49: Employer’s superannuation contributions](sections/cx-0049-employers-superannuation-contributions.md)
 - [Section CX 50: Tax credits for KiwiSaver and complying superannuation funds](sections/cx-0050-tax-credits-for-kiwisaver-and-complying-superannuation-funds.md)
+- [Section CX 50B: Contributions to retirement savings schemes](sections/cx-0050b-contributions-to-retirement-savings-schemes.md)
 
 *Farming, forestry, or fishing*
 
@@ -694,6 +715,10 @@
 *Avoidance arrangements*
 
 - [Section CX 61: Avoidance arrangements](sections/cx-0061-avoidance-arrangements.md)
+
+*Partners and partnerships*
+
+- [Section CX 62: Amounts of excluded income for partners](sections/cx-0062-amounts-of-excluded-income-for-partners.md)
 
 #### Subpart CZ: Terminating provisions
 
@@ -731,6 +756,8 @@
 - [Section DA 4: Treatment of amount of depreciation loss](sections/da-0004-treatment-of-amount-of-depreciation-loss.md)
 
 #### Subpart DB: Specific rules for expenditure types
+
+> Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 
 *Taxes*
@@ -822,6 +849,10 @@
 - [Section DB 49: Adjustment for opening values of trading stock, livestock, and excepted financial arrangements](sections/db-0049-adjustment-for-opening-values-of-trading-stock-livestock-and-excepted.md)
 - [Section DB 50: Adjustment for prepayments](sections/db-0050-adjustment-for-prepayments.md)
 - [Section DB 51: Adjustment for deferred payment of employment income](sections/db-0051-adjustment-for-deferred-payment-of-employment-income.md)
+
+*Adjustments for leases that become finance leases*
+
+- [Section DB 51B: Adjustments for leases that become finance leases](sections/db-0051b-adjustments-for-leases-that-become-finance-leases.md)
 
 *Change to accounting practice*
 
@@ -948,6 +979,7 @@
 - [Section DO 9: Meaning of replaced area fraction](sections/do-0009-meaning-of-replaced-area-fraction.md)
 - [Section DO 10: Farming or horticulture expenditure of lessor or sublessor](sections/do-0010-farming-or-horticulture-expenditure-of-lessor-or-sublessor.md)
 - [Section DO 11: Improvement destroyed or made useless](sections/do-0011-improvement-destroyed-or-made-useless.md)
+- [Section DO 11B: Entering partners’ livestock deduction](sections/do-0011b-entering-partners-livestock-deduction.md)
 
 *Aquaculture*
 
@@ -985,6 +1017,7 @@
 
 - [Section DS 1: Acquiring film rights](sections/ds-0001-acquiring-film-rights.md)
 - [Section DS 2: Film production expenditure](sections/ds-0002-film-production-expenditure.md)
+- [Section DS 2B: Expenditure when film or film right intended for disposal](sections/ds-0002b-expenditure-when-film-or-film-right-intended-for-disposal.md)
 - [Section DS 3: Clawback of deductions for film reimbursement schemes](sections/ds-0003-clawback-of-deductions-for-film-reimbursement-schemes.md)
 - [Section DS 4: Meaning of film reimbursement scheme](sections/ds-0004-meaning-of-film-reimbursement-scheme.md)
 
@@ -1040,6 +1073,8 @@
 
 #### Subpart DV: Expenditure specific to certain entities
 
+> Heading: inserted, on 1 April 2008, by section 10(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+
 
 *Superannuation funds*
 
@@ -1065,6 +1100,10 @@
 - [Section DV 17: Consolidated groups: expenditure or loss incurred by group companies](sections/dv-0017-consolidated-groups-expenditure-or-loss-incurred-by-group-companies.md)
 - [Section DV 18: Statutory producer boards and co-operative companies](sections/dv-0018-statutory-producer-boards-and-co-operative-companies.md)
 - [Section DV 19: Association rebates](sections/dv-0019-association-rebates.md)
+
+*Partners and partnerships*
+
+- [Section DV 20: Partners](sections/dv-0020-partners.md)
 
 #### Subpart DW: Expenditure specific to certain industries
 
@@ -1220,7 +1259,7 @@
 - [Section EC 38: Application of sections EC 39 to EC 48](sections/ec-0038-application-of-sections-ec-39-to-ec-48.md)
 - [Section EC 39: First income year in breeding business](sections/ec-0039-first-income-year-in-breeding-business.md)
 - [Section EC 40: Later income years in breeding business](sections/ec-0040-later-income-years-in-breeding-business.md)
-- [Section EC 41: Reduction: bloodstock not previously used for breeding in New Zealand](sections/ec-0041-reduction-bloodstock-not-previously-used-for-breeding-in-new-zealand.md)
+- [Section EC 41: Reduction: bloodstock not previously used for breeding in New Zealand other than as shuttle stallions](sections/ec-0041-reduction-bloodstock-not-previously-used-for-breeding-in-new-zealand-o.md)
 - [Section EC 42: Reduction: bloodstock previously used for breeding in New Zealand](sections/ec-0042-reduction-bloodstock-previously-used-for-breeding-in-new-zealand.md)
 - [Section EC 43: Accident, birth deformity, or infertility](sections/ec-0043-accident-birth-deformity-or-infertility.md)
 - [Section EC 44: Other bloodstock](sections/ec-0044-other-bloodstock.md)
@@ -1359,7 +1398,7 @@
 
 - [Section EG 1: Election to use balance date used in foreign country](sections/eg-0001-election-to-use-balance-date-used-in-foreign-country.md)
 - [Section EG 2: Adjustment for changes to accounting practice](sections/eg-0002-adjustment-for-changes-to-accounting-practice.md)
-- [Section EG 3: Allocation of income and deductions by portfolio tax rate entity](sections/eg-0003-allocation-of-income-and-deductions-by-portfolio-tax-rate-entity.md)
+- [Section EG 3: Allocation of income, deductions, and tax credits by portfolio tax rate entity](sections/eg-0003-allocation-of-income-deductions-and-tax-credits-by-portfolio-tax-rate.md)
 
 #### Subpart EH: Income equalisation schemes
 
@@ -1574,8 +1613,8 @@
 - [Section EJ 4: Expenditure incurred in acquiring film rights in feature films](sections/ej-0004-expenditure-incurred-in-acquiring-film-rights-in-feature-films.md)
 - [Section EJ 5: Expenditure incurred in acquiring film rights in films other than feature films](sections/ej-0005-expenditure-incurred-in-acquiring-film-rights-in-films-other-than-feat.md)
 - [Section EJ 6: Certification of New Zealand films](sections/ej-0006-certification-of-new-zealand-films.md)
-- [Section EJ 7: Film production expenditure for New Zealand films](sections/ej-0007-film-production-expenditure-for-new-zealand-films.md)
-- [Section EJ 8: Film production expenditure for films other than New Zealand films](sections/ej-0008-film-production-expenditure-for-films-other-than-new-zealand-films.md)
+- [Section EJ 7: Film production expenditure for New Zealand films having no large budget screen production grant](sections/ej-0007-film-production-expenditure-for-new-zealand-films-having-no-large-budg.md)
+- [Section EJ 8: Film production expenditure for other films having no large budget screen production grant](sections/ej-0008-film-production-expenditure-for-other-films-having-no-large-budget-scr.md)
 - [Section EJ 9: Avoidance arrangements](sections/ej-0009-avoidance-arrangements.md)
 
 *Leases*
@@ -1662,16 +1701,25 @@
 - [Section EW 13: When use of spreading method not required](sections/ew-0013-when-use-of-spreading-method-not-required.md)
 - [Section EW 14: What spreading methods do](sections/ew-0014-what-spreading-methods-do.md)
 - [Section EW 15: What is included when spreading methods used](sections/ew-0015-what-is-included-when-spreading-methods-used.md)
+- [Section EW 15B: Applying IFRSs to financial arrangements](sections/ew-0015b-applying-ifrss-to-financial-arrangements.md)
+- [Section EW 15C: Preparing and reporting methods](sections/ew-0015c-preparing-and-reporting-methods.md)
+- [Section EW 15D: IFRS financial reporting method](sections/ew-0015d-ifrs-financial-reporting-method.md)
+- [Section EW 15E: Determination alternatives](sections/ew-0015e-determination-alternatives.md)
+- [Section EW 15F: Expected value method](sections/ew-0015f-expected-value-method.md)
+- [Section EW 15G: Modified fair value method](sections/ew-0015g-modified-fair-value-method.md)
+- [Section EW 15H: Mandatory use of some determinations](sections/ew-0015h-mandatory-use-of-some-determinations.md)
+- [Section EW 15I: Mandatory use of yield to maturity method for some arrangements](sections/ew-0015i-mandatory-use-of-yield-to-maturity-method-for-some-arrangements.md)
 - [Section EW 16: Yield to maturity method or alternative](sections/ew-0016-yield-to-maturity-method-or-alternative.md)
 - [Section EW 17: Straight-line method](sections/ew-0017-straight-line-method.md)
 - [Section EW 18: Market valuation method](sections/ew-0018-market-valuation-method.md)
-- [Section EW 19: Choice among first 3 spreading methods](sections/ew-0019-choice-among-first-3-spreading-methods.md)
+- [Section EW 19: Choice among some spreading methods](sections/ew-0019-choice-among-some-spreading-methods.md)
 - [Section EW 20: Determination method or alternative](sections/ew-0020-determination-method-or-alternative.md)
-- [Section EW 21: Financial reporting method](sections/ew-0021-financial-reporting-method.md)
+- [Section EW 21: Financial reporting method](sections/ew-0021-financial-reporting-method.md) *(repealed)*
 - [Section EW 22: Default method](sections/ew-0022-default-method.md)
 - [Section EW 23: Failure to use method for financial reporting purposes](sections/ew-0023-failure-to-use-method-for-financial-reporting-purposes.md)
 - [Section EW 24: Consistency of use of spreading method](sections/ew-0024-consistency-of-use-of-spreading-method.md)
 - [Section EW 25: Consistency of use of straight-line method and market valuation method](sections/ew-0025-consistency-of-use-of-straight-line-method-and-market-valuation-method.md)
+- [Section EW 25B: Consistency of use of IFRS method](sections/ew-0025b-consistency-of-use-of-ifrs-method.md)
 - [Section EW 26: Change of spreading method](sections/ew-0026-change-of-spreading-method.md)
 - [Section EW 27: Spreading method adjustment formula](sections/ew-0027-spreading-method-adjustment-formula.md)
 
@@ -1708,6 +1756,7 @@
 - [Section EW 44: Consideration when debt forgiven for natural love and affection](sections/ew-0044-consideration-when-debt-forgiven-for-natural-love-and-affection.md)
 - [Section EW 45: Consideration when debtor released from obligation](sections/ew-0045-consideration-when-debtor-released-from-obligation.md)
 - [Section EW 46: Consideration when debtor released as condition of new start grant](sections/ew-0046-consideration-when-debtor-released-as-condition-of-new-start-grant.md)
+- [Section EW 46B: Consideration when party changes from fair value method](sections/ew-0046b-consideration-when-party-changes-from-fair-value-method.md)
 
 *Consideration when legal defeasance has occurred*
 
@@ -1770,7 +1819,7 @@
 - [Section EX 10: Indirect income interests](sections/ex-0010-indirect-income-interests.md)
 - [Section EX 11: Options and similar rights in certain cases](sections/ex-0011-options-and-similar-rights-in-certain-cases.md)
 - [Section EX 12: Reduction of total income interests](sections/ex-0012-reduction-of-total-income-interests.md)
-- [Section EX 13: Income interests of partners](sections/ex-0013-income-interests-of-partners.md)
+- [Section EX 13: Income interests of partners](sections/ex-0013-income-interests-of-partners.md) *(repealed)*
 
 *Ten percent threshold and variations in income interest level*
 
@@ -1822,12 +1871,13 @@
 - [Section EX 29: Attributing interests in FIFs](sections/ex-0029-attributing-interests-in-fifs.md)
 - [Section EX 30: Direct income interests in FIFs](sections/ex-0030-direct-income-interests-in-fifs.md)
 - [Section EX 31: Exemption for ASX-listed Australian companies](sections/ex-0031-exemption-for-asx-listed-australian-companies.md)
-- [Section EX 32: Exemption for Australian unit trusts with 25% turnover](sections/ex-0032-exemption-for-australian-unit-trusts-with-25-turnover.md)
+- [Section EX 32: Exemption for Australian unit trusts with adequate turnover or distributions](sections/ex-0032-exemption-for-australian-unit-trusts-with-adequate-turnover-or-distrib.md)
 - [Section EX 33: Exemption for Australian regulated superannuation savings](sections/ex-0033-exemption-for-australian-regulated-superannuation-savings.md)
 - [Section EX 34: CFC rules exemption](sections/ex-0034-cfc-rules-exemption.md)
 - [Section EX 35: Exemption for 10% or greater interest in grey list company](sections/ex-0035-exemption-for-10-or-greater-interest-in-grey-list-company.md)
 - [Section EX 36: Venture capital company emigrating to grey list country: 10-year exemption](sections/ex-0036-venture-capital-company-emigrating-to-grey-list-country-10-year-exempt.md)
 - [Section EX 37: Grey list company owning New Zealand venture capital company: 10-year exemption](sections/ex-0037-grey-list-company-owning-new-zealand-venture-capital-company-10-year-e.md)
+- [Section EX 37B: Share in grey list company acquired under venture investment agreement](sections/ex-0037b-share-in-grey-list-company-acquired-under-venture-investment-agreement.md)
 - [Section EX 38: Exemption for employee share purchase scheme of grey list company](sections/ex-0038-exemption-for-employee-share-purchase-scheme-of-grey-list-company.md)
 - [Section EX 39: Terminating exemption for grey list company with numerous New Zealand shareholders](sections/ex-0039-terminating-exemption-for-grey-list-company-with-numerous-new-zealand.md)
 - [Section EX 40: Foreign exchange control exemption](sections/ex-0040-foreign-exchange-control-exemption.md)
@@ -1846,7 +1896,7 @@
 - [Section EX 50: Branch equivalent method](sections/ex-0050-branch-equivalent-method.md)
 - [Section EX 51: Comparative value method](sections/ex-0051-comparative-value-method.md)
 - [Section EX 52: Fair dividend rate method: usual method](sections/ex-0052-fair-dividend-rate-method-usual-method.md)
-- [Section EX 53: Fair dividend rate method for funds that value investors’ units](sections/ex-0053-fair-dividend-rate-method-for-funds-that-value-investors-units.md)
+- [Section EX 53: Fair dividend rate method for unit-valuing funds and others by choice](sections/ex-0053-fair-dividend-rate-method-for-unit-valuing-funds-and-others-by-choice.md)
 - [Section EX 54: Fair dividend rate method and cost method: when periods affected by share reorganisations](sections/ex-0054-fair-dividend-rate-method-and-cost-method-when-periods-affected-by-sha.md)
 - [Section EX 55: Deemed rate of return method](sections/ex-0055-deemed-rate-of-return-method.md)
 - [Section EX 56: Cost method](sections/ex-0056-cost-method.md)
@@ -1948,6 +1998,8 @@
 
 - [Section EY 42: How policyholder income is calculated](sections/ey-0042-how-policyholder-income-is-calculated.md)
 - [Section EY 43: Policyholder income formula](sections/ey-0043-policyholder-income-formula.md)
+- [Section EY 43B: Policyholder income formula: FDR adjustment](sections/ey-0043b-policyholder-income-formula-fdr-adjustment.md)
+- [Section EY 43C: Policyholder income formula: PILF adjustment](sections/ey-0043c-policyholder-income-formula-pilf-adjustment.md)
 - [Section EY 44: Policyholder income formula: when partial reinsurance exists](sections/ey-0044-policyholder-income-formula-when-partial-reinsurance-exists.md)
 - [Section EY 45: Policyholder income formula: when life insurance business transferred](sections/ey-0045-policyholder-income-formula-when-life-insurance-business-transferred.md)
 
@@ -2022,6 +2074,7 @@
 
 - [Section EZ 31: Disclosure restrictions on grey list CFCs before 2011–12](sections/ez-0031-disclosure-restrictions-on-grey-list-cfcs-before-201112.md)
 - [Section EZ 32: Terminating exemption for grey list FIF investing in Australasian listed equities](sections/ez-0032-terminating-exemption-for-grey-list-fif-investing-in-australasian-list.md)
+- [Section EZ 32B: Transitional rule for IFRS reporting](sections/ez-0032b-transitional-rule-for-ifrs-reporting.md)
 
 *Old financial arrangements rules*
 
@@ -2073,7 +2126,8 @@
 - [Section FA 8: Deductibility of expenditure under finance lease](sections/fa-0008-deductibility-of-expenditure-under-finance-lease.md)
 - [Section FA 9: Treatment when lease ends: lessee acquiring asset](sections/fa-0009-treatment-when-lease-ends-lessee-acquiring-asset.md)
 - [Section FA 10: Treatment when lease ends: lessor acquiring asset](sections/fa-0010-treatment-when-lease-ends-lessor-acquiring-asset.md)
-- [Section FA 11: Consecutive or successive finance leases](sections/fa-0011-consecutive-or-successive-finance-leases.md)
+- [Section FA 11: Adjustments for leases that become finance leases](sections/fa-0011-adjustments-for-leases-that-become-finance-leases.md)
+- [Section FA 11B: Adjustments for certain operating leases](sections/fa-0011b-adjustments-for-certain-operating-leases.md)
 
 *Hire purchase agreements*
 
@@ -2389,6 +2443,10 @@
 
 #### Subpart GB: Avoidance: specific
 
+> Heading: substituted, on 1 April 2008, by section 408(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Heading: added, on 1 April 2008, by section 17(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+
 
 *Arrangements involving dividend stripping*
 
@@ -2493,9 +2551,9 @@
 - [Section GB 42: Maori authority credit arrangements to obtain tax advantage](sections/gb-0042-maori-authority-credit-arrangements-to-obtain-tax-advantage.md)
 - [Section GB 43: Reconstruction of Maori authority credit arrangements to obtain tax advantage](sections/gb-0043-reconstruction-of-maori-authority-credit-arrangements-to-obtain-tax-ad.md)
 
-*Arrangements involving family support credits*
+*Arrangements involving tax credits for families*
 
-- [Section GB 44: Arrangements involving family support credits](sections/gb-0044-arrangements-involving-family-support-credits.md)
+- [Section GB 44: Arrangements involving tax credits for families](sections/gb-0044-arrangements-involving-tax-credits-for-families.md)
 
 *Arrangements involving money not at risk*
 
@@ -2507,6 +2565,10 @@
 *Arrangements involving returning share transfers*
 
 - [Section GB 49: Arrangements involving returning share transfers](sections/gb-0049-arrangements-involving-returning-share-transfers.md)
+
+*Arrangements involving partners*
+
+- [Section GB 50: Arrangements involving partners](sections/gb-0050-arrangements-involving-partners.md)
 
 #### Subpart GC: Market value substituted
 
@@ -2712,7 +2774,8 @@
 
 - [Section HD 18: Agency in relation to absentees generally](sections/hd-0018-agency-in-relation-to-absentees-generally.md)
 - [Section HD 19: Persons receiving absentees’ income](sections/hd-0019-persons-receiving-absentees-income.md)
-- [Section HD 20: Persons carrying on business for or with absentees](sections/hd-0020-persons-carrying-on-business-for-or-with-absentees.md)
+- [Section HD 20: Persons carrying on business for absentees](sections/hd-0020-persons-carrying-on-business-for-absentees.md)
+- [Section HD 20B: General partners and partners carrying on with or managing business involving absentees](sections/hd-0020b-general-partners-and-partners-carrying-on-with-or-managing-business-in.md)
 - [Section HD 21: Companies](sections/hd-0021-companies.md)
 - [Section HD 22: Banking companies](sections/hd-0022-banking-companies.md)
 - [Section HD 23: Trustees of group investment funds](sections/hd-0023-trustees-of-group-investment-funds.md)
@@ -2757,6 +2820,33 @@
 - [Section HF 10: Market value calculations](sections/hf-0010-market-value-calculations.md)
 - [Section HF 11: Choosing to become Maori authority](sections/hf-0011-choosing-to-become-maori-authority.md)
 
+#### Subpart HG: Joint venturers, partners, and partnerships
+
+> Subpart HG: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+
+> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+
+> Heading: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+
+
+*Joint venturers*
+
+- [Section HG 1: Joint venturers](sections/hg-0001-joint-venturers.md)
+
+*Partners and partnerships*
+
+- [Section HG 2: Partnerships are transparent](sections/hg-0002-partnerships-are-transparent.md)
+- [Section HG 3: General provisions relating to disposals](sections/hg-0003-general-provisions-relating-to-disposals.md)
+- [Section HG 4: Disposal upon final dissolution](sections/hg-0004-disposal-upon-final-dissolution.md)
+- [Section HG 5: Disposal of partner’s interests](sections/hg-0005-disposal-of-partners-interests.md)
+- [Section HG 6: Disposal of trading stock](sections/hg-0006-disposal-of-trading-stock.md)
+- [Section HG 7: Disposal of depreciable property](sections/hg-0007-disposal-of-depreciable-property.md)
+- [Section HG 8: Disposal of financial arrangements and certain excepted financial arrangements](sections/hg-0008-disposal-of-financial-arrangements-and-certain-excepted-financial-arra.md)
+- [Section HG 9: Disposal of short-term agreements for the sale and purchase of property or services](sections/hg-0009-disposal-of-short-term-agreements-for-the-sale-and-purchase-of-propert.md)
+- [Section HG 10: Disposal of livestock](sections/hg-0010-disposal-of-livestock.md)
+- [Section HG 11: Limitation on deductions by partners in limited partnerships](sections/hg-0011-limitation-on-deductions-by-partners-in-limited-partnerships.md)
+- [Section HG 12: Limitation on deductions by partners in limited partnerships: carry-forward](sections/hg-0012-limitation-on-deductions-by-partners-in-limited-partnerships-carry-for.md)
+
 #### Subpart HL: Portfolio investment entities
 
 
@@ -2770,6 +2860,8 @@
 - [Section HL 3: Eligibility requirements for entities](sections/hl-0003-eligibility-requirements-for-entities.md)
 - [Section HL 4: Effect of failure to meet eligibility requirements for entities](sections/hl-0004-effect-of-failure-to-meet-eligibility-requirements-for-entities.md)
 - [Section HL 5: Foreign investment vehicles](sections/hl-0005-foreign-investment-vehicles.md)
+- [Section HL 5B: Meaning of investor and portfolio investor class](sections/hl-0005b-meaning-of-investor-and-portfolio-investor-class.md)
+- [Section HL 5C: Income interest requirement](sections/hl-0005c-income-interest-requirement.md)
 - [Section HL 6: Investor membership requirement](sections/hl-0006-investor-membership-requirement.md)
 - [Section HL 7: Investor return adjustment requirement: portfolio tax rate entity](sections/hl-0007-investor-return-adjustment-requirement-portfolio-tax-rate-entity.md)
 - [Section HL 8: Imputation credit distribution requirement: portfolio listed company](sections/hl-0008-imputation-credit-distribution-requirement-portfolio-listed-company.md)
@@ -2831,7 +2923,7 @@
 
 *Partnerships and joint ventures*
 
-- [Section HR 1: Partnerships and joint ventures](sections/hr-0001-partnerships-and-joint-ventures.md)
+- [Section HR 1: Partnerships and joint ventures](sections/hr-0001-partnerships-and-joint-ventures.md) *(repealed)*
 
 *Funds*
 
@@ -2853,6 +2945,8 @@
 
 - [Section HZ 1: Distributions from trusts of pre-1989 tax reserves](sections/hz-0001-distributions-from-trusts-of-pre-1989-tax-reserves.md)
 - [Section HZ 2: Trusts that may become complying trusts](sections/hz-0002-trusts-that-may-become-complying-trusts.md)
+- [Section HZ 3: Special partnerships: transition into limited partnerships and limited partnerships deduction rules](sections/hz-0003-special-partnerships-transition-into-limited-partnerships-and-limited.md)
+- [Section HZ 4: Overseas limited partnerships: transition into limited partnerships deduction rules](sections/hz-0004-overseas-limited-partnerships-transition-into-limited-partnerships-ded.md)
 
 ### Part I: Treatment of tax losses
 
@@ -2983,19 +3077,21 @@
 - [Section LA 4: When total tax credit more than income tax liability](sections/la-0004-when-total-tax-credit-more-than-income-tax-liability.md)
 - [Section LA 5: Treatment of remaining credits](sections/la-0005-treatment-of-remaining-credits.md)
 - [Section LA 6: Remaining refundable credits: PAYE, RWT, and certain other items](sections/la-0006-remaining-refundable-credits-paye-rwt-and-certain-other-items.md)
-- [Section LA 7: Remaining refundable credits: family scheme income](sections/la-0007-remaining-refundable-credits-family-scheme-income.md)
+- [Section LA 7: Remaining refundable credits: tax credits for families](sections/la-0007-remaining-refundable-credits-tax-credits-for-families.md)
 - [Section LA 8: Remaining refundable credits: non-resident withholding tax](sections/la-0008-remaining-refundable-credits-non-resident-withholding-tax.md)
 - [Section LA 9: Use of tax credits](sections/la-0009-use-of-tax-credits.md)
 - [Section LA 10: Meaning of tax credit](sections/la-0010-meaning-of-tax-credit.md)
 
-#### Subpart LB: Tax credits for payments, deductions, and family income assistance
+#### Subpart LB: Tax credits for payments, deductions, and family payments
+
+> Subpart LB heading: substituted, on 1 April 2008, by section 436 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section LB 1: Tax credits for PAYE income payments](sections/lb-0001-tax-credits-for-paye-income-payments.md)
 - [Section LB 2: Tax credits for provisional tax payments](sections/lb-0002-tax-credits-for-provisional-tax-payments.md)
 - [Section LB 3: Tax credits for resident withholding tax](sections/lb-0003-tax-credits-for-resident-withholding-tax.md)
-- [Section LB 4: Tax credits for family scheme income](sections/lb-0004-tax-credits-for-family-scheme-income.md)
+- [Section LB 4: Tax credits for families](sections/lb-0004-tax-credits-for-families.md)
 - [Section LB 5: Tax credits for non-resident withholding tax](sections/lb-0005-tax-credits-for-non-resident-withholding-tax.md)
-- [Section LB 6: Tax credits for caregivers](sections/lb-0006-tax-credits-for-caregivers.md)
+- [Section LB 6: Tax credits for RSCT](sections/lb-0006-tax-credits-for-rsct.md)
 
 #### Subpart LC: Tax credits for natural persons
 
@@ -3045,6 +3141,7 @@
 - [Section LE 5: Beneficiaries of trusts](sections/le-0005-beneficiaries-of-trusts.md)
 - [Section LE 6: Partners in partnerships](sections/le-0006-partners-in-partnerships.md)
 - [Section LE 7: Credit transfer notices](sections/le-0007-credit-transfer-notices.md)
+- [Section LE 7B: Credit of RSCT for imputation credit](sections/le-0007b-credit-of-rsct-for-imputation-credit.md)
 - [Section LE 8: Application of imputation ratio](sections/le-0008-application-of-imputation-ratio.md)
 - [Section LE 9: Application of combined imputation and FDP ratio](sections/le-0009-application-of-combined-imputation-and-fdp-ratio.md)
 - [Section LE 10: When income tax unpaid](sections/le-0010-when-income-tax-unpaid.md)
@@ -3062,6 +3159,28 @@
 - [Section LF 8: Credits for persons who are non-resident or who receive exempt income](sections/lf-0008-credits-for-persons-who-are-non-resident-or-who-receive-exempt-income.md)
 - [Section LF 9: When income tax unpaid](sections/lf-0009-when-income-tax-unpaid.md)
 - [Section LF 10: Evidential requirements](sections/lf-0010-evidential-requirements.md)
+
+#### Subpart LH: Tax credits for expenditure on research and development
+
+> Subpart LH: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+- [Section LH 1: Who this subpart applies to](sections/lh-0001-who-this-subpart-applies-to.md)
+- [Section LH 2: Tax credits relating to expenditure on research and development](sections/lh-0002-tax-credits-relating-to-expenditure-on-research-and-development.md)
+- [Section LH 3: Requirements](sections/lh-0003-requirements.md)
+- [Section LH 4: Calculation of amount of credit](sections/lh-0004-calculation-of-amount-of-credit.md)
+- [Section LH 5: Adjustments to eligible expenditure](sections/lh-0005-adjustments-to-eligible-expenditure.md)
+- [Section LH 6: Research and development activities outside New Zealand](sections/lh-0006-research-and-development-activities-outside-new-zealand.md)
+- [Section LH 7: Research and development activities and related terms](sections/lh-0007-research-and-development-activities-and-related-terms.md)
+- [Section LH 8: Orders in Council](sections/lh-0008-orders-in-council.md)
+- [Section LH 9: Internal software development: general](sections/lh-0009-internal-software-development-general.md)
+- [Section LH 10: Internal software development: no associated internal software developer](sections/lh-0010-internal-software-development-no-associated-internal-software-develope.md)
+- [Section LH 11: Internal software development: associated internal software developer with same income year](sections/lh-0011-internal-software-development-associated-internal-software-developer-w.md)
+- [Section LH 12: Internal software development: associated internal software developer with different income year](sections/lh-0012-internal-software-development-associated-internal-software-developer-w.md)
+- [Section LH 13: Internal software development: limit](sections/lh-0013-internal-software-development-limit.md)
+- [Section LH 14: Treatment of depreciation loss for certain depreciable property](sections/lh-0014-treatment-of-depreciation-loss-for-certain-depreciable-property.md)
+- [Section LH 15: Listed research providers](sections/lh-0015-listed-research-providers.md)
+- [Section LH 16: Industry research co-operatives](sections/lh-0016-industry-research-co-operatives.md)
+- [Section LH 17: Some definitions](sections/lh-0017-some-definitions.md)
 
 #### Subpart LJ: Tax credits for foreign income tax
 
@@ -3122,6 +3241,7 @@
 
 - [Section LO 1: Tax credits for Maori authority credits](sections/lo-0001-tax-credits-for-maori-authority-credits.md)
 - [Section LO 2: Beneficiaries of trusts](sections/lo-0002-beneficiaries-of-trusts.md)
+- [Section LO 2B: Credit of RSCT for Maori authority credit](sections/lo-0002b-credit-of-rsct-for-maori-authority-credit.md)
 - [Section LO 3: Application of Maori authority distribution ratio](sections/lo-0003-application-of-maori-authority-distribution-ratio.md)
 - [Section LO 4: When income tax unpaid](sections/lo-0004-when-income-tax-unpaid.md)
 - [Section LO 5: Evidential requirements](sections/lo-0005-evidential-requirements.md)
@@ -3215,6 +3335,7 @@
 - [Section MB 3: When person carries on 1 or more businesses](sections/mb-0003-when-person-carries-on-1-or-more-businesses.md)
 - [Section MB 4: Family scheme income of major shareholders in close companies](sections/mb-0004-family-scheme-income-of-major-shareholders-in-close-companies.md)
 - [Section MB 5: Treatment of distributions from superannuation schemes](sections/mb-0005-treatment-of-distributions-from-superannuation-schemes.md)
+- [Section MB 6: Treatment of distributions from retirement savings schemes](sections/mb-0006-treatment-of-distributions-from-retirement-savings-schemes.md)
 
 #### Subpart MC: Entitlements under family scheme
 
@@ -3230,49 +3351,61 @@
 - [Section MC 10: Principal caregiver](sections/mc-0010-principal-caregiver.md)
 - [Section MC 11: Relationship periods and entitlement periods](sections/mc-0011-relationship-periods-and-entitlement-periods.md)
 
-#### Subpart MD: Family assistance credit
+#### Subpart MD: Abating WFF tax credits
+
+> Subpart MD heading: substituted, on 1 April 2008, by section 465 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Heading: substituted, on 1 April 2008, by section 468(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Heading: substituted, on 1 April 2008, by section 469(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Heading: substituted, on 1 April 2008, by section 476(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 
 *Calculating amount of credit*
 
-- [Section MD 1: Family assistance credit](sections/md-0001-family-assistance-credit.md)
+- [Section MD 1: Abating WFF tax credit](sections/md-0001-abating-wff-tax-credit.md)
 - [Section MD 2: Calculating net contributions to credits](sections/md-0002-calculating-net-contributions-to-credits.md)
 
-*Family support*
+*Family tax credit*
 
-- [Section MD 3: Calculation of family support](sections/md-0003-calculation-of-family-support.md)
+- [Section MD 3: Calculation of family tax credit](sections/md-0003-calculation-of-family-tax-credit.md)
 
-*In-work payment*
+*In-work tax credit*
 
-- [Section MD 4: Entitlement to in-work payment](sections/md-0004-entitlement-to-in-work-payment.md)
+- [Section MD 4: Entitlement to in-work tax credit](sections/md-0004-entitlement-to-in-work-tax-credit.md)
 - [Section MD 5: First requirement: person’s age](sections/md-0005-first-requirement-persons-age.md)
 - [Section MD 6: Second requirement: principal care](sections/md-0006-second-requirement-principal-care.md)
 - [Section MD 7: Third requirement: residence](sections/md-0007-third-requirement-residence.md)
 - [Section MD 8: Fourth requirement: person not receiving benefit](sections/md-0008-fourth-requirement-person-not-receiving-benefit.md)
 - [Section MD 9: Fifth requirement: full-time earner](sections/md-0009-fifth-requirement-full-time-earner.md)
-- [Section MD 10: Calculation of in-work payment](sections/md-0010-calculation-of-in-work-payment.md)
+- [Section MD 10: Calculation of in-work tax credit](sections/md-0010-calculation-of-in-work-tax-credit.md)
 
 *Parental tax credit*
 
 - [Section MD 11: Entitlement to parental tax credit](sections/md-0011-entitlement-to-parental-tax-credit.md)
 - [Section MD 12: Calculation of parental tax credit](sections/md-0012-calculation-of-parental-tax-credit.md)
 
-*Family credit abatement*
+*Credit abatement*
 
 - [Section MD 13: Calculation of family credit abatement](sections/md-0013-calculation-of-family-credit-abatement.md)
-- [Section MD 14: Person receiving protected family support](sections/md-0014-person-receiving-protected-family-support.md)
+- [Section MD 14: Person receiving protected family tax credit](sections/md-0014-person-receiving-protected-family-tax-credit.md)
 - [Section MD 15: Family scheme income for purposes of section MD 14](sections/md-0015-family-scheme-income-for-purposes-of-section-md-14.md)
+- [Section MD 16: Calculation of parental tax credit abatement](sections/md-0016-calculation-of-parental-tax-credit-abatement.md)
 
-#### Subpart ME: Family tax credit
+#### Subpart ME: Minimum family tax credit
 
-- [Section ME 1: Family tax credit](sections/me-0001-family-tax-credit.md)
+> Subpart ME heading: substituted, on 1 April 2008, by section 479 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+- [Section ME 1: Minimum family tax credit](sections/me-0001-minimum-family-tax-credit.md)
 - [Section ME 2: Meaning of employment for this subpart](sections/me-0002-meaning-of-employment-for-this-subpart.md)
+- [Section ME 3: Meaning of net family scheme income](sections/me-0003-meaning-of-net-family-scheme-income.md)
 
 #### Subpart MF: Payment of credits
 
 - [Section MF 1: Application for payment of tax credit by instalment](sections/mf-0001-application-for-payment-of-tax-credit-by-instalment.md)
 - [Section MF 2: When person not entitled to payment by instalment](sections/mf-0002-when-person-not-entitled-to-payment-by-instalment.md)
-- [Section MF 3: Calculating amount of interim family assistance credit](sections/mf-0003-calculating-amount-of-interim-family-assistance-credit.md)
+- [Section MF 3: Calculating amount of interim WFF tax credit](sections/mf-0003-calculating-amount-of-interim-wff-tax-credit.md)
 - [Section MF 4: Requirements for calculating instalment of tax credit](sections/mf-0004-requirements-for-calculating-instalment-of-tax-credit.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
 - [Section MF 6: Overpayment of tax credit](sections/mf-0006-overpayment-of-tax-credit.md)
@@ -3280,7 +3413,14 @@
 
 #### Subpart MK: Tax credits for KiwiSaver schemes and complying superannuation funds
 
-- [Section MK 1: What this subpart does](sections/mk-0001-what-this-subpart-does.md)
+> Heading: inserted, on 1 April 2008, by section 126 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+> Heading: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+- [Section MK 1: Tax credits for superannuation contributions](sections/mk-0001-tax-credits-for-superannuation-contributions.md)
+
+*Tax credits for fund providers*
+
 - [Section MK 2: Eligibility requirements](sections/mk-0002-eligibility-requirements.md)
 - [Section MK 3: Payment of tax credits](sections/mk-0003-payment-of-tax-credits.md)
 - [Section MK 4: Amount of tax credit](sections/mk-0004-amount-of-tax-credit.md)
@@ -3288,6 +3428,25 @@
 - [Section MK 6: Credit given by fund providers](sections/mk-0006-credit-given-by-fund-providers.md)
 - [Section MK 7: Amounts paid in excess](sections/mk-0007-amounts-paid-in-excess.md)
 - [Section MK 8: Treatment of tax credits on permanent emigration](sections/mk-0008-treatment-of-tax-credits-on-permanent-emigration.md)
+
+*Tax credits for employers*
+
+- [Section MK 9: Eligibility requirements](sections/mk-0009-eligibility-requirements.md)
+- [Section MK 10: Amount of credit](sections/mk-0010-amount-of-credit.md)
+- [Section MK 11: When tax credits arise](sections/mk-0011-when-tax-credits-arise.md)
+- [Section MK 12: Using tax credits](sections/mk-0012-using-tax-credits.md)
+- [Section MK 13: When short payment and unpaid compulsory employer contributions found after tax credit used](sections/mk-0013-when-short-payment-and-unpaid-compulsory-employer-contributions-found.md)
+- [Section MK 14: Employees opting out](sections/mk-0014-employees-opting-out.md)
+- [Section MK 15: Groups of persons](sections/mk-0015-groups-of-persons.md)
+- [Section MK 16: Private domestic workers](sections/mk-0016-private-domestic-workers.md)
+
+#### Subpart ML: Tax credits for redundancy payments
+
+> Subpart ML: inserted, on 1 April 2008, by section 490 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
+
+- [Section ML 1: What this subpart does](sections/ml-0001-what-this-subpart-does.md)
+- [Section ML 2: Tax credit for redundancy payments](sections/ml-0002-tax-credit-for-redundancy-payments.md)
+- [Section ML 3: Payment by Commissioner](sections/ml-0003-payment-by-commissioner.md)
 
 #### Subpart MZ: Terminating provisions
 
@@ -3360,6 +3519,8 @@
 - [Section OB 5: ICA deposit in tax pooling account](sections/ob-0005-ica-deposit-in-tax-pooling-account.md)
 - [Section OB 6: ICA transfer from tax pooling account](sections/ob-0006-ica-transfer-from-tax-pooling-account.md)
 - [Section OB 7: ICA payment of further income tax](sections/ob-0007-ica-payment-of-further-income-tax.md)
+- [Section OB 7B: ICA payment of qualifying company election tax](sections/ob-0007b-ica-payment-of-qualifying-company-election-tax.md)
+- [Section OB 7C: ICA expenditure on research and development](sections/ob-0007c-ica-expenditure-on-research-and-development.md)
 - [Section OB 8: ICA resident withholding tax withheld](sections/ob-0008-ica-resident-withholding-tax-withheld.md)
 - [Section OB 9: ICA dividend derived with imputation credit](sections/ob-0009-ica-dividend-derived-with-imputation-credit.md)
 - [Section OB 10: ICA dividend derived with FDP credit](sections/ob-0010-ica-dividend-derived-with-fdp-credit.md)
@@ -3728,6 +3889,7 @@
 - [Section OK 2: MACA payment of tax](sections/ok-0002-maca-payment-of-tax.md)
 - [Section OK 3: MACA payment of tax to other Maori authorities](sections/ok-0003-maca-payment-of-tax-to-other-maori-authorities.md)
 - [Section OK 4: MACA payment of further income tax](sections/ok-0004-maca-payment-of-further-income-tax.md)
+- [Section OK 4B: MACA expenditure on research and development](sections/ok-0004b-maca-expenditure-on-research-and-development.md)
 - [Section OK 5: MACA distribution with Maori authority credit](sections/ok-0005-maca-distribution-with-maori-authority-credit.md)
 - [Section OK 6: MACA dividend derived with imputation credit](sections/ok-0006-maca-dividend-derived-with-imputation-credit.md)
 - [Section OK 7: MACA dividend derived with FDP credit](sections/ok-0007-maca-dividend-derived-with-fdp-credit.md)
@@ -3789,6 +3951,7 @@
 - [Section OP 9: Consolidated ICA transfer from tax pooling account](sections/op-0009-consolidated-ica-transfer-from-tax-pooling-account.md)
 - [Section OP 10: Consolidated ICA allocation from company with overpaid provisional tax](sections/op-0010-consolidated-ica-allocation-from-company-with-overpaid-provisional-tax.md)
 - [Section OP 11: Consolidated ICA payment of further income tax](sections/op-0011-consolidated-ica-payment-of-further-income-tax.md)
+- [Section OP 11B: Consolidated ICA expenditure on research and development](sections/op-0011b-consolidated-ica-expenditure-on-research-and-development.md)
 - [Section OP 12: Consolidated ICA dividend derived with imputation credit](sections/op-0012-consolidated-ica-dividend-derived-with-imputation-credit.md)
 - [Section OP 13: Consolidated ICA dividend derived with FDP credit](sections/op-0013-consolidated-ica-dividend-derived-with-fdp-credit.md)
 - [Section OP 14: Consolidated ICA payment of FDP](sections/op-0014-consolidated-ica-payment-of-fdp.md)
@@ -3981,6 +4144,17 @@
 - [Section OZ 4: Terminating modifications to debits for loss of shareholder continuity](sections/oz-0004-terminating-modifications-to-debits-for-loss-of-shareholder-continuity.md)
 - [Section OZ 5: ASCA lost excess available subscribed capital](sections/oz-0005-asca-lost-excess-available-subscribed-capital.md)
 - [Section OZ 6: ASCA redemption of unused investments](sections/oz-0006-asca-redemption-of-unused-investments.md)
+- [Section OZ 7: Memorandum accounts in transitional period](sections/oz-0007-memorandum-accounts-in-transitional-period.md)
+- [Section OZ 8: Attaching imputation credits and FDP credits: maximum permitted ratio](sections/oz-0008-attaching-imputation-credits-and-fdp-credits-maximum-permitted-ratio.md)
+- [Section OZ 9: Benchmark dividends: ratio change](sections/oz-0009-benchmark-dividends-ratio-change.md)
+- [Section OZ 10: Modifying ratios for imputation credits and FDP credits](sections/oz-0010-modifying-ratios-for-imputation-credits-and-fdp-credits.md)
+- [Section OZ 11: Tax credits for imputation credits and FDP credits](sections/oz-0011-tax-credits-for-imputation-credits-and-fdp-credits.md)
+- [Section OZ 12: Tax credits for non-resident investors](sections/oz-0012-tax-credits-for-non-resident-investors.md)
+- [Section OZ 13: Fully credited dividends: modifying actual ratio](sections/oz-0013-fully-credited-dividends-modifying-actual-ratio.md)
+- [Section OZ 14: Dividends from qualifying companies](sections/oz-0014-dividends-from-qualifying-companies.md)
+- [Section OZ 15: Attaching imputation credits and notional distributions: modifying amounts](sections/oz-0015-attaching-imputation-credits-and-notional-distributions-modifying-amou.md)
+- [Section OZ 16: BETA reductions](sections/oz-0016-beta-reductions.md)
+- [Section OZ 17: CTRA reductions](sections/oz-0017-ctra-reductions.md)
 
 ### Part R: General collection rules
 
@@ -3999,6 +4173,7 @@
 - [Section RA 4: Provisional tax obligations](sections/ra-0004-provisional-tax-obligations.md)
 - [Section RA 5: Tax obligations for employment-related taxes](sections/ra-0005-tax-obligations-for-employment-related-taxes.md)
 - [Section RA 6: Withholding and payment obligations for passive income](sections/ra-0006-withholding-and-payment-obligations-for-passive-income.md)
+- [Section RA 6B: Withholding and payment obligations for retirement scheme contributions](sections/ra-0006b-withholding-and-payment-obligations-for-retirement-scheme-contribution.md)
 - [Section RA 7: Payment of tax by public authorities](sections/ra-0007-payment-of-tax-by-public-authorities.md)
 - [Section RA 8: Liability of persons receiving payments or benefits](sections/ra-0008-liability-of-persons-receiving-payments-or-benefits.md)
 - [Section RA 9: Treatment of amounts withheld as received](sections/ra-0009-treatment-of-amounts-withheld-as-received.md)
@@ -4031,6 +4206,7 @@
 
 - [Section RA 22: Limits on application of other provisions for purposes of PAYE rules](sections/ra-0022-limits-on-application-of-other-provisions-for-purposes-of-paye-rules.md)
 - [Section RA 23: Application of other provisions for purposes of ESCT rules and NRWT rules](sections/ra-0023-application-of-other-provisions-for-purposes-of-esct-rules-and-nrwt-ru.md)
+- [Section RA 24: Application of other provisions for purposes of RSCT rules](sections/ra-0024-application-of-other-provisions-for-purposes-of-rsct-rules.md)
 
 #### Subpart RB: Terminal tax
 
@@ -4318,6 +4494,7 @@
 - [Section RF 13: Basis for payment of amounts of tax for non-resident passive income](sections/rf-0013-basis-for-payment-of-amounts-of-tax-for-non-resident-passive-income.md)
 - [Section RF 14: Treatment of FDP credits](sections/rf-0014-treatment-of-fdp-credits.md)
 - [Section RF 15: Commissioner’s power to vary amounts of tax](sections/rf-0015-commissioners-power-to-vary-amounts-of-tax.md)
+- [Section RF 16: Relationship with RSCT rules](sections/rf-0016-relationship-with-rsct-rules.md)
 
 #### Subpart RG: Payments for foreign dividends (FDP)
 
@@ -4340,6 +4517,22 @@
 - [Section RG 5: Credit balance in branch equivalent tax account](sections/rg-0005-credit-balance-in-branch-equivalent-tax-account.md)
 - [Section RG 6: Using loss balances](sections/rg-0006-using-loss-balances.md)
 - [Section RG 7: Reduction of payments for conduit tax relief](sections/rg-0007-reduction-of-payments-for-conduit-tax-relief.md)
+
+#### Subpart RH: Withholding tax on retirement scheme contributions
+
+> Subpart RH: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Heading: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+- [Section RH 1: RSCT rules and their application](sections/rh-0001-rsct-rules-and-their-application.md)
+- [Section RH 2: Retirement scheme contributions](sections/rh-0002-retirement-scheme-contributions.md)
+- [Section RH 3: Retirement savings schemes](sections/rh-0003-retirement-savings-schemes.md)
+- [Section RH 4: Retirement scheme contributors](sections/rh-0004-retirement-scheme-contributors.md)
+
+*Calculating amounts of tax*
+
+- [Section RH 5: Calculating amounts of tax for retirement scheme contribution](sections/rh-0005-calculating-amounts-of-tax-for-retirement-scheme-contribution.md)
+- [Section RH 6: Calculating amounts of tax on failure to withhold](sections/rh-0006-calculating-amounts-of-tax-on-failure-to-withhold.md)
 
 #### Subpart RM: Refunds
 
@@ -4591,7 +4784,7 @@
 
 ### Schedules
 
-- [Schedule 1: Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits](schedules/0001-basic-tax-rates-income-tax-esct-rwt-and-attributed-fringe-benefits.md)
+- [Schedule 1: Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits](schedules/0001-basic-tax-rates-income-tax-esct-rsct-rwt-and-attributed-fringe-benefit.md)
 - [Schedule 2: Basic tax rates for PAYE income payments](schedules/0002-basic-tax-rates-for-paye-income-payments.md)
 - [Schedule 3: Payment of provisional tax and terminal tax](schedules/0003-payment-of-provisional-tax-and-terminal-tax.md)
 - [Schedule 4: Rates of tax for schedular payments](schedules/0004-rates-of-tax-for-schedular-payments.md)
@@ -4605,10 +4798,12 @@
 - [Schedule 18: Categories of livestock for which national standard costs to be declared](schedules/0018-categories-of-livestock-for-which-national-standard-costs-to-be-declar.md)
 - [Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant](schedules/0019-expenditure-in-avoiding-remedying-or-mitigating-detrimental-effects-of.md)
 - [Schedule 20: Expenditure on farming, horticultural, aquacultural, and forestry improvements](schedules/0020-expenditure-on-farming-horticultural-aquacultural-and-forestry-improve.md)
+- [Schedule 21: Expenditure and activities related to research and development](schedules/0021-expenditure-and-activities-related-to-research-and-development.md)
 - [Schedule 24: International tax rules: grey list countries](schedules/0024-international-tax-rules-grey-list-countries.md)
 - [Schedule 25: Foreign investment funds](schedules/0025-foreign-investment-funds.md)
 - [Schedule 26: Low tax jurisdictions or territories](schedules/0026-low-tax-jurisdictions-or-territories.md)
 - [Schedule 27: Countries and types of income with unrecognised tax](schedules/0027-countries-and-types-of-income-with-unrecognised-tax.md)
+- [Schedule 28: Requirements for complying fund rules](schedules/0028-requirements-for-complying-fund-rules.md)
 - [Schedule 31: Annualised equivalent amount for Part M](schedules/0031-annualised-equivalent-amount-for-part-m.md)
 - [Schedule 32: Recipients of charitable or other public benefit gifts](schedules/0032-recipients-of-charitable-or-other-public-benefit-gifts.md)
 - [Schedule 36: State enterprises](schedules/0036-state-enterprises.md)

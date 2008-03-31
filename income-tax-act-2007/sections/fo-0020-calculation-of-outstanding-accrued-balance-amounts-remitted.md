@@ -4,7 +4,7 @@
 
 - **(1)** In section FO 18(3), the outstanding accrued balance is calculated using the formula—
 
-> consideration + prior income + income accrued in year &#8722; expenditure accrued in year &#8722; consideration paid.
+> consideration + prior income + income accrued in year − expenditure accrued in year − consideration paid.
 
 ### Definition of items in formula
 

@@ -22,6 +22,16 @@
 
 ### Definition of item in formula
 
-- **(3)** In the formula, **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the income year corresponding to the tax year in which the dividend or distribution is paid.
+- **(3)** In the formula, **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year corresponding to the tax year in which the dividend or distribution is paid.
+
+### Relationship with sections OZ 8 and OZ 9
+
+- **(4)** Sections OZ 8 and OZ 9 (which relate to the calculation of maximum permitted ratios in certain income years) may apply to modify this section.
 
 *Defined in this Act: basic rate*
+
+## History
+
+- Section OA 18(3): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OA 18(4) heading: added, on 1 April 2008, by section 492 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OA 18(4): added, on 1 April 2008, by section 492 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

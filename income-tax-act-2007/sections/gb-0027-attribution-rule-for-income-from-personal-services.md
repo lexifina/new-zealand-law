@@ -35,3 +35,24 @@
   - **(c)** to the extent to which the services personally performed by the working person are essential support for a product supplied by the associated entity:
 
   - **(d)** if the total amount to be attributed to the working person, for the associated entity and the income year, is less than $5,000, unless this paragraph applies to prevent income being attributed to the working person for the income year in relation to another associated entity.
+
+### Treatment of certain dividends
+
+- **(4)** If a company that is required to attribute an amount to the working person under this section pays a dividend, sections HA 14 to HA 19 (which relate to qualifying companies) are treated as applying to the company and the dividend if the company—
+
+  - **(a)** has no net income for the tax year in which it pays the dividend other than income attributed under this section, ignoring interest income that is incidental to the company's business; and
+
+  - **(b)** is not a qualifying company; and
+
+  - **(c)** chooses to have the dividend treated as if it were paid by a qualifying company.
+
+## History
+
+- Section GB 27(4) heading: added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27(4): added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 list of defined terms *amount*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 list of defined terms *business*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 list of defined terms *company*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 list of defined terms *dividend*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 list of defined terms *qualifying company*: inserted, on 1 April 2008, by section 407(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section GB 27 compare note: amended, on 1 April 2008, by section 407(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

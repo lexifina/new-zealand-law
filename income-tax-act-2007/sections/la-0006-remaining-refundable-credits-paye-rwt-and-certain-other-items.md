@@ -10,7 +10,11 @@
 
   - **(c)** section LB 3 (Tax credits for resident withholding tax):
 
+  - **(cb)** section LB 6 (Tax credits for RSCT):
+
   - **(d)** subpart LF (Tax credits for foreign dividend payment (FDP) credits):
+
+  - **(db)** subpart LH (Tax credits for expenditure on research and development), although modified by section LH 2(6) (Tax credits relating to expenditure on research and development):
 
   - **(e)** subpart LO (Tax credits for Maori authority credits).
 
@@ -31,3 +35,9 @@
 ### Time bar
 
 - **(3)** The Commissioner may amend an assessment or a determination to give effect to this section despite the time bar.
+
+## History
+
+- Section LA 6(1)(cb): inserted, on 1 April 2008, by section 433(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LA 6(1)(db): inserted, on 1 April 2008, by section 433(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LA 6 compare note: amended, on 1 April 2008, by section 433(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

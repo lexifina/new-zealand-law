@@ -1,12 +1,12 @@
 # Section MK 2: Eligibility requirements
 
-### Requirements
+### Requirements for person
 
-- **(1)** The person referred to in section MK 1 must meet the following requirements at the time the tax credit is calculated:
+- **(1)** For the purposes of section MK 1(1), the requirements for the person at the time the tax credit is calculated are the following:
 
   - **(a)** they must be 18 years or older; and
 
-  - **(b)** they must be a member of a KiwiSaver scheme or a complying superannuation fund to which they have made a contribution described in section MK 3(1); and
+  - **(b)** they must have a creditable membership of a complying superannuation fund or a KiwiSaver scheme; and
 
   - **(c)** they must not be entitled under schedule 1, clause 4(3) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
 
@@ -19,3 +19,10 @@
 ### Evidence
 
 - **(2)** For the purposes of subsection (1)(d)(i) and (ii), the person must give the fund provider written evidence that they meet the requirements, and of the period in which they meet the requirements.
+
+## History
+
+- Section MK 2(1) heading: substituted, on 1 April 2008, by section 127(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2(1): amended, on 1 April 2008, by section 127(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2(1)(b): substituted, on 1 April 2008, by section 127(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 2 *creditable membership*: inserted, on 1 April 2008, by section 127(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

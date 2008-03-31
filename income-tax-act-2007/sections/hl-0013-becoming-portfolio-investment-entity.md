@@ -20,7 +20,7 @@
 
 - **(3)** If an entity becomes a portfolio investment entity, the entity is treated for the purposes of this Act as, on the day before the day on which the election is effective,—
 
-  - **(a)** transferring to another person all shares held by the entity that—
+  - **(a)** transferring to another person all shares held by the entity, or for which the entity is a share lender in a returning share transfer, that—
 
     - **(i)** satisfy section CX 55(1)(a) and (b) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund); and
 
@@ -30,6 +30,16 @@
 
   - **(c)** acquiring the shares referred to in paragraph (a) from the other person for an amount of consideration equal to the amount referred to in paragraph (b).
 
+### Refund of FDP made before election
+
+- **(3B)** If an FDPA company becomes a portfolio investment entity on a day in a tax year other than the end of the tax year, the balance of the company's FDP account at the end of the tax year for the purposes of section RM 21(2)(c) (Refunds when loss balances used to reduce net income) is equal to the balance of the FDP account immediately before the company becomes a portfolio investment entity.
+
 ### New Zealand Superannuation Fund
 
 - **(4)** The New Zealand Superannuation Fund is treated for the purposes of subsection (3) as if it made an election that would be effective on 1 October 2007.
+
+## History
+
+- Section HL 13(3)(a): amended, on 1 April 2008, by section 421(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 13(3B) heading: inserted, on 1 April 2008, by section 421(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 13(3B): inserted, on 1 April 2008, by section 421(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

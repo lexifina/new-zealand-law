@@ -14,7 +14,7 @@
 
 - **(2)** The investor is allowed a deduction for the income year for the amount of portfolio investor allocated loss if—
 
-  - **(a)** the portfolio tax rate entity pays tax under section HL 22 or HL 23 (Payments of tax by portfolio tax rate entity choosing to pay provisional tax) and the investor’s income year includes the end of the portfolio calculation period:
+  - **(a)** the portfolio tax rate entity pays tax under section HL 22 and the investor’s income year includes the end of the portfolio tax rate entity's income year:
 
   - **(b)** the portfolio tax rate entity pays tax under section HL 24 (Payments of tax by portfolio tax rate entity choosing to make payments when investor leaves) and the investor’s income year includes the end of the tax year in which the portfolio calculation period occurs.
 
@@ -22,3 +22,9 @@
 
 - **(3)** This section supplements the general permission.
   The general limitations still apply.
+
+## History
+
+- Section DB 53(2)(a): amended, on 1 April 2008, by section 342(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 53(2)(a): amended, on 1 April 2008, by section 342(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 53 compare note: amended, on 1 April 2008, by section 342(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

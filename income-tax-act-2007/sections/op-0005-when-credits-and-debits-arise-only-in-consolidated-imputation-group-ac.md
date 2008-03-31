@@ -12,6 +12,8 @@
 
   - **(b)** section OP 8, row 3 (deposit in tax pooling account):
 
+  - **(bb)** section OP 11B, row 6B (tax credit for research and development expenditure):
+
   - **(c)** section OP 12, row 7 (dividend derived with imputation credit):
 
   - **(d)** section OP 13, row 8 (dividend derived with FDP credit):
@@ -47,3 +49,7 @@
   - **(j)** section OP 41, row 15 (credit transfer):
 
   - **(k)** section OP 43, row 17 (breach of imputation ratio).
+
+## History
+
+- Section OP 5(2)(bb): inserted, on 1 April 2008, by section 513 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

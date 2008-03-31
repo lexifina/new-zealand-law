@@ -2,17 +2,13 @@
 
 ### Amount of credit
 
-- **(1)** A person who makes a charitable or other public benefit gift in a tax year and who meets the requirements of section 41A of the Tax Administration Act 1994 has a tax credit for the tax year equal to the lesser of—
-
-  - **(a)** $630; and
-
-  - **(b)** an amount calculated using the formula in subsection (2).
+- **(1)** A person who makes a charitable or other public benefit gift in a tax year and who meets the requirements of section 41A of the Tax Administration Act 1994 has a tax credit for the tax year equal to the amount calculated using the formula in subsection (2).
 
 ### Formula
 
-- **(2)** The formula referred to in subsection (1)(b) is—
+- **(2)** The formula referred to in subsection (1) is—
 
-> total gifts × 33&#8531;%.
+> total gifts × 3313%.
 
 ### Definition of item in formula
 
@@ -28,4 +24,10 @@
 
 ### Refundable credits
 
-- **(5)** A credit under this section is a refundable tax credit under section LA 7 (Remaining refundable credits: family scheme income) and is excluded from the application of sections LA 2 to LA 6 (which relate to a person’s income tax liability).
+- **(5)** A credit under this section is a refundable tax credit under section LA 7 (Remaining refundable credits: tax credits for families) and is excluded from the application of sections LA 2 to LA 6 (which relate to a person’s income tax liability).
+
+## History
+
+- Section LD 1(1): substituted, on 1 April 2008, by section 440(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LD 1(2): amended, on 1 April 2008, by section 440(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LD 1(5): amended, on 1 April 2008, by section 440(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

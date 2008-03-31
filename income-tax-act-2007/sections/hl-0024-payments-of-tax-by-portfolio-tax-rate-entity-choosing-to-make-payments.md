@@ -8,17 +8,25 @@
 
   - **(b)** the entity chooses to be subject to this section for the tax year.
 
+### Income tax liability
+
+- **(1B)** The income tax liability of the entity for a tax year is equal to the total portfolio entity tax liability of the entity for the portfolio calculation periods in the tax year.
+
 ### Amount of payment for withdrawing investor
 
 - **(2)** After each portfolio investor exit period for an investor in a portfolio investor class, the entity must make a payment to the Commissioner—
 
-  - **(a)** of an amount of income tax equal to the portfolio entity tax liability of the entity for—
+  - **(a)** of an amount of income tax for the tax year equal to the portfolio entity tax liability of the entity for—
 
     - **(i)** the portfolio investor exit period; and
 
     - **(ii)** the investor as a member of the portfolio investor class; and
 
-  - **(b)** within the period of 1 month beginning from the end of the month in which the portfolio investor exit period ends.
+  - **(b)** by the day that is—
+
+    - **(i)** the end of the month beginning from the end of the month in which the portfolio investor exit period ends, if subparagraph (ii) does not apply; or
+
+    - **(ii)** the 15 January following the end of the portfolio investor exit period, if the portfolio investor exit period ends in November.
 
 ### Amount of payment for investors remaining at end of tax year
 
@@ -39,3 +47,10 @@
   - **(a)** in the prescribed form; and
 
   - **(b)** by the date by which the entity is required to choose a portfolio allocation period and portfolio calculation period for the tax year.
+
+## History
+
+- Section HL 24(1B) heading: inserted, on 1 April 2008, by section 426(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 24(1B): inserted, on 1 April 2008, by section 426(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 24(2)(a): amended, on 1 April 2008, by section 426(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 24(2)(b): substituted, on 1 April 2008, by section 426(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

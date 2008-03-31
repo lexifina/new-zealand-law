@@ -14,13 +14,13 @@
 
 - **(2)** When the closing value of the reserve for a tax year is more than the opening value, the deduction that the insurer is allowed is adjusted by an amount equal to the amount calculated using the formula—
 
-> closing value &#8722; opening value.
+> closing value - opening value.
 
 ### Adjustment to income
 
 - **(3)** When the opening value of the reserve for a tax year is more than the closing value, the income of the insurer is adjusted by an amount equal to the amount calculated using the formula—
 
-> opening value &#8722; closing value.
+> opening value - closing value.
 
 ### Amount
 

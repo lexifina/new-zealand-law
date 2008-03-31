@@ -8,7 +8,7 @@
 
 - **(2)** The company has a tax credit equal to an amount calculated using the formula—
 
-> percentage of shareholders × ((tax rate × (company’s income &#8722; company’s losses &#8722; excess interest allocation)) &#8722; company’s credits &#8722; amounts credited).
+> percentage of shareholders × ((tax rate × (company’s income − company’s losses − excess interest allocation)) − company’s credits − amounts credited).
 
 ### Definition of items in formula
 
@@ -16,7 +16,7 @@
 
   - **(a)** **percentage of shareholders** is the percentage of the company’s shareholders who are not resident in New Zealand determined under section LQ 3:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits):
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 
   - **(c)** **company’s income** is the company’s foreign attributed income for the tax year:
 
@@ -35,3 +35,7 @@
 ### Determining certain amounts
 
 - **(4)** In subsection (3)(f) and (g), the amounts are determined before applying this section.
+
+## History
+
+- Section LQ 1(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

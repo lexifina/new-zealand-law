@@ -34,7 +34,7 @@
 
 - **(4)** In any income year where a person who was a cash basis holder in the previous income year ceases to be a cash basis holder, the person must take into account, in calculating income or deductions for the income year, an accruals basis adjustment, in respect of every financial arrangement (other than arrangements that are already dealt with according to section EZ 35 or in respect of which the Commissioner has exercised the discretion given under subsection (3)(a)) acquired in a previous income year and held by the person at the end of the income year equal to an amount calculated in accordance with the following formula:
 
-> a &#8722; b &#8722; c + d
+> a - b - c + d
 
   where—
 
@@ -50,7 +50,7 @@
 
 - **(5)** In any income year where a person who was not a cash basis holder in the previous income year becomes a cash basis holder, that person may take into account, in calculating income or deductions for the income year, a cash basis adjustment, in respect of every financial arrangement (other than arrangements already treated on a cash basis) acquired in a previous income year and held by the person at the end of the income year, equal to an amount calculated in accordance with the following formula:
 
-> a &#8722; b &#8722; c + d
+> a - b - c + d
 
   where—
 
@@ -88,10 +88,8 @@
 
   and for the purposes of subsections (4) and (5), any trustee of an estate who is a cash basis holder under this subsection is deemed to be the same person as the deceased cash basis holder.
 
-- **(10)** For the purposes of subsection (1),—
+- **(10)**
 
-  - **(a)** financial arrangements held; and
+## History
 
-  - **(b)** income required to be returned in respect of those financial arrangements under section 42(1) of the Tax Administration Act 1994—
-
-  by a partnership is treated as being held or, as the case may be, derived by each partner to the extent of the partner’s share in the financial arrangements held by the partnership or, as the case may be, the income of the partnership in respect of financial arrangements.
+- Section EZ 37(10): repealed, on 1 April 2008, by section 15(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

@@ -24,21 +24,25 @@
 
 ### Exclusion
 
-- **(3)** This section does not apply to film production expenditure if—
+- **(3)** This section does not apply to film production expenditure if the film—
 
-  - **(a)** the film is produced mainly for broadcast in New Zealand by a person who operates a television station, a television network, or a cable television system; or
+  - **(a)** is produced mainly for broadcast in New Zealand by a person who operates a television station, a television network, or a cable television system:
 
-  - **(b)** the film is intended to be shown as an advertisement; or
+  - **(b)** is intended to be shown as an advertisement:
 
-  - **(c)** the film is one for which a large budget screen production grant is made.
+  - **(c)** section DS 2B applies to the film production expenditure.
 
 ### Timing of deduction
 
-- **(4)** The deduction is allocated under section EJ 7 (Film production expenditure for New Zealand films) or EJ 8 (Film production expenditure for films other than New Zealand films).
+- **(4)** The deduction is allocated under—
+
+  - **(a)** section EJ 4 (Expenditure incurred in acquiring film rights in feature films) or EJ 5 (Expenditure incurred in acquiring film rights in films other than feature films) if the film is one for which a large budget screen production grant is made; or
+
+  - **(b)** section EJ 7 (Film production expenditure for New Zealand films having no large budget screen production grant) or EJ 8 (Film production expenditure for other films having no large budget screen production grant) if the film is not one for which a large budget screen production grant is made.
 
 ### No other deduction
 
-- **(5)** No other deduction for film production expenditure is allowed under any other provision of this Act.
+- **(5)** No other deduction for film production expenditure is allowed under a provision of this Act other than section DS 2B.
 
 ### Avoidance arrangements
 
@@ -63,3 +67,11 @@
     - **(i)** the general permission must be satisfied; or
 
     - **(ii)** a provision that supplements the general permission must be satisfied.
+
+## History
+
+- Section DS 2(3) heading: substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 2(3): substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 2(4) heading: substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 2(4): substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 2(5): amended, on 1 April 2008, by section 346(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

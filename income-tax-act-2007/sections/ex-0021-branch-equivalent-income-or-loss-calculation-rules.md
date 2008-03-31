@@ -76,7 +76,7 @@
 
   - **(b)** the absolute value calculated using the formula—
 
-> consideration paid to the CFC + expenditure &#8722; consideration paid by the CFC &#8722; income.
+> consideration paid to the CFC + expenditure - consideration paid by the CFC - income.
 
 ### Definition of items in formula
 

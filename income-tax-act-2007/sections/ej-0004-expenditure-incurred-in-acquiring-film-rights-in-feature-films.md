@@ -2,7 +2,11 @@
 
 ### Feature films
 
-- **(1)** A deduction under section DS 1 (Acquiring film rights) for expenditure that a person incurs in acquiring a film right is allocated under this section, if the film is a feature film.
+- **(1)** A deduction for expenditure that a person incurs in acquiring a film right is allocated under this section if the film is a feature film and—
+
+  - **(a)** the deduction is allowed under section DS 1 (Acquiring film rights):
+
+  - **(b)** the deduction is allowed under section DS 2 (Film production expenditure) and the film is one for which a large budget screen production grant is made.
 
 ### Timing of deduction: retention of film right
 
@@ -41,3 +45,7 @@
 ### Meaning of remaining deduction
 
 - **(6)** In this section, **remaining deduction** means, for an income year, the amount of the deduction for expenditure incurred before the end of the income year that has not been allocated to an earlier income year.
+
+## History
+
+- Section EJ 4(1): substituted, on 1 April 2008, by section 360 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

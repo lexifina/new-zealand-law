@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when the employer has not valued the motor vehicle using schedule 5, clause 5 (Fringe benefit values for motor vehicles).
+- **(1)** This section applies when the employer has not valued the motor vehicle using schedule 5, clause 9 (Fringe benefit values for motor vehicles).
 
 ### Reduction
 
-- **(2)** In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under sections RD 28 to RD 30 is reduced by an amount that is the applicable percentage of the cost (determined including GST under schedule 5, clause 4(a)) of the motor vehicle to the employee or the associated person as follows:
+- **(2)** In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under sections RD 28 to RD 30 is reduced by an amount that is the applicable percentage of the cost (determined including GST under schedule 5, clause 8(a)) of the motor vehicle to the employee or the associated person as follows:
 
   - **(a)** if FBT is paid quarterly, 2.5%:
 
@@ -16,7 +16,7 @@
 
 ### When period longer or shorter than income year
 
-- **(3)** In subsection (2)(c) and section RD 57(2)(c) and (3), if the period for which the employer accounts for FBT differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost (determined including GST under schedule 5, clause 4(a)) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
+- **(3)** In subsection (2)(c) and section RD 57(2)(c) and (3), if the period for which the employer accounts for FBT differs from a normal income year for the reasons described in subsection (4), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost (determined including GST under schedule 5, clause 8(a)) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
 
 ### Reasons for difference
 
@@ -29,3 +29,9 @@
 ### When vehicle owned less than whole year
 
 - **(5)** If an employee has not been part-owner of the motor vehicle for the whole of the income year, or the period referred to in subsection (4), a reduction under this section is reduced by the proportion of the number of days of the income year or period for which the employee was not a part-owner to the total number of days of that income year or period.
+
+## History
+
+- Section RD 56(1): amended, on 1 April 2008, by section 540(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 56(2): amended, on 1 April 2008, by section 540(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 56(3): amended, on 1 April 2008, by section 540(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

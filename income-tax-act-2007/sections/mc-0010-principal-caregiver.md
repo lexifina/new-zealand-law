@@ -14,9 +14,9 @@
 
     - **(iii)** a person who is the proprietor of, or employed in, a residence established under the Children, Young Persons, and Their Families Act 1989, or a residential disability care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001, or another institution in which a child is cared for.
 
-### Meaning for family assistance credit, family support, child tax credit
+### Meaning for abating WFF tax credit, family tax credit, child tax credit
 
-- **(2)** For the purposes of sections MD 3 and MZ 1 (which relate to family support and the child tax credit), a person is a **principal caregiver** of a dependent child if the person—
+- **(2)** For the purposes of sections MD 3 and MZ 1 (which relate to family tax credit and the child tax credit), a person is a **principal caregiver** of a dependent child if the person—
 
   - **(a)** lives apart from another person who qualifies under section MC 2 in relation to the dependent child; and
 
@@ -28,7 +28,7 @@
 
     - **(iii)** the entitlement period, in the case of the parental tax credit.
 
-### Meaning for in-work payment
+### Meaning for in-work tax credit
 
 - **(3)** For the purposes of section MD 6 (Second requirement: principal care), a person is a **principal caregiver** of a dependent child for an entitlement period if the person—
 
@@ -36,9 +36,9 @@
 
   - **(b)** has the dependent child in their exclusive care for periods, whether or not they coincide with the entitlement period, totalling at least one-third of a 4-month period or the tax year.
 
-### Entitlement to in-work payment
+### Entitlement to in-work tax credit
 
-- **(4)** If subsection (2) applies, section MD 10(3) (Calculation of in-work payment) is to be read as applying to the periods during which the principal caregiver has exclusive care of the dependent child.
+- **(4)** If subsection (2) applies, section MD 10(3) (Calculation of in-work tax credit) is to be read as applying to the periods during which the principal caregiver has exclusive care of the dependent child.
 
 ### Meaning for parental tax credit
 
@@ -51,3 +51,17 @@
 ### Principal caregiver to notify Commissioner of change
 
 - **(6)** A person who is a principal caregiver under this section must notify the Commissioner immediately of a change in the arrangements for the care of the child that has, or will have, the effect of ending the person’s status as a principal caregiver.
+
+## History
+
+- Section MC 10(2) heading: amended, on 1 April 2008, by section 464(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10(2): amended, on 1 April 2008, by section 464(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10(3) heading: amended, on 1 April 2008, by section 464(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10(4) heading: amended, on 1 April 2008, by section 464(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10(4): amended, on 1 April 2008, by section 464(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 464(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 464(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10 list of defined terms *family support*: repealed, on 1 April 2008, by section 464(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 464(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 464(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 464(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

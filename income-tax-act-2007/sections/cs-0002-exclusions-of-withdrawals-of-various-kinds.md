@@ -28,7 +28,7 @@
 
 ### Withdrawals from KiwiSaver schemes to buy first home
 
-- **(5)** Section CS 1 does not apply to a withdrawal from a KiwiSaver scheme under clause 8 of the KiwiSaver scheme rules in the KiwiSaver Act 2006.
+- **(5)**
 
 ### Life, health, sickness, or accident insurance
 
@@ -65,3 +65,8 @@
 ### Application of Tax Administration Act 1994
 
 - **(11)** Section 32C of the Tax Administration Act 1994 applies when this section applies.
+
+## History
+
+- Section CS 2(5) heading: repealed, on 1 April 2008, pursuant to section 325 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CS 2(5): repealed, on 1 April 2008, by section 325 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

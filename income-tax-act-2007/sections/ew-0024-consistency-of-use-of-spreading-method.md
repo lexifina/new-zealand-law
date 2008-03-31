@@ -9,6 +9,16 @@
 
 - **(2)** Section EW 25 sets out particular consistency requirements for the straight-line method and a market valuation method.
 
+### IFRS method
+
+- **(2B)** Section EW 25B sets out a particular consistency requirement for a method for IFRS preparers.
+
 ### Change of spreading method
 
 - **(3)** Section EW 26 sets out the circumstances in which a person may change their spreading method.
+
+## History
+
+- Section EW 24(2B) heading: inserted, on 1 April 2008, by section 375(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 24(2B): inserted, on 1 April 2008, by section 375(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 24 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 375(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

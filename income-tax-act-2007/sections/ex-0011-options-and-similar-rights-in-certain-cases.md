@@ -14,7 +14,7 @@
 
   - **(a)** another CFC:
 
-  - **(b)** a New Zealand resident, unless they are a New Zealand resident whose income interest in the first CFC for the accounting period in question is less than 10%.
+  - **(b)** a New Zealand resident, unless they are a New Zealand resident whose income interest in the first CFC for the accounting period in question is less than 10% under sections EX 14 to EX 17.
 
 ### Terms of option indicating economic ownership
 
@@ -29,3 +29,7 @@
 ### Calculation as if option exercised
 
 - **(5)** If each requirement for this section to apply is met, the person’s income interest is calculated as if the option holder had exercised the option.
+
+## History
+
+- Section EX 11(3)(b): amended, on 1 April 2008, by section 382 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

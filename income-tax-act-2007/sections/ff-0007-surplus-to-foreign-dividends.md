@@ -28,7 +28,7 @@
 
   - **(a)** **surplus amount** is the amount that is the difference between the results of the calculations made under sections FF 5(2) and FF 6(4) as described in subsection (1):
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the corresponding tax year:
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the corresponding tax year:
 
   - **(c)** **group FDP** is the total amount of FDP—
 
@@ -71,3 +71,7 @@
   - **(a)** **income under subsection (7)** is the amount of income referred to in subsection (7):
 
   - **(b)** **tax rate** is the rate of income tax set out in schedule 1, part A, clause 2 for the corresponding tax year.
+
+## History
+
+- Section FF 7(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

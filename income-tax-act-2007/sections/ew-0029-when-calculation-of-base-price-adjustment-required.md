@@ -52,3 +52,13 @@
 ### Lapse of time
 
 - **(12)** A party to a financial arrangement must calculate a base price adjustment as at the date on which all remaining payments under the arrangement become irrecoverable or unenforceable through the lapse of time.
+
+### Changing from fair value method
+
+- **(13)** A party to the financial arrangement who changes from the fair value method to another method must calculate a base price adjustment at the date of the change.
+
+## History
+
+- Section EW 29(13) heading: added, on 1 April 2008, by section 378(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 29(13): added, on 1 April 2008, by section 378(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 29 list of defined terms *fair value method*: added, on 1 April 2008, by section 378(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

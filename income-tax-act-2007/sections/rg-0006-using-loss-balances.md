@@ -23,7 +23,7 @@
 
   - **(a)** **payment** is the amount determined under section RF 2(5) and (6) (Non-resident passive income):
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
 
 ### Time for making election
 
@@ -50,3 +50,7 @@
 ### Company’s liability
 
 - **(7)** The company that was initially required to pay the FDP is liable to pay an amount disallowed under subsection (6), and a penalty under section 139B of the Tax Administration Act 1994, as if the deficiency arose at the time of the initial liability.
+
+## History
+
+- Section RG 6(3)(b) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

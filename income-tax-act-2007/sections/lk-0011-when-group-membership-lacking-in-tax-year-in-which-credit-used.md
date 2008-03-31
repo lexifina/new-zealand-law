@@ -22,7 +22,7 @@
 
 - **(3)** The amount referred to in subsection (2)(b) is calculated using the formula—
 
-> amount carried forward &#8722; (part-year credits + pre-consolidation credits).
+> amount carried forward − (part-year credits + pre-consolidation credits).
 
 ### Definition of items in formula
 

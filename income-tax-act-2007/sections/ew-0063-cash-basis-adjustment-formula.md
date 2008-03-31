@@ -4,7 +4,7 @@
 
 - **(1)** A person calculates a cash basis adjustment using the formula—
 
-> adjusted income &#8722; adjusted expenditure &#8722; previous income + previous expenditure.
+> adjusted income - adjusted expenditure - previous income + previous expenditure.
 
 ### Definition of items in formula
 

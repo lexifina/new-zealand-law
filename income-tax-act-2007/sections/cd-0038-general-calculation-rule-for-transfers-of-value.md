@@ -4,7 +4,7 @@
 
 - **(1)** The amount of a dividend that is a transfer of value from a company to a person is calculated using the formula—
 
-> value from company &#8722; value from person.
+> value from company − value from person.
 
 ### Definition of items in formula
 

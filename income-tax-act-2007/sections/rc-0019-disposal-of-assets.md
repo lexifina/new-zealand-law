@@ -14,12 +14,11 @@
 
 ### Adjustment to GST ratio for current and next income year
 
-- **(2)** The person may choose to take the disposal of the asset into account by adjusting their taxable supplies for the relevant taxable period and income year.
-  The adjustment must be made to both—
+- **(2)** The person may choose to take the disposal of the asset into account in adjusting their taxable supplies for the relevant taxable period and income year, by subtracting the value, including GST, of the asset from—
 
-  - **(a)** the amount of their total taxable supplies for the purposes of the formula in section RC 11(1), by subtracting an amount that equals the value of the supply of the asset (as determined under 10 of the Goods and Services Tax Act 1985) plus the GST on the supply from the amount of taxable supplies for the relevant income year or taxable period; and
+  - **(a)** the total taxable supplies for a taxable period for the purposes of the formula in section RC 11(1), in proportion to the output tax which is attributed under section 20(4) of that Act to that taxable period for the supply of the asset:
 
-  - **(b)** the base amount of the their total taxable supplies for the next income year, by subtracting the amount that equals the value of the supply of the asset and the GST on the supply referred to in paragraph (a) from total taxable supplies in working out the GST ratio under section RC 8(2).
+  - **(b)** the base amount of total taxable supplies for the corresponding income year under section RC 8(2), in proportion to the output tax which is attributed under section 20(4) of that Act to a taxable period in that income year for the supply of the asset.
 
 ### Informing Commissioner
 
@@ -28,3 +27,7 @@
 ### Rounding percentages
 
 - **(4)** In the determination of the value of the supply of the asset under subsection (1)(b)(i), the amount must be rounded to a whole percentage number.
+
+## History
+
+- Section RC 19(2): substituted, on 1 April 2008, by section 534 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

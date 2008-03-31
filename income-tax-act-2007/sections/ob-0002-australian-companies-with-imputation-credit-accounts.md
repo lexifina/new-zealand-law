@@ -10,9 +10,9 @@
 
   - **(a)** the company—
 
-    - **(i)** is a company referred to in section OB 1(2)(a)(ii) to (iv), and (c) to (e); or
+    - **(i)** is a company referred to in section OB 1(2)(a)(ii) to (iv), and (b) to (f); or
 
-    - **(ii)** is treated by a double tax agreement as resident in a country other than New Zealand or Australia for a taxation purpose in New Zealand or Australia; or
+    - **(ii)** is treated as resident in a country other than Australia under an agreement between Australia and the other country that would be a double tax agreement if negotiated between New Zealand and that other country; or
 
   - **(b)** an earlier election has been revoked by the Commissioner under subsection (7)(b), and the company has not shown the Commissioner that it has taken adequate steps to prevent the grounds of revocation occurring again.
 
@@ -67,3 +67,8 @@
 ### Outstanding obligations
 
 - **(9)** A company that stops being an Australian ICA company for a tax year must nevertheless satisfy all obligations that the company had as an Australian ICA company.
+
+## History
+
+- Section OB 2(2)(a)(i): amended, on 1 April 2008, by section 493(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 2(2)(a)(ii): substituted, on 1 April 2008, by section 493(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

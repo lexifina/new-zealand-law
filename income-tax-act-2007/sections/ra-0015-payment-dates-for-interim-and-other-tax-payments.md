@@ -6,7 +6,9 @@
 
   - **(a)** to withhold under section RA 5 an amount of tax for a payment and pay it to the Commissioner; or
 
-  - **(b)** to withhold and pay, or pay, under section RA 6 an amount to the Commissioner for a payment received or benefit provided by them.
+  - **(b)** to withhold and pay, or pay, under section RA 6 an amount to the Commissioner for a payment received or benefit provided by them; or
+
+  - **(c)** to withhold and pay under section RA 6B an amount of tax to the Commissioner for a retirement scheme contribution.
 
 ### When payment due
 
@@ -30,7 +32,7 @@
 
     - **(ii)** for the second payment period, the last day of the month:
 
-  - **(b)** for PAYE, RWT, and NRWT payable monthly under sections RD 4(1)(a), RE 21(2) and (7), or RF 13(3) (which set out the basis for payment of PAYE, RWT, and NRWT), as applicable, the last day of a month:
+  - **(b)** for PAYE, RWT, NRWT, and RSCT payable monthly under section RD 4(1)(a), RE 21(2) and (7), RF 13(3), or RH 2(2) (which set out the basis for payment of PAYE, RWT, NRWT, and RSCT), as applicable, the last day of a month:
 
   - **(c)** for FBT and FDP payable quarterly under sections RD 58 to RD 59 and RD 62, or RG 3 (which set out the basis for payment of FBT and FDP), as applicable, the last day of a quarter:
 
@@ -67,3 +69,11 @@
 ### Non-resident passive income
 
 - **(7)** The Commissioner may extend the time for payment of NRWT.
+
+## History
+
+- Section RA 15(1)(b): amended, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(1)(c): added, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(3)(b): substituted, on 1 April 2008, by section 524(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15 list of defined terms *retirement scheme contribution*: inserted, on 1 April 2008, by section 524(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15 compare note: amended, on 1 April 2008, by section 524(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

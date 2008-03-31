@@ -4,7 +4,7 @@
 
 - **(1)** For a share (the **share**) in a company at any relevant time (the **calculation time**), the amount of **available subscribed capital** is calculated using the formula—
 
-> 1 July 1994 balance + subscriptions &#8722; returns.
+> 1 July 1994 balance + subscriptions – returns.
 
 ### Definition of items in formula
 
@@ -198,7 +198,7 @@
 
   - **(a)** **dividend excluding credits** is the dividend excluding any attached imputation credit or FDP credit:
 
-  - **(b)** **actual ratio** is the total of the imputation ratio and FDP ratio of the dividend:
+  - **(b)** **actual ratio** is the total of the imputation ratio and FDP ratio of the dividend (section OZ 13 (Fully credited dividends: modifying actual ratio) may apply to modify this paragraph):
 
   - **(c)** **maximum ratio** is the maximum imputation ratio specified in section OA 18 (Calculation of maximum permitted ratios).
 
@@ -209,3 +209,7 @@
   - **(a)** the amount was credited to a share premium account in the company’s books; and
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
+
+## History
+
+- Section CD 43(27)(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

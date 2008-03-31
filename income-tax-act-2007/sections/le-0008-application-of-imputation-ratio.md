@@ -3,7 +3,12 @@
 ### When this section applies
 
 - **(1)** This section applies when a person who has a tax credit under section LE 1 receives an imputation credit attached to a dividend, and the dividend has an imputation ratio greater than the maximum permitted ratio calculated under section OA 18 (Calculation of maximum permitted ratios).
+  Section OZ 10 (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
 
 ### Amount of reduction
 
 - **(2)** The person’s credit is reduced by an amount equal to the amount by which the credit is greater than the maximum permitted ratio.
+
+## History
+
+- Section LE 8(1): amended, on 1 April 2008, by section 443 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

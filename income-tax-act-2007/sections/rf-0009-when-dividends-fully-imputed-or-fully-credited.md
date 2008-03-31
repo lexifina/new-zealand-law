@@ -16,7 +16,7 @@
 
   - **(b)** **supplementary dividend amount** is the amount of a supplementary dividend payable under subpart LP (Tax credits for supplementary dividends) for the dividend:
 
-  - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2, (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
+  - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2, (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
 
 ### Fully credited for FDP
 
@@ -37,3 +37,7 @@
 ### Definition of item in formula
 
 - **(7)** In the formula in subsection (6), **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 for the income year in which the dividend is paid.
+
+## History
+
+- Section RF 9(3)(c) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

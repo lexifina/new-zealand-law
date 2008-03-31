@@ -4,7 +4,7 @@
 
 - **(1)** The unrepatriated income balance of a CFC for an accounting period is calculated using the formula—
 
-> shareholders’ funds &#8722; available subscribed capital &#8722; previous New Zealand repatriation amounts.
+> shareholders’ funds − available subscribed capital − previous New Zealand repatriation amounts.
 
 ### Definition of items in formula
 

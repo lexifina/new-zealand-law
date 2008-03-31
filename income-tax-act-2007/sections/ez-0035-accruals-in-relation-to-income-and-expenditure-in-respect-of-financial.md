@@ -56,7 +56,7 @@
 
   the amount of income or expenditure of the person in respect of that financial arrangement for that first income year is an amount calculated in accordance with the following formula:
 
-> a &#8722; b &#8722; c + d
+> a - b - c + d
 
   where—
 

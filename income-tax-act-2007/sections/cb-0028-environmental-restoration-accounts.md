@@ -20,7 +20,7 @@
 
 - **(5)** **Tax rate** is the highest rate of income tax on taxable income that—
 
-  - **(a)** is set out in schedule 1 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits); and
+  - **(a)** is set out in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits); and
 
   - **(b)** would apply to the person for the tax year if the person had sufficient taxable income.
 
@@ -43,3 +43,7 @@
   - **(a)** the total deduction under section DB 46 for the person for the period from the grant of the resource consent to the beginning of the income year:
 
   - **(b)** the total deduction for the expenditure that the person would have had under section DB 46 for the period referred to in paragraph (a), if the period of the resource consent at the time of the grant had been 35 years.
+
+## History
+
+- Section CB 28(5)(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

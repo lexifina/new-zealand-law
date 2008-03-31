@@ -23,7 +23,7 @@
 
   - **(c)** **apportionment percentage** is the amount calculated for the tax year corresponding to the income year referred to in paragraph (a) under subsection (5):
 
-  - **(d)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits) for the corresponding tax year.
+  - **(d)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the corresponding tax year.
 
 ### Apportionment percentage: formula
 
@@ -40,3 +40,7 @@
   - **(c)** **net foreign attributed income** is the total foreign attributed income for the income year less the total amount of tax losses for the corresponding tax year of all companies, including the conduit company, that are part of the conduit company’s foreign group at the end of its income year:
 
   - **(d)** **credits** is the total amount that can be credited against the income tax liability for the corresponding tax year under section OE 7(3) of all companies, including the conduit company, that are part of the conduit company’s foreign group at the end of its income year, determined as if the amount of the tax credit calculated under section LQ 1 for all companies were zero.
+
+## History
+
+- Section FF 6(3)(d): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

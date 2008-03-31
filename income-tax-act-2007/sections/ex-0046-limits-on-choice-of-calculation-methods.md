@@ -86,13 +86,11 @@
 
   - **(b)** the person is the trustee of a trust that—
 
-    - **(i)** is a complying trust; and
+    - **(i)** has no gifting settlor who is not a natural person or deceased person; and
 
-    - **(ii)** is established mainly for the benefit of a natural person for whom the settlor has natural love or affection or mainly for the benefit of an organisation with income that is exempt income under section CW 41 or CW 42 (which relate to charities); and
+    - **(ii)** at all times in the income year, is a complying trust for a distribution made at the time; and
 
-    - **(iii)** has no settlor who is not a natural person; and
-
-    - **(iv)** is not a superannuation scheme:
+    - **(iii)** is, at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection (or had natural love and affection when alive) or is mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities):
 
   - **(c)** the person’s direct income interest in the FIF, increased for the purposes of this paragraph by each direct income interest of a person associated with them, is 10% or more at any time in the income year:
 
@@ -142,7 +140,11 @@
 
   - **(b)** a non-participating redeemable share:
 
-  - **(c)** an interest in a non-resident having assets of which 80% by value consist of financial arrangements denominated in New Zealand dollars:
+  - **(c)** an interest in a non-resident holding directly or indirectly assets of which 80% or more by value at a time in the income year—
+
+    - **(i)** consist of fixed-rate shares, or financial arrangements providing funds to a person; and
+
+    - **(ii)** are denominated in New Zealand dollars or, under NZIAS 39, are hedged items having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 
   - **(d)** a share that involves an obligation—
 
@@ -152,8 +154,29 @@
 
   - **(e)** a share of a kind that the Commissioner determines under section 91AAO of the Tax Administration Act 1994 to be an interest for which the fair dividend rate method is not available.
 
-### Commissioner’s determination overriding subsection (10)(d)
+### Commissioner’s determination overriding subsection (10)(a) to (d)
 
-- **(11)** Subsection (10)(d) does not apply to a share if the Commissioner determines under section 91AAO of the Tax Administration Act 1994 that the share is an interest for which the fair dividend rate is available.
+- **(11)** Subsection (10)(a) to (d) does not apply to a share if the Commissioner determines under section 91AAO of the Tax Administration Act 1994 that the share is an interest for which the fair dividend rate is available.
+
+### Meaning of gifting settlor
+
+- **(12)** A **gifting settlor**, for a trust (the **relevant trust**), means a person who—
+
+  - **(a)** makes a transfer of value, by disposing of property, to the trustee of—
+
+    - **(i)** the relevant trust:
+
+    - **(ii)** a trust with a trustee who settles property on the relevant trust, directly or through the trustees of other trusts; and
+
+  - **(b)** is not the trustee of a trust.
 
 *Defined in this Act: foreign PIE*
+
+## History
+
+- Section EX 46(6)(b): substituted, on 1 April 2008, by section 392(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(10)(c): substituted, on 1 April 2008, by section 392(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(11) heading: amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(11): amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(12) heading: added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46(12): added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

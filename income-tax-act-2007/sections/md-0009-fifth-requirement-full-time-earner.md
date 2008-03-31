@@ -2,7 +2,7 @@
 
 ### Income from employment or compensation
 
-- **(1)** The fifth requirement for an entitlement to an in-work payment is that either or both the person referred to in section MD 4 and their spouse, civil union partner, or de facto partner, is normally a full-time earner receiving income from a work activity, and derives—
+- **(1)** The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in section MD 4 and their spouse, civil union partner, or de facto partner, is normally a full-time earner receiving income from a work activity, and derives—
 
   - **(a)** income as set out in subsections (2) and (3) as a fulltime earner; or
 
@@ -44,3 +44,9 @@
 
 - **(5)** Despite subsection (1), a person also meets the fifth requirement if they are normally a full-time earner as described in subsection (1)(a) but, in a 1-week period, they do not work, or work less than, the number of hours required to be a full-time earner because of the birth of a child.
   However, this subsection applies only if the person is entitled to receive the parental tax credit for the child.
+
+## History
+
+- Section MD 9(1): amended, on 1 April 2008, by section 474(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 9 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 474(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 9 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 474(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

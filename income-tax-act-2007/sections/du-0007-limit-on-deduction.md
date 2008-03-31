@@ -12,7 +12,7 @@
 
   - **(b)** the greater of zero and the amount calculated using the formula—
 
-> non-mining income &#8722; non-mining expenditure.
+> non-mining income − non-mining expenditure.
 
 ### Definition of items in formula
 
@@ -26,7 +26,7 @@
 
 - **(4)** **Mining outgoing excess** means the greater of zero and the amount that a mining company calculates for an income year using the formula—
 
-> mining expenditure &#8722; income from mining.
+> mining expenditure − income from mining.
 
 ### Definition of items in formula
 

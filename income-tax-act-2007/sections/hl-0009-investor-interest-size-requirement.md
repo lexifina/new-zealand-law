@@ -6,13 +6,21 @@
 
 ### No investor interest size requirement for entities similar to unit trusts and certain superannuation funds
 
-- **(2)** There is no investor interest size requirement for an entity that,—
+- **(2)** There is no investor interest size requirement for an investor in a portfolio investor class that,—
 
   - **(a)** if treated as a unit trust, would meet the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of public unit trust:
 
   - **(b)** is a superannuation fund established under the proposal for the restructuring of the National Provident Fund required by the National Provident Fund Restructuring Act 1990:
 
-  - **(c)** is the fund established by the Government Superannuation Fund Act 1956.
+  - **(c)** is the fund established by the Government Superannuation Fund Act 1956:
+
+  - **(d)** is a superannuation fund that—
+
+    - **(i)** existed before 17 May 2006; and
+
+    - **(ii)** on or after 17 May 2006, if treated as a unit trust, would have met the requirements of 1 or more of paragraphs (a) and (c) to (e) of the definition of *public unit trust* ; and
+
+    - **(iii)** has no investor, other than the fund's manager or trustee, that can control the investment decisions relating to that class.
 
 ### Exception for certain investors
 
@@ -46,7 +54,9 @@
 
   - **(h)** the Earthquake Commission:
 
-  - **(i)** a person who meets the requirements of subsection (5).
+  - **(i)** a person who meets the requirements of subsection (5):
+
+  - **(j)** Auckland Regional Holdings.
 
 ### Exception for shares in portfolio listed company held from 17 May 2006
 
@@ -60,4 +70,16 @@
 
   - **(b)** the associated person is not listed in subsection (4)(a) to (h); and
 
-  - **(c)** the associated person has a portfolio investor interest fraction of 5% or more.
+  - **(c)** the investor has a portfolio investor interest fraction of 5% or more; and
+
+  - **(d)** the associated person has a portfolio investor interest fraction of 5% or more.
+
+## History
+
+- Section HL 9(2): amended, on 1 April 2008, by section 417(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(2)(c): amended, on 1 April 2008, by section 417(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(2)(d): added, on 1 April 2008, by section 417(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(4)(i): amended, on 1 April 2008, by section 417(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(4)(j): added, on 1 April 2008, by section 417(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(6)(c): substituted, on 1 April 2008, by section 417(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(6)(d): added, on 1 April 2008, by section 417(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

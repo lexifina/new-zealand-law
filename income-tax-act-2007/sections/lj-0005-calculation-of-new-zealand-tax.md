@@ -29,7 +29,7 @@
 
 - **(5)** For the purposes of this section, a person’s notional income tax liability for a tax year is calculated using the formula—
 
-> (person’s net income &#8722; losses) × tax rate.
+> (person’s net income − losses) × tax rate.
 
 ### Definition of items in formula
 
@@ -39,4 +39,8 @@
 
   - **(b)** **losses** is an amount of tax loss component that the person has subtracted from their net income under section IA 3 (Using tax losses in tax year) determined before the use of any loss balance carried forward to the tax year:
 
-  - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+  - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+
+## History
+
+- Section LJ 5(6)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

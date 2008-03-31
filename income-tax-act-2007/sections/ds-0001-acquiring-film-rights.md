@@ -12,7 +12,9 @@
 
   - **(b)** the film is intended to be shown as an advertisement; or
 
-  - **(c)** the expenditure is film production expenditure.
+  - **(c)** the expenditure is film production expenditure; or
+
+  - **(c)** section DS 2B applies to the expenditure.
 
 ### Timing of deduction
 
@@ -20,7 +22,7 @@
 
 ### No other deduction
 
-- **(4)** No other deduction for expenditure incurred in acquiring a film right is allowed under any other provision of this Act.
+- **(4)** No other deduction for expenditure incurred in acquiring a film right is allowed under a provision of this Act other than section DS 2B.
 
 ### Avoidance arrangements
 
@@ -34,3 +36,9 @@
 
 - **(6)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
+
+## History
+
+- Section DS 1(2) first paragraph (c): amended, on 1 April 2008, by section 345(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 1(2) second paragraph (c): added, on 1 April 2008, by section 345(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DS 1(4): amended, on 1 April 2008, by section 345(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

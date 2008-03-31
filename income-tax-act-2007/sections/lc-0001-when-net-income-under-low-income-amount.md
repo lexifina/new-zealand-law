@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a natural person who is not an absentee and whose net income for a tax year is equal to or less than the low income amount set out in schedule 1, part B (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+- **(1)** This section applies to a natural person who is not an absentee and whose net income for a tax year is equal to or less than the low income amount set out in schedule 1, part B (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 ### New Zealand superannuation and veteran’s pensions
 
@@ -14,7 +14,7 @@
 
 - **(3)** A person who is not a New Zealand superannuitant or a person receiving a veteran’s pension has a tax credit equal to an amount calculated using the formula—
 
-> (person’s net income &#8722; (total assessable income &#8722; total deductions)) × 0.045.
+> (person’s net income − (total assessable income − total deductions)) × 0.045.
 
 ### Definition of items in formulas
 
@@ -29,3 +29,7 @@
     - **(i)** allowed for expenditure incurred in deriving the person’s assessable income as described in paragraph (b) to the extent to which it is no more than the amount of the assessable income; and
 
     - **(ii)** allocated to the tax year referred to in paragraph (a).
+
+## History
+
+- Section LC 1(1): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

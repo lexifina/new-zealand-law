@@ -4,7 +4,7 @@
 
 - **(1)** The formula referred to in section EE 55 is—
 
-> base value &#8722; total deductions.
+> base value – total deductions.
 
 ### Definition of items in formula
 

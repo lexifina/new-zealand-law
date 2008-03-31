@@ -2,7 +2,7 @@
 
 *Made under ss RD 8, YA 1*
 
-### A: Payments to non-resident contractors
+### Part A: Payments to non-resident contractors
 
 ## 1
 
@@ -14,7 +14,7 @@ A contract payment that relates to a non-resident contractor’s contract activi
 
 - **(c)** to a person acting on behalf of the non-resident contractor.
 
-### B: Payments of company directors’ fees, examiners’ fees, or honoraria
+### Part B: Payments of company directors’ fees, examiners’ fees, or honoraria
 
 ## 1
 
@@ -32,7 +32,7 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 
 - **(d)** examining a candidate’s practical work or performance.
 
-### C: Payments for work or services relating to primary production
+### Part C: Payments for work or services relating to primary production
 
 ## 1
 
@@ -84,7 +84,7 @@ In this part,—
 
 - **(d)** packing fruit or grapes.
 
-### D: Payments for commercial cleaning and maintenance work, or for general contracting
+### Part D: Payments for commercial cleaning and maintenance work, or for general contracting
 
 ## 1
 
@@ -130,7 +130,7 @@ In this part,—
 
 - **(c)** is not premises that are used exclusively for residential purposes.
 
-### E: Payments for labour-only building work, or for labour-only fishing boat operating
+### Part E: Payments for labour-only building work, or for labour-only fishing boat operating
 
 ## 1
 
@@ -152,7 +152,7 @@ In this part,—
 
 - **(d)** work or services connected with installing fibrous plaster, wallboard, insulating material, interior tiles, interior lining, floor tiles, carpet, linoleum, or floor coverings.
 
-### F: Payments in relation to media, advertising, and entertainment
+### Part F: Payments in relation to media, advertising, and entertainment
 
 ## 1
 
@@ -216,13 +216,13 @@ In this part,—
 
 **schedular entertainment activities** means activities or performances that meet the requirements of paragraphs (b) and (c) of the definition of **non-resident entertainer** in section YA 1.
 
-### G: Sales commission
+### Part G: Sales commission
 
 ## 1
 
 A payment of commission or remuneration to an insurance agent or sub-agent, or to a salesperson has a 0.20 rate of tax for each dollar of the payment.
 
-### H: Payments to purchase natural products
+### Part H: Payments to purchase natural products
 
 ## 1
 
@@ -265,3 +265,11 @@ In this part,—
 - **(c)** whitebait:
 
 - **(d)** sphagnum moss.
+
+### Part I: Personal service rehabilitation payments
+
+> Schedule 4 Part I: added, on 1 April 2008, by section 556 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+## 1
+
+A personal service rehabilitation payment for a person under the Injury Prevention, Rehabilitation, and Compensation Act 2001 has a 0.15 rate of tax for each dollar of the payment.
