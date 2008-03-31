@@ -2,7 +2,9 @@
 
 *Made under Section 2(1)*
 
-### 1
+### Part 1
+
+## *1*
 
 CANNABIS FRUIT.
 
@@ -18,7 +20,49 @@ COCA LEAF—That is, the leaf of any plant of any species of the genus *Erythrox
 
 > In Part 1 the item CATHA EDULIS PLANT was inserted by clause 4 Misuse of Drugs Order 1981 (SR 1981/114).
 
-### 2
+## *2*
+
+The following substances:
+
+**BZP** (1-benzylpiperazine or A2 benzylpiperazine or N-benzylpiperazine (1-benzyl-1,4-diazacyclohexane))
+
+**TFMPP** (1-(3-trifluoromethylphenyl)piperazine or N-(3-trifluoromethylphenyl)piperazine)
+
+**pFPP** (1-(4-fluorophenyl)piperazine)
+
+**MeOPP** (1-(4-methoxyphenyl)piperazine)
+
+**mCPP** (1-(meta-chlorophenyl)piperazine) or 1-(3-chlorophenyl)piperazine)
+
+**MBZP** (1-methyl-4-benzylpiperazine).
+
+> Schedule 3 Part 1 clause 2: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+## *3*
+
+The isomers of the substances mentioned in clause 2 whenever the existence of such isomers is possible within the specific chemical designation.
+
+> Schedule 3 Part 1 clause 3: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+## *4*
+
+The esters and ethers of the substances mentioned in clause 2 and the esters and the ethers of the isomers mentioned in clause 3 whenever the existence of such esters or ethers is possible.
+
+> Schedule 3 Part 1 clause 4: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+## *5*
+
+The salts of the substances mentioned in clause 2 and the salts of the isomers, esters, and ethers mentioned in clause 3 or 4.
+
+> Schedule 3 Part 1 clause 5: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+## *6*
+
+Substances containing any proportion of a substance mentioned in clause 2, 3, 4, or 5.
+
+> Schedule 3 Part 1 clause 6: added, on 1 April 2008, by section 4 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+### Part 2
 
 CODEINE (3-methylmorphine); its isomers, esters, and ethers, if any; its salts, and the salts of its isomers, esters, or ethers, if any; and any substance, preparation or mixture containing any proportion of the said substance or of any such isomer, ester, ether, or salt, other than a preparation or mixture named or described in Part 6 of this Schedule.
 
@@ -32,7 +76,7 @@ PROPOXYPHENE (α-4 (N, N-dimethylamino)-1, 2-diphenyl-3-methyl-2-propionoxybutan
 
 > In Part 2 the item PROPOXYPHENE was substituted by clause 2(1) Misuse of Drugs Order (No 2) 1984 (SR 1984/315).
 
-### 3
+### Part 3
 
 ## 1
 
@@ -82,7 +126,7 @@ Preparations of pseudoephedrine, its salts, isomers, esters, and ethers (if any)
 
 > Clause 6 was inserted, as from 15 October 2004, by clause 3(1) Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003 (SR 2003/354). *See* clause 2 Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order Commencement Order 2004 (SR 2004/316).
 
-### 4
+### Part 4
 
 ## 1
 
@@ -134,7 +178,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > In Part 4 clause 5 was amended by clause 2(1) Misuse of Drugs Amendment Order 1978 (SR 1987/143).
 
-### 5
+### Part 5
 
 ## 1
 
@@ -282,7 +326,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > In Part 5 clause 6 was amended by clause 2(4) Misuse of Drugs Order 1982 (SR 1982/259) by substituting the words clause 5 or clause 5A for the words or clause 5.
 
-### 6
+### Part 6
 
 The following substances, namely:
 
@@ -312,7 +356,7 @@ The following substances, namely:
 
 > In Part 6 paras (aa) and (ff) were inserted by clause 2(3) and (4) Misuse of Drugs Order 1978 (SR 1978/143).
 
-### 7
+### Part 7
 
 > Part 7 was inserted, as from 13 January 1988, by section 10 Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 170).
 

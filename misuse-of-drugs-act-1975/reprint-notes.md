@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Misuse of Drugs Act 1975.
-It incorporates all the amendments to the Misuse of Drugs Act 1975 as at 27 March 2008.
+It incorporates all the amendments to the Misuse of Drugs Act 1975 as at 1 April 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,3 +25,5 @@ For more information about officialisation, please see "Making online legislatio
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Misuse of Drugs Amendment Act 2008
+
+Misuse of Drugs (Classification of BZP) Amendment Act 2008
