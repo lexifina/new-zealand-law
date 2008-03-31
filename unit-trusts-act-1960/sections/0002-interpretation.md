@@ -68,36 +68,25 @@
 
   - **(f)** Any superannuation scheme which is registered under the Superannuation Schemes Act 1989; or
 
-  - **(g)** a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004; or
+  - **(g)** a share purchase scheme as defined in section YA 1 of the Income Tax Act 2007; or
 
   - **(h)** Any trust fund or global asset trust or GAT subsidiary or pool within the meaning of the National Provident Fund Restructuring Act 1990.
-
-> Unit trust: this definition was amended, as from 1 January 1974, by section 56(1) Syndicates Act 1973 (1973 No 17) by inserting the words and not as an association.
-
-> Unit trust: this definition was amended, as from 1 December 2002, by section 28 Securities Amendment Act 2002 (2002 No 43), by inserting the words that is established under New Zealand law and after the words whether made before or after the commencement of this Act,.
-
-> Unit trust: paragraph (b) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100) by substituting the words Public Trust for the words the Public Trustee. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
-
-> Unit trust: paragraph (da) was inserted, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100). *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
-
-> Unit trust: paragraph (e) was substituted, as from 1 April 1983, by section 161(1) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
-
-> Unit trust: paragraph (f) was amended, as from 2 August 1974, by section 2(1) Unit Trusts Amendment Act 1974 (1974 No 34) by substituting the words Land and Income Tax Act 1954; or for the words Land and Income Tax Act 1954.
-
-> Unit trust: paragraph (f) was substituted, as from 22 March 1989, by section 31(1) Superannuation Schemes Act 1989 (1989 No 10).
-
-> Unit trust: paragraph (f) was amended, as from 1 April 1990, by section 32(3) Superannuation Schemes Act 1989 (1989 No 10) by omitting the words is approved under the Superannuation Schemes Act 1976 or.
-
-> Unit trust: paragraph (g) was inserted, as from 2 August 1974, by section 2(2) Unit Trusts Amendment Act 1974 (1974 No 34).
-
-> Unit trust: paragraph (g), section 166 of the Income Tax Act 1976 was substituted for section 129CH of the repealed Land and Income Tax Act 1954.
-
-> Unit trust: paragraph (g) was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-
-> Unit trust: paragraph (h) was inserted, as from 1 April 1991, by section 77 National Provident Fund Restructuring Act 1990 (1990 No 126).
 
 - **(2)** Section 63 of the Companies Act 1955 shall apply to interests in a unit trust as if they were shares.
 
 ## History
 
 - Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 246 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Unit trust: this definition was amended, as from 1 January 1974, by section 56(1) Syndicates Act 1973 (1973 No 17) by inserting the words and not as an association.
+- Unit trust: this definition was amended, as from 1 December 2002, by section 28 Securities Amendment Act 2002 (2002 No 43), by inserting the words that is established under New Zealand law and after the words whether made before or after the commencement of this Act,.
+- Unit trust: paragraph (b) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100) by substituting the words Public Trust for the words the Public Trustee. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Unit trust: paragraph (da) was inserted, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100). *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Unit trust: paragraph (e) was substituted, as from 1 April 1983, by section 161(1) Friendly Societies and Credit Unions Act 1982 (1982 No 118).
+- Unit trust: paragraph (f) was amended, as from 2 August 1974, by section 2(1) Unit Trusts Amendment Act 1974 (1974 No 34) by substituting the words Land and Income Tax Act 1954; or for the words Land and Income Tax Act 1954.
+- Unit trust: paragraph (f) was substituted, as from 22 March 1989, by section 31(1) Superannuation Schemes Act 1989 (1989 No 10).
+- Unit trust: paragraph (f) was amended, as from 1 April 1990, by section 32(3) Superannuation Schemes Act 1989 (1989 No 10) by omitting the words is approved under the Superannuation Schemes Act 1976 or.
+- Unit trust: paragraph (g) was inserted, as from 2 August 1974, by section 2(2) Unit Trusts Amendment Act 1974 (1974 No 34).
+- Unit trust: paragraph (g), section 166 of the Income Tax Act 1976 was substituted for section 129CH of the repealed Land and Income Tax Act 1954.
+- Unit trust: paragraph (g) was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *unit trust* paragraph (g): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Unit trust: paragraph (h) was inserted, as from 1 April 1991, by section 77 National Provident Fund Restructuring Act 1990 (1990 No 126).
