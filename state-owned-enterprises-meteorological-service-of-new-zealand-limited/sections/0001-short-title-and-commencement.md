@@ -14,4 +14,6 @@
 
 ## History
 
+- Section 1(2): section 4(1) to (6) brought into force, on 9 September 1999, by the State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act Commencement Order 1999 (SR 1999/272).
+- Section 1(2): section 4(7) to (9) brought into force, on 6 October 1999, by the State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act Commencement Order (No 2) 1999 (SR 1999/329).
 - Subsection (6) was repealed, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).

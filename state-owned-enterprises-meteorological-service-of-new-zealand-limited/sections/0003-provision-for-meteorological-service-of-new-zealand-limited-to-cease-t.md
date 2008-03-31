@@ -24,10 +24,11 @@
 
 - **(8)** The Official Information Act 1982 is amended by omitting from Schedule 1 the item Meteorological Service New Zealand Limited.
 
-- **(9)** The Income Tax Act 2004 is amended by omitting from Schedule 18 the item The Meteorological Service of New Zealand Limited.
+- **(9)** The Income Tax Act 2007 is amended by omitting from schedule 36 the item The Meteorological Service of New Zealand Limited.
 
 - **(10)** The State-Owned Enterprises Order 1992 (SR 1992/181) is consequentially revoked.
 
 ## History
 
+- Section 3(9): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (9) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
