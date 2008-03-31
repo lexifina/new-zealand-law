@@ -18,7 +18,7 @@
 
   **Associated persons** or **persons associated with each other** are—
 
-  - **(a)** Persons who are relatives within the meaning of the Income Tax Act 2004; or
+  - **(a)** Persons who are relatives within the meaning of the Income Tax Act 2007; or
 
   - **(b)** Persons who are partners to whom the Partnership Act 1908 applies; or
 
@@ -27,14 +27,6 @@
   - **(d)** A body corporate and a person who has the power, directly or indirectly, to exercise, or control the exercise of, the rights to vote attached to 25 percent or more of the voting securities of the body corporate; or
 
   - **(e)** A body corporate and a person who is a director of the body corporate:
-
-> Associated persons: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OD 7 of the Income Tax Act 1994 for the words section 8 of the Income Tax Act 1976.
-
-> Associated persons: this definition was repealed, as from 1 October 1997, by section 3(2) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-
-> Associated persons or persons associated with each other: this definition was inserted, as from 1 October 1997, by section 3(2) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-
-> Associated persons: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 
   **Authorised advertisement** has the meaning assigned to it by section 38 or section 38AA of this Act
 
@@ -102,13 +94,7 @@
 
   but does not include such a scheme or arrangement if the number of investors therein does not exceed 5, and neither a manager of the scheme nor any associated person is a manager of any other such scheme or arrangement
 
-  **Convertible note** has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section FZ 2 of the Income Tax Act 1994 for the words section 196 of the Income Tax Act 1976.
-
-> Convertible note: this definition was amended, as from 15 April 2004, by section 3(3) Securities Amendment Act 2004 (2004 No 31) by substituting the expression section OB 1 for the expression section FZ 2.
-
-> Convertible note: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Convertible note** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Co-operative company** means—
 
@@ -424,11 +410,7 @@
 
 > Regulations: this definition was inserted by section 3(16) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
 
-  **Relative** has the same meaning as in the Income Tax Act 2004
-
-> Relative: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Income Tax Act 1994 for the words Income Tax Act 1976.
-
-> Relative: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Relative** has the same meaning as in the Income Tax Act 2007
 
   **Scheme** means,—
 
@@ -526,9 +508,21 @@
 
 ## History
 
+- Associated persons: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OD 7 of the Income Tax Act 1994 for the words section 8 of the Income Tax Act 1976.
+- Associated persons: this definition was repealed, as from 1 October 1997, by section 3(2) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
+- Associated persons or persons associated with each other: this definition was inserted, as from 1 October 1997, by section 3(2) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
+- Associated persons: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 2(1) *associated persons* or *persons associated with each other* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *convertible note*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section FZ 2 of the Income Tax Act 1994 for the words section 196 of the Income Tax Act 1976.
+- Convertible note: this definition was amended, as from 15 April 2004, by section 3(3) Securities Amendment Act 2004 (2004 No 31) by substituting the expression section OB 1 for the expression section FZ 2.
+- Convertible note: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *portfolio investment interest*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Securities Amendment Act 2007 (2007 No 79).
 - Registrar: this definition was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 2(1) *relative*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Relative: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Income Tax Act 1994 for the words Income Tax Act 1976.
+- Relative: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (2) was inserted, as from 16 December 1982, by section 2(12) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (2) was repealed by section 3(22) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.

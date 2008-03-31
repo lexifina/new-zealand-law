@@ -20,7 +20,7 @@
 
   - **(g)**
 
-  - **(h)** a share purchased or subscribed for by an employee of a company under a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004; or
+  - **(h)** a share purchased or subscribed for by an employee of a company under a share purchase scheme as defined in section YA 1 of the Income Tax Act 2007; or
 
   - **(i)** An interest in the Government Superannuation Fund; or
 
@@ -188,6 +188,7 @@
 - Subsection (1)(a) was repealed, as from 21 December 1988, by section 43(1) Securities Amendment Act 1988 (1988 No 234).
 - Subsection (1)(d) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Subsection (1)(g) was repealed, as from 1 September 1983, by section 5(1) Securities Amendment Act 1982 (1982 No 147).
+- Section 5(1)(h): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(h) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 166 of the Income Tax Act 1976.
 - Subsection (1)(h) was amended, as from 15 April 2004, by section 7(1) Securities Amendment Act 2004 (2004 No 31) by omitting the words a labour share or.
 - Subsection (1)(h) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a share purchase scheme as defined in section OB 1 of the Income Tax Act 2004 for the words an employee share purchase scheme (as defined in section OB 1 of the Income Tax Act 1994).
