@@ -2366,7 +2366,7 @@
 - [Section 707ZZZQ: Final accounts of Auckland Regional Services Trust](sections/0707zzzq-final-accounts-of-auckland-regional-services-trust.md) *(repealed)*
 - [Section 707ZZZR: Vesting of shares in Watercare Services Limited](sections/0707zzzr-vesting-of-shares-in-watercare-services-limited.md)
 - [Section 707ZZZS: Water services](sections/0707zzzs-water-services.md)
-- [Section 707ZZZT: Auckland Regional Council allowed certain deductions for tax purposes](sections/0707zzzt-auckland-regional-council-allowed-certain-deductions-for-tax-purposes.md)
+- [Section 707ZZZT: Auckland Regional Council allowed certain deductions for tax purposes](sections/0707zzzt-auckland-regional-council-allowed-certain-deductions-for-tax-purposes.md) *(repealed)*
 - [Section 707ZZZU: Expiry](sections/0707zzzu-expiry.md)
 
 *Dissolution of regional treasury management limited*

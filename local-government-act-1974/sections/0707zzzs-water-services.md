@@ -78,7 +78,7 @@
 
   - **(a)** Limits the right of any person who is both a customer and a shareholder to participate in any surplus returned to customers pursuant to subsection (1)(d):
 
-  - **(b)** Prevents Watercare Services Limited from making a taxable bonus issue (as defined in section OB 1 of the Income Tax Act 2004).
+  - **(b)** Prevents Watercare Services Limited from making a taxable bonus issue (as defined in section YA 1 of the Income Tax Act 2007).
 
 - **(2A)** Watercare Services Limited may only enter into an agreement under subsection (1)(ea) if that agreement is supported by territorial authorities that hold 75% or more of the shares in Watercare Services Limited.
 
@@ -98,5 +98,6 @@
 
 - Part 44C (comprising sections 707ZZH to 707ZZZZG) was inserted by section 8 Local Government Amendment Act 1998 (1998 No 89). *See* section 707ZZH as to that Part coming into force as from 1 October 1998. Sections 707ZZS to 707ZZZA, 707ZZZL(4), and 707ZZZR(4) came into force as from 30 July 1998.
 - Subsection (1)(ea) was inserted, as from 1 July 2002, by section 263(1) Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act for the savings and transitional provisions.
+- Section 707ZZZS(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (2A) was inserted, as from 1 July 2002, by section 263(2) Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act for the savings and transitional provisions.
