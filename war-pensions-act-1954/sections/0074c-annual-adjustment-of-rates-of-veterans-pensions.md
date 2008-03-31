@@ -6,9 +6,7 @@
 
   **earner levy** means the levy payable under section 219(1) and (2) of the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-  **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code ‘M' specified in section NC 8 of the Income Tax Act 2004.
-
-> standard tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+  **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code ‘M' specified in section 24B of the Tax Administration Act 1994.
 
 - **(2)** Subject to subsection (3), the rates of veterans' pensions specified in clauses 1 and 2(b) of Schedule 11 must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter that ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter that ended with the immediately preceding 31 December.
 
@@ -31,5 +29,7 @@
 ## History
 
 - Part 6 (sections 67 to 74W) was inserted, as from 15 April 2003, by section 8 War Pensions Amendment Act 2003 (2003 No 18).
+- Section 74C(1) *standard tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- standard tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 - Subsection (3)(a) to (c) was amended, as from 26 April 2005, by section 3 War Pensions Amendment Act 2005 (2005 No 24) by substituting couple who are married or in a civil union and for married couple. *See* section 4 of that Act as to the transitional provision regarding relationships.
 - Subsection (3)(a) to (c) was amended, as from 1 April 2007, by section 5 War Pensions Amendment Act 2005 (2005 No 24) by inserting or in a de facto relationship after union.

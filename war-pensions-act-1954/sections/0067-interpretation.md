@@ -18,19 +18,13 @@
 
   - **(a)** includes-
 
-    - **(i)** subject to paragraph (b), any expenditure on account of an employee (within the meaning of section OB 1 of the Income Tax Act 2004); and
+    - **(i)** subject to paragraph (b), any expenditure on account of an employee (within the meaning of section YA 1 of the Income Tax Act 2007); and
 
-    - **(ii)** any benefit of a kind referred to in section CE 1(d) of the Income Tax Act 2004; and
+    - **(ii)** any benefit of a kind referred to in section CE 1(d) of the Income Tax Act 2007; and
 
     - **(iii)** in the case of a person who, in the relevant period, has been provided, in respect of any office or position held by the person, with board or lodging, or the use of a house or quarters, or has been paid an allowance instead of being provided with board or lodging, or with the use of a house or quarters, the value of those benefits (and the value of the benefits is to be determined, in the case of a dispute, by the Secretary); but
 
-  - **(b)** does not include any employer's superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 2004)
-
-> employment income: paragraph (a)(i) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
-
-> employment income: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting section CE 1(d) of the Income Tax Act 2004 for section CH 2 of the Income Tax Act 1994.
-
-> employment income: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting employer's superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 2004 for employer superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 1994.
+  - **(b)** does not include any employer's superannuation contribution (within the meaning of section YA 1 of the Income Tax Act 2007)
 
   **income** has the same meaning as in section 3(1) of the Social Security Act 1964
 
@@ -65,3 +59,9 @@
 ## History
 
 - Part 6 (sections 67 to 74W) was inserted, as from 15 April 2003, by section 8 War Pensions Amendment Act 2003 (2003 No 18).
+- Section 67(1) *employment income* paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- employment income: paragraph (a)(i) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 67(1) *employment income* paragraph (a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- employment income: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting section CE 1(d) of the Income Tax Act 2004 for section CH 2 of the Income Tax Act 1994.
+- Section 67(1) *employment income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- employment income: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting employer's superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 2004 for employer superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 1994.
