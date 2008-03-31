@@ -12,4 +12,8 @@
 
   **Inland Revenue Acts** has the same meaning as in section 3(1) of the Tax Administration Act 1994
 
-  **market value interest** and **voting interest** have the same meanings as in section OB 1 of the Income Tax Act 2004.
+  **market value interest** and **voting interest** have the same meanings as in section YA 1 of the Income Tax Act 2007.
+
+## History
+
+- Section 84(2) *market value interest* and *voting interest*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
