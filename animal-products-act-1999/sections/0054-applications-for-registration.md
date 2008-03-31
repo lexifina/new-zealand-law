@@ -14,7 +14,7 @@
 
 - **(3)** No person may be registered as an exporter unless—
 
-  - **(a)** They are a New Zealand resident within the meaning of section OE 1 or section OE 2 of the Income Tax Act 2004; or
+  - **(a)** They are a New Zealand resident within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007; or
 
   - **(b)** They have an agent who is a New Zealand resident within the meaning of those sections.
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section 54(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
