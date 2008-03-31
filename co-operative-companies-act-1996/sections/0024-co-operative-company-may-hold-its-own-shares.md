@@ -1,6 +1,6 @@
 # Section 24: Co-operative company may hold its own shares
 
-- **(1)** For the purposes of this Act and the Income Tax Act 2004, shares in a company registered under this Act that are surrendered under section 20 or section 21 of this Act shall not be deemed to be cancelled under section 23 of this Act if—
+- **(1)** For the purposes of this Act and the Income Tax Act 2007, shares in a company registered under this Act that are surrendered under section 20 or section 21 of this Act shall not be deemed to be cancelled under section 23 of this Act if—
 
   - **(a)** The constitution of the company expressly permits the company to hold its own shares; and
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 24(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
