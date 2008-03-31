@@ -29,7 +29,7 @@
 
 ### Part 3: Validation, amendments, and repeals
 
-- [Section 17: Hornby Licensing Trust: Validating borrowing](sections/0017-hornby-licensing-trust-validating-borrowing.md)
+- [Section 17: Hornby Licensing Trust: validating borrowing](sections/0017-hornby-licensing-trust-validating-borrowing.md)
 - [Section 18: Dissolving National Research Advisory Council](sections/0018-dissolving-national-research-advisory-council.md)
 - [Section 19: Statutory amendments consequential on disposal of Petroleum Corporation of New Zealand Limited](sections/0019-statutory-amendments-consequential-on-disposal-of-petroleum-corporatio.md)
 - [Section 20: Repeals](sections/0020-repeals.md)
