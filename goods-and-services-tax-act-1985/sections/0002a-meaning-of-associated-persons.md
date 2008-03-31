@@ -54,15 +54,15 @@
 
     - **(ii)** person C is associated with person A under any one of paragraphs (a) to (h).
 
-- **(2)** For the purpose of subsection (1)(a), **group of persons** has the meaning set out in section OB 1 of the Income Tax Act 2004.
+- **(2)** For the purpose of subsection (1)(a), **group of persons** has the meaning set out in section YA 1 of the Income Tax Act 2007.
 
 - **(3)** For the purpose of subsection (1)(a) and (1)(b)—
 
-  - **(a)** **market value circumstance** has the meaning set out in section OB 1 of the Income Tax Act 2004, as if the reference to this Act in paragraph (e) of the definition were to the Goods and Services Tax Act 1985:
+  - **(a)** **market value circumstance** has the meaning set out in section YA 1 of the Income Tax Act 2007, as if the reference to this Act in paragraph (e) of the definition were to the Goods and Services Tax Act 1985:
 
-  - **(b)** **market value interest** has the meaning set out in paragraph (a) of the definition of *market value interest* in section OB 1 of the Income Tax Act 2004:
+  - **(b)** **market value interest** has the meaning set out in paragraph (a) of the definition of *market value interest* in section YA 1 of the Income Tax Act 2007:
 
-  - **(c)** **voting interest** has the meaning set out in paragraph (a) of the definition of *voting interest* in section OB 1 of the Income Tax Act 2004.
+  - **(c)** **voting interest** has the meaning set out in paragraph (a) of the definition of *voting interest* in section YA 1 of the Income Tax Act 2007.
 
 - **(4)** For the purpose of subsection (1)(a) and (1)(b), if a person (person A) and another person (person B) are **associated persons** under any of subsection (1)(c) to (1)(i), person A is treated as holding anything held by person B.
 
@@ -76,7 +76,7 @@
 
   - **(c)** persons are connected by adoption if one has been adopted as the child of the other or as a child of a person who is within the first degree of relationship to the other.
 
-- **(7)** For the purpose of subsection (1)(g) and (1)(h), **settlor** has the meaning set out in section OB 1 of the Income Tax Act 2004.
+- **(7)** For the purpose of subsection (1)(g) and (1)(h), **settlor** has the meaning set out in section YA 1 of the Income Tax Act 2007.
 
 - **(8)** Subsection (1)(i) does not apply if 2 persons (persons A and B) are both associated with a third person (person C) under subsection (1)(c).
 
@@ -88,12 +88,17 @@
 - Subsection (1)(c)(iv) was repealed, as from 18 December 2006, by section 211(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(cb) was inserted, as from 18 December 2006, by section 211(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Subsection (1)(g) was substituted by section 61(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 10 October 2000.
+- Section 2A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 2A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004, as if the reference to 'this Act' in paragraph (e) for the words Income Tax Act 1994, as if the reference to 'this Act' in paragraph (a)(v).
+- Section 2A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 2A(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (5) was repealed, as from 26 April 2005, by section 3(1) Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Subsection (6) was amended, as from 26 April 2005, by section 3(1) Goods and Services Tax Amendment Act 2005 (2005 No 9) by substituting the words For the purpose of subsection (1)(c)— for the words In subsection (5)—.
 - Subsection (6)(b) was substituted, as from 26 April 2005, by section 3(1) Goods and Services Tax Amendment Act 2005 (2005 No 9).
 - Subsection (6)(b) was substituted, as from 1 April 2007, by section 3(2) Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 2A(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (7) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

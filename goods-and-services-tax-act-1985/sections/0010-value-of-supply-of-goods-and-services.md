@@ -14,7 +14,7 @@
 
   - **(b)** the supply is an associated supply; and
 
-  - **(c)** the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the Income Tax Act 2004 to the recipient, being a person employed under a contract of service by the supplier.
+  - **(c)** the supply is not a fringe benefit that the supplier has, or is deemed to have, provided or granted under the FBT rules of the Income Tax Act 2007 to the recipient, being a person employed under a contract of service by the supplier.
 
 - **(3A)** Subsection (3) does not apply to a supply if—
 
@@ -48,17 +48,17 @@
 
 - **(3C)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand if—
 
-  - **(a)** the amount of the consideration for the supply is a deduction under the Income Tax Act 2004 for the recipient of the supply; or
+  - **(a)** the amount of the consideration for the supply is a deduction under the Income Tax Act 2007 for the recipient of the supply; or
 
-  - **(b)** the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2004 for the recipient of the supply if the recipient had given any consideration for the supply.
+  - **(b)** the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the recipient of the supply if the recipient had given any consideration for the supply.
 
 - **(3D)** Subsection (3) does not apply to a supply of services that is treated by section 8(4B) as being made in New Zealand if—
 
   - **(a)** the recipient of the supply is a branch or division that is treated by section 56B as being a separate person; and
 
-  - **(b)** the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2004 for the branch or division if—
+  - **(b)** the amount of the consideration for the supply would have been a deduction under the Income Tax Act 2007 for the branch or division if—
 
-    - **(i)** the branch or division were entitled to deductions under the Income Tax Act 2004:
+    - **(i)** the branch or division were entitled to deductions under the Income Tax Act 2007:
 
     - **(ii)** the branch or division had given any consideration for the supply.
 
@@ -90,7 +90,7 @@
 
 - **(7)** If goods and services are treated by section 21I(1) as being supplied by a person, the consideration in money for the supply is—
 
-  - **(a)** an amount equal to the taxable value of the fringe benefit as determined by sections CX 18 and ND 1S to ND 1V of the Income Tax Act 2004, if paragraph (b) does not apply; or
+  - **(a)** an amount equal to the taxable value of the fringe benefit as determined by sections CX 20, and RD 54 to RD 57 of the Income Tax Act 2007, if paragraph (b) does not apply; or
 
   - **(b)** nil, if the person would not have a deduction under section 20(3) relating to the supply of the fringe benefit if the consideration in money for the supply were given by paragraph (a).
 
@@ -130,19 +130,19 @@
 
 - **(15B)** For the purposes of subsection (15A), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in section 4(1) of the Gambling Act 2003.
 
-- **(15C)** If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IG 1 of the Income Tax Act 2004 as the supplier, or who is treated by section 56B as being a separate person from the supplier, and the supply is treated by sections 5B and 8(4B) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
+- **(15C)** If a non-resident makes a supply of services to a resident who is a member of the same group of companies under section IA 6 of the Income Tax Act 2007 as the supplier, or who is treated by section 56B as being a separate person from the supplier, and the supply is treated by sections 5B and 8(4B) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
 
   - **(a)** the amount of the consideration for the supply that represents salary or wages paid to an employee of—
 
     - **(i)** the non-resident:
 
-    - **(ii)** a company that is in a wholly-owned group with the non-resident under section IG 1 of the Income Tax Act 2004; and
+    - **(ii)** a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007; and
 
   - **(b)** the amount of the consideration for the supply that represents interest incurred by—
 
     - **(i)** the non-resident:
 
-    - **(ii)** a company that is in a wholly-owned group with the non-resident under section IG 1 of the Income Tax Act 2004.
+    - **(ii)** a company that is in a wholly-owned group with the non-resident under section IA 6 of the Income Tax Act 2007.
 
 - **(16)**
 
@@ -166,6 +166,7 @@
 - Subsection (3) was amended, as from 1 January 2005, by section 148(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the expression subsections (3A), (3B), (3C), (3D) for the expression subsections (3A). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
 - Subsection (3) (before paragraph (a)) was amended, as from 3 April 2006, by section 287(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the expression (3AB), after the expression subsections (3A), with application for supplies made as from 1 October 1986.
 - Subsection (3)(b) was substituted, as from 3 April 2006, by section 287(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 10(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words the FBT rules of the Income Tax Act 1994 for the words Part 10B of the Income Tax Act 1976.
 - Subsection (3)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (3A) was inserted, as from 3 December 1985, by section 3(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -175,7 +176,12 @@
 - Subsection (3A) was substituted, as from 1 January 2005, by section 148(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
 - Subsection (3AB) was inserted, as from 3 April 2006, by section 287(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for supplies made as from 1 October 1986.
 - Subsections (3B) to (3F) were inserted, as from 1 January 2005, by section 148(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
-- Subsections (3C) and (3D) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 wherever they appear.
+- Subsection (3C) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 wherever they appear.
+- Section 10(3C)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3C)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (3D) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 wherever they appear.
+- Section 10(3D)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(3D)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was substituted, as from 3 December 1985, by section 8(4) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (4) was amended by section 89(3) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section 11(3) for the words the proviso to section 11(1) of this Act, with application as from 10 October 2000.
 - Subsection (4) first proviso was amended, as from 1 April 1993, by section 4 Goods and Services Tax Amendment Act 1993 (1993 No 10) by omitting the words the greater of the purchase price of those goods to that supplier and the.
@@ -192,6 +198,8 @@
 - Subsection (7) was amended by section 89(5) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section 21I(1) for the words section 21(3) of this Act, with application as from 10 October 2000.
 - Subsection (7) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words sections CX 23, and ND 1S to ND 1V of the Income Tax Act 2004 for the words section CI 4 of the Income Tax Act 1994.
 - Subsection (7) was substituted, as from 18 December 2006, by section 213(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application for fringe benefits provided or granted on or after 18 December 2006.
+- Section 10(7)(a): amended, on 1 April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 10(7)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (7A) was inserted, by section 89(6) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - Subsection (8) was amended, as from 3 December 1985, by section 8(7)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words the consideration in money for for the words the value of.
 - Subsection (8) was amended, as from 3 December 1985, by section 8(7)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words including any tax charged in respect of the supply of those goods and services to that supplier for the words excluding the tax charged.
@@ -225,7 +233,10 @@
 - Subsection (15B) was inserted, as from 2 August 1990, by section 118(3) Casino Control Act 1990 (1990 No 62).
 - Subsection (15B) was substituted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
 - Subsection (15C) was inserted, as from 1 January 2005, by section 148(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
+- Section 10(15C): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (15C) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 wherever they appear.
+- Section 10(15C)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 10(15C)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (16) was amended, as from 2 August 1990, by section 118(4) Casino Control Act 1990 (1990 No 62) by inserting the words Subject to subsection (15A) of this section,.
 - Subsection (16) was amended, as from 19 December 1989, by section 6(4) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by substituting the words (not being … Act 1987) for the words (not being a stamp or special stamp as defined in section 67 of the Post Office Act 1959).
 - Subsection (16) was amended, as from 1 April 1998, by section 62(1) Postal Services Act 1998 (1998 No 2) by substituting the words (not being a postage stamp as defined in section 2(1) of the Postal Services Act 1998) for the words (not being a postage stamp as defined in section 2 of the Postal Services Act 1987). *See* clause 2 Postal Services Act Commencement Order 1998 (SR 1998/49).

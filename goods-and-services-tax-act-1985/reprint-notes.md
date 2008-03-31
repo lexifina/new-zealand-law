@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Goods and Service Tax Act 1985.
-It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 19 December 2007.
+It incorporates all the amendments to the Goods and Service Tax Act 1985 as at 1 April 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -24,10 +24,14 @@ For more information about officialisation, please see "Making online legislatio
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Taxation (Limited Partnerships) Act 2008 (2008 No 2): section 30
+
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 271 to 279
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 214, 215
 
 Insolvency Act 2006 (2006 No 55): section 445
 
-Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 283(4)-(9), 294–296
+Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 283(4)-(9), 294–297

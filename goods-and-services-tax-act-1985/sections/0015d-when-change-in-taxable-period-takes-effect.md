@@ -10,9 +10,10 @@
 
 - **(3)** Despite subsection (2), for a person to whom section 15B applies, the Commissioner must adjust the effective date of the change in taxable period if, as a result of the change, the person's taxable period is not aligned with the person's balance date.
 
-- **(4)** Sections MB 26 and MB 27 of the Income Tax Act 2004 override this section.
+- **(4)** Section RC 27 of the Income Tax Act 2007 override this section.
 
 ## History
 
 - Section 15D: inserted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 15D(1)(a): amended, on 1 October 2007, by section 215(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 15D(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -82,7 +82,7 @@
 
     - **(ii)** a period acceptable to the Commissioner; or
 
-  - **(r)** the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section 20F, to a person who is a member of a group of companies for the purposes of section IG 1 of the Income Tax Act 2004 and—
+  - **(r)** the services are financial services that are supplied in respect of a taxable period, by a registered person who has made an election under section 20F, to a person who is a member of a group of companies for the purposes of section IA 6 of the Income Tax Act 2007 and—
 
     - **(i)** the members of the group make supplies of goods and services to persons who are not members of the group in respect of—
 
@@ -130,6 +130,7 @@
 - Subsection (1)(ma)(ii) was amended, as from 25 November 2003, by section 149(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words a non-resident for the words not resident in New Zealand.
 - Subsection (1)(p) was amended, as from 1 January 2005 by section 149(5) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words New Zealand; or for the words New Zealand. *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
 - Subsections (1)(q) and (r) were inserted, as from 1 January 2005 by section 149(5) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
+- Section 11A(1)(r): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(r) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (1B) was inserted, as from 1 January 2005 by section 149(6) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
 - Subsection (1B) was substituted, as from 1 January 2005, by section 145(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

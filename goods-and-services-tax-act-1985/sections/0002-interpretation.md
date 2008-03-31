@@ -74,7 +74,7 @@
 
 > Commissioner: this definition was amended, as from 1 April 1995, by section 51(1) Taxation (Remedial Provisions) Act 1996 (1996 No 159) by repealing the words and District Commissioner means a District Commissioner of Inland Revenue as defined in that Act.
 
-  **Company** means any body corporate, whether incorporated in New Zealand or elsewhere; but does not include a local authority or a public authority
+  **Company** means any body corporate, whether incorporated in New Zealand or elsewhere, and any limited partnership registered under the Limited Partnerships Act 2008; but does not include a local authority or a public authority
 
   **Consideration**, in relation to the supply of goods and services to any person, includes any payment made or any act or forbearance, whether or not voluntary, in respect of, in response to, or for the inducement of, the supply of any goods and services, whether by that person or by any other person; but does not include any payment made by any person as an unconditional gift to any non-profit body
 
@@ -148,13 +148,7 @@
 
   **Hire**, in relation to goods, includes a letting on any terms, including a lease
 
-  **hire purchase agreement** has the same meaning as in section OB 1 of the Income Tax Act 2004; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (g) of the definition of that term in that section
-
-> hire purchase agreement: this definition was inserted, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections 141 to 143 of that Act as to the transitional provisions.
-
-> hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-> hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraph (g) for the words paragraph (b)(iii).
+  **hire purchase agreement** has the same meaning as in section YA 1 of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f) of the definition of that term in that section
 
   **hospital**—
 
@@ -170,7 +164,7 @@
 
 > Hospital: this definition was substituted, as from 1 October 2002, by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
 
-  **income year** means an income year as defined in section OB 1 of the Income Tax Act 2004
+  **income year** means an income year as defined in section YA 1 of the Income Tax Act 2007
 
   **Input tax**
 
@@ -258,11 +252,7 @@
 
 > New fine metal: this definition was inserted, as from 3 December 1985, by section 2(9) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
-  **New Zealand** means New Zealand as defined in section OB 1 of the Income Tax Act 2004
-
-> New Zealand: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
-
-> New Zealand: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **New Zealand** means New Zealand as defined in section YA 1 of the Income Tax Act 2007
 
   **Non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
@@ -306,7 +296,7 @@
 
   **Person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
-  **provisional tax** means provisional tax as defined in section OB 1 of the Income Tax Act 2004
+  **provisional tax** means provisional tax as defined in section YA 1 of the Income Tax Act 2007
 
   **Public authority** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, Crown entities, State enterprises, or other instruments; and includes offices of Parliament; but does not include the Governor-General, members of the Executive Council, Ministers of the Crown, or members of Parliament
 
@@ -324,23 +314,13 @@
 
   **Registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
 
-  **Resident** means resident as determined in accordance with sections OE 1 and OE 2(1) of the Income Tax Act 2004
+  **Resident** means resident as determined in accordance with sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007
 
   Provided that, notwithstanding anything in those sections,—
 
   - **(a)** A person shall be deemed to be resident in New Zealand to the extent that that person carries on, in New Zealand, any taxable activity or any other activity, while having any fixed or permanent place in New Zealand relating to that taxable activity or other activity:
 
   - **(b)** a person who is an unincorporated body is deemed to be resident in New Zealand if the body has its centre of administrative management in New Zealand:
-
-> Resident: the proviso was substituted, as from 3 December 1985, by section 2(6) Goods and Services Tax Amendment Act 1986 (1986 No 43).
-
-> Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words sections OE 1 and OE 2(1) of the Income Tax Act 1994 for the words section 241 of the Income Tax Act 1976.
-
-> Resident: paragraph (b) of the proviso was substituted by section 82(7) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-
-> Resident: the proviso was amended, as from 21 December 2004, by section 144(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words those sections for the words that section.
-
-> Resident: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 
   **Residential establishment** means any commercial dwelling in which not less than 70 percent of the individuals to whom domestic goods and services are supplied reside, or are expected to reside, for a period of, or in excess of, 4 weeks; and also includes any hospital to the extent that it is used to provide domestic goods and services in a way similar to any such residential establishment:
 
@@ -388,11 +368,7 @@
 
   **Tax** means goods and services tax
 
-  **Tax file number** has the meaning assigned to that term by section OB 1 of the Income Tax Act 2004
-
-> Tax file number: this definition was inserted, as from 23 September 1997, by section 109 Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-
-> Tax file number: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Tax file number** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007
 
   **Tax fraction** means the fraction calculated in accordance with the following formula
 
@@ -422,7 +398,7 @@
 
 > Tax payable: this definition was amended by section 2(7) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting, after the end of paragraph (c), the words ; and, for the purposes of section 57, includes interest payable under Part 7 of the Tax Administration Act 1994:, with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
 
-  **tax year** means a tax year as defined in section OB 1 of the Income Tax Act 2004
+  **tax year** means a tax year as defined in section YA 1 of the Income Tax Act 2007
 
   **Taxable period**, in relation to a registered person, means a taxable period determined under sections 15 to 15E of this Act
 
@@ -475,10 +451,30 @@
 ## History
 
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *company*: amended, on 1 April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- hire purchase agreement: this definition was inserted, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections 141 to 143 of that Act as to the transitional provisions.
+- Section 2(1) *hire purchase agreement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraph (g) for the words paragraph (b)(iii).
 - Section 2(1) *income year*: inserted, on 1 October 2007, by section 283(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *income year*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *New Zealand*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- New Zealand: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- New Zealand: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *provisional tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *resident*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Resident: the proviso was substituted, as from 3 December 1985, by section 2(6) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words sections OE 1 and OE 2(1) of the Income Tax Act 1994 for the words section 241 of the Income Tax Act 1976.
+- Resident: paragraph (b) of the proviso was substituted by section 82(7) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
+- Resident: the proviso was amended, as from 21 December 2004, by section 144(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words those sections for the words that section.
+- Resident: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 2(1) *return of income*: inserted, on 1 October 2007, by section 283(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Tax file number: this definition was inserted, as from 23 September 1997, by section 109 Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 2(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax file number: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 2(1) *tax invoice*: amended, on 19 December 2007, by section 271(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 2(1) *tax year*: inserted, on 1 October 2007, by section 283(8) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 2(1) *tax year*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *taxable period*: amended, on 1 October 2007, by section 283(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (1) was amended by section 82(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section 12 for the expression sections 12 and 13, with application as from 1 October 1996.

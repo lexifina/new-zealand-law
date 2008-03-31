@@ -60,7 +60,7 @@
 
     - **(i)** Any payment of a benefit paid under the Social Security Act 1964; or
 
-    - **(ii)** Subject to paragraph (a)(ii) of this subsection, any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004) of the person; or
+    - **(ii)** Subject to paragraph (a)(ii) of this subsection, any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007) of the person; or
 
     - **(iii)** Any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D) of this section.
 
@@ -222,6 +222,7 @@
 - Subsection (6CA) was inserted, as from 28 February 2002, by section 102(1) Electoral Amendment Act 2002 (2002 No 1).
 - Subsections (6D) and (6E) were inserted, as from 1 October 1986, by section 2(1) Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48). *See* section 2(3) of that Act as to nothing in that amendment applying to any payment made on behalf of the Crown or by any public authority to any person to the extent that any objection has, before 19 December 1990, been lodged in respect of that particular payment pursuant to Part 5 of the principal Act by a person to whom or on whose behalf the payment was made.
 - Subsection (6E)(b)(i) was amended, as from 1 October 1998, by section 57 Social Security Amendment Act 1998 (1998 No 19) by omitting the words Part 1 of.
+- Section 5(6E)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (6E)(b)(ii) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
 - Subsection (6E)(b)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994.
 - Subsection (6E)(b)(ii) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.

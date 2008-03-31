@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this Act, 2 or more companies (the **companies**) are eligible to be a group of companies at a time if,—
 
-  - **(a)** at the time and under section IG 1 of the Income Tax Act 2004, the companies—
+  - **(a)** at the time and under section IC 3 of the Income Tax Act 2007, the companies—
 
     - **(i)** are a group of companies:
 
@@ -93,6 +93,8 @@
 ## History
 
 - Section 55(1): substituted (with effect from 1 October 2007), on 19 December 2007, by section 279(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 55(1)(a): amended, on 1 April 2008, by section 279(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 55(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) proviso was inserted from 3 December 1985 by section 29(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (1) was substituted, as from 1 April 1992, by section 65(1) Income Tax Amendment Act (No 2) 1992 (1992 No 14)). *See* section 65(2) of that Act as to the application of that section with respect to supplies made on or after the 1 April 1992 and, for this purpose only, section 25 of this Act shall be deemed to apply also with effect from such date.
 - Subsection (1) was amended by section 10(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by omitting the words and, are, with application with respect to supplies made on or after 1 April 1992.

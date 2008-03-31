@@ -2,7 +2,7 @@
 
 - **(1)** Unless section 15(3) or (4) applies, a person with a provisional tax liability must have a taxable period that is either a 2-month period or a 6-month period.
 
-- **(2)** A person must have a taxable period that is aligned with the person's balance date under section 33 or 38 of the Tax Administration Act 1994, reflecting the applicable payment dates in schedule 13, part A of the Income Tax Act 2004.
+- **(2)** A person must have a taxable period that is aligned with the person's balance date under section 33 or 38 of the Tax Administration Act 1994, reflecting the applicable payment dates in schedule 3, part A of the Income Tax Act 2007.
 
 - **(3)** For the purposes of subsection (2), a person whose balance date changes during an income year must,
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 15B: inserted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15B(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

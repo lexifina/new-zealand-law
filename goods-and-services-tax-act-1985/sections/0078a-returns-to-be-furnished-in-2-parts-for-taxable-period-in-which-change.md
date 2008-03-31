@@ -12,7 +12,7 @@
 
 - **(4)** Every person, whether registered or not, who is required to make a return pursuant to section 16(4) of this Act in respect of any period in which a new rate of tax comes into force shall (except where the new rate comes into force on the first day of that period) furnish a return in 2 parts in accordance with this section, as if the period for which the return is required to be made were a taxable period.
 
-- **(5)** Any registered person who, pursuant to a determination to the Commissioner under section 15(7) of this Act, has a taxable period that ends within 7 days before or after the day immediately preceding the date on which a new rate of tax comes into force may, upon written notification to the Commissioner, disregard that determination in relation to the 2 taxable periods that, but for that determination, would have—
+- **(5)** Any registered person who, pursuant to a determination to the Commissioner under section 15E of this Act, has a taxable period that ends within 7 days before or after the day immediately preceding the date on which a new rate of tax comes into force may, upon written notification to the Commissioner, disregard that determination in relation to the 2 taxable periods that, but for that determination, would have—
 
   - **(a)** Ended with the day immediately preceding the date on which the new rate comes into force; or
 
@@ -30,3 +30,4 @@
 - In subsection (1) the words (other than a … this section) were inserted, as from 23 March 1989, by section 21(1) Finance Act 1989 (1989 No 13).
 - Subsection (4) was amended, as from 31 March 2007, by section 297(1)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting section 16(4) for section 16(2) with application for taxable periods ending as from 31 March 2007.
 - Subsection (5) was inserted, as from 23 March 1989, by section 21(2) of the Finance Act 1989 (1989 No 13).
+- Section 78A(5): amended, on 1 April 2008, by section 297(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

@@ -1,6 +1,6 @@
 # Section 61A: Company Amalgamations
 
-- **(1)** For the purposes of this section, the terms **amalgamated company**, **amalgamating company**, and **amalgamation** have the same meanings as in section OB 1 of the Income Tax Act 2004.
+- **(1)** For the purposes of this section, the terms **amalgamated company**, **amalgamating company**, and **amalgamation** have the same meanings as in section YA 1 of the Income Tax Act 2007.
 
 - **(2)** In any case where—
 
@@ -64,6 +64,7 @@
 
 - Section 61A was inserted, as from 1 July 1994, by section 8 Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Subsection (1) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 61A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (2)(f) was amended by section 115(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section 21 to 21H for the expression section 21 of this Act, with application as from 10 October 2000
 - Subsection (4)(b) was amended by section 115(2 Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression section 21I(3) or 21I(4) for the expression subsection (3B) or subsection (4) of section 21 of this Act, with application as from 10 October 2000

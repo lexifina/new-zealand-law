@@ -20,13 +20,7 @@
 
 > goods and Services tax payable: paragraph (b) was amended, as from 21 December 2004, by section 150 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section 51B for the words section 27(6).
 
-  **Taxable income**, **tax year** and **taxpayer** have the same meanings as in section OB 1 of the Income Tax Act 2004.
-
-> Taxable income income year and taxpayer: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-
-> Taxable income income year and taxpayer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-> Taxable income income year and taxpayer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+  **Taxable income**, **tax year** and **taxpayer** have the same meanings as in section YA 1 of the Income Tax Act 2007.
 
 - **(2)** Subject to this section, any goods and services acquired by the registered person in connection with—
 
@@ -61,6 +55,10 @@
 ## History
 
 - Section 20A was inserted, as from 24 March 1988, by section 11(1) Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Taxable income, income year and taxpayer: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 20A(1) *taxable income, tax year, and taxpayer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Taxable income, income year and taxpayer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Taxable income, income year and taxpayer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (2)(a) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words of the taxable for the words or determination of the assessable with application as from 1 April 1997.
 - Subsection (2)(c) was amended, as from 1 October 1996, by section 3(1)(a) Goods and Services Tax Amendment Act 1996 (1996 No 59) by inserting, after the word objection, the words or challenge. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
 - Subsection (2)(c) was amended by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words Tax Administration Act 1994 for the words Income Tax Act 1976 with application as from 1 April 1997.
