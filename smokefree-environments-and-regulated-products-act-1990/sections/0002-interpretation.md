@@ -188,11 +188,7 @@
 
 > managers: this definition was inserted, as from 11 December 2003, by section 3(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
-  **Manufacturer** includes any company with which a manufacturer is associated within the meaning of section OD 7 of the Income Tax Act 2004
-
-> Manufacturer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OD 7 of the Income Tax Act 1994 for the words section 8 of the Income Tax Act 1976.
-
-> Manufacturer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Manufacturer** includes any company with which a manufacturer is associated within the meaning of subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)
 
   **Minister** means the Minister of Health
 
@@ -494,5 +490,8 @@
 
 ## History
 
+- Section 2(1) *manufacturer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Manufacturer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OD 7 of the Income Tax Act 1994 for the words section 8 of the Income Tax Act 1976.
+- Manufacturer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 2(1) *passenger service vehicle* and *small passenger service vehicle*: amended, on 1 October 2007, by section 95(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subsections (2) and (3) were inserted, as from 11 December 2003, by section 3(3) Smoke-free Environments Amendment Act 2003 (2003 No 127).
