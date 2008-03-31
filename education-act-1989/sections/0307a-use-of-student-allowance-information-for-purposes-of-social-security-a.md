@@ -20,9 +20,7 @@
 
   **Department** means the department for the time being responsible for the administration of the Social Security Act 1964
 
-  **Tax file number** has the same meaning as in section OB 1 of the Income Tax Act 2004.
-
-> Tax file number: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 - **(2)** During any period in which the Ministry and the department are the same department,—
 
@@ -60,9 +58,10 @@
 
 ## History
 
-- Section 307A was inserted, as from 19 December 1991, by section 2 Education Amendment Act (No 3) 1991 (1991 No 135).
-- Subsection (1) Tax file number: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 327A(1) of the Income Tax Act 1976.
 - Section 307A was substituted, as from 1 October 1998, by section 11 Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Section 307A(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax file number: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Subsection (1) Tax file number: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 327A(1) of the Income Tax Act 1976.
 - Subsection (2)(a) was amended, as from 1 November 1999, by section 8(1)(a) Education Amendment Act 1999 (1999 No 107) by omitting the words and beneficiary information and substituting the words , beneficiary information, and student loan information.
 - Subsection (2)(b) was amended, as from 1 November 1999, by section 8(1)(b) Education Amendment Act 1999 (1999 No 107) by inserting, after the words and beneficiary information, the words and student loan information.
 - Subsection (2)(c)(i) was amended, as from 1 November 1999, by section 8(1)(c) Education Amendment Act 1999 (1999 No 107) by inserting, after the words for any benefit, the words or student loan.
@@ -70,3 +69,4 @@
 - Subsection (2)(d) was amended, as from 1 November 1999, by section 8(1)(e) Education Amendment Act 1999 (1999 No 107) by inserting, after the word allowance in both places where it appears, the words or student loan.
 - Subsection (2)(da) was inserted, as from 1 November 1999, by section 8(2) Education Amendment Act 1999 (1999 No 107).
 - Subsection (2)(e) was amended, as from 1 November 1999, by section 8(1)(f) Education Amendment Act 1999 (1999 No 107) by omitting the words or beneficiary information, or both and substituting the words , beneficiary information, and student loan information.
+- Section 307A was inserted, as from 19 December 1991, by section 2 Education Amendment Act (No 3) 1991 (1991 No 135).

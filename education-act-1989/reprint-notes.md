@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Education Act 1989.
-It incorporates all the amendments to the Education Act 1989 as at 1 January 2008.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
+It incorporates all the amendments to the Education Act 1989 as at 1 April 2008.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
 ### 2: About this eprint
@@ -25,5 +25,7 @@ For more information about officialisation, please see "Making online legislatio
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Education (Tertiary Reforms) Amendment Act 2007
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Education Amendment Act 2007

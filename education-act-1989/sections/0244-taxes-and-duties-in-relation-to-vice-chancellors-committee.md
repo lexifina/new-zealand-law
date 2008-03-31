@@ -8,11 +8,11 @@
 
 - **(2)** For the purposes of determining whether—
 
-  - **(a)** Any taxpayer satisfies the requirements of section IF 1(1)(a) of the Income Tax Act 2004; or
+  - **(a)** Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
 
-  - **(b)** Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IG 1 of the Income Tax Act 2004; or
+  - **(b)** Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
 
-  - **(c)** Any debit arises to be recorded in a taxpayer's imputation credit account under section ME 5(1)(i) of the Income Tax Act 2004, or in a taxpayer's dividend withholding payment account under section MG 5(1)(i) of that Act, or in a taxpayer's branch equivalent tax account under section MF 4(3)(d) of that Act,—
+  - **(c)** Any debit arises to be recorded in a taxpayer's imputation credit account under section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act,—
 
   shares held by the University Grants Committee in any company (whether directly or through any one or more interposed companies) immediately before the vesting effected by section 243(1) of this Act shall, if the shares vest under that section in the Vice-Chancellors Committee, be treated as having been acquired by the Vice-Chancellors Committee at the time when they were acquired by the University Grants Committee.
 
@@ -25,4 +25,7 @@
 - Part 19, comprising sections 239 to 245, was inserted, as from 23 July 1990, by section 41 Education Amendment Act 1990 (1990 No 60).
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Schedule to the Tax Administration Act 1994 for the words Schedule 1 to the Inland Revenue Department Act 1974.
 - Subsection (2)(a) to (c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in all places in which they appear.
+- Section 244(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 244(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 244(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (2)(a) to (c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in all places in which they appear.
