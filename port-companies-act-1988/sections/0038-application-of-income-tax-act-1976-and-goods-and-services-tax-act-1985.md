@@ -22,7 +22,7 @@
 
 - **(4)** For the purposes of this section,—
 
-  - **(a)** The term **port operator** means any local authority (as defined in section OB 1 of the Income Tax Act 2004) which operates a port related commercial undertaking; but does not include a port company or a local authority (as so defined) to the extent that it operates a port related commercial undertaking through a port company; and
+  - **(a)** The term **port operator** means any local authority (as defined in section YA 1 of the Income Tax Act 2007) which operates a port related commercial undertaking; but does not include a port company or a local authority (as so defined) to the extent that it operates a port related commercial undertaking through a port company; and
 
   - **(b)** In relation to a port operator, the definition of the term *port related commercial undertaking* in section 2 of this Act shall apply as if the references in that definition to a Harbour Board were references to the port operator.
 
@@ -32,4 +32,5 @@
 - Subsection (2A) was amended, as from 1 August 1990, by section 62(1) Income Tax Amendment Act (No 2) 1990 (1990 No 63) by inserting the words or after.
 - Subsection (2D)(a) to (c) were substituted, as from 1 August 1990, by section 62(2) Income Tax Amendment Act (No 2) 1990 (1990 No 63). *See* also section 62(3) and (4) of that Act (which amended, as from 1 August 1990, section 14(3) Income Tax Amendment Act 1990 (1990 No 24)).
 - Subsection (4) was inserted, as from 28 March 1990, by section 14 Income Tax Amendment Act 1990 (1990 No 24).
+- Section 38(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 1 of the Income Tax Act 2004 for the words section 2 of the Income Tax Act 1976.
