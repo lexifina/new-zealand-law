@@ -8,5 +8,4 @@ Any provision that is made for the fencing of swimming pools that is in accordan
 
 ## History
 
-- Sections 13A, 13B, and 13C were inserted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Section 13B was substituted, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72). *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
+- Section 13B: substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
