@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Electricity Industry Reform Act 1998.
-It incorporates all the amendments to the Electricity Industry Reform Act 1998 as at 29 February 2008.
+It incorporates all the amendments to the Electricity Industry Reform Act 1998 as at 1 April 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -23,5 +23,7 @@ This eprint has not been officialised.
 For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Securities Markets Amendment Act 2006 (2006 No 47): section 14

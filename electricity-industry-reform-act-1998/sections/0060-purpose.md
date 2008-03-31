@@ -8,8 +8,9 @@ Subject to their express provisions, sections 62 to 67 are intended—
 
 - **(c)** To exempt from liability for stamp duty certain instruments executed to enable or assist a person to comply with Part 2; and
 
-- **(d)** To specify that shares acquired and sold for the purpose of enabling or assisting a person to comply with Part 2 are not acquired for the purpose of resale within the meaning of a specific limb of a section of the Income Tax Act 2004.
+- **(d)** To specify that shares acquired and sold for the purpose of enabling or assisting a person to comply with Part 2 are not acquired for the purpose of resale within the meaning of a specific limb of a section of the Income Tax Act 2007.
 
 ## History
 
+- Section 60(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paragraph (d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
