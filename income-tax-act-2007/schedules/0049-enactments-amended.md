@@ -638,6 +638,9 @@ Section 99(2): specified superannuation contribution withholding tax payable und
 
 Section 144(3)(a): definition of **settlement** in section OB 1 of the Income Tax Act 2004 is replaced by definition of **settlement** in section YA 1 of the Income Tax Act 2007.
 
+Section 153(d):
+Income Tax Act 2004 is replaced by Income Tax Act 2007.
+
 Section 215(4)(a): tax deductions payable and specified superannuation contribution withholding tax payable is replaced by tax deductions or withholdings payable and ESCT payable.
 
 Section 215(4)(b): specified superannuation contribution withholding tax is replaced by ESCT.
@@ -1411,5 +1414,3 @@ Regulation 1(2)(a): after 2004, insert or the Income Tax Act 2007.
 ### Telecommunications (Information Disclosure) Regulation 1999 (SR 1999/383)
 
 Regulation 2, definition of *subvention payment*: section IG 1 of the Income Tax Act 2004 is replaced by sections IA 6 and IC 1 to IC 6 of the Income Tax Act 2007.
-
-> Schedule 49 *KiwiSaver Act 2006* section 153(d): item repealed (with effect from 1 November 2007), on 19 December 2007, by section 137 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
