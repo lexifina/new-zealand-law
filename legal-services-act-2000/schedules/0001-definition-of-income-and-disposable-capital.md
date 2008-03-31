@@ -42,9 +42,11 @@ In this schedule, unless the context otherwise requires,—
 
   - **(d)** excludes any payment payable under a welfare programme approved by the Minister under section 124(1)(d) of the Social Security Act 1964; but
 
-  - **(e)** includes any tax credit or amount received under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976.
+  - **(e)** includes any tax credit or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976.
 
 - **(2)** Subclause (1) is subject to clauses 4 and 5.
+
+> Schedule 1 clause 2(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 ## 3: Meaning of disposable capital
 
