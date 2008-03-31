@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Rates Rebate Act 1973.
-It incorporates all the amendments to the Rates Rebate Act 1973 as at 19 December 2007.
+It incorporates all the amendments to the Rates Rebate Act 1973 as at 1 April 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,3 +25,5 @@ For more information about officialisation, please see "Making online legislatio
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 299
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
