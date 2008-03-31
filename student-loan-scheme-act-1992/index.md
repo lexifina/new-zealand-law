@@ -38,7 +38,7 @@
 
 - [Section 14A: Declaration of world-wide income by certain borrowers](sections/0014a-declaration-of-world-wide-income-by-certain-borrowers.md)
 - [Section 15: Commissioner to assess borrower's repayment obligation](sections/0015-commissioner-to-assess-borrower-s-repayment-obligation.md)
-- [Section 16: Sections of Tax Administration Act 1994 and Income Tax Act 2004 relating to returns and assessments to apply](sections/0016-sections-of-tax-administration-act-1994-and-income-tax-act-2004-relati.md)
+- [Section 16: Sections of Tax Administration Act 1994 and Income Tax Act 2007 relating to returns and assessments to apply](sections/0016-sections-of-tax-administration-act-1994-and-income-tax-act-2007-relati.md)
 
 *Repayment deductions from salary and wages*
 
@@ -51,7 +51,7 @@
 - [Section 22: Commissioner may assess amount of repayment deductions](sections/0022-commissioner-may-assess-amount-of-repayment-deductions.md)
 - [Section 23: Deductions from income-tested benefits](sections/0023-deductions-from-income-tested-benefits.md)
 - [Section 24: Information to show repayment deductions made](sections/0024-information-to-show-repayment-deductions-made.md)
-- [Section 25: PAYE rules of Income Tax Act 2004 to apply to repayment deductions](sections/0025-paye-rules-of-income-tax-act-2004-to-apply-to-repayment-deductions.md)
+- [Section 25: PAYE rules of Income Tax Act 2007 to apply to repayment deductions](sections/0025-paye-rules-of-income-tax-act-2007-to-apply-to-repayment-deductions.md)
 
 *Interim repayments*
 

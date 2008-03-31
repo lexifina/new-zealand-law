@@ -24,9 +24,9 @@
 
 - **(3)** If the Commissioner is satisfied that a periodic payer has become liable for underestimation penalty for a tax year under this section by reason of—
 
-  - **(a)** The enactment of any Act amending the Income Tax Act 2004 or the making of any regulation or Order in Council relating to income tax, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year; or
+  - **(a)** The enactment of any Act amending the Income Tax Act 2007 or the making of any regulation or Order in Council relating to income tax, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year; or
 
-  - **(b)** The Commissioner making public, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year, any ruling in relation to any provision of the Income Tax Act 2004 and that ruling is different from that previously made public by the Commissioner in relation to that provision; or
+  - **(b)** The Commissioner making public, on or after 1 March in that tax year and on or before 20 April in the immediately succeeding tax year, any ruling in relation to any provision of the Income Tax Act 2007 and that ruling is different from that previously made public by the Commissioner in relation to that provision; or
 
   - **(c)** The adoption by the person of an incorrect tax position which is corrected for the tax year,
 
@@ -36,7 +36,7 @@
 
   - **(a)** The 7th day of the month specified in Schedule 13 Part A of the Income Tax Act 1994 as the month for payment of the borrower's terminal tax, unless the month is January; and
 
-  - **(b)** The 15th day of January, when January is the month specified in schedule 13, part A, of the Income Tax Act 2004.
+  - **(b)** The 15th day of January, when January is the month specified in schedule 3, part A of the Income Tax Act 2007.
 
 ## History
 
@@ -50,4 +50,7 @@
 - Subsections (2) and (3) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in both places they appear.
+- Section 44A(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44A(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words schedule 13, part A, of the Income Tax Act 2004 for the words Schedule 13 Part A of the Income Tax Act 1994 wherever they appear.
+- Section 44A(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

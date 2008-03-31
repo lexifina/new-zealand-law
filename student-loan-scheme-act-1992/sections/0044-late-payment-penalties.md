@@ -46,19 +46,13 @@
 
   **Due date** means—
 
-  - **(a)** For a terminal repayment obligation, the date specified in schedule 13 of the Income Tax Act 2004 or any later date specified in the notice of assessment:
+  - **(a)** For a terminal repayment obligation, the date specified in schedule 3 of the Income Tax Act 2007 or any later date specified in the notice of assessment:
 
-  - **(b)** For any instalment of an interim repayment due on or before the third instalment date, the date specified in schedule 13 of the Income Tax Act 2004 as the date for payment of the third instalment:
+  - **(b)** For any instalment of an interim repayment due on or before the third instalment date, the date specified in schedule 3 of the Income Tax Act 2007 as the date for payment of the third instalment:
 
   - **(c)** For any instalment of an interim repayment due after the third instalment date, the date specified in the notice of assessment as the due date:
 
   - **(d)** For an overseas based repayment obligation, the last day of the tax year.
-
-> Due date: paragraphs (a) and (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting schedule 13 of the Income Tax Act 2004 for Schedule 13 to the Income Tax Act 1994 wherever it appears.
-
-> Due date: paragraph (d) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
-
-> Due date: paragraph (d) of this definition was amended, as from 1 April 2007, by section 19(4) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting an overseas based for a non-resident.
 
 ## History
 
@@ -69,3 +63,8 @@
 - Subsection (1)(c) was amended, as from 1 April 2007, by section 19(1) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting an overseas based for a non-resident.
 - Subsection (1)(e) was inserted by section 4 Student Loan Scheme Amendment Act 1997 (1997 No 79) with application as from the 1998-99 income year.
 - Subsection (2)(a) and (b) was amended, as from 1 April 2007, by section 19(2) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting 1.5% for 2%.
+- Section 44(3) *due date* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44(3) *due date* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Due date: paragraphs (a) and (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting schedule 13 of the Income Tax Act 2004 for Schedule 13 to the Income Tax Act 1994 wherever it appears.
+- Due date: paragraph (d) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
+- Due date: paragraph (d) of this definition was amended, as from 1 April 2007, by section 19(4) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting an overseas based for a non-resident.

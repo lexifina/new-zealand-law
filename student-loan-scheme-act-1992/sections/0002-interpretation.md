@@ -8,18 +8,6 @@
 
 > Assessable income: this definition was omitted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 
-  **Base interest rate**—
-
-  - **(a)** Means,—
-
-    - **(i)** In respect of the tax year ending with the 31st day of March 1993, 6 percent:
-
-    - **(ii)** In respect of each subsequent tax year, such rate as is prescribed in respect of that tax year by regulations made under section 87 of this Act in the last 6 months of the immediately preceding tax year; and
-
-  - **(b)** Includes any interest rate specified in a loan contract as the *real interest rate*:
-
-> Base interest rate: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
-
   **Borrower** means any person who has received a student loan and who has not fully repaid that loan
 
   **Challenge**, for the purposes of Part 5 of this Act, has the meaning given to it in section 3(1) of the Tax Administration Act 1994:.
@@ -40,49 +28,21 @@
 
   **Department** means the Inland Revenue Department
 
-  **Employee** means an employee as defined in paragraph (a) of the definition of *employee* in section OB 1 of the Income Tax Act 2004
+  **Employee** means an employee as defined in paragraph (a) of the definition of *employee* in section YA 1 of the Income Tax Act 2007
 
-> Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting paragraph (a) of the definition of *employee* in section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+  **Employer** means an employer as defined in paragraphs (a) and (b) of the definition of *employer* in section YA 1 of the Income Tax Act 2007
 
-> Employee: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+  **extra emolument**, in relation to any person, has the meaning given to extra pay in section YA 1 of the Income Tax Act 2007.
 
-  **Employer** means an employer as defined in paragraphs (a) and (b) of the definition of *employer* in section OB 1 of the Income Tax Act 2004
+  **gross income** has the meaning given to income in section YA 1 of the Income Tax Act 2007.
 
-> Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
-
-> Employer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting paragraphs (a) and (b) of the definition of *employer* in section OB 1 of the Income Tax Act 2004 for paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994.
-
-  **extra emolument**, in relation to any person, has the meaning given to extra pay in section OB 1 of the Income Tax Act 2004.
-
-> Extra emolument: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
-
-> Extra emolument: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-
-  **gross income** has the meaning given to income in section OB 1 of the Income Tax Act 2004.
-
-> Gross income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-
-> Gross income: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-
-  **Income-tested benefit** means an *income-tested benefit* as defined in section OB 1 of the Income Tax Act 2004
-
-> Income-tested benefit: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
-
-> Income-tested benefit: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+  **Income-tested benefit** means an *income-tested benefit* as defined in section YA 1 of the Income Tax Act 2007
 
   **Income year**
 
 > year: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
 
 > Income year: this definition was omitted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-
-  **Interest adjustment rate** means,—
-
-  - **(a)** In respect of the tax year ending with the 31st day of March 1993, 2.2 percent:
-
-  - **(b)** In respect of each subsequent tax year, such rate as is prescribed in respect of that tax year by regulations made under section 87 of this Act in the last 6 months of the immediately preceding tax year:
-
-> Interest adjustment rate: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever it appears.
 
   **Interim repayment** means any repayment required to be made in accordance with sections 26 to 28 of this Act
 
@@ -112,21 +72,13 @@
 
   **Loan year** means a period of 12 months commencing on the 1st day of January and ending with the 31st day of December
 
-  **Net income** means net income as defined in section OB 1 of the Income Tax Act 2004
-
-> Net income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
-
-> Net income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Net income** means net income as defined in section YA 1 of the Income Tax Act 2007
 
   **New Zealand based** has the meaning set out in subsection (2)
 
 > New Zealand based: this definition was inserted, as from 1 April 2007, by section 4(4) Student Loan Scheme Amendment Act 2007 (2007 No 13).
 
-  **Non-resident** means a person who is not resident in New Zealand in terms of section OE 1 of the Income Tax Act 2004
-
-> Non-resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OE 1 of the Income Tax Act 1994 for section 241 of the Income Tax Act 1976.
-
-> Non-resident: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Non-resident** means a person who is not resident in New Zealand in terms of section YD 1 of the Income Tax Act 2007
 
   **overseas based** has the meaning set out in subsection (3)
 
@@ -136,11 +88,7 @@
 
 > Non-resident repayment obligation: this definition was amended, as from 1 April 2007, by section 4(5) Student Loan Scheme Amendment Act 2007 (2007 No 13) by substituting overseas based for non-resident.
 
-  **PAYE intermediary** means a PAYE intermediary as defined in section OB 1 of the Income Tax Act 2004.
-
-> PAYE intermediary: this definition was inserted by section 4(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004
-
-> PAYE intermediary: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+  **PAYE intermediary** means a PAYE intermediary as defined in section YA 1 of the Income Tax Act 2007.
 
   **Penal charge** means a charge imposed under section 86 of this Act
 
@@ -158,11 +106,7 @@
 
   **Periodic payer** means a borrower who is obliged to make interim repayments in accordance with sections 26 to 28 of this Act
 
-  **Primary employment earnings**, in relation to an employee and to any pay period, means *primary employment earnings* as defined in section OB 1 of the Income Tax Act 2004
-
-> Primary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
-
-> Primary employment earnings: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+  **Primary employment earnings**, in relation to an employee and to any pay period, means *primary employment earnings* as defined in section 3(1) of the Tax Administration Act 1994
 
   **repayment code** means the repayment code specified in section 17B
 
@@ -192,25 +136,13 @@
 
 > Repayment threshold: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
 
-  **Resident** means a person who is resident in New Zealand in terms of section OE 1 of the Income Tax Act 2004
-
-> Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OE 1 of the Income Tax Act 1994 for section 241 of the Income Tax Act 1976.
-
-> Resident: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+  **Resident** means a person who is resident in New Zealand in terms of section YD 1 of the Income Tax Act 2007
 
   **Residual repayment obligation** has the meaning given to that term by section 26(2) of this Act
 
-  **Salary or wages**, in relation to any person, means *salary or wages* as defined in section OB 1 of the Income Tax Act 2004, except that, in this Act, it includes extra emoluments
+  **Salary or wages**, in relation to any person, means *salary or wages* as defined in section YA 1 of the Income Tax Act 2007, except that, in this Act, it includes extra emoluments
 
-> Salary or wages: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
-
-> Salary or wages: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
-
-  **Secondary employment earnings**, in relation to an employee and to any pay period, means *secondary employment earnings* as defined in section OB 1 of the Income Tax Act 2004
-
-> secondary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
-
-> secondary employment earnings: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+  **Secondary employment earnings**, in relation to an employee and to any pay period, means *secondary employment earnings* as defined in section 3(1) of the Tax Administration Act 1994
 
   **Student loan**—
 
@@ -224,19 +156,11 @@
 
   **Student loan scheme** means the scheme established by the lender on the 1st day of January 1992 to provide loan assistance to tertiary students; and includes the scheme so established as amended from time to time
 
-  **tax year**, in respect of the income of a person, means a tax year as defined in section OB 1 of the Income Tax Act 2004
-
-> tax year: this definition was inserted, as from 1 April 2005, by section 161 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+  **tax year**, in respect of the income of a person, means a tax year as defined in section YA 1 of the Income Tax Act 2007
 
   **Terminal repayment obligation** has the same meaning as in section 29(2) of this Act
 
-  **total interest rate** means,—
-
-  - **(a)** in respect of any tax year ending on or before 31 March 2006, the sum of the base interest rate and the interest adjustment rate:
-
-  - **(b)** in respect of each tax year ending after 31 March 2006, the rate prescribed in respect of that tax year by regulations made under section 87 in the last 6 months of the immediately preceding tax year.
-
-> total interest rate: this definition was substituted, as from 22 December 2005, by section 3 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+  **total interest rate** means the rate prescribed in respect of a tax year by regulations made under section 87 in the last 6 months of the immediately preceding tax year.
 
 - **(2)** For the purposes of this Act, a borrower is **New Zealand based** for each day on which that borrower is entitled to a full interest write-off under section 38AA.
 
@@ -244,4 +168,48 @@
 
 ## History
 
+- Section 2(1) *base interest rate*: repealed, on 1 April 2008, by section 4(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Base interest rate: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.
+- Section 2(1) *employee*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting paragraph (a) of the definition of *employee* in section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+- Employee: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 2(1) *employer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+- Employer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting paragraphs (a) and (b) of the definition of *employer* in section OB 1 of the Income Tax Act 2004 for paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994.
+- Extra emolument: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 2(1) *extra emolument*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Extra emolument: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
+- Gross income: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Gross income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 2(1) *gross income*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *income-tested benefit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Income-tested benefit: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+- Income-tested benefit: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 2(1) *interest adjustment rate*: repealed, on 1 April 2008, by section 4(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Interest adjustment rate: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever it appears.
+- Net income: this definition was inserted by section 484 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from 1 April 1997.
+- Section 2(1) *net income*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Net income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 2(1) *non-resident*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Non-resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OE 1 of the Income Tax Act 1994 for section 241 of the Income Tax Act 1976.
+- Non-resident: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for the words Income Tax Act 1994.
+- PAYE intermediary: this definition was inserted by section 4(1) Student Loan Scheme Amendment Act 2003 (2003 No 7) with application as from 1 April 2004
+- Section 2(1) *PAYE intermediary*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- PAYE intermediary: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 2(1) *primary employment earnings*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Primary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+- Primary employment earnings: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 2(1) *resident*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Resident: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OE 1 of the Income Tax Act 1994 for section 241 of the Income Tax Act 1976.
+- Resident: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 2(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Salary or wages: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+- Salary or wages: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- Section 2(1) *secondary employment earnings*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- secondary employment earnings: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
+- secondary employment earnings: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- tax year: this definition was inserted, as from 1 April 2005, by section 161 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 2(1) *tax year*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *total interest rate*: substituted, on 1 April 2008, by section 4(7) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- total interest rate: this definition was substituted, as from 22 December 2005, by section 3 Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
 - Subsections (2) and (3) were inserted, as from 1 April 2007, by section 4(8) Student Loan Scheme Amendment Act 2007 (2007 No 13).

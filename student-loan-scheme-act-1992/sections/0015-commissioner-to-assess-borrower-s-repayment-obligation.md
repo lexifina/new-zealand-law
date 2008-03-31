@@ -20,7 +20,7 @@
 
 - **(4)** The Commissioner shall, as soon as practicable after making any such assessment, give notice to the borrower of the amount assessed.
 
-- **(5)** In this section, income statement has the same meaning as in section OB 1 of the Income Tax Act 2004.
+- **(5)** In this section, income statement has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 ## History
 
@@ -34,3 +34,4 @@
 - Subsection (3)(c) was amended, as from 1 April 2007, by section 8(2) Student Loan Scheme Amendment Act 2007 (2007 No 13) by adding ; or.
 - Subsection (3)(d) was inserted, as from 1 April 2007, by section 8(2) Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Subsection (5) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 15(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

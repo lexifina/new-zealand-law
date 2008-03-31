@@ -14,21 +14,9 @@
 
     that shall apply in respect of any tax year or years:
 
-  - **(ab)** specifying a formula or methodology, and other requirements, in accordance with which the following interest rates must be set or reset for the purposes of this Act:
+  - **(ab)** specifying a formula or methodology, and other requirements, in accordance with which the total interest rate must be set or reset for the purposes of this Act:
 
-    - **(i)** the base interest rate; and
-
-    - **(ii)** the interest adjustment rate; and
-
-    - **(iii)** the total interest rate:
-
-  - **(ac)** determining, in accordance with the formula or methodology and requirements specified under paragraph (ab), the following interest rates that are to apply in respect of any tax year:
-
-    - **(i)** the base interest rate; and
-
-    - **(ii)** the interest adjustment rate; and
-
-    - **(iii)** the total interest rate:
+  - **(ac)** determining, in accordance with the formula or methodology and requirements specified under paragraph (ab), the total interest rate that is to apply in respect of any tax year
 
   - **(b)** Amending any amount specified in section 32 of this Act:
 
@@ -52,6 +40,8 @@
 
 - Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year.
 - Subsection (1)(a)(ii) and (iii) was repealed, as from 22 December 2005, by section 16(1) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
+- Section 87(1)(ab): substituted, on 1 April 2008, by section 37(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 87(1)(ac): substituted, on 1 April 2008, by section 37(1) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Subsection (1)(ab) and (ac) was inserted, as from 22 December 2005, by section 16(2) Student Loan Scheme Amendment Act 2005 (2005 No 122). *See* sections 17 and 18 of that Act as to the transitional provisions.
 - Subsection (1)(ba) was inserted by section 12(1) Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) with application as from the income year commencing on 1 April 2000.
 - Subsection (1)(ba) was repealed, as from 1 April 2007, by section 37(2) Student Loan Scheme Amendment Act 2007 (2007 No 13).
