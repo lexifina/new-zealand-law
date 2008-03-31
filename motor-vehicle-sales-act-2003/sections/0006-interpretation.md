@@ -82,11 +82,7 @@
 
   **Fund** means the Motor Vehicle Dealers Fidelity Guarantee Fund established under section 30 of the former Act
 
-  **hire purchase agreement** has the meaning given to it by section OB 1 of the Income Tax Act 2004
-
-> hire purchase agreement: this definition was amended, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2(1) of the Hire Purchase Act 1971. *See* sections 141 to 143 of that Act as to the transitional provisions.
-
-> hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **hire purchase agreement** has the meaning given to it by section YA 1 of the Income Tax Act 2007
 
   **importer** means a person who carries on the business of importing motor vehicles into New Zealand
 
@@ -293,3 +289,9 @@
   - **(f)** under a contract for services with a motor vehicle trader; or
 
   - **(g)** engaged by a motor vehicle trader in any capacity (whether paid or not) that involves any dealings with consumers.
+
+## History
+
+- Section 6(1) *hire purchase agreement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2(1) of the Hire Purchase Act 1971. *See* sections 141 to 143 of that Act as to the transitional provisions.
+- hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
