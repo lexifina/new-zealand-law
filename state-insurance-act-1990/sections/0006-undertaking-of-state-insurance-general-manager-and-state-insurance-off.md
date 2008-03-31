@@ -4,4 +4,4 @@ On a date to be appointed by the Governor-General by Order in Council, the State
 
 ## History
 
-- Pursuant to regulation 3 State Insurance Act (Vesting) Order 1990 (SR 1990/142), as from 28 June 1990, the State Insurance undertaking shall vest in State Insurance Limited.
+- Section 6: 28 June 1990 appointed as the date on which the State Insurance undertaking shall vest in State Insurance Limited, on 25 June 1990, by the State Insurance Act (Vesting) Order 1990 (SR 1990/142).

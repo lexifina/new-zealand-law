@@ -23,9 +23,9 @@
 - [Section 17: Certain provisions of State Sector Act 1988 to apply to company](sections/0017-certain-provisions-of-state-sector-act-1988-to-apply-to-company.md)
 - [Section 18: Contributors to Government Superannuation Fund](sections/0018-contributors-to-government-superannuation-fund.md)
 - [Section 19: Application of State-Owned Enterprises Act 1986](sections/0019-application-of-state-owned-enterprises-act-1986.md)
-- [Section 20](sections/0020.md) *(repealed)*
+- [Section 20: Application of Schedule 14 to Income Tax Act 1976](sections/0020-application-of-schedule-14-to-income-tax-act-1976.md) *(repealed)*
 - [Section 21: Application of Ombudsmen Act 1975](sections/0021-application-of-ombudsmen-act-1975.md)
-- [Section 22](sections/0022.md) *(repealed)*
+- [Section 22: Income Tax Act 1976 amended](sections/0022-income-tax-act-1976-amended.md) *(repealed)*
 - [Section 23: Consequential amendments](sections/0023-consequential-amendments.md)
 - [Section 24: Repeals](sections/0024-repeals.md)
 

@@ -1,11 +1,11 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 24*
+*Made under s 24*
 
-1963, No 38—The State Insurance Act 1963.
-(RS Vol 13, p 611).
+### Public Finance Act 1989 (1989 No 44)
 
-1986, No 65—The State Insurance Amendment Act 1986.
+*Amendment(s) incorporated in the Act(s).*
 
-1989, No 44—The Public Finance Act 1989:
-So much of Schedule 1 as relates to the State Insurance Act 1963.
+### State Insurance Act 1963 (1963 No 38) (RS Vol 13, p 611)
+
+### State Insurance Amendment Act 1986 (1986 No 65)

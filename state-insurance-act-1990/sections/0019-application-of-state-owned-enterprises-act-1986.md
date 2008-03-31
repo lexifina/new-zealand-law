@@ -4,8 +4,12 @@
 
 - **(2)** On a date on which Part 3 of the State-Owned Enterprises Act 1986 ceases to apply to the company—
 
-  - **(a)** The Audit Office shall cease to be the auditor of the company and every subsidiary of the company:
+  - **(a)** the Auditor-General shall cease to be the auditor of the company and every subsidiary of the company:
 
-  - **(b)** Any person or firm holding office as an additional auditor of the company or any subsidiary of the company under section 19(3) of that Act shall cease to hold that office:
+  - **(b)** any person or firm holding office as an additional auditor of the company or any subsidiary of the company under section 19(3) of that Act shall cease to hold that office:
 
-  - **(c)** The directors of the company and of every subsidiary of the company shall appoint an auditor or auditors of the company and of every subsidiary of the company and every such appointment shall be deemed to have been made by the directors to fill a casual vacancy in the office of auditor under section 163(5) of the Companies Act 1955.
+  - **(c)** the directors of the company and of every subsidiary of the company shall appoint an auditor or auditors of the company and of every subsidiary of the company and every such appointment shall be deemed to have been made by the directors to fill a casual vacancy in the office of auditor under section 163(5) of the Companies Act 1955.
+
+## History
+
+- Section 19(2)(a): amended, on 1 July 2001, pursuant to section 52 of the Public Audit Act 2001 (2001 No 10).
