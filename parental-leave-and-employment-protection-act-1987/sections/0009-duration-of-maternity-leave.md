@@ -4,9 +4,9 @@
 
 - **(2)** If a female employee begins her maternity leave—
 
-  - **(a)** On a date specified, pursuant to section 13(1) of this Act, in a certificate; or
+  - **(a)** on a date specified, pursuant to section 13(1) of this Act, in a certificate; or
 
-  - **(b)** On a date appointed, pursuant to section 14 of this Act, by her employer,—
+  - **(b)** on a date appointed, pursuant to section 14 of this Act, by her employer,—
 
   the female employee shall be entitled to take at least 8 weeks of her maternity leave after the expected date of delivery and, if necessary for that purpose, to extend the duration of her maternity leave.
 
@@ -14,9 +14,8 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 December 2004, by section 11(1) Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 4 of that Act for the application of this amendment. *See* section 23 of that Act for the transitional provision relating to the giving of notice.
-- Subsection (1) was substituted, as from 1 December 2005, by section 28(1) Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 26 of that Act for the application of this amendment.
-- Subsection (2)(a) was amended, as from 1 July 2002, by section 10 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) by omitting the words medical practitioner's.
-- Subsection (3) was substituted, as from 1 December 2004, by section 11(2) Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 4 of that Act for the application of this amendment. *See* section 23 of that Act for the transitional provision relating to the giving of notice.
-- Subsection (3) was amended, as from 26 April 2005, by section 8 Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18) by inserting the words or partner after the word spouse.
-- Subsection (3) was amended, as from 1 December 2005, by section 28(2) Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89) by substituting the expression 14 weeks for the words 13 or 14 weeks (as the case may be). *See* section 26 of that Act for the application of this amendment.
+- Section 9(1): substituted, on 1 December 2005, by section 28(1) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 9(2)(a): amended, on 1 July 2002, by section 10 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 9(3): substituted, on 1 December 2004, by section 11(2) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 23 of that Act for the transitional provision relating to the giving of notice.
+- Section 9(3): amended, on 1 December 2005, by section 28(2) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 9(3): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).

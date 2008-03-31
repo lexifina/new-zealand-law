@@ -14,6 +14,6 @@
 
 ## History
 
-- Part 7A (comprising sections 71A to 71ZA) was inserted, as from 1 July 2002, by section 4(2) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Paragraph (a) was amended, as from 1 July 2006, by section 27(1) Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by substituting the expression 6 months for the expression 12 months. *See* section 5 of that Act for the application of this amendment.
-- Subsection (2) was inserted, as from 1 July 2006, by section 27(2) Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+- Section 71F: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71F(1)(a): amended, on 1 July 2006, by section 27(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71F(2): added, on 1 July 2006, by section 27(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

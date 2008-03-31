@@ -14,5 +14,5 @@
 
 ## History
 
-- Sections 2AB and 2AC were inserted, as from 9 November 2004, by section 8 Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 4 of that Act for the application of this amendment. *See* section 23 of that Act for the transitional provision relating to the giving of notice.
-- The heading to section 2AB was amended, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by omitting the expression Interpretation:. *See* section 5 of that Act for the application of this amendment.
+- Section 2AB: inserted, on 9 November 2004, by section 8 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 23 of that Act for the transitional provision relating to the giving of notice.
+- Section 2AB : amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

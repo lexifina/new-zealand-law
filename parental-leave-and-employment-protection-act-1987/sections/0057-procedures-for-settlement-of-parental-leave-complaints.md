@@ -6,9 +6,9 @@
 
 - **(3)** Where any such attempt at settlement has failed, or where the complaint is of such a nature that a direct discussion between the employee and the employee's immediate supervisor would be inappropriate, the employee shall either—
 
-  - **(a)** Notify the branch secretary or secretary or a duly authorised representative of any union to which the employee belongs or could belong; or
+  - **(a)** notify the branch secretary or secretary or a duly authorised representative of any union to which the employee belongs or could belong; or
 
-  - **(b)** Where the employee elects to act on his or her own behalf or to appoint an agent or barrister or solicitor to act on his or her behalf, forthwith take the matter up, or arrange for that agent, barrister, or solicitor, as the case may be, to take up the matter on his or her behalf, with the employer or the representative of the employer.
+  - **(b)** where the employee elects to act on his or her own behalf or to appoint an agent or barrister or solicitor to act on his or her behalf, forthwith take the matter up, or arrange for that agent, barrister, or solicitor, as the case may be, to take up the matter on his or her behalf, with the employer or the representative of the employer.
 
 - **(4)** Where the person notified under subsection (3)(a) of this section considers that there is some substance in the parental leave complaint, that person shall forthwith take the matter up with the employer or the representative of the employer.
 

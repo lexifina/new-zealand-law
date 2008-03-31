@@ -10,5 +10,5 @@
 
 ## History
 
-- Part 7A (comprising sections 71A to 71ZA) was inserted, as from 1 July 2002, by section 4(2) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Subsection (1) was amended, as from 17 May 2006, by section 37 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by inserting the words and section 71M(1A)(a) after the expression section 71M(1)(a). *See* section 5 of that Act for the application of this amendment.
+- Section 71N: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71N(1): amended, on 17 May 2006, by section 37 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

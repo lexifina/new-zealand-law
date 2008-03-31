@@ -8,4 +8,4 @@ The department may not recover any payment or part of a payment under this Part 
 
 ## History
 
-- Part 7A (comprising sections 71A to 71ZA) was inserted, as from 1 July 2002, by section 4(2) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71XY: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

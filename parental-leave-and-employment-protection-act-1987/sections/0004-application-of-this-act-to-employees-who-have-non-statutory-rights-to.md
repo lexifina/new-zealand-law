@@ -24,5 +24,4 @@
 
 ## History
 
-- Section 4 was amended, as from 15 May 1991, by section 3 Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28) by deleting the words award, agreement, or.
-- Section 4 was substituted, as from 1 July 2002, by section 9 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 4: substituted, on 1 July 2002, by section 9 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

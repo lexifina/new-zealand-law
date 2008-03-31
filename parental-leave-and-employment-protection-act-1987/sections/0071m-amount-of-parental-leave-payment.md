@@ -26,12 +26,10 @@
 
 ## History
 
-- Part 7A (comprising sections 71A to 71ZA) was inserted, as from 1 July 2002, by section 4(2) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Subsection (1)(a) was amended, as from 1 July 2006, by section 36(1) Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by substituting the expression ; and for the expression ; or. *See* section 5 of that Act for the application of this amendment.
-- Subsection (1)(b)(i) was amended, as from 1 April 2004, by section 91(2) Holidays Act 2003 (2003 No 129) by substituting the words ordinary weekly pay for the words ordinary pay.
-- Subsection (1)(b)(i) was amended, as from 1 July 2006, by section 36(2) Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by substituting the expression ; and for the expression ; or. *See* section 5 of that Act for the application of this amendment.
-- Subsections (1A) and (1B) were inserted, as from 1 July 2006, by section 36(3) Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
-- Subsection (2) average weekly earnings and ordinary weekly pay: this definition was substituted for the definition of average weekly earnings and ordinary pay, as from 1 April 2004, by section 91(2) Holidays Act 2003 (2003 No 129).
-- average weekly earnings: this definition was substituted, as from 1 December 2004, by section 21 Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 4 of that Act for the application of this amendment. *See* section 23 of that Act for the transitional provision relating to the giving of notice.
-- Subsection (2) ordinary weekly pay: this definition was substituted for the definition of ordinary pay, as from 1 April 2004, by section 91(2) Holidays Act 2003 (2003 No 129).
-- Subsection (2) was repealed, as from 1 July 2006, by section 36(4) Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+- Section 71M: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71M(1)(a): amended, on 1 July 2006, by section 36(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71M(1)(b)(i): amended, on 1 July 2006, by section 36(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71M(1)(b)(i): amended, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129)
+- Section 71M(1A): inserted, on 1 July 2006, by section 36(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71M(1B): inserted, on 1 July 2006, by section 36(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71M(2): repealed, on 1 July 2006, by section 36(4) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

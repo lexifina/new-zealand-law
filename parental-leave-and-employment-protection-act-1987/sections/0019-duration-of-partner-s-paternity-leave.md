@@ -8,6 +8,4 @@ Partner's/paternity leave must be taken in 1 continuous period not exceeding—
 
 ## History
 
-- The heading to section 19 was amended, as from 1 July 2002, by section 21 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) by substituting the words partner's/paternity leave for the words paternity leave.
-- Section 19 was amended, as from 1 July 2002, by section 21 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) by substituting the words partner's/paternity leave for the words paternity leave.
-- Section 19 was substituted, as from 1 December 2004, by section 14 Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 4 of that Act for the application of this amendment. *See* section 23 of that Act for the transitional provision relating to the giving of notice.
+- Section 19: substituted, on 1 December 2004, by section 14 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).

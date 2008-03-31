@@ -10,7 +10,7 @@
 
 ## History
 
-- Part 7A (comprising sections 71A to 71ZA) was inserted, as from 1 July 2002, by section 4(2) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Subsection (1) was amended, as from 26 April 2005, by section 7 Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18) by inserting the words or partners after the word spouses in both places where it appears.
-- Subsection (1)(b) was amended, as from 26 April 2005, by section 8 Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18) by inserting the words or partner after the word spouse.
-- Subsection (1)(b) was amended, as from 1 July 2006, by section 29 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by substituting the words 71CA(1)(b) or the eligible self-employed person for the purpose of section 71CB(1)(b) (as the case may be) for the expression 71D(2)(b). *See* section 5 of that Act for the application of this amendment.
+- Section 71H: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71H(1): amended, on 26 April 2005, by section 7 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 71H(1)(b): amended, on 1 July 2006, by section 29 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71H(1)(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).

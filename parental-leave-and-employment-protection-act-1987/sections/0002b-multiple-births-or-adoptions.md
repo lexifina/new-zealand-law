@@ -12,7 +12,7 @@
 
 ## History
 
-- Sections 2A and 2B were inserted, as from 1 July 2002, by section 8(1) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- The heading to section 2B was amended, as from 1 July 2006, by section 11(1) Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by omitting the expression Interpretation:. *See* section 5 of that Act for the application of this amendment.
-- Subsection (1)(b) was amended, as from 1 July 2006, by section 11(2) Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by inserting the words and self-employed persons after the word employees. *See* section 5 of that Act for the application of this amendment.
-- Subsection (3) was amended, as from 26 April 2005, by section 8 Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18) by inserting the words or partner after the word spouse.
+- Section 2B: inserted, on 1 July 2002, by section 8(1) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 2B heading: amended, on 1 July 2006, by section 11(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2B(1)(b): amended, on 1 July 2006, by section 11(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2B(3): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).

@@ -4,6 +4,5 @@ Partner's/paternity leave may, by agreement between the employee and his or her 
 
 ## History
 
-- The heading to section 22 was amended, as from 1 July 2002, by section 21 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) by substituting the words partner's/paternity leave for the words paternity leave.
-- Section 22 was amended, as from 1 July 2002, by section 21 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) by substituting the words partner's/paternity leave for the words paternity leave.
-- Section 22 was amended, as from 1 July 2002, by section 21 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7) by substituting the words employee and his or her employer for the words male employee and his employer.
+- Section 22 heading: amended, on 1 July 2002, by section 21 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 22: amended, on 1 July 2002, by section 21 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

@@ -9,7 +9,7 @@
 
 ### Part : Interpretation
 
-> This heading was inserted, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: multiple employments generally](sections/0002a-multiple-employments-generally.md)
@@ -20,14 +20,14 @@
 
 ### Part : Application of Act
 
-> This heading was inserted, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Application of this Act to employees who have non-statutory rights to parental leave](sections/0004-application-of-this-act-to-employees-who-have-non-statutory-rights-to.md)
 
 ### Part : Restrictions on parental leave
 
-> This heading was inserted, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 - [Section 5: Restriction on parental leave under this Act where employee or employee's spouse or partner takes parental leave under any other provision](sections/0005-restriction-on-parental-leave-under-this-act-where-employee-or-employe.md)
 - [Section 6: Restriction on taking of parental leave within 6 months of end of previous period of parental leave in respect of another child](sections/0006-restriction-on-taking-of-parental-leave-within-6-months-of-end-of-prev.md)
@@ -48,7 +48,7 @@
 
 ### Part 2: Partner's/paternity leave
 
-> The heading Partner's/paternity leave was substituted for the heading Paternity leave, as from 1 July 2002, by section 21 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: substituted, on 1 July 2002, by section 21 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 - [Section 17: Entitlement of employee to partner's/paternity leave](sections/0017-entitlement-of-employee-to-partner-s-paternity-leave.md)
 - [Section 18: Entitlement of other adoptive parent to partner's/paternity leave](sections/0018-entitlement-of-other-adoptive-parent-to-partner-s-paternity-leave.md)
@@ -107,13 +107,13 @@
 
 ### Part 7: Remedies available to employees
 
-> The heading Role of labour inspectors was inserted, as from 1 July 2002, by section 18 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: inserted, on 1 July 2002, by section 18 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> This heading was amended, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by adding the words in relation to employees. *See* section 5 of that Act for the application of this amendment.
+> Heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
-> This heading was inserted, as from 1 July 2006, by section 20 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+> Heading: inserted, on 1 July 2006, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
-> This heading was inserted, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 - [Section 55: Interim order](sections/0055-interim-order.md)
 - [Section 56: Parental leave complaints](sections/0056-parental-leave-complaints.md)
@@ -151,13 +151,13 @@
 
 ### Part 7A: Payment for parental leave
 
-> Part 7A (comprising sections 71A to 71ZA) was inserted, as from 1 July 2002, by section 4(2) Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Part 7A: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> This heading was inserted, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
-> This heading was amended, as from 26 April 2005, by section 8 Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18) by inserting the words or partner after the word spouse.
+> Heading: amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
 
-> This heading was inserted, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 
 *Preliminary provisions*

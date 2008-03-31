@@ -20,7 +20,7 @@
 
 ## History
 
-- Sections 19A and 19B were inserted, as from 1 December 2004, by section 14 Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 4 of that Act for the application of this amendment. *See* section 23 of that Act for the transitional provision relating to the giving of notice.
-- The heading to section 19A was amended, as from 1 July 2006, by section 46 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by inserting the words for spouses or partners of employees after the word entitlements. *See* section 5 of that Act for the application of this amendment.
-- Subsection (1)(b) was amended, as from 26 April 2005, by section 8 Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18) by inserting the words or partner after the word spouse.
-- Subsection (3) was amended, as from 1 December 2005, by section 29 Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89) by substituting the words 14 weeks for the words 13 weeks. *See* section 26 of that Act for the application of this amendment.
+- Section 19A: inserted, on 1 December 2004, by section 14 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 19A heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 19A(1)(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 19A(3): amended, on 1 December 2005, by section 29 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).

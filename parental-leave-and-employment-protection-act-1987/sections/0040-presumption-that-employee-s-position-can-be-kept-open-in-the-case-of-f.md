@@ -2,11 +2,11 @@
 
 - **(1)** Where an employee takes a continuous period of parental leave—
 
-  - **(a)** That does not exceed 4 weeks (inclusive of any public or statutory holiday falling within the period); and
+  - **(a)** that does not exceed 4 weeks (inclusive of any public or statutory holiday falling within the period); and
 
-  - **(b)** That is the first period of parental leave taken by the employee in respect of the child; and
+  - **(b)** that is the first period of parental leave taken by the employee in respect of the child; and
 
-  - **(c)** Of which the employee's employer has had no less notice than the period of notice required by section 31(3) or section 33 of this Act, as the case may be,—
+  - **(c)** of which the employee's employer has had no less notice than the period of notice required by section 31(3) or section 33 of this Act, as the case may be,—
 
   the employer shall be presumed, in any proceedings under this Act, to be able to keep open for the employee, until the end of that period of parental leave, the employee's position in the employment of the employer unless the employer proves that the employee's position cannot be kept open because of the occurrence of a redundancy situation.
 

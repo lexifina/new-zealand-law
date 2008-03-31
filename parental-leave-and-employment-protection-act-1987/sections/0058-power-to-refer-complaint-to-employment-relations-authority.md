@@ -12,5 +12,4 @@
 
 ## History
 
-- Section 58 was substituted, as from 15 May 1991, by section 7 Parental Leave and Employment Protection Amendment Act 1991 (1991 No 28).
-- Sections 58 and 59 were substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 58: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

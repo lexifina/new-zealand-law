@@ -10,4 +10,4 @@ In this Part, a self-employed person is not to be treated as having returned to 
 
 ## History
 
-- Sections 71CA to 71CD were inserted, as from 1 July 2006, by section 23 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20). *See* section 5 of that Act for the application of this amendment.
+- Section 71CD: inserted, on 1 July 2006, by section 23 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

@@ -14,8 +14,10 @@
 
 ## History
 
-- Section 26 was amended, as from 26 April 2005, by section 8 Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18) by inserting the words or partner after the word spouse wherever it appears.
-- Subsection (1) was amended, as from 1 December 2004, by section 15(1) Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89) by substituting the words subsections (2) and (4) for the expression subsection (2). *See* section 4 of that Act for the application of this amendment. *See* section 23 of that Act for the transitional provision relating to the giving of notice.
-- Subsection (2) was amended, as from 1 July 2006, by section 15 Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20) by omitting the words who is entitled to both maternity leave and extended leave in accordance with this Act,. *See* section 5 of that Act for the application of this amendment.
-- Subsection (4) was substituted, as from 1 July 2002, by section 21 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Subsection (4) was substituted, as from 1 December 2004, by section 15(2) Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 4 of that Act for the application of this amendment. *See* section 23 of that Act for the transitional provision relating to the giving of notice.
+- Section 26(1): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 26(1): amended, on 1 December 2004, by section 15(1) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 23 of that Act for the transitional provision relating to the giving of notice.
+- Section 26(2): amended, on 1 July 2006, by section 15 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 26(2): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 26(3): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 26(4): substituted, on 1 December 2004, by section 15(2) of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 23 of that Act for the transitional provision relating to the giving of notice.
+- Section 26(4): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
