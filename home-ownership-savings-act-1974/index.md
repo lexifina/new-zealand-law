@@ -10,7 +10,7 @@
 
 ### Part 1: Ordinary Home Ownership Accounts
 
-> Part 1 heading was inserted, as from 25 November 1976, by section 3(1) Home Ownership Savings Amendment Act 1976 (1976 No 50).
+> Part 1 heading: inserted, on 25 November 1976, by section 3(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 
 - [Section 3: Eligible savings](sections/0003-eligible-savings.md)
 - [Section 4: Notice of conditions](sections/0004-notice-of-conditions.md)
@@ -21,7 +21,7 @@
 - [Section 8: Preservation of benefits](sections/0008-preservation-of-benefits.md)
 - [Section 9: Disposition of dwelling within 5 years of payment of purchase grant](sections/0009-disposition-of-dwelling-within-5-years-of-payment-of-purchase-grant.md) *(repealed)*
 - [Section 10: Aggregation of benefits](sections/0010-aggregation-of-benefits.md)
-- [Section 11: Joint Accounts](sections/0011-joint-accounts.md)
+- [Section 11: Joint accounts](sections/0011-joint-accounts.md)
 - [Section 11A: New joint Ordinary Accounts not to be opened](sections/0011a-new-joint-ordinary-accounts-not-to-be-opened.md)
 - [Section 12: Transferability](sections/0012-transferability.md)
 - [Section 13: Payment to Corporation](sections/0013-payment-to-corporation.md)
@@ -29,7 +29,7 @@
 
 ### Part 2: Special Home Ownership Accounts
 
-> Part 2 (comprising sections 14A to 14H ) was inserted, as from 25 November 1976, by section 8 Home Ownership Savings Amendment Act 1976 (1976 No 50).
+> Part 2: inserted, on 25 November 1976, by section 8 of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 
 - [Section 14A: Special Home Ownership Accounts](sections/0014a-special-home-ownership-accounts.md)
 - [Section 14B: Existing Ordinary Home Ownership Accounts](sections/0014b-existing-ordinary-home-ownership-accounts.md)
@@ -42,7 +42,7 @@
 
 ### Part 3: General provisions
 
-> Part 3 (comprising sections 14I to 14M ) was inserted, as from 25 November 1976, by section 9(1) Home Ownership Savings Amendment Act 1976 (1976 No 50).
+> Part 3: inserted, on 25 November 1976, by section 9(1) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
 
 - [Section 14I: Available savings](sections/0014i-available-savings.md)
 - [Section 14J: Loans](sections/0014j-loans.md)

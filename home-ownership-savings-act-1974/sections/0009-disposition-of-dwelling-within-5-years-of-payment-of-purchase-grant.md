@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 9 was repealed, as from 25 November 1976, by section 9(2) Home Ownership Savings Amendment Act 1976 (1976 No 50).
+- Section 9: repealed, on 25 November 1976, by section 9(2) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).

@@ -4,4 +4,4 @@ Where the Corporation at any time knows or has reason to believe or suspect that
 
 ## History
 
-- Part 2 (comprising sections 14A to 14H ) was inserted, as from 25 November 1976, by section 8 Home Ownership Savings Amendment Act 1976 (1976 No 50).
+- Section 14H: inserted, on 25 November 1976, by section 8 of the Home Ownership Savings Amendment Act 1976 (1976 No 50).

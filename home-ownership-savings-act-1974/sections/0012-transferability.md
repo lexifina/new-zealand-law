@@ -8,10 +8,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 November 1976, by section 3(2)(b) Home Ownership Savings Amendment Act 1976 (1976 No 50) by substituting the words an Ordinary Home Ownership Account for the words a Home Ownership Account.
-- Subsection (1) was amended by section 12(2)(c) Home Ownership Savings Amendment Act 1976 (1976 No 50) by substituting the words an Ordinary Farm Ownership Account for the words a Farm Ownership Account.
-- Subsection (1) was amended, as from 25 November 1977, by section 29 Fishing Vessel Ownership Savings Act 1977 (1977 No 62) by inserting the words or an Ordinary Fishing Vessel Ownership Account.
-- Subsection (1) was substituted, as from 25 November 1977, by section 10(1) Home Ownership Savings Amendment Act 1981 (1981 No 115).
-- Subsections (2) and (3) were amended, as from 25 November 1976, by section 3(2)(b) Home Ownership Savings Amendment Act 1976 (1976 No 50) by substituting the words an Ordinary Home Ownership Account for the words a Home Ownership Account.
-- Subsection (2) proviso was amended, as from 25 November 1976, by section 3(2)(d) by substituting the words his Ordinary Home Ownership Account for the words His Home Ownership Account.
-- Subsections (2) and (3) were substituted, as from 30 March 1987, by section 2(1) Home Ownership Savings Amendment Act 1987 (1987 No 32).
+- Section 12(1): replaced (with effect on 25 November 1977), on 1 January 1982, by section 10(1) of the Home Ownership Savings Amendment Act 1981 (1981 No 115).
+- Section 12(2): replaced, on 30 March 1987, by section 2(1) of the Home Ownership Savings Amendment Act 1987 (1987 No 32).
+- Section 12(3): replaced, on 30 March 1987, by section 2(1) of the Home Ownership Savings Amendment Act 1987 (1987 No 32).

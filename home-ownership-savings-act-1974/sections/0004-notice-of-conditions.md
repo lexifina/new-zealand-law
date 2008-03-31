@@ -4,5 +4,5 @@ The terms and conditions upon which applications for benefits will be considered
 
 ## History
 
-- Section 4 was amended, as from 25 November 1976, by section 3(2)(a) Home Ownership Savings Amendment Act 1976 (1976 No 50) by inserting the word Ordinary.
-- Section 4 was amended, as from 25 November 1977, by section 29 Fishing Vessel Ownership Savings Act 1977 (1977 No 62) by inserting the words and Ordinary Fishing Vessel Ownership Accounts.
+- Section 4: amended, on 25 November 1977, by section 29 of the Fishing Vessel Ownership Savings Act 1977 (1977 No 62).
+- Section 4: amended, on 25 November 1976, by section 3(2)(a) of the Home Ownership Savings Amendment Act 1976 (1976 No 50).
