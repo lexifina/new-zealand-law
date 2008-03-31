@@ -20,11 +20,11 @@
 
 - **(2)** Where any property which is vested under the proposal in the Board as trustee of the global asset trust or a GAT subsidiary consists of shares or an interest in shares, those shares shall not, by reason of that vesting, be treated as having ceased to be held by or on behalf of the same persons for the purposes of determining whether—
 
-  - **(a)** Any taxpayer satisfies the requirements of section IF 1(1)(a) of the Income Tax Act 2004; or
+  - **(a)** Any taxpayer satisfies the requirements of section IA 5(2) of the Income Tax Act 2007; or
 
-  - **(b)** Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IG 1 of the Income Tax Act 2004; or
+  - **(b)** Any taxpayer is included in a group of companies or a wholly-owned group for the purposes of section IA 6 of the Income Tax Act 2007; or
 
-  - **(c)** Any debit arises to be recorded in a taxpayer's imputation credit account, dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004—
+  - **(c)** Any debit arises to be recorded in a taxpayer's imputation credit account, FDP account, or branch equivalent tax account under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of the Income Tax Act 2007—
 
   and, for the purposes of determining the application of those sections in relation to any subsequent dealings in those shares, the shares (or interest therein) shall be treated as having been acquired by the Board as trustee of the global asset trust or the GAT subsidiary at the time they were acquired by the Board established under the National Provident Fund Act 1950.
 
@@ -44,7 +44,10 @@
 
 - Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164), as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Schedule to the Tax Administration Act 1994 for the words Schedule 1 to the Inland Revenue Department Act 1974.
 - Subsection (2) (that part after paragraph (c)) READS as amended (as from 1/4/91) by section 4 of 1991 No 114.
+- Section 35(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(a) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section IF (1)(a) of the Income Tax Act 1994 for the words section 188(7)(a) of the Income Tax Act 1976.
+- Section 35(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(b) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words wholly-owned group for the purposes of section IG 1 of the Income Tax Act 1994 for the words specified group for the purposes of section 191 of the Income Tax Act 1976.
+- Section 35(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(c) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 1994 for the words section 394E or section 394ZW or section 394ZZP of the Income Tax Act 1976.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in all places in which it appears.
