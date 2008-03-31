@@ -16,7 +16,7 @@
 
   - **(b)** by every earner who has earnings as a self-employed person, on the amount of earnings as a self-employed person derived or deemed to have been derived by the earner, a levy at a rate or rates prescribed by regulations made, on the recommendation of the Minister, under this Act; and
 
-  - **(c)** by every shareholder-employee to whom section OB 2(2) of the Income Tax Act 2004 applies, on the amount of earnings derived or deemed to have been derived by the shareholder-employee, a levy at a rate or rates prescribed by regulations made, on the recommendation of the Minister, under this Act.
+  - **(c)** by every shareholder-employee to whom section RD 3(2) to (4) of the Income Tax Act 2007 applies, on the amount of earnings derived or deemed to have been derived by the shareholder-employee, a levy at a rate or rates prescribed by regulations made, on the recommendation of the Minister, under this Act.
 
 - **(3)** The funding levy must be added to, and is deemed part of, the Residual Claims levy; and—
 
@@ -42,4 +42,5 @@
 - Subsection (9) was inserted, as from 1 April 1999, by section 479(1) Accident Insurance Act 1998 (1998 No 114).
 - Section 59 was substituted, and section 60 was repealed, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
 - Section 59 was substituted, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 59(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
