@@ -18,7 +18,7 @@
 
   and the adverse action shall not be taken until the expiration of those 5 working days.
 
-- **(1B)** Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately suspending payment to an individual of all or part of an interim instalment of a credit of tax under subpart KD of the Income Tax Act 2004 when a discrepancy is identified in information supplied to the Commissioner under section 85G of the Tax Administration Act 1994 if, before or immediately after the decision to suspend, the Commissioner gives a written notice to the individual that—
+- **(1B)** Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately suspending payment to an individual of all or part of an interim instalment of a credit of tax under subparts MA to MF and MZ of the Income Tax Act 2007 when a discrepancy is identified in information supplied to the Commissioner under section 85G of the Tax Administration Act 1994 if, before or immediately after the decision to suspend, the Commissioner gives a written notice to the individual that—
 
   - **(a)** provides details of the discrepancy and the suspension of payment of the credit of tax and any other adverse action which the Commissioner proposes to take; and
 
@@ -79,6 +79,7 @@
 - Subsection (1A) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27), by substituting the words section 280 of the Customs and Excise Act 1996 for the words section 305B of the Customs Act 1966.
 - Subsection (1A) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96), by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
 - Subsection (1B) was inserted, as from 1 April 2005, by section 24(2) Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(1B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 30 June 1993, by section 2 Privacy Amendment Act 1993 (1993 No 59) by inserting the expression or subsection (1A) after the expression subsection (1).
 - Subsection (2) was amended, as from 1 April 2005, by section 24(3) Taxation (Working for Families) Act 2004 (2004 No 52) by inserting the words or subsection (1B) after the expression subsection (1A).
 - Subsection (2A) was inserted, as from 10 April 2006, by section 4(2) Privacy Amendment Act 2006 (2006 No 11).

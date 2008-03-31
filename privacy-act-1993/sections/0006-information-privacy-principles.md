@@ -249,7 +249,7 @@ An agency that holds personal information shall not disclose the information to 
 
 - **(1)** An agency shall not assign a unique identifier to an individual unless the assignment of that identifier is necessary to enable the agency to carry out any one or more of its functions efficiently.
 
-- **(2)** An agency shall not assign to an individual a unique identifier that, to that agency's knowledge, has been assigned to that individual by another agency, unless those 2 agencies are associated persons within the meaning of section OD 7 of the Income Tax Act 2004.
+- **(2)** An agency shall not assign to an individual a unique identifier that, to that agency's knowledge, has been assigned to that individual by another agency, unless those 2 agencies are associated persons within the meaning of subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions).
 
 - **(3)** An agency that assigns unique identifiers to individuals shall take all reasonable steps to ensure that unique identifiers are assigned only to individuals whose identity is clearly established.
 
@@ -257,5 +257,6 @@ An agency that holds personal information shall not disclose the information to 
 
 ## History
 
+- Section 6 principle 12(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subclause (2) was amended, as from 1 April 1995, by section YB 1 of the Income Tax Amendment Act 1994 (1994 No 164) by substituting the words section OD 7 of the Income Tax Act 1994 for the words section 8 of the Income Tax Act 1976.
 - Subclause (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
