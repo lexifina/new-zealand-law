@@ -6,7 +6,7 @@ In this subpart, unless the context otherwise requires,—
 
 - **(a)** those 2 companies amalgamate and continue as 1 company, which may be AgriQuality Limited, Asure New Zealand Limited, or a new company (which must be a State enterprise); or
 
-- **(b)** 1 of those companies becomes a subsidiary of the other company; or
+- **(b)** one of those companies becomes a subsidiary of the other company; or
 
 - **(c)** both of those companies become subsidiaries of another company (which must be a State enterprise)
 
