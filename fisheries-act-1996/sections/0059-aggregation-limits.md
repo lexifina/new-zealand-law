@@ -58,9 +58,9 @@
 
   - **(b)** any person who is a director or employee of any company of which the person is a director or employee:
 
-  - **(c)** any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004:
+  - **(c)** any person who is a relative of the person as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007:
 
-  - **(d)** any person who would be an associated person under the test provided in section OD 7 of the Income Tax Act 2004, except that paragraph (e) of the definition of “market value circumstance” in section OB 1 of that Act does not apply:
+  - **(d)** any person who would be an associated person under the test provided in subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), except that paragraph (e) of the definition of *market value circumstance* in section YA 1 of that Act does not apply:
 
   - **(e)** any beneficiary or trustee of any trust of which the person is a trustee or beneficiary.
 
@@ -94,7 +94,9 @@
 - Subsection (8A) was inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
 - Subsection (9) was repealed, as from 1 October 2001, by section 9(1) Fisheries Amendment Act 2001 (2001 No 65).
 - Subsections (10) and (11) were inserted, as from 1 October 2001, by section 9(2) Fisheries Amendment Act 2001 (2001 No 65).
+- Section 59(10)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (10(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+- Section 59(10)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (10(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words 2004, except that paragraph (e) for the words 1994, except that subparagraph (a)(v).
 - Subsection (10A) was inserted, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78). *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).
 - Subsection (11) was amended, as from 29 November 2004, by section 214 Maori Fisheries Act 2004 (2004 No 78) by substituting the words Te Ohu Kai Moana Trustee Limited for the words the Commission in both places where they appear. *See* clause 3 Maori Fisheries (Appointed Day) Order 2004 (SR 2004/401).

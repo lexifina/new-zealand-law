@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Fisheries Act 1996.
-It incorporates all the amendments to the Fisheries Act 1996 as at 27 March 2008.
+It incorporates all the amendments to the Fisheries Act 1996 as at 1 April 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,6 +25,10 @@ For more information about officialisation, please see "Making online legislatio
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Fisheries Amendment Act 2008
+
+Fisheries (Schedule 6) Order 2008
+
+Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
 Fisheries (Amalgamation of Quota Management Areas) Order 2007
 
