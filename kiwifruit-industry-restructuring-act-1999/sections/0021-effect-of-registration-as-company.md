@@ -4,8 +4,8 @@
 
 - **(2)** The deemed registration of the company does not—
 
-  - **(a)** Create a new legal entity; or
+  - **(a)** create a new legal entity; or
 
-  - **(b)** Prejudice or affect the identity of the body corporate constituted by the company or its continuity as a legal entity.
+  - **(b)** prejudice or affect the identity of the body corporate constituted by the company or its continuity as a legal entity.
 
 - **(3)** The Schedule applies to the conversion of the company.

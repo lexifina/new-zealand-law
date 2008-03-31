@@ -19,7 +19,7 @@
 - [Section 7: Corporate form](sections/0007-corporate-form.md)
 - [Section 8: Application for registration of company](sections/0008-application-for-registration-of-company.md)
 
-*Minister to approve restructuring plan.*
+*Minister to approve restructuring plan*
 
 - [Section 9: Board must give restructuring plan to Minister](sections/0009-board-must-give-restructuring-plan-to-minister.md)
 - [Section 10: Approval of restructuring plan](sections/0010-approval-of-restructuring-plan.md)
