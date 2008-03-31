@@ -82,11 +82,7 @@
 
   **rent period**, in relation to any HNZ housing, means a period in respect of which the tenant is required by the tenancy agreement to pay rent for it
 
-  **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code M specified in section NC 8 of the Income Tax Act 2004
-
-> standard tax: this definition was substituted, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
-
-> standard tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with tax code M specified in section 24B of the Tax Administration Act 1994
 
   **study grant** means a basic grant or independent circumstances grant under regulations under section 303 of the Education Act 1989 (or an allowance, award, bursary, grant, or scholarship that the company considers to have been established under that section in place of a basic grant or independent circumstances grant)
 
@@ -105,3 +101,6 @@
 ## History
 
 - Part 5 (comprising sections 42 to 65) was inserted, as from 9 August 2000, by section 5 Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- standard tax: this definition was substituted, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18).
+- Section 42(1) *standard tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- standard tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
