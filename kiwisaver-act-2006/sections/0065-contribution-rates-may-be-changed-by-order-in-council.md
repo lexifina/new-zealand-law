@@ -6,7 +6,7 @@
 
   - **(b)** provide for additional rates at which employees may contribute under this subpart, instead of at the rates under that section.
 
-- **(2)** The Order in Council must state the date from which the rate or rates is to have effect (which must be the first day of a tax year (as defined in section OB 1 of the Income Tax Act 2004)).
+- **(2)** The Order in Council must state the date from which the rate or rates is to have effect (which must be the first day of a tax year (as defined in section YA 1 of the Income Tax Act 2007)).
 
 - **(3)** The Order in Council must state how it will apply (for example, whether it applies to the persons to whom this subpart already applies).
 
@@ -15,3 +15,7 @@
 - **(5)** Every Order in Council made under this section has the force of law as if it were enacted by this Act.
 
 - **(6)** The validity of any Order in Council made under this section is not affected by reason only of the repeal of an Act of Parliament validating and confirming it.
+
+## History
+
+- Section 65(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

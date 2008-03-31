@@ -14,10 +14,12 @@
 
 - **(3)** The employer must give notice to the Commissioner of the information that the employee gives the employer under subsection (2), if the employer is satisfied that the employee is eligible to opt in under section 33.
 
-- **(4)** That information must be given no later than the time that the employer is next required to deliver an employer monthly schedule to the Commissioner under section NC 15 of the Income Tax Act 2004.
+- **(4)** That information must be given no later than the time that the employer is next required to deliver an employer monthly schedule to the Commissioner under sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994.
 
-- **(5)** For the purposes of sections 34 to 37, a PAYE intermediary (within the meaning of section OB 1 of the Income Tax Act 2004) acting under subpart NBA of that Act is treated as an employer.
+- **(5)** For the purposes of sections 34 to 37, a PAYE intermediary (within the meaning of section YA 1 of the Income Tax Act 2007) acting under sections RP 2 and RP 6 to RP 16 of that Act is treated as an employer.
 
 ## History
 
+- Section 34(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 34(5): substituted, on 1 April 2008, by section 38(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 34(5): added (with effect from 1 July 2007), on 19 December 2007, by section 38(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

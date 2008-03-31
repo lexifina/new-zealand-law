@@ -10,7 +10,7 @@
 
 - **(2)** A failure to operate in accordance with this Act or meet the requirements of this Act referred to in subsection (1)(a) includes a failure to operate in accordance with any terms implied in the trust deed of the scheme, or to meet the requirements of any terms implied in the trust deed of the scheme, that are implied by section 120 or 126 and the KiwiSaver scheme rules.
 
-- **(3)** The Government Actuary may apply to the Court for an order that subsection (2) applies in relation to clause 2 of the KiwiSaver scheme rules and any or all members of a scheme and, if an application is made under this subsection, the Court may exercise any powers that it may exercise under clause 2 of the KiwiSaver scheme rules.
+- **(3)**
 
 - **(4)** If subsection (1) applies, the Government Actuary may do any or all of the following:
 
@@ -21,3 +21,7 @@
   - **(c)** upon giving 28 days' notice to the trustees, cancel the registration of the KiwiSaver scheme and order that it be wound up.
 
 - **(5)** The Government Actuary must not give a direction under subsection (4)(b) if the operation of the scheme in accordance with the direction would be contrary to the provisions of the trust deed.
+
+## History
+
+- Section 169(3): repealed, on 1 April 2008, by section 84 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

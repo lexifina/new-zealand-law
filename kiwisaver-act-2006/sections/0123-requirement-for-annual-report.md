@@ -14,7 +14,9 @@
 
   - **(a)** they have, in respect of each member of the scheme, applied any fee subsidies received in respect of that member in accordance with prescribed requirements; and
 
-  - **(b)** there is a scheme provider agreement between the Commissioner and the provider of the scheme that remains in force.
+  - **(b)** there is a scheme provider agreement between the Commissioner and the provider of the scheme that remains in force; and
+
+  - **(c)** if there has been an increase in a fee referred to in clause 2 of the KiwiSaver scheme rules during the year, the fee as increased is not unreasonable, after having regard to any matters prescribed under section 228(p) and any guidelines published by the Government Actuary under section 127.
 
 - **(5)** The annual report must also specify—
 
@@ -38,6 +40,8 @@
 
 ## History
 
+- Section 123(4)(b): amended, on 1 April 2008, by section 71(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(4)(c): added, on 1 April 2008, by section 71(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 123(5)(a): amended, on 19 December 2007, by section 71(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 123(5)(e): amended, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 123(5)(f): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

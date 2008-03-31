@@ -34,13 +34,33 @@
 
 > Crown contribution: this definition was substituted, as from 1 July 2007, by section 58 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
-  **deduction rate** has the meaning given by section 66
+  **deduction rate** means the rate at which deductions must be made under section 66 or 66A, as the case may be
 
   **default investment product**, in relation to a default KiwiSaver scheme, means the investment product specified as the default investment product of the scheme under an instrument of appointment to which section 177 applies
 
   **default KiwiSaver provider** means a person that is appointed under section 177 as the provider of a default investment product of a default KiwiSaver scheme
 
   **default KiwiSaver scheme** means a scheme specified as the default KiwiSaver scheme under an instrument of appointment to which section 177 applies
+
+  **defined benefit scheme member** means an employee in relation to whom the employer pays, credits, or provides for amounts (**defined benefit contributions**), and—
+
+  - **(a)** the defined benefit contributions are employer's superannuation contributions made to, or amounts credited from within, a registered superannuation scheme (the **contributions scheme**) to fund the agreed benefits for the employee, and—
+
+    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
+
+    - **(ii)** the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
+
+    - **(iii)** the employee—
+
+      - **(A)** is employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+
+      - **(B)** is covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+
+      - **(C)** has had defined benefit contributions paid or credited to the contributions scheme or a prior scheme for the contributions scheme by a previous employer, and those contributions met the requirements of this definition; and
+
+  - **(b)** the defined benefit contributions are made in respect of a retirement benefit for the employee that is calculated by reference to their salary or wages; and
+
+  - **(c)** the employer is required to make the defined benefit contribution by statute, trust deed, or under an employment contract (including a collective agreement)
 
   **defined contribution scheme** means a scheme in which contributions are allocated to members on an individual basis
 
@@ -52,9 +72,21 @@
 
   - **(a)** in relation to a person (*person A*) who is not a private domestic worker, the person (*person B*) who pays, or is liable to pay, salary or wages to person A:
 
-  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section NC 16 of the Income Tax Act 2004, the private domestic worker, not person B:
+  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B:
 
-  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section NC 16 of the Income Tax Act 2004, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
+  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
+
+  **employer contribution**—
+
+  - **(a)** means an employer's superannuation contribution made by an employer for an employee's KiwiSaver scheme or complying superannuation fund; and
+
+  - **(b)** includes a compulsory employer contribution under subpart 3A of Part 3; and
+
+  - **(c)** does not include—
+
+    - **(i)** an amount that does not count as a contribution under section 68(2); and
+
+    - **(ii)** for the purposes of section 99, a compulsory employer contribution to the extent provided by that section
 
   **employer contributor**, in relation to a KiwiSaver scheme, means an employer who—
 
@@ -62,11 +94,15 @@
 
   - **(b)** pays any of the administration costs or costs in relation to benefits to be provided under the scheme in respect of the employees of the employer who are members of the scheme
 
-  **employer monthly schedule** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **employer monthly schedule** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **employer's chosen KiwiSaver scheme** means a KiwiSaver scheme chosen by an employer under section 47 to be the scheme of which the employer's employees will become members if the employees do not choose their own KiwiSaver schemes
 
-  **employment** means employment (including the activities referred to in paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004) in respect of which salary or wages is payable
+  **employer's superannuation contribution** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **employment** means employment (including the activities referred to in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007) for which salary or wages is payable
+
+  **ESCT rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **exempt employer** means an employer who has been approved under section 30 as an exempt employer
 
@@ -124,7 +160,7 @@
 
   **KiwiSaver deduction notice** means a notice given by an employee to his or her employer under section 22 or 34 that requires deductions of contributions to be made from his or her salary or wages
 
-  **KiwiSaver scheme** means a scheme that is registered in the KiwiSaver schemes register but does not include a scheme that is provisionally registered under section 137
+  **KiwiSaver scheme** means a scheme that is registered in the KiwiSaver schemes register but does not include a scheme that is provisionally registered under section 137 or a scheme that is included in the register only under section 161
 
   **KiwiSaver scheme rules** means the provisions implied in the trust deed of a KiwiSaver scheme under section 126 and Schedule 1
 
@@ -174,11 +210,11 @@
 
   **participation agreement** means an agreement or any instrument in writing related to an arrangement between an employer and a provider of a scheme that determines some of the conditions on which the employer's employees may be members of the scheme as amended from time to time
 
-  **pay period** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **pay period** has the same meaning as in section YA 1 of the Income Tax Act 2007)
 
-  **PAYE period** has the same meaning as in section NC 15(8) of the Income Tax Act 2004
+  **PAYE period** has the same meaning as in paragraph (a) of the definition of payment period in section MK 10 of the Income Tax Act 2007
 
-  **PAYE rules** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **PAYE rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **permitted withdrawal** means a withdrawal that is permitted under the KiwiSaver scheme rules
 
@@ -186,7 +222,7 @@
 
   **personal representative**, in relation to a deceased person, means a person to whom probate of the will of the deceased person, letters of administration of the estate of the deceased person, or any other similar grant, has been granted, whether in New Zealand or anywhere else
 
-  **private domestic worker** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **private domestic worker** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **promoter** has the same meaning as in the Securities Act 1978
 
@@ -198,21 +234,33 @@
 
   **related company** has the same meaning as in the Companies Act 1993
 
-  **remittance certificate** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **remittance certificate** means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007
 
-  **salary or wages**, in relation to any person, means salary or wages as defined in paragraphs (a) to (c) of the definition of *salary or wages* in section OB 1 of the Income Tax Act 2004 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
+  **salary or wages**, in relation to any person, means salary or wages as defined in section RD 5(1)(a) to (c) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
   - **(a)** it excludes—
 
-    - **(i)** salary or wages described in subparagraphs (iv), (v), (ix), or (xi) of paragraph (b) of that definition in that Act; and
+    - **(i)** salary or wages described in sections RD 5(4), (6)(b), and (6)(c) and RD 68 of the Income Tax Act 2007; and
 
-    - **(ii)** payments that are income under section CF (1)(b) to (e), (g), or (h) of that Act:
+    - **(ii)** payments that are income under section CF (1)(b) to (e), (g), or (h) of that Act; and
 
-  - **(b)** it includes extra pay (as defined in section OB 1 of the Income Tax Act 2004)
+    - **(iii)** expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
 
-  **SSCWT rules** has the same meaning as in section OB 1 of the Income Tax Act 2004
+    - **(iv)** for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee's gross base salary or wages by the relevant complying superannuation fund; and
 
-  **tax file number** has the same meaning as in section OB 1 of the Income Tax Act 2004
+    - **(v)** for the purposes of subpart 3A of Part 3 of this Act,—
+
+      - **(A)** salary or wages described in section RD 5(1)(b)(iii) and (7) of the Income Tax Act 2007; and
+
+      - **(B)** payments of weekly compensation, as defined in the Injury Prevention, Rehabilitation, and Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of *salary or wages*:
+
+  - **(b)** it includes extra pay (as defined in section YA 1 of the Income Tax Act 2007), unless—
+
+    - **(i)** otherwise excluded under paragraph (a) of this definition; or
+
+    - **(ii)** the amount is a *redundancy payment* (as defined in section YA 1 of the Income Tax Act 2007)
+
+  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **trust deed** includes—
 
@@ -234,7 +282,7 @@
 
   **umbrella trust**, in relation to a KiwiSaver scheme, or a registered superannuation scheme, means an umbrella trust of the type referred to in section 148.
 
-- **(2)** References in this Act to a **period after the Commissioner receives the first contribution** in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received by the Commissioner, or treated as received under section 69(2) (unremitted deductions) or under section 71 (unexplained remittances), in respect of the person.
+- **(2)** References in a provision to a period **after the Commissioner receives the first contribution** in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received, or treated as received, by the Commissioner for the person in the current context of the provision, ignoring any earlier contribution received in a prior context (for example, a prior automatic enrolment and opt out of the person).
 
 - **(3)** References in this Act to **3 months** are references to a period of 92 days.
 
@@ -242,11 +290,35 @@
 
 ## History
 
+- Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer contribution*: inserted, on 1 April 2008, by section 27(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer monthly schedule*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *employer's superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employment*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *ESCT rules*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *independent trustee* paragraph (a)(i): amended, on 19 December 2007, by section 27(8)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (a)(ii): substituted, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (a)(iii): repealed, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *PAYE period*: substituted, on 1 April 2008, by section 27(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *PAYE period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *private domestic worker*: inserted (with effect from 1 July 2007), on 19 December 2007, by section 27(11) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *remittance certificate*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (a): substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(13)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *salary or wages* paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *salary or wages* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(2): substituted, on 1 April 2008, by section 27(14) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

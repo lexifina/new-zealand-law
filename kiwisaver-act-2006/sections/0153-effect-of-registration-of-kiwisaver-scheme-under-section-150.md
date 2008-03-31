@@ -12,8 +12,9 @@ On the registration of a KiwiSaver scheme under section 150 taking effect,—
 
 - **(c)** no assets or liabilities are removed from the registered superannuation scheme by reason only that the KiwiSaver scheme has been registered:
 
-- **(d)** the umbrella trust, the registered superannuation scheme, and the KiwiSaver scheme must be treated as the same person for the purposes of provisions of the Income Tax Act 2004 and the Tax Administration Act 1994, other than those related to portfolio investment entities.
+- **(d)** the umbrella trust, the registered superannuation scheme, and the KiwiSaver scheme must be treated as the same person for the purposes of provisions of the Income Tax Act 2004, the Income Tax Act 2007, and the Tax Administration Act 1994, other than those related to portfolio investment entities.
 
 ## History
 
+- Section 153(d): amended, on 1 April 2008, by section 78(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 153(d): amended (with effect from 1 October 2007), on 19 December 2007, by section 78(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

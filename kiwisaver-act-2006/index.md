@@ -145,7 +145,8 @@
 
 - [Section 64: Contribution rate](sections/0064-contribution-rate.md)
 - [Section 65: Contribution rates may be changed by Order in Council](sections/0065-contribution-rates-may-be-changed-by-order-in-council.md)
-- [Section 66: Obligation to make deductions](sections/0066-obligation-to-make-deductions.md)
+- [Section 66: Obligation to make deductions: general rule](sections/0066-obligation-to-make-deductions-general-rule.md)
+- [Section 66A: Obligation to make deductions: transitional rule](sections/0066a-obligation-to-make-deductions-transitional-rule.md)
 - [Section 67: PAYE rules apply to deductions](sections/0067-paye-rules-apply-to-deductions.md)
 - [Section 68: Money paid for things other than retirement benefits does not count as contribution under this Act](sections/0068-money-paid-for-things-other-than-retirement-benefits-does-not-count-as.md)
 - [Section 69: Unremitted deductions made by employers](sections/0069-unremitted-deductions-made-by-employers.md)
@@ -173,7 +174,7 @@
 *Interest on contributions*
 
 - [Section 84: Interest on money in holding account](sections/0084-interest-on-money-in-holding-account.md)
-- [Section 85: Deductions treated as received on 15th of month for interest purposes](sections/0085-deductions-treated-as-received-on-15th-of-month-for-interest-purposes.md)
+- [Section 85: Time when contributions treated as received for interest purposes](sections/0085-time-when-contributions-treated-as-received-for-interest-purposes.md)
 - [Section 86: Interest rate](sections/0086-interest-rate.md)
 - [Section 87: Amount of interest payable](sections/0087-amount-of-interest-payable.md)
 - [Section 88: How and when interest is paid on on-payments](sections/0088-how-and-when-interest-is-paid-on-on-payments.md)
@@ -185,15 +186,34 @@
 
 - [Section 92: Application of this subpart](sections/0092-application-of-this-subpart.md)
 - [Section 92A: How subpart applies to private domestic workers](sections/0092a-how-subpart-applies-to-private-domestic-workers.md)
-- [Section 93: Contributions from employer may only be paid via Commissioner](sections/0093-contributions-from-employer-may-only-be-paid-via-commissioner.md)
+- [Section 93: Employer contributions paid via Commissioner](sections/0093-employer-contributions-paid-via-commissioner.md)
 - [Section 94: Employer must give notice that employer contributions to be paid via Commissioner](sections/0094-employer-must-give-notice-that-employer-contributions-to-be-paid-via-c.md) *(repealed)*
 - [Section 95: Contributions from persons other than employers may be paid via Commissioner](sections/0095-contributions-from-persons-other-than-employers-may-be-paid-via-commis.md)
 - [Section 96: What Commissioner must do with contributions received under this subpart](sections/0096-what-commissioner-must-do-with-contributions-received-under-this-subpa.md)
 - [Section 97: Commissioner must give notice if employer contributions not remitted](sections/0097-commissioner-must-give-notice-if-employer-contributions-not-remitted.md)
 - [Section 98: Short payments by employers if not enough money remitted to Commissioner to cover all of employees' deductions and employer contributions](sections/0098-short-payments-by-employers-if-not-enough-money-remitted-to-commission.md)
+- [Section 98A: Quantifying short payments for the purposes of Income Tax Act 2007 and Tax Administration Act 1994](sections/0098a-quantifying-short-payments-for-the-purposes-of-income-tax-act-2007-and.md)
 - [Section 99: Short payments if not enough employer contribution remitted to cover all employees](sections/0099-short-payments-if-not-enough-employer-contribution-remitted-to-cover-a.md)
 - [Section 100: Refunds of employer contribution by Commissioner if employee opts out](sections/0100-refunds-of-employer-contribution-by-commissioner-if-employee-opts-out.md)
 - [Section 101: Refunds of employer contribution by provider](sections/0101-refunds-of-employer-contribution-by-provider.md)
+
+#### Subpart 3A: Compulsory employer contributions to KiwiSaver schemes and complying superannuation funds
+
+> Subpart 3A: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+> Heading: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+
+- [Section 101A: General](sections/0101a-general.md)
+- [Section 101B: Compulsory contributions must be paid on top of gross salary or wages except to extent that parties otherwise agree after 13 December 2007](sections/0101b-compulsory-contributions-must-be-paid-on-top-of-gross-salary-or-wages.md)
+- [Section 101C: Employee's requirements](sections/0101c-employee-s-requirements.md)
+- [Section 101D: Compulsory employer contribution amount: general rule](sections/0101d-compulsory-employer-contribution-amount-general-rule.md)
+- [Section 101E: Payment: allocation between schemes and funds](sections/0101e-payment-allocation-between-schemes-and-funds.md)
+- [Section 101F: Payment rules: employers](sections/0101f-payment-rules-employers.md)
+- [Section 101G: Rules: providers](sections/0101g-rules-providers.md)
+
+*Complying superannuation funds*
+
+- [Section 101H: Failure to pay: provider notice](sections/0101h-failure-to-pay-provider-notice.md)
 
 #### Subpart 4: Contributions holiday
 
@@ -231,6 +251,7 @@
 
 - [Section 116: Schemes eligible to be KiwiSaver scheme](sections/0116-schemes-eligible-to-be-kiwisaver-scheme.md)
 - [Section 117: Additional duty of independent trustees](sections/0117-additional-duty-of-independent-trustees.md)
+- [Section 117A: Restrictions on transactions](sections/0117a-restrictions-on-transactions.md)
 
 *Application of Superannuation Schemes Act 1989 to KiwiSaver scheme*
 
@@ -251,6 +272,8 @@
 - [Section 128: Participation agreements executed before registration](sections/0128-participation-agreements-executed-before-registration.md)
 - [Section 128A: Terms relating to members' tax credits implied into trust deed](sections/0128a-terms-relating-to-members-tax-credits-implied-into-trust-deed.md)
 - [Section 128B: Terms relating to back-dated validation implied into trust deed](sections/0128b-terms-relating-to-back-dated-validation-implied-into-trust-deed.md)
+- [Section 128C: Terms relating to lump sum payments by complying superannuation funds](sections/0128c-terms-relating-to-lump-sum-payments-by-complying-superannuation-funds.md)
+- [Section 128D: Terms relating to compulsory employer contributions implied into trust deed](sections/0128d-terms-relating-to-compulsory-employer-contributions-implied-into-trust.md)
 
 *Amending trust deed in relation to KiwiSaver scheme*
 
@@ -345,6 +368,8 @@
 - [Section 187: Power of Government Actuary to delegate](sections/0187-power-of-government-actuary-to-delegate.md)
 - [Section 188: Government Actuary may carry out investigation as to whether KiwiSaver scheme is operating in accordance with Act](sections/0188-government-actuary-may-carry-out-investigation-as-to-whether-kiwisaver.md)
 - [Section 189: Power of Government Actuary to require information](sections/0189-power-of-government-actuary-to-require-information.md)
+- [Section 189B: Duty to give notice to Government Actuary about fee increases](sections/0189b-duty-to-give-notice-to-government-actuary-about-fee-increases.md)
+- [Section 189C: Powers of High Court in relation to unreasonable fees](sections/0189c-powers-of-high-court-in-relation-to-unreasonable-fees.md)
 - [Section 190: Secrecy](sections/0190-secrecy.md)
 - [Section 191: Duty of certain persons to disclose information to Government Actuary](sections/0191-duty-of-certain-persons-to-disclose-information-to-government-actuary.md)
 - [Section 192: Protection of administration managers, investment managers, and auditors](sections/0192-protection-of-administration-managers-investment-managers-and-auditors.md)
@@ -364,6 +389,7 @@
 ### Part 5: General provisions
 
 - [Section 205: No Crown guarantee of KiwiSaver schemes or products](sections/0205-no-crown-guarantee-of-kiwisaver-schemes-or-products.md)
+- [Section 205A: Investment statements must contain responsible investment statement](sections/0205a-investment-statements-must-contain-responsible-investment-statement.md)
 - [Section 206: Factual description of, or transmission of information about, KiwiSaver scheme not investment advice](sections/0206-factual-description-of-or-transmission-of-information-about-kiwisaver.md)
 - [Section 207: Unique identifiers](sections/0207-unique-identifiers.md)
 - [Section 208: Information held by Commissioner in respect of person who has opted out or who should not have been allocated to overall KiwiSaver scheme](sections/0208-information-held-by-commissioner-in-respect-of-person-who-has-opted-ou.md)
@@ -383,7 +409,7 @@
 
 - [Section 214: Application of sections 215 and 216](sections/0214-application-of-sections-215-and-216.md)
 - [Section 215: Penalty for employer to fail to provide information](sections/0215-penalty-for-employer-to-fail-to-provide-information.md)
-- [Section 216: Penalty for employer to fail to make deductions or to incorrectly make deductions](sections/0216-penalty-for-employer-to-fail-to-make-deductions-or-to-incorrectly-make.md)
+- [Section 216: Penalty for employer to fail or incorrectly make deductions, or to short pay compulsory employer contributions](sections/0216-penalty-for-employer-to-fail-or-incorrectly-make-deductions-or-to-shor.md)
 
 *Giving of notices*
 
@@ -415,3 +441,4 @@
 - [Schedule 1: KiwiSaver scheme rules](schedules/0001-kiwisaver-scheme-rules.md)
 - [Schedule 2: Matters to be specified in application for registration or registration proposal](schedules/0002-matters-to-be-specified-in-application-for-registration-or-registratio.md)
 - [Schedule 3: Amendments to other Acts](schedules/0003-amendments-to-other-acts.md)
+- [Schedule 4: Transitional rates for employers and employees](schedules/0004-transitional-rates-for-employers-and-employees.md)

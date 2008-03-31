@@ -2,7 +2,7 @@
 
 - **(1)** This Act applies to an employee or other natural person only if, at the time when the person becomes subject to the automatic enrolment rules or opts in, the person—
 
-  - **(a)** is, or normally is, personally present in New Zealand, or is an employee of the State services (within the meaning of the State Sector Act 1988) who is—
+  - **(a)** is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the State Sector Act 1988) who is—
 
     - **(i)** serving outside New Zealand; and
 
@@ -14,13 +14,20 @@
 
 - **(2)** This Act applies to an employer only if—
 
-  - **(a)** the employer is a New Zealand resident (within the meaning of sections OE 1 and OE 2 of the Income Tax Act 2004); or
+  - **(a)** the employer is a New Zealand resident (within the meaning of sections YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007); or
 
-  - **(b)** the employer carries on business from a fixed establishment in New Zealand (within the meaning of section OB 1 of the Income Tax Act 2004).
+  - **(b)** the employer carries on a business from a fixed establishment in New Zealand (within the meaning of section YA 1 of the Income Tax Act 2007); or
+
+  - **(c)** the employer does not meet the requirements in subsections (a) and (b), and the employer chooses to apply this Act.
 
 - **(3)** This Act applies to an employer only in respect of the employer's employees who are referred to in subsection (1).
 
 ## History
 
+- Section 6(1)(a): amended, on 1 April 2008, by section 29(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Subsection (1)(a) was amended, as from 21 May 2007, by section 59 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting who is— for who is serving outside New Zealand; and.
 - Subsection (1)(a)(i) to (iii) were inserted, as from 21 May 2007, by section 59 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) .
+- Section 6(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(2)(b): amended, on 1 April 2008, by section 29(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 6(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(2)(c): added, on 1 April 2008, by section 29(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

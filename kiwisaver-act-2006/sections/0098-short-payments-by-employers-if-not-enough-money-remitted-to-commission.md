@@ -6,14 +6,23 @@
 
   - **(b)** the total amount received by the Commissioner for that PAYE period by way of total deductions and employer contribution in respect of all of the employer's employees is less than the amounts shown on either or both of the remittance certificate or employer monthly schedule in respect of those matters.
 
-- **(2)** The amount of employer contribution (gross of any specified superannuation contribution withholding tax payable under the SSCWT rules) that is treated as received by the Commissioner for the purpose of this subpart is so much of the payment that is actually received by the Commissioner that exceeds the amounts shown on the remittance certificate and employer monthly schedule in respect of total deductions.
+- **(2)** The amount of employer contribution (gross of any ESCT payable under the ESCT rules) that is treated as received by the Commissioner for the purpose of this subpart is so much of the payment that is actually received by the Commissioner that exceeds the amounts shown on the remittance certificate and employer monthly schedule in respect of total deductions.
 
 - **(3)** In this section, **total deductions** means the total of the following:
 
-  - **(a)** the total amount of combined tax and earner premium deductions (within the meaning of the Income Tax Act 2004); and
+  - **(a)** the total amount of combined tax and earner-related payments (within the meaning of the Income Tax Act 2007); and
 
   - **(b)** the total child support deductions; and
 
   - **(c)** the total student loan deductions; and
 
-  - **(d)** the total contributions deducted under subpart 1.
+  - **(d)** the total contributions deducted under subpart 1; and
+
+  - **(e)** employer contributions that are not compulsory employer contributions.
+
+## History
+
+- Section 98(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(3)(d): amended, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98(3)(e): added, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

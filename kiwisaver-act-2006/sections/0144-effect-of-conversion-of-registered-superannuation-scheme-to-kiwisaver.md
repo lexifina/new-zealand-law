@@ -22,6 +22,10 @@
 
 - **(3)** Amendments to, and terms implied into, a trust deed that relate to registration of a KiwiSaver scheme under section 141 do not give rise to—
 
-  - **(a)** a settlement under the definition of *settlement* in section OB 1 of the Income Tax Act 2004:
+  - **(a)** a settlement under the definition of *settlement* in section YA 1 of the Income Tax Act 2007:
 
   - **(b)** a disposition of property under the definition of *disposition of property* in section 2 of the Estate and Gift Duties Act 1968.
+
+## History
+
+- Section 144(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

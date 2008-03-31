@@ -22,7 +22,7 @@
 
     - **(ii)** the trust deed of the scheme provides for the minimum amount required by section 25(1)(d) to vest completely in the employee no later than the time when the employee begins his or her sixth year as a member of the scheme; and
 
-  - **(d)** any amount contributed to the scheme by an employer in respect of an employee must be calculated, for the purposes of the minimum amount required by section 25(1)(d), before any specified superannuation contribution withholding tax payable under the SSCWT rules is deducted.
+  - **(d)** any amount contributed to the scheme by an employer in respect of an employee must be calculated, for the purposes of the minimum amount required by section 25(1)(d), before any ESCT payable under the ESCT rules is deducted.
 
 - **(2)** Subsection (1)(b) does not limit subsection (1)(c) or (d).
 
@@ -43,3 +43,7 @@
 > 3%
 >
 > 4%
+
+## History
+
+- Section 26(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
