@@ -12,7 +12,7 @@
 
 - **(2)** If the assets and liabilities of an existing company vest in the Corporation under section 53,—
 
-  - **(a)** sections FE 6(5)(a)(v) and (vi) and FE 7(1)(a)(iv) and (v) of the Income Tax Act 2004 must be treated as having been satisfied; and
+  - **(a)** section FO 12(1)(b) and (d) of the Income Tax Act 2007 must be treated as having been satisfied; and
 
   - **(b)** for the purposes of section FE 10 of that Act, the company must be treated as having been solvent immediately before the vesting day.
 
@@ -25,4 +25,5 @@
 ## History
 
 - Part 6 (comprising sections 51 to 60) and Part 7 (comprising sections 61 to 69) were inserted, as from 1 July 2001, by section 22 Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 56(2)(a): amended, on 1 April 2008, pursuant to section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) sections FE 6(5)(a)(v) and (vi) and FE 7(1)(a)(iv) and (v) of the Income Tax Act 2004 for the words subparagraphs (v) and (vi) of section FE 6(5)(a) and subparagraphs (iv) and (v) of section FE 7(1)(a) of the Income Tax Act 1994Income Tax Act 2004 for the words Income Tax Act 1994.
