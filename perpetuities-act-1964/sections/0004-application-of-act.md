@@ -2,9 +2,9 @@
 
 - **(1)** Except where otherwise expressly provided in this Act, every provision of this Act,—
 
-  - **(a)** In so far as it applies to wills, shall apply only to the wills of testators who die after the commencement of this Act; and
+  - **(a)** in so far as it applies to wills, shall apply only to the wills of testators who die after the commencement of this Act; and
 
-  - **(b)** In so far as it applies to instruments other than wills, shall apply only to instruments executed after the commencement of this Act.
+  - **(b)** in so far as it applies to instruments other than wills, shall apply only to instruments executed after the commencement of this Act.
 
 - **(2)** Where a provision of this Act so applies to a will or other instrument that exercises a power of appointment, that provision shall apply in relation to that exercise, whether or not it applies to the will or other instrument creating the power.
 

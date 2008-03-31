@@ -6,28 +6,28 @@
 
 - **(3)** Where, apart from the said provisions, a disposition consisting of the conferring of any power, option, or other right would be invalid as infringing the rule against perpetuities, the disposition shall be treated as regards any exercise of the right within the perpetuity period as if it were not so invalid and, subject to the said provisions, shall be treated as invalid as infringing the rule against perpetuities only if and so far as the right is not fully exercised within that period.
 
-- **(4)** Where any of the foregoing provisions of this section applies to a disposition and the duration of the perpetuity period is not determined by virtue of section 6 of this Act, it shall be determined as follows:
+- **(4)** Where any of the foregoing provisions of this section applies to a disposition and the duration of the perpetuity period is not determined by virtue of section 6, it shall be determined as follows:
 
-  - **(a)** Where any persons falling within subsection (5) of this section are individuals in being and ascertainable at the commencement of the perpetuity period, the perpetuity period shall be the period expiring 21 years after the death of the survivor of them, and no regard shall be had to any other lives, but so that the lives of any description of persons falling within paragraph (b) or paragraph (c) of that subsection shall be disregarded if the number of persons of that description is such as to render it impracticable to ascertain the date of death of the survivor:
+  - **(a)** where any persons falling within subsection (5) are individuals in being and ascertainable at the commencement of the perpetuity period, the perpetuity period shall be the period expiring 21 years after the death of the survivor of them, and no regard shall be had to any other lives, but so that the lives of any description of persons falling within paragraph (b) or paragraph (c) of that subsection shall be disregarded if the number of persons of that description is such as to render it impracticable to ascertain the date of death of the survivor:
 
-  - **(b)** When there are no lives under paragraph (a) of this subsection, the period shall be 21 years.
+  - **(b)** when there are no lives under paragraph (a), the period shall be 21 years.
 
 - **(5)** The said persons shall be as follows:
 
-  - **(a)** The person by whom the disposition was made:
+  - **(a)** the person by whom the disposition was made:
 
-  - **(b)** A person to whom or in whose favour the disposition was made, that is to say—
+  - **(b)** a person to whom or in whose favour the disposition was made, that is to say—
 
-    - **(i)** In the case of a disposition to a class of persons, any member or potential member of the class:
+    - **(i)** in the case of a disposition to a class of persons, any member or potential member of the class:
 
-    - **(ii)** In the case of an individual disposition to a person taking only on certain conditions being satisfied, any person as to whom only one or some of the conditions are satisfied and the remainder may in time be satisfied:
+    - **(ii)** in the case of an individual disposition to a person taking only on certain conditions being satisfied, any person as to whom only one or some of the conditions are satisfied and the remainder may in time be satisfied:
 
-    - **(iii)** In the case of a disposition conferring a special power of appointment exercisable in favour of members of a class, any member or potential member of the class:
+    - **(iii)** in the case of a disposition conferring a special power of appointment exercisable in favour of members of a class, any member or potential member of the class:
 
-    - **(iv)** In the case of a disposition conferring a special power of appointment exercisable in favour of one person only, that person or, where the object of the power is ascertainable only on certain conditions being satisfied, any person as to whom only one or some of the conditions are satisfied and the remainder may in time be satisfied:
+    - **(iv)** in the case of a disposition conferring a special power of appointment exercisable in favour of 1 person only, that person or, where the object of the power is ascertainable only on certain conditions being satisfied, any person as to whom only one or some of the conditions are satisfied and the remainder may in time be satisfied:
 
-    - **(v)** In the case of any power, option, or other right, the person on whom the right is conferred:
+    - **(v)** in the case of any power, option, or other right, the person on whom the right is conferred:
 
-  - **(c)** A person having a child or grandchild who falls within subparagraphs (i) to (iv) of paragraph (b) of this subsection, or any of whose children or grandchildren, if subsequently born, would by virtue of his or her descent fall within those subparagraphs:
+  - **(c)** a person having a child or grandchild who falls within subparagraphs (i) to (iv) of paragraph (b), or any of whose children or grandchildren, if subsequently born, would by virtue of his or her descent fall within those subparagraphs:
 
-  - **(d)** Any person on the failure or determination of whose prior interest the disposition is limited to take effect.
+  - **(d)** any person on the failure or determination of whose prior interest the disposition is limited to take effect.
