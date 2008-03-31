@@ -1,6 +1,6 @@
 # Section 183ABA: Remission in circumstances of qualifying event
 
-- **(1)** This section applies when the Commissioner considers a taxpayer is significantly affected by a qualifying event as defined in section OB 1 of the Income Tax Act 2004.
+- **(1)** This section applies when the Commissioner considers a taxpayer is significantly affected by a qualifying event as defined in section YA 1 of the Income Tax Act 2007.
 
 - **(2)** If this section applies and an affected taxpayer has been charged with interest under Part 7, the affected taxpayer may request the Commissioner to remit the interest charged.
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section 183ABA was inserted by section 8(1) Taxation (Disaster Relief) Act 2004 (2004 No 4). *See* section 8(2) of that Act as to subsections (1) to (3) coming into force as from 1 February 2004. See section 8(3) of that Act as to subsections (4) and (5) coming into force as from 17 March 2004.
+- Section 183ABA(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section 153(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 with application as from the 2005–06 income year.
 - Subsection (2) was substituted, as from 3 April 2006, by section 261(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (3) (before paragraph (a)) was amended, as from 3 April 2006, by section 261(2)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words penalty and with application as from the income year corresponding to the 2005-06 tax year.

@@ -18,17 +18,13 @@
 
 > acceptable tax position: this definition was inserted by section 82(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position taken by a taxpayer as from 1 April 2003.
 
-  **Accounting period**, in section 107 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Accounting period: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Accounting period**, in section 107 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Activities as an airport operator**
 
 > Activities as an airport operator: this definition was revoked, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
 
-  **activities undertaken as an airport operator**, in section 42, has the meaning given to activities as an airport operator in section OC 1(6) of the Income Tax Act 2004.
-
-> Activities undertaken as an airport operator: this definition was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+  **activities undertaken as an airport operator**, in section 42, has the meaning given to airport operator activities in section HR 7 of the Income Tax Act 2007.
 
   **Additional tax**
 
@@ -72,25 +68,13 @@
 
   - **(a)** an assessment of tax made under a tax law by a taxpayer or by the Commissioner:
 
-  - **(b)** an assessment of a net loss for the purposes of the Income Tax Act 2004:
+  - **(b)** an assessment of a net loss for the purposes of the Income Tax Act 2007:
 
-  - **(c)** an assessment of terminal tax or a refund for the purposes of the Income Tax Act 2004:
+  - **(c)** an assessment of terminal tax or a refund for the purposes of the Income Tax Act 2007:
 
   - **(d)** an assessment of a refund due under the Goods and Services Tax Act 1985:
 
   - **(e)** an amendment by the Commissioner of an assessment.
-
-> Assessment: this definition was substituted, as from 1 April 1995, by section 3(1) Tax Administration Amendment Act 1995 (1995 No 24). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Assessment: this definition was substituted by section 3(3) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Assessment: paragraphs (a) and (b) of this definition were substituted by section 430(a) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-
-> Assessment: this definition was repealed, by section 189(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) with application as from the first day of the 2002-03 income year.
-
-> Assessment: a new definition was inserted by section 82(5) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002–03 income year.
-
-> Assessment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 
   **Authorised officer**—
 
@@ -102,19 +86,15 @@
 
   - **(d)** Is defined in section 85(6) for the purposes of that section:
 
-  **Authorised savings institution**, in section 56 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Authorised savings institution: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Authorised savings institution**, in section 56 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Award** is defined in section 130(6) for the purposes of that section
 
   **Bank** is defined in section 157(10) for the purposes of that section
 
-  **base amount** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **base amount** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **Basis of exemption**, in section 208(1)(f) of this Act, has the meaning given by section NF 9(2) of the Income Tax Act 2004
-
-> Basis of exemption: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Basis of exemption**, in section 208(1)(f) of this Act, is the basis of exemption referred to in section 32E(2)
 
   **Beneficiary**—
 
@@ -166,10 +146,6 @@
 
   **Cardholder information** is defined in section 83(7) for the purposes of that section
 
-  **Certificate of exemption** has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Certificate of exemption: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
   **Challenge** means—
 
   - **(a)** To commence proceedings under Part 8A challenging a disputable decision; or
@@ -212,19 +188,13 @@
 
   **Collective agreement** is defined in section 130(6) for the purposes of that section
 
-  **Combined tax and earner premium deduction or combined tax and earner levy deduction**—
+  **combined tax and earner-related payment**—
 
-  - **(a)** Subject to paragraph (b), has the same meaning as in section OB 1 of the Income Tax Act 2004:
+  - **(a)** unless paragraph (b) applies, has the same meaning as in section YA 1 of the Income Tax Act 2007:
 
-  - **(b)** Is defined in section 167(4) for the purposes of that section:
+  - **(b)** is defined in section 167(4) of this Act for the purposes of that section
 
-> Combined tax and earner premium deduction: this definition was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by inserting, after the word deduction, the words or combined tax and earner levy deduction. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-
-> Combined tax and earner premium deduction: paragraph (a) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-  **Commercial production**, in section 91(1)(d) of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Commercial production: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Commercial production**, in section 91(1)(d) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Commissioner of Inland Revenue**, or **Commissioner**, means the Commissioner of Inland Revenue appointed or deemed to have been appointed under this Act; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Commissioner
 
@@ -254,9 +224,7 @@
 
 > Competent objection: this definition was amended by section 3(9) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by inserting before the words in relation to, the words for the purposes of Part 8 and. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **Consideration**, in section 91 of this Act, has the same meaning as in paragraph (a) of the definition of that term in section OB1 of the Income Tax Act 2004
-
-> Consideration: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraph (a) of the definition of that term in section OB1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+  **Consideration**, in section 91 of this Act, has the same meaning as in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
   **Contested act of assistance** is defined in section 173B
 
@@ -266,13 +234,9 @@
 
 > Contested tax: this definition was inserted, as from 20 May 1999, by section 62(1)(b) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
-  **contract payment**, for the purpose of section 141AA, has the meaning given by regulation 2(1) of the Income Tax (Withholding Payments) Regulations 1979
+  **contract payment**, for the purpose of section 141AA, has the meaning given by section YA 1 of the Income Tax Act 2007
 
-> contract payment: this definition was inserted, as from 21 December 2004, by section 88(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-
-  **Co-operative company**, in section 64 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Co-operative company: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Co-operative company**, in section 64 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Corporation** is defined in section 82(9) for the purposes of that section
 
@@ -390,9 +354,7 @@
 
 > Discretion: this definition was inserted, as from 1 April 1995, by section 3(4) Tax Administration Amendment Act 1995 (1995 No 24).
 
-  **disposition**, in section 65, has a meaning corresponding to paragraph (d) of the definition of dispose in section OB 1 of the Income Tax Act 2004.
-
-> Disposition: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+  **disposition**, in section 65, has a meaning corresponding to paragraph (e) of the definition of *dispose* in section YA 1 of the Income Tax Act 2007.
 
   **Disputable decision** means—
 
@@ -440,6 +402,8 @@
 
 > disqualifying penalty: this definition was inserted, as from 21 December 2004, by section 88(4) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
+  **dividend treated as interest**, in sections 25 and 51 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
+
   **District Commissioner of Inland Revenue**
 
 > District Commissioner of Inland Revenue: this definition was omitted, as from 10 April 1995, by section 3(3) Tax Administration Amendment Act 1995 (1995 No 24).
@@ -466,13 +430,7 @@
 
   **Employee** is defined in section 46(7) for the purposes of that section
 
-  **Employer**, in section 47, has the same meaning as in paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004
-
-> Employer: this definition was amended by section 3(19) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression 120S for the expression 123 and 141. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Employer: this definition was amended by section 34(1) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) by substituting the expression section 47 for the expression sections 47, 120S of this Act, with application: as from 1 April 2001, for an employer who pays fringe benefit tax on an annual basis; and as from the 2001-2002 income year, for an employer who pays fringe benefit tax on an income year basis.
-
-> Employer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+  **Employer**, in section 47, has the same meaning as in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
   **encumbrance**, in respect of an estate or interest in land, means any trust, contract, easement, condition, or contingency affecting the same, and any restriction, however imposed, on the owner's power of user, alienation, or disposition.
 
@@ -496,19 +454,11 @@
 
   **Exempt person** is defined in section 53(1) for the purposes of that section and section 27(1)
 
-  **Exploratory well**, in section 91(1)(e) of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **Exploratory well**, in section 91(1)(e) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-> Exploratory well: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Exploratory well expenditure**, in section 91(1) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **Exploratory well expenditure**, in section 91(1) of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Exploratory well expenditure: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-  **Family certificate of entitlement**, in relation to any person, means a certificate issued by the Commissioner under section KD 5 of the Income Tax Act 2004 in respect of the estimated entitlement of that person to a credit of tax allowable under section KD 2 or, as the case may be, sections KD 2 and KD 3 of that Act
-
-> Family certificate of entitlement: this definition was inserted, as from 1 July 1996, by section 2 Tax Administration Amendment Act 1996 (1996 No 19).
-
-> Family certificate of entitlement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Family notice of entitlement**, in relation to any person, means a notice issued by the Commissioner under section 80KD for the estimated entitlement of the person to a tax credit under the family scheme in subparts MA to MF and MZ of the Income Tax Act 2007
 
   **Family support certificate of entitlement**
 
@@ -532,9 +482,7 @@
 
 > First instalment date: this definition was repealed by section 3(22) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **First PAYE period**, in sections 47 and 173 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> First PAYE period: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **first payment period**, in section 47 and 173 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Floating charge**
 
@@ -544,9 +492,7 @@
 
 > Foreign tax: this definition was repealed, by section 189(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) with application as from the first day of the 2002-03 income year.
 
-  **Fringe benefit**, in section 22 of this Act, has the meaning given by section CX 2 of the Income Tax Act 2004
-
-> Fringe benefit: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CX 2 of the Income Tax Act 2004 for the words section CI 1 of the Income Tax Act 1994.
+  **Fringe benefit**, in section 22 of this Act, has the meaning given by section CX 2 of the Income Tax Act 2007
 
   **Fringe benefit tax**
 
@@ -562,19 +508,11 @@
 
   **Gift-exempt body**, in sections 32, 58, and 89 of this Act, means—
 
-  - **(a)** Any society, institution, association, organisation, trust, or fund specifically named in any of the paragraphs of section KC 5(1) of the Income Tax Act 2004; or
+  - **(a)** Any society, institution, association, organisation, trust, or fund specifically named in schedule 32 of the Income Tax Act 2007; or
 
-  - **(b)** Any other person issued with a certificate of exemption in accordance with section NF 9 of that Act as a result of an application made in which application the basis for exemption claimed is that set out in subsection (1)(i) or subsection (1)(j) of that section, in relation to any tax year in which such person holds such a certificate of exemption:
+  - **(b)** Any other person issued with an RWT exemption certificate under section 32E as a result of an application made claiming the basis for exemption set out in section 32E(2)(k) or (l), in relation to any tax year in which such person holds the certificate
 
-> Gift-exempt body: paragraph (a) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-> Gift-exempt body: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
-
-  **Government agency**, in section 6, includes any department or Crown entity (as those terms are defined in the Public Finance Act 1989) and any public authority (as defined in the Income Tax Act 2004)
-
-> Government agency: this definition was inserted, as from 10 April 1995, by section 3(5) Tax Administration Amendment Act 1995 (1995 No 24).
-
-> Government agency: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Government agency**, in section 6, includes any department or Crown entity (as those terms are defined in the Public Finance Act 1989) and any public authority (as defined in the Income Tax Act 2007)
 
   **GST** means goods and services tax
 
@@ -584,7 +522,7 @@
 
 > GST payable: this definition was inserted, as from 1 April 2005, by section 88(5) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
-  **GST ratio** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **GST ratio** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Hearing authority** means—
 
@@ -634,9 +572,9 @@
 
   **Inland Revenue Acts** means the Acts specified in the Schedule to this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 to the Inland Revenue Department Act 1974
 
-  **Instalment date**, in sections 120KB to 120KE of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **Instalment date**, in sections 120KB to 120KE of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **interest instalment date** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **interest instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Instalment portion**
 
@@ -718,15 +656,17 @@
 
   **Legal practitioner** is defined in section 20 for the purposes of that section
 
-  **Life insurer**, in section 112 of this Act, has the same meaning as in paragraph (a) of the definition of that term in section OB 1 of the Income Tax Act 2004
+  **Life insurer**, in section 112 of this Act, has the same meaning as in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
-> Life insurer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Maori authority distribution penalty tax** means tax payable under section 140CB
 
   **Maori**
 
 > Maori: this definition was repealed by section 82(8) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
 
   **Minister** means the Minister of Finance
+
+  **new provisional taxpayer** means a person who has an initial provisional tax liability as described in section YA 1 of the Income Tax Act 2007
 
   **New provisional taxpayer**
 
@@ -814,15 +754,9 @@
 
 > Paid: this definition was repealed by section 3(39) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **PAYE period** has the same meaning as in section NC 15(8) of the Income Tax Act 2004
+  **PAYE period** means *first payment period* or *second payment period*, as applicable
 
-> PAYE period: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-  **Payment**, in sections 67 and section 120U of this Act, has a corresponding meaning to paragraph (g) of the definition of *pay* in section OB 1 of the Income Tax Act 2004
-
-> Payment: this definition was amended by section 3(40) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120U for the expression section 124. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act. It appears that section 3(40) should have substituted the expression 120U for the expression 124.
-
-> Payment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words *pay* in section OB 1 of the Income Tax Act 2004 for the words paid in section OB 1 of the Income Tax Act 1994.
+  **Payment**, in sections 67 and section 120U of this Act, has a corresponding meaning to paragraph (a) of the definition of *pay* in section YA 1 of the Income Tax Act 2007
 
   **Penal tax**
 
@@ -846,9 +780,7 @@
 
 > Period of deferral: paragraph (b) of this definition was amended, by section 189(5)(b) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by omitting the words specified in the notice of assessment.
 
-  **Permit area**, in section 91(1)(d) of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Permit area: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Permit area**, in section 91(1)(d) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Person**
 
@@ -866,9 +798,7 @@
 
   **Person with access to restricted information** is defined in section 87(5) for the purposes of that section
 
-  **Petroleum mining operations**, in section 91 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Petroleum mining operations: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+  **Petroleum mining operations**, in section 91 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Petroleum permit**, in section 91 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
 
@@ -878,25 +808,23 @@
 
 > Policyholder loss: this definition was repealed by section 430(e) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 
-  **Policyholder net loss**, in section 112 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **Policyholder net loss**, in section 112 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-> Policyholder net loss: this definition was inserted by section 430(e) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+  **Prescribed** means prescribed by regulations under this Act or the Income Tax Act 2007 or by the Commissioner
 
-> Policyholder net loss: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **primary employment earnings**, for an employee and for a pay period, means a PAYE income payment that is not a schedular payment or an extra pay, when the payment meets 1 of the following requirements:
 
-  **Prescribed** means prescribed by regulations under this Act or the Income Tax Act 2004 or by the Commissioner
+  - **(a)** the payment is derived by the employee in the pay period from 1 employer:
 
-> Prescribed: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  - **(b)** the payment is the largest payment derived by the employee in the pay period, if the employee derives payments in the period from 2 or more employers:
+
+  - **(c)** the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
   **Proceedings** means proceedings commenced before a hearing authority under Part 8 or Part 8A; and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
 > Proceedings: this definition was inserted by section 3(46) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **Property**, in section 90 of this Act, has the same meaning as in paragraph (d) of the definition of that term in section OB 1 of the Income Tax Act 2004
-
-> Property: this definition was amended, as from 20 May 1999, by section 62(1)(e) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the word section for the words sections 60 and.
-
-> Property: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraph (d) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+  **Property**, in section 90 of this Act, has the same meaning as in paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007
 
   **Proposed adjustment** means—
 
@@ -916,11 +844,11 @@
 
 > Provisional tax payable: this definition was inserted by section 3(47) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **provisional taxpayer** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
 
   **Private dwelling** is defined in section 16(7) for the purposes of that section
 
-  **Qualifying person** is defined in section 84(6) for the purposes of that section
+  **Qualifying person** is defined in sections 83(7), 84(6), and 85G(6) for the purposes of those sections
 
   **qualifying resident foreign trustee** means a person who is a resident foreign trustee and who,—
 
@@ -928,17 +856,17 @@
 
   - **(b)** if not a natural person, has a director, or other natural person in a position allowing significant influence over the management or administration of the person, who is—
 
-    - **(i)** resident in New Zealand within the meaning of section OE 1 of the Income Tax Act 2004; and
+    - **(i)** resident in New Zealand within the meaning of section YD 1 of the Income Tax Act 2007; and
 
     - **(ii)** a member of an approved organisation
-
-> qualifying resident foreign trustee: this definition was inserted, as from 1 October 2006, by section 210(9) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
   **Qualifying tax in dispute**
 
 > Qualifying tax in dispute: this definition was repealed by section 3(48) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **ratio instalment date** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **ratio instalment date** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **reconciliation statement** means a reconciliation statement under section 49
 
   **Record**—
 
@@ -970,23 +898,19 @@
 
 > relative: this definition was inserted by section 73(5) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2002-03 income year.
 
-  **Relinquishment**, in section 91 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Relinquishment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Relinquishment**, in section 91 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **resident foreign trustee** means a person who,—
 
   - **(a)** either alone or jointly with another person, acts as a trustee of a foreign trust that is not registered as a charitable entity under the Charities Act 2005; and
 
-  - **(b)** is resident in New Zealand within the meaning of section OE 1 or section OE 2 of the Income Tax Act 2004
-
-> resident foreign trustee: this definition was inserted, as from 1 October 2006, by section 210(11) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+  - **(b)** is resident in New Zealand within the meaning of section YD 1, YD 2, or YD 3 (excluding section YD 2(2)) of the Income Tax Act 2007
 
   **Residual income tax**—
 
   - **(a)** Is defined in section 120KB(4) for the purposes of Part 7:
 
-  - **(b)** For the purposes of any other provision of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004:
+  - **(b)** For the purposes of any other provision of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007:
 
   **response period** for a notice in response to another notice (called the **initiating notice**) means—
 
@@ -1042,9 +966,21 @@
 
 > Return period: this definition was substituted by section 62(1)(f) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application as from 1 April 1999.
 
-  **Second PAYE period**, in sections 47 and 173(1)(b) of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **RWT exemption certificate** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-> Second PAYE period: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **second payment period**, in sections 47 and 173(1)(b) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **secondary employment earnings**, for an employee and for a pay period, means a PAYE income payment that—
+
+  - **(a)** is derived by the employee in the pay period from an employer; and
+
+  - **(b)** is not—
+
+    - **(i)** a payment of primary employment earnings; or
+
+    - **(ii)** a schedular payment; or
+
+    - **(iii)** an extra pay
 
   **Security**, for the purposes of section 7A, means a security given to the Commissioner to secure the performance of a tax obligation, and includes a mortgage or charge or other encumbrance over, or pledge of, an asset or right, and a guarantee or indemnity
 
@@ -1054,13 +990,9 @@
 
 > Separated person: this definition was repealed by section 73(6) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application on 1 December 2002.
 
-  **Settlement**, in section 59 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **Settlement**, in section 59 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-> Settlement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
-
-  **Settlor**, in section 59 of this Act, has the same meaning as in paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004
-
-> Settlor: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+  **Settlor**, in section 59 of this Act, is defined in section HC 27 of the Income Tax Act 2007
 
   **Shortfall penalty** means a penalty imposed under any of sections 141AA to 141K for taking an incorrect tax position or for doing or failing to do anything specified or described in those sections
 
@@ -1068,17 +1000,7 @@
 
 > Shortfall penalty: this definition was amended, as from 1 April 2005, by section 120(4) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression 141AA for the expression 141A.
 
-  **Special account**, in section 56 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Special account: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-  **Special tax code certificate**
-
-> Special tax code certificate: this definition was repealed by section 3(57) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-  **Specified dividends**, in sections 25 and 51 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004
-
-> Specified dividends: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **special tax code certificate** means a special tax code certificate under section 24F
 
   **standard-cost household service** means a service that is a standard-cost household service under a determination that is made by the Commissioner under section 91AA
 
@@ -1110,13 +1032,17 @@
 
     - **(iii)** Any other amount payable to the Commissioner under a tax law, including:
 
-      - **(A)** A dividend withholding payment:
+      - **(A)** FDP:
 
       - **(B)** An amount imposed under section 157 of this Act or payable under section 43 of the Goods and Services Tax Act 1985:
 
       - **(C)** An amount payable by a payer (as defined in section 153 of the Child Support Act 1991) under Part 10 of the Child Support Act 1991:
 
       - **(CB)** an amount required to be deducted under subpart 1 of Part 3 of the KiwiSaver Act 2006:
+
+      - **(CC)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
+
+      - **(CD)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006:
 
       - **(D)** A repayment deduction (as defined in section 2 of the Student Loan Scheme Act 1992), or an amount required to be deducted in accordance with section 46 of the Student Loan Scheme Act 1992:
 
@@ -1134,19 +1060,21 @@
 
     - **(vii)** Subject to paragraph (b), a civil penalty:
 
+    - **(viii)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
+
     - **(viii)**
 
     - **(ix)** Financial support (as defined in section 2(1) of the Child Support Act 1991):
 
     - **(x)** A repayment obligation (as defined in section 2 of the Student Loan Scheme Act 1992):
 
-    - **(xi)** A rebate under section 41A:
+    - **(xi)** A tax credit under section 41A:
 
     - **(xii)** Is a tax prescribed in section 173D:
 
-    - **(xiii)** the amount of a subsidy payable under section NBB 6 of the Income Tax Act 2004 to a listed PAYE intermediary:
+    - **(xiii)** the amount of a subsidy payable under section RP 4 of the Income Tax Act 2007 to a listed PAYE intermediary:
 
-  - **(ab)** for the purposes of the application of this Act in relation to a regulation made under section CV 4 of the Income Tax Act 2004, includes an Australian wine producer rebate:
+  - **(ab)** for the purposes of the application of this Act in relation to a regulation made under section CV 8 of the Income Tax Act 2007, includes an Australian wine producer rebate:
 
   - **(b)** For the purposes of section 4A and Parts 7, 8, 8A, 9, 10, and 11, also includes a civil penalty:
 
@@ -1158,7 +1086,9 @@
 
     - **(ii)** a repayment obligation, as defined in section 2 of the Student Loan Scheme Act 1992; and
 
-    - **(iii)** a rebate referred to in section 41A:
+    - **(iii)** a tax credit referred to in section 41A:
+
+  - **(cb)** for the purposes of sections 156 to 165, includes a combined tax and earner-related payment:
 
   - **(d)** for the purpose of sections 176, 177, and 177A to 177D , means—
 
@@ -1168,11 +1098,15 @@
 
     - **(iii)** any other amount payable to the Commissioner under a tax law, including:
 
-      - **(A)** a dividend withholding payment:
+      - **(A)** FDP:
 
       - **(B)** an amount imposed under section 157 of this Act or payable under section 43 of the Goods and Services Tax Act 1985:
 
       - **(C)** an amount payable by a payer, as defined in section 153 of the Child Support Act 1991, under Part 10 of that Act:
+
+      - **(CB)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
+
+      - **(CC)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006:
 
       - **(D)** a repayment deduction, as defined in section 2 of the Student Loan Scheme Act 1992, or an amount required to be deducted in accordance with section 46 of that Act:
 
@@ -1188,41 +1122,9 @@
 
     - **(viii)** financial support, as defined in section 2(1) of the Child Support Act 1991:
 
+    - **(viiib)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
+
     - **(ix)** a repayment obligation, as defined in section 2 of the Student Loan Scheme Act 1992.
-
-> Tax: this definition was inserted, as from 10 April 1995, by section 3(7) Tax Administration Amendment Act 1995 (1995 No 24).
-
-> Tax: this definition was substituted by section 3(60) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Tax: paragraph (a)(iii)(B) of this definition was substituted by section 430(f) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-
-> Tax: paragraph (a)(iii)(CB) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-
-> Tax: paragraph (a)(v)(A) of this definition was substituted by section 430(g) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-
-> Tax: paragraph (a)(viii) of this definition was repealed, as from 27 March 2001, by section 44(5)(a) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 27 March 2001.
-
-> Tax: paragraph (a)(xi) of this definition was inserted by section 3(1)(c) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-
-> Tax: paragraph (a)(xii) was inserted by section 58(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 20 May 1999.
-
-> Tax: paragraph (a)(xiii) of this definition was inserted, as from 3 April 2006, by section 210(15) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-
-> Tax: paragraph (ab) of this definition was inserted, as from 21 December 2005, by section 9 Taxation (Urgent Measures) Act 2005 (2005 No 121).
-
-> Tax: paragraph (c) of this definition was inserted, by section 60(4) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 October 1996.
-
-> Tax: paragraph (c) of this definition was amended, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40) by adding and any contributions administered by the Commissioner under the KiwiSaver Act 2006. *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-
-> Tax: paragraph (c) of this definition was amended, as from 28 March 2007, by section 44(2) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting , any interest charged on a loan balance (as that term is defined in the Student Loan Scheme Act 1992), after Revenue Acts.
-
-> Tax: paragraph (ca) was inserted by section 73(7)(a) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2002-03 income year.
-
-> Tax: paragraph (d) of this definition was inserted, by section 60(4) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to applications for relief made as from 1 April 2001 under either sections 176 or 177 of this Act.
-
-> Tax: paragraph (d)(vii) of this definition was repealed by section 44(5)(b) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from the 2001-2002 income year.
-
-> Tax: paragraph (d) of this definition was amended by section 73(7)(b) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting , 177, and 177A to 177D for and 177 with application as from 1 December 2002.
 
   **tax advice document** is defined in section 20B(3)
 
@@ -1244,11 +1146,13 @@
 
   - **(c)** is not later removed by the Commissioner from the list of tax agents
 
+  **tax code certificate** means a tax code certificate under section 24I(2)
+
+  **tax code notification** means a tax code notification under section 24I(1)
+
   **tax contextual information** is defined in section 20F(3)
 
 > tax contextual information: this definition was inserted, as from 21 June 2005, by section 120(6) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-
-  **Tax deduction** is defined in section 167(4) for the purposes of that section
 
   **Tax form** means a form or document a taxpayer is required by a tax law—
 
@@ -1298,11 +1202,11 @@
 
   - **(g)** The incurring of an amount of expenditure or loss, or the allowing or denying as a deduction of an amount of expenditure or loss:
 
-  - **(h)** The availability of net losses, or the offsetting or use of net losses:
+  - **(h)** the availability of a tax loss component or loss balance, or the use of a tax loss component or loss balance:
 
   - **(i)** The attaching of a credit of tax, or the receipt of or lack of entitlement to receive a credit of tax:
 
-  - **(j)** The balance of a tax account of any type or description, or a debit or credit to such a tax account:
+  - **(j)** the balance of a tax account or memorandum account of any type or description, or a debit or credit to such an account:
 
   - **(k)** The estimation of the provisional tax payable:
 
@@ -1310,31 +1214,9 @@
 
   - **(m)** The application of section 33A(1):
 
-  - **(n)** A right to a rebate:
+  - **(n)** A right to a tax credit:
 
-  - **(o)** the amount of a subsidy claimed under section NBB 6 of the Income Tax Act 2004 to a listed PAYE intermediary
-
-> Tax position: this definition was inserted by section 3(61) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Tax position: this definition was amended by section 82(9)(a) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the word possible with application to a tax position taken by a taxpayer as from 1 April 2003.
-
-> Tax position: this definition was amended by section 82(9)(b) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words a position or approach with regard to after the word limitation with application to a tax position taken by a taxpayer as from 1 April 2003.
-
-> Tax position: paragraph (f) of this definition was substituted by section 430(h) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-
-> Tax position: paragraph (f) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
-
-> Tax position: paragraph (g) of this definition was substituted by section 430(h) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-
-> Tax position: paragraph (g) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the word denying for the word disallowing.
-
-> Tax position: paragraph (h) of this definition was substituted by section 430(h) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-
-> Tax position: paragraph (k) of this definition was inserted by section 68(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-
-> Tax position: paragraphs (l) to (m) of this definition were inserted by section 3(1)(d) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
-
-> Tax position: paragraph (o) of this definition was inserted, as from 3 April 2006, by section 210(16) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+  - **(o)** the amount of a subsidy claimed under section RP 4 of the Income Tax Act 2007 to a listed PAYE intermediary
 
   **Tax payable** is defined in section 120C for the purposes of Part 7
 
@@ -1440,11 +1322,9 @@
 
 > Unpaid tax: this definition was inserted by section 3(65) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 
-  **Withdrawal tax**, in section 95 of this Act, has the same meaning as in section OB 1 of the Income Tax Act 2004.
+  **Withdrawal tax**, in section 95 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
-> Withdrawal tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-- **(2)** Unless the context otherwise requires, and having regard to the context where there is more than one definition of the same term, other terms used in this Act have the same meanings as they have in the Income Tax Act 2004.
+- **(2)** Unless the context otherwise requires, and having regard to the context where there is more than one definition of the same term, other terms used in this Act have the same meanings as they have in the Income Tax Act 2007.
 
 - **(3)**
 
@@ -1452,24 +1332,114 @@
 
 ## History
 
+- Section 3(1) *accounting period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Accounting period: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Activities undertaken as an airport operator: this definition was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *activities undertaken as an airport operator*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Assessment: this definition was substituted, as from 1 April 1995, by section 3(1) Tax Administration Amendment Act 1995 (1995 No 24). *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Assessment: this definition was substituted by section 3(3) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Assessment: paragraphs (a) and (b) of this definition were substituted by section 430(a) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Assessment: this definition was repealed, by section 189(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) with application as from the first day of the 2002-03 income year.
+- Assessment: a new definition was inserted by section 82(5) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002–03 income year.
+- Section 3(1) *assessment* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *assessment* paragraph (c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Assessment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *authorised savings institution*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Authorised savings institution: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 3(1) *base amount*: inserted, on 1 October 2007, by section 210(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *base amount*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *basis of exemption*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Basis of exemption: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 3(1) *business group amnesty*: inserted, on 19 December 2007, by section 188(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) *certificate of exemption*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Certificate of exemption: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *combined tax and earner premium deduction* or *combined tax and earner levy deduction*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *combined tax and earner-related payment*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *commercial production*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Commercial production: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *consideration*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Consideration: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraph (a) of the definition of that term in section OB1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+- contract payment: this definition was inserted, as from 21 December 2004, by section 88(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 3(1) *contract payment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *co-operative company*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Co-operative company: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Disposition: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 3(1) *disposition*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *dividend treated as interest*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *employer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employer: this definition was amended by section 3(19) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression 120S for the expression 123 and 141. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Employer: this definition was amended by section 34(1) Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) by substituting the expression section 47 for the expression sections 47, 120S of this Act, with application: as from 1 April 2001, for an employer who pays fringe benefit tax on an annual basis; and as from the 2001-2002 income year, for an employer who pays fringe benefit tax on an income year basis.
+- Employer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (c) and (d) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+- Section 3(1) *exploratory well*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Exploratory well: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *exploratory well expenditure*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Exploratory well expenditure: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Family certificate of entitlement: this definition was inserted, as from 1 July 1996, by section 2 Tax Administration Amendment Act 1996 (1996 No 19).
+- Section 3(1) *family notice of entitlement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Family certificate of entitlement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *first PAYE period*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *first payment period*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *fringe benefit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Fringe benefit: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CX 2 of the Income Tax Act 2004 for the words section CI 1 of the Income Tax Act 1994.
+- Section 3(1) *gift-exempt body* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Gift-exempt body: paragraph (a) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *gift-exempt body* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Gift-exempt body: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Government agency: this definition was inserted, as from 10 April 1995, by section 3(5) Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 3(1) *government agency*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Government agency: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 3(1) *GST ratio*: inserted, on 1 October 2007, by section 210(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *GST ratio*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *incremental late payment penalty*: amended, on 19 December 2007, by section 188(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Incremental late payment penalty: this definition was inserted by section 3(26) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act
 - Incremental late payment penalty: this definition was amended by section 44(2) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression section 139B(2B) for the expression section 139B(2)(b), with application in respect of late payment penalties imposed on and after 1 April 2002.
 - Section 3(1) *initial late payment penalty*: amended, on 19 December 2007, by section 188(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Initial late payment penalty: this definition was inserted by section 3(28) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Initial late payment penalty: this definition was amended by section 44(3) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the expression section 139B(2A) for the expression section 139B(2)(a), with application in respect of late payment penalties imposed on and after 1 April 2002.
+- Section 3(1) *instalment date*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *instalment date*: amended, on 1 October 2007, by section 210(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Instalment date: this definition was amended by section 3(29) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression 120K for the expression 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 3(1) *interest instalment date*: inserted, on 1 October 2007, by section 210(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *interest instalment date*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *life insurer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Life insurer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *Maori authority distribution penalty tax*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *new provisional taxpayer*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *PAYE period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- PAYE period: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *payment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Payment: this definition was amended by section 3(40) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120U for the expression section 124. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act. It appears that section 3(40) should have substituted the expression 120U for the expression 124.
+- Payment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words *pay* in section OB 1 of the Income Tax Act 2004 for the words paid in section OB 1 of the Income Tax Act 1994.
+- Section 3(1) *permit area*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Permit area: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *petroleum mining operations*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Petroleum mining operations: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+- Policyholder net loss: this definition was inserted by section 430(e) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 3(1) *policyholder net loss*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Policyholder net loss: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *prescribed*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Prescribed: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *primary employment earnings*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *property*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Property: this definition was amended, as from 20 May 1999, by section 62(1)(e) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) by substituting the word section for the words sections 60 and.
+- Property: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraph (d) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+- Section 3(1) *provisional taxpayer*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *provisional taxpayer*: inserted, on 1 October 2007, by section 210(8) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *qualifying person*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- qualifying resident foreign trustee: this definition was inserted, as from 1 October 2006, by section 210(9) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *qualifying resident foreign trustee* paragraph (b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *ratio instalment date*: inserted, on 1 October 2007, by section 210(10) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(1) *residual income tax* paragraph (a): amended, on 1 October 2007, by section 210(12) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *ratio instalment date*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *reconciliation statement*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *relinquishment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Relinquishment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- resident foreign trustee: this definition was inserted, as from 1 October 2006, by section 210(11) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *resident foreign trustee* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Residual income tax: this definition was substituted by section 3(51) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Residual income tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *residual income tax* paragraph (a): amended, on 1 October 2007, by section 210(12) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *residual income tax* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *response period* paragraph (c): substituted, on 19 December 2007, by section 188(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *response period* paragraph (d): substituted, on 19 December 2007, by section 188(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *response period* paragraph (e): inserted, on 19 December 2007, by section 188(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -1480,17 +1450,80 @@
 - Response period: this definition was substituted, as from 21 December 2004, by section 88(7) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application: for notices issued in relation to GST return periods that commence on or after 1 April 2005; and for notices that are not issued in relation to GST return periods and that are issued on or after 1 April 2005.
 - Response period: paragraph (a) of this definition was substituted, as from 3 April 2006, by section 210(13)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
 - Response period: paragraphs (c) and (d) of this definition were substituted, as from 3 April 2006, by section 210(13)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for an initiating notice that is issued: in relation to a GST return period commencing on or after 1 April 2005; and on or after 1 April 2005, if the initiating notice is issued other than in relation to a GST return period.
+- Section 3(1) *RWT exemption certificate*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *second instalment date*: repealed, on 1 October 2007, by section 210(14) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Second instalment date: this definition was amended by section 3(54) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Second instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *second PAYE period*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *second payment period*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *secondary employment earnings*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *settlement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Settlement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+- Section 3(1) *settlor*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Settlor: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004 for the words paragraph (b) of the definition of that term in section OB 1 of the Income Tax Act 1994.
+- Section 3(1) *special account*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *special tax code certificate*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Special tax code certificate: this definition was repealed by section 3(57) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 3(1) *specified dividends*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax: this definition was substituted by section 3(60) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 3(1) *tax* paragraph (a)(iii)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax: paragraph (a)(iii)(B) of this definition was substituted by section 430(f) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Tax: paragraph (a)(iii)(CB) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 3(1) *tax* paragraph (a)(iii)(CC): inserted, on 1 April 2008, by section 14(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (a)(iii)(CD): inserted, on 1 April 2008, by section 14(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Tax: paragraph (a)(v)(A) of this definition was substituted by section 430(g) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 3(1) *tax* first paragraph (a)(viii): inserted, on 1 April 2008, by section 14(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Tax: second paragraph (a)(viii) of this definition was repealed, as from 27 March 2001, by section 44(5)(a) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from 27 March 2001.
+- Tax: paragraph (a)(xi) of this definition was inserted by section 3(1)(c) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Section 3(1) *tax* paragraph (a)(xi): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax: paragraph (a)(xii) was inserted by section 58(1) Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 20 May 1999.
+- Tax: paragraph (a)(xiii) of this definition was inserted, as from 3 April 2006, by section 210(15) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *tax* paragraph (a)(xiii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax: paragraph (ab) of this definition was inserted, as from 21 December 2005, by section 9 Taxation (Urgent Measures) Act 2005 (2005 No 121).
+- Section 3(1) *tax* paragraph (ab): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax: paragraph (c) of this definition was inserted, by section 60(4) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 October 1996.
+- Tax: paragraph (c) of this definition was amended, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40) by adding and any contributions administered by the Commissioner under the KiwiSaver Act 2006. *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Tax: paragraph (c) of this definition was amended, as from 28 March 2007, by section 44(2) Student Loan Scheme Amendment Act 2007 (2007 No 13) by inserting , any interest charged on a loan balance (as that term is defined in the Student Loan Scheme Act 1992), after Revenue Acts.
+- Tax: paragraph (ca) was inserted by section 73(7)(a) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2002-03 income year.
+- Section 3(1) *tax* paragraph (ca)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *tax* paragraph (cb): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax: paragraph (d) of this definition was inserted, by section 60(4) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application to applications for relief made as from 1 April 2001 under either sections 176 or 177 of this Act.
+- Tax: paragraph (d) of this definition was amended by section 73(7)(b) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting , 177, and 177A to 177D for and 177 with application as from 1 December 2002.
+- Section 3(1) *tax* paragraph (d)(iii)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *tax* paragraph (d)(iii)(CB): inserted, on 1 April 2008, by section 14(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (d)(iii)(CC): inserted, on 1 April 2008, by section 14(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Tax: paragraph (d)(vii) of this definition was repealed by section 44(5)(b) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application as from the 2001-2002 income year.
+- Section 3(1) *tax* paragraph (d)(viiib): inserted, on 1 April 2008, by section 14(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Tax: this definition was inserted, as from 10 April 1995, by section 3(7) Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) *tax agent*: substituted, on 19 December 2007, by section 188(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Tax agent: this definition was inserted by section 39(1) Taxation (Remedial Provisions) Act 1998 (1998 No 7) with application as from the 1997-98 income year.
+- Section 3(1) *tax code certificate*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *tax code notification*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *tax deduction*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax position: this definition was inserted by section 3(61) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Tax position: this definition was amended by section 82(9)(a) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by omitting the word possible with application to a tax position taken by a taxpayer as from 1 April 2003.
+- Tax position: this definition was amended by section 82(9)(b) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by inserting the words a position or approach with regard to after the word limitation with application to a tax position taken by a taxpayer as from 1 April 2003.
+- Tax position: paragraph (f) of this definition was substituted by section 430(h) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Tax position: paragraph (f) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
+- Tax position: paragraph (g) of this definition was substituted by section 430(h) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Tax position: paragraph (g) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the word denying for the word disallowing.
+- Section 3(1) *tax position* paragraph (h): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax position: paragraph (h) of this definition was substituted by section 430(h) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 3(1) *tax position* paragraph (j): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax position: paragraph (k) of this definition was inserted by section 68(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
+- Tax position: paragraphs (l) to (m) of this definition were inserted by section 3(1)(d) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from the 1999-2000 income year.
+- Section 3(1) *tax position* paragraph (n): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Tax position: paragraph (o) of this definition was inserted, as from 3 April 2006, by section 210(16) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(1) *tax position* paragraph (o): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *third instalment date*: repealed, on 1 October 2007, by section 210(17) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Third instalment date: this definition was amended by section 3(63) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Third instalment date: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 3(1) *trustee income*: repealed, on 1 October 2007, by section 210(18) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Trustee income: this definition was amended by section 3(64) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A by substituting the expression section 120K for the expression sections 121 and 122. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Trustee income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(1) *withdrawal tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Withdrawal tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 3(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years. However, this subsection was repealed, as from 1 April 2005, by section 210(19) of 2006 No 3.
 - Subsection (3) was repealed, as from 1 April 2005, by section 210(19) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.

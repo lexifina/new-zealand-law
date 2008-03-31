@@ -8,8 +8,9 @@
 
 - **(2)** The Commissioner may treat information obtained while acting as a delegate of the responsible department under section 71ZA of the Parental Leave and Employment Protection Act 1987 as information obtained for the purposes of administering the Inland Revenue Acts.
 
-- **(3)** The Commissioner may refuse or recover a parental tax credit under section KD 2AB(1) of the Income Tax Act 2004 in respect of a child if a parental leave payment under Part 7A of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
+- **(3)** The Commissioner may refuse or recover a parental tax credit under section MD 11 of the Income Tax Act 2007 in respect of a child if a parental leave payment under Part 7A of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
 
 ## History
 
 - Sections 85H and 85I were inserted, as from 21 June 2005, by section 135 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 85I(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

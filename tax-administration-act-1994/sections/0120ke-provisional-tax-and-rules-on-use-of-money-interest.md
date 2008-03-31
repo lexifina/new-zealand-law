@@ -6,13 +6,13 @@
 
   - **(b)** their residual income tax is less than $35,000 for the tax year; and
 
-  - **(c)** they have not estimated their residual income tax under section MB 6 of the Income Tax Act 2004 for the tax year; and
+  - **(c)** they have not estimated their residual income tax under section RC 7 of the Income Tax Act 2007 for the tax year; and
 
-  - **(d)** they have not used a GST ratio under section MB 7 of the Income Tax Act 2004 in the tax year to determine the amount of provisional tax payable for the tax year; and
+  - **(d)** they have not used a GST ratio under section RC 8 of that Act in the tax year to determine the amount of provisional tax payable for the tax year; and
 
-  - **(e)** they have not at any time in the tax year held a valid certificate of exemption under section NF 9(12) of the Income Tax Act 2004.
+  - **(e)** they have not at any time in the tax year held an RWT exemption certificate under section 32I.
 
-- **(2)** When subsection (1) applies, in relation to the payment of provisional tax under section MB 8(2) or (4) or MB 20, the provisional taxpayer—
+- **(2)** When subsection (1) applies, in relation to the payment of provisional tax under section RC 9(3) or (5), or RC 21 of the Income Tax Act 2007, the provisional taxpayer—
 
   - **(a)** is not liable for use of money interest under section 120D for unpaid tax until their terminal tax date:
 
@@ -30,7 +30,7 @@
 
   - **(b)** is not entitled to use of money interest under section 120D for overpaid tax until their terminal tax date.
 
-- **(5)** Subsections (6) and (7) apply if, under section MB 17 of the Income Tax Act 2004, a provisional taxpayer changes the way they determine the amount of provisional tax.
+- **(5)** Subsections (6) and (7) apply if, under section RC 18 of the Income Tax Act 2007, a provisional taxpayer changes the way they determine the amount of provisional tax.
 
 - **(6)** A taxpayer is not entitled to use of money interest for overpaid tax under section 120D until the later of—
 
@@ -48,9 +48,15 @@
 
   - **(b)** for the period of the tax year in which they estimate their provisional tax, from whichever dates of instalments B, D, and F for their corresponding income year occur 30 days after their last ratio instalment date.
 
-- **(8)** In this section, a reference to an instalment classified by the letters A to F is a reference to a date in the table in schedule 13, part A of the Income Tax Act 2004 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+- **(8)** In this section, a reference to an instalment classified by the letters A to F is a reference to a date in the table in schedule 3, part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
 
 ## History
 
 - Section 120KE: inserted, on 1 October 2007, by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KE(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KE(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(6): substituted (with effect from 1 October 2007), on 19 December 2007, by section 240(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KE(8): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -16,7 +16,7 @@
 
 - **(2)** For the purpose of calculating the income tax liability of natural persons who derive an amount in a tax year from a standard-cost household service, the Commissioner may determine for the income year and the standard-cost household service—
 
-  - **(a)** requirements for the exemption under section CW 49 of the Income Tax Act 2004 of income that a taxpayer derives from providing the standard-cost household service:
+  - **(a)** requirements for the exemption under section CW 61 of the Income Tax Act 2007 of income that a taxpayer derives from providing the standard-cost household service:
 
   - **(b)** a figure for a cost or costs that for the purpose of this Act may be treated as being incurred by a taxpayer in deriving exempt income from providing the standard cost household service:
 
@@ -43,6 +43,7 @@
 - Section 91AA was inserted, as from 25 November 2003, by section 120 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 91AA was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
 - Subsection (2) (before paragraph (a)) was amended, as from 21 December 2004, by section 109(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words an amount for the words gross income with application as from the 2003–04 income year.
+- Section 91AA(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(a) was amended, as from 21 December 2004, by section 109(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section CB 9(gb) and (h) of the Income Tax Act 1994 for the words section CB 9(h) with application as from the 2003–04 income year.
 - Subsection (2)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CW 49 of the Income Tax Act 2004 for the words section CB 9(gb) and (h) of the Income Tax Act 1994. It appears that the amending provision mistakenly said to delete the words section CB 9(gb) or (h) of the Income Tax Act 1994.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.

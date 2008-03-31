@@ -1,8 +1,8 @@
 # Section 90A: Determinations in relation to apportionment of interest costs
 
-- **(1)** For the purpose of subpart FG of the Income Tax Act 2004, the Commissioner may determine the extent to which a financial arrangement provides funds to a party under the arrangement.
+- **(1)** For the purpose of subpart FE of the Income Tax Act 2007, the Commissioner may determine the extent to which a financial arrangement provides funds to a party under the arrangement.
 
-- **(2)** Any determination made under subsection (1) shall be binding on persons for the purposes of subpart FG of the Income Tax Act 2004.
+- **(2)** Any determination made under subsection (1) shall be binding on persons for the purposes of subpart FE of the Income Tax Act 2007.
 
 - **(3)** Any taxpayer may apply to the Commissioner to exercise the Commissioner's discretion to make a determination under subsection (1), and every such application shall be made in accordance with such procedure as may be prescribed by regulations made under this Act; or, if no such regulations have been made or the regulations do not provide for the eventuality that occurs, in accordance with such procedure as may be prescribed by the Commissioner.
 
@@ -34,7 +34,9 @@
 
 - Section 90A was inserted by section 2(1) Tax Administration Amendment Act (No 2) 1995 (1995 No 72) with application to tax on income derived as from 1 April 1996.
 - Subsection (1) was substituted, as from 20 May 1999, by section 75(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 90A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart FG of the Income Tax Act 2004 for the words Part FG of the Income Tax Act 1994.
+- Section 90A(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart FG of the Income Tax Act 2004 for the words Part FG of the Income Tax Act 1994.
 - Subsections (4) and (5) were repealed by section 73(1) Taxation (Remedial Provisions) Act 1997) (1997 No 74 with application as from 1 October 1996.
 - Subsection (6) was substituted, as from 21 December 2004, by section 108(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -1,0 +1,36 @@
+# Section 52: Disclosure of interest payments when no requirement to withhold RWT
+
+A person who in a year pays an amount of resident passive income that is interest, —
+
+- **(a)** for which RWT is required to be withheld because—
+
+  - **(i)** the payment was not made by the person in the course of or furtherance of a taxable activity; or
+
+  - **(ii)** section RE 10 of the Income Tax Act 2007 applies; and
+
+- **(b)** that is allowed as a deduction for the purposes of the Income Tax Act 2007; and
+
+- **(c)** that is paid to a person other than a person who holds an RWT exemption certificate,—
+
+shall, in the return of income that the payer is required under this Act to furnish in relation to that year, provide the Commissioner with the following information in relation to each person (in this section called the **recipient**) to whom such a payment was made in that year:
+
+- **(d)** The full name and last known address of the recipient; and
+
+- **(e)** The total resident passive income, being interest, paid by the payer to the recipient in that tax year; and
+
+- **(f)** The tax file number of the recipient; and
+
+- **(g)** Such further information as the Commissioner may require.
+
+## History
+
+- Section 52 heading: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 52: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 52(a): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Paragraph (a)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 52(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Paragraph (b) was substituted by section 443 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Paragraph (b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 52(c): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 52(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Paragraph (e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.

@@ -26,7 +26,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(h)** The taxpayer has not provided a tax return when and as required by a tax law; or
 
-- **(i)** The assessment is made following the failure by a taxpayer to make a deduction required to be made by a tax law or to account for a deduction in the manner required by a tax law; or
+- **(i)** the assessment is made following the failure by a taxpayer to withhold or deduct an amount required to be withheld or deducted by a tax law or to account for an amount withheld or deducted in the manner required by a tax law; or
 
 - **(j)** The taxpayer is entitled to issue a notice of proposed adjustment in respect of a tax return provided by the taxpayer, and has done so; or
 
@@ -34,7 +34,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 
 - **(l)** The assessment results from an income statement under Part 3A; or
 
-- **(m)** the assessment includes a calculation by the Commissioner of a rebate of income tax under subpart KD of the Income Tax Act 2004.
+- **(m)** the assessment includes a calculation by the Commissioner of a tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007.
 
 ## History
 
@@ -45,10 +45,12 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Paragraph (eb) was inserted, as from 21 December 2004, by section 95(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to assessments issued on or after 1 April 2005.
 - Paragraph (eb) was amended, as from 18 December 2006, by section 190 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by omitting the words left New Zealand and may have.
 - Paragraphs (g) and (i) were amended, by section 202(2) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the word made for the word issued, with application as from the 2002-03 income year.
+- Section 89C(i): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paragraph (k) was amended by section 25(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words taxpayer; or for the word taxpayer. with application to assessments made or deemed to be made as from 1 April 1999.
 - Paragraph (k) was amended, by section 202(3)(a) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words makes, made, and make for the words issues, issued, and issue respectively, with application as from the 2002-03 income year.
 - Paragraph (k) was amended, by section 202(3)(b) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), by substituting the words assessment for for the words assessment to, with application as from the 2002-03 income year
 - Paragraph (l) was inserted by section 25(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to assessments made or deemed to be made as from 1 April 1999.
 - Paragraph (l) was amended, by section 202(4) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the expression IIIA; or for the expression IIIA., with application as from the 2002-03 income year.
 - Paragraph (m) was inserted, by section 202(4) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
+- Section 89C(m): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paragraph (m) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD of the Income Tax Act 2004 for the words Part KD of the Income Tax Act 1994.

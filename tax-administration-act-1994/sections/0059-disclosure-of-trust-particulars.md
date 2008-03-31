@@ -8,17 +8,20 @@
 
   that person shall disclose to the Commissioner in the prescribed form and within 3 months of the date of settlement or of the date on which there is no trustee of the trust resident in New Zealand the fact of that settlement, the name and address of the trustee and the beneficiary of the trust, and such further details as may be required by the Commissioner.
 
-- **(2)** Where any person resident in New Zealand at the time of settlement would be treated as having made a settlement to or for the benefit of a trust or on the terms of a trust but for the application of section HH 1(1) of the Income Tax Act 2004, and where at the time of settlement there was no trustee of that trust resident in New Zealand, that person shall disclose to the Commissioner in the prescribed form within 3 months of the date of settlement the fact of that settlement, the name and address of the person who is deemed to be the settlor of the trust under section HH 1(1) of that Act, and such further details as may be required by the Commissioner.
+- **(2)** Where any person resident in New Zealand at the time of settlement would be treated as having made a settlement to or for the benefit of a trust or on the terms of a trust but for the application of sections HC 27(4) and YB 21 of the Income Tax Act 2007, and where at the time of settlement there was no trustee of that trust resident in New Zealand, that person shall disclose to the Commissioner in the prescribed form within 3 months of the date of settlement the fact of that settlement, the name and address of the person who is deemed to be the settlor of the trust under section HH 1(1) of that Act, and such further details as may be required by the Commissioner.
 
 - **(3)** The trustee of every trust must in every case make a return of all income derived by the trustee as trustee of the trust, and each return is treated as being separate and distinct from any return made by the trustee in respect of another trust or in the trustee's own right.
 
-- **(4)** Nothing in subsections (1) and (2) of this section or in section HH 7 of the Income Tax Act 2004 shall apply to any trust that is a superannuation fund, or to any person in respect of a superannuation fund.
+- **(4)** Nothing in subsections (1) and (2) of this section or in section 93B shall apply to any trust that is a superannuation fund, or to any person in respect of a superannuation fund.
 
-- **(5)** Nothing in subsections (1) and (2) of this section or in section HH 7 of the Income Tax Act 2004 shall, before 1 April 1990, apply to any superannuation scheme constituted outside New Zealand and classified by the Government Actuary under regulation 29 or regulation 30 of the Superannuation Schemes Regulations 1983.
+- **(5)** Nothing in subsections (1) and (2) of this section or in section 93B shall, before 1 April 1990, apply to any superannuation scheme constituted outside New Zealand and classified by the Government Actuary under regulation 29 or regulation 30 of the Superannuation Schemes Regulations 1983.
 
 ## History
 
+- Section 59(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (3) was substituted by section 445 Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (3) was substituted by section 79(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 1997-98 income year.
+- Section 59(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsections (4) and (5) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 59(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

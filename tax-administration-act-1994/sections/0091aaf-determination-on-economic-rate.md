@@ -1,6 +1,6 @@
 # Section 91AAF: Determination on economic rate
 
-- **(1)** Having followed the procedure in section EE 25B, EE 25C, EE 25E, or EZ 21B of the Income Tax Act 2004, the Commissioner may set in a determination—
+- **(1)** Having followed the procedure in section EE 27, EE 28, EE 30, or EZ 23 of the Income Tax Act 2007, the Commissioner may set in a determination—
 
   - **(a)** only the diminishing value rate for the kind of item; or
 
@@ -40,16 +40,17 @@
 
     - **(i)** reacquired, after the date on which the new determination is issued, by the person who disposed of it before the date on which the new determination is issued:
 
-    - **(ii)** an item of property to which section EE 25B, EE 25C, EE 25E, or EZ 21B of the Income Tax Act 2004 applies.
+    - **(ii)** an item of property to which section EE 27, EE 28, EE 30, or EZ 23 of the Income Tax Act 2007 applies.
 
-  Compare: 1994 No 164 s EG 4(2), (6), (7)
-
-- **(5)** A determination made under this section may apply to an item of depreciable property to which section EE 25B, EE 25C, or EE 25E of the Income Tax Act 2004 applies if the item is acquired or used by a person before the commencement of this section.
+- **(5)** A determination made under this section may apply to an item of depreciable property to which section EE 27, EE 28, or EE 30 of the Income Tax Act 2007 applies if the item is acquired or used by a person before the commencement of this section.
 
 ## History
 
 - Sections 91AAD to 91AAM were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 91AAF(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 3 April 2006, by section 238(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the words section EE 25B, EE 25C, EE 25E, or EZ 21B for the expression section EE 25 with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (4)(b) was amended, as from 3 April 2006, by section 238(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words or is an item of property to which section EE 25B, EE 25C, EE 25E, or EZ 21B of the Income Tax Act 2004 applies after the word reacquired with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (4)(b) was substituted, as from 18 December 2006, by section 192 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 91AAF(4)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) was inserted, as from 3 April 2006, by section 238(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
+- Section 91AAF(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

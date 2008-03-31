@@ -1,6 +1,6 @@
 # Section 4B: Application of Act in relation to Australian wine producer rebate
 
-- **(1)** This section governs the application of this Act in relation to the rights and obligations of a person under a regulation made under section CV 4 of the Income Tax Act 2004, which relates to Australian wine producer rebates.
+- **(1)** This section governs the application of this Act in relation to the rights and obligations of a person under a regulation made under section CV 8 of the Income Tax Act 2007, which relates to Australian wine producer rebates.
 
 - **(2)** This Act applies to the rights and obligations as if—
 
@@ -15,3 +15,4 @@
 ## History
 
 - Section 4B was inserted, as from 21 December 2005, by section 10 Taxation (Urgent Measures) Act 2005 (2005 No 121).
+- Section 4B(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

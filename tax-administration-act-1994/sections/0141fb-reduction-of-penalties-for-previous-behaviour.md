@@ -68,11 +68,11 @@
 
     - **(i)** the taxpayer's application of the PAYE rules:
 
-    - **(ii)** fringe benefit tax:
+    - **(ii)** FBT
 
-    - **(iii)** goods and services tax:
+    - **(iii)** GST
 
-    - **(iv)** resident withholding tax:
+    - **(iv)** RWT
 
   - **(b)** 4 years, if the period is not given by paragraph (a).
 
@@ -91,4 +91,7 @@
 - Section 141FB was inserted by section 129(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5). *See* section 129(2) of that Act as to its application.
 - Subsection (2)(b)(i) was repealed, as from 26 March 2003, by section 130 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 141FB was substituted, as from 21 December 2004, by section 127 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 141FB(4)(a)(ii): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(4)(a)(iii): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(4)(a)(iv): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) was amended, as from 21 December 2004, by section 148 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words subsections (1) and (2) for the expression subsection (2).

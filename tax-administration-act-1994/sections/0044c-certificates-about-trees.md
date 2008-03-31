@@ -1,16 +1,14 @@
 # Section 44C: Certificates about trees
 
-- **(1)** The question whether trees are ornamental or incidental arises under the following provisions of the Income Tax Act 2004:
+- **(1)** The question whether trees are ornamental or incidental arises under the following provisions of the Income Tax Act 2007:
 
-  - **(a)** section CB 23 (Disposal of land with standing timber):
+  - **(a)** section CB 25:
 
-  - **(c)** section FB 4 (Income derived from disposal of trading stock together with other assets of a business):
+  - **(c)** section EB 24:
 
-  - **(c)** section FF 7 (Disposal of timber under matrimonial agreement):
+  - **(c)** sections FB 6 and FB 7:
 
-  - **(d)** section GD 1 (Sale of trading stock for inadequate consideration):
-
-  - **(e)** section GD 2 (Distribution of trading stock to shareholders of company).
+  - **(d)** sections GC 1 and GC 2.
 
 - **(2)** A certificate as to whether trees are ornamental or incidental provides conclusive evidence on the question if it is given by—
 
@@ -18,7 +16,7 @@
 
   - **(b)** any other person suitably qualified to give a certificate.
 
-- **(3)** The question whether trees are planted mainly for the purposes of timber production arises under the definitions of *listed horticultural plant* and *non-listed horticultural plant* in section OB 1 of the Income Tax Act 2004 and under schedule 7, part A, item 8 of the Income Tax Act 2004.
+- **(3)** The question whether trees are planted mainly for the purposes of timber production arises under the definitions of *listed horticultural plant* and *non-listed horticultural plant* in section YA 1 of the Income Tax Act 2007 and under schedule 20, part A, item 8 of that Act.
 
 - **(4)** A certificate as to whether trees are planted mainly for the purposes of timber production provides conclusive evidence on the question if it is given by—
 
@@ -31,3 +29,5 @@
 ## History
 
 - Section 44C was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 44C(1): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 44C(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

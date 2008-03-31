@@ -26,7 +26,9 @@
 
     - **(ii)** Give rise to fringe benefits to any employee or to any former employee; or
 
-    - **(iii)** Give rise to a debit in the company's imputation credit account or dividend withholding payment account.
+    - **(iib)** give rise to an amount of tax credit under section LH 2 of the Income Tax Act 2007; or
+
+    - **(iii)** Give rise to a debit in the company's imputation credit account or FDP account.
 
 - **(3)** In determining whether a company complies with the requirements of subsection (2), no account shall be taken of any—
 
@@ -36,9 +38,9 @@
 
   - **(c)** Interest earned on any bank account during the tax year, to the extent that the total interest does not exceed the total of any charges or costs incurred by the company to which paragraph (b) of this subsection applies.
 
-- **(4)** A company that is resident in New Zealand with a standard balance date need not furnish an imputation return for any imputation year during which it is a non-active company.
+- **(4)** A company that is resident in New Zealand with a standard balance date need not furnish an imputation return for any tax year during which it is a non-active company.
 
-- **(5)** A company that is resident in New Zealand with a non-standard balance date need not furnish an imputation return for any imputation year if it is a non-active company for both the tax years in which the imputation year falls.
+- **(5)** A company that is resident in New Zealand with a non-standard balance date need not furnish an imputation return for any tax year if it is a non-active company for both the tax years in which the tax year falls.
 
 - **(6)** Where at any time any paragraph of subsection (2) ceases to apply to a company that has made a declaration under this section, the company must—
 
@@ -46,13 +48,13 @@
 
   - **(b)** Provide the Commissioner with a statement, in a form approved by the Commissioner, as to—
 
-    - **(i)** Whether or not the company had any net loss available to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account or dividend withholding payment account, at the start of the tax year that began its period of non-activity; and
+    - **(i)** Whether or not the company had any loss balance to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account or FDP account, at the start of the tax year that began its period of non-activity; and
 
     - **(ii)** Whether or not there has been any change of ownership in the company since that time, whether direct or indirect; and
 
-    - **(iii)** Whether or not the application of any of the continuity provisions would preclude the carrying forward, offsetting, or other utilisation of any net loss or credit balance of the company referred to in subparagraph (i).
+    - **(iii)** Whether or not the application of any of the continuity provisions would preclude the carrying forward, offsetting, or other utilisation of any tax loss or loss balance or credit balance of the company referred to in subparagraph (i).
 
-- **(7)** Notwithstanding subsections (1), (4), and (5), a non-active company shall furnish a return of income or an imputation return if required by the Commissioner to do so.
+- **(7)** Notwithstanding subsections (1), (4), and (5), a non-active company shall furnish a return of income or an annual ICA return if required by the Commissioner to do so.
 
 ## History
 
@@ -67,11 +69,18 @@
 - Subsection (2)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
 - Subsection (2)(c) was substituted, and subsection (2)(d) was inserted by section 441(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (2)(d)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
+- Section 43A(2)(d)(iib): inserted, on 1 April 2008, by section 204(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 43A(2)(d)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(b) and (c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 43A(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 2003, by section 109(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words that is resident in New Zealand after the words A company.
+- Section 43A(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) was amended, as from 1 April 2003, by section 109(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by inserting the words that is resident in New Zealand after the words A company.
 - Subsection (5) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax years for the words income years.
+- Section 43A(6)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (6)(b)(i) was amended by section 441(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net income for the word income with application as from the 1997-98 income year.
 - Subsection (6)(b)(i) was amended by section 483(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net loss for the word loss.
 - Subsection (6)(b)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 43A(6)(b)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (6)(b)(iii) was amended by section 483(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words net loss for the word loss with application as from the 1997-98 income year.
+- Section 43A(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

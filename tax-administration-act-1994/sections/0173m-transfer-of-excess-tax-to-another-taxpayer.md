@@ -36,7 +36,7 @@
 
   - **(a)** a natural person for whom the settlor has natural love and affection; or
 
-  - **(b)** an organisation or a trust whose income is exempt under section CW 34 or CW 35 of the Income Tax Act 2004; or
+  - **(b)** an organisation or a trust whose income is exempt under section CW 41 or CW 42 of the Income Tax Act 2007; or
 
   - **(c)** a natural person that satisfies paragraph (a) and an organisation or a trust that satisfies paragraph (b)
 
@@ -57,5 +57,6 @@
 - Part 10B (comprising sections 173K to 173U) was inserted by section 91(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32). *See* section 91(2) of that Act as to its application.
 - Subsection (5) family trust: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section CW 34 or CW 35 of the Income Tax Act 2004 for the words section CB 4(1)(c) or CB 4(1)(e) of the Income Tax Act 1994.
 - Subsection (5) relative: this definition was amended, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22) by substituting the words marriage, civil union or de facto relationship, for the word marriage.
+- Section 173M(5)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (6)(b) was substituted, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22).
 - Subsection (7) was repealed, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22).

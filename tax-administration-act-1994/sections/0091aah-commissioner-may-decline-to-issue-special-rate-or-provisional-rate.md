@@ -8,7 +8,7 @@
 
 - **(2)** For the purposes of subsection (1)(a), the circumstances are as follows:
 
-  - **(a)** an appropriate special rate would not differ from the economic rate already applicable to the item by an amount equal to or more than 50% of the amount by which the next highest or lowest, as applicable, rate in schedule 11 of the Income Tax Act 2004 is more or less than the already applicable economic rate; or
+  - **(a)** an appropriate special rate would not differ from the economic rate already applicable to the item by an amount equal to or more than 50% of the amount by which the next highest or lowest, as applicable, rate in schedule 12 of the Income Tax Act 2007 is more or less than the already applicable economic rate; or
 
   - **(b)** the Commissioner is reviewing the economic rate applicable to the item and intends to set a new economic rate equal to or more than an appropriate special rate within 6 months of the Commissioner's receiving the person's application for a special rate; or
 
@@ -25,3 +25,4 @@
 ## History
 
 - Sections 91AAD to 91AAM were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 91AAH(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

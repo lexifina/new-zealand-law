@@ -1,8 +1,8 @@
 # Section 120KD: Provisional tax instalments in transitional years
 
-- **(1)** For a transitional year to which schedule 13, part B of the Income Tax Act 2004 applies, the residual income tax of a provisional taxpayer, other than a person to whom section 120KE(1) or (3) applies, is due and payable as determined under sections MB 20 to MB 23 of the Income Tax Act 2004.
+- **(1)** For a transitional year to which schedule 3, part B of the Income Tax Act 2007 applies, the residual income tax of a provisional taxpayer, other than a person to whom section 120KE(1) or (3) applies, is due and payable as determined under sections RC 21 to RC 24 of the Income Tax Act 2007.
 
-- **(2)** A provisional taxpayer in a transitional year is liable for use of money interest for unpaid tax in relation to the instalments of provisional tax payable in the months set out in schedule 13, part B of the Income Tax Act 2004.
+- **(2)** A provisional taxpayer in a transitional year is liable for use of money interest for unpaid tax in relation to the instalments of provisional tax payable in the months set out in schedule 3, part B of the Income Tax Act 2007.
   The date interest starts is the day after the day on which payment of the instalment is due under section RC 21 of that Act.
 
 - **(3)** For the purposes of calculating the amount of interest due in relation to an instalment of provisional tax other than a final instalment, the amount of residual income tax payable on the instalment date is calculated using the formula—
@@ -32,7 +32,9 @@
 ## History
 
 - Section 120KD: inserted, on 1 October 2007, by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KD(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KD(1): amended (with effect from 1 October 2007), on 19 December 2007, by section 238(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KD(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KD(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 238(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Example heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 239 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Example: substituted, on 1 October 2007, by section 197(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

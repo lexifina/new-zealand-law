@@ -1,0 +1,15 @@
+# Section 15R: Role of Commissioner
+
+- **(1)** The Commissioner is not required to oversee or audit the operation of a tax pooling account.
+
+- **(2)** The Commissioner is not liable for any loss related to the operation of a tax pooling account through—
+
+  - **(a)** the failure of a tax pooling intermediary to deposit in a tax pooling account an amount paid to them by a taxpayer:
+
+  - **(b)** the unauthorised withdrawal by a tax pooling intermediary from a tax pooling account:
+
+  - **(c)** the failure of a tax pooling intermediary to ask for a transfer of funds from a tax pooling account to a taxpayer’s tax account with the Commissioner.
+
+## History
+
+- Section 15R: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

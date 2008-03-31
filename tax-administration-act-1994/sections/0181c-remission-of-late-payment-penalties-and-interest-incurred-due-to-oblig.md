@@ -2,13 +2,15 @@
 
 - **(1)** This section applies to a company that is liable—
 
-  - **(a)** under section ME 9(1) of the Income Tax Act 2004 to pay an amount of tax by way of further income tax of an amount equal to a debit balance in the company's imputation credit account at the end of an imputation year; and
+  - **(a)** under section OB 65 of the Income Tax Act 2007 to pay an amount of tax by way of further income tax of an amount equal to a debit balance in the company's imputation credit account at the end of an tax year; and
 
-  - **(b)** under section 139B to pay a late payment penalty on unpaid income tax that relates to a payment due in the imputation year.
+  - **(b)** under section 139B to pay a late payment penalty on unpaid income tax that relates to a payment due in the tax year.
 
 - **(2)** The Commissioner must remit any interest under section 120D payable by the company and the late payment penalty relating to the further income tax, to the extent that the amount of further income tax charged in relation to that imputation year is equal to or is less than the amount of unpaid income tax referred to in subsection (1)(b).
 
 ## History
 
 - Section 181C was inserted, as from 1 April 1998, by section 138 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 181C(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 181C(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

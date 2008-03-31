@@ -1,6 +1,6 @@
 # Section 130: Objections to allowance determinations
 
-- **(1)** Notwithstanding anything in this Act or the Income Tax Act 2004, where any person who, before 1 April 1995, was granted or was to be granted an allowance to which a determination made under subsection (2) or subsection (3) of section 73 of the Income Tax Act 1976 applies is dissatisfied with that determination, that person may object to that determination by delivering or posting to the Commissioner, within one month after the date on which the notice of that determination was given by the Commissioner, a notice of objection stating shortly the grounds of the objection.
+- **(1)** Notwithstanding anything in this Act or the Income Tax Act 2007, where any person who, before 1 April 1995, was granted or was to be granted an allowance to which a determination made under subsection (2) or subsection (3) of section 73 of the Income Tax Act 1976 applies is dissatisfied with that determination, that person may object to that determination by delivering or posting to the Commissioner, within one month after the date on which the notice of that determination was given by the Commissioner, a notice of objection stating shortly the grounds of the objection.
 
 - **(2)** Notwithstanding anything in this Act or the Income Tax Act 1994, where any employer or workers' union, or the authorised representative of any employer or group of employees (referred to in this section as the **applicant**), being a party to an award, or a collective agreement, or another instrument a clause or other provision of which provides for the payment of an allowance, being an allowance paid or payable before 1 April 1995, in relation to which a determination has been made by the Commissioner under subsection (2) or subsection (3) or subsection (4) of section 73 of the Income Tax Act 1976, is dissatisfied with that determination, the applicant may, on behalf of any person who was granted or was to be granted that allowance, object to the determination by delivering or posting to the Commissioner a notice of objection stating shortly the grounds of objection within one month after the date on which notice of that determination was given by the Commissioner.
 
@@ -14,6 +14,7 @@
 
 ## History
 
+- Section 130(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 1995, by section 14(1)(a) Tax Administration Amendment Act 1995 (1995 No 24) by substituting the words , before 1 April 1995, was granted or was to be granted for the words is granted or is to be granted.
 - Subsection (1) was amended, as from 1 April 1995, by section 14(1)(b) Tax Administration Amendment Act 1995 (1995 No 24) by substituting the words subsection (2) or subsection (3) of section 73 of the Income Tax Act 1976 for the words subsection (1) or subsection (2) of section CB 12 of the Income Tax Act 1994.
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

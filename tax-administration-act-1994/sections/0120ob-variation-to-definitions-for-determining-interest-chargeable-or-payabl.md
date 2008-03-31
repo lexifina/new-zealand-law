@@ -2,9 +2,9 @@
 
 - **(1)** Despite section 120C, this section sets out the definitions that apply for the purpose of determining interest chargeable or payable to a person acting as a PAYE intermediary for an employer, if the employer has—
 
-  - **(a)** paid to the person the salary or wages relating to an employee as required by section NBA 4(1) of the Income Tax Act 2004; and
+  - **(a)** paid to the person the salary or wages relating to an employee as required by sections RP 9 to RP 11 of the Income Tax Act 2007; and
 
-  - **(b)** provided to the person the information requested by the person, as required by section NBA 4(1B)(b) of the Income Tax Act 2004.
+  - **(b)** provided to the person the information requested by the person, as required by section RP 8(b) of that Act.
 
 - **(2)** In this Part—
 
@@ -38,11 +38,11 @@
 
   **tax paid**, at any time, means the amount of tax that at the time—
 
-  - **(a)** has been paid or credited as paid in respect of a deduction of tax that must be made under a tax law; and
+  - **(a)** has been paid or credited as paid for an amount of tax that must be withheld or deducted under a tax law; and
 
   - **(b)** has not been refunded by the Commissioner
 
-  **tax payable**, at any time, means a deduction of tax that at the time is due to be made under a tax law and paid to the Commissioner
+  **tax payable**, at any time, means an amount of tax that at the time is due to be withheld or deducted under a tax law and paid to the Commissioner
 
   **taxpayer's paying rate** means the rate of interest established and notified as the taxpayer's paying rate by an Order in Council made under section 120H.
 
@@ -55,7 +55,11 @@
 ## History
 
 - Sections 120OB and 120OC were inserted by section 110(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
+- Section 120OB(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(a) was amended, as from 21 December 2004, by section 120(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section NBB 4(1) for the words section NBB 4(1)(b) with application for pay periods beginning on or after 1 April 2004.
 - Subsection (1)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section NBA 4(1) of the Income Tax Act 2004 for the words section NBB 4(1) of the Income Tax Act 1994.
+- Section 120OB(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b) was amended, as from 21 December 2004, by section 120(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section NBB 4(1B)(b) for the words section NBB 4(1)(d) with application for pay periods beginning on or after 1 April 2004.
 - Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section NBA 4(1B)(b) of the Income Tax Act 2004 for the words section NBB 4(1B)(b) of the Income Tax Act 1994.
+- Section 120OB(2) *tax paid* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120OB(2) *tax payable*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

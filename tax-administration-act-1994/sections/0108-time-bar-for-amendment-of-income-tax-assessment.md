@@ -30,6 +30,8 @@
 
 - **(3)** This section overrides every other provision of this Act, and any other rule or law, that limits the Commissioner's right to amend assessments.
 
+- **(3B)** The Commissioner may amend an assessment or a determination to give effect to section LA 6(3) of the Income Tax Act 2007 despite the time bar.
+
 - **(3B)**
 
 - **(4)** Subsection (1) applies to all returns filed on or after 1 April 1997.
@@ -52,5 +54,6 @@
 - Subsection (1B) was repealed, as from 1 October 2005, by section 144(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
 - Subsection (2)(b) was amended by section 483(1) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words gross income for the word income with application as from the 1997-98 income year.
 - Subsection (2)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
-- Subsection (3B) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-- Subsection (3B) was repealed, as from 1 April 2005, by section 144(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
+- First section 108(3B): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Second subsection (3B) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Second subsection (3B) was repealed, as from 1 April 2005, by section 144(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.

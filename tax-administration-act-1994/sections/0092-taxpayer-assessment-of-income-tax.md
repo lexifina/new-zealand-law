@@ -10,15 +10,18 @@
 
 - **(5)** This section does not apply to a taxpayer—
 
-  - **(a)** in respect of whom a rebate of income tax allowed under subpart KD of the Income Tax Act 2004 is calculated by the Commissioner; and
+  - **(a)** in respect of whom a tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007 is calculated by the Commissioner; and
 
-  - **(b)** for the tax year to which the rebate relates.
+  - **(b)** for the tax year to which the tax credit relates.
 
 - **(6)** This section does not apply to a taxpayer—
 
   - **(a)** in respect of whom the Commissioner has made an assessment; and
 
   - **(b)** for the tax year to which the assessment relates.
+
+- **(7)** The nominated company for a consolidated group is treated as a taxpayer for the purposes of this section.
+  A company that is part of a consolidated group in a tax year must not make a separate assessment for a tax year, but this restriction applies only to a tax year, or part of a tax year, in which the company is part of the group.
 
 ## History
 
@@ -48,6 +51,9 @@
 - Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (4) was repealed, as from 1 October 2005, by section 142(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
+- Section 92(5)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5)(a) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words subpart KD of the Income Tax Act 2004 for the words Part KD of the Income Tax Act 1994.
+- Section 92(5)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (6)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
+- Section 92(7): added, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

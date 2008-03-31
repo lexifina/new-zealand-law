@@ -26,7 +26,7 @@
 
     - **(vi)** Section EL 9(3) of the Income Tax Act 1994 in relation to non-specified livestock; or
 
-  - **(eb)** the Income Tax Act 2004, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
+  - **(eb)** the Income Tax Act 2004, on an application to which section ZA 4(1)(a)(i) of the Income Tax Act 2007 applies, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
 
     - **(i)** sections 90 or 90AC in relation to a financial arrangement; or
 
@@ -40,11 +40,25 @@
 
     - **(vi)** section EA 3(8) of the Income Tax Act 2004 in relation to accrual expenditure; or.
 
+  - **(ec)** the Income Tax Act 2007, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
+
+    - **(i)** sections 90 or 90AC in relation to a financial arrangement; or
+
+    - **(ii)** section 90A in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
+
+    - **(iii)** section 91 in relation to petroleum mining; or
+
+    - **(iv)** section 91AAD or 91AAE in relation to livestock; or
+
+    - **(v)** any of sections 91AAF to 91AAM in relation to depreciation; or
+
+    - **(vi)** section EA 3(8) of the Income Tax Act 2007 in relation to accrual expenditure; or
+
   - **(f)** Any Order in Council or regulation made under section 225 of this Act or under any of the Acts listed in paragraphs (a) to (eb) of this subsection, except—
 
     - **(i)** Any provision to the extent that it is or could be the subject of a determination referred to in paragraph (e) or (eb); or
 
-    - **(ii)** Regulation 5(1A) of the Income Tax (Withholding Payments) Regulations 1979 (which relates to exemption certificates for non-resident contractors), or any successor to that regulation.
+    - **(ii)** section RD 24 of the Income Tax Act 2007.
 
 - **(1A)** The Commissioner may make a binding ruling under section 91GB.
 
@@ -78,7 +92,10 @@
 - Subsection (1)(e)(vi) was inserted, as from 23 September 1997, by section 74(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Subsection (1)(e)(iA) was substituted, as from 20 May 1999, by section 76(2) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Subsection (1)(eb) was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 91C(1)(eb): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91C(1)(ec): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91C(1)(f): amended (with effect from 1 April 2005), on 19 December 2007, by section 230(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91C(1)(f)(i): amended (with effect from 1 April 2005), on 19 December 2007, by section 230(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91C(1)(f)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1A) was inserted, as from 20 May 1999, by section 76(3) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(4): added, on 19 December 2007, by section 230(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

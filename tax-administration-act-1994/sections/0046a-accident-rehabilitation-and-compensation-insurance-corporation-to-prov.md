@@ -18,7 +18,7 @@
 
 - **(5)** In this section,—
 
-  **Child tax credit** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **Child tax credit** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **Continuation period**, in relation to a person receiving weekly compensation, means the period beginning on the first day of the person's eligibility for weekly compensation and ending on the earlier of—
 
@@ -39,6 +39,7 @@
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting , on notice, of for by.
 - Subsection (3) was amended, as from 26 April 2005, by section 3(1) Tax Administration Amendment Act 2005 (2005 No 22) by substituting assess the entitlement of that person, or of the person with whom that person lives in a marriage, civil union, or de facto relationship between a man and a woman, for make an assessment of that person's entitlement or his or her spouse's entitlement.
 - Subsection (3) was amended, as from 1 April 2007, by section 3(2) Tax Administration Amendment Act 2005 (2005 No 22) by omitting between a man and a woman.
+- Section 46A(5) *child tax credit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (5) Child tax credit: this definition was inserted by section 18(2) Taxation (Parental Tax Credit) Act 1999 (1999 No 62) with application as from 1 October 1999.
 - Subsection (5) Child tax credit: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 - Subsection (5) Corporation: this definition was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114) by inserting or the Accident Compensation Corporation.

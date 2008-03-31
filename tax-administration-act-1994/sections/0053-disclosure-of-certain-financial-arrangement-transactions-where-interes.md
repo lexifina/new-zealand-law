@@ -2,7 +2,7 @@
 
 - **(1)** Where, in relation to any year,—
 
-  - **(a)** Any person (in this section and section 27(1) called the **exempt person**) holds at any time during that year a certificate of exemption; and
+  - **(a)** Any person (in this section and section 27(1) called the **exempt person**) holds at any time during that year an RWT exemption certificate; and
 
   - **(b)** The exempt person, during that year,—
 
@@ -14,11 +14,11 @@
 
     - **(iii)** A party to the financial arrangement; or
 
-    - **(iv)** A person holding at the time of acquisition, disposition, or redemption, as the case may be, a valid certificate of exemption; and
+    - **(iv)** A person holding at the time of acquisition, disposition, or redemption, as the case may be, an RWT exemption certificate; and
 
-  - **(c)** The financial arrangement is one in relation to which interest is payable, which interest, if derived by the exempt person, would have been subject to resident withholding tax had the exempt person not held a certificate of exemption; and
+  - **(c)** The financial arrangement is one in relation to which interest is payable, which interest, if derived by the exempt person, would have been subject to RWT had the exempt person not held an RWT exemption certificate; and
 
-  - **(d)** In the case of a redemption payment, the redemption payment is a payment from which no deduction of resident withholding tax has been made under section NF 2(8) of the Income Tax Act 2004,—
+  - **(d)** In the case of a redemption payment, the redemption payment is a payment from which RWT has not been withheld under section RE 6 of the Income Tax Act 2007,—
 
   the exempt person shall, in the return of income which that person is required under this Act to furnish in relation to that year, provide the Commissioner with the following information, in relation to each such other person (in this section and section 27(1) called the **non-exempt person**) and each such acquisition, disposition, or redemption payment made during that year:
 
@@ -44,6 +44,10 @@
 
 ## History
 
+- Section 53(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(iii) was substituted, as from 20 May 1999, by section 69(1) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 53(1)(b)(iv): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 53(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 53(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(d) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year in both places they appear.

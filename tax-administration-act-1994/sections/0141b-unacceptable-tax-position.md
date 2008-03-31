@@ -2,7 +2,7 @@
 
 - **(1)** A taxpayer takes an unacceptable tax position if, viewed objectively, the tax position fails to meet the standard of being about as likely as not to be correct.
 
-- **(1B)** A taxpayer does not take an unacceptable tax position merely by making a mistake in the calculation or recording of numbers in a return.
+- **(1B)** A taxpayer does not take an unacceptable tax position merely by making a mistake in the calculation or recording of numbers used in, or for use in preparing, a return.
 
 - **(1C)** A taxpayer does not take an unacceptable tax position if—
 
@@ -20,25 +20,21 @@
 
   - **(e)** the taxpayer has fully-disclosed the IFRS-related tax position.
 
-- **(2)** A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position and the tax shortfall arising from the taxpayer's tax position is more than both—
+- **(2)** A taxpayer is liable to pay a shortfall penalty if the taxpayer takes an unacceptable tax position in relation to income tax and the tax shortfall arising from the taxpayer's tax position is more than both—
 
-  - **(a)** $20,000; and
+  - **(a)** $50,000:
 
-  - **(b)** the lesser of $250,000 and 1% of the taxpayer's total tax figure for the relevant return period.
+  - **(b)** 1 % of the taxpayer's total tax figure for the relevant return period.
 
 - **(3)** For the purposes of this section, a taxpayer's total tax figure is—
 
   - **(a)** The amount of tax paid or payable by the taxpayer in respect of the return period for which the taxpayer takes the taxpayer's tax position before, in the case of income tax, any group offset election or subvention payment; or
 
-  - **(b)** Where the taxpayer has no tax to pay in respect of the return period—
+  - **(b)** where the taxpayer has no tax to pay in respect of the return period, an amount equal to the product of—
 
-    - **(i)** Except in the case of GST, an amount equal to the product of—
+    - **(i)** the net loss of the taxpayer in respect of the return period, ascertained in accordance with the provisions of the Income Tax Act 2007 and treated as having a positive value; and
 
-      - **(A)** The net loss of a taxpayer in respect of the return period, ascertained in accordance with the provisions of the Income Tax Act 2004, are to be used in this subsection as if they had a positive value; and
-
-      - **(B)** The basic rate of income tax for companies in the relevant return period; or
-
-    - **(ii)** In the case of GST, the refund of tax to which the taxpayer is entitled for the return period,—
+    - **(ii)** the basic rate of income tax for companies in the relevant return period,—
 
   that is shown as tax paid or payable, or as net losses of the taxpayer, or as a refund to which the taxpayer is entitled, in a tax return provided by the taxpayer for the return period.
 
@@ -79,11 +75,14 @@
 - Subsection (1) was substituted by section 94(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (1) was substituted by section 125(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Subsection (1B) was inserted by section 125(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141B(1B): amended, on 1 April 2008, by section 252(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141B(1C): inserted (with effect from 1 April 2007), on 19 December 2007, by section 252(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141B(2): substituted, on 1 April 2008, by section 252(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (2) was substituted by section 125(4) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
 - Subsection (3) was amended by section 475(2) Taxation (Core Provisions) Act 1996 (1996 No 67) by substituting the words that is shown as tax paid or payable, or as net losses of the taxpayer, or as a refund to which the taxpayer is entitled, in a tax return provided on time by the taxpayer for the return period. for the words after paragraph (b) with application as from the 1997-98 income year.
 - Subsection (3) was amended by section 94(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by omitting the words on time. *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (3)(a) was amended by section 94(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the words , in the case of income tax,. *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
+- Section 141(3)(b): substituted, on 1 April 2008, by section 252(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (3)(b)(i)(A) and (B) was substituted by section 475(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (3)(b)(i)(A) was substituted by section 94(4) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (3)(b)(i)(A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

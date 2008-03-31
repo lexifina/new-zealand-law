@@ -22,13 +22,13 @@
 
 - **(2)** A person who evades or attempts to evade the assessment or payment of tax by the person or another person under a tax law commits an offence against this Act.
 
-- **(3)** A company does not commit an offence against subsection (1)(d) for knowingly not making a deduction of a dividend withholding payment in respect of a dividend derived if—
+- **(3)** A company does not commit an offence against subsection (1)(d) for knowingly not withholding FDP for a foreign dividend derived if—
 
-  - **(a)** The company deducted an estimate of the amount of dividend withholding payment payable; and
+  - **(a)** The company withheld or paid an estimate of the FDP payable; and
 
   - **(b)** The Commissioner is satisfied that—
 
-    - **(i)** The company's failure was because it was not practicable for the company to calculate with accuracy, at the time of derivation, under section LF 2 of the Income Tax Act 2004, the amount of underlying foreign tax credit arising with respect to the dividend; and
+    - **(i)** The company's failure was because it was not practicable for the company to calculate with accuracy, at the time of derivation, under section LL 2 of the Income Tax Act 2007, the amount of underlying foreign tax credit arising with respect to the dividend; and
 
     - **(ii)** The estimate was a reasonable one.
 
@@ -43,4 +43,7 @@
 ## History
 
 - Part 9 (comprising sections 139 to 152) was substituted for the previous Part 9 (comprising sections 139 to 155) by section 43 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of that Act with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 143B(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 143B(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 143B(3)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(b)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

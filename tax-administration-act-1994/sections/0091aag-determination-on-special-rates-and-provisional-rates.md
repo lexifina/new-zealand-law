@@ -14,11 +14,11 @@
 
 - **(3)** The Commissioner may issue a determination setting a special rate using—
 
-  - **(a)** the formula in section EE 25B; or
+  - **(a)** the formula in section EE 27 of the Income Tax Act 2007; or
 
-  - **(b)** the formula in section EE 25C; or
+  - **(b)** the formula in section EE 28 of that Act; or
 
-  - **(c)** the formula in section EE 25E; or
+  - **(c)** the formula in section EE 30 of that Act; or
 
   - **(d)** the straight-line method other than under paragraph (b).
 
@@ -26,7 +26,7 @@
 
   - **(a)** determining a figure having regard to the factors in subsection (2); and
 
-  - **(b)** rounding the figure up or down to the nearest rate specified in schedule 11 or schedule 11B of the Income Tax Act 2004.
+  - **(b)** rounding the figure up or down to the nearest rate specified in schedule 11 or 12 of the Income Tax Act 2007.
 
 - **(5)** A determination setting a provisional rate for an item and a person may also be expressed to apply to—
 
@@ -45,5 +45,9 @@
 - Subsection (2)(a) and (b) was repealed, as from 1 October 2005, by section 138(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005-06 income year.
 - Subsection (3) was amended, as from 1 October 2005, by section 138(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words using either the formula in section EE 25(4) of the Income Tax Act 2004 or the straight-line method for an item of property for the words after having regard to the factors in subsection (2) with application as from the 2005-06 income year.
 - Subsection (3) was substituted, as from 3 April 2006, by section 239(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005-06 tax year.
+- Section 91AAG(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAG(3)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAG(3)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAG(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4)(b) was amended, as from 3 April 2006, by section 239(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting the words or schedule 11B after the expression schedule 11 with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (5B) was inserted, as from 1 October 2005, by section 138(3) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005-06 income year.

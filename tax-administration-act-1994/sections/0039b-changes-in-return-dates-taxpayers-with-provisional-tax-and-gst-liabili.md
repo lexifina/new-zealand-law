@@ -16,7 +16,7 @@
 
   - **(a)** continue with the due dates for their provisional tax instalments that applied before the change in balance date was approved; and
 
-  - **(b)** apply sections MB 19 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004 for the transitional period to determine the due date and amount of an instalment.
+  - **(b)** apply sections RC 20 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007 for the transitional period to determine the due date and amount of an instalment.
 
 - **(3)** Subsection (4) applies if a provisional taxpayer—
 
@@ -34,7 +34,7 @@
 
   - **(a)** continue with the due dates for their provisional tax instalments that applied before the change in balance date was approved; and
 
-  - **(b)** apply sections MB 20 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004 for the transitional period to determine the due date and amount of an instalment; and
+  - **(b)** apply sections RC 21 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007 for the transitional period to determine the due date and amount of an instalment; and
 
   - **(c)** make an adjustment to their provisional tax liability for the income year for the part of the taxable period in which the new balance date falls.
 
@@ -43,3 +43,5 @@
 ## History
 
 - Section 39B: inserted, on 1 October 2007, by section 218 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 39B(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 39B(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

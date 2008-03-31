@@ -12,7 +12,7 @@
 
   - **(b)** the extent to which the assets of a FIF—
 
-    - **(i)** are loans, fixed rate shares as defined in section LF 2 of the Income Tax Act 2004, or arrangements with a fixed economic return:
+    - **(i)** are loans, fixed-rate shares as defined in section LL 9 of the Income Tax Act 2007, or arrangements with a fixed economic return:
 
     - **(ii)** are denominated in New Zealand dollars:
 
@@ -38,6 +38,7 @@
 
 - Section 91AAO was inserted, as from 1 April 2007, by section 193 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 91AAO(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(2)(b)(i): substituted, on 1 April 2008, by section 228(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

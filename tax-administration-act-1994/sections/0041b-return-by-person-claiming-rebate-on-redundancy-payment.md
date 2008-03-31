@@ -1,12 +1,12 @@
 # Section 41B: Return by person claiming rebate on redundancy payment
 
-- **(1)** A person allowed a rebate under section KC 6 of the Income Tax Act 2004 may apply to the Commissioner for a refund.
+- **(1)** A person allowed a rebate under sections ML 1 to ML 3 of the Income Tax Act 2007 may apply to the Commissioner for a refund.
 
 - **(2)** An application under subsection (1) must be made in the manner required by the Commissioner, be signed by the person, and be accompanied by—
 
   - **(a)** any information the Commissioner requires, including—
 
-    - **(i)** the amount of the payment that is a redundancy payment under section KC 6 of the Income Tax Act 2004; and
+    - **(i)** the amount of the payment that is a redundancy payment under sections ML 1 to ML 3 of the Income Tax Act 2007; and
 
     - **(ii)** the name of the payer of the redundancy payment; and
 
@@ -20,7 +20,7 @@
 
   - **(b)** ending with the day that is 4 years after the date of the redundancy payment.
 
-- **(4)** When the Commissioner has considered an application for a refund, the Commissioner must, by notice, inform the taxpayer of the amount of the rebate allowed under section KC 6 of the Income Tax Act 2004 and of the amount of refund allowed.
+- **(4)** When the Commissioner has considered an application for a refund, the Commissioner must, by notice, inform the taxpayer of the amount of the rebate allowed under sections ML 1 to ML 3 of the Income Tax Act 2007 and of the amount of refund allowed.
 
 - **(5)** A refund allowed under subsection (1) must be paid as if it were tax paid in excess.
 
@@ -33,3 +33,6 @@
 ## History
 
 - Section 41B: inserted, on 19 December 2007, by section 203(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 41B(1): amended, on 1 April 2008, by section 203(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 41B(2)(a)(i): amended, on 1 April 2008, by section 203(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 41B(4): amended, on 1 April 2008, by section 203(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

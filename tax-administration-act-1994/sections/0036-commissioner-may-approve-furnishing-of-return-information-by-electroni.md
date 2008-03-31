@@ -1,6 +1,6 @@
 # Section 36: Commissioner may approve furnishing of return information by electronic means
 
-- **(1)** For the purposes of this Act, the Income Tax Act 2004, and the Goods and Services Tax Act 1985, the Commissioner may give approval to any taxpayer or registered person, or to any agent of any taxpayer or registered person, to transmit by electronic means in the prescribed electronic format the information contained in any return of the taxpayer or registered person.
+- **(1)** For the purposes of this Act, the Income Tax Act 2007, and the Goods and Services Tax Act 1985, the Commissioner may give approval to any taxpayer or registered person, or to any agent of any taxpayer or registered person, to transmit by electronic means in the prescribed electronic format the information contained in any return of the taxpayer or registered person.
 
 - **(2)** Any approval given under subsection (1)—
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section 36 was substituted, as from 12 December 1995, by section 4 Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 36(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 - Subsection (3)(ba) was inserted by section 11(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
 - Section 36(3)(ba): amended, on 1 October 2007, by section 54 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

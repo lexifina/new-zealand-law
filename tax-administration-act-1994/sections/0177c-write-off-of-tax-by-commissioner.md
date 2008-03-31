@@ -14,13 +14,13 @@
 
 - **(4)** Despite subsection (2), the Commissioner may reinstate all or part of the outstanding tax written off if the Commissioner receives, by operation of law, additional funds in respect of a taxpayer after the taxpayer becomes bankrupt, is liquidated or if additional funds due to the taxpayer's estate are discovered after the taxpayer's estate has been distributed.
 
-- **(5)** If the Commissioner writes off outstanding tax for a taxpayer who has a net loss, the Commissioner must extinguish all or part of the taxpayer's net loss, by dividing the amount written off by 33% and reducing the net loss by that amount.
+- **(5)** If the Commissioner writes off outstanding tax for a taxpayer who has a tax loss, the Commissioner must extinguish all or part of the taxpayer's tax loss, by dividing the amount written off by 33% and reducing the tax loss by that amount.
 
-- **(5B)** If the Commissioner writes off outstanding tax for a taxpayer who has a credit of tax carried forward under section LB 2(3C) of the Income Tax Act 2004, the Commissioner must extinguish all or part of the credit of tax on a dollar-for-dollar basis.
+- **(5B)** If the Commissioner writes off outstanding tax for a taxpayer who has a tax credit carried forward under section LE 3 of the Income Tax Act 2007, the Commissioner must extinguish an amount of the tax credit on a one-for-one basis.
 
-- **(5C)** If a taxpayer has both a net loss to which subsection (5) applies and a credit of tax carried forward to which subsection (5B) applies, the Commissioner must extinguish the net loss under subsection (5) before extinguishing any credit of tax under subsection (5B).
+- **(5C)** If a taxpayer has both a tax loss to which subsection (5) applies and a tax credit to which subsection (5B) applies, the Commissioner must extinguish the tax loss before extinguishing the tax credit.
 
-- **(6)** For the purpose of subsection (5), the net loss that may be extinguished is the net loss of the taxpayer at the time at which the outstanding tax is written off and the Commissioner may use a figure for that net loss based on the most recent return of income furnished by the taxpayer.
+- **(6)** For the purpose of subsection (5), the tax loss that may be extinguished is the tax loss of the taxpayer at the time at which the outstanding tax is written off and the Commissioner may use a figure for that tax loss based on the most recent return of income furnished by the taxpayer.
 
 - **(7)** The Commissioner may reverse a write-off if—
 
@@ -39,5 +39,9 @@
 ## History
 
 - Sections 177A to 177CA were inserted by section 92(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002. *See* section 92(3) and (4) of that Act as to when this amendment does not apply.
+- Section 177C(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5B): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5C): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsections (5B) and (5C) were inserted, as from 1 October 2005, by section 151(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
 - Subsection (6) was substituted, as from 21 December 2004, by section 135(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to tax that is written off on and after the date on which this Act receives the Royal assent.
+- Section 177C(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -40,7 +40,7 @@
 
   - **(j)** The application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice or to form an opinion as to a commercially acceptable practice.
 
-- **(4A)** Subsection (4)(a) does not apply if the application for the ruling relates to how either section FB 2 or GD 13 of the Income Tax Act 2004 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
+- **(4A)** Subsection (4)(a) does not apply if the application for the ruling relates to how either sections GC 6 to GC 14 or YD 5 of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 
 - **(5)** The Commissioner may not, before 1 April 1996 or such other date as may be specified by the Governor-General by Order in Council for the purposes of this subsection, make a private ruling on an arrangement if that arrangement was entered into before the date on which the Commissioner received the application for the ruling.
 
@@ -67,6 +67,7 @@
 - Subsection (4)(j) was amended, as from 25 November 2003, by section 121 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words generally accepted accounting practice for the words generally accepted accounting principle.
 - Subsection (4A) was inserted by section 3(1) Tax Administration Amendment Act (No 2) 1995 (1995 No 72) with application with respect to tax on income derived as from 1 April 1996.
 - Subsection (4A) was substituted, as from 20 May 1999, by section 82(8) Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (6)(d) was repealed, as from 1 April 2005, by section 111 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Subsection (6)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by inserting the words or the Income Tax 2004 after the words Income Tax Act 1994.

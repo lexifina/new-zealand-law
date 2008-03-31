@@ -10,15 +10,15 @@
 
   - **(d)** the amount of the distribution made to the member, including what portion is a taxable distribution and what portion is a non-taxable distribution:
 
-  - **(e)** the amount of a Maori authority credit attached to the distribution or treated as being attached to the distribution under section NF 8A of the Income Tax Act 2004:
+  - **(e)** the amount of a Maori authority credit attached to the distribution or treated as being attached to the distribution under section RE 24 of the Income Tax Act 2007:
 
   - **(eb)** the amount, if any, of the distribution paid to a retirement savings scheme as a retirement scheme contribution for the shareholder:
 
   - **(ec)** the name of the retirement savings scheme to which any retirement scheme contribution was paid:
 
-  - **(ed)** the amount, if any, of Maori authority credit used to satisfy a liability of the company for retirement scheme contribution withholding tax:
+  - **(ed)** the amount, if any, of Maori authority credit used to satisfy a liability of the company for RSCT:
 
-  - **(ee)** the amount, if any, of Maori authority credit remaining after the company has used an imputation credit in satisfying a liability for retirement scheme contribution withholding tax:
+  - **(ee)** the amount, if any, of Maori authority credit remaining after the company has used an imputation credit in satisfying a liability for RSCT:
 
   - **(f)** such other information as the Commissioner may require.
 
@@ -35,9 +35,12 @@
 ## History
 
 - Section 31 was substituted by section 88(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
+- Section 31(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(e) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by adding the words of the Income Tax Act 2004.
 - Subsection (1)(e) was amended, as from 1 April 2005, by section 179 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting the expression section NF 8A for the expression section NF 8B.
 - Section 31(1)(eb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 194(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)(ec): inserted (with effect from 1 April 2007), on 19 December 2007, by section 194(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)(ed): inserted (with effect from 1 April 2007), on 19 December 2007, by section 194(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 31(1)(ed): amended, on 1 April 2008, by section 194(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)(ee): inserted (with effect from 1 April 2007), on 19 December 2007, by section 194(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 31(1)(ee): amended, on 1 April 2008, by section 194(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

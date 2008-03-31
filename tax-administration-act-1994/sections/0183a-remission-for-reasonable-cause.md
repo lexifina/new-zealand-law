@@ -10,13 +10,15 @@
 
   - **(d)** imputation penalty tax imposed by section 140B:
 
-  - **(e)** dividend withholding payment penalty tax imposed by section 140C:
+  - **(e)** FDP penalty tax imposed by section 140C:
 
   - **(f)** Maori authority distribution penalty tax imposed by section 140CB:
 
   - **(g)** a shortfall penalty imposed by section 141AA.
 
-  - **(h)** a civil penalty imposed under section 215 or 216 of the KiwiSaver Act 2006.
+  - **(h)** a civil penalty imposed under section 215 or 216 of the KiwiSaver Act 2006:
+
+  - **(i)** a penalty for not paying employer monthly schedule amount imposed by section 141ED.
 
 - **(1A)** The Commissioner may remit the penalty if the Commissioner is satisfied that—
 
@@ -49,5 +51,8 @@
 - Subsection (1) was substituted, by section 39(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to penalties that arise as from 1 April 1999.
 - Subsection (1) was amended by section 148(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words , a dividend withholding payment penalty tax imposed by section 140C, and a Maori authority distribution penalty tax imposed by section 140CB for the words , and a dividend withholding payment penalty tax imposed by section 140C with application as from the 2004–05 income year.
 - Subsection (1) was substituted, as from 1 April 2005, by section 138 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 183A(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(h) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 183A(1)(h): amended, on 1 April 2008, by section 264 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 183A(1)(i): inserted, on 1 April 2008, by section 264 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1A) was inserted by section 39(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to penalties that arise as from 1 April 1999.

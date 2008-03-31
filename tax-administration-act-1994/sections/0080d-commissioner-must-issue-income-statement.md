@@ -18,7 +18,7 @@
 
     - **(ii)** to whom section 33A(1) does apply and who requests the Commissioner to issue an income statement:
 
-    - **(iii)** to whom section 33A(1) does apply and who is required by section NC 16 of the Income Tax Act 2004 to furnish the Commissioner with an employer monthly schedule relating to a source deduction payment that the person derived in the tax year.
+    - **(iii)** to whom section 33A(1) does apply and who is required by section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment that the person derived in the tax year.
 
 - **(2)** Despite subsection (1), the Commissioner may issue an income statement to a person at any time if the Commissioner considers the person has received income in a tax year.
 
@@ -30,6 +30,7 @@
 - Subsection (1) was substituted by section 115(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2003–04 income year.
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.
 - Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross in both places it appears.
+- Section 80D(1)(c)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(c)(iii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (2) was amended by section 65(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by omitting the word annual with application as from 10 October 2000.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.

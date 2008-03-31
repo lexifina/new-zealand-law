@@ -1,6 +1,6 @@
 # Section 139BA: Imposition of late payment penalties when financial relief sought
 
-- **(1)** If a taxpayer has outstanding tax and contacts the Commissioner seeking financial relief before the due date, the Commissioner must impose the late payment penalty under section 139B(2A)(a) on unpaid tax but must not impose the late payment penalty under section 139B(2A)(b).
+- **(1)** If a taxpayer has outstanding tax and contacts the Commissioner seeking financial relief before the due date, the Commissioner must impose the late payment penalty under section 139B(2)(a)(i) on unpaid tax but must not impose the late payment penalty under section 139B(2)(a)(ii).
 
 - **(2)** If a taxpayer has outstanding tax and contacts the Commissioner seeking financial relief on or after the due date, the Commissioner must not impose an incremental late payment penalty on unpaid tax on and after the date of the request.
 
@@ -19,3 +19,5 @@
 ## History
 
 - Section 139BA was inserted by section 89(1) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from 1 December 2002.
+- Section 139BA(1): amended, on 1 April 2008, by section 244(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139BA(1): amended, on 1 April 2008, by section 244(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

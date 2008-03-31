@@ -21,7 +21,7 @@
 
   - **(b)** be furnished on a date determined by the Commissioner.
 
-- **(4)** The fund provider may claim an amount of a tax credit under section KJ 1 of the Income Tax Act 2004 for the person if the provider meets the requirements of subsections (2)(b) and (c), and is satisfied that the amount of tax credit has not previously been claimed.
+- **(4)** The fund provider may claim an amount of a tax credit under section MK 1(1) of the Income Tax Act 2007 for the person if the provider meets the requirements of subsections (2)(b) and (c), and is satisfied that the amount of tax credit has not previously been claimed.
   A claim under this subsection may be supplementary to or included in a claim under subsection (3), and must be in the form prescribed under subsection (3).
 
 ## History
@@ -29,3 +29,4 @@
 - Section 68C was inserted, as from 1 July 2007, by section 56 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 68C(3)(a): amended (with effect from 1 July 2007), on 19 December 2007, by section 18(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 68C(4): substituted (with effect from 1 July 2007), on 19 December 2007, by section 18(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 68C(4) was amended, as from 1 April 2008, by section 18(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

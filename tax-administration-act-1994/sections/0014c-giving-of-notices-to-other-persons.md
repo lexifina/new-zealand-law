@@ -1,6 +1,6 @@
 # Section 14C: Giving of notices to other persons
 
-- **(1)** This section applies when this Act or the Income Tax Act 2004 requires a person to give a notice to a person other than the Commissioner.
+- **(1)** This section applies when this Act or the Income Tax Act 2007 requires a person to give a notice to a person other than the Commissioner.
 
 - **(2)** The person must give the notice in writing.
 
@@ -31,4 +31,5 @@
 ## History
 
 - Sections 14B and 14C were inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 14C(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (8) was substituted, as from 1 April 2005, by section 172 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

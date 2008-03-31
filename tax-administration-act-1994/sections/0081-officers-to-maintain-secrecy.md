@@ -104,7 +104,7 @@
 
     - **(ii)** Considers it reasonable and practicable to give that information.
 
-  - **(lb)** communicating, to a person who is named under section MBA 5 of the Income Tax Act 2004 by an intermediary as being associated with a deposit to a tax pooling account, the details of the deposit that are associated with the person in the Commissioner's records:
+  - **(lb)** communicating, to a person who is named under section RP 18 of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner's records:
 
   - **(m)** Publishing a product ruling issued under Part 5A.
 
@@ -171,6 +171,7 @@
 - Subsection (4)(gb) was inserted, as from 28 March 2007, by section 44(3) Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Subsection (4)(l) was amended by section 23(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by inserting the words or in such other manner as the Commissioner prescribes with application as from 1 April 1999.
 - Subsection (4)(lb) was inserted, as from 26 March 2003, by section 106 Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 81(4)(lb): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4)(lb) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section MBA 5 of the Income Tax Act 2004 for the words section MBB 5 of the Income Tax Act 1994.
 - Subsection (4)(m) was inserted, as from 10 April 1995, by section 9(2) Tax Administration Amendment Act 1995 (1995 No 24).
 - Subsection (4)(mb) was inserted, as from 1 October 2006, by section 230(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

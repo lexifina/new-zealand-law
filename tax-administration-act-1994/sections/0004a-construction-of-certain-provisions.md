@@ -8,7 +8,7 @@
 
     - **(i)** Claiming or returning or not claiming or returning the tax position; or
 
-    - **(ii)** Paying or deducting or not paying or deducting an amount of tax; or
+    - **(ii)** paying, deducting, or withholding, or not paying, not deducting, or not withholding, an amount of tax; or
 
     - **(iii)** Being placed in the tax position,—
 
@@ -28,17 +28,17 @@
 
 - **(2)** For the purposes of this Act—
 
-  - **(a)** A company is deemed to make a dividend withholding payment deduction when payment is made to the company of a foreign withholding payment dividend:
+  - **(a)** a company is deemed to withhold FDP when a foreign dividend is paid to the company:
 
-  - **(b)** A deduction is deemed to be made when payment is made of the net amount of any source deduction payment:
+  - **(b)** an amount of tax is deemed to be withheld when payment is made of the net amount of a PAYE income payment:
 
-  - **(bb)** a contribution deduction under the KiwiSaver Act 2006 is deemed to be made when payment is made of the net amount of any source deduction payment:
+  - **(bb)** a contribution deduction under the KiwiSaver Act 2006 is deemed to be made when payment is made of the net amount of a PAYE income payment:
 
-  - **(c)** The amount of a deduction described in paragraph (a) or paragraph (b) or paragraph (bb) is deemed to have been applied for a purpose other than in payment to the Commissioner if the amount is not paid to the Commissioner by the relevant due date:
+  - **(c)** The amount withheld or deducted described in paragraph (a) or paragraph (b) or paragraph (bb) is deemed to have been applied for a purpose other than in payment to the Commissioner if the amount is not paid to the Commissioner by the relevant due date:
 
-  - **(d)** If the amount of a deduction described in paragraph (a) or paragraph (b) or paragraph (bb) is not paid to the Commissioner by the due date, the amount is deemed to be unpaid tax.
+  - **(d)** If the amount withheld or deducted described in paragraph (a) or paragraph (b) or paragraph (bb) is not paid to the Commissioner by the due date, the amount is deemed to be unpaid tax.
 
-- **(3)** References in this Act to tax liabilities in respect of making, or accounting for, deductions of tax under the PAYE rules, to the extent necessary, are also to be construed as including references to liabilities in respect of making, or accounting for,—
+- **(3)** References in this Act to tax liabilities for withholding or deducting an amount of tax, or making or accounting for amounts deducted or amounts withheld, under the PAYE rules, to the extent necessary, are also to be construed as including references to liabilities for withholding, deducting, making, or accounting for,—
 
   - **(a)** Deductions of premiums payable under the Accident Rehabilitation and Compensation Insurance Act 1992 or regulations made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act; or
 
@@ -48,11 +48,13 @@
 
   - **(bb)** deductions under the KiwiSaver Act 2006; or
 
+  - **(bc)** amounts of compulsory employer contributions that must be paid under Part 3, subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act; or
+
   - **(c)** Repayment deductions or other deductions under the Student Loan Scheme Act 1992,—
 
   where the relevant liabilities arise or are to be performed at the same time as the tax liabilities under the PAYE rules.
 
-- **(4)** Where a taxpayer required to provide a return under any of sections NC 15, NF 4, NG 11, and NH 3 of the Income Tax Act 2004—
+- **(4)** When a taxpayer has an obligation under any of sections RA 5, RA 6, RA 10, RA 15 to RA 19, RD 2, RD 4, RD 22, RE 20, RE 21, RF 13, RG 3, or RG 6 of the Income Tax Act 2007—
 
   - **(a)** Furnishes a return that shows a liability to pay tax under that section; and
 
@@ -75,14 +77,23 @@
 ## History
 
 - Section 4A was inserted by section 4 Tax Administration Amendment Act (No 2) 1996 (1996 No 56). *See* section 2(1) of that Act as to the application of this section with respect to tax obligations, liabilities, and rights as from 1 April 1997. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Section 4A(1)(b)(ii): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(ca) was inserted by section 4(1) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application as from 1 April 1999.
+- Section 4A(2)(a): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(2)(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(2)(bb): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(bb) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 4A(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(c) was amended by section 69(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the words or paragraph (b). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (2)(c) was amended, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40) by inserting the words or paragraph (bb) after the words or paragraph (b). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 4A(2)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(d) was amended by section 69(2) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by inserting the words or paragraph (b). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
 - Subsection (2)(d) was amended, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40) by inserting the words or paragraph (bb) after the words or paragraph (b). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 4A(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(a) was amended, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114), by inserting the words or the Accident Insurance Act 1998 or a regulation made under that Act.
 - Subsection (3)(aa) was inserted, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
 - Subsection (3)(bb) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 4A(3)(bc): inserted, on 1 April 2008, by section 16 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Subsection (4) was substituted by section 69(3) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
+- Section 4A(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (4) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

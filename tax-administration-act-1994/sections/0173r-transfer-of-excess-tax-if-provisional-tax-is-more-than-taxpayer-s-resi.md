@@ -14,7 +14,7 @@
 
   - **(provisional tax paid)** is the provisional tax paid for the tax year on or before date A, including:
 
-    - **(a)** voluntary payments made under section MB 12 of the Income Tax Act 2004; and
+    - **(a)** voluntary payments made under section RC 12 of the Income Tax Act 2007; and
 
     - **(b)** tax transferred to the taxpayer:
 
@@ -32,6 +32,7 @@
 - Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 173R(2) formula item *provisional tax paid* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 173R(2) formula item *provisional tax paid* paragraph (a): amended, on 1 October 2007, by section 260(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 173R(2) formula item *residual income tax*: amended, on 1 October 2007, by section 260(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.
