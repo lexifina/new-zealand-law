@@ -2,15 +2,15 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the shareholding Ministers, approve the draft separation proposal.
 
-- **(2)** The Order in Council-
+- **(2)** The Order in Council—
 
-  - **(a)** must appoint an effective date for the separation (which must be on or before 31 December 2003); and
+  - **(a)** must appoint an effective date for the separation (which must be on or before 31 December 2003); and
 
   - **(b)** must identify the draft proposal approved, but need not incorporate it in the order; and
 
   - **(c)** must ensure that the company that becomes a State enterprise becomes, at the same time, subject to the Official Information Act 1982 and the Ombudsmen Act 1975 and to Schedule 18 of the Income Tax Act 1994.
 
-- **(3)** On the date appointed in the order,-
+- **(3)** On the date appointed in the order,—
 
   - **(a)** the company nominated in the separation proposal becomes a State enterprise subject to the State-Owned Enterprises Act 1986; and
 

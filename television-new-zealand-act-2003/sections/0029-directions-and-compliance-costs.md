@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 147 of the Crown Entities Act 2004 for the words section 41G of the Public Finance Act 1989.
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words published in the *Gazette* as soon as practicable after giving the direction for the words notified in the *Gazette* within 12 sitting days.
+- Section 29(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 29(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

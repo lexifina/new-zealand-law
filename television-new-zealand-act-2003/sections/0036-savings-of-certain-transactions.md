@@ -4,4 +4,4 @@ A failure by TVNZ to comply with section 12 or any statement of corporate intent
 
 ## History
 
-- Section 36 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words , section 14, or section 19.
+- Section 36: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

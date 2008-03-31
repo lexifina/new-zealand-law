@@ -4,7 +4,7 @@
 
 - **(2)** Nothing in sections 40 to 42 of the Public Works Act 1981 applies to the transfer of land from TVNZ to THL or to any of its subsidiaries under this Act, but sections 40 to 42 of that Act will, after that transfer, apply to the land as if THL or any of its subsidiaries were the Crown and the land had not been transferred under this Act.
 
-- **(3)** The Governor-General may, from time to time, by Order in Council,-
+- **(3)** The Governor-General may, from time to time, by Order in Council,—
 
   - **(a)** amend Schedule 2 by including additional areas of land in the list in that schedule:
 

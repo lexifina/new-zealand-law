@@ -1,6 +1,6 @@
 # Section 27: Powers of shareholding Ministers
 
-- **(1)** The shareholding Ministers may, by written notice to the TVNZ board,-
+- **(1)** The shareholding Ministers may, by written notice to the TVNZ board,—
 
   - **(a)** direct the board to include in, or omit from, its statement of intent any provision or provisions of a kind referred to in section 23; and
 
@@ -12,5 +12,5 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words , and section 115 of the Crown Entities Act 2004 applies for the words and consult with the board of TVNZ as to the matters to be referred to in the notice.
+- Section 27(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 27(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
