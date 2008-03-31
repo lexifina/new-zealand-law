@@ -40,17 +40,9 @@
 
   **Eligible custodian** has the same meaning as in section 8 of this Act
 
-  **Employee** has the same meaning as in paragraph (a) of the definition of *employee* in section OB 1 of the Income Tax Act 2004
+  **Employee** has the same meaning as in paragraph (a) of the definition of *employee* in section YA 1 of the Income Tax Act 2007
 
-> Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (a) of the definition of *employee* in section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
-
-> Employee: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-  **Employer** has the same meaning as in paragraphs (a) and (b) of the definition of *employer* in section OB 1 of the Income Tax Act 2004
-
-> Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
-
-> Employer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (a) and (b) of the definition of *employer* in section OB 1 of the Income Tax Act 2004 for the words paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994.
+  **Employer** has the same meaning as in paragraphs (a) and (b) of the definition of *employer* in section YA 1 of the Income Tax Act 2007
 
   **Family Court** means a division of a District Court known, in accordance with section 4 of the Family Courts Act 1980, as a Family Court
 
@@ -94,11 +86,7 @@
 
 > income amount order: this definition was amended, as from 26 September 2006, by section 4(1)(a) Child Support Amendment Act 2006 (2006 No 42) by substituting the words a determination under Part 5A, 6A, or 6B or an order under Part 7, being a determination or an order for the words an order under Part 6A or Part 7, being an order. *See* sections 46 to 49 of that Act as to the transitional provisions.
 
-  **Income from employment** has the same meaning as in paragraph (a) of the definition of that term in section OB1 of the Income Tax Act 2004, and includes a payment made to a specified office holder (as defined in section OB1 of the Income Tax Act 2004) in respect of the activities of a specified office.
-
-> Income from employment: this definition was inserted by section 3(1) Child Support Amendment Act 2001 (2001 No 90) with application to child support payable as from the child support year commencing on 1 April 2001. *See* subsection 3(6) for savings provisions relating to the assessment being objected to pursuant to the Act, or the assessment being altered by the Commissioner.
-
-> Income from employment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in all places in which it appears.
+  **Income from employment** has the same meaning as in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007 in respect of the activities of a specified office.
 
   **Income year**
 
@@ -226,11 +214,7 @@
 
 > Social Security benefit: paragraphs (c)(iv) to (v) were repealed, as from 1 October 1998, by section 57 Social Security Amendment Act 1998 (1998 No 19).
 
-  **Source deduction payment** has the same meaning as in section OB 2 of the Income Tax Act 2004
-
-> Source deduction payment: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 2 of the Income Tax Act 1994 for the words section 6 of the Income Tax Act 1976.
-
-> Source deduction payment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **source deduction payment** means a PAYE income payment (as defined in section RD 3 of the Income Tax Act 2007)
 
   **Spousal maintenance**
 
@@ -252,13 +236,9 @@
 
   **Withholding income** means—
 
-  - **(a)** income from employment that has a New Zealand source that is subject to the PAYE rules (as defined in section OB 1 of the Income Tax Act 2004):
+  - **(a)** income from employment that has a New Zealand source that is subject to the PAYE rules (as defined in section YA 1 of the Income Tax Act 2007):
 
-  - **(b)** interest or a dividend that has a New Zealand source that is subject to the RWT rules (as defined in section OB 1 of the Income Tax Act 2004).
-
-> Withholding income: this definition was inserted by section 3(1) Child Support Amendment Act 2001 (2001 No 90), with application to child support payable as from the child support year commencing on 1 April 2001. *See* section 3(6) of that Act for savings provisions relating to the assessment being objected to pursuant to the Act, or the assessment being altered by the Commissioner.
-
-> Withholding income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in both places they appear.
+  - **(b)** interest or a dividend that has a New Zealand source that is subject to the RWT rules (as defined in section YA 1 of the Income Tax Act 2007).
 
 - **(2)** Unless otherwise specified, the application of any provision of this Act to a person, assessment, payment, or other matter shall be determined in respect of each day in a child support year, and any assessment or other calculation shall be made on the basis of the circumstances existing in relation to that day.
 
@@ -274,6 +254,22 @@
 
 ## History
 
+- Section 2(1) *employee*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employee: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (a) of the definition of *employee* in section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
+- Employee: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 2(1) *employer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Employer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
+- Employer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words paragraphs (a) and (b) of the definition of *employer* in section OB 1 of the Income Tax Act 2004 for the words paragraph (a) of the definition of *employer* in section OB 1 of the Income Tax Act 1994.
+- Income from employment: this definition was inserted by section 3(1) Child Support Amendment Act 2001 (2001 No 90) with application to child support payable as from the child support year commencing on 1 April 2001. *See* subsection 3(6) for savings provisions relating to the assessment being objected to pursuant to the Act, or the assessment being altered by the Commissioner.
+- Section 2(1) *income from employment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Income from employment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in all places in which it appears.
+- Section 2(1) *source deduction payment*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Source deduction payment: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 2 of the Income Tax Act 1994 for the words section 6 of the Income Tax Act 1976.
+- Source deduction payment: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Withholding income: this definition was inserted by section 3(1) Child Support Amendment Act 2001 (2001 No 90), with application to child support payable as from the child support year commencing on 1 April 2001. *See* section 3(6) of that Act for savings provisions relating to the assessment being objected to pursuant to the Act, or the assessment being altered by the Commissioner.
+- Withholding income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 in both places they appear.
+- Section 2(1) *withholding income* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) *withholding income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3) was inserted by section 2(3) Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2001.
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 - Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.

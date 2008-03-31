@@ -4,7 +4,7 @@
 
   - **(a)** Makes an election under section 40 in respect of a child support year; and
 
-  - **(b)** Is or was required to furnish a return of income under the Income Tax Act 1976 or the Income Tax Act 2004 or the Tax Administration Act 1994 in respect of the tax year that corresponds with that child support year; and
+  - **(b)** Is or was required to furnish a return of income under the Income Tax Act 1976 or the Income Tax Act 2007 or the Tax Administration Act 1994 in respect of the tax year that corresponds with that child support year; and
 
   - **(c)** Does not furnish a return of income within 28 days of the date the return was required to be furnished under those Acts.
 
@@ -27,5 +27,6 @@
 ## History
 
 - Section 44A was inserted, as from 24 July 1999, by section 15(1) Child Support Amendment Act 1999 (1999 No 81).
+- Section 44A(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsections (1)(b) and (5)(b) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.

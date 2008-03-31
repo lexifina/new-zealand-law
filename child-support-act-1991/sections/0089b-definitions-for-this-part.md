@@ -12,9 +12,9 @@ In this Part, unless the context otherwise requires,—
 
 **income**—
 
-- **(a)** has the same meaning as in section OB 1 of the Income Tax Act 2004; and
+- **(a)** has the same meaning as in section YA 1 of the Income Tax Act 2007; and
 
-- **(b)** includes gross income (within the meaning of section OB 1 of the Income Tax Act 1994) and assessable income (within the meaning of the Income Tax Act 1976)
+- **(b)** includes gross income (within the meaning of section OB 1 of the Income Tax Act 1994 and the Income Tax Act 2004) and assessable income (within the meaning of the Income Tax Act 1976)
 
 **long-term** means a period of 13 weeks or more
 
@@ -47,3 +47,5 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Part 5A (comprising sections 89A to 89ZE) was inserted, as from 26 September 2006, by section 17(1) Child Support Amendment Act 2006 (2006 No 42). *See* section 17(2) and 17(3) of that Act as to the application of this amendment, and sections 46 to 49 of that Act as to the transitional provisions.
+- Section 89B *income* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 89B *income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

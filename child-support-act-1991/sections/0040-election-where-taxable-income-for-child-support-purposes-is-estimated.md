@@ -24,7 +24,7 @@
 
     - **(i)** Made an election under section 40 in respect of an earlier child support year; and
 
-    - **(ii)** Was required to furnish a return of income under the Income Tax Act 2004 or the Tax Administration Act 1994 in respect of the tax year that corresponds with that earlier child support year; and
+    - **(ii)** Was required to furnish a return of income under the Income Tax Act 2007 or the Tax Administration Act 1994 in respect of the tax year that corresponds with that earlier child support year; and
 
     - **(iii)** At the time the notice is given under subsection (2), is in breach of the requirement to furnish a return of income in respect of that tax year; or
 
@@ -36,5 +36,6 @@
 - Subsection (1) was amended, as from 24 July 1999, by section 15(2) Child Support Amendment Act 1999 (1999 No 81) by substituting the words sections 41 to 44A for the words sections 41 to 44 of this Act.
 - Subsection (1) was substituted by section 10 Child Support Amendment Act 1999 (1999 No 81) with application to child support payable as from the child support year commencing on 1 April 2001.
 - Subsection (2) was substituted, as from 24 July 1999, by section 9(1) Child Support Amendment Act 1999 (1999 No 81).
+- Section 40(3)(ba)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(ba)(ii) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (3)(ba) was inserted, as from 24 July 1999, by section 9(2) Child Support Amendment Act 1999 (1999 No 81).

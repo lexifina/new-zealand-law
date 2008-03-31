@@ -66,29 +66,13 @@
 
 > Subsection (1)(b) Relevant average weekly earnings amount: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year wherever they appear.
 
-  **tax year** has the same meaning as in section OB 1 of the Income Tax Act 2004.
+  **tax year** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
-> tax year: this definition was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
-
-  **Taxable income** has the meaning provided in section OB 1 of the Income Tax Act 2004 and—
+  **Taxable income** has the meaning provided in section YA 1 of the Income Tax Act 2007 and—
 
   - **(a)** If a liable parent's taxable income for a tax year has not been assessed and no income statement has been issued, the taxable income for the income year may be determined on the basis of the income and any other particulars known to the Commissioner; and
 
   - **(b)** The taxable income of a liable parent who receives an income statement in respect of a tax year for which taxable income has not been assessed is the amount of taxable income shown on the income statement:
-
-> Subsection (1)(b) Taxable income: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (a) of the definition of *taxable income* in section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
-
-> Subsection (1)(b) Taxable income: this definition was substituted by section 2 Child Support Amendment Act 1998 (1998 No 103) with application as from the 1999-2000 income year.
-
-> Subsection (1)(b) Taxable income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-
-> Subsection (1)(b) Taxable income: paragraph (a) of this definition was amended, by section 258(1)(a) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words a liable parent's taxable income for an income year has not been assessed for the words the Commissioner has not assessed a liable parent's taxable income for an income year, with application as from 2002-03 income year.
-
-> Subsection (1)(b) Taxable income: paragraph (a) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
-
-> Subsection (1)(b) Taxable income: paragraph (b) of this definition was amended, by section 258(1)(b) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words by the Commissioner, with application as from 2002-03 income year.
-
-> Subsection (1)(b) Taxable income: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
 
   **Yearly equivalent of the relevant average weekly earnings amount**, in relation to a child support year, means 52 times the relevant average weekly earnings amount in relation to the child support year.
 
@@ -97,3 +81,13 @@
 ## History
 
 - Subsection (1)(a) was substituted by section 5(2) Child Support Amendment Act 2001 (2001 No 90), with application to child support payable as from the child support year commencing on 1 April 2002.
+- tax year: this definition was inserted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 29(1)(b) *tax year*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (1)(b) Taxable income: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (a) of the definition of *taxable income* in section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
+- Subsection (1)(b) Taxable income: this definition was substituted by section 2 Child Support Amendment Act 1998 (1998 No 103) with application as from the 1999-2000 income year.
+- Section 29(1)(b) *taxable income*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Subsection (1)(b) Taxable income: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Subsection (1)(b) Taxable income: paragraph (a) of this definition was amended, by section 258(1)(a) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by substituting the words a liable parent's taxable income for an income year has not been assessed for the words the Commissioner has not assessed a liable parent's taxable income for an income year, with application as from 2002-03 income year.
+- Subsection (1)(b) Taxable income: paragraph (a) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.
+- Subsection (1)(b) Taxable income: paragraph (b) of this definition was amended, by section 258(1)(b) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85) by omitting the words by the Commissioner, with application as from 2002-03 income year.
+- Subsection (1)(b) Taxable income: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words a tax year for the words an income year.

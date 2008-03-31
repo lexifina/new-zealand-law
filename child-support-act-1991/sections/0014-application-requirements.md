@@ -12,7 +12,7 @@
 
   - **(e)** It contains such proof as the Commissioner may require that the person from whom child support is sought is a parent of the qualifying child; and
 
-  - **(ea)** The tax file number (as defined in section OB 1 of the Income Tax Act 2004) of the qualifying child is provided; and
+  - **(ea)** The tax file number (as defined in section YA 1 of the Income Tax Act 2007) of the qualifying child is provided; and
 
   - **(f)**
 
@@ -25,5 +25,6 @@
 ## History
 
 - Subsection (1)(ea) was inserted by section 3 Child Support Amendment Act 1998 (1998 No 103) with application as from 1 April 1999.
+- Section 14(1)(ea): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(ea) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (1)(f) was repealed, as from 24 July 1999, by section 3 Child Support Amendment Act 1999 (1999 No 81).

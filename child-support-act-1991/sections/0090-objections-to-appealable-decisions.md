@@ -8,7 +8,7 @@
 
   - **(c)** A decision not to accept an election made under section 40 of this Act:
 
-  - **(ca)** A decision under section 44A to reconcile estimated income where no return of income is furnished under the Income Tax Act 2004 and the Tax Administration Act 1994:
+  - **(ca)** A decision under section 44A to reconcile estimated income where no return of income is furnished under the Income Tax Act 2007 and the Tax Administration Act 1994:
 
   - **(d)** A decision under section 45 or section 134 of this Act in relation to the charging of a penalty:
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 90(1)(ca): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(ca) was inserted, as from 24 July 1999, by section 23 Child Support Amendment Act 1999 (1999 No 81).
 - Subsection (1)(ca) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Subsection (1)(d) was amended by section 2 Child Support Amendment Act 1996 (1996 No 65) by omitting the words or section 173 with application to obligations, liabilities, and rights as from 1 April 1997.
