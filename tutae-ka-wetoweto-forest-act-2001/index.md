@@ -21,5 +21,5 @@
 
 ### Schedules
 
-- [Schedule 1: Tutae-Ka-Wetoweto forest land](schedules/0001-tutae-ka-wetoweto-forest-land.md)
+- [Schedule 1: Tutae-Ka-Wetoweto Forest land](schedules/0001-tutae-ka-wetoweto-forest-land.md)
 - [Schedule 2: Conservation covenant](schedules/0002-conservation-covenant.md)

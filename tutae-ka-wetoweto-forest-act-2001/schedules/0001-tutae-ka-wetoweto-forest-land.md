@@ -1,10 +1,10 @@
-# Schedule 1: Tutae-Ka-Wetoweto forest land
+# Schedule 1: Tutae-Ka-Wetoweto Forest land
 
-*Made under s 5, 9*
+*Made under ss 5, 9*
 
 The following pieces of land are situated in the Lords River Survey District in the Southland Land District
 
-All that land containing 3510.6076 hectares described as:
+All that land containing 3 510.6076 hectares described as:
 
 Lords River, Block IX, Section 1
 

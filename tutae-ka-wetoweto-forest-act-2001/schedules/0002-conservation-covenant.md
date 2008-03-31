@@ -2,7 +2,8 @@
 
 *Made under s 5*
 
-### *Section 77 Reserves Act 1977*
+| *Section 77, Reserves Act 1977* |
+| --- |
 
 *THIS DEED OF COVENANT* is made between *RAKIURA MAORI LAND TRUST* (Rakiura) of the First Part
 
@@ -10,9 +11,31 @@
 
 *THE MINISTER OF CONSERVATION* (the Minister) of the Other Part
 
-Preamble*WHEREAS**A.*Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust in respect of each section of Blocks IX and X Lords River survey district established under Te Ture Whenua Maori Land Act 1993 by order of the Maori Land Court dated 24 February 1998 and varied by a further Order of the Maori Land Court dated 13 July 1999.*B.*Rakiura is the kaitiaki and registered proprietor of the SILNA Sections.C.Members of Rakiura are the tangata whenua and beneficial owners with full rights of ownership, possession and use of the SILNA Sections.D.The SILNA Sections contain virgin indigenous vegetation and wildlife which Rakiura wish to preserve and protect not only for their own benefit but also for the benefit of the public of New Zealand.E.The parties further acknowledge that the SILNA Sections contain scenery of such distinctive quality, ecological systems or natural features so beautiful and unique or scientifically important that could warrant their preservation for their intrinsic worth and for the shared benefit, use and enjoyment not only by the members of Rakiura but also by the public of New Zealand.F.Rakiura intend to prepare and implement a management plan to manage the SILNA Sections implementing principles for conservation, preservation, protection and management derived from the Reserves Act 1977, the National Parks Act 1980 and the Resource Management Act 1991.H.The SILNA Sections shall be called Tutae-Ka-Wetoweto Forest.I.The parties recognise that this Covenant is between principals who have negotiated with authorised mandate, goodwill and mana.J.Rakiura acknowledge that it is consistent with its ownership and mana to recognise its obligations to preserve and protect the land in the manner set out in this Covenant.K.On the date of this Covenant the Crown and Rakiura entered into a Deed whereby Rakiura agreed to enter into this Covenant.*NOW THEREFORE THIS COVENANT WITNESSES* that in accordance with section 77 of the Reserves Act 1977 Rakiura and the Minister mutually agree as follows:
+*WHEREAS*
 
-## 1: INTERPRETATION
+- **(*A.*)** Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust in respect of each section of Blocks IX and X Lords River survey district established under Te Ture Whenua Maori Land Act 1993 by order of the Maori Land Court dated 24 February 1998 and varied by a further Order of the Maori Land Court dated 13 July 1999.
+
+- **(*B.*)** Rakiura is the kaitiaki and registered proprietor of the SILNA Sections.
+
+- **(*C.*)** Members of Rakiura are the tangata whenua and beneficial owners with full rights of ownership, possession and use of the SILNA Sections.
+
+- **(*D.*)** The SILNA Sections contain virgin indigenous vegetation and wildlife which Rakiura wish to preserve and protect not only for their own benefit but also for the benefit of the public of New Zealand.
+
+- **(*E.*)** The parties further acknowledge that the SILNA Sections contain scenery of such distinctive quality, ecological systems or natural features so beautiful and unique or scientifically important that could warrant their preservation for their intrinsic worth and for the shared benefit, use and enjoyment not only by the members of Rakiura but also by the public of New Zealand.
+
+- **(*F.*)** Rakiura intend to prepare and implement a management plan to manage the SILNA Sections implementing principles for conservation, preservation, protection and management derived from the Reserves Act 1977, the National Parks Act 1980 and the Resource Management Act 1991.
+
+- **(*H.*)** The SILNA Sections shall be called Tutae-Ka-Wetoweto Forest.
+
+- **(*I.*)** The parties recognise that this Covenant is between principals who have negotiated with authorised mandate, goodwill and mana.
+
+- **(*J.*)** Rakiura acknowledge that it is consistent with its ownership and mana to recognise its obligations to preserve and protect the land in the manner set out in this Covenant.
+
+- **(*K.*)** On the date of this Covenant the Crown and Rakiura entered into a Deed whereby Rakiura agreed to enter into this Covenant.
+
+*NOW THEREFORE THIS COVENANT WITNESSES* that in accordance with section 77 of the Reserves Act 1977 Rakiura and the Minister mutually agree as follows:
+
+## 1.: INTERPRETATION
 
 - **(1.1)** In this Covenant unless the context other requires:
 
@@ -54,7 +77,7 @@ Preamble*WHEREAS**A.*Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust i
 
   - **(1.2.11)** Where clauses in this Covenant require further agreement between the parties then such agreement must not be unreasonably withheld.
 
-## 2.: MINISTER'S ACKNOWLEDGEMENT
+## 2.: MINISTER’S ACKNOWLEDGEMENT
 
 - **(2.1)** The Minister acknowledges that except as agreed in this Covenant:
 
@@ -90,13 +113,13 @@ Preamble*WHEREAS**A.*Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust i
 
   - **(4.1.4)** Except as provided by the management plan the erection of any fence, building, structure or other improvements whether for the purposes of Rakiura or the Minister or other private or public purpose;
 
-    - **(4.1.5)** Any burning, top-dressing or sowing of seed;
+  - **(4.1.5)** Any burning, top-dressing or sowing of seed;
 
   - **(4.1.6)** Any cultivation, earthworks or other soil disturbance;
 
-    - **(4.1.7)** Any archaeological or other scientific research involving disturbance of the soil.
+  - **(4.1.7)** Any archaeological or other scientific research involving disturbance of the soil.
 
-- **(4.2)** For avoidance of doubt *livestock* in clause 4.1.1 does not include wild deer.
+- **(4.2)** For avoidance of doubt livestock in clause 4.1.1 does not include wild deer.
 
 - **(4.3)** In continuing to provide public access Rakiura:
 
@@ -116,15 +139,15 @@ Preamble*WHEREAS**A.*Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust i
 
   - **(4.4.3)** notify the Minister as soon as practical in the event of wildfire threatening land.
 
-  - **(4.5)** Rakiura must comply with all requisite statutes, regulations and bylaws in relation to the SILNA Sections.
+- **(4.5)** Rakiura must comply with all requisite statutes, regulations and bylaws in relation to the SILNA Sections.
 
-  - **(4.6)** Rakiura acknowledges that this Covenant does not affect the Minister's exercise of his powers under the Wild Animal Control Act 1977.
+- **(4.6)** Rakiura acknowledges that this Covenant does not affect the Minister’s exercise of his powers under the Wild Animal Control Act 1977.
 
-  - **(4.7)** Subject to clause 4.6 Rakiura must control the deer herds on the SILNA Sections by way of hunting.
+- **(4.7)** Subject to clause 4.6 Rakiura must control the deer herds on the SILNA Sections by way of hunting.
 
 ## 5.: MANAGEMENT
 
-- **(5.1)** If the Minister at Rakiura's request provides assistance and support to Rakiura in their management of the SILNA Sections Rakiura must manage the SILNA Sections in accordance with this clause.
+- **(5.1)** If the Minister at Rakiura’s request provides assistance and support to Rakiura in their management of the SILNA Sections Rakiura must manage the SILNA Sections in accordance with this clause.
 
 - **(5.2)** If requested by Rakiura the Minister may provide Rakiura with assistance and support in management of the SILNA Sections subject to:
 
@@ -140,7 +163,7 @@ Preamble*WHEREAS**A.*Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust i
 
 - **(6.1)** Rakiura must prepare the management plan.
 
-- **(6.2)** If requested by Rakiura, the Minister may, subject to clause 5.2, assist Rakiura in the implementation of any matters identified in the plan as requiring the Minister's assistance.
+- **(6.2)** If requested by Rakiura, the Minister may, subject to clause 5.2, assist Rakiura in the implementation of any matters identified in the plan as requiring the Minister’s assistance.
 
 - **(6.3)** The management plan must implement the objectives in clause 3 and give effect to clause 4 as set out in Schedule 2.
 
@@ -193,7 +216,7 @@ Preamble*WHEREAS**A.*Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust i
 
 ## 11.: NOTICES
 
-- **(11.1)** Any notice required to be given under this Covenant should be sufficiently given if made in writing and served as provided in section 152 of the Property Law Act 1952 and shall be sufficiently given if actually received by the party to whom it is addressed or that party's solicitor.
+- **(11.1)** Any notice required to be given under this Covenant should be sufficiently given if made in writing and served as provided in section 152 of the Property Law Act 1952 and shall be sufficiently given if actually received by the party to whom it is addressed or that party’s solicitor.
 
 - **(11.2)** Any notice required to be given by the Minister shall be sufficiently given if it is signed by the Director-General of Conservation, Wellington.
   Any notice required to be served upon the Minister shall be sufficiently served if delivered to the office for time being of the Director-General of Conservation at Wellington.
@@ -208,7 +231,7 @@ Preamble*WHEREAS**A.*Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust i
 
 - **(12.1)** Where there is any breach of any agreement contained in this Covenant by either party then the other party shall be entitled to take such action as may be necessary to remedy the breach or prevent any further damage occurring as a result of the breach and shall also be entitled to recover from the party responsible for the breach as a debt due all costs incurred by the other party as a result of remedying such a breach or preventing further damage.
 
-- **(12.2)** Should either party to this Covenant become of the reasonable view that the other party (the **defaulting party**) has defaulted in performance of or observance of any of its obligations under this Covenant then party (the **notifying party**) may by written notice:
+- **(12.2)** Should either party to this Covenant become of the reasonable view that the other party (the defaulting party) has defaulted in performance of or observance of any of its obligations under this Covenant then party (the notifying party) may by written notice:
 
   - **(12.2.1)** Advise the defaulting party of the default;
 
@@ -228,97 +251,97 @@ Preamble*WHEREAS**A.*Rakiura Maori Land Trust (Rakiura) is an ahu whenua trust i
 - **(13.4)** *Failure of mediation:* In the even that the matter is not resolved by mediation within nine months of the date referred to in clause 12.2.3 then the parties agree that the provisions of the Arbitration Act 1996 shall apply.
   The parties further agree that the result of arbitration shall be binding upon the parties.
 
-### 1: Descriptions of SILNA Sections
+### Schedule 1: Descriptions of SILNA Sections
 
 [Schedule 1 of the Deed of Covenant has been omitted.
 That Schedule contains a description of the land comprising Tutae-Ka-Wetoweto Forest.
 A description of the land is set out in Schedule 1 of this Act.]
 
-### 2: Management Plan
+### Schedule 2: Management Plan
 
 The management plan shall:
 
-- **(•)** Describe the land (ie resources on land, geological features, habitats, wildlife, wild animals)
+Describe the land (ie resources on land, geological features, habitats, wildlife, wild animals)
 
-- **(•)** Describe current uses of land
+Describe current uses of land
 
-- **(•)** Identify and discuss management issues
+Identify and discuss management issues
 
-- **(•)** Identify existing customary use rights
+Identify existing customary use rights
 
-- **(•)** Set out the contents of plan
+Set out the contents of plan
 
-- **(•)** Provide a process for plan
+Provide a process for plan
 
-- **(•)** Provide for the approval of the plan
+Provide for the approval of the plan
 
-- **(•)** Review/amendment of the plan
+Review/amendment of the plan
 
-- **(•)** Provide for monitoring of plan
+Provide for monitoring of plan
 
-- **(•)** Provide objectives, policies and implementations for management and may include (but is not limited to) management objectives for one or more of the following:
+Provide objectives, policies and implementations for management and may include (but is not limited to) management objectives for one or more of the following:
 
-  - **(•)** Identification of the responsibilities of the parties (ie what Rakiura will undertake and what the Minister will undertake)
+Identification of the responsibilities of the parties (ie what Rakiura will undertake and what the Minister will undertake)
 
-  - **(•)** Protection of customary use rights
+Protection of customary use rights
 
-  - **(•)** Conditions Relating to Public Access including:
+Conditions Relating to Public Access including:
 
-    - **(•)** Free access to tracks
+Free access to tracks
 
-    - **(•)** The registration system for entering the SILNA Sections
+The registration system for entering the SILNA Sections
 
-    - **(•)** Any conditions which may relate to entry (ie visitor entry — tramping, walking, hunting, fishing)
+Any conditions which may relate to entry (ie visitor entry – tramping, walking, hunting, fishing)
 
-    - **(•)** Details of facilities and services which are available
+Details of facilities and services which are available
 
-    - **(•)** Details of charges for facilities or services, who receives the charges, and who enforces and collects the charges
+Details of charges for facilities or services, who receives the charges, and who enforces and collects the charges
 
-  - **(•)** Conditions for deer hunting
+Conditions for deer hunting
 
-  - **(•)** Whether animals, guns, vehicles can be brought on to the land and if so on what conditions
+Whether animals, guns, vehicles can be brought on to the land and if so on what conditions
 
-  - **(•)** Closure for management and cultural reasons
+Closure for management and cultural reasons
 
 *WITNESS WHEREOF THIS COVENANT HAS BEEN EXECUTED* this 9th day of October 1999
 
-| *SIGNED* by *GRAHAM LLOYD* a trustee of *RAKIURA MAORI LAND TRUST* | *Graham Lloyd* |
-| --- | --- |
-| in the presence of: |  |
-| Witness: Sam Burridge |  |
-| Occupation: Director |  |
-| Address: 2 Latimer Sq Chch |  |
-| *SIGNED* by *PHILLIP SMITH* a trustee of *RAKIURA MAORI LAND TRUST* | *Phillip Smith* |
-| in the presence of: |  |
-| Witness: Sam Burridge |  |
-| Occupation: Director |  |
-| Address: 2 Latimer Sq Chch |  |
-| *SIGNED* by *RICHARD MANNING* a trustee of *RAKIURA MAORI LAND TRUST* | *Richard Manning* |
-| in the presence of: |  |
-| Witness: Sam Burridge |  |
-| Occupation: Director |  |
-| Address: 2 Latimer Sq Chch |  |
-| *SIGNED* by *TINA NIXON* a trustee of *RAKIURA MAORI LAND TRUST* | *Tina Nixon* |
-| in the presence of: |  |
-| Witness: Sam Burridge |  |
-| Occupation: Director |  |
-| Address: 2 Latimer Sq Chch |  |
-| *SIGNED* by *ALAN GROVES* a trustee of *RAKIURA MAORI LAND TRUST* | *Alan Groves* |
-| in the presence of: |  |
-| Witness: Sam Burridge |  |
-| Occupation: Director |  |
-| Address: 2 Latimer Sq Ch |  |
-| *SIGNED* by *ADRIAN HART* a trustee of *RAKIURA MAORI LAND TRUST* |  |
-| in the presence of: |  |
-| Witness: |  |
-| Occupation: |  |
-| Address: |  |
-| *SIGNED* by *REWI ANGLEM* a trustee of *RAKIURA MAORI LAND TRUST* | *Rewi Anglem* |
-| in the presence of: |  |
-| Witness: Sam Burridge |  |
-| Occupation: Director |  |
-| Address: 2 Latimer Sq Chch |  |
-| *SIGNED* by the Honourable Dr *NICOLAS REX SMITH*, Minister of Conservation on behalf of the Crown and in the presence of: | *Dr Nicholas Rex Smith* |
-| Witness: B J Ford JP |  |
-| Occupation: Skipper |  |
-| Address: 5 Argyle Street Stewart Island |  |
+| *SIGNED* by *GRAHAM LLOYD* a trustee of *RAKIURA MAORI LAND TRUST* |  |  | *Graham Lloyd* |
+| --- | --- | --- | --- |
+| in the presence of: |  |  |  |
+| Witness: Sam Burridge |  |  |  |
+| Occupation: Director |  |  |  |
+| Address: 2 Latimer Sq Chch |  |  |  |
+| *SIGNED* by *PHILLIP SMITH* a trustee of *RAKIURA MAORI LAND TRUST* |  |  | *Phillip Smith* |
+| in the presence of: |  |  |  |
+| Witness: Sam Burridge |  |  |  |
+| Occupation: Director |  |  |  |
+| Address: 2 Latimer Sq Chch |  |  |  |
+| *SIGNED* by *RICHARD MANNING* a trustee of *RAKIURA MAORI LAND TRUST* |  |  | *Richard Manning* |
+| in the presence of: |  |  |  |
+| Witness: Sam Burridge |  |  |  |
+| Occupation: Director |  |  |  |
+| Address: 2 Latimer Sq Chch |  |  |  |
+| *SIGNED* by *TINA NIXON* a trustee of *RAKIURA MAORI LAND TRUST* |  |  | *Tina Nixon* |
+| in the presence of: |  |  |  |
+| Witness: Sam Burridge |  |  |  |
+| Occupation: Director |  |  |  |
+| Address: 2 Latimer Sq Chch |  |  |  |
+| *SIGNED* by *ALAN GROVES* a trustee of *RAKIURA MAORI LAND TRUST* |  |  | *Alan Groves* |
+| in the presence of: |  |  |  |
+| Witness: Sam Burridge |  |  |  |
+| Occupation: Director |  |  |  |
+| Address: 2 Latimer Sq Chch |  |  |  |
+| *SIGNED* by *ADRIAN HART* a trustee of *RAKIURA MAORI LAND TRUST* |  |  |  |
+| in the presence of: |  |  |  |
+| Witness: |  |  |  |
+| Occupation: |  |  |  |
+| Address: |  |  |  |
+| *SIGNED* by *REWI ANGLEM* a trustee of *RAKIURA MAORI LAND TRUST* |  |  | *Rewi Anglem* |
+| in the presence of: |  |  |  |
+| Witness: Sam Burridge |  |  |  |
+| Occupation: Director |  |  |  |
+| Address: 2 Latimer Sq Chch |  |  |  |
+| *SIGNED* by the Honourable Dr *NICOLAS REX SMITH*, Minister of Conservation on behalf of the Crown and in the presence of: |  |  | *Dr Nicholas Rex Smith* |
+| Witness: B J Ford JP |  |  |  |
+| Occupation: Skipper |  |  |  |
+| Address: 5 Argyle Street Stewart Island |  |  |  |
