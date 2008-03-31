@@ -37,6 +37,7 @@
 - [Section 20: Power to proceed if either party fails to attend](sections/0020-power-to-proceed-if-either-party-fails-to-attend.md)
 - [Section 21: Authority may dismiss frivolous or vexatious objections](sections/0021-authority-may-dismiss-frivolous-or-vexatious-objections.md)
 - [Section 22: Power to order costs in certain cases](sections/0022-power-to-order-costs-in-certain-cases.md)
+- [Section 22B: Power to order costs for filing fees](sections/0022b-power-to-order-costs-for-filing-fees.md)
 - [Section 23: Proceedings not to abate by reason of death of objector](sections/0023-proceedings-not-to-abate-by-reason-of-death-of-objector.md)
 - [Section 24: Stating case for High Court](sections/0024-stating-case-for-high-court.md)
 - [Section 25: Decision of an Authority](sections/0025-decision-of-an-authority.md)

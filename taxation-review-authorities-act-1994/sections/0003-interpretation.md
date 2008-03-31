@@ -18,8 +18,9 @@
 
   **Widely-held company** is defined in section 17(4) for the purposes of that section.
 
-- **(2)** As the context requires, words and phrases used in this Act have the same meanings as they have in the Tax Administration Act 1994 and the Income Tax Act 2004.
+- **(2)** As the context requires, words and phrases used in this Act have the same meanings as they have in the Tax Administration Act 1994 and the Income Tax Act 2007.
 
 ## History
 
+- Section 3(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

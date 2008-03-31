@@ -36,12 +36,12 @@
 
 > Subsection (4) Co-operative company: substituted, as from 1 September 1996, by section 51 Co-operative Companies Act 1996 (1996 No 24). *See* clause 2 Co-operative Companies Act Commencement Order 1996 (SR 1996/211).
 
-  **Widely-held company** has the same meaning as in section OB 1 of the Income Tax Act 2004.
-
-> Widely-held company: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+  **Widely-held company** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 ## History
 
 - Subsection (1) was amended by section 5(1) Taxation Review Authorities Amendment Act 1996 (1996 No 57) with application as from 1 October 1996 by substituting the words Except as provided by subsections (2A) and (2B), an Authority for the words An Authority.
 - Subsections (2A) to (2C) were inserted by section 5(2) Taxation Review Authorities Amendment Act 1996 (1996 No 57) with application as from 1 October 1996.
 - Subsection (2C) was amended, as from 23 September 1997, by section 122(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74) by substituting the expression subsection (2A) for the expression subsection (1).
+- Section 17(4) *widely-held company*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Widely-held company: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
