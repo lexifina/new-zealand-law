@@ -48,7 +48,7 @@
 
 - **(9)** Nothing in this section shall limit or affect the provisions of section 103(1A) of the Privacy Act 1993.
 
-- **(10)** In this section, **tax file number** has the same meaning as in section OB 1 of the Income Tax Act 2004.
+- **(10)** In this section, **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007.
 
 ## History
 
@@ -57,6 +57,7 @@
 - Subsection (1)(c) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the words spouse.
 - Subsection (1)(c) was amended, as from 1 July 2005, by section 13(1) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101) by substituting a means assessment under Part 4 has been conducted for a financial means assessment has been made. *See* sections 7 to 11 of that Act for the transitional provisions.
 - Subsection (2)(c) was substituted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
+- Section 11A(10): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (10) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OB 1 of the Income Tax Act 1994 for section 2 of the Income Tax Act 1976.
 - Subsection (10) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 - As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

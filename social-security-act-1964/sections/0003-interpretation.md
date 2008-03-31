@@ -438,65 +438,7 @@
 
     - **(xvii)** any specified item or amount of income, or income from a specified source, that is declared not to be income for the purposes of this Act by regulations made under section 132.
 
-    - **(xviii)** any tax credit or amount received under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
-
-> Income: this definition was substituted, as from 21 November 1984, by section 3(1) Social Security Amendment Act 1984 (1994 No 8).
-
-> Income: this definition was amended, as from 26 October 1988, by section 2 Social Security Amendment Act (No 2) 1988 (1988 No 147) by substituting surviving spouse for widow.
-
-> Income: paragraph (ba) of this definition was inserted, as from 30 November 1992, by section 2(2) Social Security Amendment Act (No 4) 1992 (1992 No 99).
-
-> Income: paragraph (d)(i) of this definition was amended, as from 1 April 1990, by section 14(2)(a) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by inserting or the Social Welfare (Transitional Provisions) Act 1990.
-
-> Income: paragraph (d)(ii) of this definition was amended, as from 1 April 1990, by section 14(2)(b) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by omitting (not being an economic pension or a war veteran's allowance or a war service pension).
-
-> Income: paragraph (d)(vii) and (d)(viii) of this definition were inserted, as from 1 July 1992, by Social Security Amendment Act (No 5) 1991 (1991 No 143).
-
-> Income: paragraph (d)(ix) of this definition was inserted, as from 1 July 1992, by Social Security Amendment Act (No 2) 1992 (1992 No 59).
-
-> Income: paragraph (d)(x) and (d)(xi) of this definition were inserted, as from 30 June 1993, by section 2(4) Social Security Amendment Act (No 3) 1993 (1993 No 57).
-
-> Income: this definition was substituted, as from 2 October 1994, by section 3(2) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged as from 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
-
-> Income: this definition was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting chief executive for Director-General.
-
-> Income: paragraph (c) of this definition was substituted, as from 17 September 1997, by section 2(1) Social Security Amendment Act (No 4) 1997 (1997 No 63).
-
-> Income: paragraph (c) of this definition was amended, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114) by substituting Except where section 71A(2) applies, includes for Includes and by inserting subparagraph (iii).
-
-> Income: paragraph (c) of this definition was amended, as from 1 April 2000, by section 9(1) Accident Insurance Amendment Act 2000 (2000 No 6) by inserting (as it read immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000) after the words section 185 of that Act.
-
-> Income: paragraph (d)(iva) of this definition was inserted, as from 1 July 2002, by section 6 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-
-> Income: paragraph (f)(i) was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting or the New Zealand Superannuation Act 2001 after Social Welfare (Transitional Provisions) Act 1990.
-
-> Income: paragraph (f)(i) of this definition was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting or Part 6 of the War Pensions Act 1954 after the Social Welfare (Transitional Provisions) Act 1990.
-
-> Income: paragraph (f)(i) of this definition was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
-
-> Income: paragraph (f)(iii) of this definition was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-
-> Income: paragraph (f)(iva) of this definition was inserted, as from 1 September 1998, by section 11(3) Social Security Amendment Act 1998 (1998 No 19).
-
-> Income: paragraph (f)(va) of this definition was inserted, as from 1 October 1998, by section 18(7) Social Security Amendment Act 1998 (1998 No 19).
-
-> Income: paragraph (f)(ix) was amended, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114) by adding or Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998.
-
-> Income: paragraph (f)(ix) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by inserting, after the expression 1998, the words , or any impairment lump sum received under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-
-> Income: paragraph (f)(xiii) to (xv) of this definition were inserted, as from 17 September 1997, by section 2(2) Social Security Amendment Act (No 4) 1997 (1997 No 63).
-
-> Income: paragraph (f)(xiv)(A) of this definition was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-
-> Income: paragraph (f)(xiv)(A) of this definition was substituted, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21).
-
-> Income: paragraph (f)(xvi) was inserted, as from 17 November 2000, by section 7(1) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
-
-> Income: paragraph (f)(xvi) was amended, as from 1 July 2006, by section 5(2)(h) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting and Tenancy Matters after Restructuring.
-
-> Income: paragraph (f)(xvii) of this definition was inserted, as from 26 September 2002, by section 4(1) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-
-> Income: paragraph (f)(xviii) of this definition was inserted, as from 4 June 2004, by section 4(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+    - **(xviii)** any tax credit or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
 
   **Income-related insurance payment**, in relation to a person, means a payment, or the value of any credit or service, that, in the opinion of the chief executive, having regard to the matters specified in subsection (4) of this section, is—
 
@@ -522,13 +464,7 @@
 
 > Income-related purpose: this definition was inserted by section 3(1) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged as from 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
 
-  **Income tax** means income tax under the Income Tax Act 2004
-
-> Income Tax: this definition was substituted for the definition of social security income tax by section 3(3) Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49). The former reference to the Income Tax Act 1976 (1976 No 65) was substituted for a reference to the repealed Land and Income Tax Act 1954.
-
-> Income Tax: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting Income Tax Act 1994 for Income Tax Act 1976.
-
-> Income Tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+  **Income tax** means income tax under the Income Tax Act 2007
 
   **Income Test 1** means that the applicable rate of benefit shall be reduced—
 
@@ -1072,9 +1008,9 @@
 
   - **(c)** Is in receipt of a pension under a superannuation scheme registered under the Superannuation Schemes Act 1989 or of payments under an annuity paid in respect of a policy of life insurance—
 
-    - **(i)** Offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of *life insurer* in section OB 1 of the Income Tax Act 2004); or
+    - **(i)** Offered or entered into in New Zealand by a life insurer (as that term is defined in paragraph (a) of the definition of *life insurer* in section YA 1 of the Income Tax Act 2007); or
 
-    - **(ii)** Offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of section OE 1 or section OE 2(1) of the Income Tax Act 2004; and
+    - **(ii)** Offered or entered into outside of New Zealand by a life insurer (as so defined) that is resident in New Zealand within the meaning of section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007; and
 
   - **(d)** Commenced to receive payments of that pension or under that annuity—
 
@@ -1108,12 +1044,46 @@
 
 - Section 3(1) *application*: substituted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *date of first contact*: inserted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) *income* paragraph (f)(xviii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) *income tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *non-entitlement period* paragraph (c): repealed, on 24 September 2007, by section 32(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *non-entitlement period* paragraph (e): added, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *part-time work-tested beneficiary*: substituted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *suitable employment*: substituted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *work-tested beneficiary* paragraph (e): repealed, on 24 September 2007, by section 22(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *work-tested benefit* paragraph (d): repealed, on 24 September 2007, by section 22(2)(b) of the Social Security Amendment Act 2007 (2007 No 20).
+- Income: this definition was substituted, as from 21 November 1984, by section 3(1) Social Security Amendment Act 1984 (1994 No 8).
+- Income: this definition was amended, as from 26 October 1988, by section 2 Social Security Amendment Act (No 2) 1988 (1988 No 147) by substituting surviving spouse for widow.
+- Income: paragraph (ba) of this definition was inserted, as from 30 November 1992, by section 2(2) Social Security Amendment Act (No 4) 1992 (1992 No 99).
+- Income: paragraph (d)(i) of this definition was amended, as from 1 April 1990, by section 14(2)(a) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by inserting or the Social Welfare (Transitional Provisions) Act 1990.
+- Income: paragraph (d)(ii) of this definition was amended, as from 1 April 1990, by section 14(2)(b) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by omitting (not being an economic pension or a war veteran's allowance or a war service pension).
+- Income: paragraph (d)(vii) and (d)(viii) of this definition were inserted, as from 1 July 1992, by Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Income: paragraph (d)(ix) of this definition was inserted, as from 1 July 1992, by Social Security Amendment Act (No 2) 1992 (1992 No 59).
+- Income: paragraph (d)(x) and (d)(xi) of this definition were inserted, as from 30 June 1993, by section 2(4) Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Income: this definition was substituted, as from 2 October 1994, by section 3(2) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged as from 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.
+- Income: this definition was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting chief executive for Director-General.
+- Income: paragraph (c) of this definition was substituted, as from 17 September 1997, by section 2(1) Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Income: paragraph (c) of this definition was amended, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114) by substituting Except where section 71A(2) applies, includes for Includes and by inserting subparagraph (iii).
+- Income: paragraph (c) of this definition was amended, as from 1 April 2000, by section 9(1) Accident Insurance Amendment Act 2000 (2000 No 6) by inserting (as it read immediately before its repeal by section 7 of the Accident Insurance Amendment Act 2000) after the words section 185 of that Act.
+- Income: paragraph (d)(iva) of this definition was inserted, as from 1 July 2002, by section 6 Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Income: paragraph (f)(i) was amended, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84) by inserting or the New Zealand Superannuation Act 2001 after Social Welfare (Transitional Provisions) Act 1990.
+- Income: paragraph (f)(i) of this definition was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting or Part 6 of the War Pensions Act 1954 after the Social Welfare (Transitional Provisions) Act 1990.
+- Income: paragraph (f)(i) of this definition was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
+- Income: paragraph (f)(iii) of this definition was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Income: paragraph (f)(iva) of this definition was inserted, as from 1 September 1998, by section 11(3) Social Security Amendment Act 1998 (1998 No 19).
+- Income: paragraph (f)(va) of this definition was inserted, as from 1 October 1998, by section 18(7) Social Security Amendment Act 1998 (1998 No 19).
+- Income: paragraph (f)(ix) was amended, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114) by adding or Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998.
+- Income: paragraph (f)(ix) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by inserting, after the expression 1998, the words , or any impairment lump sum received under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Income: paragraph (f)(xiii) to (xv) of this definition were inserted, as from 17 September 1997, by section 2(2) Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Income: paragraph (f)(xiv)(A) of this definition was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Income: paragraph (f)(xiv)(A) of this definition was substituted, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21).
+- Income: paragraph (f)(xvi) was inserted, as from 17 November 2000, by section 7(1) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
+- Income: paragraph (f)(xvi) was amended, as from 1 July 2006, by section 5(2)(h) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting and Tenancy Matters after Restructuring.
+- Income: paragraph (f)(xvii) of this definition was inserted, as from 26 September 2002, by section 4(1) Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Income: paragraph (f)(xviii) of this definition was inserted, as from 4 June 2004, by section 4(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Income Tax: this definition was substituted for the definition of social security income tax by section 3(3) Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49). The former reference to the Income Tax Act 1976 (1976 No 65) was substituted for a reference to the repealed Land and Income Tax Act 1954.
+- Income Tax: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting Income Tax Act 1994 for Income Tax Act 1976.
+- Income Tax: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
 - Non-entitlement period: this definition was inserted, as from 1 April 1997, by section 2(4) Social Security Amendment Act 1996 (1996 No 20).
 - Non-entitlement period: this definition was substituted, as from 1 October 1998, by section 18(2) Social Security Amendment Act 1998 (1998 No 19).
 - Part-time work-tested beneficiary: this definition was inserted, as from 1 October 1998, by section 18(1) Social Security Amendment Act 1998 (1998 No 19).
@@ -1147,7 +1117,9 @@
 - Subsection (3)(a) was substituted, as from 12 October 2001, by section 77 New Zealand Superannuation Act 2001 (2001 No 84).
 - Subsection (3)(b) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
 - Subsection (3)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994 in both places they appear.
+- Section 3(3)(c)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(c)(i) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting paragraph (a) of the definition of *life insurer* in section OB 1 of the Income Tax Act 1994 for section 204 of the Income Tax Act 1976.
+- Section 3(3)(c)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(c)(ii) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting section OE 1 or section OE 2(1) of the Income Tax Act 1994 for section 241 of the Income Tax Act 1976.
 - Subsection (3)(d)(ii) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
 - Subsection (4) was inserted by section 3(3) Social Security Amendment Act 1994 (1994 No 86) with application only in respect of: (a) applications for benefits lodged as from 2 October 1994; and (b) applications for benefits lodged, but which have not been granted, before 2 October 1994. *See* sections 8 and 9 of that Act for the transitional and savings provisions.

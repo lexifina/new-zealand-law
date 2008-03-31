@@ -246,11 +246,11 @@ Woodend urban area
 
 - **(a)** In relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
 
-- **(b)** In relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 child under subpart KD of the Income Tax Act 2004:
+- **(b)** In relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 child under subparts MA to MF and MZ of the Income Tax Act 2007:
 
 - **(c)** In relation to any other single beneficiary, the maximum weekly rate of benefit he or she would be entitled to receive before any abatement or deduction:
 
-- **(d)** In relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) of this definition applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subpart KD of the Income Tax Act 2004, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
+- **(d)** In relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) of this definition applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subparts MA to MF and MZ of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
 
 - **(da)** In relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner in not entitled to an accommodation supplement under section 80C of this Act, the rate specified in paragraph (d) of this definition as if a rate of benefit were paid in respect of that spouse or partner:
 
@@ -258,7 +258,7 @@ Woodend urban area
 
   - **(i)** the appropriate maximum weekly rate of unemployment benefit; plus
 
-  - **(ii)** the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
+  - **(ii)** the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
 
 - **(f)** in relation to any other single non-beneficiary, the weekly rate of unemployment benefit at the rate in clause 1(b) of the Schedule 9 before any abatement or deduction:
 
@@ -266,15 +266,23 @@ Woodend urban area
 
   - **(i)** the appropriate maximum weekly rate of unemployment benefit; plus
 
-  - **(ii)** (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
+  - **(ii)** (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
 
   - **(iii)** the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her, spouse or partner
 
+**Wellington**
+
+> Wellington: this definition was repealed, as from 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+
 > base rate: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting subpart KD of the Income Tax Act 2004 for Part KD of the Income Tax Act 1994 in both places they appear.
+
+> Schedule 18 part 1 clause 1 *base rate* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > base rate: paragraph (b) of this definition was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting an eldest dependent child who is under 16 for a first dependent child.
+
+> Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -302,6 +310,8 @@ Woodend urban area
 
 > base rate: paragraphs (e) and (f) of this definition were substituted, as from 1 October 2004, by section 19 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
 
+> Schedule 18 part 1 clause 1 *base rate* paragraph (e)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
 > Schedule 18 part 1 clause 1 *base rate* paragraph (e)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > base rate: paragraph (g) of this definition was amended, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting a first dependent child, and substituting the words an eldest dependent child who is under 16 for a first dependent child.
@@ -312,13 +322,11 @@ Woodend urban area
 
 > base rate: paragraph (g) of this definition was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
 
+> Schedule 18 part 1 clause 1 *base rate* paragraph (g)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
 > Schedule 18 part 1 clause 1 *base rate* paragraph (g)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Base rate: paragraph (g)(iii) of this definition was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
-
-**Wellington**
-
-> Wellington: this definition was repealed, as from 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
 
 ## 2
 

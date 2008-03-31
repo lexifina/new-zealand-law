@@ -2,13 +2,15 @@
 
 *Made under ss 27B, 27C, 27H*
 
-| 1 |  | To a beneficiary with 1 or more dependent children | $255.65 a week, subject to Income Test 1 |
+| 1 |  | To a beneficiary with 1 or more dependent children | $263.78 a week, subject to Income Test 1 |
 | --- | --- | --- | --- |
-| 2 |  | To a beneficiary without any dependent children | $185.92 a week, subject to Income Test 1 |
+| 2 |  | To a beneficiary without any dependent children | $191.83 a week, subject to Income Test 1 |
 | 3 |  | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
 
 ## History
 
+- Schedule 16 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 16 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 16 was amended, as from 1 April 1999, by clause 3 Social Security (Rates of Benefits and Allowances) Order 1999 (SR 1999/58) by substituting 211.82, 231.09, and 154.04 for 211.04, 230.24, and '153.47 respectively.
 - Schedule 16 was amended, as from 1 April 2000, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2000 (SR 2000/41) by substituting 212.90, 232.27, and 154.83 for 211.82, 231.09, and 154.04, respectively.
 - Schedule 16: clauses 1(a), (1)(b) and (2) were amended, as from 1 April 2001, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2001 (SR 2001/24) by substituting 221.37, 241.51, and 160.99 for 212.90, 232.27, and 154.83, respectively.

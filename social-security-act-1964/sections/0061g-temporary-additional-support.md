@@ -54,7 +54,7 @@
 
   **standard costs** has the same meaning as in section 132AB(1)(b)
 
-  **tax credit** means a credit of tax or amount received under subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.
+  **tax credit** means a credit of tax or amount received under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.
 
 ## History
 
@@ -73,3 +73,4 @@
 - Subsection (2) was substituted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61G was substituted, as from 1 April 2006, by section 10 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Section 61G(7) *tax credit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -4,31 +4,59 @@
 
 ### Part 1: Asset limits
 
-| 1 | For a single person without dependent children | $892.69 |
+| 1 | For a single person without dependent children | $921.08 |
 | --- | --- | --- |
-| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1487.46 |
-| 3 | For a sole parent with 1 dependent child | $1172.13 |
-| 4 | For any other sole parent | $1259.12 |
+| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1534.76 |
+| 3 | For a sole parent with 1 dependent child | $1209.40 |
+| 4 | For any other sole parent | $1299.16 |
 
 ### Part 2: Per week Income limits
 
 |  |  | Per week |
 | --- | --- | --- |
-| 5 | For a single person aged 16 or 17 years without dependent children | $407.75 |
-| 6 | For any other single person without dependent children | $468.64 |
-| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $680.66 |
-| 8 | For a sole parent with 1 dependent child | $568.66 |
-| 9 | For any other sole parent | $599.11 |
+| 5 | For a single person aged 16 or 17 years without dependent children | $420.72 |
+| 6 | For any other single person without dependent children | $483.54 |
+| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $702.30 |
+| 8 | For a sole parent with 1 dependent child | $586.74 |
+| 9 | For any other sole parent | $618.16 |
 
 ### Part 3: Per week Disability allowance income limits
 
 |  |  | Per week |
 | --- | --- | --- |
-| 10 | For a single person aged 16 or 17 years without dependent children | $440.65 |
-| 11 | For any other single person without dependent children | $510.01 |
-| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $742.05 |
-| 13 | For a sole parent with 1 dependent child | $614.57 |
-| 14 | For any other sole parent | $647.48 |
+| 10 | For a single person aged 16 or 17 years without dependent children | $454.66 |
+| 11 | For any other single person without dependent children | $526.23 |
+| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $765.65 |
+| 13 | For a sole parent with 1 dependent child | $634.11 |
+| 14 | For any other sole parent | $688.07 |
+
+> Schedule 31 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 3: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 4: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 5: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 6: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 7: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 8: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 9: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 10: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 11: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 12: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 13: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 31 clause 14: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
 > Schedule 31: clauses 1 to 14 were amended, as from 1 April 2005, by clause 4 Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42) by substituting 843.17, 1404.94, 1107.11, 1189.27, 385.13, 442.64, 642.90, 537.12, 565.88, 416.21, 478.37, 694.81, 580.48, and 611.56 for 821, 1,368, 1,078, 1,158, 375, 431, 626, 523, 551, 405.27, 465.79, 686.54, 565.22, and 598.48, respectively.
 

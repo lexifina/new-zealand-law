@@ -58,21 +58,7 @@ In this section and in sections 80BA to 80BC of this Act and in Schedule 28 to t
 
   - **(xiii)**
 
-- **(b)** The amount of any tax deduction on any of those benefits under the fourth proviso to section NC 6(1) of the Income Tax Act 2004:
-
-> Income: this definition was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by adding the words ; and also includes transitional retirement benefits paid under the Social Welfare (Transitional Provisions) Act 1990..
-
-> Income: paragraph (a)(vii) was substituted, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23).
-
-> Income: paragraph (a)(iv) was substituted, and paragraph (a)(v) to (vii) was repealed, as from 1 October 1998, by section 50 Social Security Amendment Act 1998 (1998 No 19).
-
-> Income: paragraph (a)(iv) was substituted, and new paragraph (a)(v) and (a)(vi) were inserted, as from 1 July 2001, by section 15(9) Social Security Amendment Act 2001 (2001 No 1).
-
-> Income: paragraph (a)(x) was repealed, as from 15 April 2005, by section 9(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-
-> Income: paragraph (a)(xii) and (xiii) were repealed, as from 17 May 2001, by section 7(3) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* section 2(2) of that Act and clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
-
-> Income: paragraph (b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
+- **(b)** The amount of any tax withheld or deducted for any of those benefits under section RD 11(3) of the Income Tax Act 2007:
 
 **Redundancy payment** means a payment (before the deduction of income tax) made in relation to the termination of a person's employment if—
 
@@ -143,3 +129,11 @@ but does not include—
 - Subsection (1) was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by inserting the words a transitional retirement benefit.
 - Section 80B was substituted, as from 1 April 1997, by section 35 Social Security Amendment Act 1996 (1996 No 20).
 - As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Income: this definition was amended, as from 1 April 1994, by section 5 Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149) by adding the words ; and also includes transitional retirement benefits paid under the Social Welfare (Transitional Provisions) Act 1990..
+- Income: paragraph (a)(vii) was substituted, as from 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23).
+- Income: paragraph (a)(iv) was substituted, and paragraph (a)(v) to (vii) was repealed, as from 1 October 1998, by section 50 Social Security Amendment Act 1998 (1998 No 19).
+- Income: paragraph (a)(iv) was substituted, and new paragraph (a)(v) and (a)(vi) were inserted, as from 1 July 2001, by section 15(9) Social Security Amendment Act 2001 (2001 No 1).
+- Income: paragraph (a)(x) was repealed, as from 15 April 2005, by section 9(2) Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Income: paragraph (a)(xii) and (xiii) were repealed, as from 17 May 2001, by section 7(3) Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22). *See* section 2(2) of that Act and clause 2 Housing Restructuring (Income-Related Rents) Amendment Act Commencement Order 2000 (SR 2000/189).
+- Section 80B *income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Income: paragraph (b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.

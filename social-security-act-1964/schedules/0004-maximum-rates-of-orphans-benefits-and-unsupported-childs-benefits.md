@@ -2,15 +2,19 @@
 
 *Made under Section 29A*
 
-| 1. (a) In respect of a child aged 14 years or over | $153.05 a week |
+| 1. (a) In respect of a child aged 14 years or over | $157.92 a week |
 | --- | --- |
-| (b) In respect of a child aged over 10 years and under 14 years | $144.24 a week |
-| (c) In respect of a child aged over 5 years and under 10 years | $135.42 a week |
-| (d) In respect of a child aged under 5 years | $117.76 a week |
+| (b) In respect of a child aged over 10 years and under 14 years | $148.83 a week |
+| (c) In respect of a child aged over 5 years and under 10 years | $139.73 a week |
+| (d) In respect of a child aged under 5 years | $121.50 a week |
 | 2. The amount specified in clause 1 of this Schedule shall be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50 percent of the appropriate amount specified under that clause. |  |
 
 ## History
 
+- Schedule 4 clause 1(a): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 4 clause 1(b): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 4 clause 1(c): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 4 clause 1(d): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 4 was substituted, as from 20 July 1983, by section 12(1) Social Security Amendment Act 1983 (1983 No 138).
 - Schedule 4 was amended, as from 1 April 1987, by regulation 3 Social Security (Rates of Benefits) Order 1987 (SR 1987/130) by substituting $3,363.36 for $3,018.64.
 - Schedule 4 was amended, as from 1 October 1987, by regulation 2 Social Security (Rates of Benefits) Order (No 2) 1987 (SR 1987/405) by substituting $3,746.60 for $3,570.84.

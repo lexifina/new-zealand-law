@@ -16,7 +16,9 @@
 
     - **(ii)** the Income Tax Act 1994, be considered to be gross income of the person; or
 
-    - **(iii)** the Income Tax Act 2004, be considered to be income of the person.
+    - **(iii)** the Income Tax Act 2004, be considered to be income of the person; or
+
+    - **(iv)** the Income Tax Act 2007, be considered to be income of the person.
 
 - **(5)** If, as a result of the review, suspension, cancellation, or termination of an income-tested benefit, the chief executive determines that an amount for tax on the benefit has been paid in accordance with this section to the Commissioner in excess of the amount that is properly payable under this section, the chief executive may not recover the excess amount as a debt due to the Crown within the meaning of section 85A, but may recover that amount by—
 
@@ -26,9 +28,9 @@
 
 - **(6)** In this section,—
 
-  **income-tested benefit** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or section OB 1 of the Income Tax Act 2004 (whichever is applicable) and not the meaning in section 3(1) of this Act
+  **income-tested benefit** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or section OB 1 of the Income Tax Act 2004 or section YA 1 of the Income Tax Act 2007 (whichever is applicable) and not the meaning in section 3(1) of this Act
 
-  **source deduction payment** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or section OB 1 of the Income Tax Act 2004 (whichever is applicable)
+  **source deduction payment** has the meaning given to that term by section 2 of the Income Tax Act 1976 or section OB 1 of the Income Tax Act 1994 or section OB 1 of the Income Tax Act 2004 (whichever is applicable) and includes a PAYE income payment, as that term is defined in section RD 3 of the Income Tax Act 2007 (if applicable)
 
   **specified provision**, in relation to a source deduction payment, means (as the case requires)—
 
@@ -38,8 +40,16 @@
 
   - **(c)** section NC 6(1D) of the Income Tax Act 1994; or
 
-  - **(d)** section NC 6(1D) of the Income Tax Act 2004.
+  - **(d)** section NC 6(1D) of the Income Tax Act 2004; or
+
+  - **(e)** section RD 11(3) of the Income Tax Act 2007.
 
 ## History
 
 - Section 83A was inserted, as from 15 April 2005, by section 12 Social Security (Social Assistance) Amendment Act 2005 (2005 No 30). *See* section 18 of that Act for the savings provision.
+- Section 83A(4)(b)(iii): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(4)(b)(iv): added, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) *income-tested benefit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) *source deduction payment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) *specified provision* paragraph (d): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) *specified provision* paragraph (e): added, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

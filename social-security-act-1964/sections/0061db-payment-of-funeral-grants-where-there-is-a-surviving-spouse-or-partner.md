@@ -8,7 +8,7 @@ If a person, other than a child, dies and the deceased person is survived by—
 
 - **(c)** Any other dependent child or dependent children (whether dependent on the deceased or any other person) aged 16 years or 17 years of whom the deceased person was the parent—
 
-the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,706.31 to meet the deceased person's reasonable funeral expenses if—
+the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,760.57 to meet the deceased person's reasonable funeral expenses if—
 
 - **(d)** Those funeral expenses cannot be paid from the aggregate of—
 
@@ -41,6 +41,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 - Section 61DB (that part after paragraph (c)) was amended, as from 1 April 2006, by clause 3(1) Social Security (Rates of Benefits and Allowances) Order 2006 (SR 2006/44) by substituting $1,662.58 for $1,611.65 with application to persons who die on or after 1 April 2006.
 - Section 61DB (that part after paragraph (c)) was amended, as from 1 April 2007, by clause 3(1) Social Security (Rates of Benefits and Allowances) Order 2007 (SR 2007/60) by substituting $1,706.31 for $1,662.58 with application to persons who die on or after 1 April 2007.
 - Paragraph (a) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Section 61DB(c): amended, on 1 April 2008, by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Paragraph (d)(ii) was amended, as from 1 April 2005, by section 6(a) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting the amount in clause 2 of Part 1 of Schedule 31 for the value of an amount equivalent to 400 percent of the maximum weekly rate of invalid's benefit which a married couple is entitled to receive. *See* sections 23 to 25 of that Act as to the transitional provisions.
 - Paragraph (d)(ii) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
 - Paragraph (e) was amended, as from 1 April 2005, by section 6(b) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting is less than 52 times the appropriate amount in Part 2 of Schedule 31 for would not be sufficient to disentitle a person in receipt of that income from receiving an invalid's benefit. *See* sections 23 to 25 of that Act as to the transitional provisions.
