@@ -1,6 +1,6 @@
 # Section 3: Purpose
 
-The purpose of this Act is−
+The purpose of this Act is—
 
 - **(a)** to convert the New Zealand Hop Marketing Board into a co-operative company; and
 

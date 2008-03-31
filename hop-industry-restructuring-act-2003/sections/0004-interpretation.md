@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **chairperson** means the person who held office as the chairperson of the Board immediately before the restructuring day
 
-**company** means the company deemed to be registered under the Companies Act 1993 and the Co-operative companies Act 1996 with the name New Zealand Hop Marketers Limited
+**company** means the company deemed to be registered under the Companies Act 1993 and the Co-operative Companies Act 1996 with the name New Zealand Hop Marketers Limited
 
 **hop plant** means the plant with the scientific name *Humulus lupulus*
 
@@ -16,11 +16,11 @@ In this Act, unless the context otherwise requires,—
 
 **producer** means a person—
 
-- **(a)** who has signed a Hop Supplier Agreement with the Board as at 31 July 2003; and
+- **(a)** who has signed a Hop Supplier Agreement with the Board as at 31 July 2003; and
 
 - **(b)** who has supplied hops from the 2003 harvesting season
 
-**property** means property of every kind whether tangible or intangible, corporeal or incorporeal; and, without limitation, includes—
+**property** means property of every kind whether tangible or intangible, real or personal, corporeal or incorporeal; and, without limitation, includes—
 
 - **(a)** choses in action or money:
 
@@ -34,6 +34,6 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** whether liquidated or unliquidated, actual, contingent, or prospective
 
-**restructuring day** means 1 August 2003
+**restructuring day** means 1 August 2003
 
 **rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective.
