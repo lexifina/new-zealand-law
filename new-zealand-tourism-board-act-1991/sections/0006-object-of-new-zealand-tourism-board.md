@@ -4,4 +4,5 @@ The New Zealand Tourism Board's object is to ensure that New Zealand is so marke
 
 ## History
 
-- Section 6 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words New Zealand Tourism Board for the word Board.
+- Section 6 heading: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

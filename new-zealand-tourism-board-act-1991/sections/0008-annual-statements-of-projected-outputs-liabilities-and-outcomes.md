@@ -4,15 +4,15 @@
 
 - **(2)** Every statement of intent required under section 139 of the Crown Entities Act 2004 must be accompanied by a statement of the New Zealand Tourism Board's best estimate of—
 
-  - **(a)** The—
+  - **(a)** the—
 
-    - **(i)** Impacts of the outputs described in the annual statement on; and
+    - **(i)** impacts of the outputs described in the annual statement on; and
 
-    - **(ii)** Consequences of those outputs for,—
+    - **(ii)** consequences of those outputs for,—
 
     the number of visitors to New Zealand during the year to which the annual statement relates, and the amount of money they spend; and
 
-  - **(b)** The impacts of those outputs on and consequences of those outputs for the number of visitors to New Zealand in later years, and the amount of money they spend.
+  - **(b)** the impacts of those outputs on and consequences of those outputs for the number of visitors to New Zealand in later years, and the amount of money they spend.
 
 - **(3)**
 
@@ -30,7 +30,12 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Every statement of intent required under section 139 of the Crown Entities Act 2004 must be accompanied by for the words Every annual statement shall be accompanied by.
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words New Zealand Tourism Board for the word Board.
-- Subsections (3) to (9) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 8(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(7): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(8): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 8(9): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
