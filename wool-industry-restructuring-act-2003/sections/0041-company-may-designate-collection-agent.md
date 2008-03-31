@@ -10,7 +10,7 @@
 
   - **(b)** a month after the company gives the notice to the person, in any other case.
 
-- **(4)** The cancellation of a designation takes effect-
+- **(4)** The cancellation of a designation takes effect—
 
   - **(a)** on a day specified in the notice, if the notice specifies a day:
 

@@ -1,10 +1,10 @@
 # Section 18: Contents
 
-- **(1)** The restructuring plan must-
+- **(1)** The restructuring plan must—
 
   - **(a)** specify a restructuring day; and
 
-  - **(b)** estimate, as at the restructuring day,-
+  - **(b)** estimate, as at the restructuring day,—
 
     - **(i)** the assets of the Board and the liabilities of the Board; and
 
@@ -14,7 +14,7 @@
 
   - **(d)** provide and specify that a portion of the company's assets be allocated to Wool Equities Limited; and
 
-  - **(e)** provide and specify that a portion of the company's assets be allocated to SheepCo, if a levy is imposed on wool by an order made under the Commodity Levies Act 1990, before 30 June 2004, and that levy is payable to SheepCo; and
+  - **(e)** provide and specify that a portion of the company's assets be allocated to SheepCo, if a levy is imposed on wool by an order made under the Commodity Levies Act 1990, before 30 June 2004, and that levy is payable to SheepCo; and
 
   - **(f)** provide for payments to be made by the company to SheepCo to assist it to seek an order imposing a levy on wool under the Commodity Levies Act 1990; and
 
@@ -28,7 +28,7 @@
 
   - **(i)** contain constitutions for Wool Equities Limited, Merino Grower Investments Limited, and the company that comply with the requirements of this Act.
 
-- **(2)** The restructuring plan may specify 2 portions for allocation under subsection (1)(c) and (d), 1 that assumes that the condition attaching to the allocation of assets to SheepCo referred to in subsection (1)(e) is satisfied, and a second that assumes that that condition is not satisfied.
+- **(2)** The restructuring plan may specify 2 portions for allocation under subsection (1)(c) and (d), one that assumes that the condition attaching to the allocation of assets to SheepCo referred to in subsection (1)(e) is satisfied, and a second that assumes that that condition is not satisfied.
 
 - **(3)** The restructuring plan must specify that the percentage of the Board's assets, as at the restructuring day, that will be allocated to merino wool growers will be 7.2%, adjusted to account for the following items:
 
@@ -36,8 +36,8 @@
 
   - **(b)** amounts held by the Board, on the day before the restructuring day, specifically for groups of growers identified by the Board who produce particular categories of wool:
 
-  - **(c)** actual or committed expenditure by the Board, before the restructuring day, in funding and capitalising merino wool growers and other costs incurred specifically on behalf of the merino sector since 30 June 2001:
+  - **(c)** actual or committed expenditure by the Board, before the restructuring day, in funding and capitalising merino wool growers and other costs incurred specifically on behalf of the merino sector since 30 June 2001:
 
-  - **(d)** the merino sector's share of generic costs of restructuring funded from reserves since 30 June 2001:
+  - **(d)** the merino sector's share of generic costs of restructuring funded from reserves since 30 June 2001:
 
-  - **(e)** disproportionate expenditure by the Board on behalf of merino wool growers, between 1 July 1995 and 30 June 2001, of $782,000 (being the amount agreed by Merino Grower Investments Limited and the Board).
+  - **(e)** disproportionate expenditure by the Board on behalf of merino wool growers, between 1 July 1995 and 30 June 2001, of $782,000 (being the amount agreed by Merino Grower Investments Limited and the Board).

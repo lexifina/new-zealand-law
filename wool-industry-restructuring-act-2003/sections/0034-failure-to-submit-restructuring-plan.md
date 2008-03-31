@@ -4,4 +4,4 @@
 
 - **(2)** Sections 18 to 28 and 32 apply to a restructuring plan prepared under subsection (1) as if the restructuring plan were a revised restructuring plan given to the Minister by the Board.
 
-- **(3)** The Minister and the Department that is responsible for administering this Act are entitled to be reimbursed by the Board for the costs and expenses that they incur in taking action under subsection (1).
+- **(3)** The Minister and the department that is responsible for administering this Act are entitled to be reimbursed by the Board for the costs and expenses that they incur in taking action under subsection (1).

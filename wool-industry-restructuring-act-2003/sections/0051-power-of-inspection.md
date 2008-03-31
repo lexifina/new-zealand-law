@@ -4,7 +4,7 @@
 
 - **(2)** The powers referred to in subsection (1) are the power to—
 
-  - **(a)** enter a place of business of a collection agent (that is not a dwellinghouse) where a document relating to levy money, wool, or wool product is held or is likely to be held; and
+  - **(a)** enter a place of business of a collection agent (that is not a dwelling house) where a document relating to levy money, wool, or wool product is held or is likely to be held; and
 
   - **(b)** inspect a document referred to in paragraph (a); and
 

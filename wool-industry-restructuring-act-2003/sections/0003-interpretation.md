@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means property of the Board of all kinds, both real and personal, of whatever nature and wherever situated; and
 
-- **(b)** without limiting paragraph (a), includes-
+- **(b)** without limiting paragraph (a), includes—
 
   - **(i)** property over which the Board has a power of disposition or appointment; and
 
@@ -28,7 +28,7 @@ In this Act, unless the context otherwise requires,—
 
 **Board** means the New Zealand Wool Board established under the Wool Board Act 1997
 
-**collection agent** —
+**collection agent**—
 
 - **(a)** means a person designated under section 41 to collect levy for the company; and
 
@@ -36,15 +36,15 @@ In this Act, unless the context otherwise requires,—
 
 **company** means the Wool Board Disestablishment Company Limited into which the Board converts under section 5
 
-**financial year of the company** means the period from 1 July in one year to 30 June in the following year
+**financial year of the company** means the period from 1 July in one year to 30 June in the following year
 
 **grower** means a person engaged, in New Zealand, in the business of farming sheep, whether in conjunction with another business or not
 
-**levy** means the levy imposed under section 43 of this Act
+**levy** means the levy imposed under section 43
 
 **levy money** means the money paid or payable in respect of levy
 
-**levy return** means the return required to be made under section 44 of this Act
+**levy return** means the return required to be made under section 44
 
 **liabilities of the Board** means liabilities, debts, charges, duties, and obligations of the Board of every description, whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere
 

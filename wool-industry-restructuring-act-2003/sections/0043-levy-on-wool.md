@@ -16,4 +16,4 @@
 
   - **(a)** if the transaction that attracts the payment of the levy is not a sale; and
 
-  - **(b)** if the basis for the calculation of the levy is or includes 1 or both of its value or weight.
+  - **(b)** if the basis for the calculation of the levy is or includes one or both of its value or weight.

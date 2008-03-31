@@ -10,13 +10,13 @@
 
     - **(a)** the aggregate number of non-merino sheep farmed by a non-merino grower—
 
-      - **(i)** as at 30 June 2000, 30 June 2001, and 30 June 2002, if the grower farmed non-merino sheep on all 3 of those dates; or
+      - **(i)** as at 30 June 2000, 30 June 2001, and 30 June 2002, if the grower farmed non-merino sheep on all 3 of those dates; or
 
       - **(ii)** as at any 2 of the dates specified in subparagraph (i), if the grower farmed non-merino sheep on 2 of those 3 dates; or
 
-      - **(iii)** as at I of the dates specified in subparagraph (i), if the grower farmed non-merino sheep on just I of those 3 dates; or
+      - **(iii)** as at one of the dates specified in subparagraph (i), if the grower farmed non-merino sheep on just 1 of those 3 dates; or
 
-    - **(b)** the number of non-merino sheep farmed by a non-merino grower on 30 June 2002
+    - **(b)** the number of non-merino sheep farmed by a non-merino grower on 30 June 2002
 
   - **(b)** is—
 
@@ -24,4 +24,4 @@
 
     - **(b)** 2, if the grower farmed sheep on 2 of those 3 dates; or
 
-    - **(c)** 1 , if the grower farmed sheep on just I of those 3 dates or if a is calculated according to paragraph (b) of the item relating to a.
+    - **(c)** 1 , if the grower farmed sheep on just 1 of those 3 dates or if a is calculated according to paragraph (b) of the item relating to a.

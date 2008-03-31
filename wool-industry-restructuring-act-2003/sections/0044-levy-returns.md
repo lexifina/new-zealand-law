@@ -6,7 +6,7 @@
 
 - **(3)** A levy return must be completed and given to the company,—
 
-  - **(a)** monthly, within 18 days of the end of the month for which it is made; or
+  - **(a)** monthly, within 18 days of the end of the month for which it is made; or
 
   - **(b)** for wool sold at auction in New Zealand, within 18 days of the day of the auction.
 

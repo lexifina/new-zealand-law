@@ -1,6 +1,6 @@
 # Section 19: Constitutions
 
-- **(1)** The constitution for Wool Equities Limited that is contained in the restructuring plan under section 18 must provide that, for 2 years from the date of the first allocation of shares to growers in Wool Equities Limited,—
+- **(1)** The constitution for Wool Equities Limited that is contained in the restructuring plan under section 18 must provide that, for 2 years from the date of the first allocation of shares to growers in Wool Equities Limited,—
 
   - **(a)** a shareholder must not sell shares in Wool Equities Limited to a person other than another grower; and
 
@@ -26,7 +26,7 @@
 
 - **(5)** Voting rights held or controlled by an associated person of a person are to be treated as voting rights held or controlled by that person.
 
-- **(6)** A person is an associated person of another person if—
+- **(6)** A person is an **associated person** of another person if—
 
   - **(a)** they are acting jointly or in concert; or
 

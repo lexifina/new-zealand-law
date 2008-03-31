@@ -8,20 +8,20 @@
 
   - **(a)** is the greater of the numbers derived from the following:
 
-    - **(a)** the aggregate number of merino sheep farmed by a merino grower-
+    - **(a)** the aggregate number of merino sheep farmed by a merino grower—
 
-      - **(i)** as at 30 June 2000, 30 June 2001, and 30 June 2002, if the grower farmed merino sheep on all 3 of those dates; or
+      - **(i)** as at 30 June 2000, 30 June 2001, and 30 June 2002, if the grower farmed merino sheep on all 3 of those dates; or
 
       - **(ii)** as at any 2 of the dates specified in subparagraph (i), if the grower farmed merino sheep on 2 of those 3 dates; or
 
-      - **(iii)** as at 1 of the dates specified in subparagraph (i), if the grower farmed merino sheep on just 1 of those 3 dates; or
+      - **(iii)** as at one of the dates specified in subparagraph (i), if the grower farmed merino sheep on just 1 of those 3 dates; or
 
-    - **(b)** the number of merino sheep farmed by a merino grower on 30 June 2002.
+    - **(b)** the number of merino sheep farmed by a merino grower on 30 June 2002
 
   - **(b)** is—
 
     - **(a)** 3, if the grower farmed sheep on all 3 of the dates specified in paragraph (a)(i) of item a; or
 
-    - **(b)** 2, if the grower farmed sheep on 2 of those 3 dates; or
+    - **(b)** 2, if the grower farmed sheep on 2 of those 3 dates; or
 
-    - **(c)** 1, if the grower farmed sheep on just 1 of those 3 dates or if a is calculated according to paragraph (b) of the item relating to a.
+    - **(c)** 1, if the grower farmed sheep on just 1 of those 3 dates or if a is calculated according to paragraph (b) of the item relating to a.

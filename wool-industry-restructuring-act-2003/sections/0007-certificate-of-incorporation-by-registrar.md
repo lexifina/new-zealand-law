@@ -2,7 +2,7 @@
 
 - **(1)** The Registrar of Companies must issue a certificate of incorporation for the company as soon as practicable after being satisfied that the information required by section 6(a) to (e) is in order and the fee required by section 6(f) is paid.
 
-- **(2)** The certificate of incorporation referred to in subsection (1)-
+- **(2)** The certificate of incorporation referred to in subsection (1)—
 
   - **(a)** may be issued on or after the restructuring day; and
 

@@ -2,7 +2,7 @@
 
 - **(1)** The Board must appoint 3, 4, or 5 directors of the Board, immediately before its conversion, as directors of the company.
 
-- **(2)** The directors of the company appointed under subsection (1) must include-
+- **(2)** The directors of the company appointed under subsection (1) must include—
 
   - **(a)** at least 2 persons who were elected to the Board by growers; and
 

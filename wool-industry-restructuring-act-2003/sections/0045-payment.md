@@ -11,7 +11,7 @@
 - **(2)** A levy payable on wool that is exported must be paid by the exporter.
   If the exporter is not a collection agent, sections 44, 47, and 49 apply to the exporter as if the exporter were a collection agent.
 
-- **(3)** A person who makes a levy return must pay the levy-
+- **(3)** A person who makes a levy return must pay the levy—
 
   - **(a)** by sending the levy amount with the levy return; or
 
