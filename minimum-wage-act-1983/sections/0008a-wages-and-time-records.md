@@ -2,23 +2,23 @@
 
 - **(1)** Every employer who employs any worker whose wages or rates of wages are prescribed or paid pursuant to this Act shall keep a record (called the wages and time record) showing, in the case of each such worker,—
 
-  - **(a)** The name of the worker:
+  - **(a)** the name of the worker:
 
-  - **(b)** The worker's age, if under 20 years of age:
+  - **(b)** the worker's age, if under 20 years of age:
 
-  - **(c)** The worker's postal address:
+  - **(c)** the worker's postal address:
 
-  - **(d)** The kind of work on which the worker is usually employed:
+  - **(d)** the kind of work on which the worker is usually employed:
 
-  - **(e)** The contract of service under which the worker is employed:
+  - **(e)** the contract of service under which the worker is employed:
 
-  - **(f)** The classification or designation of the worker according to which the worker is paid:
+  - **(f)** the classification or designation of the worker according to which the worker is paid:
 
-  - **(g)** The hours between which the worker is employed on each day, and the days of the worker's employment during each week:
+  - **(g)** the hours between which the worker is employed on each day, and the days of the worker's employment during each week:
 
-  - **(h)** The wages paid to the worker each week and the method of calculation:
+  - **(h)** the wages paid to the worker each week and the method of calculation:
 
-  - **(i)** Such other particulars as are prescribed.
+  - **(i)** such other particulars as are prescribed.
 
 - **(2)** Every employer shall, upon request made at any reasonable time by a Labour Inspector, produce forthwith for inspection by that Labour Inspector every wages and time record that is, or at any time during the preceding 6 years was, in use under this Act in respect of any worker employed by that employer at any time in those 6 years.
 
@@ -26,8 +26,9 @@
 
 ## History
 
-- Section 8A was inserted, as from 1 August 1987, by section 5 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Subsection (1)(e) and (f) were substituted, as from 15 May 1991, by section 5(1) Minimum Wage Amendment Act 1991 (1991 No 27).
-- Subsection (2) was amended, as from 15 May 1991, by section 5(2) Minimum Wage Amendment Act 1991 (1991 No 27) by substituting the words a Labour Inspector and that Labour Inspector for the words an Inspector and that Inspector respectively.
-- Subsection (3): the Labour Relations Act 1987 was repealed, as from 15 May 1991, by section 174 Employment Contracts Act 1991 (1991 No 22).
-- Subsection (3) was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 8A: inserted, on 1 August 1987, by section 5 of the Minimum Wage Amendment Act 1987 (1987 No 83).
+- Section 8A(1)(e): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(1)(f): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(2): amended, on 15 May 1991, by section 5(2)(a) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(2): amended, on 15 May 1991, by section 5(2)(b) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 8A(3): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

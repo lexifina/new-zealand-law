@@ -13,9 +13,9 @@
 - [Section 7: Deductions for board or lodging or time lost](sections/0007-deductions-for-board-or-lodging-or-time-lost.md)
 - [Section 8: Minimum wage exemption permit](sections/0008-minimum-wage-exemption-permit.md)
 - [Section 8A: Wages and time records](sections/0008a-wages-and-time-records.md)
-- [Section 8B](sections/0008b.md) *(repealed)*
-- [Section 8C](sections/0008c.md) *(repealed)*
-- [Section 8D](sections/0008d.md) *(repealed)*
+- [Section 8B: Offence of failing to keep records](sections/0008b-offence-of-failing-to-keep-records.md) *(repealed)*
+- [Section 8C: Right of entry for enforcement purposes](sections/0008c-right-of-entry-for-enforcement-purposes.md) *(repealed)*
+- [Section 8D: Provisions as to summary proceedings](sections/0008d-provisions-as-to-summary-proceedings.md) *(repealed)*
 - [Section 9: Workers to whom Act does not apply](sections/0009-workers-to-whom-act-does-not-apply.md)
 - [Section 10: Penalties and jurisdiction](sections/0010-penalties-and-jurisdiction.md)
 - [Section 11: Recovery of wages](sections/0011-recovery-of-wages.md)

@@ -8,5 +8,4 @@
 
 ## History
 
-- Section 11B was inserted, as from 15 May 1991, by section 10 Minimum Wage Amendment Act 1991 (1991 No 27).
-- Sections 11A and 11B were substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 11B: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

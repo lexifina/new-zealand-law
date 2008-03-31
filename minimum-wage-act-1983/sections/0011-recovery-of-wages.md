@@ -4,6 +4,5 @@ Without affecting any other remedies for the recovery of wages or other money pa
 
 ## History
 
-- Section 11 was substituted, as from 1 August 1987, by section 7 Minimum Wage Amendment Act 1987 (1987 No 83).
-- Section 11 was substituted, as from 15 May 1991, by section 8(1) Minimum Wage Amendment Act 1991 (1991 No 27). *See* also section 8(2) of that Act.
-- Section 11 was amended, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24) by substituting the words Employment Relations Authority in the same manner as an action under section 131 of the Employment Relations Act 2000 for the words Employment Tribunal in the same manner as an action under section 48 of the Employment Contracts Act 1991.
+- Section 11: substituted, on 15 May 1991, by section 8(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
+- Section 11: amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

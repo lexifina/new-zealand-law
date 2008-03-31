@@ -20,11 +20,8 @@
 
 - **(5)** A Labour Inspector may revoke a permit at any time if the Inspector considers it is no longer reasonable and appropriate for the permit to remain in force.
 
-- **(6)** in this section, **disability** has the same meaning as in section 21(1)(h) of the Human Rights Act 1993.
+- **(6)** In this section, **disability** has the same meaning as in section 21(1)(h) of the Human Rights Act 1993.
 
 ## History
 
-- Subsection (1) was amended, as from 1 August 1987, by section 4 Minimum Wage Amendment Act 1987 (1987 No 83) by omitting of Awards.
-- Subsection (1) was amended, as from 15 May 1991, by section 4(1) Minimum Wage Amendment Act 1991 (1991 No 27) by substituting a Labour Inspector and the Labour Inspector for an Inspector and the Inspector, respectively.
-- Subsection (3) was repealed, as from 15 May 1991, by section 4(2) Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8 was substituted, as from 28 March 2007, by section 4 Minimum Wage Amendment Act 2007 (2007 No 12). *See* section 6 of that Act as to the transitional provision for under-rate workers' permits.
+- Section 8: substituted, on 28 March 2007, by section 4 of the Minimum Wage Amendment Act 2007 (2007 No 12).
