@@ -71,7 +71,7 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions relating to Board](schedules/0001-provisions-relating-to-board.md)
+- [Schedule 1: Provisions relating to board](schedules/0001-provisions-relating-to-board.md)
 - [Schedule 2: Property not insured by this Act](schedules/0002-property-not-insured-by-this-act.md)
 - [Schedule 3: Conditions applying to insurance under this Act](schedules/0003-conditions-applying-to-insurance-under-this-act.md)
 - [Schedule 4](schedules/0004.md)

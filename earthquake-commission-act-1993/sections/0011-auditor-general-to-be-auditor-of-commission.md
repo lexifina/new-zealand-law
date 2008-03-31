@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 11 was substituted, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).
-- Subsection (1) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 4 of the Public Audit Act 2001 for the expression subsection (1).
+- Section 11: substituted, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
+- Section 11(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

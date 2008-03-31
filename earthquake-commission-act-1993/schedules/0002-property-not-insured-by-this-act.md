@@ -1,6 +1,6 @@
 # Schedule 2: Property not insured by this Act
 
-*Made under Section 21(1)(a)*
+*Made under s 21(1)(a)*
 
 ## 1
 
@@ -44,7 +44,7 @@ Any road, street, drive, path, bridge, or culvert other than a gangway, ladder, 
 
 ## 11
 
-Any drain, channel, tunnel, or cutting, unless used to connect parts of one or more residential buildings.
+Any drain, channel, tunnel, or cutting, unless used to connect parts of 1 or more residential buildings.
 
 ## 12
 
@@ -54,13 +54,13 @@ Any dam, breakwater, mole, groyne, fence, pole, or wall that does not constitute
 
 Any reservoir, swimming pool, bath, spa pool, tank, or water tower, other than—
 
-- **(a)** A reservoir, swimming pool, bath, spa pool, tank, or water tower that constitutes an integral part of, and that is within, a residential building; or
+- **(a)** a reservoir, swimming pool, bath, spa pool, tank, or water tower that constitutes an integral part of, and that is within, a residential building; or
 
-- **(b)** A reservoir or tank used in a residential building as a storage vessel for any liquid product; or
+- **(b)** a reservoir or tank used in a residential building as a storage vessel for any liquid product; or
 
-- **(c)** A water tank forming part of the water supply to a residential building; or
+- **(c)** a water tank forming part of the water supply to a residential building; or
 
-- **(d)** A septic tank.
+- **(d)** a septic tank.
 
 ## 14
 
