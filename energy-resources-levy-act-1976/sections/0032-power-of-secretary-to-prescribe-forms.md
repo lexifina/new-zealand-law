@@ -4,4 +4,5 @@ For the purposes of this Act the Secretary may from time to time prescribe any f
 
 ## History
 
-- Section 32 was amended, as from 1 April 1978, by section 20(1) Minister of Energy Act 1977 (1977 No 33) by substituting the word Secretary for the word Commissioner.
+- Section 32 heading: amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 32: amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).

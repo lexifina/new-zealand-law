@@ -4,4 +4,5 @@ The Secretary may from time to time, for the purposes of this Act, declare any p
 
 ## History
 
-- Section 25 was amended, as from 1 April 1978, by section 20(1) Minister of Energy Act 1977 (1977 No 33) by substituting the word Secretary for the word Commissioner.
+- Section 25 heading: amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 25: amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).

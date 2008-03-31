@@ -53,7 +53,7 @@
 - [Section 29: General provisions](sections/0029-general-provisions.md)
 - [Section 30: Liability of principal not affected](sections/0030-liability-of-principal-not-affected.md)
 
-### Part 7: General Provisions
+### Part 7: General provisions
 
 - [Section 31: Effect of imposition or alteration of levy on agreements for sale and prices of energy resources](sections/0031-effect-of-imposition-or-alteration-of-levy-on-agreements-for-sale-and.md)
 - [Section 32: Power of Secretary to prescribe forms](sections/0032-power-of-secretary-to-prescribe-forms.md)
@@ -62,4 +62,4 @@
 - [Section 35: Chief Inspector of Coal Mines to decide what is lignite](sections/0035-chief-inspector-of-coal-mines-to-decide-what-is-lignite.md)
 - [Section 36: Measurement of energy resources and keeping of records](sections/0036-measurement-of-energy-resources-and-keeping-of-records.md)
 - [Section 37: Regulations](sections/0037-regulations.md)
-- [Section 38](sections/0038.md) *(repealed)*
+- [Section 38: Amendments to Ministry of Energy Resources Act 1972](sections/0038-amendments-to-ministry-of-energy-resources-act-1972.md) *(repealed)*

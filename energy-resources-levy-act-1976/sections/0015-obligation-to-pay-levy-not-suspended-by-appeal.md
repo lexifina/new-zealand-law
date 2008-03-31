@@ -4,4 +4,4 @@ The obligation to pay and the right to receive and recover any levy shall not be
 
 ## History
 
-- Section 15 was amended, as from 1 April 1978, by section 20(1) Ministry of Energy Act 1977 (1977 No 33) by substituting the word Secretary for the word Commissioner.
+- Section 15: amended, on 1 April 1978, by section 20(1) of the Ministry of Energy Act 1977 (1977 No 33).
