@@ -8,7 +8,7 @@
 
   - **(b)** Amend Schedule 1 to the Official Information Act 1982 by including the name of the company or body corporate in that Schedule:
 
-  - **(c)** Amend Schedule 18 to the Income Tax Act 2004 by including the name of the company or body corporate in that Schedule.
+  - **(c)** Amend schedule 36 of the Income Tax Act 2007 by including the name of the company or body corporate in that Schedule.
 
 - **(3)** Any Order in Council made under this section may be expressed to come into force on a date specified in the order and different dates may be specified for the coming into force of different provisions.
 
@@ -18,4 +18,5 @@
 
 - Section 10A was inserted, as from 10 April 1992, by section 2 State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Subsection (2)(c) was substituted, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164).
+- Section 10A(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2)(c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
