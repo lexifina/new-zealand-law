@@ -20,10 +20,11 @@
 
   **Trustee company** means a trustee company within the meaning of section 2 of the Trustee Companies Act 1967.
 
-- **(2)** For the purposes of section 3 of this Act a company shall be deemed to be associated with another company if, under section OD 1 of the Income Tax Act 2004, the 2 companies are deemed to be under the control of substantially the same persons or to consist of substantially the same shareholders.
+- **(2)** For the purposes of section 3 of this Act a company shall be deemed to be associated with another company if, under section YC 1 of the Income Tax Act 2007, the 2 companies are deemed to be under the control of substantially the same persons or to consist of substantially the same shareholders.
 
 ## History
 
+- Section 2(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (2) was amended, as from 1 April 1977, pursuant to section 436 Income Tax Act 1976 (1976 No 65) by substituting the words section 7 of the Income Tax Act 1976 for the words section 3 Land and Income Tax Act 1954.
 - Subsection (2) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OD 1 of the Income Tax Act 1994 for the words section 7 of the Income Tax Act 1976.
 - Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
