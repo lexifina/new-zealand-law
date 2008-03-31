@@ -152,7 +152,7 @@
 - [Section 74D: Exemption for gifts in respect of distribution by co-operative company or company owned by co-operative company](sections/0074d-exemption-for-gifts-in-respect-of-distribution-by-co-operative-company.md)
 - [Section 75: Exemption for certain payments by employers](sections/0075-exemption-for-certain-payments-by-employers.md)
 - [Section 75A: Exemption for certain dispositions of relationship property](sections/0075a-exemption-for-certain-dispositions-of-relationship-property.md)
-- [Section 75B: Exemption for base price adjustment under financial arrangements rules in Income Tax Act 2004](sections/0075b-exemption-for-base-price-adjustment-under-financial-arrangements-rules.md)
+- [Section 75B: Exemption for base price adjustment under financial arrangements rules in Income Tax Act 2007](sections/0075b-exemption-for-base-price-adjustment-under-financial-arrangements-rules.md)
 - [Section 75BA: Exemption for gifts of financial arrangements under accrual rules in Income Tax Act 1994 (Part EH, Division 2)](sections/0075ba-exemption-for-gifts-of-financial-arrangements-under-accrual-rules-in-i.md) *(repealed)*
 - [Section 75BB: Exemption for gifts of financial arrangements under accruals rules in Income Tax Act 1994 (Part EH, Division 1)](sections/0075bb-exemption-for-gifts-of-financial-arrangements-under-accruals-rules-in.md) *(repealed)*
 - [Section 75BC: Exemption for gifts of financial arrangements under accruals rules in Income Tax Act 1976](sections/0075bc-exemption-for-gifts-of-financial-arrangements-under-accruals-rules-in.md) *(repealed)*
