@@ -16,7 +16,7 @@
 
 - **(4)** If, as a result of a disposition, ARTNL or a subsidiary company of ARTNL becomes a subsidiary company of ARH, then any income derived by ARH from ARTNL or the subsidiary company of ARTNL is to be treated as income derived as if ARH were a local authority and ARTNL or the subsidiary company of ARTNL were a council-controlled organisation.
 
-- **(5)** Subsection (4) prevails over paragraph (b)(viii) of the definition of *local authority* in section OB 1 of the Income Tax Act 1994 and of the Income Tax Act 2004.
+- **(5)** Subsection (4) prevails over paragraph (b)(viii) of the definition of *local authority* in section YA 1 of the Income Tax Act 2007 and in section OB 1 of the Income Tax Act 1994 and of the Income Tax Act 2004.
 
 - **(6)** In this section,—
 
@@ -29,3 +29,7 @@
   - **(b)** the assets and liabilities of ARTNL or a subsidiary company of ARTNL
 
   **Inland Revenue Acts** has the meaning given to it in section 3(1) of the Tax Administration Act 1994.
+
+## History
+
+- Section 30(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
