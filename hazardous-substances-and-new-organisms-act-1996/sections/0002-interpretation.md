@@ -78,19 +78,31 @@
 
 > Crown entity: this definition was inserted, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
 
-  **develop**, in relation to organisms,—
+  **department** has the same meaning as in section 2 of the State Sector Act 1988
 
-  - **(a)** means—
+  **develop**,—
 
-    - **(i)** genetic modification of an organism:
+  - **(a)** in relation to organisms other than incidentally imported new organisms,—
 
-    - **(ii)** regeneration of a new organism from biological material of the organism that cannot, without human intervention, be used to reproduce the organism:
+    - **(i)** means—
 
-    - **(iii)** fermentation of a micro-organism that is a new organism; but
+      - **(A)** genetic modification of an organism:
 
-  - **(b)** does not include field testing
+      - **(B)** regeneration of a new organism from biological material of the organism that cannot, without human intervention, be used to reproduce the organism:
 
-> develop: this definition was substituted, as from 30 October 2003, by section 4(3) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+      - **(C)** fermentation of a micro-organism that is a new organism; but
+
+    - **(ii)** does not include field testing; and
+
+  - **(b)** in relation to incidentally imported new organisms,—
+
+    - **(i)** means—
+
+      - **(A)** the activities referred to in paragraph (a)(i); and
+
+      - **(B)** the deliberate isolation, aggregation, multiplication, or other use of the organism; but
+
+    - **(ii)** does not include field testing
 
   **Disposal** means,—
 
@@ -245,6 +257,14 @@
   **Import**, in relation to new organisms, has the same meaning as in section 2(1) of the Biosecurity Act 1993
 
   **Importation**, in relation to hazardous substances, has the same meaning as in section 47 of the Customs Act 1966; and **to import**, in relation to those substances, has a corresponding meaning
+
+  **incidentally imported new organism** means a new organism that is imported in or on goods, but is not—
+
+  - **(a)** an essential or constituent part of those goods:
+
+  - **(b)** imported in or on the goods with the intention of concealing the presence of the new organism:
+
+  - **(c)** a genetically modified organism
 
   **Inseparable organism** means any organism which is unable to be separated from any other organism
 
@@ -461,3 +481,10 @@
   - **(b)** A day in the period commencing on the 20th day of December in any year and ending with the 15th day of January in the following year.
 
 - **(2)** For the purposes of paragraph (a) of the definition of the term *substance* in section 2(1) of this Act, the definition of any mixture of elements or mixture of compounds may include a range of percentages of the elements or compounds making up the substance.
+
+## History
+
+- Section 2(1) *department*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2(1) *develop*: substituted, on 9 April 2008, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- develop: this definition was substituted, as from 30 October 2003, by section 4(3) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2(1) *incidentally imported new organism*: inserted, on 9 April 2008, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).

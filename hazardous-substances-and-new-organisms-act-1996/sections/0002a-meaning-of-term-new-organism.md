@@ -40,7 +40,9 @@
 
   - **(a)** it is subject to a conditional release approval; or
 
-  - **(b)** it is a qualifying organism approved for release with controls.
+  - **(b)** it is a qualifying organism approved for release with controls; or
+
+  - **(c)** it is an incidentally imported new organism.
 
 - **(3)** Despite the provisions of this section, an organism present in New Zealand before 29 July 1998 in contravention of the Animals Act 1967 or the Plants Act 1970 is a new organism.
 
@@ -52,3 +54,5 @@
 - Subsection (1)(ca) and (cb) was inserted, as from 30 October 2003, by section 5(1) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsection (2) was substituted, as from 30 October 2003, by section 5(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Subsection (2A) was inserted, as from 30 October 2003, by section 5(2) Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 2A(2A)(b): amended, on 9 April 2008, by section 5(1) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2A(2A)(c): added, on 9 April 2008, by section 5(2) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).

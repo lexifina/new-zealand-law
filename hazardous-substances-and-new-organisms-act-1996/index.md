@@ -66,7 +66,7 @@
 *Prohibition of import, etc, and types of approval*
 
 - [Section 25AA: This Part subject to Part 5A](sections/0025aa-this-part-subject-to-part-5a.md) *(repealed)*
-- [Section 25: Prohibition of import, manufacture, development, field testing, or release](sections/0025-prohibition-of-import-manufacture-development-field-testing-or-release.md)
+- [Section 25: Restriction of import, manufacture, development, field testing, or release](sections/0025-restriction-of-import-manufacture-development-field-testing-or-release.md)
 - [Section 25A: Prohibition of import, manufacture, or use of persistent organic pollutants](sections/0025a-prohibition-of-import-manufacture-or-use-of-persistent-organic-polluta.md)
 - [Section 25B: Prohibition on storage of persistent organic pollutants](sections/0025b-prohibition-on-storage-of-persistent-organic-pollutants.md)
 - [Section 25C: Continuation of certain exemptions under Toxic Substances Regulations 1983](sections/0025c-continuation-of-certain-exemptions-under-toxic-substances-regulations.md)
