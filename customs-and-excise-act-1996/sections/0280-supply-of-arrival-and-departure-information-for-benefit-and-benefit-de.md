@@ -1,4 +1,4 @@
-# Section 280: Supply of arrival and departure information for benefit purposes
+# Section 280: Supply of arrival and departure information for benefit and benefit debt recovery purposes
 
 - **(1)** In this section, unless the context otherwise requires, the term **benefit** has the same meaning as in section 3(1) of the Social Security Act 1964; and includes—
 
@@ -8,11 +8,13 @@
 
   - **(c)** an allowance established by regulations made under section 303 of the Education Act 1989.
 
-- **(2)** The purpose of this section is to facilitate the exchange of information between the Customs and the department for the time being responsible for the administration of the Social Security Act 1964 for the purposes of verifying—
+- **(2)** The purpose of this section is to facilitate the exchange of information between the Customs and the department for the time being responsible for the administration of the Social Security Act 1964 for all or any of the following purposes:
 
-  - **(a)** The entitlement or eligibility of any individual to or for any benefit; or
+  - **(a)** to verify the entitlement or eligibility of any person to or for any benefit:
 
-  - **(b)** The amount of any benefit to which an individual is or was entitled or for which an individual is or was eligible.
+  - **(b)** to verify the amount of any benefit to which a person is or was entitled or for which a person is or was eligible:
+
+  - **(c)** to enable the recovery of any debt due to the Crown in respect of any benefit.
 
 - **(3)** For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may from time to time, in accordance with arrangements made from time to time between that chief executive and the Chief Executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection (5).
 
@@ -43,4 +45,6 @@
 ## History
 
 - Section 280 was substituted, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 280 heading: amended, on 9 April 2008, by section 5(1) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
 - Subsection (1)(c) was inserted, as from 6 March 2007, by section 22 Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 280(2): substituted, on 9 April 2008, by section 5(2) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).

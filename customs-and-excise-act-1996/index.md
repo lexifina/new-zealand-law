@@ -529,7 +529,7 @@
 - [Section 277: Declarations under this Act](sections/0277-declarations-under-this-act.md)
 - [Section 278: Power of Chief Executive to determine seals, stamps, and marks](sections/0278-power-of-chief-executive-to-determine-seals-stamps-and-marks.md)
 - [Section 279: Arrival and departure information](sections/0279-arrival-and-departure-information.md)
-- [Section 280: Supply of arrival and departure information for benefit purposes](sections/0280-supply-of-arrival-and-departure-information-for-benefit-purposes.md)
+- [Section 280: Supply of arrival and departure information for benefit and benefit debt recovery purposes](sections/0280-supply-of-arrival-and-departure-information-for-benefit-and-benefit-de.md)
 - [Section 280A: Interpretation](sections/0280a-interpretation.md)
 - [Section 280B: Disclosure of arrival and departure information for purposes of mutual assistance provision contained in social security agreement](sections/0280b-disclosure-of-arrival-and-departure-information-for-purposes-of-mutual.md)
 - [Section 280C: Interpretation](sections/0280c-interpretation.md)
