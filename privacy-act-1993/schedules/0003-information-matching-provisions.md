@@ -7,7 +7,7 @@
 | Accident Insurance Act 1998 | Sections 370 and 371 (as saved by section 343 of the Injury Prevention, Rehabilitation, and Compensation Act 2001) |
 | Births, Deaths, and Marriages Registration Act 1995 | Section 78A |
 | Citizenship Act 1977 | Section 26A |
-| Corrections Act 2004 | Sections 180, 181, 182, and 204 |
+| Corrections Act 2004 | Sections 180 to 180D, 181, 182, and 204 |
 | Customs and Excise Act 1996 | Sections 280 to 280D and 280H |
 | Education Act 1989 | Sections 226A, 238B, and 307D |
 | Electoral Act 1993 | Section 263A and 263B |
@@ -36,6 +36,8 @@
 > The item relating to the Corrections Act 2004 was inserted, as from 1 June 2005, by section 205(2)(a) Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
 > Schedule 3 was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 by: (1) substituting Customs and Excise Act 1996 for Customs Act 1966 in the first column; and; (2) substituting Section 280 for Section 305B in the second column.
+
+> Schedule 3 Corrections Act 2004: amended, on 9 April 2008, by section 7(3) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 
 > The item relating to the Customs and Excise Act 1996 was amended, as from 27 April 2002, by section 9 Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8), by substituting Sections 280 and 280B for Section 280.
 

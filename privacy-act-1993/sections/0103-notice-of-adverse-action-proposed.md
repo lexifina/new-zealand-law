@@ -1,6 +1,6 @@
 # Section 103: Notice of adverse action proposed
 
-- **(1)** Subject to subsections (1A) to (2A) of this section, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
+- **(1)** Subject to subsections (1A) to (2A) of this section and to section 180C(1) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
 
   - **(a)** Unless that agency has given that individual written notice—
 
@@ -72,6 +72,7 @@
 
 ## History
 
+- Section 103(1): amended, on 9 April 2008, by section 7(2) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Subsection (1) was amended, as from 30 June 1993, by section 2 Privacy Amendment Act 1993 (1993 No 59) by substituting the expression subsections (1A) and (2) for the expression subsection (2).
 - Subsection (1) was amended, as from 1 April 2005, by section 24(1) Taxation (Working for Families) Act 2004 (2004 No 52) by substituting the words subsections (1A), (1B), and (2) for the words subsections (1A) and (2).
 - Subsection (1) was amended, as from 10 April 2006, by section 4(1) Privacy Amendment Act 2006 (2006 No 11) by substituting the words subsections (1A) to (2A) for the words subsections (1A), (1B), and (2).
