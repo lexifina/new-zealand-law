@@ -1,0 +1,35 @@
+# Section 180C: Social assistance may be suspended immediately if discrepancy discovered
+
+- **(1)** The chief executive of the requesting department may suspend immediately the payment to a person of the benefits, allowances, and student loans, or any of them, payable to the person if—
+
+  - **(a)** information has been disclosed to the requesting department under section 180A; and
+
+  - **(b)** a discrepancy relating or apparently relating to the person arises, or is identified in that information; and
+
+  - **(c)** that chief executive wishes, on the basis of that discrepancy, to effect the suspension; and
+
+  - **(d)** immediately after the suspension is effected, the requesting department gives the person written notice of the kind specified in section 180D.
+
+- **(2)** In this section and section 180D,—
+
+  **adverse action** has the same meaning as in section 97 of the Privacy Act 1993
+
+  **allowance** means an allowance established (whether established for the first time or continued) by regulations made under section 303 of the Education Act 1989
+
+  **benefit** has the same meaning as in section 3(1) of the Social Security Act 1964
+
+  **discrepancy** has the same meaning as in section 97 of the Privacy Act 1993
+
+  **student loan** has the meaning given to it by section 2 of the Student Loan Scheme Act 1992
+
+  **working day** has the same meaning as in section 2(1) of the Privacy Act 1993.
+
+- **(3)** A notice under subsection (1) may also be used to give the person concerned notice under section 103(1) of the Privacy Act 1993 in relation to some proposed adverse action other than the suspension or suspensions concerned; but in that case that section applies to the taking of that action.
+
+- **(4)** Subsection (1) overrides section 103(1) of the Privacy Act 1993.
+
+- **(5)** Nothing in this section prevents any adverse action from being taken in respect of benefits, allowances, or student loans in accordance with section 103(1) of the Privacy Act 1993 instead of this section.
+
+## History
+
+- Section 180C: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).

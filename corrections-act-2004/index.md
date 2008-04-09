@@ -286,6 +286,10 @@
 
 #### Subpart 7: Miscellaneous
 
+> Heading: substituted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
+> Heading: inserted, on 9 April 2008, by section 6 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+
 
 *Other rights of inspection*
 
@@ -325,9 +329,16 @@
 - [Section 178: Application of Resource Management Act 1991](sections/0178-application-of-resource-management-act-1991.md)
 - [Section 179: Application of certain Acts to various office holders](sections/0179-application-of-certain-acts-to-various-office-holders.md)
 
-*Disclosure of information*
+*Disclosure of prisoner information*
 
-- [Section 180: Prisoner information may be disclosed for social security purposes](sections/0180-prisoner-information-may-be-disclosed-for-social-security-purposes.md)
+- [Section 180: Purpose of section 180A](sections/0180-purpose-of-section-180a.md)
+- [Section 180A: Prisoner information may be disclosed for social assistance purposes](sections/0180a-prisoner-information-may-be-disclosed-for-social-assistance-purposes.md)
+- [Section 180B: Information that may be requested and disclosed](sections/0180b-information-that-may-be-requested-and-disclosed.md)
+- [Section 180C: Social assistance may be suspended immediately if discrepancy discovered](sections/0180c-social-assistance-may-be-suspended-immediately-if-discrepancy-discover.md)
+- [Section 180D: Notice required by section 180C(1)(d)](sections/0180d-notice-required-by-section-180c-1-d.md)
+
+*Disclosure of offender information*
+
 - [Section 181: Offender information may be disclosed for immigration purposes](sections/0181-offender-information-may-be-disclosed-for-immigration-purposes.md)
 - [Section 182: Offender information may be disclosed to facilitate monitoring of certain offenders](sections/0182-offender-information-may-be-disclosed-to-facilitate-monitoring-of-cert.md)
 
