@@ -10,7 +10,7 @@
 
     - **(ii)** a statement to the effect that the notice concerns the legal rights of the person and that, if there is anything about the person's legal rights that the person does not understand, then the person should seek legal advice before giving their consent to the making of a relief order:
 
-    - **(iii)** any information, documents, or copies of documents required to be sent, delivered, or provided to the person in accordance with an exemption granted under section 5(5) or provided under section 5A, if the contravention of section 37 was caused by a failure to send, deliver, or provide that information, those documents, or those copies to the person in accordance with that exemption:
+    - **(iii)** any information, documents, or copies of documents required to be sent, delivered, or provided to the person in accordance with an exemption granted under section 5(5) or provided under section 5(3A) or 5A, if the contravention of section 37 was caused by a failure to send, deliver, or provide that information, those documents, or those copies to the person in accordance with that exemption:
 
     - **(iv)** an investment statement relating to the security, unless an exemption from section 37A(1)(a) granted or provided under section 5 applies to the security or to the issuer in respect of the security (or would have applied but for a failure to comply with a condition of that exemption):
 
@@ -29,3 +29,4 @@
 ## History
 
 - Sections 37AA to 37AL were inserted, as from 15 April 2004, by section 12 Securities Amendment Act 2004 (2004 No 31).
+- Section 37AD(1)(b)(iii): amended, on 9 April 2008, by section 5(3) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).

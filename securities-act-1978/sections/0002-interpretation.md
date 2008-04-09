@@ -274,11 +274,7 @@
 
 > Life insurance policy: this definition was substituted, as from 1 October 1997, by section 3(11) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
 
-  **local authority**
-
-> Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-> Local authority: this definition was repealed, as from 15 April 2004, by section 3(6) Securities Amendment Act 2004 (2004 No 31).
+  **local authority** has the meaning set out in section 5(1) of the Local Government Act 2002
 
   **Manager**,—
 
@@ -517,6 +513,9 @@
 - Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section FZ 2 of the Income Tax Act 1994 for the words section 196 of the Income Tax Act 1976.
 - Convertible note: this definition was amended, as from 15 April 2004, by section 3(3) Securities Amendment Act 2004 (2004 No 31) by substituting the expression section OB 1 for the expression section FZ 2.
 - Convertible note: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Section 2(1) *local authority*: inserted, on 9 April 2008, by section 4 of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Local authority: this definition was repealed, as from 15 April 2004, by section 3(6) Securities Amendment Act 2004 (2004 No 31).
 - Section 2(1) *portfolio investment entity*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *portfolio investment interest*: inserted, on 1 October 2007, by section 232 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 2(1) *Registrar*: amended, on 20 September 2007, by section 4 of the Securities Amendment Act 2007 (2007 No 79).

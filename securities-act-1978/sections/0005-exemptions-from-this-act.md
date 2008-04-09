@@ -158,6 +158,22 @@
 
   - **(f)**
 
+- **(3A)** Nothing in sections 37, 37A(1)(c) and (d) and (1A), and 39 to 44 applies in respect of a debt security the issuer of which is a local authority.
+
+- **(3B)** The exemption in subsection (3A) is subject to the conditions that—
+
+  - **(a)** the investment statement relating to the debt securities refers to the most recent audited financial statements, and audited consolidated financial statements, for the local authority; and
+
+  - **(b)** if the date of allotment of the debt securities would be more than 9 months after the balance date of the financial statements referred to in paragraph (a), the investment statement relating to the debt securities refers to interim financial statements, and interim consolidated financial statements, for the local authority that have been prepared in accordance with generally accepted accounting practice (within the meaning of section 5(1) of the Local Government Act 2002) for a period beginning on the day after that balance date and ending on a date that is not more than 9 months later; and
+
+  - **(c)** it is a term of the offer of the debt securities to the public that the local authority will, upon the request of a security holder or a prospective investor for a copy of any financial statements referred to in paragraph (a) or (b), without fee, send, or cause to be sent, to that security holder or prospective investor, a copy of those statements; and
+
+  - **(d)** the investment statement relating to the debt securities contains, unless the debt securities are expressly guaranteed by the Crown under the Public Finance Act 1989, a statement that the debt securities being offered are not guaranteed by the Crown.
+
+- **(3C)** The conditions in subsection (3B) apply despite anything to the contrary in any regulations made under this Act.
+
+- **(3D)** The financial statements referred to in subsection (3B)(a) and (b) must, for the purposes of this Act, be treated as forming part of the investment statement relating to the debt securities.
+
 - **(4)** Nothing in sections 6, 33(3), 37, 37A, 38C to 38F, 39 to 44, and 45 to 53 of this Act shall apply in respect of an interest in a contributory mortgage that is offered to the public for subscription by a contributory mortgage broker.
 
 - **(4A)** Nothing in sections 33, 37, and 37A(1)(a) of this Act shall apply in respect of an adjustment under section HL 7(3) of the Income Tax Act 2004 of the portfolio investor interest of an investor by a portfolio investment entity.
@@ -216,6 +232,10 @@
 - Subsection (3)(b) was repealed, as from 1 July 1998, by section 13(1) Local Government Amendment Act (No 3) 1996 (1996 No 83).
 - Subsection (3)(e) was amended, as from 1 July 2001, by section 24(1) Housing Corporation Amendment Act 2001 (2001 No 37) by substituting the words Housing New Zealand Corporation for the words The Housing Corporation of New Zealand.
 - Subsection (3)(f) was repealed, as from 9 October 1989, by section 20 Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
+- Section 5(3A): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 5(3B): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 5(3C): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 5(3D): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Subsection (4) was substituted, as from 1 September 1983, by section 5(5) Securities Amendment Act 1982 (1982 No 147).
 - Subsection (4) was amended, as from 1 October 1997, by section 6(5) Securities Amendment Act 1996 (1996 No 100) by inserting the expression 38C to 38F. *See* section 2 of that Act for transitional provisions relating to its application.
 - Section 5(4A): inserted, on 1 October 2007, by section 233 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
