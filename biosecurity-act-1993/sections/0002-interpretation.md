@@ -98,6 +98,8 @@
 
 > Import health standard: a new definition was inserted, as from 26 November 1997, by section 2(2) Biosecurity Amendment Act 1997 (1997 No 89).
 
+  **incidentally imported new organism** has the same meaning as in section 2(1) of the Hazardous Substances and New Organisms Act 1996
+
   **Inspector** means a person who is appointed an inspector under section 103 of this Act
 
   **Local authority** means a regional council or territorial authority
@@ -366,4 +368,5 @@
 
 ## History
 
+- Section 2(1) *incidentally imported new organism*: inserted, on 9 April 2008, by section 4 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
 - Subsection (4) was repealed, as from 8 July 2003, by section 3 Biosecurity Amendment Act 2003 (2003 No 38).

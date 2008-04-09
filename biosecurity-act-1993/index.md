@@ -50,6 +50,7 @@
 - [Section 20: Import health permits](sections/0020-import-health-permits.md) *(repealed)*
 - [Section 21: Criteria for issue of import health permits](sections/0021-criteria-for-issue-of-import-health-permits.md) *(repealed)*
 - [Section 22: Import health standards](sections/0022-import-health-standards.md)
+- [Section 22A: Process for independent review panel to be established](sections/0022a-process-for-independent-review-panel-to-be-established.md)
 - [Section 23: Revocation and variation of import health permits](sections/0023-revocation-and-variation-of-import-health-permits.md) *(repealed)*
 - [Section 24: Exemptions from requirement for import health permit](sections/0024-exemptions-from-requirement-for-import-health-permit.md) *(repealed)*
 
