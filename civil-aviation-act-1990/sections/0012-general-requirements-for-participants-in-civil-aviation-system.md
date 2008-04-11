@@ -2,7 +2,7 @@
 
 - **(1)** Every person who does anything for which an aviation document is required (in the succeeding provisions of this section called a participant) shall ensure that the appropriate aviation documents and all the necessary qualifications and other documents are held by that person.
 
-- **(2)** Every participant shall comply with this Act, the relevant rules made under this Act, and the conditions attached to the relevant aviation documents.
+- **(2)** Every participant shall comply with this Act, the relevant rules or regulations made under this Act, and the conditions attached to the relevant aviation documents.
 
 - **(3)** Every participant shall ensure that the activities or functions for which the aviation document has been granted are carried out by the participant, and by all persons for whom the participant is responsible, safely and in accordance with the relevant prescribed safety standards and practices.
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 12(2): amended, on 11 April 2008, by section 5 of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Subsection (4)(c) was amended, as from 28 November 1991, by section 3 Civil Aviation Amendment Act 1991 (1991 No 116) by substituting the conditions attached to the document for any relevant prescribed conditions.
