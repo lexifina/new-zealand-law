@@ -7,5 +7,3 @@
   - **(a)** the need for the equitable treatment of the producers of the wines or spirits to which the geographical indications relate; and
 
   - **(b)** the need to ensure that consumers are not misled.
-
-  Restrictions on use of registered geographical indications

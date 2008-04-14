@@ -14,7 +14,7 @@
 
   .
 
-- **(4)** The Trade Marks Act 2002 is amended by repealing section 20 and substituting the following section:
+- **(4)** The Trade Marks Act 2002 is amended by repealing section 20 and substituting the following section:
 
 ## 20: Trade mark that contains registered geographical indication must not be registered
 

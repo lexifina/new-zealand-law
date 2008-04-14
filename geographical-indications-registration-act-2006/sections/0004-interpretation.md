@@ -8,17 +8,17 @@ In this Act, unless the context requires otherwise,—
 
 **country** includes a member of the World Trade Organization established by Article 1 of the WTO Agreement
 
-**Court** means the High Court
+**court** means the High Court
 
 **foreign geographical indication** has the meaning given to it in section 6(3)
 
 **foreign registered geographical indication** has the meaning given to it in section 7(3)
 
-**geographical indication** has the meaning given to it in section 6(1)
+**geographical indication** has the meaning given to it in section 6(1)
 
 **international agreement** means any bilateral or multilateral treaty, convention, or agreement to which New Zealand is a party, and any arrangement between New Zealand and any other country, concerning the protection of geographical indications
 
-**Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+**ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **New Zealand Geographic Board** means the New Zealand Geographic Board established under section 3 of the New Zealand Geographic Board Act 1946
 
@@ -44,7 +44,7 @@ In this Act, unless the context requires otherwise,—
 
 **TRIPS Agreement** means the Agreement on Trade-Related Aspects of Intellectual Property set out in Annex 1C to the WTO Agreement
 
-**wine** has the same meaning as grape wine in section 4(1) of the Wine Act 2003
+**wine** has the same meaning as **grape wine** in section 4(1) of the Wine Act 2003
 
 **working day** means a day of the week other than—
 
@@ -52,10 +52,10 @@ In this Act, unless the context requires otherwise,—
 
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 
-- **(c)** a day in the period beginning with 25 December in any year and,—
+- **(c)** a day in the period beginning with 25 December in any year and,—
 
-  - **(i)** except in section 49, ending with 2 January in the following year; or
+  - **(i)** except in section 49, ending with 2 January in the following year; or
 
-  - **(ii)** in section 49, ending with 15 January in the following year
+  - **(ii)** in section 49, ending with 15 January in the following year
 
-**WTO Agreement** means the World Trade Organization Agreement adopted at Marrakesh on 15 April 1994, as revised or amended from time to time.
+**WTO Agreement** means the World Trade Organization Agreement adopted at Marrakesh on 15 April 1994, as revised or amended from time to time.

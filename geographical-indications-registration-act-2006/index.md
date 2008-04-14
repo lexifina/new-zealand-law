@@ -42,6 +42,9 @@
 
 - [Section 19: Registrar may register homonymous geographical indication](sections/0019-registrar-may-register-homonymous-geographical-indication.md)
 - [Section 20: Registrar may impose conditions when registering homonymous geographical indication](sections/0020-registrar-may-impose-conditions-when-registering-homonymous-geographic.md)
+
+*Restrictions on use of registered geographical indications*
+
 - [Section 21: Restriction on use of New Zealand registered geographical indication for wine](sections/0021-restriction-on-use-of-new-zealand-registered-geographical-indication-f.md)
 - [Section 22: Restriction on use of foreign registered geographical indication for wine](sections/0022-restriction-on-use-of-foreign-registered-geographical-indication-for-w.md)
 - [Section 23: Restriction on use of New Zealand registered geographical indication for spirit](sections/0023-restriction-on-use-of-new-zealand-registered-geographical-indication-f.md)

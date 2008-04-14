@@ -2,9 +2,9 @@
 
 - **(1)** The restrictions on the use of a registered geographical indication in sections 21 to 24 do not apply in respect of the continued and similar use by any New Zealand person or entity (*N*) of a term that is a registered geographical indication if N has used the term in a continuous manner in trade in relation to a wine or spirit in New Zealand—
 
-  - **(a)** in good faith since before 15 April 1994; or
+  - **(a)** in good faith since before 15 April 1994; or
 
-  - **(b)** for at least 10 years before 15 April 1994.
+  - **(b)** for at least 10 years before 15 April 1994.
 
 - **(2)** In subsection (1), **New Zealand person or entity** includes—
 

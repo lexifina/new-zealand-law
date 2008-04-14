@@ -1,6 +1,6 @@
 # Section 51: Determination of appeal
 
-In determining an appeal, the Court may—
+In determining an appeal, the court may—
 
 - **(a)** confirm, modify, or reverse the Registrar's decision or any part of it:
 

@@ -8,4 +8,4 @@
 
   - **(c)** rights to the trade mark have been acquired by use in New Zealand in good faith.
 
-- **(2)** In subsection (1), **effective date** means the later of 1 January 1995 and the date on which protection of the geographical indication in its country of origin began.
+- **(2)** In subsection (1), **effective date** means the later of 1 January 1995 and the date on which protection of the geographical indication in its country of origin began.

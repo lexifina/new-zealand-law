@@ -4,4 +4,4 @@ The restrictions on the use of a registered geographical indication in sections 
 
 - **(a)** never in New Zealand; or
 
-- **(b)** in New Zealand only for the purpose of transit from 1 country to another, neither of which is New Zealand.
+- **(b)** in New Zealand only for the purpose of transit from one country to another, neither of which is New Zealand.
