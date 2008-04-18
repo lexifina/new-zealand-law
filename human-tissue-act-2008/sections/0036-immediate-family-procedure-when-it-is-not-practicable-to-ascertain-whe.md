@@ -1,0 +1,3 @@
+# Section 36: Immediate family: procedure when it is not practicable to ascertain whether decision made on its behalf
+
+Informed consent or an informed objection must, for the purposes of sections 31, 32, and 34, be treated as not having been given or raised on behalf of the immediate family of the individual if the person who proposes to collect or use the tissue is satisfied, based on all information available to that person in the circumstances, that it is not practicable, before the latest time that the tissue can be collected or used, to ascertain whether informed consent or an informed objection has been given or raised, on behalf of that immediate family, to the collection or use proposed.
