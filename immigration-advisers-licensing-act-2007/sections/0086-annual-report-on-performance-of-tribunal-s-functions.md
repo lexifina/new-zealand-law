@@ -1,0 +1,7 @@
+# Section 86: Annual report on performance of Tribunal's functions
+
+- **(1)** The chair of the Tribunal must, in each year, furnish to the Minister of Justice and the Minister a report on the performance of the Tribunal's functions under this Act in respect of the financial year ending in that year.
+
+- **(2)** The report must include details of both the number of determinations and the nature of the determinations made by the Tribunal in the period to which the report relates.
+
+- **(3)** The Minister of Justice must present a copy of the report to the House of Representatives as soon as practicable after it is furnished to that Minister.
