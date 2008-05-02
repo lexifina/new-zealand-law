@@ -162,15 +162,13 @@
 
   - **(a)** In relation to a company, any person occupying the position of a director of the company by whatever name called:
 
-  - **(b)** In relation to a partnership (other than a special partnership), any partner:
+  - **(b)** In relation to a partnership (other than a special partnership or limited partnership), any partner:
 
-  - **(c)** In relation to a special partnership, any general partner:
+  - **(c)** In relation to a special partnership or limited partnership, any general partner:
 
-  - **(d)** In relation to a body corporate or unincorporate, other than a company, partnership, or special partnership, any person occupying a position in the body that is comparable with that of a director of a company:
+  - **(d)** In relation to a body corporate or unincorporate, other than a company, partnership, or special partnership or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company:
 
   - **(e)** In relation to any other person, that person:
-
-> Director: this definition was substituted, as from 16 December 1982, by section 2(7) Securities Amendment Act 1982 (1982 No 147).
 
   **Distribute** includes—
 
@@ -513,6 +511,10 @@
 - Convertible note: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section FZ 2 of the Income Tax Act 1994 for the words section 196 of the Income Tax Act 1976.
 - Convertible note: this definition was amended, as from 15 April 2004, by section 3(3) Securities Amendment Act 2004 (2004 No 31) by substituting the expression section OB 1 for the expression section FZ 2.
 - Convertible note: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Director: this definition was substituted, as from 16 December 1982, by section 2(7) Securities Amendment Act 1982 (1982 No 147).
+- Section 2(1) *director* paragraph (b): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) *director* paragraph (c): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) *director* paragraph (d): amended, on 2 May 2008, by section 121(3) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *local authority*: inserted, on 9 April 2008, by section 4 of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 - Local authority: this definition was repealed, as from 15 April 2004, by section 3(6) Securities Amendment Act 2004 (2004 No 31).
