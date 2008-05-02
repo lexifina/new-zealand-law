@@ -1,15 +1,15 @@
 # Section 4: Application
 
-- **(1)** Section 5 of this Act applies to every insurer that carries on insurance business in New Zealand, but does not apply—
+- **(1)** Section 5 applies to every insurer that carries on insurance business in New Zealand, but does not apply—
 
-  - **(a)** In relation to the business of life insurance carried on by the insurer:
+  - **(a)** in relation to the business of life insurance carried on by the insurer:
 
-  - **(b)** To an insurer that carries on, or did at all material times carry on, insurance business only with members of a group of companies of which the insurer is, or was, also a member.
+  - **(b)** to an insurer that carries on, or did at all material times carry on, insurance business only with members of a group of companies of which the insurer is, or was, also a member.
 
-- **(2)** For the purposes of subsection (1) of this section,—
+- **(2)** For the purposes of subsection (1),—
 
-  **Holding company** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be
+  **group of companies** means a holding company and its subsidiaries
 
-  **Group of companies** means a holding company and its subsidiaries
+  **holding company** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be
 
-  **Subsidiary** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be.
+  **subsidiary** has the same meaning as in sections 158 and 158A of the Companies Act 1955 or sections 5 and 6 of the Companies Act 1993, as the case may be.

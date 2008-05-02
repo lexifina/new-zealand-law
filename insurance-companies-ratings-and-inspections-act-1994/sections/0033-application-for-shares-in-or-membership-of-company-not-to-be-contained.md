@@ -6,15 +6,15 @@
 
 - **(3)** If a company contravenes this section,—
 
-  - **(a)** The company commits an offence and is liable on summary conviction to a fine not exceeding $10,000:
+  - **(a)** the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000:
 
-  - **(b)** Every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000 unless the director shows that—
+  - **(b)** every director of the company commits an offence and is liable on summary conviction to a fine not exceeding $10,000 unless the director shows that—
 
-    - **(i)** The company took all reasonable and proper steps to ensure that the requirements of this section would be complied with; or
+    - **(i)** the company took all reasonable and proper steps to ensure that the requirements of this section would be complied with; or
 
-    - **(ii)** He or she took all reasonable steps to ensure that the company complied with the requirements of this section; or
+    - **(ii)** he or she took all reasonable steps to ensure that the company complied with the requirements of this section; or
 
-    - **(iii)** In the circumstances, he or she could not reasonably have been expected to take steps to ensure that the company complied with the requirements of this section.
+    - **(iii)** in the circumstances, he or she could not reasonably have been expected to take steps to ensure that the company complied with the requirements of this section.
 
 - **(4)** Nothing in this section affects the validity of a policy of insurance or of an allotment of shares or an admission to membership of a company.
 
