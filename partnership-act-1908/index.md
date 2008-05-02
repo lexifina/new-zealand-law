@@ -69,26 +69,28 @@
 
 ### Part 2: Special partnerships
 
-- [Section 48: Part 1 not to affect special partnerships](sections/0048-part-1-not-to-affect-special-partnerships.md)
-- [Section 49: Special partnerships may be formed, except for banking and insurance](sections/0049-special-partnerships-may-be-formed-except-for-banking-and-insurance.md)
-- [Section 50: General and special partners, and their liabilities](sections/0050-general-and-special-partners-and-their-liabilities.md)
-- [Section 51: Certificates to be signed by partners](sections/0051-certificates-to-be-signed-by-partners.md)
-- [Section 52: Style of partnership](sections/0052-style-of-partnership.md)
-- [Section 53: When special partner deemed general partner](sections/0053-when-special-partner-deemed-general-partner.md)
-- [Section 54: Certificates to be acknowledged and registered](sections/0054-certificates-to-be-acknowledged-and-registered.md)
-- [Section 55: False statement in certificate: partners liable as general partners](sections/0055-false-statement-in-certificate-partners-liable-as-general-partners.md)
-- [Section 56: Copy of certificate to be published](sections/0056-copy-of-certificate-to-be-published.md)
-- [Section 57: Duration of partnerships](sections/0057-duration-of-partnerships.md)
-- [Section 58: Certificate to be signed on renewal](sections/0058-certificate-to-be-signed-on-renewal.md)
-- [Section 59: Capital stock not to be withdrawn](sections/0059-capital-stock-not-to-be-withdrawn.md)
-- [Section 60: When special partners liable to refund capital withdrawn](sections/0060-when-special-partners-liable-to-refund-capital-withdrawn.md)
-- [Section 61: Suits to be by and against general partners](sections/0061-suits-to-be-by-and-against-general-partners.md)
-- [Section 62: Dissolution, how effected](sections/0062-dissolution-how-effected.md)
-- [Section 63: Cases not specially provided for](sections/0063-cases-not-specially-provided-for.md)
-- [Section 64: Accounting](sections/0064-accounting.md)
-- [Section 65: Frauds by partners](sections/0065-frauds-by-partners.md)
-- [Section 66: Books of account to be kept, and to be open to inspection](sections/0066-books-of-account-to-be-kept-and-to-be-open-to-inspection.md)
-- [Section 67: Liability of special partners if books not kept, etc](sections/0067-liability-of-special-partners-if-books-not-kept-etc.md)
+> Part 2: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).
+
+- [Section 48: Part 1 not to affect special partnerships](sections/0048-part-1-not-to-affect-special-partnerships.md) *(repealed)*
+- [Section 49: Special partnerships may be formed, except for banking and insurance](sections/0049-special-partnerships-may-be-formed-except-for-banking-and-insurance.md) *(repealed)*
+- [Section 50: General and special partners, and their liabilities](sections/0050-general-and-special-partners-and-their-liabilities.md) *(repealed)*
+- [Section 51: Certificates to be signed by partners](sections/0051-certificates-to-be-signed-by-partners.md) *(repealed)*
+- [Section 52: Style of partnership](sections/0052-style-of-partnership.md) *(repealed)*
+- [Section 53: When special partner deemed general partner](sections/0053-when-special-partner-deemed-general-partner.md) *(repealed)*
+- [Section 54: Certificates to be acknowledged and registered](sections/0054-certificates-to-be-acknowledged-and-registered.md) *(repealed)*
+- [Section 55: False statement in certificate: partners liable as general partners](sections/0055-false-statement-in-certificate-partners-liable-as-general-partners.md) *(repealed)*
+- [Section 56: Copy of certificate to be published](sections/0056-copy-of-certificate-to-be-published.md) *(repealed)*
+- [Section 57: Duration of partnerships](sections/0057-duration-of-partnerships.md) *(repealed)*
+- [Section 58: Certificate to be signed on renewal](sections/0058-certificate-to-be-signed-on-renewal.md) *(repealed)*
+- [Section 59: Capital stock not to be withdrawn](sections/0059-capital-stock-not-to-be-withdrawn.md) *(repealed)*
+- [Section 60: When special partners liable to refund capital withdrawn](sections/0060-when-special-partners-liable-to-refund-capital-withdrawn.md) *(repealed)*
+- [Section 61: Suits to be by and against general partners](sections/0061-suits-to-be-by-and-against-general-partners.md) *(repealed)*
+- [Section 62: Dissolution, how effected](sections/0062-dissolution-how-effected.md) *(repealed)*
+- [Section 63: Cases not specially provided for](sections/0063-cases-not-specially-provided-for.md) *(repealed)*
+- [Section 64: Accounting](sections/0064-accounting.md) *(repealed)*
+- [Section 65: Frauds by partners](sections/0065-frauds-by-partners.md) *(repealed)*
+- [Section 66: Books of account to be kept, and to be open to inspection](sections/0066-books-of-account-to-be-kept-and-to-be-open-to-inspection.md) *(repealed)*
+- [Section 67: Liability of special partners if books not kept, etc](sections/0067-liability-of-special-partners-if-books-not-kept-etc.md) *(repealed)*
 
 ### Schedules
 

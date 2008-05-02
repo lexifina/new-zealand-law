@@ -1,3 +1,7 @@
 # Section 61: Suits to be by and against general partners
 
-All suits respecting the business of any special partnership shall be prosecuted by and against the general partners only, except in the cases in which it is provided by this Act that special partners shall or may be deemed general partners, in which cases every special partner who beomes liable as a general partner may be joined or not in the action as a defendant, at the discretion of the party suing.
+*[repealed]*
+
+## History
+
+- Section 61: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

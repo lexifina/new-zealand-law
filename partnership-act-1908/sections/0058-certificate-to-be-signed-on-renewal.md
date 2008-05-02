@@ -1,5 +1,7 @@
 # Section 58: Certificate to be signed on renewal
 
-- **(1)** Upon every renewal or continuation beyond the time originally agreed on for the duration of a special partnership a certificate thereof shall be signed, acknowledged, registered, and published in like manner as the original certificate.
+*[repealed]*
 
-- **(2)** Every partnership renewed or continued otherwise than in conformity with the provisions of this section shall be deemed general.
+## History
+
+- Section 58: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

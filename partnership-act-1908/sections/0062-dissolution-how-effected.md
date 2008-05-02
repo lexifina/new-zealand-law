@@ -1,3 +1,7 @@
 # Section 62: Dissolution, how effected
 
-A dissolution of a special partnership shall not take place, except by operation of law, before the time specified in the certificate, unless a notice of such dissolution is signed, acknowledged, registered, and published in like manner as the original certificate.
+*[repealed]*
+
+## History
+
+- Section 62: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

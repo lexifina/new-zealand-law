@@ -1,5 +1,7 @@
 # Section 54: Certificates to be acknowledged and registered
 
-- **(1)** A special partnership shall not be deemed formed until such certificate as aforesaid is acknowledged by each partner before some Justice, and registered in the office of the High Court in a book to be kept for that purpose by the Registrar of such Court, open to public inspection.
+*[repealed]*
 
-- **(2)** Every such certificate shall be so registered at the High Court office at or nearest to the principal or only place at which the business of the partnership is to be transacted.
+## History
+
+- Section 54: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

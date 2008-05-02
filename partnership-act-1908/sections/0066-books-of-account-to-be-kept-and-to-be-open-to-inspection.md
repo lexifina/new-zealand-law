@@ -1,3 +1,7 @@
 # Section 66: Books of account to be kept, and to be open to inspection
 
-If the general partners do not at all times cause regular books of account to be kept, or do not have the same open at all reasonable times to the inspection of the special partners, such special partners shall be entitled to have the special partnership dissolved and the accounts thereof taken by the High Court.
+*[repealed]*
+
+## History
+
+- Section 66: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

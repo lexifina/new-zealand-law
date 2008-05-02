@@ -1,3 +1,7 @@
 # Section 65: Frauds by partners
 
-Every partner guilty of any fraud in the affairs of the partnership shall be liable civilly to the party injured to the extent of his damage, and shall also be liable to an indictment for a crime punishable by fine or imprisonment, or both, at the discretion of the Court by which he is tried.
+*[repealed]*
+
+## History
+
+- Section 65: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

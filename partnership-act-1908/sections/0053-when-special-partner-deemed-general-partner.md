@@ -1,3 +1,7 @@
 # Section 53: When special partner deemed general partner
 
-If in carrying on such business or in any contract connected therewith the name of any special partner is used with his consent or privity, or if he personally makes any contract respecting the concerns of the partnership, he shall be deemed to be a general partner with respect to the contract or matter in which his name has been so used or as to which he so contracted.
+*[repealed]*
+
+## History
+
+- Section 53: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

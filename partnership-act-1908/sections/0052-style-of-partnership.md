@@ -1,3 +1,7 @@
 # Section 52: Style of partnership
 
-Such style or firm shall contain the names of general partners only, or the name of one such partner, with (in either case) the addition of the words and Company, and the general partners only shall transact the business of the partnership.
+*[repealed]*
+
+## History
+
+- Section 52: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

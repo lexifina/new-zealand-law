@@ -1,5 +1,7 @@
 # Section 55: False statement in certificate: partners liable as general partners
 
-If any false statement is made in any such certificate, all the persons interested in the special partnership shall be liable for all the engagements thereof as general partners:
+*[repealed]*
 
-Provided that no clerical error or matter not of substance shall be deemed false within the meaning of this section unless some person is prejudiced thereby, in which case the special partners shall be liable to the person so prejudiced.
+## History
+
+- Section 55: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

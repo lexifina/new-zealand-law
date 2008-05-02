@@ -1,5 +1,7 @@
 # Section 56: Copy of certificate to be published
 
-- **(1)** A copy of such certificate shall be published once at least in the *Gazette* and twice in some newspaper published at the intended principal place of business of the special partnership, or at the nearest place to such place of business where a newspaper is published.
+*[repealed]*
 
-- **(2)** If such publication is not so made, the partnership shall be deemed general.
+## History
+
+- Section 56: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

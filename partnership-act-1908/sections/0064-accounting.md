@@ -1,3 +1,7 @@
 # Section 64: Accounting
 
-The general partners shall be liable to account to each other and to the special partners for their management of the partnership concerns as other partners are by law.
+*[repealed]*
+
+## History
+
+- Section 64: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

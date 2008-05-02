@@ -1,5 +1,7 @@
 # Section 49: Special partnerships may be formed, except for banking and insurance
 
-Special partnerships may be formed for the transaction of agricultural, mining, mercantile, mechanical, manufacturing, or other business, by any number of persons, upon the terms and subject to the conditions and liabilities hereinafter prescribed:
+*[repealed]*
 
-Provided that nothing herein shall authorise any such partnership for the purpose either of banking or insurance.
+## History
+
+- Section 49: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).

@@ -1,3 +1,7 @@
 # Section 63: Cases not specially provided for
 
-In all cases not hereinbefore otherwise provided for all the members of a special partnership shall be subject to the liabilities and entitled to the rights of general partners.
+*[repealed]*
+
+## History
+
+- Section 63: repealed, on 2 May 2008, by section 117 of the Limited Partnerships Act 2008 (2008 No 1).
