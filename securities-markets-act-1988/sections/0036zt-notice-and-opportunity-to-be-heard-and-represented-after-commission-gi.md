@@ -12,7 +12,7 @@ If a direction is given under section 36ZO, the Commission—
 
 - **(b)** must give those persons an opportunity to be heard and represented by counsel at a meeting of the Commission after the direction is given; and
 
-- **(c)** may also give notice to any other person of the matters in paragraph
+- **(c)** may also give notice to any other person of the matters in paragraph (a).
 
 ## History
 

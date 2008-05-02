@@ -116,11 +116,11 @@
 
   - **(a)** in relation to a company, any person occupying the position of a director of the company by whatever name called:
 
-  - **(b)** in relation to a partnership (other than a special partnership), any partner:
+  - **(b)** in relation to a partnership (other than a special partnership or limited partnership), any partner:
 
-  - **(c)** in relation to a special partnership, any general partner:
+  - **(c)** in relation to a special partnership or limited partnership, any general partner:
 
-  - **(d)** in relation to a body corporate or unincorporate, other than a company, partnership, or special partnership, any person occupying a position in the body that is comparable with that of a director of a company:
+  - **(d)** in relation to a body corporate or unincorporate, other than a company, partnership, or special partnership or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company:
 
   - **(e)** in relation to any other person, that person
 
@@ -413,4 +413,7 @@
 ## History
 
 - Section 2: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 2(1) *director* paragraph (b): amended, on 2 May 2008, by section 121(4) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) *director* paragraph (c): amended, on 2 May 2008, by section 121(4) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) *director* paragraph (d): amended, on 2 May 2008, by section 121(4) of the Limited Partnerships Act 2008 (2008 No 1).
 - Subsections (2) and (3) were inserted, as from 1 December 2002, by section 5(4) Securities Markets Amendment Act 2002 (2002 No 44).
