@@ -36,17 +36,15 @@
 
   - **(a)** In relation to a company, a person occupying the position of a director of the company by whatever name called:
 
-  - **(b)** In relation to a partnership (other than a special partnership), a partner:
+  - **(b)** In relation to a partnership (other than a special partnership or limited partnership), a partner:
 
-  - **(c)** In relation to a special partnership, any general partner:
+  - **(c)** In relation to a special partnership or limited partnership, any general partner:
 
-  - **(d)** In relation to a body corporate or unincorporate, other than a company or a partnership or a special partnership, a person occupying a position in the body that is comparable with that of a director of a company:
+  - **(d)** In relation to a body corporate or unincorporate, other than a company or a partnership or a special partnership or limited partnership, a person occupying a position in the body that is comparable with that of a director of a company:
 
   - **(e)** In relation to a unit trust (within the meaning of section 2 of the Unit Trusts Act 1960), the manager of the unit trust and, where the manager is a company, every director of that company:
 
   - **(f)** In relation to any other person, that person:
-
-> Director: paragraph (e) of this definition was substituted, as from 1 October 1997, by section 2 Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
 
   **Entity** means—
 
@@ -167,3 +165,10 @@
   - **(b)** In the case of any other reporting entity, the office of the appropriate Deputy Registrar of Companies or District Registrar of Companies or Assistant Registrar of Companies is situated—
 
   the financial statements or group financial statements may be delivered on the next working day.
+
+## History
+
+- Section 2(1) *director* paragraph (b): amended, on 2 May 2008, by section 121(1) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) *director* paragraph (c): amended, on 2 May 2008, by section 121(1) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) *director* paragraph (d): amended, on 2 May 2008, by section 121(1) of the Limited Partnerships Act 2008 (2008 No 1).
+- Director: paragraph (e) of this definition was substituted, as from 1 October 1997, by section 2 Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
