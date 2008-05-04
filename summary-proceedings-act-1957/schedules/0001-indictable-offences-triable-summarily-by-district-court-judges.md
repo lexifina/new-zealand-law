@@ -245,6 +245,11 @@
 |  |  | 142(1)(eb) | Assisting person to enter New Zealand unlawfully |
 |  |  | 142(1)(ec) | Assisting completion of arrival card in false or misleading manner |
 |  |  | 142(2) | Modifying form after completion and signing |
+|  | Immigration Advisers Licensing Act 2007 | 63(1)(a) | Provision of immigration advice unless licensed or exempt |
+|  | 64(1) | Holding out as immigration adviser unless licensed or exempt |  |
+|  | 65(1) | Holding out as licensed immigration adviser |  |
+|  | 67(1)(a) | Asking for or receiving fee or reward for immigration advice when neither licensed nor exempt |  |
+|  | 68(1)(a) | Employing or contracting unlicensed or non-exempt person as immigration adviser. |  |
 |  | Insolvency Act 2006 | 419 to 428, 430 | Offences by bankrupt |
 |  | The Inspector-General of Intelligence and Security Act 1996 | 28 | Unauthorised making or disclosure of records. |
 |  | The Intelligence and Security Committee Act 1996 | 20 | Unauthorised making or disclosure of records |
@@ -461,6 +466,8 @@
 > The reference to the Human Assisted Reproductive Technology Act 2004 (2004 No 92) was inserted, as from 22 November 2004, by section 87 Human Assisted Reproductive Technology Act 2004 (2004 No 92)
 
 > The reference to the Immigration Act 1987 (1987 No 74) was inserted by section 17(2) of the Immigration Amendment Act 2002 (2002 No. 22).
+
+> Schedule 1 Part 2 Immigration Advisers Licensing Act 2007: inserted, on 4 May 2008, by section 97 of the Immigration Advisers Licensing Act 2007 (2007 No 15).
 
 > Schedule 1 Part 2 Insolvency Act 1967: repealed, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
