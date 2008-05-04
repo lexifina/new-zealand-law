@@ -56,7 +56,7 @@
 
   - **(i)** For the purpose of encouraging, inducing, deterring, or preventing immigration to New Zealand of any person or class of persons, publishes, disseminates, or causes or procures the publication of any information or representations knowing that the information is, or the representations are, false or misleading; or
 
-  - **(j)** wilfully misleads any person or acts negligently or unprofessionally (including charging excessively) while assisting a person, for financial reward, in any application for a permit or visa, or in any expression of interest in residence under section 13D, or in any proceedings before the Removal Review Authority or the Residence Review Board, or in any claim for refugee status.
+  - **(j)**
 
 - **(2)** Every person commits an offence against this Act who, not being a visa officer, an immigration officer, or a refugee status officer,—
 
@@ -95,6 +95,7 @@
 - Subsection (1)(h) was amended, as from 1 October 1999, by section 50(3)(a) Immigration Amendment Act 1999 (1999 No 16) by inserting or a refugee status officer.
 - Subsection (1)(h) was amended, as from 1 October 1999, by section 50(3)(b) Immigration Amendment Act 1999 (1999 No 16) by inserting or refugee status officer.
 - Subsection (1)(i) was amended, as from 1 October 1999, by section 50(4) Immigration Amendment Act 1999 (1999 No 16) by inserting the expression ; or.
+- Section 142(1)(j): repealed, on 4 May 2008, by section 95 of the Immigration Advisers Licensing Act 2007 (2007 No 15).
 - Subsection (1)(j) was inserted, as from 1 October 1999, by section 50(4) Immigration Amendment Act 1999 (1999 No 16).
 - Subsection (1)(j) was substituted, as from 9 September 2003, by section 17(2) Immigration Amendment Act (No 2) 2003 (2003 No 47).
 - Subsections (2) and (3) were inserted, as from 18 June 2002, by section 15(2) Immigration Amendment Act 2002 (2002 No 22).
