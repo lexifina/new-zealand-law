@@ -30,6 +30,7 @@
 | Friendly Societies and Credit Unions Act 1982 | Sections 5, 40, and 130 |
 | Gambling Act 2003 | section 204 |
 | Health Practitioners Competence Assurance Act 2003 | section 137 |
+| Immigration Advisers Licensing Act 2007 | section 77 |
 | Incorporated Societies Act 1908 | Section 33 |
 | Industrial and Provident Societies Act 1908 | Section 3D |
 | Industrial and Provident Societies Amendment Act 1952 |  |
@@ -123,6 +124,8 @@
 
 > The item relating to the Health Practitioners Competence Assurance Act 2003 was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
+> Schedule 2 Part 1 Immigration Advisers Licensing Act 2007: inserted, on 4 May 2008, by section 96 of the Immigration Advisers Licensing Act 2007 (2007 No 15).
+
 > The item relating to the Industrial and Provident Societies Amendment Act 1952 was repealed, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* Part 12 of that Act for transitional provisions. *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
 
 > Schedule 2 Part 1 Insolvency Act 1967: repealed, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
@@ -133,7 +136,7 @@
 
 > The item relating to the Land Transport Act 1998 was inserted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
-> Schedule 2 part 1 Limited Partnerships Act 2008: inserted, on 2 May 2008, by section 120 of the Limited Partnerships Act 2008 (2008 No 1).
+> Schedule 2 Part 1 Limited Partnerships Act 2008: inserted, on 2 May 2008, by section 120 of the Limited Partnerships Act 2008 (2008 No 1).
 
 > The item relating to the Local Elections and Polls Act 1976 was repealed, as from 1 July 2001, by section 151 Local Electoral Act 2001 (2001 No 35). *See* sections 153 to 157 of that Act as to the transitional provisions. *See* clause 2 Local Electoral Act Commencement Order 2001 (SR 2001/144).
 
