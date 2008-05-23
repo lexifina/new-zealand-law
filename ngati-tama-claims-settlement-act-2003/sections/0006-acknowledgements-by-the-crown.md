@@ -32,11 +32,11 @@ The text of the acknowledgements made by the Crown, as set out in the deed of se
 
   - **(b)** the reserves created by the Commissions in the 1880s were not sufficient for the present and future needs of Ngati Tama:
 
-  - **(c)** the Crown's actions with respect to the West Coast Settlement Reserves Act 1881, considered cumulatively (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public and Maori Trustee),—
+  - **(c)** the Crown’s actions with respect to the West Coast Settlement Reserves Act 1881, considered cumulatively (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public and Maori Trustee),—
 
-  - **(i)** ultimately deprived Ngati Tama of the control and ownership of the lands reserved for them in Taranaki; and
+    - **(i)** ultimately deprived Ngati Tama of the control and ownership of the lands reserved for them in Taranaki; and
 
-  - **(ii)** were in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
+    - **(ii)** were in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
 
 - **(6)** The Crown acknowledges that despite previous efforts made in the twentieth century, including those of the Sim Commission, it has failed to deal in an appropriate way with the grievances of Ngati Tama.
   In particular, the payments made under the Taranaki Maori Claims Settlement Act 1944 did not sufficiently address the grievances of Ngati Tama.

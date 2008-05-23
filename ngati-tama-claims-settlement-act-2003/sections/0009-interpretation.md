@@ -2,21 +2,13 @@
 
 In this Act, unless the context otherwise requires,—
 
-**antiquities protocol**
-
-> antiquities protocol: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
-**antiquities protocol area**
-
-> antiquities protocol area: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **archaeological site** has the meaning given to it in section 2 of the Historic Places Act 1993
 
-**business day** means the period of 9 am to 5 pm on any day of the week other than—
+**business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
 
-- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Taranaki
 
@@ -40,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown owned minerals** means a mineral (as that term is defined in section 2(1) of the Crown Minerals Act 1991) that is the property of the Crown under sections 10 and 11 of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule 1
 
 **Cultural Redress Schedule** means Schedule 2 set out in 8 parts in the deed of settlement
 
@@ -48,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **deed of settlement** and **deed**—
 
-- **(a)** mean the deed of settlement dated 20 December 2001 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Stephen Taitoko White, Te Aramou Lake, Peter Te Maihengia White, Kenneth Crete Matuku, Nora Te Mate Horere Tahuna Tearanga Leatherby, Reece Baker, and Davis Rawiri McClutchie, for Ngati Tama; and
+- **(a)** mean the deed of settlement dated 20 December 2001 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Stephen Taitoko White, Te Aramou Lake, Peter Te Maihengia White, Kenneth Crete Matuku, Nora Te Mate Horere Tahuna Tearanga Leatherby, Reece Baker, and Davis Rawiri McClutchie, for Ngati Tama; and
 
 - **(b)** includes—
 
@@ -126,11 +118,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 20
 
-> protected New Zealand objects protocol: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
-
-> protected New Zealand objects protocol area: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
 
 **protocol** means a protocol entered into in accordance with the provisions of subpart 1 of Part 5
 
@@ -138,7 +126,7 @@ In this Act, unless the context otherwise requires,—
 
 **resource consent** has the meaning given to it in section 87 of the Resource Management Act 1991
 
-**responsible Minister**, in subpart 1 of Part 5, means any of the following Ministers
+**responsible Minister**, in subpart 1 of Part 5, means any of the following Ministers:
 
 - **(a)** the Minister of Conservation:
 
@@ -152,7 +140,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** any other Minister of the Crown authorised by the Prime Minister to perform functions and duties, and exercise powers, under subpart 1 of Part 5
 
-**responsible Ministry**, in subpart 1 of Part 5, means any of the following departments of State
+**responsible Ministry**, in subpart 1 of Part 5, means any of the following departments of State:
 
 - **(a)** the Department of Conservation:
 
@@ -166,7 +154,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** any other department of State authorised by the Prime Minister to perform functions and duties, and exercise powers, under subpart 1 of Part 5
 
-**RFR area** means the area of land within the boundary on SO 14863 Taranaki Land District and shown for the purposes of identification only in the map included in Schedule 3 of the RFR deed
+**RFR area** means the area of land within the boundary on SO 14863 Taranaki Land District and shown for the purposes of identification only in the map included in Schedule 3 of the RFR deed
 
 **RFR deed** means the deed entered into by the Crown and the governance entity under Part 8 of the deed of settlement, the form of which is set out in Schedule 1 of the deed of settlement
 
@@ -174,17 +162,24 @@ In this Act, unless the context otherwise requires,—
 
 **settlement date** means the date that is 20 business days after the date on which this Act comes into force
 
-**statutory acknowledgement** means an acknowledgement made by the Crown under section 53 in respect of a statutory area, on the terms set out in subpart 4 of  Part 5
+**statutory acknowledgement** means an acknowledgement made by the Crown under section 53 in respect of a statutory area, on the terms set out in subpart 4 of Part 5
 
 **statutory area** means the areas listed in Parts 1 and 2 of Schedule 2, the general locations of which are indicated on the SO plans referred to in that schedule (but which are not intended to establish the precise boundaries of the statutory areas)
 
-**Taranaki** means the area of land that is within the outer boundaries, as set out in figure 4 of the interim report on the collective Taranaki Maori claims (Wai 143), The Taranaki Report:
-Kaupapa Tuatahi (1996)
+**Taranaki** means the area of land that is within the outer boundaries, as set out in figure 4 of the interim report on the collective Taranaki Maori claims (Wai 143), *The Taranaki Report:
+Kaupapa Tuatahi* (1996)
 
-**waterway** —
+**waterway**—
 
 - **(a)** means a lake, being a body of fresh water that is entirely or nearly surrounded by land, or a river, being a continuously or intermittently flowing body of fresh water, and includes a stream and modified water course; and
 
 - **(b)** includes coastal waters, including harbours; but
 
 - **(c)** does not include an artificial water course such as an irrigation canal, water supply race, canal for the supply of water for electricity power generation, or farm drainage canal.
+
+## History
+
+- Section 9 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 9 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 9 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 9 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

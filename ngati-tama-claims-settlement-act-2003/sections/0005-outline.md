@@ -4,7 +4,7 @@
 
 - **(2)** Part 1 includes the preliminary provisions and records the acknowledgements and apology given by the Crown to Ngati Tama in the deed of settlement.
 
-- **(3)** Part 2 defines terms used in this Act, including key terms such as *Ngati Tama* and *Ngati Tama historical claims*.
+- **(3)** Part 2 defines terms used in this Act, including key terms such as Ngati Tama and Ngati Tama historical claims.
 
 - **(4)** Part 3 provides that the settlement of Ngati Tama historical claims is final, and deals with related issues, including—
 

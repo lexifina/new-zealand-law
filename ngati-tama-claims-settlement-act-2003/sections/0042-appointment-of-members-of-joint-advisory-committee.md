@@ -4,7 +4,7 @@
 
 - **(2)** Every member of the committee, including the member appointed as chairperson, is appointed under section 56(1) of the Conservation Act 1987 by notice published in the *Gazette*.
 
-- **(3)** The notice of appointment must specify each member's term of office.
+- **(3)** The notice of appointment must specify each member’s term of office.
 
 - **(4)** A member takes office from the date stated in the notice of appointment.
 

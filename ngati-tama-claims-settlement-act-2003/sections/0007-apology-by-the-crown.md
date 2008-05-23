@@ -14,4 +14,4 @@ The Crown profoundly regrets, and unreservedly apologises for—
 
 The Crown apologises to Ngati Tama for all the breaches of the Treaty of Waitangi and its principles acknowledged by the Crown.
 
-Accordingly, the Crown atones for these wrongs, and seeks to assist the process of healing with this Settlement and looks forward to building a relationship of mutual trust and co operation with Ngati Tama.
+Accordingly, the Crown atones for these wrongs, and seeks to assist the process of healing with this Settlement and looks forward to building a relationship of mutual trust and co-operation with Ngati Tama.

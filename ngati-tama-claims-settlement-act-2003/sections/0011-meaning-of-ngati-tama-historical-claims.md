@@ -14,7 +14,7 @@
 
       - **(D)** otherwise; and
 
-    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
+    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
 
       - **(A)** by, or on behalf of, the Crown; or
 
@@ -50,8 +50,8 @@
 
 - **(3)** In this section,—
 
-  **land area outside Taranaki** means land in New Zealand that is outside the area of land encompassed within the outermost extent of the claimants' boundaries as set out in figure 4 of the interim report by the Waitangi Tribunal, The Taranaki Report:
-  Kaupapa Tuatahi (1996)
+  **land area outside Taranaki** means land in New Zealand that is outside the area of land encompassed within the outermost extent of the claimants’ boundaries as set out in figure 4 of the interim report by the Waitangi Tribunal, *The Taranaki Report:
+  Kaupapa Tuatahi* (1996)
 
   **land in New Zealand** means land within the baseline described in sections 5, 6, and 6A of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (being the low-water mark along the coast of New Zealand, including all islands, except as otherwise provided in section 6 or section 6A of that Act)
 

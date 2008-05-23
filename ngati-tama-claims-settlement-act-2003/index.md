@@ -27,6 +27,8 @@
 
 #### Subpart 1: Settlement of historical claims
 
+> Heading: repealed, on 23 May 2008, pursuant to section 7 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+
 
 *Jurisdiction of courts, etc, removed*
 
@@ -34,7 +36,7 @@
 
 *Treaty of Waitangi Act 1975 amended*
 
-- [Section 13: Jurisdiction of Tribunal to consider claims](sections/0013-jurisdiction-of-tribunal-to-consider-claims.md)
+- [Section 13: Jurisdiction of Tribunal to consider claims](sections/0013-jurisdiction-of-tribunal-to-consider-claims.md) *(repealed)*
 
 *Resumptive memorials no longer apply*
 
@@ -69,7 +71,7 @@
 *General provisions*
 
 - [Section 20: Authority to issue, amend, or cancel protocols](sections/0020-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 21: Protocols subject to the Crown's obligations](sections/0021-protocols-subject-to-the-crown-s-obligations.md)
+- [Section 21: Protocols subject to the Crown’s obligations](sections/0021-protocols-subject-to-the-crowns-obligations.md)
 - [Section 22: Enforceability of protocols](sections/0022-enforceability-of-protocols.md)
 - [Section 23: Limitation of rights](sections/0023-limitation-of-rights.md)
 
@@ -192,7 +194,7 @@
 
 - [Schedule 1: Cultural redress properties](schedules/0001-cultural-redress-properties.md)
 - [Schedule 2: Statutory acknowledgements and deeds of recognition](schedules/0002-statutory-acknowledgements-and-deeds-of-recognition.md)
-- [Schedule 3: Statutory acknowledgement for part of Mimi-Pukearuhe coast marginal strip](schedules/0003-statutory-acknowledgement-for-part-of-mimi-pukearuhe-coast-marginal-st.md)
+- [Schedule 3: Statutory acknowledgement for part of Mimi–Pukearuhe coast marginal strip](schedules/0003-statutory-acknowledgement-for-part-of-mimipukearuhe-coast-marginal-str.md)
 - [Schedule 4: Statutory acknowledgement for part of Mount Messenger conservation area in Ngati Tama area of interest](schedules/0004-statutory-acknowledgement-for-part-of-mount-messenger-conservation-are.md)
 - [Schedule 5: Statutory acknowledgement for Moki conservation area](schedules/0005-statutory-acknowledgement-for-moki-conservation-area.md)
 - [Schedule 6: Statutory acknowledgement for Tongaporutu conservation area](schedules/0006-statutory-acknowledgement-for-tongaporutu-conservation-area.md)
@@ -200,7 +202,7 @@
 - [Schedule 8: Statutory acknowledgement for Pou Tehia historic reserve](schedules/0008-statutory-acknowledgement-for-pou-tehia-historic-reserve.md)
 - [Schedule 9: Statutory acknowledgement for Mohakatino River](schedules/0009-statutory-acknowledgement-for-mohakatino-river.md)
 - [Schedule 10: Statutory acknowledgement for Tongaporutu River](schedules/0010-statutory-acknowledgement-for-tongaporutu-river.md)
-- [Schedule 11: Statutory acknowledgement for Mohakatino River (No 1) marginal strip](schedules/0011-statutory-acknowledgement-for-mohakatino-river-no-1-marginal-strip.md)
-- [Schedule 12: Statutory acknowledgement for Mohakatino River (No 2) marginal strip](schedules/0012-statutory-acknowledgement-for-mohakatino-river-no-2-marginal-strip.md)
+- [Schedule 11: Statutory acknowledgement for Mohakatino River (No 1) marginal strip](schedules/0011-statutory-acknowledgement-for-mohakatino-river-no-1-marginal-strip.md)
+- [Schedule 12: Statutory acknowledgement for Mohakatino River (No 2) marginal strip](schedules/0012-statutory-acknowledgement-for-mohakatino-river-no-2-marginal-strip.md)
 - [Schedule 13: Statutory acknowledgement for Mohakatino coastal marginal strip](schedules/0013-statutory-acknowledgement-for-mohakatino-coastal-marginal-strip.md)
 - [Schedule 14: Statutory acknowledgement for coastal marine area adjoining the Ngati Tama area of interest](schedules/0014-statutory-acknowledgement-for-coastal-marine-area-adjoining-the-ngati.md)

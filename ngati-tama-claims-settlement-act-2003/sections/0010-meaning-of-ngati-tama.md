@@ -12,7 +12,7 @@
 
   - **(c)** includes a family, whanau, or group of individuals composed of individuals referred to in paragraph (b).
 
-- **(2)** In this section and section 11, **Ngati Tama ancestor** means an individual who, at any time after 1 January 1800 (a date after which Ngati Tama began to migrate from the Ngati Tama area of interest in significant numbers), exercised customary rights within the Ngati Tama area of interest by virtue of being descended from Whata, Rakaeiora, or Tamaariki (who were on board the Tokomaru waka that arrived in Aotearoa).
+- **(2)** In this section and section 11, **Ngati Tama ancestor** means an individual who, at any time after 1 January 1800 (a date after which Ngati Tama began to migrate from the Ngati Tama area of interest in significant numbers), exercised customary rights within the Ngati Tama area of interest by virtue of being descended from Whata, Rakaeiora, or Tamaariki (who were on board the Tokomaru waka that arrived in Aotearoa).
 
 - **(3)** In subsection (2), **customary rights** means rights according to Maori customary law, including—
 

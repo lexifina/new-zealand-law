@@ -16,7 +16,7 @@
 
     - **(i)** if any part of the Tongaporutu RFR site ceases to be classified as a reserve under the Reserves Act 1977, that part will vest in the Crown as Crown land under the Land Act 1948; and
 
-    - **(ii)** the Crown's obligations under the RFR deed apply in relation to the site.
+    - **(ii)** the Crown’s obligations under the RFR deed apply in relation to the site.
 
 - **(4)** If the Crown transfers any part of the Tongaporutu RFR site—
 
@@ -26,11 +26,11 @@
 
     - **(i)** the Crown must apply to the Registrar-General to cancel the memorial referred to in subsection (3)(b) in relation to that part; and
 
-    - **(ii)** the Registrar-General must take the Crown's application under subparagraph (i) as conclusive proof that the Crown's obligations under the RFR deed no longer apply, and must cancel the memorial in relation to that part.
+    - **(ii)** the Registrar-General must take the Crown’s application under subparagraph (i) as conclusive proof that the Crown’s obligations under the RFR deed no longer apply, and must cancel the memorial in relation to that part.
 
-- **(5)** In this section, **Tongaporutu RFR** site means all that land situated in the Taranaki Land District—New Plymouth District, comprising 2.6526 hectares, more or less, being Lot 9 DP 8357.
+- **(5)** In this section, **Tongaporutu RFR site** means all that land situated in the Taranaki Land District—New Plymouth District, comprising 2.6526 hectares, more or less, being Lot 9 DP 8357.
   All Transfer 100397.
   And Section 35 Block IV Mimi Survey District.
   All *Gazette* Notice 177072.
   And Section 39 Block IV Mimi Survey District.
-  All Gazette Notice 229988 and All Computer Freehold Register TND2/757.
+  All *Gazette* Notice 229988 and All Computer Freehold Register TND2/757.
