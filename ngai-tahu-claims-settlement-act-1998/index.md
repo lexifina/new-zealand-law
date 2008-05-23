@@ -693,7 +693,7 @@
 - [Section 459: Purpose of this Part](sections/0459-purpose-of-this-part.md)
 - [Section 460: Effective date of matters in this Part](sections/0460-effective-date-of-matters-in-this-part.md)
 - [Section 461: Settlement of Ngai Tahu claims to be final](sections/0461-settlement-of-ngai-tahu-claims-to-be-final.md)
-- [Section 462: Jurisdiction of Tribunal to consider claims](sections/0462-jurisdiction-of-tribunal-to-consider-claims.md)
+- [Section 462: Jurisdiction of Tribunal to consider claims](sections/0462-jurisdiction-of-tribunal-to-consider-claims.md) *(repealed)*
 - [Section 463: Enactments relating to resumptive memorials on land within Ngai Tahu claim area no longer to apply](sections/0463-enactments-relating-to-resumptive-memorials-on-land-within-ngai-tahu-c.md)
 - [Section 464: Removal of resumptive memorials](sections/0464-removal-of-resumptive-memorials.md)
 - [Section 465: Maori Trust Boards Act 1955](sections/0465-maori-trust-boards-act-1955.md)
