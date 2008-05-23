@@ -4,9 +4,9 @@ In this subpart, unless the context otherwise requires,—
 
 **entitlement land** means a site over which a Nohoanga entitlement is granted
 
-**land holding agent** means the Minister of the Crown responsible for the Department of State that manages the entitlement land or the Commissioner of Crown Lands, as the case may be
+**land holding agent** means the Minister of the Crown responsible for the department of State that manages the entitlement land or the Commissioner of Crown Lands, as the case may be
 
-**Nohoanga entitlement** means an entitlement granted to the Ngati Awa governance entity—
+**Nohoanga entitlement** means an entitlement granted to the Ngāti Awa governance entity—
 
 - **(a)** under this subpart; and
 

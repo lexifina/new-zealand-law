@@ -2,7 +2,7 @@
 
 - **(1)** Nothing in section 11 or Part 10 of the Resource Management Act 1991 applies to—
 
-  - **(a)** the transfer to, or leaseback from, the Ngati Awa governance entity of a commercial redress property to give effect to section 8 of the Ngati Awa deed of settlement as provided for by section 8 of the deed; or
+  - **(a)** the transfer to, or leaseback from, the Ngāti Awa governance entity of a commercial redress property to give effect to section 8 of the Ngāti Awa deed of settlement as provided for by section 8 of the deed; or
 
   - **(b)** any matter incidental to, or required for the purpose of, that transfer or leaseback.
 

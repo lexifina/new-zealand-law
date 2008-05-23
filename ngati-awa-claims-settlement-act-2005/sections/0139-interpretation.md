@@ -22,7 +22,7 @@ In this subpart,—
 
 **redress licensed land**—
 
-- **(a)** has the meaning given by clause 8.1 of the Ngati Awa deed of settlement and is shown on SO 61738 South Auckland Land District as—
+- **(a)** has the meaning given by clause 8.1 of the Ngāti Awa deed of settlement and is shown on SO 61738 South Auckland Land District as—
 
   - **(i)** Part Northern Boundary Licensed Land; and
 
@@ -30,4 +30,4 @@ In this subpart,—
 
   - **(iii)** Part Rotoehu West Licensed Land; but
 
-- **(b)** excludes, subject to the terms of the Crown forestry licences, all trees and improvements that are excluded from the definition of the land in the relevant Crown forestry licences.
+- **(b)** excludes, subject to the terms of the Crown forestry licences, all trees and improvements that are excluded from the definition of **the land** in the relevant Crown forestry licences.

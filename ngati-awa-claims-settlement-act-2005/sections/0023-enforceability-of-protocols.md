@@ -2,7 +2,7 @@
 
 - **(1)** The Crown must comply with a protocol while it is in force.
 
-- **(2)** If the Crown fails without good cause to comply with its obligations under a protocol, the Ngati Awa governance entity may, subject to the Crown Proceedings Act 1950, enforce the protocol.
+- **(2)** If the Crown fails without good cause to comply with its obligations under a protocol, the Ngāti Awa governance entity may, subject to the Crown Proceedings Act 1950, enforce the protocol.
 
 - **(3)** Despite subsection (2), damages or any form of monetary compensation are not available as a remedy for failure to comply with a protocol.
 

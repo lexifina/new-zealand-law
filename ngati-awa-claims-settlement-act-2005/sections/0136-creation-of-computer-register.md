@@ -12,7 +12,7 @@
 
 - **(4)** A computer freehold register created in accordance with subsection (3) must be created in the name of the Crown without any statement of purpose.
 
-- **(5)** The appropriate person may grant a covenant to arrange for the later creation of 1 or more computer freehold registers for a property that is to be transferred to the Ngati Awa governance entity.
+- **(5)** The appropriate person may grant a covenant to arrange for the later creation of 1 or more computer freehold registers for a property that is to be transferred to the Ngāti Awa governance entity.
 
 - **(6)** Despite the Land Transfer Act 1952,—
 
@@ -20,4 +20,4 @@
 
   - **(b)** the Registrar-General must register the covenant in accordance with paragraph (a).
 
-- **(7)** In this section, appropriate person means the person who is authorised by the chief executive of the transferor agency (as defined in clause 8.1 of the Ngati Awa deed of settlement).
+- **(7)** In this section, **appropriate person** means the person who is authorised by the chief executive of the transferor agency (as defined in clause 8.1 of the Ngāti Awa deed of settlement).

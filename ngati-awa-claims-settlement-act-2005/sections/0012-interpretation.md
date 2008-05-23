@@ -4,25 +4,17 @@ In this Act, unless the context otherwise requires,—
 
 **ancillary claims** and **ancillary deeds of settlement** have the meanings set out in section 161
 
-**antiquities protocol**
-
-> antiquities protocol: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
-**antiquities protocol area**
-
-> protocol area: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **archaeological site** has the meaning given by section 2 of the Historic Places Act 1993
 
-**business day** means the period of 9 am to 5 pm on any day of the week other than—
+**business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, ANZAC Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, ANZAC Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 
-- **(b)** a day in the period commencing with 25 December in a year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in a year and ending with the close of 15 January in the following year; and
 
 - **(c)** the days observed as the anniversaries of Wellington and Auckland
 
-**commercial redress property** means a property described in attachments 8.1 and 8.2 of the Ngati Awa deed of settlement
+**commercial redress property** means a property described in attachments 8.1 and 8.2 of the Ngāti Awa deed of settlement
 
 **Commissioner of Crown Lands** has the same meaning as Commissioner in section 2 of the Land Act 1948
 
@@ -38,19 +30,19 @@ In this Act, unless the context otherwise requires,—
 
 **Crown forestry licence** has the same meaning as in section 2(1) of the Crown Forest Assets Act 1989
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule 1
 
-**deed of recognition** means a deed of recognition entered into by the Crown and the Ngati Awa governance entity under section 48
+**deed of recognition** means a deed of recognition entered into by the Crown and the Ngāti Awa governance entity under section 48
 
 **Director-General** has the meaning given by section 2(1) of the Conservation Act 1987
 
 **DOC protocol** means a protocol issued under section 21 by the Minister of Conservation that—
 
-- **(a)** sets out how the Department of Conservation will interact with the Ngati Awa governance entity on the matters specified in the protocol; and
+- **(a)** sets out how the Department of Conservation will interact with the Ngāti Awa governance entity on the matters specified in the protocol; and
 
-- **(b)** provides for Ngati Awa's input into processes of the Department in relation to the matters specified in the protocol; and
+- **(b)** provides for Ngāti Awa's input into processes of the department in relation to the matters specified in the protocol; and
 
-- **(c)** is in the form set out in schedule 5.21 of the Ngati Awa deed of settlement
+- **(c)** is in the form set out in schedule 5.21 of the Ngāti Awa deed of settlement
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol, together with the adjacent waters and offshore islands to the extent that they are administered by the Department of Conservation
 
@@ -64,7 +56,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** that affects a commercial redress property and is part of the description of the commercial redress property in attachments 8.1 and 8.2 of the deed of settlement; or
 
-- **(b)** in the case of the ()hope Beach Holiday Park land, the existing leases referred to in section 152(7)
+- **(b)** in the case of the Ōhope Beach Holiday Park land, the existing leases referred to in section 152(7)
 
 **fisheries legislation** means—
 
@@ -76,11 +68,11 @@ In this Act, unless the context otherwise requires,—
 
 **fisheries protocol** means a protocol issued under section 21 by the Minister of Fisheries that—
 
-- **(a)** sets out how the Ministry of Fisheries will interact with the Ngati Awa governance entity on the matters specified in the protocol; and
+- **(a)** sets out how the Ministry of Fisheries will interact with the Ngāti Awa governance entity on the matters specified in the protocol; and
 
-- **(b)** provides for Ngati Awa' s input into the processes of that Ministry in relation to the matters specified in that protocol; and
+- **(b)** provides for Ngāti Awa's input into the processes of that Ministry in relation to the matters specified in that protocol; and
 
-- **(c)** is in the four set out in schedule 5.22 of the Ngati Awa deed of settlement
+- **(c)** is in the form set out in schedule 5.22 of the Ngāti Awa deed of settlement
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
@@ -92,17 +84,17 @@ In this Act, unless the context otherwise requires,—
 
 **management plan**, in relation to a national park, has the same meaning as in section 2 of the National Parks Act 1980
 
-**member of Ngati Awa** means every individual referred to in section 13(1)
+**member of Ngāti Awa** means every individual referred to in section 13(1)
 
 **New Zealand Conservation Authority** has the meaning given by section 2(1) of the Conservation Act 1987
 
-**Ngati Awa** and **Ngati Awa tipuna** have the meanings set out in section 13
+**Ngāti Awa** and **Ngāti Awa tipuna** have the meanings set out in section 13
 
-**Ngati Awa area of interest** has the meaning set out in section 13
+**Ngāti Awa area of interest** has the meaning set out in section 13
 
-**Ngati Awa deed of settlement** and **deed**—
+**Ngāti Awa deed of settlement** and **deed**—
 
-- **(a)** means the Ngati Awa deed of settlement dated 27 March 2003 signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Dr Sidney Moko Mead, John Mahiti Wilson, Bernard Paul Quinn, Joseph Mason, and Pouroto Nicholas Hamilton Ngaropo for Ngati Awa; and
+- **(a)** means the Ngāti Awa deed of settlement dated 27 March 2003 signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Dr Sidney Moko Mead, John Mahiti Wilson, Bernard Paul Quinn, Joseph Mason, and Pouroto Nicholas Hamilton Ngaropo for Ngāti Awa; and
 
 - **(b)** includes—
 
@@ -110,9 +102,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** any amendments to the deed or to the attachments to the schedules
 
-**Ngati Awa governance entity** means Te Runanga o Ngati Awa established by section 5 of Te Runanga o Ngati Awa Act 2005
+**Ngāti Awa governance entity** means Te Runanga o Ngati Awa established by section 5 of Te Runanga o Ngati Awa Act 2005
 
-**Ngati Awa historical claims** has the meaning set out in section 14
+**Ngāti Awa historical claims** has the meaning set out in section 14
 
 **offshore islands**—
 
@@ -126,27 +118,25 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** Moutoki Island:
 
-  - **(v)** Moutohora (Whale Island):
+  - **(v)** Moutohorā (Whale Island):
 
-  - **(vi)** Whakari (White) Island:
+  - **(vi)** Whakāri (White) Island:
 
   - **(vii)** Te Paepae o Aotea (formerly Volkner Rocks); and
 
 - **(b)** includes any islands, islets, or rocks adjacent to those islands
 
-**other claimants** means, in subparts 4 and 5 of Part 4, a group of individuals, or their governance entity, who have entered into a deed of settlement with the Crown to settle claims made by the group of a kind described in clause 1.3.1(a) of the Ngati Awa deed of settlement
+**other claimants** means, in subparts 4 and 5 of Part 4, a group of individuals, or their governance entity, who have entered into a deed of settlement with the Crown to settle claims made by the group of a kind described in clause 1.3.1(a) of the Ngāti Awa deed of settlement
 
-**protected New Zealand objects protocol** means a protocol issued under section 20 by the Minister for Arts, Culture and Heritage that—
+**protected New Zealand objects protocol** means a protocol issued under section 21 by the Minister for Arts, Culture and Heritage that—
 
-- **(a)** sets out how the Ministry for Culture and Heritage will interact with the governance entity on the matters specified in that protocol; and
+- **(a)** sets out how the Ministry for Culture and Heritage will interact with the Ngāti Awa governance entity on the matters specified in the protocol; and
 
-- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 20
+- **(b)** provides for Ngāti Awa's input into the processes of the Ministry in relation to the matters specified in the protocol; and
 
-> protected New Zealand objects protocol: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
+- **(c)** is in the form set out in Schedule 5.23 of the Ngāti Awa deed of settlement
 
 **protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
-
-> protected New Zealand objects protocol area: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
 
 **Pukaahu** has the meaning set out in section 161
 
@@ -170,7 +160,7 @@ In this Act, unless the context otherwise requires,—
 
 **resource consent** has the meaning given by section 87 of the Resource Management Act 1991
 
-**responsible Minister** means, in subpart 1 of Part 4, 1 of the following Ministers
+**responsible Minister** means, in subpart 1 of Part 4, one of the following Ministers:
 
 - **(a)** the Minister of Conservation:
 
@@ -180,7 +170,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 4
 
-**responsible Ministry** means, in subpart 1 of Part 4 of the following departments of State
+**responsible Ministry** means, in subpart 1 of Part 4, one of the following departments of State:
 
 - **(a)** the Department of Conservation:
 
@@ -190,7 +180,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** any other department of State authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 4
 
-**RFR area** means the land defined as the RFR area in clause 10.1 of the Ngati Awa deed of settlement
+**RFR area** means the land defined as the RFR area in clause 10.1 of the Ngāti Awa deed of settlement
 
 **river**, in relation to a statutory acknowledgement, means a continuously or intermittently flowing body of fresh water, including a stream or modified watercourse and the bed of the river
 
@@ -213,3 +203,11 @@ In this Act, unless the context otherwise requires,—
 - **(b)** includes coastal waters, including harbours; but
 
 - **(c)** does not include an artificial watercourse such as an irrigation canal, water supply race, canal for the supply of water for electricity power generation, or farm drainage canal.
+
+> Section 12 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+
+> Section 12 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+
+> Section 12 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+
+> Section 12 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

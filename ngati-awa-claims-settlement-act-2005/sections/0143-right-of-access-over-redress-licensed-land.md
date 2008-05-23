@@ -6,7 +6,7 @@
 
   - **(a)** in respect of a protected site:
 
-    - **(i)** Maori for whom that protected site is of special spiritual, cultural, or historical significance:
+    - **(i)** Māori for whom that protected site is of special spiritual, cultural, or historical significance:
 
     - **(ii)** the owner of the protected site, and any person authorised by the owner, for purposes consistent with the status of the site:
 
@@ -14,7 +14,7 @@
 
     - **(i)** the owner of the land, and any person authorised by the owner of the land, for purposes consistent with the status of the land:
 
-    - **(ii)** the persons referred to in the Notice Setting Apart Maori Freehold Land as a Maori Reservation published in the *Gazette*, on 8 May 1986, at page 1987.
+    - **(ii)** the persons referred to in the Notice Setting Apart Māori Freehold Land as a Māori Reservation published in the *Gazette*, on 8 May 1986, at page 1987.
 
 - **(3)** The right of access may be exercised by vehicle or by foot over any existing reasonably convenient routes specified by the owner and is subject to the following conditions:
 
@@ -24,6 +24,6 @@
 
   - **(c)** a person exercising the right must observe any reasonable conditions imposed by the owner that—
 
-    - **(i)** relate to the time, location, or manner of access ; and
+    - **(i)** relate to the time, location, or manner of access; and
 
     - **(ii)** are reasonably required for public safety, for the protection of land, improvements, flora and fauna, plant, equipment, and livestock, or for operational reasons.

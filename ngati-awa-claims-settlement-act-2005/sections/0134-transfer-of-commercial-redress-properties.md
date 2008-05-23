@@ -1,8 +1,8 @@
 # Section 134: Transfer of commercial redress properties
 
-- **(1)** To give effect to section 8 of the Ngati Awa deed of settlement, the Crown (acting through the Commissioner of Crown Lands) is authorised to do 1 or more of the following:
+- **(1)** To give effect to section 8 of the Ngāti Awa deed of settlement, the Crown (acting through the Commissioner of Crown Lands) is authorised to do 1 or more of the following:
 
-  - **(a)** transfer the fee simple estate in a commercial redress property to the Ngati Awa governance entity:
+  - **(a)** transfer the fee simple estate in a commercial redress property to the Ngāti Awa governance entity:
 
   - **(b)** sign a memorandum of transfer or other document, or do any other thing to execute such a transfer or other document.
 

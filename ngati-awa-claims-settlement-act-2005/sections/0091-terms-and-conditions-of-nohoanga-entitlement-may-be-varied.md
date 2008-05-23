@@ -10,6 +10,6 @@
 
     - **(iii)** associated flora and fauna; or
 
-  - **(b)** agreement between the land holding agent and the Ngati Awa governance entity.
+  - **(b)** agreement between the land holding agent and the Ngāti Awa governance entity.
 
 - **(2)** Additional terms and terms varied under subsection (1) must be in writing and must not be inconsistent with this subpart.

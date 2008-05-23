@@ -1,6 +1,6 @@
 # Section 102: The Crown's obligation to provide lawful access
 
-- **(1)** If an event described in subsection (2) occurs during the term of a Nohoanga entitlement, the Crown must ensure that the Ngati Awa governance entity continues, for the rest of the term, to have the same type of lawful access to the entitlement land as it had before the event occurred.
+- **(1)** If an event described in subsection (2) occurs during the term of a Nohoanga entitlement, the Crown must ensure that the Ngāti Awa governance entity continues, for the rest of the term, to have the same type of lawful access to the entitlement land as it had before the event occurred.
 
 - **(2)** The events are—
 

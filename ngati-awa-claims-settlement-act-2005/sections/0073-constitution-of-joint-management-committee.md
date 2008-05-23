@@ -4,7 +4,7 @@
 
   - **(a)** 2 members nominated by the Director-General to the Minister:
 
-  - **(b)** 3 members nominated by the Ngati Awa governance entity to the Director-General:
+  - **(b)** 3 members nominated by the Ngāti Awa governance entity to the Director-General:
 
   - **(c)** 1 member nominated by the Bay of Plenty Conservation Board to the Director-General.
 

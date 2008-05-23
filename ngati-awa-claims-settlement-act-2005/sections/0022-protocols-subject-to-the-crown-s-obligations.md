@@ -6,6 +6,6 @@ Protocols do not restrict—
 
   - **(i)** introduce legislation and change government policy; and
 
-  - **(ii)** interact or consult with any person the Crown considers appropriate, including, without limitation, any iwi, hapu, marae, whanau, or other representative of tangata whenua; or
+  - **(ii)** interact or consult with any person the Crown considers appropriate, including, without limitation, any iwi, hapū, marae, whānau, or other representative of tangata whenua; or
 
 - **(b)** the responsibilities of a responsible Minister and responsible Ministry.

@@ -1,6 +1,6 @@
 # Section 135: Minister of Conservation may grant easements
 
-- **(1)** The Minister of Conservation may grant any easement over conservation land required by clause 8.4.4 of the Ngati Awa deed of settlement.
+- **(1)** The Minister of Conservation may grant any easement over conservation land required by clause 8.4.4 of the Ngāti Awa deed of settlement.
 
 - **(2)** An easement granted under subsection (1)—
 

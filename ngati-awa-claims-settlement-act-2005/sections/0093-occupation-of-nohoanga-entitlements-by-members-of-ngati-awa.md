@@ -1,6 +1,6 @@
-# Section 93: Occupation of Nohoanga entitlements by members of Ngati Awa
+# Section 93: Occupation of Nohoanga entitlements by members of Ngāti Awa
 
-- **(1)** The Ngati Awa governance entity has the right to permit members of Ngati Awa to occupy entitlement land—
+- **(1)** The Ngāti Awa governance entity has the right to permit members of Ngāti Awa to occupy entitlement land—
 
   - **(a)** for the purpose of the entitlement, as set out in section 92; and
 

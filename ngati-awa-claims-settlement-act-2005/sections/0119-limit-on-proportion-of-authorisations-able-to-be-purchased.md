@@ -1,6 +1,6 @@
 # Section 119: Limit on proportion of authorisations able to be purchased
 
-- **(1)** The authorisations that the Ngati Awa governance entity has a preferential right to purchase under section 118 must—
+- **(1)** The authorisations that the Ngāti Awa governance entity has a preferential right to purchase under section 118 must—
 
   - **(a)** not exceed in area 5% of the authorisations granted or proposed to be granted by the Minister in the public tender for the specified coastal marine area; and
 

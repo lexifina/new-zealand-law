@@ -10,4 +10,4 @@
 
   - **(c)** remove the notation referred to in section 131; and
 
-  - **(d)** register the Ngati Awa governance entity as the proprietor of the fee simple estate in the land.
+  - **(d)** register the Ngāti Awa governance entity as the proprietor of the fee simple estate in the land.

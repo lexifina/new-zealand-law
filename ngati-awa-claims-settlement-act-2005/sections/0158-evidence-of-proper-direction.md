@@ -2,7 +2,7 @@
 
 In the absence of evidence to the contrary, it is sufficient evidence that the direction in writing has been properly given to the Registrar-General under section 155 or section 156 if the direction—
 
-- **(a)** is executed or purports to be executed by the Ngati Awa governance entity; and
+- **(a)** is executed or purports to be executed by the Ngāti Awa governance entity; and
 
 - **(b)** relates to any land that is registrable or registered in the name of the governance entity; and
 
