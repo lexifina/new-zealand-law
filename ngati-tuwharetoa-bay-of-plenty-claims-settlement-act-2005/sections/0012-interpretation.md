@@ -2,27 +2,19 @@
 
 In this Act, unless the context otherwise requires,—
 
-**antiquities protocol**
-
-> antiquities protocol: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
-**antiquities protocol area**
-
-> antiquities protocol area: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **archaeological site** has the meaning given by section 2 of the Historic Places Act 1993
 
-**business day** means the period of 9 am to 5 pm on any day of the week other than—
+**business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
 
-- **(b)** a day in the period commencing with 25 December in a year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in a year and ending with the close of 15 January in the following year; and
 
 - **(c)** the days observed as the anniversaries of Wellington and Auckland
 
 **commercial redress property** means a property described in Schedules 6.1 and 6.2 of the deed of settlement
 
-**Commissioner of Crown Lands** has the same meaning as *Commissioner* in section 2 of the Land Act 1948
+**Commissioner of Crown Lands** has the same meaning as Commissioner in section 2 of the Land Act 1948
 
 **consent authority** has the meaning given by section 2(1) of the Resource Management Act 1991
 
@@ -30,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 **conservation document** means a conservation management plan
 
-**conservation management** plan has the meaning given by section 2(1) of the Reserves Act 1977
+**conservation management plan** has the meaning given by section 2(1) of the Reserves Act 1977
 
 **Crown** has the meaning given by section 2(1) of the Public Finance Act 1989
 
@@ -42,7 +34,7 @@ In this Act, unless the context otherwise requires,—
 
 **deed of settlement** and **deed**—
 
-- **(a)** means the deed of settlement dated 6 June 2003 signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Rae Beverley Adlam, the Reverend Canon Robert David Schuster, Tai Tukiwaho Te Riini, and Ani Te Waikaretu Wickliffe for Ngati Tuwharetoa (Bay of Plenty); and
+- **(a)** means the deed of settlement dated 6 June 2003 signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Rae Beverley Adlam, the Reverend Canon Robert David Schuster, Tai Tukiwaho Te Riini, and Ani Te Waikaretu Wickliffe for Ngāti Tuwharetoa (Bay of Plenty); and
 
 - **(b)** includes—
 
@@ -56,7 +48,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the Department of Conservation will interact with the governance entity on the matters specified in the protocol; and
 
-- **(b)** provides for the input of Ngati Tuwharetoa (Bay of Plenty) into processes of the Department in relation to the matters specified in the protocol; and
+- **(b)** provides for the input of Ngāti Tuwharetoa (Bay of Plenty) into processes of the Department in relation to the matters specified in the protocol; and
 
 - **(c)** is in the form set out in Schedule 5.1 of the deed of settlement
 
@@ -82,27 +74,27 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the Ministry of Fisheries will interact with the governance entity on the matters specified in the protocol; and
 
-- **(b)** provides for the input of Ngati Tuwharetoa (Bay of Plenty) into the processes of that Ministry in relation to the matters specified in the protocol; and
+- **(b)** provides for the input of Ngāti Tuwharetoa (Bay of Plenty) into the processes of that Ministry in relation to the matters specified in the protocol; and
 
 - **(c)** is in the form set out in Schedule 5.2 of the deed of settlement
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
-**governance entity** means the Ngati Tuwharetoa (Bay of Plenty) Settlement Trust established in accordance with clause 2.1 of the deed of settlement
+**governance entity** means the Ngāti Tuwharetoa (Bay of Plenty) Settlement Trust established in accordance with clause 2.1 of the deed of settlement
 
 **Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued by section 38 of the Historic Places Act 1993
 
 **licensee**, in relation to a Crown forestry licence, means the holder of the licence
 
-**member of Ngati Tuwharetoa (Bay of Plenty)** means every individual referred to in section 13(1)
+**member of Ngāti Tuwharetoa (Bay of Plenty)** means every individual referred to in section 13(1)
 
 **New Zealand Conservation Authority** has the meaning given by section 2(1) of the Conservation Act 1987
 
-**Ngati Tuwharetoa (Bay of Plenty)** and **Ngati Tuwharetoa (Bay of Plenty) ancestor** have the meanings set out in section 13
+**Ngāti Tuwharetoa (Bay of Plenty)** and **Ngāti Tuwharetoa (Bay of Plenty) ancestor** have the meanings set out in section 13
 
-**Ngati Tuwharetoa (Bay of Plenty) area of interest** means the area identified in attachment 1.1 of the deed of settlement as the area which Ngati Tuwharetoa identifies as its area of interest, together with the adjacent waters and the Rurima Islands
+**Ngāti Tuwharetoa (Bay of Plenty) area of interest** means the area identified in attachment 1.1 of the deed of settlement as the area which Ngāti Tuwharetoa identifies as its area of interest, together with the adjacent waters and the Rurima Islands
 
-**Ngati Tuwharetoa (Bay of Plenty) historical claims** has the meaning set out in section 14
+**Ngāti Tuwharetoa (Bay of Plenty) historical claims** has the meaning set out in section 14
 
 **protected New Zealand objects protocol** means a protocol issued under section 21 by the Minister for Arts, Culture and Heritage that—
 
@@ -112,11 +104,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** is in the form set out in Schedule 5.3 of the deed of settlement
 
-> protected New Zealand objects protocol: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
 
-> protected New Zealand objects protocol area: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
+> 
 
 **Registrar-General** means the Registrar-General of Land appointed in accordance with section 4 of the Land Transfer Act 1952
 
@@ -132,11 +122,11 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** any 1 or more of the individuals referred to in section 13(1)(a)(ii):
 
-  - **(iii)** any 1 or more of the hapu, groups, families, or whanau referred to in section 13(1)(b)
+  - **(iii)** any 1 or more of the hapū, groups, families, or whānau referred to in section 13(1)(b)
 
 **resource consent** has the meaning given by section 87 of the Resource Management Act 1991
 
-**responsible Minister** means, in subpart 1 of Part 4, 1 of the following Ministers
+**responsible Minister** means, in subpart 1 of Part 4, one of the following Ministers:
 
 - **(a)** the Minister of Conservation:
 
@@ -146,7 +136,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(d)** any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 4
 
-**responsible Ministry** means, in subpart 1 of Part 4 of the following departments of State
+**responsible Ministry** means, in subpart 1 of Part 4, one of the following departments of State:
 
 - **(a)** the Department of Conservation:
 
@@ -168,7 +158,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a regional policy statement, regional coastal plan, district plan, regional plan, or proposed plan as defined in section 2(1) of the Resource Management Act 1991; and
 
-- **(b)** includes a proposed policy statement or plan provided for in the Schedule 1 of the Resource Management Act 1991
+- **(b)** includes a proposed policy statement or plan provided for in Schedule 1 of the Resource Management Act 1991
 
 **waterway**—
 
@@ -177,3 +167,10 @@ In this Act, unless the context otherwise requires,—
 - **(b)** includes coastal waters, including harbours; but
 
 - **(c)** does not include an artificial watercourse such as an irrigation canal, water supply race, canal for the supply of water for electricity power generation, or farm drainage canal.
+
+## History
+
+- Section 12 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

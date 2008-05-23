@@ -10,10 +10,10 @@
 
 - **(5)** If the default is not capable of remedy, the Crown may immediately terminate the Nohoanga entitlement by notice in writing to the governance entity.
 
-- **(6)** The governance entity may, not earlier than 2 years after the termination of a Nohoanga entitlement under this section, apply to the Minister of Maori Affairs for the grant of a replacement Nohoanga entitlement that complies with clause 5.6.4 of the deed of settlement.
+- **(6)** The governance entity may, not earlier than 2 years after the termination of a Nohoanga entitlement under this section, apply to the Minister of Māori Affairs for the grant of a replacement Nohoanga entitlement that complies with clause 5.6.4 of the deed of settlement.
 
 - **(7)** On receipt of an application under subsection (6), the Crown may, in its discretion, take reasonable steps to grant a replacement Nohoanga entitlement over land that—
 
   - **(a)** complies with clause 5.6.4 of the deed of settlement; and
 
-  - **(b)** is identified by similar processes used by the Crown and Ngati Tuwharetoa (Bay of Plenty) to identify Nohoanga entitlements before entering into the deed of settlement.
+  - **(b)** is identified by similar processes used by the Crown and Ngāti Tuwharetoa (Bay of Plenty) to identify Nohoanga entitlements before entering into the deed of settlement.

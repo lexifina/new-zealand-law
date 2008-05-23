@@ -6,6 +6,6 @@
 
   - **(b)** to require relevant consent authorities to forward summaries of certain kinds of resource consent applications to the governance entity, as provided for in section 51; and
 
-  - **(c)** to enable the governance entity and a member of Ngati Tuwharetoa to cite the geothermal statutory acknowledgement as evidence of the association of Ngati Tuwharetoa (Bay of Plenty) with, and use by Ngati Tuwharetoa (Bay of Plenty) of, the geothermal energy and geothermal water located in the Kawerau Geothermal system, as provided for in section 52.
+  - **(c)** to enable the governance entity and a member of Ngāti Tuwharetoa to cite the geothermal statutory acknowledgement as evidence of the association of Ngāti Tuwharetoa (Bay of Plenty) with, and use by Ngāti Tuwharetoa (Bay of Plenty) of, the geothermal energy and geothermal water located in the Kawerau Geothermal system, as provided for in section 52.
 
 - **(2)** This section does not limit the operation of sections 59 to 62.

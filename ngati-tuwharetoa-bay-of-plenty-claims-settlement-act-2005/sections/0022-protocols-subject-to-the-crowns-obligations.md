@@ -1,4 +1,4 @@
-# Section 22: Protocols subject to the Crown's obligations
+# Section 22: Protocols subject to the Crown’s obligations
 
 Protocols do not restrict—
 
@@ -6,6 +6,6 @@ Protocols do not restrict—
 
   - **(i)** introduce legislation and change government policy; and
 
-  - **(ii)** interact or consult with a person the Crown considers appropriate, including, without limitation, any iwi, hapu, marae, whanau, or other representatives of tangata whenua; or
+  - **(ii)** interact or consult with a person the Crown considers appropriate, including, without limitation, any iwi, hapū, marae, whānau, or other representatives of tangata whenua; or
 
 - **(b)** the responsibilities of a responsible Minister and a responsible Ministry.

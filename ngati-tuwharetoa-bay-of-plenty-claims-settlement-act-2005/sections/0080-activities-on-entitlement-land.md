@@ -4,7 +4,7 @@
 
 - **(2)** The governance entity may, with the consent of the land holding agent, undertake other activities on entitlement land that are reasonably necessary for the Nohoanga entitlement to be used for the purpose set out in section 75.
 
-- **(3)** When applying for the land holding agent's consent, the governance entity must provide to the land holding agent details relating to the proposed activities, including (but not limited to)—
+- **(3)** When applying for the land holding agent’s consent, the governance entity must provide to the land holding agent details relating to the proposed activities, including (but not limited to)—
 
   - **(a)** the effect of the activities—
 
@@ -12,9 +12,9 @@
 
     - **(ii)** if the entitlement land is held under the Conservation Act 1987 or an Act listed in Schedule 1 of that Act, on the surrounding land and wildlife; and
 
-  - **(b)** measures that the governance entity proposes to take (if the land holding agent's consent is given) to avoid, remedy, or mitigate adverse effects.
+  - **(b)** measures that the governance entity proposes to take (if the land holding agent’s consent is given) to avoid, remedy, or mitigate adverse effects.
 
-- **(4)** In considering whether to give consent in relation to land held under the Conservation Act 1987 or an Act listed in the Schedule 1 of that Act, the land holding agent may require the governance entity to obtain (at its own expense) an environmental impact report about the proposed activities and an audit of that report.
+- **(4)** In considering whether to give consent in relation to land held under the Conservation Act 1987 or an Act listed in Schedule 1 of that Act, the land holding agent may require the governance entity to obtain (at its own expense) an environmental impact report about the proposed activities and an audit of that report.
 
 - **(5)** The giving of consent is at the complete discretion of the land holding agent.
 

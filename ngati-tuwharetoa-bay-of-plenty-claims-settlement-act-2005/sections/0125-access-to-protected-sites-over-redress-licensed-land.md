@@ -1,6 +1,6 @@
 # Section 125: Access to protected sites over redress licensed land
 
-- **(1)** On and from the redress licensed land settlement date, the owner of the redress licensed land, or any person holding an interest or occupancy right from the owner, must allow Maori for whom a protected site is of special spiritual, cultural, or historical significance to have access over the redress licensed land to that site.
+- **(1)** On and from the redress licensed land settlement date, the owner of the redress licensed land, or any person holding an interest or occupancy right from the owner, must allow Māori for whom a protected site is of special spiritual, cultural, or historical significance to have access over the redress licensed land to that site.
 
 - **(2)** The right of access under subsection (1) may be exercised by vehicle over any existing reasonably convenient routes or on foot over any reasonably convenient route specified, in each case, by the owner subject to the following conditions:
 
@@ -18,4 +18,4 @@
 
   - **(a)** becomes a registered place within the meaning of the Historic Places Act 1993; and
 
-  - **(b)** is wahi tapu or a wahi tapu area within the meaning of that Act.
+  - **(b)** is wāhi tapu or a wāhi tapu area within the meaning of that Act.

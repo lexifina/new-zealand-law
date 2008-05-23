@@ -1,6 +1,6 @@
 # Section 28: Te Wahieroa
 
-- **(1)** The vesting of Te Wahieroa in the Whakatane District Council is cancelled.
+- **(1)** The vesting of Te Wahieroa in the Whakatāne District Council is cancelled.
 
 - **(2)** The reservation of Te Wahieroa as a recreation reserve subject to section 17 of the Reserves Act 1977 is revoked.
 

@@ -10,4 +10,4 @@
 
     - **(i)** part of the statutory plan (unless adopted by the relevant consent authority); or
 
-    - **(ii)** subject to the provisions of the Schedule 1 of the Resource Management Act 1991.
+    - **(ii)** subject to the provisions of Schedule 1 of the Resource Management Act 1991.

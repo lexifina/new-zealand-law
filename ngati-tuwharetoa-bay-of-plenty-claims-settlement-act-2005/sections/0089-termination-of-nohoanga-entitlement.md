@@ -22,4 +22,4 @@
 
   - **(a)** complies with clause 5.6.4 of the deed of settlement; and
 
-  - **(b)** is identified by similar processes used by the Crown and Ngati Tuwharetoa (Bay of Plenty) to identify entitlement land before entering into the deed of settlement.
+  - **(b)** is identified by similar processes used by the Crown and Ngāti Tuwharetoa (Bay of Plenty) to identify entitlement land before entering into the deed of settlement.

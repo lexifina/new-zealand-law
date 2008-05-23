@@ -4,7 +4,7 @@ In this section, and sections 122 to 127,—
 
 **redress licensed land**—
 
-- **(a)** means the land described in Schedule 6.2 of the deed of settlement and shown on SO 306594, South Auckland Land District; but
+- **(a)** means the land described in Schedule 6.2 of the deed of settlement and shown on SO 306594, South Auckland Land District; but
 
 - **(b)** excludes—
 

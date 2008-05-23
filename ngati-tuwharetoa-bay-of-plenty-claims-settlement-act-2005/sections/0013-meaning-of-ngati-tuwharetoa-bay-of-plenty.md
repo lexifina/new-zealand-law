@@ -1,6 +1,6 @@
-# Section 13: Meaning of Ngati Tuwharetoa (Bay of Plenty)
+# Section 13: Meaning of Ngāti Tuwharetoa (Bay of Plenty)
 
-- **(1)** In this Act, Ngati Tuwharetoa (Bay of Plenty)
+- **(1)** In this Act, **Ngāti Tuwharetoa (Bay of Plenty)**—
 
   - **(a)** means—
 
@@ -8,31 +8,31 @@
 
     - **(ii)** every individual who is—
 
-      - **(A)** descended from a Ngati Tuwharetoa (Bay of Plenty) ancestor or ancestors:
+      - **(A)** descended from a Ngāti Tuwharetoa (Bay of Plenty) ancestor or ancestors:
 
-      - **(B)** a member of a hapu, group, family, or whanau referred to in paragraph (b):
+      - **(B)** a member of a hapū, group, family, or whānau referred to in paragraph (b):
 
-      - **(C)** a whangai of Ngati Tuwharetoa (Bay of Plenty); and
+      - **(C)** a whāngai of Ngāti Tuwharetoa (Bay of Plenty); and
 
   - **(b)** includes—
 
-    - **(i)** the hapu of Ngati Tuwharetoa (Bay of Plenty); and
+    - **(i)** the hapū of Ngāti Tuwharetoa (Bay of Plenty); and
 
-    - **(ii)** any hapu, group, family, or whanau composed of individuals referred to in paragraph (a)(ii).
+    - **(ii)** any hapū, group, family, or whānau composed of individuals referred to in paragraph (a)(ii).
 
-- **(2)** In this section and in section 14, **Ngati Tuwharetoa (Bay of Plenty) ancestor** means a person who exercised customary rights—
+- **(2)** In this section and in section 14, **Ngāti Tuwharetoa (Bay of Plenty) ancestor** means a person who exercised customary rights—
 
   - **(a)** by virtue of being descended from—
 
     - **(i)** Tuwharetoa:
 
-    - **(ii)** a recognised ancestor of any of the hapu of Ngati Tuwharetoa (Bay of Plenty); and
+    - **(ii)** a recognised ancestor of any of the hapū of Ngāti Tuwharetoa (Bay of Plenty); and
 
-  - **(b)** predominantly in relation to the Ngati Tuwharetoa (Bay of Plenty) area of interest at any time after 6 February 1840.
+  - **(b)** predominantly in relation to the Ngāti Tuwharetoa (Bay of Plenty) area of interest at any time after 6 February 1840.
 
 - **(3)** In this section,—
 
-  **customary rights** means rights according to tikanga Maori (Maori customary values and practices), including the following
+  **customary rights** means rights according to tikanga Māori (Māori customary values and practices), including the following:
 
   - **(a)** rights to occupy land; and
 
@@ -42,24 +42,24 @@
 
     - **(ii)** natural or physical resources
 
-  **hapu of Ngati Tuwharetoa (Bay of Plenty)** means the following 9 hapu being—
+  **hapū of Ngāti Tuwharetoa (Bay of Plenty)** means the following 9 hapū being—
 
   - **(a)** Umutahi:
 
   - **(b)** Te Tawera:
 
-  - **(c)** Ngati Peehi:
+  - **(c)** Ngāti Peehi:
 
-  - **(d)** Ngai Tamarangi:
+  - **(d)** Ngāi Tamarangi:
 
   - **(e)** Te Aotahi:
 
-  - **(f)** Ngati Poutomuri:
+  - **(f)** Ngāti Poutomuri:
 
-  - **(g)** Ngati Iramoko:
+  - **(g)** Ngāti Iramoko:
 
-  - **(h)** Ngati Irawharo:
+  - **(h)** Ngāti Irawharo:
 
-  - **(i)** Ngati Manuwhare
+  - **(i)** Ngāti Manuwhare
 
-  **whangai of Ngati Tuwharetoa (Bay of Plenty)** means a Maori who is recognised as Ngati Tuwharetoa (Bay of Plenty) in accordance with Ngati Tuwharetoa (Bay of Plenty) tikanga (customary values and practices).
+  **whāngai of Ngāti Tuwharetoa (Bay of Plenty)** means a Māori who is recognised as Ngāti Tuwharetoa (Bay of Plenty) in accordance with Ngāti Tuwharetoa (Bay of Plenty) tikanga (customary values and practices).
