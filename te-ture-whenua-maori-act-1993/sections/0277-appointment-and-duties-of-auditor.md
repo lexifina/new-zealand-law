@@ -41,6 +41,7 @@
 ## History
 
 - Subsection (1) was amended, as from 1 July 2002, by section 40(1) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) by inserting the words (except the Maori incorporations referred to in subsection (1A)) after the words Maori incorporation.
+- Section 277(1A): inserted, on 23 May 2008, by section 6 of Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
 - Subsection (1A) was inserted, as from 1 July 2002, by section 40(2) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
 - Subsection (4) was substituted, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Subsection (4) was amended, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996) for the words member of the New Zealand Society of Accountants.

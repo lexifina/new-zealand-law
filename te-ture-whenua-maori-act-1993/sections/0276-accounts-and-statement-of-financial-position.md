@@ -1,6 +1,6 @@
 # Section 276: Accounts and statement of financial position
 
-- **(1)** Every Maori incorporation shall cause to be kept proper books of account in which shall be kept full, true, and complete accounts of the affairs and transactions of the incorporaton.
+- **(1)** Every Maori incorporation shall cause to be kept proper books of account in which shall be kept full, true, and complete accounts of the affairs and transactions of the incorporation.
 
 - **(2)** The committee of management of every Maori incorporation shall, within 18 months after the making of the order of incorporation, and subsequently at least once in every calendar year, submit to a general meeting of shareholders a statement of financial performance made up to a date not earlier than 6 months before the meeting, together with a statement of financial position as at the date to which the statement of financial performance is made up.
 
@@ -24,7 +24,8 @@
 
 ## History
 
-- Section 276 was amended, as from 1 October 1997, pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17) by substituting statement of financial position for balance sheet wherever they occur.
+- Section 276 was amended, as from 1 October 1997, pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17) by substituting statement of financial position for balance sheet wherever it occurs.
+- Section 276(1): amended, on 23 May 2008, by section 5 of Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
 - Subsections (2), (3) and (4) were amended, as from 13 December 2006, by section 14 Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76) by substituting statement of financial performance for profit and loss account.
 - Subsection (7) was substituted, as from 1 July 2002, by section 39 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
 - Subsection (8) was inserted, as from 1 July 2002, by section 39 Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).

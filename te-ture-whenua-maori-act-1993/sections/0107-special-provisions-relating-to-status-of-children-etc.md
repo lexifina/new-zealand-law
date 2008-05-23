@@ -8,4 +8,8 @@
 
 - **(2)** Where any term referred to in paragraph (a) or paragraph (b) of subsection (1) of this section appears in a will of a Maori who died on or after the 1st day of April 1968 but before the 24th day of October 1969 (being the date of the commencement of subsections (1) to (3) of section 4 of the Maori Purposes Act 1969), that term shall be construed in the same manner as it would have been had the person who made the will not been Maori.
 
-- **(3)** Sections 37 and 38 of the Property Law Act 1952 shall be read subject to the provisions of this section.
+- **(3)** Section 65 of the Property Law Act 2007 shall be read subject to the provisions of this section.
+
+## History
+
+- Section 107(3): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
