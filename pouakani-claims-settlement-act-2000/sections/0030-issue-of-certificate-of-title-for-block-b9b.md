@@ -1,6 +1,6 @@
 # Section 30: Issue of certificate of title for Block B9B
 
-- **(1)** The Registrar must issue a certificate of title under the Land Transfer Act 1952 for the fee simple estate in Block B9B in the name of Pouakani B9B Trust as Maori freehold land, the boundaries of which are shown on ML Plan 22432.
+- **(1)** The Registrar must issue a certificate of title under the Land Transfer Act 1952 for the fee simple estate in Block B9B in the name of Pouakani B9B Trust as Māori freehold land, the boundaries of which are shown on ML Plan 22432.
 
 - **(2)** The certificate of title must be issued as soon as reasonably practicable after the date of vesting under section 31(1)(b), and, in any event, no later than—
 

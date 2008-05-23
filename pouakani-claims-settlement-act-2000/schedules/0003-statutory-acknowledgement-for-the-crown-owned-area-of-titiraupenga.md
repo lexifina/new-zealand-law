@@ -8,62 +8,43 @@ The area to which this statutory acknowledgement applies is the area known as th
 
 ### Preamble
 
-Under section 35 of the Pouakani Claims Settlement Act 2000 (clause 3.2.1 of the deed of settlement), the Crown acknowledges the Pouakani people's statement of the Pouakani people's cultural, spiritual, historic, and traditional association to the Crown-owned area of Titiraupenga as set out below.
+Under section 35 of the Pouakani Claims Settlement Act 2000 (clause 3.2.1 of the deed of settlement), the Crown acknowledges the Pouakani people’s statement of the Pouakani people’s cultural, spiritual, historic, and traditional association to the Crown-owned area of Titiraupenga as set out below.
 
-### Pouakani people's association with the Crown-owned area of Titiraupenga
+### Pouakani people’s association with the Crown-owned area of Titiraupenga
 
-TITIRAUPENGA
-
-TENEI TAKU MANU
-
-KA EKE KI TE TAUMATA
-
-O TOKU MAUNGA TAPU TITIRAUPENGA
-
-TITIRO ARORANGI ATU
-
-KI A PUREORA E TU MAI RA
-
-EEEEE!
-
-KEI RARO RA
-
-KO TE HORA-ARUHE
-
-KI TE POU-A-KANI
-
-TIHEI MAURI ORA
-
-TITIRAUPENGA
-
-MY BIRD
-
-THAT SOARS TO THE SUMMITS
-
-OF MY SACRED MOUNTAIN TITIRAUPENGA
-
-AND SURVEYS
-
-PUREORA THAT STANDS MAJESTIC
-
-EEEEE!
-
-OVERLOOKING
-
-THE ANCESTRAL GARDENS AND THE CELESTIAL
-
-DECLARATION OF *MINE* (TE POU A KANI)
-
-TIHEI MAURI ORA
+| *TITIRAUPENGA* |
+| --- |
+| *TĒNEI TAKU MANU* |
+| *KA EKE KI TE TAUMATA* |
+| *O TŌKU MAUNGA TAPU TITIRAUPENGA* |
+| *TITIRO ARORANGI ATU* |
+| *KI A PUREORA E TU MAI RĀ* |
+| *EEEEE!* |
+| *KEI RARO RĀ* |
+| *KO TE HORA-ARUHE* |
+| *KI TE POU-A-KANI* |
+| *TIHEI MAURI ORA* |
+|  |
+| *TITIRAUPENGA* |
+| *MY BIRD* |
+| *THAT SOARS TO THE SUMMITS* |
+| *OF MY SACRED MOUNTAIN TITIRAUPENGA* |
+| *AND SURVEYS* |
+| *PUREORA THAT STANDS MAJESTIC* |
+| *EEEEE!* |
+| *OVERLOOKING* |
+| *THE ANCESTRAL GARDENS AND THE CELESTIAL* |
+| *DECLARATION OF MINE (TE POU A KANI)* |
+| *TIHEI MAURI ORA* |
 
 Titiraupenga and Pureora journeyed long and far to find others of their kind.
 Despite horrendous adversity they struggled on until eventually upon the desolate plain of despair they resolved to meet their end together and embraced for one last time.
 Ranginui, sky father, was so moved by the strength of their spirit and love that he turned them to stone granting them immortality to serve as symbols of good.
-Their *family* are dotted throughout the continents and oceans of this world.
+Their family are dotted throughout the continents and oceans of this world.
 
-Later Tarapikau, the guardian and traveller of mountain trails, who resides in many places of Aotearoa, used to rest on the sacred peak of Titiraupenga to greet the first light of the new day as he could survey the vast interior while gathering the warmth of the sun's first rays.
+Later Tarapikau, the guardian and traveller of mountain trails, who resides in many places of Aotearoa, used to rest on the sacred peak of Titiraupenga to greet the first light of the new day as he could survey the vast interior while gathering the warmth of the sun’s first rays.
 
-The Patupaearehe or fairy people's laughter can still be heard in the swift running streams of Titiraupenga Maunga.
+The Patupaearehe or fairy people’s laughter can still be heard in the swift running streams of Titiraupenga Maunga.
 They are the caretakers of the native flora and always ensure that the streams run free.
 Shy yet playful, they embody the spirit of the child and are part of the story of the Titiraupenga Mountain.
 
@@ -90,17 +71,14 @@ In times of trouble, gongs were sounded at certain places along these trails to 
 
 Titiraupenga and Pureora stand today as they always have, ancient sentinels in the stream of time, who have worn the cloak of Tane (the native forest) with the ageless dignity of the Tuakana that they are.
 
-MA TE MEA NGARO
-
-TATAU E TIAKI MANAKI
-
-NA TO KOUTOU MOKAI TAMAITI
-
-LET THE DIVINE ONE
-
-PROTECT AND GUIDE US ALL
-
-FROM YOUR MOKAI — TAMAITI
+| *MA TE MEA NGARO* |
+| --- |
+| *TATAU E TIAKI MANAKI* |
+| *NA TO KOUTOU MOKAI TAMAITI* |
+|  |
+| *LET THE DIVINE ONE* |
+| *PROTECT AND GUIDE US ALL* |
+| *FROM YOUR MOKAI – TAMAITI* |
 
 ### Purposes of statutory acknowledgment
 
@@ -118,7 +96,7 @@ Except as expressly provided in sections 36 and 38 to 41 of the Pouakani Claims 
 
 - **(a)** this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of a power, duty, or function by a person or entity under a statute, regulation, or bylaw; and
 
-- **(b)** without limiting paragraph (a), no person or entity, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the Pouakani people's association with the Crown-owned area of Titiraupenga (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw if no statutory acknowledgement existed in respect of the Crown-owned area of Titiraupenga.
+- **(b)** without limiting paragraph (a), no person or entity, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the Pouakani people’s association with the Crown-owned area of Titiraupenga (as described in this statutory acknowledgement) than that person or entity would give under the relevant statute, regulation, or bylaw if no statutory acknowledgement existed in respect of the Crown-owned area of Titiraupenga.
 
 Except as expressly provided in the Pouakani Claims Settlement Act 2000, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
 

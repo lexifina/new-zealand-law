@@ -12,7 +12,7 @@
 ### Part 1: Acknowledgements and apology by the Crown to the Pouakani people
 
 - [Section 5: Acknowledgements and apology](sections/0005-acknowledgements-and-apology.md)
-- [Section 6: Text in Maori](sections/0006-text-in-maori.md)
+- [Section 6: Text in Māori](sections/0006-text-in-maori.md)
 - [Section 7: Text in English](sections/0007-text-in-english.md)
 
 ### Part 2: Interpretation
@@ -25,7 +25,7 @@
 ### Part 3: Settlement of claims
 
 - [Section 12: Settlement of Pouakani historical claims and Pouakani boundary claims to be final](sections/0012-settlement-of-pouakani-historical-claims-and-pouakani-boundary-claims.md)
-- [Section 13: Jurisdiction of Waitangi Tribunal to consider claims](sections/0013-jurisdiction-of-waitangi-tribunal-to-consider-claims.md)
+- [Section 13: Jurisdiction of Waitangi Tribunal to consider claims](sections/0013-jurisdiction-of-waitangi-tribunal-to-consider-claims.md) *(repealed)*
 - [Section 14: Enactments relating to protections for land subject to Pouakani historical claims and Pouakani boundary claims no longer to apply](sections/0014-enactments-relating-to-protections-for-land-subject-to-pouakani-histor.md)
 - [Section 15: Removal of resumptive memorials](sections/0015-removal-of-resumptive-memorials.md)
 - [Section 16: Crown may dispose of Pouakani Forest if forest not transferred to Pouakani governance entity](sections/0016-crown-may-dispose-of-pouakani-forest-if-forest-not-transferred-to-poua.md)
@@ -112,6 +112,6 @@
 
 ### Schedules
 
-- [Schedule 1](schedules/0001.md)
+- [Schedule 1: The Treaty of Waitangi](schedules/0001-the-treaty-of-waitangi.md)
 - [Schedule 2: Statement of joint aspirations for Titiraupenga](schedules/0002-statement-of-joint-aspirations-for-titiraupenga.md)
 - [Schedule 3: Statutory acknowledgement for the Crown-owned area of Titiraupenga](schedules/0003-statutory-acknowledgement-for-the-crown-owned-area-of-titiraupenga.md)

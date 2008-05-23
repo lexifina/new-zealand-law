@@ -24,7 +24,7 @@ It is hereby recorded by the Pouakani people and by the Crown that their joint a
 
 This statement of joint aspirations does not affect, and is not to be taken into account in, the exercise of a power, duty, or function by a person or entity under a statute, regulation, or bylaw.
 
-Without limiting the above provision, no person or entity, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the Pouakani people's aspirations for Titiraupenga (as described in this statement of joint aspirations) than that person or entity would give under the relevant statute, regulation, or bylaw if no statement of joint aspirations existed in respect of Titiraupenga.
+Without limiting the above provision, no person or entity, in considering a matter or making a decision or recommendation under a statute, regulation, or bylaw, may give greater or lesser weight to the Pouakani people’s aspirations for Titiraupenga (as described in this statement of joint aspirations) than that person or entity would give under the relevant statute, regulation, or bylaw if no statement of joint aspirations existed in respect of Titiraupenga.
 
 Except as expressly provided in this Act, this statement of joint aspirations does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
 

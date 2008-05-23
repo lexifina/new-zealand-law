@@ -1,6 +1,6 @@
 # Section 32: Issue of certificate of title for stewardship land
 
-- **(1)** The Registrar must issue a certificate of title under the Land Transfer Act 1952 for the fee simple estate in the stewardship land as Maori freehold land.
+- **(1)** The Registrar must issue a certificate of title under the Land Transfer Act 1952 for the fee simple estate in the stewardship land as Māori freehold land.
 
 - **(2)** The certificate of title must be issued as soon as reasonably practicable after the date of vesting under section 31(1)(b), and, in any event, no later than—
 

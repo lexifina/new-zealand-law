@@ -1,6 +1,6 @@
 # Section 27: Preservation order cancelled
 
-- **(1)** The order of the High Court dated 28 August 1987 made in relation to the proceedings *Attorney-General for and on behalf of the Department of Conservation v J H Paki & Others of the Pouakani B9B Trust* is cancelled on and from the effective date.
+- **(1)** The order of the High Court dated 28 August 1987 made in relation to the proceedings *Attorney-General for and on behalf of the Department of Conservation v J H Paki & Others of the Pouakani B9B Trust* is cancelled on and from the effective date.
 
 - **(2)** In this section, **effective date** means either—
 

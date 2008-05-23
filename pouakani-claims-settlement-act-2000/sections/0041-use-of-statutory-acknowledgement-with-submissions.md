@@ -1,6 +1,6 @@
 # Section 41: Use of statutory acknowledgement with submissions
 
-- **(1)** The Pouakani governance entity and any member of the Pouakani people may, as evidence of the Pouakani people's association with the Crown-owned area of Titiraupenga, cite the statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the Crown-owned area of Titiraupenga.
+- **(1)** The Pouakani governance entity and any member of the Pouakani people may, as evidence of the Pouakani people’s association with the Crown-owned area of Titiraupenga, cite the statutory acknowledgement in submissions to, and in proceedings before, a consent authority, the Environment Court, or the Historic Places Trust concerning activities within, adjacent to, or impacting directly on the Crown-owned area of Titiraupenga.
 
 - **(2)** The content of the statement of association, as recorded in the statutory acknowledgement, is not, by virtue of the statutory acknowledgement, binding as deemed fact on—
 
@@ -20,4 +20,4 @@
 
 - **(5)** Neither the Pouakani governance entity nor any member of the Pouakani people is precluded from stating that the Pouakani people have an association with the Crown-owned area of Titiraupenga that is not described in the statutory acknowledgement.
 
-- **(6)** The content and existence of the statutory acknowledgement do not derogate from a statement made under subsection
+- **(6)** The content and existence of the statutory acknowledgement do not derogate from a statement made under subsection (5).

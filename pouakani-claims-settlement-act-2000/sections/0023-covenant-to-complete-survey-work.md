@@ -6,7 +6,7 @@
 
   - **(b)** whether registered or not, has effect and is enforceable even if the covenant is positive and there is no dominant tenement.
 
-- **(2)** Despite anything in the Land Transfer Act 1952, even though the covenant granted under paragraph 3.3 of attachment 5.4 of the deed of settlement is in respect of land for which no certificate of title has been issued under that Act,
+- **(2)** Despite anything in the Land Transfer Act 1952, even though the covenant granted under paragraph 3.3 of attachment 5.4 of the deed of settlement is in respect of land for which no certificate of title has been issued under that Act,—
 
   - **(a)** the Minister may request the Registrar to register the covenant under that Act by constituting it a folium in the register book; and
 
