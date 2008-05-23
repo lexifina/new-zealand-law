@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a commercial redress property to the extent that 1 or more allotments of the property are not included in a certificate of title or computer freehold register.
 
-- **(2)** The Registrar-General must, on written application by a person authorised by the chief executive, comply with sub- section (3).
+- **(2)** The Registrar-General must, on written application by a person authorised by the chief executive, comply with subsection (3).
 
 - **(3)** The Registrar-General must, in accordance with the application, create 1 or more computer freehold registers in the name of the Crown subject to, and together with, any encumbrances that are registrable or notifiable and that are described in the written application.
 

@@ -2,7 +2,7 @@
 
 - **(1)** The fee simple estate in the part Humuhumu lake bed vests in Te Uri o Hau governance entity.
 
-- **(2)** An effect of section 35(3) is that a marginal strip of land (20 metres wide extending along and abutting the landward margin of the part Humuhumu lake bed) is created under Part 4A of the Conservation Act 1987 on the vesting under sub- section (1).
+- **(2)** An effect of section 35(3) is that a marginal strip of land (20 metres wide extending along and abutting the landward margin of the part Humuhumu lake bed) is created under Part 4A of the Conservation Act 1987 on the vesting under subsection (1).
 
 - **(3)** The vesting under subsection (1)—
 

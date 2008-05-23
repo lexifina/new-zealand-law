@@ -2,11 +2,11 @@
 
 In this Act, unless the context otherwise requires,—
 
-**business day** means the period of 9 am to 5 pm on any day of the week other than—
+**business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
 
-- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Northland
 
@@ -22,9 +22,9 @@ In this Act, unless the context otherwise requires,—
 
 **cultural redress property** means a property listed in Schedule 2
 
-**deed of settlement** —
+**deed of settlement**—
 
-- **(a)** means the deed of settlement executed on 13 December 2000 by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and Sir Graham Stanley Latimer, Morehu Kena, Jimmy Maramatanga Connelly, William Harry Pomare, Russell Rata Kemp, Rawson Sydney Ambrose Wright, and Tapihana Shelford, as mandated negotiators for Te Uri o Hau; and
+- **(a)** means the deed of settlement executed on 13 December 2000 by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and Sir Graham Stanley Latimer, Morehu Kena, Jimmy Maramatanga Connelly, William Harry Pomare, Russell Rata Kemp, Rawson Sydney Ambrose Wright, and Tapihana Shelford, as mandated negotiators for Te Uri o Hau; and
 
 - **(b)** includes—
 
@@ -60,4 +60,4 @@ In this Act, unless the context otherwise requires,—
 
 **Te Uri o Hau area of interest** means the area identified in attachment 13.1 to the deed of settlement
 
-**Te Uri o Hau governance entity** means Te Uri o Hau Settlement Trust established by deed of trust dated 3 May 2001 in accordance with clause 2.1 of the deed of settlement.
+**Te Uri o Hau governance entity** means Te Uri o Hau Settlement Trust established by deed of trust dated 3 May 2001 in accordance with clause 2.1 of the deed of settlement.

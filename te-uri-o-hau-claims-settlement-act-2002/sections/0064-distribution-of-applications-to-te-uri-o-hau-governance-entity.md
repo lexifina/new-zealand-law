@@ -14,5 +14,5 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 August 2003, by section 107(2)(a) Resource Management Amendment Act 2003 (2003 No 23) by substituting the expression to 94C for the expression and 94.
-- Subsection (2) was substituted, as from 1 August 2003, by section 107(2)(b) Resource Management Amendment Act 2003 (2003 No 23) by substituting the words adversely affected for the words an affected entity. *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
+- Section 64(2)(a): amended, on 1 August 2003, by section 107(2)(a) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 64(2)(b): amended, on 1 August 2003, by section 107(2)(b) of the Resource Management Amendment Act 2003 (2003 No 23).

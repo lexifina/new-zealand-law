@@ -1,6 +1,6 @@
 # Section 13: Meaning of Te Uri o Hau
 
-- **(1)** In this Act, **Te Uri o Hau** means every individual who can trace descent from 1 or more ancestors who exercised customary rights —
+- **(1)** In this Act, **Te Uri o Hau** means every individual who can trace descent from 1 or more ancestors who exercised customary rights—
 
   - **(a)** arising from descent from 1 or more of the following:
 

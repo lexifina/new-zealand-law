@@ -16,7 +16,7 @@
 
   **statutory acknowledgement** means an acknowledgement made by the Crown under section 59 in respect of a statutory area, and on the terms set out in sections 58 to 65
 
-  **statutory areas** —
+  **statutory areas**—
 
   - **(a)** means the areas, rivers, lakes, and wetlands described in Schedules 5 to 10, the general locations of which are indicated on the SO plans referred to in those schedules; and
 

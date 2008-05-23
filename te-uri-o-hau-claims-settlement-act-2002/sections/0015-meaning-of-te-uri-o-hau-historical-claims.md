@@ -6,7 +6,7 @@
 
     - **(i)** founded on rights arising from Te Tiriti o Waitangi (the Treaty of Waitangi), the principles of Te Tiriti o Waitangi (the Treaty of Waitangi), legislation, common law (including customary law and aboriginal title), fiduciary duty, or otherwise; and
 
-    - **(ii)** arising from or relating to acts or omissions before 21 September 1992—
+    - **(ii)** arising from or relating to acts or omissions before 21 September 1992—
 
       - **(A)** by or on behalf of the Crown; or
 
@@ -48,10 +48,10 @@
 
   - **(d)** all claims made at any time by a Te Uri o Hau claimant founded on—
 
-    - **(i)** rights arising from the Mangawhai Deed before, on, or after 21 September 1992; or
+    - **(i)** rights arising from the Mangawhai Deed before, on, or after 21 September 1992; or
 
-    - **(ii)** any breach or alleged breach by the Crown of its obligations under the Mangawhai Deed that occurred before, on, or after 21 September 1992.
+    - **(ii)** any breach or alleged breach by the Crown of its obligations under the Mangawhai Deed that occurred before, on, or after 21 September 1992.
 
 - **(2)** Paragraphs (b) and (c) of subsection (1) do not limit paragraph (a) of that subsection.
 
-- **(3)** For the purposes of subsection (1)(d), the Mangawhai Deed is the deed dated 3 March 1854 between the vendors of the Mangawhai Block and the Crown.
+- **(3)** For the purposes of subsection (1)(d), the **Mangawhai Deed** is the deed dated 3 March 1854 between the vendors of the Mangawhai Block and the Crown.

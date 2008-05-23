@@ -6,7 +6,7 @@
 
 - **(3)** In this section,—
 
-  **excess shellfish quota** is the following aggregate shellfish quota that exceeds the quota permitted by section 59 of the Fisheries Act 1996 or section 28W of the Fisheries Act 1983, as the case may be
+  **excess shellfish quota** is the following aggregate shellfish quota that exceeds the quota permitted by section 59 of the Fisheries Act 1996 or section 28W of the Fisheries Act 1983, as the case may be:
 
   - **(a)** shellfish quota purchased by Te Uri o Hau under the deed granting a right of first refusal over shellfish quota that is to be delivered by the Crown to Te Uri o Hau and executed by Te Uri o Hau under clauses 5.8.2 and 5.8.5 of the deed of settlement:
 

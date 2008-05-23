@@ -8,4 +8,4 @@
 
   - **(b)** Te Uri o Hau governance entity.
 
-- **(3)** In this section and section 68, responsible Minister, in relation to a statutory area, means the Minister of the Crown responsible for the management or administration of the land within that area.
+- **(3)** In this section and section 68, **responsible Minister**, in relation to a statutory area, means the Minister of the Crown responsible for the management or administration of the land within that area.

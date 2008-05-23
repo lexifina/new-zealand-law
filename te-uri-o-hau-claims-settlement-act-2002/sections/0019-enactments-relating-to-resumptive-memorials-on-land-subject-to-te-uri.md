@@ -1,6 +1,6 @@
 # Section 19: Enactments relating to resumptive memorials on land subject to Te Uri o Hau historical claims no longer to apply
 
-- **(1)** Nothing in the enactments listed in subsection (2) applies in relation to the land shown on SO Plan 70103 (being the same land as the land defined in clause 13.1 of the deed of settlement as the RFR Area).
+- **(1)** Nothing in the enactments listed in subsection (2) applies in relation to the land shown on SO Plan 70103 (being the same land as the land defined in clause 13.1 of the deed of settlement as the RFR Area).
 
 - **(2)** The enactments are—
 

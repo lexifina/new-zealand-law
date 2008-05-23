@@ -10,7 +10,7 @@ In this subpart, unless the context otherwise requires,—
 
 **Nohoanga site** means an area described in Schedule 11
 
-**waterway** —
+**waterway**—
 
 - **(a)** means—
 

@@ -12,4 +12,4 @@
 
 - **(4)** Te Uri o Hau governance entity may occupy entitlement land for such period or periods in a calendar year that do not exceed 210 days in total.
 
-- **(5)** Te Uri o Hau governance entity must not occupy entitlement land in a calendar year during the period beginning on 1 May and ending on the close of 15 August.
+- **(5)** Te Uri o Hau governance entity must not occupy entitlement land in a calendar year during the period beginning on 1 May and ending on the close of 15 August.

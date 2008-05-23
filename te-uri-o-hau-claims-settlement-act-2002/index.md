@@ -30,7 +30,7 @@
 ### Part 3: Settlement of claims
 
 - [Section 17: Settlement of Te Uri o Hau historical claims final](sections/0017-settlement-of-te-uri-o-hau-historical-claims-final.md)
-- [Section 18: Treaty of Waitangi Act 1975 amended](sections/0018-treaty-of-waitangi-act-1975-amended.md)
+- [Section 18: Treaty of Waitangi Act 1975 amended](sections/0018-treaty-of-waitangi-act-1975-amended.md) *(repealed)*
 - [Section 19: Enactments relating to resumptive memorials on land subject to Te Uri o Hau historical claims no longer to apply](sections/0019-enactments-relating-to-resumptive-memorials-on-land-subject-to-te-uri.md)
 - [Section 20: Removal of resumptive memorials](sections/0020-removal-of-resumptive-memorials.md)
 - [Section 21: Rule against perpetuities does not apply](sections/0021-rule-against-perpetuities-does-not-apply.md)
@@ -67,12 +67,12 @@
 ### Part 5: Cultural redress
 
 
-*Subpart 1---Kirihipi overlay areas*
+#### Subpart 1: Kirihipi overlay areas
 
 - [Section 39: Interpretation](sections/0039-interpretation.md)
 - [Section 40: Declaration of Kirihipi overlay area](sections/0040-declaration-of-kirihipi-overlay-area.md)
 - [Section 41: Purposes of Kirihipi overlay area](sections/0041-purposes-of-kirihipi-overlay-area.md)
-- [Section 42: Crown's acknowledgement of Te Uri o Hau values](sections/0042-crown-s-acknowledgement-of-te-uri-o-hau-values.md)
+- [Section 42: Crown’s acknowledgement of Te Uri o Hau values](sections/0042-crowns-acknowledgement-of-te-uri-o-hau-values.md)
 - [Section 43: Minister of Conservation may agree on principles in relation to Kirihipi overlay areas](sections/0043-minister-of-conservation-may-agree-on-principles-in-relation-to-kirihi.md)
 - [Section 44: New Zealand Conservation Authority and conservation boards to have particular regard to Te Uri o Hau values](sections/0044-new-zealand-conservation-authority-and-conservation-boards-to-have-par.md)
 - [Section 45: New Zealand Conservation Authority and relevant conservation boards to consult with Te Uri o Hau governance entity](sections/0045-new-zealand-conservation-authority-and-relevant-conservation-boards-to.md)
@@ -88,7 +88,7 @@
 - [Section 55: Rights not affected](sections/0055-rights-not-affected.md)
 - [Section 56: Limitation of rights](sections/0056-limitation-of-rights.md)
 
-*Subpart 2---Statutory acknowledgements and deeds of recognition*
+#### Subpart 2: Statutory acknowledgements and deeds of recognition
 
 
 *Interpretation*
@@ -124,7 +124,7 @@
 
 - [Section 74: Amendment to Resource Management Act 1991](sections/0074-amendment-to-resource-management-act-1991.md)
 
-*Subpart 3---Nohoanga entitlements*
+#### Subpart 3: Nohoanga entitlements
 
 - [Section 75: Interpretation](sections/0075-interpretation.md)
 - [Section 76: Purpose of Nohoanga entitlements](sections/0076-purpose-of-nohoanga-entitlements.md)
@@ -137,11 +137,11 @@
 - [Section 80: Right to erect temporary dwellings](sections/0080-right-to-erect-temporary-dwellings.md)
 - [Section 81: Condition of entitlement land when ceasing to occupy it](sections/0081-condition-of-entitlement-land-when-ceasing-to-occupy-it.md)
 - [Section 82: Activities on entitlement land](sections/0082-activities-on-entitlement-land.md)
-- [Section 83: Crown's obligation to provide lawful access](sections/0083-crown-s-obligation-to-provide-lawful-access.md)
+- [Section 83: Crown’s obligation to provide lawful access](sections/0083-crowns-obligation-to-provide-lawful-access.md)
 - [Section 84: Nohoanga entitlement not to restrict public access](sections/0084-nohoanga-entitlement-not-to-restrict-public-access.md)
 - [Section 85: Compliance with laws, bylaws, and land and water management practices](sections/0085-compliance-with-laws-bylaws-and-land-and-water-management-practices.md)
 - [Section 86: Rights of Te Uri o Hau governance entity under Nohoanga entitlement not assignable](sections/0086-rights-of-te-uri-o-hau-governance-entity-under-nohoanga-entitlement-no.md)
-- [Section 87: Nohoanga entitlement not to restrict the Crown's right to alienate land](sections/0087-nohoanga-entitlement-not-to-restrict-the-crown-s-right-to-alienate-lan.md)
+- [Section 87: Nohoanga entitlement not to restrict the Crown’s right to alienate land](sections/0087-nohoanga-entitlement-not-to-restrict-the-crowns-right-to-alienate-land.md)
 - [Section 88: Te Uri o Hau governance entity may enforce rights against other persons](sections/0088-te-uri-o-hau-governance-entity-may-enforce-rights-against-other-person.md)
 - [Section 89: Suspension of Nohoanga entitlement](sections/0089-suspension-of-nohoanga-entitlement.md)
 - [Section 90: Termination of Nohoanga entitlement](sections/0090-termination-of-nohoanga-entitlement.md)
@@ -156,16 +156,16 @@
 - [Section 96: Rights of other parties not affected](sections/0096-rights-of-other-parties-not-affected.md)
 - [Section 97: No creation of rights in entitlement land](sections/0097-no-creation-of-rights-in-entitlement-land.md)
 
-*Subpart 4---Permission for right of way not required*
+#### Subpart 4: Permission for right of way not required
 
 - [Section 98: Permission of council not required](sections/0098-permission-of-council-not-required.md)
 
-*Subpart 5---Shellfish quota and oyster reserves*
+#### Subpart 5: Shellfish quota and oyster reserves
 
 - [Section 99: Consent to excess holding of quota](sections/0099-consent-to-excess-holding-of-quota.md)
 - [Section 100: Oyster reserves](sections/0100-oyster-reserves.md)
 
-*Subpart 6---Indigenous species*
+#### Subpart 6: Indigenous species
 
 - [Section 101: Interpretation](sections/0101-interpretation.md)
 - [Section 102: Special association with indigenous species acknowledged](sections/0102-special-association-with-indigenous-species-acknowledged.md)
@@ -174,17 +174,17 @@
 - [Section 105: Rights not affected](sections/0105-rights-not-affected.md)
 - [Section 106: Limitation of rights](sections/0106-limitation-of-rights.md)
 
-*Subpart 7---Protocols*
+#### Subpart 7: Protocols
 
 - [Section 107: Interpretation](sections/0107-interpretation.md)
 - [Section 108: Authority to issue, amend, or cancel protocols](sections/0108-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 109: Protocols subject to Crown's obligations](sections/0109-protocols-subject-to-crown-s-obligations.md)
+- [Section 109: Protocols subject to Crown’s obligations](sections/0109-protocols-subject-to-crowns-obligations.md)
 - [Section 110: Noting of conservation protocol](sections/0110-noting-of-conservation-protocol.md)
 - [Section 111: Noting of fisheries protocol](sections/0111-noting-of-fisheries-protocol.md)
 - [Section 112: Enforceability of protocol](sections/0112-enforceability-of-protocol.md)
 - [Section 113: Limitation of rights](sections/0113-limitation-of-rights.md)
 
-*Subpart 8---Changes of name*
+#### Subpart 8: Changes of name
 
 - [Section 114: Changes of place names on official maps](sections/0114-changes-of-place-names-on-official-maps.md)
 - [Section 115: Change of name of certain reserves](sections/0115-change-of-name-of-certain-reserves.md)

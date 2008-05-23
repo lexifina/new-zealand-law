@@ -8,7 +8,7 @@
 
     - **(ii)** are prepared under the Resource Management Act 1991; and
 
-  - **(b)** all proposed policy statements of the kind referred to in the 1 Schedule of the Resource Management Act 1991 that—
+  - **(b)** all proposed policy statements of the kind referred to in Schedule 1 of the Resource Management Act 1991 that—
 
     - **(i)** cover, wholly or partly, the statutory area; and
 
@@ -18,4 +18,4 @@
 
   - **(a)** may be by way of reference to this Part or by setting out the statutory acknowledgement in full; and
 
-  - **(b)** is for the purpose of public information only, and the information is neither part of the document (unless adopted by the relevant regional council or district council) nor subject to the provisions of the First Schedule of the Resource Management Act 1991.
+  - **(b)** is for the purpose of public information only, and the information is neither part of the document (unless adopted by the relevant regional council or district council) nor subject to the provisions of Schedule 1 of the Resource Management Act 1991.

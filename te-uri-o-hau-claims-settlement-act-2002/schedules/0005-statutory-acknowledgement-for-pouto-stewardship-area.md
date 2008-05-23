@@ -2,15 +2,15 @@
 
 *Made under s 59*
 
-### Statutory area
+### *Statutory area*
 
-The area to which this statutory acknowledgement applies (statutory area) is the area known as the Pouto stewardship area, as shown on SO Plan 70051.
+The area to which this statutory acknowledgement applies (*statutory area*) is the area known as the Pouto stewardship area, as shown on SO Plan 70051.
 
-### Preamble
+### *Preamble*
 
 Under section 59 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.3 of the deed of settlement), the Crown acknowledges the statement by Te Uri o Hau of the cultural, spiritual, historic, and traditional association of Te Uri o Hau with the Pouto stewardship area as set out below.
 
-### Cultural, spiritual, historic, and traditional association of Te Uri o Hau with the statutory area
+### *Cultural, spiritual, historic, and traditional association of Te Uri o Hau with the statutory area*
 
 Te Uri o Hau have a very special relationship with this area.
 It is recognised as a major Wahi Tapu (sacred area) because many of our tupuna (ancestors) are buried here.
@@ -36,7 +36,7 @@ The mauri (life force) of this region represents the essence that binds the phys
 All elements of the natural environment possess a life force and all forms of life are related.
 Mauri is a critical element of the spiritual relationship for Te Uri o Hau with this region.
 
-### Purposes of statutory acknowledgement
+### *Purposes of statutory acknowledgement*
 
 Under section 58 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the deed of settlement), and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are:
 
@@ -48,7 +48,7 @@ Under section 58 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.2 of the
 
 - **(d)** to empower the Minister of Conservation to enter into a deed of recognition as provided in section 67 of Te Uri o Hau Claims Settlement Act 2002 (clause 5.2.15 of the deed of settlement).
 
-### Limitations on effect of statutory acknowledgement
+### *Limitations on effect of statutory acknowledgement*
 
 Except as expressly provided in sections 58, 60, 61, 62, and 65 of Te Uri o Hau Claims Settlement Act 2002 (clauses 5.2.2., 5.2.4, 5.2.5, 5.2.6, and 5.2.11 of the deed of settlement)—
 
@@ -60,6 +60,6 @@ Except as expressly provided in Part 5 of Te Uri o Hau Claims Settlement Act 200
 
 Except as expressly provided in Part 5 of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Pouto stewardship area.
 
-### No limitation on the Crown
+### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement in respect of the Pouto stewardship area to a party or parties other than Te Uri o Hau or Te Uri o Hau governance entity.

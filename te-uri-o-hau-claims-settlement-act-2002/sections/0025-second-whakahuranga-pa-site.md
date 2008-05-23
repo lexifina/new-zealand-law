@@ -4,4 +4,4 @@
 
 - **(2)** The fee simple estate in the second Whakahuranga Pa site vests in Te Uri o Hau governance entity, subject to the easement referred to in clause 4.5.3 of the deed of settlement.
 
-- **(3)** In this section, the second Whakahuranga Pa site means the land described by that name in Schedule 2.
+- **(3)** In this section, the **second Whakahuranga Pa site** means the land described by that name in Schedule 2.
