@@ -2,7 +2,7 @@
 
 - **(1)** The chief executive must, as soon as reasonably practicable after the settlement date, issue to the Registrar-General a certificate that identifies each certificate of title or computer register that—
 
-  - **(a)** relates solely to the land shown on SO 14786; and
+  - **(a)** relates solely to the land shown on SO 14786; and
 
   - **(b)** contains a memorial entered under any of the enactments referred to in section 17(2).
 

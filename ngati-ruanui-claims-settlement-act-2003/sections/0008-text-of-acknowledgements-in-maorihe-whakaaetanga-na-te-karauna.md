@@ -1,4 +1,4 @@
-# Section 8: Text of acknowledgements in Maori/He Whakaaetanga na te Karauna
+# Section 8: Text of acknowledgements in Maori—He Whakaaetanga na te Karauna
 
 E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi ki te whakaaetanga o nga whakataunga:
 
@@ -35,7 +35,7 @@ E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi
   Koinei ano he take e iti rawa nei nga whenua o Ngati Ruanui e tutuki ai o ratou hiahia o te wa, o muri ake nei hoki.
   He takahanga tenei i te Tiriti o Waitangi me nga matapono o te Tiriti o Waitangi.
 
-- **(6)** E whakaae ana te Karauna, ko tana karawhiu i a Ngati Ruanui me nga Maori o Taranaki i whaiwahi ki te kaupapa atete ririkore i nga tau 1879-1880:
+- **(6)** E whakaae ana te Karauna, ko tana karawhiu i a Ngati Ruanui me nga Maori o Taranaki i whaiwahi ki te kaupapa atete ririkore i nga tau 1879–1880:
 
   - **(a)** he mahi i hone ai i to ratou mana tangata, he mahi i whakawhiu i te taimahatanga take kore ki runga i a ratou ma te whakaherehere me te pana i a ratou ki whenua ke; a
 
@@ -54,7 +54,7 @@ E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi
 
   - **(a)** he takarepa te whanuitanga o nga Komihana Taihauauru, a, kahore i aro ki te katoa o nga tukinotanga i puta ake i nga murunga whenua; a
 
-  - **(b)** kahore i rite te nui o nga rahui i whakataua e nga Komihana o nga tau 1880-1890 e tutuki ai nga hiahia o Ngati Ruanui o te wa, o muri ake nei hoki; a
+  - **(b)** kahore i rite te nui o nga rahui i whakataua e nga Komihana o nga tau 1880–1890 e tutuki ai nga hiahia o Ngati Ruanui o te wa, o muri ake nei hoki; a
 
   - **(c)** ko nga mahi a te Karauna e pa ana ki nga Rahui a Te Whakataunga o te Taihauauru, ina ka whakaarohia kotahitia (tae atu ki te whakatakotoranga mai o tetahi tikanga rihi mutunga kore me te hokohokonga o te maha o nga whenua e te Kaitiaki o te Katoa me te Kaitiaki Maori);
 
@@ -64,7 +64,7 @@ E rarangi iho nei te kaupapa o nga whakaaetanga a te Karauna kua oti nei te tuhi
 
 - **(9)** E whakaae ana te Karauna:
 
-  - **(a)** ahakoa ano nga whakamatau o mua i te rau tau 1900-2000, tae atu ki te Komihana a Te Himi, kahore i oti te whakatau totika i nga take a Ngati Ruanui; a
+  - **(a)** ahakoa ano nga whakamatau o mua i te rau tau 1900–2000, tae atu ki te Komihana a Te Himi, kahore i oti te whakatau totika i nga take a Ngati Ruanui; a
 
   - **(b)** e mau tonu nei i a Ngati Ruanui te mamae me te pouri mo enei ahuatanga.
 

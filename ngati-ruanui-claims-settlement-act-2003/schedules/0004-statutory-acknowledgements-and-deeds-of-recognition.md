@@ -2,22 +2,24 @@
 
 *Made under ss 12, 88, 96*
 
-### 1: Statutory areas for statutory acknowledgements
+### Part 1: Statutory areas for statutory acknowledgements
 
-| *Taranaki Land District* |  |
-| --- | --- |
+### *Taranaki Land District*
+
 | *Area* | *Location* |
-| Otoki Gorge Scenic Reserve | As shown on SO 14738 |
-| Te Moananui A Kupe O Ngati Ruanui (Coastal Area) | As shown on SO 14739 |
-| Tangahoe River | As shown on SO 14740 |
+| --- | --- |
+| Otoki Gorge Scenic Reserve | As shown on SO 14738. |
+| Te Moananui A Kupe O Ngati Ruanui (Coastal Area) | As shown on SO 14739. |
+| Tangahoe River | As shown on SO 14740. |
 | Whenuakura River | As shown on SO 14741. |
 | Patea River | As shown on SO 14742. |
 
-### 2: Statutory areas for which deeds of recognition may be entered into
+### Part 2: Statutory areas for which deeds of recognition may be entered into
 
-| *Taranaki Land District* |  |
-| --- | --- |
+### *Taranaki Land District*
+
 | *Area* | *Location* |
+| --- | --- |
 | Otoki Gorge Scenic Reserve | As shown on SO 14738. |
 | Tangahoe River | As shown on SO 14740. |
 | Whenuakura River | As shown on SO 14741. |

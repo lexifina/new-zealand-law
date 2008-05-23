@@ -4,7 +4,7 @@ The text of the acknowledgements made by the Crown is set out in the deed of set
 
 - **(1)** The Crown acknowledges that:
 
-  - **(a)** the cumulative effect of the Crown's actions in purchasing land in Taranaki created tensions that led to the outbreak of war; and
+  - **(a)** the cumulative effect of the Crown’s actions in purchasing land in Taranaki created tensions that led to the outbreak of war; and
 
   - **(b)** Ngati Ruanui suffered loss of life and destruction of property during the Taranaki wars; and
 
@@ -12,7 +12,7 @@ The text of the acknowledgements made by the Crown is set out in the deed of set
 
   - **(d)** it acted unfairly in labelling Ngati Ruanui as rebels.
 
-- **(2)** The Crown sincerely regrets that Ngawaka Taurua and his people suffered a heavy punishment due to a decision of the Government of the day to make an example of them in order to deter other Maori from taking up arms against the Queen's authority.
+- **(2)** The Crown sincerely regrets that Ngawaka Taurua and his people suffered a heavy punishment due to a decision of the Government of the day to make an example of them in order to deter other Maori from taking up arms against the Queen’s authority.
   The Crown acknowledges that:
 
   - **(a)** this punishment deprived Pakakohi of Ngati Ruanui of a significant number of their leaders; and
@@ -34,7 +34,7 @@ The text of the acknowledgements made by the Crown is set out in the deed of set
 - **(5)** The Crown acknowledges that its conduct in acquiring Ngati Ruanui land outside the confiscation boundary was unreasonable and improper, and contributed to Ngati Ruanui being left with insufficient lands for their present and future needs.
   This was in breach of the Treaty of Waitangi and the principles of the Treaty of Waitangi.
 
-- **(6)** The Crown acknowledges that its treatment of Ngati Ruanui and Taranaki Maori involved in the passive resistance campaign of 1879-1880:
+- **(6)** The Crown acknowledges that its treatment of Ngati Ruanui and Taranaki Maori involved in the passive resistance campaign of 1879–1880:
 
   - **(a)** deprived them of basic human rights and inflicted unwarranted hardships on them through imprisonment and exile; and
 
@@ -54,7 +54,7 @@ The text of the acknowledgements made by the Crown is set out in the deed of set
 
   - **(b)** the reserves created by the Commissions in the 1880s were not sufficient for the present and future needs of Ngati Ruanui; and
 
-  - **(c)** the Crown's actions with respect to the West Coast Settlement Reserves, considered cumulatively, (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public and Maori Trustee):
+  - **(c)** the Crown’s actions with respect to the West Coast Settlement Reserves, considered cumulatively, (including the imposition of a regime of perpetually renewable leases and the sale of large quantities of land by the Public and Maori Trustee):
 
     - **(i)** have ultimately deprived Ngati Ruanui of the control and ownership of most of the lands set aside for them in Taranaki; and
 

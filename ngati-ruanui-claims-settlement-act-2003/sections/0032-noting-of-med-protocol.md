@@ -10,4 +10,4 @@
 
   - **(b)** not an amendment to the relevant minerals programme.
 
-- **(4)** In this section, minerals programme has the meaning given to it in section 2(1) of the Crown Minerals Act 1991.
+- **(4)** In this section, **minerals programme** has the meaning given to it in section 2(1) of the Crown Minerals Act 1991.

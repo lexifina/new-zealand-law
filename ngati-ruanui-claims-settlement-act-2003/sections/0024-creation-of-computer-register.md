@@ -20,4 +20,4 @@
 
   - **(b)** the Registrar-General must register the covenant in accordance with paragraph (a).
 
-- **(7)** In this section, allotment has the meaning given to it in section 2(1) of the Resource Management Act 1991.
+- **(7)** In this section, **allotment** has the meaning given to it in section 2(1) of the Resource Management Act 1991.

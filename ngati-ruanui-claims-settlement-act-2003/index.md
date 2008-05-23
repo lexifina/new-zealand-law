@@ -14,9 +14,9 @@
 - [Section 5: Outline](sections/0005-outline.md)
 - [Section 6: Acknowledgements and apology](sections/0006-acknowledgements-and-apology.md)
 - [Section 7: Acknowledgements by the Crown](sections/0007-acknowledgements-by-the-crown.md)
-- [Section 8: Text of acknowledgements in Maori/He Whakaaetanga na te Karauna](sections/0008-text-of-acknowledgements-in-maori-he-whakaaetanga-na-te-karauna.md)
+- [Section 8: Text of acknowledgements in Maori—He Whakaaetanga na te Karauna](sections/0008-text-of-acknowledgements-in-maorihe-whakaaetanga-na-te-karauna.md)
 - [Section 9: Apology by the Crown](sections/0009-apology-by-the-crown.md)
-- [Section 10: Text of apology in Maori/Ko Te Whakapaha a te Karauna](sections/0010-text-of-apology-in-maori-ko-te-whakapaha-a-te-karauna.md)
+- [Section 10: Text of apology in Maori—Ko Te Whakapaha a te Karauna](sections/0010-text-of-apology-in-maoriko-te-whakapaha-a-te-karauna.md)
 
 ### Part 2: Interpretation
 
@@ -30,6 +30,8 @@
 
 #### Subpart 1: Settlement of historical claims
 
+> Heading: repealed, on 23 May 2008, pursuant to section 7 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+
 
 *Jurisdiction of courts, etc, removed*
 
@@ -37,7 +39,7 @@
 
 *Treaty of Waitangi Act 1975 amended*
 
-- [Section 16: Jurisdiction of Tribunal to consider claims](sections/0016-jurisdiction-of-tribunal-to-consider-claims.md)
+- [Section 16: Jurisdiction of Tribunal to consider claims](sections/0016-jurisdiction-of-tribunal-to-consider-claims.md) *(repealed)*
 
 *Resumptive memorials no longer apply*
 
@@ -78,7 +80,7 @@
 *General provisions*
 
 - [Section 26: Authority to issue, amend, or cancel protocols](sections/0026-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 27: Protocols subject to the Crown's obligations](sections/0027-protocols-subject-to-the-crown-s-obligations.md)
+- [Section 27: Protocols subject to the Crown’s obligations](sections/0027-protocols-subject-to-the-crowns-obligations.md)
 - [Section 28: Enforceability of protocols](sections/0028-enforceability-of-protocols.md)
 - [Section 29: Limitation of rights](sections/0029-limitation-of-rights.md)
 
@@ -135,9 +137,9 @@
 
 - [Section 55: Ukaipo entitlements must not impede public access](sections/0055-ukaipo-entitlements-must-not-impede-public-access.md)
 - [Section 56: Crown functions to continue](sections/0056-crown-functions-to-continue.md)
-- [Section 57: Ukaipo entitlement does not restrict the Crown's right to alienate land](sections/0057-ukaipo-entitlement-does-not-restrict-the-crown-s-right-to-alienate-lan.md)
+- [Section 57: Ukaipo entitlement does not restrict the Crown’s right to alienate land](sections/0057-ukaipo-entitlement-does-not-restrict-the-crowns-right-to-alienate-land.md)
 - [Section 58: Governance entity may enforce rights against other persons](sections/0058-governance-entity-may-enforce-rights-against-other-persons.md)
-- [Section 59: Crown's obligation to provide lawful access](sections/0059-crown-s-obligation-to-provide-lawful-access.md)
+- [Section 59: Crown’s obligation to provide lawful access](sections/0059-crowns-obligation-to-provide-lawful-access.md)
 - [Section 60: Compliance with laws, bylaws, and land and water management practices](sections/0060-compliance-with-laws-bylaws-and-land-and-water-management-practices.md)
 - [Section 61: Rights of governance entity under Ukaipo entitlement not assignable](sections/0061-rights-of-governance-entity-under-ukaipo-entitlement-not-assignable.md)
 
@@ -163,7 +165,7 @@
 #### Subpart 4: Taki Poipoia o Ngati Ruanui
 
 - [Section 72: Declaration of Taki Poipoia o Ngati Ruanui](sections/0072-declaration-of-taki-poipoia-o-ngati-ruanui.md)
-- [Section 73: Crown's acknowledgement of Ngati Ruanui values](sections/0073-crown-s-acknowledgement-of-ngati-ruanui-values.md)
+- [Section 73: Crown’s acknowledgement of Ngati Ruanui values](sections/0073-crowns-acknowledgement-of-ngati-ruanui-values.md)
 - [Section 74: Purposes of Taki Poipoia o Ngati Ruanui](sections/0074-purposes-of-taki-poipoia-o-ngati-ruanui.md)
 - [Section 75: Agreement on protection principles](sections/0075-agreement-on-protection-principles.md)
 - [Section 76: Duty of New Zealand Conservation Authority and conservation boards in relation to Taki Poipoia o Ngati Ruanui](sections/0076-duty-of-new-zealand-conservation-authority-and-conservation-boards-in.md)
@@ -200,6 +202,9 @@
 - [Section 98: Form and terms of deeds of recognition](sections/0098-form-and-terms-of-deeds-of-recognition.md)
 - [Section 99: Termination of deeds of recognition](sections/0099-termination-of-deeds-of-recognition.md)
 - [Section 100: Crown management](sections/0100-crown-management.md)
+
+*Application of statutory acknowledgements and deeds of recognition to rivers*
+
 - [Section 101: Statutory acknowledgements in relation to rivers](sections/0101-statutory-acknowledgements-in-relation-to-rivers.md)
 - [Section 102: Deeds of recognition in relation to rivers](sections/0102-deeds-of-recognition-in-relation-to-rivers.md)
 

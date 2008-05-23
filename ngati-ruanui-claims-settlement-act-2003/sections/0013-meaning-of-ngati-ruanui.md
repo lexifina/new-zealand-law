@@ -1,8 +1,6 @@
 # Section 13: Meaning of Ngati Ruanui
 
-- **(1)**
-
-  In this Act, **Ngati Ruanui**—
+- **(1)** In this Act, **Ngati Ruanui**—
 
   - **(a)** means the iwi, or collective group, composed of individuals referred to in paragraph (b); and
 
@@ -38,7 +36,7 @@
 
   **taurima of Ngati Ruanui** means a Maori who is recognised as a taurima in accordance with Ngati Ruanui tikanga (including whanau and hapu endorsements).
 
-- **(3)** In this section and in section 14, Ngati Ruanui ancestor means an individual who, at any time after 6 February 1840, exercised customary rights within the Ngati Ruanui area of interest by virtue of their being descended from 1 or more of the following:
+- **(3)** In this section and in section 14, **Ngati Ruanui ancestor** means an individual who, at any time after 6 February 1840, exercised customary rights within the Ngati Ruanui area of interest by virtue of their being descended from 1 or more of the following:
 
   - **(a)** Ruanui-a-Pokiwa; or
 

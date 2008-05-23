@@ -4,4 +4,4 @@ From the effective date, and without limiting its obligations under Part 2 of th
 
 ## History
 
-- Section 90 was substituted, as from 1 August 2003, by section 108(1) Resource Management Amendment Act 2003 (2003 No 23). *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
+- Section 90: substituted, on 1 August 2003, by section 108(1) of the Resource Management Amendment Act 2003 (2003 No 23).

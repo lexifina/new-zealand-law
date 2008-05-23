@@ -1,6 +1,6 @@
 # Section 74: Purposes of Taki Poipoia o Ngati Ruanui
 
-- **(1)** The only purposes of the declaration of a Taki Poipoia o Ngati Ruanui under section 72 and of the Crown's acknowledgement of Ngati Ruanui values in relation to the site are—
+- **(1)** The only purposes of the declaration of a Taki Poipoia o Ngati Ruanui under section 72 and of the Crown’s acknowledgement of Ngati Ruanui values in relation to the site are—
 
   - **(a)** to enable agreement on protection principles under section 75:
 

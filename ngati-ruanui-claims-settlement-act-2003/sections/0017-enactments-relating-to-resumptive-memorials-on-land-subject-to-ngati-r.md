@@ -1,6 +1,6 @@
 # Section 17: Enactments relating to resumptive memorials on land subject to Ngati Ruanui historical claims do not apply
 
-- **(1)** Nothing in the enactments listed in subsection (2) applies in relation to the land shown on SO 14786.
+- **(1)** Nothing in the enactments listed in subsection (2) applies in relation to the land shown on SO 14786.
 
 - **(2)** The enactments are—
 

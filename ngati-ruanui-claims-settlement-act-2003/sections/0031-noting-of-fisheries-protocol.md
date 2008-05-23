@@ -10,4 +10,4 @@
 
   - **(b)** not an amendment to a fisheries plan for the purposes of section 11A of the Fisheries Act 1996.
 
-- **(4)** In this section, fisheries plan means a plan approved or amended under section 11A of the Fisheries Act 1996.
+- **(4)** In this section, **fisheries plan** means a plan approved or amended under section 11A of the Fisheries Act 1996.

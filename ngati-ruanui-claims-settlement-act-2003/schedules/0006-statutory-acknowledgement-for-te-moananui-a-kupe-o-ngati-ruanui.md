@@ -2,15 +2,15 @@
 
 *Made under s 88*
 
-### Statutory area
+### *Statutory area*
 
-The area to which this statutory acknowledgement applies is the area known as Te Moananui A Kupe O Ngati Ruanui (coastal area) as shown on SO 14739.
+The area to which this statutory acknowledgement applies is the area known as Te Moananui A Kupe O Ngati Ruanui (coastal area) as shown on SO 14739.
 
-### Preamble
+### *Preamble*
 
 Under section 88, the Crown acknowledges the statement by Ngati Ruanui of the cultural, spiritual, historical, and traditional association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui (coastal area) as set out below.
 
-### Cultural, spiritual, historical, and traditional association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui
+### *Cultural, spiritual, historical, and traditional association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui*
 
 The resources found within Te Moananui A Kupe have, since time immemorial, provided the people of Ngati Ruanui with a constant supply of food resources.
 The hidden reefs provided koura, paua, kina, pupu, papaka, pipi, tuatua, and many other species of reef inhabitants.
@@ -26,7 +26,7 @@ When the bodies were recovered and brought to shore, none of them had any eyes.
 
 The people of Ngati Hine believe that they did something wrong and in turn were punished by the Ngati Ruanui taniwha named Toi, kaitiaki (guardian) of the fishing reefs and grounds, who is renowned to this day to eat the eyes of his victims.
 
-### Purposes of statutory acknowledgement
+### *Purposes of statutory acknowledgement*
 
 Under section 89, and without limiting the rest of this schedule, the only purposes of this statutory acknowledgement are—
 
@@ -36,13 +36,13 @@ Under section 89, and without limiting the rest of this schedule, the only purpo
 
 - **(c)** to enable the governance entity and any member of Ngati Ruanui to cite this statutory acknowledgement as evidence of the association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui, as provided for in section 95.
 
-### Limitations on effect of statutory acknowledgement
+### *Limitations on effect of statutory acknowledgement*
 
 - **(1)** Except as expressly provided in sections 89 to 92 and 95,—
 
   - **(a)** this statutory acknowledgement does not affect, and is not to be taken into account by, any person exercising a power or performing a function or duty under any statute, regulation, or bylaw; and
 
-  - **(b)** No person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of Te Moananui A Kupe O Ngati Ruanui.
+  - **(b)** no person, in considering a matter or making a decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Ngati Ruanui with Te Moananui A Kupe O Ngati Ruanui described in this statutory acknowledgement than that person would give under the relevant statute, regulation, or bylaw if this statutory acknowledgement did not exist in respect of Te Moananui A Kupe O Ngati Ruanui.
 
 - **(2)** Except as expressly provided in subpart 5 of Part 5, this statutory acknowledgement does not affect the lawful rights or interests of a person who is not a party to the deed of settlement.
 
@@ -50,6 +50,6 @@ Under section 89, and without limiting the rest of this schedule, the only purpo
 
 - **(4)** Clause (1)(b) does not limit clause (1)(a).
 
-### No limitation on the Crown
+### *No limitation on the Crown*
 
 This statutory acknowledgement does not preclude the Crown from providing a statutory acknowledgement to a person other than Ngati Ruanui in respect of Te Moananui A Kupe O Ngati Ruanui.

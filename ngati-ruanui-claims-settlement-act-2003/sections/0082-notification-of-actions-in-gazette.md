@@ -1,6 +1,6 @@
 # Section 82: Notification of actions in *Gazette*
 
-- **(1)** The Minister of Conservation must notify in the *Gazette* —
+- **(1)** The Minister of Conservation must notify in the *Gazette*—
 
   - **(a)** the declaration of the Taki Poipoia o Ngati Ruanui; and
 

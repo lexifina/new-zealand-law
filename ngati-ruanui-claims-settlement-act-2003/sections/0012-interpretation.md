@@ -2,21 +2,13 @@
 
 In this Act, unless the context otherwise requires,—
 
-**antiquities protocol**
-
-> antiquities protocol: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
-**antiquities protocol area**
-
-> antiquities protocol area: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **archaeological site** has the meaning given to it in section 2 of the Historic Places Act 1993
 
-**business day** means the period of 9 am to 5 pm on any day of the week other than—
+**business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
 
-- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Taranaki
 
@@ -38,7 +30,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown owned mineral** means a mineral (as that term is defined in section 2(1) of the Crown Minerals Act 1991) that is the property of the Crown under sections 10 and 11 of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule 1
 
 **Cultural Redress Schedule** means Schedule 2 set out in 15 Parts in the deed of settlement
 
@@ -46,7 +38,7 @@ In this Act, unless the context otherwise requires,—
 
 **deed of settlement** and **deed**—
 
-- **(a)** mean the deed of settlement dated 12 May 2001 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Patrick John Heremaia, Hoani Rangiira Heremaia, Spencer Waemura Carr, and Simon Haimoana Maruera, for Ngati Ruanui; and
+- **(a)** mean the deed of settlement dated 12 May 2001 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Patrick John Heremaia, Hoani Rangiira Heremaia, Spencer Waemura Carr, and Simon Haimoana Maruera, for Ngati Ruanui; and
 
 - **(b)** include—
 
@@ -60,7 +52,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the Department of Conservation will, on a continuing basis, interact with the governance entity in relation to the matters specified in that protocol; and
 
-- **(b)** provides for Ngati Ruanui's input into certain Department of Conservation processes in relation to the matters specified in the DOC protocol; and
+- **(b)** provides for Ngati Ruanui’s input into certain Department of Conservation processes in relation to the matters specified in the DOC protocol; and
 
 - **(c)** includes provisions in relation to the management by the Department of Conservation of the indigenous species; and
 
@@ -92,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
-**governance entity** means Te Runanga o Ngaati Ruanui Trust established by deed of trust dated 10 December 2001, in accordance with clause 3.3 of the deed of settlement
+**governance entity** means Te Runanga o Ngaati Ruanui Trust established by deed of trust dated 10 December 2001, in accordance with clause 3.3 of the deed of settlement
 
 **indigenous species** means the indigenous fish, flora, and fauna species found within the DOC protocol area and for which the Department of Conservation has statutory responsibility
 
@@ -130,11 +122,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 26
 
-> protected New Zealand objects protocol: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
-
-> protected New Zealand objects protocol area: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
 
 **protection principles** means the principles agreed under section 75
 
@@ -144,7 +132,7 @@ In this Act, unless the context otherwise requires,—
 
 **resource consent** has the meaning given to it in section 87 of the Resource Management Act 1991
 
-**responsible Minister**, in subpart 1 of Part 5, means 1 of the following Ministers
+**responsible Minister**, in subpart 1 of Part 5, means one of the following Ministers:
 
 - **(a)** the Minister of Conservation:
 
@@ -156,7 +144,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(e)** any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 5
 
-**responsible Ministry**, in subpart 1 of Part 5, means 1 of the following departments of State
+**responsible Ministry**, in subpart 1 of Part 5, means one of the following departments of State:
 
 - **(a)** the Department of Conservation:
 
@@ -197,3 +185,10 @@ In this Act, unless the context otherwise requires,—
 - **(b)** coastal waters, including harbours; but
 
 - **(c)** does not include an artificial water course such as an irrigation canal, water supply race, canal for the supply of water for electricity power generation, and farm drainage canal.
+
+## History
+
+- Section 12 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

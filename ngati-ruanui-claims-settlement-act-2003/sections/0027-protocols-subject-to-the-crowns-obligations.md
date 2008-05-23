@@ -1,4 +1,4 @@
-# Section 27: Protocols subject to the Crown's obligations
+# Section 27: Protocols subject to the Crown’s obligations
 
 Protocols do not restrict—
 

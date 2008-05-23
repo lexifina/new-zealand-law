@@ -38,9 +38,9 @@
 
   - **(i)** a right of first refusal in favour of the governance entity for certain shellfish quota; and
 
-  - **(j)** a preferential right to purchase authorisations if the Minister of Conservation offers, by public tender under Part 8 of the Resource Management Act 1991, authorisations for any part of the specified coastal area.
+  - **(j)** a preferential right to purchase authorisations if the Minister of Conservation offers, by public tender under Part 7 of the Resource Management Act 1991, authorisations for any part of the specified coastal area.
 
-- **(7)** There are 11 Schedules providing—
+- **(7)** There are 11 schedules providing—
 
   - **(a)** a description of the cultural redress properties; and
 

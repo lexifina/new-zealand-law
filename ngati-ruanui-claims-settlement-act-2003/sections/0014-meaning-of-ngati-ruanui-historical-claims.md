@@ -14,7 +14,7 @@
 
       - **(D)** otherwise; and
 
-    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
+    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
 
       - **(A)** by, or on behalf of, the Crown; or
 
@@ -52,7 +52,7 @@
 
 - **(2)** Subsection (1)(a) is not limited by subsection (1)(b) or subsection (1)(c).
 
-- **(3)** In this Act , **Ngati Ruanui historical claims** does not include—
+- **(3)** In this Act, **Ngati Ruanui historical claims** does not include—
 
   - **(a)** a claim that an individual referred to in section 13(1)(b) may have as a result of being descended from an ancestor who is not a Ngati Ruanui ancestor; or
 
@@ -64,12 +64,12 @@
 
 - **(4)** In this section,—
 
-  **land area outside Taranaki** means land in New Zealand that is outside the area of land encompassed within the outermost extent of the claimants' boundaries as set out in figure 4 of the interim report by the Waitangi Tribunal entitled The Taranaki Report:
-  Kaupapa Tuatahi (1996)
+  **land area outside Taranaki** means land in New Zealand that is outside the area of land encompassed within the outermost extent of the claimants’ boundaries as set out in figure 4 of the interim report by the Waitangi Tribunal entitled *The Taranaki Report:
+  Kaupapa Tuatahi* (1996)
 
   **land in New Zealand** means land within the baseline described in sections 5, 6, and 6A of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977 (being the low-water mark along the coast of New Zealand, including all islands, except as otherwise provided in section 6 or section 6A of that Act)
 
-  representative entity means—
+  **representative entity** means—
 
   - **(a)** the governance entity; and
 

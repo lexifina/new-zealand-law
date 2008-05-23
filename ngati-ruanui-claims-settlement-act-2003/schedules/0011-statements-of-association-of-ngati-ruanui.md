@@ -2,7 +2,7 @@
 
 *Made under ss 109, 111*
 
-### 1: Statement by Ngati Ruanui of cultural, spiritual, historical, and traditional association of Ngati Ruanui with Nga Taonga a Tane raua ko Tangaroa
+### Part 1: Statement by Ngati Ruanui of cultural, spiritual, historical, and traditional association of Ngati Ruanui with Nga Taonga a Tane raua ko Tangaroa
 
 The whaikorero (oral history) of our tupuna of old, and now honoured by each generation thereafter, places the utmost importance on the role of Ngati Ruanui as kaitiaki (guardians) for all the life forms of the environment.
 Ngati Ruanui have always believed that the environment, including all indigenous species of fish, flora, and fauna, are interrelated through whakapapa and are all precious to Ngati Ruanui.
@@ -16,7 +16,7 @@ Ngati Ruanui continue to maintain a kaitiaki (guardian) role to look after all s
 The mauri (life force) of all species is important to Ngati Ruanui, the essence that binds the physical and spiritual elements of all things together, generating and upholding all life.
 All species of the natural environment possess a life force, and all forms of life are related.
 
-### 2: Statement by Ngati Ruanui of cultural, spiritual, historical, and traditional association of Ngati Ruanui with purangi
+### Part 2: Statement by Ngati Ruanui of cultural, spiritual, historical, and traditional association of Ngati Ruanui with purangi
 
 Purangi is the name of the green stone known as argillite found within the rohe of Ngati Ruanui.
 
@@ -27,9 +27,9 @@ Legend has it that purangi was formed from the spittle of Ruakapanga that fell w
 Ngati Ruanui used to gather food and natural resources, such as purangi, from that particular region.
 
 Purangi is the only known local argillite within the Taranaki region.
-Although argillite comes in many colours, the only other known source of this green-coloured argillite is on D'Urville Island (known by Ngati Ruanui as Ngamotu o Raumano).
+Although argillite comes in many colours, the only other known source of this green-coloured argillite is on D’Urville Island (known by Ngati Ruanui as Ngamotu o Raumano).
 Purangi is a hard, fine-grained, and distinctly green-coloured kohatu.
 
 Purangi is one of the rock types that was taken from a steep valley in the inland region (near Mangaehu) and made into adzes by Ngati Ruanui.
 The discovery of a significant percentage of adzes in the coastal belt of Taranaki that could have been made from rocks common in the inland Taranaki region has led historians to infer that there were strong cultural ties between inland and coastal Maori.
-A common saying within many hapu of Ngati Ruanui is Ngati Ruanui ki Uta, Ngati Ruanui ki Tai, Ngati Ruanui ki Tai, Ngati Ruanui ki Uta, orite —Ngati Ruanui extends from the inland areas to the sea, from the sea to the inland areas.
+A common saying within many hapu of Ngati Ruanui is Ngati Ruanui ki Uta, Ngati Ruanui ki Tai, Ngati Ruanui ki Tai, Ngati Ruanui ki Uta, orite—*Ngati Ruanui extends from the inland areas to the sea, from the sea to the inland areas*.

@@ -12,4 +12,4 @@
 
     - **(ii)** subject to the provisions of Schedule 1 of the Resource Management Act 1991.
 
-- **(3)** In this section, statutory plans means regional policy statements, regional coastal plans, district plans, regional plans, and proposed plans as defined in section 2(1) of the Resource Management Act 1991; and includes proposed policy statements referred to in Schedule 1 of the Resource Management Act 1991.
+- **(3)** In this section, **statutory plans** means regional policy statements, regional coastal plans, district plans, regional plans, and proposed plans as defined in section 2(1) of the Resource Management Act 1991; and includes proposed policy statements referred to in Schedule 1 of the Resource Management Act 1991.

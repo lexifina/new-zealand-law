@@ -20,11 +20,11 @@
 
   - **(b)** the governance entity is a person who is likely to be adversely affected under those sections.
 
-- **(5)** In this section, relevant consent authority means a consent authority of the region or district that contains, or is adjacent to, a statutory area.
+- **(5)** In this section, **relevant consent authority** means a consent authority of the region or district that contains, or is adjacent to, a statutory area.
 
 ## History
 
-- Subsection (2)(a) was amended, as from 1 August 2003, by section 108(2)(a) Resource Management Amendment Act 2003 (2003 No 23) by substituting the word adversely for the word directly. *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
-- Subsection (2)(b) was amended, as from 1 August 2003, by section 108(2)(b) Resource Management Amendment Act 2003 (2003 No 23) by substituting the words sections 93 to 94C for the words section 93 or section 94. *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
-- Subsection (4)(a) was amended, as from 1 August 2003, by section 108(3)(a) Resource Management Amendment Act 2003 (2003 No 23) by substituting the expression to 94C for the expression and 94. *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
-- Subsection (4)(b) was amended, as from 1 August 2003, by section 108(3)(b) Resource Management Amendment Act 2003 (2003 No 23) by substituting the word adversely for the word directly. *See* sections 109 to 113 of that Act as to the transitional and savings provisions.
+- Section 94(2)(a): amended, on 1 August 2003, by section 108(2)(a) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 94(2)(b): amended, on 1 August 2003, by section 108(2)(b) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 94(4)(a): amended, on 1 August 2003, by section 108(3)(a) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 94(4)(b): amended, on 1 August 2003, by section 108(3)(b) of the Resource Management Amendment Act 2003 (2003 No 23).

@@ -12,4 +12,4 @@
 
 - **(4)** Subsection (3) does not limit subsection (1).
 
-- **(5)** In this section, activities includes activities undertaken under section 54.
+- **(5)** In this section, **activities** includes activities undertaken under section 54.
