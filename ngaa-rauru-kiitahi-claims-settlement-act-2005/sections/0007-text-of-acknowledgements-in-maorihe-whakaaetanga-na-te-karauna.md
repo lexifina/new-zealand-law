@@ -16,12 +16,12 @@ The text of the acknowledgments in Maori as set out in the deed of settlement is
 
 - **(3)** E whaaki ana te Karauna:
 
-  - **(a)** i paanuitia te ture taua ki Taranaki i te tau 1860 aa, nawhai aa, i te tau 1864-1865 ka rewa te whakaariki ki te hau whakararo o Taranaki; aa
+  - **(a)** i paanuitia te ture taua ki Taranaki i te tau 1860 aa, nawhai aa, i te tau 1864–1865 ka rewa te whakaariki ki te hau whakararo o Taranaki; aa
 
   - **(b)** hinga hinga haere a Ngaa Rauru Kiitahi i ngaa hii pakanga o eeraa waa, inaa hoki ko te patunga mai o ngaa tamariki kore mau puu e ngaa hoia ki te wharau o Handley.
     He whakaeke tukikore i te hunga kua kore hara; aa
 
-  - **(c)** moo Ngaa Rauru Kiitahi, turakina katoatia oona kaainga, oona rawa, oona maara, oona taaonga e te ringa maaro o te Karauna, i te waa o ngaa pakanga, naa, koinei te whakakaupapa mai a te Karauna ki te hau whakararo o Taranaki ara, ko te scorched earth policy ; aa
+  - **(c)** moo Ngaa Rauru Kiitahi, turakina katoatia oona kaainga, oona rawa, oona maara, oona taaonga e te ringa maaro o te Karauna, i te waa o ngaa pakanga, naa, koinei te whakakaupapa mai a te Karauna ki te hau whakararo o Taranaki ara, ko te scorched earth policy; aa
 
   - **(d)** ko eeraa Uki o Ngaa Rauru Kiitahi i panaia i oo raatou whenua, i whirinakitia ki te ngaakau o iwi kee atu hei whai nohoanga; aa
 
@@ -29,7 +29,7 @@ The text of the acknowledgments in Maori as set out in the deed of settlement is
     Ka tokatuu teenei aahua kaaore oo raatou kaainga tae atu ki te waa i riro ngaa whenua raahui e tika ana hei hoatu ki a raatou.
     I puta eenei whainga moo ngaa whenua raahui i ngaa uiuitanga o te Komihana o te tai hauauru i te tau 1880 ki 1881; aa
 
-  - **(f)** he mea whakawiri te mauheretanga o Ngaa Rauru Kiitahi i ngaa pakanga o 1860 neke atu, peenei i eeraa Maaori i Weraroa i te tau 1865, ka noho whakawiringa eeraa Maaori me oo raatou whaanau, hapuu hoki i 1879-1880 anoo hoki; aa
+  - **(f)** he mea whakawiri te mauheretanga o Ngaa Rauru Kiitahi i ngaa pakanga o 1860 neke atu, peenei i eeraa Maaori i Weraroa i te tau 1865, ka noho whakawiringa eeraa Maaori me oo raatou whaanau, hapuu hoki i 1879–1880 anoo hoki; aa
 
   - **(g)** naa ngaa pakanga te tuukino i whakauu, aa, i whati i ngaa tikanga o te Tiriti o Waitangi me oona maataapono.
 
@@ -44,7 +44,7 @@ The text of the acknowledgments in Maori as set out in the deed of settlement is
   - **(d)** naa te ngoikore whakahaeretanga a te Kooti Kamupeneheihana i kite ai i ngaa mahinga whakawaa wawe moo te murunga i ngaa whenua, koia aua whenua raahui i whakaritea hei hoatu ki a Ngaa Rauru Kiitahi; aa
 
   - **(e)** i takamori mai ngaa whakahaeretanga a te Kooti Kamupeneheihana moo ngaa taakoha, me te hopuhopu haere a te Karauna i ngaa rawa a Ngaa Rauru Kiitahi.
-    Koia, o 17 000 eka te nui e tika ana me whiwhi, e 3 000 anake ngaa eka i riro mai i te Kooti Kamupeneheihana ki ngaa Maaori kei te whakatonga o Taranaki; aa
+    Koia, o 17 000 eka te nui e tika ana me whiwhi, e 3 000 anake ngaa eka i riro mai i te Kooti Kamupeneheihana ki ngaa Maaori kei te whakatonga o Taranaki; aa
 
   - **(f)** i te whakahokitanga mai o ngaa whenua, kua whakakorengia te mana whenua o Ngaa Rauru Kiitahi e ngaa mahi murunga a te Karauna, noo reira e whati ana i ngaa tikanga o te Tiriti o Waitangi me oona maataapono; aa
 
@@ -62,16 +62,16 @@ The text of the acknowledgments in Maori as set out in the deed of settlement is
   - **(c)** i runga i aana mahi e paa ana ki ngaa whakatikatikatanga a ngaa whenua raahui o te Tai Hauauru, me ngaa kawenga o teetehi tikanga whakahaere.
     Naa teeraa aahua i puta ai ngaa whenua riihi whakapuumau, i puta ai te hokonga atu o ngaa whenua ki te tangata ki te Kaitiaki Tumatanui me ngaa Kaitiaki Maaori i te rau tau rua tekau:
 
-  - **(i)** kua unuhia te mana whakahaere, te mana whenua o ngaa hapuu katoa o Ngaa Rauru Kiitahi moo ngaa whenua pakupaku i whakaritea moo raatou; aa
+    - **(i)** kua unuhia te mana whakahaere, te mana whenua o ngaa hapuu katoa o Ngaa Rauru Kiitahi moo ngaa whenua pakupaku i whakaritea moo raatou; aa
 
-  - **(ii)** naa eenei whakatoopuutanga, i whati mai i ngaa tikanga o te Tiriti o Waitangi me oona maataapono.
+    - **(ii)** naa eenei whakatoopuutanga, i whati mai i ngaa tikanga o te Tiriti o Waitangi me oona maataapono.
 
 - **(7)** E whaaki ana te Karauna:
 
   - **(a)** ko eetehi o ngaa kaupapa o te Karauna e paa ana ki ngaa whenua Maaori, kua noho whakararuraru ki eeraa uki o Ngaa Rauru Kiitahi e hiahia ana ki te puriti tonu ki ngaa whenua.
     I whakaitia te kaha kia whakauu i too raatou Ngaa Raurutanga moo aua whenua; aa
 
-  - **(b)** i ngaa raa o mua, ko te taaone o Wairoaiti, ko te rohe o Nukumaru, ko ngaa waahi whakakitekite, me eetehi atu waahi e noho ana hei papa atawhai, koinei ngaa waahi i te noho i raro i te taumarumaru o Ngaa Rauru Kiitahi, ko is tonu te Kaitiaki moo aua whenua; aa
+  - **(b)** i ngaa raa o mua, ko te taaone o Wairoaiti, ko te rohe o Nukumaru, ko ngaa waahi whakakitekite, me eetehi atu waahi e noho ana hei papa atawhai, koinei ngaa waahi i te noho i raro i te taumarumaru o Ngaa Rauru Kiitahi, ko ia tonu te Kaitiaki moo aua whenua; aa
 
   - **(c)** kua noho whaihua ngaa taangata kee o Taranaki me Aotearoa puta noa, ki ngaa whenua ki ngaa rawa hoki i murua i a Ngaa Rauru Kiitahi.
     Kua noho raawaho a Ngaa Rauru Kiitahi i toona ake whenua.

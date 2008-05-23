@@ -18,9 +18,9 @@ The text of the acknowledgements in English as set out in the deed of settlement
 
   - **(a)** it proclaimed martial law in Taranaki in 1860 and that later in 1864–1865 it launched an offensive in south Taranaki; and
 
-  - **(b)** Ngaa Rauru Kiitahi suffered loss of life during the wars, including the lives of unarmed children killed by government militia at Handley's Woolshed in an unprovoked attack; and
+  - **(b)** Ngaa Rauru Kiitahi suffered loss of life during the wars, including the lives of unarmed children killed by government militia at Handley’s Woolshed in an unprovoked attack; and
 
-  - **(c)** Ngaa Rauru Kiitahi suffered the destruction of their homes, property, cultivations, and taonga at the Crown's hands during the wars and as a result of the Crown's scorched earth policy in south Taranaki; and
+  - **(c)** Ngaa Rauru Kiitahi suffered the destruction of their homes, property, cultivations, and taonga at the Crown’s hands during the wars and as a result of the Crown’s scorched earth policy in south Taranaki; and
 
   - **(d)** during the wars those Ngaa Rauru Kiitahi who were driven off their land had to rely on the goodwill of other iwi for refuge; and
 
@@ -40,9 +40,9 @@ The text of the acknowledgements in English as set out in the deed of settlement
 
   - **(d)** the prejudicial effect of the confiscation was compounded by the inadequacies in the Compensation Court process, by which reserves were to be granted to Ngaa Rauru Kiitahi; and
 
-  - **(e)** delays in the implementation of the Compensation Court awards and systematic Crown acquisition of Ngaa Rauru Kiitahi interests meant that ultimately Ngaa Rauru Kiitahi received only 3 000 of the 17 000 acres granted to south Taranaki Maori by the Compensation Court; and
+  - **(e)** delays in the implementation of the Compensation Court awards and systematic Crown acquisition of Ngaa Rauru Kiitahi interests meant that ultimately Ngaa Rauru Kiitahi received only 3 000 of the 17 000 acres granted to south Taranaki Maori by the Compensation Court; and
 
-  - **(f)** when land was finally returned, Ngaa Rauru Kiitahi found that its customary title to this land had been compulsorily extinguished by the Crown's confiscation, and this was a breach of the Treaty of Waitangi and its principles; and
+  - **(f)** when land was finally returned, Ngaa Rauru Kiitahi found that its customary title to this land had been compulsorily extinguished by the Crown’s confiscation, and this was a breach of the Treaty of Waitangi and its principles; and
 
   - **(g)** the confiscation was unjust, compulsorily extinguished Ngaa Rauru Kiitahi customary title to land, and was a breach of the Treaty of Waitangi and its principles.
 
@@ -66,7 +66,7 @@ The text of the acknowledgements in English as set out in the deed of settlement
 
   - **(b)** the town of Waverley, the Nukumaru Domain, the vast scenic reserves, and other tracts of land now making up the conservation estate, were once under the protection of Ngaa Rauru Kiitahi as kaitiaki; and
 
-  - **(c)** the people of Taranaki and New Zealand generally have benefited from the land and other resources confiscated and otherwise alienated from Ngaa Rauru Kiitahi, while the cumulative effect of the Crown's actions has been to leave Ngaa Rauru Kiitahi virtually landless; and
+  - **(c)** the people of Taranaki and New Zealand generally have benefited from the land and other resources confiscated and otherwise alienated from Ngaa Rauru Kiitahi, while the cumulative effect of the Crown’s actions has been to leave Ngaa Rauru Kiitahi virtually landless; and
 
   - **(d)** the Crown has failed to ensure that sufficient land was retained by Ngaa Rauru Kiitahi for their present and future needs and this failure was a breach of the Treaty of Waitangi and its principles.
 

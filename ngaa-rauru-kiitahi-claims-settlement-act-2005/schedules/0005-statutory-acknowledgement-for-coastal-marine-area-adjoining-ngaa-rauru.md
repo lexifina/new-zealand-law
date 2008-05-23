@@ -4,7 +4,7 @@
 
 ### Statutory area
 
-The area to which this statutory acknowledgement applies is the area known as the Coastal Marine Area adjoining the Ngaa Rauru Kiitahi area of interest, the general location of which is indicated on SO 314770.
+The area to which this statutory acknowledgement applies is the area known as the Coastal Marine Area adjoining the Ngaa Rauru Kiitahi area of interest, the general location of which is indicated on SO 314770.
 
 ### Preamble
 
@@ -26,6 +26,7 @@ Ngaa Ariki, Ngaati Hou Tipua, Ngaati Pourua, Ngaati Hine Waiatarua, Ngaati Ruait
 
 Tamareheroto (Ngaati Pukeko and Ngaati Iti) exercised food gathering according to the values of Ngaa Raurutanga and kawa along the coast from the Okehu stream to the mouth of the Whanganui River, including from the fishing station of Kaihau a Kupe (at the mouth of the Whanganui River).
 Ngaa Kaainga at Kaihau a Kupe included Kaihokahoka (ki tai), Kokohuia (swampy area at Castlecliff), Te Whare Kakaho (Wordsworth St area), Pungarehu/Te Ahi Tuatini (Cobham bridge), Te Oneheke (between Karamu stream and Churton Creek), Patupuhou, Nukuiro, and Kaierau (St Johns Hill).
+
 There are many sites of cultural, historical, and spiritual significance to Ngaa Rauru Kiitahi along the coastal area from the Patea River to the mouth of the Whanganui River.
 Important kaainga are situated along this coastal area.
 These include Tihoi Paa (where Te Rauparaha rested), which is situated between Rangitaawhi and the mouth of the Whenuakura River, Poopoia (Te kaainga a Aokehu), and Te Wai o Mahuku (near Te Ihonga).

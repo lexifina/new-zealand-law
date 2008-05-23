@@ -4,7 +4,7 @@
 
 - **(2)** Part 1 records the acknowledgements and apology given by the Crown to Ngaa Rauru Kiitahi in the deed of settlement and includes the preliminary provisions.
 
-- **(3)** Part 2 defines terms used in this Act, including key terms such as *Ngaa Rauru Kiitahi* and *Ngaa Rauru Kiitahi historical claims.*
+- **(3)** Part 2 defines terms used in this Act, including key terms such as Ngaa Rauru Kiitahi and Ngaa Rauru Kiitahi historical claims.
 
 - **(4)** Part 3 provides that the settlement of Ngaa Rauru Kiitahi historical claims is final, and deals with related issues, including—
 

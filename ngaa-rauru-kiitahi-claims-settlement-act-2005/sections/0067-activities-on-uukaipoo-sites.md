@@ -4,7 +4,7 @@
 
 - **(2)** The governance entity may, with the written consent of the land holding agent, permit members of Ngaa Rauru Kiitahi to undertake other activities on Uukaipoo sites that are reasonably necessary for the Uukaipoo entitlement to be used for the purpose set out in section 62.
 
-- **(3)** When applying for the land holding agent's consent, the governance entity must provide to the land holding agent full details of the proposed activities, including (but not limited to)—
+- **(3)** When applying for the land holding agent’s consent, the governance entity must provide to the land holding agent full details of the proposed activities, including (but not limited to)—
 
   - **(a)** the effect of the proposed activities—
 
@@ -12,7 +12,7 @@
 
     - **(ii)** if the Uukaipoo site is held under the Conservation Act 1987 or an Act listed in Schedule 1 of that Act, on the surrounding land and associated flora and fauna; and
 
-  - **(b)** any measures that the governance entity proposes to take (if the land holding agent's consent is given) to avoid, remedy, or mitigate adverse effects.
+  - **(b)** any measures that the governance entity proposes to take (if the land holding agent’s consent is given) to avoid, remedy, or mitigate adverse effects.
 
 - **(4)** In considering whether to give consent in relation to land held under the Conservation Act 1987 or an Act listed in Schedule 1 of that Act, the land holding agent may require the governance entity to obtain, at the expense of the governance entity, an environmental impact report about the proposed activities and an audit of that report.
 

@@ -1,6 +1,6 @@
 # Section 97: Notification of actions in *Gazette*
 
-- **(1)** The Minister of Conservation must notify in the *Gazette* —
+- **(1)** The Minister of Conservation must notify in the *Gazette*—
 
   - **(a)** the declaration of each Toopuni; and
 

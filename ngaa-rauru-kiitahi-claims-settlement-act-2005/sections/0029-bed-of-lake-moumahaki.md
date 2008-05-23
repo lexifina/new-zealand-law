@@ -34,7 +34,7 @@
 
   - **(b)** the aquatic life of Lake Moumahaki (other than plants attached to the Bed of Lake Moumahaki).
 
-- **(6)** The boundary of the Bed of Lake Moumahaki will be a move-able natural boundary as defined by the mean high water level of the lake.
+- **(6)** The boundary of the Bed of Lake Moumahaki will be a moveable natural boundary as defined by the mean high water level of the lake.
 
 - **(7)** If any future changes in the position of the mean high water level are sudden or caused by unnatural means, those changes will not alter the position of the boundary of the Bed of Lake Moumahaki.
 

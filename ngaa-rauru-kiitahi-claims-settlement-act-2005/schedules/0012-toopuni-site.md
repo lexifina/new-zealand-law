@@ -4,11 +4,11 @@
 
 ### Description of site
 
-The site to which this schedule applies is the site known as Lake Beds Conservation Area, as shown marked pink on SO 314762.
+The site to which this schedule applies is the site known as Lake Beds Conservation Area, as shown marked pink on SO 314762.
 
 ### Statement of Ngaa Rauru Kiitahi values relating to Toopuni
 
-*Rauru of the gods, sky, lands, and seas*
+### Rauru of the gods, sky, lands, and seas
 
 Ngaa Rauru Kiitahi emanated from the cosmogenic tree of the gods.
 It came by way of the legion of spirits who were not seen but heard, down through the generations of the Kaahui Rere and the genealogies of the immediate assembly of elders.
@@ -28,7 +28,7 @@ These taonga encompass the expanses of Ranginui (sky), the vastness of Tangaroa 
 Ngaa Raurutanga has been exercised in relation to Toopuni.
 These values have been practised in the following ways:
 
-| Te reo: | Waiata and koorero relating to Toopuni were preserved in te reo. |
+| Te reo: | Waiata and koorero relating to Toopuni are preserved in te reo. |
 | --- | --- |
 | Wairuatanga: | The relationship between Ngaa Rauru Kiitahi and Toopuni is expressed in waiata, koorero, and karakia. Karakia, in particular, have always been used when harvesting kai. Wairua impacts upon the way in which individuals conduct themselves around kai, the harvesting of kai and the tikanga around the eating of kai. |
 | Maatauranga: | Maatauranga was passed on from one generation to another through karakia, waananga, and mihimihi. The knowledge that has been passed on includes the history of Toopuni and conservation methods exercised by Ngaa Rauru Kiitahi as kaitiaki of Toopuni. |

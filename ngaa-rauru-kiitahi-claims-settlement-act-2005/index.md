@@ -30,6 +30,8 @@
 
 #### Subpart 1: Settlement of historical claims
 
+> Heading: repealed, on 23 May 2008, pursuant to section 7 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+
 
 *Jurisdictions of courts, etc, removed*
 
@@ -37,7 +39,7 @@
 
 *Treaty of Waitangi Act 1975 amended*
 
-- [Section 16: Jurisdiction of Tribunal to consider claims](sections/0016-jurisdiction-of-tribunal-to-consider-claims.md)
+- [Section 16: Jurisdiction of Tribunal to consider claims](sections/0016-jurisdiction-of-tribunal-to-consider-claims.md) *(repealed)*
 
 *Protections no longer apply*
 
@@ -64,7 +66,7 @@
 *General provisions*
 
 - [Section 21: Authority to issue, amend, or cancel protocols](sections/0021-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 22: Protocols subject to the Crown's obligations](sections/0022-protocols-subject-to-the-crown-s-obligations.md)
+- [Section 22: Protocols subject to the Crown’s obligations](sections/0022-protocols-subject-to-the-crowns-obligations.md)
 - [Section 23: Enforceability of protocols](sections/0023-enforceability-of-protocols.md)
 - [Section 24: Limitation of rights](sections/0024-limitation-of-rights.md)
 
@@ -157,9 +159,9 @@
 
 - [Section 68: Uukaipoo entitlements must not impede public access](sections/0068-uukaipoo-entitlements-must-not-impede-public-access.md)
 - [Section 69: Crown functions to continue](sections/0069-crown-functions-to-continue.md)
-- [Section 70: Uukaipoo entitlement does not restrict the Crown's right to dispose of land](sections/0070-uukaipoo-entitlement-does-not-restrict-the-crown-s-right-to-dispose-of.md)
+- [Section 70: Uukaipoo entitlement does not restrict the Crown’s right to dispose of land](sections/0070-uukaipoo-entitlement-does-not-restrict-the-crowns-right-to-dispose-of.md)
 - [Section 71: Governance entity may enforce rights against other persons](sections/0071-governance-entity-may-enforce-rights-against-other-persons.md)
-- [Section 72: Crown's obligation to provide lawful access](sections/0072-crown-s-obligation-to-provide-lawful-access.md)
+- [Section 72: Crown’s obligation to provide lawful access](sections/0072-crowns-obligation-to-provide-lawful-access.md)
 - [Section 73: Compliance with laws, bylaws, and land and water management practices](sections/0073-compliance-with-laws-bylaws-and-land-and-water-management-practices.md)
 - [Section 74: Rights of governance entity under Uukaipoo entitlement not assignable](sections/0074-rights-of-governance-entity-under-uukaipoo-entitlement-not-assignable.md)
 
@@ -187,7 +189,7 @@
 - [Section 85: Interpretation](sections/0085-interpretation.md)
 - [Section 86: Declaration of Toopuni](sections/0086-declaration-of-toopuni.md)
 - [Section 87: Purposes of Toopuni](sections/0087-purposes-of-toopuni.md)
-- [Section 88: Crown's acknowledgement of Ngaa Rauru Kiitahi values](sections/0088-crown-s-acknowledgement-of-ngaa-rauru-kiitahi-values.md)
+- [Section 88: Crown’s acknowledgement of Ngaa Rauru Kiitahi values](sections/0088-crowns-acknowledgement-of-ngaa-rauru-kiitahi-values.md)
 - [Section 89: Agreement on protection principles](sections/0089-agreement-on-protection-principles.md)
 - [Section 90: New Zealand Conservation Authority and Conservation Boards to have particular regard to Ngaa Rauru Kiitahi values](sections/0090-new-zealand-conservation-authority-and-conservation-boards-to-have-par.md)
 - [Section 91: New Zealand Conservation Authority and relevant Conservation Boards to consult with governance entity](sections/0091-new-zealand-conservation-authority-and-relevant-conservation-boards-to.md)

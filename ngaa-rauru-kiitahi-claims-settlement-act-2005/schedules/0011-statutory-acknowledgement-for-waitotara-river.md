@@ -4,7 +4,7 @@
 
 ### Statutory area
 
-The area to which this statutory acknowledgement applies is the area known as the Waitotara River, the general location of which is indicated and described on SO 314768.
+The area to which this statutory acknowledgement applies is the area known as the Waitotara River, the general location of which is indicated and described on SO 314768.
 
 ### Preamble
 

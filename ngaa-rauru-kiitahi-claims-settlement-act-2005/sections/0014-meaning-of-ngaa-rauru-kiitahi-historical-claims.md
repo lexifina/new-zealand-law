@@ -1,6 +1,6 @@
 # Section 14: Meaning of Ngaa Rauru Kiitahi historical claims
 
-- **(1)** In this Act, **Ngaa Rauru Kiitahi historical claims** —
+- **(1)** In this Act, **Ngaa Rauru Kiitahi historical claims**—
 
   - **(a)** means every claim (whether or not the claim has arisen or been considered, researched, registered, or notified on or before the settlement date) that Ngaa Rauru Kiitahi (or a representative entity) had at, or at any time before, the settlement date, or may have at any time after the settlement date, and that—
 
@@ -14,7 +14,7 @@
 
       - **(D)** otherwise; and
 
-    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
+    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
 
       - **(A)** by, or on behalf of, the Crown; or
 
@@ -50,4 +50,4 @@
 
     - **(ii)** a claim that a representative entity may have to the extent that the claim is, or is based on, a claim referred to in subparagraph (i).
 
-- **(2)** Subsection (1)(a) is not limited by subsection (1)(b) or subsection (l)(c).
+- **(2)** Subsection (1)(a) is not limited by subsection (1)(b) or subsection (1)(c).

@@ -4,7 +4,7 @@
 
 ### Statutory area
 
-The area to which this statutory acknowledgement applies is the area known as Lake Beds Conservation Area, the general location of which is indicated on SO 314762.
+The area to which this statutory acknowledgement applies is the area known as Lake Beds Conservation Area, the general location of which is indicated on SO 314762.
 
 ### Preamble
 
@@ -16,6 +16,7 @@ The Lake Beds Conservation Area is located within the Moumahaki Lakes catchment 
 These lakes and the surrounding area have great cultural significance for the Ngaa Rauru Kiitahi hapuu, predominantly Ngaa Ariki.
 
 These lakes were the main food source for those hapuu.
+
 Temporary kaainga and tuna weir were dotted along some of the lakes.
 Other food gathered from the lakes included kakahi and koura.
 

@@ -2,21 +2,13 @@
 
 In this Act, unless the context otherwise requires,—
 
-**antiquities protocol**
-
-> antiquities protocol: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
-**antiquities protocol area**
-
-> antiquities protocol area: this definition was repealed, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **archaeological site** has the meaning given to it in section 2 of the Historic Places Act 1993
 
-**business day** means the period of 9 am to 5 pm on any day of the week other than—
+**business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, ANZAC Day, the Sovereign's Birthday, and Labour Day; and
+- **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, ANZAC Day, the Sovereign’s birthday, and Labour Day; and
 
-- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Taranaki
 
@@ -44,9 +36,9 @@ In this Act, unless the context otherwise requires,—
 
 **deed of recognition** means a deed of recognition entered into by the Crown and the governance entity under section 48
 
-**deed of settlement** and **deed** —
+**deed of settlement** and **deed**—
 
-- **(a)** means the deed of settlement dated 27 November 2003 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Mike Neho, Carolyn Young, Martin Davis, and Bill Hamilton for Ngaa Rauru Kiitahi; and
+- **(a)** means the deed of settlement dated 27 November 2003 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, for the Crown, and by Mike Neho, Carolyn Young, Martin Davis, and Bill Hamilton for Ngaa Rauru Kiitahi; and
 
 - **(b)** includes—
 
@@ -68,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **effective date** means the date that is 6 months after the settlement date
 
-enc **umbrance** means, in respect of a cultural redress property, a lease, tenancy, licence to occupy, easement, covenant, or other right affecting that property listed in column 3 of Schedule 1
+**encumbrance** means, in respect of a cultural redress property, a lease, tenancy, licence to occupy, easement, covenant, or other right affecting that property listed in column 3 of Schedule 1
 
 **fisheries legislation** means—
 
@@ -124,11 +116,7 @@ enc **umbrance** means, in respect of a cultural redress property, a lease, tena
 
 - **(c)** is in the form set out in Part 2 of Schedule 1 of the deed of settlement, or as the protocol is amended under section 21
 
-> protected New Zealand objects protocol: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
-
 **protected New Zealand objects protocol area** means the area shown on the map attached to the protected New Zealand objects protocol, together with the adjacent waters
-
-> protected New Zealand objects protocol area: this definition was inserted, as from 1 November 2006, by section 35 Protected Objects Amendment Act 2006 (2006 No 37).
 
 **Registrar-General** means the Registrar-General of Land appointed in accordance with section 4 of the Land Transfer Act 1952
 
@@ -150,7 +138,7 @@ enc **umbrance** means, in respect of a cultural redress property, a lease, tena
 
 **resource consent** has the meaning given to it in section 87 of the Resource Management Act 1991
 
-**responsible Minister** means, in subpart 1 of Part 4, 1 of the following Ministers
+**responsible Minister** means, in subpart 1 of Part 4, one of the following Ministers:
 
 - **(a)** the Minister of Conservation:
 
@@ -162,7 +150,7 @@ enc **umbrance** means, in respect of a cultural redress property, a lease, tena
 
 - **(e)** any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 4
 
-**responsible Ministry** means, in subpart 1 of Part 4, 1 of the following departments of State
+**responsible Ministry** means, in subpart 1 of Part 4, one of the following departments of State:
 
 - **(a)** the Department of Conservation:
 
@@ -174,7 +162,7 @@ enc **umbrance** means, in respect of a cultural redress property, a lease, tena
 
 - **(e)** any other department of State authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 4
 
-**RFR area** means the area of land within the boundary on SO 314771 and shown for identification purposes only on the maps set out in Schedule 3 of the RFR deed
+**RFR area** means the area of land within the boundary on SO 314771 and shown for identification purposes only on the maps set out in Schedule 3 of the RFR deed
 
 **RFR deed** means the deed entered into by the Crown and the governance entity under section 14 of the deed of settlement
 
@@ -193,3 +181,10 @@ enc **umbrance** means, in respect of a cultural redress property, a lease, tena
 - **(b)** includes coastal waters, including harbours; but
 
 - **(c)** does not include an artificial watercourse such as an irrigation canal, water supply race, canal for the supply of water for electricity power generation, or farm drainage canal.
+
+## History
+
+- Section 12 *antiquities protocol*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *antiquities protocol area*: repealed, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *protected New Zealand objects protocol*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 12 *protected New Zealand objects protocol area*: inserted, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).

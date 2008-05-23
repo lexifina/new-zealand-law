@@ -6,4 +6,4 @@
 
 | *Existing place name* | *Location* | *New name* |
 | --- | --- | --- |
-| Hawkens Lagoon | Infomap 260-R22 GR 536502 | Tapuarau Lagoon |
+| Hawkens Lagoon | Infomap 260-R22 GR 536502 | Tapuarau Lagoon |

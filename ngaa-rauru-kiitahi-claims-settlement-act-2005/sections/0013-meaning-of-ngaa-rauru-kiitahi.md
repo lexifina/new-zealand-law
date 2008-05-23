@@ -1,6 +1,6 @@
 # Section 13: Meaning of Ngaa Rauru Kiitahi
 
-- **(1)** In this Act, Ngaa Rauru Kiitahi—
+- **(1)** In this Act, **Ngaa Rauru Kiitahi**—
 
   - **(a)** means the iwi, or collective group, composed of—
 
@@ -56,7 +56,7 @@
 
     - **(ii)** a recognised ancestor of any of the hapuu referred to in subsection (1)(b); and
 
-  - **(b)** at any time after 6 February 1840 in relation to the area of interest.
+  - **(b)** at any time after 6 February 1840 in relation to the area of interest.
 
 - **(3)** In subsection (2), **customary rights** means rights according to tikanga Maori (Maori customary values and practices, which involve both rights and obligations) including—
 

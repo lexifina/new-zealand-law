@@ -4,7 +4,7 @@
 
 ### Statutory area
 
-The area to which this statutory acknowledgement applies is the area known as Hawkens Lagoon Conservation Area, the general location of which is indicated on SO 314758.
+The area to which this statutory acknowledgement applies is the area known as Hawkens Lagoon Conservation Area, the general location of which is indicated on SO 314758.
 
 ### Preamble
 

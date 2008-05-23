@@ -20,6 +20,6 @@
 
   - **(a)** the Minister of the Crown responsible for the new management or the management regimes; or
 
-  - **(b)** the Commissioner of Crown lands; or
+  - **(b)** the Commissioner of Crown Lands; or
 
   - **(c)** any other responsible official.
