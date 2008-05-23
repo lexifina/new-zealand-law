@@ -4,8 +4,8 @@
 
 - **(2)** Notwithstanding any other enactment or rule of law, as from the commencement of this section, no court or tribunal shall have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of—
 
-  - **(a)** Any or all of the Raupatu claims; or
+  - **(a)** any or all of the Raupatu claims; or
 
-  - **(b)** The validity of the deed of settlement; or
+  - **(b)** the validity of the deed of settlement; or
 
-  - **(c)** The adequacy of the benefits provided to Waikato under the deed of settlement or this Act.
+  - **(c)** the adequacy of the benefits provided to Waikato under the deed of settlement or this Act.

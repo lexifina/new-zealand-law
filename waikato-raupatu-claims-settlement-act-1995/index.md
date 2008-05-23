@@ -16,6 +16,8 @@
 
 ### Part 2: Provisions relating to settlement
 
+> Heading: repealed, on 23 May 2008, pursuant to section 7 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+
 - [Section 7: Interpretation of terms](sections/0007-interpretation-of-terms.md)
 
 *Effect of settlement*
@@ -60,7 +62,7 @@
 
 *Amendment to Treaty of Waitangi Act 1975*
 
-- [Section 30: Jurisdiction of Tribunal to consider claims](sections/0030-jurisdiction-of-tribunal-to-consider-claims.md)
+- [Section 30: Jurisdiction of Tribunal to consider claims](sections/0030-jurisdiction-of-tribunal-to-consider-claims.md) *(repealed)*
 
 *Amendments to Transit New Zealand Act 1989*
 
@@ -84,7 +86,7 @@
 
 ### Schedules
 
-- [Schedule 1](schedules/0001.md)
+- [Schedule 1: The Treaty of Waitangi](schedules/0001-the-treaty-of-waitangi.md)
 - [Schedule 2: Land in respect of which resumptive memorials are not cancelled](schedules/0002-land-in-respect-of-which-resumptive-memorials-are-not-cancelled.md)
 - [Schedule 3: Modifications of provisions of Public Works Act 1981 applicable to acquisition of settlement property](schedules/0003-modifications-of-provisions-of-public-works-act-1981-applicable-to-acq.md)
-- [Schedule 4: Provisions relating to dissolution of Tainui Maori Trust Board](schedules/0004-provisions-relating-to-dissolution-of-tainui-maori-trust-board.md)
+- [Schedule 4: Provisions relating to dissolution of Tainui Maori Trust Board](schedules/0004-provisions-relating-to-dissolution-of-tainui-maori-trust-board/index.md)

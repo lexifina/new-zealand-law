@@ -1,10 +1,10 @@
-# Schedule 1
+# Schedule 1: The Treaty of Waitangi
 
 *Made under Preamble, recital A*
 
-### The Treaty of Waitangi
+### (The text in English)
 
-Preamble(THE TEXT IN ENGLISH)HER MAJESTY VICTORIA Queen of the United Kingdom of Great Britain and Ireland regarding with Her Royal Favour the Native Chiefs and Tribes of New Zealand and anxious to protect their just Rights and Property and to secure to them the enjoyment of Peace and Good Order has deemed it necessary in consequence of the great number of Her Majesty's Subjects who have already settled in New Zealand and the rapid extension of Emigration both from Europe and Australia which is still in progress to constitute and appoint a functionary properly authorised to treat with the Aborigines of New Zealand for the recognition of Her Majesty's Sovereign authority over the whole or any part of those islands — Her Majesty therefore being desirous to establish a settled form of Civil Government with a view to avert the evil consequences which must result from the absence of the necessary Laws and Institutions alike to the native population and to Her subjects has been graciously pleased to empower and to authorise me William Hobson a Captain in Her Majesty's Royal Navy Consul and Lieutenant Governor of such parts of New Zealand as may be or hereafter shall be ceded to her Majesty to invite the confederated and independent Chiefs of New Zealand to concur in the following Articles and Conditions.
+HER MAJESTY VICTORIA Queen of the United Kingdom of Great Britain and Ireland regarding with Her Royal Favour the Native Chiefs and Tribes of New Zealand and anxious to protect their just Rights and Property and to secure to them the enjoyment of Peace and Good Order has deemed it necessary in consequence of the great number of Her Majesty's Subjects who have already settled in New Zealand and the rapid extension of Emigration both from Europe and Australia which is still in progress to constitute and appoint a functionary properly authorised to treat with the Aborigines of New Zealand for the recognition of Her Majesty's Sovereign authority over the whole or any part of those islands—Her Majesty therefore being desirous to establish a settled form of Civil Government with a view to avert the evil consequences which must result from the absence of the necessary Laws and Institutions alike to the native population and to Her subjects has been graciously pleased to empower and to authorise me William Hobson a Captain in Her Majesty's Royal Navy Consul and Lieutenant Governor of such parts of New Zealand as may be or hereafter shall be ceded to her Majesty to invite the confederated and independent Chiefs of New Zealand to concur in the following Articles and Conditions.
 
 ### Article the First
 
@@ -18,7 +18,8 @@ Her Majesty the Queen of England confirms and guarantees to the Chiefs and Tribe
 
 In consideration thereof Her Majesty the Queen of England extends to the Natives of New Zealand Her royal protection and imparts to them all the Rights and Privileges of British Subjects.
 
-W. HOBSON Lieutenant Governor.
+| W Hobson Lieutenant Governor. |
+| --- |
 
 Now therefore We the Chiefs of the Confederation of the United Tribes of New Zealand being assembled in Congress at Victoria in Waitangi and We the Separate and Independent Chiefs of New Zealand claiming authority over the Tribes and Territories which are specified after our respective names, having been made fully to understand the Provisions of the foregoing Treaty, accept and enter into the same in the full spirit and meaning thereof: in witness of which we have attached our signatures or marks at the places and the dates respectively specified.
 
@@ -26,7 +27,7 @@ Done at Waitangi this Sixth day of February in the year of Our Lord One thousand
 
 [*Here follow signatures, dates, etc*]
 
-(THE TEXT IN MAORI)
+### (The text in Maori)
 
 KO WIKITORIA, te Kuini o Ingarani, i tana mahara atawai ki nga Rangatira me nga Hapu o Nu Tirani i tana hiahia hoki kia tohungia ki a ratou o ratou rangatiratanga, me to ratou wenua, a kia mau tonu hoki te Rongo ki a ratou me te Atanoho hoki kua wakaaro ia he mea tika kia tukua mai tetahi Rangatira hei kai wakarite ki nga Tangata maori o Nu Tirani-kia wakaaetia e nga Rangatira maori te Kawanatanga o te Kuini ki nga wahikatoa o te Wenua nei me nga Motu-na te mea hoki he tokomaha ke nga tangata o tona Iwi Kua noho ki tenei wenua, a e haere mai nei.
 
@@ -45,13 +46,11 @@ Otiia ko nga Rangatira o te Wakaminenga me nga Rangatira katoa atu ka tuku ki te
 
 ### Ko te Tuatoru
 
-Hei wakaritenga mai hoki tenei mo e wakaaetanga ki te Kawanatanga o te Kuini-Ka tiakina e te Kuini o Ingarani nga tangata maori katoa o Nu Tirani ka tukua ki a ratou nga tikanga katoa rite tahi ki ana mea ki nga tangata o Ingarani.
+Hei wakaritenga mai hoki tenei mo te wakaaetanga ki te Kawanatanga o te Kuini-Ka tiakina e te Kuini o Ingarani nga tangata maori katoa o Nu Tirani ka tukua ki a ratou nga tikanga katoa rite tahi ki ana mea ki nga tangata o Ingarani.
 
-(Signed) WILLIAM HOBSON,
+(Signed) William Hobson,Consul and Lieutenant-Governor.
 
-Consul and Lieutenant-Governor.
-
-Na ko matou ko nga Rangatira o te Wakaminenga o nga hapu o Nu Tirani ka huihui nei Waitangi ko matou hoki ko nga Rangatira o Nu Tirani ka kite nei i te ritenga o enei kupu, ka tangohia ka wakaaetia katoatia e matou, koia ka tohungia ai o matou ingoa o matou tohu.
+Na ko matou ko nga Rangatira o te Wakaminenga o nga hapu o Nu Tirani ka huihui nei ki Waitangi ko matou hoki ko nga Rangatira o Nu Tirani ka kite nei i te ritenga o enei kupu, ka tangohia ka wakaaetia katoatia e matou, koia ka tohungia ai o matou ingoa o matou tohu.
 
 Ka meatia tenei ki Waitangi i te ono o nga ra o Pepueri i te tau kotahi mano, e waru rau e wa te kau o to tatou Ariki.
 
