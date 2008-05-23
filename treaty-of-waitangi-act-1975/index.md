@@ -47,3 +47,4 @@
 
 - [Schedule 1](schedules/0001.md)
 - [Schedule 2: Provisions relating to the Waitangi Tribunal](schedules/0002-provisions-relating-to-the-waitangi-tribunal.md)
+- [Schedule 3: Enactments to which jurisdiction of Tribunal is subject](schedules/0003-enactments-to-which-jurisdiction-of-tribunal-is-subject.md)

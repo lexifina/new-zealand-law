@@ -6,7 +6,7 @@
 
   - **(a)** A Judge or retired Judge of the High Court or the Chief Judge of the Maori Land Court; and the Judge is both a member of the Tribunal and its Chairperson, and is appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice:
 
-  - **(b)** Not less than 2 other members and not more than 16 other members to be appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice.
+  - **(b)** Not less than 2 other members and not more than 20 other members to be appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice.
 
 - **(2A)** In considering the suitability of persons for appointment to the Tribunal, the Minister of Maori Affairs—
 
@@ -31,6 +31,7 @@
 - Subsection (2) was substituted, as from 6 January 1986, by section 2(1) Treaty of Waitangi Amendment Act 1985 (1985 No 148).
 - Subsection (2) was substituted, as from 1 January 1989, by section 2(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233). *See* section 10(1) and (2) Treaty of Waitangi Amendment Act 1988 (1988 No 233) for the transitional provisions.
 - Subsection (2)(a) was substituted, as from 11 December 1998, by section 2(1) Treaty of Waitangi Amendment Act 1998 (1998 No 113). *See* section 5 of that Act as to the continuation in office of the Chairperson of the Tribunal.
+- Section 4(2)(b): amended, on 23 May 2008, by section 4 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
 - Subsection (2A) was inserted, as from 6 January 1986, by section 2(1) Treaty of Waitangi Amendment Act 1985 (1985 No 148).
 - Subsection (2A) was substituted, as from 1 January 1989, by section 2(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233). *See* section 10(1) and (2) Treaty of Waitangi Amendment Act 1988 (1988 No 233) for the transitional provisions.
 - Subsections (2B) and (2C) were inserted, as from 11 December 1998, by section 2(2) Treaty of Waitangi Amendment Act 1998 (1998 No 113).
