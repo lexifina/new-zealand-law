@@ -1,40 +1,40 @@
-# Section 13: Meaning of Ngati Mutunga and of Nga Uri o Nga Tupuna o Ngati Mutunga
+# Section 13: Meaning of Ngāti Mutunga and of Ngā Uri o Ngā Tūpuna o Ngāti Mutunga
 
-- **(1)** In this Act, **Ngati Mutunga** means the iwi, or collective group, composed of Nga Uri o Nga Tupuna o Ngati Mutunga, and includes—
+- **(1)** In this Act, **Ngāti Mutunga** means the iwi, or collective group, composed of Ngā Uri o Ngā Tūpuna o Ngāti Mutunga, and includes—
 
-  - **(a)** the following historical hapu, which no longer form distinct communities within Ngati Mutunga:
+  - **(a)** the following historical hapū, which no longer form distinct communities within Ngāti Mutunga:
 
     - **(i)** Kaitangata:
 
-    - **(ii)** Ngati Aurutu:
+    - **(ii)** Ngāti Aurutu:
 
-    - **(iii)** Ngati Hinetuhi:
+    - **(iii)** Ngāti Hinetuhi:
 
-    - **(iv)** Ngati Kura:
+    - **(iv)** Ngāti Kura:
 
-    - **(v)** Ngati Okiokinga:
+    - **(v)** Ngāti Okiokinga:
 
-    - **(vi)** Ngati Tupawhenua:
+    - **(vi)** Ngāti Tupawhenua:
 
-    - **(vii)** Ngati Uenuku:
+    - **(vii)** Ngāti Uenuku:
 
     - **(viii)** Te Kekerewai; and
 
-  - **(b)** any whanau, hapu, or group of persons to the extent that such persons are referred to in subsection (2).
+  - **(b)** any whānau, hapū, or group of persons to the extent that such persons are referred to in subsection (2).
 
-- **(2)** In this Act, **Nga Uri o Nga Tupuna o Ngati Mutunga** means every person descended from 1 or more Ngati Mutunga Tupuna.
+- **(2)** In this Act, **Ngā Uri o Ngā Tūpuna o Ngāti Mutunga** means every person descended from 1 or more Ngāti Mutunga Tūpuna.
 
-- **(3)** In this section and section 14, **Ngati Mutunga Tupuna** means a person who exercised customary rights—
+- **(3)** In this section and section 14, **Ngāti Mutunga Tupuna** means a person who exercised customary rights—
 
   - **(a)** by virtue of being descended from—
 
     - **(i)** Mutunga (son of Kahukura and Hinemoe), Hinetuhi, and Hineweo; or
 
-    - **(ii)** a recognised ancestor of any whanau, hapu, or group referred to in subsection (1)(a) or (b); and
+    - **(ii)** a recognised ancestor of any whānau, hapū, or group referred to in subsection (1)(a) or (b); and
 
   - **(b)** predominantly in relation to the area of interest.
 
-- **(4)** In subsection (3), **customary rights** means rights according to Ngati Mutungatanga, or Ngati Mutunga tikanga, including—
+- **(4)** In subsection (3), **customary rights** means rights according to Ngāti Mutungatanga, or Ngāti Mutunga tikanga, including—
 
   - **(a)** rights to occupy land; and
 
@@ -50,4 +50,4 @@
 
   - **(b)** legal adoption; or
 
-  - **(c)** customary adoption in accordance with Ngati Mutunga tikanga.
+  - **(c)** customary adoption in accordance with Ngāti Mutunga tikanga.

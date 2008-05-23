@@ -18,7 +18,7 @@
 
 - **(5)** The vesting, under this subpart, of a fee simple estate in a cultural redress property listed in Part 1 of Schedule 1 is a disposition for the purposes of Part 4A of the Conservation Act 1987.
 
-- **(6)** Subsection (5) does not apply to the vesting of the Te Urenui Pa site under section 34(2).
+- **(6)** Subsection (5) does not apply to the vesting of the Te Urenui Pā site under section 34(2).
 
 - **(7)** The vesting, under this subpart, of a fee simple estate in a cultural redress property listed in Part 3 of Schedule 1 is not a disposition for the purposes of Part 4A of the Conservation Act 1987 (and Part 4A does not apply) unless—
 
@@ -28,4 +28,4 @@
 
 - **(8)** Sections 24(2A), 24A, and 24AA of the Conservation Act 1987 do not apply to the dispositions referred to in subsections (5), (7)(a), and (7)(b).
 
-- **(9)** Nothing in sections 37 to 42 affects the rights of Ngati Mutunga or the trustees under the Protected Objects Act 1975 in relation to taonga tuturu.
+- **(9)** Nothing in sections 37 to 42 affects the rights of Ngāti Mutunga or the trustees under the Protected Objects Act 1975 in relation to taonga tūturu.

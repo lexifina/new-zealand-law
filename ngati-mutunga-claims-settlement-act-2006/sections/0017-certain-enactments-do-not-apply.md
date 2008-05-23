@@ -4,7 +4,7 @@
 
   - **(a)** to land in the RFR area; or
 
-  - **(b)** in respect of Ngati Mutunga or a representative entity, to land in the Taranaki Land District that is outside the RFR area.
+  - **(b)** in respect of Ngāti Mutunga or a representative entity, to land in the Taranaki Land District that is outside the RFR area.
 
 - **(2)** The enactments are—
 

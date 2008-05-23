@@ -6,6 +6,6 @@
 
   - **(b)** to require relevant consent authorities to forward summaries of resource consent applications to the trustees, as provided for in section 54; and
 
-  - **(c)** to enable the trustees and a member of Ngati Mutunga to cite the statutory acknowledgements as evidence of the association of Ngati Mutunga with the relevant statutory areas, as provided for in section 55.
+  - **(c)** to enable the trustees and a member of Ngāti Mutunga to cite the statutory acknowledgements as evidence of the association of Ngāti Mutunga with the relevant statutory areas, as provided for in section 55.
 
 - **(2)** This section does not limit the operation of sections 58 to 61.

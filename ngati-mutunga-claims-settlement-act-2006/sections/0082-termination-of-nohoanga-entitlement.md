@@ -12,7 +12,7 @@
 
   - **(d)** that the Nohoanga site is an unformed legal road that is to be formed:
 
-  - **(e)** that, despite the Crown's reasonable endeavours, lawful access to the Nohoanga site has ceased to exist because of the occurrence of an event described in section 78(2).
+  - **(e)** that, despite the Crown’s reasonable endeavours, lawful access to the Nohoanga site has ceased to exist because of the occurrence of an event described in section 78(2).
 
 - **(3)** On the termination of the Nohoanga entitlement under this section, the Crown must take all reasonable steps to grant a replacement Nohoanga entitlement to the trustees.
 

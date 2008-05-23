@@ -8,13 +8,13 @@
 
   - **(b)** the Pukemiro site:
 
-  - **(c)** the Te Rau o Te Huia Pa site:
+  - **(c)** the Te Rau o Te Huia Pā site:
 
   - **(d)** the Ngapapa site:
 
-  - **(e)** the Te Urenui Pa site:
+  - **(e)** the Te Urenui Pā site:
 
-  - **(t)** the Okoki Pa site:
+  - **(f)** the Okoki Pā site:
 
   - **(g)** both vested recreation reserves.
 

@@ -2,9 +2,9 @@
 
 - **(1)** This section applies subject to section 71.
 
-- **(2)** The trustees may, with the written consent of the land holding agent, permit members of Ngati Mutunga to undertake other activities on the Nohoanga site that are reasonably necessary for the Nohoanga entitlement to be used for the purpose set out in section 68.
+- **(2)** The trustees may, with the written consent of the land holding agent, permit members of Ngāti Mutunga to undertake other activities on the Nohoanga site that are reasonably necessary for the Nohoanga entitlement to be used for the purpose set out in section 68.
 
-- **(3)** When applying for the land holding agent's consent, the trustees must provide to the land holding agent full details of the proposed activities, including (but not limited to)—
+- **(3)** When applying for the land holding agent’s consent, the trustees must provide to the land holding agent full details of the proposed activities, including (but not limited to)—
 
   - **(a)** the effect of the proposed activities—
 
@@ -12,7 +12,7 @@
 
     - **(ii)** if the Nohoanga site is held under the Conservation Act 1987 or an Act listed in Schedule 1 of that Act, on the surrounding land and associated flora and fauna; and
 
-  - **(b)** any measures that the trustees propose to take (if the land holding agent's consent is given) to avoid, remedy, or mitigate adverse effects on the Nohoanga site.
+  - **(b)** any measures that the trustees propose to take (if the land holding agent’s consent is given) to avoid, remedy, or mitigate adverse effects on the Nohoanga site.
 
 - **(4)** In considering whether to give consent in relation to land held under the Conservation Act 1987 or an Act listed in Schedule 1 of that Act, the land holding agent may require the trustees to obtain, at the expense of the trust, an environmental impact report about the proposed activities and an audit of that report.
 

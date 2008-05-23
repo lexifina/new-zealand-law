@@ -40,9 +40,9 @@
 
   - **(c)** the Minister—
 
-    - **(i)** has all the Minister's functions, obligations, and powers under the Reserves Act 1977 and under any other enactment, as if the fee simple in the reserve had not been vested in the trustees but had remained vested in the New Plymouth District Council; and
+    - **(i)** has all the Minister’s functions, obligations, and powers under the Reserves Act 1977 and under any other enactment, as if the fee simple in the reserve had not been vested in the trustees but had remained vested in the New Plymouth District Council; and
 
-    - **(ii)** may continue to exercise the Minister's powers under the Reserves Act 1977, including (without limitation) those under—
+    - **(ii)** may continue to exercise the Minister’s powers under the Reserves Act 1977, including (without limitation) those under—
 
       - **(A)** section 26 (vesting of reserves):
 
@@ -54,7 +54,7 @@
 
 - **(3)** If the Minister exercises his or her power, under section 27 of the Reserves Act 1977, to cancel the deemed continuation of a vesting of a vested recreation reserve under subsection (1)(a)—
 
-  - **(a)** the reserve is to be treated as if it were reverted in the Crown under section 27(1) or (4) of the Reserves Act 1977, as the case may be; and
+  - **(a)** the reserve is to be treated as if it were revested in the Crown under section 27(1) or (4) of the Reserves Act 1977, as the case may be; and
 
   - **(b)** the Minister may then vest that reserve in a local authority, trustees, or any other lawful authority under section 26 of the Reserves Act 1977, and the reserve is then to be treated as if it were vested in that local authority, those trustees, or that other lawful authority.
 

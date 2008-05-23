@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **archaeological site** has the meaning given to it in section 2 of the Historic Places Act 1993
 
-**area of interest** means the area that Ngati Mutunga identifies as its area of interest, as set out in Schedule 4 of the deed of settlement
+**area of interest** means the area that Ngāti Mutunga identifies as its area of interest, as set out in Schedule 4 of the deed of settlement
 
 **authorisation** means an authorisation offered by—
 
@@ -14,33 +14,33 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Taranaki Regional Council under section 165E(1)(a) or section 165F of the Resource Management Act 1991
 
-**business day** means the period of 9 am to 5 pm on any day of the week other than—
+**business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, ANZAC Day, the Sovereign's Birthday, and Labour Day; and
+- **(a)** Saturday, Sunday, Waitangi Day, Good Friday, Easter Monday, ANZAC Day, the Sovereign’s birthday, and Labour Day; and
 
-- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year; and
 
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Taranaki
 
-**charter** —
+**charter**—
 
-- **(a)** means the Te Runanga o Ngati Mutunga Charter, dated 21 December 2005 and signed by the initial trustees; and
+- **(a)** means the Te Rūnanga o Ngāti Mutunga Charter, dated 21 December 2005 and signed by the initial trustees; and
 
 - **(b)** includes—
 
-  - **(i)** the schedules to the charter; and
+  - **(i)** the schedules of the charter; and
 
-  - **(ii)** amendments to the charter and to the schedules to the charter
+  - **(ii)** amendments to the charter and to the schedules of the charter
 
 **chief executive** means the chief executive of LINZ
 
-**coastal marine area** has the meaning given to it in section 2(1) of the Resource Management Act 1991
+**coastal marine area** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
 **commercial redress property** means a property listed in Part 1 of Schedule 2 of the deed of settlement
 
 **Commissioner of Crown Lands** has the same meaning as Commissioner in section 2 of the Land Act 1948
 
-**consent authority** —
+**consent authority**—
 
 - **(a)** has the meaning given to it in section 2(1) of the Resource Management Act 1991; but
 
@@ -58,15 +58,15 @@ In this Act, unless the context otherwise requires,—
 
 **Crown owned mineral** means a mineral (as that term is defined in section 2(1) of the Crown Minerals Act 1991) that is the property of the Crown under sections 10 and 11 of the Crown Minerals Act 1991 or over which the Crown has jurisdiction under the Continental Shelf Act 1964
 
-**cultural redress property** means a property listed in Schedule 1
+**cultural redress property** means a property listed in Schedule 1
 
 **Cultural Redress Schedule** means Schedule 1 of the deed of settlement
 
-**deed of recognition** has the meaning given to it in section 56(2)
+**deed of recognition** has the meaning given to it in section 56(2)
 
-**deed of settlement** and deed—
+**deed of settlement** and **deed**—
 
-- **(a)** mean the deed of settlement dated 31 July 2005 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Mark Burton, for the Crown, and by Dion Tuuta, Jamie Tuuta, Hurimoana (Paddy) Haami, Lewis Callaghan, Miriama Evans, Pikiteataarangi Tapara, and Ewai Tuuta for Ngati Mutunga; and
+- **(a)** mean the deed of settlement dated 31 July 2005 and signed by the Minister in Charge of Treaty of Waitangi Negotiations, the Honourable Mark Burton, for the Crown, and by Dion Tuuta, Jamie Tuuta, Hurimoana (Paddy) Haami, Lewis Callaghan, Miriama Evans, Pikiteataarangi Tapara, and Ewai Tuuta for Ngāti Mutunga; and
 
 - **(b)** include—
 
@@ -78,7 +78,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the Department of Conservation will interact with the trustees in relation to the matters specified in the protocol; and
 
-- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
 
 **DOC protocol area** means the area shown on the map attached to the DOC protocol
 
@@ -94,19 +94,19 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the Ministry of Fisheries will interact with the trustees in relation to matters specified in the protocol; and
 
-- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
 
 **fisheries protocol area** means the area shown on the map attached to the fisheries protocol, together with the adjacent waters
 
 **Historic Places Trust** means the New Zealand Historic Places Trust (Pouhere Taonga) continued under section 38 of the Historic Places Act 1993
 
-**initial trustees** means the persons holding office as trustees of the Ngati Mutunga Iwi Authority Incorporated immediately before the date of the charter
+**initial trustees** means the persons holding office as trustees of the Ngāti Mutunga Iwi Authority Incorporated immediately before the date of the charter
 
 **land holding agent** means the Minister of the Crown responsible for the department of State that manages the Nohoanga site, or the Commissioner of Crown Lands, as the case may be
 
 **LINZ** means Land Information New Zealand
 
-**LINZ protocol** means a protocol issued under section 21 by the Minister for Land Information that—
+**LINZ protocol** means a protocol issued under section 21 by the Minister for Land Information that—
 
 - **(a)** sets out how LINZ will interact with the trustees before LINZ resumes ownership of unformed roads within the LINZ protocol area from a territorial authority or a regional council under section 323 of the Local Government Act 1974; and
 
@@ -116,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
-**MED protocol** means a protocol issued under section 21 by the Minister of Energy that—
+**MED protocol** means a protocol issued under section 21 by the Minister of Energy that—
 
 - **(a)** sets out how the Ministry of Economic Development will consult with the trustees in relation to the matters specified in the protocol; and
 
@@ -124,7 +124,7 @@ In this Act, unless the context otherwise requires,—
 
 **MED protocol area** means the area shown on the map attached to the MED protocol, together with the adjacent waters
 
-**member of Ngati Mutunga (Nga Uri o Nga Tupuna o Ngati Mutunga)** means every person referred to in section 13(2)
+**member of Ngāti Mutunga** (*Ngā Uri o Ngā Tūpuna o Ngāti Mutunga*) means every person referred to in section 13(2)
 
 **Minister**, in subparts 2 to 6 of Part 2, means the Minister of Conservation
 
@@ -132,15 +132,15 @@ In this Act, unless the context otherwise requires,—
 
 **New Zealand Geographic Board** means the board established under section 3 of the New Zealand Geographic Board Act 1946
 
-**Nga Uri o Nga Tupuna o Ngati Mutunga** has the meaning set out in section 13(2)
+**Ngā Uri o Ngā Tūpuna o Ngāti Mutunga** has the meaning set out in section 13(2)
 
 **Ngapapa site** means the land described by that name in Part 1 of Schedule 1
 
-**Ngati Mutunga** has the meaning set out in section 13(1)
+**Ngāti Mutunga** has the meaning set out in section 13(1)
 
-**Ngati Mutunga historical claims** has the meaning set out in section 14
+**Ngāti Mutunga historical claims** has the meaning set out in section 14
 
-**Ngati Mutunga Tupuna** has the meaning set out in section 13(3)
+**Ngāti Mutunga Tupuna** has the meaning set out in section 13(3)
 
 **Nohoanga entitlement** means an entitlement granted to the trustees—
 
@@ -156,9 +156,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** a site granted as a replacement site under section 82 or 83
 
-**Okoki Pa Historic Reserve** means the land described by that name in Part 2 of Schedule 1
+**Okoki Pā Historic Reserve** means the land described by that name in Part 2 of Schedule 1
 
-**Okoki Pa site** means the land described by that name in Part 1 of Schedule 1
+**Okoki Pā site** means the land described by that name in Part 1 of Schedule 1
 
 **Onaero Domain Recreation Reserve** means the land described by that name in Part 3 of Schedule 1
 
@@ -168,7 +168,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** sets out how the chief executive of the Ministry for Culture and Heritage will interact with the trustees in relation to the matters specified in that protocol; and
 
-- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
+- **(b)** is in the form set out in Part 1 of the Cultural Redress Schedule, or as the protocol is amended under section 21
 
 **Pukemiro site** means the land described by that name in Part 1 of Schedule 1
 
@@ -182,19 +182,19 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** the trustees:
 
-- **(b)** Ngati Mutunga Iwi Authority Incorporated:
+- **(b)** Ngāti Mutunga Iwi Authority Incorporated:
 
 - **(c)** a person (including any trust or trustees) acting for, or on behalf of,—
 
-  - **(i)** the iwi or collective group referred to in section 13(1); or
+  - **(i)** the iwi or collective group referred to in section 13(1); or
 
-  - **(ii)** any 1 or more members of Ngati Mutunga; or
+  - **(ii)** any 1 or more members of Ngāti Mutunga; or
 
-  - **(iii)** any 1 or more of the whanau, hapu, or groups of persons referred to in section 13(1)(a) and (b)
+  - **(iii)** any 1 or more of the whānau, hapū, or groups of persons referred to in section 13(1)(a) and (b)
 
 **resource consent** has the meaning given to it in section 2(1) of the Resource Management Act 1991
 
-**responsible Minister** means, as the case may be, one of the following Ministers
+**responsible Minister** means, as the case may be, one of the following Ministers:
 
 - **(a)** the Minister for Arts, Culture and Heritage:
 
@@ -210,7 +210,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(g)** any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 1 of Part 2
 
-**responsible Ministry** means, as the case may be, one of the following departments of State
+**responsible Ministry** means, as the case may be, one of the following departments of State:
 
 - **(a)** the Ministry for Culture and Heritage:
 
@@ -246,21 +246,21 @@ In this Act, unless the context otherwise requires,—
 
 **statutory area** means an area described in Schedule 3, the general locations of which are indicated on the SO plans referred to in that schedule (but which are not intended to establish the precise boundaries of the statutory areas)
 
-**taonga tuturu** —
+**taonga tūturu**—
 
 - **(a)** has the meaning given to it in section 2 of the Protected Objects Act 1975; and
 
-- **(b)** includes nga taonga tuturu (which has the meaning given to it in section 2 of that Act)
+- **(b)** includes *ngā taonga tūturu* (which has the meaning given to it in section 2 of that Act)
 
 **Taranaki Land District** means the area shown on the map in Schedule 5 of the deed of settlement
 
-**Te Rau o Te Huia Pa site** means the land described by that name in Part 1 of Schedule 1
+**Te Rau o Te Huia Pā site** means the land described by that name in Part 1 of Schedule 1
 
-**Te Runanga o Ngati Mutunga** and **trust** mean the trust established by the charter
+**Te Rūnanga o Ngāti Mutunga** and **trust** mean the trust established by the charter
 
-**Te Urenui Pa site** means the land described by that name in Part 1 of Schedule 1
+**Te Urenui Pā site** means the land described by that name in Part 1 of Schedule 1
 
-**trustees of Te Runanga o Ngati Mutunga** and **trustees** mean the trustees appointed from time to time in accordance with the Second Schedule of the charter and, until the appointment or replacement of trustees in accordance with the charter, include the initial trustees
+**trustees of Te Rūnanga o Ngāti Mutunga** and **trustees** mean the trustees appointed from time to time in accordance with Schedule 2 of the charter and, until the appointment or replacement of trustees in accordance with the charter, include the initial trustees
 
 **Urenui Domain Recreation Reserve** means the land described by that name in Part 3 of Schedule 1
 
@@ -272,7 +272,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** the Urenui Domain Recreation Reserve (including any part of that reserve)
 
-**waterway** —
+**waterway**—
 
 - **(a)** means a lake, being a body of fresh water that is entirely or nearly surrounded by land, or a river, being a continuously or intermittently flowing body of fresh water, and includes a stream and modified watercourse; and
 

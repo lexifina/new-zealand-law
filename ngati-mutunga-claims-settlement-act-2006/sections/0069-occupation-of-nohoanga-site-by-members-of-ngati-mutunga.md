@@ -1,6 +1,6 @@
-# Section 69: Occupation of Nohoanga site by members of Ngati Mutunga
+# Section 69: Occupation of Nohoanga site by members of Ngāti Mutunga
 
-- **(1)** The trustees have the right to permit members of Ngati Mutunga to occupy the Nohoanga site—
+- **(1)** The trustees have the right to permit members of Ngāti Mutunga to occupy the Nohoanga site—
 
   - **(a)** for the purpose referred to in section 68; and
 

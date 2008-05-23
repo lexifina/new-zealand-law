@@ -4,13 +4,13 @@
 
 - **(2)** Part 1—
 
-  - **(a)** sets out the purpose of the Act, records the acknowledgements and the apology given by the Crown to Ngati Mutunga in the deed of settlement, and specifies that the Act binds the Crown; and
+  - **(a)** sets out the purpose of the Act, records the acknowledgements and the apology given by the Crown to Ngāti Mutunga in the deed of settlement, and specifies that the Act binds the Crown; and
 
-  - **(b)** defines terms used in this Act, including key terms such as *Ngati Mutunga* and *Ngati Mutunga historical claims* ; and
+  - **(b)** defines terms used in this Act, including key terms such as *Ngāti Mutunga* and *Ngāti Mutunga historical claims*; and
 
-  - **(c)** provides that the settlement of the Ngati Mutunga historical claims is final, and deals with related issues, including—
+  - **(c)** provides that the settlement of the Ngāti Mutunga historical claims is final, and deals with related issues, including—
 
-    - **(i)** a statement of the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the Ngati Mutunga historical claims; and
+    - **(i)** a statement of the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the Ngāti Mutunga historical claims; and
 
     - **(ii)** provision for consequential amendments to the Treaty of Waitangi Act 1975; and
 
@@ -26,7 +26,7 @@
 
   - **(c)** the vesting in the trustees of 1 cultural redress property, to be held and administered for the purposes of section 18 of the Reserves Act 1977; and
 
-  - **(d)** acknowledgements by the Crown of the statements made by Ngati Mutunga of their cultural, spiritual, historical, and traditional association with 17 statutory areas, together with provisions as to the effects of those acknowledgements; and
+  - **(d)** acknowledgements by the Crown of the statements made by Ngāti Mutunga of their cultural, spiritual, historical, and traditional association with 17 statutory areas, together with provisions as to the effects of those acknowledgements; and
 
   - **(e)** the grant of a renewable Nohoanga entitlement over the Uruti Domain site; and
 

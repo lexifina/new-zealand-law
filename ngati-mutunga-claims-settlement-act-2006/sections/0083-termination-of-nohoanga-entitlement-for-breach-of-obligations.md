@@ -10,6 +10,6 @@
 
 - **(5)** If the default is not capable of remedy, the Crown may immediately terminate the Nohoanga entitlement by notice in writing to the trustees.
 
-- **(6)** The trustees may, not earlier than 2 years after the termination of the Nohoanga entitlement under this section, apply to the Minister of Maori Affairs for the grant of a replacement Nohoanga entitlement that complies with clause 11.5 of the deed of settlement.
+- **(6)** The trustees may, not earlier than 2 years after the termination of the Nohoanga entitlement under this section, apply to the Minister of Māori Affairs for the grant of a replacement Nohoanga entitlement that complies with clause 11.5 of the deed of settlement.
 
 - **(7)** On receipt of an application under subsection (6), the Crown may, in its discretion, take reasonable steps to grant a replacement Nohoanga entitlement over land that complies with clause 11.5 of the deed of settlement.

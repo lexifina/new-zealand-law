@@ -2,4 +2,5 @@
 
 Schedule 11 of the Resource Management Act 1991 is amended by inserting, in its appropriate alphabetical order, the following item:
 
-Ngati Mutunga Claims Settlement Act 2006.
+| Ngāti Mutunga Claims Settlement Act 2006. |
+| --- |
