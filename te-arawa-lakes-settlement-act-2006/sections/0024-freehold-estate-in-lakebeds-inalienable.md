@@ -12,6 +12,6 @@
 
   - **(a)** a leasehold estate in all or part of a Te Arawa lakebed for a term of not more than 35 years, including renewals (or any longer term that the Trustees and the Crown may agree):
 
-  - **(b)** a licence, easement, or *profit á prendre* over all or part of a Te Arawa lakebed for any term.
+  - **(b)** a licence, easement, or *profit à prendre* over all or part of a Te Arawa lakebed for any term.
 
 - **(4)** The terms and conditions on which any interests are granted are subject to this Part and any other relevant enactment or rule of law.

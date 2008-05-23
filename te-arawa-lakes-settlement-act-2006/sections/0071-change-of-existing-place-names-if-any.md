@@ -6,6 +6,6 @@
 
 - **(3)** The changes recorded under subsection (1) and the new names recorded under subsection (2) are to be treated as having been recorded—
 
-  - **(a)** with the approval of the New Zealand Geographic Board Nga Pou Taunaha o Aotearoa; and
+  - **(a)** with the approval of the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa; and
 
   - **(b)** in accordance with the New Zealand Geographic Board Act 1946.

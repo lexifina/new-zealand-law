@@ -2,8 +2,8 @@
 
 The text of the acknowledgements, as set out in the deed of settlement, is as follows:
 
-- **(1)** The Crown recognises that Te Arawa value the Te Arawa lakes and the lakes' resources as taonga.
-  The Crown acknowledges the spiritual, cultural, economic, and traditional importance to Te Arawa of the lakes and the lakes' resources.
+- **(1)** The Crown recognises that Te Arawa value the Te Arawa lakes and the lakes’ resources as taonga.
+  The Crown acknowledges the spiritual, cultural, economic, and traditional importance to Te Arawa of the lakes and the lakes’ resources.
 
 - **(2)** The Crown acknowledges that—
 
@@ -25,13 +25,13 @@ The text of the acknowledgements, as set out in the deed of settlement, is as fo
 
   - **(b)** Te Arawa has demonstrated a record of co-operation with the Crown in relation to the lakes, but the benefits that Te Arawa expected to flow from its relationship with the Crown were not always realised; and
 
-  - **(c)** past Crown actions in relation to the Te Arawa lakes have had a negative impact on Te Arawa's tino rangatiratanga over the lakes and their usage of the resources of the lakes; and
+  - **(c)** past Crown actions in relation to the Te Arawa lakes have had a negative impact on Te Arawa’s tino rangatiratanga over the lakes and their usage of the resources of the lakes; and
 
   - **(d)** the pollution and degradation of several of the lakes have caused a sense of grievance within Te Arawa.
 
 - **(6)** The Crown acknowledges the significant contribution that the Te Arawa lakes have made to tourism and the wealth of New Zealand and of the Rotorua district in particular.
 
 - **(7)** The Crown also recognises the longstanding grievances of Te Arawa in relation to Crown acts and omissions concerning the Te Arawa lakes, expressed through petitions to the Government and the Stout-Ngata Commission.
-  The Crown acknowledges that it has failed to deal with those grievances in an appropriate way and that recognition of Te Arawa's grievances is long overdue.
+  The Crown acknowledges that it has failed to deal with those grievances in an appropriate way and that recognition of Te Arawa’s grievances is long overdue.
 
 - **(8)** The Crown accordingly makes the following apology to Te Arawa.

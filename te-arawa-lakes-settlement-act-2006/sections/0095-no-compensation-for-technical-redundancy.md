@@ -2,6 +2,6 @@
 
 A transferred employee is not entitled to receive any payment or any other benefit solely on the ground that—
 
-- **(a)** the position held by the employee with the Arawa Maori Trust Board has ceased to exist; or
+- **(a)** the position held by the employee with the Arawa Māori Trust Board has ceased to exist; or
 
 - **(b)** the employee has ceased, as a result of his or her transfer to the Trustees of the Te Arawa Lakes Trust, to be an employee of the Board.

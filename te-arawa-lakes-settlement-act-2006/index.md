@@ -17,7 +17,7 @@
 - [Section 5: Outline](sections/0005-outline.md)
 - [Section 6: Acknowledgements and apology](sections/0006-acknowledgements-and-apology.md)
 - [Section 7: Text of acknowledgements](sections/0007-text-of-acknowledgements.md)
-- [Section 8: Text of apology in Maori: he kupu pouri](sections/0008-text-of-apology-in-maori-he-kupu-pouri.md)
+- [Section 8: Text of apology in Māori: he kupu pouri](sections/0008-text-of-apology-in-maori-he-kupu-pouri.md)
 - [Section 9: Text of apology in English](sections/0009-text-of-apology-in-english.md)
 
 #### Subpart 2: Interpretation matters
@@ -30,6 +30,8 @@
 
 #### Subpart 3: Settlement of claims
 
+> Heading: repealed, on 23 May 2008, pursuant to section 7 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+
 
 *Jurisdiction of courts, etc, removed*
 
@@ -37,7 +39,7 @@
 
 *Treaty of Waitangi Act 1975 amended*
 
-- [Section 16: Jurisdiction of Tribunal to consider claims](sections/0016-jurisdiction-of-tribunal-to-consider-claims.md)
+- [Section 16: Jurisdiction of Tribunal to consider claims](sections/0016-jurisdiction-of-tribunal-to-consider-claims.md) *(repealed)*
 
 #### Subpart 4: Miscellaneous matters
 
@@ -54,7 +56,7 @@
 
 - [Section 19: Timing of actions or matters](sections/0019-timing-of-actions-or-matters.md)
 
-### Part 2: Cultural redress: vesting of Te Arawa lakebeds
+### Part 2: Cultural redress: Vesting of Te Arawa lakebeds
 
 
 #### Subpart 1: Revocation and vesting provisions, and definition of boundaries
@@ -164,7 +166,7 @@
 *General provisions*
 
 - [Section 52: Authority to issue, amend, or cancel protocols](sections/0052-authority-to-issue-amend-or-cancel-protocols.md)
-- [Section 53: Protocols subject to rights, functions, and obligations Protocols do not restrict—](sections/0053-protocols-subject-to-rights-functions-and-obligations-protocols-do-not.md)
+- [Section 53: Protocols subject to rights, functions, and obligations](sections/0053-protocols-subject-to-rights-functions-and-obligations.md)
 - [Section 54: Enforceability of protocols](sections/0054-enforceability-of-protocols.md)
 
 *DOC protocol*
@@ -239,12 +241,12 @@
 - [Section 80: Access to deed of settlement](sections/0080-access-to-deed-of-settlement.md)
 - [Section 81: Effect of amendments to material](sections/0081-effect-of-amendments-to-material.md)
 
-#### Subpart 2: Transitional provisions relating to Arawa Maori Trust Board
+#### Subpart 2: Transitional provisions relating to Arawa Māori Trust Board
 
 
 *Dissolution and transfer provisions*
 
-- [Section 82: Dissolution of Arawa Maori Trust Board](sections/0082-dissolution-of-arawa-maori-trust-board.md)
+- [Section 82: Dissolution of Arawa Māori Trust Board](sections/0082-dissolution-of-arawa-maori-trust-board.md)
 - [Section 83: Transfer of assets and liabilities](sections/0083-transfer-of-assets-and-liabilities.md)
 
 *Transitional taxation provision*
@@ -253,7 +255,7 @@
 
 *Reporting requirements*
 
-- [Section 85: Final report of Arawa Maori Trust Board](sections/0085-final-report-of-arawa-maori-trust-board.md)
+- [Section 85: Final report of Arawa Māori Trust Board](sections/0085-final-report-of-arawa-maori-trust-board.md)
 
 *Other transitional matters*
 
@@ -295,6 +297,6 @@
 ### Schedules
 
 - [Schedule 1: Te Arawa lakebeds](schedules/0001-te-arawa-lakebeds.md)
-- [Schedule 2: Iwi and hapu of Te Arawa](schedules/0002-iwi-and-hapu-of-te-arawa.md)
+- [Schedule 2: Iwi and hapū of Te Arawa](schedules/0002-iwi-and-hapu-of-te-arawa.md)
 - [Schedule 3: Reserve sites](schedules/0003-reserve-sites.md)
 - [Schedule 4: Place names](schedules/0004-place-names.md)

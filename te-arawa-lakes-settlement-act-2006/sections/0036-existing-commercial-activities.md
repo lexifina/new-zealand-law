@@ -1,6 +1,6 @@
 # Section 36: Existing commercial activities
 
-- **(1)** In this section and sections 40 and 45, **existing commercial activity** means a commercial activity that, immediately before the settlement date, is or may have been capable of being conducted lawfully in or on, or so as otherwise to affect, the relevant Te Arawa lakebed (whether or not it was in fact conducted at any time before the settlement date)
+- **(1)** In this section and sections 40 and 45, **existing commercial activity** means a commercial activity that, immediately before the settlement date, is or may have been capable of being conducted lawfully in or on, or so as otherwise to affect, the relevant Te Arawa lakebed (whether or not it was in fact conducted at any time before the settlement date)—
 
   - **(a)** including, but not limited to, an activity of a kind described in subpart C of Part 1 of the Cultural Redress Schedule; but
 

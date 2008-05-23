@@ -10,17 +10,17 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** does not include matters in that agreement relating to Lake Rotokakahi
 
-**annuity** means the annuity originating under the 1922 arrangements and paid to the Arawa Maori Trust Board under section 4(2) of the Maori Trust Boards Act 1955
+**annuity** means the annuity originating under the 1922 arrangements and paid to the Arawa Māori Trust Board under section 4(2) of the Maori Trust Boards Act 1955
 
 **aquatic life**, except as defined in section 72(2), has the same meaning as in section 2(1) of the Conservation Act 1987
 
-**Arawa Maori Trust Board** and **Board** mean the Board referred to in section 4(1) of the Maori Trust Boards Act 1955
+**Arawa Māori Trust Board** and **Board** mean the Board referred to in section 4(1) of the Maori Trust Boards Act 1955
 
-**business day** means the period of 9 am to 5 pm on any day of the week other than—
+**business day** means the period of 9 am to 5 pm on any day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
 
-- **(b)** a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year; and
+- **(b)** a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year; and
 
 - **(c)** the days observed as the anniversaries of the provinces of Wellington and Auckland
 
@@ -42,11 +42,11 @@ In this Act, unless the context otherwise requires,—
 
 **deed of settlement** and **deed**—
 
-- **(a)** mean the deed of settlement dated 18 December 2004 and signed by—
+- **(a)** mean the deed of settlement dated 18 December 2004 and signed by—
 
-  - **(i)** the Minister in charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, and the Minister of Maori Affairs, the Honourable Parekura Horomia, for the Crown; and
+  - **(i)** the Minister in charge of Treaty of Waitangi Negotiations, the Honourable Margaret Wilson, and the Minister of Māori Affairs, the Honourable Parekura Horomia, for the Crown; and
 
-  - **(ii)** Andrew Wharehuia Rangiheuea, Poiti Arama Karaka Pirika, and Roku Adrian Mihinui, by affixing the common seal of the Arawa Maori Trust Board for the Board and for and on behalf of Te Arawa; and
+  - **(ii)** Andrew Wharehuia Rangiheuea, Poiti Arama Karaka Pirika, and Roku Adrian Mihinui, by affixing the common seal of the Arawa Māori Trust Board for the Board and for and on behalf of Te Arawa; and
 
 - **(b)** include—
 
@@ -54,13 +54,13 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** any attachments; and
 
-  - **(iii)** the deed to amend the deed of settlement dated 15 February 2006 and signed by—
+  - **(iii)** the deed to amend the deed of settlement dated 15 February 2006 and signed by—
 
-    - **(A)** the Minister in charge of Treaty of Waitangi Negotiations, the Honourable Mark Burton, and the Minister of Maori Affairs, the Honourable Parekura Horomia, for the Crown; and
+    - **(A)** the Minister in charge of Treaty of Waitangi Negotiations, the Honourable Mark Burton, and the Minister of Māori Affairs, the Honourable Parekura Horomia, for the Crown; and
 
     - **(B)** Andrew Wharehuia Rangiheuea, William Emery, and Putu Mihaka, as Trustees of the Te Arawa Lakes Trust, for and on behalf of Te Arawa; and
 
-    - **(C)** Andrew Wharehuia Rangiheuea, Poiti Arama Karaka Pirika, and Roku Adrian Mihinui, by affixing the common seal of the Arawa Maori Trust Board for the Board; and
+    - **(C)** Andrew Wharehuia Rangiheuea, Poiti Arama Karaka Pirika, and Roku Adrian Mihinui, by affixing the common seal of the Arawa Māori Trust Board for the Board; and
 
   - **(iv)** subject to section 81, any other amendments to the deed, its schedules, or its attachments
 
@@ -110,7 +110,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** is in the form set out in Part 2 of the Relationship Schedule or as the protocol is amended under section 52
 
-fisheries protocol area means—
+**fisheries protocol area** means—
 
 - **(a)** the Te Arawa lakes, as identified in attachment A of the fisheries protocol set out in Part 2 of the Relationship Schedule; and
 
@@ -120,7 +120,7 @@ fisheries protocol area means—
 
 **included species** has the meaning set out in section 72(1)
 
-**initial trustees** means the members of the Arawa Maori Trust Board holding office at the date of the trust deed
+**initial trustees** means the members of the Arawa Māori Trust Board holding office at the date of the trust deed
 
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
@@ -150,7 +150,9 @@ fisheries protocol area means—
 
 - **(b)** the protocols; and
 
-- **(c)** the Relationship agreement representative entity means—
+- **(c)** the Relationship agreement
+
+**representative entity** means—
 
 - **(a)** the Trustees of the Te Arawa Lakes Trust:
 
@@ -160,7 +162,7 @@ fisheries protocol area means—
 
   - **(i)** the collective group referred to in section 12(1)(a):
 
-  - **(ii)** 1 or more of the iwi, hapu, groups, families, or whanau referred to in section 12(1)(b):
+  - **(ii)** 1 or more of the iwi, hapū, groups, families, or whānau referred to in section 12(1)(b):
 
   - **(iii)** 1 or more members of Te Arawa
 
@@ -168,7 +170,7 @@ fisheries protocol area means—
 
 **resource consent** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
-**responsible Minister** means, in subpart 2 of Part 3, 1 of the following Ministers
+**responsible Minister** means, in subpart 2 of Part 3, one of the following Ministers:
 
 - **(a)** the Minister of Conservation:
 
@@ -180,7 +182,7 @@ fisheries protocol area means—
 
 - **(e)** any other Minister of the Crown who is authorised by the Prime Minister to exercise powers and perform functions and duties under subpart 2 of Part 3
 
-**responsible Ministry** means, in subpart 2 of Part 3, 1 of the following departments of State
+**responsible Ministry** means, in subpart 2 of Part 3, one of the following departments of State:
 
 - **(a)** the Department of Conservation:
 
@@ -196,7 +198,7 @@ fisheries protocol area means—
 
 **Rotorua Lakes Strategy Group** and **Group** have the meaning set out in section 47
 
-**Rotorua Lakes Strategy Group** agreement means the agreement dated 8 October 2004 and set out in Part 1 of the Relationship Schedule, or as amended in the manner provided for in the agreement
+**Rotorua Lakes Strategy Group agreement** means the agreement dated 8 October 2004 and set out in Part 1 of the Relationship Schedule, or as amended in the manner provided for in the agreement
 
 **settlement date** means the date that is 20 business days after the date on which this Act comes into force
 
@@ -204,15 +206,17 @@ fisheries protocol area means—
 
 **statutory acknowledgement** has the meaning set out in section 59
 
-**statutory area** has the meaning set out in section 59 **statutory plan** has the meaning set out in section 59
+**statutory area** has the meaning set out in section 59
+
+**statutory plan** has the meaning set out in section 59
 
 **submerged land** means land that, at the settlement date,—
 
 - **(a)** would be covered by the waters of the relevant lake—
 
-  - **(i)** at that lake's highest level without exceeding its margin, in the case of a lake not controlled by artificial means; or
+  - **(i)** at that lake’s highest level without exceeding its margin, in the case of a lake not controlled by artificial means; or
 
-  - **(ii)** at that lake's maximum operating level, as prescribed from time to time by any resource consent or rule of a regional plan or proposed plan, in the case of a lake controlled by artificial means; and
+  - **(ii)** at that lake’s maximum operating level, as prescribed from time to time by any resource consent or rule of a regional plan or proposed plan, in the case of a lake controlled by artificial means; and
 
 - **(b)** has not been reclaimed from the relevant lake (by any method of displacing lake water with soil, sand, or other material), whether or not that reclamation was lawful
 
@@ -220,11 +224,11 @@ fisheries protocol area means—
 
 **Te Arawa** has the meaning set out in section 12(1)
 
-**Te Arawa ancestor** and **ancestor** mean an individual who, at any time after 6 February 1840, exercised customary rights in relation to the Te Arawa lakes by reason of being descended from a recognised ancestor of an iwi or hapu of Te Arawa
+**Te Arawa ancestor** and **ancestor** mean an individual who, at any time after 6 February 1840, exercised customary rights in relation to the Te Arawa lakes by reason of being descended from a recognised ancestor of an iwi or hapū of Te Arawa
 
 **Te Arawa fisheries area** has the meaning set out in section 72(1)
 
-**Te Arawa lakebed** means, in respect of each Te Arawa lake except Lake Okaro, the stratum comprising the land defined by the legal description for that lakebed, as set out in the second column of Schedule 1, including the subsoil beneath that land and plants attached to that land, but excluding—
+**Te Arawa lakebed** means, in respect of each Te Arawa lake except Lake Ōkaro, the stratum comprising the land defined by the legal description for that lakebed, as set out in the second column of Schedule 1, including the subsoil beneath that land and plants attached to that land, but excluding—
 
 - **(a)** the Crown stratum; and
 
@@ -240,7 +244,7 @@ fisheries protocol area means—
 
 **Te Arawa lakes**—
 
-- **(a)** means Lakes Ngahewa, Ngapouri (also known as Opouri), Okareka, Okaro (also known as Ngakaro), Okataina, Rerewhakaaitu, Rotoehu, Rotoiti, Rotoma, Rotomahana, Rotorua, Tarawera, Tikitapu, and Tutaeinanga; and
+- **(a)** means Lakes Ngāhewa, Ngāpouri (also known as Ōpouri), Ōkareka, Ōkaro (also known as Ngākaro), Ōkataina, Rerewhakaaitu, Rotoehu, Rotoiti, Rotomā, Rotomahana, Rotorua, Tarawera, Tikitapu, and Tutaeinanga; and
 
 - **(b)** includes the water, fisheries, and aquatic life in those lakes; but
 
@@ -254,7 +258,7 @@ fisheries protocol area means—
 
 **te Tiriti o Waitangi (the Treaty of Waitangi)** has the same meaning as the term *Treaty* in section 2 of the Treaty of Waitangi Act 1975
 
-**trust deed** means the trust deed establishing the Te Arawa Lakes Trust dated 22 August 2005 and signed by the initial trustees
+**trust deed** means the trust deed establishing the Te Arawa Lakes Trust dated 22 August 2005 and signed by the initial trustees
 
 **Trustees of the Te Arawa Lakes Trust** and **Trustees** mean the trustees appointed or replaced from time to time in accordance with the Second Schedule of the trust deed, and, until the appointment or replacement of trustees in accordance with the trust deed, include the initial trustees
 

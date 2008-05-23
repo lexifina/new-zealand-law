@@ -1,8 +1,8 @@
 # Section 101: Transitional provision relating to Antiquities Act 1975
 
-- **(1)** The purpose of this section is to apply certain provisions of the Antiquities Act 1975 until the provisions of the Protected Objects Amendment Act 2006 come into force on 1 November 2006.
+- **(1)** The purpose of this section is to apply certain provisions of the Antiquities Act 1975 until the provisions of the Protected Objects Amendment Act 2006 come into force on 1 November 2006.
 
-- **(2)** Until 31 October 2006, the following definitions apply in place of those referred to in section 2(1)(a):
+- **(2)** Until 31 October 2006, the following definitions apply in place of those referred to in section 2(1)(a):
 
   **antiquities protocol** means a protocol issued under section 52 by the Minister for Arts, Culture and Heritage that—
 
@@ -12,7 +12,7 @@
 
   **antiquities protocol area** means the Te Arawa lakes, as identified in attachment A of the antiquities protocol.
 
-- **(3)** Until 31 October 2006, the following heading and provision apply in place of the section 57 and heading above that section referred to in section 2(1)(b):
+- **(3)** Until 31 October 2006, the following heading and provision apply in place of the section 57 and heading above that section referred to in section 2(1)(b):
 
 ### Antiquities protocol
 

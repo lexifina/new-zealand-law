@@ -14,7 +14,7 @@
 
       - **(D)** otherwise; and
 
-    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992
+    - **(ii)** arises from, or relates to, acts or omissions before 21 September 1992—
 
       - **(A)** by, or on behalf of, the Crown; or
 
@@ -36,25 +36,25 @@
 
       - **(B)** Wai 363 (Tuhourangi Taonga Tukuiho claim); and
 
-      - **(C)** Wai 675 (Lake Okataina and Surrounding Lands claim); and
+      - **(C)** Wai 675 (Lake Ōkataina and Surrounding Lands claim); and
 
       - **(D)** Wai 791 (Volcanic Interior Plateau claim); and
 
-      - **(E)** Wai 837 (Ngati Whaoa Rohe claim); and
+      - **(E)** Wai 837 (Ngāti Whaoa Rohe claim); and
 
-      - **(F)** Wai 911 (Ngati Tahu and Ngati Whaoa Lands and Resources claim); and
+      - **(F)** Wai 911 (Ngāti Tahu and Ngāti Whaoa Lands and Resources claim); and
 
       - **(G)** Wai 918 (Lake Rotorua and Rotorua Airport claim); and
 
-      - **(H)** Wai 936 (Ngati Rangiteaorere Lake Rotorua claim); and
+      - **(H)** Wai 936 (Ngāti Rangiteaorere Lake Rotorua claim); and
 
-      - **(I)** Wai 996 (Ngati Rangitihi Inland and Coastal Land Blocks claim); and
+      - **(I)** Wai 996 (Ngāti Rangitihi Inland and Coastal Land Blocks claim); and
 
-      - **(J)** Wai 1103 (Ngati Hinemihi Te Ariki and Punaromia Land claim).
+      - **(J)** Wai 1103 (Ngāti Hinemihi Te Ariki and Punaromia Land claim).
 
 - **(2)** However, **Te Arawa lakes historical claims** does not include—
 
-  - **(a)** a claim that a member of Te Arawa, or an iwi, hapu, group, family, or whanau referred to in section 12(1)(c) may have that is founded on a right arising as a result of being descended from an ancestor who is not a Te Arawa ancestor; or
+  - **(a)** a claim that a member of Te Arawa, or an iwi, hapū, group, family, or whānau referred to in section 12(1)(c) may have that is founded on a right arising as a result of being descended from an ancestor who is not a Te Arawa ancestor; or
 
   - **(b)** any claim that Te Arawa has or may have to the extent that the claim does not arise from or relate to all or any of the Te Arawa lakes, the 1922 arrangements, or the annuity, including (but not limited to) any claim relating to—
 

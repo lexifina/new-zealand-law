@@ -1,26 +1,26 @@
-# Schedule 2: Iwi and hapu of Te Arawa
+# Schedule 2: Iwi and hapū of Te Arawa
 
 *Made under s 12*
 
-| Ngati Hinekura | Ngati Rangitihi | Ngati Tunohopu |
+| Ngāti Hinekura | Ngāti Rangitihi | Ngāti Tūnohopu |
 | --- | --- | --- |
-| Ngati Hinemihi | Ngati Rangiwewehi | Ngati Tuohonoa |
-| Ngati Hinerangi | Ngati Rehu | Ngati Tura |
-| Ngati Hurunga Te Rangi | Ngati Rereamanu | Ngati Tutaki-a-Hani |
-| Ngati Kahuupoko | Ngati Ririu | Ngati Tutaki-a-Koti |
-| Ngati Karenga | Ngati Rongomai | Ngati Tuteniu |
-| Ngati Kawiti | Ngati Taeotu | Ngati Uenukukopako |
-| Ngati Kearoa | Ngati Tahu | Ngati Wahanui |
-| Ngati Kereru | Ngati Tamakari | Ngati Wahiao |
-| Ngati Kuri | Ngati Tamateatutahi | Ngati Waoku |
-| Ngati Makino | Ngati Taoi | Ngati Whakahemo |
-| Ngati Marukukere | Ngati Tarawhai | Ngati Whakakeu |
-| Ngati Moemiti | Ngati Tawhaki | Ngati Whakaokorau |
-| Ngati Moko | Ngati Te Ngakau | Ngati Whakaue |
-| Ngati Ngararanui | Ngati Te Purei | Ngati Whaoa |
-| Ngati Ngata | Ngati Te Rangiunuora | Tapuika |
-| Ngati Paruaharanui | Ngati Te Takinga | Te Roro o Te Rangi |
-| Ngati Pikiao | Ngati Tu | Tuhourangi |
-| Ngati Pukaki | Ngati Tuara | Waitaha |
-| Ngati Rangiiwaho | Ngati Tuheke |  |
-| Ngati Rangiteaorere | Ngati Tumatawera |  |
+| Ngāti Hinemihi | Ngāti Rangiwewehi | Ngāti Tūohonoa |
+| Ngāti Hinerangi | Ngāti Rehu | Ngāti Tura |
+| Ngāti Hurunga Te Rangi | Ngāti Rereāmanu | Ngāti Tūtaki-a-Hani |
+| Ngāti Kahuupoko | Ngāti Ririu | Ngāti Tūtaki-a-Koti |
+| Ngāti Kārenga | Ngāti Rongomai | Ngāti Tūteniu |
+| Ngāti Kawiti | Ngāti Taeōtu | Ngāti Uenukukōpako |
+| Ngāti Kearoa | Ngāti Tahu | Ngāti Wahanui |
+| Ngāti Kereru | Ngāti Tamakari | Ngāti Wāhiao |
+| Ngāti Kuri | Ngāti Tamateatutahi | Ngāti Waoku |
+| Ngāti Mākino | Ngāti Tāōi | Ngāti Whakahemo |
+| Ngāti Marukukere | Ngāti Tarāwhai | Ngāti Whakakeu |
+| Ngāti Moemiti | Ngāti Tāwhaki | Ngāti Whakaokorau |
+| Ngāti Moko | Ngāti Te Ngākau | Ngāti Whakaue |
+| Ngāti Ngāraranui | Ngāti Te Purei | Ngāti Whaoa |
+| Ngāti Ngata | Ngāti Te Rangiunuora | Tapuika |
+| Ngāti Pāruaharanui | Ngāti Te Tākinga | Te Roro o Te Rangi |
+| Ngāti Pikiao | Ngāti Tu | Tuhourangi |
+| Ngāti Pūkāki | Ngāti Tuara | Waitaha |
+| Ngāti Rangiiwaho | Ngāti Tūheke |  |
+| Ngāti Rangiteaorere | Ngāti Tūmatawera |  |

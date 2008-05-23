@@ -1,10 +1,10 @@
-# Section 8: Text of apology in Maori: he kupu pouri
+# Section 8: Text of apology in Māori: he kupu pouri
 
-E tuku ana e te Karauna i tenei kupu pouri ki a Te Arawa nui tonu, ki o ratau tupuna, ki nga whakatupuranga, ki nga iwi me nga hapu hoki o Te Arawa.
+E tuku ana e te Karauna i tēnei kupu pouri ki a Te Arawa nui tonu, ki ō rātau tūpuna, ki ngā whakatupuranga, ki ngā iwi me ngā hapū hoki o Te Arawa:
 
-E arohanuitia ana e te Karauna me te tuku kupu pouri kaore nei he aukati o te korero, ki a Te Arawa, mo nga takahanga i te Tiriti o Waitangi tae atu ki ona matapono kua mihia i runga ake nei.
+E arohanuitia ana e te Karauna me te tuku kupu pouri kāore nei he aukati o te kōrero, ki a Te Arawa, mō ngā takahanga i te Tiriti o Waitangi tae atu ki ōna mātāpono kua mihia i runga ake nei.
 
-E arohanuitia ana te Karauna mo ana mahi i runga i nga moana i papa kino ai ki te rangatiratanga o Te Arawa, ki o ratau moana me nga taonga o roto, e mapu tonu nei a Te Arawa i roto i te hinengaro.
+E arohanuitia ana te Karauna mō āna mahi i runga i ngā moana i papā kino ai ki te rangatiratanga o Te Arawa, ki ō rātau moana me ngā taonga o roto, e mapu tonu nei a Te Arawa i roto i te hinengaro.
 
-No reira, ka wawata te Karauna, ma tenei kupu pouri ka mahea aua he, a, kia timatahia i konei te whakaora i nga mamae.
-Ko te titiro whakamua te Karauna i tenei wa ki te whakatu i tetehi tikanga tumanako, whakahoahoa ki a Te Arawa mo nga moana.
+Nō reira, ka wawata te Karauna, mā tēnei kupu pouri ka mahea aua hē, ā, kia tīmatahia i konei te whakaora i ngā mamae.
+Ko te titiro whakamua te Karauna i tēnei wā ki te whakatū i tētehi tikanga tūmanako, whakahoahoa ki a Te Arawa mō ngā moana.

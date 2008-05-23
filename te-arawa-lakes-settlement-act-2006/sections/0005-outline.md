@@ -50,15 +50,15 @@
 
 - **(6)** Part 4 has 4 subparts.
   Subpart 1 sets out provisions relevant to the incorporation of parts of the deed of settlement by reference into this Act.
-  Subpart 2 provides for the dissolution of the Arawa Maori Trust Board and the transition to the Trustees of the Te Arawa Lakes Trust.
-  Subpart 3 sets out transitional matters relevant to employees and agents of the Arawa Maori Trust Board.
+  Subpart 2 provides for the dissolution of the Arawa Māori Trust Board and the transition to the Trustees of the Te Arawa Lakes Trust.
+  Subpart 3 sets out transitional matters relevant to employees and agents of the Arawa Māori Trust Board.
   Subpart 4 provides for consequential repeals, revocation, and amendments.
 
-- **(7)** The schedules to this Act set out—
+- **(7)** The schedules of this Act set out—
 
   - **(a)** the legal descriptions of the Te Arawa lakebeds vested in the Trustees of the Te Arawa Lakes Trust and the encumbrances to which each vesting is subject; and
 
-  - **(b)** a list of the iwi and hapu of Te Arawa; and
+  - **(b)** a list of the iwi and hapū of Te Arawa; and
 
   - **(c)** the reserve sites affected by the vesting of the Te Arawa lakebeds in the Trustees of the Te Arawa Lakes Trust; and
 
