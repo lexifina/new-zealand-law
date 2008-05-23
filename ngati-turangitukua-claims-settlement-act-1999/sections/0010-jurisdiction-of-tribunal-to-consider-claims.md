@@ -1,15 +1,7 @@
 # Section 10: Jurisdiction of Tribunal to consider claims
 
-Section 6 of the Treaty of Waitangi Act 1975 is amended by adding the following subsections:
+*[repealed]*
 
-- **(13)** Despite anything in this Act or in any other Act or rule of law, on and from the commencement of the Ngati Turangitukua Claims Settlement Act 1999, the Tribunal does not have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of,—
+## History
 
-  - **(a)** Any or all of the Ngati Turangitukua claims, as defined in section 8 of the Ngati Turangitukua Claims Settlement Act 1999; or
-
-  - **(b)** The deed of settlement or ancillary claims deed, as defined in section 7 of the Ngati Turangitukua Claims Settlement Act 1999; or
-
-  - **(c)** The redress provided to Ngati Turangitukua under the deed of settlement, the ancillary claims deed, or the Ngati Turangitukua Claims Settlement Act 1999; or
-
-  - **(d)** The Ngati Turangitukua Claims Settlement Act 1999.
-
-- **(14)** Subsection (13) does not exclude the jurisdiction of the Tribunal in respect of the interpretation or implementation of the deed of settlement, the ancillary claims deed, or the Ngati Turangitukua Claims Settlement Act 1999.
+- Section 10: repealed, on 23 May 2008, by section 7 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).

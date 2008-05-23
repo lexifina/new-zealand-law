@@ -1,4 +1,4 @@
-# Ngati Turangitukua Claims Settlement Act 1999
+# Ngāti Tūrangitukua Claims Settlement Act 1999
 
 - Act 1999 No 118
 
@@ -7,25 +7,25 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Act to bind the Crown](sections/0002-act-to-bind-the-crown.md)
 
-### Part 1: Apology by the Crown to Ngati Turangitukua
+### Part 1: Apology by the Crown to Ngāti Tūrangitukua
 
 - [Section 3: Apology](sections/0003-apology.md)
-- [Section 4: Text in Maori](sections/0004-text-in-maori.md)
+- [Section 4: Text in Māori](sections/0004-text-in-maori.md)
 - [Section 5: Text in English](sections/0005-text-in-english.md)
 
 ### Part 2: Interpretation
 
 - [Section 6: Interpretation of Act generally](sections/0006-interpretation-of-act-generally.md)
 - [Section 7: Interpretation of terms](sections/0007-interpretation-of-terms.md)
-- [Section 8: Meaning of Ngati Turangitukua claims](sections/0008-meaning-of-ngati-turangitukua-claims.md)
+- [Section 8: Meaning of Ngāti Tūrangitukua claims](sections/0008-meaning-of-ngati-turangitukua-claims.md)
 
 ### Part 3: Settlement of claims
 
-- [Section 9: Settlement of Ngati Turangitukua claims to be final](sections/0009-settlement-of-ngati-turangitukua-claims-to-be-final.md)
-- [Section 10: Jurisdiction of Tribunal to consider claims](sections/0010-jurisdiction-of-tribunal-to-consider-claims.md)
-- [Section 11: Enactments relating to resumptive memorials on land subject to Ngati Turangitukua claims no longer to apply](sections/0011-enactments-relating-to-resumptive-memorials-on-land-subject-to-ngati-t.md)
+- [Section 9: Settlement of Ngāti Tūrangitukua claims to be final](sections/0009-settlement-of-ngati-turangitukua-claims-to-be-final.md)
+- [Section 10: Jurisdiction of Tribunal to consider claims](sections/0010-jurisdiction-of-tribunal-to-consider-claims.md) *(repealed)*
+- [Section 11: Enactments relating to resumptive memorials on land subject to Ngāti Tūrangitukua claims no longer to apply](sections/0011-enactments-relating-to-resumptive-memorials-on-land-subject-to-ngati-t.md)
 - [Section 12: Removal of resumptive memorials](sections/0012-removal-of-resumptive-memorials.md)
-- [Section 13: Settlement for benefit of Ngati Turangitukua collectively](sections/0013-settlement-for-benefit-of-ngati-turangitukua-collectively.md)
+- [Section 13: Settlement for benefit of Ngāti Tūrangitukua collectively](sections/0013-settlement-for-benefit-of-ngati-turangitukua-collectively.md)
 - [Section 14: Rule against perpetuities not to apply](sections/0014-rule-against-perpetuities-not-to-apply.md)
 
 ### Part 4: Transfer of settlement properties
@@ -45,7 +45,7 @@
 ### Part 6: Reserves
 
 - [Section 23: Effective date of matters set out in this Part](sections/0023-effective-date-of-matters-set-out-in-this-part.md)
-- [Section 24: Intermediate vesting of certain reserves in the Crown before fee simple estate vests in Ngati Turangitukua Charitable Trust](sections/0024-intermediate-vesting-of-certain-reserves-in-the-crown-before-fee-simpl.md)
+- [Section 24: Intermediate vesting of certain reserves in the Crown before fee simple estate vests in Ngāti Tūrangitukua Charitable Trust](sections/0024-intermediate-vesting-of-certain-reserves-in-the-crown-before-fee-simpl.md)
 - [Section 25: Kutai Street reserves](sections/0025-kutai-street-reserves.md)
 - [Section 25A: Notation on title](sections/0025a-notation-on-title.md)
 - [Section 26: Crown reserves](sections/0026-crown-reserves.md)
@@ -66,5 +66,5 @@
 ### Schedules
 
 - [Schedule 1: The Treaty of Waitangi](schedules/0001-the-treaty-of-waitangi.md)
-- [Schedule 2: Attachment 7.4 of deed of settlement](schedules/0002-attachment-7-4-of-deed-of-settlement.md)
+- [Schedule 2: Attachment 7.4 of Deed of Settlement](schedules/0002-attachment-7-4-of-deed-of-settlement.md)
 - [Schedule 3: Description of reserves](schedules/0003-description-of-reserves.md)

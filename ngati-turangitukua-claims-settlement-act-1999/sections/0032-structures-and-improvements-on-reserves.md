@@ -2,7 +2,7 @@
 
 - **(1)** In this section, **reserve assets** means the structures, utilities, and improvements over, under, or upon the Crown reserves or the council reserves.
 
-- **(2)** The ownership of the reserve assets on the council reserves specified in Part 5, Part 6, or Part 7 of Schedule 3 will be retained by the person who owned those assets as at 26 September 1998 and, if section 10 or section 10A or section 20 of the Resource Management Act 1991 then applied to the activities for which the reserve assets are used, those provisions continue to apply.
+- **(2)** The ownership of the reserve assets on the council reserves specified in Part 5, Part 6, or Part 7 of Schedule 3 will be retained by the person who owned those assets as at 26 September 1998 and, if section 10 or section 10A or section 20 of the Resource Management Act 1991 then applied to the activities for which the reserve assets are used, those provisions continue to apply.
 
 - **(3)** The ownership of the reserve assets on the Crown reserves and the council reserves specified in Part 3 or Part 4 of Schedule 3 is vested in the Council.
 

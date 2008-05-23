@@ -6,13 +6,13 @@
 
 - **(3)** The reservation of the Kutai Street reserves as reserves are revoked.
 
-- **(4)** The fee simple estates in the Kutai Street reserves are vested in the Ngati Turangitukua Charitable Trust, subject to all encumbrances.
+- **(4)** The fee simple estates in the Kutai Street reserves are vested in the Ngāti Tūrangitukua Charitable Trust, subject to all encumbrances.
 
 - **(5)** Subsection (4) is subject to section 24.
 
 - **(6)** The vesting under subsection (4) is—
 
-  - **(a)** subject to a public pedestrian right of way that is 3 m in width and immediately adjacent to the Tongariro River; and
+  - **(a)** subject to a public pedestrian right of way that is 3 m in width and immediately adjacent to the Tongariro River; and
 
   - **(b)** to avoid doubt, free from a requirement under Part 4A of the Conservation Act 1987 to reserve a marginal strip.
 
@@ -20,4 +20,5 @@
 
 ## History
 
-- Subsections (6) and (7) were inserted, as from 22 October 2003, by section 3 Ngati Turangitukua Claims Settlement Amendment Act 2003 (2003 No 89).
+- Section 25(6): added, on 22 October 2003, by section 3 of the Ngāti Tūrangitukua Claims Settlement Amendment Act 2003 (2003 No 89).
+- Section 25(7): added, on 22 October 2003, by section 3 of the Ngāti Tūrangitukua Claims Settlement Amendment Act 2003 (2003 No 89).

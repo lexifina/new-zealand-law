@@ -6,6 +6,6 @@
 
 - **(3)** The reservation of the council reserves as reserves is revoked.
 
-- **(4)** The fee simple estates in the council reserves are vested in the Ngati Turangitukua Charitable Trust, subject to all encumbrances.
+- **(4)** The fee simple estates in the council reserves are vested in the Ngāti Tūrangitukua Charitable Trust, subject to all encumbrances.
 
 - **(5)** Subsection (4) is subject to section 24.
