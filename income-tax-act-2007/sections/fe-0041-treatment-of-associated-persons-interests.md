@@ -8,3 +8,5 @@
 ### Relative resident in New Zealand
 
 - **(2)** For the purposes of sections FE 38 to FE 40, a non-resident who does not have a direct or an indirect ownership interest in a company and a relative resident in New Zealand are not associated persons in relation to the company.
+
+*Defined in this Act: associated person, company, New Zealand, non-resident, relative, resident in New Zealand, share*

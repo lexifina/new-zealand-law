@@ -47,3 +47,5 @@
 ### Link with subpart DA
 
 - **(7)** This section overrides the general permission.
+
+*Defined in this Act: amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, large budget screen production grant, local authority, pay, public authority, time bar*

@@ -19,3 +19,5 @@
 ### Link with subpart DA
 
 - **(4)** This section overrides the general permission.
+
+*Defined in this Act: amount, deduction, depreciation loss, general permission, income year, initial period, instalment period, lessee, lessor, personal property lease asset, specified lease*

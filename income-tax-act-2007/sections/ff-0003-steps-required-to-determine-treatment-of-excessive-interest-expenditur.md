@@ -13,3 +13,5 @@ The following steps are required to determine if a conduit company has an excess
 - **(e)** step 5: determine the conduit company’s share of the excess amount of interest expenditure for inclusion in the formula in section LQ 1(2) (Tax credits of CTR companies) reducing the tax credit for conduit tax relief, *see*section FF 6:
 
 - **(f)** step 6: use any surplus amount to adjust the amount of the conduit company’s foreign dividends by treating the company as having an additional amount of income and a debit in its CTR account, *see*section FF 7.
+
+*Defined in this Act: amount, company, conduit company, CTR account, dividend, foreign dividend, foreign group, income, interest, New Zealand, tax credit*

@@ -7,3 +7,5 @@
 ### Extension of time
 
 - **(2)** The Commissioner may extend the 12-month period referred to in subsection (1) on the application of the company, the personal representative of the deceased person, or a person who is entitled as a shareholder to make an election under HA 5.
+
+*Defined in this Act: Commissioner, company, qualifying company, shareholder*

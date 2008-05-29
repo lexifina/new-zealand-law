@@ -32,6 +32,8 @@ A person’s rights in a FIF in an income year are not an attributing interest i
 
   - **(ii)** at all times in the year, engages at least 10 fulltime employees or contractors or, if less than 10, at least 25% of the total number engaged by the company.
 
+*Defined in this Act: attributing interest, company, direct income interest, employee, FIF, fixed establishment, grey list company, income year, interest, New Zealand resident, recognised exchange, share, year*
+
 ## History
 
 - Section EX 36(d): amended, on 1 April 2008, by section 387(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

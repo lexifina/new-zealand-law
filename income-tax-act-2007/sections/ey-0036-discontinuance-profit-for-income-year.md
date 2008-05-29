@@ -11,3 +11,5 @@
   - **(a)** first, use the relevant discontinuance profit formula to calculate an amount for each life insurance policy existing at some time in the income year:
 
   - **(b)** second, add all the amounts together.
+
+*Defined in this Act: amount, discontinuance profit, discontinuance profit formula, income year, life insurance policy, life insurer*

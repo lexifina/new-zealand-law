@@ -22,6 +22,8 @@
 
   - **(b)** recoverable by the Commissioner as if it were tax payable by the person for the tax year.
 
+*Defined in this Act: amount, Commissioner, family scheme, notice of entitlement, pay, tax, tax credit, tax year*
+
 ## History
 
 - Section MF 6(1)(a): amended, on 1 April 2008, by section 488 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

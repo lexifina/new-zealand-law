@@ -15,3 +15,5 @@
   - **(a)** if, during the period a market value circumstance exists for the company, the group of persons must also hold for the period total minimum market value interests in the company that add up to at least 49%:
 
   - **(b)** a minimum interest of any person in the company in the period is equal to the lowest interest that the person has in the period.
+
+*Defined in this Act: company, group of persons, loss balance, market value circumstance, minimum market value interest, minimum voting interest, tax loss, tax year*

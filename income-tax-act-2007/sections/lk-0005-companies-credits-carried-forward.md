@@ -7,3 +7,5 @@
 ### Timing
 
 - **(2)** For the purposes of this section, the credit is treated as a tax loss component arising on the last day of the income year corresponding to the tax year for which the person has the credit.
+
+*Defined in this Act: amount, company, corresponding income year, tax credit, tax loss component, tax year*

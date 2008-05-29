@@ -26,6 +26,8 @@
 
     - **(ii)** schedule 1, part A, clause 7, if the company is a Maori authority.
 
+*Defined in this Act: amount, company, FDP, foreign dividend, foreign withholding tax, imputation credit, Maori authority, pay*
+
 ## History
 
 - Section RG 4(2)(d)(i) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

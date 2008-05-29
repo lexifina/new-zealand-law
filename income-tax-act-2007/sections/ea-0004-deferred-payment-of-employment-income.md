@@ -67,3 +67,5 @@
   - **(a)** may account for the amount in a way that treats the relevant employee individually or treats the buyer’s employees as a group; and
 
   - **(b)** must account for the amount in the same way in each relevant income year.
+
+*Defined in this Act: amount, arrangement, associated person, business, deduction, employee, employment income, income, income year, pay, return of income, shareholder-employee, time of the sale*

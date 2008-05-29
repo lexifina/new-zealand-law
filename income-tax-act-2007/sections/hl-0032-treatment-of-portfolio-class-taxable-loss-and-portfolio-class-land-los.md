@@ -20,4 +20,4 @@
 
   - **(b)** for which the class has a portfolio class taxable loss of more than zero.
 
-*Defined in this Act: portfolio class land loss*
+*Defined in this Act: land, net income, net loss, portfolio class investment value, portfolio class land loss, portfolio class taxable income, portfolio class taxable loss, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio land company, tax year*

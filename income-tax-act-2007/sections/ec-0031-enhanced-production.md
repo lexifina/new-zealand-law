@@ -23,3 +23,5 @@
   - **(b)** for the following income year, its standard value plus one-third of the difference between the cost price of the livestock and the standard value:
 
   - **(c)** for other income years, its standard value.
+
+*Defined in this Act: cost price, income, income year, non-specified livestock, standard value*

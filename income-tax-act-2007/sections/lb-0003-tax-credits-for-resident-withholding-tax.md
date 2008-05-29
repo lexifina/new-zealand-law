@@ -12,4 +12,4 @@
 
 - **(3)** For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart HL (Portfolio investment entities).
 
-*Defined in this Act: resident withholding tax*
+*Defined in this Act: amount of tax, investor, portfolio tax rate entity, replacement payment, resident passive income, resident withholding tax, tax credit, tax withheld, tax year*

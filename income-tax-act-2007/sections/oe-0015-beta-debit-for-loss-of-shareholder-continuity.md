@@ -15,3 +15,5 @@
 ### Avoidance arrangements
 
 - **(4)** Section GB 40 (BETA arrangements for carrying amounts forward) may exclude a company from the application of this section.
+
+*Defined in this Act: amount, BETA company, branch equivalent tax account, branch equivalent tax credit, branch equivalent tax debit, shareholder*

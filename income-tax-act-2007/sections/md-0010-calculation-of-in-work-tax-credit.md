@@ -32,6 +32,8 @@
 
 - **(4)** In subsection (3)(a) and (b), the amount referred to may be increased as prescribed by the Governor-General by Order in Council under section MF 7 (Orders in Council).
 
+*Defined in this Act: amount, child, civil union partner, de facto partner, entitlement period, in-work tax credit, spouse*
+
 ## History
 
 - Section MD 10 heading: amended, on 1 April 2008, by section 475(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

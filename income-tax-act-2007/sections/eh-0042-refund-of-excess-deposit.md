@@ -7,3 +7,5 @@
 ### Refund
 
 - **(2)** The Commissioner must refund the excess to the person as soon as practicable after the date the deposit ends.
+
+*Defined in this Act: accounting year, adverse event maximum deposit, Commissioner, date the deposit ends, deposit, person*

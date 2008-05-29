@@ -13,3 +13,5 @@
 
 - **(3)** If the PAYE intermediary assumes the employer’s obligations under the ESCT rules, the employer is not liable under the ESCT rules in relation to the employee and the pay period.
   However, the employer remains liable for the payment to the employee of the employer’s superannuation contribution on the employee’s behalf.
+
+*Defined in this Act: employee, employer, employer’s superannuation contribution, ESCT rules, pay period, PAYE, PAYE intermediary, PAYE rules, salary or wages*

@@ -15,3 +15,5 @@
 ### Schedule 14 prevails
 
 - **(3)** Property that is listed in schedule 14 is depreciable intangible property even if the criteria are not met.
+
+*Defined in this Act: acquire, depreciable intangible property, property*

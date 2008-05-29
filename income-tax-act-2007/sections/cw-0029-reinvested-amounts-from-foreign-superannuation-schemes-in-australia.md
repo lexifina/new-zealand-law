@@ -13,3 +13,5 @@ An amount of income derived in an income year by a natural person as a withdrawa
   - **(iii)** an Australian regulated superannuation fund:
 
   - **(iv)** an Australian retirement savings account.
+
+*Defined in this Act: amount, Australian approved deposit fund, Australian exempt public sector superannuation scheme, Australian regulated superannuation fund, Australian retirement savings account, exempt income, foreign superannuation scheme, income, income year*

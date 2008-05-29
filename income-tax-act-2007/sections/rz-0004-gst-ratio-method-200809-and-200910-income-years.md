@@ -14,6 +14,8 @@
 
 - **(2)** In the application of the GST ratio method under section RC 8, the amount of residual income tax or the amount of an assessment of income tax are reduced by multiplying the amounts by 0.9.
 
+*Defined in this Act: amount, assessment, basic tax rate, GST ratio, income tax, income year, new tax rate person, portfolio tax rate entity, provisional tax, residual income tax*
+
 ## History
 
 - Section RZ 4(1): amended, on 1 April 2008, by section 548(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

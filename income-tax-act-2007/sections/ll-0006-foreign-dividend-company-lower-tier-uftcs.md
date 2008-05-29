@@ -38,6 +38,8 @@
 
   - **(d)** **company rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the standard dividend is paid.
 
+*Defined in this Act: amount, company, dividend, foreign dividend, foreign dividend company, ICA company, imputation credit, imputation credit account, income tax, pay, required interest, resident in New Zealand, standard dividend, tax withheld, tax year, UFTC accounting period*
+
 ## History
 
 - Section LL 6(4)(d): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

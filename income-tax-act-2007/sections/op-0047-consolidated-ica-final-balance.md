@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day before the group stops being a consolidated imputation group.
+
+*Defined in this Act: consolidated imputation group, imputation credit account, imputation debit*

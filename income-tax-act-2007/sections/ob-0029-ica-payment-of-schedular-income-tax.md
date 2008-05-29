@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the schedular income tax is paid.
+
+*Defined in this Act: Australian ICA company, company, imputation credit, income, pay, schedular income*

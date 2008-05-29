@@ -8,4 +8,4 @@
 
 - **(2)** The amount refunded must be no more than the final balance of the policyholder credit account just before the person stopped being a PCA person.
 
-*Defined in this Act: PCA return*
+*Defined in this Act: amount, PCA person, PCA return, policyholder credit account, return, tax year*

@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** The amount calculated under section LP 8(2) is assessable income of the supplementary dividend holding company.
+
+*Defined in this Act: amount, assessable income, dividend, exempt income, income year, supplementary dividend, supplementary dividend holding company*

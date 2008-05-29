@@ -7,3 +7,5 @@
 ### Settlors
 
 - **(2)** If a trustee of a trust, other than a charitable trust, derives trustee income in a tax year, and a settlor of the trust is resident in New Zealand in the tax year, the settlor is treated under section HC 29 (Settlors’ liability to income tax) as the agent of the trustee for income tax payable by the trustee (but not for income tax that the trustee is liable for as agent).
+
+*Defined in this Act: agent, amount, beneficiary income, charitable trust, community trust, income tax, pay, resident in New Zealand, settlor, tax year, taxable distribution, trustee, trustee income*

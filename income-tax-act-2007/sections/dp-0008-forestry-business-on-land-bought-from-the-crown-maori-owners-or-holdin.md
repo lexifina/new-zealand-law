@@ -23,3 +23,5 @@
 ### Link with subpart DA
 
 - **(4)** This section overrides the general permission.
+
+*Defined in this Act: business, deduction, exempt income, forestry company, general permission, holding company, interest, Maori investment company, Maori owners, pay, qualifying debenture, substituting debenture*

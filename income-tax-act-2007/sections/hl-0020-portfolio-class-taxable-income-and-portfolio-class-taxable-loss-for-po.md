@@ -46,4 +46,4 @@
 
   - **(b)** the total amount of the class net income referred to in subsection (5).
 
-*Defined in this Act: portfolio class land loss*
+*Defined in this Act: amount, portfolio allocation period, portfolio class land loss, portfolio class net income, portfolio class net loss, portfolio class taxable income, portfolio class taxable loss, portfolio entity formation loss, portfolio investor class, portfolio investor interest, tax year*

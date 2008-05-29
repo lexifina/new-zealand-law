@@ -61,3 +61,5 @@
     - **(iii)** a deduction for a lease premium under section DZ 9 (Premium paid on land leased before 1 April 1993); and
 
   - **(b)** in subsections (2) to (6), any incidental expenditure on matters such as hireage of crockery, glassware, or utensils, waiting staff, and music or other entertainment provided in association with the specified kind of entertainment.
+
+*Defined in this Act: amount, business, business premises, deduction, depreciation loss, expenditure, limitation rule, pay*

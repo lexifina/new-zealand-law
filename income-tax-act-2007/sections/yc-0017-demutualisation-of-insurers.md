@@ -111,3 +111,5 @@
 ### Credit treated as arising on 1 April 1992
 
 - **(13)** Despite section OZ 4 (Terminating modifications to debits for loss of shareholder continuity), for the purposes of Part O (Memorandum accounts), with effect from the date on which the insurer stops being a special corporate entity on the demutualisation, the credit is treated as having first arisen in the account on 1 April 1992 and not when it actually arose.
+
+*Defined in this Act: branch equivalent tax account, community trust, company, direct market value interest, direct voting interest, FDP account, imputation credit account, insurer, life insurer, market value interest, net income, net loss, share, special corporate entity, tax year, trustee, voting interest*

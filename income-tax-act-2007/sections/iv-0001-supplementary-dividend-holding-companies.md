@@ -23,3 +23,5 @@
 ### Calculating credits under Part L
 
 - **(4)** Subsection (2) does not affect the calculation under Part L of the non-refundable tax credits and convertible credits of a supplementary dividend holding company.
+
+*Defined in this Act: amount, basic tax rate, convertible credit, income tax liability, net income, non-refundable tax credit, supplementary dividend, supplementary dividend holding company, tax loss, tax loss component, tax year*

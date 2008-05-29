@@ -31,3 +31,5 @@
     - **(i)** made by the person or on their behalf:
 
     - **(ii)** received by the Commissioner within the further period of 4 years described in paragraph (a).
+
+*Defined in this Act: amount of tax, Commissioner, FDP, pay, tax credit*

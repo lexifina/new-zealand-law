@@ -16,6 +16,8 @@
 
   - **(b)** the person responsible for withholding the RSCT must, within 30 days of the contribution, notify the person of the amount of the excess credit.
 
+*Defined in this Act: amount, income year, Maori authority credit, notify, retirement scheme contribution, retirement scheme contributor, RSCT*
+
 ## History
 
 - Section LO 2B: inserted, on 1 April 2008, by section 449 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

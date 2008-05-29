@@ -17,3 +17,5 @@
 ### When failure to pay remedied
 
 - **(3)** To the extent to which a Maori authority remedies the failure after the due date, this section does not apply.
+
+*Defined in this Act: amount, Commissioner, dividend, further income tax, Maori authority, Maori authority credit, Maori authority credit account, pay, tax credit, tax year*

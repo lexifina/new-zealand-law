@@ -50,3 +50,5 @@
 ### Debit date
 
 - **(6)** The debit date is the last day of the tax year.
+
+*Defined in this Act: amount, CTR company, consolidated imputation group, FDP, FDP account, FDP debit, FDPA company, imputation credit, imputation credit account, imputation group, tax year*

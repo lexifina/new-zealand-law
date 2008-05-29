@@ -62,3 +62,5 @@
   - **(a)** subsection (5) supplements the general permission and overrides the capital limitation; the other general limitations still apply:
 
   - **(b)** subsection (7) overrides the general permission.
+
+*Defined in this Act: amount, assessable income, capital limitation, deduction, general limitation, general permission, income, income year, KiwiSaver scheme, superannuation fund, superannuation scheme, supplement*

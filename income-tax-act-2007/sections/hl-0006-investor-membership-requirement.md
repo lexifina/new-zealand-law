@@ -80,7 +80,7 @@
 
   - **(d)** the associated person has a portfolio investor interest fraction of 5% or more.
 
-*Defined in this Act: registered superannuation scheme*
+*Defined in this Act: 1988 version provisions, associated person, company, foreign investment vehicle, group investment fund, investor, New Zealand, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio investor interest, portfolio investor proxy, public unit trust, recognised exchange, registered superannuation scheme, share, unit trust*
 
 ## History
 

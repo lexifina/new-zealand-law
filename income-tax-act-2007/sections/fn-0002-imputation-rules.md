@@ -21,3 +21,5 @@ The **imputation rules** means the following:
 - **(i)** section YA 2(2)(d) (Meaning of income tax varied):
 
 - **(j)** sections 29, 64, 67, 69, 70, 78D, 97, 101, 139B, 140B, 140D(1) and (2), and 180 of the Tax Administration Act 1994.
+
+*Defined in this Act: imputation rules*

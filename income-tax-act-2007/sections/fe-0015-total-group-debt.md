@@ -15,3 +15,5 @@
 ### Section 90A Tax Administration Act 1994
 
 - **(3)** For a determination on whether a financial arrangement provides funds, *see*section 90A of the Tax Administration Act 1994.
+
+*Defined in this Act: amount, deduction, excess debt entity, financial arrangement, natural person, New Zealand*

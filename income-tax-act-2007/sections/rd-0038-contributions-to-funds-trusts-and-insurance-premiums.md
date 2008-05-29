@@ -16,4 +16,4 @@
 
 - **(4)** The value of the benefit that an employer provides in contributing to an insurance fund of a friendly society for an employee is the amount of the contribution made by the employer.
 
-*Defined in this Act: sickness, accident, or death benefit fund*
+*Defined in this Act: amount, contribution, employee, employer, friendly society, sickness, accident, or death benefit fund, specified insurance premium*

@@ -23,3 +23,5 @@
   The Maori authority must provide the declaration before the distribution is made, or by a later date if the Commissioner allows.
   For the purposes of this subsection, the distribution must not be part of an arrangement to obtain a tax advantage.
   This subsection overrides subsection (4).
+
+*Defined in this Act: amount, arrangement, benchmark distribution, Commissioner, Maori authority, Maori authority credit ratio, Maori authority debit, notify, pay, tax advantage, tax year, taxable Maori authority distribution*

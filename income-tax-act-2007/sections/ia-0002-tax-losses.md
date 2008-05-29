@@ -45,3 +45,5 @@
 ### Meaning of tax loss component
 
 - **(7)** For the purposes of this Part, a **tax loss component** means an amount included in a tax loss for a tax year under subsection (3) or (4).
+
+*Defined in this Act: amount, annual gross income, attributed CFC net loss, Australian ICA company, company, corresponding income year, deduction, FIF net loss, imputation credit, income, loss balance, net income, net loss, pay, schedular income, schedular income tax liability, specified activity net loss, supplementary dividend, tax loss, tax loss component, tax year*

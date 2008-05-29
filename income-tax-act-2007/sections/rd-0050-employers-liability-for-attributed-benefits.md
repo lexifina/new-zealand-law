@@ -26,6 +26,8 @@
 
 - **(5)** Instead of calculating FBT under subsections (2) and (4), an employer may choose to pay FBT at the rate of 63.93% on the taxable value of the attributed fringe benefits.
 
+*Defined in this Act: amount, employee, employer, FBT, fringe benefit, pay, tax year*
+
 ## History
 
 - Section RD 50(3)(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

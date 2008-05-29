@@ -11,3 +11,5 @@
 ### Meaning for copyright in sound recording
 
 - **(2)** **Estimated useful life**, for a copyright in a sound recording, means the period from the time at which the copyright might reasonably be expected to be first useful in deriving assessable income until the end of the income year in which it might reasonably be expected that 90% of all the income that will be derived from it has been derived.
+
+*Defined in this Act: assessable income, business, depreciable property, estimated useful life, income year, sound recording*

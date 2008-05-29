@@ -18,4 +18,4 @@
 
   - **(c)** do not override the FDP rules or section 103 of the Tax Administration Act 1994.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, Commissioner, company, consolidated FDP group, FDP account, FDP rules, FDPA company, further FDP, income tax, pay, tax year*

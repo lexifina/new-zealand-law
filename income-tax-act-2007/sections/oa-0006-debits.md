@@ -94,4 +94,4 @@
   - **(b)** described in a row of table O18:
     Maori authority debits.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, ASC debit, BETA company, BETA person, branch equivalent tax debit, CTR debit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account, PCA company, PCA person, policyholder debit*

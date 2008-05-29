@@ -19,3 +19,5 @@
 ### Debit date
 
 - **(4)** The debit date is the day the refund is made.
+
+*Defined in this Act: amount, ICA company, imputation credit, imputation debit, intermediary, pay*

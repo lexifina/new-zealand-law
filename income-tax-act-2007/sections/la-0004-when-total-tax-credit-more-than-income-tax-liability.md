@@ -15,3 +15,5 @@
 ### Remaining tax credits
 
 - **(2)** A person who has satisfied their income tax liability under subsection (1) must deal with their remaining tax credits for the tax year under section LA 5.
+
+*Defined in this Act: imputation credit, income tax liability, non-refundable tax credit, refundable tax credit, supplementary dividend, tax credit, tax year, total tax credit*

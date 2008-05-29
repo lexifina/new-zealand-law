@@ -51,3 +51,5 @@
     - **(ii)** associated at the time with the CFC; and
 
     - **(iii)** not a company in which the CFC holds at the time shares that are excluded from the New Zealand repatriation amount measurement by section CD 49(1).
+
+*Defined in this Act: accounting period, associated person, business, CFC, company, deduction, depreciation loss, New Zealand, New Zealand repatriation amount, New Zealand resident, share, trading stock*

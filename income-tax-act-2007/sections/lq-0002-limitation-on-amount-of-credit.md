@@ -23,3 +23,5 @@
 ### Determining certain amounts
 
 - **(4)** For the purposes of subsection (3)(b), the amount is determined before applying this section.
+
+*Defined in this Act: amount, refundable tax credit, resident in New Zealand, shareholder, tax credit, tax year, terminal tax*

@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the replacement payment is paid.
+
+*Defined in this Act: amount, company, consolidated imputation group, imputation credit, pay, replacement payment, share-lending arrangement*

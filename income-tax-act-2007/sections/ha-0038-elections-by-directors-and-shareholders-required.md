@@ -16,3 +16,5 @@
 
 - **(4)** A person is considered a director of a company under subsection (1) if they hold the office at the time the notice is provided.
   Similarly, a person is considered a shareholder if they have an effective interest in the company at the time the notice is provided.
+
+*Defined in this Act: Commissioner, company, director, effective interest, income year, LAQC, notice, notify, return of income, shareholder*

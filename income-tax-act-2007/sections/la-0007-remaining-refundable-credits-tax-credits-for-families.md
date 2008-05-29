@@ -8,6 +8,8 @@
 
 - **(2)** The Commissioner must treat the person’s tax credit as transferable under Part 10B of the Tax Administration Act 1994 or refundable under sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable.
 
+*Defined in this Act: Commissioner, family scheme income, tax credit, tax year*
+
 ## History
 
 - Section LA 7 heading: substituted, on 1 April 2008, by section 434(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

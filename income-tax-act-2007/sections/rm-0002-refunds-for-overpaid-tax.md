@@ -11,3 +11,5 @@
 ### Refunds arising from mistakes
 
 - **(2)** Section RM 6 overrides subsection (1).
+
+*Defined in this Act: amount of tax, assessment, Commissioner, pay, tax*

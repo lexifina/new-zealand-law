@@ -38,3 +38,5 @@
 
 - **(6)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, capital limitation, deduction, general limitation, general permission, holding company, income year, interest, loan, mining company, mining development expenditure, mining exploration expenditure, net income, prescribed proportion, reinvestment profit, supplement, tax*

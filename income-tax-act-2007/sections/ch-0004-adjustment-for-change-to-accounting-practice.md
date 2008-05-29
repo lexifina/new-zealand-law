@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** An amount quantified and allocated under section EG 2(2)(a) or (3)(a) is income of the person.
+
+*Defined in this Act: amount, income*

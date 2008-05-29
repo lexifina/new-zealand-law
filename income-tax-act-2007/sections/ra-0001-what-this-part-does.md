@@ -29,6 +29,8 @@ The Part provides for—
 
 - **(i)** the use of intermediaries in the tax system, *see*subpart RP.
 
+*Defined in this Act: amount, Commissioner, employer’s superannuation contribution, ESCT, FBT, FDP, fringe benefit tax, Inland Revenue Acts, intermediary, NRWT, pay, PAYE, provisional tax, retirement scheme contribution, RSCT, RWT, tax, terminal tax*
+
 ## History
 
 - Section RA 1(gb): inserted, on 1 April 2008, by section 521(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

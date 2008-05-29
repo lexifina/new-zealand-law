@@ -8,3 +8,5 @@
 
 - **(2)** A person holds or does something as a nominee for another person if the person acts on the other person’s behalf.
   However, a trustee is a nominee only if the trustee is a bare trustee.
+
+*Defined in this Act: trustee*

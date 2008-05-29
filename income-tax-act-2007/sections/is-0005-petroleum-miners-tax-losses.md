@@ -24,3 +24,5 @@
 ### Using tax loss components
 
 - **(4)** A shareholder company may use a tax loss component referred to in section IZ 2(2) (Petroleum mining companies: treatment of payments from shareholders) but only in the way described in section IZ 2(3) to (6).
+
+*Defined in this Act: amount, CFC, deduction, New Zealand, petroleum miner, petroleum permit, relinquishment, removal or restoration operations, tax loss, tax year*

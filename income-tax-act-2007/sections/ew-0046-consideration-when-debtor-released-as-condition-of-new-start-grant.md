@@ -85,3 +85,5 @@
 ### Notice to associated person
 
 - **(5)** The Commissioner must give the associated person notice of a determination under subsection (4)(d).
+
+*Defined in this Act: associated person, business, Commissioner, deduction, diminished value, income, income year, loss balance, notice, pay, qualifying event, tax loss*

@@ -21,3 +21,5 @@
 ### Link with subpart DA
 
 - **(4)** This section overrides the general permission.
+
+*Defined in this Act: amount, deduction, depreciation loss, film, general permission, income, insurer, New Zealand, non-resident*

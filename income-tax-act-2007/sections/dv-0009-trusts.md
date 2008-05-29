@@ -15,3 +15,5 @@
   - **(a)** subsection (1) overrides the general permission:
 
   - **(b)** subsection (2) supplements the general permission; the general limitations still apply.
+
+*Defined in this Act: beneficiary income, deduction, general limitation, general permission, income year, supplement, trustee, trustee income*

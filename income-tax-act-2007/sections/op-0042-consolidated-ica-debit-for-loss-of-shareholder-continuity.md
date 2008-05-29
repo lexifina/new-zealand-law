@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day of loss of shareholder continuity.
+
+*Defined in this Act: amount, consolidated imputation group, imputation credit, imputation credit account, imputation debit, shareholder*

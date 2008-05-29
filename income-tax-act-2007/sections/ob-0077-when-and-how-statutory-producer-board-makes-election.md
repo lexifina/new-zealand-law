@@ -11,3 +11,5 @@
 ### Notice
 
 - **(2)** A producer board must notify the Commissioner of an election referred to in subsection (1) no later than the time allowed for the statutory producer board to file a return of income for the tax year corresponding to the income year in relation to which the distribution is made.
+
+*Defined in this Act: Commissioner, dividend, income year, return of income, statutory producer board, tax year*

@@ -7,3 +7,5 @@
 ### Income: trustee
 
 - **(2)** Income derived by a trustee in the circumstances described in section EW 50 (Income when debt forgiven to trustee) is income of the trustee.
+
+*Defined in this Act: amount, financial arrangement, income, trustee*

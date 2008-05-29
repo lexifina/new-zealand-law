@@ -19,3 +19,5 @@
   - **(a)** the time within which the trustee is required to file a return of the person’s income for the period to the date of the person’s death:
 
   - **(b)** a further time allowed by the Commissioner in a case or class of cases.
+
+*Defined in this Act: accounting year, amount, Commissioner, corresponding income year, deposit, income, notice, person, return of income, trustee*

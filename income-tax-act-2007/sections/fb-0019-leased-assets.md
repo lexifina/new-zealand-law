@@ -27,3 +27,5 @@
   - **(a)** the adjusted tax value of the asset at the start of the year of transfer; or
 
   - **(b)** if the asset was acquired by the transferor or the associated person during the year of transfer, the base value of the asset.
+
+*Defined in this Act: adjusted tax value, amount, associated person, deduction, income, income year, lease, pay, settlement of relationship property, temporary building, transfer amount, year of transfer*

@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the notice is given.
+
+*Defined in this Act: amount, credit transfer notice, FDP credit, FDPA company*

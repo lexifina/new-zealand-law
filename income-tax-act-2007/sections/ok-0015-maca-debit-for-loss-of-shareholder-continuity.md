@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day of loss of shareholder continuity.
+
+*Defined in this Act: amount, company, Maori authority, Maori authority credit, Maori authority credit account, Maori authority debit, shareholder*

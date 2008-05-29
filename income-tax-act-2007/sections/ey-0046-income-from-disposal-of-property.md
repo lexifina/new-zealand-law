@@ -20,3 +20,5 @@
 ### Financial arrangement: before old financial arrangements rules
 
 - **(5)** If the life insurer receives an amount on or after 1 April 1982 as repayment or partial repayment of a financial arrangement to which the old financial arrangements rules would have applied if section EZ 45 (Application of old financial arrangements rules) had not existed, the amount is income of the life insurer.
+
+*Defined in this Act: amount, business, financial arrangement, financial arrangements rules, income, life insurance, life insurer, old financial arrangements rules, pay, property*

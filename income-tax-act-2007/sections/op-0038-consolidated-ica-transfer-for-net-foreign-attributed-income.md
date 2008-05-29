@@ -60,4 +60,4 @@
 
   - **(b)** the day on which the company files the return of income for the tax year corresponding to the income year referred to in subsection (4) for the balance of the transfer.
 
-*Defined in this Act: resident*
+*Defined in this Act: amount, company, CTR account, CTR company, consolidated group, consolidated imputation group, FDP account, FDP credit, foreign attributed income, imputation credit account, imputation debit, income year, provisional tax, resident, return of income, shareholder, tax year*

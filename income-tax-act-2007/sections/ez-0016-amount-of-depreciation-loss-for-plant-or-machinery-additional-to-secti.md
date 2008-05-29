@@ -43,3 +43,5 @@
   - **(a)** for plant or machinery described in subsection (1)(b)(i), 3% of the diminishing value of the plant or machinery in each income year:
 
   - **(b)** for plant or machinery described in subsection (1)(b)(ii), 6% of the diminishing value of the plant or machinery in each income year.
+
+*Defined in this Act: amount, assessable income, business, car, Commissioner, depreciation loss, excluded depreciable property, income year, New Zealand, petroleum, working day*

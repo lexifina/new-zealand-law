@@ -88,3 +88,5 @@
   **interested shareholder** means a person who, at the time the arrangement is entered into, has a voting interest or market value interest in the company, calculated in either case if the person is a company as if the person were not a company, and because of the size of the benefit that the person derives from the arrangement, it is reasonable to conclude that the person is a party to the arrangement
 
   **penalties and interest** means a civil penalty or amount payable under Part 7 of the Tax Administration Act 1994 that is part of the tax obligation.
+
+*Defined in this Act: agent, amount, arrangement, assessment, associated person, Commissioner, company, controlling shareholder, director, income tax, income tax liability, interested shareholder, liquidation, market value, market value interest, New Zealand, notice, notify, penalties and interest, return of income, tax, tax year, time bar, voting interest*

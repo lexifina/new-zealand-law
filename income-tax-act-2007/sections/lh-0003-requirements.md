@@ -46,6 +46,8 @@
 
 - **(5)** In subsections (3) and (4), the performance of research and development activities by a person includes the circumstances where the activities are performed on behalf of the person.
 
+*Defined in this Act: amount, business, capital limitation, corresponding income year, deduction, depreciable property, depreciation loss, exempt income, income year, industry research co-operative, research and development activities, tax year*
+
 ## History
 
 - Section LH 3: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

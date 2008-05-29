@@ -13,4 +13,4 @@
 
 - **(3)** The credit date is the day the further FDP is paid.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: consolidated FDP group, FDP credit, further FDP, pay*

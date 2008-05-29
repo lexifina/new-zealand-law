@@ -12,3 +12,5 @@
 ### Avoidance
 
 - **(3)** Section GB 6 (Arrangements involving qualifying companies) may apply to treat a company as not being a qualifying company.
+
+*Defined in this Act: arrangement, company, LAQC, qualifying company*

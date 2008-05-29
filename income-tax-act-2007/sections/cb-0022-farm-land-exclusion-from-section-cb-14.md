@@ -11,3 +11,5 @@
 ### Purposes of acquisition for purposes of subsection (1)(b)
 
 - **(2)** For the purposes of subsection (1)(b), person B’s purposes in acquiring the land are ascertained from circumstances of the disposal arising after person A acquired the land and other relevant matters, not including the factors described in CB 14(1).
+
+*Defined in this Act: business, dispose, land*

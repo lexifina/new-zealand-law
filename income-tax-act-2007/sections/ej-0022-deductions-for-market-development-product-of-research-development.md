@@ -15,3 +15,5 @@
   - **(a)** after the income year in which the person incurs the expenditure; and
 
   - **(b)** in the way required by section EJ 23.
+
+*Defined in this Act: deduction, development, income year, research*

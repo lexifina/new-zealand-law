@@ -7,3 +7,5 @@
 ### Limitation
 
 - **(2)** The person’s use, under section LA 2 (Satisfaction of income tax liability), of a credit referred to in subsection (1) is limited to the amount that would be their income tax liability for the tax year if their only assessable income were policyholder income in the accounting period in which the amount of tax giving rise to the credit was paid or payable.
+
+*Defined in this Act: accounting period, amount, assessable income, income tax liability, pay, policyholder base income tax liability, policyholder credit account, policyholder income, tax credit, tax year*

@@ -11,3 +11,5 @@
 ### Avoidance arrangements
 
 - **(3)** Section GB 4 (Arrangements for grouping tax losses: companies) may apply to treat a company as not meeting the requirements referred to in subsection (1).
+
+*Defined in this Act: company, consolidated group, group of companies, tax loss*

@@ -27,3 +27,5 @@
   - **(e)** how to determine the amount to be applied to reduce conduit tax relief under sections LQ 1 to LQ 4:
 
   - **(f)** the treatment of any remaining balance of interest expenditure.
+
+*Defined in this Act: amount, company, foreign attributed income, foreign group, interest, New Zealand*

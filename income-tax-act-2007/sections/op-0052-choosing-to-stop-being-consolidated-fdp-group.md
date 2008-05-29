@@ -20,4 +20,4 @@
 
   - **(b)** no group company is an FDPA company in the tax year after the year of election.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: annual FDPA return, company, consolidated FDP group, FDPA company, further FDP, nominated company, pay, tax year*

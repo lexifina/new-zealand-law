@@ -64,6 +64,8 @@
 
 - **(11)** Despite subsections (1) to (9), the cost of the interest is treated as equal to half the market value of the interest on 1 April 2007.
 
+*Defined in this Act: accounting period, amount, attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, financial arrangements rules, income, income year, interest, life insurance, life insurance policy, market value, non-taxable bonus issue, premium, share*
+
 ## History
 
 - Section EX 68(2) heading: substituted, on 1 April 2008, by section 401 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

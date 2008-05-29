@@ -41,6 +41,8 @@
 
   - **(b)** starting to use a method for IFRS under section EW 15B for a financial arrangement for the first time.
 
+*Defined in this Act: Commissioner, fair value method, financial arrangement, financial statements, IFRS, income, income tax liability, income year, sound commercial reason, spreading method*
+
 ## History
 
 - Section EW 26(6) heading: added, on 1 April 2008, by section 377(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

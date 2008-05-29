@@ -44,3 +44,5 @@
 ### Life reinsurer
 
 - **(4)** **Life reinsurer** means a person in the position of person C.
+
+*Defined in this Act: business, full reinsurance, life insurance, life insurance policy, life insurer, life reinsurance, life reinsurance policy, life reinsurer, New Zealand business, offered or was offered or entered into, partial reinsurance, resident in New Zealand*

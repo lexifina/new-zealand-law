@@ -12,4 +12,4 @@
 
 - **(2)** Subsection (1) does not apply if the foreign dividend company is a controlled foreign company (CFC) for the whole of a low tax year, and the low tax year is an accounting year that ends on or after 1 April 1988.
 
-*Defined in this Act: resident*
+*Defined in this Act: accounting year, CFC, company, dividend, foreign dividend company, income tax, international tax rules, pay, resident*

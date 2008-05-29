@@ -16,3 +16,5 @@
 
 - **(3)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: capital limitation, deduction, general limitation, general permission, income year, supplement*

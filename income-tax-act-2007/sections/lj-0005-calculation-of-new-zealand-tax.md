@@ -41,6 +41,8 @@
 
   - **(c)** **tax rate** is the basic rate of income tax set out in schedule 1, part A (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
+*Defined in this Act: amount, deduction, income tax, income tax liability, loss balance, net income, New Zealand tax, segment of foreign-sourced income, tax loss component, tax year*
+
 ## History
 
 - Section LJ 5(6)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

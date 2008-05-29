@@ -59,3 +59,5 @@
     - **(iv)** FDP credits:
 
   - **(c)** **rate** is the rate of tax for companies set out in schedule 1, part A, clause 5 (Basic tax rates: income tax, ESCT, RWT, and attributed fringe benefits).
+
+*Defined in this Act: amount, FDP credit, imputation credit, loss balance, Maori authority credit, net income, portfolio allocation period, portfolio class net income, portfolio entity formation loss, portfolio entity investment, portfolio investment entity, portfolio investor class, portfolio tax rate entity, RWT, tax credit*

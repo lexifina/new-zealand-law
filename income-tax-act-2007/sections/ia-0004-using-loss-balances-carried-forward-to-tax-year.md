@@ -12,3 +12,5 @@
 
 - **(2)** Sections IA 5 to IA 8 override this section.
   Section IP 3 (Continuity breach: tax loss components of companies carried forward) modifies this section for a company’s part-year calculations. sections IZ 4 to IZ 6 (which relate to tax losses for earlier tax years) modify this section for certain tax years.
+
+*Defined in this Act: company, loss balance, net income, tax loss, tax year*

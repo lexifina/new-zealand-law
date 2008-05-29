@@ -17,3 +17,5 @@
     - **(i)** for the purpose of deriving income; or
 
     - **(ii)** for a purpose that constitutes a fringe benefit.
+
+*Defined in this Act: business use, company, fringe benefit, income, income from employment, motor vehicle*

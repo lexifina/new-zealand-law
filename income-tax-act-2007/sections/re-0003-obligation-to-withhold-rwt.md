@@ -13,3 +13,5 @@
 ### Non-cash dividends
 
 - **(2)** For the purposes of subsection (1), if the payment is a non-cash dividend, the person must calculate the amount of tax under section RE 14 and pay the amount to the Commissioner.
+
+*Defined in this Act: amount, amount of tax, Commissioner, non-cash dividend, pay, RWT, RWT proxy*

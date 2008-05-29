@@ -15,3 +15,5 @@
     - **(ii)** if there is no such market value, the last price that the person paid during the income year to acquire equivalent trading stock; and
 
   - **(b)** does not include an amount of input tax for the supply of the replacement trading stock to the person.
+
+*Defined in this Act: closing stock, financial statements, income year, input tax, trading stock*

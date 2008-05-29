@@ -9,3 +9,5 @@
 ### Supplementary dividend holding companies
 
 - **(2)** Some special rules exist for a supplementary dividend holding company that allow a supplementary dividend and a tax credit for a supplementary dividend to pass through a chain of companies.
+
+*Defined in this Act: amount, company, dividend, imputation credit, non-resident, pay, supplementary dividend, supplementary dividend holding company, tax credit*

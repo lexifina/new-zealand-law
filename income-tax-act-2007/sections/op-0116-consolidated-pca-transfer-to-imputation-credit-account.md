@@ -58,3 +58,5 @@
 ### Debit date
 
 - **(8)** The debit date is the day of election.
+
+*Defined in this Act: accounting year, amount, company, consolidated group, consolidated imputation group, imputation credit account, imputation group, nominated company, non-standard accounting year, PCA company, policyholder credit, policyholder credit account, policyholder debit, tax year*

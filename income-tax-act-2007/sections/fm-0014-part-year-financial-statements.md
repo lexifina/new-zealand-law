@@ -22,3 +22,5 @@
 
 - **(3)** The part-year financial statements must determine, as applicable, the annual gross income, annual total deductions, income tax liability, or tax loss of the company in a fair and reasonable way.
   For this purpose the relevant part of the income year is treated as a complete income year.
+
+*Defined in this Act: annual gross income, annual total deduction, company, consolidated group, income tax liability, income year, return of income, tax loss, tax year*

@@ -39,3 +39,5 @@
   - **(a)** is more than minor; and
 
   - **(b)** makes the starting point no longer relevant to the employer’s business.
+
+*Defined in this Act: business, Commissioner, day, employer, income year, motor vehicle, notify, quarter, tax year*

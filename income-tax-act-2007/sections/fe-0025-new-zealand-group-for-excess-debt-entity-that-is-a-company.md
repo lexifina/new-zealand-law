@@ -15,3 +15,5 @@
 ### Entity as company
 
 - **(2)** Sections FE 26 to FE 30 apply only to an excess debt entity that is a company.
+
+*Defined in this Act: company, control, excess debt entity, New Zealand, non-resident*

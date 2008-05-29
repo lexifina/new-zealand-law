@@ -8,3 +8,5 @@
 
 - **(2)** The value of a commercial bill on the day its owner disposes of it is income of the owner.
   This subsection does not apply if the disposal is a transfer under a relationship agreement.
+
+*Defined in this Act: amount, commercial bill, income, relationship agreement*

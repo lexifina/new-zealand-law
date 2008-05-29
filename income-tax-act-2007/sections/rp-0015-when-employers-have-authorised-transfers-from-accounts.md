@@ -5,3 +5,5 @@ If a PAYE intermediary has been given an authorisation by an employer under sect
 - **(a)** the Commissioner; or
 
 - **(b)** the trust account established by the PAYE intermediary and identified in the employer’s notice under section 15J of the Tax Administration Act 1994.
+
+*Defined in this Act: amount, amount of tax, Commissioner, employer, ESCT rules, notice, pay, PAYE intermediary, PAYE rules, salary or wages*

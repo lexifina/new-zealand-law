@@ -19,3 +19,5 @@
   - **(a)** pay FBT at the rate of 49% of the taxable value of the fringe benefits attributed for the tax year, and apply sections RD 50 and RD 51 to the benefits in the next tax year; or
 
   - **(b)** pay FBT at the rate of 63.93% of the taxable value of the fringe benefits attributed for the tax year.
+
+*Defined in this Act: company, employee, employer, FBT, fringe benefit, income, income year, pay, salary or wages, shareholder-employee, tax year*

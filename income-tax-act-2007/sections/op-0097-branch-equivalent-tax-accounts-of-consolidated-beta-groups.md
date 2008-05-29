@@ -15,3 +15,5 @@
   - **(a)** no later than 21 days after the day of election; or
 
   - **(b)** by a later date if the Commissioner allows.
+
+*Defined in this Act: BETA company, branch equivalent tax account, Commissioner, consolidated BETA group, consolidated group, nominated company, notify, tax year*

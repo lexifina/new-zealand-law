@@ -15,3 +15,5 @@
 ### Application of other provisions
 
 - **(4)** Section OC 27(3) applies to the treatment of further FDP under this section.
+
+*Defined in this Act: Commissioner, FDP account, FDP rules, FDPA company, further FDP, pay, resident in New Zealand, tax year*

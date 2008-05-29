@@ -85,3 +85,5 @@
 ### Notice to associated person
 
 - **(5)** The Commissioner must give to the associated person notice of a determination under subsection (4)(d).
+
+*Defined in this Act: business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, new start grant, notice, pay, qualifying event*

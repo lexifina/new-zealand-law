@@ -65,3 +65,5 @@
     - **(ii)** a deduction under section HA 20 (Attribution of tax losses); and
 
   - **(b)** income of a person excludes an amount of income arising under subsection (2).
+
+*Defined in this Act: arrangement, assessable income, associated person, deduction, income year, LAQC, limited-recourse amount, limited-recourse loan, tax loss*

@@ -45,3 +45,5 @@
 ### Exception: 5 years after first return
 
 - **(7)** Subsection (5) does not apply if the person owns the vehicle and a period of 5 years or more since the start of the period of the first return has elapsed.
+
+*Defined in this Act: arrangement, associated person, employee, employer, lease, motor vehicle, private use*

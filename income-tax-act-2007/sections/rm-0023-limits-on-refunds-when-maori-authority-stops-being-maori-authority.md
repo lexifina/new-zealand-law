@@ -7,3 +7,5 @@
 ### Limit on amount of refund
 
 - **(2)** The amount refunded must be no more than the final balance of the Maori authority credit account arising as a debit under section OK 18 (MACA final balance) just before the Maori authority stopped being a Maori authority.
+
+*Defined in this Act: amount, Maori authority, Maori authority credit account, tax year*

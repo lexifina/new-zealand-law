@@ -8,3 +8,5 @@
 ### Payment of outstanding amounts of tax
 
 - **(2)** The person must pay to the Commissioner all amounts of RWT withheld and not paid to the Commissioner by the 20th day of the month following the month in which the certificate expired.
+
+*Defined in this Act: amount, Commissioner, pay, RWT, RWT exemption certificate, taxable activity*

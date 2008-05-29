@@ -12,3 +12,5 @@
 ### Depreciation recovery income
 
 - **(3)** If the item’s adjusted tax value becomes negative in an income year through the application of subsection (2), the negative amount is an amount of depreciation recovery income derived by the person in the income year.
+
+*Defined in this Act: adjusted tax value, amount, depreciation recovery income, income year, property*

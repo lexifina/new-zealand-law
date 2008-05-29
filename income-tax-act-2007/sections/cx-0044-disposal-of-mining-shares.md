@@ -31,3 +31,5 @@
 ### Excluded income
 
 - **(4)** The excess amount is excluded income of the seller to the extent to which it consists of mining shares issued to it in the buyer.
+
+*Defined in this Act: amount, excluded income, income, mining company, mining holding company, mining purposes, mining share, prescribed period*

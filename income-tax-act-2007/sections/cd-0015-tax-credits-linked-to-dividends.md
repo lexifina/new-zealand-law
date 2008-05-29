@@ -27,3 +27,5 @@
 ### Arrangement for dividend from another company
 
 - **(4)** Section GB 37 (Arrangements for payment of dividend by other companies) may apply to treat an imputation credit as not being included in the amount of a dividend.
+
+*Defined in this Act: amount, arrangement, dividend, FDP credit, imputation credit, income, tax*

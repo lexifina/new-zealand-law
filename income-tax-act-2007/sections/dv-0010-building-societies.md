@@ -28,3 +28,5 @@
 
 - **(4)** This section overrides the capital limitation.
   The general permission must still be satisfied and other general limitations still apply.
+
+*Defined in this Act: amount, balloted loan right, building society, capital limitation, deduction, general limitation, general permission, income year, pay, terminating share, withdrawable share*

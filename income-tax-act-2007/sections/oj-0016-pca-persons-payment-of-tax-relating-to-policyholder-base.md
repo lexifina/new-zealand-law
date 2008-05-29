@@ -27,3 +27,5 @@
 ### Debit date
 
 - **(5)** The debit date is the date of the election referred to in subsections (1) to (3).
+
+*Defined in this Act: income tax, income year, pay, PCA person, policyholder base, policyholder base income tax liability, policyholder credit account, policyholder debit, provisional tax, tax year*

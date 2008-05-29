@@ -22,6 +22,8 @@
 
   - **(b)** does not apply to a person who does not meet a requirement of the determination.
 
+*Defined in this Act: amount, business, income year, internal software development, internal software development controller, internal software development group, New Zealand, notice*
+
 ## History
 
 - Section LH 13: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

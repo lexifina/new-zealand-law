@@ -16,11 +16,11 @@
 
 ### When ratio equal to old rate
 
-- **(2)** For a ratio described in subsection (1)(b)(i) or (ii) that is equal to 33/67, then any tax credit that the company has is calculated using the formula in section LP 2(2), treating 7/10 as 67/120.
+- **(2)** For a ratio described in subsection (1)(b)(i) or (ii) that is equal to 33/67, then any tax credit that the company has is calculated using the formula in section LP 2(2), treating 7/17 as 67/187.
 
 ### When ratio less than old rate
 
-- **(3)** For a ratio described in subsection (1)(b)(i) or (ii) that is less than 33/67, then, to the extent to which a part of the amount of the dividend and imputation credit has a ratio of 33/67 through the application of section OZ 8, any tax credit that the company has is calculated using the formula in section LP 2(2), treating 7/10 as 67/120.
+- **(3)** For a ratio described in subsection (1)(b)(i) or (ii) that is less than 33/67, then, to the extent to which a part of the amount of the dividend and imputation credit has a ratio of 33/67 through the application of section OZ 8, any tax credit that the company has is calculated using the formula in section LP 2(2), treating 7/17 as 67/187.
 
 ### Benchmark calculations
 
@@ -30,6 +30,10 @@
 
 - **(5)** If the company derives a dividend to which this section applies, item *tax rate* in the formula in section LP 8(2) (Relationship with exempt income rules) is treated as 33%, to the extent to which a part of the supplementary dividend was calculated as described in subsection (2) or (3).
 
+*Defined in this Act: amount, combined imputation and FDP ratio, company, dividend, imputation credit, imputation ratio, non-resident, pay, supplementary dividend, supplementary dividend holding company, tax credit, transitional period*
+
 ## History
 
 - Section OZ 12: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 12(2): amended (with effect from 1 April 2008), on 29 May 2008, by section 37(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section OZ 12(3): amended (with effect from 1 April 2008), on 29 May 2008, by section 37(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

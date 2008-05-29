@@ -45,3 +45,5 @@
 ### Interest paid under registered securities
 
 - **(6)** For the purposes of the NRWT rules, an amount of interest is paid by an approved issuer under a registered security only if it is treated as paid under section 86I of the Stamp and Cheque Duties Act 1971.
+
+*Defined in this Act: amount, amount of tax, approved issuer, associated person, business, filing taxpayer, fixed establishment, foreign withholding tax, interest, New Zealand, New Zealand resident, non-resident, non-resident passive income, NRWT, NRWT rules, pay, registered security, transitional resident*

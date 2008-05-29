@@ -23,3 +23,5 @@
   - **(a)** no value, if the livestock is donated to the recipient:
 
   - **(b)** the value of the consideration provided by the recipient.
+
+*Defined in this Act: market value, self-assessed adverse event*

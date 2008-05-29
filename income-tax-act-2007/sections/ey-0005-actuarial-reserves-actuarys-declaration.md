@@ -13,3 +13,5 @@
 ### Form
 
 - **(2)** The declaration must be in the form, if any, required by the Commissioner.
+
+*Defined in this Act: actuarial reserves, actuary, Commissioner, discontinuance profit, income year, life insurer, mortality profit, policyholder income, policyholder net loss, premium loading, return of income*

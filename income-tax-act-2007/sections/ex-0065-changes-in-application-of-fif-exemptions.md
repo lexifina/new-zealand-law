@@ -71,3 +71,5 @@
   - **(b)** **days after change** is the number of complete days in the period after the change occurs:
 
   - **(c)** **days in period** is the number of days in the period.
+
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, loss, market value, pay*

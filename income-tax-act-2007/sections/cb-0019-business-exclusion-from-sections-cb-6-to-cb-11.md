@@ -19,3 +19,5 @@
   - **(a)** is reserved, with the premises, for the use of the business; and
 
   - **(b)** is of an area no greater than that required for the reasonable occupation of the premises and the carrying on of the business.
+
+*Defined in this Act: business, dispose, land*

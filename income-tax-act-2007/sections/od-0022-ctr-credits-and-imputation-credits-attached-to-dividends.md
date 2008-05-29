@@ -40,6 +40,8 @@
 
 - **(7)** Section OZ 8 (Attaching imputation credits and FDP credits: maximum permitted ratio) may apply to modify this section.
 
+*Defined in this Act: amount, combined imputation and CTR ratio, company, CTR company, CTR credit, dividend, excess credit amount, imputation credit, maximum permitted ratio, pay*
+
 ## History
 
 - Section OD 22(7) heading: added, on 1 April 2008, by section 506 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

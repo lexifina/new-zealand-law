@@ -41,3 +41,5 @@
 ### Commissioner’s determination
 
 - **(5)** If subsection (4)(a) or (b) applies, the Commissioner determines the amount under subsections (1) to (3) for the purposes of sections GC 7 to GC 11.
+
+*Defined in this Act: amount, Commissioner*

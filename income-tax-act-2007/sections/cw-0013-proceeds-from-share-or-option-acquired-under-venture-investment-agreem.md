@@ -71,3 +71,5 @@
     - **(i)** more than 50% in value of the company’s assets; and
 
     - **(ii)** more than 50% in number of the company’s employees.
+
+*Defined in this Act: employee, income, interest, non-resident, pay, resident in New Zealand, share, venture investment agreement, Venture Investment Fund*

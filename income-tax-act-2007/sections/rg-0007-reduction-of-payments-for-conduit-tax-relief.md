@@ -69,3 +69,5 @@
   - **(a)** treasury stock is disregarded:
 
   - **(b)** the rules for determining residence in sections YD 9 to YD 11 (which relate to CTR companies) apply.
+
+*Defined in this Act: amount, Commissioner, company, CTR company, CTR group member, direct market value circumstance, direct market value interest, direct voting interest, dividend, foreign dividend, FDP, liquidation, listed company, non-resident, pay, quarter, resident in New Zealand, share, shareholder, shares of the same class, tax year, voting interest*

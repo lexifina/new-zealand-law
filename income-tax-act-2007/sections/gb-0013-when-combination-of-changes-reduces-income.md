@@ -29,3 +29,5 @@
 ### Treatment of disposal or total increase
 
 - **(2)** The disposal or total increase is treated as not having occurred, when the interest holder’s control interest or income interest in the foreign company at the end of the quarter is calculated, to the extent to which the total reduction or reacquisition has the effect of reversing the effect of the disposal or total increase on the level of the interest holder’s control interest or income interest.
+
+*Defined in this Act: arrangement, associated person, attributed CFC income, attributed repatriation, CFC, control interest, control interest category, direct control interest, direct income interest, foreign company, income interest, international tax rules, quarter*

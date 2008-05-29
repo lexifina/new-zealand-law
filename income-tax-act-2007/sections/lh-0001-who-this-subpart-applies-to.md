@@ -18,6 +18,8 @@
 
   - **(c)** a person controlled by 1 or more of the entities referred to in paragraph (a) or (b).
 
+*Defined in this Act: associated person, business, control, Crown Research Institute, district health board, fixed establishment, industry research co-operative, New Zealand, research and development activities, tax credit, tertiary institution*
+
 ## History
 
 - Section LH 1: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

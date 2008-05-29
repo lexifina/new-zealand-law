@@ -27,3 +27,5 @@
 ### Relationship with subpart HE
 
 - **(5)** Subpart HE (Mutual associations) does not apply to the business of providing life insurance of the association, body, or trustee.
+
+*Defined in this Act: business, full reinsurance, income year, life insurance, life insurance policy, life insurer, trustee*

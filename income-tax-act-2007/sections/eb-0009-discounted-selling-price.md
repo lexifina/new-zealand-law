@@ -39,6 +39,8 @@
 
   - **(b)** include all costs that sections EB 6 to EB 8 require to be included.
 
+*Defined in this Act: closing stock, cost, financial statements, income year, NZIAS 2, trading stock, turnover*
+
 ## History
 
 - Section EB 9(3)(a): amended, on 1 April 2008, by section 350(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

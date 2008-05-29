@@ -20,3 +20,5 @@
 
 - **(3)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, assessable income, capital limitation, Commissioner, deduction, depreciation loss, general limitation, general permission, supplement*

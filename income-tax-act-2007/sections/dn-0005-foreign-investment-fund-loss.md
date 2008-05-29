@@ -12,3 +12,5 @@
 
 - **(3)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: branch equivalent method, calculation method, capital limitation, deduction, FIF loss, general limitation, general permission, supplement*

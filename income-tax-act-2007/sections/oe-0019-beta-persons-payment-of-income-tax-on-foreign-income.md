@@ -28,4 +28,4 @@
 
 - **(4)** The credit date is the day the person files the return of income for the tax year corresponding to the income year.
 
-*Defined in this Act: income tax liability income year*
+*Defined in this Act: amount, attributed CFC income, BETA person, branch equivalent tax account, branch equivalent tax credit, foreign tax, income tax, income tax liability income year, return of income, tax year, taxable income*

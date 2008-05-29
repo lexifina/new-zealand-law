@@ -15,3 +15,5 @@
 ### Timing of deduction
 
 - **(3)** The person is allowed the deduction and it is allocated to the corresponding income year.
+
+*Defined in this Act: accounting year, adverse event maximum deposit, amount, corresponding income year, deduction, deposit, person*

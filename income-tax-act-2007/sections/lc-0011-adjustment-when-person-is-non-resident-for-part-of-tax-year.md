@@ -4,7 +4,7 @@
 
 - **(1)** This section applies—
 
-  - **(a)** for the purposes of sections LC 1, LC 2, and LC 4; and
+  - **(a)** for the purposes of section LC 4; and
 
   - **(b)** when a person is a non-resident for part of a tax year.
 
@@ -39,3 +39,9 @@
 ### Relationship with section LC 12
 
 - **(6)** This section is overridden by section LC 12.
+
+*Defined in this Act: amount, net income, New Zealand resident, non-resident, tax credit, tax year*
+
+## History
+
+- Section LC 11(1)(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 29(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

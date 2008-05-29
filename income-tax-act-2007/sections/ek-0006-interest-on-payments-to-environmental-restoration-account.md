@@ -23,3 +23,5 @@
 ### Rate
 
 - **(4)** The interest rate is 3% per year.
+
+*Defined in this Act: Commissioner, environmental restoration account, interest, pay, year*

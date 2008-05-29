@@ -27,3 +27,5 @@
 ### Rate
 
 - **(6)** The interest rate is 3% a year.
+
+*Defined in this Act: deposit, interest, main income equalisation account, pay, year*

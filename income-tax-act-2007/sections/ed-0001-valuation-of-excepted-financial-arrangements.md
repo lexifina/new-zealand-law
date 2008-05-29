@@ -54,6 +54,8 @@
 
   - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
+*Defined in this Act: excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
+
 ## History
 
 - Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

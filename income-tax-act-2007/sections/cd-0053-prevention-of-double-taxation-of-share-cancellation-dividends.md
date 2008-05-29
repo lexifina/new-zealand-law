@@ -50,6 +50,8 @@
 
 - **(7)** This section is overridden by section FA 3 (Recharacterisation of certain dividends: recovery of cost of shares held on revenue account).
 
+*Defined in this Act: amount, cancellation, company, dividend, exempt income, FDP, FDP credit, imputation credit, income, income tax, share, tax year*
+
 ## History
 
 - Section CD 53(5)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

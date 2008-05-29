@@ -7,3 +7,5 @@
 ### Amount taken into account
 
 - **(2)** The expenditure or loss is taken into account in determining the cost of property of companies in the consolidated group.
+
+*Defined in this Act: company, consolidated group, loss*

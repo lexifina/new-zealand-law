@@ -55,3 +55,5 @@
   - **(a)** an accident, whether fatal or not, to the employee, their spouse, civil union partner or de facto partner, or their child; or
 
   - **(b)** disease or sickness of the employee, their spouse, civil union partner or de facto partner, or their child.
+
+*Defined in this Act: contribution, employee, employer, friendly society, fringe benefit, life insurance, pay, specified insurance premium, year*

@@ -7,3 +7,5 @@
 ### Exempt income of beneficiary
 
 - **(2)** If a dividend paid by a qualifying company to a trustee shareholder is, or becomes, beneficiary income of a beneficiary resident in New Zealand, the dividend is exempt income of the beneficiary.
+
+*Defined in this Act: beneficiary income, bonus issue, dividend, exempt income, pay, qualifying company, resident in New Zealand, shareholder, trustee*

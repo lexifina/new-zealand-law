@@ -17,3 +17,5 @@
     - **(iii)** section GA 1(4) (Commissioner’s power to adjust); and
 
   - **(b)** gives rise to an imputation credit account debit under section OB 42 (ICA on-market cancellation).
+
+*Defined in this Act: amount, available subscribed capital, company, dividend, imputation credit account, on-market cancellation, ordering rule, pay, share*

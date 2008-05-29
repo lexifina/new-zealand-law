@@ -143,3 +143,5 @@
   **specified activity net income** means, for a specified activity conducted by a person in a tax year, the result of subtracting from the sum of the income of the person allocated to that activity and the tax year the sum of the deductions of the person allocated to that activity and the tax year, if that result is a positive amount
 
   **specified activity net loss** means, for a specified activity conducted by a person in a tax year preceding the 1986–87 tax year in the case of an activity referred to in paragraphs (a) to (i) of the definition of *specified activity* in section YA 1, and the 1990–91 tax year in the case of an activity referred to in paragraph (j) of that definition, a loss from that specified activity referred to in section 188A of the Income Tax Act 1976.
+
+*Defined in this Act: amount, business, Commissioner, conduct, deduction, established activity, existing farmer, income, income from personal exertion, land, net income, notice, related activity, return of income, settlement of relationship property, specified activity, specified activity net income, specified activity net loss, tax year*

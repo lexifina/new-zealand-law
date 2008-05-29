@@ -17,3 +17,5 @@ An amount that a person derives from disposing of land is income of the person i
 - **(e)** the person makes an election under paragraph (d) for all land that the person acquires and uses as a landfill; and
 
 - **(f)** any person associated with the person makes an election under paragraph (d) for all land that the associated person acquires and uses as a landfill.
+
+*Defined in this Act: associated person, Commissioner, dispose*

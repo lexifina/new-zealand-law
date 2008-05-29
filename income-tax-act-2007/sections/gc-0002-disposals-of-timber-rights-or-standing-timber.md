@@ -15,3 +15,5 @@
 ### Limitation
 
 - **(3)** Section GC 1(3) does not apply if the disposal is of land with standing timber subject to a right to take timber.
+
+*Defined in this Act: timber, trading stock*

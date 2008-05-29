@@ -50,6 +50,8 @@
 
 - **(5)** The exemption in subsection (1) does not apply for a person, for an income year (the **initial year**) and for later income years, if the person completes a return of income for the initial year on the basis that the exemption does not apply for the person and the initial income year.
 
+*Defined in this Act: attributing interest, company, direct income interest, FIF, grey list company, income year, recognised exchange, New Zealand, shareholder*
+
 ## History
 
 - Section EZ 32(1): substituted, on 1 April 2008, by section 404(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

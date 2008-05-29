@@ -4,7 +4,7 @@
 
 - **(1)** This section applies—
 
-  - **(a)** for the purposes of sections LC 1, LC 2, and LC 4; and
+  - **(a)** for the purposes of section LC 4; and
 
   - **(b)** when a person derives for a tax year assessable income from New Zealand during the part of the tax year when the person is a non-resident.
 
@@ -20,4 +20,11 @@
 
   - **(b)** the circumstances in which the assessable income is derived; and
 
-  - **(c)** any other matters the Commissioner considers relevant to the intended meaning of section LC 1, LC 2, or LC 4, as applicable.
+  - **(c)** any other matters the Commissioner considers relevant to the intended meaning of section LC 4, as applicable.
+
+*Defined in this Act: amount, assessable income, assessment, Commissioner, derived from New Zealand, net income, non-resident, tax year*
+
+## History
+
+- Section LC 12(1)(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 30(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LC 12(3)(c): amended (with effect from 1 April 2008), on 29 May 2008, by section 30(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

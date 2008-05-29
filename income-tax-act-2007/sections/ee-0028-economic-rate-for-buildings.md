@@ -37,3 +37,5 @@
 ### Contracts existing at 19 May 2005
 
 - **(6)** Despite subsection (1), a person who before 19 May 2005 enters into a binding contract for the purchase or construction of a building must apply to the building the economic rate for the kind of the building determined under EZ 23.
+
+*Defined in this Act: Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property*

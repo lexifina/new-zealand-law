@@ -64,6 +64,8 @@
 
 - **(8)** The credit date is the day of election.
 
+*Defined in this Act: amount, attributed CFC income, branch equivalent tax account, branch equivalent tax credit, company, consolidated BETA group, dividend, FDP, group of companies, income, income tax, income tax liability, income year, Maori authority, nominated company, pay, tax loss, tax year*
+
 ## History
 
 - Section OP 101(2B) heading: inserted, on 1 April 2008, by section 519(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

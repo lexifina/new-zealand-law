@@ -22,3 +22,5 @@
 
 - **(2)** Despite subsection (1)(c), if person A and their spouse, civil union partner, or de facto partner have a credit under section LC 6, the Commissioner may apportion the amount of the credit as is fair and equitable.
   The maximum amount that may be apportioned in this way is $310.
+
+*Defined in this Act: amount, business, Commissioner, employment, home, household member, institution, separated person, tax year*

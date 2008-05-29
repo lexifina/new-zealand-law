@@ -19,3 +19,5 @@
   - **(a)** the income is derived by a person who is the owner of land in New Zealand on which timber is grown, not including a person whose interest in the land is that of a licensee; and
 
   - **(b)** the timber the subject of the sale is standing or cut or fallen timber in its natural state grown on the land.
+
+*Defined in this Act: income, income from forestry, New Zealand, own, person, timber*

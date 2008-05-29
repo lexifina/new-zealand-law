@@ -19,3 +19,5 @@
 ### Cook Islands National Superannuation Fund trustee
 
 - **(3)** Despite subsection (1), the trustee of the Cook Islands National Superannuation Fund, established by the Cook Islands National Superannuation Fund Deed under the Cook Islands National Superannuation Scheme Act 2000 (Cook Islands), is not a New Zealand resident.
+
+*Defined in this Act: company, director, foreign company, New Zealand resident*

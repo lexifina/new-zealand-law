@@ -22,7 +22,7 @@
 
 - **(2)** An Order in Council under subsection (1)(a),—
 
-  - **(a)** in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index measured from that applying on 1 April 2007 is 5% or more:
+  - **(a)** in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
 
   - **(b)** in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movements in the quarterly all groups index number of the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
@@ -42,11 +42,14 @@
 
   - **(b)** in the case of subsequent reviews, not later than 30 June in the third year after each preceding review.
 
+*Defined in this Act: amount, family tax credit, in-work tax credit, minimum family tax credit, parental tax credit*
+
 ## History
 
 - Section MF 7(1)(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(d): amended, on 1 April 2008, by section 489(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(2)(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 35 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MF 7(4) heading: amended, on 1 April 2008, by section 489(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 1 April 2008, by section 489(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *family support*: repealed, on 1 April 2008, by section 489(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

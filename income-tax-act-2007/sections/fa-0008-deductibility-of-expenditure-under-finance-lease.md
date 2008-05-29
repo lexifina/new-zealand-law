@@ -7,3 +7,5 @@
 ### Lessor not treated as owner
 
 - **(2)** The lessor under a finance lease is not treated as the owner of the personal property lease asset for the purposes of subpart EE.
+
+*Defined in this Act: finance lease, lessee, lessor, personal property lease asset*

@@ -49,3 +49,5 @@
 ### Relationship with sections CV 17 and YD 7
 
 - **(4)** This section is overridden by sections CV 17 and YD 7 (which relate to film rental income).
+
+*Defined in this Act: amount, film, income*

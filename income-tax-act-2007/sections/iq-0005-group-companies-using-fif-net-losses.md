@@ -19,3 +19,5 @@
   - **(a)** if the FIF net loss is calculated under the branch equivalent method, the maximum amount that may be made available in the tax year must be no more than the total FIF income that another group company derived in the tax year from a FIF resident in the country in which the loss arose:
 
   - **(b)** if company A cannot use some of the amount referred to in paragraph (a) in the tax year because company B’s net income is insufficient, the surplus is no longer available to company A as a FIF net loss, but becomes, for company B, a tax loss component under section IA 2(4) (Tax losses).
+
+*Defined in this Act: amount, branch equivalent method, company, deduction, FIF, FIF income, FIF net loss, group of companies, net income, tax loss, tax loss component, tax year, wholly-owned group of companies*

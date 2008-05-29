@@ -26,6 +26,8 @@
 
     - **(iii)** by a person to an employee who has been paid a redundancy payment by a person associated with the person under the 1988 version provisions.
 
+*Defined in this Act: 1988 version provisions, associated person, company, director, employee, employment, pay, tax credit*
+
 ## History
 
 - Section ML 1: inserted, on 1 April 2008, by section 490 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).

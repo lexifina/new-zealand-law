@@ -27,3 +27,5 @@
 ### Rate
 
 - **(6)** The interest rate is 3% a year.
+
+*Defined in this Act: deposit, interest, pay, thinning operations income equalisation account, year*

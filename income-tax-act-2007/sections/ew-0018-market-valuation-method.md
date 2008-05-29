@@ -30,6 +30,8 @@
 
 - **(2)** Section 22A(1) of the Tax Administration Act 1994 applies to a person to whom subsection (1)(c)(ii) applies.
 
+*Defined in this Act: associated person, business, Commissioner, financial arrangement, forward contract, futures contract, IFRS*
+
 ## History
 
 - Section EW 18(1)(f): amended, on 1 April 2008, by section 369(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

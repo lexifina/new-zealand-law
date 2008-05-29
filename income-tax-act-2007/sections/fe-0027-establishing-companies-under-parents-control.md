@@ -41,3 +41,5 @@
 ### Application to other companies of New Zealand parent
 
 - **(6)** The control threshold applying for an income year in relation to the entity and its New Zealand parent applies to any company of the New Zealand parent.
+
+*Defined in this Act: company, control, excess debt entity, income year, New Zealand, non-resident*

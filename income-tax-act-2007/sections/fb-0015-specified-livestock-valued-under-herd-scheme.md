@@ -20,3 +20,5 @@
 
 - **(2)** The transfer is treated as a disposal and acquisition for an amount equal to the national average market value of the livestock for the year of transfer.
   If the transferor adopted a herd value ratio, the amount is equal to the national average market value of the livestock for the year of transfer multiplied by the herd value ratio applying in the income year before the year of transfer.
+
+*Defined in this Act: amount, business, herd scheme, herd value ratio, income year, market value, national average market value, settlement of relationship property, specified livestock, year of transfer*

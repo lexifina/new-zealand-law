@@ -28,6 +28,8 @@
 
 - **(4)** In the determination of the value of the supply of the asset under subsection (1)(b)(i), the amount must be rounded to a whole percentage number.
 
+*Defined in this Act: amount, base amount, business, Commissioner, GST, GST ratio, income year, pay, provisional tax, revenue account property, taxable activity, taxable period, taxable supply, total taxable supplies*
+
 ## History
 
 - Section RC 19(2): substituted, on 1 April 2008, by section 534 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

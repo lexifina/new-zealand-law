@@ -19,3 +19,5 @@
 ### Timing of deduction
 
 - **(3)** The deduction is allocated to the income year in which the miner relinquishes the permit.
+
+*Defined in this Act: amount, deduction, income year, petroleum miner, petroleum permit*

@@ -31,3 +31,5 @@
   - **(a)** **refunds** is the total amount of all refunds of income tax paid to the company before the debit balance creating the liability for further income tax referred to in subsection (3) arises:
 
   - **(b)** **credits** is the total amount of all credits to the company’s imputation credit account for the period that runs from the tax year in which the first refund was received to the time the calculation is made.
+
+*Defined in this Act: amount, Commissioner, further income tax, ICA company, imputation credit account, imputation debit, imputation rules, income tax, notify, pay, qualifying company, tax year*

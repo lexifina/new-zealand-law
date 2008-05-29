@@ -33,3 +33,5 @@
 ### Debit date
 
 - **(7)** The debit date is the day of election.
+
+*Defined in this Act: amount, BETA person, branch equivalent tax account, branch equivalent tax debit, CFC, dividend, income interest, income tax, income tax liability, income year, pay*

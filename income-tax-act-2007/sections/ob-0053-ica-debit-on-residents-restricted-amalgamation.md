@@ -25,3 +25,5 @@
   - **(f)** section OA 16 (When FDP account ends on resident’s restricted amalgamation) for FDP debits in the FDP account of a consolidated group because the amalgamated company does not maintain an FDP account:
 
   - **(g)** section OA 17 (When policyholder credit account ends on resident’s restricted amalgamation) for the policyholder debits on the policyholder credit account of a consolidated group because the amalgamated company does not maintain a policyholder credit account.
+
+*Defined in this Act: amalgamated company, amalgamating company, amount, consolidated group, consolidated imputation group, CTR account, CTR debit, FDP account, FDP debit, ICA company, imputation credit account, imputation debit, policyholder credit account, policyholder debit, resident’s restricted amalgamation*

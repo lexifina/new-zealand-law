@@ -32,3 +32,5 @@
 ### Residence
 
 - **(6)** Residence for the purposes of this section is ascertained under sections YD 9 to YD 11 (which relate to the residence of CTR companies).
+
+*Defined in this Act: amount, CTR company, CTR credit, CTR ratio, co-operative company, dividend, imputation credit, maximum permitted ratio, non-resident, pay, shareholder, statutory producer board*

@@ -5,3 +5,5 @@ For an excess debt entity that is a company, the debt percentage of a worldwide 
 - **(a)** a financial standard used in the country in which the entity’s ultimate non-resident parent company resides, as described in section FE 18(1)(a), if applicable; or
 
 - **(b)** generally accepted accounting practice.
+
+*Defined in this Act: company, excess debt entity, generally accepted accounting practice, non-resident company, ultimate parent*

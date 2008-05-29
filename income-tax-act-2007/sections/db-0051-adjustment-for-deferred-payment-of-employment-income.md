@@ -12,3 +12,5 @@
 
 - **(3)** This section supplements the general permission.
   The general limitations still apply, but not to the extent to which any relevant general limitation was overridden by a provision that initially allowed a deduction for the expenditure, whether in this Act or an earlier Act.
+
+*Defined in this Act: amount, deduction, employment income, general limitation, general permission, income year, pay, supplement*

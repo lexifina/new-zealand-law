@@ -12,6 +12,8 @@
 
 - **(2)** Section FA 11B(6) (Adjustments for certain operating leases) overrides this section.
 
+*Defined in this Act: adjusted tax value, amount, depreciable property, pool*
+
 ## History
 
 - Section EE 55(2) heading: inserted, on 1 April 2008, by section 357 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

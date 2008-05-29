@@ -11,3 +11,5 @@
 ### Timing of income
 
 - **(3)** The amount is allocated to the income year in which it is attributed.
+
+*Defined in this Act: amount, income, income year*

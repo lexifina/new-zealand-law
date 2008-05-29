@@ -68,3 +68,5 @@
 ### Meaning of non-discretionary trust
 
 - **(8)** In this section, a **non-discretionary trust** is a trust in relation to which the trustee has no discretion as to the source, nature, and amount of distributions to beneficiaries, including but not limited to the classification of trust property as capital or income.
+
+*Defined in this Act: amount, beneficiary income, complying trust, corpus, deduction, distribution, exempt income, foreign trust, income, income tax, income year, net income, New Zealand resident, non-complying trust, non-discretionary trust, settlement, tax year, taxable distribution, taxable income, trust rules, trustee, trustee income*

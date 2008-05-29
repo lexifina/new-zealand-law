@@ -33,3 +33,5 @@
   - **(a)** generally accepted accounting practice for consolidation of a group of companies for the elimination of intra-group balances; and
 
   - **(b)** the values shown in the financial accounts for the accounting period calculated according to a financial reporting standard that is equivalent to generally accepted accounting practice.
+
+*Defined in this Act: accounting period, accounting profits method, branch equivalent method, CFC, company, conduit company, FIF, foreign group, generally accepted accounting practice, grey list, group of companies, income interest, income year, interest, New Zealand*

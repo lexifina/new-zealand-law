@@ -24,6 +24,8 @@
 
   - **(b)** a local authority from a council-controlled organisation, other than from a council-controlled organisation operating a hospital as a charitable activity on behalf of the local authority.
 
+*Defined in this Act: amount, business, charitable purpose, council-controlled organisation, exempt income, income, local authority, registered as a charitable entity, trustee*
+
 ## History
 
 - Section CW 41(4): substituted, on 1 April 2008, by section 331 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

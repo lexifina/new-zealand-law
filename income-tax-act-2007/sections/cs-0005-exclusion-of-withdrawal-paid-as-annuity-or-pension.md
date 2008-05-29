@@ -7,3 +7,5 @@ Section CS 1 does not apply to a withdrawal if the amount withdrawn is—
 - **(b)** payable as an annuity for life or over 10 or more years; or
 
 - **(c)** payable as a pension for life or over 10 or more years.
+
+*Defined in this Act: amount, withdrawal, year*

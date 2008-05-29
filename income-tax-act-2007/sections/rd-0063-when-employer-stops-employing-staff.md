@@ -16,3 +16,5 @@
   - **(a)** making the calculation in relation to the period from the start of the tax year to the date on which the employer stops employing staff; and
 
   - **(b)** taking into account any earlier payments of FBT made in relation to an employee.
+
+*Defined in this Act: employee, employer, FBT, fringe benefit, pay, quarter, tax year*

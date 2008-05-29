@@ -25,3 +25,5 @@
 ### Debit date
 
 - **(5)** The debit date is the day the election is made.
+
+*Defined in this Act: company, consolidated imputation group, imputation credit account, imputation debit, nominated company, policyholder credit account, resident imputation subgroup*

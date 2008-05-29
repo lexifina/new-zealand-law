@@ -9,3 +9,5 @@
 
 - **(2)** The revocation of an election takes effect at the start of the income year that the board nominates in the notice of revocation.
   If the board has not nominated an income year, the revocation takes effect at the start of the income year in which the notice of revocation is provided.
+
+*Defined in this Act: Commissioner, director, income year, notice*

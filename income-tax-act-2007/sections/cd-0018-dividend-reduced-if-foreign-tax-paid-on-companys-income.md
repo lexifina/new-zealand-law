@@ -25,3 +25,5 @@
   - **(a)** **total tax paid** is the total amount of income tax on income of the company that the person has paid in the country by the time that the person derives the dividend:
 
   - **(b)** **earlier reductions** is the total amount of reductions under this section that, by the time that the person derives the dividend, have affected other dividends derived by the person from the company.
+
+*Defined in this Act: Commissioner, company, dividend, foreign company, income, income tax, New Zealand, pay*

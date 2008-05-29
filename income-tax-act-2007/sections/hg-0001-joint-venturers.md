@@ -12,6 +12,8 @@
 
 - **(3)** This section does not apply to the income derived by and the deductions of an airport operator from activities that are activities undertaken as an airport operator.
 
+*Defined in this Act: airport operator, deduction, income, net income, partner, partnership, tax year*
+
 ## History
 
 - Section HG 1: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

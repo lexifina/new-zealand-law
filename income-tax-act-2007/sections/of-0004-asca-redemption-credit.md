@@ -26,3 +26,5 @@
 ### Credit date
 
 - **(5)** The credit date is the day the company redeems the share.
+
+*Defined in this Act: amount, ASC account, ASC account company, ASC credit, available subscribed capital, share*

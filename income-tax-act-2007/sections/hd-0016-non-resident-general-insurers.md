@@ -35,3 +35,5 @@
   - **(a)** the bank or building society is not an agent of the insurer; and
 
   - **(b)** the person who provides the bank or building society with the funds from which the premium is paid is an agent of the insurer.
+
+*Defined in this Act: agent, building society, business, fixed establishment, income, income tax, insured person, insurer, New Zealand, pay, premium, registered bank, return of income*

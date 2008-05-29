@@ -27,3 +27,5 @@
 ### Change in identity of reporting bank
 
 - **(4)** If the identity of the reporting bank changes, the first measurement date for the new reporting bank is the day after the last measurement date of the former reporting bank.
+
+*Defined in this Act: amount, excess debt entity, income year, New Zealand, New Zealand banking group, quarter, reporting bank, total group assets, total group debt*

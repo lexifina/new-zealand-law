@@ -15,3 +15,5 @@
 ### When subsection (1) does not apply
 
 - **(2)** Subsection (1) does not apply in relation to an income year if, at the end of the income year, the total dividends to the extent fully credited and previously derived by the CTR holding company are no more than the total dividends to the extent fully credited and previously paid by the CTR holding company.
+
+*Defined in this Act: company, CTR company, CTR holding company, dividend, excess debt entity, income year, New Zealand*

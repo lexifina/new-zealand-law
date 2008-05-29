@@ -19,3 +19,5 @@
   - **(a)** subsection (1) supplements the general permission and overrides the capital limitation; the other general limitations still apply:
 
   - **(b)** subsection (3) overrides the general permission.
+
+*Defined in this Act: business, capital limitation, deduction, general permission, general limitation, income year, pay, supplement*

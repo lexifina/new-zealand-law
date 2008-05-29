@@ -16,6 +16,8 @@
 
 - **(3)** Section LB 6 (Tax credits for RSCT) applies to any balance of RSCT paid.
 
+*Defined in this Act: non-resident, NRWT, pay, retirement scheme contribution, retirement scheme contributor, RSCT*
+
 ## History
 
 - Section RF 16: added, on 1 April 2008, by section 544 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -20,3 +20,5 @@
   - **(a)** an employment-related loan:
 
   - **(b)** a payment to acquire or improve an asset if receiving or using the asset does not constitute a fringe benefit.
+
+*Defined in this Act: amount, associated person, employee, employment-related loan, fringe benefit, pay*

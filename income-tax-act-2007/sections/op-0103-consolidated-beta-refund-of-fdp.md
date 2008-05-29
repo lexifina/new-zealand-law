@@ -30,3 +30,5 @@
 ### Credit date
 
 - **(5)** The credit date is the day the refund is made.
+
+*Defined in this Act: amount, branch equivalent tax account, branch equivalent tax credit, consolidated BETA group, consolidated group, FDP, pay, shareholder, tax year*

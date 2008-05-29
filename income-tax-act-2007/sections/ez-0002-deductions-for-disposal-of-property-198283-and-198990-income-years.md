@@ -15,3 +15,5 @@
   - **(a)** the property was acquired on or before the last day of the 1982–83 income year; and
 
   - **(b)** subsection (1) does not apply to the property.
+
+*Defined in this Act: amount, deduction, income year, property, specified base cost for 1983 income year property*

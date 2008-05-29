@@ -46,6 +46,8 @@
 
 - **(7)** For a registered person, if a change in balance date means that their taxable period is not aligned with the balance date, an adjustment must be made to their taxable period under section 15B(3) or 15C of the Goods and Services Tax Act 1985.
 
+*Defined in this Act: amount, balance date, Commissioner, GST ratio, income year, instalment date, notify, pay, provisional tax, registered person, residual income tax, tax year, taxable period, transitional year*
+
 ## History
 
 - Section RC 25(6): substituted, on 1 April 2008, by section 536 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

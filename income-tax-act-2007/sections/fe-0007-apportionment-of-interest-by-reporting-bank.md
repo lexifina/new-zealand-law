@@ -33,3 +33,5 @@
 ### Apportionment of income to part-years
 
 - **(4)** If an amount of income described in subsection (2) must be apportioned under this Act to a part of an income year, the amount of income for a measurement period is attributed to the part of the income year in which the measurement period falls.
+
+*Defined in this Act: amount, deduction, financial value, generally accepted accounting practice, group funding debt, income, income year, interest, measurement period, New Zealand, New Zealand banking group, New Zealand net equity, reporting bank, share, tax year*

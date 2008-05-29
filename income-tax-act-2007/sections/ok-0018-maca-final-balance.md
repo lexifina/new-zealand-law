@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is day the Maori authority stops being a Maori authority.
+
+*Defined in this Act: Maori authority, Maori authority credit account, Maori authority debit*

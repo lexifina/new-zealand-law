@@ -12,4 +12,4 @@ A person must pay the following types of income or ancillary tax under the relev
 
 - **(e)** withdrawal tax under Part R (General collection rules).
 
-*Defined in this Act: ancillary tax*
+*Defined in this Act: ancillary tax, further FDP, further income tax, income tax, non-complying trust, pay, qualifying company election tax, taxable distribution, withdrawal tax*

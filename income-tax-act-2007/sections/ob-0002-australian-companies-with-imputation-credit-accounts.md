@@ -68,6 +68,8 @@
 
 - **(9)** A company that stops being an Australian ICA company for a tax year must nevertheless satisfy all obligations that the company had as an Australian ICA company.
 
+*Defined in this Act: Australian ICA company, Commissioner, company, dividend, double tax agreement, imputation credit account, imputation rules, income, New Zealand, notice, notify, pay, resident in Australia, resident in New Zealand, tax year, wholly-owned group of companies*
+
 ## History
 
 - Section OB 2(2)(a)(i): amended, on 1 April 2008, by section 493(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

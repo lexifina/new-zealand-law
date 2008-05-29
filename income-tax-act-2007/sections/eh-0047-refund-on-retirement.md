@@ -13,3 +13,5 @@
 ### Refund
 
 - **(2)** The Commissioner must refund to the person the amount that, on the date the deposit ends, is in their adverse event income equalisation account.
+
+*Defined in this Act: adverse event income equalisation account, amount, business, Commissioner, company, date the deposit ends, person, trustee*

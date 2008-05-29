@@ -45,6 +45,8 @@
 - **(5)** Despite subsection (1), a person also meets the fifth requirement if they are normally a full-time earner as described in subsection (1)(a) but, in a 1-week period, they do not work, or work less than, the number of hours required to be a full-time earner because of the birth of a child.
   However, this subsection applies only if the person is entitled to receive the parental tax credit for the child.
 
+*Defined in this Act: amount, business, child, child tax credit, civil union partner, contract activity or service, contract payment, de facto partner, entitlement period, full-time earner, income, income from employment, in-work tax credit, non-resident contractor, parental tax credit, pay, PAYE income payment, schedular payment, spouse, tax credit*
+
 ## History
 
 - Section MD 9(1): amended, on 1 April 2008, by section 474(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

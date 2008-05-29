@@ -37,3 +37,5 @@
   - **(a)** subsection (2)(a) supplements the general permission; the general limitations still apply:
 
   - **(b)** subsections (3)(a) and (4) override the capital limitation; the general permission must still be satisfied and the other general limitations still apply.
+
+*Defined in this Act: amount, arrangement, associated person, business, capital limitation, deduction, employee, employment income, general limitation, general permission, income year, pay, supplement, time of the sale*

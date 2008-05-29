@@ -7,3 +7,5 @@
 ### Limit on amount of refund or transfer
 
 - **(2)** The total amount refunded or transferred must be no more than the final balance of the imputation credit account arising as a debit under section OB 56 (ICA final balance) just before the company stopped being an ICA company.
+
+*Defined in this Act: amount, company, ICA company, imputation credit account, tax year*

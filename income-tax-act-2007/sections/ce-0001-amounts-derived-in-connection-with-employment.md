@@ -15,3 +15,5 @@ The following amounts derived by a person in connection with their employment or
 - **(f)** compensation for loss of employment or service:
 
 - **(g)** any other benefit in money.
+
+*Defined in this Act: amount, expenditure on account of an employee, extra pay, income, salary or wages, share purchase agreement*

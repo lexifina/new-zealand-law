@@ -25,3 +25,5 @@
 ### Periods of grace and Commissioner’s power to defer
 
 - **(3)** Sections HA 11(6) and HA 34 to HA 37 override this section.
+
+*Defined in this Act: Commissioner, company, effective interest, income year, share, shareholder*

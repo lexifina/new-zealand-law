@@ -37,3 +37,5 @@
 ### Debit date
 
 - **(6)** The debit date is the day the refund is made.
+
+*Defined in this Act: amount, income tax, Maori authority, Maori authority credit account, Maori authority debit, pay, tax year*

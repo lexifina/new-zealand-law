@@ -45,4 +45,4 @@
 
   - **(c)** do not override the FDP rules or section 103A of the Tax Administration Act 1994.
 
-*Defined in this Act: resident*
+*Defined in this Act: amount, arrangement, Commissioner, company, CTR account, CTR company, CTR debit, CTR ratio, FDP, FDP account, FDP credit, FDP rules, further FDP, income tax, pay, quarter, resident, tax year*

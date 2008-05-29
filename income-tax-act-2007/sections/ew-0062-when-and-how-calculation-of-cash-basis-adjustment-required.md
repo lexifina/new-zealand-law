@@ -51,3 +51,5 @@
   - **(a)** if positive, income, under section CC 3(1) (Financial arrangements), derived by the person in the income year for which the calculation is made:
 
   - **(b)** if negative, expenditure incurred by the person in the income year for which the calculation is made.
+
+*Defined in this Act: cash basis person, financial arrangement, income, income year, spreading method*

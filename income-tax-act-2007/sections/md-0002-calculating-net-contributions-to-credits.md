@@ -24,6 +24,8 @@
 
 - **(3)** Section MD 16 overrides this section in relation to the amount of the family credit abatement and the parental tax credit abatement.
 
+*Defined in this Act: amount, child tax credit, Commissioner, family credit abatement, family tax credit, in-work tax credit, parental tax credit, tax credit*
+
 ## History
 
 - Section MD 2(1): amended, on 1 April 2008, by section 467(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

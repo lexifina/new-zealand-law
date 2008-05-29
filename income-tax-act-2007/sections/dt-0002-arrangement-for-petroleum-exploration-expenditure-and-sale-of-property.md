@@ -70,3 +70,5 @@
 
 - **(9)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, arrangement, assessment, associated person, Commissioner, consideration, deduction, dispose, exploration permit, exploratory material, income year, petroleum, petroleum exploration expenditure, prospecting permit, supplement, time bar*

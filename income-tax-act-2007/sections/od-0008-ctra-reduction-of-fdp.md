@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the due date for payment of FDP under section RG 7.
+
+*Defined in this Act: amount, CTR company, CTR credit, dividend, FDP, pay, tax year*

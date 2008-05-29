@@ -17,3 +17,5 @@
 ### First income year: no deferral
 
 - **(4)** Despite subsection (2), if a company leaves a consolidated group in the same income year in which it joins the consolidated group, and does not defer the leaving date in the notice, it is treated as leaving the consolidated group on the date it joined the group.
+
+*Defined in this Act: Commissioner, company, consolidated group, income year, notice, notify*

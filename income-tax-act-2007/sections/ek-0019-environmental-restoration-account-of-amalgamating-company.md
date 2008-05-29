@@ -11,3 +11,5 @@ If an amalgamating company with an environmental restoration account ends its ex
   - **(ii)** made from the amalgamated company’s environmental restoration account the transfers that the amalgamating company made before the amalgamation from the amalgamating company’s environmental restoration account; and
 
   - **(iii)** received from the amalgamated company’s environmental restoration account the refunds that the amalgamating company received before the amalgamation from the amalgamating company’s environmental restoration account.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, environmental restoration account, income year, pay*

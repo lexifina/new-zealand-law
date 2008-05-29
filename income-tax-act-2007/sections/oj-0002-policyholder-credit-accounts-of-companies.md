@@ -20,3 +20,5 @@
 ### Credit and debits arising in group accounts
 
 - **(5)** Certain credits and debits arise in the policyholder credit account of the group and not in the account of a group company.
+
+*Defined in this Act: amount, consolidated group, FDP account, imputation credit account, PCA company, policyholder base income tax liability, policyholder credit, policyholder credit account, policyholder debit, tax year*

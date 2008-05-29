@@ -21,3 +21,5 @@
   - **(b)** a person’s patent application has concluded because a patent is granted to the person in relation to the application:
 
   - **(c)** a person’s geothermal well becomes unavailable for use under section EE 6(4) because the geothermal energy proving period has ended.
+
+*Defined in this Act: arrangement, consideration, dispose, geothermal energy proving period, geothermal well, property*

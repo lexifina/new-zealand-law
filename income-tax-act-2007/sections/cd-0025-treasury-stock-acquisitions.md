@@ -41,3 +41,5 @@
 ### Relief from imputation penalty tax
 
 - **(6)** No imputation penalty tax is imposed under section 140B of the Tax Administration Act 1994 (nor any late payment penalty imposed under that Act in relation to the imputation penalty tax) if it would not have arisen had subsection (5) applied only with effect from the date of cancellation or first anniversary, depending on which first causes subsection (2) to apply.
+
+*Defined in this Act: agent, amount, arrangement, associated person, available subscribed capital, cancellation, company, co-operative company, dividend, imputation credit account, imputation penalty tax, New Zealand, on-market cancellation, ordering rule, pay, pro rata cancellation, recognised exchange, share, shareholder*

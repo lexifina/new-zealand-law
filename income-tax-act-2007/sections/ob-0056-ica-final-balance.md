@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the company stops being an ICA company.
+
+*Defined in this Act: ICA company, imputation credit account, imputation debit*

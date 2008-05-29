@@ -12,6 +12,8 @@
 
   - **(b)** **amount paid** is the amount of the dividend paid.
 
+*Defined in this Act: amount, amount of tax, dividend, pay, resident passive income, RWT proxy*
+
 ## History
 
 - Section RE 18(2)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

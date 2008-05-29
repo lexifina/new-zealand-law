@@ -7,3 +7,5 @@ A person who makes a payment or provides a benefit of 1 of the following kinds m
 - **(b)** a fringe benefit:
 
 - **(c)** an employer’s superannuation contribution.
+
+*Defined in this Act: amount of tax, Commissioner, employer’s superannuation contribution, fringe benefit, pay, PAYE income payment*

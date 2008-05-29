@@ -15,3 +15,5 @@
 ### General rules: BETA person
 
 - **(4)** Sections OA 2 and OA 3 apply to a BETA person and their branch equivalent tax account as if references in those sections to a tax year were references to an income year.
+
+*Defined in this Act: BETA company, BETA person, branch equivalent tax account, company, income year, memorandum account, resident in New Zealand, tax year*

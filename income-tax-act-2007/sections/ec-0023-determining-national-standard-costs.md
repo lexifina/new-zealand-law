@@ -12,3 +12,5 @@
 ### Application to income year
 
 - **(2)** The national standard costs apply to the income year for which they are determined, whether the income year started before, on, or after the date on which the determination is made.
+
+*Defined in this Act: Commissioner, income year, specified livestock*

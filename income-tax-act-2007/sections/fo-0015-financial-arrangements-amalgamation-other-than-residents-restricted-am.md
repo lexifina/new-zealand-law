@@ -13,3 +13,5 @@
 
 - **(3)** The amalgamated company is treated as having acquired the financial arrangement or assumed the obligations immediately after the amalgamation.
   The consideration for the acquisition is the market value of the property at the time of the amalgamation.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, consideration, financial arrangement, market value, resident’s restricted amalgamation*

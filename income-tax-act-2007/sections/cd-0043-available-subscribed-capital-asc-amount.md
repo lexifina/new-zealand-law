@@ -210,6 +210,8 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, Maori authority, New Zealand, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
+
 ## History
 
 - Section CD 43(27)(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

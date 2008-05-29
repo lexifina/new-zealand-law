@@ -11,3 +11,5 @@
   - **(a)** whose constitution provides that every registered shareholder is entitled to the use of a specific residential property in New Zealand owned by the company; and
 
   - **(b)** whose only significant assets are residential properties available for use by specific shareholders and funds reserved for meeting the company’s costs.
+
+*Defined in this Act: company, dividend, flat-owning company, New Zealand, shareholder*

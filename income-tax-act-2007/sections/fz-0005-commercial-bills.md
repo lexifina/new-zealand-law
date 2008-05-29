@@ -7,3 +7,5 @@
 ### Transfer at cost
 
 - **(2)** The transfer is treated as a disposal by the transferor and an acquisition by the transferee for an amount that equals the cost of the bill to the transferor.
+
+*Defined in this Act: amount, commercial bill, settlement of relationship property*

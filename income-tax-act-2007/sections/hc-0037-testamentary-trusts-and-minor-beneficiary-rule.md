@@ -11,3 +11,5 @@
 ### Small additional settlements permitted
 
 - **(2)** Section HC 36(3) may apply to extend the application of this exemption.
+
+*Defined in this Act: amount, beneficiary income, minor, settlement, settlor*

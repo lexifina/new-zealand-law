@@ -27,3 +27,5 @@
 ### Further disposal
 
 - **(5)** For the tax consequences if the transferee disposes of the land, *see*section FB 5.
+
+*Defined in this Act: amount, date of transfer, dispose, land, market value, settlement of relationship property, tax*

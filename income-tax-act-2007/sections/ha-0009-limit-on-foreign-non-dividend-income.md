@@ -16,3 +16,5 @@
   - **(a)** from the start of the income year in which it is made; or
 
   - **(b)** to amounts of income derived after the date on which the order is made.
+
+*Defined in this Act: amount, foreign non-dividend income, gross, income, income year, qualifying company*

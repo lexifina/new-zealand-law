@@ -56,3 +56,5 @@
 
 - **(8)** For interest payable under Part 7 of the Tax Administration Act 1994, NRWT withheld by the Commissioner is treated as paid on the date it is withheld.
   Sections 50, 55, 100, and Part 9 of that Act do not apply to the Commissioner and that interest, but the other provisions of the NRWT rules do apply.
+
+*Defined in this Act: amount, amount of tax, associated person, business, Commissioner, company, derived from New Zealand, dividend, exempt income, filing taxpayer, financial arrangements rules, fixed establishment, income, income tax liability, interest, investment society dividend, life insurer, New Zealand, non-resident, non-resident passive income, NRWT, NRWT rules, pay, resident in New Zealand, royalty, schedular income, schedular income tax liability, tax year*

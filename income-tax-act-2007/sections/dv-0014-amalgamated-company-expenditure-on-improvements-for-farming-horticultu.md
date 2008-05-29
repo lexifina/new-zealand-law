@@ -18,3 +18,5 @@
 
 - **(3)** This section supplements the general permission.
   The general limitations still apply.
+
+*Defined in this Act: amalgamated company, amalgamating company, business, deduction, general limitation, general permission, resident’s restricted amalgamation, supplement*

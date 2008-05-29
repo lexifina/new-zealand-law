@@ -25,3 +25,5 @@
 - **(5)** **Termination payment** is the claim payable by the life insurer on the occurrence of the event described in section EY 35(2)(a) or (b).
   It may be zero.
   A variation to **termination payment** is in section EY 39(2).
+
+*Defined in this Act: actuarial reserves, amount, claim, discontinuance profit formula, income year, life insurance policy, life insurer, pay*

@@ -11,3 +11,5 @@
 ### Interest shortfall
 
 - **(2)** The fund is treated as deriving income in the income year equal to the amount, if any, by which the interest that would have accrued on the loan for the income year at the prescribed rate of interest is more than the actual interest, if any, that arises on the loan for the income year.
+
+*Defined in this Act: fringe benefit tax, income year, interest, member, prescribed rate of interest, superannuation fund*

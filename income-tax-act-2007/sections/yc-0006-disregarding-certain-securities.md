@@ -21,3 +21,5 @@
 ### Credit account continuity provisions: excluded fixed return securities counted
 
 - **(4)** This section is overridden by section YC 19.
+
+*Defined in this Act: company, excluded fixed rate security, excluded option, pre-1991 budget security, share*

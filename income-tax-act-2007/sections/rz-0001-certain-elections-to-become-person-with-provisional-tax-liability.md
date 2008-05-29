@@ -7,3 +7,5 @@
 ### Choosing to have provisional tax liability
 
 - **(2)** The person may choose to be a person with a provisional tax liability for the income year for which the return was filed if they have paid provisional tax of more than $2,500 on or before the date of instalment F for the income year corresponding to the tax year for which the return was filed.
+
+*Defined in this Act: corresponding income year, income year, non-standard income year, provisional tax, return of income, tax year*

@@ -12,4 +12,4 @@
 
   - **(b)** second, refund the tax credit under sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable.
 
-*Defined in this Act: non-resident withholding tax*
+*Defined in this Act: Commissioner, non-resident withholding tax, tax credit, tax year*

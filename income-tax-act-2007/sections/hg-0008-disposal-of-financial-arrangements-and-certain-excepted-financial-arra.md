@@ -33,6 +33,8 @@
 
 - **(7)** Section HG 4 overrides this section.
 
+*Defined in this Act: deduction, entering partner, excepted financial arrangement, excluded income, financial arrangement, income tax liability, partner, partner’s interests, partnership, small partnership*
+
 ## History
 
 - Section HG 8: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

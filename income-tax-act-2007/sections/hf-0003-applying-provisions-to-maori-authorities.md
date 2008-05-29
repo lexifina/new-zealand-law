@@ -21,3 +21,5 @@
   - **(a)** a Maori authority may subtract from its net income some or all of a tax loss component or loss balance only of another Maori authority:
 
   - **(b)** a Maori authority may use some or all of its tax loss component or loss balance in relation to the net income only of another person who is a Maori authority.
+
+*Defined in this Act: amalgamation, company, consolidated group, co-operative company, loss balance, Maori authority, Maori authority rules, net income, shareholder, tax loss component*

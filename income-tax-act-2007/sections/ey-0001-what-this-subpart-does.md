@@ -23,3 +23,5 @@
   - **(g)** section GC 3 (Disposals by life insurers); and
 
   - **(h)** section IT 1 (Life insurers’ policyholder net losses).
+
+*Defined in this Act: life insurance rules*

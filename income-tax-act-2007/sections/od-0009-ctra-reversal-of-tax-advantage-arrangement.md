@@ -18,3 +18,5 @@
 ### Credit date
 
 - **(4)** The credit date is the same as the debit date for the debit.
+
+*Defined in this Act: amount, arrangement, CTR account, CTR company, CTR credit, CTR debit, tax advantage*

@@ -16,4 +16,4 @@
 
 - **(4)** This section applies for the purposes of the whole Act.
 
-*Defined in this Act: de facto relationship*
+*Defined in this Act: associated person, de facto relationship*

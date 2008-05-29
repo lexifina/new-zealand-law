@@ -15,3 +15,5 @@
 ### Allocation
 
 - **(3)** The amount is treated as derived on the day on which the person becomes resident in New Zealand again.
+
+*Defined in this Act: amount, beneficiary income, foreign trust, income, non-complying trust, resident in New Zealand, taxable distribution*

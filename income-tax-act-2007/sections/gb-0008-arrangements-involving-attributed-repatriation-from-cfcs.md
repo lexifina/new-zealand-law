@@ -17,3 +17,5 @@
 ### Investor arrangement treated as made by CFC
 
 - **(2)** For the purposes of applying section CD 45, the investor arrangement is treated as having been made by the CFC and not the investor.
+
+*Defined in this Act: arrangement, attributed repatriation, CFC*

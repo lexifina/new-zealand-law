@@ -43,3 +43,5 @@
 ### Funding
 
 - **(8)** The funds are treated as money borrowed by the airport operator and the consideration is treated as interest.
+
+*Defined in this Act: airport authority, airport operator, airport operator’s activities, association, company, interest, local authority, public authority, share*

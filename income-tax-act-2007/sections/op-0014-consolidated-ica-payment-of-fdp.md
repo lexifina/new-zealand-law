@@ -19,3 +19,5 @@
 ### Credit date
 
 - **(4)** The credit date is the day the FDP is paid.
+
+*Defined in this Act: amount, company, consolidated group, consolidated imputation group, FDP, FDP account, imputation credit, imputation credit account, pay, tax loss*

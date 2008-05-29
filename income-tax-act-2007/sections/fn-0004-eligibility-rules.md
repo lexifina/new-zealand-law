@@ -45,3 +45,5 @@
   - **(a)** are subject to an arrangement or to a series of related or connected arrangements; or
 
   - **(b)** have rights attaching to them extinguished or altered, either directly or indirectly, by any means.
+
+*Defined in this Act: arrangement, company, consolidated group, double tax agreement, imputation credit account, imputation group, imputation rules, LAQC, mining company, New Zealand, qualifying company, resident in Australia, resident in New Zealand, wholly-owned group*

@@ -7,3 +7,5 @@ The provisions of this Act apply as if the amalgamated company did not exist sep
 - **(b)** may be subtracted from the net income of another company under section IC 5, IQ 4, or IQ 5 (which relate to a company’s use of another company’s loss, including foreign losses):
 
 - **(c)** in the case of a group company, may be subtracted from the net income of the amalgamated company under section IC 5, IQ 4, or IQ 5.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, company, loss balance, net income, share, tax loss*

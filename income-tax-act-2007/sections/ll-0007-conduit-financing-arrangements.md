@@ -39,3 +39,5 @@
   - **(b)** **earlier expenditure** is expenditure for a tax year earlier than that in which a deduction is not allowed under subsection (2), because the company or the associated person has a credit under section LL 2(3):
 
   - **(c)** **financial arrangements income** is the income that the company derives under a financial arrangement that foreign company A or foreign company B, as applicable, is party to, if the company incurs expenditure under the financial arrangement in an earlier tax year.
+
+*Defined in this Act: amount, associated person, CFC, company, deduction, dividend, financial arrangement, financial arrangements rules, foreign company, foreign dividend company, interest, market value circumstance, market value interest, non-resident, pay, resident in New Zealand, tax credit, tax withheld, tax year, voting interest*

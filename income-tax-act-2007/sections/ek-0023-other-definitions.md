@@ -30,6 +30,8 @@
 
 - **(3)** In this subpart, **environmental restoration account**, for a person, means the account that the Commissioner keeps in the person’s name under section EK 4.
 
+*Defined in this Act: business, Commissioner, environmental restoration account, income tax, income year, taxable income*
+
 ## History
 
 - Section EK 23(2)(b)(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

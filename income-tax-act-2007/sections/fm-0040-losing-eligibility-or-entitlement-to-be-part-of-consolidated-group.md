@@ -29,3 +29,5 @@
 
 - **(5)** A notice under this section is not valid if it is made in connection with an arrangement entered into for a purpose of enabling the company to leave a consolidated group so as to defeat the intent and application of the consolidation rules.
   When this subsection applies, the company is treated as leaving the consolidated group on the date on which its eligibility or entitlement ended.
+
+*Defined in this Act: arrangement, Commissioner, company, consolidated group, consolidation rules, income year, nominated company, notice, notify, working day*

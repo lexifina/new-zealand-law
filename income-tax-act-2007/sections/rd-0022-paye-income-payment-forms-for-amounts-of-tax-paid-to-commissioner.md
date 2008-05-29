@@ -47,3 +47,5 @@
     - **(iv)** an assigned estate; or
 
     - **(v)** another fiduciary relationship.
+
+*Defined in this Act: amount of tax, business, Commissioner, company, employer, employer’s superannuation contribution, first payment period, gross, group of companies, liquidation, notify, pay, PAYE income payment, PAYE income payment form, PAYE intermediary, second payment period, tax withheld, tax year*

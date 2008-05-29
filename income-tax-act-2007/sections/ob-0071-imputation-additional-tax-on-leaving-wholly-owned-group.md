@@ -57,3 +57,5 @@
 ### Form of election
 
 - **(9)** An election under this section must follow the form of an election under section OB 13(5).
+
+*Defined in this Act: amount, Commissioner, company, excess tax payment, imputation additional tax, imputation credit account, income tax, income tax liability, pay, provisional tax, tax loss, tax pooling account, tax year, ultimate owner, wholly-owned group of companies*

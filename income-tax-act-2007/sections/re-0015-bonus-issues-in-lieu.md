@@ -26,6 +26,8 @@
 
     - **(iii)** if the dividend is paid in relation to shares issued by a company resident in New Zealand, the amount of an FDP credit attached to the dividend.
 
+*Defined in this Act: amount, amount of tax, bonus issue in lieu, company, dividend, FDP credit, foreign withholding tax, ICA company, imputation credit, pay, resident in New Zealand, resident passive income, share*
+
 ## History
 
 - Section RE 15(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

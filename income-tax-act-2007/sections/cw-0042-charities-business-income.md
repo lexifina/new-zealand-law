@@ -116,6 +116,8 @@
 
 - **(9)** If an amount derived from the carrying on of a business by or for a trust is not exempt income because of a failure to comply with subsection (1)(b), the amount is trustee income.
 
+*Defined in this Act: amount, associated person, business, charitable purpose, company, council-controlled organisation, director, exempt income, income, income year, interest, local authority, money lent, New Zealand, pay, shareholder, statutory trustee company, trustee, trustee income*
+
 ## History
 
 - Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

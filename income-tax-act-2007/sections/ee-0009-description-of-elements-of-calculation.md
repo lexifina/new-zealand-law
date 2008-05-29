@@ -53,3 +53,5 @@
 ### Relationship with sections EZ 9 to EZ 28
 
 - **(7)** Sections EZ 9 to EZ 28 (which relate to depreciation) deal with items acquired in periods before 24 September 1997.
+
+*Defined in this Act: adjusted tax value, amount, annual rate, associated person, depreciable property, depreciation loss, depreciation method, diminishing value method, dispose, economic rate, GST, improvement, pool method, property, provisional rate, special rate, straight-line method*

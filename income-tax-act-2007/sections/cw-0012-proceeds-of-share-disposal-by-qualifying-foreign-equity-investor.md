@@ -168,6 +168,8 @@
 
   - **(b)** withdraw the approval of a territory for the purpose of this section.
 
+*Defined in this Act: 1990 version provisions, amount, associated, business, company, dividend, double tax agreement, exempt income, foreign exempt entity, foreign exempt partnership, foreign exempt person, income, insurance, interest, land, pay, personal property lease payment, qualifying foreign equity investor, recognised exchange, resident in New Zealand, royalty, share, tax*
+
 ## History
 
 - Section CW 12(4) *foreign exempt entity* paragraph (c): substituted, on 1 April 2008, by section 328(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

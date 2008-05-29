@@ -25,3 +25,5 @@
 ### Base value
 
 - **(2)** **Base value** is the item’s market value when the person starts to use it, or to have it available for use, for the purpose of deriving assessable income or carrying on a business for the purpose of deriving assessable income.
+
+*Defined in this Act: acquire, amount, assessable income, business, deduction, depreciation loss, income year, petroleum-related depreciable property*

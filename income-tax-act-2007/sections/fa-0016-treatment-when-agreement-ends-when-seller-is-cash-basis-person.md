@@ -21,3 +21,5 @@
     - **(ii)** section EW 31 (Base price adjustment formula) did not apply to the seller and the agreement in the income year when the agreement ends:
 
   - **(b)** **income** is the amount of the seller’s income from payments received under the hire purchase agreement.
+
+*Defined in this Act: amount, cash basis person, hire purchase agreement, income, income year, interest, pay, spreading method*

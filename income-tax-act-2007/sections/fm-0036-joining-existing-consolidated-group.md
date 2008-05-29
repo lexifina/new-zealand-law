@@ -11,3 +11,5 @@
 ### Joint and several liability
 
 - **(3)** The company providing the notification referred to in subsection (2) must agree in the notice to be jointly and severally liable under section FM 3(5) for income tax payable by the consolidated group.
+
+*Defined in this Act: Commissioner, company, consolidated group, income tax, notice, notify, pay*

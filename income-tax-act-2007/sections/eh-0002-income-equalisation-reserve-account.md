@@ -11,3 +11,5 @@
   - **(a)** is public money; and
 
   - **(b)** must be paid into the Income Equalisation Reserve Account.
+
+*Defined in this Act: Commissioner, deposit, person*

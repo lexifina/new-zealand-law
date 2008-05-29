@@ -37,3 +37,5 @@
     - **(i)** exists as long as the special corporate entity exists; and
 
     - **(ii)** holds nothing other than shares and related rights concerning the entity.
+
+*Defined in this Act: company, director, public authority, share, special corporate entity, state enterprise*

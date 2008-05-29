@@ -21,3 +21,5 @@
 ### Debit date
 
 - **(4)** The debit date is the day the refund is made.
+
+*Defined in this Act: amount, attributed CFC income, BETA company, branch equivalent tax account, branch equivalent tax debit, income tax, income year, pay, shareholder*

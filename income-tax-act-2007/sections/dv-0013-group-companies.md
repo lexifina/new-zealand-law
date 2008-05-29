@@ -18,3 +18,5 @@
 
 - **(3)** This section supplements the general permission and overrides the exempt income limitation.
   The other general limitations still apply.
+
+*Defined in this Act: company, deduction, exempt income limitation, general limitation, general permission, income, income year, supplement, wholly-owned group of companies*

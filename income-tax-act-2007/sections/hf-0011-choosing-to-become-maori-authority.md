@@ -24,3 +24,5 @@
   - **(a)** notifies the Commissioner that the election is cancelled, and the election no longer has effect from the date set out in the notice:
 
   - **(b)** stops being a Maori authority.
+
+*Defined in this Act: Commissioner, income year, Maori authority, notice, notify*

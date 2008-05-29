@@ -50,4 +50,4 @@
 
 - **(8)** This section does not apply to the tax on income derived by a person in an income year after the income year that corresponds to the 2010–11 tax year.
 
-*Defined in this Act: attributed CFC income or loss, branch equivalent income or loss, FIF income or loss*
+*Defined in this Act: accounting period, attributed CFC income, attributed CFC income or loss, branch equivalent income or loss, Commissioner, CFC, FIF, FIF income or loss, grey list, income, income interest, income year, recognised exchange, tax, tax year*

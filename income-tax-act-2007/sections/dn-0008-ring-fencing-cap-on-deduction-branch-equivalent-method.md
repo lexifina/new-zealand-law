@@ -19,3 +19,5 @@
 ### Relationship with section IQ 3
 
 - **(3)** Any excess not able to be deducted because of subsection (1) is a FIF net loss able to be used under section IQ 3 (Ring-fencing cap on FIF net losses).
+
+*Defined in this Act: accounting period, amount, attributed CFC income, attributed CFC loss, branch equivalent method, CFC, deduction, FIF, FIF income, FIF loss, FIF net loss, income year*

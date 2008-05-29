@@ -32,3 +32,5 @@
   - **(a)** the whole of the income or deduction, as applicable, is allocated to the income year before the income year in which the cancellation occurs:
 
   - **(b)** the cancellation does not affect income or a deduction that has been allocated to an earlier income year.
+
+*Defined in this Act: amount, Commissioner, deduction, income, income tax liability, income year, tax year, year*

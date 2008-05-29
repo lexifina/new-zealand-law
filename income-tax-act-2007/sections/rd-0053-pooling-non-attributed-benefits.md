@@ -33,3 +33,5 @@
   - **(a)** at the rate of 64% for the first pool; and
 
   - **(b)** at the rate of 49% for the second pool.
+
+*Defined in this Act: associated person, employee, employer, employment-related loan, FBT, fringe benefit, group of persons, life insurer, major shareholder, quarter, subsidised transport, tax year*

@@ -91,3 +91,5 @@ In this subpart,—
 **tracking account** means a tracking account that a person maintains under section LL 4 for a company
 
 **tracking associate** means a company associated with both the company for which a tracking account is maintained and the person maintaining the tracking account, and the associated company is either resident in New Zealand or a CFC.
+
+*Defined in this Act: accounting year, amount, associated person, attributed repatriation, bonus issue, CFC, company, deduction, dividend, first tracking date, fixed rate share, foreign dividend, foreign dividend company, generally accepted accounting practice, income interest, income tax, income tax liability, interest, loan, loss, market value circumstance, market value interest, money lent, non-creditable dividend, pay, required interest, resident in New Zealand, retained earnings, share, shareholder, tracking account, tracking associate, UFTC accounting period, voting interest*

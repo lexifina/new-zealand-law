@@ -28,3 +28,5 @@
 ### Who exclusion does not apply to
 
 - **(3)** The exclusion does not apply to a person who has engaged in a regular pattern of acquiring and disposing, or erecting and disposing, of dwellinghouses.
+
+*Defined in this Act: dispose, land, trustee*

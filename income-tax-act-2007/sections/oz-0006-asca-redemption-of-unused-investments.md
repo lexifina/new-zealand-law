@@ -15,3 +15,5 @@
 ### Closing balance
 
 - **(3)** An opening balance under subsection (2) is treated as the closing balance of the account.
+
+*Defined in this Act: ASC account, ASC credit, category A income, complying trust, group investment fund, public unit trust, share*

@@ -19,3 +19,5 @@
 ### Meaning of associated
 
 - **(4)** In subsection (2)(b), the term **associated** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+
+*Defined in this Act: 1988 version provisions, 1990 version provisions, associated person, trust*

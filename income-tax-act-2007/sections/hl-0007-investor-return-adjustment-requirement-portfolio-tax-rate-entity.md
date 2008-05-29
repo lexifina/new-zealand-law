@@ -32,6 +32,8 @@
 
 - **(4)** A portfolio tax rate entity may offer an investor a choice of the method of adjustment.
 
+*Defined in this Act: company, investor, portfolio calculation period, portfolio entity tax liability, portfolio investor class, portfolio investor interest, portfolio investor rate, portfolio tax rate entity, recognised exchange, tax credit, tax year, unit trust*
+
 ## History
 
 - Section HL 7(3): substituted, on 1 April 2008, by section 415 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

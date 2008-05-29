@@ -29,3 +29,5 @@
   - **(f)** how to determine the membership of a New Zealand group, a worldwide group, and a New Zealand banking group:
 
   - **(g)** how to measure ownership interests in companies for the purposes of this subpart.
+
+*Defined in this Act: control, income, income derived from New Zealand, interest, New Zealand, New Zealand banking group, non-resident, reporting bank, taxpayer*

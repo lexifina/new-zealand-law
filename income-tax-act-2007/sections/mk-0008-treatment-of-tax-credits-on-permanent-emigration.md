@@ -18,6 +18,8 @@
 
 - **(3)** If the fund provider does not pay the amount under subsection (2) as soon as practicable, they are treated as having an amount of tax credit paid in excess of that properly payable.
 
+*Defined in this Act: amount, Commissioner, complying superannuation fund, employee’s superannuation accumulation, fund provider, KiwiSaver scheme, New Zealand, pay, tax credit*
+
 ## History
 
 - Section MK 8(2)(a): amended, on 1 April 2008, by section 131 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

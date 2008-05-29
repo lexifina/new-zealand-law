@@ -66,6 +66,8 @@
 
     - **(ii)** sections GB 23 to GB 25 (which relate to excessive remuneration):
 
+  - **(bb)** a dividend from a portfolio investment entity:
+
   - **(c)** an amount of attributed repatriation:
 
   - **(d)** a dividend derived by a person who holds an RWT exemption certificate issued under section RE 27:
@@ -88,9 +90,12 @@
 
 - **(6)** If a person derives an amount described in this section in their capacity as trustee and the amount is beneficiary income, the amount is treated as not derived by the trustee.
 
+*Defined in this Act: amount, attributed repatriation, beneficiary income, building society, combined imputation and FDP ratio, Commissioner, company, derived from New Zealand, dividend, excluded income, exempt income, exempt interest, friendly society, FDP ratio, group investment fund, group of companies, imputation ratio, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident in New Zealand, resident passive income, RWT, RWT exemption certificate, RWT proxy, share, share-lending arrangement, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
+
 ## History
 
 - Section RE 2(1)(c): amended, on 1 April 2008, by section 542(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2(5)(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2(5)(g): amended, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)(h): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)(i): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -100,6 +105,7 @@
 - Section RE 2 list of defined terms *group investment fund*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *imputation ratio*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *non-cash dividend*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *portfolio investment entity*: inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 2 list of defined terms *RWT*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *RWT proxy*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *unit trust*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

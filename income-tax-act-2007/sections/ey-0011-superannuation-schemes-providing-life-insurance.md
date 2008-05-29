@@ -85,3 +85,5 @@
   - **(a)** a former employee, in the case of deferred benefits relating to prior employment:
 
   - **(b)** a relative or dependent of an employee, in the case of benefits arising from the employee’s or former employee’s membership in the fund.
+
+*Defined in this Act: associated, company, employee, employer, income year, life insurance, life insurance rules, related by employment, relative, superannuation fund, superannuation scheme, trustee*

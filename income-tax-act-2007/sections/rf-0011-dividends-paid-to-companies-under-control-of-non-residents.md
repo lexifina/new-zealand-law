@@ -15,3 +15,5 @@
 ### Dividend derived
 
 - **(2)** While an amount of the price remains unpaid or owing, a dividend paid to company B in relation to the share is treated as having been paid to the non-resident and as derived as a dividend by the non-resident at the time the dividend is paid.
+
+*Defined in this Act: amount, company, control, dividend, non-resident, pay, resident in New Zealand, share*

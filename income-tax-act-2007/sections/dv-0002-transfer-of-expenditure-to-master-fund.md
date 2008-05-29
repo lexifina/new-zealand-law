@@ -68,3 +68,5 @@
     - **(iii)** the other general limitations still apply:
 
   - **(b)** subsection (9) overrides the general permission.
+
+*Defined in this Act: amount, assessable income, capital limitation, Commissioner, deduction, exempt income limitation, general limitation, general permission, income year, notice, return of income, superannuation fund, supplement*

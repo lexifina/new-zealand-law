@@ -17,3 +17,5 @@ The **amalgamation rules** means the following:
 - **(g)** sections RA 20, RC 33, RD 46, and RD 49 (which relate to tax payments):
 
 - **(h)** sections 75 and 76 of the Tax Administration Act 1994.
+
+*Defined in this Act: amalgamation rules*

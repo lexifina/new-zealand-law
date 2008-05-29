@@ -25,3 +25,5 @@
   - **(b)** include premises, other than those referred to in paragraph (a), on which an employee of the person is required to perform duties for the person:
 
   - **(c)** do not include premises occupied by an employee of the person for residential purposes.
+
+*Defined in this Act: company, employee, employer, fringe benefit, group of companies, lease*

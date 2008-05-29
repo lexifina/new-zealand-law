@@ -12,6 +12,8 @@ Despite sections MC 3 to MC 5, a person does not qualify for—
 
   - **(iii)** a parent’s allowance.
 
+*Defined in this Act: abating WFF tax credit, income-tested benefit, in-work tax credit, minimum family tax credit, parental tax credit, relationship period, veteran’s pension*
+
 ## History
 
 - Section MC 6(a): amended, on 1 April 2008, by section 460(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

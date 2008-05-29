@@ -11,3 +11,5 @@
 ### Trustee’s obligations
 
 - **(3)** The trustee’s obligations in relation to their income tax liability on the trustee income are treated as having been satisfied.
+
+*Defined in this Act: complying trust, derived from New Zealand, income tax, income tax liability, New Zealand, non-resident passive income, pay, resident in New Zealand, settlement, settlor, tax year, trustee, trustee income*

@@ -63,3 +63,5 @@
 ### Treatment of amount allocated back to company
 
 - **(7)** If an amount provided by a company to a relative of a director or shareholder for services is allocated to the company under subsection (4), it is treated as a dividend paid by the company and derived by the relative.
+
+*Defined in this Act: close company, company, director, dividend, income, relative, shareholder*

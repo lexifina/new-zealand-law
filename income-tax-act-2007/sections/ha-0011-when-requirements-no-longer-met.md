@@ -53,3 +53,5 @@
   - **(b)** the length of time between the date of the change in circumstances and the date when the company knew, or could reasonably be expected to have known, that the requirements were not met:
 
   - **(c)** the kinds of transactions that the company made during the periods of time described in paragraphs (a) and (b).
+
+*Defined in this Act: amount, beneficiary income, Commissioner, company, dividend, foreign non-dividend income, income year, LAQC, qualifying company, trustee*

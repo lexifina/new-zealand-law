@@ -25,6 +25,8 @@
 
   - **(d)** for the purposes of the 1990 version provisions (which are certain provisions relating to petroleum mining and some other miscellaneous rules), the term *associated* has the meaning that it has for the purposes of those provisions.
 
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, associated person, limited partner, limited partnership, partner, partnership, partnership share*
+
 ## History
 
 - Section YB 17(1B) heading: inserted, on 1 April 2008, by section 25(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

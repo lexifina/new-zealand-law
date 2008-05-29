@@ -50,6 +50,8 @@
 
 - **(7)** Group company A is entitled to a refund of a late payment penalty imposed under section 139B of the Tax Administration Act 1994 in relation to the failure to pay the amount that is refunded.
 
+*Defined in this Act: amount, Commissioner, company, corresponding income year, foreign dividend, FDP, FDP account, group of companies, income tax, income year, loss balance, net income, pay, tax loss, tax year*
+
 ## History
 
 - Section RM 21(2)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -22,6 +22,8 @@
 
   - **(b)** an amount of short payment under Part 3, subpart 3 of that Act.
 
+*Defined in this Act: amount, compulsory employer contribution, employee, employer, employer contribution, employer monthly schedule, tax credit*
+
 ## History
 
 - Section MK 9: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -31,3 +31,5 @@
   - **(k)** section RF 4 (Non-resident passive income received by agents and others):
 
   - **(l)** section YA 1 (Definitions), the definition of **offered or entered into in New Zealand**.
+
+*Defined in this Act: agent, income tax, offered or entered into in New Zealand, tax*

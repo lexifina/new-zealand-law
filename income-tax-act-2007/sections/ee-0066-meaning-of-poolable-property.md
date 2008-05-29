@@ -25,3 +25,5 @@
   - **(a)** is wholly used or available for use by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income; or
 
   - **(b)** to the extent to which it is not wholly used or available for use by the person in deriving assessable income or carrying on a business for the purpose of deriving assessable income, is used in a way that is subject to fringe benefit tax.
+
+*Defined in this Act: acquire, adjusted tax value, assessable income, business, Commissioner, depreciable property, fringe benefit tax, income year, maximum pooling value, own, poolable property*

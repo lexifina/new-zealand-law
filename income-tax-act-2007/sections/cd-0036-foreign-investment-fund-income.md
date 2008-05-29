@@ -20,6 +20,8 @@ An amount paid by a company to a person is not a dividend if,—
 
   - **(ii)** the person does not hold a direct income interest of 10% or more in the FIF at the beginning of the income year in which the period falls.
 
+*Defined in this Act: amount, attributing interest, company, comparative value method, cost method, deemed rate of return method, dividend, fair dividend rate method, FIF income, foreign investment fund, loss, liquidation, pay*
+
 ## History
 
 - Section CD 36(b): substituted, on 1 April 2008, by section 315(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

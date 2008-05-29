@@ -28,6 +28,8 @@
 
 - **(2)** (2) The RSCT rules apply to a retirement scheme contributor who makes a retirement scheme contribution.
 
+*Defined in this Act: retirement scheme contribution, retirement scheme contributor, RSCT rules*
+
 ## History
 
 - Section RH 1: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

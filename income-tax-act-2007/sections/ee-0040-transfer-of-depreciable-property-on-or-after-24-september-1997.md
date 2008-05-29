@@ -80,3 +80,5 @@
   - **(a)** is overridden by section EE 41:
 
   - **(b)** does not apply to a bequest of property when subpart FC (Distribution, transmission, and gifts of property) applies to it and the property is disposed of at market value.
+
+*Defined in this Act: acquire, amount, annual rate, assessable income, associated person, business, Commissioner, deduction, depreciable intangible property, depreciation loss, depreciation method, fixed life intangible property, income, income year, property, settlement of relationship property*

@@ -30,6 +30,8 @@
 
 - **(5)** If an employee has not been part-owner of the motor vehicle for the whole of the income year, or the period referred to in subsection (4), a reduction under this section is reduced by the proportion of the number of days of the income year or period for which the employee was not a part-owner to the total number of days of that income year or period.
 
+*Defined in this Act: amount, associated person, business, Commissioner, employee, employer, FBT, fringe benefit, GST, income year, motor vehicle, pay, quarter*
+
 ## History
 
 - Section RD 56(1): amended, on 1 April 2008, by section 540(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

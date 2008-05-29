@@ -8,6 +8,8 @@
 
 - **(2)** A child for whom payments are made under section 363 of the Children, Young Persons, and Their Families Act 1989, or a child for whom a benefit is paid under section 28 or 29 of the Social Security Act 1964, is treated as financially dependent on the person.
 
+*Defined in this Act: child, in-work tax credit, principal caregiver*
+
 ## History
 
 - Section MD 6(1): amended, on 1 April 2008, by section 471(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

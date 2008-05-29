@@ -22,3 +22,5 @@
 
 - **(3)** Subsection (2) does not apply if the ICA company has an extension of time to file its annual ICA return for a tax year.
   In that case, the total amount refunded or transferred must be no more than the credit balance of the ICA company in its imputation credit account on the last day of the tax year to which the ICA return relates.
+
+*Defined in this Act: amount, annual ICA return, ICA company, imputation credit account, income tax, tax year*

@@ -15,3 +15,5 @@
   - **(a)** the market value of the trading stock on the last day of the income year; or
 
   - **(b)** the last price that the low-turnover trader paid during the income year to acquire equivalent trading stock.
+
+*Defined in this Act: financial statements, income year, low-turnover trader, trading stock*

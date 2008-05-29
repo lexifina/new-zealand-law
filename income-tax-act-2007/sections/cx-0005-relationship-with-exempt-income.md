@@ -19,3 +19,5 @@
 ### Exclusion
 
 - **(4)** Subsection (3) does not apply to interest, dividends, or an allowance under subsection (2)(b).
+
+*Defined in this Act: dividend, employee, employer, employment, exempt income, expenditure on account of an employee, fringe benefit, interest, life insurance policy, pay, premium*

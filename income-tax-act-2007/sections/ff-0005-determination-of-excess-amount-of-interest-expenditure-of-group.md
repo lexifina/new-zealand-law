@@ -31,3 +31,5 @@
 ### Negative result
 
 - **(4)** If the result of the formula is negative, it is treated as zero.
+
+*Defined in this Act: amount, company, conduit company, deduction, financial arrangement, foreign group, group of companies, interest, income year, New Zealand, pay, total group assets*

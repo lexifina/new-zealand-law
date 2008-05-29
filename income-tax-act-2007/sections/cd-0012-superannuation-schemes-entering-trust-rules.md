@@ -7,3 +7,5 @@
 ### Treatment as liquidated
 
 - **(2)** The company is treated as liquidated immediately before the date on which the scheme becomes a superannuation fund.
+
+*Defined in this Act: company, liquidation, superannuation fund, superannuation scheme*

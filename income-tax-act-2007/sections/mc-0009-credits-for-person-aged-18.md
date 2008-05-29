@@ -16,6 +16,8 @@
 
 - **(3)** The period determined by the Commissioner ends on or before the first day fixed by the Commissioner for payments of instalments of tax credits under section 80KI of the Tax Administration Act 1994 in the calendar year following that in which the person turns 18 years of age.
 
+*Defined in this Act: abating WFF tax credit, Commissioner, family tax credit, financially independent, minimum family tax credit, pay, tax credit, year*
+
 ## History
 
 - Section MC 9(1): amended, on 1 April 2008, by section 463(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

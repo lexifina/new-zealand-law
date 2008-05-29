@@ -34,3 +34,5 @@
 
 - **(7)** A reference to a person with a late balance date is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year that ends in a date between 1 April and the following 30 September, both days inclusive.
   Unless the context otherwise requires, the year with the late balance date is the accounting year that corresponds with the tax year in relation to which the reference is made.
+
+*Defined in this Act: accounting year, corresponding income year, early balance date, income year, late balance date, non-standard accounting year, non-standard balance date, non-standard income year, return of income, standard accounting year, standard balance date, standard income year*

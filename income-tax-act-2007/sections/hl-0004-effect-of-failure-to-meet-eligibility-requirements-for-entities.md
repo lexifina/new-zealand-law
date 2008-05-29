@@ -24,6 +24,8 @@
 
     - **(ii)** is repeated on the last day of the quarter following the quarter referred to in paragraph (a) and ending more than 3 months before the announcement referred to in paragraph (a)(ii).
 
+*Defined in this Act: investor, portfolio defined benefit fund, portfolio investment entity, quarter*
+
 ## History
 
 - Section HL 4(2)(a): amended, on 1 April 2008, by section 412 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

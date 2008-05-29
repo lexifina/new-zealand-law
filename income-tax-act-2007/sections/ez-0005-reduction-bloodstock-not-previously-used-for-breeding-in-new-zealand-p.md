@@ -51,4 +51,4 @@
 
   - **(b)** the actual age in years, if the broodmare is 7 years of age or less at the end of the income year.
 
-*Defined in this Act: matrimonial agreement*
+*Defined in this Act: bloodstock, broodmare, Commissioner, company, cost price, income year, matrimonial agreement, New Zealand, notice, return of income, stallion, wholly-owned group, year*

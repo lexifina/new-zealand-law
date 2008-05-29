@@ -16,4 +16,4 @@
 
   - **(b)** the deriving of assessable or excluded income, or the carrying on of a business by another company in the consolidated group.
 
-*Defined in this Act: excluded income loss*
+*Defined in this Act: amount, assessable income, business, company, consolidated group, deduction, depreciation loss, excluded income loss, tax year*

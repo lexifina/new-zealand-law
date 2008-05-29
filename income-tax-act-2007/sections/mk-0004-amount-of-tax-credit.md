@@ -32,6 +32,8 @@
 
 - **(6)** In subsection (3), a part of the year may include 1 or more periods of the year in which the person meets the relevant requirements and, if there are several periods, for the purposes of the item *days* in the formula, the days in those periods are added together.
 
+*Defined in this Act: amount, employee, employer contribution, first payment period, fund provider, member credit contribution, salary or wages, second payment period, tax credit*
+
 ## History
 
 - Section MK 4: substituted, on 1 April 2008, by section 129 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

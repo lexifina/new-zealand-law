@@ -24,3 +24,5 @@
 ### Relationship with section EJ 16
 
 - **(4)** This section is overridden by section EJ 16.
+
+*Defined in this Act: amount, deduction, dispose, income, income year, petroleum miner, petroleum mining asset*

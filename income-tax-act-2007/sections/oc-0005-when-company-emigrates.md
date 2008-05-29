@@ -11,3 +11,5 @@
   - **(a)** file an annual FDPA return for the tax year in which the company becomes non-resident; and
 
   - **(b)** pay any further FDP payable under sections OC 30 to OC 34 for the tax year.
+
+*Defined in this Act: annual FDPA return, emigrating company, FDPA company, further FDP, non-resident, pay, tax year, time of emigration*

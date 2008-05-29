@@ -19,3 +19,5 @@
 ### Ownership interests
 
 - **(4)** For the purposes of this section, ownership interests are determined under sections FE 38 to FE 41.
+
+*Defined in this Act: company, fixed establishment, New Zealand, registered bank, ultimate parent*

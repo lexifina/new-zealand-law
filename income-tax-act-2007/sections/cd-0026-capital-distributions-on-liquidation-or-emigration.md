@@ -23,3 +23,5 @@
 ### Non-deductible capital
 
 - **(4)** An amount that is not a dividend as a result of subsection (3) is nevertheless treated as a return of capital for the purposes of the capital limitation.
+
+*Defined in this Act: amount, available capital distribution amount, available subscribed capital, capital limitation, company, dividend, emigrating company, levy, liquidation, ordering rule, pay, share, shareholder, statutory producer board*

@@ -38,6 +38,8 @@
 
 - **(4)** The amount calculated using the formula must be more than zero.
 
+*Defined in this Act: amount, company, dividend, imputation credit account, income, portfolio investment entity, share*
+
 ## History
 
 - Section CB 26: substituted, on 1 April 2008, by section 314 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -49,3 +49,5 @@
   - **(a)** a credit allowed for a payment by the person of an amount of tax or of another item; or
 
   - **(b)** another type of benefit.
+
+*Defined in this Act: amount, arrangement, Commissioner, deduction, tax, tax credit, tax loss, taxable income*

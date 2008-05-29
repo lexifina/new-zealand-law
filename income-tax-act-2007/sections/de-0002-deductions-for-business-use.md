@@ -92,3 +92,5 @@
 
 - **(13)** This section supplements the general permission and overrides the private limitation.
   The other general limitations still apply.
+
+*Defined in this Act: adjusted tax value, amount, business use, deduction, depreciation loss, general limitation, general permission, income year, motor vehicle, own, private limitation, supplement*

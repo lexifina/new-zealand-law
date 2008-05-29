@@ -51,3 +51,5 @@
     - **(ii)** the insurance contract from which the premium is derived is offered or entered into in New Zealand; or
 
     - **(iii)** the insurance contract from which the premium is derived is entered into for the purposes of a business carried on by the insured person in New Zealand through a fixed establishment in New Zealand.
+
+*Defined in this Act: amount, business, derived from New Zealand, fixed establishment, general insurance, gross, income, insurance, insurance contract, insured person, insurer, money lent, New Zealand, non-resident, offered or entered into in New Zealand, pay, premium, resident in New Zealand*

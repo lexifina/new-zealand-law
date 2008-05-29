@@ -11,3 +11,5 @@
 ### Chains of CFCs
 
 - **(3)** If there are 2 or more CFCs in a chain of direct income interests between the person and a CFC, the person has an indirect income interest in the CFC at the end of the chain that is calculated by multiplying all the direct income interests in the chain.
+
+*Defined in this Act: CFC, direct income interest, indirect income interest*

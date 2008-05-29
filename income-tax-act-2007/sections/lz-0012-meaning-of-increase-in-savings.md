@@ -15,3 +15,5 @@
   - **(a)** an amount withdrawn from a special home ownership account in accordance with a withdrawal certificate is treated as not having been withdrawn:
 
   - **(b)** an amount withdrawn from a special home ownership account in accordance with a withdrawal certificate, and subsequently redeposited in the account, is treated as not having been redeposited.
+
+*Defined in this Act: amount, increase in savings, interest, pay, RWT, special home ownership account, tax year, withdrawal certificate*

@@ -35,3 +35,5 @@
   - **(a)** it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
 
   - **(b)** when a week ends with a Saturday, the total of the increase for the week, and of the salary or wages for the week excluding the increase, and of any other salary or wages that the person earns for the week, is more than $4.
+
+*Defined in this Act: amount, employment, exempt income, income, pay, pay period, salary or wages*

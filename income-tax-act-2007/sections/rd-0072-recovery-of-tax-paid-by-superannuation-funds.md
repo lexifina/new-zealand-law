@@ -18,6 +18,8 @@
 
   - **(b)** **superannuation fund’s income** is the income of the superannuation fund calculated under section CS 1.
 
+*Defined in this Act: amount, income, income tax, superannuation fund, trustee*
+
 ## History
 
 - Section RD 72(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

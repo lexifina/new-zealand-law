@@ -68,6 +68,8 @@
 
     - **(ii)** a provision that supplements the general permission must be satisfied.
 
+*Defined in this Act: arrangement, capital limitation, completed, deduction, film, film production expenditure, film right, general limitation, general permission, large budget screen production grant, New Zealand, pay, supplement*
+
 ## History
 
 - Section DS 2(3) heading: substituted, on 1 April 2008, by section 346(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

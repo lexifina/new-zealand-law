@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the company stops being an FDPA company.
+
+*Defined in this Act: FDP account, FDP debit, FDPA company*

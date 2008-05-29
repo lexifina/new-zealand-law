@@ -8,6 +8,8 @@
 
 - **(2)** For the purposes of subsection (1), an employer includes a PAYE intermediary.
 
+*Defined in this Act: amount of tax, employee, employer, employer’s superannuation contribution, ESCT rate threshold amount, pay, PAYE intermediary, salary or wages*
+
 ## History
 
 - Section RD 69(1): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

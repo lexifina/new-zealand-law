@@ -29,6 +29,8 @@
 
     - **(ii)** was acquired by the person, but for subsection (2)(a)(i), before the first day of the 1995–96 income year.
 
+*Defined in this Act: acquire, amount, deduction, depreciable property, depreciation loss, exempt income, income year, own*
+
 ## History
 
 - Section LH 14: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -24,3 +24,5 @@
 ### Treatment of revised estimate
 
 - **(4)** If a revised estimate is accepted under subsection (3), it is treated as the estimate applying on the date of instalment F.
+
+*Defined in this Act: business, Commissioner, pay, provisional tax, qualifying event, residual income tax, self-assessed adverse event, tax year*

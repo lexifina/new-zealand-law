@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** The amount is treated as income of the company.
+
+*Defined in this Act: amount, company, consolidated group, income*

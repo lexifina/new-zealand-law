@@ -15,3 +15,5 @@
 ### Maori authority becoming trust
 
 - **(4)** If a Maori authority is a trust that stops being a Maori authority in a tax year, the trustee must apply table H1, row 4.
+
+*Defined in this Act: company, Maori authority, tax year, trustee*

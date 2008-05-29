@@ -18,3 +18,5 @@
 ### Remaining credits
 
 - **(4)** The treatment of any credits remaining after the person's income tax liability is satisfied is dealt with in section LA 5 (Treatment of remaining credits).
+
+*Defined in this Act: income tax liability, pay, tax, tax credit, tax year, terminal tax*

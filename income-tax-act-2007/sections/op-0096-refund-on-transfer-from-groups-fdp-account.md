@@ -13,4 +13,4 @@
 
 - **(3)** The Commissioner may apply the amount of the refund to pay an amount due under the Inland Revenue Acts.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, Commissioner, CTR account, consolidated FDP group*

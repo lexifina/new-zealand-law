@@ -3095,11 +3095,13 @@
 
 #### Subpart LC: Tax credits for natural persons
 
+> Heading: repealed (with effect from 1 April 2008), on 29 May 2008, by section 24(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
 
 *Tax credits for persons on low incomes*
 
-- [Section LC 1: When net income under low income amount](sections/lc-0001-when-net-income-under-low-income-amount.md)
-- [Section LC 2: When net income in low income abatement range](sections/lc-0002-when-net-income-in-low-income-abatement-range.md)
+- [Section LC 1: When net income under low income amount](sections/lc-0001-when-net-income-under-low-income-amount.md) *(repealed)*
+- [Section LC 2: When net income in low income abatement range](sections/lc-0002-when-net-income-in-low-income-abatement-range.md) *(repealed)*
 
 *Tax credits for children*
 
@@ -3407,6 +3409,8 @@
 - [Section MF 2: When person not entitled to payment by instalment](sections/mf-0002-when-person-not-entitled-to-payment-by-instalment.md)
 - [Section MF 3: Calculating amount of interim WFF tax credit](sections/mf-0003-calculating-amount-of-interim-wff-tax-credit.md)
 - [Section MF 4: Requirements for calculating instalment of tax credit](sections/mf-0004-requirements-for-calculating-instalment-of-tax-credit.md)
+- [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md)
+- [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
 - [Section MF 6: Overpayment of tax credit](sections/mf-0006-overpayment-of-tax-credit.md)
 - [Section MF 7: Orders in Council](sections/mf-0007-orders-in-council.md)

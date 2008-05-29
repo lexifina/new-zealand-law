@@ -28,3 +28,5 @@
 ### Restrictions
 
 - **(5)** Restrictions apply to the use of valuation methods, as described in sections EC 8 to EC 10, and the making of elections, as described in section EC 11.
+
+*Defined in this Act: Commissioner, cost price, herd scheme, income year, national standard cost scheme, return of income, specified livestock*

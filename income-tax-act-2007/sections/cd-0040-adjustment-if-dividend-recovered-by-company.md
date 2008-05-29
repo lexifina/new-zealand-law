@@ -31,3 +31,5 @@
   - **(a)** the imputation credit account of the company; or
 
   - **(b)** if the shareholder is an imputation credit account (ICA) company or foreign dividend payment account (FDPA) company, the imputation credit account or FDP account of the shareholder.
+
+*Defined in this Act: assessment, Commissioner, company, dividend, FDP, FDP account, FDP credit, FDP penalty tax, FDPA company, ICA company, imputation credit, imputation credit account, income tax, notice, NRWT, RWT, shareholder*

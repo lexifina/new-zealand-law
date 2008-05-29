@@ -22,3 +22,5 @@
 
 - **(3)** This section overrides the exempt income limitation.
   The general permission must still be satisfied and the other general limitations still apply.
+
+*Defined in this Act: company, CTR company, deduction, dividend, exempt income, exempt income limitation, general limitation, general permission, non-resident, shareholder*

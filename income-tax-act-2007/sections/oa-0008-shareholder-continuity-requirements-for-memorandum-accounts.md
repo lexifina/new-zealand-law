@@ -63,3 +63,5 @@
     - **(ii)** counting an amount of a debit only once in the reduction of some or all of a credit; and
 
     - **(iii)** applying any relevant terminating modifications set out in section OZ 4 (Terminating modifications to debits for loss of shareholder continuity) for a credit arising before 1 April 1992.
+
+*Defined in this Act: amount, ASC account, branch equivalent tax account, company, CTR account, consolidated group, FDP account, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, policyholder credit account, shareholder, tax year, voting interest*

@@ -26,3 +26,5 @@
   - **(b)** it would be a dividend liable to a foreign dividend payment (FDP) under section RG 2 (Foreign dividends); or
 
   - **(c)** it would fall under paragraph (a) or (b) if the settlor were resident in New Zealand at the time of the settlement.
+
+*Defined in this Act: amount, beneficiary income, corpus, deduction, distribution, dividend, FDP, income, resident in New Zealand, settlement, settlor, taxable distribution, trust rules, trustee*

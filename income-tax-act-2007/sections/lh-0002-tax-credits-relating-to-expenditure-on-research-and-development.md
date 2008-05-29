@@ -55,6 +55,8 @@
 
   - **(cb)** pay an amount that is payable by the person under an Inland Revenue Act.
 
+*Defined in this Act: amount, associated person, depreciation loss, employment income, income year, Inland Revenue Acts, listed research provider, overseas eligible expenditure, pay, research and development activities, tax credit, tax year, trading stock*
+
 ## History
 
 - Section LH 2: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

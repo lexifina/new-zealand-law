@@ -33,3 +33,5 @@
 ### Imputation credits
 
 - **(8)** If a company does not choose to become an FDPA company, a payment of FDP on a dividend derived from a non-resident company is accounted for under the imputation rules under section OB 11 (ICA payment of FDP).
+
+*Defined in this Act: amount, assessable income, company, dividend, exempt income, FDP account, FDP credit, FDP debit, FDPA company, imputation rules, income, non-resident company, pay, portfolio tax rate entity, resident in New Zealand, shareholder, tax year*

@@ -21,6 +21,8 @@
 
 - **(3)** In this section, **NZIAS 41** means New Zealand Equivalent to International Accounting Standard 41, approved by the Accounting Standards Review Board as amended from time to time, or an equivalent standard issued in its place.
 
+*Defined in this Act: closing stock, cost, generally accepted accounting practice, NZIAS 2, NZIAS 41*
+
 ## History
 
 - Section EB 6(1): amended, on 1 April 2008, by section 349(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

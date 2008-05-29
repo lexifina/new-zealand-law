@@ -13,4 +13,4 @@
 
 - **(3)** The credit date is the day the dividend is paid.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, company, consolidated FDP group, dividend, FDP credit, pay*

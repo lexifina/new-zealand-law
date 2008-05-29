@@ -50,3 +50,5 @@
 ### Months: patent applications
 
 - **(7)** For the purposes of subsections (5) and (6), for a patent application, **months** refers to whole calendar months and whole months, as applicable.
+
+*Defined in this Act: adjusted tax value, amount, annual rate, deduction, depreciable property, depreciation loss, depreciation method, diminishing value method, income year, own, plant variety rights, straight-line method*

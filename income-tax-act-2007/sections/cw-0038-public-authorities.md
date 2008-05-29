@@ -30,4 +30,4 @@
 
 - **(6)** In this section, **public authority** includes the Reserve Bank of New Zealand.
 
-*Defined in this Act: State enterprise*
+*Defined in this Act: amount, Crown Research Institute, exempt income, income, public authority, State enterprise, superannuation scheme, trustee*

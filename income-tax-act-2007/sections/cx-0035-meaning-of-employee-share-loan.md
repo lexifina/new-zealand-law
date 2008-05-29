@@ -29,3 +29,5 @@
   - **(b)** to a loan made under a share purchase scheme:
 
   - **(c)** to an employer and an employee who are associated persons.
+
+*Defined in this Act: associated person, company, dividend, employee, employee share loan, employer, pay, qualifying company, share*

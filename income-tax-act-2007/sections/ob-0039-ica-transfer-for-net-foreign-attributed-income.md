@@ -56,4 +56,4 @@
 
   - **(b)** the day the company files its return of income for the income year for the balance of the debit.
 
-*Defined in this Act: resident*
+*Defined in this Act: amount, CTR company, FDP account, FDP credit, FDPA company, foreign attributed income, ICA company, imputation credit account, imputation debit, income year, provisional tax, resident, return of income, shareholder, tax year*

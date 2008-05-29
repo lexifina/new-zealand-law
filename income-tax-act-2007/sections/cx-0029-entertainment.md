@@ -18,3 +18,5 @@
     - **(i)** the employee may choose when to receive or use the benefit; or
 
     - **(ii)** the entertainment is of a kind described in section DD 7 (Entertainment outside New Zealand).
+
+*Defined in this Act: employee, employer, employment, fringe benefit*

@@ -17,3 +17,5 @@
   - **(a)** the proportion of actual business use of the vehicle; and
 
   - **(b)** 25% of the total use of the vehicle.
+
+*Defined in this Act: amount, business use, deduction, motor vehicle*

@@ -18,3 +18,5 @@
 
 - **(4)** If the transferor had chosen to apply the diminishing value method to the valuation of the livestock, the transferee is treated as also having made that choice, and the reduction is calculated under section EC 34(3).
   But if the transferor had not chosen to apply the diminishing value method, the transferee may make a choice between the methods set out in section EC 34(2) and (3) only if the livestock was acquired by the transferor in the year of transfer.
+
+*Defined in this Act: amount, cost price, depreciation percentage, diminishing value method, high-priced livestock, settlement of relationship property, straight-line method, year of transfer*

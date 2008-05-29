@@ -13,3 +13,5 @@
 ### Credit date
 
 - **(3)** The credit date is the same as the debit date recorded for the debit under section OK 18.
+
+*Defined in this Act: amount, ICA company, imputation credit, Maori authority, Maori authority debit*

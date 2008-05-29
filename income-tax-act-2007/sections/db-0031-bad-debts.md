@@ -77,3 +77,5 @@
     - **(ii)** they override the general permission, to the extent to which they deny a deduction that is allowed under the general permission; and
 
     - **(iii)** the other general limitations still apply.
+
+*Defined in this Act: agreement for the sale and purchase of property or services, amount, assessable income, associated person, business, company, deduction, financial arrangement, financial arrangements rules, general limitation, general permission, group of companies, income year, supplement, tax loss, tax year*

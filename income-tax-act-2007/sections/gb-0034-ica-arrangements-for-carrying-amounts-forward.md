@@ -13,3 +13,5 @@
 ### Company treated as not meeting requirements
 
 - **(2)** The ICA company is treated as not meeting the requirements in relation to the share.
+
+*Defined in this Act: arrangement, company, imputation credit account, share*

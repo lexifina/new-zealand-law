@@ -7,3 +7,5 @@
 ### Calculation of base price adjustment
 
 - **(2)** The fact that a cash basis person does not use any of the spreading methods for the financial arrangement does not excuse them from the requirement to calculate a base price adjustment when any of section EW 29(1) to (12) applies to them.
+
+*Defined in this Act: cash basis person, financial arrangement, spreading method*

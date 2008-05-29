@@ -22,7 +22,7 @@
 
   - **(b)** **tax on cash pay** is the tax on the cash pay of the employee calculated using the basic rate of income tax set out in schedule 1, part A, clause 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits),—
 
-    - **(i)** treating the cash pay as if it were the only taxable income of the employee; and
+    - **(i)** treating the cash pay as if it were the only taxable income of the employee, and section RD 51(3)(b)(ii) is repealed.
 
     - **(ii)** taking into account a tax credit under sections LC 1 and LC 2 (which relate to tax credits for persons on low incomes), applying the sections as if the employee were resident in New Zealand for the whole income year:
 
@@ -40,7 +40,7 @@
 
   - **(b)** **tax on cash pay** is the tax on the cash pay of the employee calculated using the basic rate of income tax set out in schedule 1, part A, clause 1,—
 
-    - **(i)** treating the cash pay as if it were the only taxable income of the employee; and
+    - **(i)** treating the cash pay as if it were the only taxable income of the employee, and section RD 51(4)(b)(ii) is repealed.
 
     - **(ii)** taking into account a tax credit under sections LC 1 and LC 2, applying the sections as if the employee were resident in New Zealand for the whole tax year:
 
@@ -68,6 +68,10 @@
 
   **related employer** means a branch or division of an employer, or a person associated with the employer.
 
+*Defined in this Act: amount, associated person, dividend, employee, employer, extra pay, FBT, fringe benefit, income, income tax, income year, interest, major shareholder, pay, related employer, resident in New Zealand, salary or wages, schedular payment, shareholder-employee, tax, tax credit, tax year, taxable income*
+
 ## History
 
 - Section RD 51(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 51(3)(b)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 43(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RD 51(4)(b)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 43(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

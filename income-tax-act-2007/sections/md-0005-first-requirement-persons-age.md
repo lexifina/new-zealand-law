@@ -2,6 +2,8 @@
 
 The first requirement for an entitlement to an in-work tax credit is that the person referred to in section MD 4 is 16 or older.
 
+*Defined in this Act: in-work tax credit*
+
 ## History
 
 - Section MD 5: amended, on 1 April 2008, by section 470(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

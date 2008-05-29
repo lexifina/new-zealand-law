@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the amount is transferred.
+
+*Defined in this Act: amount, ICA company, imputation credit, policyholder credit account*

@@ -11,3 +11,5 @@
 ### Natural persons excluded by Commissioner
 
 - **(2)** A natural person may be excluded under section EW 59 from being a cash basis person for a class of financial arrangements.
+
+*Defined in this Act: cash basis person, Commissioner, financial arrangement, trustee*

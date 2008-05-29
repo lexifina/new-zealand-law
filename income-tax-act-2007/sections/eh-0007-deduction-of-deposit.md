@@ -15,3 +15,5 @@
 ### Timing of deduction
 
 - **(3)** The person is allowed the deduction in the accounting year.
+
+*Defined in this Act: accounting year, amount, corresponding income year, deduction, deposit, main maximum deposit, person*

@@ -11,3 +11,5 @@
 ### Not bonus issue
 
 - **(2)** The amount, or the relevant part of it, is not treated as a bonus issue.
+
+*Defined in this Act: amount, association, association rebate, bonus issue, member, mutual transaction, pay, share*

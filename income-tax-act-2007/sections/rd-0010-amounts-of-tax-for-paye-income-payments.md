@@ -28,3 +28,5 @@
 ### Tax tables
 
 - **(4)** The Commissioner may provide tables for the calculation of an amount of tax for a PAYE income payment that may incorporate other relevant information.
+
+*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, extra pay, gross, income, income tax liability, income year, notify, pay, PAYE income payment, schedular payment, tax code, taxable income*

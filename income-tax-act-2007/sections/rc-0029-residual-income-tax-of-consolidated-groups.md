@@ -12,3 +12,5 @@
 ### Instalments after company joins group
 
 - **(3)** If the company is part of a group for part of the tax year, this section applies only to instalments of provisional tax payable after the date on which the company becomes part of the group.
+
+*Defined in this Act: amount, company, consolidated group, pay, provisional tax, provisional tax rules, residual income tax, tax year*

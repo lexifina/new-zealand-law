@@ -5,3 +5,5 @@ This subpart, and sections CX 42 (Disposal of ownership interests in controlled 
 - **(a)** outside New Zealand and undertaken through a branch or a controlled foreign company; and
 
 - **(b)** substantially the same as the petroleum mining activities governed by this subpart and sections CX 42 and CX 43.
+
+*Defined in this Act: controlled foreign company, New Zealand, petroleum miner, petroleum mining operations*

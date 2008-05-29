@@ -20,4 +20,4 @@
 
 - **(2)** The person must choose which calculation method applies by completing their return of income accordingly, but the choice is limited by sections EX 46, EX 47, EX 48, and EX 62.
 
-*Defined in this Act: fair dividend rate*
+*Defined in this Act: accounting profits method, amount, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate, FIF income, loss, return of income*

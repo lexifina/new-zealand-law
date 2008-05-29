@@ -105,3 +105,5 @@
   - **(a)** section CD 50(11) applies, meaning that the loan is disregarded for the accounting period; or
 
   - **(b)** section CZ 10(4) (Transitional relief for calculation of attributed repatriation dividends: 2 July 1992) applies, meaning that the loan is effectively disregarded for the accounting period.
+
+*Defined in this Act: accounting period, amount, amount of tax, attributed repatriation, CFC, Commissioner, company, dividend, employee, extra pay, FBT rules, fringe benefit, fringe benefit tax, income, income year, interest, loan, New Zealand, New Zealand repatriation amount, notice, notify, NRWT rules, pay, PAYE rules, prescribed rate of interest, quarter, return of income, RWT rules, shareholder, tax year, variable principal debt instrument*

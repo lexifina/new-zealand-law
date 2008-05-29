@@ -16,3 +16,5 @@
     - **(i)** part of the same group of companies as the conduit company; and
 
     - **(ii)** resident in New Zealand or carrying on a business in New Zealand through a fixed establishment in New Zealand.
+
+*Defined in this Act: business, company, conduit company, fixed establishment, foreign group, group of companies, New Zealand, resident in New Zealand*

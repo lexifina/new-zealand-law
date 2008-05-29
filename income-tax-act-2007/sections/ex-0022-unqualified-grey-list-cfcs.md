@@ -15,3 +15,5 @@
 ### CFCs with interest in FIFs: look-through approach
 
 - **(3)** This section does not prevent FIF income or loss arising under section EX 58, if an unqualified grey list CFC has an interest in a FIF.
+
+*Defined in this Act: accounting period, attributed CFC income, attributed CFC loss, CFC, FIF, FIF income, grey list, grey list company, income tax, loss*

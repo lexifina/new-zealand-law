@@ -19,3 +19,5 @@
 ### No interest payable by Commissioner
 
 - **(3)** No interest is payable by the Commissioner under section EK 6 on the amount of the payment.
+
+*Defined in this Act: Commissioner, income year, interest, maximum payment, pay*

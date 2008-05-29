@@ -19,3 +19,5 @@
 ### FBT rules apply, not dividend rules
 
 - **(2)** The benefit is subject to the FBT rules and is treated as not being a dividend.
+
+*Defined in this Act: associated person, company, dividend, employee, employer, FBT rules, fringe benefit, shareholder*

@@ -8,6 +8,8 @@ Sections CB 12 and CB 13 do does not apply if—
 
 - **(c)** the business does not consist of the undertaking or scheme.
 
+*Defined in this Act: business, land*
+
 ## History
 
 - Section CB 20: amended, on 1 April 2008, by section 311(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

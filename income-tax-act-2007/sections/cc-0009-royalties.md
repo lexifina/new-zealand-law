@@ -37,3 +37,5 @@
   - **(c)** whether the payment is an instalment of the purchase price of real property:
 
   - **(d)** whether the payment is an instalment of the purchase price of personal property.
+
+*Defined in this Act: income, pay, royalty, standing timber*

@@ -33,3 +33,5 @@
 ### No double counting
 
 - **(5)** If the Commissioner includes an amount of excluded income in calculating the taxable income of the person, it must not be included in calculating the taxable income of another person.
+
+*Defined in this Act: amount, arrangement, Commissioner, excluded income, FBT, fringe benefit tax, taxable income*

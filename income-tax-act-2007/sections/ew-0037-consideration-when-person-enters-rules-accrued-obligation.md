@@ -21,3 +21,5 @@
 ### Assumption and consideration
 
 - **(2)** The person is treated as having assumed the accrued obligation immediately after the situation arose and as having been paid the market value that a contract to assume the obligation had at that time.
+
+*Defined in this Act: accrued obligation, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, New Zealand resident, non-resident, pay, transitional resident*

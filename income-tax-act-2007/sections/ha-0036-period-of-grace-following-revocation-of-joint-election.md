@@ -7,3 +7,5 @@
 ### Cause of revocation
 
 - **(2)** The company’s status as a qualifying company does not end if, within the relevant period in section HA 34(1) or HA 35(2) and (3), an election relating to the whole of the relevant shareholding is made.
+
+*Defined in this Act: company, qualifying company, shareholder*

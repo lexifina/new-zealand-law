@@ -12,4 +12,4 @@
 
 - **(3)** The credit date is the day the amount of tax is withheld.
 
-*Defined in this Act: non-resident withholding tax*
+*Defined in this Act: amount, amount of tax, Australian ICA company, imputation credit, non-resident passive income, non-resident withholding tax, NRWT*

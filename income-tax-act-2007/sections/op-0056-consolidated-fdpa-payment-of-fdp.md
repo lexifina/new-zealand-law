@@ -22,4 +22,4 @@
 
 - **(4)** The credit date is the day the FDP is paid.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, company, consolidated FDP group, FDP, FDP credit, further FDP, pay, tax loss*

@@ -14,6 +14,8 @@ A tax credit referred to in section MK 10 arises—
 
   - **(ii)** determines that the employer has an amount of short payment under Part 3, subpart 3 of that Act.
 
+*Defined in this Act: amount, Commissioner, employer, notice, private domestic worker, tax credit*
+
 ## History
 
 - Section MK 11: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

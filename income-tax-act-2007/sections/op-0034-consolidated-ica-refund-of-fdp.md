@@ -15,3 +15,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the refund is made.
+
+*Defined in this Act: amount, company, consolidated group, consolidated imputation group, dividend, FDP, FDP account, imputation debit*

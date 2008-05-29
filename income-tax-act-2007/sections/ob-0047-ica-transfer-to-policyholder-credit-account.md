@@ -76,3 +76,5 @@
   - **(a)** the day of election for the credit balance transferred under subsection (4); and
 
   - **(b)** the last day of the tax year for a credit that the company is treated as having chosen under subsection (5) to transfer.
+
+*Defined in this Act: accounting year, amount, dividend, FDP, FDP credit, ICA company, imputation credit, imputation credit account, imputation debit, income tax, non-standard accounting year, pay, PCA company, policyholder credit, policyholder credit account, provisional tax, shareholder, tax year*

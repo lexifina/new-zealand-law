@@ -27,3 +27,5 @@
 ### Company and life insurer separate persons
 
 - **(6)** The life insurer and the company are treated as being separate persons in relation to the life insurer’s New Zealand business.
+
+*Defined in this Act: agent, amount, Commissioner, company, income year, life insurer, New Zealand business, non-resident, pay, resident in New Zealand, return of income, share, working day*

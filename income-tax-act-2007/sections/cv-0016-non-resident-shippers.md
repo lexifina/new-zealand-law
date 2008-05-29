@@ -15,3 +15,5 @@
 ### Place of shipping
 
 - **(4)** In this section, cargo, mail, or passengers shipped or embarked at a port in New Zealand for carriage outside New Zealand are treated as carried outside New Zealand from that port, even though the ship may call at another port in New Zealand before finally leaving New Zealand.
+
+*Defined in this Act: amount, Commissioner, exempt income, foreign-sourced amount, income, income tax, New Zealand, non-resident, pay, resident in New Zealand*

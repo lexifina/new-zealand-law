@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day before the company becomes a Maori authority.
+
+*Defined in this Act: ICA company, imputation credit account, imputation debit, Maori authority*

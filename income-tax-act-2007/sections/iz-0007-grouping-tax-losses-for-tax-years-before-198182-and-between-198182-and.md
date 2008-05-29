@@ -23,3 +23,5 @@
 ### Relationship with sections IC 5 and IC 6
 
 - **(5)** Subsections (1) and (2) override sections IC 5(1)(a) and IC 6 (which relate to grouping requirements) and subsection (4) overrides sections IC 5(1)(b) and IC 6.
+
+*Defined in this Act: balance date, business, company, double tax agreement, fixed establishment, group of companies, New Zealand, resident in New Zealand, tax loss, tax loss component, tax year*

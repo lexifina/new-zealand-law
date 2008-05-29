@@ -30,6 +30,8 @@
 
 - **(7)** Section OZ 17 (CTRA reductions) may apply to modify the credits and debits arising under this subpart.
 
+*Defined in this Act: amount, amount of tax, CTR account, CTR company, CTR credit, CTR debit, consolidated group, dividend, FDP, FDPA company, foreign attributed income, income tax, non-resident, non-resident passive income, pay, shareholder, tax credit, tax year*
+
 ## History
 
 - Section OD 1(7) heading: added, on 1 April 2008, by section 505 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -11,3 +11,5 @@
 ### Further disposal treated as dealing
 
 - **(3)** If, after the transfer, the transferee disposes of the property, they are treated in relation to the disposal as carrying on a business of dealing in the property.
+
+*Defined in this Act: amount, business, settlement of relationship property*

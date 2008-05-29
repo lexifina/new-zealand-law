@@ -7,3 +7,5 @@
 ### Deduction for partner
 
 - **(2)** Section DC 3 applies to the amount paid as if it were the payment of a pension to the former partner.
+
+*Defined in this Act: amount, deduction, pay, settlement of relationship property*

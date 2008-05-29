@@ -19,3 +19,5 @@
 ### Amounts carried forward
 
 - **(4)** If the company cannot use all the loss balance in the later tax year, the amount is carried forward to later tax years and subsection (2) applies to the remaining balance.
+
+*Defined in this Act: amount, assessable income, company, loss balance, mining company, mining development expenditure, mining exploration expenditure, mining permit area, net income, non-resident mining operator, resident mining operator, tax loss, tax year*

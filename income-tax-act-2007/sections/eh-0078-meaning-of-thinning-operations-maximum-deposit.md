@@ -15,3 +15,5 @@
   - **(a)** any provision allocating income derived or expenditure incurred to an income year other than the income year in which the income was in fact derived or the expenditure was in fact incurred:
 
   - **(b)** any provision of any of the income equalisation schemes referred to in section EH 1(2).
+
+*Defined in this Act: accounting year, amount, business, deposit, income, income year, person, thinning operations, thinning operations income equalisation account, thinning operations maximum deposit*

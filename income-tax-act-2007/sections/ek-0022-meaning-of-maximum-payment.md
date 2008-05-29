@@ -29,3 +29,5 @@
   - **(c)** **initial level** is the maximum account balance for the 2005–06 income year:
 
   - **(d)** **contents** is the amount in the environmental restoration account at the end of the income year.
+
+*Defined in this Act: amount, business, environmental restoration account, income year, maximum payment, pay*

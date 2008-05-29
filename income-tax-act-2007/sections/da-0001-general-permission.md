@@ -27,3 +27,5 @@
 ### Avoidance arrangements
 
 - **(3)** Section GB 33 (Arrangements involving depreciation loss) may apply to override the general permission in relation to an amount of depreciation loss.
+
+*Defined in this Act: amount, assessable income, business, deduction, depreciation loss, excluded income, general permission, loss*

@@ -59,4 +59,4 @@
 
   - **(c)** an alternative method approved by the Commissioner.
 
-*Defined in this Act: absolute value*
+*Defined in this Act: absolute value, amount, cash basis person, Commissioner, financial arrangement, fixed principal financial arrangement, income, income year, old financial arrangements rules, spreading method, variable principal debt instrument*

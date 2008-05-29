@@ -19,3 +19,5 @@
 ### Closing value
 
 - **(3)** The closing value of the high-priced livestock at the end of the income year is its cost price.
+
+*Defined in this Act: cost price, high-priced livestock, income year, year*

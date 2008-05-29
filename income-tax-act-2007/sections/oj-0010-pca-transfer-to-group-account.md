@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the credit date recorded in the group account for the transfer.
+
+*Defined in this Act: amount, consolidated group, PCA company, policyholder credit, policyholder credit account, policyholder debit, tax year*

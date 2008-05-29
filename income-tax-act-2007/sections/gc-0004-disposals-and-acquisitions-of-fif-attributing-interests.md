@@ -27,3 +27,5 @@
 ### Acquisition treated as at market value
 
 - **(4)** The person is treated as having acquired the interest for an amount equal to its market value at the time.
+
+*Defined in this Act: attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, FIF loss*

@@ -12,3 +12,5 @@
 ### Both credits at once
 
 - **(3)** A producer board may choose to attach both an imputation credit and an FDP credit as part of 1 distribution.
+
+*Defined in this Act: FDP credit, FDPA company, imputation credit, income year, statutory producer board*

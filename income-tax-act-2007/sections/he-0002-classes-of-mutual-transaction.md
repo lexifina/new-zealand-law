@@ -21,3 +21,5 @@
     - **(i)** a levy paid by 1 or more members:
 
     - **(ii)** a produce transaction.
+
+*Defined in this Act: association, exempt income, income year, levy, loan, member, mutual transaction, net income, net loss, pay, produce transactions, statutory producer board*

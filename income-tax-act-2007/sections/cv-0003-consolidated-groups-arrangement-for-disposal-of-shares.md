@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** The amount that would have been received in an arm’s length transaction is treated as income derived by the other company at the time of disposal.
+
+*Defined in this Act: amount, company, consolidated group, income*

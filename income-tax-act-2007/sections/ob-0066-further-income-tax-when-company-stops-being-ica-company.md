@@ -16,6 +16,8 @@
 
 - **(3)** A company that stops being an ICA company on the last day of a tax year is liable to pay further income tax under this section and not under section OB 65.
 
+*Defined in this Act: Commissioner, company, further income tax, ICA company, imputation credit account, pay, portfolio investment entity, tax year*
+
 ## History
 
 - Section OB 66(2): substituted, on 1 April 2008, by section 499(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

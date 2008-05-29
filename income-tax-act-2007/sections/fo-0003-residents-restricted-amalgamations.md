@@ -29,3 +29,5 @@
 ### Companies opting out
 
 - **(5)** Even if they meet the requirements of subsection (1), the companies may choose that the amalgamation will not be treated as a resident’s restricted amalgamation by notifying the Commissioner in the way set out in section 75 of the Tax Administration Act 1994.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amalgamation rules, Commissioner, company, council-controlled organisation, double tax agreement, exempt income, LAQC, local authority, New Zealand, notify, qualifying company, resident in New Zealand, resident’s restricted amalgamation*

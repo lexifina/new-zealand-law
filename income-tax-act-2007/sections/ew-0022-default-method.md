@@ -18,6 +18,8 @@ A person who is a party to a financial arrangement may use a default method ifâ€
 
 - **(f)** the method allocates a reasonable amount to each income year over the financial arrangementâ€™s term.
 
+*Defined in this Act: amount, financial arrangement, income, income year*
+
 ## History
 
 - Section EW 22(c): amended, on 1 April 2008, by section 373(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -22,6 +22,8 @@
 
   - **(e)** **FDP credit transferred** is the amount of an FDP credit shown in a credit transfer notice relating to the replacement payment.
 
+*Defined in this Act: amount, amount of tax, credit transfer notice, FDP credit, imputation credit, pay, replacement payment, resident passive income, share-lending arrangement*
+
 ## History
 
 - Section RE 17(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

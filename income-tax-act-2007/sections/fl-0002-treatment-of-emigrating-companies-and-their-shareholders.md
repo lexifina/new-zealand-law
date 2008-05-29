@@ -15,3 +15,5 @@
 ### Treatment of shareholder
 
 - **(3)** Each shareholder of the company is treated as being paid a distribution in money as a dividend of the amount the shareholder would be entitled to at the time if the company were treated as going into liquidation.
+
+*Defined in this Act: amount, dividend, emigrating company, liquidation, market value, pay, shareholder, time of emigration*

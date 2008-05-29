@@ -24,3 +24,5 @@
 ### Consideration
 
 - **(4)** The debtor is treated as having paid the creditor the amount that the person associated with the debtor pays the creditor.
+
+*Defined in this Act: 1988 version provisions, amount, associated person, consideration, pay*

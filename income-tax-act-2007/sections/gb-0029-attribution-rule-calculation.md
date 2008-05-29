@@ -60,6 +60,8 @@
 
 - **(7)** If the amount attributable is to be attributed to more than 1 working person, the share attributed to each working person must reflect the respective value of the services personally performed by each working person.
 
+*Defined in this Act: beneficiary income, company, deduction, dividend, fringe benefit, fringe benefit tax, income, income year, net income, taxpayer, tax loss, tax year, trustee*
+
 ## History
 
 - Section GB 29(2)(b): amended, on 1 April 2008, by section 16(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

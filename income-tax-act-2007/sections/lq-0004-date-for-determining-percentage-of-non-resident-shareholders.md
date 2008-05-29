@@ -31,3 +31,5 @@
 ### Calculating voting interests
 
 - **(5)** In subsection (4)(b), the voting interest is calculated as if section YC 4 (Look-through rule for corporate shareholders) did not apply to treat the company’s interest as held by others.
+
+*Defined in this Act: CTR company, direct voting interest, dividend, listed company, non-resident, pay, share, shareholder, tax year, voting interest, wholly-owned group of companies*

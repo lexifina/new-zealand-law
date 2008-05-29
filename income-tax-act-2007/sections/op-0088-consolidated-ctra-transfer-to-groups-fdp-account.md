@@ -45,3 +45,5 @@
 ### Debit date
 
 - **(5)** The debit date is the last day of the tax year.
+
+*Defined in this Act: amount, CTR account, CTR debit, consolidated group, dividend, FDP account, FDP credit, tax year*

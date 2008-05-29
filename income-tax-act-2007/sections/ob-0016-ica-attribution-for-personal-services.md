@@ -12,6 +12,8 @@
 
 - **(3)** The credit date is the last day of the tax year for which the attribution is made.
 
+*Defined in this Act: amount, ICA company, imputation credit, imputation credit account, qualifying company, tax year*
+
 ## History
 
 - Section OB 16(1): amended, on 1 April 2008, by section 496 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

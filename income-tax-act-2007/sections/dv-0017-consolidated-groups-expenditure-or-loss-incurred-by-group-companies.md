@@ -16,3 +16,5 @@
 
 - **(4)** Subsection (2) supplements the general permission, and the general limitations still apply.
   Subsection (3) overrides the general permission.
+
+*Defined in this Act: amount, arrangement, company, consolidated group, deduction, depreciation loss, general permission, loss, pay*

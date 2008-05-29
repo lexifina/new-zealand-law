@@ -11,3 +11,5 @@
   - **(a)** shares are treated as having been acquired on the date on which the right or option to buy them is exercised; and
 
   - **(b)** if shares or rights are acquired or transferred under an agreement by a trustee for the benefit of an employee to whom section CE 2 applies, the employee is treated as having acquired or transferred the shares or rights.
+
+*Defined in this Act: convertible note, employee, share, trustee*

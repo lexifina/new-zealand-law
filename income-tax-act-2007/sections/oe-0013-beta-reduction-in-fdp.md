@@ -23,3 +23,5 @@
 ### Debit date
 
 - **(5)** The debit date is the due date for the payment of FDP.
+
+*Defined in this Act: BETA company, branch equivalent tax account, branch equivalent tax debit, company, dividend, FDP, group of companies, pay*

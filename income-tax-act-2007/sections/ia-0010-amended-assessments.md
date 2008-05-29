@@ -12,3 +12,5 @@
 ### Increased losses
 
 - **(3)** If the amount is increased in the adjustment, the person must add an amount to their loss balance or ring-fenced tax loss for the earlier tax year.
+
+*Defined in this Act: amount, assessment, Commissioner, loss balance, ring-fenced tax loss, tax loss component, tax year*

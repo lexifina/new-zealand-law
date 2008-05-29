@@ -20,3 +20,5 @@
 ### Debit balances
 
 - **(4)** The debit balance recorded in a memorandum account during a tax year or income year, as applicable, is the excess of debits over credits.
+
+*Defined in this Act: amount, income year, memorandum account, tax year*

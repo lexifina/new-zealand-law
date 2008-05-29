@@ -7,3 +7,5 @@
 ### Amount of dividend
 
 - **(2)** The amount of the dividend is determined by a shareholder’s entitlement in the circumstances set out in section FL 2.
+
+*Defined in this Act: amount, dividend, emigrating company, shareholder*

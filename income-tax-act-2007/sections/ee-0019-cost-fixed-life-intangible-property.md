@@ -17,3 +17,5 @@
   - **(a)** the item’s adjusted tax value at the start of the income year; and
 
   - **(b)** the additional costs the person incurs.
+
+*Defined in this Act: adjusted tax value, amount, deduction, depreciation loss, fixed life intangible property, income year, own*

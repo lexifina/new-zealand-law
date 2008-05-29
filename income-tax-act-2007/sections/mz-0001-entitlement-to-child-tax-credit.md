@@ -16,6 +16,8 @@
 
 - **(3)** If 2 persons are entitled to an in-work tax credit or a child tax credit for a child for an entitlement period, the amount to which each is entitled is not affected by the entitlement of the other person.
 
+*Defined in this Act: amount, child, child tax credit, entitlement period, in-work tax credit*
+
 ## History
 
 - Section MZ 1(1)(b): amended, on 1 April 2008, by section 491(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

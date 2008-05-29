@@ -53,3 +53,5 @@
   - **(b)** in the case of multiple lessors, including a partnership, any of the lessors, 1 or more relatives of any of the lessors, or a combination of them
 
   **rent** includes a premium or other consideration for the lease.
+
+*Defined in this Act: Commissioner, company, income, lease, related company, relative, rent*

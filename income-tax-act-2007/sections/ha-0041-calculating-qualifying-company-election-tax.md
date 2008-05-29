@@ -52,6 +52,8 @@
 
   - **(c)** if the company pays income tax or FDP with a purpose or intention of reducing the amount of election tax, the amount of credit in the imputation credit account or FDP account is reduced by the amount of the credit arising from the company’s action, unless that purpose is merely incidental.
 
+*Defined in this Act: amount, assessable income, company, deduction, dividend, FDP, FDP account, FDP credit, imputation credit, imputation credit account, income tax, income year, liquidation, pay, qualifying company, qualifying company election tax, shareholder*
+
 ## History
 
 - Section HA 41(6): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

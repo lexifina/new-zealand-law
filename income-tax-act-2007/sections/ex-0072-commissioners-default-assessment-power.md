@@ -29,3 +29,5 @@
   - **(e)** the actual gains or losses of the person in the period from holding or disposing of the interest:
 
   - **(f)** the change in the market value of the interest over the period.
+
+*Defined in this Act: amount, assessment, attributed CFC income, attributed repatriation, attributing interest, branch equivalent income, CFC, Commissioner, control interest, FIF, FIF income, income interest, loss, market value, shareholder*

@@ -19,3 +19,5 @@ In this subpart,—
 - **(a)** means the normal business premises or a temporary workplace of the person (or an associate):
 
 - **(b)** does not include premises or a workplace established mainly for the purpose of enjoying entertainment.
+
+*Defined in this Act: associated person, business, business contacts, business premises, shareholder*

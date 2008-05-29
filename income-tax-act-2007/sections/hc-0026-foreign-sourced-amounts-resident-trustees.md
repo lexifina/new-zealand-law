@@ -29,3 +29,5 @@
 ### Exception
 
 - **(4)** Subsection (3) does not apply to an offence under section 143A(1)(b) if the information is supplied to the Commissioner after the conviction is entered.
+
+*Defined in this Act: Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, qualifying resident foreign trustee, resident foreign trustee, settlor, superannuation fund, transitional resident, trustee*

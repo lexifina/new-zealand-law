@@ -7,3 +7,5 @@ Income derived by a person, as timed and quantified under any of the following p
 - **(b)** sections EH 46, EH 48, EH 50 to EH 52, EH 54, and EH 56 (which relate to the adverse event income equalisation scheme):
 
 - **(c)** sections EH 72, EH 74, and EH 76 (which relate to the thinning operations income equalisation scheme).
+
+*Defined in this Act: adverse event income equalisation scheme, income, main income equalisation scheme, person, thinning operations income equalisation scheme*

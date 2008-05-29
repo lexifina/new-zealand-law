@@ -8,6 +8,8 @@ The fourth requirement for an entitlement to an in-work tax credit is that the p
 
 - **(c)** a parent’s allowance under section 32(2) of the War Pensions Act 1954.
 
+*Defined in this Act: civil union partner, de facto partner, income-tested benefit, in-work tax credit, spouse*
+
 ## History
 
 - Section MD 8: amended, on 1 April 2008, by section 473(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

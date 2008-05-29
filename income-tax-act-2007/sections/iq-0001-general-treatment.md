@@ -15,3 +15,5 @@
 ### Treatment of net losses on amalgamation
 
 - **(4)** The treatment of tax losses, including amounts of attributed CFC net loss and FIF net loss, on the amalgamation of companies is dealt with under subpart IE (Treatment of tax losses on amalgamation of companies) and the provisions of this subpart do not apply.
+
+*Defined in this Act: amalgamation, amount, attributed CFC net loss, company, consolidated group, FIF net loss, tax loss, tax year*

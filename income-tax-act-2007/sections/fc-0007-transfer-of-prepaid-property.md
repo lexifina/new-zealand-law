@@ -7,3 +7,5 @@
 ### Unexpired prepayments
 
 - **(2)** If section EA 3 applies to the property transferred, the property must be valued under section EA 3(4) to (7), as if the date of transfer were the end of an income year.
+
+*Defined in this Act: income year, year*

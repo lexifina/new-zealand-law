@@ -15,3 +15,5 @@
 ### Refunds
 
 - **(2)** The Commissioner must refund the excess amount to the payer.
+
+*Defined in this Act: amount, amount of tax, Commissioner, employer, FBT, FDP, NRWT, pay, PAYE intermediary, RWT*

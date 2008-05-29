@@ -13,3 +13,5 @@
 ### Treatment of election
 
 - **(2)** The Commissioner may treat the election as having been made or not made, as applicable, to the extent appropriate to prevent the effect of the arrangement.
+
+*Defined in this Act: arrangement, associated person, CFC, Commissioner, income interest, international tax rules*

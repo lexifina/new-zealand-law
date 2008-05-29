@@ -19,3 +19,5 @@
   - **(a)** the employer pays to the person as intermediary; and
 
   - **(b)** the person holds at the time they stop being an intermediary.
+
+*Defined in this Act: amount of tax, Commissioner, employer, ESCT, ESCT rules, listed PAYE intermediary, pay, PAYE, PAYE intermediary, PAYE rules, return of income*

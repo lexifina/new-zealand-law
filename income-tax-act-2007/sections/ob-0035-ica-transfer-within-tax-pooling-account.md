@@ -29,3 +29,5 @@
 ### Debit date for qualifying companies
 
 - **(5)** The debit date for a qualifying company is the day the refund is made.
+
+*Defined in this Act: amount, ICA company, imputation credit, imputation credit account, imputation debit, intermediary, pay, qualifying company, tax pooling account, tax year*

@@ -12,6 +12,8 @@
 
 - **(2)** The amount of the credit and debit are reduced by multiplying the amount by 30/33.
 
+*Defined in this Act: amount, branch equivalent tax account, company, consolidated group, income year*
+
 ## History
 
 - Section OZ 16: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

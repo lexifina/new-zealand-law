@@ -43,3 +43,5 @@
 ### Year of income
 
 - **(7)** The amount of a transfer under this section is income, under section CB 28 (Environmental restoration accounts), derived by the person on the day before the day on which the amount of the transfer is determined under subsection (4).
+
+*Defined in this Act: amount, Commissioner, environmental restoration account, income, liquidation, pay*

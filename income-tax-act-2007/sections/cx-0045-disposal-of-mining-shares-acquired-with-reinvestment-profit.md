@@ -45,3 +45,5 @@
 ### Excluded income
 
 - **(6)** The amount that would be income is excluded income of the company to the extent to which it consists of mining shares.
+
+*Defined in this Act: amount, company, deduction, excluded income, income, mining company, mining holding company, mining purposes, mining share, prescribed period, reinvestment profit*

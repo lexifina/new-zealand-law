@@ -75,3 +75,5 @@
     - **(i)** starting on the date that the lease started; and
 
     - **(ii)** ending on the date immediately before the start of the instalment period.
+
+*Defined in this Act: amount, associated person, cost price, deduction, depreciation loss, guaranteed residual value, income, income year, instalment, lessee, lessor, loan, outstanding balance, pay, personal property lease asset, specified lease, term of the lease*

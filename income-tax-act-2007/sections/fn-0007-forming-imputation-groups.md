@@ -28,3 +28,5 @@
 ### Effective date
 
 - **(5)** A notice under subsection (1) or (4) has effect from the start of the tax year in which the Commissioner receives the notice.
+
+*Defined in this Act: agent, Commissioner, company, consolidated group, imputation group, imputation rules, nominated company, notice, notify, tax year, wholly-owned group*

@@ -27,3 +27,5 @@
   - **(a)** the later payment must be a payment of interest, a dividend treated as interest, or a payment of non-resident passive income, as applicable; and
 
   - **(b)** the payment must be made in the same tax year in which the first payment is made.
+
+*Defined in this Act: amount, Commissioner, dividend treated as interest, interest, non-resident passive income, NRWT, pay, resident passive income, RWT, tax year*

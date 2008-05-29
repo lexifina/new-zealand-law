@@ -23,3 +23,5 @@
 ### Continuation of account
 
 - **(4)** The company must continue to maintain its CTR account to the end of the year of election.
+
+*Defined in this Act: annual ICA return, company, CTR account, CTR company, FDPA company, further FDP, tax year*

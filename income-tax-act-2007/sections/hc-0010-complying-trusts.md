@@ -35,3 +35,5 @@
   - **(a)** section HC 29(6) does not apply in determining whether the requirements are met:
 
   - **(b)** the requirements may be met by a person who has made an election under section HC 33.
+
+*Defined in this Act: amount, complying trust, distribution, exempt income, foreign-sourced amount, foreign trust, income tax liability, income year, non-resident passive income, non-residents’ foreign-sourced income, resident in New Zealand, settlement, settlor, superannuation fund, tax year, trustee, trustee income*

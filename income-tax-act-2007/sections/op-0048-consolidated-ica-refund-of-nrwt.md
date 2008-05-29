@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the refund is made.
+
+*Defined in this Act: amount, Australian ICA company, consolidated imputation group, imputation credit, imputation debit, NRWT*

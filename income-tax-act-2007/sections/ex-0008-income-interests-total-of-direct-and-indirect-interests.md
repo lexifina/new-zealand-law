@@ -23,3 +23,5 @@
   - **(e)** section GB 13 (When combination of changes reduces income):
 
   - **(f)** section GB 14 (When combination of changes increases loss).
+
+*Defined in this Act: CFC, control interest category, direct control interest, direct income interest, income, income interest, indirect income interest*

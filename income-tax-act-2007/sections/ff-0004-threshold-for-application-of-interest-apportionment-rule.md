@@ -19,3 +19,5 @@
 ### Calculation
 
 - **(3)** For the purposes of subsection (2), the calculation of each credit is made as if item **excess interest allocation** in the formula in section LQ 1(2) (Tax credits of CTR companies) were zero.
+
+*Defined in this Act: amount, associated person, company, conduit company, CTR company, FDP, foreign group, interest, New Zealand, tax credit, tax year*

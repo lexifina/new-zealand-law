@@ -25,7 +25,7 @@
 
 - **(4)** The tax loss belongs to the consolidated group.
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, attributed CFC income, basic rate, branch equivalent tax account, branch equivalent tax credit, company, consolidated BETA group, dividend, income tax, income tax liability, Maori authority, tax loss component*
 
 ## History
 

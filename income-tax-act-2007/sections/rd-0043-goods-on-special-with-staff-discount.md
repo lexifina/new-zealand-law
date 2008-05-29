@@ -15,3 +15,5 @@
 ### Cost of goods
 
 - **(2)** The goods are treated as having been sold at a price equal to the cost of the goods to the employer.
+
+*Defined in this Act: business, cost, employee, employer, identical goods, New Zealand, price*

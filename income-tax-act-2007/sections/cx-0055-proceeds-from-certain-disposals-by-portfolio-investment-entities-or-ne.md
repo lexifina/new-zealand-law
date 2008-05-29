@@ -30,6 +30,8 @@
 
 - **(2)** The amount is excluded income of the portfolio investment entity or the New Zealand Superannuation Fund or life insurer, as applicable.
 
+*Defined in this Act: amount, arrangement, company, double tax agreement, excluded income, income, non-participating redeemable share, portfolio investment entity, resident in Australia, resident in New Zealand, share*
+
 ## History
 
 - Section CX 55(1) heading: substituted, on 1 April 2008, by section 335(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

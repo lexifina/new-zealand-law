@@ -22,6 +22,8 @@
 
   - **(c)** **tax already paid** is any amount of tax for the contribution that has already been paid.
 
+*Defined in this Act: amount, amount of tax, retirement savings scheme, retirement scheme contribution, retirement scheme contributor, RSCT*
+
 ## History
 
 - Section RH 6: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

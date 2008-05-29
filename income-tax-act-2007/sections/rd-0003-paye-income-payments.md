@@ -41,3 +41,5 @@
 ### If questions arise
 
 - **(5)** If a question arises whether the PAYE rules apply to all or part of a PAYE income payment, other than an amount referred to in subsections (2) to (4), the Commissioner must determine the matter.
+
+*Defined in this Act: amount, annual gross income, close company, Commissioner, employee, extra pay, income, income year, pay, pay period, PAYE income payment, PAYE rules, salary or wages, schedular payment, shareholder-employee, tax year*

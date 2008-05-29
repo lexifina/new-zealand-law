@@ -62,3 +62,5 @@
 ### Amount specified by parties to disposal
 
 - **(7)** The consideration for the disposal is the amount that the company and the person specify in the notice.
+
+*Defined in this Act: amount, asset, associated mining operations, associated person, Commissioner, company, income year, mining company, mining development expenditure, mining exploration expenditure, mining operations, mining or prospecting right, mining prospecting information, mining venture, notice, return of income*

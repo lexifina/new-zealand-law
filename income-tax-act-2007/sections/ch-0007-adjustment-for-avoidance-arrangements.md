@@ -11,3 +11,5 @@ An amount treated as income of a person under any of the following sections is i
 - **(d)** section GB 29 (Attribution rule: calculation):
 
 - **(e)** section GB 46 (Deferral of surplus deductions from arrangements).
+
+*Defined in this Act: amount, arrangement, Commissioner, income, relative*

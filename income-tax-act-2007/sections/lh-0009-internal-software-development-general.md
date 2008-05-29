@@ -16,6 +16,8 @@
 
   - **(d)** the total of amounts determined under sections LH 10 to LH 12 for each of the periods making up the income year, if paragraphs (a) to (c) do not apply.
 
+*Defined in this Act: amount, associated internal software developer, income year, internal software development*
+
 ## History
 
 - Section LH 9: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

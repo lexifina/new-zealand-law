@@ -40,3 +40,5 @@
   - **(a)** an imputation credit were a reference to a Maori authority credit; and
 
   - **(b)** an imputation credit account were a reference to a Maori authority credit account.
+
+*Defined in this Act: amount, co-operative company, imputation credit, imputation credit account, Maori authority, Maori authority credit, Maori authority credit account, Maori authority credit ratio, maximum permitted ratio, taxable Maori authority distribution*

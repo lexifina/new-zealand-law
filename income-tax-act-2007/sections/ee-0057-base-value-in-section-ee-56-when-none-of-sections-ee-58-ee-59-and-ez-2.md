@@ -23,3 +23,5 @@
     - **(i)** is not excluded from it if it is described in section EZ 22(2)(a); and
 
     - **(ii)** is excluded from it if it is described in section EZ 22(2)(b).
+
+*Defined in this Act: amount, deduction, depreciation loss*

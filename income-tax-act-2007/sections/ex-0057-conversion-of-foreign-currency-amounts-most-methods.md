@@ -27,3 +27,5 @@
 ### Election applying method-wide and for future years
 
 - **(3)** The election by the person must be applied for all attributing interests for which they use the relevant method for the income year and each later income year.
+
+*Defined in this Act: amount, attributing interest, calculation method, close of trading spot exchange rate, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF income, FIF loss, income year, New Zealand*

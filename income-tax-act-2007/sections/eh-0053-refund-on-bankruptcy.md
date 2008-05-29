@@ -11,3 +11,5 @@
 ### Refund
 
 - **(2)** The Commissioner must refund to the Official Assignee having charge of the person’s estate the amount that, on the date the deposit ends, is in the person’s adverse event income equalisation account.
+
+*Defined in this Act: adverse event income equalisation account, amount, Commissioner, date the deposit ends, person*

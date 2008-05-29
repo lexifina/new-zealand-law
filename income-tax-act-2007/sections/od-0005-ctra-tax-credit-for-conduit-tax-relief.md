@@ -33,3 +33,5 @@
   - **(a)** the last day of the tax year corresponding with the income year for which the tax credit is allowed for the amount of the credit calculated under subsection (3); and
 
   - **(b)** the day the company files its return of income for the income year for the balance of the credit.
+
+*Defined in this Act: amount, CTR company, CTR credit, FDP account, FDP credit, foreign attributed income, income tax, income year, return of income, tax credit, tax year*

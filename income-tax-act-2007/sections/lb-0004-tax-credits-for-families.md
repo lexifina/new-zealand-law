@@ -2,6 +2,8 @@
 
 A person has a tax credit for a tax year equal to the total amount of their tax credit under subpart MD (Abating WFF tax credits) and their minimum family tax credit under subpart ME (Minimum family tax credit) for the tax year.
 
+*Defined in this Act: amount, family scheme income, minimum family tax credit, tax credit, tax year*
+
 ## History
 
 - Section LB 4 heading: substituted, on 1 April 2008, by section 437(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

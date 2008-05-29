@@ -34,3 +34,5 @@
   - **(a)** the value received or receivable for the specified minerals if they had been disposed of in the income year to a wholly independent person in the state in which they resulted from the mining operations or the combination of mining operations and associated mining operations; and
 
   - **(b)** the value of the products on hand at the end of the income year if the specified minerals from which they came had been valued for the purposes of subpart EB (Valuation of trading stock (including dealer’s livestock)) in the state in which they resulted from the mining operations or the combination of mining operations and associated mining operations.
+
+*Defined in this Act: amount, associated mining operations, Commissioner, income, income from mining, income year, mining company, mining operations, specified mineral*

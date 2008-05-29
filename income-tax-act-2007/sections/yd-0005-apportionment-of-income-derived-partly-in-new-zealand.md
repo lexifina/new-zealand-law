@@ -17,3 +17,5 @@
 ### Necessary effect of apportionment
 
 - **(3)** The result of the apportionment must be that the person’s net income or net loss, in relation to the business or contract, is the same as a separate and independent person would have if they were carrying out only the person’s activities in New Zealand and dealing at arm’s length.
+
+*Defined in this Act: amount, business, gross, income, net loss, New Zealand*

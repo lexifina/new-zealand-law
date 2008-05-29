@@ -11,3 +11,5 @@
 ### Foreign dividends
 
 - **(3)** A company that receives a foreign dividend must pay FDP for the dividend to the Commissioner under subpart RG (Payments for foreign dividends (FDP)) by the due date.
+
+*Defined in this Act: Commissioner, company, FDP, foreign dividend, non-resident passive income, NRWT, pay, resident passive income, RWT*

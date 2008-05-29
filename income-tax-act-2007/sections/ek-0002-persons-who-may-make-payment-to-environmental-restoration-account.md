@@ -19,3 +19,5 @@ A person may make a payment to the Commissioner for entry in the person’s envi
   - **(ii)** audited by an accountant who is a chartered accountant or has equivalent professional qualifications; and
 
   - **(iii)** given by the accountant a standard audit opinion, without qualifications on matters relating to the effect of this subpart.
+
+*Defined in this Act: business, Commissioner, environmental restoration account, income year, pay, revenue account property*

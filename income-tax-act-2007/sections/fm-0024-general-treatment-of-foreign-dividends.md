@@ -11,3 +11,5 @@
 ### Tax credits
 
 - **(3)** For the purposes of sections FM 25 to FM 30, section LF 9 (When income tax unpaid) applies to a company that is part of a consolidated group.
+
+*Defined in this Act: assessment, Commissioner, company, consolidated group, foreign dividend, pay*

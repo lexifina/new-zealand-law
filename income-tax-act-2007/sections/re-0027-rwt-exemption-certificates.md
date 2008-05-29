@@ -19,3 +19,5 @@
 ### Notifying Commissioner
 
 - **(3)** If the holder of an RWT exemption certificate becomes aware they no longer meet the requirements, they must notify the Commissioner under section 32K of the Tax Administration Act 1994.
+
+*Defined in this Act: Commissioner, notify, RWT exemption certificate*

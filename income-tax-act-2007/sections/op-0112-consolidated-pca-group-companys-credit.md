@@ -33,3 +33,5 @@
 ### Credit date
 
 - **(4)** The credit date is the day the debit is recorded in the group account.
+
+*Defined in this Act: amount, company, consolidated group, policyholder credit, policyholder credit account, policyholder debit*

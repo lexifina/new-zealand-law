@@ -57,3 +57,5 @@
   - **(c)** section OE 1 (General rules for companies and other persons with branch equivalent tax accounts):
 
   - **(d)** the international tax rules.
+
+*Defined in this Act: amount, assessable income, complying trust, foreign-sourced amount, income, income tax liability, income year, international tax rules, New Zealand, New Zealand resident, non-resident, resident in New Zealand, settlement, settlor, superannuation fund, taxable income, transitional resident, trust rules, trustee*

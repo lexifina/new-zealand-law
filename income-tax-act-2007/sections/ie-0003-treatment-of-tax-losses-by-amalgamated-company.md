@@ -19,3 +19,5 @@
 ### Relationship with sections IA 3 and IA 4
 
 - **(4)** This section overrides sections IA 3 and IA 4 (which relate to the general use of tax losses).
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, attributed CFC net loss, FIF net loss, loss balance, net income, tax loss, tax year, wholly-owned group of companies*

@@ -15,3 +15,5 @@
 ### Exempt income: racing clubs
 
 - **(2)** An amount of income derived by a racing club, as defined in section 5 of the Racing Act 2003, is exempt income, if none of the club’s funds is used or is available to be used for the private pecuniary profit of a member of the club or an associate of a member.
+
+*Defined in this Act: amount, associated person, exempt income, income*

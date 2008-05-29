@@ -14,6 +14,8 @@
 
 - **(2)** For the purposes of the financial arrangements rules, the person is treated as complying with the relevant section.
 
+*Defined in this Act: financial arrangement, financial arrangements rules, IFRS, income year*
+
 ## History
 
 - Section EZ 32B: inserted, on 1 April 2008, by section 405 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

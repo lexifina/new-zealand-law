@@ -40,6 +40,8 @@
 
 - **(7)** For an income year beginning after 20 June 2007 in which the lease is an operating lease, the amount of depreciation loss allowed for the lease asset other than under section EE 48 (Effect of disposal or event) is five-sixths of the amount of depreciation loss that would be allowed for the lease asset in the absence of this subsection.
 
+*Defined in this Act: adjusted tax value, amount, arrangement, deduction, depreciation loss, finance lease, income, income year, lease, lessee, lessor, operating lease, return of income, tax year, term of the lease*
+
 ## History
 
 - Section FA 11B: inserted, on 1 April 2008, by section 406 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

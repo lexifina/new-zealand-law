@@ -11,3 +11,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: airport operator, deduction, expenditure, general permission, income, joint venture agreement*

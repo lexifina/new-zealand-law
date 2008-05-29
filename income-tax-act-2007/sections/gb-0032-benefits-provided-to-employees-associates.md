@@ -35,3 +35,5 @@
 ### Application of section CX 18
 
 - **(4)** Section CX 18 (Benefits provided to associates of both employees and shareholders) applies to determine when a benefit provided to an associate of both an employee and a shareholder is treated as a fringe benefit and not a dividend.
+
+*Defined in this Act: arrangement, associated person, company, dividend, employee, employer, employment income, FBT rules, fringe benefit, fringe benefit tax*

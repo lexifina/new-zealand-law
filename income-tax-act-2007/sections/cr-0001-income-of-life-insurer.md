@@ -23,3 +23,5 @@
 ### Disposals at below market value
 
 - **(6)** Section GC 3 (Disposals by life insurers) may apply to treat a life insurer as receiving an amount on disposal of property.
+
+*Defined in this Act: amount, business, discontinuance profit, income, income year, life insurance, life insurer, mortality profit, policyholder income, premium loading, property*

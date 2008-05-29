@@ -17,3 +17,5 @@
 ### When loss incurred
 
 - **(2)** Despite section 38 of the Tax Administration Act 1994, the amount of the shareholder’s tax loss is treated as having been incurred on the first day of the next income year.
+
+*Defined in this Act: amount, income year, LAQC, non-standard balance date, return of income, shareholder, tax loss*

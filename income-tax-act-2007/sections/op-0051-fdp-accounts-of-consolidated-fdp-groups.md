@@ -20,4 +20,4 @@
 
   - **(b)** by a later date if the Commissioner allows.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: Commissioner, company, consolidated FDP group, consolidated group, FDP account, FDPA company, nominated company, notify, tax year*

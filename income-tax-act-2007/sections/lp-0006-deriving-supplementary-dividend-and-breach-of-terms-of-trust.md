@@ -13,3 +13,5 @@
 ### Trusts
 
 - **(2)** If a trustee derives a dividend and is required under the terms of a trust to distribute it as beneficiary income to a beneficiary, the trustee’s distribution of a supplementary dividend does not breach the terms of the trust.
+
+*Defined in this Act: beneficiary income, company, distribution, dividend, pay, share, supplementary dividend, trustee*

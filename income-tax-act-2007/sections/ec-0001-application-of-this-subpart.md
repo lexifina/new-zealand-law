@@ -15,3 +15,5 @@
   - **(c)** high-priced livestock:
 
   - **(d)** bloodstock.
+
+*Defined in this Act: bloodstock, business, high-priced livestock, non-specified livestock, specified livestock*

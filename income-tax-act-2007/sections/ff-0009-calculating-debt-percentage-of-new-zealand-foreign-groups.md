@@ -45,3 +45,5 @@
   - **(b)** the group of companies referred to in section FE 14 (Consolidation of debts and assets) is the group identified under section FF 8(2):
 
   - **(c)** section FE 8(2) (Measurement dates) applies as if the company were the New Zealand parent.
+
+*Defined in this Act: accounting period, accounting profits method, amount, attributed CFC income, attributed CFC loss, branch equivalent method, CFC, company, conduit company, dividend, excess debt entity, FDP, FIF, FIF income, FIF loss, foreign group, group of companies, income year, New Zealand, non-resident, pay, shareholder, tax credit, total group assets, total group debt*

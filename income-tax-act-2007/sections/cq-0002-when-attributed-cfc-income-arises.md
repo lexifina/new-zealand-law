@@ -39,3 +39,5 @@
 ### Dividend income can arise
 
 - **(4)** A person with an income interest of 10% or more in a CFC can also have dividend income under section CD 21 (Attributed repatriations from controlled foreign companies) to the extent to which any attributed repatriation is calculated for the person and the CFC under sections CD 45 to CD 52 (which relate to CFC attributed repatriation calculation rules).
+
+*Defined in this Act: accounting period, attributed CFC income, attributed repatriation, attributing interest, branch equivalent income, branch equivalent method, CFC, distribution, dividend, FIF, FIF income, foreign company, grey list, income, income interest, income year, New Zealand resident, non-complying trust, taxable distribution, transitional resident*

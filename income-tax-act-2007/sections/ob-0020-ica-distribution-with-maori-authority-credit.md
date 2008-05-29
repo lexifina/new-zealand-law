@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the distribution is paid.
+
+*Defined in this Act: amount, ICA company, imputation credit, Maori authority credit, pay*

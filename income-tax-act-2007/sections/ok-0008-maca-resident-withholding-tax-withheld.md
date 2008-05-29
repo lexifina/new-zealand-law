@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the amount of tax is withheld.
+
+*Defined in this Act: amount of tax, Maori authority, Maori authority credit, resident passive income, RWT*

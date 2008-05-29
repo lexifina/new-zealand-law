@@ -16,3 +16,5 @@
 
 - **(4)** This section supplements the general permission.
   The general limitations still apply.
+
+*Defined in this Act: company, co-operative company, deduction, general permission, general limitation, income year, shareholder*

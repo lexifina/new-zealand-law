@@ -52,3 +52,5 @@
 
 - **(6)** This section supplements the general permission and overrides the private limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, arrangement, beneficiary, deduction, general limitation, general permission, income, income year, net income, pay, private limitation, supplement, tax year*

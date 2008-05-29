@@ -11,3 +11,5 @@
 ### Timing of income
 
 - **(3)** The income is allocated to the income year in which the reduction of the transferred provision is required to be recognised by the buyer under generally accepted accounting practice.
+
+*Defined in this Act: amount, generally accepted accounting practice, income, income year, pay*

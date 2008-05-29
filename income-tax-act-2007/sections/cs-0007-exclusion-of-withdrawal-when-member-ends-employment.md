@@ -93,3 +93,5 @@
 ### What is not ending employment
 
 - **(8)** Section CS 10 describes a case in which a member is treated as not ending their employment for the purposes of this section.
+
+*Defined in this Act: amount, employer, employer’s superannuation contribution, employer-sourced superannuation savings, member, pay, pay period, superannuation fund, tax year, withdrawal*

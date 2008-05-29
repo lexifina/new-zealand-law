@@ -7,3 +7,5 @@
 ### Resident mining operators and non-resident mining operators
 
 - **(2)** This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
+
+*Defined in this Act: associated mining operations, income, income from mining, income year, mining company, mining operations, mining venture, non-resident mining operator, resident mining operator*

@@ -46,3 +46,5 @@
 ### Credit date
 
 - **(7)** The credit date is the day the company stops being part of the wholly-owned group.
+
+*Defined in this Act: amount, Commissioner, company, ICA company, imputation credit, imputation credit account, imputation debit, income year, notice, tax loss, wholly-owned group of companies*

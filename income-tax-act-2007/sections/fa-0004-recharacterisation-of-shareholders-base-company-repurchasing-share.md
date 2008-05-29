@@ -49,3 +49,5 @@
 ### Adding amount to cost of shares
 
 - **(7)** The amount referred to in subsection (2)(b) or (3)(a) must be fairly divided among, and added to, the cost of the shareholder’s remaining shares of the same class.
+
+*Defined in this Act: amount, company, deduction, dividend, market value, notice, off-market cancellation, revenue account property, share, shareholder, shares of the same class, trading stock*

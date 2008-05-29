@@ -8,4 +8,4 @@ Section GB 20 (Arrangements involving petroleum mining) does not apply to an arr
 
 - **(c)** the farm-out arrangement was entered into before 16 December 1991.
 
-*Defined in this Act: petroleum mining expenditure*
+*Defined in this Act: arrangement, dispose, farm-out arrangement, petroleum mining asset, petroleum mining expenditure*

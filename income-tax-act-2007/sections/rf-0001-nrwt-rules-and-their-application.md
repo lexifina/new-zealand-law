@@ -17,3 +17,5 @@
 ### Application
 
 - **(2)** The NRWT rules apply to a person who makes a payment that consists of non-resident passive income.
+
+*Defined in this Act: non-resident passive income, NRWT rules, pay*

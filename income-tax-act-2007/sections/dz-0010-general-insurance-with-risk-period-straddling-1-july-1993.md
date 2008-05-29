@@ -17,3 +17,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: amount, business, company, deduction, general insurance, general permission, insurance contract, New Zealand, pay*

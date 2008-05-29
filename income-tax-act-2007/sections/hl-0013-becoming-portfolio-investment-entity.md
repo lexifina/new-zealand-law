@@ -38,6 +38,8 @@
 
 - **(4)** The New Zealand Superannuation Fund is treated for the purposes of subsection (3) as if it made an election that would be effective on 1 October 2007.
 
+*Defined in this Act: amount, Commissioner, company, group investment fund, life insurer, non-standard income year, portfolio investment entity, portfolio tax rate entity, share, superannuation fund, tax year*
+
 ## History
 
 - Section HL 13(3)(a): amended, on 1 April 2008, by section 421(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

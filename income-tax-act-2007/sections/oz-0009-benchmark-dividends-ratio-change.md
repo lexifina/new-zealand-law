@@ -26,6 +26,8 @@
 
   - **(b)** in the case of a benchmark dividend described in subsection (1)(c)(ii), the later dividend has a ratio of 30/70.
 
+*Defined in this Act: benchmark dividend, company, dividend, FDP ratio, imputation ratio, transitional period*
+
 ## History
 
 - Section OZ 9: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

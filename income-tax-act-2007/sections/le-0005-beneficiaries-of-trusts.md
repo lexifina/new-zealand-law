@@ -19,3 +19,5 @@
   - **(c)** **total beneficiary credits** is the total imputation credits attached to dividends and total supplementary dividends for the tax year paid to all beneficiaries of the trust in their capacity as beneficiaries:
 
   - **(d)** **person’s supplementary dividend** is the total supplementary dividends for the tax year paid to the person in their capacity as beneficiary of the trust.
+
+*Defined in this Act: amount, distribution, dividend, imputation credit, pay, supplementary dividend, tax credit, tax year*

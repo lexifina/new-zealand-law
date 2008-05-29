@@ -53,6 +53,8 @@
 
 - **(4)** For the purposes of this section, the determinations set out in subsection (2)(a) to (c) include a determination that succeeds the determination.
 
+*Defined in this Act: amount, company, financial arrangement, financial arrangements rules, group of companies, IFRS, income year, pay, return of income*
+
 ## History
 
 - Section EW 15E: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

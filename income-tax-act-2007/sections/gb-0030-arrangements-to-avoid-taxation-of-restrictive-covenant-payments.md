@@ -15,3 +15,5 @@
 ### Example
 
 - **(3)** An example of an arrangement that may be subject to this section is an arrangement that involves a collateral arrangement to dispose of property.
+
+*Defined in this Act: arrangement, Commissioner*

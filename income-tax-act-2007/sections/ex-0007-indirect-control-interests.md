@@ -43,3 +43,5 @@
 ### Sequential application
 
 - **(11)** If a foreign company becomes a CFC under this section, this section is then applied to attribute its direct control interests.
+
+*Defined in this Act: associated person, CFC, control, control interest, direct control interest, foreign company, income interest, New Zealand resident*

@@ -37,3 +37,5 @@
 ### Arrangements to reduce motor vehicle costs
 
 - **(4)** Schedule 5, clause 4(c) (Fringe benefit values for motor vehicles) may apply to treat the cost of a motor vehicle as equal to its market value.
+
+*Defined in this Act: arrangement, Commissioner, employee, employer, employment, FBT rules*

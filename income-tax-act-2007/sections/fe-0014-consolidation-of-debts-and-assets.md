@@ -29,3 +29,5 @@
     - **(i)** section DP 1(1)(b) (Expenditure of forestry business):
 
     - **(ii)** section DV 10(1)(a) or (b) (Building societies).
+
+*Defined in this Act: amount, associated person, business, company, deduction, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, resident in New Zealand, specified lease, total group assets, total group debt, trustee*

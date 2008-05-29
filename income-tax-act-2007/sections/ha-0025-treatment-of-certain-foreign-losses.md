@@ -42,3 +42,5 @@
 ### When losses carried forward
 
 - **(7)** A revocation does not apply to an attributed CFC net loss or a FIF net loss arising in an earlier income year and carried forward under subparts IA and IQ to the income year in which the revocation takes effect.
+
+*Defined in this Act: amount, attributed CFC net loss, Commissioner, company, FIF net loss, income year, LAQC, notice, notify, qualifying company, return of income, shareholder, tax loss, tax year*

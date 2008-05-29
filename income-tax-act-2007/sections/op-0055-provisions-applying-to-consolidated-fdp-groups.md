@@ -22,4 +22,4 @@
 
 - **(3)** Sections FM 3 and FM 4 (which relate to the liabilities of consolidated groups and group companies) overrides subsection (1)(c).
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: company, consolidated FDP group, consolidated group, FDP account, FDP penalty tax, further FDP, pay*

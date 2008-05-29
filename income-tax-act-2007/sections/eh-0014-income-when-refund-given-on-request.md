@@ -15,3 +15,5 @@
 ### Different year of income
 
 - **(3)** The refund is income, under section CB 27, and is allocated to the income year to which the specified period or the longer period relates.
+
+*Defined in this Act: accounting year, Commissioner, income, income year, person, specified period*

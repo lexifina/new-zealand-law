@@ -46,3 +46,5 @@
   - **(a)** the amount actually derived in the part year; or
 
   - **(b)** an amount calculated using the formula—
+
+*Defined in this Act: amount, complying trust, distribution, election expiry date, foreign trust, income tax liability, income year, non-complying trust, resident in New Zealand, settlor, taxable distribution, transitional resident, trustee*

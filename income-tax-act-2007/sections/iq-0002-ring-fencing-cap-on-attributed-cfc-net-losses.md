@@ -21,3 +21,5 @@
 ### Treatment of excess
 
 - **(3)** If the person cannot use all of an amount as described in subsection (1), the surplus is no longer available to them as an attributed CFC net loss, but becomes a tax loss component under section IA 2(4) (Tax losses).
+
+*Defined in this Act: amount, attributed CFC income, attributed CFC net loss, branch equivalent method, CFC, deduction, FIF, FIF income, net income, tax loss, tax loss component, tax year*

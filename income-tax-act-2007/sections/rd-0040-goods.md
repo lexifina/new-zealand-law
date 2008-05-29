@@ -32,3 +32,5 @@
   **market value** means the lowest price, at the time at which the goods were provided to the employee, for which identical goods were sold by the same person to an arm’s length buyer, whether wholesaler, retailer, or the public, in the open market in New Zealand in a sale freely offered and made on ordinary trade terms
 
   **price**, for a registered person who may claim input tax for goods that they manufacture, produce, or process, means the GST-inclusive price of those goods to that person.
+
+*Defined in this Act: amount, company, cost, employee, employer, group of companies, GST, identical goods, input tax, market value, New Zealand, pay, price, registered person*

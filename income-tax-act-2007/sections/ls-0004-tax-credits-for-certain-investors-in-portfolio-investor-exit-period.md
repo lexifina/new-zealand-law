@@ -7,3 +7,5 @@
 ### Amount of credit
 
 - **(2)** The person has a tax credit that may be used to satisfy their income tax liability for the tax year of an amount equal to the amount paid by the portfolio tax rate entity under section HL 22(5).
+
+*Defined in this Act: amount, income tax liability, pay, portfolio investor allocated income, portfolio investor exit period, portfolio tax rate entity, tax credit, tax year*

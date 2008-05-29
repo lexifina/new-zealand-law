@@ -5,3 +5,5 @@ An adjustment under any of sections GC 7 to GC 10 has no effect on an obligation
 - **(a)** an obligation under subpart RG (Payments for foreign dividends (FDP)); or
 
 - **(b)** to the extent to which section GC 11(2) applies.
+
+*Defined in this Act: amount*

@@ -39,3 +39,5 @@
   - **(c)** a financial arrangement other than an arrangement for which the deceased person, or their trustee, was a cash basis person:
 
   - **(d)** an item for which a deduction for an amount of depreciation loss arises.
+
+*Defined in this Act: amount, attributing interest, cash basis person, company, deduction, de facto partner, depreciation loss, FIF, financial arrangement, revenue account property, settlement, transfer of value, trustee*

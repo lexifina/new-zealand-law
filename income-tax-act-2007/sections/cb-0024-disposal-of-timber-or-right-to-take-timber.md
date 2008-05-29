@@ -15,3 +15,5 @@
 ### Disposal for below market value
 
 - **(3)** Section GC 2 (Disposals of timber rights or standing timber) may apply to treat a person as deriving an amount on the grant of a right to take timber or disposal of standing timber.
+
+*Defined in this Act: amount, dispose, income, own, right to take timber, standing timber*

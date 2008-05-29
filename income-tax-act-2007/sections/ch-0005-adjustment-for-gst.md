@@ -17,3 +17,5 @@
 ### Timing of income
 
 - **(3)** The income is allocated to the income year in which the amount is calculated.
+
+*Defined in this Act: amount, income, income year, taxable supply*

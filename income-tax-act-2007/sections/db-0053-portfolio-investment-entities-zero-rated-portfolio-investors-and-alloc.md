@@ -23,6 +23,8 @@
 - **(3)** This section supplements the general permission.
   The general limitations still apply.
 
+*Defined in this Act: deduction, general limitation, general permission, income year, investor, pay, portfolio allocation period, portfolio calculation period, portfolio investor allocated loss, portfolio investor class, portfolio tax rate entity, tax, tax year, zero-rated portfolio investor*
+
 ## History
 
 - Section DB 53(2)(a): amended, on 1 April 2008, by section 342(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

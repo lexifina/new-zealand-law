@@ -35,3 +35,5 @@
   - **(b)** an amount on account of the increase has already been paid to the lender:
 
   - **(c)** the increase represents a recovery of a decrease in the amount payable over an earlier income year of the lender.
+
+*Defined in this Act: amount, income year, interest, money lent, New Zealand, pay*

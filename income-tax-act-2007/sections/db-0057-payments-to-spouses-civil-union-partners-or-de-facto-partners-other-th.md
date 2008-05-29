@@ -17,3 +17,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: assessable income, Commissioner, deduction, general permission, pay*

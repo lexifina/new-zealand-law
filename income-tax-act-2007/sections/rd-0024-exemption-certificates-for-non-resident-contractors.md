@@ -13,3 +13,5 @@
 ### Exemption certificate
 
 - **(2)** The non-resident contractor may apply to the Commissioner to provide them with an exemption certificate under section 24M of the Tax Administration Act 1994 for a contract payment made to them or another person acting on their behalf in relation to a contract activity or service set out in the certificate for which no amount of tax is to be withheld.
+
+*Defined in this Act: amount, amount of tax, Commissioner, contract activity or service, contract payment, double tax agreement, exemption certificate, income, income tax, Inland Revenue Acts, non-resident contractor, pay*

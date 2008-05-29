@@ -18,3 +18,5 @@
 
 - **(2)** The value of specified livestock owned by the new partnership must be taken into account in the way the old partnership determines the value of livestock of the particular type at the end of the income year in which the new partnership is formed.
   If the old partnership has no specified livestock of the type on hand at the end of the income year, the value is taken into account as the old partnership would have determined it, had it owned specified livestock of that type.
+
+*Defined in this Act: income, income year, specified livestock, type*

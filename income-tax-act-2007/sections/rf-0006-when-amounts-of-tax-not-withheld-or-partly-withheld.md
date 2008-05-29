@@ -15,3 +15,5 @@
 ### Commissioner’s powers to recover
 
 - **(4)** In recovering the amount, the Commissioner may take the steps the Commissioner thinks fit in relation to the person in default or liable to pay, whether or not they are the same person.
+
+*Defined in this Act: amount, amount of tax, Commissioner, filing taxpayer, non-cash dividend, non-resident passive income, NRWT, pay*

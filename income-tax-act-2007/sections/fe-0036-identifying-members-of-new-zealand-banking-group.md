@@ -43,3 +43,5 @@
   - **(a)** the fixed establishment is part of the same group of companies as a non-resident ultimate parent; and
 
   - **(b)** under generally accepted accounting practice, the consolidated group accounts would include the fixed establishment and the ultimate parent if the ultimate parent were resident in New Zealand and the relevant materiality thresholds were met.
+
+*Defined in this Act: fixed establishment, generally accepted accounting practice, group of companies, New Zealand, New Zealand banking group, non-resident, registered bank, resident in New Zealand, ultimate parent*

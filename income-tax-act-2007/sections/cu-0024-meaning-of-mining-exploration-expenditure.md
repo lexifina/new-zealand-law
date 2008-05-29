@@ -31,3 +31,5 @@
 ### Resident mining operators and non-resident mining operators
 
 - **(4)** This definition applies to resident mining operators as if they were mining companies, and to non-resident mining operators as if they were mining companies, mining operations were mining ventures, and associated mining operations were mining ventures.
+
+*Defined in this Act: associated mining operations, mining company, mining development expenditure, mining exploration expenditure, mining operations, mining or prospecting right, mining prospecting information, mining venture, New Zealand, non-resident mining operator, resident mining operator, specified mineral*

@@ -10,15 +10,18 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 - **(b)** **taxable income** means the number of dollars in the person’s taxable income.
 
-| *Row* | *Tax rate* | *Range of dollars in taxable income* |
-| --- | --- | --- |
-| 1 | 0.195 | $0 – $38,000 |
-| 2 | 0.330 | $38,001 – $60,000 |
-| 3 | 0.390 | $60,001 upwards |
+> | Row | Range of dollar in taxable income | Tax rate |
+> | --- | --- | --- |
+> | 1 | $0 – $9,500 | 0.1375 |
+> | 2 | $9,501 – $14,000 | 0.1675 |
+> | 3 | $14,001 – $38,000 | 0.2100 |
+> | 4 | $38,001 – $40,000 | 0.2700 |
+> | 5 | $40,001 – $60,000 | 0.3300 |
+> | 6 | $60,001 – $70,000 | 0.3600 |
+> | 7 | $70,001 upwards | 0.3900 |
+> | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
 
-| *How to use this table* |
-| --- |
-| Apply a tax rate in the second column to each dollar in the person’s taxable income, according to the range for the dollar in the third column. |
+> Schedule 1 part A table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 7(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 ## 2: Taxable income: companies
 
@@ -56,31 +59,26 @@ The basic rate of income tax for a Maori authority on each dollar of the Maori a
 
 The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for policyholder income is 0.30.
 
-### B: Low income amount
+### Part B: Low income amount
 
-| *Row* | *Range of amount* | *Term* |
+> Schedule 1 Part B: repealed (with effect from 1 April 2008), on 29 May 2008, by section 50(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+### Part C: Basic rates for attributed fringe benefits
+
+| Row | Range of dollar in all-inclusive pay | Tax rate |
 | --- | --- | --- |
-| 1 | Not more than $9,500 | *low income amount* |
-| 2 | More than $9,500 and not more than $38,000 | *low income abatement range* |
+| 1 | $0 – $8,194 | 0.1594 |
+| 2 | $8,195 – $11,940 | 0.2012 |
+| 3 | $11,941 – $30,900 | 0.2658 |
+| 4 | $30,901 – $32,360 | 0.3699 |
+| 5 | $32,361 – $45,760 | 0.4925 |
+| 6 | $45,761 – $52,160 | 0.5625 |
+| 7 | $52,161 upwards | 0.6393 |
+| How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
 
-| *How to use this table* |
-| --- |
-| Find the range in the second column for an amount in order to find the relevant term in the third column. |
+> Schedule 1 part C table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 8(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
-### C: Basic rates for attributed fringe benefits
-
-| *Row* | *Tax rate* | *Range of dollars in all-inclusive pay* |
-| --- | --- | --- |
-| 1 | 0.1765 | $0 – $8,075 |
-| 2 | 0.2658 | $8,076 – $30,590 |
-| 3 | 0.4925 | $30,591 – $45,330 |
-| 4 | 0.6393 | $45,331 upwards |
-
-| *How to use this table* |
-| --- |
-| Apply a tax rate in the second column to each dollar in the person’s all-inclusive pay, according to the range for the dollar in the third column. |
-
-### D: Basic rates for withholding
+### Part D: Basic rates for withholding
 
 ### Basic rates for ESCT
 
@@ -91,12 +89,18 @@ If section RD 67(a) applies, the amount of tax is determined by applying the rel
 | *Row* | *ESCT rate threshold amount* | *Tax rate* |
 | --- | --- | --- |
 | 1 | $0 – $11,400 | 0.15 |
-| 2 | $9,501 – $45,600 | 0.21 |
-| 3 | $45,600 upwards | 0.33 |
+| 2 | $11,401 – $45,600 | 0.21 |
+| 3 | $45,601 upwards | 0.33 |
 
 | *How to use this table* |
 | --- |
-| Find the range, in the second column, for the last dollar of the amount of salary or wages under section RD 69(2) in order to find the relevant rate to apply, in the third column. |
+| Find the range, in the second column, for the last dollar of the amount of salary or wages under section RD 69(1) in order to find the relevant rate to apply, in the third column. |
+
+> Schedule 1 part D table 1: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+> Schedule 1 part D table 1 row 2: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+> Schedule 1 part D table 1 row 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(2)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 ## 2: Amount of tax for section RD 67(b)
 
@@ -106,7 +110,7 @@ If section RD 67(b) applies, the amount of tax is determined by applying the rat
 
 ## 3: Interest: general
 
-If clause 5 does not apply, the payment rate for a payment of passive resident income that consists of interest is set out in table 2.
+If clause 4 does not apply does not apply, the payment rate for a payment of passive resident income that consists of interest is set out in table 2.
 
 | *Row* | *Conditions* | *Payment rate* |  |
 | --- | --- | --- | --- |
@@ -127,6 +131,8 @@ If clause 5 does not apply, the payment rate for a payment of passive resident i
 | *How to use this table* |
 | --- |
 | Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |
+
+> Schedule 1 part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
 ## 4: Interest: most companies
 
@@ -172,7 +178,35 @@ The payment rate for a payment of passive resident income that consists of a tax
 | --- |
 | Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |
 
-### E: Shoulder references
+### Basic rates for RSCT
+
+> Schedule 1 part D heading: added, on 1 April 2008, by section 554(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+## 7: Retirement scheme contributions
+
+The payment rate for an amount of a retirement scheme contribution made by a retirement scheme contributor for a person is set out in table 5.
+
+| *Row* | *Conditions* | *Payment rate* |  |
+| --- | --- | --- | --- |
+| 1 | The person responsible for withholding RSCT— |  |  |
+|  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 19.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
+|  | (b) | has been supplied with the tax file number of the person | 0.195 |
+| 2 | The person— |  |  |
+|  | (a) | is a non-resident; and |  |
+|  | (b) | the retirement scheme contributor is a Maori authority; and |  |
+|  | (c) | the distribution is $200 or less | 0.195 |
+| 3 | The person responsible for withholding RSCT— |  |  |
+|  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 33 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate |  |
+|  | (b) | has been supplied with the tax file number of the person | 0.330 |
+| 4 | When rows 1, 2, and 3 do not apply. | 0.390 |  |
+| *How to use this table* |  |  |  |
+| Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |  |  |  |
+
+> Schedule 1 part D clause 7: added, on 1 April 2008, by section 554(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 1 part D clause 7 table 5 row 4: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+### Part E: Shoulder references
 
 The shoulder references for this schedule are the following sections:
 

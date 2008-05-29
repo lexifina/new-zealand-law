@@ -19,3 +19,5 @@
 ### Relationship with section RG 5
 
 - **(4)** This section overrides section RG 5(2).
+
+*Defined in this Act: branch equivalent tax account, CFC, Commissioner, company, consolidated group, foreign dividend, income interest, nominated company, pay*

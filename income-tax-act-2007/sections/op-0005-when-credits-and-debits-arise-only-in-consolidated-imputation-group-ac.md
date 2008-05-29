@@ -50,6 +50,8 @@
 
   - **(k)** section OP 43, row 17 (breach of imputation ratio).
 
+*Defined in this Act: company, consolidated imputation group, imputation credit, imputation credit account, imputation debit*
+
 ## History
 
 - Section OP 5(2)(bb): inserted, on 1 April 2008, by section 513 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

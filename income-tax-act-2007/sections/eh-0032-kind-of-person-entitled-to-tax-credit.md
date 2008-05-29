@@ -7,3 +7,5 @@ A person in the following circumstances is entitled to a tax credit:
 - **(b)** because of the refund, the person’s income tax liability for the tax year corresponding to the accounting year is increased; and
 
 - **(c)** the amount by which the person’s income tax liability for the corresponding tax year is increased because of the refund (the **extra tax**) is more than the total of the amounts by which the person’s income tax liability for an earlier tax year or years was decreased because of the subtraction of the deposit or deposits or parts of deposits from which the refund comes (the **tax saving**).
+
+*Defined in this Act: accounting year, amount, deposit, income, income tax, income tax liability, person, tax credit, tax year*

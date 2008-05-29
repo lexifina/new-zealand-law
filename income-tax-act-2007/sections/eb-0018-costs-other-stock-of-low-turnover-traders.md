@@ -15,3 +15,5 @@
   - **(a)** the purchase price; and
 
   - **(b)** any direct transport and insurance costs that they incur in bringing the stock to the place and condition in which they have it.
+
+*Defined in this Act: closing stock, cost, low-turnover trader, trading stock*

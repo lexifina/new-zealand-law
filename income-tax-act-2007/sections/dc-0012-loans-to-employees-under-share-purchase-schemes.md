@@ -33,3 +33,5 @@
 
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, capital limitation, Commissioner, company, deduction, employee, employing company, general limitation, general permission, group of companies, income year, interest, pay, share, share purchase scheme, supplement, year*

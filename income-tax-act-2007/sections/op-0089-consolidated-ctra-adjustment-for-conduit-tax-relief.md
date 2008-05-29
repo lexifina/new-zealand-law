@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the company files a return of income for the tax year corresponding to the income year for which the adjustment is made.
+
+*Defined in this Act: amount, company, CTR debit, consolidated group, income year, return of income, tax year*

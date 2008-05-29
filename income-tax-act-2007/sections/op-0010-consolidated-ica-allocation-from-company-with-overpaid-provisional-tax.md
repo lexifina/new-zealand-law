@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the Commissioner is notified of the allocation.
+
+*Defined in this Act: amount, Commissioner, company, consolidated imputation group, imputation credit, notify*

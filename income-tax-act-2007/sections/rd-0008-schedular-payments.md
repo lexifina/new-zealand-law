@@ -32,4 +32,4 @@
 
 - **(3)** The Commissioner may determine from time to time the amount or proportion of expenditure that a person incurs in deriving a particular schedular payment or class of schedular payments.
 
-*Defined in this Act: agricultural, horticultural, or viticultural company*
+*Defined in this Act: agricultural, horticultural, or viticultural company, amount, amount of tax, Commissioner, company, contract activity or service, contract payment, double tax agreement, exemption certificate, extra pay, local authority, Maori authority, New Zealand, non-resident contractor, non-resident entertainer, pay, public authority, salary or wages, schedular payment*

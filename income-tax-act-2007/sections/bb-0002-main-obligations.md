@@ -20,4 +20,4 @@
 
 - **(5)** A person who has an obligation in relation to another ancillary tax under subpart BF (Other obligations) must satisfy it under that subpart.
 
-*Defined in this Act: ancillary tax*
+*Defined in this Act: ancillary tax, income tax liability, non-filing taxpayer, pay, provisional tax rules, provisional tax, return of income, tax year*

@@ -25,3 +25,5 @@
     - **(ii)** the comparative value method, if use of the accounting profits method is not allowed or is not practical, and it is practical to use the comparative value method; or
 
     - **(iii)** the deemed rate of return method, if use of the accounting profits method is not allowed or is not practical, and it is not practical to use the comparative value method.
+
+*Defined in this Act: accounting profits method, attributing interest, calculation method, comparative value method, cost method, deemed rate of return method, direct income interest, fair dividend rate method, FIF income, foreign company, loss*

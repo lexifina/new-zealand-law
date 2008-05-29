@@ -31,3 +31,5 @@
   - **(e)** section GB 13 (When combination of changes reduces income):
 
   - **(f)** section GB 14 (When combination of changes increases loss).
+
+*Defined in this Act: associated person, control interest, direct control interest, foreign company, New Zealand resident*

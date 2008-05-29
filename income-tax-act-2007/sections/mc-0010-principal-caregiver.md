@@ -52,6 +52,8 @@
 
 - **(6)** A person who is a principal caregiver under this section must notify the Commissioner immediately of a change in the arrangements for the care of the child that has, or will have, the effect of ending the person’s status as a principal caregiver.
 
+*Defined in this Act: abating WFF tax credit, child tax credit, civil union partner, Commissioner, de facto partner, dependent child, entitlement period, family tax credit, in-work tax credit, notify, parental entitlement period, parental tax credit, principal caregiver, spouse, tax year, transitional resident*
+
 ## History
 
 - Section MC 10(2) heading: amended, on 1 April 2008, by section 464(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -43,3 +43,5 @@
   - **(a)** person B is a person listed in section 32E(2)(a) to (h) of the Tax Administration Act 1994; and
 
   - **(b)** the payment is not interest, a dividend, or a taxable Maori authority distribution derived by person B as trustee on behalf of a third person.
+
+*Defined in this Act: Commissioner, dividend, income, interest, notice, notify, pay, RWT exemption certificate, tax file number, taxable Maori authority distribution, trustee, working day*

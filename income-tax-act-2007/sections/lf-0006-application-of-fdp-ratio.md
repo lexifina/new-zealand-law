@@ -9,6 +9,8 @@
 
 - **(2)** The person’s credit is reduced by an amount equal to the amount by which the credit is greater than the maximum permitted ratio.
 
+*Defined in this Act: amount, dividend, FDP credit, FDP ratio, maximum permitted ratio, tax credit*
+
 ## History
 
 - Section LF 6(1): amended, on 1 April 2008, by section 446 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

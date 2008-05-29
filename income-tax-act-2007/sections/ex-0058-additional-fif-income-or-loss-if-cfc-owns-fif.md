@@ -43,3 +43,5 @@
 ### Disclosure restrictions on grey list CFCs
 
 - **(7)** No FIF income or loss arises under this section to the extent to which section EZ 31 (Disclosure restrictions on grey list CFCs before 2011–12) applies.
+
+*Defined in this Act: accounting period, amount, attributing interest, branch equivalent income, calculation method, CFC, company, FIF, FIF income, FIF loss, FIF rules, grey list, income interest, income year, loss*

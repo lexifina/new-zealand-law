@@ -15,3 +15,5 @@
 ### Obligation of person paying not overridden
 
 - **(4)** This section does not override the obligation of the person who pays the resident passive income to the agent or trustee to withhold RWT for the payment under section RE 4.
+
+*Defined in this Act: amount, amount of tax, Commissioner, dividend, dividend treated as interest, FDP rules, non-cash dividend, pay, resident passive income, RWT, RWT rules, trustee*

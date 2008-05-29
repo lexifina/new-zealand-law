@@ -79,7 +79,7 @@
 
   - **(c)** the person does not have a credit under section LL 6(1).
 
-*Defined in this Act: basic rate*
+*Defined in this Act: accounting year, amount, amount of tax, basic rate, branch equivalent company, CFC, Commissioner, company, controlled foreign company, current accounting year, dividend, double tax agreement, foreign dividend, foreign dividend company, foreign dividend company net earnings, foreign income tax, grey list company, grey list dividend, income tax, New Zealand resident, non-creditable dividend, pay, qualifying company, required interest, resident in New Zealand, tax credit, tax year, UFTC accounting period*
 
 ## History
 

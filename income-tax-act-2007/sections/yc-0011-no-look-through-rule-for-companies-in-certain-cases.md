@@ -23,3 +23,5 @@
 ### Overriding look-through rule
 
 - **(4)** Section YC 4 does not apply to the voting or market value interest of the shareholder company.
+
+*Defined in this Act: associated person, company, co-operative company, double tax agreement, limited attribution company, market value interest, shareholder, voting interest*

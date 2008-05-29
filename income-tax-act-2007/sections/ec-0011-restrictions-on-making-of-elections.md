@@ -44,3 +44,5 @@
     - **(ii)** the date on which the valuation of each animal was made; and
 
     - **(iii)** the name and address of the valuer.
+
+*Defined in this Act: class, Commissioner, cost price, herd scheme, herd value ratio, income year, national standard cost scheme, notice, notify, return of income, specified livestock, type*

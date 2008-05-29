@@ -49,3 +49,5 @@
 ### Section 113A rate
 
 - **(9)** **Section 113A rate** is the rate of supplementary deduction under section 113A of the Income Tax Act 1976 for which the item was eligible for the 1992–93 tax year.
+
+*Defined in this Act: Commissioner, diminishing value rate, income year, return of income, standard balance date, straight-line rate, tax year*

@@ -27,3 +27,5 @@
     - **(ii)** real liability for their share of losses under the contract; and
 
   - **(h)** no part of the income or share of profits derived by the relative, or company of which the relative is a shareholder or director, is a gift for the purposes of the Estate and Gift Duties Act 1968.
+
+*Defined in this Act: director, income, loss, shareholder, year*

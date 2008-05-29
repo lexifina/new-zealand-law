@@ -14,6 +14,8 @@ An entity is a retirement scheme contributor for a person for an income year ifâ
 
 - **(c)** in or before the income year, the entity makes a payment intended to be a retirement scheme contribution for the person.
 
+*Defined in this Act: close company, company, income year, Maori authority, pay, retirement savings scheme, retirement scheme contribution, retirement scheme contributor, shareholder, trustee, unit holder, unit trust, widely-held trust*
+
 ## History
 
 - Section RH 4: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

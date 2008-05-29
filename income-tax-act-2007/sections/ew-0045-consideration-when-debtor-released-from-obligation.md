@@ -31,3 +31,5 @@
 ### Consideration
 
 - **(4)** The person is treated as having paid the amount owing on the date on which they are released from the obligation to pay it.
+
+*Defined in this Act: amount, consideration, financial arrangement, Inland Revenue Acts, New Zealand, pay*

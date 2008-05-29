@@ -25,3 +25,5 @@
   - **(b)** person A receives the payment during the period from the particular source; and
 
   - **(c)** person A has no reasonable grounds for believing that the payment is not exempt income of person B under section CW 27.
+
+*Defined in this Act: amount, exempt income, notify, pay, resident passive income, RWT, RWT exemption certificate, transitional resident, trustee*

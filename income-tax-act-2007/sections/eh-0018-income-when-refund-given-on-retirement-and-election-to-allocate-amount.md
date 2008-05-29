@@ -23,3 +23,5 @@
   - **(a)** the time within which the person is required to file a return of income for the tax year corresponding to the accounting year in which they retire:
 
   - **(b)** a further time allowed by the Commissioner in a case or class of cases.
+
+*Defined in this Act: accounting year, amount, Commissioner, corresponding income year, deposit, income, income year, notice, person, return of income, tax year*

@@ -30,3 +30,5 @@
 ### Relationship with section CB 1
 
 - **(5)** This section overrides section CB 1.
+
+*Defined in this Act: amount, assessable income, business, dispose, distribution, income year, market value, property, taxable income, trading stock*

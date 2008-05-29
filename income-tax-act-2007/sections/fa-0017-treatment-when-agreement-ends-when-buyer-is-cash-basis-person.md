@@ -21,3 +21,5 @@
     - **(ii)** section EW 31 (Base price adjustment formula) did not apply to the buyer and the agreement in the income year when the agreement ends:
 
   - **(b)** **expenditure** is the amount of expenditure incurred by the buyer and treated as interest under the hire purchase agreement.
+
+*Defined in this Act: amount, cash basis person, hire purchase agreement, income year, interest, pay, prepaid expenditure, spreading method*

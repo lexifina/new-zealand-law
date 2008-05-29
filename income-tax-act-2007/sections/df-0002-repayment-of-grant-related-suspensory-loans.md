@@ -30,3 +30,5 @@
 
 - **(5)** This section supplements the general permission and overrides the capital limitation for the amount described in subsection (1).
   The other general limitations still apply.
+
+*Defined in this Act: amount, capital limitation, deduction, depreciation loss, general limitation, general permission, grant-related suspensory loan, income year, pay, supplement*

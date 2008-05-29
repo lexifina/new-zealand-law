@@ -19,3 +19,5 @@
 ### Corresponding payments not dividends
 
 - **(5)** Section CD 33 means that a payment that corresponds to a notional distribution may not be a dividend.
+
+*Defined in this Act: amount, co-operative company, dividend, imputation credit, pay, statutory producer board*

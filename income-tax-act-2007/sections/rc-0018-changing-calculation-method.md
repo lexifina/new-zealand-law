@@ -57,6 +57,8 @@
 
   - **(c)** section 120KE(5) to (7) of the Tax Administration Act 1994 applies in deciding whether use of money interest is payable in relation to instalments under the new method.
 
+*Defined in this Act: amount, assessment, balance date, Commissioner, corresponding income year, GST ratio, income tax liability, income year, instalment date, pay, provisional tax, tax year, taxable period*
+
 ## History
 
 - Section RC 18(2): amended, on 1 April 2008, by section 533(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

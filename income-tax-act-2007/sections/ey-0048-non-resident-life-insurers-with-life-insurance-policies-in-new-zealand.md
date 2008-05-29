@@ -19,3 +19,5 @@
 ### Other income
 
 - **(4)** The life insurer’s income from the business of providing life insurance, other than under a formula referred to in subsection (3), is determined only in relation to the life insurer’s New Zealand business.
+
+*Defined in this Act: business, discontinuance profit formula, income, income derived from New Zealand, life insurance, life insurance policy, life insurer, life reinsurance policy, mortality profit formula, New Zealand, New Zealand business, non-resident, offered or was offered or entered into, policyholder income formula, premium loading formula, resident in New Zealand*

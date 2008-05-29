@@ -15,3 +15,5 @@
   - **(a)** it is their excluded income under a provision in subpart CX (Excluded income) or CZ; and
 
   - **(b)** it is not their non-residents’ foreign-sourced income.
+
+*Defined in this Act: amount, excluded income, exempt income, non-residents’ foreign-sourced income*

@@ -43,3 +43,5 @@
 ### Avoidance arrangements
 
 - **(6)** Section GB 30 (Arrangements to avoid taxation of restrictive covenant payments) may apply to treat an amount as income under this section.
+
+*Defined in this Act: amount, arrangement, associated person, business, company, employee, income, share*

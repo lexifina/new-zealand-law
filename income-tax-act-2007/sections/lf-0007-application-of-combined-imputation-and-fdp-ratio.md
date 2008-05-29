@@ -20,6 +20,8 @@
 
 - **(3)** Section OZ 10 (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
 
+*Defined in this Act: amount, dividend, excess credit amount, FDP credit, imputation credit, tax credit*
+
 ## History
 
 - Section LF 7(3) heading: added, on 1 April 2008, by section 447 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

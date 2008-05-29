@@ -28,3 +28,5 @@
 
 - **(4)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, business, capital limitation, deduction, estate, general limitation, general permission, interest, land, pay, share, supplement*

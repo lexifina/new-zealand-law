@@ -23,3 +23,5 @@
   - **(a)** the market value of the property on the date it was acquired; and
 
   - **(b)** the original cost of the property to the company or the trust.
+
+*Defined in this Act: company, Maori authority, trustee*

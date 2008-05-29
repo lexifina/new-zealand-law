@@ -19,3 +19,5 @@
 ### Timing of income
 
 - **(3)** The income is allocated to the income year in which the mining company repays the amount or is treated as repaying the amount.
+
+*Defined in this Act: amount, deduction, holding company, income, income year, loan, mining company, pay*

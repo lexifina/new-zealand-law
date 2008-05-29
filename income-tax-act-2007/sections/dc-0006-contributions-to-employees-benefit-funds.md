@@ -12,3 +12,5 @@
 
 - **(2)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, capital limitation, deduction, employee, employer, general limitation, general permission, pay, superannuation scheme, supplement*

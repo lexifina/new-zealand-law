@@ -19,3 +19,5 @@
 ### Debit date
 
 - **(4)** The debit date is the day that the amount would have been debited to the imputation credit account of the group company in the absence of subsection (3).
+
+*Defined in this Act: amount, company, consolidated imputation group, imputation credit account, imputation debit*

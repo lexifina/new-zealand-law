@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the FDP is paid.
+
+*Defined in this Act: amount, FDP, FDP account, FDP credit, FDPA company, pay*

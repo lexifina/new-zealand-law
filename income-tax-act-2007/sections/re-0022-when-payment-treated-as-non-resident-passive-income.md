@@ -15,3 +15,5 @@
 ### Payment derived by non-resident
 
 - **(3)** For the purposes of determining person A’s liability under the RWT rules, the amount is treated as derived by a non-resident.
+
+*Defined in this Act: amount, Commissioner, pay, non-resident, non-resident passive income, NRWT, resident in New Zealand, resident passive income, RWT rules, trustee*

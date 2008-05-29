@@ -59,3 +59,5 @@
   - **(a)** the date of notional liquidation is the date chosen by the trust or fund falling in the period referred to in subsection (1)(a):
 
   - **(b)** a calculation under this section must be undertaken in a manner consistent with the preparation of financial statements and unit pricing calculations, based on an orderly realisation of assets in the ordinary course of business and demonstrable market valuations.
+
+*Defined in this Act: amount, available subscribed capital, business, category A income, company, dividend, exempt income, financial statements, foreign tax, group investment fund, imputation credit, imputation credit account, imputation ratio, liquidation, pay, public unit trust, share, shareholder, slice rule*

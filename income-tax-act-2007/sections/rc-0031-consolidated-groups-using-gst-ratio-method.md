@@ -19,3 +19,5 @@ Sections RC 8, RC 9(6), RC 11, and RC 15 to RC 19 apply to a consolidated group 
   - **(ii)** the recalculated GST ratio applies to provisional tax payments made for the corresponding income year on or after the date on which the company joins the group:
 
 - **(d)** sections RC 17(3) and RC 18(4) or (5), as applicable, apply to a company that leaves a consolidated group at some time in a tax year.
+
+*Defined in this Act: company, consolidated group, corresponding income year, GST ratio, pay, provisional tax, residual income tax, tax year, total taxable supplies*

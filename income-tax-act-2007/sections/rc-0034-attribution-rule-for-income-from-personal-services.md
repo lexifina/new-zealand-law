@@ -43,3 +43,5 @@
   - **(b)** provisional tax transferred by person B to person C for a tax year is treated as provisional tax paid by person C and not by person B; and
 
   - **(c)** provisional tax transferred by person C to person B is treated as provisional tax paid by person B and not by person C.
+
+*Defined in this Act: amount, Commissioner, income, notice, notify, pay, provisional tax, provisional tax rules, residual income tax, return of income, tax year*

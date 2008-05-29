@@ -15,3 +15,5 @@
   - **(a)** the amalgamating company would have been allowed the deduction but for the amalgamation; and
 
   - **(b)** the amalgamated company is not otherwise allowed the deduction.
+
+*Defined in this Act: amalgamated company, amalgamating company, amount, deduction, depreciation loss, loss, resident’s restricted amalgamation*

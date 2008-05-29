@@ -18,4 +18,4 @@
 
 - **(3)** Despite subsection (2), rights may be counted only once for the purposes of determining whether a company is under the control of a group of persons.
 
-*Defined in this Act: group*
+*Defined in this Act: company, control, direct market value interest, direct voting interest, group, market value circumstance, relative*

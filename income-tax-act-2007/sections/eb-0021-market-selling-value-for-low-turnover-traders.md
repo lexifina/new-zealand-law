@@ -8,3 +8,5 @@
 ### Establishing market selling value
 
 - **(2)** Section EB 11(2) to (4) applies to a low-turnover trader.
+
+*Defined in this Act: closing stock, cost, income year, low-turnover trader*

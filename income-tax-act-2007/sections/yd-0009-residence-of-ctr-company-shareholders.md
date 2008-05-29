@@ -23,3 +23,5 @@
 ### Limitation to treatment of group member as non-resident
 
 - **(4)** A CTR group member is treated as not resident in New Zealand for the percentage of its direct voting interest, direct market value interest, and entitlement to derive dividends that is equal to the total percentage of direct voting interests, or direct market value interests if market value circumstances exist, referred to in section YD 11(4).
+
+*Defined in this Act: associated person, CFC, company, CTR company, CTR group member, CTR holding company, direct market value interest, direct voting interest, dividend, market value circumstance, non-complying trust, non-resident, resident in New Zealand, share, trustee*

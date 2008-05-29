@@ -11,3 +11,5 @@
   - **(a)** **person’s family scheme income** is the person’s income calculated under subparts MB to MF and MZ:
 
   - **(b)** **days** is the total number of days in the period for which the income has been derived.
+
+*Defined in this Act: amount, family scheme income, income, year*

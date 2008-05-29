@@ -25,3 +25,5 @@
 ### Periods not coinciding
 
 - **(5)** For the purposes of subsection (4), if overtime pay is paid for a particular period that is the same length as a pay period but does not coincide with a pay period, it may be treated as overtime pay for the pay period in which the particular period ends.
+
+*Defined in this Act: amount of tax, employee, employer, employment, pay, pay period, PAYE income payment, salary or wages, tax code, tax withheld*

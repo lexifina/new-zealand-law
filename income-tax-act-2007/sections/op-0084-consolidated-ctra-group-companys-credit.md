@@ -40,3 +40,5 @@
 ### Credit date
 
 - **(4)** The credit date is the day the credit is recorded as transferred to the group account.
+
+*Defined in this Act: amount, company, CTR account, CTR credit, CTR debit, consolidated group*

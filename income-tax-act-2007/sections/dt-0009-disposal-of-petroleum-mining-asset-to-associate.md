@@ -25,3 +25,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: amount, associated person, deduction, dispose, general permission, income year, petroleum miner, petroleum mining asset*

@@ -39,3 +39,5 @@
 ### Interest
 
 - **(5)** Interest earned in the trust account of a PAYE intermediary by a payment that relates to an employee is held beneficially by the PAYE intermediary.
+
+*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, employer’s superannuation contribution, ESCT rules, gross, interest, pay, PAYE intermediary, PAYE rules, salary or wages*

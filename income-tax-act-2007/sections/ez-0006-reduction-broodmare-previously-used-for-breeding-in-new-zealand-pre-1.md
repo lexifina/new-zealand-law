@@ -31,3 +31,5 @@
   - **(a)** 8 years of age; or
 
   - **(b)** the actual age in years, if the broodmare is 7 years of age or less at the end of the income year.
+
+*Defined in this Act: broodmare, cost price, income year, year*

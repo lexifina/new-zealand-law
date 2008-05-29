@@ -13,3 +13,5 @@
 ### Company treated as not meeting requirements
 
 - **(2)** The offset company is treated as not meeting the requirements of subparts IC and IP and section IZ 7, as applicable, in relation to the share.
+
+*Defined in this Act: arrangement, company, share, tax loss*

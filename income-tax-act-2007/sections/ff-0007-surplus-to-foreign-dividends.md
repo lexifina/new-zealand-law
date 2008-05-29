@@ -72,6 +72,8 @@
 
   - **(b)** **tax rate** is the rate of income tax set out in schedule 1, part A, clause 2 for the corresponding tax year.
 
+*Defined in this Act: amount, conduit company, CTR account, CTR company, dividend, FDP, foreign dividend, foreign group, income, income tax, income year, interest, loss balance, pay, tax, tax loss component, tax year*
+
 ## History
 
 - Section FF 7(4)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

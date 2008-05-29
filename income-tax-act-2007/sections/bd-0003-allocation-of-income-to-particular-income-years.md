@@ -33,3 +33,5 @@
 ### Single allocation
 
 - **(6)** An amount of income may be allocated only once.
+
+*Defined in this Act: amount, income, income year*

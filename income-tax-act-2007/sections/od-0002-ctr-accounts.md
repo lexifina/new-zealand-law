@@ -7,3 +7,5 @@
 ### Credits and debits of consolidated groups
 
 - **(2)** Under section OP 79 (When credits and debits arise only in CTR group accounts), certain credits and debits do not arise in the account if the company is part of a consolidated group.
+
+*Defined in this Act: CTR account, CTR company, consolidated group, memorandum account*

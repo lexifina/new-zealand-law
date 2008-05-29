@@ -32,3 +32,5 @@
   - **(b)** could qualify for a deduction under section 200(4)
 
   **section 200** means section 200 of the Income Tax Act 1976 as it was in force before it was repealed by section 41(1) of the Income Tax Amendment Act (No 5) 1988 (which, in general, allowed primary producer co-operative companies to claim a deduction for profits that were reinvested in certain defined primary produce activities and assets).
+
+*Defined in this Act: amount, available subscribed capital, income, income year, liquidation, pay, primary producer co-operative company, section 200, share, shareholder, slice rule*

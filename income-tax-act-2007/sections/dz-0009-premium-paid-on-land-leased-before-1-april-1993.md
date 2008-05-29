@@ -12,3 +12,5 @@
 
 - **(3)** This section supplements the general permission.
   The general limitations still apply.
+
+*Defined in this Act: amount, deduction, general limitation, general permission, income, lease, premium, supplement*

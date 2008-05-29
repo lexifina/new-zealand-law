@@ -20,6 +20,8 @@
 
 - **(2)** For the purposes of subsection (1)(d)(i) and (ii), the person must give the fund provider written evidence that they meet the requirements, and of the period in which they meet the requirements.
 
+*Defined in this Act: amount, complying superannuation fund, creditable membership, employee, KiwiSaver scheme, New Zealand, resident in New Zealand, tax credit*
+
 ## History
 
 - Section MK 2(1) heading: substituted, on 1 April 2008, by section 127(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

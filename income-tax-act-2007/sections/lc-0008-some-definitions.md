@@ -25,3 +25,5 @@ For the purposes of sections LC 6 and LC 7,—
 - **(a)** means a creche, day nursery, play centre, kindergarten, or similar body:
 
 - **(b)** does not, in relation to the care and control of a household member who is 5 or older, include an institution that is, in any way, concerned with the education of the household member.
+
+*Defined in this Act: home, household member, housekeeper, institution, pay, tax year*

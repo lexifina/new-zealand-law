@@ -29,3 +29,5 @@
 ### Meaning of loss period
 
 - **(4)** In this section, the **loss period** means the tax year in which the ring-fenced tax loss arose and any tax years falling between that tax year and the tax year in which the amount is subtracted from net income.
+
+*Defined in this Act: amount, attributed CFC net loss, company, consolidated group, FIF net loss, loss period, net income, ring-fenced tax loss, tax loss, tax year*

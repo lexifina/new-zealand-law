@@ -28,3 +28,5 @@
 
 - **(6)** This section overrides section RM 18 (Limits on refunds related to foreign dividends).
   However, section RM 18 does not limit a refund of FDP to a company that is part of a consolidated group at the time the dividend is paid to the extent to which this section would not have limited the refund.
+
+*Defined in this Act: amount, Commissioner, company, consolidated group, FDP, FDP account, foreign dividend, imputation credit account, income tax, pay, tax year*

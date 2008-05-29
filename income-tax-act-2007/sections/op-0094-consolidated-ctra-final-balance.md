@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day before the group is no longer required to maintain a CTR account.
+
+*Defined in this Act: consolidated group, CTR account, CTR debit*

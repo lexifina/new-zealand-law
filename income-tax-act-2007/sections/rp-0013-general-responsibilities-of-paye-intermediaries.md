@@ -7,3 +7,5 @@
 ### No liability as employer
 
 - **(2)** The PAYE intermediary does not become liable as an employer for the payment to the employee of the salary or wages for the pay period, or for the payment of an employer’s superannuation contribution made on behalf of the employee.
+
+*Defined in this Act: employee, employer, employer’s superannuation contribution, ESCT, pay, pay period, PAYE, PAYE intermediary, salary or wages*

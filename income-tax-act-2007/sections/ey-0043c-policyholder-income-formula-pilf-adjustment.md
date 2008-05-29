@@ -64,7 +64,7 @@
 
     - **(ii)** dividends and distributions for the shares, other than distributions from a portfolio tax rate entity to which section CX 56(2) applies.
 
-*Defined in this Act: portfolio investment-linked life fund*
+*Defined in this Act: amount, attributing interest, deduction, dividend, excluded income, fair dividend rate method, FIF, FIF income, FIF loss, income, portfolio investment-linked life fund, share*
 
 ## History
 

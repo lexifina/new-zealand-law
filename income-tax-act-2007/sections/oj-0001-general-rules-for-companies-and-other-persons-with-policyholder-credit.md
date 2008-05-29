@@ -15,3 +15,5 @@
 ### General rules: PCA person
 
 - **(4)** Sections OA 2 and OA 3 apply to a PCA person and their policyholder credit account as if references in those sections to a tax year were references to an income year.
+
+*Defined in this Act: business, company, income year, life insurance, memorandum account, PCA company, PCA person, policyholder credit account, policyholder income, resident in New Zealand, tax year*

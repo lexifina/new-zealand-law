@@ -5,3 +5,5 @@ For the purposes of sections MB 4 and MB 5 other than section MB 5(3) and (4) of
 - **(a)** had not been liable to pay the New Zealand superannuitant surcharge; and
 
 - **(b)** had not paid any New Zealand superannuitant surcharge by way of surcharge deduction.
+
+*Defined in this Act: amount, New Zealand superannuitant, residual income tax, tax year*

@@ -26,6 +26,8 @@
 
 - **(5)** In this section, a reference to a preceding tax year includes a reference to a tax year earlier than the preceding tax year if that earlier tax year is used for the purposes of calculating a GST ratio.
 
+*Defined in this Act: amount, GST ratio, pay, provisional tax, registered person, residual income tax, tax year, taxable activity, total taxable supplies*
+
 ## History
 
 - Section RC 16(2): amended, on 1 April 2008, by section 531(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

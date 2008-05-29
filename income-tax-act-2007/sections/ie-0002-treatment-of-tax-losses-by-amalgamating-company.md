@@ -21,3 +21,5 @@
 ### New companies
 
 - **(4)** Subsection (1)(b) does not apply if the amalgamated company is incorporated only on the amalgamation.
+
+*Defined in this Act: amalgamated company, amalgamating company, amount, company, net income, resident’s restricted amalgamation, tax loss, tax year*

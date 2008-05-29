@@ -21,3 +21,5 @@
   - **(b)** is the whole of the land to which the relevant section applies:
 
   - **(c)** is the whole of the land to which the relevant section applies, together with other land.
+
+*Defined in this Act: amount, business, dispose, income, land*

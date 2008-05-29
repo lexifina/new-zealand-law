@@ -9,3 +9,5 @@ An employer must—
   - **(ii)** the amounts of tax withheld by the employer for the pay period; and
 
 - **(b)** provide information a PAYE intermediary seeks in the time agreed by the employer and PAYE intermediary.
+
+*Defined in this Act: amount of tax, employee, employer, gross, pay period, PAYE intermediary, salary or wages, tax withheld*

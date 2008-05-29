@@ -41,3 +41,5 @@
 ### Anti-avoidance measure
 
 - **(7)** Subsection (5) does not apply if it would be reasonable to conclude that an arrangement has been entered into for a purpose of enabling the company to meet the requirements of the subsection so as to defeat the intent and application of the consolidation rules.
+
+*Defined in this Act: arrangement, Commissioner, company, consolidated group, consolidation rules, income year, notice, notice period, working day*

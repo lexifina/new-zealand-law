@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day of loss of shareholder continuity.
+
+*Defined in this Act: amount, branch equivalent tax account, branch equivalent tax credit, branch equivalent tax debit, consolidated BETA group, shareholder*

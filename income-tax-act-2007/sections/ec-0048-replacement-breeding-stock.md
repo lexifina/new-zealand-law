@@ -56,3 +56,5 @@
 
 - **(8)** An application under subsection (2) must be made in writing within the relevant time limits described in subsections (6) and (7).
   The application must relate only to replacement breeding stock bought before the application is made.
+
+*Defined in this Act: amount, bloodstock, business, Commissioner, income, income year, pay*

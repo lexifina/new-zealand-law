@@ -46,6 +46,8 @@
 
   - **(c)** chooses to have the dividend treated as if it were paid by a qualifying company.
 
+*Defined in this Act: amount, associated person, business, company, dividend, income, income year, net income, non-resident, qualifying company, relative, tax year, trustee*
+
 ## History
 
 - Section GB 27(4) heading: added, on 1 April 2008, by section 407(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

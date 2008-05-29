@@ -9,3 +9,5 @@ A company leaves a consolidated group if—
 - **(c)** when it is not a nominated company, it is no longer entitled to be in the same consolidated group as the nominated company, *see*section FM 40; or
 
 - **(d)** it is part of a consolidated group that no longer has a nominated company, *see*section FM 41.
+
+*Defined in this Act: Commissioner, company, consolidated group, nominated company, notify*

@@ -11,3 +11,5 @@
 ### No credit
 
 - **(3)** The payment of the FDP does not give rise to a credit in the company’s imputation credit account or FDP account.
+
+*Defined in this Act: amalgamated company, amount, Commissioner, CTR company, FDP, FDP account, imputation credit, imputation credit account, pay, quarter, resident’s restricted amalgamation*

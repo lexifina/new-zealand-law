@@ -31,3 +31,5 @@
 ### Link with subpart DA
 
 - **(4)** This section overrides the general permission.
+
+*Defined in this Act: bloodstock, business, deduction, general permission, income, loss*

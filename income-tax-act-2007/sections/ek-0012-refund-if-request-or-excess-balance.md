@@ -60,6 +60,8 @@
 
 - **(7)** Section EK 17 overrides subsections (5) and (6).
 
+*Defined in this Act: amount, Commissioner, environmental restoration account, income tax, income year, maximum account balance, pay, tax year, taxable income*
+
 ## History
 
 - Section EK 12(4)(b)(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

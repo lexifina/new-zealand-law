@@ -8,3 +8,5 @@
 
 - **(2)** The Commissioner must refund to the person the amount applied for, to the extent to which it can be made up of 1 or more deposits that have been in the person’s main income equalisation account for at least 1 year before the date the deposit ends.
   Section EH 28 overrides this subsection.
+
+*Defined in this Act: amount, Commissioner, date the deposit ends, deposit, main income equalisation account, person, year*

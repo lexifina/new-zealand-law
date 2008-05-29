@@ -14,3 +14,5 @@
 ### Debit date
 
 - **(3)** The debit date is the same as the credit date recorded in the consolidated group’s FDP account.
+
+*Defined in this Act: amount, consolidated group, FDP account, FDP credit, FDP debit, FDPA company*

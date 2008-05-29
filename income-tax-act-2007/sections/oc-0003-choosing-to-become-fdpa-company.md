@@ -7,3 +7,5 @@
 ### Effect of election
 
 - **(2)** An FDPA company must maintain the FDP account referred to in section OC 1(2) from the date of election.
+
+*Defined in this Act: Commissioner, company, FDP account, FDPA company, notify*

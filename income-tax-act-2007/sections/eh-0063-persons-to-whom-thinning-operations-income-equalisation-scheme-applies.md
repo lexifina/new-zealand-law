@@ -11,3 +11,5 @@
 ### Meaning of person for thinning operations income equalisation scheme
 
 - **(2)** In the thinning operations income equalisation scheme, **person** means a person described in subsection (1).
+
+*Defined in this Act: accounting year, business, company, income, New Zealand, person, thinning operations, thinning operations income equalisation scheme*

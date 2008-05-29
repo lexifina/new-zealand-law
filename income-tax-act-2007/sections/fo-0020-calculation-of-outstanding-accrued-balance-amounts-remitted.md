@@ -23,3 +23,5 @@
   - **(d)** **expenditure accrued in year** is the expenditure that the party accrues under the financial arrangement for the period described in paragraph (c) and calculated as described in that paragraph:
 
   - **(e)** **consideration paid** is the consideration paid to the party under the financial arrangement before the date of the amalgamation.
+
+*Defined in this Act: amalgamation, consideration, financial arrangement, income, income year, spreading method*

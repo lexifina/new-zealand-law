@@ -57,6 +57,8 @@
 
 - **(13)** A party to the financial arrangement who changes from the fair value method to another method must calculate a base price adjustment at the date of the change.
 
+*Defined in this Act: amount, associated person, business, consideration, fair value method, financial arrangement, fixed establishment, legal defeasance, maturity, New Zealand, New Zealand resident, pay*
+
 ## History
 
 - Section EW 29(13) heading: added, on 1 April 2008, by section 378(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -32,3 +32,5 @@
 
 - **(6)** A person’s residual income tax in a transitional year is calculated under section RC 20.
   For consolidated groups, the calculation is made under section RC 29.
+
+*Defined in this Act: amount, assessment, Commissioner, consolidated group, corresponding income year, income tax liability, instalment date, notice, pay, provisional tax, provisional tax rules, residual income tax, return of income, tax year, transitional year*

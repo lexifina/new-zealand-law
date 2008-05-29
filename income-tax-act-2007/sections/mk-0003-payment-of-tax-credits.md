@@ -27,6 +27,8 @@
 
   - **(b)** to a fund provider (*provider B*) other than the fund provider referred to in subsections (2) and (3), if the fund provider asks for the payment to be made to provider B because the person is transferring or has transferred to provider B.
 
+*Defined in this Act: amount, Commissioner, complying superannuation fund, employer contribution, employer’s superannuation contribution, fund provider, KiwiSaver scheme, member credit contribution, pay, tax credit, trustee*
+
 ## History
 
 - Section MK 3(1) heading: substituted, on 1 April 2008, by section 128(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

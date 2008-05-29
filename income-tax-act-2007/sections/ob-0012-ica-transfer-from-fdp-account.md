@@ -13,3 +13,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the amount is transferred.
+
+*Defined in this Act: amount, FDP account, FDP debit, ICA company, imputation credit*

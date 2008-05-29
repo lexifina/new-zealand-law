@@ -15,3 +15,5 @@
 ### Effect of election
 
 - **(3)** An ASC account company must maintain the ASC account referred to in section OF 1(2) from the day the company chooses to become an ASC account company.
+
+*Defined in this Act: ASC account company, category A income, Commissioner, company, group investment fund, income year, notify, public unit trust, return of income, share, tax year*

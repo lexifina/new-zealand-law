@@ -7,3 +7,5 @@
 ### Result of calculations
 
 - **(2)** If the result of the calculations of FBT on attributed fringe benefits or non-attributed fringe benefits is negative, the Commissioner must refund to the employer an amount equal to the deficiency.
+
+*Defined in this Act: amount, Commissioner, employer, FBT, pay*

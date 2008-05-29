@@ -39,3 +39,5 @@
 ### Overriding effect of election under section EE 32
 
 - **(3)** Subsection (1)(a), (c), and (d) are overridden by section EE 32.
+
+*Defined in this Act: depreciable property, economic rate, estimated residual market value, excluded depreciable property, fixed life intangible property*

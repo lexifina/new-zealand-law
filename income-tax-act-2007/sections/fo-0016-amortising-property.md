@@ -20,3 +20,5 @@
 ### Deductions for depreciation loss
 
 - **(4)** If the amortising property is other than pool property of the amalgamating company, the amalgamated company is treated as having been allowed the deduction that the amalgamating company would have had for an amount of depreciation loss, or a deduction under any other amortisation provision of this Act, relating to the property.
+
+*Defined in this Act: acquire, adjusted tax value, amalgamated company, amalgamating company, amortising property, amount, deduction, depreciation loss, dispose, income year, market value, other amortisation provision, pool, resident’s restricted amalgamation*

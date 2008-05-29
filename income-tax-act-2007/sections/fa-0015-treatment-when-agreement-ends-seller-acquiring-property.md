@@ -46,3 +46,5 @@
 ### Base price adjustment
 
 - **(5)** For the purposes of section EW 31, the outstanding balance is taken into account as the consideration paid by the buyer to the seller under the hire purchase agreement.
+
+*Defined in this Act: amount, associated person, hire purchase agreement, outstanding balance*

@@ -37,6 +37,8 @@
 - **(6)** This section overrides the capital limitation.
   The general permission must still be satisfied and the other general limitations still apply.
 
+*Defined in this Act: arrangement, capital limitation, completed, deduction, film, film production expenditure, film right, general limitation, general permission, New Zealand*
+
 ## History
 
 - Section DS 1(2) first paragraph (c): amended, on 1 April 2008, by section 345(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

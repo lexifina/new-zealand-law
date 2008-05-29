@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the last day of the tax year.
+
+*Defined in this Act: amount, FDP, FDP credit, FDPA company, pay, tax year*

@@ -27,3 +27,5 @@
   - **(a)** the taxpayer is neither resident in New Zealand nor entering into the arrangement for the purposes of a business carried on in New Zealand through a fixed establishment in New Zealand:
 
   - **(b)** the amount is a dividend receivable on a fixed-rate share.
+
+*Defined in this Act: amount, arrangement, deduction, dividend, fixed establishment, fixed-rate share, income tax liability, interest, resident in New Zealand, royalty, tax year, taxpayer, transfer pricing arrangement*

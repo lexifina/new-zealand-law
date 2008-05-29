@@ -17,4 +17,4 @@
 
 - **(3)** The debit date is the day the dividend is paid.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, consolidated FDP group, credit transfer notice, dividend, FDP credit, FDP debit, pay*

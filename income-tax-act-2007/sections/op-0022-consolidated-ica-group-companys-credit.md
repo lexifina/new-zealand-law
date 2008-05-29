@@ -33,3 +33,5 @@
 ### Credit date
 
 - **(4)** The credit date is the same as the debit date for the debit to the group account.
+
+*Defined in this Act: amount, company, consolidated imputation group, imputation credit, imputation credit account, imputation debit*

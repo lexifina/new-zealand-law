@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the amount is deposited.
+
+*Defined in this Act: amount, consolidated imputation group, imputation credit, intermediary, pay, tax pooling account*

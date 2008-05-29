@@ -26,3 +26,5 @@
 ### Effect of revocation
 
 - **(5)** The revocation applies to financial arrangements the person enters into after the income year in which the notice is given.
+
+*Defined in this Act: Commissioner, excepted financial arrangement, financial arrangement, financial arrangements rules, income, income year, notice, return of income, short-term agreement for sale and purchase*

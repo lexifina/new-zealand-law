@@ -23,3 +23,5 @@
   - **(a)** making the deposit during the accounting year; or
 
   - **(b)** making the deposit during the month after the end of the accounting year.
+
+*Defined in this Act: accounting year, adverse event deposit, adverse event income equalisation account, adverse event maximum deposit, Commissioner, deposit, pay, person, self-assessed adverse event*

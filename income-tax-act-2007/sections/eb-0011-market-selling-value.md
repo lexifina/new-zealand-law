@@ -38,3 +38,5 @@
   - **(b)** discounted selling price, as described in section EB 9 or EB 19; or
 
   - **(c)** replacement price, as described in section EB 10 or EB 20.
+
+*Defined in this Act: amount, business, closing stock, cost, financial statements, trading stock*

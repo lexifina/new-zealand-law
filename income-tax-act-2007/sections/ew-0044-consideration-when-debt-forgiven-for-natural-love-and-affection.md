@@ -37,3 +37,5 @@
 ### Consideration
 
 - **(4)** The debtor is treated as having paid the debt on the date on which the creditor forgives it.
+
+*Defined in this Act: amount, consideration, income, pay*

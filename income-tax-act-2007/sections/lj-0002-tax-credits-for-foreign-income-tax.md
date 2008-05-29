@@ -21,3 +21,5 @@
 ### Portfolio tax rate entities and investors in entities
 
 - **(5)** For a portfolio tax rate entity and an investor in a portfolio tax rate entity, the amount of a tax credit is limited to the extent allowed under subpart HL (Portfolio investment entities).
+
+*Defined in this Act: amount, assessable income, foreign income tax, income tax liability, investor, net income, New Zealand, New Zealand tax, pay, portfolio tax rate entity, segment of foreign-sourced income, tax year*

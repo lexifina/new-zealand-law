@@ -27,3 +27,5 @@
   - **(a)** the amount derived from disposing of the well; and
 
   - **(b)** the total amount of deductions that the person is allowed for the well under section DZ 7 of the Income Tax Act 1994, section DZ 15 of the Income Tax Act 2004, and section DZ 16 for all income years.
+
+*Defined in this Act: amount, business, deduction, dispose, geothermal energy proving period, geothermal well, income, income year*

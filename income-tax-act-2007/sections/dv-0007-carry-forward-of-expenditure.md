@@ -7,3 +7,5 @@
 ### Expenditure as loss balance
 
 - **(2)** If the member fund carries forward expenditure in an income year, the member fund may treat some or all of the expenditure as a loss balance for the corresponding tax year.
+
+*Defined in this Act: income year, loss balance, master fund, tax year*

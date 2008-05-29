@@ -11,3 +11,5 @@
   - **(a)** equal to the difference between the person’s total tax credit for the tax year and their income tax liability for the tax year:
 
   - **(b)** satisfied when the person pays their terminal tax for the tax year.
+
+*Defined in this Act: amount, income tax liability, tax year, terminal tax, total tax credit*

@@ -11,3 +11,5 @@
 ### Arrangements for tax advantage
 
 - **(3)** A person’s credit under this section is extinguished if sections GB 42 and GB 43 (which relate to Maori authority arrangements to obtain tax advantage) apply.
+
+*Defined in this Act: amount, Maori authority credit, tax credit, tax year, taxable Maori authority distribution*

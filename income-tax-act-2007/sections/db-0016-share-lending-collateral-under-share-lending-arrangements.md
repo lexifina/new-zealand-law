@@ -11,3 +11,5 @@
   - **(a)** the general permission:
 
   - **(b)** sections DB 23 to DB 26.
+
+*Defined in this Act: amount, deduction, general permission, share-lending arrangement, share-lending collateral*

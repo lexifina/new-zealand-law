@@ -34,3 +34,5 @@
   - **(b)** the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
 
   - **(c)** no member of the entity’s worldwide group, other than the entity, is not resident in New Zealand.
+
+*Defined in this Act: amount, Commissioner, deduction, excess debt entity, generally accepted accounting practice, income year, natural person, resident in New Zealand, total group assets, total group debt*

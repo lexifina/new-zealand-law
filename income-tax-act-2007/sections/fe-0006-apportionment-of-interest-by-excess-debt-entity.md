@@ -29,3 +29,5 @@
     - **(i)** if the excess debt entity is a company or trustee, the greater of 75% and 110% of the debt percentage of their worldwide group:
 
     - **(ii)** if the person is a natural person who is not a trustee, 75%.
+
+*Defined in this Act: amount, company, deduction, excess debt entity, financial arrangement, income, income year, interest, natural person, New Zealand, pay, total group debt, trustee*

@@ -29,3 +29,5 @@
 ### Timing of reversal
 
 - **(5)** The transfer under subsection (4) is treated as taking place at the time of the original transfer under subsection (2).
+
+*Defined in this Act: Commissioner, environmental restoration account, pay*

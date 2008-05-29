@@ -74,3 +74,5 @@
 ### Item leaving New Zealand permanently
 
 - **(11)** The consideration that a person derives from the event referred to in section EE 47(10) is described in section EZ 21(1) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
+
+*Defined in this Act: amount, consideration, deduction, depreciation loss, dispose, geothermal well, GST, GST charged, New Zealand, registered person, relationship agreement, services, taxable supply*

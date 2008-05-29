@@ -60,6 +60,8 @@
 
   - **(f)** **credits** is the amount of credits for fees paid or credited by the entity to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
 
+*Defined in this Act: amount, investor, portfolio allocation period, portfolio class taxable income, portfolio class taxable loss, portfolio investment entity, portfolio investor allocated income, portfolio investor allocated loss, portfolio investor class, portfolio investor interest fraction, portfolio investor proxy, tax year*
+
 ## History
 
 - Section HL 26(5) formula: amended, on 1 April 2008, by section 428(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

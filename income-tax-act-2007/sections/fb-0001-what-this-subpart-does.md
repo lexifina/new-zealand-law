@@ -11,3 +11,5 @@
 ### Meaning of settlement of relationship property
 
 - **(3)** A **settlement of relationship property** means a transaction between parties to a relationship agreement that creates a disposal and acquisition of property under this subpart.
+
+*Defined in this Act: relationship agreement, settlement of relationship property, tax*

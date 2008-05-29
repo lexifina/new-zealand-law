@@ -50,4 +50,4 @@
 
 - **(6)** The item **increase**, for a person and an affected period, is the difference between the equivalent shareholding at the start of the affected period and the equivalent shareholding at the start of the period before the affected period.
 
-*Defined in this Act: unit valuation period*
+*Defined in this Act: amount, attributing interest, FIF, income year, share reorganisation, unit valuation period*

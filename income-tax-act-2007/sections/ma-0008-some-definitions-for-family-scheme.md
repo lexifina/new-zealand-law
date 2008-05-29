@@ -54,6 +54,8 @@ In subparts MB to MF and MZ,—
 
 **WFF tax credit** means a tax credit under either section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit)
 
+*Defined in this Act: abating WFF tax credit, accident compensation earnings-related payment, amount, child tax credit, Commissioner, entitlement period, family tax credit, full-time earner, income-tested benefit, in-work payment, minimum family tax credit, net income, New Zealand, New Zealand superannuation, parental tax credit, relationship period, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit*
+
 ## History
 
 - Section MA 8 *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

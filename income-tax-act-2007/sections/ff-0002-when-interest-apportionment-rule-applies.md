@@ -11,3 +11,5 @@ The interest apportionment rule in this subpart applies to a company (the **cond
   - **(ii)** is paid a dividend from which the company must pay FDP, or would be required to do so in the absence of section RG 7 (Reduction of payments for conduit tax relief); and
 
 - **(c)** the threshold test in section FF 4 is met.
+
+*Defined in this Act: amount, company, conduit company, CTR company, dividend, FDP, FDPA company, foreign attributed income, income year, interest, New Zealand banking group, pay, registered bank*

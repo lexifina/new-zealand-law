@@ -14,4 +14,4 @@
 
 - **(3)** The debit date is the day the refund is made.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: company, consolidated FDP group, tax credit, dividend, FDP debit*

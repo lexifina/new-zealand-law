@@ -16,3 +16,5 @@
 ### Election additional
 
 - **(4)** An election under this section may be made in addition to any other election a shareholder may make or have made under section HA 5.
+
+*Defined in this Act: Commissioner, company, effective interest, notice, qualifying company, shareholder*

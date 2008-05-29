@@ -7,3 +7,5 @@
 ### Amount carried forward
 
 - **(2)** The amount is carried forward to the next tax year as a credit carried forward.
+
+*Defined in this Act: amount, tax credit, tax year*

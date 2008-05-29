@@ -18,3 +18,5 @@
 
 - **(3)** This section overrides the capital limitation.
   The general permission and other general limitations still apply.
+
+*Defined in this Act: accounting year, capital limitation, deduction, general limitation, general permission, income year*

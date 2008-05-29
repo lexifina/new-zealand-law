@@ -25,3 +25,5 @@
 ### Relationship with sections IA 5 to IA 8
 
 - **(5)** Sections IA 5 to IA 8 override this section.
+
+*Defined in this Act: amount, company, corresponding income year, FDP, foreign dividend, loss balance, net income, non-complying trust, pay, shortfall penalty, tax loss, tax year, taxable distribution*

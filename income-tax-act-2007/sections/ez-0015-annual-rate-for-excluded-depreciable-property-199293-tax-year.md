@@ -44,3 +44,5 @@
     - **(i)** rounding the straight-line rate to the nearest rate specified in schedule 10, column 2; and
 
     - **(ii)** taking the equivalent diminishing value rate specified in column 1 of the schedule.
+
+*Defined in this Act: annual rate, Commissioner, depreciation loss, diminishing value rate, excluded depreciable property, prescribed, standard balance date, straight-line rate, tax year*

@@ -12,4 +12,4 @@
 
 - **(2)** A non-resident investment company is entitled to a tax credit equal to the amount of the excess referred to in subsection (1)(b).
 
-*Defined in this Act: resident*
+*Defined in this Act: amount, assessable income, development investments, dividend, income tax, income tax liability, non-resident investment company, pay, resident, tax credit, tax year*

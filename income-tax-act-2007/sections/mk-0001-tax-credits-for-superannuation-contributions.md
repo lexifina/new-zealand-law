@@ -18,6 +18,8 @@
 
 - **(4)** A tax credit referred to in subsection (2) is calculated for a payment period.
 
+*Defined in this Act: amount, complying superannuation fund, employee, employer, employer contribution, fund provider, KiwiSaver scheme, member credit contribution, pay, tax credit, tax year*
+
 ## History
 
 - Section MK 1: substituted, on 1 April 2008, by section 125 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

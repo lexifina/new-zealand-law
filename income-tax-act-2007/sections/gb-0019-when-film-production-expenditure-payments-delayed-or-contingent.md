@@ -15,3 +15,5 @@
 ### Costs incurred when paid
 
 - **(2)** For the purposes of sections DS 2, EJ 7, and EJ 8 (which relate to film production expenditure), the payer is treated as incurring the costs at the time of payment.
+
+*Defined in this Act: film, film production expenditure*

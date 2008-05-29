@@ -47,3 +47,5 @@
 ### Link with subpart DA
 
 - **(5)** This section overrides the general permission.
+
+*Defined in this Act: amount, benefit, bribe, business, deduction, foreign country, foreign public official, general permission, New Zealand, pay, public official, routine government action*

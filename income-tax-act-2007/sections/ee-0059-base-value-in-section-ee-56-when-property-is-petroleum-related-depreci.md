@@ -39,3 +39,5 @@
   - **(c)** expenditure is excluded from them if it is expenditure for which a person is allowed a deduction under any other subpart or the corresponding provision of the Income Tax Act 2004 or the Income Tax Act 1994; and
 
   - **(d)** expenditure is excluded from them if it is expenditure for which a person would have been allowed a deduction under any other subpart if this Act had applied or the corresponding provision of the Income Tax Act 2004 or the Income Tax Act 1994 if the Act had applied.
+
+*Defined in this Act: acquire, amount, associated person, deduction, depreciation loss, own, petroleum-related depreciable property*

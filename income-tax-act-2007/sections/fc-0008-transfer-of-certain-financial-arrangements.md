@@ -7,3 +7,5 @@
 ### Financial arrangements: cash basis person
 
 - **(2)** If the deceased person was a cash basis person and the trustee of the deceased person’s estate is a cash basis person under section EW 60(1) (Trustee of deceased’s estate), the property must be valued at cost.
+
+*Defined in this Act: cash basis person, financial arrangement, trustee*

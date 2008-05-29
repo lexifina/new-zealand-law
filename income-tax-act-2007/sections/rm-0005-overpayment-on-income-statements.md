@@ -12,3 +12,5 @@
 ### Threshold amount
 
 - **(3)** The Governor-General may make an Order in Council increasing the amount set out in subsection (1).
+
+*Defined in this Act: amount of tax, Commissioner, income statement*

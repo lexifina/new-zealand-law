@@ -23,3 +23,5 @@
 ### Double tax agreements
 
 - **(5)** This subpart and sections BH 1 (Double tax agreements) and CD 19(1) (Foreign tax credits and refunds linked to dividends) and section 88 of the Tax Administration Act 1994 as far as they are applicable, and modified as necessary, apply for the purposes of section LJ 2, as if that section were a double tax agreement.
+
+*Defined in this Act: amount, assessable income, attributing interest, company, derived from New Zealand, dividend, double tax agreement, FIF, foreign income tax, foreign investment fund, foreign-sourced amount, foreign tax, income, pay, resident in New Zealand, tax credit*

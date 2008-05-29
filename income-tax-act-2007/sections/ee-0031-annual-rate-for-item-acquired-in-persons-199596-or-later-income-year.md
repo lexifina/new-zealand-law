@@ -21,3 +21,5 @@
     - **(iv)** is not an international aircraft:
 
   - **(c)** a diminishing value rate of 15% or a straight-line rate of 10%, for an international aircraft.
+
+*Defined in this Act: acquire, annual rate, depreciable property, diminishing value rate, economic rate, excluded depreciable property, fixed life intangible property, income year, international aircraft, New Zealand, straight-line rate*

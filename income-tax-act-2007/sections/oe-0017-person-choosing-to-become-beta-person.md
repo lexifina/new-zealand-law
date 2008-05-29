@@ -21,3 +21,5 @@
 ### Effect of election
 
 - **(3)** A BETA person must maintain a branch equivalent tax account from the first day of the income year in which they make the election.
+
+*Defined in this Act: BETA person, branch equivalent tax account, Commissioner, income year, notify, return of income*

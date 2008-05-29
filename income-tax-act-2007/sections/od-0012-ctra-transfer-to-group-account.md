@@ -14,3 +14,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day of transfer.
+
+*Defined in this Act: amount, CTR account, CTR company, CTR credit, CTR debit, consolidated group*

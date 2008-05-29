@@ -17,3 +17,5 @@
 ### Debits
 
 - **(4)** Debits to the account include a transfer of a credit balance to the company’s imputation credit account.
+
+*Defined in this Act: ASC account, ASC account company, ASC credit, ASC debit, available subscribed capital, category A income, group investment fund, imputation credit account, portfolio tax rate entity, public unit trust, slice rule, tax year*

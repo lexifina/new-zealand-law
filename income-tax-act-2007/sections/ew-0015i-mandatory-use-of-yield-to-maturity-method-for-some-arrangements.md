@@ -37,6 +37,8 @@
 
 - **(3)** For the purposes of this section, equity instrument has the same meaning as in NZIAS 32.
 
+*Defined in this Act: agreement for the sale and purchase of property or services, amount, Commissioner, equity instrument, excepted financial arrangement, financial arrangement, financial arrangements rules, IFRS, income year, issue*
+
 ## History
 
 - Section EW 15I: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

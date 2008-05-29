@@ -27,3 +27,5 @@
 ### Debit date
 
 - **(5)** The debit date is the last day of the company’s income year corresponding to the tax year for which the policyholder base income tax liability or policyholder base provisional tax arises.
+
+*Defined in this Act: amount, income tax, income year, pay, PCA company, policyholder base, policyholder base income tax liability, policyholder credit account, policyholder debit, provisional tax, tax year*

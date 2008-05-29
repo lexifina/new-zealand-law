@@ -15,3 +15,5 @@
   - **(a)** uses the vehicle privately:
 
   - **(b)** has a right to use the vehicle privately.
+
+*Defined in this Act: employee, employer, FBT rules, fringe benefit tax, lease, motor vehicle*

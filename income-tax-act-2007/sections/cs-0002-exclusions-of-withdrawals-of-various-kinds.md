@@ -66,6 +66,8 @@
 
 - **(11)** Section 32C of the Tax Administration Act 1994 applies when this section applies.
 
+*Defined in this Act: amount, employer, employer-sourced superannuation savings, employer’s superannuation contribution, KiwiSaver scheme, life insurance, member, member’s contribution, pay, pay period, premium, superannuation fund, trustee, withdrawal*
+
 ## History
 
 - Section CS 2(5) heading: repealed, on 1 April 2008, pursuant to section 325 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

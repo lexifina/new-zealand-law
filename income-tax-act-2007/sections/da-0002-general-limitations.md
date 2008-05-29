@@ -33,3 +33,5 @@
 ### Relationship of general limitations to general permission
 
 - **(7)** Each of the general limitations in this section overrides the general permission.
+
+*Defined in this Act: amount, capital limitation, deduction, employment limitation, exempt income, exempt income limitation, general limitation, general permission, income from employment, loss, non-residents’ foreign-sourced income, non-residents’ foreign-sourced income limitation, private limitation, withholding tax limitation*

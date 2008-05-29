@@ -21,4 +21,4 @@
 
 - **(5)** The deduction referred to in subsection (3) is allocated to the income year in which the rights have come to an end or been disposed of.
 
-*Defined in this Act: patent rights*
+*Defined in this Act: amount, deduction, income year, patent rights*

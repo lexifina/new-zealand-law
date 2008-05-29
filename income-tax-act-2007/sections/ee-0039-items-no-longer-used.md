@@ -47,3 +47,5 @@
 ### Adjusted tax value at end of year
 
 - **(6)** The item’s adjusted tax value at the end of the income year is zero.
+
+*Defined in this Act: adjusted tax value, amount, assessable income, associated person, business, depreciable property, depreciation loss, dispose, geothermal energy proving period, income year, pool method*

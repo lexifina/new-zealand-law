@@ -13,3 +13,5 @@
 ### Meaning of adjusted tax value
 
 - **(2)** The **adjusted tax value** of the item is its cost to the person minus all deductions that the person was allowed for it.
+
+*Defined in this Act: acquire, adjusted tax value*

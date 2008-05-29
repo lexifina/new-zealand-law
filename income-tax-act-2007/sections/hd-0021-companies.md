@@ -7,3 +7,5 @@
 ### Relationship with NRWT rules
 
 - **(2)** section RF 2(3) and (4) (Non-resident passive income) overrides this section.
+
+*Defined in this Act: absentee, agent, company, debenture, debenture holder, dividend, New Zealand, NRWT rules, pay, shareholder*

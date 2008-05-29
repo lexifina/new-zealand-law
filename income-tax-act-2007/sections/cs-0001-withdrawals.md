@@ -58,6 +58,8 @@
 
 - **(9)** Sections 32A to 32C of the Tax Administration Act 1994 apply when this section applies.
 
+*Defined in this Act: amount, employer, employer-sourced superannuation savings, employer’s superannuation contribution, foreign superannuation scheme, income, income tax, income year, member, superannuation fund, tax year, taxable income, trustee, withdrawal*
+
 ## History
 
 - Section CS 1(6) *Tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

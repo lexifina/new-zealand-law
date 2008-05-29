@@ -41,3 +41,5 @@
 ### Amount of depreciation recovery income
 
 - **(8)** **Amount of depreciation recovery income** is the amount described in section EE 48(1).
+
+*Defined in this Act: adjusted tax value, amount, business, deduction, depreciation loss, depreciation recovery income, income year, own, property*

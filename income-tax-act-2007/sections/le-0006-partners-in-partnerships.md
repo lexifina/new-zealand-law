@@ -27,3 +27,5 @@
   - **(c)** **partnership imputation credits** is the total imputation credits attached to dividends and total supplementary dividends for the tax year derived by all partners of the partnership:
 
   - **(d)** **partner’s supplementary dividend** is the total supplementary dividends for the tax year derived by the person as a non-resident partner of the partnership.
+
+*Defined in this Act: amount, assessable income, dividend, FDP credit, imputation credit, non-resident, supplementary dividend, tax credit, tax year*

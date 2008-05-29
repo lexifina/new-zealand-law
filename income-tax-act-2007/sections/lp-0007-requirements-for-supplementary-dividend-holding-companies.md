@@ -11,3 +11,5 @@
 ### When requirements no longer met
 
 - **(2)** The company must notify each company from which it may derive a supplementary dividend if it no longer meets the requirements set out in the definition of **supplementary dividend holding company**.
+
+*Defined in this Act: company, consolidated group, dividend, income year, notify, pay, supplementary dividend, supplementary dividend holding company*

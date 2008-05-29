@@ -47,3 +47,5 @@
     - **(ii)** allocated investment earnings attributable to contributions made by or for the beneficiary; and
 
     - **(iii)** any other allocation from the profits of the superannuation fund attributable to contributions made by or for the beneficiary.
+
+*Defined in this Act: arrangement, business, life insurance, life insurer, pay, superannuation contribution, superannuation fund*

@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the further income tax is paid.
+
+*Defined in this Act: amount, further income tax, ICA company, imputation credit, pay*

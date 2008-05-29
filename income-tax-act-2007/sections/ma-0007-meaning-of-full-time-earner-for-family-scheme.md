@@ -21,3 +21,5 @@
 ### Incapacity
 
 - **(3)** The incapacity referred to in subsection (2)(b) is an incapacity due to personal injury by accident for which an accident compensation earnings-related payment has been, is being, or will be paid.
+
+*Defined in this Act: accident compensation earnings-related payment, civil union partner, de facto partner, pay, pay period, spouse*

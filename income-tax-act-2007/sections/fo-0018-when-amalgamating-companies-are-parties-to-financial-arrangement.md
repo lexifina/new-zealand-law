@@ -23,3 +23,5 @@
 - **(4)** If an amalgamating company that is the borrower under the arrangement is insolvent and is unlikely to be able to meet its obligations under the arrangement, the company is treated as having paid to the other party to the arrangement in consideration for the discharge an amount that is the market value of the financial arrangement on the date of the amalgamation.
   A company is treated as insolvent if it does not meet the solvency test in section 4 in the Companies Act 1993.
   This subsection overrides subsection (2)(b).
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, company, consideration, financial arrangement, market value, resident’s restricted amalgamation*

@@ -41,3 +41,5 @@
   - **(a)** they acquire, directly or indirectly, rights or powers in relation to a trustee or a settlor of the trust; and
 
   - **(b)** the acquisition has the purpose or effect of enabling them to require the trustee to treat them, or a nominee, as a beneficiary of the trust.
+
+*Defined in this Act: amount, business, CFC, company, control interest, distribution, foreign company, nominee, settlement, settlor, shareholder, trust rules, trustee*

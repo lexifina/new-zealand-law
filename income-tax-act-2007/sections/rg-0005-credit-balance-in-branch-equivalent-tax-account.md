@@ -20,3 +20,5 @@
   - **(a)** the period that starts at the beginning of the income year of the company in which the dividend is paid and ends with the date the dividend is paid; or
 
   - **(b)** the income year of the company before the income year in which the dividend is paid.
+
+*Defined in this Act: amount, BETA company, branch equivalent tax account, CFC, company, FDP, foreign dividend, group of companies, income interest, income year, pay*

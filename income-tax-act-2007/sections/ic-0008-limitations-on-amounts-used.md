@@ -15,3 +15,5 @@
   - **(a)** first, its own losses; and
 
   - **(b)** secondly, a tax loss made available to company B by another company.
+
+*Defined in this Act: amount, company, loss, net income, pay, tax loss, tax year*

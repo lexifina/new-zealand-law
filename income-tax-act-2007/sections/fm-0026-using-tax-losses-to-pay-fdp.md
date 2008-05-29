@@ -31,6 +31,8 @@
 
 - **(4)** For the purposes of this section, section RG 6(6) (Using loss balances) applies, modified as necessary.
 
+*Defined in this Act: amount, Commissioner, company, consolidated group, FDP, foreign dividend, income tax, income year, loss balance, nominated company, notify, pay, tax loss component, tax year*
+
 ## History
 
 - Section FM 26(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

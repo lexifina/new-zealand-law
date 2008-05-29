@@ -11,3 +11,5 @@
 ### When credits attached
 
 - **(2)** The amount of a taxable Maori authority distribution or notional distribution is increased by a credit that is attached or is treated as attached under section RE 24 (When amount of tax treated as Maori authority credit).
+
+*Defined in this Act: amount, co-operative company, Maori authority, Maori authority credit, member, taxable Maori authority distribution*

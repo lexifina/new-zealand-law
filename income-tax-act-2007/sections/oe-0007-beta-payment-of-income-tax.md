@@ -61,7 +61,7 @@
 
 - **(9)** The credit date is the day of election.
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, attributed CFC income, basic rate, BETA company, branch equivalent tax account, branch equivalent tax credit, branch equivalent tax debit, company, consolidated group, dividend, FDP, income, income interest, income tax, income tax liability, income year, Maori authority, pay, tax loss component, tax year*
 
 ## History
 

@@ -15,3 +15,5 @@
 ### Maximum amount
 
 - **(4)** For the purposes of subsections (2) and (3), the amount of withdrawal income must be no more than $10,250 less the total amount withdrawn from the account under a withdrawal certificate.
+
+*Defined in this Act: amount, Commissioner, excluded income, notify, special home ownership account, tax year, withdrawal certificate, withdrawal income*

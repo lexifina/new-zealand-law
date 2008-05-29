@@ -23,3 +23,5 @@
   - **(a)** the company of proprietors is treated as having been a company with shareholders at all times before the conversion; and
 
   - **(b)** the person is treated as having held the voting interest or market value interest at all times before the conversion.
+
+*Defined in this Act: company, market value interest, New Zealand, shareholder, voting interest*

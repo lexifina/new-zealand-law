@@ -15,3 +15,5 @@
   - **(a)** a premium derived by the life insurer or the person under a life insurance policy; or
 
   - **(b)** a claim receivable by the life insurer or the person under a life reinsurance policy.
+
+*Defined in this Act: amount, business, claim, excluded income, full reinsurance, life insurance, life insurance policy, life insurer, life reinsurance policy, premium*

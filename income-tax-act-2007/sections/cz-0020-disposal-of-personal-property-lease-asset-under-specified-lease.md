@@ -15,3 +15,5 @@
 ### Income of lessee
 
 - **(4)** The amount of the excess described in section FZ 2(8) is income of the lessee in the income year in which the asset is disposed of.
+
+*Defined in this Act: amount, income year, lessee, lessor, personal property lease asset, specified lease, term of the lease*

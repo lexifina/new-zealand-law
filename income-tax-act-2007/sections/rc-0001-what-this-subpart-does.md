@@ -19,3 +19,5 @@
 ### Instalment dates
 
 - **(2)** In this subpart, a reference to an instalment classified by the letters A to F is a reference to a date in the table in schedule 3, part A (Payment of provisional tax and terminal tax) on which an instalment of provisional tax is payable for an income year corresponding to a tax year.
+
+*Defined in this Act: amount, corresponding income year, income year, instalment date, pay, provisional tax, provisional tax rules, shortfall penalty, tax year, transitional year*

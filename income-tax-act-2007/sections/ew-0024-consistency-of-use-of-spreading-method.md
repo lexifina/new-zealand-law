@@ -17,6 +17,8 @@
 
 - **(3)** Section EW 26 sets out the circumstances in which a person may change their spreading method.
 
+*Defined in this Act: financial arrangement, IFRS, income year, spreading method*
+
 ## History
 
 - Section EW 24(2B) heading: inserted, on 1 April 2008, by section 375(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

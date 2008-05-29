@@ -70,6 +70,8 @@
 
 - **(7)** The Commissioner may extend the time for payment of NRWT.
 
+*Defined in this Act: amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, FDP, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, retirement scheme contribution, RWT, second payment period, tax year, terminal tax*
+
 ## History
 
 - Section RA 15(1)(b): amended, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

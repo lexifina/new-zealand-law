@@ -39,3 +39,5 @@
     - **(ii)** any part of an amount described in section DU 4(4):
 
   - **(b)** **income from mining** is the income from mining of the mining company allocated to the income year.
+
+*Defined in this Act: amount, deduction, income, income from mining, income year, mining company, mining outgoing excess*

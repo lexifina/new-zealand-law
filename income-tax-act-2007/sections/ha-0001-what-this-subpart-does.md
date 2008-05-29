@@ -28,3 +28,5 @@
 ### Shareholder’s personal liability
 
 - **(6)** A shareholder who makes an election referred to in subsection (5) must agree to take personal liability to the extent described in section HA 8.
+
+*Defined in this Act: company, director, income year, loss-attributing qualifying company, pay, qualifying company, share, shareholder, tax, tax loss*

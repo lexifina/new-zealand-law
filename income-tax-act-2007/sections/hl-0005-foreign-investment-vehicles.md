@@ -25,3 +25,5 @@
     - **(i)** on the last day of a quarter; and
 
     - **(ii)** on the last day of the quarter following the quarter referred to in subparagraph (i).
+
+*Defined in this Act: company, foreign investment vehicle, investor, portfolio investment entity, portfolio investor class, quarter, resident in New Zealand, superannuation scheme, trustee, unit trust*

@@ -12,4 +12,4 @@
 
 - **(3)** A company that is part of a consolidated FDP group may choose that the payment under subsection (1) satisfies a group liability for FDP owed by another group company when or after the payment is made.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: company, consolidated FDP group, FDP, FDPA company, further FDP, income year, pay, tax year*

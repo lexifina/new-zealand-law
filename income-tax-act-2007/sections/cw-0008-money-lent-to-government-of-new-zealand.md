@@ -29,3 +29,5 @@
     - **(i)** it is lent for the purposes of a non-commercial activity carried on in New Zealand by the local or public authority; and
 
     - **(ii)** the government of New Zealand has approved the exempt status of the interest or redemption payment.
+
+*Defined in this Act: commercial bill, exempt income, interest, local authority, money lent, New Zealand, non-resident, pay, public authority, redemption payment*

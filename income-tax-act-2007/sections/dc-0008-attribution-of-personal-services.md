@@ -15,3 +15,5 @@
 ### Link with subpart DA
 
 - **(4)** This section supplements the general permission and overrides all the general limitations.
+
+*Defined in this Act: amount, deduction, general limitation, general permission, income year, supplement*

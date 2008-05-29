@@ -29,3 +29,5 @@
 ### Application of sections GC 7 to GC 10
 
 - **(3)** Section GC 7, GC 8, GC 9, or GC 10, as applicable, applies to require the substitution of an arm’s length amount of consideration, despite section GC 6(2) and (3) (Purpose of rules and nature of arrangements).
+
+*Defined in this Act: arrangement, associated person, non-resident*

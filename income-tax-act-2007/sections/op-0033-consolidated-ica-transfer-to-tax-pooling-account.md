@@ -25,3 +25,5 @@
   - **(b)** the day the refund is made to the extent of the remaining amount of the debit that is no more than the credit balance in the imputation credit account on the day of refund:
 
   - **(c)** the last day of the previous tax year for the remainder of the imputation debit.
+
+*Defined in this Act: amount, consolidated imputation group, imputation credit, imputation credit account, imputation debit, tax pooling account, tax year*

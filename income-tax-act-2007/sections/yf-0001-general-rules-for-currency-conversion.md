@@ -37,3 +37,5 @@
   - **(e)** section EX 54(13) (Fair dividend rate for entities that value investors’ units):
 
   - **(f)** section EX 55(15) (Deemed rate of return method).
+
+*Defined in this Act: amount, close of trading spot exchange rate, Commissioner, New Zealand, pay*

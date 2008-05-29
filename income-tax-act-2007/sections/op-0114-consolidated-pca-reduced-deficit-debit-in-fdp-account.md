@@ -17,3 +17,5 @@
 ### Credit date
 
 - **(3)** The credit date is the last day of the tax year.
+
+*Defined in this Act: amount, consolidated group, FDP account, FDP debit, policyholder credit, tax year*

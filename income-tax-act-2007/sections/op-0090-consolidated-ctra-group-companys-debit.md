@@ -17,3 +17,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day that would be the debit date if the debit had arisen in the company’s account.
+
+*Defined in this Act: amount, company, CTR account, CTR debit, consolidated group*

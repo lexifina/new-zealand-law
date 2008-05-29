@@ -31,6 +31,8 @@
 
   - **(c)** section GB 38 (When sections GB 35 to GB 37 apply to consolidated groups).
 
+*Defined in this Act: amount, assessable income, attributing interest, credit transfer notice, dividend, FIF, imputation credit, income, income year, investor, portfolio tax rate entity, returning share transfer, share, share user, tax credit, tax year*
+
 ## History
 
 - Section LE 1(4B) heading: inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

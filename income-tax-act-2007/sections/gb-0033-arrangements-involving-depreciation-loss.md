@@ -13,3 +13,5 @@
 ### No deduction
 
 - **(2)** The relevant person is denied the deduction.
+
+*Defined in this Act: arrangement, Commissioner, deduction, depreciation loss*

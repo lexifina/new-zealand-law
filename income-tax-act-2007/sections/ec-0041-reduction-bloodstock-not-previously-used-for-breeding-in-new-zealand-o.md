@@ -49,7 +49,7 @@
 
 - **(6)** This section is overridden by section EZ 5 (Reduction: bloodstock not previously used for breeding in New Zealand: pre-1 August 2006).
 
-*Defined in this Act: matrimonial agreement*
+*Defined in this Act: bloodstock, broodmare, Commissioner, company, cost price, income year, matrimonial agreement, New Zealand, notice, return of income, stallion, wholly-owned group, year*
 
 ## History
 

@@ -40,3 +40,5 @@
 ### Debit date
 
 - **(6)** The debit date is the day before the company stops being part of the consolidated group.
+
+*Defined in this Act: amount, company, CTR account, CTR company, CTR credit, CTR debit, dividend, pay, wholly-owned group*

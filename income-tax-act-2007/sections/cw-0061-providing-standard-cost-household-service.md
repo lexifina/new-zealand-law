@@ -11,3 +11,5 @@
 ### Allocation
 
 - **(3)** For the purposes of subsection (2), the allocation of the amount of the expenditure occurs under section BD 4 (Allocation of deductions to particular income years).
+
+*Defined in this Act: amount, deduction, exempt income, income, income tax liability, income year, standard-cost household service*

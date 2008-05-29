@@ -51,3 +51,5 @@
   - **(a)** liquidated under section CD 12 (Superannuation schemes entering trust rules) immediately before the date on which it becomes a superannuation fund; and
 
   - **(b)** no longer a company.
+
+*Defined in this Act: arrangement, beneficiary income, company, complying trust, distribution, foreign trust, group investment fund, income tax liability, liquidation, Maori authority, non-complying trust, non-resident, resident in New Zealand, settlement, settlor, superannuation fund, superannuation scheme, taxable distribution, trust rules, trustee, trustee income, unit trust*

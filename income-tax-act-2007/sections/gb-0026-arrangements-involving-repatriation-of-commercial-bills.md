@@ -29,3 +29,5 @@
 ### New Zealand transferee treated as redeeming bill
 
 - **(3)** For the purposes of this section, the New Zealand transferee is treated as redeeming the bill on the scheduled redemption date even if it is not redeemed.
+
+*Defined in this Act: approved issuer, commercial bill, fixed establishment, income, money lent, New Zealand resident, non-resident, NRWT, redemption payment*

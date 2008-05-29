@@ -13,3 +13,5 @@
 ### Consideration
 
 - **(2)** The consideration is the amount determined under the relevant provision.
+
+*Defined in this Act: amount, consideration, pay*

@@ -50,6 +50,8 @@
 
   - **(b)** the instalment period begins on or after the due date of the return described in paragraph (a).
 
+*Defined in this Act: assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notify, pay, provisional tax, tax year, taxable period*
+
 ## History
 
 - Section RC 17(4)(a): amended, on 1 April 2008, by section 532 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

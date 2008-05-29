@@ -23,3 +23,5 @@
     - **(ii)** the income interest at the start of the day, if the income interest varies during the day:
 
   - **(b)** **days in period** is the number of days in the period.
+
+*Defined in this Act: CFC, income interest*

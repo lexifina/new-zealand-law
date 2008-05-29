@@ -28,6 +28,8 @@
 
 - **(5)** The debit date is the day the shares are acquired by the company in the on-market cancellation.
 
+*Defined in this Act: amount, available subscribed capital, ICA company, imputation debit, on-market cancellation, ordering rule, RWT, share*
+
 ## History
 
 - Section OB 42(1) formula: amended, on 1 April 2008, by section 498(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

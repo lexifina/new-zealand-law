@@ -19,3 +19,5 @@
 ### Accounts adjusted
 
 - **(4)** Any necessary adjustments must have been made to the accounts of the company and the recipient for the additional consideration or refund.
+
+*Defined in this Act: amount, company, dividend, pay*

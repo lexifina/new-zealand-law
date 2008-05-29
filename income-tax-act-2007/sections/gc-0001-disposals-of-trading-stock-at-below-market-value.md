@@ -25,3 +25,5 @@
   - **(b)** for use by the transferee in a farming, agricultural, or fishing business that is affected by a self-assessed adverse event, if the transferor and transferee are not associated persons:
 
   - **(c)** under a share-lending arrangement, by a share user to a share supplier or by a share supplier to a share user.
+
+*Defined in this Act: amount, qualifying event, relationship agreement, self-assessed adverse event, share-lending arrangement, share supplier, share user, trading stock*

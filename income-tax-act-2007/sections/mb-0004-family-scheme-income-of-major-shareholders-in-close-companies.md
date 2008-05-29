@@ -17,3 +17,5 @@
   - **(b)** **company’s shares** is the number of shares issued by the company, excluding fixed-rate shares, on the last day of the company’s accounting year:
 
   - **(c)** **company’s income** is the net income of the company for the company’s accounting year.
+
+*Defined in this Act: accounting year, amount, close company, dividend, family scheme income, income year, major shareholder, net income, share*

@@ -20,3 +20,5 @@
   - **(a)** the person is a trustee for a settlor who is resident in New Zealand; and
 
   - **(b)** the trustee is not a person to whom section HC 25 (Foreign-sourced amounts: non-resident trustees) apply.
+
+*Defined in this Act: financial arrangement, financial arrangements rules, fixed establishment, income, New Zealand, resident in New Zealand, trustee*

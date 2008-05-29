@@ -48,6 +48,8 @@
 
   - **(c)** each month falling between the first and final months must be included in determining the length of the transitional year.
 
+*Defined in this Act: balance date, final instalment, first business day, GST, initial provisional tax liability, pay, provisional tax, transitional year, year*
+
 ## History
 
 - Section RC 21(2)(a): substituted, on 1 April 2008, by section 535(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

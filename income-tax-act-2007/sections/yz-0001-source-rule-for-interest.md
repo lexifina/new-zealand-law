@@ -15,3 +15,5 @@
 ### Meaning of issue
 
 - **(2)** In this section, **issue** has the meaning given in section 2 of the Bills of Exchange Act 1908.
+
+*Defined in this Act: commercial bill, interest, money lent, redemption payment*

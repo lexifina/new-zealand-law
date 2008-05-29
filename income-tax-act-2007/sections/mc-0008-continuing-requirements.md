@@ -14,6 +14,8 @@ To receive entitlements and tax credits under the family scheme, a person who me
 
 - **(f)** the person does not start or stop being a person receiving protected family tax credit, other than on the first, or as applicable, the last day.
 
+*Defined in this Act: child, civil union partner, de facto partner, dependent child, entitlement period, family scheme, principal caregiver, protected family tax credit, spouse, tax credit, WFF tax credit*
+
 ## History
 
 - Section MC 8(e): amended, on 1 April 2008, by section 462(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

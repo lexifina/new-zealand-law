@@ -21,3 +21,5 @@
 ### Relationship with sections CD 39 to CD 42
 
 - **(3)** This section is overridden by sections CD 39 to CD 42.
+
+*Defined in this Act: amount, company, dividend, shareholder, transfer of value*

@@ -47,3 +47,5 @@
 ### Amount zero
 
 - **(5)** For the purposes of subsection (1)(a), the amount that a life insurer is liable to pay may be zero.
+
+*Defined in this Act: actuarial reserves, amount, business, claim, interest, life insurance, life insurance policy, life insurance rules, life insured, life insurer, pay, premium*

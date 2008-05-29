@@ -17,3 +17,5 @@
 ### Third use: amount carried forward
 
 - **(4)** If, after applying subsections (2) and (3), a balance remains, the amount must be carried forward to the next income year under section LK 4(2).
+
+*Defined in this Act: amount, company, consolidated group, corresponding income year, income tax liability, income year, quarantined amount, tax year*

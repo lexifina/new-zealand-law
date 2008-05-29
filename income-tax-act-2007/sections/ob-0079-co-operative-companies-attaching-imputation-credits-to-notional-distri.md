@@ -25,3 +25,5 @@
   - **(b)** **total payments** is the amount of all payments to or by shareholders for produce transactions during the income year:
 
   - **(c)** **credit attached** is the amount of imputation credit attached to the distribution.
+
+*Defined in this Act: amount, co-operative company, dividend, ICA company, imputation credit, income year, member, pay, produce transactions, shareholder*

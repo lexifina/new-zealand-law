@@ -7,3 +7,5 @@
 ### Proportional reduction
 
 - **(2)** Each person’s income interest for the period is reduced to the amount calculated using the formula—
+
+*Defined in this Act: accounting period, amount, CFC, income interest, shareholder*

@@ -12,3 +12,5 @@
 ### Income-tested benefits and education allowances
 
 - **(3)** The amount of tax for a PAYE income payment that is an income-tested benefit or an allowance paid under regulations made under section 303 of the Education Act 1989 must be determined by the Commissioner in consultation with the chief executive of the administering department or the Secretary of Education.
+
+*Defined in this Act: amount of tax, chief executive of the administering department, Commissioner, employee, income-tested benefit, PAYE income payment, PAYE rules*

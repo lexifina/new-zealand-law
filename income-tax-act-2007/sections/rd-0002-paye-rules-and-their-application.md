@@ -22,3 +22,5 @@
 ### Deceased employers
 
 - **(3)** The executor or administrator of a deceased employer must complete any uncompleted PAYE obligations of the employer.
+
+*Defined in this Act: employer, PAYE income payment, PAYE rules*

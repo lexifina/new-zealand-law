@@ -33,3 +33,5 @@
 ### Apportionment of difference not required
 
 - **(3)** If the low-turnover trader allocates costs by a budgeted method or a standard cost method, and if any difference arises between the estimated costs of production included in the financial statements of the business for the income year and the actual costs of production, the low-turnover trader is not required to apportion the difference between the cost of trading stock sold during the income year and the closing stock.
+
+*Defined in this Act: amount, business, closing stock, cost, depreciation loss, financial statements, income year, low-turnover trader, trading stock*

@@ -19,3 +19,5 @@
 ### Relationship with subpart IQ
 
 - **(3)** Any excess not able to be deducted because of subsection (1) is an attributed CFC net loss able to be used under sections IQ 2, IQ 4, and IQ 9 (which relate to the use of attributed CFC net losses).
+
+*Defined in this Act: accounting period, amount, attributed CFC income, attributed CFC loss, attributed CFC net loss, branch equivalent method, CFC, deduction, FIF, FIF income, FIF loss, income year*

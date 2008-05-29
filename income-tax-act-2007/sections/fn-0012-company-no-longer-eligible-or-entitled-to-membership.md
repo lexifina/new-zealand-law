@@ -25,3 +25,5 @@
 
 - **(5)** A notice under this section is not valid if it is made in connection with an arrangement entered into for a purpose of enabling the company to leave an imputation group so as to defeat the intent and application of the imputation rules.
   When this subsection applies, the company is treated as leaving the imputation group on the date on which its eligibility or entitlement ended.
+
+*Defined in this Act: arrangement, Commissioner, company, imputation group, imputation rules, nominated company, notice, notify, tax year*

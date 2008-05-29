@@ -31,6 +31,8 @@
 - **(4)** In subsection (1)(b), if the percentage interests are the same for each company, a person’s common market value interest in the relevant companies at a particular time is the percentage of their market value interests under section YC 3 (Market value interests) in each of the companies at that time.
   If the percentage interests in the companies differ, the percentage that counts is the lowest percentage market value interest in each of the companies for the period.
 
+*Defined in this Act: common market value interest, common voting interest, company, group of companies, group of persons, market value circumstance, market value interest, portfolio land company, portfolio tax rate entity, voting interest*
+
 ## History
 
 - Section IC 3(2B) heading: inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

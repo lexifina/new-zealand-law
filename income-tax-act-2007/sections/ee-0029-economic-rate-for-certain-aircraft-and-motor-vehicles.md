@@ -29,3 +29,5 @@
   - **(c)** is a taxi:
 
   - **(d)** is a minibus.
+
+*Defined in this Act: diminishing value rate, economic rate, international aircraft, minibus, straight-line rate*

@@ -29,3 +29,5 @@
 ### Application: 1990 version provisions
 
 - **(3)** This section applies for the purposes of the 1990 version provisions (which are certain provisions relating to petroleum mining and some other miscellaneous rules).
+
+*Defined in this Act: 1990 version provisions, associated person*

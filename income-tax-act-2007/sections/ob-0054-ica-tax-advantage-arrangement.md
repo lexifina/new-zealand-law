@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the last day of the tax year in which the debit for the tax advantage arrangement is determined.
+
+*Defined in this Act: amount, arrangement, ICA company, imputation debit, tax advantage, tax year*

@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the interest or dividend relating to the resident passive income is paid.
+
+*Defined in this Act: company, consolidated imputation group, dividend, imputation credit, interest, pay, resident passive income, RWT*

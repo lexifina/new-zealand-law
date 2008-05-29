@@ -11,3 +11,5 @@
 ### Increase in specified sum
 
 - **(2)** The Governor-General may make an Order in Council increasing the sum specified in subsection (1)(a).
+
+*Defined in this Act: depreciable property, maximum pooling value*

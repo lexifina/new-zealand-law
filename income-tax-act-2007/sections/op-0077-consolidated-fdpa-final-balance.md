@@ -13,4 +13,4 @@
 
 - **(3)** The debit date is the day the group stops being a consolidated FDP group.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: consolidated FDP group, FDP account, FDP debit*

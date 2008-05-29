@@ -15,3 +15,5 @@
 ### NRWT rules apply as if amended
 
 - **(3)** On the exercise of a power under subsection (1), the NRWT rules apply in the particular case as if they were amended in the way in which the power is exercised.
+
+*Defined in this Act: amount of tax, Commissioner, interest, NRWT, NRWT rules, pay, resident in New Zealand*

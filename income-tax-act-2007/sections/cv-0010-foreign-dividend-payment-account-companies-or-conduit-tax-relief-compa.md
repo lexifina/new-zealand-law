@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** The amount of the adjustment calculated under section FF 7(5) is treated as income derived by the company at the time referred to in section FF 7(7).
+
+*Defined in this Act: amount, CTR company, dividend, FDPA company, foreign dividend, income*

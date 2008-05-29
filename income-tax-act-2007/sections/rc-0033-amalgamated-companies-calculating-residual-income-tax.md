@@ -11,3 +11,5 @@
 ### Exclusion
 
 - **(3)** Subsection (2) does not apply for the purposes of the provisional tax rules in relation to instalments of provisional tax payable before the amalgamation.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, pay, provisional tax, provisional tax rules, residual income tax, tax year*

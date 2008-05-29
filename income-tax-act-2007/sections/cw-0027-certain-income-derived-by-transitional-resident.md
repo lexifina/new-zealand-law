@@ -5,3 +5,5 @@ Income derived by a person who is a transitional resident is exempt income if th
 - **(a)** employment income of a type described in section CE 1 (Amounts derived in connection with employment) in connection with employment or service performed while the person is a transitional resident:
 
 - **(b)** income from a supply of services.
+
+*Defined in this Act: employment income, exempt income, foreign-sourced amount, income, transitional resident*

@@ -7,3 +7,5 @@
 ### Entertainment for charitable purposes
 
 - **(2)** The limitation rule does not apply to a deduction for expenditure on entertainment that a person provides to members of the public for charitable purposes.
+
+*Defined in this Act: business, charitable purpose, deduction, limitation rule*

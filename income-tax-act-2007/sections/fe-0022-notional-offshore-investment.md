@@ -36,6 +36,8 @@
 
   - **(e)** **months** is the number of months beginning on or after 1 July 2005 in the corresponding income year.
 
+*Defined in this Act: amount, attributed CFC income, corresponding income year, FIF income, income, income tax liability, income year, interest, New Zealand banking group, notional offshore investment amount, tax year*
+
 ## History
 
 - Section FE 22(3)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

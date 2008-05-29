@@ -31,3 +31,5 @@
   - **(a)** the deposit is refunded; or
 
   - **(b)** the credit arises in the company’s tax account with the Commissioner.
+
+*Defined in this Act: amount, Commissioner, ICA company, imputation credit, imputation credit account, imputation debit, shareholder, tax account with the Commissioner*

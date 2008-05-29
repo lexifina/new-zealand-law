@@ -22,3 +22,5 @@
 
 - **(3)** For the purposes of calculating family scheme income, the distribution referred to in subsection (1) is assessable income of the person derived in the tax year or years that corresponds to the income year or years in which the contributions were made.
   The amount does not include an amount attributable to a contribution by the person as a member of the superannuation scheme.
+
+*Defined in this Act: assessable income, corresponding income year, employer, employment, family scheme income, income year, superannuation scheme, tax year*

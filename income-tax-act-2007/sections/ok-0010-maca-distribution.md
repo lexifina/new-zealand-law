@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the distribution is made.
+
+*Defined in this Act: amount, distribution, Maori authority, Maori authority credit, Maori authority debit*

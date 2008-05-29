@@ -21,3 +21,5 @@
     - **(i)** under the will or the rules governing intestacy; and
 
     - **(ii)** by the trustee’s legal obligations.
+
+*Defined in this Act: close relative, net income, settlement of relationship property, tax base property, trustee*

@@ -7,3 +7,5 @@ The following steps are used to determine the membership of a New Zealand bankin
 - **(b)** determining whether a person may be excluded from a banking group, *see*section FE 35:
 
 - **(c)** identifying a person and a fixed establishment as a member of a banking group, *see*section FE 36.
+
+*Defined in this Act: fixed establishment, New Zealand banking group, registered bank, ultimate parent*

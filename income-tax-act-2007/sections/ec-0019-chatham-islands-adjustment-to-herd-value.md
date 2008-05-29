@@ -15,3 +15,5 @@
 ### Setting adjustment
 
 - **(3)** The Commissioner must set and may vary from time to time the level of Chatham Islands adjustment to the herd value ratio that applies in an income year.
+
+*Defined in this Act: Commissioner, herd livestock, herd scheme, herd value, herd value ratio, income year, livestock on the Chatham Islands, notice, type*

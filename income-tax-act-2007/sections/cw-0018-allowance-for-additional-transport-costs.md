@@ -38,3 +38,5 @@
   - **(b)** when the additional transport costs are attributed to the factor described in subsection (3)(f), the amount by which the costs are more than $5 for each day on which the employee attends work:
 
   - **(c)** except in special circumstances, the costs of travelling any distance over 70 kilometres in 1 day are not taken into account in calculating additional transport costs.
+
+*Defined in this Act: additional transport costs, amount, employee, employer, exempt income, pay*

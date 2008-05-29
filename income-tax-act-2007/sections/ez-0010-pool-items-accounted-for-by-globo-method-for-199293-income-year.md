@@ -13,3 +13,5 @@
   - **(a)** **depreciation allowed** is the total of deductions for amounts of depreciation loss that the person has been allowed in all earlier income years for all items in the pool, including amounts allowed before the person’s 1993–94 income year under the globo accounting method:
 
   - **(b)** **income** is all amounts of income under section EE 22(5)(a) in all previous income years.
+
+*Defined in this Act: amount, Commissioner, depreciable property, depreciation loss, income year, pool*

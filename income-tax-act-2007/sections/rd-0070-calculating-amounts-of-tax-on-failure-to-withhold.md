@@ -18,7 +18,7 @@
 
   - **(c)** **tax already paid** is any amount of tax for the contribution that has already been paid.
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, amount of tax, basic rate, employer, employer’s superannuation contribution, pay, PAYE intermediary, superannuation fund*
 
 ## History
 

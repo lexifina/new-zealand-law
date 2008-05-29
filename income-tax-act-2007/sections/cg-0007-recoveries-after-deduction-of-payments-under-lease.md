@@ -31,3 +31,5 @@
 ### Timing of income
 
 - **(4)** The income is allocated to the income year of the disposal of the asset.
+
+*Defined in this Act: amount, deduction, dispose, income, income year, motor vehicle, pay, temporary building*

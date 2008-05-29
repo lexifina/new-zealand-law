@@ -43,3 +43,5 @@
   - **(a)** the last day of the tax year corresponding with the income year for which the tax credit is allowed for the amount of the credit calculated under subsection (2); and
 
   - **(b)** the day the company files its return of income for the tax year for the balance of the credit.
+
+*Defined in this Act: amount, CTR credit, consolidated group, tax credit, FDP account, FDP credit, imputation credit account, income tax, income year, return of income, tax year*

@@ -7,3 +7,5 @@
 ### Amount of dividend
 
 - **(2)** The amount of the dividend is the value of the money or property.
+
+*Defined in this Act: dividend, foreign company, unit holder, unit trust*

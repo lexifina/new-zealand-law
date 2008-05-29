@@ -39,3 +39,5 @@
   - **(a)** an amount calculated in the manner specified in the order; or
 
   - **(b)** an unlimited amount.
+
+*Defined in this Act: accounting year, amount, business, corresponding income year, deposit, farmer, fisher, fishing business, forester, income, main income equalisation account, main maximum deposit, net income, income year, pay, person, tax year*

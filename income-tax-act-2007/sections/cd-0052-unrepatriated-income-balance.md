@@ -27,3 +27,5 @@
 ### Positive amounts
 
 - **(3)** The unrepatriated income balance can never be negative.
+
+*Defined in this Act: accounting period, assessment, available subscribed capital, bonus issue, CFC, generally accepted accounting practice, New Zealand repatriation amount, resident in New Zealand, tax year*

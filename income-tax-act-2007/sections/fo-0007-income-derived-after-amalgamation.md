@@ -7,3 +7,5 @@
 ### Income of amalgamated company
 
 - **(2)** The amount is income of the amalgamated company under section CV 4 (Amalgamated companies: amount derived after amalgamation) if it would have been income of the amalgamating company but for the amalgamation.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, income*

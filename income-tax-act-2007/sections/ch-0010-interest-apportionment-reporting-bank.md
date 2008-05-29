@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** The amount calculated under section FE 7(2) is treated as income of the reporting bank for the income year in which the measurement period falls.
+
+*Defined in this Act: amount, income, income year, interest, measurement period, reporting bank*

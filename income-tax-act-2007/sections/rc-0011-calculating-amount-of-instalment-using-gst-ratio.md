@@ -17,3 +17,5 @@
 ### Modification
 
 - **(4)** Section RZ 4 (GST ratio method: 2008–09 and 2009–10 income years) modifies this section.
+
+*Defined in this Act: amount, GST, GST ratio, instalment date, pay, provisional tax, tax year, taxable period, taxable supply, total taxable supplies*

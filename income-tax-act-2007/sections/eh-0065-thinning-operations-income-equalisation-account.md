@@ -29,3 +29,5 @@
 ### Amounts available only for refunds
 
 - **(5)** The only payments that may be made from a person’s thinning operations income equalisation account are refunds under any of sections EH 68, EH 71, EH 73, and EH 75.
+
+*Defined in this Act: amount, Commissioner, deposit, interest, liquidation, pay, person, thinning operations income equalisation account*

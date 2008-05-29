@@ -11,3 +11,5 @@ This subpart applies to a person with an attributing interest in a foreign inves
 - **(b)** the fund as a CFC; and
 
 - **(c)** the interest as an income interest.
+
+*Defined in this Act: accounting profits method, attributed CFC income, attributing interest, branch equivalent method, CFC, FIF, FIF income, income interest*

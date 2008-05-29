@@ -24,6 +24,8 @@
 
 - **(4)** This section is modified by section EZ 32B (Transitional rule for IFRS reporting).
 
+*Defined in this Act: Commissioner, financial arrangement, financial arrangements rules, IFRS, income year, notice, tax avoidance*
+
 ## History
 
 - Section EW 23(1): amended, on 1 April 2008, by section 374(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

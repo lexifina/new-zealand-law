@@ -7,3 +7,5 @@
 ### Sufficient funds
 
 - **(2)** The employer must ensure, at a time fixed by the PAYE intermediary, that the bank account has sufficient funds available for the transfer.
+
+*Defined in this Act: amount, employee, employer, pay period, PAYE intermediary*

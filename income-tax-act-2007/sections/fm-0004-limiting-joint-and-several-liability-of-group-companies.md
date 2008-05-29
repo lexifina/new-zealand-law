@@ -27,3 +27,5 @@
   - **(a)** a named company does not meet their income tax liability under this section; and
 
   - **(b)** the Commissioner determines that the income tax liability of the consolidated group that is attributable to the taxable income of a company other than a named company is to be recovered from the other company.
+
+*Defined in this Act: assessment, Commissioner, company, consolidated group, income tax liability, nominated company, pay, provisional tax, tax year, taxable income*

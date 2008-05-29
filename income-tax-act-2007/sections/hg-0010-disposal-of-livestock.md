@@ -20,7 +20,7 @@
 
 - **(4)** Section HG 4 overrides this section.
 
-*Defined in this Act: disposal*
+*Defined in this Act: cost price, disposal, entering partner, herd scheme, income tax liability, partner, partner’s interests, partnership*
 
 ## History
 

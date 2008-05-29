@@ -33,3 +33,5 @@
   - **(b)** the accumulated value if the quarter is the first in the tax year for which the accumulated value is more than the threshold value:
 
   - **(c)** the taxable value of all the benefits provided in the quarter, if neither paragraph (a) or (b) applies.
+
+*Defined in this Act: amount, charitable organisation, employee, employer, FBT, fringe benefit, interest, quarter, salary or wages, short-term charge facility, tax year*

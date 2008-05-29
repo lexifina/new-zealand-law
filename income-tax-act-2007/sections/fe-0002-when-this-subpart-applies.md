@@ -31,3 +31,5 @@
 ### Associated persons
 
 - **(4)** For the purposes of subsection (1)(b)(ii), a non-resident who does not have a direct or an indirect ownership interest in a company and a relative resident in New Zealand are not associated persons in relation to the company.
+
+*Defined in this Act: associated person, company, control, income year, interest, New Zealand, non-complying trust, non-resident, non-resident company, relative, resident in New Zealand, settlement, trustee*

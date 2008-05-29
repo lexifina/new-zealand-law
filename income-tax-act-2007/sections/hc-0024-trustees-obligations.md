@@ -23,3 +23,5 @@
 ### Superannuation funds
 
 - **(5)** Sections CX 40, and DV 1 to DV 4 (which relate to superannuation funds) override this section.
+
+*Defined in this Act: beneficiary income, cash basis person, deduction, income tax liability, minor, tax credit, taxable income, trustee, trustee income*

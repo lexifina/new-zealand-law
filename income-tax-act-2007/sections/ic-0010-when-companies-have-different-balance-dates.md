@@ -15,3 +15,5 @@
 ### Part-year tax losses
 
 - **(3)** This section applies for part-year calculations through section IP 2(2) (Group companies’ common span).
+
+*Defined in this Act: company, income year, tax loss, tax year*

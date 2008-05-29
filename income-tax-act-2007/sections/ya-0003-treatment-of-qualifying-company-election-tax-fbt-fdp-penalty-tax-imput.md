@@ -34,7 +34,7 @@
 
   - **(h)** sections IA 3 to IA 7, and IC 1:
 
-  - **(i)** sections LC 1 to LC 9, LC 11, LC 12, LD 1 to LD 3, LK 1 to LK 11, LL 2, LL 9, and LZ 6 to LZ 12:
+  - **(i)** sections LC 3 to LC 9, LC 11, LC 12, LD 1 to LD 3, LK 1 to LK 11, LL 2, LL 9, and LZ 6 to LZ 12:
 
   - **(j)** sections OP 3 to OP 50, OP 64 to OP 77, OP 97 to OP 108, and OP 110 to OP 116:
 
@@ -45,3 +45,9 @@
   - **(m)** in the definition of **tax avoidance** in section YA 1;
 
   - **(n)** sections 31 and 183 of the Tax Administration Act 1994.
+
+*Defined in this Act: FBT, FDP penalty tax, imputation penalty tax, income tax, qualifying company election tax, tax, withdrawal tax*
+
+## History
+
+- Section YA 3(2)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 49(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

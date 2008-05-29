@@ -63,3 +63,5 @@
   - **(c)** for an item to which section EE 59 applies, the date on which person A or the relevant associated person acquired the item; or
 
   - **(d)** for an item to which section EZ 22(1) applies, to the item, the end of the 1992–93 income year.
+
+*Defined in this Act: acquire, adjusted tax value, amount, assessable income, associated person, business, deduction, depreciation loss, depreciation method, diminishing value method, geothermal well, income year*

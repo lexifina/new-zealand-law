@@ -23,3 +23,5 @@
 ### Substitute treated as dividend
 
 - **(3)** The amount derived in substitution for a dividend is treated as a dividend derived by the person in the income year in which the disposal occurs.
+
+*Defined in this Act: arrangement, company, dispose, dividend, income year, tax avoidance arrangement*

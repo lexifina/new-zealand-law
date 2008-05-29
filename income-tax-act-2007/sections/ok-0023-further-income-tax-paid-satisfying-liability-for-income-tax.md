@@ -11,3 +11,5 @@
 ### When treated as paid
 
 - **(3)** The income tax or provisional tax is treated as paid on the day the further income tax is paid to the Commissioner.
+
+*Defined in this Act: Commissioner, further income tax, income tax, income year, Maori authority, Maori authority credit account, pay, provisional tax, tax year*

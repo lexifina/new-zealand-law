@@ -51,3 +51,5 @@
   - **(a)** the day of election; or
 
   - **(b)** the day before the company stops being an ICA company if the election is made on the occasion of cessation.
+
+*Defined in this Act: amount, ASC account, ASC account company, ASC debit, ICA company, imputation credit, imputation credit account, imputation ratio*

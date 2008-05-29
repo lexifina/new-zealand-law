@@ -39,3 +39,5 @@
     - **(ii)** incurred by the portfolio investment entity in deriving assessable income allocated to the portfolio investor class; and
 
     - **(iii)** allocated by the entity to the portfolio allocation period.
+
+*Defined in this Act: amount, assessable income, deduction, portfolio allocation period, portfolio class fraction, portfolio class net loss, portfolio entity investment, portfolio investment entity, portfolio investor class*

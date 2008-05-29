@@ -13,4 +13,4 @@
 
 - **(3)** The credit date is the day the notice is given.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, company, consolidated FDP group, credit transfer notice, FDP credit*

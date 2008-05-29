@@ -21,3 +21,5 @@
 ### Debit date
 
 - **(4)** The debit date is the day the amount is applied.
+
+*Defined in this Act: amount, company, consolidated imputation group, imputation debit, income tax, income tax liability, Inland Revenue Acts, pay, shareholder*

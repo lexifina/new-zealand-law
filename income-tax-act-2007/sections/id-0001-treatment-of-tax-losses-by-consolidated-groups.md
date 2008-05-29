@@ -8,3 +8,5 @@
 ### Ring-fenced tax losses
 
 - **(2)** Nothing in this subpart applies to a consolidated group whose companies are mining companies.
+
+*Defined in this Act: company, consolidated group, mining company, tax loss*

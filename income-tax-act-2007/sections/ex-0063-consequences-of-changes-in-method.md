@@ -52,6 +52,8 @@
 
   - **(c)** received for the disposal and paid for the reacquisition an amount equal to the market value of the interest at the time of the disposal.
 
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income year, loss, market value, pay*
+
 ## History
 
 - Section EX 63(5) heading: added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

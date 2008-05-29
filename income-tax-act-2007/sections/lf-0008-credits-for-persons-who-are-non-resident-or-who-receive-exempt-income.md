@@ -27,3 +27,5 @@
   - **(a)** ask the Commissioner for the refund after the 31 May that follows the end of the tax year; and
 
   - **(b)** meet the requirements of section 78D of the Tax Administration Act 1994.
+
+*Defined in this Act: amount, Commissioner, company, dividend, exempt income, FDP credit, non-resident, pay, resident in New Zealand, shareholder, tax credit, tax year*

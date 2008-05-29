@@ -30,4 +30,4 @@
 
   - **(d)** section OP 72, row 10 (breach of FDP ratio).
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: company, consolidated FDP group, FDP account*

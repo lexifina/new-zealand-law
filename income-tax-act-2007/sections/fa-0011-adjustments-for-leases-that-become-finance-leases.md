@@ -48,6 +48,8 @@
 
 - **(7)** If the adjustment is negative, the amount is a deduction of the relevant person under section DB 51B (Adjustments for leases that become finance leases).
 
+*Defined in this Act: amount, estimated useful life, finance lease, income, income year, lease, lessee, lessor, operating lease, personal property lease asset, return of income, tax year, term of the lease*
+
 ## History
 
 - Section FA 11: substituted, on 1 April 2008, by section 406 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

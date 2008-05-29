@@ -27,3 +27,5 @@
 ### Debit date
 
 - **(5)** The debit date is the last day of the tax year.
+
+*Defined in this Act: amount, benchmark dividend, dividend, FDP credit, ICA company, imputation credit, imputation debit, imputation ratio, maximum permitted ratio, tax year*

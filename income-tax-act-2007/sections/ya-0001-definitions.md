@@ -3195,6 +3195,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **new asset** is defined in section EZ 24 (Meaning of new asset)
 
+**new personal tax rate person** means a person whose basic rate of income tax is calculated under schedule 1, part A, clause 1 for the 2008–09 income year or a later income year
+
 **new start grant** means a grant of money that is designated by the Minister of Agriculture as a new start grant and is paid by the Government of New Zealand to a person in relation to—
 
 - **(a)** an adverse event:
@@ -3877,9 +3879,9 @@ Australian wine producer rebate) for the purposes of that section
 
 **portfolio investor rate**, for an investor in a portfolio tax rate entity and for a portfolio calculation period, means—
 
-- **(a)** 33%, if paragraphs (b) and (c) do not apply; or
+- **(a)** 30%, if paragraphs (b) and (c) do not apply; or
 
-- **(b)** the rate, if paragraph (c) does not apply, that the investor notifies—
+- **(b)** if paragraph (c) does not apply, the rate that an investor who has provided their tax file number to the entity under section 28B of the Tax Administration Act 1994 notifies—
 
   - **(i)** to the entity as the prescribed investor rate for the investor and the period; and
 
@@ -5646,6 +5648,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *member credit contribution*: inserted, on 1 April 2008, by section 135(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *minimum family tax credit*: inserted, on 1 April 2008, by section 550(29) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *net family scheme income*: amended, on 1 April 2008, by section 550(30) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *new personal tax rate person*: inserted (with effect from 1 April 2008), on 29 May 2008, by section 48(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 *new tax rate person*: inserted, on 1 April 2008, by section 550(31) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *New Zealand partnership*: inserted, on 1 April 2008, by section 23(10) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *Niue International Trust Fund*: inserted, on 1 April 2008, by section 550(32) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -5672,6 +5675,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *portfolio investor class*: substituted, on 1 April 2008, by section 550(43) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investor exit period* paragraph (b)(ii): substituted, on 1 April 2008, by section 550(44) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investor rate*: substituted, on 1 April 2008, by section 550(45) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio investor rate* paragraph (a): amended (with effect from 1 April 2008), on 29 May 2008, by section 48(3)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section YA 1 *portfolio investor rate* paragraph (b): substituted, on 29 May 2008, by section 48(3)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 *portfolio land company* paragraph (b): amended, on 1 April 2008, by section 550(46)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio land company* paragraph (b)(ii): amended, on 1 April 2008, by section 550(46)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio land company* paragraph (c): added, on 1 April 2008, by section 550(46)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

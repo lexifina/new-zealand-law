@@ -6,3 +6,5 @@ If circumstances arise in which a company would, apart from this section, be tre
 - **(a)** the company is treated as in the consolidated group of which it was first part; or
 
 - **(b)** if the company is in 2 or more consolidated groups simultaneously, the Commissioner may specify its consolidated group, having regard to all the circumstances of the case.
+
+*Defined in this Act: Commissioner, company, consolidated group*

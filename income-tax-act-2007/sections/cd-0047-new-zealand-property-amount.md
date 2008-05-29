@@ -35,3 +35,5 @@
 ### Avoidance arrangements
 
 - **(5)** Section GB 8 (Arrangements involving attributed repatriation from CFCs) may apply to treat the CFC as having entered into an arrangement made in fact by another person.
+
+*Defined in this Act: amount, arrangement, associated person, CFC, company, financial arrangement, New Zealand, New Zealand resident, resident in New Zealand, share*

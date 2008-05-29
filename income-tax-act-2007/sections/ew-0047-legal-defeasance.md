@@ -15,3 +15,5 @@
   - **(a)** the amounts received from the original debtor; and
 
   - **(b)** the amounts received from the person required to meet the remaining obligations.
+
+*Defined in this Act: amount, consideration, financial arrangement, legal defeasance, money*

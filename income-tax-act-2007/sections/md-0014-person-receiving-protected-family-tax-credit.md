@@ -12,6 +12,8 @@
 
 - **(2)** Section MB 2 (Adjustment for period that is less or more than 1 year) applies to adjust the amount of family scheme income to provide an annualised equivalent.
 
+*Defined in this Act: amount, civil union partner, de facto partner, entitlement period, family scheme income, income-tested benefit, protected family tax credit, spouse*
+
 ## History
 
 - Section MD 14 heading: amended, on 1 April 2008, by section 477(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

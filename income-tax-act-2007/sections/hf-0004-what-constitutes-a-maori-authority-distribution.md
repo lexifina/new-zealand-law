@@ -31,3 +31,5 @@
   - **(a)** the disposal of property to a member without consideration, or for a consideration that is less than the market value of the property, the value of the Maori authority distribution is the amount by which the market value of the property is more than the consideration; and
 
   - **(b)** the acquisition of property from a member for a consideration that is more than the market value of the property, the value of the Maori authority distribution is the amount by which the market value is less than the consideration.
+
+*Defined in this Act: amount, dividend, Maori authority, Maori authority credit, member, taxable bonus issue, taxable Maori authority distribution, transfer of value*

@@ -29,3 +29,5 @@
   - **(b)** a trustee or a manager of a group investment fund that derives category A income; or
 
   - **(c)** a person nominated by the trustee or the manager of the group investment fund.
+
+*Defined in this Act: amount, cancellation, dividend, FDP credit, imputation credit, pay, tax, unit trust, unit trust manager*

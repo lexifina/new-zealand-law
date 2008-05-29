@@ -41,3 +41,5 @@
 ### Limited effect of disclosure
 
 - **(7)** Subsection (6) does not apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)(a)(ii) and meeting the requirements for a complying trust.
+
+*Defined in this Act: agent, amount, charitable trust, Commissioner, complying trust, financial arrangement, income tax, income tax liability, income year, pay, resident in New Zealand, settlement, settlor, superannuation fund, trustee, trustee income*

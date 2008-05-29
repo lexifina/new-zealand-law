@@ -37,3 +37,5 @@
 ### Income pro-rated over whole period
 
 - **(6)** For the transitional accounting period, the FIF income is divided by the number of days in the period and the resulting amount is FIF income of the person derived on each day in the period.
+
+*Defined in this Act: accounting period, accounting profits method, accounting year, amount, attributing interest, branch equivalent method, business, Commissioner, FIF, FIF income, income tax, income year, loss, year*

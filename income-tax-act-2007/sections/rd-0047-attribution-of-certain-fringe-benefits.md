@@ -26,4 +26,4 @@
 
 - **(2)** The employer must attribute the fringe benefit to the employee, calculating the FBT liability under section RD 50.
 
-*Defined in this Act: sickness, accident, or death benefit fund*
+*Defined in this Act: employee, employer, employment-related loan, FBT, friendly society, fringe benefit, life insurer, loan, motor vehicle, pay, private use, sickness, accident, or death benefit fund, specified insurance premium, subsidised transport, superannuation scheme, unclassified benefit*

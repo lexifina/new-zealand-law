@@ -25,3 +25,5 @@
 ### Relationship with sections CC 2 and EI 6
 
 - **(5)** This section overrides section CC 2(2) and is overridden by section EI 6.
+
+*Defined in this Act: amount, Commissioner, income, income year, notice, return of income*

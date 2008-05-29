@@ -26,6 +26,8 @@ A person’s rights in a FIF in an income year are not an attributing interest i
 
   - **(ii)** has expired for a period of less than 6 months.
 
+*Defined in this Act: attributing interest, company, direct income interest, employer, FIF, grey list company, share, share purchase agreement, year*
+
 ## History
 
 - Section EX 38(g): substituted, on 1 April 2008, by section 390 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

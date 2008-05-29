@@ -25,3 +25,5 @@
   - **(f)** section RC 28 (Provisional tax rules and consolidated groups):
 
   - **(g)** sections 73 and 74 of the Tax Administration Act 1994.
+
+*Defined in this Act: company, consolidated group, consolidation rules, income tax liability, tax credit, tax year*

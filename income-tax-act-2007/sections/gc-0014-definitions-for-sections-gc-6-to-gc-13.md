@@ -15,3 +15,5 @@ In sections GC 6 to GC 13,—
 - **(a)** includes making anything available; but
 
 - **(b)** does not include the mere payment, and subsequent continuing making available, by a person to a company of consideration for the issue of a share, unless the share is a fixed-rate share.
+
+*Defined in this Act: acquisition, amount, company, fixed-rate share, share, supply*

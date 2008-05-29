@@ -17,3 +17,5 @@
 ### Notifying company and consolidated group
 
 - **(2)** For the purposes of subsection (1)(c), the Commissioner must notify the company and the consolidated group if the discretion has been exercised.
+
+*Defined in this Act: amount, assessment, Commissioner, company, consolidated group, income tax, income year, notify*

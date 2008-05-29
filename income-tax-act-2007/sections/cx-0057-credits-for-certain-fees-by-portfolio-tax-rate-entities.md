@@ -7,3 +7,5 @@
 ### Excluded income
 
 - **(2)** The amount is excluded income of the investor.
+
+*Defined in this Act: amount, excluded income, investor, portfolio calculation period, portfolio entity tax liability, portfolio investor class, portfolio tax rate entity*

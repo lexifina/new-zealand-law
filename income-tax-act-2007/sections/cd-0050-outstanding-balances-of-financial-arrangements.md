@@ -81,3 +81,5 @@
   - **(b)** the second financial arrangement is a substitute, in whole or part, for the first financial arrangement; and
 
   - **(c)** the second financial arrangement was entered into with a purpose of ensuring that subsections (11) and (12) apply.
+
+*Defined in this Act: accounting period, amount, associated person, attributed repatriation, branch equivalent income, CFC, Commissioner, dividend, FDP, FDP penalty tax, financial arrangement, financial arrangements rules, income interest, income tax, interest, loss, maturity, New Zealand, New Zealand repatriation amount, pay, year*

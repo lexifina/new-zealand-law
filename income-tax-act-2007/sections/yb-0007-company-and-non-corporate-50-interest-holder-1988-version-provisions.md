@@ -15,3 +15,5 @@
 ### Application: 1988 version provisions
 
 - **(3)** This section applies for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+
+*Defined in this Act: 1988 version provisions, associated person, CFC, company, foreign company, income interest*

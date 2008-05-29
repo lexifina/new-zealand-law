@@ -28,3 +28,5 @@
   - **(c)** a day that the Commissioner specifies under section DE 9:
 
   - **(d)** a day that a person specifies.
+
+*Defined in this Act: business use, Commissioner, income year, logbook term, motor vehicle, year*

@@ -7,3 +7,5 @@
 ### Meaning of extended return date
 
 - **(2)** In subsection (1), **extended return date** has the meaning set out in section IC 9 (Date for payment and notice to Commissioner), and includes a later date allowed by the Commissioner.
+
+*Defined in this Act: Commissioner, company, extended return date, loss balance, notice, notify, pay, tax loss*

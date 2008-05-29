@@ -34,6 +34,8 @@
 
   - **(c)** the entity may require the person to provide information to ensure that the requirements relating to a withdrawal are met.
 
+*Defined in this Act: Commissioner, income year, portfolio investment entity, retirement savings scheme, retirement scheme contribution, retirement scheme contributor*
+
 ## History
 
 - Section RH 3: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -46,3 +46,5 @@
 ### Debit date
 
 - **(5)** The debit date is the day on which the shareholding threshold is first reached or passed.
+
+*Defined in this Act: amount, arrangement, company, CTR account, CTR company, CTR credit, CTR debit, direct market value circumstance, direct market value interest, direct voting interest, dividend, liquidation, resident in New Zealand, share, shareholder, shares of the same class, tax year*

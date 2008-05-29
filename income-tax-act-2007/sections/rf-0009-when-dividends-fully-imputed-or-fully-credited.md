@@ -38,6 +38,8 @@
 
 - **(7)** In the formula in subsection (6), **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 for the income year in which the dividend is paid.
 
+*Defined in this Act: amount, dividend, FDP, FDP credit, fully credited for conduit tax relief, imputation credit, income tax, pay, supplementary dividend, tax year*
+
 ## History
 
 - Section RF 9(3)(c) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

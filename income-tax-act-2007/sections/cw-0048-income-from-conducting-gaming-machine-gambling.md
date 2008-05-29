@@ -5,3 +5,5 @@ An amount of income derived by a person that is gross gambling proceeds from gam
 - **(a)** the person is authorised to conduct the gaming-machine gambling under the Gambling Act 2003 by a gaming-machine operator’s licence and a gaming-machine venue licence; and
 
 - **(b)** the person complies with the Gambling Act 2003 in applying and distributing the net gambling proceeds from the gaming-machine gambling.
+
+*Defined in this Act: exempt income, gaming-machine gambling, gaming-machine operator’s licence, gaming-machine venue licence, gross gambling proceeds, net gambling proceeds*

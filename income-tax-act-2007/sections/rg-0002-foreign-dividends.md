@@ -27,3 +27,5 @@
 ### Avoidance arrangements
 
 - **(3)** Section GB 39 (FDP arrangements: general) may apply to treat a payment as a dividend subject to this section.
+
+*Defined in this Act: amount, company, dividend, exempt income, foreign company, foreign dividend, pay, resident in New Zealand*

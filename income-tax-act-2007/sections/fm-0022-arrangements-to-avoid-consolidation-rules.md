@@ -13,3 +13,5 @@
 ### Arrangement to defeat consolidation rules
 
 - **(2)** If, in undertaking the activities, it could reasonably be concluded that the company was involved in an arrangement that had a purpose or effect of defeating the intent and application of the consolidation rules, the relevant provision does not apply to the transfer.
+
+*Defined in this Act: arrangement, company, consolidated group, consolidation rules, liquidation*

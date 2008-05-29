@@ -25,3 +25,5 @@
 ### Application
 
 - **(2)** The FDP rules apply to a company that receives a foreign dividend.
+
+*Defined in this Act: company, FDP rules, foreign dividend*

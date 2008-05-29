@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** An amount that is or would be derived under the policy is income of the person.
+
+*Defined in this Act: amount, employee, employer, income, pay*

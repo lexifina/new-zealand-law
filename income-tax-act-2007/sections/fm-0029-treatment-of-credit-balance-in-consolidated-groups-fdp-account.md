@@ -15,3 +15,5 @@
 ### How election made
 
 - **(3)** The company makes the election by recording the debit in the consolidated group’s FDP account.
+
+*Defined in this Act: consolidated group, FDP account, imputation credit account, imputation group, nominated company, tax year*

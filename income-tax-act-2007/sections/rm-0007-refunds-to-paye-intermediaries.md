@@ -15,3 +15,5 @@
 ### Refund to intermediary
 
 - **(2)** The Commissioner must refund the amount of tax to the intermediary.
+
+*Defined in this Act: amount of tax, Commissioner, employer, pay, PAYE intermediary, PAYE income payment*

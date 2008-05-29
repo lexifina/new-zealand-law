@@ -11,3 +11,5 @@
 ### Category A income: application of company rules
 
 - **(3)** If the trustee of a group investment fund derives from the investments and funds of the group investment fund an amount that is category A income, the amount is treated as income of a notional company.
+
+*Defined in this Act: amount, category A income, category B income, designated group investment fund, group investment fund, income, return of income, tax year, trust, trust rules, trustee*

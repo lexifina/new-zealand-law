@@ -21,3 +21,5 @@
 ### Timing of income
 
 - **(3)** The income is allocated to the income year in which the amount is recovered or received.
+
+*Defined in this Act: amount, deduction, employee, employer, employer’s superannuation contribution, income, income year, pay, superannuation scheme*

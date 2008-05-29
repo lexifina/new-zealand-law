@@ -8,3 +8,5 @@
 ### Payment on amalgamation
 
 - **(2)** If a company that is not a qualifying company amalgamates with a qualifying company and ends its existence on the amalgamation, the amalgamated company must pay a qualifying company election tax under subsection (1).
+
+*Defined in this Act: amalgamated company, amalgamation, amount, company, pay, qualifying company, qualifying company election tax*

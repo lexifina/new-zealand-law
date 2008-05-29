@@ -19,3 +19,5 @@
 ### Election
 
 - **(3)** An employer may make an election under subsection (2)(a) or (b) by providing a return setting out the rate chosen.
+
+*Defined in this Act: business, close company, employee, employer, FBT, fringe benefit, pay*

@@ -26,6 +26,8 @@
 
 - **(4)** If a person takes an amount of a tax loss or a loss balance into account under this section, the amount cannot be subtracted from their net income for the corresponding tax year for the purposes of section IA 2(2) (Tax losses).
 
+*Defined in this Act: amount, income tax, income year, loss balance, net income, non-complying trust, tax loss, tax loss component, tax year, taxable distribution*
+
 ## History
 
 - Section HC 22(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

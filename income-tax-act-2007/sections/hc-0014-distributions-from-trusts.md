@@ -27,3 +27,5 @@
 ### Nil value of beneficiary relationship
 
 - **(5)** The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
+
+*Defined in this Act: amount, beneficiary income, distribution, pay, resident in New Zealand, settlement, taxable distribution, transfer of value, trustee*

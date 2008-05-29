@@ -20,3 +20,5 @@
   - **(c)** made on ordinary trade terms; and
 
   - **(d)** to a member of the public at arm’s length.
+
+*Defined in this Act: amount, Commissioner, employee, employer, employment, fringe benefit, market value, New Zealand, pay*

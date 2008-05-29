@@ -17,3 +17,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day of payment.
+
+*Defined in this Act: branch equivalent tax account, branch equivalent tax debit, CFC, company, consolidated BETA group, dividend, FDP, income interest, pay, tax loss*

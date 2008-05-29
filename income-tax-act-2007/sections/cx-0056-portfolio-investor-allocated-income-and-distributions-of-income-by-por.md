@@ -34,7 +34,7 @@
 
     - **(ii)** the amount of the distribution that is fully credited for FDP as described in section RF 9(4).
 
-*Defined in this Act: portfolio rate, prescribed investment rate, zero-rated investor*
+*Defined in this Act: amount, distribution, excluded income, income, income year, investor, New Zealand resident, portfolio investment entity, portfolio investor allocated income, portfolio listed company, portfolio rate, portfolio tax rate entity, prescribed investment rate, return of income, zero-rated investor*
 
 ## History
 

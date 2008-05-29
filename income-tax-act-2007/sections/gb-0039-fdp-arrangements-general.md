@@ -11,3 +11,5 @@
 ### Payment treated as subject to rules
 
 - **(2)** For the purposes of the FDP rules, the Commissioner may treat a payment that is subject to the arrangement as a foreign dividend.
+
+*Defined in this Act: arrangement, Commissioner, FDP rules, foreign dividend*

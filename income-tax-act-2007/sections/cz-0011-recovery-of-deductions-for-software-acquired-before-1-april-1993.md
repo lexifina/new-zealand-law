@@ -18,3 +18,5 @@
 
 - **(3)** Sections EE 44 to EE 52 (which relate to disposals and similar events) apply to the item.
   Section EZ 20 (Adjusted tax value for software acquired before 1 April 1993) deals with the adjusted tax value of the item.
+
+*Defined in this Act: adjusted tax value, amount, income*

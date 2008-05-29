@@ -27,3 +27,5 @@
   - **(a)** the date of the notice of assessment in relation to which the person has used the credit:
 
   - **(b)** the date on which the person or another person who paid the tax, or a person associated with either of them, receives the repaid foreign tax.
+
+*Defined in this Act: amount, assessment, associated person, CFC, Commissioner, controlled foreign company, foreign tax, income tax, notice, pay, tax year*

@@ -23,3 +23,5 @@
 ### Businesses may be treated as single business
 
 - **(5)** The Commissioner may treat 2 or more businesses carried on by the person in the income year as a single business if the Commissioner considers that the businesses are of the kind that are normally carried on in association with each other.
+
+*Defined in this Act: amount, assessable income, business, Commissioner, depreciation loss, family scheme income, income, income year, net income, net loss*

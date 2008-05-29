@@ -11,3 +11,5 @@
   - **(a)** the first day of the tax year in which the company makes the election; or
 
   - **(b)** the day the Commissioner is notified for the purposes of sections LQ 5, OC 27, OD 20, and RG 7 (which relate to credits attached to dividends).
+
+*Defined in this Act: Commissioner, company, CTR account, CTR company, FDPA company, income year, notify, return of income, tax year*

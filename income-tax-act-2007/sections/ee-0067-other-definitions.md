@@ -53,3 +53,5 @@ In this Act,—
 **straight-line method** means the method of calculating an amount of depreciation loss for an item of depreciable property by subtracting, in each income year, a constant percentage of the item’s cost, to its owner, from the item’s adjusted tax value
 
 **straight-line rate** means the rate that a person using the straight-line method applies to an item of depreciable property.
+
+*Defined in this Act: acquire, adjusted tax value, amount, depreciable intangible property, depreciable property, depreciation loss, depreciation method, diminishing value method, diminishing value rate, economic rate, estimated residual market value, estimated useful life, fixed life intangible property, improvement, income year, international aircraft, legal life, New Zealand, own, pay, petroleum, petroleum-related depreciable property, plant variety rights, pool, pool method, property, provisional rate, special rate, straight-line method, straight-line rate*

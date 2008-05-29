@@ -12,6 +12,8 @@
 
 - **(3)** Section OZ 17 (CTRA reductions) may apply to modify the credits and debits arising under sections OP 81 to OP 96.
 
+*Defined in this Act: company, CTR account, CTR company, consolidated group, tax year*
+
 ## History
 
 - Section OP 78(3) heading: added, on 1 April 2008, by section 517 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

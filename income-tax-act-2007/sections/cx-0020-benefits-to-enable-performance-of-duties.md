@@ -7,3 +7,5 @@ The taxable value of a benefit that an employer provides to an employee by way o
 - **(b)** does not relate to the providing or taking of leave or a vacation; and
 
 - **(c)** is not increased as a result of the benefit.
+
+*Defined in this Act: employee, employer, subsidised transport*

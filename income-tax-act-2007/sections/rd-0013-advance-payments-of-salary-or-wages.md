@@ -17,3 +17,5 @@
 ### Addition to amount of tax for next payment
 
 - **(3)** The amount of the difference caused by the increase referred to in subsection (1)(b) is added to the amount of tax for the next payment of salary or wages made by the employer to the employee.
+
+*Defined in this Act: amount of tax, employee, employer, pay, PAYE rules, salary or wages*

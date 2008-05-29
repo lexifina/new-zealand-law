@@ -17,3 +17,5 @@
 
 - **(3)** A notice under subsection (2) must nominate 1 of the companies in the consolidated group as its agent.
   The company is called the **nominated company**.
+
+*Defined in this Act: agent, amount, assessment, Commissioner, company, consolidated group, income tax, nominated company, notice, notify, wholly-owned group*

@@ -28,3 +28,5 @@
   - **(a)** becomes the nominated company of the consolidated group from the date of liquidation; and
 
   - **(b)** must notify the Commissioner of its selection as nominated company within 20 working days after the date of liquidation, or a longer period if the Commissioner agrees.
+
+*Defined in this Act: agent, Commissioner, company, consolidated group, liquidation, nominated company, notice, notify, working day*

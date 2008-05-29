@@ -29,3 +29,5 @@
   - **(b)** section OD 13 (CTRA adjustment for conduit tax relief), row 5 (adjustment for conduit tax relief):
 
   - **(c)** section OD 17 (CTRA breach of CTR ratio), row 9 (breach of CTR ratio).
+
+*Defined in this Act: company, CTR account, CTR credit, CTR debit, CTR ratio, consolidated group*

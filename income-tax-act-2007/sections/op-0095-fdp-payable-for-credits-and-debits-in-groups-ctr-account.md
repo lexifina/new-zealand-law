@@ -34,4 +34,4 @@
 
   - **(b)** the 20th day of the month following the end of the quarter in which the debit arises for an FDP liability arising under subsection (1)(b).
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, Commissioner, CTR account, CTR credit, CTR debit, consolidated FDP group, FDP, FDP account, FDP credit, pay, quarter, tax year*

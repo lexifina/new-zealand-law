@@ -43,3 +43,5 @@
 ### Meaning of associated person
 
 - **(5)** In this section, the term **associated person** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+
+*Defined in this Act: 1988 version provisions, associated person, company, direct market value interest, direct voting interest, employee, market value circumstance, settlor, trustee*

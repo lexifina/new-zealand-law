@@ -12,6 +12,8 @@
 
 - **(2)** The investor is allowed a deduction under section DB 53(1) (Portfolio investment entities: zero-rated portfolio investors and allocated losses) in the income year including the end of the portfolio tax rate entity's income year of an amount equal to the total amount of portfolio investor allocated loss under section HL 26 for the period.
 
+*Defined in this Act: amount, deduction, income tax, income year, investor, portfolio investor allocated loss, portfolio investor exit period, portfolio tax rate entity, tax year, zero-rated portfolio investor*
+
 ## History
 
 - Section HL 27(2): amended, on 1 April 2008, by section 429(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -58,7 +58,7 @@
 
 - **(9)** Section OZ 15 (Attaching imputation credits and notional distributions: modifying amounts) may apply to modify subsection (4).
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, association rebate, basic rate, Commissioner, deduction, dividend, ICA company, imputation credit, income tax, income year, levy, member, pay, produce transactions, statutory producer board*
 
 ## History
 

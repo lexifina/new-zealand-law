@@ -15,3 +15,5 @@
     - **(i)** the person’s voting interest in the company at the time or for the income year; and
 
     - **(ii)** the person’s market value interest in the company at the time or for the income year.
+
+*Defined in this Act: company, effective interest, income year, market value circumstance, market value interest, voting interest*

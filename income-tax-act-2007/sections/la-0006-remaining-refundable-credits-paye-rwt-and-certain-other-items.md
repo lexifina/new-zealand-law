@@ -36,6 +36,8 @@
 
 - **(3)** The Commissioner may amend an assessment or a determination to give effect to this section despite the time bar.
 
+*Defined in this Act: assessment, Commissioner, income tax liability, PAYE, provisional tax, RWT, tax credit, tax year, time bar*
+
 ## History
 
 - Section LA 6(1)(cb): inserted, on 1 April 2008, by section 433(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

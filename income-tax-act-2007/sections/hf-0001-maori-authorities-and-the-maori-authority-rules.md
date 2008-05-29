@@ -22,6 +22,8 @@
 
   - **(g)** sections 31, 57, 68B, 69B, 70B, 97B, 140CB, 140DB, and 181B of the Tax Administration Act 1994.
 
+*Defined in this Act: Maori authority, Maori authority rules*
+
 ## History
 
 - Section HF 1(2)(f): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

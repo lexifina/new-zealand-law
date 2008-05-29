@@ -17,3 +17,5 @@
 ### Relationship with sections LZ 10 and LZ 11
 
 - **(4)** Sections LZ 10 and LZ 11 override this section.
+
+*Defined in this Act: amount, increase in savings, special home ownership account, tax credit, tax year*

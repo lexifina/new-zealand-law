@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the amount of tax is withheld.
+
+*Defined in this Act: amount of tax, Australian ICA company, consolidated imputation group, imputation credit, non-resident contractor, schedular payment*

@@ -44,6 +44,8 @@
 
   - **(d)** expenditure incurred under the arrangement.
 
+*Defined in this Act: beneficiary income, financial arrangement, financial arrangements rules, income, old financial arrangements rules, return of income, trust rules, trustee, trustee income*
+
 ## History
 
 - Section EW 58(2) heading: repealed, on 1 April 2008, by section 13(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

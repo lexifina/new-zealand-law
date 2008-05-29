@@ -16,6 +16,8 @@
 
 - **(4)** If the company does not notify the person making the payment, the person must apply the higher withholding rate set out in section RE 19(3).
 
+*Defined in this Act: company, Maori authority, notify, pay, replacement payment, resident passive income, RWT, share-lending arrangement, trustee*
+
 ## History
 
 - Section RE 11(3): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

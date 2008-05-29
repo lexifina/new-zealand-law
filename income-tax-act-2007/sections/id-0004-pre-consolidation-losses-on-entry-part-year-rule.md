@@ -35,3 +35,5 @@
 ### Relationship with section ID 2
 
 - **(6)** This section overrides section ID 2.
+
+*Defined in this Act: amount, Commissioner, company, consolidated group, loss balance, net income, return of income, tax loss, tax year*

@@ -45,3 +45,5 @@
   - **(c)** **number** is the number of all livestock of that class on hand at the end of the income year, including livestock that are not in the herd scheme, but not including high-priced livestock:
 
   - **(d)** **herd value** is the herd value of livestock for a class.
+
+*Defined in this Act: class, herd livestock, herd scheme, herd value, herd value ratio, high-priced livestock, income year, livestock on the Chatham Islands, national average market value, notice, specified livestock, type*

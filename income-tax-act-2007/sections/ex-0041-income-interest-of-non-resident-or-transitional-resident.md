@@ -13,3 +13,5 @@
   - **(b)** the person acquires the rights when a non-resident or transitional resident; and
 
   - **(c)** at the time, the person is a non-resident or transitional resident.
+
+*Defined in this Act: attributing interest, FIF, income year, New Zealand resident, non-resident, transitional resident*

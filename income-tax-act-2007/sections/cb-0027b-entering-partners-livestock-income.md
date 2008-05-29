@@ -24,6 +24,8 @@
 
 - **(4)** In the formula, **loss** is the net loss that the exiting partner has from the disposal of their partner’s interests in livestock, ignoring other transactions.
 
+*Defined in this Act: amount, entering partner, income, income year, net loss, partner, partner’s interests*
+
 ## History
 
 - Section CB 27B: inserted, on 1 April 2008, by section 4(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

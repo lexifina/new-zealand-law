@@ -35,3 +35,5 @@
     - **(iv)** is not a member of the New Zealand banking group of a registered bank; and
 
   - **(c)** a CTR holding company as described in section FE 29.
+
+*Defined in this Act: business, company, control, CTR holding company, excess debt entity, fixed establishment, New Zealand, New Zealand banking group, registered bank, resident in New Zealand*

@@ -47,3 +47,5 @@
 ### Commissioner may close empty account
 
 - **(7)** The Commissioner may close an environmental restoration account of a person if the amount in the environmental restoration account is zero.
+
+*Defined in this Act: amalgamating company, amount, Commissioner, environmental restoration account, interest, liquidation, pay*

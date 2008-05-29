@@ -17,3 +17,5 @@
 ### Exclusion
 
 - **(2)** Subsection (1) does not apply to a replacement payment under a share-lending arrangement.
+
+*Defined in this Act: amount, combined tax and earner-related payment, pay, replacement payment, share-lending arrangement*

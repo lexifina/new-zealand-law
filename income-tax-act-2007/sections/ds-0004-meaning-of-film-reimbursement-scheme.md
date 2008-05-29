@@ -35,3 +35,5 @@
 ### Associated persons
 
 - **(5)** For the purposes of subsection (3), a shareholder in a loss-attributing qualifying company and the company are associated persons, in addition to the associated persons described in subpart YB (Associated persons and nominees).
+
+*Defined in this Act: amount, arrangement, associated person, deduction, film income, film reimbursement scheme, film right, income, loss-attributing qualifying company, shareholder*

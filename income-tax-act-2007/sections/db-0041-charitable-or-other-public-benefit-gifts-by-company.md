@@ -17,6 +17,8 @@
 - **(4)** This section supplements the general permission.
   The general limitations still apply.
 
+*Defined in this Act: amount, charitable or other public benefit gift, close company, company, deduction, general limitation, general permission, income year, net income, recognised exchange, share, supplement, tax year*
+
 ## History
 
 - Section DB 41(1) heading: repealed, on 1 April 2008, pursuant to section 340(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

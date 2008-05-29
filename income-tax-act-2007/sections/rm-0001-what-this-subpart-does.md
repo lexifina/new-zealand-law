@@ -13,3 +13,5 @@ This subpart establishes and measures a person’s entitlement to a refund for a
 - **(e)** a qualifying company:
 
 - **(f)** certain unit trusts and group investment funds.
+
+*Defined in this Act: amount, company, foreign dividend, group investment fund, ICA company, Maori authority, pay, PCA person, qualifying company, unit trust*

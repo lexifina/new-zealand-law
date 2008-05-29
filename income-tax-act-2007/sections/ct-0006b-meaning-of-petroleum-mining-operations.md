@@ -34,6 +34,8 @@
 
   - **(c)** it is not treatment at the production facilities.
 
+*Defined in this Act: permit area, petroleum, removal or restoration operations*
+
 ## History
 
 - Section CT 6B: inserted, on 1 April 2008, by section 327 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

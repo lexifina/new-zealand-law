@@ -15,3 +15,5 @@
   - **(a)** the Commissioner has allowed a longer period for the payment; and
 
   - **(b)** the payment is made within the period allowed by the Commissioner.
+
+*Defined in this Act: Commissioner, income year, maximum payment, pay*

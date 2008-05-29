@@ -30,3 +30,5 @@
   - **(b)** state the credit dates and debit dates when the credits and debits arise; and
 
   - **(c)** refer to the section that fully defines them, and provides the credit dates and debit dates for each credit and debit.
+
+*Defined in this Act: company, consolidated group, memorandum account, tax year*

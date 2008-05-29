@@ -13,3 +13,5 @@
 ### Amount of reduction
 
 - **(2)** The liability is reduced by the amount that is the debit balance for the tax year less the total amount of credits for the following tax year.
+
+*Defined in this Act: amount, Commissioner, FDP account, FDP credit, FDPA company, further FDP, notify, tax year*

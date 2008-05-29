@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the company stops being resident in New Zealand.
+
+*Defined in this Act: BETA company, branch equivalent tax account, branch equivalent tax debit, resident in New Zealand*

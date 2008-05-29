@@ -38,4 +38,4 @@
 
   - **(c)** a payment of interest on a debenture subject to section FA 2 (Recharacterisation of certain debentures) or FZ 1 (Treatment of interest payable under debentures issued before certain date) is a distribution of income.
 
-*Defined in this Act: debentures*
+*Defined in this Act: accounting period, available subscribed capital, CFC, debentures, direct income interest, foreign company, income, interest, pay, share, shareholder decision-making right, slice rule*

@@ -15,3 +15,5 @@
   - **(a)** the employer may make, for a relevant period, a reasonable estimate of the amount of expenditure likely to be incurred by the employee or a group of employees for which reimbursement is payable; and
 
   - **(b)** the amount estimated is treated as if it were the amount incurred during the period to which the estimate relates.
+
+*Defined in this Act: amount, deduction, employee, employer, employment limitation, exempt income, expenditure on account of an employee, pay*

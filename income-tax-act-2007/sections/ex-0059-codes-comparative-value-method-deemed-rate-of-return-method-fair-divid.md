@@ -28,6 +28,8 @@
 
 - **(4)** The interest is not trading stock in the period and accordingly subpart EB (Valuation of trading stock (including dealer’s livestock)) does not apply.
 
+*Defined in this Act: amount, attributing interest, calculation method, comparative value method, cost method, deduction, deemed rate of return method, dividend, fair dividend rate method, FIF, FIF income, FIF loss, income, loss, trading stock*
+
 ## History
 
 - Section EX 59(1)(c): substituted, on 1 April 2008, by section 397 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

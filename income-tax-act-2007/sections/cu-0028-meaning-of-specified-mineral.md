@@ -17,3 +17,5 @@
   - **(b)** as a means of reducing the quantity of industrial minerals or industrial rock required to be imported into New Zealand:
 
   - **(c)** as an item of export from New Zealand.
+
+*Defined in this Act: mineral, Minister, New Zealand*

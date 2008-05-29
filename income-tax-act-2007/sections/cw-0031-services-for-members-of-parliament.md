@@ -13,3 +13,5 @@ Travel, accommodation, attendance, and communication services, as defined in sec
   - **(i)** a person to whom any of section 25(1)(b) to (e) of that Act applies:
 
   - **(ii)** a member of the family of a person described in subparagraph (i).
+
+*Defined in this Act: exempt income, pay*

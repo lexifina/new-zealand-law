@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the last day of the tax year in which the tax advantage arrangement began.
+
+*Defined in this Act: amount, arrangement, FDP debit, FDPA company, tax advantage, tax year*

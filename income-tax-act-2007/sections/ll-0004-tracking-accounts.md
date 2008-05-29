@@ -64,3 +64,5 @@
   - **(a)** the Commissioner considers the amounts calculated using an actuarial determination are not reasonable and fair; or
 
   - **(b)** the Commissioner has asked for information to review the actuarial determination and the person fails to provide the information.
+
+*Defined in this Act: accounting year, amount, assessable income, attributed repatriation, business, Commissioner, company, current accounting year, deduction, dividend, first tracking date, foreign dividend company, foreign income tax, grey list dividend, income tax, loan, loss, New Zealand resident, pay, resident in New Zealand, retained earnings, share, shareholder, standard dividend, tax credit, tax loss component, tracking account, tracking associate, UFTC accounting period*

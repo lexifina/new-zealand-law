@@ -21,3 +21,5 @@
 ### Reinsurance claim
 
 - **(5)** **Reinsurance claim** is the total of the claims receivable by the life insurer in the income year under the life reinsurance policies under which the life insurer has partial reinsurance. **Reinsurance claim** does not include claims receivable by the life insurer in earlier income years.
+
+*Defined in this Act: amount, claim, income year, life insurer, life reinsurance policy, partial reinsurance, pay, policyholder income formula, premium*

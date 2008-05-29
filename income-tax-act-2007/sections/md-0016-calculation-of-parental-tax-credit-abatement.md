@@ -26,6 +26,8 @@
 
   - **(b)** **amount used** means an amount of family credit abatement under section MD 13 for an entitlement period that ends on the last day of the tax year to the extent to which the abatement would be applied under section MD 2(2)(c)(i) and (ii) in calculating a net contribution.
 
+*Defined in this Act: amount, entitlement period, family credit abatement, parental entitlement period, parental tax credit, pay, tax year*
+
 ## History
 
 - Section MD 16: added, on 1 April 2008, by section 478 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

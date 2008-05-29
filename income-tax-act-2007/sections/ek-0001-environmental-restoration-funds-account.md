@@ -11,3 +11,5 @@
   - **(a)** is public money; and
 
   - **(b)** must be paid into the Environmental Restoration Funds Account.
+
+*Defined in this Act: Commissioner, pay*

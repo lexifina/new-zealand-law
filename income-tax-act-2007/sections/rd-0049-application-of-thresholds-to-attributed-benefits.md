@@ -19,3 +19,5 @@
 ### Amending thresholds
 
 - **(4)** The Governor-General by Order in Council may determine the amount of the thresholds referred to in section RD 47, setting out the first tax year in which the threshold is to apply.
+
+*Defined in this Act: amount, employee, employer, fringe benefit, subsidised transport, tax year*

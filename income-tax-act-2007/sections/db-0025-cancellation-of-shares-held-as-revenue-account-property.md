@@ -11,3 +11,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: deduction, general permission, interest, profit-related debenture, substituting debenture*

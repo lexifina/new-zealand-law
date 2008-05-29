@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the company stops being resident in New Zealand.
+
+*Defined in this Act: BETA company, branch equivalent tax account, branch equivalent tax credit, resident in New Zealand*

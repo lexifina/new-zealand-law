@@ -28,3 +28,5 @@
 ### Debit date
 
 - **(5)** The debit date is the last day of the tax year.
+
+*Defined in this Act: amount, distribution, Maori authority, Maori authority credit, Maori authority credit account, Maori authority credit ratio, Maori authority debit, tax year, taxable Maori authority distribution*

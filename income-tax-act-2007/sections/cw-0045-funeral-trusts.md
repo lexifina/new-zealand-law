@@ -17,3 +17,5 @@ Interest or a dividend derived by a trustee in trust for a fund is exempt income
 - **(d)** no contributions to the fund are made by a person who is not the employer or an employee of the employer; and
 
 - **(e)** the fund is approved by the Commissioner.
+
+*Defined in this Act: Commissioner, dividend, employee, employer, exempt income, interest, pay, trustee*

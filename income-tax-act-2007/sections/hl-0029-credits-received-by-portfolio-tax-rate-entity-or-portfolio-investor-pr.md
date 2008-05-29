@@ -132,6 +132,8 @@
 
   - **(b)** a tax credit under section LS 1 (Tax credits for portfolio tax rate entities relating to certain investors), for the entity and the portfolio calculation period, of the amount of the credits that is not used under paragraph (a).
 
+*Defined in this Act: amount, income tax, investor, net income, portfolio allocation period, portfolio class fraction, portfolio entity investment, portfolio investment entity, portfolio investor allocated income, portfolio investor class, portfolio investor exit period, portfolio investor interest fraction, portfolio investor proxy, tax credit, tax year, zero-rated portfolio investor*
+
 ## History
 
 - Section HL 29(6) heading: substituted, on 1 April 2008, by section 430(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -45,4 +45,4 @@
 
   - **(c)** to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see*section OP 4 (Resident imputation subgroups).
 
-*Defined in this Act: consolidated BETA account*
+*Defined in this Act: ASC account, BETA company, BETA person, branch equivalent tax account, company, CTR account, consolidated BETA account, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, PCA company, PCA person, policyholder credit account, resident imputation subgroup, tax year, trans-Tasman imputation group*

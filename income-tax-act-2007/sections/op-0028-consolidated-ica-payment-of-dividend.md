@@ -15,3 +15,5 @@
 ### Arrangement for dividend from another country
 
 - **(4)** Section GB 38 (When sections GB 35 to GB 37 apply to consolidated groups) may apply to treat an amount as a debit under this section.
+
+*Defined in this Act: amount, company, consolidated imputation group, dividend, imputation credit, imputation debit, pay*

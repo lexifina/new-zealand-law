@@ -74,6 +74,8 @@
 
   - **(d)** the associated person has a portfolio investor interest fraction of 5% or more.
 
+*Defined in this Act: associated person, company, defined benefit fund, foreign investment vehicle, group investment fund, investor, life insurer, New Zealand resident, portfolio investment entity, portfolio investor class, portfolio investor interest, portfolio investor interest fraction, public unit trust, recognised exchange, superannuation fund, unit trust*
+
 ## History
 
 - Section HL 9(2): amended, on 1 April 2008, by section 417(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

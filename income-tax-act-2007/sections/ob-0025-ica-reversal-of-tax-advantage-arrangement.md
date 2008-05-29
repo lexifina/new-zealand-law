@@ -16,3 +16,5 @@
 ### Credit date
 
 - **(4)** The credit date is the same as the debit date of the debit under section OB 54.
+
+*Defined in this Act: amount, arrangement, ICA company, imputation credit, imputation credit account, imputation debit, tax advantage*

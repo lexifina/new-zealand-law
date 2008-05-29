@@ -23,3 +23,5 @@
 ### 1988 version provisions: second degree of relationship only
 
 - **(5)** For the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules), a person is an associated person because of a blood relationship with the other person’s spouse or partner only if they are within the second degree of blood relationship with the spouse or partner.
+
+*Defined in this Act: 1973 version provisions, 1988 version provisions, associated person, civil union partner, de facto partner, spouse*

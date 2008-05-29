@@ -27,3 +27,5 @@
 ### Exclusion: recent acquisition of item partly used for business
 
 - **(6)** A person has the amount of depreciation loss calculated under section EE 50(9) for a disposal or event to which the subsection applies.
+
+*Defined in this Act: adjusted tax value, amount, business, depreciable property, depreciation loss, dispose, income year, petroleum-related depreciable property*

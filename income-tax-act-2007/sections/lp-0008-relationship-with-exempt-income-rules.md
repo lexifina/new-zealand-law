@@ -24,6 +24,8 @@
 
 - **(5)** Section OZ 12 (Tax credits for non-resident investors) may apply to modify subsection (3)(c).
 
+*Defined in this Act: amount, assessable income, dividend, exempt income, imputation credit, income tax, income year, supplementary dividend, supplementary dividend holding company*
+
 ## History
 
 - Section LP 8(3)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

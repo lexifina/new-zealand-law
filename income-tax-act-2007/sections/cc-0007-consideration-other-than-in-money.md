@@ -23,3 +23,5 @@
 ### Amount of income
 
 - **(3)** The amount is the interest that the borrower would have been liable to pay if the lender had lent the money to the borrower in consideration of the payment of interest at the current commercial rate, given the nature and term of the loan, reduced by the amount of any interest that the borrower pays.
+
+*Defined in this Act: amount, business, income, interest, New Zealand, pay*

@@ -59,4 +59,4 @@
 
   - **(c)** subpart OE (Branch equivalent tax accounts (BETA)).
 
-*Defined in this Act: ancillary tax*
+*Defined in this Act: after-income tax earnings, ancillary tax, BETA, double tax agreement, excluded ancillary tax, FDP rules, fixed-rate share, imputation rules, income tax, NRWT, PAYE, provisional tax, RWT, tax, tax avoidance, taxable income*

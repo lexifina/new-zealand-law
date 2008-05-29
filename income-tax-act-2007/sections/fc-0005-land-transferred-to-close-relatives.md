@@ -15,3 +15,5 @@
   - **(a)** the cost of the land incurred by the deceased person; and
 
   - **(b)** all other expenditure incurred by both the person and the deceased person that relate to the land for which no deduction has been allowed.
+
+*Defined in this Act: close relative, deduction, dispose, income, land, year*

@@ -22,7 +22,7 @@
 
 - **(4)** The debit date is the last day of the tax year corresponding to the income year in which the expenditure is deducted.
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, basic rate, ICA company, imputation debit, master fund, tax year*
 
 ## History
 

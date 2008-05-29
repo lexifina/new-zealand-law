@@ -11,3 +11,5 @@
 ### Closing value
 
 - **(2)** The person may use the opening value of their trading stock as the value of their closing stock for the income year.
+
+*Defined in this Act: closing stock, income year, low-turnover trader, trading stock, turnover*

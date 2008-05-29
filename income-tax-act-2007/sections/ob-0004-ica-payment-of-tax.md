@@ -41,6 +41,8 @@
 
 - **(5)** No amount may give rise to more than 1 imputation credit.
 
+*Defined in this Act: amount, branch equivalent tax account, category A income, Commissioner, company, tax credit, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, policyholder base income tax liability, provisional tax, tax account with the Commissioner, tax pooling account, tax year, trustee*
+
 ## History
 
 - Section OB 4(3)(eb): inserted, on 1 April 2008, by section 494 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

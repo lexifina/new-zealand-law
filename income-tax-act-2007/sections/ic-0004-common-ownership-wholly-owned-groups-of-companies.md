@@ -11,3 +11,5 @@
 ### Employees’ share purchase schemes
 
 - **(2)** In subsection (1), company shares held by the trustee of, or by employees or former employees of the company as a consequence of the operation of, a share purchase scheme are disregarded to the extent to which they represent voting interests in the company that add up to no more than 3%, or, as applicable, market value interests in the company that add up to no more than 3%.
+
+*Defined in this Act: common market value interest, common voting interest, company, employee, group of companies, group of persons, market value circumstance, market value interest, share, share purchase scheme, trustee, voting interest, wholly-owned group of companies*

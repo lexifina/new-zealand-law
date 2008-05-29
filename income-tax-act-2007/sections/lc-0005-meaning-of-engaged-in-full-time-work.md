@@ -57,3 +57,5 @@
 ### Meaning of paid work
 
 - **(5)** **Paid work**, for a person, means work from, by, or through the performance of which the person derives assessable income.
+
+*Defined in this Act: assessable income, compensation, engaged in full-time work, paid work, pay period, personal injury by accident*

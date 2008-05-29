@@ -18,3 +18,5 @@
 ### Credit date
 
 - **(4)** The credit date is the same as the debit date for the debit under section OK 17.
+
+*Defined in this Act: amount, Maori authority, Maori authority credit, Maori authority credit account, Maori authority debit, tax advantage*

@@ -45,3 +45,5 @@
 ### Debit date
 
 - **(5)** The debit date is the last day of the tax year.
+
+*Defined in this Act: amount, company, CTR company, consolidated group, co-operative company, dividend, FDP, FDP account, FDP credit, FDP debit, FDP ratio, FDP reference period, FDPA company, income tax, maximum deficit debit, PCA company, policyholder base, policyholder credit account, policyholder FDP ratio, policyholder income, policyholder net loss, reduced deficit debit, shareholder, shareholder FDP ratio, statutory producer board, tax year*

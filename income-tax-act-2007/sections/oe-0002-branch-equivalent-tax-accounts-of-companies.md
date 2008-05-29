@@ -29,6 +29,8 @@
 
 - **(7)** Section OZ 16 (BETA reductions) may apply to modify the application of sections OE 6 to OE 16.
 
+*Defined in this Act: amount, BETA company, branch equivalent tax account, branch equivalent tax credit, branch equivalent tax debit, CFC, consolidated group, dividend, FDP, foreign attributed income, income tax, pay, shareholder, tax year*
+
 ## History
 
 - Section OE 2(7) heading: added, on 1 April 2008, by section 507 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

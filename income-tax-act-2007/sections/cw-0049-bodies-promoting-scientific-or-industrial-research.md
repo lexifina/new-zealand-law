@@ -11,3 +11,5 @@
 ### Exclusion
 
 - **(2)** This section does not apply to a Crown Research Institute.
+
+*Defined in this Act: amount, associated person, Crown Research Institute, exempt income, income*

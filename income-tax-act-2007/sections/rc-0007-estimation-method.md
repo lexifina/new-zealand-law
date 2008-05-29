@@ -34,6 +34,8 @@
 
 - **(7)** A person who is significantly affected by a self-assessed adverse event or qualifying event may make an estimate of their provisional tax under section RC 36, and that section overrides this section.
 
+*Defined in this Act: amount, Commissioner, corresponding income year, GST ratio, instalment date, pay, provisional tax, qualifying event, ratio instalment date, residual income tax, self-assessed adverse event, tax year*
+
 ## History
 
 - Section RC 7(6): substituted, on 1 April 2008, by section 527 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

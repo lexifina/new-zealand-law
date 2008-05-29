@@ -17,3 +17,5 @@
     - **(iii)** is comparable in number to the group of employees; and
 
   - **(b)** the discount offered to the group of employees is the same or less than the discount offered to the group described in paragraph (a).
+
+*Defined in this Act: arrangement, associated person, employee, employer, fringe benefit*

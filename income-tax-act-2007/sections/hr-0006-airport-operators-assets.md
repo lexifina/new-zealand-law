@@ -67,3 +67,5 @@
     - **(iii)** ceased to have the power to use:
 
   - **(b)** the airport operator has acquired, agreed to use or acquired the power to use under a lease, unless the lease is a specified lease or a finance lease.
+
+*Defined in this Act: acquire, airport asset, airport authority, airport operator, airport operator’s activities, Commissioner, finance lease, interest, loan, specified lease*

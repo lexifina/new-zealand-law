@@ -49,3 +49,5 @@
 ### Inadequate records
 
 - **(7)** If the records of a trust that is not a complying trust do not allow an accurate determination of the elements of a distribution under section HC 16, the distribution is a taxable distribution.
+
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, amount, associated person, beneficiary income, complying trust, corpus, distribution, foreign trust, income tax liability, income year, non-complying trust, pay, superannuation fund, taxable distribution, trustee*

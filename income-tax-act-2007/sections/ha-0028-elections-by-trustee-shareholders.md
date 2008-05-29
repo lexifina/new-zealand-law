@@ -5,3 +5,5 @@ If a shareholder referred to in section HA 5 is acting as trustee, they must mak
 - **(a)** 1 or more beneficiaries of the trust who are natural persons with legal capacity; or
 
 - **(b)** if no beneficiary has legal capacity, a natural person, who may also be the trustee, who assumes liability on behalf of beneficiaries.
+
+*Defined in this Act: shareholder, trustee*

@@ -33,3 +33,5 @@
 ### Calculating amount of interest
 
 - **(6)** For the purposes of subsection (5), the amount of interest is the amount accrued on the loan during the quarter or tax year calculated on the daily balance of the loan at the rate referred to in the subsection.
+
+*Defined in this Act: amount, business, Commissioner, employee, employer, employment-related loan, financial arrangement, group of persons, income, income year, interest, market interest, notify, quarter, tax year*

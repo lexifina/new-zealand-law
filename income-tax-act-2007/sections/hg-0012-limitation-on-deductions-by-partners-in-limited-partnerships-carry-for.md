@@ -12,6 +12,8 @@
 
 - **(3)** The deduction allowed under this section is subject to section HG 11, to the extent to which that section applies to the deduction and the relevant partner.
 
+*Defined in this Act: amount, deduction, income year, limited partner*
+
 ## History
 
 - Section HG 12: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

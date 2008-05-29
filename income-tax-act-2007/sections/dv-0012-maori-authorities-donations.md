@@ -17,6 +17,8 @@
 - **(3)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
+*Defined in this Act: amount, capital limitation, charitable or other public benefit gift, deduction, general limitation, general permission, income year, Maori authority, net income, supplement, tax year*
+
 ## History
 
 - Section DV 12(1)(b): amended, on 1 April 2008, by section 348(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

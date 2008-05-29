@@ -45,3 +45,5 @@
   - **(a)** are subject to an arrangement, or to a series of related or connected arrangements; or
 
   - **(b)** have rights attaching to them extinguished or altered directly or indirectly by any means.
+
+*Defined in this Act: arrangement, business, company, consolidated group, consolidation rules, exempt income, fixed establishment, foreign company, grandparented consolidated company, income, LAQC, mining company, New Zealand, non-standard balance date, qualifying company, resident in New Zealand, share*

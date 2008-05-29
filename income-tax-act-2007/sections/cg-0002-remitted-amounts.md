@@ -31,3 +31,5 @@
   - **(c)** a liability is cancelled to the extent to which the person is released from it by a deed or agreement of composition with the person’s creditors:
 
   - **(d)** a liability is cancelled to the extent to which it is irrecoverable or unenforceable through lapse of time.
+
+*Defined in this Act: amount, deduction, dividend, income, income year, New Zealand, pay*

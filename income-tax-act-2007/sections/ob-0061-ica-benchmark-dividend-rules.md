@@ -45,3 +45,5 @@
 ### Treatment of group dividends
 
 - **(9)** In the application of this section to a consolidated imputation group, a dividend paid between group companies is disregarded.
+
+*Defined in this Act: arrangement, benchmark dividend, Commissioner, company, consolidated imputation group, co-operative company, dividend, ICA company, imputation debit, imputation ratio, notify, pay, statutory producer board, tax advantage, tax year*

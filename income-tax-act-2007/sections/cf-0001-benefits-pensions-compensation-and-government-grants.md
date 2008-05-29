@@ -57,3 +57,5 @@
   - **(a)** includes a gratuitous payment made to a person in return for services that the person, or their parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant, provided to the payer when the payment would not have been made if the services had not been provided; and
 
   - **(b)** does not include a payment made to the person because of, and within 1 year after, the death of that parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant.
+
+*Defined in this Act: accident compensation payment, amount, chief executive of the administering department, education grant, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, pension, veteran’s pension, year*

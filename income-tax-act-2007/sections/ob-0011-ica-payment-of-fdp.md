@@ -16,3 +16,5 @@
 ### Credit date
 
 - **(4)** The credit date is the day the FDP is paid.
+
+*Defined in this Act: amount, FDP, FDPA company, ICA company, imputation credit, pay, tax loss*

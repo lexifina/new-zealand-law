@@ -16,6 +16,8 @@
 
 - **(3)** In the application of the standard method under section RC 5(3), the amount of provisional tax payable for the 2008–09 income year and the 2009–10 income year is equal to 100% of the residual income tax for the preceding tax year.
 
+*Defined in this Act: amount, basic tax rate, income year, new tax rate person, pay, portfolio tax rate entity, provisional tax, residual income tax*
+
 ## History
 
 - Section RZ 3(1): amended, on 1 April 2008, by section 547(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

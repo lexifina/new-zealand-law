@@ -19,3 +19,5 @@
 ### When treated as paid
 
 - **(4)** The further income tax is treated as paid on the date on which the Commissioner receives the payment of income tax.
+
+*Defined in this Act: Commissioner, further income tax, ICA company, income tax, income year, pay, tax year*

@@ -15,3 +15,5 @@
 ### Dividend
 
 - **(3)** Despite subsection (2), a dividend taken into account under this section remains a dividend derived by the person in the income year.
+
+*Defined in this Act: amount, control, dividend, income year, pay, revenue account property, share*

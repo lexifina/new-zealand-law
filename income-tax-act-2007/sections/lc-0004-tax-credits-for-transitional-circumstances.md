@@ -38,4 +38,4 @@
 
 - **(5)** In the formula in subsection (4), **person’s net income** means the person’s net income for the tax year in complete dollars.
 
-*Defined in this Act: engaged in fulltime work*
+*Defined in this Act: amount, civil union partner, de facto partner, engaged in fulltime work, net income, resident in New Zealand, spouse, tax credit, tax year*

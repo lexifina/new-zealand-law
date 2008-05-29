@@ -23,3 +23,5 @@
 ### How rate expressed
 
 - **(4)** The rate given by the formula is expressed as a decimal and rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
+
+*Defined in this Act: acquire, annual rate, excluded depreciable property, fixed life intangible property, income year, legal life*

@@ -72,6 +72,8 @@
 
 - **(7)** A parental leave payment made under Part 7A of the Parental Leave and Employment Protection Act 1987 is included in salary or wages.
 
+*Defined in this Act: accident compensation earnings-related payment, amount, de facto partner, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
+
 ## History
 
 - Section RD 5(1)(c)(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

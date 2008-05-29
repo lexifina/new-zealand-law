@@ -19,3 +19,5 @@
   - **(a)** means a purpose that the person has of using the land or intending to use the land mainly as a residence for themselves and members of their family living with them; and
 
   - **(b)** includes the purpose of erecting a dwellinghouse on the land to be occupied as such a residence.
+
+*Defined in this Act: dispose, land, residential purposes*

@@ -49,3 +49,5 @@
 ### Net losses of portfolio tax rate entities
 
 - **(10)** The general rules do not apply to a portfolio tax rate entity’s net loss that does not pay tax under section HL 23 (Payments of tax by portfolio tax rate entity choosing to pay provisional tax).
+
+*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, LAQC, life insurer, loss-attributing qualifying company, mining company, mining permit area, net loss, new start grant, non-resident mining operator, pay, permit area, petroleum mining company, policyholder net loss, portfolio tax rate entity, resident mining operator, tax, tax loss component*

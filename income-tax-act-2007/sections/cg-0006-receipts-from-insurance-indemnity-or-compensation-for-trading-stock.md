@@ -19,3 +19,5 @@
 ### Timing of income
 
 - **(3)** The income is allocated to the income year in which the amount is received.
+
+*Defined in this Act: amount, business, deduction, depreciation loss, income, income year, trading stock*

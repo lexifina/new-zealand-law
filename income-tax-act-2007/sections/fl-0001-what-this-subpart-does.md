@@ -21,3 +21,5 @@
     - **(i)** the same ownership and business activities as those of the emigrating company immediately before the time of emigration; and
 
     - **(ii)** the property of the emigrating company immediately before the time of emigration, acquired at its market value at that time.
+
+*Defined in this Act: amount, available subscribed capital, business, company, dividend, emigrating company, foreign company, liquidation, market value, New Zealand resident, non-resident, shareholder, tax, time of emigration*

@@ -8,3 +8,5 @@
 
 - **(2)** This section overrides the private limitation and exempt income limitation.
   The general permission must still be satisfied and the other general limitations still apply.
+
+*Defined in this Act: amount, arrangement, deduction, depreciation loss, exempt income limitation, general limitation, general permission, lease, motor vehicle*

@@ -52,3 +52,5 @@
   - **(a)** the 1973 version provisions (which relate to taxation of transactions involving land):
 
   - **(b)** the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+
+*Defined in this Act: 1973 version provisions, 1988 version provisions, associated person, attributed repatriation, company, control, Crown Research Institute, dividend, group of companies, group of persons, international tax rules, market value circumstance, market value interest, non-resident, relative, state enterprise, voting interest*

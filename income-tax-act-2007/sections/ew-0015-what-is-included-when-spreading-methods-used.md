@@ -24,6 +24,8 @@
 
 - **(2)** If any of sections EW 32 to EW 48 applies, the consideration referred to in subsection (1)(a) and (b) is adjusted under the relevant section.
 
+*Defined in this Act: amount, consideration, financial arrangement, IFRS, income, non-contingent fee, non-integral fee, pay, spreading method*
+
 ## History
 
 - Section EW 15(1)(a): amended, on 1 April 2008, by section 365(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

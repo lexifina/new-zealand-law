@@ -13,3 +13,5 @@
 ### Income
 
 - **(2)** The amount is income of the company under section CV 2 (Consolidated groups: income of company in group).
+
+*Defined in this Act: amount, business, company, consolidated group, income*

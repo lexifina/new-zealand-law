@@ -31,3 +31,5 @@
 ### No double counting
 
 - **(4)** Despite subsections (1) and (2), for the purpose of determining whether a foreign company is a CFC, each of the percentage holdings described in section EX 5 may be counted only once.
+
+*Defined in this Act: arrangement, CFC, company, convertible note, direct control interest, foreign company, security arrangement*

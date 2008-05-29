@@ -23,3 +23,5 @@
     - **(i)** in the order chosen by the amalgamated company by notice to the Commissioner; or
 
     - **(ii)** otherwise, on a pro rata basis.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, Commissioner, income tax liability, pay, tax credit, tax year*

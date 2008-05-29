@@ -12,4 +12,4 @@
 
   - **(b)** the cost of the applications or rights referred to in section DB 39 (Patent rights acquired before 1 April 1993) for which the transferor is denied a deduction.
 
-*Defined in this Act: patent rights*
+*Defined in this Act: amount, deduction, patent rights, settlement of relationship property*

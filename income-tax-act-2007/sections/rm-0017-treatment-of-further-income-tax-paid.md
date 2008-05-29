@@ -7,3 +7,5 @@
 ### No refund
 
 - **(2)** The company is not entitled to a refund of the amount of further income tax paid which is treated as tax paid to satisfy an obligation yet to arise.
+
+*Defined in this Act: amount, company, further income tax, pay*

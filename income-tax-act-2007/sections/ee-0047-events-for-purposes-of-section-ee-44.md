@@ -49,3 +49,5 @@
 ### Item leaving New Zealand permanently
 
 - **(10)** The ninth event is described in section EZ 21(2) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
+
+*Defined in this Act: amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, pay, property*

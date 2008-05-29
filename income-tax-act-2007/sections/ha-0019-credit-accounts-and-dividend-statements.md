@@ -24,3 +24,5 @@
 ### Non-cash dividends
 
 - **(5)** In addition to the information required in a shareholder dividend statement, if a shareholder asks the company to include in the statement the amount of a non-cash dividend that the company has paid them in the tax year, the company must provide the information.
+
+*Defined in this Act: amount, assessable income, company dividend statement, dividend, exempt income, FDP account, FDP credit, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year*

@@ -15,3 +15,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the dividend is paid.
+
+*Defined in this Act: amount, company, consolidated imputation group, credit transfer notice, dividend, imputation credit, imputation debit, pay*

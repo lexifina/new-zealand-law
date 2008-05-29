@@ -16,3 +16,5 @@
 ### Elections
 
 - **(4)** The elections referred to in this section are dealt with in sections HA 28 to HA 39.
+
+*Defined in this Act: Commissioner, company, director, income year, LAQC, notice, qualifying company, shareholder*

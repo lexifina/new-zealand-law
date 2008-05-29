@@ -16,6 +16,8 @@
 
 - **(4)** This section overrides sections HG 4 to HG 10.
 
+*Defined in this Act: dispose, entering partner, excluded income, partner, partner’s interests, partnership*
+
 ## History
 
 - Section HG 4: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

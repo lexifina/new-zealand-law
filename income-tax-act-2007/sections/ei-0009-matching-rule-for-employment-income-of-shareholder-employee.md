@@ -11,3 +11,5 @@
 ### Allocation when no longer treated as unexpired
 
 - **(3)** The remaining income is allocated to the income year or years in which the corresponding amount of the company’s expenditure on the income is no longer treated as an unexpired portion.
+
+*Defined in this Act: amount, company, deduction, employment income, income year, pay, shareholder-employee*

@@ -29,3 +29,5 @@
 ### Entertainment for review
 
 - **(4)** The limitation rule does not apply to a deduction for expenditure on entertainment that a person provides to a person who is reviewing the entertainment for a book, magazine, paper, or other medium of communication.
+
+*Defined in this Act: associated person, business, business contacts, deduction, employee, limitation rule*

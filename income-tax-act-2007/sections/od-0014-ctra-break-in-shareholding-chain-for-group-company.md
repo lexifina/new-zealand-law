@@ -54,3 +54,5 @@
 ### Debit date
 
 - **(7)** The debit date is the day the shareholding chain is broken.
+
+*Defined in this Act: amount, company, CTR account, CTR company, CTR credit, CTR debit, CTR group member, FDP, non-resident, shareholder, wholly-owned group*

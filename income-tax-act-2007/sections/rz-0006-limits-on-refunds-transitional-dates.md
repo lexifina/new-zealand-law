@@ -11,3 +11,5 @@
 ### PCA persons
 
 - **(3)** If a policyholder credit account (PCA) person has a refund of income tax, and an amount paid in excess is dealt with under section RM 31(2)(c) (Treatment of amounts not refunded), the amount may be used only for a tax year commencing after the 1990–91 tax year, whether that is before or after the year of that entitlement.
+
+*Defined in this Act: amount, ICA company, income tax, Maori authority, PCA person, tax year*

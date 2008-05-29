@@ -41,3 +41,5 @@
 ### Prescribing amount of subsidy
 
 - **(6)** The Governor-General may from time to time by Order in Council prescribe the amount of the subsidy to be paid for an employee of an employer who contracts the services of a listed PAYE intermediary under section 15J of the Tax Administration Act 1994.
+
+*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, employer monthly schedule, listed PAYE intermediary, pay, PAYE income payment, subsidy claim form*

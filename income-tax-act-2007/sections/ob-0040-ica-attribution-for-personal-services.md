@@ -16,3 +16,5 @@
 ### Debit date
 
 - **(4)** The debit date is the last day of the tax year that falls in the income year for which the company accounts in its financial statements for the attribution of income referred to in subsection (3).
+
+*Defined in this Act: amount, financial statements, ICA company, imputation credit, imputation credit account, imputation debit, income, income year, tax year*

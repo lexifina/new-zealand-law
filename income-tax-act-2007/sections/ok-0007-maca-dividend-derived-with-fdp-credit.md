@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the dividend is paid.
+
+*Defined in this Act: amount, dividend, FDP credit, FDPA company, Maori authority, Maori authority credit, pay*

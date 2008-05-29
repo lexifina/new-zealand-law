@@ -29,3 +29,5 @@
 ### Nature of liability
 
 - **(5)** In sections HA 13 to HA 27, when more than 1 person agrees to take personal liability as described in subsection (3) for a percentage of an income tax liability or for income tax payable in an income year, the liability is joint and several.
+
+*Defined in this Act: company, effective interest, income tax, income tax liability, income year, pay, shareholder, trustee*

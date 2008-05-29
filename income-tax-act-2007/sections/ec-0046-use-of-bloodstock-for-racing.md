@@ -16,3 +16,5 @@
 ### Application to Commissioner
 
 - **(4)** The application must be made in writing with the supporting information that the Commissioner requires within 1 month after the day on which the bloodstock is first prepared for racing by the bloodstock owner or the day on which it is first raced by the bloodstock owner, whichever is earlier.
+
+*Defined in this Act: bloodstock, business, Commissioner, income year*

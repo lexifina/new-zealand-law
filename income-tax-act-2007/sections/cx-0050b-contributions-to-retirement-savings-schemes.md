@@ -22,6 +22,8 @@
 
   - **(c)** includes the amount of the contribution in a return of income for the income year in which the contribution is made.
 
+*Defined in this Act: excluded income, income year, non-resident, non-resident passive income, retirement savings scheme, retirement scheme contribution, retirement scheme contributor, retirement scheme prescribed rate, return of income*
+
 ## History
 
 - Section CX 50B: inserted, on 1 April 2008, by section 334 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

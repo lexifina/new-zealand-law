@@ -32,6 +32,8 @@
 
 - **(6)** The person is allowed the deduction for the income year for which the payment is made.
 
+*Defined in this Act: Commissioner, deduction, environmental restoration account, income tax, income year, maximum payment, pay, tax year, taxable income*
+
 ## History
 
 - Section EK 7(5)(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

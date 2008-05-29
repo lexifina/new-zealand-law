@@ -21,3 +21,5 @@
 ### Relationship with section RE 9
 
 - **(3)** Section RE 9 overrides this section.
+
+*Defined in this Act: amount, Commissioner, nominee, pay, resident passive income, RWT, RWT exemption certificate, taxable activity*

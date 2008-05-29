@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the Commissioner is notified of the allocation.
+
+*Defined in this Act: amount, Commissioner, company, ICA company, imputation debit, notify, provisional tax*

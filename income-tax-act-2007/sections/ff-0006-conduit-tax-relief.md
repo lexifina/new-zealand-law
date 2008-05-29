@@ -41,6 +41,8 @@
 
   - **(d)** **credits** is the total amount that can be credited against the income tax liability for the corresponding tax year under section OE 7(3) of all companies, including the conduit company, that are part of the conduit company’s foreign group at the end of its income year, determined as if the amount of the tax credit calculated under section LQ 1 for all companies were zero.
 
+*Defined in this Act: amount, company, conduit company, foreign attributed income, foreign attributed loss offsets, foreign group, group of companies, income tax, income tax liability, income year, interest, tax credit, tax loss, tax year*
+
 ## History
 
 - Section FF 6(3)(d): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

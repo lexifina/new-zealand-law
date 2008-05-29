@@ -87,6 +87,8 @@
 
 - **(12)** Subsection (10) also applies if the amount of FIF loss is more than any corresponding economic loss suffered by the person, whether because of the application of the rules for calculating the person’s income interest or any other reason.
 
+*Defined in this Act: accounting period, amount, attributed CFC income, attributing interest, branch equivalent income, branch equivalent method, CFC, FIF, FIF income, FIF loss, foreign company, income interest, income tax, loss, non-complying trust, non-resident, quarter, tax, taxable distribution*
+
 ## History
 
 - Section EX 50(5)(c): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

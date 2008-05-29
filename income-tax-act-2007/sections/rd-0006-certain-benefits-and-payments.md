@@ -33,3 +33,5 @@
   - **(a)** for a benefit that constitutes the only salary or wages of the employee, on the last day of the pay period; or
 
   - **(b)** for all other benefits, when the last amount of salary or wages for the pay period is paid.
+
+*Defined in this Act: employee, employment, pay, pay period, salary or wages*

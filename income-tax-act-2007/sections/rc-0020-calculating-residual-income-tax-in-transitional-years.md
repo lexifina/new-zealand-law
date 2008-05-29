@@ -31,3 +31,5 @@
   - **(b)** **days in current tax year** is the number of days in the current tax year:
 
   - **(c)** **days in transitional year** is the number of days in the person’s transitional year.
+
+*Defined in this Act: amount, residual income tax, tax year, transitional year*

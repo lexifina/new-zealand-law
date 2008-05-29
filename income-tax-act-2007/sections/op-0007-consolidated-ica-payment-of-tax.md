@@ -37,6 +37,8 @@
 
 - **(4)** The credit date is the day the tax is paid.
 
+*Defined in this Act: amount, category A income, Commissioner, company, consolidated imputation group, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, policyholder base income tax liability, provisional tax, tax account with the Commissioner, tax pooling account, tax year, trustee*
+
 ## History
 
 - Section OP 7(3)(fb): inserted, on 1 April 2008, by section 514 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -51,6 +51,8 @@
 
 - **(7)** The company that was initially required to pay the FDP is liable to pay an amount disallowed under subsection (6), and a penalty under section 139B of the Tax Administration Act 1994, as if the deficiency arose at the time of the initial liability.
 
+*Defined in this Act: amount, Commissioner, company, foreign dividend, FDP, group of companies, income tax, income year, loss balance, net income, pay, tax loss, tax year*
+
 ## History
 
 - Section RG 6(3)(b) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

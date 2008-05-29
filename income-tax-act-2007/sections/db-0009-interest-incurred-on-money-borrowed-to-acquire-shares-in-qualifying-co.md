@@ -23,3 +23,5 @@
   - **(a)** the general permission; and
 
   - **(b)** the exempt income limitation.
+
+*Defined in this Act: amount, associated person, bonus issue, deduction, dividend, effective interest, exempt income, exempt income limitation, general permission, income year, interest, non-cash dividend, pay, qualifying company, share, shareholder, taxable bonus issue*

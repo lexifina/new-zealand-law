@@ -31,3 +31,5 @@
   - **(a)** the transferee’s actuarial reserves, determined at the start of the income year; and
 
   - **(b)** the transferee’s actuarial reserves for the business or policies transferred to the transferee, determined immediately after the transfer.
+
+*Defined in this Act: actuarial reserves, business, Commissioner, income year, life insurance, life insurance policy, offered or entered into in New Zealand, policyholder income formula, resident in New Zealand, wholly-owned group of companies*

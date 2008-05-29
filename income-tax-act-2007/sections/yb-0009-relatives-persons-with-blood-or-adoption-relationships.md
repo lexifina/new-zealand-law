@@ -23,3 +23,5 @@
 ### Treatment of adoption
 
 - **(5)** For the purposes of this section, a child by adoption is treated as a natural child.
+
+*Defined in this Act: 1973 version provisions, 1988 version provisions, associated person*

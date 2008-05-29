@@ -38,3 +38,5 @@
 ### Relationship with other provisions
 
 - **(5)** This section overrides sections HC 5, HC 18 to HC 20, HC 22, HC 23, and HC 32.
+
+*Defined in this Act: amount, beneficiary income, excluded income, group investment fund, income year, Maori authority, minor, pay, resident in New Zealand, return of income, settlement, trustee, trustee income*

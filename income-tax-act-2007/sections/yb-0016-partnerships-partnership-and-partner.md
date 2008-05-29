@@ -13,6 +13,8 @@
 
 - **(2)** This section applies for the purposes of the whole Act.
 
+*Defined in this Act: associated person, limited partner, limited partnership, partner, partnership, partnership share*
+
 ## History
 
 - Section YB 16(1B) heading: inserted, on 1 April 2008, by section 24(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

@@ -75,6 +75,8 @@
 
 - **(10)** If the Commissioner is satisfied that the person meets the requirements of subsection (2) and will meet the requirements of subsection (3), the Commissioner may list the person as a listed research provider.
 
+*Defined in this Act: amount, associated person, Commissioner, listed research provider, New Zealand, notice, notify, research and development activities*
+
 ## History
 
 - Section LH 15: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

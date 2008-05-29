@@ -33,3 +33,5 @@
   - **(b)** the fixed establishment has a main activity of financing the person excluded under subsection (2); and
 
   - **(c)** the main activity of the fixed establishment is not banking, financing, or leasing, or the ownership or control of an entity whose main activity is banking, financing, or leasing.
+
+*Defined in this Act: company, control, fixed establishment, generally accepted accounting practice, life insurance, New Zealand banking group, non-resident, reporting bank, resident in New Zealand, voting interest*

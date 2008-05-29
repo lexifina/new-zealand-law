@@ -34,3 +34,5 @@
 ### Exception to subsection (2): Australian resident
 
 - **(3)** Despite being excluded under subsection (2)(a)(i) and (v), a company that is resident in Australia may choose to be an Australian ICA company if it meets the requirements of section OB 2.
+
+*Defined in this Act: Australian ICA company, company, Crown Research Institute, double tax agreement, exempt income, group investment fund, ICA company, imputation credit account, income, local authority, Maori authority, New Zealand, portfolio tax rate entity, resident in Australia, resident in New Zealand, shareholder, tax, tax year, trustee*

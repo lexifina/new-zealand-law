@@ -43,3 +43,5 @@
 ### Relationship with section EE 45
 
 - **(8)** Subsections (2) to (6) override section EE 45 (Consideration for purposes of section EE 44).
+
+*Defined in this Act: amount, finance lease, guaranteed residual value, income, lease, lessee, lessor, loan, notional sale price, outstanding balance, pay, personal property lease asset, term of the lease*

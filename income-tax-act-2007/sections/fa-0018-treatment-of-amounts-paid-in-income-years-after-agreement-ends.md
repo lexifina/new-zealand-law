@@ -19,3 +19,5 @@
 ### Associated persons
 
 - **(4)** In this section, the seller or the buyer includes a person associated with them.
+
+*Defined in this Act: amount, associated person, deduction, hire purchase agreement, income, income year, pay*

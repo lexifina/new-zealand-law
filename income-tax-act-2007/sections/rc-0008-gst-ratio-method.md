@@ -91,6 +91,8 @@
 
 - **(9)** Section RZ 4 (GST ratio method: 2008–09 and 2009–10 income years) modifies this section.
 
+*Defined in this Act: amount, assessment, base amount, Commissioner, corresponding income year, GST, GST ratio, income tax, instalment date, pay, provisional tax, residual income tax, return, tax year, taxable supply, total taxable supplies, transitional year*
+
 ## History
 
 - Section RC 8(3B) heading: inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

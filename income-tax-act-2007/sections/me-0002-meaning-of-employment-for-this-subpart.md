@@ -42,6 +42,8 @@
 
   - **(d)** any other matters that the Commissioner considers relevant.
 
+*Defined in this Act: business, civil union partner, close company, Commissioner, contract activity or service, contract payment, de facto partner, employment, minimum family tax credit, major shareholder, non-resident contractor, pay, pay period, PAYE income payment, schedular payment, spouse*
+
 ## History
 
 - Section ME 2(1): amended, on 1 April 2008, by section 481(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

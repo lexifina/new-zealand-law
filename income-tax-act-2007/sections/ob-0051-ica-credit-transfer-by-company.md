@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the dividend is paid.
+
+*Defined in this Act: amount, credit transfer notice, dividend, ICA company, imputation credit, imputation debit, pay*

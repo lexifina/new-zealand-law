@@ -20,6 +20,8 @@
 
   - **(b)** for a financial arrangement not accounted for under the fair value method, credit impairment adjustments made under IFRSs.
 
+*Defined in this Act: amount, fair value method, IFRS, impaired credit adjustment, income year, tax*
+
 ## History
 
 - Section EW 15D: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -23,3 +23,5 @@
 ### Rate
 
 - **(5)** The interest rate is the rate set in regulations made by the Governor-General from time to time.
+
+*Defined in this Act: adverse event income equalisation account, deposit, interest, pay, year*

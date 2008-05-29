@@ -25,3 +25,5 @@
 ### Applying provisions to part-year periods
 
 - **(5)** In preparing the financial statements described in this section, the company must, to the extent possible, apply the provisions of this Act to the common span as if it were a tax year.
+
+*Defined in this Act: amount, Commissioner, common span, company, continuity period, group of companies, loss balance, net income, notify, tax loss, tax loss component, tax year*

@@ -15,3 +15,5 @@
   - **(a)** person A could not reasonably be expected to be aware that the payment was resident passive income; or
 
   - **(b)** for an amount that is a redemption payment, person A could not reasonably be expected to be aware of the amount that consisted of resident passive income.
+
+*Defined in this Act: amount, pay, redemption payment, resident passive income, RWT*

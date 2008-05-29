@@ -23,3 +23,5 @@
   - **(a)** travel to and from their home that is necessary in, and a condition of, their employment; or
 
   - **(b)** other travel in the course of their employment during which the travel arises incidentally to the business use.
+
+*Defined in this Act: business use, car, employee, employer, employment, motor vehicle, work-related vehicle*

@@ -12,3 +12,5 @@
 
 - **(2)** The amalgamating company is treated as having disposed of the financial arrangement.
   In calculating the base price adjustment, the consideration is the amount that would fairly and reasonably represent the income or expenditure that the amalgamating company would have derived or would have incurred in the income year if the amalgamation had not taken place.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, consideration, dispose, financial arrangement, income, income year, resident’s restricted amalgamation*

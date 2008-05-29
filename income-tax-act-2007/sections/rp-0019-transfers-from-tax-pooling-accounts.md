@@ -34,3 +34,5 @@
 ### Statement
 
 - **(5)** When an amount is transferred, the Commissioner must provide a statement showing the effect of the transfer to both the intermediary and the person for whom the transfer is made.
+
+*Defined in this Act: amount, Commissioner, income tax, intermediary, pay, provisional tax, provisional tax rules, tax file number, tax pooling account, tax year, terminal tax*

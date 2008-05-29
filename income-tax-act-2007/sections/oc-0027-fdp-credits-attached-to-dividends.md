@@ -24,3 +24,5 @@
 ### Maximum permitted ratio
 
 - **(5)** A dividend with an FDP credit attached must not have an FDP ratio that is more than the maximum permitted ratio calculated under section OA 18(2) (Calculation of maximum permitted ratios).
+
+*Defined in this Act: amount, company, CTR company, dividend, FDP, FDP account, FDP credit, FDP ratio, FDPA company, imputation credit, maximum permitted ratio, pay*

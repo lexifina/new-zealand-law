@@ -9,3 +9,5 @@ An amount of income derived by a trustee or company is exempt income if—
   - **(i)** the corpus of the trust was provided by the community trust; or
 
   - **(ii)** the company is wholly owned by the community trust.
+
+*Defined in this Act: amount, community trust, company, corpus, dividend, exempt income, income, tax year, trustee*

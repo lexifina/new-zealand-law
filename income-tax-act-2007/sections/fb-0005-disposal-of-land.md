@@ -11,3 +11,5 @@
 ### Land disposed of by mortgagee
 
 - **(3)** If a mortgagee disposes of land because the transferee defaults under the mortgage, the disposal is treated as a disposal of land.
+
+*Defined in this Act: associated person, dispose, land, mortgage*

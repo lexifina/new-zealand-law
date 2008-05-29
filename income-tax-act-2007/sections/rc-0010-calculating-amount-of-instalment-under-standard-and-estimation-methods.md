@@ -38,6 +38,8 @@
 
 - **(4)** If a change occurs to the balance date or cycle of a person’s taxable periods, the calculation of the amount of an instalment is made under this section, applying the updated figures to the items in the formula.
 
+*Defined in this Act: amount, balance date, initial provisional tax liability, pay, provisional tax, residual income tax, return of income, tax year, taxable period*
+
 ## History
 
 - Section RC 10(1)(b): amended, on 1 April 2008, by section 530 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -24,3 +24,5 @@
 
 - **(3)** This section supplements the general permission.
   The general limitations still apply.
+
+*Defined in this Act: amount, assessable income, deduction, dividend, general limitation, general permission, income year, pay, supplement*

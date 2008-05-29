@@ -17,3 +17,5 @@
   - **(b)** the estimated useful life of the livestock; and
 
   - **(c)** the average estimated residual market value of the livestock.
+
+*Defined in this Act: class, Commissioner, depreciation percentage, estimated residual market value, estimated useful life, high-priced livestock, income year, type*

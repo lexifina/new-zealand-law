@@ -30,3 +30,5 @@
 - **(4)** For the purpose of an election under this section, a person’s interest in a partnership that owns livestock is treated separately from any other interest that the person has in livestock.
   Separate elections are required for the person’s partnership interest and for their other livestock interests.
   The person is not required to choose the same valuation method in both cases.
+
+*Defined in this Act: cost price, income year, lease, national standard cost scheme, profit-sharing arrangement, specified livestock, type*

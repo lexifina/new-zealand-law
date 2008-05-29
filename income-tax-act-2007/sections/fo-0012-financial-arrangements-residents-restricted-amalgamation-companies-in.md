@@ -34,3 +34,5 @@
   - **(d)** the expenditure incurred; and
 
   - **(e)** the returns of income provided.
+
+*Defined in this Act: amalgamated company, amalgamating company, consideration, consolidated group, corresponding income year, financial arrangement, financial arrangements rules, income, income year, loss balance, resident’s restricted amalgamation, return of income, tax loss, tax year, wholly-owned group of companies*

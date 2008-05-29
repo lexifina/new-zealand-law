@@ -23,3 +23,5 @@
 ### Exempt income: trustees of Cornwall Park
 
 - **(3)** An amount of income that the trustees of Cornwall Park, Auckland, derive from the property of the trust is exempt income.
+
+*Defined in this Act: amount, associated person, charitable purpose, council-controlled organisation, exempt income, income, local authority, trustee*

@@ -13,3 +13,5 @@
 ### Interest treated as held by residents
 
 - **(2)** The control interest is treated as being held by the New Zealand residents in equal proportions, for the purposes of determining whether the company is a CFC.
+
+*Defined in this Act: arrangement, CFC, control interest, foreign company, New Zealand resident*

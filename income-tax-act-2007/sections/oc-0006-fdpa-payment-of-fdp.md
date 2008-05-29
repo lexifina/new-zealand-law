@@ -21,3 +21,5 @@
 ### Credit date
 
 - **(4)** The credit date is the day the FDP is paid.
+
+*Defined in this Act: amount, CTR debit, FDP, FDP account, FDPA company, FDP credit, further FDP, pay, tax loss*

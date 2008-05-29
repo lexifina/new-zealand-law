@@ -51,3 +51,5 @@
 ### Election irrevocable
 
 - **(6)** An election under subsection (4) is irrevocable.
+
+*Defined in this Act: foreign-sourced amount, New Zealand resident, non-resident, notice, resident in New Zealand, tax credit, transitional resident*

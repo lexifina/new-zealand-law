@@ -26,3 +26,5 @@
 
 - **(5)** This section overrides sections IA 3, IA 4, and IC 5 (which relate to the general use and grouping of tax losses).
   Sections ID 3 to ID 5 override this section.
+
+*Defined in this Act: amount, company, consolidated group, net income, loss balance, tax year*

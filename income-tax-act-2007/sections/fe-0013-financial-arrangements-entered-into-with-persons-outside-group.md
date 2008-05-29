@@ -25,3 +25,5 @@
 ### Debt percentage of worldwide group
 
 - **(4)** In the calculation of the debt percentage of a worldwide group, the reduction applies if person A is not associated with the excess debt entity.
+
+*Defined in this Act: amount, associated person, business, excess debt entity, financial arrangement, fixed establishment, natural person, New Zealand, non-resident, total group assets, total group debt*

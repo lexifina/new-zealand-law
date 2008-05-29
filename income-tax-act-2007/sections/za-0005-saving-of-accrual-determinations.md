@@ -29,3 +29,5 @@
 ### No confirmation determinations
 
 - **(3)** To the extent to which a determination continued by subsection (2) applies, the Commissioner must not make a determination on how the new law applies.
+
+*Defined in this Act: commencement of this Act, Commissioner, taxation law*

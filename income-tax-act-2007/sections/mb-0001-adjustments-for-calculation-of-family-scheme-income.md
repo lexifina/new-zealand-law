@@ -50,6 +50,8 @@
 
 - **(7)** The amounts described in section MZ 2 (Calculation of child tax credit) are not included in the person’s family scheme income.
 
+*Defined in this Act: amount, assessable income, Commissioner, deduction, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income statement, income-tested benefit, income year, LAQC, net income, pay, portfolio investor allocated income, qualifying company, relationship period, retirement scheme contribution, shareholder, tax credit, tax loss, tax year*
+
 ## History
 
 - Section MB 1(5): amended, on 1 April 2008, by section 456(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

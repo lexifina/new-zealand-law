@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the dividend is paid.
+
+*Defined in this Act: amount, company, CTR credit, CTR debit, consolidated group, dividend, pay*

@@ -47,3 +47,5 @@
   **first publication** means the first occasion on which the work or a reproduction of it is published, performed, or exhibited
 
   **lump sum payment** includes an advance on account of royalties.
+
+*Defined in this Act: author, Commissioner, first publication, income, income year, lump sum payment, pay, royalty, tax year, year*

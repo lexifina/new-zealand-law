@@ -7,3 +7,5 @@
 ### Restrictions on use
 
 - **(2)** The amalgamated company may use the credit only if the company and each amalgamating company meet the requirements of section LK 6.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, company, tax credit*

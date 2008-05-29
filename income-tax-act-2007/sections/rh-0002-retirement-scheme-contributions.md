@@ -25,6 +25,8 @@
 
 - **(5)** For the purposes of subsection (4), a contributor may appoint the retirement savings scheme as agent in relation to the calculation and payment of the amount of tax.
 
+*Defined in this Act: amount, amount of tax, Commissioner, imputation credit, Maori authority credit, retirement savings scheme, retirement scheme contribution, retirement scheme contributor*
+
 ## History
 
 - Section RH 2: inserted, on 1 April 2008, by section 545 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

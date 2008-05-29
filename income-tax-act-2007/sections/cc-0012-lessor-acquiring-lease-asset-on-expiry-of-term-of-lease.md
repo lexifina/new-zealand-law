@@ -11,3 +11,5 @@
 ### Income of lessor
 
 - **(2)** To the extent to which the difference between the amount determined under section FA 10(2) and the consideration is not paid by the lessor to the lessee under the original finance lease, the amount is income of the lessor in the income year in which the original lease term ends.
+
+*Defined in this Act: consideration, finance lease, income, lessee, lessor, pay, personal property lease asset, tax year*

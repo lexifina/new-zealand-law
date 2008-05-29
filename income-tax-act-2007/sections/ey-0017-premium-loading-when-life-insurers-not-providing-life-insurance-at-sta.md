@@ -13,3 +13,5 @@
   - **(b)** second, for each such life insurance policy, add together the amounts for the lives insured under it:
 
   - **(c)** third, add together the totals reached under paragraph (b).
+
+*Defined in this Act: amount, business, income year, life insurance, life insurance policy, life insured, life insurer, premium loading, premium loading formula*

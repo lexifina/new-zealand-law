@@ -53,3 +53,5 @@
 ### Limited application to changeovers before 3 April 2006
 
 - **(7)** Subsections (2) and (3) apply for a person for a changeover occurring before 3 April 2006 only if, before that date, the person files a return of income on the basis that the requirements of a continuity provision are satisfied in relation to the company and the changeover.
+
+*Defined in this Act: amalgamation, company, continuity provisions, limited attribution company, market value circumstance, market value interest, ownership interest, return of income, voting interest*

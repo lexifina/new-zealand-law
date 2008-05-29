@@ -26,6 +26,8 @@
 
 - **(5)** No additional attributed CFC income arises under this section to the extent to which section EZ 31 (Disclosure restrictions on grey list CFCs before 2011–12) applies.
 
+*Defined in this Act: accounting period, amount, attributed CFC income, branch equivalent income, CFC, income interest, income tax, loss, non-complying trust, taxable distribution*
+
 ## History
 
 - Section EX 19(4): amended, on 1 April 2008, by section 384 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

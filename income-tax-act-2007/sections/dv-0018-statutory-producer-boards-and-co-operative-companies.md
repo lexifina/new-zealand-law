@@ -11,3 +11,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: amount, co-operative company, deduction, general permission, imputation credit, statutory producer board*

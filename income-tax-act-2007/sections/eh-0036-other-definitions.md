@@ -41,3 +41,5 @@ In the main income equalisation scheme,—
 - **(a)** the period of 6 months after the end of the accounting year that corresponds to the tax year; and
 
 - **(b)** the period from the end of the accounting year that corresponds to the tax year to the date 1 month after the date by which the person must, under section 37 of the Tax Administration Act 1994, file their return of income for the accounting year that corresponds to the tax year.
+
+*Defined in this Act: accounting year, business, Commissioner, date the deposit ends, deposit, fishing business, interest, liquidation, main deposit, main income equalisation account, main income equalisation scheme, pay, person, return of income, specified period, tax year, year*

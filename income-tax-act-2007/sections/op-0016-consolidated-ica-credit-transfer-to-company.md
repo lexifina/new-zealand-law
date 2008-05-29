@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the notice is given.
+
+*Defined in this Act: amount, company, consolidated imputation group, credit transfer notice, imputation credit*

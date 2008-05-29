@@ -25,3 +25,5 @@
   - **(b)** on the seaward side of the mean high-water mark; and
 
   - **(c)** a permit area or part of a permit area.
+
+*Defined in this Act: amount, exempt income, exploration and development activities, exploratory well, New Zealand, non-resident company, offshore permit area, permit area*

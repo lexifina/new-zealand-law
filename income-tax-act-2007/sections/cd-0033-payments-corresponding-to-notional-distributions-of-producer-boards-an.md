@@ -27,3 +27,5 @@
 ### Non-deductible capital
 
 - **(3)** An amount that is not a dividend as a result of this section is nevertheless treated as a return of capital for the purposes of the capital limitation.
+
+*Defined in this Act: amount, capital limitation, Commissioner, co-operative company, dividend, income year, levy, member, pay, produce transactions, producer board, shareholder, statutory producer board*

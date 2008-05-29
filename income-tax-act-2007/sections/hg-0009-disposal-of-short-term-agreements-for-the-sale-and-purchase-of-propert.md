@@ -28,6 +28,8 @@
 
 - **(7)** Section HG 4 overrides this section.
 
+*Defined in this Act: deduction, entering partner, excluded income, income tax liability, partner, partner’s interests, partnership, short-term agreement for the sale and purchase of property or services, small partnership*
+
 ## History
 
 - Section HG 9: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

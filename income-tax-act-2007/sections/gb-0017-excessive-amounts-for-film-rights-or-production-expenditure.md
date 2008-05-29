@@ -21,3 +21,5 @@
 ### Application to shares in film rights
 
 - **(3)** If the buyer acquires only a share in a film right, this section applies only to the part of the total market value of the film right that is attributable to that share.
+
+*Defined in this Act: Commissioner, deduction, film production expenditure, film right*

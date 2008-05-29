@@ -35,3 +35,5 @@
   **amount**, for a registered person who may claim input tax for that service, means the GST-inclusive amount
 
   **fee** and **price**, for a registered person who may claim input tax for that service, means the GST-inclusive fee or price.
+
+*Defined in this Act: amount, business, employee, employer, employment-related loan, fee, fringe benefit, GST, input tax, motor vehicle, New Zealand, pay, price, private use, registered person, subsidised transport*

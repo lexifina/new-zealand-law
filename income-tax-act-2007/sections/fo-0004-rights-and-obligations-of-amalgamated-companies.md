@@ -17,3 +17,5 @@
 ### Relationship with Companies Act 1993
 
 - **(3)** The amalgamation rules apply despite anything to the contrary in section 225(d) of the Companies Act 1993.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amalgamation rules, income year, Inland Revenue Acts, tax year*

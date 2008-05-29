@@ -8,4 +8,4 @@ A person who becomes an investor in a portfolio tax rate entity may be treated b
 
 - **(c)** the entity acquires sufficient portfolio entity investments to qualify the investor as a member of the class as soon after the investor’s acquisition of the interests as is practicable.
 
-*Defined in this Act: portfolio investor investment*
+*Defined in this Act: investor, portfolio investor class, portfolio investor interest, portfolio investor investment*

@@ -26,3 +26,5 @@
   - **(d)** a zoning or other classification relating to the land:
 
   - **(e)** the proximity of the land to any other land being used or developed for uses other than farming or agricultural uses.
+
+*Defined in this Act: business, dispose, land, pay*

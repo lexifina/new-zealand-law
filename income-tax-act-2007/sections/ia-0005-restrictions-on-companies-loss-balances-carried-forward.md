@@ -29,3 +29,5 @@
   **minimum market value interest**, for a person and a period, means the lowest market value interest they have in the company during the continuity period
 
   **minimum voting interest**, for a person and a period, means the lowest voting interest they have in the company during the continuity period.
+
+*Defined in this Act: company, continuity period, corresponding income year, group of persons, income year, loss balance, market value circumstance, market value interest, minimum market value interest, minimum voting interest, tax loss component, tax year, voting interest*

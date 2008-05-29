@@ -17,3 +17,5 @@
   - **(b)** a company that is resident in New Zealand but is treated under and for the purposes of a double tax agreement, as not resident in New Zealand; or
 
   - **(c)** no longer a qualifying company under section HA 11(4) because its status as an LAQC has ended.
+
+*Defined in this Act: company, double tax agreement, flat-owning company, income year, LAQC, qualifying company, resident in New Zealand, shareholder*

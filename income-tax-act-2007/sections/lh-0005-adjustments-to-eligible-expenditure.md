@@ -38,6 +38,8 @@
 
 - **(6)** If the expenditure or amount of depreciation loss relates to internal software development, the amount of eligible expenditure is adjusted under sections LH 9 to LH 13.
 
+*Defined in this Act: amount, capital limitation, deduction, depreciable property, depreciation loss, exempt income, income, income year, internal software development, New Zealand, research and development activities, trading stock*
+
 ## History
 
 - Section LH 5: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

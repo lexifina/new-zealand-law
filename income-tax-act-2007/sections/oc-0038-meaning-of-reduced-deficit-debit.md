@@ -28,7 +28,7 @@
 
     - **(ii)** schedule 1, part A, clause 7 if the company is a Maori authority.
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, basic rate, dividend, FDP account, FDP credit, FDP reference period, FDPA company, income tax, Maori authority, pay, policyholder base, policyholder credit, policyholder credit account, policyholder income, policyholder net loss, tax year*
 
 ## History
 

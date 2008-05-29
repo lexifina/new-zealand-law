@@ -21,3 +21,5 @@
 - **(2)** The amount of tax is calculated using the formula—
 
 > dividend payment × 0.3.
+
+*Defined in this Act: amount of tax, CTR additional dividend, dividend, FDP, fully credited for conduit tax relief, investment society dividend, non-resident passive income, pay, supplementary dividend*

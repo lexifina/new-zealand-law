@@ -8,3 +8,5 @@
 
 - **(2)** Despite subsection (1), section BF 1(b) (Other obligations) applies to impose income tax on the amount of the taxable distribution.
   Section HC 22 may apply to reduce the amount of the taxable distribution, and section HC 34 sets the rate of tax for the purposes of section BF 1(b).
+
+*Defined in this Act: amount, excluded income, income tax, income year, non-complying trust, taxable distribution*

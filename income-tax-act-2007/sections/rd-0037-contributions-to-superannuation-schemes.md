@@ -7,3 +7,5 @@
 ### GST
 
 - **(2)** In this section, for a registered person who may claim input tax for a contribution to a superannuation scheme, **amount** means the GST-inclusive amount.
+
+*Defined in this Act: amount, contribution, GST, employee, employer, input tax, superannuation scheme*

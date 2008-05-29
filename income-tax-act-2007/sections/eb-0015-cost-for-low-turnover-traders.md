@@ -10,3 +10,5 @@ If the low-turnover trader chooses this method, they must include and allocate c
 - **(c)** section EB 17; or
 
 - **(d)** section EB 18.
+
+*Defined in this Act: closing stock, cost, generally accepted accounting practice, low-turnover trader*

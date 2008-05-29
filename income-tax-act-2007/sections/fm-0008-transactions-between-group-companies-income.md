@@ -21,3 +21,5 @@
     - **(ii)** the remission of a financial arrangement to which the financial arrangements rules apply, if the parties were not group companies for the whole term of the arrangement; or
 
   - **(c)** a dividend under section CD 4(1) (Transfers of value generally) between group companies arising from the release of an obligation to repay money lent before the companies are treated under FM 35 as part of the consolidated group.
+
+*Defined in this Act: amount, arrangement, company, consolidated group, dividend, excluded income, financial arrangement, financial arrangements rules, income, money lent, pay, trading stock*

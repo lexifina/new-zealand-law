@@ -23,3 +23,5 @@
 ### Intervening stop in New Zealand
 
 - **(5)** The transport of people or property from a port in New Zealand is treated as transport to a place outside New Zealand even if the ship calls at another New Zealand port before leaving New Zealand.
+
+*Defined in this Act: amount, Commissioner, income, income tax, New Zealand resident, non-resident*

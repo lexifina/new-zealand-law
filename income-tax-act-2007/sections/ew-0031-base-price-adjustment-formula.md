@@ -62,6 +62,8 @@
 
   - **(b)** by law.
 
+*Defined in this Act: amount, consideration, deduction, dividend, financial arrangement, IFRS, income, income year, non-contingent fee, non-integral fee, pay*
+
 ## History
 
 - Section EW 31(7): amended, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

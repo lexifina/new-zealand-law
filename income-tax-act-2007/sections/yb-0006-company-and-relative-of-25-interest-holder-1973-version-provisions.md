@@ -32,4 +32,4 @@
 
 - **(3)** This section applies for the purposes of the 1973 version provisions (which relate to taxation of transactions involving land).
 
-*Defined in this Act: market value circumstances*
+*Defined in this Act: 1973 version provisions, associated person, company, market value circumstances, market value interest, trustee*

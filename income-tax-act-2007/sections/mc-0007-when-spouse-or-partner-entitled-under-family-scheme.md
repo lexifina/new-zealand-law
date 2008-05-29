@@ -22,6 +22,8 @@
 
   - **(b)** for all WFF tax credits other than the in-work tax credit, the Commissioner must determine which of the persons referred to in paragraph (a) meets the qualifying criteria.
 
+*Defined in this Act: civil union partner, Commissioner, de facto partner, dependent child, entitlement period, spouse*
+
 ## History
 
 - Section MC 7(2)(b): amended, on 1 April 2008, by section 461 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

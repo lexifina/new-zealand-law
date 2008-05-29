@@ -27,3 +27,5 @@
 ### Final instalment
 
 - **(4)** For the final instalment, the person must pay the amount calculated under section RC 5(5) less the amount of any instalment previously payable.
+
+*Defined in this Act: amount, final instalment, instalment date, pay, provisional tax, tax year, transitional year*

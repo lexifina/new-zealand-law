@@ -15,3 +15,5 @@
   - **(a)** files an annual FDPA return for the year of election in the time allowed by section 71 of the Tax Administration Act 1994; and
 
   - **(b)** pays further FDP, if any, under section OC 30 or OC 31 for the year of election.
+
+*Defined in this Act: amount, annual FDPA return, FDP, FDPA company, further FDP, pay, tax year*

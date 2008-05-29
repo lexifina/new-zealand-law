@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day the replacement payment is paid.
+
+*Defined in this Act: amount, ICA company, imputation credit, imputation debit, pay, replacement payment, share-lending arrangement*

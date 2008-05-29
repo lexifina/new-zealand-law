@@ -13,4 +13,4 @@
 
 - **(3)** The debit date is the day of election under section FM 30(2).
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, consolidated FDP group, FDP account, FDP debit, policyholder credit account*

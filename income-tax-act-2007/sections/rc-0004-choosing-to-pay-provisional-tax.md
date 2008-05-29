@@ -15,3 +15,5 @@
 ### Exclusion
 
 - **(2)** This section does not apply to a person described in section RC 3(2).
+
+*Defined in this Act: corresponding income year, final instalment, instalment date, pay, provisional tax, return of income, tax year, transitional year*

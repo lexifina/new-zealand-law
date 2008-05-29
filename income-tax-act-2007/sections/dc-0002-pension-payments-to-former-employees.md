@@ -52,3 +52,5 @@
 
 - **(8)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, business, capital limitation, close company, deduction, employee, general limitation, general permission, income year, pay, relative, shareholder, supplement*

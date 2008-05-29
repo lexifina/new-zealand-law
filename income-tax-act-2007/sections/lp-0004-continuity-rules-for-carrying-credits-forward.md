@@ -21,3 +21,5 @@
   **minimum market value interest** means the lowest market value interest that a person has in the company for the continuity period
 
   **minimum voting interest** means the lowest voting interest that a person has in the company for the continuity period.
+
+*Defined in this Act: amount, company, continuity period, corresponding income year, group of persons, income year, market value interest, minimum market value interest, minimum voting interest, tax credit, tax year, voting interest*

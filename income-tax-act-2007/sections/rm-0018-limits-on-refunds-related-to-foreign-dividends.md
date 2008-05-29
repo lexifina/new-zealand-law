@@ -22,3 +22,5 @@
 
 - **(3)** For the purposes of this section, a credit balance referred to in subsection (1) is treated as reduced by an earlier refund under this section paid to the company in the tax year in which the entitlement to the refund arises.
   The refund of income tax under sections RM 13 to RM 17 in the same tax year must be no more than the relevant credit balance.
+
+*Defined in this Act: amount, company, FDP, FDP account, FDPA company, foreign dividend, ICA company, imputation credit account, income tax, pay, resident in New Zealand, tax year*

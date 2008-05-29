@@ -15,3 +15,5 @@
   - **(a)** subsection (2) does not apply to the interest:
 
   - **(b)** section CD 22(2) applies to the interest on and after 1 April 1999.
+
+*Defined in this Act: dividend, group investment fund, interest, superannuation fund, trustee*

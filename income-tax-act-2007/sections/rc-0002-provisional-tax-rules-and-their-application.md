@@ -13,3 +13,5 @@
 ### Application
 
 - **(2)** The provisional tax rules apply to a person who is required or who chooses to pay provisional tax.
+
+*Defined in this Act: provisional tax, provisional tax rules*

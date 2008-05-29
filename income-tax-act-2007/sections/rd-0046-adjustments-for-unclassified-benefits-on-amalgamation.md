@@ -20,3 +20,5 @@
 ### Adjustment in year of amalgamation
 
 - **(5)** If the amalgamated company pays FBT annually, and the amalgamated company is a new company established on amalgamation, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $15,000 referred to in section RD 45(2)(b) by an amount calculated using the formula—
+
+*Defined in this Act: amount, amalgamated company, amalgamating company, amalgamation, company, employer, FBT, pay, quarter, unclassified benefit, year*

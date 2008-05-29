@@ -36,3 +36,5 @@
 ### Formula for amount of instalment
 
 - **(6)** The amount of each instalment is calculated under section RC 10.
+
+*Defined in this Act: amount, corresponding income year, GST, instalment date, interest instalment date, pay, provisional tax, tax year, taxable period*

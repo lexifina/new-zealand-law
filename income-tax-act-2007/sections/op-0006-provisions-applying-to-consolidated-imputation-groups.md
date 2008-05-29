@@ -19,3 +19,5 @@
 ### Consolidation provisions
 
 - **(3)** Sections FM 4 and FM 5 (which relate to the liabilities of group companies) override subsection (1)(b).
+
+*Defined in this Act: company, consolidated imputation group, further income tax, imputation credit account, imputation penalty tax, pay*

@@ -127,7 +127,7 @@
 
 - **(17)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: unit valuation period*
+*Defined in this Act: amount, attributing interest, fair dividend rate method, FIF, FIF income, income year, investor, market value, New Zealand, share reorganisation, unit valuation period*
 
 ## History
 

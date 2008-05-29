@@ -27,3 +27,5 @@
   **Australian financial year** means a year starting on and including 1 July
 
   **wine** has the meaning given in section 31-1 of A New Tax System (Wine Equalisation Tax) Act 1999 (Aust) and regulations made under that Act.
+
+*Defined in this Act: Australian financial year, Australian wine producer rebate, Inland Revenue Acts, New Zealand resident, pay, wine*

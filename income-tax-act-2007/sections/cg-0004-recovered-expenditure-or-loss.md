@@ -17,3 +17,5 @@
 ### Timing of income
 
 - **(3)** The income is allocated to the income year in which the amount is recovered.
+
+*Defined in this Act: amount, deduction, income year, loss*

@@ -30,6 +30,8 @@
 
 - **(5)** If each requirement for this section to apply is met, the person’s income interest is calculated as if the option holder had exercised the option.
 
+*Defined in this Act: accounting period, associated person, CFC, income, income interest, indirect income interest, New Zealand resident, pay*
+
 ## History
 
 - Section EX 11(3)(b): amended, on 1 April 2008, by section 382 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

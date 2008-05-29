@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day of payment.
+
+*Defined in this Act: amount, CTR company, CTR credit, CTR debit, dividend, pay*

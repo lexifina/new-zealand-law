@@ -15,3 +15,5 @@
   - **(a)** the effective date under sections RP 19 and RP 20 (which relate to transfers from tax pooling account) if the amount is transferred to the company’s tax account with the Commissioner; or
 
   - **(b)** the day the refund is made to the company.
+
+*Defined in this Act: amount, Commissioner, ICA company, imputation credit, intermediary, tax account with the Commissioner, tax pooling account*

@@ -62,3 +62,5 @@
   - **(a)** the person owns the item; and
 
   - **(b)** the person uses the item or has it available for use for any purpose.
+
+*Defined in this Act: adjusted tax value, amount, deduction, depreciable property, depreciation loss, diminishing value rate, income year, own, pool*

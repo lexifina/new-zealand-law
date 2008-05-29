@@ -26,6 +26,8 @@
 
   - **(b)** **days** is the number of days in the calculation period.
 
+*Defined in this Act: amount, Commissioner, family scheme income, tax credit, tax year, WFF tax credit*
+
 ## History
 
 - Section MF 3 heading: amended, on 1 April 2008, by section 485(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

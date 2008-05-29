@@ -16,3 +16,5 @@
   - **(a)** differing claims for individual lives insured under the policy; and
 
   - **(b)** differing amounts in the life insurer’s actuarial reserves for individual lives insured under the policy.
+
+*Defined in this Act: actuarial reserves, amount, claim, income year, life insurance policy, life insured, life insurer, mortality profit formula*

@@ -32,3 +32,5 @@
   - **(a)** a tax loss referred to in this section except to the extent to which it is more than the total of all amounts deducted under subsection (2) in the tax year in which the tax loss arises; or
 
   - **(b)** a tax loss for the 1978–79 or earlier tax year.
+
+*Defined in this Act: amount, company, deduction, group of companies, notice, petroleum development expenditure, petroleum mining company, shareholder, tax loss, tax year*

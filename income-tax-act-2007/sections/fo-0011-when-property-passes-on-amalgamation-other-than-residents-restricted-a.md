@@ -11,3 +11,5 @@
 ### Relationship with section EE 41
 
 - **(2)** Section EE 41 (Transfer of depreciable property on certain amalgamations on or after 14 May 2002) overrides this section for the purposes of determining the cost of an item to an amalgamated company, unless the context requires otherwise.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, market value, resident’s restricted amalgamation*

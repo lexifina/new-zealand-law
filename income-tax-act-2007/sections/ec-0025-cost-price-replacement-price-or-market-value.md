@@ -7,3 +7,5 @@
 ### Changing to cost price method
 
 - **(2)** If a person chooses in an income year to change to the cost price method from another valuation method, the opening value of the affected livestock is the closing value of the livestock at the end of the previous income year determined under the method used in that previous income year.
+
+*Defined in this Act: cost price, income year, specified livestock*

@@ -49,6 +49,8 @@
 
 - **(8)** If, in the absence of this subsection, the person would have under subsection (1) a total FIF loss for the income year from all the person’s portfolio interests, the FIF loss for the income year for the person from the portfolio interest is reduced to the extent necessary so that the total FIF loss from the portfolio interest is zero.
 
+*Defined in this Act: amount, attributing interest, calculation method, comparative value method, direct income interest, FIF, FIF income, FIF loss, foreign company, foreign withholding tax, income year, loss, market value, pay, tax*
+
 ## History
 
 - Section EX 51(4): amended, on 1 April 2008, by section 393 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

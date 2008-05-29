@@ -13,3 +13,5 @@
 ### Exclusion
 
 - **(2)** Sections 121 and 122 of the Tax Administration Act 1994 do not apply to an amount of tax for an employer’s superannuation contribution.
+
+*Defined in this Act: amount of tax, employer, employer’s superannuation contribution, ESCT, ESCT rules, NRWT, NRWT rules, pay, PAYE rules, tax withheld*

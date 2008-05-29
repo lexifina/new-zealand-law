@@ -28,3 +28,5 @@
   - **(a)** a new law listed in schedule 51 (Identified changes in legislation); or
 
   - **(b)** a new law that is amended after the commencement of this Act, with effect from the date on which the amendment comes into force.
+
+*Defined in this Act: taxation law*

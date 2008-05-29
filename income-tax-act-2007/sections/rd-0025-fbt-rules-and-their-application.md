@@ -17,3 +17,5 @@
 ### Application
 
 - **(2)** The FBT rules apply to an employer who provides a fringe benefit to their employee in connection with their employment.
+
+*Defined in this Act: employee, employer, employment, FBT, FBT rules, fringe benefit*

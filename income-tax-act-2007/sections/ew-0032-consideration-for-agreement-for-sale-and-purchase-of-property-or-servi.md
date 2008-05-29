@@ -33,3 +33,5 @@
 ### Exclusion
 
 - **(7)** This section does not apply if the agreement, option, or lease has lapsed or does not proceed.
+
+*Defined in this Act: agreement for the sale and purchase of property or services, amount, Commissioner, consideration, finance lease, financial arrangement, hire purchase agreement, pay, property, right, specified option*

@@ -31,3 +31,5 @@
 ### Application of sections
 
 - **(4)** Section GC 7, GC 8, GC 9, or GC 10 can apply to an arrangement under section GB 2 (Arrangements involving transfer pricing).
+
+*Defined in this Act: acquisition, arrangement, associated person, fixed establishment, net income, New Zealand, New Zealand resident, non-resident, supply, transfer pricing arrangement*

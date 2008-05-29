@@ -25,3 +25,5 @@
 ### Requirements of other provisions
 
 - **(4)** Despite subsection (3), if this Act, the Income Tax Act 2004, or Income Tax Act 1994, requires the use of a market value for an item of property, that value must be used in the return of income.
+
+*Defined in this Act: corresponding income year, exempt income, income, market value, New Zealand, property, resident in New Zealand, return of income, tax year, trustee*

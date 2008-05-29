@@ -25,3 +25,5 @@
 ### Amount of dividend
 
 - **(3)** The amount of the dividend is the amount chosen by the company.
+
+*Defined in this Act: amount, bonus issue, bonus issue in lieu, Commissioner, company, dividend, notice, pay*

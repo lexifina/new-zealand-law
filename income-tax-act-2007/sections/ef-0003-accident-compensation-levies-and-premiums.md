@@ -61,3 +61,5 @@
   - **(h)** a levy or penalty payable to the Non-Compliers Fund under section 263 of the Accident Insurance Act 1998:
 
   - **(i)** a base premium under sections 466 to 470 of the Accident Insurance Act 1998.
+
+*Defined in this Act: ACC levy or premium, Commissioner, deduction, employer, income year, pay, time bar*

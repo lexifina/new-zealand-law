@@ -56,4 +56,4 @@
 
   - **(b)** the proportion that the expenditure incurred in relation to the property, for which a deduction is denied to the associated entity, bears to all expenditure incurred by the associated entity in relation to the property in the income year, if the property is not subject to the FBT rules.
 
-*Defined in this Act: substantial business asset*
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, annual gross income, associated person, consideration, cost price, deduction, depreciable property, FBT rules, finance lease, fringe benefit, fringe benefit tax, hire purchase agreement, income, income year, public authority, relative, specified lease, substantial business asset*

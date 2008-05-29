@@ -44,4 +44,4 @@
 
 - **(5)** Section GB 5 (Arrangements involving trust beneficiaries) may apply to treat a share or option held by a trustee as being disposed of at the time of a change in trust beneficiaries.
 
-*Defined in this Act: continuity provision*
+*Defined in this Act: company, continuity provision, market value interest, share, statutory trustee company, trustee, voting interest*

@@ -65,3 +65,5 @@
   - **(a)** the day of election for the credit balance transferred at the company’s election under subsection (1); and
 
   - **(b)** the last day of the tax year for a credit that the company is treated under subsection (5) as having chosen to transfer.
+
+*Defined in this Act: accounting year, amount, CTR company, dividend, FDP, FDP account, FDP credit, FDP debit, FDPA company, pay, PCA company, policyholder credit, policyholder credit account, tax year*

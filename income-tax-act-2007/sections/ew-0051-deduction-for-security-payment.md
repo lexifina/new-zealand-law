@@ -15,3 +15,5 @@
 ### Amount of deduction
 
 - **(4)** The person is allowed a deduction no greater than the amount of the security payment.
+
+*Defined in this Act: amount, deduction, pay, security payment*

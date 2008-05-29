@@ -13,4 +13,4 @@
 
 - **(3)** The debit date is the last day of the tax year in which the arrangement began.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, arrangement, consolidated FDP group, FDP account, FDP debit, tax advantage, tax year*

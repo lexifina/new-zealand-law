@@ -19,3 +19,5 @@
   - **(e)** the reason for each business journey; and
 
   - **(f)** any other detail that the Commissioner may require.
+
+*Defined in this Act: business, business use, Commissioner, logbook term, motor vehicle*

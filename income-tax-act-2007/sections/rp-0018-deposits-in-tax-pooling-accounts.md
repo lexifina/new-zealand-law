@@ -39,3 +39,5 @@
 ### Refunding deposit
 
 - **(5)** If the details described in subsection (3) are not provided within 5 working days after a deposit is made, the Commissioner must refund the deposit.
+
+*Defined in this Act: amount, Commissioner, intermediary, notify, pay, tax account with the Commissioner, tax file number, tax pooling account, working day*

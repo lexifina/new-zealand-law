@@ -27,3 +27,5 @@
   - **(b)** **term of the lease** has the meaning given in section YA 1 (Definitions):
 
   - **(c)** **total of payments** is the total amount of the personal property lease payments.
+
+*Defined in this Act: finance lease, income year, lease, lessee, pay, personal property lease asset, personal property lease payment, specified lease, term of the lease*

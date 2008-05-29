@@ -15,3 +15,5 @@
   - **(a)** the amount of tax withheld from the start of the tax year to the end of the month in which the threshold is reached; and
 
   - **(b)** for the remainder of the tax year, the amount of tax on a monthly basis.
+
+*Defined in this Act: amount of tax, Commissioner, NRWT, NRWT rules, pay, tax withheld, tax year*

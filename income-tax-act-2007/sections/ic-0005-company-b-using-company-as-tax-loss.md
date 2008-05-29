@@ -49,3 +49,5 @@
   - **(b)** subsection (1)(b) for a tax loss component that arises in tax years before the 1991–92 tax year; and
 
   - **(c)** subsection (1)(a) for a tax loss component that arises in tax years before the 1981–82 tax year.
+
+*Defined in this Act: amount, Commissioner, company, dividend, net income, notify, pay, tax loss, tax loss component, tax year*

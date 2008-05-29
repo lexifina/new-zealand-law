@@ -84,6 +84,8 @@
 
     - **(ii)** shares in a company that is a unit trust that have a market value of more than 20% of the total market value of all shares in the company.
 
+*Defined in this Act: amount, company, dividend, excepted financial arrangement, FIF income, financial arrangement, foreign investment vehicle, futures contract, income, interest, investor, portfolio class fraction, portfolio class investment value, portfolio entity investment, portfolio investment entity, portfolio investor allocated income, portfolio investor class, portfolio land company, share, superannuation fund, voting interest*
+
 ## History
 
 - Section HL 10(1): amended, on 1 April 2008, by section 418(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

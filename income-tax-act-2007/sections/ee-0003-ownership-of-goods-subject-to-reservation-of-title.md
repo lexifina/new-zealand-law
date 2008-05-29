@@ -29,3 +29,5 @@
   - **(a)** title to the item passes to the buyer; or
 
   - **(b)** the seller repossesses the item.
+
+*Defined in this Act: depreciable property, hire purchase agreement, hire purchase asset, own*

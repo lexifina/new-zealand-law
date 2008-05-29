@@ -27,3 +27,5 @@
 ### Deriving beneficiary income in same year as trustee
 
 - **(4)** The beneficiary is treated as having derived the beneficiary income during the same tax year as that corresponding to the trustee’s income year.
+
+*Defined in this Act: amount, beneficiary income, income, income year, non-standard income year, pay, superannuation fund, tax year, trustee*

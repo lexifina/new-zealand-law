@@ -36,6 +36,8 @@ In this subpart,—
 
 - **(c)** the entity has an associated internal software developer.
 
+*Defined in this Act: associated person, deduction, income year, internal software development, internal software development controller, internal software development group, research and development activities, tax year*
+
 ## History
 
 - Section LH 17: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -15,3 +15,5 @@
   - **(a)** continuity of ownership in company A for the purposes of subsection (1); and
 
   - **(b)** common ownership of company A and company B for the purposes of subsection (2).
+
+*Defined in this Act: commonality period, company, tax loss, tax year*

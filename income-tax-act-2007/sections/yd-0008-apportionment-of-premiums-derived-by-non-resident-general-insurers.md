@@ -67,3 +67,5 @@
   - **(a)** all risk covered by the premium is located outside New Zealand; and
 
   - **(b)** the insurer deriving the premium is not associated with the insured person.
+
+*Defined in this Act: business, fixed establishment, general insurance, insurance, insurance contract, insured person, insurer, pay, source in New Zealand*

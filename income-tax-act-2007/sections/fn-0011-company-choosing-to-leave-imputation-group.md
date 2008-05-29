@@ -12,3 +12,5 @@
 ### First tax year
 
 - **(3)** Despite subsection (2), if a company leaves an imputation group in the same tax year in which it joined the imputation group, it is treated as leaving the imputation group on the date when it became part of the imputation group, and not from the start of the tax year.
+
+*Defined in this Act: Commissioner, company, imputation group, notice, notify, tax year*

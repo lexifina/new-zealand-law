@@ -40,7 +40,7 @@
 
 - **(4)** The credit date is the day the company files the return of income for the tax year.
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, attributed CFC income, attributed CFC loss, attributed CFC net loss, basic rate, BETA company, branch equivalent tax account, branch equivalent tax credit, FIF loss, FIF net loss, foreign tax, income tax, income tax liability, income year, Maori authority, tax year*
 
 ## History
 

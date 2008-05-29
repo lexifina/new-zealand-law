@@ -11,3 +11,5 @@
 ### Amending returns
 
 - **(3)** The petroleum miner may amend their returns of income for the relevant tax years despite the operation of the time bar.
+
+*Defined in this Act: amount, deduction, petroleum miner, return of income, tax year, time bar*

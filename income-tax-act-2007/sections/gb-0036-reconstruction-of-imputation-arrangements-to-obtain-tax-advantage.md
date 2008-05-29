@@ -38,3 +38,5 @@
   - **(b)** a tax credit allowed under section LF 1 (Tax credits for FDP credits); or
 
   - **(c)** a refund of FDP obtained under section LF 8 (Credits for persons who are non-resident or who receive exempt income).
+
+*Defined in this Act: account advantage, arrangement, Commissioner, company, FDP account, FDP credit, imputation credit, imputation credit account, notice, tax credit advantage, tax year*

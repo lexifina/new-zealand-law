@@ -46,4 +46,4 @@
 
 - **(8)** In this section, if a partnership holds any rights, each partner is treated as holding a share of those rights in proportion to the partner’s interest in the partnership.
 
-*Defined in this Act: debentures*
+*Defined in this Act: accounting period, available subscribed capital, company, debentures, direct income interest, FIF, foreign company, income, interest, pay, share, shareholder decision-making right, slice rule*

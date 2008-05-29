@@ -19,3 +19,5 @@
 ### Relationship with section DP 9
 
 - **(4)** Section DP 9 (Cost of acquiring timber: forestry business on land bought from the Crown, Maori owners, or holding company) deals with the cost to the forestry company of acquiring the timber.
+
+*Defined in this Act: amount, exempt income, forestry company, holding company, Maori incorporation, Maori owners, standing timber, trustee*

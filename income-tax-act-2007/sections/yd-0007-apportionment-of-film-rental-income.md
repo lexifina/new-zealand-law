@@ -25,3 +25,5 @@
 ### Insignificant proportion
 
 - **(5)** This section does not apply to a non-resident person if the amounts derived by them for the activities are an insignificant proportion of the total amounts derived by them from a business carried on in New Zealand or elsewhere.
+
+*Defined in this Act: amount, arrangement, business, exempt income, film, income, New Zealand, non-resident, royalty, source in New Zealand*

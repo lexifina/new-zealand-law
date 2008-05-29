@@ -17,3 +17,5 @@
 ### Generally accepted accounting practice
 
 - **(2)** The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)(c) or (d).
+
+*Defined in this Act: adjusted tax value, amount, excess debt entity, finance lease, generally accepted accounting practice, income tax liability, income year, lease, market value, natural person, New Zealand, personal property lease asset, specified lease, trading stock*

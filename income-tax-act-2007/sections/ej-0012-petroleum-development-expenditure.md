@@ -20,3 +20,5 @@
 
 - **(4)** Sections EJ 13 to EJ 16 override subsection (1).
   Sections DT 7, DT 8, DT 10, DT 11, DT 16, and IS 5 (which relate to petroleum miners) override this section.
+
+*Defined in this Act: amount, commercial production, deduction, income year, offshore development, onshore development, petroleum development expenditure*

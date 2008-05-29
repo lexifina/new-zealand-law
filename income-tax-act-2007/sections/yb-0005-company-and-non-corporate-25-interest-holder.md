@@ -32,3 +32,5 @@
 ### Limit on application: relative’s interests
 
 - **(6)** Despite subsection (5), subsection (3) does not apply for the purposes of the 1973 version provisions (which relate to taxation of transactions involving land).
+
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, associated person, company, market value circumstance, market value interest, relative, voting interest*

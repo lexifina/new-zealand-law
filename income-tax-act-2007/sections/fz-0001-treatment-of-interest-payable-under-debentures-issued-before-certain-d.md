@@ -12,4 +12,4 @@
 
 - **(3)** Despite section FA 2(3)(c), section FA 2(2) applies to a profit-related debenture issued before 8pm New Zealand standard time on 23 October 1986.
 
-*Defined in this Act: debentures*
+*Defined in this Act: company, debentures, dividend, interest, pay, profit-related debenture*

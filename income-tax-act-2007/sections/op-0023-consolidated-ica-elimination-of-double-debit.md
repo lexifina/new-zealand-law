@@ -31,3 +31,5 @@
   - **(a)** the deposit is refunded; or
 
   - **(b)** a credit arises in the company’s tax account with the Commissioner.
+
+*Defined in this Act: amount, Commissioner, company, consolidated imputation group, deposit, imputation credit, imputation credit account, imputation debit, shareholder, tax account with the Commissioner*

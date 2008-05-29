@@ -11,3 +11,5 @@
 ### Relationship with section CU 14
 
 - **(2)** Section CU 14 deals with the recovery of reinvestment profit on the disposal of mining shares.
+
+*Defined in this Act: amount, liquidation, mining company, mining holding company, mining share, reinvestment profit*

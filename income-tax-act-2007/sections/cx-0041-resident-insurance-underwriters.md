@@ -13,3 +13,5 @@
 ### Excluded income
 
 - **(2)** Income that the natural person or persons derive from carrying on the business outside New Zealand is excluded income to the extent to which it is income not referred to in any of section YD 4(7) or (10) to (12) (Classes of income treated as having New Zealand source).
+
+*Defined in this Act: amount, business, excluded income, general insurance, income, insurance contract, New Zealand, pay, resident in New Zealand*

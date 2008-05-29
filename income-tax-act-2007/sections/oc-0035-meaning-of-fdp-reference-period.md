@@ -11,3 +11,5 @@
   - **(a)** starts on or after the debit date for the debit; and
 
   - **(b)** ends on the last day of the tax year that falls before the tax year in which the dividend referred to in section OC 23(1)(c) is paid.
+
+*Defined in this Act: dividend, FDP credit, FDPA company, pay, tax year*

@@ -11,3 +11,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the dividend is paid to the company.
+
+*Defined in this Act: amount, dividend, ICA company, imputation credit, pay*

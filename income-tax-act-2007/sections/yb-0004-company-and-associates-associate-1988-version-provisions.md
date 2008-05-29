@@ -20,6 +20,8 @@
 
 - **(4)** In this section, the term **associated** has the meaning that it has for the purposes of the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
 
+*Defined in this Act: 1988 version provisions, associated person, attributed repatriation, company, dividend, international tax rules, non-resident*
+
 ## History
 
 - Section YB 4(3B) heading: inserted, on 1 April 2008, by section 551 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

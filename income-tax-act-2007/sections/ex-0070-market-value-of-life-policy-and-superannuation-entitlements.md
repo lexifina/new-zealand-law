@@ -23,3 +23,5 @@
   - **(a)** it is not reasonably practicable to calculate the actual market value; and
 
   - **(b)** they have not derived any material gain from the rights up to that time.
+
+*Defined in this Act: FIF income, life insurance policy, loss, market value, superannuation scheme*

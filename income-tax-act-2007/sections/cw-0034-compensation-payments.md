@@ -32,4 +32,4 @@
 
   - **(c)** a payment under a policy of personal sickness or accident insurance, or an accident insurance contract, but neither a payment referred to in paragraph (d) or (e) or (f) of the definition of **accident compensation payment** in section CF 1(2) nor a payment calculated according to loss of earnings or profits.
 
-*Defined in this Act: sickness, accident, or death benefit fund*
+*Defined in this Act: accident insurance contract, exempt income, friendly society, interest, lease, pay, payment relating to incapacity for work, sickness, accident, or death benefit fund*

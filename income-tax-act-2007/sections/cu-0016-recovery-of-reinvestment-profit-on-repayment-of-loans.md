@@ -35,3 +35,5 @@
 ### Relationship with section CX 46
 
 - **(6)** This section is overridden by section CX 46 (Repayment of loans made from reinvestment profit).
+
+*Defined in this Act: amount, company, income, income year, mining company, mining holding company, pay, reinvestment profit*

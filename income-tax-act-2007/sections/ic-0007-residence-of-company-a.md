@@ -19,3 +19,5 @@
 ### Relationship with section IZ 7
 
 - **(3)** Section IZ 7(4) (Grouping tax losses for tax years before 1981–82 and between 1981–82 and 1991–92) overrides this section.
+
+*Defined in this Act: business, commonality period, company, double tax agreement, fixed establishment, income tax, New Zealand, resident in New Zealand*

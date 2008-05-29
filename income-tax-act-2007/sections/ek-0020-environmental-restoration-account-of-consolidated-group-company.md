@@ -19,3 +19,5 @@
 ### Use of consolidated figures for liabilities anticipated and expenditure incurred
 
 - **(4)** If the nominated company relies on the audited consolidated financial statements for the consolidated group, the consolidated figures for the anticipated liabilities and incurred expenditure of the consolidated group are attributed to the group companies on the basis of the individual obligations of the companies to incur expenditure of a kind listed in schedule 19, part B (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 19, part C.
+
+*Defined in this Act: consolidated group, environmental restoration account, nominated company, pay*

@@ -34,3 +34,5 @@
   - **(a)** the same as the credit date for the equivalent credit; and
 
   - **(b)** the day the relevant dividend is paid if the equivalent credit is for income tax treated as paid by the person under section LE 1, LF 1, or OE 19 (which relate to imputation credits, FDP credits, and foreign tax paid on branch equivalent income).
+
+*Defined in this Act: business, dividend, FDP credit, ICA company, imputation credit account, income tax, income tax liability, life insurance, life insurance policy, offered or entered into in New Zealand, pay, PCA person, policyholder credit*

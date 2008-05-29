@@ -15,3 +15,5 @@
 ### Exemption continuing
 
 - **(3)** This section does not apply for resident passive income if the person continues to hold an RWT exemption certificate.
+
+*Defined in this Act: amount of tax, Commissioner, NRWT, pay, registered person, resident passive income, RWT, RWT exemption certificate, taxable activity*

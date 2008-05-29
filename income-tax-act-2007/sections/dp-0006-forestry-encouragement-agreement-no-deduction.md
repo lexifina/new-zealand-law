@@ -13,3 +13,5 @@
 ### Link with subpart DA
 
 - **(2)** This section overrides the general permission.
+
+*Defined in this Act: amount, deduction, exempt income, general permission, pay*

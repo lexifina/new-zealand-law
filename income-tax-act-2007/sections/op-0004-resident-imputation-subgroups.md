@@ -11,3 +11,5 @@
   - **(a)** will be part of the subgroup if the credit or debit arises before the subgroup is formed; or
 
   - **(b)** is part of the subgroup if the credit or debit arises when or after the subgroup is formed.
+
+*Defined in this Act: company, imputation credit account, imputation group, resident imputation subgroup, trans-Tasman imputation group*

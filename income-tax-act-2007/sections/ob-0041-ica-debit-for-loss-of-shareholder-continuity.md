@@ -15,3 +15,5 @@
 ### Avoidance arrangements
 
 - **(4)** Section GB 34 (ICA arrangements for carrying amounts forward) may exclude a company from the application of this section.
+
+*Defined in this Act: amount, ICA company, imputation credit, imputation credit account, imputation debit, shareholder*

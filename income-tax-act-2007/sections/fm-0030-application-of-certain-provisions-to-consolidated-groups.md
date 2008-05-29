@@ -37,3 +37,5 @@
 ### Sections 30 and 68 of Tax Administration Act 1994: FDP accounts
 
 - **(7)** Sections 30 and 68 of the Tax Administration Act 1994 apply, modified as necessary, in relation to a consolidated group as if a reference to an FDPA company were a reference to a company that is part of a consolidated group that maintains an FDP account.
+
+*Defined in this Act: amalgamated company, amalgamation, company, consolidated group, FDP account, FDP penalty tax, FDPA company, foreign dividend, further FDP, nominated company, pay, policyholder credit account, resident’s restricted amalgamation, tax*

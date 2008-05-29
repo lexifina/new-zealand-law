@@ -141,3 +141,5 @@
 ### Components of adjustment items counted once
 
 - **(15)** For the purposes of this section, if a component of an item described in adjustments 1 to 10 is a component of 1 or more other adjustment items, the value of the component is counted once only at its highest value.
+
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, amount, associated person, business, company, comparative value method, cost method, CTR credit, deduction, deemed rate of return method, depreciable property, direct voting interest, dividend, fair dividend rate method, FIF, FIF income, FIF loss, film, film right, financial arrangement, financial value, fixed establishment, fixed-rate share, grey list company, group funding debt, income year, interest, loan, loss balance, measurement period, New Zealand, New Zealand banking group, New Zealand net equity, non-resident, non-resident company, notional offshore investment amount, pay, recognised exchange, reporting bank, resident in New Zealand, revenue account property, share, shareholder, tax, tax loss*

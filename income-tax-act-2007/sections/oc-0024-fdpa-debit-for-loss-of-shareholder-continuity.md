@@ -16,3 +16,5 @@
 ### Avoidance arrangements
 
 - **(4)** Section GB 41 (FDPA arrangements for carrying amounts forward) may apply to treat a company as not meeting the requirements of this section.
+
+*Defined in this Act: amount, FDP account, FDP credit, FDP debit, FDPA company, shareholder*

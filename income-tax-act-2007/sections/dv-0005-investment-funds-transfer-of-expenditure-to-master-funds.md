@@ -71,3 +71,5 @@
   - **(a)** subsection (6) supplements the general permission and overrides the capital limitation; the other general limitations still apply:
 
   - **(b)** subsection (9) overrides the general permission.
+
+*Defined in this Act: amount, capital limitation, category A income, Commissioner, deduction, financial arrangement, general limitation, general permission, group investment fund, income year, loss balance, master fund, public unit trust, return of income, revenue account property, superannuation fund, supplement, tax loss, tax year*

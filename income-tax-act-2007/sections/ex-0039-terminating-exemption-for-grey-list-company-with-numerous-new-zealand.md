@@ -42,6 +42,8 @@
 
 - **(5)** An additional temporary exemption for a grey list company with numerous New Zealand shareholders is contained in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian equities).
 
+*Defined in this Act: attributing interest, company, direct income interest, FIF, grey list company, income year, recognised exchange, New Zealand, shareholder*
+
 ## History
 
 - Section EX 39(1): substituted, on 1 April 2008, by section 391(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

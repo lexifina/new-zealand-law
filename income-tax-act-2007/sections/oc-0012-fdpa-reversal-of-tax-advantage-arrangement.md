@@ -18,3 +18,5 @@
 ### Credit date
 
 - **(4)** The credit date is the same as the debit date recorded for the debit.
+
+*Defined in this Act: amount, FDP account, FDP credit, FDPA company, tax advantage*

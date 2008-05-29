@@ -20,3 +20,5 @@
 ### Modifications to be read in
 
 - **(4)** For the purposes of this section, sections EW 54 to EW 56 are read with the modifications necessary to make them refer to the case of a deceased estate.
+
+*Defined in this Act: cash basis person, financial arrangement, income year, trustee*

@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-It incorporates all the amendments to the Act as at 1 April 2008.
+It incorporates all the amendments to the Act as at 29 May 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -24,7 +24,9 @@ For more information about officialisation, please see Making online legislation
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 4–26
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5 to 8, 20 to 52
+
+Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 4 to 26
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 123 to 137
 

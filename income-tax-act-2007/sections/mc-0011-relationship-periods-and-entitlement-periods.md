@@ -11,3 +11,5 @@
 ### When day included in more than 1 period
 
 - **(2)** If a day is part of more than 1 entitlement period or 1 relationship period, the day is treated as part only of the particular period that the Commissioner determines is fair in the circumstances.
+
+*Defined in this Act: Commissioner, entitlement period, relationship period, tax year*

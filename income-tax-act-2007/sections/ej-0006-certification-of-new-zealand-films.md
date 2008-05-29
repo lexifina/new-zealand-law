@@ -31,3 +31,5 @@
 ### Notice of revocation to Commissioner
 
 - **(7)** The New Zealand Film Commission must give notice to the Commissioner immediately after revoking a provisional certificate or a final certificate.
+
+*Defined in this Act: Commissioner, completed, film, New Zealand, notice*

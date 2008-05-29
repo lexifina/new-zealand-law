@@ -14,4 +14,4 @@
 
 - **(3)** The credit date is the same as the debit date in the imputation credit account.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, consolidated FDP group, consolidated imputation group, FDP account, FDP credit, foreign attributed income, imputation credit account, imputation debit*

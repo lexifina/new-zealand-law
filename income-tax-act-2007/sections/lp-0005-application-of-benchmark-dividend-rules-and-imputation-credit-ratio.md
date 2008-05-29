@@ -10,6 +10,8 @@
 
 - **(3)** Section OZ 12 (Tax credits for non-resident investors) may apply to modify this section.
 
+*Defined in this Act: amount, benchmark dividend, company, imputation credit, maximum permitted ratio, supplementary dividend*
+
 ## History
 
 - Section LP 5(3): added, on 1 April 2008, by section 451 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

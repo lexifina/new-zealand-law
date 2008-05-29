@@ -12,6 +12,8 @@
 
 - **(3)** The credit date is the day the Commissioner is notified in the company's return of income of the entitlement to the credit.
 
+*Defined in this Act: amount, Commissioner, ICA company, imputation credit, return of income, tax credit*
+
 ## History
 
 - Section OB 7C: inserted, on 1 April 2008, by section 495 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

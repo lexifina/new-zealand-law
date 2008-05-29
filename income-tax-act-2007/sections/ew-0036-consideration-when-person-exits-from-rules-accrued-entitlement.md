@@ -19,3 +19,5 @@
 ### Disposal and consideration
 
 - **(2)** The person is treated as having disposed of their accrued entitlement immediately before the situation arose and as having been paid the market value that the accrued entitlement had at that time.
+
+*Defined in this Act: accrued entitlement, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, pay, resident in New Zealand*

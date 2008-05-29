@@ -19,3 +19,5 @@
 ### Ceasing of deposit in adverse event income equalisation account
 
 - **(4)** A transferred deposit ceases to be a deposit in the person’s adverse event income equalisation account.
+
+*Defined in this Act: adverse event income equalisation account, amount, deduction, deposit, interest, main income equalisation account, pay, person, year*

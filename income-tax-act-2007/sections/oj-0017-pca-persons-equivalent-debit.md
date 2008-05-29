@@ -34,3 +34,5 @@
     - **(i)** they were an ICA company in relation to the business of providing life insurance; and
 
     - **(ii)** their policyholder credit account were an imputation credit account.
+
+*Defined in this Act: amount, business, ICA company, imputation credit account, imputation debit, income tax, life insurance, pay, PCA person, policyholder credit account, policyholder debit*

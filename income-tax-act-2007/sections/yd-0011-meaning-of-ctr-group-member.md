@@ -43,3 +43,5 @@
   - **(a)** associated with the company or the CTR company; and
 
   - **(b)** a CFC or the trustee of a non-complying trust.
+
+*Defined in this Act: associated person, CFC, company, CTR company, CTR group member, direct market value interest, direct voting interest, market value circumstance, non-complying trust, non-resident, resident in New Zealand, share, trustee*

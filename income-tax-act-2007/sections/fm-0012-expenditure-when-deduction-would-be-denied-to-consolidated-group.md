@@ -15,3 +15,5 @@
   - **(a)** is allowed a deduction under section DB 7 (Interest: most companies need no nexus with income) or DB 8 (Interest: money borrowed to acquire shares in group companies):
 
   - **(b)** would be allowed a deduction under section DB 7 or DB 8 because the company is treated as having used the money borrowed, to the extent of the actual acquisition cost, to acquire certain shares when, through interposed intra-group borrowings, the money borrowed was in fact used by another group company in acquiring the shares.
+
+*Defined in this Act: amount, company, consolidated group, deduction, depreciation loss, interest, loss, share, tax year*

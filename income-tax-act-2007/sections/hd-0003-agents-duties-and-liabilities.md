@@ -21,3 +21,5 @@
 ### Agent as separate person
 
 - **(4)** The agent is treated in that capacity as a separate person, and may claim in relation to the agency income only those tax credits or exemptions to which the principal is entitled.
+
+*Defined in this Act: agent, assessment, business, income, income tax liability, New Zealand, return of income, tax, tax credit*

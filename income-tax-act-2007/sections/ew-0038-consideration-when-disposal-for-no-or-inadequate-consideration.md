@@ -19,3 +19,5 @@
 ### Consideration is market value
 
 - **(2)** The person is treated as having been paid the market value that the accrued entitlement had on the date of the disposal.
+
+*Defined in this Act: accrued entitlement, consideration, financial arrangement, pay*

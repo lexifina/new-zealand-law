@@ -11,3 +11,5 @@
   **active service area** means an area outside New Zealand that is designated as an active service area by the Minister of Defence, with the agreement of the Minister of Finance
 
   **deferred military pay** means pay declared to be deferred by the Minister of Defence, with the agreement of the Minister of Finance.
+
+*Defined in this Act: active service area, deferred military pay, exempt income, New Zealand, pay*

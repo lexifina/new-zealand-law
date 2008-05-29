@@ -29,3 +29,5 @@
     - **(ii)** in establishing company B’s entitlement to use an attributed CFC net loss under section IC 5 (Company B using company A’s tax loss) or IQ 2:
 
   - **(c)** if company A cannot use some of the amount referred to in paragraph (a) in the tax year because company B’s net income is insufficient, the surplus is no longer available to company A as an attributed CFC net loss, but becomes, for company B, a tax loss component under section IA 2(4) (Tax losses).
+
+*Defined in this Act: amount, attributed CFC income, attributed CFC net loss, branch equivalent method, CFC, company, deduction, FIF, FIF income, group of companies, net income, net loss, tax loss, tax loss component, tax year, wholly-owned group of companies*

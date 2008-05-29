@@ -69,3 +69,5 @@
 ### Disposal of part of asset
 
 - **(11)** For the purposes of this section, references to the disposal of an asset apply equally to the disposal of part of an asset.
+
+*Defined in this Act: arrangement, associated person, CFC, deduction, dispose, farm-in expenditure, farm-out arrangement, New Zealand, petroleum exploration expenditure, petroleum miner, petroleum mining asset, petroleum permit, tax avoidance, taxable income*

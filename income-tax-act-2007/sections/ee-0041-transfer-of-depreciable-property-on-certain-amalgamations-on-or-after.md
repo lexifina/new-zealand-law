@@ -43,3 +43,5 @@
 ### Fixed life intangible property
 
 - **(5)** Subsection (4) does not apply to an item of fixed life intangible property whose rate is set in section EE 33.
+
+*Defined in this Act: acquire, amalgamated company, amalgamating company, amalgamation, amount, annual rate, assessable income, business, Commissioner, depreciable intangible property, depreciation loss, depreciation method, fixed life intangible property, income, income year, property, resident’s restricted amalgamation*

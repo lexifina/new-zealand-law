@@ -11,3 +11,5 @@ In this subpart,—
 - **(b)** does not use a company or a trust in the conduct of the business; and
 
 - **(c)** derives income that is mainly from the business, and does not consist of interest, dividends, royalties, rent, or beneficiary income.
+
+*Defined in this Act: beneficiary income, business, company, dividend, income, income tax, interest, royalty*

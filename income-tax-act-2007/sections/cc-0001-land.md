@@ -29,3 +29,5 @@
 ### Relationship with section GC 5
 
 - **(3)** The treatment of leases of property to related parties for less than an adequate rent is dealt with in section GC 5 (Leases for inadequate rent).
+
+*Defined in this Act: amount, business, income, lease, own, pay*

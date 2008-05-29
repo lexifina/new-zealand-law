@@ -28,3 +28,5 @@
 ### Debit date
 
 - **(5)** The debit date is the last day of the tax year.
+
+*Defined in this Act: amount, benchmark dividend, dividend, FDP account, FDP credit, FDP debit, FDP ratio, FDPA company, imputation credit, pay, tax year*

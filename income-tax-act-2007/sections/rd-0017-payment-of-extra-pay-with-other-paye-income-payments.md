@@ -12,3 +12,5 @@
 ### Over $60,000
 
 - **(3)** If the sum of the amounts referred to in subsection (1) is more than $60,000, the amount of tax for the extra pay that must be withheld is the amount determined using the basic amounts of tax for PAYE income payments set out in schedule 2, part B, table 1, row 3.
+
+*Defined in this Act: amount, amount of tax, employee, extra pay, pay, PAYE income payment*

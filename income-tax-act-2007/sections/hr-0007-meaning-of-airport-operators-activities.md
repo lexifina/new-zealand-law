@@ -17,3 +17,5 @@
 ### Meaning of airport
 
 - **(2)** In this section, **airport** has the meaning given in section 2 of the Airport Authorities Act 1966.
+
+*Defined in this Act: airport, airport operator, airport operator’s activities*

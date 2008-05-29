@@ -21,3 +21,5 @@
 ### Exemption
 
 - **(3)** Person A is not liable as agent for the payment of income tax if the Commissioner is satisfied that in corresponding circumstances in a country or territory outside New Zealand, person B, if resident in New Zealand, would not be liable for income tax in that country or territory.
+
+*Defined in this Act: agent, business, Commissioner, derived from New Zealand, income, income tax, New Zealand, pay, resident in New Zealand*

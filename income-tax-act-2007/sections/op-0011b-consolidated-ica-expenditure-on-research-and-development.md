@@ -12,6 +12,8 @@
 
 - **(3)** The credit date is the day the return of income relating to the amount, is filed.
 
+*Defined in this Act: amount, Commissioner, company, consolidated imputation group, imputation credit, return of income, tax credit*
+
 ## History
 
 - Section OP 11B: inserted, on 1 April 2008, by section 515 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

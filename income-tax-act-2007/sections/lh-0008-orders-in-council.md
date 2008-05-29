@@ -6,6 +6,8 @@ The Governor-General may make an Order in Council—
 
 - **(b)** setting the date from which the exclusion applies.
 
+*Defined in this Act: tax credit*
+
 ## History
 
 - Section LH 8: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

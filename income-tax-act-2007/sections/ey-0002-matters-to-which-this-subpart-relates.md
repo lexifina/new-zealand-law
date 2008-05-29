@@ -15,3 +15,5 @@ The matters to which this subpart relates are—
 - **(f)** life insurers’ income and deductions when disposing of property, *see*sections EY 46 and EY 47:
 
 - **(g)** non-resident life insurers, *see*sections EY 48 and EY 49.
+
+*Defined in this Act: actuarial reserves, claim, deduction, discontinuance profit, income, life insurance, life insurance policy, life insurer, life reinsurance, life reinsurance policy, life reinsurer, mortality profit, non-resident, premium loading, property*

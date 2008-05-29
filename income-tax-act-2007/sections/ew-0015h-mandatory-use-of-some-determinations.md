@@ -28,6 +28,8 @@
 
 - **(2)** For the purposes of this section, the determinations set out in subsection (1)(a), (c), and (d) include a determination that succeeds the determination.
 
+*Defined in this Act: amount, financial arrangement, financial arrangements rules, income year*
+
 ## History
 
 - Section EW 15H: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -43,3 +43,5 @@
 
 - **(8)** A person who carries on a business of providing life insurance and who is liable for income tax under the life insurance rules, must at the time they determine their provisional tax liability provide the Commissioner with details of the calculation of that liability.
   In particular, they must detail the extent to which the amount of provisional tax relates to the policyholder base.
+
+*Defined in this Act: amount, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, residual income tax, return of income, tax year*

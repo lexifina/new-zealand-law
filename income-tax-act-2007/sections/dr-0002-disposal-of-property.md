@@ -26,3 +26,5 @@
 
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, business, capital limitation, deduction, depreciation loss, financial arrangement, general limitation, general permission, income year, life insurance, life insurer, property, share, supplement*

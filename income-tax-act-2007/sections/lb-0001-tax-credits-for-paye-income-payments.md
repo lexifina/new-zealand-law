@@ -11,3 +11,5 @@
 ### When matters corrected
 
 - **(3)** Despite subsection (2), the person has the credit under subsection (1) when the Commissioner is satisfied that the matters referred to in subsection (2) have been corrected.
+
+*Defined in this Act: amount of tax, Commissioner, employee, employer monthly schedule, PAYE income payment, tax credit, tax year*

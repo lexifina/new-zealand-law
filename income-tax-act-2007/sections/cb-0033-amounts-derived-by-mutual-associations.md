@@ -11,3 +11,5 @@
 ### Income
 
 - **(2)** If the association derives from the transaction an amount that would be income under ordinary concepts but for the mutual character of the transaction, the amount is income of the association.
+
+*Defined in this Act: amount, association, income, income year, member*

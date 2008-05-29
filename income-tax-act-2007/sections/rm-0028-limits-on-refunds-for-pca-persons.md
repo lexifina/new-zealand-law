@@ -13,3 +13,5 @@
   - **(b)** the last day of a period for which the person is required to file a return under section 66(4) of the Tax Administration Act 1994:
 
   - **(c)** the last day of a period for which the person files an annual PCA return under section 66(5) of that Act.
+
+*Defined in this Act: amount, annual PCA return, income tax, PCA person, policyholder credit account, tax year*

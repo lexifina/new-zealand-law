@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the day before the company stops being a CTR company.
+
+*Defined in this Act: CTR company, CTR debit*

@@ -170,7 +170,7 @@
 
   - **(b)** is not the trustee of a trust.
 
-*Defined in this Act: foreign PIE*
+*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, foreign company, foreign PIE, generally accepted accounting practice, grey list company, income, income year, loss, market value, portfolio investment entity, recognised exchange, share, shareholder, superannuation scheme, tax, trustee*
 
 ## History
 

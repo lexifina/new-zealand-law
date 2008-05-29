@@ -11,3 +11,5 @@
   - **(a)** **replacement area** is the area, at the end of the income year, of the part of the plot on which listed horticultural plants in the planting are planted or regrafted during the income year as replacement plants:
 
   - **(b)** **plot area** is the total area, at the end of the income year, of the plot.
+
+*Defined in this Act: income year, listed horticultural plant, planting, plot, replacement plant*

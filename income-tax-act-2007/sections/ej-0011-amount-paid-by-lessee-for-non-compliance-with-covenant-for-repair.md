@@ -26,3 +26,5 @@
   - **(b)** the lessee must give the notice within the time required to file a return of income for the tax year in which the amount was paid or recovered or within a longer time if the Commissioner agrees; and
 
   - **(c)** the lessee must not revoke the allocation.
+
+*Defined in this Act: amount, Commissioner, deduction, income, income year, lessee, notice, return of income, tax year*

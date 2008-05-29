@@ -45,7 +45,7 @@
 
 - **(10)** The tax loss referred to in subsection (5) is a loss for the income year corresponding to the tax year in which the company paid the further income tax.
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, Australian ICA company, basic rate, consolidated imputation group, further income tax, ICA company, income tax, income tax liability, income year, pay, provisional tax, tax loss, tax year, wholly-owned group of companies*
 
 ## History
 

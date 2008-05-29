@@ -15,3 +15,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: amount, deduction, general permission, investor, pay, portfolio calculation period, portfolio investor class, portfolio investor interest, portfolio tax rate entity*

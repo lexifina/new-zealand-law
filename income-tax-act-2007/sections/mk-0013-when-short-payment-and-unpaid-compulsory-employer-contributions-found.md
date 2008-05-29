@@ -24,6 +24,8 @@
 
 - **(3)** The amount is treated as an amount of tax for the payment period in which notification of the amount described in subsection (1)(b) is given to the employer, and an equal amount is treated as a tax credit for use under section MK 12(1)(a).
 
+*Defined in this Act: amount, Commissioner, compulsory employer contribution, employer, notify, tax credit*
+
 ## History
 
 - Section MK 13: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

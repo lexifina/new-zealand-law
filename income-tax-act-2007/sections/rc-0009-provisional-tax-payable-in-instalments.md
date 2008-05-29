@@ -83,6 +83,8 @@
 
 - **(12)** A person liable to pay provisional tax may pay an instalment under section RC 12 at any time.
 
+*Defined in this Act: amount, corresponding income year, final instalment, GST, GST ratio, initial provisional tax liability, instalment date, interest instalment date, pay, provisional tax, ratio instalment date, residual income tax, return of income, tax year, taxable activity, taxable period, transitional year*
+
 ## History
 
 - Section RC 9(7): amended, on 1 April 2008, by section 529(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

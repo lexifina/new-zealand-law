@@ -7,3 +7,5 @@
 ### Link with subpart DA
 
 - **(2)** This section supplements the general permission and overrides all the general limitations.
+
+*Defined in this Act: assessable income, deduction, financial arrangement, general limitation, general permission, income year, supplement*

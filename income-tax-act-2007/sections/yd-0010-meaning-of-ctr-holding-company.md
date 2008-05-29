@@ -35,3 +35,5 @@
 ### CFC or non-complying trust
 
 - **(7)** Despite subsection (3), a company is not a CTR holding company if the single person is a CFC or the trustee of a non-complying trust.
+
+*Defined in this Act: CFC, company, CTR company, CTR holding company, direct market value circumstance, direct market value interest, direct voting interest, non-complying trust, resident in New Zealand, share, trustee*

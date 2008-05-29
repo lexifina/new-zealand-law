@@ -21,3 +21,5 @@
 ### Relationship with sections IA 3 to IA 7
 
 - **(3)** This section overrides sections IA 3 to IA 7.
+
+*Defined in this Act: company, general insurance, group of companies, income, insurer, non-resident, non-resident entertainer, non-resident passive income, schedular income, schedular income tax liability, tax loss, tax year*

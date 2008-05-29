@@ -53,3 +53,5 @@
 
 - **(8)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, assessable income, association, association rebate, capital limitation, deduction, general permission, imputation credit, income, income year, member, mutual transaction, net income, net loss, pay, share, statutory producer board*

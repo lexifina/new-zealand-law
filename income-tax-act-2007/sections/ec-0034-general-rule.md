@@ -31,3 +31,5 @@
 ### Exclusions
 
 - **(5)** This section does not apply in the cases described in sections EC 35 and EC 36.
+
+*Defined in this Act: amount, class, cost price, depreciation percentage, diminishing value equivalent, high-priced livestock, income year, national average market value*

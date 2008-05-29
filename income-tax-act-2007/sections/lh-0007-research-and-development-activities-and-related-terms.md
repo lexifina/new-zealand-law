@@ -32,6 +32,8 @@
 
 - **(5)** In this subpart, **technology** means the practical application of scientific principles and knowledge.
 
+*Defined in this Act: novelty, research and development activities, scientific or technological uncertainty, systematic, investigative, and experimental activities, technology*
+
 ## History
 
 - Section LH 7: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

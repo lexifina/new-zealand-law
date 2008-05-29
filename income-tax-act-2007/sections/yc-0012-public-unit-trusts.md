@@ -31,3 +31,5 @@
   - **(b)** foreign dividend payment (FDP) account:
 
   - **(c)** loss balances.
+
+*Defined in this Act: company, FDP account, imputation credit account, loss balance, public unit trust, share, shareholder, tax year, unit trust*

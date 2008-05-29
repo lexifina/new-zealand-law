@@ -40,3 +40,5 @@
 ### Debit date
 
 - **(6)** The debit date is the day the refund is made.
+
+*Defined in this Act: amount, company, ICA company, imputation debit, income tax, pay, shareholder, supplementary dividend, tax year*

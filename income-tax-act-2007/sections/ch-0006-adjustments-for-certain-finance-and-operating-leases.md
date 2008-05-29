@@ -12,6 +12,8 @@
 
 - **(3)** The amount of the adjustment under section FA 11B is income of the lessor in the income year after the income year in which 20 June 2007 falls.
 
+*Defined in this Act: amount, finance lease, income, income year, lease, operating lease*
+
 ## History
 
 - Section CH 6: substituted, on 1 April 2008, by section 321 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

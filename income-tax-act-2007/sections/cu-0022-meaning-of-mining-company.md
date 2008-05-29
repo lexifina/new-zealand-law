@@ -33,3 +33,5 @@
   - **(a)** is wholly or mainly related to and dependent on the production of the specified mineral; or
 
   - **(b)** arises wholly or mainly through participation in profits from the production of the specified mineral.
+
+*Defined in this Act: business, company, income, mining company, New Zealand, specified mineral*

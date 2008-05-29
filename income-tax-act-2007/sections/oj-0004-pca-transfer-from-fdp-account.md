@@ -13,3 +13,5 @@
 ### Credit date
 
 - **(3)** The credit date is the same as the debit date recorded for the transfer in the FDP account.
+
+*Defined in this Act: amount, FDP account, FDP debit, PCA company, policyholder credit*

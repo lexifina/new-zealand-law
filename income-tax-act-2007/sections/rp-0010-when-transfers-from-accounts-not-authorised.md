@@ -8,3 +8,5 @@
 
 - **(2)** If the employer has not authorised the PAYE intermediary to direct the transfer of funds as described in section RP 9, and subsection (1) does not apply, the employer must pay the amount of the employee’s gross salary or wages for the pay period into the PAYE intermediary’s trust account.
   However, the employer may retain an amount lawfully owed to them by the employee before making the payment.
+
+*Defined in this Act: amount, amount of tax, employee, employer, ESCT rules, pay, pay period, PAYE intermediary, PAYE rules, salary or wages*

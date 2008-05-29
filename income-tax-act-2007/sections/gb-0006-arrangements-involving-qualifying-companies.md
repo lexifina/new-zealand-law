@@ -13,3 +13,5 @@
 ### Company treated as not qualifying company
 
 - **(2)** The relevant company is treated as not being a qualifying company at that time.
+
+*Defined in this Act: arrangement, company, qualifying company, share*

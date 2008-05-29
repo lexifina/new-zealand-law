@@ -23,3 +23,5 @@
 ### Relationship with sections CX 44 and CX 45
 
 - **(4)** This section is overridden by sections CX 44 (Disposal of mining shares) and CX 45 (Disposal of mining shares acquired with reinvestment profit).
+
+*Defined in this Act: amount, company, deduction, income, income year, mining share, reinvestment profit*

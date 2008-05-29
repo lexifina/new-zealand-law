@@ -27,3 +27,5 @@
   - **(c)** reimburses the employee for transport costs that would have been incurred relating to travel by 1 or more of the employee’s spouse, civil union partner, or de facto partner, and relatives for the purpose of visiting the employee in the temporary place of work; and
 
   - **(d)** has a value that is no more than the amount that would be provided under the allowance described in subsection (1)(b).
+
+*Defined in this Act: employee, employer, employment, exempt income, fringe benefit, pay, relative*

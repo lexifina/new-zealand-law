@@ -71,3 +71,5 @@
   - **(a)** money deposited between 15 June and 23 June 1983 with the trustee of the group investment fund for investment in the fund; and
 
   - **(b)** money deposited between 22 June and 16 July 1983 with the trustee of the group investment fund for investment in the fund, which, on or before 22 June 1983, was subject to a binding commitment to deposit that money.
+
+*Defined in this Act: amount, business, category A income, category B income, Commissioner, current value, designated group investment fund, designated source investments, designated sources, group investment fund, income, income year, New Zealand, pre-1983 investments, trustee*

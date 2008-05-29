@@ -11,3 +11,5 @@
 ### When ownership interest more than 50%
 
 - **(3)** If the person’s direct ownership interest in company A is equal to or more than 50%, they are treated as holding an indirect ownership interest in company B that is equal to company A’s ownership interest in company B.
+
+*Defined in this Act: company*

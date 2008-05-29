@@ -47,3 +47,5 @@
     - **(i)** the person applies to receive the parental tax credit by instalment under section MF 1 (Application for payment of tax credit by instalment); and
 
     - **(ii)** at any time during the period of 56 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
+
+*Defined in this Act: assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit*

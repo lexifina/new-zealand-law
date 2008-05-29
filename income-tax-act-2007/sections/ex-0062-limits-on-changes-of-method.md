@@ -90,6 +90,8 @@
 
   - **(d)** is not a superannuation scheme.
 
+*Defined in this Act: accounting period, accounting profits method, attributing interest, branch equivalent method, calculation method, Commissioner, comparative value method, complying trust, cost method, deemed rate of return method, exempt income, fair dividend rate method, FIF, FIF income, income tax liability, income year, loss, market value, notice, settlor, superannuation scheme, trustee*
+
 ## History
 
 - Section EX 62(8)(a): substituted, on 1 April 2008, by section 398 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

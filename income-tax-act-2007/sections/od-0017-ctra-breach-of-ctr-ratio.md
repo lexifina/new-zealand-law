@@ -32,3 +32,5 @@
 ### Debit date
 
 - **(6)** The debit date is the last day of the tax year in which the breach occurred.
+
+*Defined in this Act: amount, benchmark dividend, company, CTR account, CTR company, CTR credit, CTR debit, CTR ratio, dividend, FDP account, imputation credit, tax year*

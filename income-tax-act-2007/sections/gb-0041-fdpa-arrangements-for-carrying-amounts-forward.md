@@ -13,3 +13,5 @@
 ### Company treated as not meeting requirements
 
 - **(2)** The FDPA company is treated as not meeting the requirements of section OC 24 in relation to the share.
+
+*Defined in this Act: arrangement, FDPA company, share*

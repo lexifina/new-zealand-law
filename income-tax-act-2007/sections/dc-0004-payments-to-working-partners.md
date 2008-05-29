@@ -36,3 +36,5 @@
 
 - **(6)** This section supplements the general permission.
   The general limitations still apply.
+
+*Defined in this Act: amount, business, contract of service, deduction, estate, general limitation, general permission, interest, land, pay, share, supplement*

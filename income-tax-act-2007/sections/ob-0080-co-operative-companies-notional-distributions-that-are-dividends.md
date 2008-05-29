@@ -24,7 +24,7 @@
 
 - **(5)** Section OZ 15 (Attaching imputation credits and notional distributions: modifying amounts) may apply to modify subsection (2).
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, basic rate, co-operative company, dividend, imputation credit, income tax, income year, shareholder*
 
 ## History
 

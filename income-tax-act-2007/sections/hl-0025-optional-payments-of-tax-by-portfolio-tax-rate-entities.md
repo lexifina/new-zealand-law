@@ -16,6 +16,8 @@
 
   - **(b)** the 15 January following the end of the portfolio calculation period, if the portfolio calculation period ends in November.
 
+*Defined in this Act: amount, Commissioner, income tax, investor, pay, portfolio calculation period, portfolio entity tax liability, portfolio investor interest, portfolio tax rate entity, tax year*
+
 ## History
 
 - Section HL 25(1): amended, on 1 April 2008, by section 427(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

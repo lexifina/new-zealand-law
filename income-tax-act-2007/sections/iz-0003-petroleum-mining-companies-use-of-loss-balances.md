@@ -33,3 +33,5 @@
 ### Relationship with section IZ 2
 
 - **(5)** Section IZ 2 overrides this section.
+
+*Defined in this Act: amount, assessable income, company, deduction, existing privilege, loss balance, net income, permit area, petroleum development expenditure, petroleum exploration expenditure, petroleum mining company, tax loss, tax year*

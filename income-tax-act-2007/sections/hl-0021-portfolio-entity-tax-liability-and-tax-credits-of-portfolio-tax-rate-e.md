@@ -72,6 +72,8 @@
 
 - **(12)** **Credits** is the amount of credits for fees paid or credited by the entity to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
 
+*Defined in this Act: amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity, tax credit, tax year*
+
 ## History
 
 - Section HL 21(4) formula: amended, on 1 April 2008, by section 424(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

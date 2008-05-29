@@ -26,6 +26,8 @@
 - **(5)** In the calculation under section OB 80(2) (Co-operative companies' notional distributions that are dividends), the company may choose to treat item *tax rate* in the formula as 33%.
   This subsection does not apply to a Maori authority.
 
+*Defined in this Act: amount, co-operative company, imputation credit account, income, Maori authority, statutory producer board, tax credit, transitional period*
+
 ## History
 
 - Section OZ 15: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

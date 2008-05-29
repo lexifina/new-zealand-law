@@ -37,4 +37,4 @@
 
 - **(4)** The credit date is immediately before the debit date for the debit to the group account.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, company, consolidated FDP group, FDP account, FDP credit, FDP debit*

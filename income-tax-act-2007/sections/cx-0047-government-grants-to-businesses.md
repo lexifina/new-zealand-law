@@ -35,3 +35,5 @@
     - **(i)** incurred by the recipient before the grant; and
 
     - **(ii)** for which the recipient would be allowed a deduction in the absence of section DF 1 (Government grants to businesses).
+
+*Defined in this Act: amount, business, deduction, depreciation loss, excluded income, grant-related suspensory loan, large budget screen production grant, local authority, pay, public authority*

@@ -39,3 +39,5 @@
 ### Employer and associated persons
 
 - **(6)** In this section, **employer** includes a person associated with them at any time in the relevant period.
+
+*Defined in this Act: associated person, balance date, business, Commissioner, employee, employer, FBT, income year, pay, quarter, return of income, tax year, unclassified benefit*

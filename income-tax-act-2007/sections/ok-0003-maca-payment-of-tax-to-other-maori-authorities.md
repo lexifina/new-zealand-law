@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the tax is paid.
+
+*Defined in this Act: Maori authority, Maori authority credit, pay*

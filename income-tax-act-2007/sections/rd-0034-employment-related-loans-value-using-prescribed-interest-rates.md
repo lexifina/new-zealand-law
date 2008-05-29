@@ -23,3 +23,5 @@
     - **(i)** the tax year in which the agreement to make the loan was signed; or
 
     - **(ii)** if the agreement was not in writing, the year in which the loan was agreed to by all parties.
+
+*Defined in this Act: amount, employee, employer, employment-related loan, financial arrangement, income, interest, non-concessionary rate of interest, prescribed interest, quarter, tax year*

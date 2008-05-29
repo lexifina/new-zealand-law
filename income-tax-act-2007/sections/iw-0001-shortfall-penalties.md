@@ -27,3 +27,5 @@
 ### Tax years and part-years
 
 - **(6)** In this section, a **tax year** includes a part of a tax year that may be taken into account under this Part for continuity or grouping purposes.
+
+*Defined in this Act: amount, Commissioner, company, income tax liability, notify, pay, shortfall penalty, tax, tax loss, tax year, wholly-owned group of companies*

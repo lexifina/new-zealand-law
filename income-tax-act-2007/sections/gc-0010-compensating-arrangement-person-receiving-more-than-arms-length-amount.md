@@ -29,3 +29,5 @@
   - **(b)** the determination of their obligation to withhold under subpart RG (Payments for foreign dividends (FDP)) from the amount:
 
   - **(c)** the determination of the obligation of another person to withhold under Part R (General collection rules) from the amount.
+
+*Defined in this Act: amount, arrangement, income tax liability, supply, tax year, transfer pricing arrangement*

@@ -19,6 +19,8 @@
 
 - **(3)** In this section and in sections MK 11 to MK 13, **payment period** means a first payment period, a second payment period, or a month, as applicable, in which PAYE is withheld in relation to the employee.
 
+*Defined in this Act: amount, employee, employer contribution, first payment period, salary or wages, second payment period*
+
 ## History
 
 - Section MK 10: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

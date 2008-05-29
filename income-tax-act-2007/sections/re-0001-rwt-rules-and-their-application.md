@@ -13,3 +13,5 @@
 ### Application
 
 - **(2)** The RWT rules apply to a person who pays an amount of resident passive income.
+
+*Defined in this Act: amount, pay, resident passive income, RWT rules*

@@ -20,3 +20,5 @@
 ### Business ceasing
 
 - **(4)** If the person stops carrying on the business for which the specified suspensory loan was granted, an amount remitted that is allocated to a later income year is allocated to the income year in which the person stops carrying on the business.
+
+*Defined in this Act: amount, business, income, income year, public authority*

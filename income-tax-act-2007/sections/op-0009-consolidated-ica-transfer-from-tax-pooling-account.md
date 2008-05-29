@@ -15,3 +15,5 @@
   - **(a)** the effective date under section RP 19 (Transfers from tax pooling accounts) if the amount is transferred to the group’s tax account with the Commissioner; or
 
   - **(b)** the day the refund is made.
+
+*Defined in this Act: amount, Commissioner, consolidated imputation group, imputation credit, intermediary, tax account with the Commissioner, tax pooling account*

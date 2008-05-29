@@ -21,3 +21,5 @@
   - **(b)** made available to another person to subtract from that other person's net income for that or a future tax year:
 
   - **(c)** used in certain other ways.
+
+*Defined in this Act: annual gross income, annual total deduction, net income, net loss, tax loss, tax year*

@@ -31,3 +31,5 @@
 ### Trusts
 
 - **(6)** If a trustee derives a dividend and is required under the terms of a trust to distribute it as beneficiary income to a beneficiary, the trustee’s distribution of an additional dividend to the same beneficiary does not breach the terms of the trust.
+
+*Defined in this Act: amount, beneficiary income, company, CTR additional dividend, CTR company, CTR credit, distribution, dividend, exempt income, imputation credit, non-resident, pay, share, shareholder, trustee*

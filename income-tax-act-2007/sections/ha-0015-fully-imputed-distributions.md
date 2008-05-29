@@ -59,6 +59,8 @@
 
 - **(9)** If part of the dividend is exempt income under section HA 16, an imputation credit or FDP credit is treated as attached to the part that is not exempt income.
 
+*Defined in this Act: amount, dividend, exempt income, FDP, FDP account, FDP credit, FDP rules, FDPA company, ICA company, imputation credit, imputation credit account, imputation rules, income tax, income year, non-cash dividend, pay, qualifying company, resident in New Zealand, shareholder, taxable bonus issue, tax year*
+
 ## History
 
 - Section HA 15(3)(c): amended, on 1 April 2008, by section 409(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

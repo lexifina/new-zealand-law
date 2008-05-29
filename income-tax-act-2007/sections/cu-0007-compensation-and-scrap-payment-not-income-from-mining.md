@@ -5,3 +5,5 @@ When, under sections CU 4 and CU 6, this section applies, neither of the followi
 - **(a)** the amount of insurance, indemnity, or compensation paid; or
 
 - **(b)** the amount, if any, payable to the company for the disposal of any scrap of the asset.
+
+*Defined in this Act: amount, asset, income from mining, mining company, pay*

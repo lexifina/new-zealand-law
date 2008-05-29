@@ -15,3 +15,5 @@
 ### Extension of time
 
 - **(3)** The Commissioner may extend the 63-day period in subsection (2) on the application of the company, the new shareholder, the existing shareholder, or a person who is entitled to make an election as shareholder under section HA 5.
+
+*Defined in this Act: Commissioner, company, qualifying company, share, shareholder*

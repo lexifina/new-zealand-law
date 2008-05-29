@@ -36,3 +36,5 @@
 ### More than 1 business
 
 - **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax referred to in subsection (1) must be aggregated.
+
+*Defined in this Act: amount of tax, business, close company, Commissioner, employee, employer, employer’s superannuation contribution, FBT, fringe benefit, gross, income year, pay, PAYE income payment, quarter, shareholder-employee, tax year*

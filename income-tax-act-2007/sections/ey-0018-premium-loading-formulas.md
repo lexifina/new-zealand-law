@@ -35,3 +35,5 @@
 - **(6)** **Opening actuarial reserves** is the amount in the life insurer’s actuarial reserves for the life insured under the policy.
   It is determined at the start of the income year.
   A variation to **opening actuarial reserves** is in section EY 19(4).
+
+*Defined in this Act: actuarial reserves, amount, claim, income year, life insured, life insurer, pay, premium loading formula*

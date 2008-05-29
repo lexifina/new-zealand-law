@@ -30,3 +30,5 @@
 ### Other foreign losses
 
 - **(6)** If an election under section HA 25 has not been made in relation to the tax loss then, to the extent to which it is an attributed CFC net loss or a FIF net loss, the amount is treated as if it were the shareholder’s attributed CFC net loss or FIF net loss.
+
+*Defined in this Act: amount, assessable income, attributed CFC net loss, effective interest, FIF net loss, income year, LAQC, loss balance, shareholder, tax loss, tax year*

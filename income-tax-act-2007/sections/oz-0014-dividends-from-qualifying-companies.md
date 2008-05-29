@@ -12,6 +12,8 @@
 
 - **(2)** In the calculation under section HA 14 (Dividends paid by qualifying companies) the extent to which the dividend is exempt income of the person, item *tax rate* in the formula in section HA 15(2) (Fully imputed dividends) is treated as 0.33.
 
+*Defined in this Act: dividend, exempt income, qualifying company, transitional period*
+
 ## History
 
 - Section OZ 14: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

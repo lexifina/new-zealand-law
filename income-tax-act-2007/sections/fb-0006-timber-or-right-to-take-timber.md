@@ -11,3 +11,5 @@
   - **(a)** it were a disposal and acquisition for consideration; and
 
   - **(b)** the amount of consideration were equal to the total cost of timber, or the right to take timber, to the transferor at the date of transfer.
+
+*Defined in this Act: amount, cost of timber, date of transfer, right to take timber, settlement of relationship property, timber*

@@ -40,7 +40,7 @@
 
 - **(7)** Section OZ 8 (Attaching imputation credits and FDP credits: maximum permitted ratio) may apply to modify this section.
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, basic rate, combined imputation and FDP ratio, company, dividend, excess credit amount, FDP credit, FDP ratio, FDPA company, imputation credit, income tax, income year, maximum permitted ratio, pay, tax year*
 
 ## History
 

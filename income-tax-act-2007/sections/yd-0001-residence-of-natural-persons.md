@@ -43,3 +43,5 @@
 ### No application for preceding 12 months
 
 - **(10)** Subsection (2) does not apply to the person for the period of 12 months ending before the notional date.
+
+*Defined in this Act: company, New Zealand resident, transitional resident*

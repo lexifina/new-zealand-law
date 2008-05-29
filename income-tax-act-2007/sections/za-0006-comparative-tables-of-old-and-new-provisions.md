@@ -35,3 +35,5 @@
 ### Purpose of schedule
 
 - **(3)** The schedule is provided to assist readers to identify corresponding provisions but must not be interpreted as a definitive guide to the correspondence of provisions.
+
+*Defined in this Act: commencement of this Act*

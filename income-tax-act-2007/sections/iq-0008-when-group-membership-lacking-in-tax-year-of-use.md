@@ -19,3 +19,5 @@
     - **(i)** relate to the part of the tax year when the company was part of the group; and
 
     - **(ii)** disclose the amount that would be the company’s net income for the part of the tax year in which the company was part of the consolidated group, determined on a fair and reasonable basis of attribution.
+
+*Defined in this Act: amount, attributed CFC net loss, Commissioner, company, consolidated group, FIF net loss, net income, return of income, ring-fenced tax loss, tax year*

@@ -16,3 +16,5 @@
 ### Debit date
 
 - **(4)** The debit date is the day the amount is applied.
+
+*Defined in this Act: amount, FDP, foreign dividend, ICA company, imputation debit, income tax, Inland Revenue Acts, pay, provisional tax*

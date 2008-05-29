@@ -19,3 +19,5 @@
 ### Meaning of imputation credit
 
 - **(4)** In this section, **imputation credit** includes an FDP credit.
+
+*Defined in this Act: amount, credit transfer notice, dividend, FDP credit, imputation credit, original share, share-lending arrangement, share supplier, share user*

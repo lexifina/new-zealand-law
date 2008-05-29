@@ -19,3 +19,5 @@
 ### Relationship with section FM 3
 
 - **(3)** In subsection (2), section FM 3 (Liability of consolidated groups and group companies) applies to the calculation of the income tax liability.
+
+*Defined in this Act: amount, company, consolidated group, income tax liability, tax year*

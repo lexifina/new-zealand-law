@@ -57,3 +57,5 @@
   - **(b)** for the purposes of determining the extent to which a person, other than the parent company, has a voting interest or market value interest of more than 10% in the associated company, the look-through rule in section YC 4 does not apply to treat a voting interest or market value interest of the first company or the parent company in the associated company as held by their respective shareholders or anyone else; and
 
   - **(c)** a zero voting interest is not a voting interest and a zero market value interest is not a market value interest.
+
+*Defined in this Act: amount, assessable income, associated person, company, dividend, FDP, income year, loan, market value circumstance, market value interest, non-resident passive income, shareholder, tax year, transfer of value, trustee, voting interest*

@@ -13,3 +13,5 @@
 ### Application
 
 - **(2)** The ESCT rules apply to an employer who makes an employer’s superannuation contribution.
+
+*Defined in this Act: employer, employer’s superannuation contribution, ESCT rules*

@@ -13,3 +13,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day of election referred to in section OP 74.
+
+*Defined in this Act: amount, consolidated group, FDP debit, policyholder credit*

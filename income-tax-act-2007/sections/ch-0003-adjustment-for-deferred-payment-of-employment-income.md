@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** The unpaid amount is income of the person in the income year.
+
+*Defined in this Act: amount, employment income, income, income year, pay*

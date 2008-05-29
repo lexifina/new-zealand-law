@@ -55,3 +55,5 @@
   - **(c)** the first income year and the next 2 income years
 
   **relevant balance date** means the balance date, or the latest balance date, of the participant and affected associates that ends the assessment period.
+
+*Defined in this Act: acceptable property, affected associate, arrangement, arrangement property, assessable income, assessment period, deduction, direct voting interest, dispose, employment income, FIF rules, foreign company, income, income year, LAQC, limited-recourse amount, limited-recourse loan, relevant balance date, share, shareholder, tax loss component*

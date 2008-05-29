@@ -12,6 +12,8 @@
 
   - **(b)** the circumstances in which a person must use certain other methods.
 
+*Defined in this Act: financial arrangement, financial statements, IFRS, income*
+
 ## History
 
 - Section EW 15B: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -27,3 +27,5 @@
   - **(e)** the income tax liability of company C for the net income of company B:
 
   - **(f)** sections LK 1 to LK 5 for sections IA 3 to IA 5 (which relate to the use of tax losses generally).
+
+*Defined in this Act: accounting period, amount, assessable income, attributed CFC income, CFC, company, corresponding income year, group of companies, income interest, income tax, income tax liability, net income, pay, quarantined amount, tax credit, tax loss component, tax year, wholly-owned group of companies*

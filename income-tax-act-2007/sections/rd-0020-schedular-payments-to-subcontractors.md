@@ -7,3 +7,5 @@
 ### Obligation to retain amount
 
 - **(2)** The PAYE rules apply to the contractor in relation to a payment made to the subcontractor in relation to the work carried out under the contract.
+
+*Defined in this Act: pay, PAYE rules, schedular payment*

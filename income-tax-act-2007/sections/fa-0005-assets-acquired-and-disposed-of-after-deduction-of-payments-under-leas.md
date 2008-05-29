@@ -48,3 +48,5 @@
   - **(a)** subsection (1)(c) does not apply to an acquisition on a settlement of relationship property:
 
   - **(b)** subsection (5) does not apply to a disposal on a settlement of relationship property.
+
+*Defined in this Act: amount, associated person, deduction, income, lease, lessee, market value, pay, settlement of relationship property, temporary building*

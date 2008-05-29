@@ -21,3 +21,5 @@
   - **(b)** apply, modified as necessary, to ensure their application to the further income tax rather than income tax; and
 
   - **(c)** do not override the imputation rules and section 101 of the Tax Administration Act 1994.
+
+*Defined in this Act: Commissioner, further income tax, imputation rules, income tax, Maori authority, Maori authority credit account, pay, tax year*

@@ -34,6 +34,8 @@
 
 - **(4)** This section is overridden by section 80KW of the Tax Administration Act 1994.
 
+*Defined in this Act: abating WFF tax credit, amount, child tax credit, entitlement period, family credit abatement, family tax credit, in-work tax credit, parental tax credit, tax credit*
+
 ## History
 
 - Section MD 1 heading: substituted, on 1 April 2008, by section 466(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -30,6 +30,8 @@
 
 - **(5)** Subsection (2) does not apply to an amount of income derived by a local authority in its capacity as a port operator from a port-related commercial undertaking. **Port operator** and **port-related commercial undertaking** are defined in section 38(4) of the Port Companies Act 1988.
 
+*Defined in this Act: amount, council-controlled organisation, exempt income, income, local authority, trustee*
+
 ## History
 
 - Section CW 39(4)(c)(i): substituted, on 1 April 2008, by section 330 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

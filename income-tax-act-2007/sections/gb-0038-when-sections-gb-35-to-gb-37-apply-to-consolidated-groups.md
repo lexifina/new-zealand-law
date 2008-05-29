@@ -11,3 +11,5 @@
 ### Arrangement for dividend from another company
 
 - **(2)** If a company is treated by section GB 37(3) as having paid a dividend, and is at the time of payment a member of a consolidated group, section GB 37 applies as if the reference to section OB 30 (ICA payment of dividend) were a reference to section OP 28 (Consolidated ICA payment of dividend).
+
+*Defined in this Act: company, consolidated group, dividend*

@@ -7,3 +7,5 @@
 ### Income
 
 - **(2)** An amount equal to the tax credit is income of the person in the income year.
+
+*Defined in this Act: accident compensation payment, income, income year, pay*

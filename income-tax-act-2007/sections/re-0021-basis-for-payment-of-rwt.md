@@ -27,3 +27,5 @@
 ### Dividends, replacement payments, and taxable Maori authority distributions
 
 - **(7)** The person must pay the amount of tax to the Commissioner on a monthly basis.
+
+*Defined in this Act: amount of tax, Commissioner, dividend, interest, pay, replacement payment, resident passive income, RWT, RWT rules, tax year, taxable Maori authority distribution*

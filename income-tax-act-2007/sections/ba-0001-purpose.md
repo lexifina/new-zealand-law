@@ -9,3 +9,5 @@ The purposes of this Part are—
 - **(c)** to provide a basis for applying the other Parts:
 
 - **(d)** generally to set up the scheme of the Act and the main links between its Parts.
+
+*Defined in this Act: income tax, provisional tax, tax*

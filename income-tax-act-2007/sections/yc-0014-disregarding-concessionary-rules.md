@@ -12,4 +12,4 @@
 
 - **(2)** The requirements of the continuity provision are treated as met at the time.
 
-*Defined in this Act: continuity provision*
+*Defined in this Act: company, continuity provision*

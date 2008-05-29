@@ -19,3 +19,5 @@
 ### Debit date
 
 - **(4)** The debit date is the day on which the imputation credit is recorded in the imputation credit account of the consolidated imputation group.
+
+*Defined in this Act: amount, consolidated imputation group, ICA company, imputation credit, imputation credit account, imputation debit*

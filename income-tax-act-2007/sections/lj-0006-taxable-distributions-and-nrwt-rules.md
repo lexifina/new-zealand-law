@@ -22,4 +22,4 @@
 
   - **(c)** **foreign tax paid** is the payment of tax that meets the requirements of subsection (2).
 
-*Defined in this Act: non-resident withholding tax*
+*Defined in this Act: amount, distribution, foreign income tax, non-resident withholding tax, NRWT, NRWT rules, pay, resident in New Zealand, tax credit, taxable distribution*

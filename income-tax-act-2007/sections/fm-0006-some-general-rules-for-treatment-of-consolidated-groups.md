@@ -41,3 +41,5 @@
   - **(a)** the imputation rules were references to sections OP 3 to OP 50:
 
   - **(b)** the FDP rules were references to sections FM 24 to FM 30, and OP 51 to OP 77.
+
+*Defined in this Act: amount, assessable income, assessment, attributed CFC net loss, company, consolidated group, consolidation rules, dividend, FDP account, FDP rules, FIF net loss, imputation credit account, imputation rules, income, income tax, international tax rules, loss balance, net income, pay, share, tax, tax credit, tax loss, tax loss component, taxable income*

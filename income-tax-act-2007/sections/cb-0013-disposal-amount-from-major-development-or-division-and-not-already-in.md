@@ -24,6 +24,8 @@
 
 - **(3)** Section DB 27 (Amount from major development or division and not already in income) deals with a deduction for the value of the land.
 
+*Defined in this Act: amount, business, deduction, dispose, income, land*
+
 ## History
 
 - Section CB 13(2) heading: substituted, on 1 April 2008, by section 309 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

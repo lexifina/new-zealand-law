@@ -5,3 +5,5 @@ An amount derived by an amalgamated company on a resident’s restricted amalgam
 - **(a)** the amalgamated company acquiring property of the amalgamating company; or
 
 - **(b)** the amalgamated company being relieved of an obligation owed to the amalgamating company.
+
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, dividend, resident’s restricted amalgamation*

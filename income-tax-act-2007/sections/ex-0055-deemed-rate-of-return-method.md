@@ -119,3 +119,5 @@
     - **(ii)** its market value, in any other case; and
 
   - **(c)** the gain that the person derived from disposing of the interest or part-interest is not income, or is income only to the extent to which it gives rise to FIF income.
+
+*Defined in this Act: amount, attributing interest, calculation method, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, pay, tax*

@@ -13,3 +13,5 @@
 ### Company treated as not meeting requirements
 
 - **(2)** The BETA company is treated as not meeting the requirements of the relevant provision in relation to the share.
+
+*Defined in this Act: arrangement, BETA company, company, share*

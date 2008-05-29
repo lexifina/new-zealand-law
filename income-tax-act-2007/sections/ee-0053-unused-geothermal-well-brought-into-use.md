@@ -7,3 +7,5 @@
 ### Person treated as acquiring well
 
 - **(2)** The person is treated as having acquired the geothermal well on the day on which the event occurs for the cost of the well under this subpart before the event occurs.
+
+*Defined in this Act: acquire, geothermal well*

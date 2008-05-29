@@ -36,4 +36,4 @@
 
 - **(3)** This section overrides the general permission.
 
-*Defined in this Act: ancillary tax*
+*Defined in this Act: ancillary tax, deduction, ESCT, FBT, general permission, income tax, New Zealand, NRWT, pay, PAYE, RWT, tax*

@@ -5,3 +5,5 @@ If a person acquires a share or option over a share on the death of a person (th
 - **(a)** having acquired the share or option on the date the deceased person acquired it; and
 
 - **(b)** having held it until the person in fact acquired it.
+
+*Defined in this Act: company, share, trustee*

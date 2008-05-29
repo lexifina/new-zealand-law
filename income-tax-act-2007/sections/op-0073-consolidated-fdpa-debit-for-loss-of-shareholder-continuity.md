@@ -13,4 +13,4 @@
 
 - **(3)** The debit date is the day of loss of shareholder continuity.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, consolidated FDP group, FDP account, FDP credit, FDP debit, shareholder*

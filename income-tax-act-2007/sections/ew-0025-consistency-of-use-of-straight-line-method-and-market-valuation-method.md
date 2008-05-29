@@ -23,3 +23,5 @@
 ### Increase in specified sum
 
 - **(5)** The Governor-General may make an Order in Council under section EW 17(3) increasing the sum specified in subsection (3).
+
+*Defined in this Act: financial arrangement, income year*

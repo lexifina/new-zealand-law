@@ -27,3 +27,5 @@
   - **(b)** is liable for tax on any assessable income arising from proceeds for which the entity has a tax liability based on a portfolio investor rate of zero; and
 
   - **(c)** receives on the investment in the entity an economic return resembling the return that the investor would receive after payment of tax liabilities if personally making investments similar to those made by the entity in which the investor has an interest.
+
+*Defined in this Act: assessable income, investor, portfolio investment entity, portfolio investor rate, portfolio tax rate entity, tax*

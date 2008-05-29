@@ -21,3 +21,5 @@
   - **(b)** is irrevocable; and
 
   - **(c)** applies in the income year in which it is made and later.
+
+*Defined in this Act: attributed CFC income, Commissioner, control interest, foreign company, income interest, income year, loss, quarter*

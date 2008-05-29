@@ -8,3 +8,5 @@
 ### When fund outside New Zealand
 
 - **(2)** If the amount referred to in subsection (1) is paid by or on account of a person resident in New Zealand from a fund outside New Zealand, it is treated as an amount to which this section applies.
+
+*Defined in this Act: absentee, agent, amount, Commissioner, income, New Zealand, notify, pay, resident in New Zealand*

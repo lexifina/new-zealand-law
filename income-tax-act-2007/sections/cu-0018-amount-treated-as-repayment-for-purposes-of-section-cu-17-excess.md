@@ -13,3 +13,5 @@
 ### Repayment amount
 
 - **(2)** For the purposes of section CU 17, the excess amount is treated as repayment by the mining company of the amount written off.
+
+*Defined in this Act: amount, deduction, holding company, income year, loan, mining company, pay, share*

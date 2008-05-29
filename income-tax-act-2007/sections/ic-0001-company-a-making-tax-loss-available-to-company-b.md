@@ -23,3 +23,5 @@
 ### Relationship with sections IA 3 and IA 4
 
 - **(5)** This section overrides sections IA 3 and IA 4 (which relate to the general use of tax losses).
+
+*Defined in this Act: amount, company, group of companies, net income, non-standard accounting year, tax loss, tax year*

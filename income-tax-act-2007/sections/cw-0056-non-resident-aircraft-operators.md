@@ -23,3 +23,5 @@
   - **(a)** is engaged in the business of operating an aircraft for air transport from an airport; and
 
   - **(b)** is resident in a country or territory outside New Zealand and is not resident in New Zealand.
+
+*Defined in this Act: air transport from New Zealand, amount, business, Commissioner, exempt income, income, income tax, New Zealand, non-resident aircraft operator, resident in New Zealand*

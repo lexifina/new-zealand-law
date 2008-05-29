@@ -7,3 +7,5 @@
 ### Deduction for employer
 
 - **(2)** Section DC 2(1) and (2) applies to the amount paid as if it were the payment of a pension to the former employee.
+
+*Defined in this Act: amount, deduction, employee, employer, pay, settlement of relationship property*

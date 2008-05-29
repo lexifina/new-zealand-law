@@ -25,3 +25,5 @@
 ### Debit date
 
 - **(4)** The debit date is the day the amount is applied.
+
+*Defined in this Act: amount, income tax, income tax liability, income year, Inland Revenue Acts, Maori authority, Maori authority debit, pay, provisional tax, shareholder, tax year*

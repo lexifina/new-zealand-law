@@ -58,3 +58,5 @@
 
   **non-resident person** means a person who would not be resident in New Zealand if they were not present in New Zealand under an arrangement for assistance entered into by the government of New Zealand.
   The residence of the person is determined without applying section YD 1(3) (Residence of natural persons).
+
+*Defined in this Act: amount, arrangement, arrangement for assistance entered into by the government of New Zealand, Commonwealth, employer, exempt income, income, international organisation, New Zealand, non-resident person, pay, resident in New Zealand*

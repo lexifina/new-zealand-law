@@ -16,7 +16,7 @@
 
 - **(3)** The child meets the residence requirements of subsection (1) if the child is both resident and present in New Zealand for the entitlement period.
 
-*Defined in this Act: resident*
+*Defined in this Act: child, civil union partner, de facto partner, entitlement period, New Zealand, New Zealand resident, resident, spouse, tax credit, transitional resident*
 
 ## History
 

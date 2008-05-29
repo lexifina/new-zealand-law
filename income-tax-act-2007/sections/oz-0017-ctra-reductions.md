@@ -12,6 +12,8 @@
 
 - **(2)** The amount of the credit and debit are reduced by multiplying the amount by 30/33.
 
+*Defined in this Act: amount, company, consolidated group, CTR account, income year*
+
 ## History
 
 - Section OZ 17: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -7,3 +7,5 @@ When a person (the **seller**) provides personal property other than livestock o
 - **(b)** the buyer is treated as using the loan to buy the property; and
 
 - **(c)** subpart EE (Depreciation), the financial arrangements rules, and the other provisions of this Act apply to the agreement as recharacterised.
+
+*Defined in this Act: amount, bloodstock, financial arrangements rules, hire purchase agreement, loan*

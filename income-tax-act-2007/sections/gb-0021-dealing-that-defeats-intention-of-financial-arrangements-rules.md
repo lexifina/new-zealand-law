@@ -13,3 +13,5 @@
 ### Alteration of consideration
 
 - **(2)** The Commissioner may treat the relevant transaction as having occurred for the consideration that parties dealing at arm’s length would have agreed on.
+
+*Defined in this Act: Commissioner, financial arrangement, financial arrangements rules*

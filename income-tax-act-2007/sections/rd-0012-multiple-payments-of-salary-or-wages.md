@@ -16,3 +16,5 @@
 ### Treatment as 1 payment
 
 - **(3)** The total amount of tax for all payments of salary or wages is the amount that would be required to be withheld if all the payments were treated as 1 payment made by 1 employer for the week.
+
+*Defined in this Act: amount of tax, casual agricultural employee, election-day worker, employee, employer, employment, pay, salary or wages*

@@ -16,6 +16,8 @@
 
   - **(d)** is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements, although section EW 23 may apply if the alternative is not used in this way.
 
+*Defined in this Act: amount, financial arrangement, IFRS, income year*
+
 ## History
 
 - Section EW 16(1): amended, on 1 April 2008, by section 367(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

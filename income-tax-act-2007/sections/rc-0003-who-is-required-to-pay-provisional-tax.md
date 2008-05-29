@@ -23,3 +23,5 @@
 ### No obligation
 
 - **(3)** A person has no obligation to pay provisional tax for a tax year if their residual income tax for the preceding tax year is $2,500 or less.
+
+*Defined in this Act: Commissioner, company, exemption certificate, fixed establishment, New Zealand, non-resident, non-resident contractor, pay, portfolio tax rate entity, provisional tax, resident in New Zealand, residual income tax, tax year*

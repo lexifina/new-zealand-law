@@ -17,4 +17,4 @@
 
 - **(4)** In subsection (1), a payment of income tax or foreign income tax by the CFC includes a payment of an amount of tax withheld from income.
 
-*Defined in this Act: conduit tax relief*
+*Defined in this Act: accounting period, amount, amount of tax, assessable income, attributed CFC income, CFC, conduit tax relief, controlled foreign company, CTR company, corresponding income year, foreign income tax, income tax, income tax liability, income year, quarantined amount, pay, tax credit, tax withheld, tax year*

@@ -17,3 +17,5 @@
 
 - **(3)** If, in the circumstances described in subsection (1)(a), the person paying the non-resident passive income has withheld the amount of tax for the payment, they must notify the agent or other person of the amount withheld.
   Notification must be made at the time the payment is made.
+
+*Defined in this Act: amount of tax, Commissioner, New Zealand, non-resident passive income, notify, pay*

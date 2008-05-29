@@ -55,3 +55,5 @@
   - **(a)** the income year; or
 
   - **(b)** a later income year in which the item is still poolable property that they own.
+
+*Defined in this Act: amount, depreciable property, depreciation loss, depreciation method, diminishing value method, fixed life intangible property, income year, own, pool method, poolable property, property, return of income, straight-line method*

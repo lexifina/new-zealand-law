@@ -34,3 +34,5 @@
   - **(b)** for the banking group’s New Zealand net equity, *see*section FE 21:
 
   - **(c)** for the banking group’s funding debt, *see*section FE 23.
+
+*Defined in this Act: company, excess debt entity, group funding debt, income year, interest, natural person, New Zealand, New Zealand banking group, New Zealand net equity, reporting bank, tax year, trustee*

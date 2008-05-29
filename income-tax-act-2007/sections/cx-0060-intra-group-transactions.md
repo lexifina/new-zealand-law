@@ -7,3 +7,5 @@
 ### Excluded income
 
 - **(2)** The amount is excluded income of the company.
+
+*Defined in this Act: amount, company, consolidated group, excluded income, income*

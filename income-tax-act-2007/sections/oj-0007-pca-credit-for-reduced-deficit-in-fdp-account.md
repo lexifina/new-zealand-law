@@ -17,3 +17,5 @@
 ### Credit date
 
 - **(3)** The credit date is the last day of the tax year.
+
+*Defined in this Act: amount, FDP account, FDP debit, FDP ratio, PCA company, policyholder credit, tax year*

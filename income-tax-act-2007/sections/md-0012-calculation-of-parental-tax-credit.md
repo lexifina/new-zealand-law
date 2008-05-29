@@ -19,3 +19,5 @@
 ### Order in Council increasing amount
 
 - **(4)** In subsection (3)(a), the amount referred to may be increased as prescribed by the Governor-General by Order in Council under section MF 7 (Orders in Council).
+
+*Defined in this Act: amount, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse*

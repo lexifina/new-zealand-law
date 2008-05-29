@@ -45,3 +45,5 @@
 ### Treatment of group dividends
 
 - **(9)** In the application of this section to a consolidated group, a dividend paid between group companies is disregarded.
+
+*Defined in this Act: amount, arrangement, benchmark dividend, Commissioner, company, CTR company, CTR credit, CTR debit, CTR ratio, consolidated group, co-operative company, dividend, notify, pay, statutory producer board, tax advantage, tax year*

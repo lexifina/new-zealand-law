@@ -12,6 +12,8 @@
 
 - **(2)** The claimant’s tax credit under subparts MA to MF and MZ is reduced to the amount that the Commissioner considers would have arisen had the arrangement not occurred.
 
+*Defined in this Act: arrangement, Commissioner*
+
 ## History
 
 - Section GB 44 heading: amended, on 1 April 2008, by section 408(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -23,3 +23,5 @@
   - **(d)** **income accrued in year** is the income that the amalgamating company accrues from the financial arrangement for the period described in paragraph (c) and calculated as described in that paragraph:
 
   - **(e)** **consideration paid** is the consideration that the amalgamating company pays for the financial arrangement before the date of the amalgamation.
+
+*Defined in this Act: amalgamating company, amalgamation, consideration, financial arrangement, income, income year, pay, spreading method*

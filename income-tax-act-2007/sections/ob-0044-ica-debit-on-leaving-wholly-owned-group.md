@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the date when the company B stops being part of the wholly-owned group.
+
+*Defined in this Act: amount, company, ICA company, imputation credit account, imputation debit, wholly-owned group of companies*

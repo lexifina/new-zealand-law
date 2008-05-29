@@ -11,3 +11,5 @@
 ### Use away from employer’s premises
 
 - **(2)** For the purposes of subsection (1), a business tool that is not taken to and used on the employer’s premises may nevertheless be provided mainly for business use if the employee performs a significant part of the employee’s employment duties away from the premises.
+
+*Defined in this Act: business tool, business use, employee, employer, fringe benefit*

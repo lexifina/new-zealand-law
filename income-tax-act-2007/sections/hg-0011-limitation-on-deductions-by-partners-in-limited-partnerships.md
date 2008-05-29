@@ -101,6 +101,8 @@
 
   - **(d)** the proportion of the amount described in paragraph (c) that is attributable to the partner in the case of the partners being jointly and severally liable for the debt.
 
+*Defined in this Act: amount, capital contribution, deduction, dividends, entering partner, FIF, FIF income, income, income year, limited partnership deduction, net income, net loss, partner, partner’s associate, partnership*
+
 ## History
 
 - Section HG 11: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

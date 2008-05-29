@@ -12,3 +12,5 @@
 ### Calculating group companies’ tax losses
 
 - **(3)** For the purposes of this subpart and the grouping of tax losses, the amount of a tax loss component is found after taking into account any amount of the tax loss component subtracted from the net income of any group company.
+
+*Defined in this Act: amount, common span, company, income year, net income, tax loss, tax loss component*

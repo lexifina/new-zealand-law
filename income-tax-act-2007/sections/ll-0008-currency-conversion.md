@@ -12,3 +12,5 @@
 ### Conversion to NZ currency
 
 - **(3)** An amount provided in a currency used in a foreign dividend company’s financial statements is converted to New Zealand currency on the day on which the company pays a foreign dividend to a person, applying the close of trading spot exchange rate.
+
+*Defined in this Act: amount, close of trading spot exchange rate, dividend, foreign dividend, foreign dividend company, New Zealand, pay, tracking account*

@@ -6,3 +6,5 @@ However, the FBT rules, as applied by section CX 29 (Entertainment), override se
 - **(a)** may choose when to receive or use the benefit:
 
 - **(b)** does not receive or use the benefit in the course of their employment duties.
+
+*Defined in this Act: employee, FBT rules*

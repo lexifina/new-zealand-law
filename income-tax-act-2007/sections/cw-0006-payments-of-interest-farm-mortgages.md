@@ -27,3 +27,5 @@
 ### Relationship with sections LZ 6 to LZ 8
 
 - **(3)** A person who derives interest that is exempt income under this section is not entitled to a tax credit for the interest under sections LZ 6 to LZ 8 (which relate to interest on home vendor mortgages).
+
+*Defined in this Act: absentee, Commissioner, company, exempt income, income tax, interest, Maori authority, mortgage, notice, public authority, trustee*

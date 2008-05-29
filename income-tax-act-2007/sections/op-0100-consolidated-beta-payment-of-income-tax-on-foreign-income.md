@@ -40,7 +40,7 @@
 
 - **(4)** The credit date is the day the nominated company files the return of income for the tax year corresponding to the income year for which the calculation is made.
 
-*Defined in this Act: attributed foreign income, basic rate*
+*Defined in this Act: amount, attributed CFC loss, attributed CFC net loss, attributed foreign income, basic rate, branch equivalent tax account, branch equivalent tax credit, consolidated BETA group, FDP, FIF loss, FIF net loss, foreign tax, income tax, income tax liability, income year, Maori authority, nominated company, return of income, tax year*
 
 ## History
 

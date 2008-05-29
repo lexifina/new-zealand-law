@@ -23,3 +23,5 @@
   - **(b)** zero, if the schedular payment is made to a non-resident entertainer:
 
   - **(c)** 15% of the amount of the schedular payment if paragraphs (a) and (b) do not apply.
+
+*Defined in this Act: amount, amount of tax, company, non-resident contractor, non-resident entertainer, notify, pay, schedular payment*

@@ -19,3 +19,5 @@
   - **(a)** the cost of the timber to the seller at the date of the sale; and
 
   - **(b)** the amount described in section CB 25(3) (Disposal of land with standing timber).
+
+*Defined in this Act: business, forestry company, holding company, Maori incorporation, Maori owners, standing timber, trustee*

@@ -24,3 +24,5 @@
 ### Transferee not acquiring land for production
 
 - **(5)** For the purposes of section EC 31(1)(a)(ii) and (iii), if land is transferred on a settlement of relationship property, the transferee is treated as having acquired the land on the date it was acquired by the transferor.
+
+*Defined in this Act: income, income year, land, non-specified livestock, settlement of relationship property, standard value, year of transfer*

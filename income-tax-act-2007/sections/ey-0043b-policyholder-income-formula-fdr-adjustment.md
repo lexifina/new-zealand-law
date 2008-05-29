@@ -44,6 +44,8 @@
 
 - **(8)** **FDR income** is the amount for the income year of the life insurer's income related to FIF income under the fair dividend rate method for the property, calculated using a reasonable method for the information available to the life insurer.
 
+*Defined in this Act: amount, attributing interest, fair dividend rate method, FIF, FIF income, FIF loss, income*
+
 ## History
 
 - Section EY 43B: inserted, on 1 April 2008, by section 403 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

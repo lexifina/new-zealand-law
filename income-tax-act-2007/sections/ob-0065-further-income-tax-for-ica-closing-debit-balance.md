@@ -11,3 +11,5 @@
 ### Due date
 
 - **(3)** The company must pay the further income tax to the Commissioner no later than 20 June following the end of the tax year.
+
+*Defined in this Act: Commissioner, company, further income tax, ICA company, imputation credit account, imputation debit, pay, tax year*

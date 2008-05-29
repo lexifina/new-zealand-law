@@ -15,3 +15,5 @@
 ### No resident passive income
 
 - **(4)** The dividend does not constitute resident passive income.
+
+*Defined in this Act: dividend, exempt income, non-standard balance date, pay, qualifying company, resident in New Zealand, resident passive income, shareholder, tax year*

@@ -20,3 +20,5 @@
 ### Refundable credits
 
 - **(5)** The Commissioner refunds a refundable tax credit by applying section LA 6, LA 7, or LA 8.
+
+*Defined in this Act: Commissioner, foreign attributed income, foreign income tax, imputation credit, income tax, non-refundable tax credit, refundable tax credit, supplementary dividend, tax credit*

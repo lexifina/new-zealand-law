@@ -9,3 +9,5 @@ An amount is income of a person if they derive it for—
 - **(c)** leaving a position; or
 
 - **(d)** loss of status.
+
+*Defined in this Act: amount, income*

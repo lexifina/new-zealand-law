@@ -19,3 +19,5 @@
 ### When treated as paid
 
 - **(4)** The further FDP is treated as paid on the date the Commissioner receives the payment of FDP.
+
+*Defined in this Act: Commissioner, company, FDP, FDPA company, further FDP, income year, pay, tax year*

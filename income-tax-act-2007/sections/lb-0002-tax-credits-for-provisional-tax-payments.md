@@ -5,3 +5,5 @@ A person has a tax credit for a tax year equal to the amount of provisional tax 
 - **(a)** the person; or
 
 - **(b)** an agent of the person, if the agent is liable to pay provisional tax on behalf of the person.
+
+*Defined in this Act: agent, amount, pay, provisional tax, tax credit, tax year*

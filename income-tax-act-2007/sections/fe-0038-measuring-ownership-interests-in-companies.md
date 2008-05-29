@@ -9,3 +9,5 @@ For the purposes of this subpart, a person’s ownership interest in a company i
 - **(c)** any indirect ownership interests they hold in the company; and
 
 - **(d)** any indirect ownership interests held in the company by an associated person.
+
+*Defined in this Act: associated person, company*

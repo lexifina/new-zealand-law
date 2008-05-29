@@ -15,3 +15,5 @@
 ### Relationship to other provisions
 
 - **(4)** Section HD 4(b) (Treatment of principals) overrides this section.
+
+*Defined in this Act: agent, amount, beneficiary income, community trust, income tax liability, income year, taxable distribution, trustee*

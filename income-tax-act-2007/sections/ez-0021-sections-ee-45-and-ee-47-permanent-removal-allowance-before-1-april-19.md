@@ -16,3 +16,5 @@
   - **(a)** has been taken out of New Zealand temporarily; and
 
   - **(b)** will, after its return to New Zealand, be used in or for the purpose of a business in New Zealand.
+
+*Defined in this Act: business, GST, New Zealand, relationship agreement, taxable supply*

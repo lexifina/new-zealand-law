@@ -33,3 +33,5 @@
     - **(i)** a New Zealand parent in the group, after the application of subsection (2), has control of company B under section FE 27(3); or
 
     - **(ii)** the single non-resident has ownership interests of 50% or more in company B.
+
+*Defined in this Act: business, company, control, excess debt entity, fixed establishment, New Zealand, non-resident, resident in New Zealand*

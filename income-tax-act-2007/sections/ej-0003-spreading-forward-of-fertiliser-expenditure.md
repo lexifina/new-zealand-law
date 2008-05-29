@@ -45,3 +45,5 @@
 ### Personal representative
 
 - **(6)** An election under subsection (4) may be made by a deceased’s personal representative.
+
+*Defined in this Act: business, Commissioner, deduction, income year, New Zealand, notice, return of income*

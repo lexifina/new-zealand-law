@@ -26,6 +26,8 @@
 
 - **(5)** A credit under this section is a refundable tax credit under section LA 7 (Remaining refundable credits: tax credits for families) and is excluded from the application of sections LA 2 to LA 6 (which relate to a person’s income tax liability).
 
+*Defined in this Act: amount, charitable or other public benefit gift, refundable tax credit, tax agent, tax credit, tax year*
+
 ## History
 
 - Section LD 1(1): substituted, on 1 April 2008, by section 440(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -13,3 +13,5 @@
   - **(b)** a joint venture and the partners in the joint venture:
 
   - **(c)** an LAQC and the shareholders in the LAQC.
+
+*Defined in this Act: arrangement, assessable income, deduction, generally accepted accounting practice, LAQC, shareholder*

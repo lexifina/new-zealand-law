@@ -17,3 +17,5 @@
 ### Limited application of subsection (2)
 
 - **(3)** Subsection (2) applies only for the purposes of the application of the rules in sections YC 2 (Voting interests) and YC 3 (Market value interests) in the case of the continuity provisions.
+
+*Defined in this Act: company, continuity provisions, dispose, option, share, trustee*

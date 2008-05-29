@@ -27,3 +27,5 @@
 ### Relationship with sections FM 8 and FM 11
 
 - **(5)** Subsection (2) does not apply to an amount of income taken into account under section FM 8 or FM 11.
+
+*Defined in this Act: amount, arrangement, company, consolidated group, dividend, income, pay, share*

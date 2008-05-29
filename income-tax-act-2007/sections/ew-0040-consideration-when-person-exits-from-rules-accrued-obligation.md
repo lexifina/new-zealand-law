@@ -19,3 +19,5 @@
 ### Relief and consideration
 
 - **(2)** The person is treated as having been relieved of the accrued obligation immediately before the situation arose and as having paid the market value that a contract to assume the obligation had at that time.
+
+*Defined in this Act: accrued obligation, business, consideration, excepted financial arrangement, financial arrangement, fixed establishment, New Zealand, pay, resident in New Zealand*

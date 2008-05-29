@@ -15,3 +15,5 @@
 ### Arrangement for dividend from another company
 
 - **(4)** Section GB 37 (Arrangements for payment of dividend by other companies) may apply to treat an amount as a debit under this section.
+
+*Defined in this Act: amount, dividend, ICA company, imputation credit, imputation debit, pay*

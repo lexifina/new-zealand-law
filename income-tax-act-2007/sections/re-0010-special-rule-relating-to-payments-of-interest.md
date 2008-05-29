@@ -15,3 +15,5 @@
 ### Minimum amount
 
 - **(2)** Despite section RE 4(3), the person is required to withhold the amount of tax for the payment only if the total resident passive income consisting of interest paid by the person in the tax year in which the payment is made is more than $5,000.
+
+*Defined in this Act: amount, amount of tax, interest, pay, resident passive income, RWT, RWT exemption certificate, tax year*

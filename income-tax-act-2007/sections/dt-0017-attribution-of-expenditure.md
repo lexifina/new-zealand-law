@@ -15,3 +15,5 @@
 ### Relationship with this subpart and sections GB 20 and IS 5
 
 - **(3)** This section applies for the purposes of this subpart, sections GB 20 (Arrangements involving petroleum mining) and IS 5 (Petroleum miners’ tax losses), and section 91 of the Tax Administration Act 1994.
+
+*Defined in this Act: permit area, petroleum permit*

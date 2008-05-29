@@ -17,3 +17,5 @@
 ### When failure to pay remedied
 
 - **(3)** To the extent to which a company remedies the failure after the due date, this section does not apply.
+
+*Defined in this Act: amount, Commissioner, company, dividend, further income tax, imputation credit, imputation credit account, pay, tax credit, tax year*

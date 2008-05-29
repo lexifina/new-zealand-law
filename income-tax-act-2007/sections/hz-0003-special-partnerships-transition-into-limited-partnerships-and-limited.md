@@ -25,6 +25,8 @@
 
 - **(4)** If the application of sections HG 11 and HG 12, as modified by this section, calculates a partner’s basis as less than zero, then the partner’s basis is treated as being zero.
 
+*Defined in this Act: limited partnership, partner, partner’s interests, partnership*
+
 ## History
 
 - Section HZ 3: added, on 1 April 2008, by section 21(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

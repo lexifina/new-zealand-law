@@ -24,3 +24,5 @@
   - **(a)** the balance of the credit account on that day after any credits are attached under section HA 15; and
 
   - **(b)** the largest debit to the credit account that would have arisen before that day if section OC 24 had applied.
+
+*Defined in this Act: company, dividend, FDP account, imputation credit account, qualifying company, tax year*

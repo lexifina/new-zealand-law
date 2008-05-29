@@ -19,3 +19,5 @@
 ### Relationship with section EZ 6
 
 - **(4)** This section is overridden by section EZ 6 (Reduction: broodmare previously used for breeding in New Zealand: pre-1 August 2006).
+
+*Defined in this Act: bloodstock, broodmare, cost price, income year, stallion, year*

@@ -13,3 +13,5 @@
 ### Application: whole Act
 
 - **(2)** This section applies for the purposes of the whole Act, except the 1988 version provisions (which are the international tax rules and other miscellaneous rules).
+
+*Defined in this Act: 1988 version provisions, associated person, trustee*

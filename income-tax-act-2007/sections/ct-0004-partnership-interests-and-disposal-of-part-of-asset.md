@@ -5,3 +5,5 @@ In this subpart, and in sections CX 42 (Disposal of ownership interests in contr
 - **(a)** a partner is treated as having a share or interest in a petroleum permit or other property of a partnership to the extent of their interest in the income of the partnership:
 
 - **(b)** references to the disposal of an asset apply equally to the disposal of part of an asset.
+
+*Defined in this Act: income, petroleum permit*

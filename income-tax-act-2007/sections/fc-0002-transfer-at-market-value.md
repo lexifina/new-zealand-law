@@ -12,3 +12,5 @@
 ### Exceptions to general rule
 
 - **(3)** Sections FC 3 to FC 6 override this subsection.
+
+*Defined in this Act: dispose, market value*

@@ -19,3 +19,5 @@
 ### Limit to subsection (3)
 
 - **(4)** Subsection (3) does not apply to the provision of services by a company that is a close company, if the provision is the benefit of expenditure of the company.
+
+*Defined in this Act: arrangement, close company, company, pay, services, transfer of value*

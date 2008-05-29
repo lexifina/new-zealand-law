@@ -97,3 +97,5 @@
 ### Other units of measurement
 
 - **(11)** A unit of measurement other than days, whether relating to time, distance, or anything else, is to be used in the formula if it achieves a more appropriate apportionment.
+
+*Defined in this Act: adjusted tax value, amount, assessable income, business, deduction, depreciable property, depreciation loss, fringe benefit tax, income year, motor vehicle, property*

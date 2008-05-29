@@ -19,3 +19,5 @@
   - **(a)** in the prescribed form; and
 
   - **(b)** by the date by which the entity is required to choose a portfolio allocation period and portfolio calculation period for the tax year.
+
+*Defined in this Act: Commissioner, notice, portfolio allocation period, portfolio calculation period, portfolio tax rate entity, provisional tax, tax year, year*

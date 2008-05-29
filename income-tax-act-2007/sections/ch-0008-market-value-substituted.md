@@ -11,3 +11,5 @@
   - **(a)** on disposal of trading stock under section GC 1 (Disposals of trading stock at below market value):
 
   - **(b)** on the lease of a property under section GC 5 (Leases for inadequate rent).
+
+*Defined in this Act: amount, income, lease, trading stock*

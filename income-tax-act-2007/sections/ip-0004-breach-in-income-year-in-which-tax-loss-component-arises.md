@@ -19,3 +19,5 @@
 ### Determining amounts
 
 - **(3)** For the purposes of determining the amount of tax loss that company A and company B may use, sections IC 5 and IC 8 (which relate to the treatment of tax losses by companies) apply as if the common span were a corresponding income year.
+
+*Defined in this Act: amount, Commissioner, common span, company, corresponding income year, income year, net income, notify, tax loss, tax loss component*

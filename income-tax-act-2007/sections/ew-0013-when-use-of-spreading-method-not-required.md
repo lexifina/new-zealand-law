@@ -15,3 +15,5 @@
 ### Cash basis person
 
 - **(3)** A cash basis person is not required to use any of the spreading methods, but may choose to do so under section EW 61.
+
+*Defined in this Act: cash basis person, financial arrangement, income year, pay, spreading method, trustee*

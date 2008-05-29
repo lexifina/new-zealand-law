@@ -38,3 +38,5 @@
 
 - **(8)** This section supplements the general permission and overrides the capital limitation, the exempt income limitation, and the withholding tax limitation.
   The other general limitations still apply.
+
+*Defined in this Act: business, capital limitation, company, consolidated group, deduction, dividend, exempt income, exempt income limitation, fixed establishment, general limitation, general permission, income, interest, New Zealand, non-resident company, qualifying company, supplement, wholly-owned group of companies, withholding tax limitation*

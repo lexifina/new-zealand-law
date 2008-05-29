@@ -25,7 +25,7 @@
 
 - **(4)** The company that has the tax loss is the company whose income tax liability is satisfied as set out in section OE 7(3).
 
-*Defined in this Act: basic rate*
+*Defined in this Act: amount, attributed CFC income, basic rate, BETA company, branch equivalent tax account, consolidated group, income tax, income tax liability, Maori authority, pay, tax loss component*
 
 ## History
 

@@ -30,13 +30,17 @@
 
 - **(3)** The person has a tax credit equal to an amount that is the lesser of—
 
-  - **(a)** $351; and
+  - **(a)** $321.75; and
 
   - **(b)** an amount calculated using the formula in subsection (4).
 
 ### Formula
 
 - **(4)** The formula referred to in subsection (3)(b) is—
+
+| (net income resident passive − income) × | 13.75 |  |
+| --- | --- | --- |
+| 100. |  |  |
 
 ### Definition of items in formula
 
@@ -45,3 +49,10 @@
   - **(a)** **net income** is the person’s net income for the tax year:
 
   - **(b)** **resident passive income** is the resident passive income derived by the person in the tax year.
+
+*Defined in this Act: amount, income, net income, resident passive income, tax credit, tax year*
+
+## History
+
+- Section LC 3(3)(a): amended (with effect from 1 April 2008), on 29 May 2008, by section 26(1)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LC 3(4) formula: amended (with effect from 1 April 2008), on 29 May 2008, by section 26(1)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

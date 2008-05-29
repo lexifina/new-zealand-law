@@ -35,3 +35,5 @@
   - **(a)** the cost to the transferee of acquiring the timber; and
 
   - **(b)** the amount, if any, for which the transferor is denied a deduction under subsection (4).
+
+*Defined in this Act: amount, associated person, dispose, income, pay, right to take timber, standing timber, timber*

@@ -27,3 +27,5 @@
 ### Transfers of shares under relationship agreements
 
 - **(4)** If a share purchase agreement does not restrict an employee from transferring the shares under a relationship agreement, but the disposal of the shares by the person to whom the shares are transferred is restricted for a period that ends at least 8 years after the end of the tax year in which the employee would otherwise have received the benefit or after the death of the employee, then the restriction is treated as applying to the employee.
+
+*Defined in this Act: employee, employer, pay, relationship agreement, share, share purchase agreement, tax year, year*

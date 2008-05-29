@@ -11,3 +11,5 @@
 ### Debit date
 
 - **(3)** The debit date is the last day of the tax year in which the arrangement began.
+
+*Defined in this Act: amount, arrangement, consolidated imputation group, imputation debit, tax advantage, tax year*

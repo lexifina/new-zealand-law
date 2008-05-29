@@ -9,3 +9,5 @@
 
 - **(2)** The Commissioner may apply the refund to pay an amount due under the Inland Revenue Acts.
   This subsection overrides subpart RM (Refunds).
+
+*Defined in this Act: amount, Commissioner, CTR account, CTR company, CTR credit, Inland Revenue Acts*

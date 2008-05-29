@@ -17,3 +17,5 @@
 ### Notifying Commissioner
 
 - **(4)** If the life insurer chooses to have the policyholder net loss treated as the other company’s policyholder net loss, they must notify the Commissioner of their election.
+
+*Defined in this Act: amount, business, Commissioner, company, life insurance, life insurer, loss balance, notify, policyholder base income tax liability, policyholder net loss, tax loss, tax year*

@@ -12,3 +12,5 @@
 
 - **(2)** The shareholder is treated for the income year as having no amount of the company’s tax loss component attributed to them.
   The amount must not be attributed to another shareholder, and section HA 21 applies.
+
+*Defined in this Act: amount, income year, LAQC, share, shareholder, tax loss, tax loss component*

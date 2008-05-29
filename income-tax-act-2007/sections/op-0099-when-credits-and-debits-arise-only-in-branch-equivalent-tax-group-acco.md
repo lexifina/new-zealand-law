@@ -28,6 +28,8 @@
 
 - **(5)** Section OZ 16 (BETA reductions) may apply to modify the application of sections OP 100 to OP 108.
 
+*Defined in this Act: branch equivalent tax account, branch equivalent tax credit, branch equivalent tax debit, company, consolidated BETA group*
+
 ## History
 
 - Section OP 99(5) heading: added, on 1 April 2008, by section 518 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

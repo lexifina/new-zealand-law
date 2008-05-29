@@ -42,3 +42,5 @@
     - **(i)** the day the dividend is declared if that day is no more than 3 months before the dividend is paid; or
 
     - **(ii)** the day the dividend is paid if that day is more than 3 months after the dividend is declared.
+
+*Defined in this Act: amount, Australian ICA company, close of trading spot exchange rate, dividend, FDP credit, ICA company, imputation credit, imputation ratio, income year, maximum permitted ratio, pay, tax year*

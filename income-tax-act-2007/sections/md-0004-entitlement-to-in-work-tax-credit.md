@@ -8,6 +8,8 @@
 
 - **(2)** If 2 persons are entitled to an in-work tax credit or a child tax credit for a child for an entitlement period, the entitlement of each is not affected by the entitlement of the other person.
 
+*Defined in this Act: child, entitlement period, in-work tax credit*
+
 ## History
 
 - Section MD 4 heading: amended, on 1 April 2008, by section 469(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

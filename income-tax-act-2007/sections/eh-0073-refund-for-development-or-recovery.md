@@ -19,3 +19,5 @@
 ### Refund
 
 - **(4)** If the Commissioner is satisfied that the person will use the refund for either or both of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account.
+
+*Defined in this Act: amount, business, Commissioner, date the deposit ends, deposit, person, thinning operations income equalisation account*

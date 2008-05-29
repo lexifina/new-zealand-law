@@ -13,3 +13,5 @@
 ### Formation and continuation of subgroups
 
 - **(3)** A resident imputation subgroup may be formed and continue to exist with 1 group company.
+
+*Defined in this Act: Australian ICA company, Commissioner, company, imputation group, notify, resident imputation subgroup, trans-Tasman imputation group*

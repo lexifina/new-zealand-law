@@ -13,3 +13,5 @@ A person’s rights in a FIF are not an attributing interest if and to the exten
   - **(iii)** before 8.00 pm New Zealand Standard Time on 2 July 1992; and
 
 - **(c)** the exchange controls prevent the person from deriving amounts from the rights, or from disposing of the rights, in New Zealand dollars, or consideration that is readily convertible into New Zealand dollars.
+
+*Defined in this Act: amount, attributing interest, FIF, New Zealand, New Zealand resident*

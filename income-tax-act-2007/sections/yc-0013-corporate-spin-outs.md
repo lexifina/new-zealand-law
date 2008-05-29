@@ -74,4 +74,4 @@
 
 - **(7)** For the purposes of measuring common interests, neither section YB 21 (Transparency of nominees) nor YC 4 apply to treat a nominee’s or company’s voting interest or market value interest in the original parent or the spun-out company to be held by another person, if the interest the other person would be treated as holding would be less than 10%.
 
-*Defined in this Act: continuity provision*
+*Defined in this Act: common interest, common market value interest, common voting interest, company, continuity provision, group of persons, limited attribution company, market value circumstance, market value interest, relevant period, share, shareholder, voting interest*

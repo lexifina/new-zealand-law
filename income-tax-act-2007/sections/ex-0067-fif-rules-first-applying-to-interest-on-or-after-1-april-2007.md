@@ -38,6 +38,8 @@
 
   - **(b)** is not liable to pay any penalty or interest for which the person would otherwise be liable for an inaccuracy in an estimate, or shortfall in the payment, of provisional tax to the extent to which the inaccuracy or shortfall arises because of the disposals.
 
+*Defined in this Act: amount, attributing interest, Commissioner, FIF, FIF income, FIF loss, income tax, income year, loss, market value, New Zealand, pay, tax*
+
 ## History
 
 - Section EX 67(1) heading: substituted, on 1 April 2008, by section 400(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

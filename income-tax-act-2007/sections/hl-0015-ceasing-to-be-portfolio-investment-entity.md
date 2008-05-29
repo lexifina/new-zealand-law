@@ -23,3 +23,5 @@
   - **(a)** disposing of all shares held by the entity that satisfy section CX 55(1)(a) and (b) (Proceeds from certain disposals by portfolio investment entities or New Zealand Superannuation Fund) to another person for an amount of consideration equal to the market value of the shares at the time; and
 
   - **(b)** acquiring the shares referred to in paragraph (a) from the other person for an amount of consideration equal to the amount referred to in paragraph (a).
+
+*Defined in this Act: amount, portfolio investment entity, quarter, share*

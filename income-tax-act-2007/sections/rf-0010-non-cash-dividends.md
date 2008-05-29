@@ -56,3 +56,5 @@
 ### Amount part of dividend
 
 - **(7)** For the purposes of this section and sections OD 20 to OD 22 (which relate to CTR credits attached to dividends), an amount subtracted from a non-cash dividend to the extent it is fully credited for conduit tax relief is treated as part of the non-cash dividend.
+
+*Defined in this Act: amount, amount of tax, Commissioner, CTR additional dividend, dividend, FDP, FDP credit, fully credited for conduit tax relief, non-cash dividend, non-resident passive income, NRWT, NRWT rules, pay, tax, taxable bonus issue*

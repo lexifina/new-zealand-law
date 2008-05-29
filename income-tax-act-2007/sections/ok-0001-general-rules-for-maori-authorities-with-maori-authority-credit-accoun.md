@@ -25,3 +25,5 @@
 ### General rules
 
 - **(5)** The general rules on memorandum accounts set out in sections OA 2 and OA 3 (which relate to the treatment of memorandum accounts) apply to Maori authority credit accounts.
+
+*Defined in this Act: amount, dividend, exempt income, FDP credit, FDPA company, imputation credit, income tax, Maori authority, Maori authority credit, Maori authority credit account, Maori authority debit, member, memorandum account, pay, tax year, taxable Maori authority distribution*

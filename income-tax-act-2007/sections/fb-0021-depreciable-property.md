@@ -41,3 +41,5 @@
   - **(a)** the item had not previously been used by a person, or acquired or held by a person for their use; and
 
   - **(b)** if the item is a building or part of a building, it had not previously been occupied.
+
+*Defined in this Act: acquire, adjusted tax value, amount, date of transfer, deduction, depreciable property, depreciation loss, dispose, income year, resident mining operator, settlement of relationship property, year of transfer*

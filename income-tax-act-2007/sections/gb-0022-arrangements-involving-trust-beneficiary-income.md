@@ -13,3 +13,5 @@
 ### Application of sections HC 17 to HC 23
 
 - **(2)** The beneficiary is treated, for the purposes of sections HC 17 to HC 23, as receiving the property or enjoying the services or benefits.
+
+*Defined in this Act: arrangement, Maori authority, trustee*

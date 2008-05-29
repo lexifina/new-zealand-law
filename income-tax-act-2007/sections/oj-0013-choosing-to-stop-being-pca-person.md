@@ -11,3 +11,5 @@
 ### When person’s status as PCA person ends
 
 - **(3)** The person ends their status as a PCA person from the start of the income year following the year of election but only if they file an annual PCA return for the year of election in the time allowed by section 66(3) of the Tax Administration Act 1994.
+
+*Defined in this Act: annual PCA return, Commissioner, income year, PCA person*

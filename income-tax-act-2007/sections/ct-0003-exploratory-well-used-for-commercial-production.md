@@ -25,3 +25,5 @@
 ### Part interest
 
 - **(5)** If the petroleum miner has a part interest in the exploratory well when that well is first used for commercial production, the amount of expenditure treated as income under this section must bear the same proportion to the exploratory well expenditure specified in subsection (3) as that part interest bears to all interests in the well.
+
+*Defined in this Act: amount, commercial production, deduction, exploratory well, exploratory well expenditure, income, income year, permit, petroleum, petroleum exploration expenditure, petroleum miner, seal and abandonment*

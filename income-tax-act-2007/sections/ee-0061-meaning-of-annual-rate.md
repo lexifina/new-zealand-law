@@ -47,6 +47,8 @@
 
 - **(8)** Section FA 11B(7) (Adjustments for certain operating leases) overrides this section.
 
+*Defined in this Act: acquire, annual rate, depreciable property, excluded depreciable property, fixed life intangible property, income year, international aircraft, own*
+
 ## History
 
 - Section EE 61(8) heading: inserted, on 1 April 2008, by section 358 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

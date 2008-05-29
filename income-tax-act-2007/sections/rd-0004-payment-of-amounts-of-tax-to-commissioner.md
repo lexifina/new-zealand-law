@@ -19,3 +19,5 @@
 ### When taxable activity ends
 
 - **(3)** Section RA 17 (Payment date when RWT exemption certificate expires) overrides subsection (1).
+
+*Defined in this Act: amount, amount of tax, Commissioner, employee, employer, employer monthly schedule, pay, PAYE income payment, PAYE intermediary*

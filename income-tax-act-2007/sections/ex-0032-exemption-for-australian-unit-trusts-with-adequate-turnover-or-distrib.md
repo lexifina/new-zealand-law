@@ -88,6 +88,8 @@
 
 - **(10)** The calculations must be done in the currency of the unit trust's financial accounts.
 
+*Defined in this Act: accounting year, attributing interest, company, direct income interest, FIF, income year, resident in Australia, resident in New Zealand, RWT proxy, share, unit trust, year*
+
 ## History
 
 - Section EX 32: substituted, on 1 April 2008, by section 386 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

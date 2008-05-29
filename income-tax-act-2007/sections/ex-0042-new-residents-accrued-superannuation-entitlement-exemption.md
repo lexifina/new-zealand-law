@@ -81,3 +81,5 @@
 ### Relationship property assignment
 
 - **(9)** When the person has obtained the rights by their being assigned under a relationship agreement, the exemption in this section applies if the assignor spouse would have been entitled to it.
+
+*Defined in this Act: amount, associated person, attributing interest, employer, FIF, foreign superannuation scheme, income, income from employment, market value, New Zealand resident, relationship agreement, superannuation scheme*

@@ -25,3 +25,5 @@
     - **(ii)** a monetary benefit, other than New Zealand superannuation or a veteran’s pension, paid under the Social Welfare (Transitional Provisions) Act 1990:
 
   - **(b)** an overseas pension to the extent to which it is subject to an arrangement under section 70(3) of the Social Security Act 1964 but not to the extent of the equivalent amount of New Zealand superannuation, veteran’s pension, or income-tested benefit paid under section 70(3)(b) of that Act.
+
+*Defined in this Act: amount, exempt income, income-tested benefit, New Zealand superannuation, overseas pension, pay, portable New Zealand superannuation, portable veteran’s pension, veteran’s pension*

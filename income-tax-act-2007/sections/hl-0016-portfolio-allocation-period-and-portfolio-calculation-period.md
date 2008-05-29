@@ -41,3 +41,5 @@
     - **(i)** chooses under section HL 23 to pay provisional tax; and
 
     - **(ii)** chooses the portfolio calculation period by giving a notice to the Commissioner when the entity makes the election under section HL 23.
+
+*Defined in this Act: Commissioner, notice, portfolio allocation period, portfolio calculation period, portfolio tax rate entity, quarter, tax year*

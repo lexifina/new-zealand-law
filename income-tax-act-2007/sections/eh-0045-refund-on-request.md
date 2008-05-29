@@ -7,3 +7,5 @@
 ### Refund
 
 - **(2)** The Commissioner must refund to the person the amount applied for.
+
+*Defined in this Act: adverse event income equalisation account, amount, Commissioner, person*

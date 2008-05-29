@@ -14,3 +14,5 @@
 ### Debit date
 
 - **(3)** The debit date is the last day of the tax year.
+
+*Defined in this Act: amount, company, CTR account, CTR debit, consolidated group, tax year*

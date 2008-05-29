@@ -19,3 +19,5 @@
 ### Reduction to economic loss
 
 - **(3)** The attributed CFC loss is reduced to be equal to the economic loss, if any.
+
+*Defined in this Act: amount, attributed CFC loss, income interest*

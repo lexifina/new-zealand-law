@@ -22,4 +22,4 @@
 
 - **(4)** The debit date is the day that would be the debit date for the amount in the absence of subsection (3).
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, company, consolidated FDP group, FDP account, FDP debit*

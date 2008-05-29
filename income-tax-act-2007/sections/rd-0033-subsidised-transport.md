@@ -20,3 +20,5 @@
 ### GST
 
 - **(4)** In this section, for a registered person who may claim input tax for subsidised transport, **amount** means the GST-inclusive amount.
+
+*Defined in this Act: amount, arrangement, company, employee, employer, fringe benefit, group of companies, GST, input tax, pay, subsidised transport*

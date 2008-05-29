@@ -21,3 +21,5 @@
   - **(b)** state the grounds on which it is made; and
 
   - **(c)** state the amount applied for.
+
+*Defined in this Act: adverse event income equalisation account, amount, Commissioner, liquidation, person, trustee*

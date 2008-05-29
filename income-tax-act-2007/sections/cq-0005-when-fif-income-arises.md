@@ -90,6 +90,8 @@
 
   - **(d)** the settlor of the trust is the Accident Compensation Corporation.
 
+*Defined in this Act: accounting period, accounting profits method, amount, associated person, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, New Zealand resident, non-resident, relative, shareholder, transitional resident, trustee, unit trust*
+
 ## History
 
 - Section CQ 5(1)(d): amended, on 1 April 2008, by section 322(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

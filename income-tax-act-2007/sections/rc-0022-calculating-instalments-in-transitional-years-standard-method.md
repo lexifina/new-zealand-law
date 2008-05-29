@@ -39,3 +39,5 @@
   - **(c)** **preceding year days** is the number of days in the person’s preceding tax year:
 
   - **(d)** **tax previously payable** is the amount of provisional tax for a tax year calculated on the basis of the person’s transitional year that is payable before the instalment date.
+
+*Defined in this Act: amount, instalment date, final instalment, pay, provisional tax, tax year, transitional year*

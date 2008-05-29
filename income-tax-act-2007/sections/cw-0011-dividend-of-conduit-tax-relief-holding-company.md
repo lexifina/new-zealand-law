@@ -7,3 +7,5 @@
 ### Exempt income: additional dividend
 
 - **(2)** If a CTR holding company derives a CTR additional dividend, the CTR additional dividend is exempt income.
+
+*Defined in this Act: CTR additional dividend, CTR credit, CTR holding company, dividend, exempt income, fully credited for conduit tax relief*

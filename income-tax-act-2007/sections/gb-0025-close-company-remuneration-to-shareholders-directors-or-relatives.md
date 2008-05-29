@@ -29,3 +29,5 @@
   - **(c)** the amount provided to the service provider was not influenced by their relationship with a shareholder or director; and
 
   - **(d)** the service provider is a New Zealand resident.
+
+*Defined in this Act: close company, Commissioner, company, director, dividend, New Zealand resident, shareholder*

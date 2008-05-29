@@ -16,4 +16,4 @@
 
   - **(b)** for a debit balance in the consolidated FDP group’s account at the time of emigration, pay further FDP payable for the tax year of an amount equal to the debit balance.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, annual FDPA return, consolidated FDP group, emigrating company, FDPA company, further FDP, non-resident, pay, tax year, time of emigration*

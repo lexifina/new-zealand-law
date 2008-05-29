@@ -22,4 +22,4 @@
 
   - **(d)** a public fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a).
 
-*Defined in this Act: charitable or other public benefit, gift*
+*Defined in this Act: charitable or other public benefit, charitable purpose, gift, New Zealand, pay*

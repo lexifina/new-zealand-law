@@ -39,3 +39,5 @@
   - **(b)** they enter into it under a binding contract entered into before 20 May 1999; and
 
   - **(c)** it is transferred under a relationship agreement on or after 20 May 1999.
+
+*Defined in this Act: financial arrangement, financial arrangements rules, relationship agreement*

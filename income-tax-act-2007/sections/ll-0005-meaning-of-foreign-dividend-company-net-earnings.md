@@ -34,4 +34,4 @@
 
     - **(iii)** the dividends paid during the current accounting year that would be non-creditable dividends or grey list dividends if derived by the person.
 
-*Defined in this Act: after-income tax losses*
+*Defined in this Act: accounting year, after-income tax earnings, after-income tax losses, amount, company, current accounting year, dividend, foreign dividend company, foreign dividend company net earnings, grey list dividend, non-creditable dividend, pay, UFTC accounting period*

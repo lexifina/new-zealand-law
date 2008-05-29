@@ -27,3 +27,5 @@
 ### Debit date
 
 - **(5)** The debit date is the last day of the income year corresponding to the tax year.
+
+*Defined in this Act: amount, consolidated group, income tax, income year, nominated company, policyholder base, policyholder base income tax liability, policyholder credit account, policyholder debit, provisional tax, tax year*

@@ -12,3 +12,5 @@
 
 - **(3)** This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2).
   The other general limitations still apply.
+
+*Defined in this Act: accident compensation payment, assessable income, capital limitation, general limitation, general permission, income year, pay, private limitation*

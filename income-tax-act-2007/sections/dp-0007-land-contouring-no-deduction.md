@@ -7,3 +7,5 @@
 ### Link with subpart DA
 
 - **(2)** This section overrides the general permission.
+
+*Defined in this Act: deduction, general permission, income*

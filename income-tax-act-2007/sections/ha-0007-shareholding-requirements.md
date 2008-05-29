@@ -28,3 +28,5 @@
     - **(i)** the group who signed the election as shareholder; or
 
     - **(ii)** the group who derived beneficiary income from dividends from the qualifying company in the period between the first day of the 1991–92 income year and the time of counting.
+
+*Defined in this Act: beneficiary income, company, dividend, income year, non-cash dividend, qualifying company, relative, share, shareholder, taxable bonus issue, trustee*

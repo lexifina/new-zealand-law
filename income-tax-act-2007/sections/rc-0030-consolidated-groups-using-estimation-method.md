@@ -15,3 +15,5 @@
 ### When company no longer part of group
 
 - **(4)** If a company stops being part of the consolidated group in the following tax year, the company’s estimate applies only to instalments of provisional tax payable after the date on which it stopped being part of the group.
+
+*Defined in this Act: company, consolidated group, corresponding income year, pay, provisional tax, provisional tax rules, residual income tax, tax year*

@@ -35,3 +35,5 @@
     - **(iv)** as a trustee for a beneficiary who is not a company that is part of the same group of companies as the shareholder:
 
     - **(v)** for a reason that does not include the fact that the shareholder and the ICA company were part of the same group of companies.
+
+*Defined in this Act: business, company, dividend, group of companies, ICA company, imputation credit, pay, resident in New Zealand, share, shareholder, trustee, wholly-owned group of companies*

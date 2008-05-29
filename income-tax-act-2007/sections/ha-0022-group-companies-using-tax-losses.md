@@ -11,3 +11,5 @@
   - **(a)** company A is also a qualifying company; and
 
   - **(b)** the requirements of section IC 5 (Company B using company A’s tax loss) are met.
+
+*Defined in this Act: amount, company, group of companies, qualifying company, tax loss*

@@ -21,3 +21,5 @@
 ### Relationship with section IS 1
 
 - **(4)** This section overrides section IS 1(1).
+
+*Defined in this Act: amount, deduction, holding company, loan, loss balance, mining company, net income, tax loss, tax year, wholly-owned group of companies*

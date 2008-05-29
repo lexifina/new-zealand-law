@@ -19,3 +19,5 @@
   - **(a)** the obligation that a group company may have under this Part to record a credit or debit; and
 
   - **(b)** the fact that the credit and debit referred to in this section may otherwise be eligible to give rise to a credit or debit in the group company’s account.
+
+*Defined in this Act: company, consolidated group, memorandum account*

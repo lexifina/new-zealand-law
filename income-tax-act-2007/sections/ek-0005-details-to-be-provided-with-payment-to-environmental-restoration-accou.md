@@ -15,3 +15,5 @@
 ### Time for providing information
 
 - **(2)** The person must provide the information required by subsection (1) within 2 working days from the day of the payment.
+
+*Defined in this Act: Commissioner, environmental restoration account, income year, maximum payment, pay, working day*

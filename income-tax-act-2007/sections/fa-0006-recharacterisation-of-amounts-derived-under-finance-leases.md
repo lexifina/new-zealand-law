@@ -7,3 +7,5 @@ When a personal property lease asset is leased under a finance lease, the lease 
 - **(b)** the lessee is treated as using the loan to buy the lease asset; and
 
 - **(c)** subpart EE (Depreciation), the financial arrangements rules, and the other provisions of this Act apply to the arrangement as recharacterised.
+
+*Defined in this Act: finance lease, financial arrangements rules, lessee, lessor, loan, personal property lease asset, term of the lease*

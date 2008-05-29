@@ -33,3 +33,5 @@
 ### Relationship to section LZ 7
 
 - **(5)** This section is overridden by section LZ 7.
+
+*Defined in this Act: absentee, amount, company, distribution, home vendor mortgage, income tax, interest, Maori authority, public authority, tax credit, tax year, trustee*

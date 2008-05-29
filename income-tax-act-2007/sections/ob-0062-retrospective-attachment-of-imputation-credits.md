@@ -59,3 +59,5 @@
   - **(b)** the imputation credit is not less than the amount of tax; and
 
   - **(c)** the company notifies the Commissioner when providing the company dividend statement.
+
+*Defined in this Act: amount, amount of tax, annual ICA return, arrangement, Commissioner, company dividend statement, dividend, emigrating company, ICA company, imputation credit, imputation credit account, imputation penalty tax, income, income tax, non-cash dividend, notify, pay, shareholder, shareholder dividend statement, tax year, time of emigration*

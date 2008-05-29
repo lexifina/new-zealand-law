@@ -16,3 +16,5 @@
   - **(a)** the instalment of provisional tax that is first payable after the date of payment of the further income tax; and
 
   - **(b)** to the extent of the amount of further income tax, to later instalments in the order in which they are payable.
+
+*Defined in this Act: amount, Commissioner, company, further income tax, ICA company, pay, provisional tax*

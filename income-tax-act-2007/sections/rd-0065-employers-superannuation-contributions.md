@@ -138,4 +138,4 @@
 
   **salary or wages** has the meaning given in section 4 of the KiwiSaver Act 2006.
 
-*Defined in this Act: KiwiSaver contribution*
+*Defined in this Act: amount, amount of tax, Commissioner, complying fund calculation period, complying fund rules, complying superannuation fund, employee, employer, employer’s superannuation contribution, ESCT, KiwiSaver calculation period, KiwiSaver contribution, KiwiSaver scheme, pay, salary or wages, superannuation fund*

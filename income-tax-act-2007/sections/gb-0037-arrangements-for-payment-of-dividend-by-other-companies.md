@@ -37,3 +37,5 @@
   - **(b)** is not treated as an imputation credit for the purposes of section LE 1 (Tax credits for imputation credits); and
 
   - **(c)** is a debit under section OB 30 (ICA payment of dividend) of the first company.
+
+*Defined in this Act: arrangement, associated person, company, dividend, imputation credit, imputation credit account, share, shareholder, trustee*

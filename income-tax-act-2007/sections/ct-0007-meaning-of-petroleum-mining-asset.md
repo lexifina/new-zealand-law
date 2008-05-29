@@ -45,3 +45,5 @@
     - **(iii)** for the production of derivative products; and
 
   - **(c)** it is not treatment at the production facilities.
+
+*Defined in this Act: land, permit area, petroleum, petroleum miner, petroleum mining asset, petroleum permit, removal or restoration operations*

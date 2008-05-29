@@ -83,3 +83,5 @@
 ### Debit date
 
 - **(9)** The debit date is the date on which the company or the group’s nominated company files the return of income for the income year in which the dividend is derived.
+
+*Defined in this Act: amount, Australian ICA company, company, consolidated imputation group, dividend, FDP credit, group investment fund, ICA company, imputation credit, imputation credit account, imputation debit, income, income tax, income tax liability, income year, investor, nominated company, return of income, shareholder, tax, taxable income, trustee, unit trust*

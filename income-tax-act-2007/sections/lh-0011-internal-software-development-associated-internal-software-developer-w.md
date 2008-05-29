@@ -50,6 +50,8 @@
 
   - **(b)** **days** is the number of days in the person's income year for which there are 2 or more members of the internal software development group.
 
+*Defined in this Act: amount, associated internal software developer, income year, internal software development group, tax year*
+
 ## History
 
 - Section LH 11: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

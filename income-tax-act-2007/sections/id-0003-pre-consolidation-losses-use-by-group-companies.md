@@ -27,3 +27,5 @@
 ### Relationship with section ID 2
 
 - **(4)** This section overrides section ID 2.
+
+*Defined in this Act: amount, company, consolidated group, continuity period, group of companies, loss balance, net income, tax year*

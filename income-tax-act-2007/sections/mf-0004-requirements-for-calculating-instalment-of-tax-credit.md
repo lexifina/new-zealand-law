@@ -16,6 +16,8 @@
 
 - **(2)** An instalment of a tax credit under section MD 1 or, as applicable, sections MD 1 and ME 1, is to be shown in a notice of entitlement in complete dollars.
 
+*Defined in this Act: amount, child tax credit, Commissioner, family credit abatement, family scheme income, family tax credit, in-work tax credit, minimum family tax credit, notice of entitlement, parental tax credit, relationship period, tax credit*
+
 ## History
 
 - Section MF 4(1): amended, on 1 April 2008, by section 486(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the dividend is paid.
+
+*Defined in this Act: amount, company, CTR credit, consolidated group, dividend, pay*

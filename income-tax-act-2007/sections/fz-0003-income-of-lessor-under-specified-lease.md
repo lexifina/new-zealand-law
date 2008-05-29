@@ -35,3 +35,5 @@
   - **(a)** starting on the day on which an instalment is payable; and
 
   - **(b)** ending with the day just before the day on which the next instalment is payable.
+
+*Defined in this Act: amount, guaranteed residual value, income, income year, initial period, instalment, instalment period, interest, lessor, outstanding balance, pay, personal property lease asset, personal property lease payment, specified lease, term of the lease*

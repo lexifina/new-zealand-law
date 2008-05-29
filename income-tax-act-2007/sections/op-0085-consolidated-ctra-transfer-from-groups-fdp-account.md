@@ -48,3 +48,5 @@
 ### Credit date
 
 - **(5)** The credit date is the last day of the tax year.
+
+*Defined in this Act: amount, company, CTR account, CTR credit, consolidated group, FDP account, FDP credit, FDP debit, tax year*

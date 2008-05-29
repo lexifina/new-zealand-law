@@ -7,3 +7,5 @@
 ### Transferee treated as holding share or option
 
 - **(2)** The transferee is treated as having acquired the share or option on the date it was acquired by the transferor, and to have held it at all times up to the date of transfer.
+
+*Defined in this Act: continuity provisions, date of transfer, option, settlement of relationship property, share*

@@ -7,3 +7,5 @@
 ### Timing of income
 
 - **(2)** The person may allocate the income equally between the income year in which they derive it and the following 2 income years.
+
+*Defined in this Act: income, income year, patent right*

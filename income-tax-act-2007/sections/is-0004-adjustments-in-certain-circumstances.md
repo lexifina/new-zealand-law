@@ -12,3 +12,5 @@
 ### Time for applying to Commissioner
 
 - **(3)** The holding company must apply within 8 tax years after the end of the tax year in which the holding company has the tax loss referred to in subsection (1) or, despite the time bar, by a later date if the Commissioner allows.
+
+*Defined in this Act: amount, Commissioner, holding company, mining company, net income, return of income, tax loss, tax year, time bar*

@@ -17,3 +17,5 @@
 ### Relationship with section GC 1 and GC 2
 
 - **(3)** This section overrides sections GC 1 and GC 2 (which relate to the disposal of trading stock for inadequate consideration).
+
+*Defined in this Act: amount, business, herd scheme, income year, settlement of relationship property, specified livestock, year of transfer*

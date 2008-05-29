@@ -35,3 +35,5 @@
   - **(a)** to which the Minister of Defence has ordered the deployment of New Zealand Defence Force members for a specific mission authorised by the Government; and
 
   - **(b)** that the Chief of Defence Force delineates for that mission.
+
+*Defined in this Act: amount, exempt income, income, New Zealand, operational allowance, operational area*

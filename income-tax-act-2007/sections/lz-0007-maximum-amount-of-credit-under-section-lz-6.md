@@ -15,3 +15,5 @@
   - **(a)** **loan provided** is the amount of the loan provided by the persons:
 
   - **(b)** **loan secured** is the total amount of the loan secured by the home vendor mortgage.
+
+*Defined in this Act: amount, home vendor mortgage, loan, tax credit, tax year*

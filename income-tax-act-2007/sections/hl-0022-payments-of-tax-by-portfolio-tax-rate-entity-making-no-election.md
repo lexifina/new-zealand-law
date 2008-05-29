@@ -28,6 +28,8 @@
 
 - **(5)** If an investor in the entity has, at the end of the investor’s portfolio investor exit period, a portfolio investor interest with a value of more than zero, the entity must pay an amount equal to the value of the interest to the Commissioner at the same time as the payment referred to in subsection (3) for the portfolio calculation period in which the portfolio investor exit period ends.
 
+*Defined in this Act: Commissioner, income tax, interest, portfolio calculation period, portfolio entity tax liability, portfolio investor exit period, portfolio tax rate entity, provisional tax, quarter, tax year*
+
 ## History
 
 - Section HL 22(2B) heading: inserted, on 1 April 2008, by section 425(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

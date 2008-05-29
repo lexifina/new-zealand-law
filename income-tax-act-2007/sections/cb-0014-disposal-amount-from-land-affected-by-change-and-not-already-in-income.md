@@ -49,3 +49,5 @@
 ### Exclusions
 
 - **(3)** Subsection (1) is overridden by the exclusions for residential property in section CB 18 and for farm land in section CB 22.
+
+*Defined in this Act: amount, dispose, income, land, year*

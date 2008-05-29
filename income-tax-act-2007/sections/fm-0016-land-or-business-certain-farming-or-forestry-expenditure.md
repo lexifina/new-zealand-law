@@ -11,3 +11,5 @@
 ### Deductions for certain farming and forestry expenditure
 
 - **(2)** Company A is allowed a deduction under sections DO 4 to DO 6, and DO 12 (which relate to farming and aquaculture expenditure), or DP 3 (Improvements to forestry land) after the transfer or cessation of the business as if the transfer or cessation did not occur.
+
+*Defined in this Act: business, company, consolidated group, deduction, income year, land*

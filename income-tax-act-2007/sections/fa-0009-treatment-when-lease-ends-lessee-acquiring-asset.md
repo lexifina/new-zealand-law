@@ -19,3 +19,5 @@
 ### Exception
 
 - **(4)** Subsection (2) does not apply if the consideration derived on the disposal is income of the lessee or an associated person under a provision of this Act other than this section.
+
+*Defined in this Act: amount, associated person, finance lease, income, income year, lessee, personal property lease asset, term of the lease*

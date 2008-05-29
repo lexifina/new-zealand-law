@@ -28,6 +28,8 @@
 
   - **(c)** received by the Commissioner for the purposes of section 74 of that Act.
 
+*Defined in this Act: amount, Commissioner, complying superannuation fund, compulsory employer contribution, employer, fund provider, Inland Revenue Acts, tax, tax credit*
+
 ## History
 
 - Section MK 12: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

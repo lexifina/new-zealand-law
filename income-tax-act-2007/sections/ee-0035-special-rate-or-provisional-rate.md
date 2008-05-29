@@ -16,6 +16,8 @@
 
 - **(4)** Section FA 11B(7) (Adjustments for certain operating leases) overrides this section.
 
+*Defined in this Act: depreciable property, excluded depreciable property, fixed life intangible property, provisional rate, special rate*
+
 ## History
 
 - Section EE 35(4) heading: inserted, on 1 April 2008, by section 356 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

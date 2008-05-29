@@ -11,3 +11,5 @@
 ### Exclusion
 
 - **(3)** This section does not apply if the person continues to be required to withhold RWT through the carrying on of a taxable activity.
+
+*Defined in this Act: amount of tax, Commissioner, pay, RWT, RWT exemption certificate, tax withheld, tax year, taxable activity*

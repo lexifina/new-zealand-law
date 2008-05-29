@@ -65,3 +65,5 @@
 ### Determining ownership interests in subsections (3) and (4)
 
 - **(7)** In subsections (3) and (4), ownership interests are determined under sections FE 38 to FE 41, but for the purpose of identifying a New Zealand parent, the ownership interests of an associated person are ignored.
+
+*Defined in this Act: associated person, business, company, control, excess debt entity, fixed establishment, interest, New Zealand, non-resident, non-resident company, resident in New Zealand*

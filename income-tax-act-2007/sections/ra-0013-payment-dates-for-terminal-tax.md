@@ -6,7 +6,7 @@
 
   - **(a)** the 7th day of the month in schedule 3, part A, column G or H (Payment of provisional tax and terminal tax) for the person’s corresponding income year, unless paragraph (b) applies; and
 
-  - **(b)** the 15th day of January, if December is the month in schedule 3, part A, column G or H, for the person’s corresponding income year.
+  - **(b)** the 15th day of January, if January is the month in schedule 3, part A, column G or H, for the person’s corresponding income year.
 
 ### Columns G and H
 
@@ -31,3 +31,9 @@
 ### Linked to tax agent
 
 - **(4)** For the purposes of subsection (2)(a)(i), a return of income is linked to a tax agent if the Commissioner has been notified that the return is to be filed by the tax agent who has an extension of time under section 37(4) of the Tax Administration Act 1994.
+
+*Defined in this Act: Commissioner, corresponding income year, income statement, notify, pay, return of income, tax agent, tax year, terminal tax*
+
+## History
+
+- Section RA 13(1)(b): amended (with effect from 1 April 2008), on 29 May 2008, by section 38(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

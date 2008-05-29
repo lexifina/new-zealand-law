@@ -30,3 +30,5 @@
     - **(ii)** if that date is uncertain on the date on which the parties enter into the financial arrangement, the date on which the parties reasonably expect, when entering into the arrangement, that final payment will be made; or
 
   - **(c)** an exchange rate approved by the Commissioner for this subsection in the circumstances applicable to the party in a determination under section 90AC(1)(k) of the Tax Administration Act 1994.
+
+*Defined in this Act: Commissioner, consideration, financial arrangement, income year, New Zealand, pay, property, registered bank, right, year*

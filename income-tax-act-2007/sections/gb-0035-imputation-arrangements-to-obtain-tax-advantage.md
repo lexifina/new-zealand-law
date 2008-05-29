@@ -51,3 +51,5 @@
   - **(e)** the dividend has attached both an imputation credit and an FDP credit and the other dividend does not have both types of credit attached:
 
   - **(f)** the combined imputation ratio and FDP ratio of the dividend is higher than that of the other dividend.
+
+*Defined in this Act: arrangement, combined imputation and FDP ratio, dividend, FDP credit, FDP ratio, higher credit value, imputation credit, imputation ratio, share, tax advantage*

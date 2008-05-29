@@ -18,6 +18,8 @@ An **industry research co-operative** is a person who performs or commissions re
 
   - **(iii)** as a levy imposed under section 5 of the Building Research Levy Act 1969.
 
+*Defined in this Act: business, Commissioner, fixed establishment, industry research co-operative, New Zealand, research and development activities*
+
 ## History
 
 - Section LH 16: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

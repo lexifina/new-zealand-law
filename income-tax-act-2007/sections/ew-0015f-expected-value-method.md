@@ -28,6 +28,8 @@
 
 - **(3)** For the purposes of this section and section EW 15G, **derivative instrument** has the same meaning as in NZIAS 39.
 
+*Defined in this Act: amount, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, notify, return of income*
+
 ## History
 
 - Section EW 15F: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

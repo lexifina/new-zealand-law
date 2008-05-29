@@ -17,3 +17,5 @@
 ### No imputation credits
 
 - **(4)** If the taxpayer derives a dividend to which subsection (2) applies, they do not have a credit under section LE 1 (Tax credits for imputation credits) for an imputation credit attached to the dividend.
+
+*Defined in this Act: amount, dividend, filing taxpayer, imputation credit, non-filing taxpayer, non-resident passive income, NRWT, schedular income, schedular income tax liability, terminal tax*

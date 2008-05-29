@@ -11,3 +11,5 @@
 ### When treated as paid
 
 - **(3)** The further income tax is treated as paid on the day the income tax is paid to the Commissioner.
+
+*Defined in this Act: Commissioner, further income tax, income tax, income year, Maori authority, Maori authority credit account, pay, tax year*

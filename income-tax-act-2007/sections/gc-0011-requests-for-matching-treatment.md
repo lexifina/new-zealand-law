@@ -19,3 +19,5 @@
   - **(a)** excluding the determination of the extent to which the other party has derived or been paid a dividend; and
 
   - **(b)** including, when the other party is a CFC, the calculation of branch equivalent income or branch equivalent loss in relation to the other party, and the resultant calculation of the attributed CFC income or an attributed CFC loss or attributed CFC net loss of a person.
+
+*Defined in this Act: amount, arrangement, assessment, attributed CFC income, attributed CFC loss, attributed CFC net loss, branch equivalent income, branch equivalent loss, CFC, Commissioner, dividend, double tax agreement, income interest, taxpayer, transfer pricing arrangement*

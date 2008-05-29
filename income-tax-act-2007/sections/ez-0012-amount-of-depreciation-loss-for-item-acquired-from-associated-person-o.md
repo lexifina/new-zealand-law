@@ -34,3 +34,5 @@
 ### Licence right price
 
 - **(6)** The price of the licence right is treated as being zero for the purposes of subpart EE (Depreciation).
+
+*Defined in this Act: amount, associated person, Commissioner, depreciation loss, pay, relationship agreement*

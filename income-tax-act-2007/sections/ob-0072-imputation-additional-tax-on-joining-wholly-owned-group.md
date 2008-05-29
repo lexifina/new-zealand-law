@@ -62,3 +62,5 @@
 ### Payment by excess tax
 
 - **(9)** For a liability under subsections (3) and (5), the company or another company in the new group may choose to satisfy the liability by applying an excess tax payment in discharging it.
+
+*Defined in this Act: amount, Commissioner, company, excess tax payment, ICA company, imputation additional tax, imputation credit account, imputation debit, income tax liability, income year, pay, provisional tax, tax loss, tax pooling account, tax year, wholly-owned group of companies*

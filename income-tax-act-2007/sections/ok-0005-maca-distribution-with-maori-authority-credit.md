@@ -12,3 +12,5 @@
 ### Credit date
 
 - **(3)** The credit date is the day the distribution is made.
+
+*Defined in this Act: amount, distribution, Maori authority, Maori authority credit*

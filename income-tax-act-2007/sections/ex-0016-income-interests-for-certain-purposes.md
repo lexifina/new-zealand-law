@@ -21,3 +21,5 @@
   - **(b)** section CQ 2(3) (When attributed CFC income arises), which treats any attributed CFC income as being derived while the person deriving it is a New Zealand resident; or
 
   - **(c)** section CQ 5(4) (When FIF income arises), which treats any foreign investment fund (FIF) income as being derived while the person deriving it is a New Zealand resident.
+
+*Defined in this Act: accounting period, attributed CFC income, attributed repatriation, CFC, dividend, FIF income, income interest, New Zealand resident, non-resident, transitional resident*

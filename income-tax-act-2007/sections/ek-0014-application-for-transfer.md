@@ -13,3 +13,5 @@
   - **(b)** state the grounds on which the application is made; and
 
   - **(c)** state the amount of the transfer that the applicant wants.
+
+*Defined in this Act: Commissioner, environmental restoration account*

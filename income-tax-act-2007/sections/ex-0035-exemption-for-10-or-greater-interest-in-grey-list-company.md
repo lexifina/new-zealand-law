@@ -19,3 +19,5 @@ A person’s rights in a FIF in an income year are not an attributing interest i
   - **(v)** a group investment fund; and
 
 - **(d)** the FIF is not an entity described in schedule 25, part B (Foreign investment funds).
+
+*Defined in this Act: attributing interest, company, direct income interest, FIF, grey list company, group investment fund, income year, life insurer, portfolio investment entity, superannuation scheme, unit trust*

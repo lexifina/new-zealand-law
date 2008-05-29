@@ -13,4 +13,4 @@
 
 - **(3)** The debit date is the last day of the tax year.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, consolidated FDP group, FDP debit, imputation credit account, tax year*

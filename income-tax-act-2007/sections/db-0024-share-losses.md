@@ -43,3 +43,5 @@
 ### Link with subpart DA
 
 - **(5)** This section overrides the general permission.
+
+*Defined in this Act: amount, company, deduction, general permission, group of companies, income year, loss, share, tax loss, tax year*

@@ -17,3 +17,5 @@
 
 - **(4)** Section EY 18(2) sets out the premium loading formula (active annuities).
   This is the formula a life insurer uses, as the first step in calculating the life insurer’s premium loading for an income year, to calculate an amount for a life insured under a life insurance policy, to the extent to which an annuity is being paid under the policy at some time in the income year.
+
+*Defined in this Act: business, income year, life insurance, life insurance policy, life insured, life insurer, pay, premium loading, premium loading formula*

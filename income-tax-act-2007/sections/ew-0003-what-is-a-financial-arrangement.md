@@ -31,3 +31,5 @@
   - **(a)** an excepted financial arrangement that ceases to be an excepted financial arrangement through the operation of section EW 7 is a financial arrangement:
 
   - **(b)** an excepted financial arrangement that ceases to be an excepted financial arrangement for a party through the operation of section EW 8 is a financial arrangement for the party.
+
+*Defined in this Act: consideration, excepted financial arrangement, financial arrangement, legal defeasance, money, pay*

@@ -21,3 +21,5 @@
   - **(b)** state the grounds on which it is made; and
 
   - **(c)** state the amount applied for.
+
+*Defined in this Act: amount, Commissioner, liquidation, main income equalisation account, person, trustee*

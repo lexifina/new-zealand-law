@@ -19,3 +19,5 @@
 ### Currency conversions for reporting bank
 
 - **(3)** If the value referred to in subsection (1) is denominated in a foreign currency, a reporting bank must convert the value to New Zealand currency at the close of trading spot exchange rate for the foreign currency on the relevant measurement date under section FE 8.
+
+*Defined in this Act: amount, close of trading spot exchange rate, excess debt entity, financial arrangement, income year, New Zealand, reporting bank, total group assets, total group debt*

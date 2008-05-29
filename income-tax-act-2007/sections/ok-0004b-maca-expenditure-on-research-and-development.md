@@ -13,6 +13,8 @@
 
 - **(3)** The credit date is the day the authority's return of income is filed.
 
+*Defined in this Act: amount, Commissioner, Maori authority credit, return of income, tax credit*
+
 ## History
 
 - Section OK 4B: inserted, on 1 April 2008, by section 511 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

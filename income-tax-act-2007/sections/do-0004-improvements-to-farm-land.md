@@ -74,3 +74,5 @@
 ### Amendment of schedule 20 by Order in Council
 
 - **(8)** The Governor-General may by Order in Council make regulations amending schedule 20 to vary the categories of improvements and percentages of diminished value of those improvements allowed as a deduction.
+
+*Defined in this Act: amount, business, capital limitation, deduction, diminished value, general limitation, general permission, income, income year, New Zealand, non-listed horticultural plant, own*

@@ -61,3 +61,5 @@
 ### Aotearoa Fisheries Limited
 
 - **(8)** Aotearoa Fisheries Limited, established under section 60 of the Maori Fisheries Act 2004, is eligible to make an election.
+
+*Defined in this Act: agent, company, Maori authority, trustee*

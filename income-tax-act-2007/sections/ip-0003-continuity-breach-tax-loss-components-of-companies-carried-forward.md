@@ -35,3 +35,5 @@
   - **(b)** if the company has net income for year A, zero:
 
   - **(c)** if the company has a net loss for year A, the company’s net loss for year A.
+
+*Defined in this Act: amount, Commissioner, company, continuity period, corresponding income year, income year, loss balance, net income, net loss, tax loss component, tax year*

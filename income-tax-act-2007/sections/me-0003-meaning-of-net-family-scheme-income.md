@@ -26,14 +26,18 @@
 
   - **(c)** **adjusted liability** is the amount that would be the person's income tax liability—
 
-    - **(i)** treating the amount of adjusted income under paragraph (a) as if it were the person's net income; and
+    - **(i)** treating the amount of adjusted income under paragraph (a) as if it were the person's net income:
 
-    - **(ii)** taking into account any tax credit under section LC 1 or LC 2 (which relate to tax credits for persons on low incomes):
+    - **(ii)**
 
   - **(d)** **amount received** is the amount referred to in section MB 1(2) for the tax year:
 
   - **(e)** **amount paid** is the amount of the deduction referred to in section MB 1(3) for the tax year.
 
+*Defined in this Act: amount, deduction, full-time earner, income tax liability, net income, pay, relationship period, tax credit, tax year*
+
 ## History
 
 - Section ME 3: added, on 1 April 2008, by section 482 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ME 3(3)(c)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 34(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section ME 3(3)(c)(ii): repealed (with effect from 1 April 2008), on 29 May 2008, by section 34(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

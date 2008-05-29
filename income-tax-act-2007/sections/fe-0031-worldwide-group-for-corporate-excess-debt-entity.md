@@ -63,3 +63,5 @@
 ### Measuring ownership interests
 
 - **(5)** In subsection (3), ownership interests are determined under sections FE 38 to FE 41.
+
+*Defined in this Act: associated person, company, excess debt entity, generally accepted accounting practice, income year, New Zealand, non-resident, ultimate parent*

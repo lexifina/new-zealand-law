@@ -17,3 +17,5 @@
   - **(a)** the arrangement as a returning share transfer; and
 
   - **(b)** a person affected by the arrangement as a share user or a share supplier, under the returning share transfer.
+
+*Defined in this Act: arrangement, Commissioner, returning share transfer, share supplier, share user*

@@ -7,3 +7,5 @@
 ### Imputation groups
 
 - **(2)** A nominated company is treated under section FN 6(3) (Nominated companies) as the agent of an imputation group, and of each company that is at the time a member of that group.
+
+*Defined in this Act: agent, company, consolidated group, imputation group, nominated company*

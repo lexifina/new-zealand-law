@@ -19,3 +19,5 @@
   - **(c)** **total beneficiary credits** is the total Maori authority credits attached to taxable Maori authority distributions and total supplementary dividends for the tax year made to all beneficiaries of the trust in their capacity as beneficiaries:
 
   - **(d)** **person’s supplementary dividend** is the total supplementary dividends for the tax year paid to the person in their capacity as beneficiary of the trust.
+
+*Defined in this Act: amount, distribution, Maori authority credit, pay, supplementary dividend, tax credit, tax year, taxable Maori authority distribution*

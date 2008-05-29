@@ -22,6 +22,8 @@
 
 - **(4)** The amount includes a combined tax and earner-related payment.
 
+*Defined in this Act: amount, amount of tax, combined tax and earner-related payment, Commissioner, employer’s superannuation contribution, FDP, fringe benefit, non-resident passive income, pay, PAYE income payment, resident passive income*
+
 ## History
 
 - Section RA 10(1)(a): amended, on 1 April 2008, by section 523(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

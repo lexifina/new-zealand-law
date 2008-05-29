@@ -27,3 +27,5 @@
 
 - **(4)** If the Commissioner is satisfied that the person will use the refund for 1 or more of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account.
   Section EH 28 overrides this subsection.
+
+*Defined in this Act: amount, business, Commissioner, date the deposit ends, deposit, fishing business, main income equalisation account, person, self-assessed adverse event*

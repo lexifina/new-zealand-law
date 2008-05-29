@@ -17,3 +17,5 @@
   - **(b)** part-year net income as if it were net income for a tax year:
 
   - **(c)** the common span as if the period of time were a tax year.
+
+*Defined in this Act: common span, net income, tax loss, tax year*

@@ -47,3 +47,5 @@
 
 - **(8)** If the Commissioner considers that the result ascertained in the test period does not, or does no longer, fairly represent the actual private use of the motor vehicle by the employee, the Commissioner may notify the employer that the term will end on a particular date.
   Following notification, the employer must not use that result again.
+
+*Defined in this Act: Commissioner, employee, employer, FBT, income year, motor vehicle, notify, private use, quarter, tax year, work-related vehicle*

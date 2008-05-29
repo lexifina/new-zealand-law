@@ -30,3 +30,5 @@
 
 - **(5)** This section supplements the general permission and overrides the employment limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, assessable income, deduction, employee, employment limitation, general limitation, general permission, income year, interest, pay, supplement*

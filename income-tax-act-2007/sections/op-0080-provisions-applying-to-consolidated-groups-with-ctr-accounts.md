@@ -21,3 +21,5 @@
 ### Consolidation provisions
 
 - **(3)** Sections FM 4 and FM 5 (which relate to the liability of consolidated groups) override subsection (1)(c).
+
+*Defined in this Act: company, CTR account, consolidated group, FDP penalty tax, further FDP*

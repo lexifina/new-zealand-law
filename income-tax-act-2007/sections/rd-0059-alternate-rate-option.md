@@ -19,3 +19,5 @@
 ### Decision irrevocable
 
 - **(5)** The decision to use the alternate rate option cannot be changed after the return is filed.
+
+*Defined in this Act: amount, employee, employer, FBT, fringe benefit, pay, quarter, tax year*

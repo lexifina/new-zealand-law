@@ -11,3 +11,5 @@
 ### Amalgamated company’s credit
 
 - **(2)** The tax credit is treated as a credit of the amalgamated company for the tax year in which the amalgamation occurs.
+
+*Defined in this Act: amalgamated company, amalgamating company, company, resident’s restricted amalgamation, tax credit, tax year*

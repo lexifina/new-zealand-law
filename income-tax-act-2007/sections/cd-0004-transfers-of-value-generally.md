@@ -11,3 +11,5 @@
 ### Calculation rules
 
 - **(2)** Sections CD 38 to CD 42 apply for the purposes of calculating the amount of the dividend.
+
+*Defined in this Act: company, dividend, transfer of value*

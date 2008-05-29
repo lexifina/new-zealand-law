@@ -15,3 +15,5 @@
 ### Application stated in sections
 
 - **(3)** Each section in this subpart relating to associated persons states the extent to which the section applies.
+
+*Defined in this Act: associated person*

@@ -23,3 +23,5 @@
   - **(a)** a reasonable amount of food or drink provided as a meal allowance, or the reimbursement of the cost of the food and drink, when an employee works overtime, if the allowance or reimbursement is exempt income under section CW 17 (Expenditure on account, and reimbursement, of employees):
 
   - **(b)** a light meal consumed as part of the employee’s employment duties in an area of the person’s business premises that at the time is reserved for senior employees and their guests to use and is not open to all the person’s employees working in the premises.
+
+*Defined in this Act: business, business contacts, business premises, deduction, employee, exempt income, limitation rule*

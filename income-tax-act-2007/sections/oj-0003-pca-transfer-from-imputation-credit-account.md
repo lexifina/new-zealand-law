@@ -21,3 +21,5 @@
 ### Credit date
 
 - **(3)** The credit date is the same as the debit date recorded for the transfer in the imputation credit account.
+
+*Defined in this Act: amount, consolidated group, imputation credit account, imputation debit, PCA company, policyholder credit*

@@ -33,3 +33,5 @@
 ### Later payment for earlier services
 
 - **(5)** The amount of tax for a payment of salary or wages made after the date of the change for a pay period ending before the date in relation to services provided before the date must be calculated using the basic amounts of tax for PAYE income payments applicable in the pay period or week.
+
+*Defined in this Act: amount of tax, employee, pay, pay period, PAYE income payment, salary or wages*

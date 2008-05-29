@@ -15,3 +15,5 @@
   - **(a)** the group files an annual ICA return for the year of election in the time allowed by section 69 of the Tax Administration Act 1994; and
 
   - **(b)** no group company is a BETA company in the tax year after the year of the election.
+
+*Defined in this Act: annual ICA return, BETA company, company, consolidated BETA group, nominated company, tax year*

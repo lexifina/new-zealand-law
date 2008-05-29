@@ -17,3 +17,5 @@
 ### Non-resident passive income
 
 - **(4)** **Non-resident passive income** is the total of any amounts of non-resident passive income of any of the kinds to which section RF 2(5) (Non-resident passive income) applies derived by the master fund in the corresponding income year in which the expenditure is incurred.
+
+*Defined in this Act: amount, corresponding income year, deduction, master fund, non-resident passive income, taxable income*

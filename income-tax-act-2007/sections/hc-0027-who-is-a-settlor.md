@@ -45,3 +45,5 @@
 ### Nil value of beneficiary relationship
 
 - **(5)** The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
+
+*Defined in this Act: consolidation rules, employee, employer, foreign superannuation scheme, pay, resident in New Zealand, settlor, superannuation fund, transfer of value, trust rules*

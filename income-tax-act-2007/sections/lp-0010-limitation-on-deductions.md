@@ -24,6 +24,8 @@
 
 - **(4)** Subsection (1) does not affect the calculation of the amount of a supplementary dividend holding company’s tax credit under this Part.
 
+*Defined in this Act: amount, annual total deduction, corresponding income year, deduction, FDP credit, imputation credit, income, income tax, income year, non-refundable tax credit, supplementary dividend, supplementary dividend holding company, tax credit, tax loss component, tax year*
+
 ## History
 
 - Section LP 10(2)(d): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -23,3 +23,5 @@
 ### Link with subpart DA
 
 - **(4)** This section overrides the general permission.
+
+*Defined in this Act: amount, arrangement, company, consolidated group, deduction, depreciation loss, general permission, interest, pay*

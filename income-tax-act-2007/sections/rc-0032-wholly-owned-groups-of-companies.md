@@ -39,3 +39,5 @@
   - **(a)** a transfer under subsection (2) is treated as made on the date stated in the notice; and
 
   - **(b)** provisional tax transferred by company A to company B is treated as provisional tax paid by company B and not by company A.
+
+*Defined in this Act: amount, Commissioner, company, notice, notify, pay, provisional tax, provisional tax rules, residual income tax, return of income, tax year, wholly-owned group of companies*

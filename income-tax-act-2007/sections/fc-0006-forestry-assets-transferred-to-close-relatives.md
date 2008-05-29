@@ -11,3 +11,5 @@
 ### Meaning of forestry assets
 
 - **(3)** In this section, **forestry assets** means timber, standing timber, or a right to take timber.
+
+*Defined in this Act: close relative, forestry assets, right to take timber, settlement of relationship property, standing timber, timber*

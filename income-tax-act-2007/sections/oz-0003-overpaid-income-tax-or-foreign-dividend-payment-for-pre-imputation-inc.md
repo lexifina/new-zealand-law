@@ -21,3 +21,5 @@
 ### Debit date
 
 - **(4)** The debit date is the day the amount is applied.
+
+*Defined in this Act: amount, company, FDP, FDPA company, ICA company, imputation credit account, imputation debit, income tax, income tax liability, pay, pre-imputation income year, shareholder*

@@ -54,3 +54,5 @@
   - **(d)** section 7(4) of the Adoption Act 1955
 
   **relative** means a person referred to in paragraph (c) of the definition of **relative** in section YA 1 (Definitions) extended to include being in a marriage, civil union, or de facto relationship with a person connected to the other through adoption, as described in paragraph (c)(iv), or guardianship.
+
+*Defined in this Act: agent, amount, associated person, beneficiary income, financial assistance, guardian, income year, loan, minor, pay, relative, settlement, settlor*

@@ -19,3 +19,5 @@
 ### Link with subpart DA
 
 - **(3)** This section overrides the general permission.
+
+*Defined in this Act: actuarial reserves, amount, business, claim, deduction, full reinsurance, general permission, life insurance, life insurance policy, life insurer, life reinsurance policy, loss, pay, policyholder income, premium*

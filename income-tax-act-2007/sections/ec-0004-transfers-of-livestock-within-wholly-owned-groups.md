@@ -26,3 +26,5 @@
 
 - **(3)** If the companies stop being part of the same wholly-owned group, company B is treated as disposing of and reacquiring the livestock for its market value at the time.
   If the market value of the livestock cannot be determined separately from other property, its market value at the time company B acquired it is treated as its value.
+
+*Defined in this Act: business, Commissioner, company, income year, net income, resident in New Zealand, wholly-owned group of companies*

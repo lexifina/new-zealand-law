@@ -11,3 +11,5 @@ In this subpart,—
 - **(b)** the bailee or lessee did not provide consideration to the person for the delivery of the livestock; and
 
 - **(c)** the term of the bailment or lease ends on or before the end of the income year following the income year in which the arrangement is made.
+
+*Defined in this Act: arrangement, income year, lease, long-term bailment, short-term bailment*

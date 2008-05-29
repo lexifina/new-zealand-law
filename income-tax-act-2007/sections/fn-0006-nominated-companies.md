@@ -32,3 +32,5 @@
   - **(a)** becomes the nominated company from the date of the liquidation, on complying with paragraph (b); and
 
   - **(b)** must notify the Commissioner of its selection as nominated company within 30 days after the date of the liquidation, or by a later date if the Commissioner agrees.
+
+*Defined in this Act: agent, Australian ICA company, Commissioner, company, imputation group, liquidation, nominated company, notice, notify, resident imputation subgroup, trans-Tasman imputation group*

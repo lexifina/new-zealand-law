@@ -13,3 +13,5 @@
 ### Disclosure
 
 - **(2)** The agent must disclose details of the payment of the premium to the Commissioner in the manner, if any, required by the Commissioner.
+
+*Defined in this Act: agent, business, Commissioner, double tax agreement, fixed establishment, income, insurer, New Zealand, pay, premium*

@@ -34,6 +34,8 @@
 
 - **(6)** The amount of each instalment is calculated under section RC 10.
 
+*Defined in this Act: amount, Commissioner, corresponding income year, GST, pay, provisional tax, provisional tax rules, registered person, tax year, taxable period*
+
 ## History
 
 - Section RC 26(5): substituted, on 1 April 2008, by section 537 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

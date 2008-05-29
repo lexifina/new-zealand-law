@@ -70,6 +70,8 @@
 
   - **(c)** sections DT 9 to DT 11, DT 15, EJ 16, and GB 20 (which relate to petroleum mining).
 
+*Defined in this Act: 1973 version provisions, 1988 version provisions, 1990 version provisions, returning share transfer, share-lending arrangement*
+
 ## History
 
 - Section YB 20(2)(ob): inserted, on 1 April 2008, by section 553(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

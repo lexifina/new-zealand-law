@@ -49,3 +49,5 @@
   - **(a)** the pool’s adjusted tax value is increased by the improvement’s adjusted tax value on the date it is included in the pool; and
 
   - **(b)** the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
+
+*Defined in this Act: adjusted tax value, depreciable property, diminishing value method, improvement, income year, maximum pooling value, pool, pool method, straight-line method*

@@ -21,6 +21,8 @@
 - **(2)** The person must use a method that is the fair value method under IFRSs.
   However an amount allocated to equity reserves under IFRSs must not be allocated to an income year.
 
+*Defined in this Act: amount, business, Commissioner, company, derivative instrument, fair value method, financial arrangement, group of companies, IFRS, notify, return of income*
+
 ## History
 
 - Section EW 15G: inserted, on 1 April 2008, by section 366 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

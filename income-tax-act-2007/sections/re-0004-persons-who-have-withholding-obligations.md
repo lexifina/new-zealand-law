@@ -61,3 +61,5 @@
   - **(a)** the close of trading spot exchange rate on the first working day of the month after the month in which the day the RWT is withheld; or
 
   - **(b)** a conversion rate applying under section OB 60(6) (Imputation credits attached to dividends) if the resident passive income is a dividend and the person required to withhold RWT under subsection (5) is an Australian ICA company that chooses to use that rate.
+
+*Defined in this Act: amount, Australian ICA company, close of trading spot exchange rate, Commissioner, company, dividend, FDP, fixed establishment, income tax, interest, money lent, New Zealand, pay, replacement payment, resident in New Zealand, resident passive income, RWT, RWT exemption certificate, share, share-lending arrangement, taxable activity, taxable Maori authority distribution, trustee, working day*

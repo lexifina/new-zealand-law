@@ -61,3 +61,5 @@
 ### Relationship with agency rules
 
 - **(9)** Section HD 14 (Companies issuing debentures) does not apply to a profit-related debenture described in this section, or to an amount paid or payable under it.
+
+*Defined in this Act: amount, available subscribed capital, company, convertible note, debenture, deduction, dividend, interest, liquidation, loss, pay, profit-related debenture, share, shareholder, slice rule, substituting debenture, tax*

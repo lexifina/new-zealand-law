@@ -24,6 +24,8 @@
 
   - **(b)** part of an asset that a mining company acquires by incurring expenditure in repairing the asset is part of the asset that was damaged.
 
+*Defined in this Act: asset, income from mining, mining company, mining development expenditure, mining exploration expenditure*
+
 ## History
 
 - Section DU 8(2) heading: repealed, on 1 April 2008, pursuant to section 12(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

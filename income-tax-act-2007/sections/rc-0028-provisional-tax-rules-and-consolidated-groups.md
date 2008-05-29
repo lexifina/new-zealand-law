@@ -12,3 +12,5 @@
 ### Relationship with section FM 4
 
 - **(3)** Section FM 4(3) to (5) (Limiting joint and several liability of group companies) overrides this section.
+
+*Defined in this Act: amount, company, consolidated group, income tax, income tax liability, pay, provisional tax, provisional tax rules, tax year*

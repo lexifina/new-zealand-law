@@ -11,3 +11,5 @@
 ### Application
 
 - **(3)** A person who wants to make an allocation under subsection (2) must apply in writing to the Commissioner no later than 1 year after the end of the income year in which they derive the income.
+
+*Defined in this Act: Commissioner, income, income year, timber, year*

@@ -24,3 +24,5 @@
   - **(a)** is not a dividend to the extent to which it is a payment of the kind described in subsection (2) and is no more than the amount of the deduction the association is allowed under section DV 19; and
 
   - **(b)** for an association that is not a company, and to the extent to which it is more than the amount of the deduction the association is allowed under section DV 19, is income of the member.
+
+*Defined in this Act: amount, association, association rebate, deduction, dividend, income, income year, member, pay, statutory producer board*

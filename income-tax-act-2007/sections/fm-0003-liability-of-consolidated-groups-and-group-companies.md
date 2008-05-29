@@ -35,3 +35,5 @@
 ### Withholding and payment obligations of companies
 
 - **(7)** Each company that is part of a consolidated group is liable to comply with its obligations under the PAYE rules, the FBT rules, the ESCT rules, the RWT rules, and the NRWT rules.
+
+*Defined in this Act: amount, assessment, company, consolidated group, corresponding income year, ESCT rules, FBT rules, income tax, income tax liability, income year, nominated company, NRWT rules, pay, PAYE rules, return of income, RWT rules, tax year, taxable income*

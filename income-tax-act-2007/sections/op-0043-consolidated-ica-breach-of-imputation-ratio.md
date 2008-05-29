@@ -12,3 +12,5 @@
 ### Debit date
 
 - **(3)** The debit date is the last day of the tax year.
+
+*Defined in this Act: amount, company, consolidated imputation group, imputation credit account, imputation debit, tax year*

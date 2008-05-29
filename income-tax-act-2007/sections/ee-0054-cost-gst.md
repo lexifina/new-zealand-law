@@ -19,3 +19,5 @@
 
 - **(4)** This subsection applies to an item that was acquired or produced for the principal purpose of making taxable supplies but is applied in an income year other than for that purpose.
   The item’s cost is increased by adding the amount, if any, of output tax charged in the income year for the supply of the item because section 21 of the Goods and Services Tax Act 1985 applies to the supply.
+
+*Defined in this Act: amount, depreciable property, depreciation loss, depreciation recovery income, GST, income year, input tax, output tax, taxable supply*

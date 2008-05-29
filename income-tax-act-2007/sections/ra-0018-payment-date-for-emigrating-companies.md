@@ -7,3 +7,5 @@
 ### Payment
 
 - **(2)** On or before the date that is 3 months after the time of emigration, the company must pay to the Commissioner all amounts of tax for resident passive income or non-resident passive income withheld in relation to the distribution.
+
+*Defined in this Act: amount of tax, Commissioner, emigrating company, non-resident passive income, pay, resident passive income, shareholder, time of emigration*

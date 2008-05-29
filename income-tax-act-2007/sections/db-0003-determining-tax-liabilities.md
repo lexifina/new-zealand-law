@@ -40,3 +40,5 @@
 
 - **(4)** This section supplements the general permission and overrides the private limitation and the employment limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, assessment, business, deduction, employment limitation, general limitation, general permission, GST, GST payable, income tax liability, Inland Revenue Acts, pay, private limitation, return of income, supplement, tax year, taxable activity, taxable period*

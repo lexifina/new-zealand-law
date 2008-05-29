@@ -17,3 +17,5 @@
   - **(a)** the fund’s investment in the scheme is not a transfer; and
 
   - **(b)** a withdrawal by the fund related to the investment is not a transfer.
+
+*Defined in this Act: amount, member, superannuation fund, superannuation scheme, withdrawal*

@@ -18,3 +18,5 @@
 ### Content of determination
 
 - **(3)** The matters that may be included in the determination are set out in section 91AAD of the Tax Administration Act 1994.
+
+*Defined in this Act: Commissioner, income year, national standard cost scheme, specified livestock*

@@ -17,3 +17,5 @@
 ### Election in effect until revoked
 
 - **(4)** An election remains in effect until revoked.
+
+*Defined in this Act: Commissioner, company, income year, notice, qualifying company, return of income, shareholder*

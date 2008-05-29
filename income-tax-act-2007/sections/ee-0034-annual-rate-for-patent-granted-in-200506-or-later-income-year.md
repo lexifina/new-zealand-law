@@ -31,3 +31,5 @@
 ### How rate expressed
 
 - **(8)** The rate calculated using the formula is expressed as a decimal and rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
+
+*Defined in this Act: acquire, amount, deduction, depreciation loss, income year, legal life*

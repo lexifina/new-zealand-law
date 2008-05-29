@@ -31,3 +31,5 @@
     - **(i)** are in the 2005–06 income year or a later income year; and
 
     - **(ii)** commence on or after 1 July 2005.
+
+*Defined in this Act: amount, group of persons, income year, interest, measurement period, quarter*

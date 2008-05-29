@@ -43,3 +43,5 @@
   - **(g)** consumable aids to be used in the process of producing trading stock:
 
   - **(h)** a spare part not held for sale or exchange.
+
+*Defined in this Act: business, depreciable property, excepted financial arrangement, financial arrangement, hire purchase agreement, income, land, lessor, life insurer, trading stock*

@@ -43,3 +43,5 @@
 ### Final rule
 
 - **(6)** The Commissioner must determine the country of residence if no 1 country of residence is identified under subsection (5).
+
+*Defined in this Act: accounting period, Commissioner, company, director, foreign company, international tax rules*

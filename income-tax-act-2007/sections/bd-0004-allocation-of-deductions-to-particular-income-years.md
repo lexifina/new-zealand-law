@@ -29,3 +29,5 @@
 ### Allocation
 
 - **(5)** If an expenditure or loss gives rise to more than 1 deduction, the deductions are allocated to income years to the extent that their total is no more than the amount of the expenditure or loss.
+
+*Defined in this Act: amount, deduction, income year, loss*

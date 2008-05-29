@@ -94,4 +94,4 @@
   - **(b)** described in a row of table O17:
     Maori authority credits.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, ASC credit, BETA company, BETA person, branch equivalent tax credit, CTR credit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP credit, imputation credit, Maori authority credit, memorandum account, PCA company, PCA person, policyholder credit*

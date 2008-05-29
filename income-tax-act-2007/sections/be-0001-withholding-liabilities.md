@@ -28,7 +28,7 @@
 
 - **(6)** A person who receives dividends must pay FDP under the FDP rules.
 
-*Defined in this Act: employer's superannuation contribution, PAYE payment*
+*Defined in this Act: amount, dividend, employer's superannuation contribution, ESCT, ESCT rules, FBT rules, FDP, FDP rules, fringe benefit, fringe benefit tax, non-resident passive income, NRWT rules, pay, PAYE payment, PAYE rules, resident passive income, RWT rules, superannuation fund*
 
 ## History
 

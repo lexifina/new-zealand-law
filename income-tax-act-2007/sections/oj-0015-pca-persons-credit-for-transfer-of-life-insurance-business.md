@@ -15,3 +15,5 @@
 ### Credit date
 
 - **(4)** The credit date is the day the life insurance business is transferred.
+
+*Defined in this Act: amount, business, life insurance, PCA company, PCA person, policyholder credit, policyholder debit*

@@ -36,6 +36,8 @@
 
 - **(4)** In subsection (3)(f) and (g), the amounts are determined before applying this section.
 
+*Defined in this Act: amount, CTR company, foreign attributed income, group of companies, income tax, income tax liability, interest, resident in New Zealand, return of income, shareholder, tax credit, tax loss component, tax year*
+
 ## History
 
 - Section LQ 1(3)(b): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

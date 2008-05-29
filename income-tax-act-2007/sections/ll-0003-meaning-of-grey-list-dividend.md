@@ -29,3 +29,5 @@
   - **(a)** the first day of the foreign dividend company’s accounting year that is 3 years before the accounting year in which the person first has the required interest in the foreign dividend company; or
 
   - **(b)** the date on which the foreign dividend company is incorporated, if the person has the required interest in the foreign dividend company on that date or within 3 years of that date.
+
+*Defined in this Act: accounting year, amount, Commissioner, current accounting year, dividend, FDP, foreign company, foreign dividend, foreign dividend company, grey list, grey list dividend, income, income tax, pay, required interest, starting date, tracking account, UFTC accounting period, wholly-owned group of companies*

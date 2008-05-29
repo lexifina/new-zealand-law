@@ -28,6 +28,8 @@
 
 - **(4)** The credit date is the day the tax is paid.
 
+*Defined in this Act: further income tax, income, income tax, Maori authority, Maori authority credit, pay, provisional tax, tax year*
+
 ## History
 
 - Section OK 2(3)(cb): inserted, on 1 April 2008, by section 510 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

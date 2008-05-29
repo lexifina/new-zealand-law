@@ -17,3 +17,5 @@
 ### Exclusions from corpus
 
 - **(3)** The amount that is the market value of a property settlement referred to in section HC 4(3) to (5) is treated as trustee income of the trustee of the recipient trust derived in the income year of settlement.
+
+*Defined in this Act: amount, beneficiary income, corpus, income, income year, minor, pay, return of income, settlement, trustee, trustee income*

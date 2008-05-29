@@ -14,3 +14,5 @@
   - **(b)** a foreign company, unless it has a fixed and permanent place of business in New Zealand at which it carries on business in its own name:
 
   - **(c)** a foreign company when the Commissioner declares that it is an absentee for the purposes of this Act by giving notice to the company, or its agent or representative in New Zealand.
+
+*Defined in this Act: absentee, agent, business, Commissioner, company, foreign company, income, New Zealand, notice, tax*

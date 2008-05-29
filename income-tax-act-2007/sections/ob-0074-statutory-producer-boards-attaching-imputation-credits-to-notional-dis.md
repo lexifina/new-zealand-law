@@ -58,3 +58,5 @@
   - **(b)** the levies payable to the producer board; and
 
   - **(c)** any other relevant factor.
+
+*Defined in this Act: amount, Commissioner, dividend, ICA company, imputation credit, income year, levy, member, pay, produce transactions, statutory producer board*

@@ -7,3 +7,5 @@
 ### Adjustments for options
 
 - **(2)** For the purposes of subsection (1), the market value of any share in a company that is subject to an option is calculated having regard to the terms of the option.
+
+*Defined in this Act: company, market value, market value interest, option, share*

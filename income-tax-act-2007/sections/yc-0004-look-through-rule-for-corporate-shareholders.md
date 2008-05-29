@@ -36,3 +36,5 @@
 ### Direct market value interest equal to direct voting interest
 
 - **(8)** The direct market value interest of the person in the first company is equal to the direct voting interest of the person in the first company.
+
+*Defined in this Act: company, direct market value circumstance, direct market value interest, direct voting interest, director, market value interest, voting interest*

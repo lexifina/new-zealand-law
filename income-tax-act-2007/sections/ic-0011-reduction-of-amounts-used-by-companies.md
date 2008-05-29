@@ -30,3 +30,5 @@
 
 - **(6)** For the purposes of subsections (3) and (5), company A must notify the Commissioner of the allocation within 6 months after the date on which the Commissioner notifies company A that the reduction is required.
   However, the Commissioner may agree to extend this notification period.
+
+*Defined in this Act: amount, Commissioner, company, dividend, group of companies, notify, tax loss, tax year*

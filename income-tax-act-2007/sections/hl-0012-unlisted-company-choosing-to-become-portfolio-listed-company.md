@@ -16,6 +16,8 @@
 
 - **(2)** A company that makes an election under subsection (1) stops being a portfolio listed company from the last day of the period of 2 years from the date on which the election takes effect, if the company is not listed on a recognised exchange in New Zealand on that day.
 
+*Defined in this Act: company, portfolio investment entity, portfolio listed company, public unit trust, recognised exchange, shareholder, unit trust*
+
 ## History
 
 - Section HL 12(1)(a): substituted, on 1 April 2008, by section 420(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

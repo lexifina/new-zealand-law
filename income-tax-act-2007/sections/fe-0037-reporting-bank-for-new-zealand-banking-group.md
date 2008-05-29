@@ -27,3 +27,5 @@
   - **(a)** the registered bank that first notifies the Commissioner of an election to be the reporting bank, if the Commissioner receives the notice within 6 months after the end of the income year in which the day occurs; or
 
   - **(b)** if paragraph (a) does not apply, the registered bank chosen by the Commissioner.
+
+*Defined in this Act: Commissioner, fixed establishment, income year, New Zealand banking group, notice, registered bank, reporting bank*

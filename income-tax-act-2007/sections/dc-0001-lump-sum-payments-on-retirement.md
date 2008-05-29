@@ -24,3 +24,5 @@
 
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
+
+*Defined in this Act: amount, business, capital limitation, deduction, employee, employment income, general limitation, general permission, income year, pay, supplement*

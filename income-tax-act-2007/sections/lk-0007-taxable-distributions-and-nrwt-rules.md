@@ -36,4 +36,4 @@
 
   - **(b)** **amount of tax** is the amount of tax determined under subsection (3).
 
-*Defined in this Act: non-resident withholding tax*
+*Defined in this Act: accounting period, amount, amount of tax, attributed CFC income, CFC, distribution, income interest, non-resident withholding tax, NRWT, NRWT rules, pay, tax year, taxable distribution*

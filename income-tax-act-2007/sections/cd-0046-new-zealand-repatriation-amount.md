@@ -21,3 +21,5 @@
 ### CFC’s unrepatriated income balance
 
 - **(4)** The New Zealand repatriation amount can never be more than the unrepatriated income balance of the CFC for the accounting period, calculated under section CD 52.
+
+*Defined in this Act: accounting period, amount, CFC, New Zealand, New Zealand repatriation amount*

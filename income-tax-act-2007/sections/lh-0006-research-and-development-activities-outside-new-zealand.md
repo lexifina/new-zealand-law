@@ -36,6 +36,8 @@
 
   - **(c)** is limited to a maximum amount of 10% of the total eligible expenditure under section LH 4 incurred in or before the income year on research and development activities performed in New Zealand in the 2008–09 income year or a later income year as part of the research and development project.
 
+*Defined in this Act: amount, depreciation loss, income year, New Zealand, overseas eligible expenditure, research and development activities, research and development project, tax credit, tax year*
+
 ## History
 
 - Section LH 6: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

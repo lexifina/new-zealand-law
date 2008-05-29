@@ -19,3 +19,5 @@
   - **(c)** provide evidence satisfactory to the Commissioner verifying the existence of the grounds; and
 
   - **(d)** state the amount of the refund that the applicant wants.
+
+*Defined in this Act: Commissioner, environmental restoration account, income year*

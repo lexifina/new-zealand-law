@@ -15,3 +15,5 @@ A person has an **attributed CFC loss** from a foreign company in an income year
 - **(f)** the CFC has a branch equivalent loss for the accounting period, under section EX 21 (Branch equivalent income or loss: calculation rules); and
 
 - **(g)** the CFC is not an unqualified grey list CFC for the accounting period, under section EX 22 (Unqualified grey list CFCs).
+
+*Defined in this Act: accounting period, attributed CFC loss, branch equivalent loss, CFC, foreign company, grey list, income interest, income year, New Zealand resident, transitional resident*

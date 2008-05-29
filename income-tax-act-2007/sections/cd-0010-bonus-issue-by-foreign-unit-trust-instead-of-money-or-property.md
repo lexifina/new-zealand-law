@@ -7,3 +7,5 @@
 ### Amount of dividend
 
 - **(2)** The amount of the dividend is the value of the money or property in which a beneficial interest would have vested in the unit holder if the bonus issue had not been made.
+
+*Defined in this Act: bonus issue, dividend, foreign company, unit holder, unit trust*

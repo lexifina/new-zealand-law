@@ -32,6 +32,8 @@
 
 - **(5)** This section is overridden by section 80KW of the Tax Administration Act 1994.
 
+*Defined in this Act: amount, civil union partner, de facto partner, entitlement period, full-time earner, minimum family tax credit, net family scheme income, relationship period, spouse, tax credit*
+
 ## History
 
 - Section ME 1 heading: substituted, on 1 April 2008, by section 480(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

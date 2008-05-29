@@ -35,6 +35,8 @@
 
   - **(e)** FDP credits, to the extent to which section LF 4 (Partners in partnerships) applies.
 
+*Defined in this Act: arrangement, CTR additional dividend, FDP credit, imputation credit, income, partner, partnership, partnership share, supplementary dividend, tax credit*
+
 ## History
 
 - Section HG 2: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

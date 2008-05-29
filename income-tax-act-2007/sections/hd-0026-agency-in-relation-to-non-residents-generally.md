@@ -12,3 +12,5 @@
   - **(a)** is liable for income tax on employment income derived in New Zealand; and
 
   - **(b)** has no fixed and permanent place to live in New Zealand.
+
+*Defined in this Act: agent, employment income, income, income tax, New Zealand, non-resident, non-resident taxpayer, tax*

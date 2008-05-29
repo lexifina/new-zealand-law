@@ -23,3 +23,5 @@
 ### Allocation
 
 - **(3)** The deduction allocated under section EJ 4, EJ 5, EJ 7, or EJ 8 is allocated to the income year to which the Commissioner considers it would have been allocated had the arrangements not occurred.
+
+*Defined in this Act: arrangement, Commissioner, deduction, film production expenditure, film right, income year*

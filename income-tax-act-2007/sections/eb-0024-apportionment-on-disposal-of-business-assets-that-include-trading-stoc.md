@@ -30,3 +30,5 @@
 ### Transfers under settlement of relationship property
 
 - **(5)** A disposal under this section includes a transfer under a settlement of relationship property.
+
+*Defined in this Act: amount, business, dispose, financial arrangement, financial arrangements rules, land, market value, registered bank, right to take timber, settlement of relationship property, timber, trading stock*

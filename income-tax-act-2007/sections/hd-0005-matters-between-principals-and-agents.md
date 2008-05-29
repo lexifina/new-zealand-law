@@ -28,3 +28,5 @@
     - **(ii)** has not paid away an amount after being assessed in relation to the agency; and
 
   - **(b)** the enforcement of payment would cause hardship to the agent.
+
+*Defined in this Act: agent, amount, assessment, Commissioner, income year, pay, tax*

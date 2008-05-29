@@ -23,3 +23,5 @@
 ### Assets of fixed establishments
 
 - **(3)** For the purposes of this section, the assets of a fixed establishment include those treated as assets of the fixed establishment under generally accepted accounting practice.
+
+*Defined in this Act: amount, financial value, fixed establishment, generally accepted accounting practice, New Zealand banking group, New Zealand net equity, regulatory value, reporting bank, tax year*

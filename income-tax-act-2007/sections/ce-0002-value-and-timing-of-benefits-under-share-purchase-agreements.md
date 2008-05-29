@@ -45,3 +45,5 @@
   - **(a)** if, when the employee acquires the shares under the share purchase agreement or disposes of the rights under the share purchase agreement, the employee is a transitional resident; and
 
   - **(b)** by an amount calculated using the formula—
+
+*Defined in this Act: amount, associated person, employee, employer, income year, non-resident, pay, share, share purchase agreement, share purchase scheme, transitional resident*

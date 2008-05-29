@@ -21,3 +21,5 @@
   - **(b)** places the liability for some or all of the payment for the goods or services on the organisation; and
 
   - **(c)** is not a fringe benefit under section CX 10.
+
+*Defined in this Act: business, charitable organisation, employee, employment, fringe benefit, pay, short-term charge facility*

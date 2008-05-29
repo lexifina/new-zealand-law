@@ -11,3 +11,5 @@
 ### Using overpayment to pay subsidy
 
 - **(3)** Despite subsection (2), the Commissioner may choose to use the amount of an overpayment resulting from an amendment to pay a subsidy claim made after the end of the 14-day period referred to in section 15M(3) of that Act.
+
+*Defined in this Act: amount, Commissioner, listed PAYE intermediary, pay, subsidy claim form*

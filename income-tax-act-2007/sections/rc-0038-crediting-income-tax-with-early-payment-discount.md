@@ -35,3 +35,5 @@
   - **(a)** 6.7%, if no rate is set under paragraph (b):
 
   - **(b)** the rate set by the Governor-General by Order in Council.
+
+*Defined in this Act: amount, balance date, Commissioner, corresponding income year, early-payment discount, income, income tax, income year, pay, residual income tax, return of income, small-business person, tax account with the Commissioner, tax year, terminal tax*

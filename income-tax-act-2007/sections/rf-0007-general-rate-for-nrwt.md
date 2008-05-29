@@ -9,3 +9,5 @@
 - **(2)** The amount of tax is calculated using the formula—
 
 > payment × 0.15.
+
+*Defined in this Act: amount of tax, non-resident passive income, NRWT, pay*

@@ -23,3 +23,5 @@
   - **(b)** terms used specifically in the adverse event income equalisation scheme are defined in sections EH 61 and EH 62:
 
   - **(c)** terms used specifically in the thinning operations income equalisation scheme are defined in sections EH 78 and EH 79.
+
+*Defined in this Act: adverse event income equalisation scheme, Commissioner, corresponding income year, deposit, income, main income equalisation scheme, net income, person, tax year, thinning operations income equalisation scheme*

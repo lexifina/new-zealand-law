@@ -36,3 +36,5 @@
   - **(i)** a premium that an employer pays on a life insurance policy taken out for the benefit of the employee, or their spouse, civil union partner, de facto partner, or their child, if the policy is held by or for the trustees of a superannuation category 3 scheme:
 
   - **(j)** a premium for income protection insurance that an employer is liable to pay or make a contribution towards for the benefit of an employee.
+
+*Defined in this Act: additional transport costs, associated person, close company, contribution, dividend, employee, employer, employer’s superannuation contribution, employment-related loan, expenditure on account of an employee, FBT rules, life insurance policy, pay, premium, superannuation category 1 scheme, superannuation category 2 scheme, superannuation category 3 scheme, trustee*

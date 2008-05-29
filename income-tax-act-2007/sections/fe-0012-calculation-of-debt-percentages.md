@@ -32,3 +32,5 @@
 ### Membership of trustee’s New Zealand and worldwide groups
 
 - **(6)** For an excess debt entity that is a trustee, the memberships of the New Zealand group and the worldwide group are determined under section FE 3(2).
+
+*Defined in this Act: accounting year, amount, company, control, excess debt entity, income year, natural person, New Zealand, non-resident, total group assets, total group debt, trustee, ultimate parent*

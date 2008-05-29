@@ -35,3 +35,5 @@
     - **(iii)** for the production of derivative products; and
 
   - **(c)** it is not treatment at the production facilities.
+
+*Defined in this Act: onshore development, permit area, petroleum, removal or restoration operations*

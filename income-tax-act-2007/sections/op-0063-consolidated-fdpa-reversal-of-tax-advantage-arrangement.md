@@ -19,4 +19,4 @@
 
 - **(4)** The credit date is the same as the debit date of the debit.
 
-*Defined in this Act: consolidated FDP group*
+*Defined in this Act: amount, consolidated FDP group, FDP account, FDP credit, tax advantage*

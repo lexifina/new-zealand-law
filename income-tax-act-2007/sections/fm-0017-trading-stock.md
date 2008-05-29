@@ -17,3 +17,5 @@
 ### Trading stock acquired
 
 - **(3)** If subsection (2) does not apply, the consideration for the transfer is the cost of the trading stock to company A.
+
+*Defined in this Act: Commissioner, company, consolidated group, income year, nominated company, notify, return of income, trading stock*

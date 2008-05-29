@@ -15,3 +15,5 @@
   - **(c)** **shares** is the financial value of shares included in paragraph (a), measured on the last day of a quarter in the reporting bank’s corresponding income year:
 
   - **(d)** **days in quarter** is the number of days in a quarter in the reporting bank’s corresponding income year.
+
+*Defined in this Act: corresponding income year, deduction, financial arrangement, financial value, interest, New Zealand banking group, quarter, reporting bank, share, tax year*

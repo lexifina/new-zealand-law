@@ -18,4 +18,4 @@
 
   - **(b)** the amount of a tax credit under section HL 21(2) (Portfolio entity tax liability and tax credits of portfolio tax rate entity for period) arising from portfolio investor allocated loss of the investor for the portfolio calculation period.
 
-*Defined in this Act: zero-rated investor*
+*Defined in this Act: amount, imputation credit, investor, pay, portfolio calculation period, portfolio investor allocated loss, portfolio investor exit period, portfolio tax rate entity, tax credit, tax withheld, tax year, zero-rated investor*

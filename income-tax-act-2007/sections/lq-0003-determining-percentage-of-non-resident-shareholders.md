@@ -27,4 +27,4 @@
 
 - **(4)** For the purposes of this section, treasury stock is disregarded.
 
-*Defined in this Act: dividend liquidation*
+*Defined in this Act: CTR company, direct market value circumstance, direct market value interest, direct voting interest, dividend liquidation, non-resident, pay, resident in New Zealand, share, shareholder, shares of the same class, tax year*

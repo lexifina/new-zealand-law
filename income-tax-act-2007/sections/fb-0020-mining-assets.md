@@ -37,3 +37,5 @@
 ### When transferee is resident mining operator
 
 - **(7)** If the transferee is, at and after the date of transfer, a resident mining operator, and the transferor is treated as having disposed of the asset for an amount determined under subsection (2)(c), then for the purposes of sections CU 3, CU 10, DU 2, and DU 6, the transferee is treated as having acquired the asset as a result of mining exploration expenditure or mining development expenditure incurred by the transferee.
+
+*Defined in this Act: adjusted tax value, amount, assessable income, date of transfer, deduction, depreciation loss, income from mining, mining development expenditure, mining exploration expenditure, resident mining operator, settlement of relationship property, year of transfer*

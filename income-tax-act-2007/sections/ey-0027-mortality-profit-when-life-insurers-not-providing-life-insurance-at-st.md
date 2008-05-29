@@ -16,3 +16,5 @@
 
   - **(d)** fourth, if the result is positive, take it as the mortality profit.
     If the result is negative, sections EY 33 and EY 34 apply.
+
+*Defined in this Act: amount, business, income year, life insurance, life insurance policy, life insured, life insurer, mortality profit, mortality profit formula*

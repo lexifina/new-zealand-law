@@ -27,3 +27,5 @@
   - **(a)** a later instalment payable under section RC 10 or RC 11 (which relate to the methods used to calculate the amount of an instalment), as applicable, is calculated as if the total instalments previously payable were reduced by the amount of the overpayment or amount; and
 
   - **(b)** the overpayment or amount applied or refunded is, from the date of action taken by the Commissioner, treated as not being provisional tax paid for the tax year.
+
+*Defined in this Act: amount, Commissioner, instalment date, pay, provisional tax, residual income tax, tax, tax year*

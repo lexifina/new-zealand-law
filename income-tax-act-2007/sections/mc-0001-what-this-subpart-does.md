@@ -28,6 +28,8 @@
 
 - **(4)**
 
+*Defined in this Act: abating WFF tax credit, amount, child tax credit, civil union partner, Commissioner, de facto partner, family scheme, family tax credit, in-work tax credit, minimum family tax credit, parental tax credit, spouse, tax credit, WFF tax credit*
+
 ## History
 
 - Section MC 1(1): amended, on 1 April 2008, by section 458(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

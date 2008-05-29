@@ -45,3 +45,5 @@
 ### Overpayment through payee’s act or omission
 
 - **(7)** Despite subsections (2) and (5), if the excess amount arises from an act or omission by the payee, the payer must pay the full amount withheld to the Commissioner and is not liable to repay the excess amount to the payee or another person.
+
+*Defined in this Act: amount, amount of tax, Commissioner, dividend, dividend treated as interest, interest, Maori authority, non-resident passive income, notice, NRWT, pay, resident passive income, RWT, RWT withholding certificate, shareholder dividend statement, tax year, taxable Maori authority distribution*

@@ -21,3 +21,5 @@
   - **(a)** on the disposal of the shares, the amount for which they were disposed of is less than the deduction for the cost of the shares; or
 
   - **(b)** when the shares have not been disposed of, their value as calculated under subpart EB (Valuation of trading stock (including dealer’s livestock)) or otherwise declines.
+
+*Defined in this Act: amount, company, deduction, group of companies, loss balance, pay, share, tax loss, tax year*

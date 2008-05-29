@@ -21,3 +21,5 @@
 ### Cancellation of allocation
 
 - **(4)** If the Commissioner cancels the allocation, the income allocated to the income year in which the cancellation occurs and to future income years is allocated to the income year before the income year in which the cancellation occurs.
+
+*Defined in this Act: Commissioner, income, income year, lease, notice, pay, tax year*
