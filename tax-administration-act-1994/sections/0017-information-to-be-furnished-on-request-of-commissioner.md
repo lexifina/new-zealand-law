@@ -14,7 +14,7 @@
 
     - **(i)** anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident is treated as being held by the New Zealand resident; and
 
-    - **(ii)** a person is treated as being associated with the New Zealand resident if the person and the New Zealand resident are associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if “relative” had the meaning set out in paragraph (b) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act; and
+    - **(ii)** a person is treated as being associated with the New Zealand resident if the person and the New Zealand resident are associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if “relative? had the meaning set out in paragraph (b) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act; and
 
   - **(b)** a law of a foreign country that relates to the secrecy of information must be ignored.
 

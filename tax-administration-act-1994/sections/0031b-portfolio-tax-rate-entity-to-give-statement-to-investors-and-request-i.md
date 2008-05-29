@@ -18,6 +18,8 @@
 
 - **(4)** A portfolio tax rate entity must at least once in each tax year give a notice to an investor in the entity requesting that the investor provide the entity with the investor's prescribed investor rate.
 
+- **(5)** A portfolio tax rate entity must, as soon as practicable after an investor joins, give a notice to the investor requesting that the investor provide the entity with the investor's tax file number.
+
 ## History
 
 - Section 31B: inserted, on 1 October 2007, by section 180 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -31,3 +33,4 @@
 - Section 31B(3)(a): amended, on 1 October 2007, by section 52(4) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 31B(3)(b): amended, on 1 October 2007, by section 52(5) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 31B(4): amended, on 1 October 2007, by section 52(6) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 31B(5): added, on 29 May 2008, by section 54 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
