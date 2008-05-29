@@ -18,7 +18,7 @@ Section KJ 3 is replaced by the following:
 
 ### Second formula
 
-- **(3)** For the purposes of subsection (1)(b), the amount of the tax credit for the member credit year is calculated using the following formula:
+- **(3)** For the purposes of subsection (1)﻿(b), the amount of the tax credit for the member credit year is calculated using the following formula:
 
 ### Definition of items in formulas
 

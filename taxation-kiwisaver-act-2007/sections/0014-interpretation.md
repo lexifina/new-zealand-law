@@ -2,7 +2,7 @@
 
 In section 3(1), in the definition of *tax*—
 
-- **(a)** the following is inserted after paragraph (a)(iii)(CB):
+- **(a)** the following is inserted after paragraph (a)﻿(iii)﻿(CB):
 
   - **(CC)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
 
@@ -10,13 +10,13 @@ In section 3(1), in the definition of *tax*—
 
   :
 
-- **(b)** the following is inserted after paragraph (a)(vii):
+- **(b)** the following is inserted after paragraph (a)﻿(vii):
 
   - **(viii)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
 
   :
 
-- **(c)** the following is inserted after paragraph (d)(iii)(C):
+- **(c)** the following is inserted after paragraph (d)﻿(iii)﻿(C):
 
   - **(CB)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
 
@@ -24,6 +24,6 @@ In section 3(1), in the definition of *tax*—
 
   :
 
-- **(d)** the following is inserted after paragraph (d)(viii):
+- **(d)** the following is inserted after paragraph (d)﻿(viii):
 
   - **(viiib)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:

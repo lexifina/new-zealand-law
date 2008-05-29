@@ -4,19 +4,19 @@
 
 - **(2)** In section 229(2), in the words before the paragraphs, the mortgage diversion facility that is provided for in the regulations is replaced by any mortgage diversion facility provided for in regulations.
 
-- **(3)** In section 229(2)(b), KiwiSaver is replaced by KiwiSaver and complying superannuation fund.
+- **(3)** In section 229(2)﻿(b), KiwiSaver is replaced by KiwiSaver and complying superannuation fund.
 
-- **(4)** Section 229(2)(c)(ii) is replaced by the following:
+- **(4)** Section 229(2)﻿(c)﻿(ii) is replaced by the following:
 
   - **(ii)** the date that the relevant KiwiSaver scheme provider or complying superannuation fund provider received the first contribution in respect of that person's membership to the relevant scheme or fund:
 
   .
 
-- **(5)** In section 229(2)(e), made available is replaced by made available, but only to the extent to which the mortgage continues to be over the person's principal residence.
+- **(5)** In section 229(2)﻿(e), made available is replaced by made available, but only to the extent to which the mortgage continues to be over the person's principal residence.
 
-- **(6)** In section 229(2)(f), are retained automatically in the person's KiwSaver account is replaced by are not diverted from the person's KiwiSaver scheme and complying superannuation funds.
+- **(6)** In section 229(2)﻿(f), are retained automatically in the person's KiwSaver account is replaced by are not diverted from the person's KiwiSaver scheme and complying superannuation funds.
 
-- **(7)** Section 229(2)(i) is replaced by the following:
+- **(7)** Section 229(2)﻿(i) is replaced by the following:
 
   - **(i)** the amount diverted from a person's KiwiSaver scheme and complying superannuation funds is a fixed dollar amount, and is capped at not more than the total of—
 

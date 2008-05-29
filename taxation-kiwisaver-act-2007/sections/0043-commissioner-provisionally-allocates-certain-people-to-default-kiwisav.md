@@ -6,6 +6,6 @@
 
     - **(a)** notice under section 23 of the person's automatic enrolment; or
 
-    - **(b)** notice under section 34(3) of a person's opt-in under section 34(1)(b).
+    - **(b)** notice under section 34(3) of a person's opt-in under section 34(1)﻿(b).
 
 - **(2)** In section 50(3), the words before the paragraphs are replaced by As soon as practicable, the Commissioner must, in respect of the person's employment with the employer,—.

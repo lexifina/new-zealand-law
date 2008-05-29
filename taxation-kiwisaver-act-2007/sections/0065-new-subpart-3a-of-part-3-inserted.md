@@ -34,7 +34,7 @@ After subpart 3 of Part 3, the following is inserted:
 
 - **(5)** For the avoidance of doubt, the duty of good faith described in section 4 of the Employment Relations Act 2000 always applies when parties to an employment relationship bargain for terms and conditions relating to compulsory contributions and associated matters.
 
-- **(6)** In this section, **compulsory contributions** means an amount of employer contributions equal to the amount of compulsory employer contributions that would be required by this subpart in the absence of section 101D(5)(a).
+- **(6)** In this section, **compulsory contributions** means an amount of employer contributions equal to the amount of compulsory employer contributions that would be required by this subpart in the absence of section 101D(5)﻿(a).
 
 ## 101C: Employee's requirements
 
@@ -60,13 +60,13 @@ For the purposes of section 101A(1), the requirements are that the employee—
 
 - **(4)** **CEC rate** is, for the payment of gross salary or wages,—
 
-  - **(a)** 1%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2008:
+  - **(a)** 1%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2008:
 
-  - **(b)** 2%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2009:
+  - **(b)** 2%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2009:
 
-  - **(c)** 3%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2010:
+  - **(c)** 3%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2010:
 
-  - **(d)** 4%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2011.
+  - **(d)** 4%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2011.
 
 - **(5)** **Other contributions** is the total of amounts that the employer pays or credits in relation to the employee for the period to which the payment of gross salary or wages relates, to the extent to which the amounts are—
 
@@ -80,9 +80,9 @@ For the purposes of section 101A(1), the requirements are that the employee—
 
     - **(iii)** the employee is—
 
-      - **(A)** employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+      - **(A)** employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; or
 
-      - **(B)** covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; and
+      - **(B)** covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make or credit the contributions to the contributions scheme or a prior scheme for the contributions scheme; and
 
     - **(iv)** the contributions scheme provides that the contributions vest completely in the employee in a period starting on or after the employee first becomes a member of the contributions scheme and ending no more than 5 years later:
 
@@ -92,7 +92,7 @@ For the purposes of section 101A(1), the requirements are that the employee—
 
     - **(ii)** who is in a class of employees prescribed in regulations made under section 230A.
 
-- **(6)** **Hybrid schemes amount** is the amount given by subsection (7) for a registered superannuation scheme, employer and employee described in subsection (5)(b)(i) to (iii)—
+- **(6)** **Hybrid schemes amount** is the amount given by subsection (7) for a registered superannuation scheme, employer and employee described in subsection (5)﻿(b)﻿(i) to (iii)—
 
   - **(a)** which do not have an amount of other contributions for the period to which the payment of gross salary or wages relates; and
 

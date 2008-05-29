@@ -8,6 +8,6 @@ The following is added to the KiwiSaver Act 2006:
 
 | *Years in which pay period for payment of the employee's gross salary or wages falls* | *Rate for employer (%)* | *Rate for employee (%)* |
 | --- | --- | --- |
-| 2 years starting on 1 April 2008 | 2 | 2 |
-| 1 year starting on 1 April 2010 | 3 | 3 |
-| 1 year starting on 1 April 2011 | 4 | 4 |
+| 2 years starting on 1 April 2008 | 2 | 2 |
+| 1 year starting on 1 April 2010 | 3 | 3 |
+| 1 year starting on 1 April 2011 | 4 | 4 |

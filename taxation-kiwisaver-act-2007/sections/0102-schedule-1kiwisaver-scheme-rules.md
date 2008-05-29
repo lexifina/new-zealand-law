@@ -8,7 +8,7 @@
 
 - **(4)** In clause 12(2), the words after member's accumulation are omitted.
 
-- **(5)** In clause 12(3)(a), being unable is replaced by being totally and permanently unable.
+- **(5)** In clause 12(3)﻿(a), being unable is replaced by being totally and permanently unable.
 
 - **(6)** In clause 13(1), the words after the trustees are omitted.
 

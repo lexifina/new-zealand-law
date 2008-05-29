@@ -6,7 +6,7 @@ After regulation 29, the following is added:
 
 ## 30: Qualifying person
 
-For the purposes of clause 8(3)(c)(ii) of schedule 1 of the KiwiSaver Act 2006, a person is a qualifying person if they hold a notice that complies with regulation 31 and they have given their KiwiSaver scheme provider a copy of that notice.
+For the purposes of clause 8(3)﻿(c)﻿(ii) of schedule 1 of the KiwiSaver Act 2006, a person is a qualifying person if they hold a notice that complies with regulation 31 and they have given their KiwiSaver scheme provider a copy of that notice.
 
 ## 31: Notice
 

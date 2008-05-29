@@ -22,7 +22,7 @@ After section MK 8, the following is inserted:
 
 ### When details not required
 
-- **(2)** Subsection (1)(b) does not apply if the employer has—
+- **(2)** Subsection (1)﻿(b) does not apply if the employer has—
 
   - **(a)** an unpaid amount of compulsory employer contribution referred to in a notice under section 101I(5) of the KiwiSaver Act 2006; or
 
@@ -44,7 +44,7 @@ After section MK 8, the following is inserted:
 
 ### Definition of item in formula
 
-- **(2)** In the formula, **weeks in payment period** is the number of weeks in the payment period for the payment of the employee's salary or wages, in which the employee meets the requirements of section MK 9(1)(a), including weeks in the payment period in which the employer does not pay an amount of employer contribution.
+- **(2)** In the formula, **weeks in payment period** is the number of weeks in the payment period for the payment of the employee's salary or wages, in which the employee meets the requirements of section MK 9(1)﻿(a), including weeks in the payment period in which the employer does not pay an amount of employer contribution.
   Parts of a week are expressed as a decimal.
 
 ### Meaning of payment period
@@ -57,9 +57,9 @@ After section MK 8, the following is inserted:
 
 A tax credit referred to in section MK 10 arises—
 
-- **(a)** for an employer who provides details of the amount of the credit under section MK 9(1)(b),—
+- **(a)** for an employer who provides details of the amount of the credit under section MK 9(1)﻿(b),—
 
-  - **(i)** on the end date for the payment period under section RA 15(3)(a) (Payment dates for interim and other tax payments) if the employer is not a private domestic worker:
+  - **(i)** on the end date for the payment period under section RA 15(3)﻿(a) (Payment dates for interim and other tax payments) if the employer is not a private domestic worker:
 
   - **(ii)** on the date referred to in section RA 10(3) (When obligations not met) if the employer is a private domestic worker:
 
@@ -93,7 +93,7 @@ Defined in this Act: amount, Commissioner, employer, notice, private domestic wo
 
 ### Treatment of tax credit used
 
-- **(2)** An amount of tax credit used or paid under subsection (1)(a) is treated as an amount of compulsory employer contribution—
+- **(2)** An amount of tax credit used or paid under subsection (1)﻿(a) is treated as an amount of compulsory employer contribution—
 
   - **(a)** received by the Commissioner for a payment period, for the purposes of calculating an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006:
 
@@ -109,7 +109,7 @@ Defined in this Act: amount, Commissioner, employer, notice, private domestic wo
 
 - **(1)** This section applies when—
 
-  - **(a)** the Commissioner uses an amount of a tax credit under either or both section MK 12(1)(b) and (c); and
+  - **(a)** the Commissioner uses an amount of a tax credit under either or both section MK 12(1)﻿(b) and (c); and
 
   - **(b)** following that use, for the payment period to which the amount of tax credit relates, there arises—
 
@@ -123,11 +123,11 @@ Defined in this Act: amount, Commissioner, employer, notice, private domestic wo
 
   - **(a)** the amount of the tax credit used:
 
-  - **(b)** the amount described in subsection (1)(b).
+  - **(b)** the amount described in subsection (1)﻿(b).
 
 ### Treatment as amount of tax
 
-- **(3)** The amount is treated as an amount of tax for the payment period in which notification of the amount described in subsection (1)(b) is given to the employer, and an equal amount is treated as a tax credit for use under section MK 12(1)(a).
+- **(3)** The amount is treated as an amount of tax for the payment period in which notification of the amount described in subsection (1)﻿(b) is given to the employer, and an equal amount is treated as a tax credit for use under section MK 12(1)﻿(a).
 
 *Defined in this Act: amount, Commissioner, compulsory employer contribution, employer, notify, tax credit*
 

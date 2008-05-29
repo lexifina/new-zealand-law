@@ -132,7 +132,7 @@
 
 - [Section 112: KiwiSaver Regulations 2006](sections/0112-kiwisaver-regulations-2006.md)
 - [Section 113: Regulation 6 replaced](sections/0113-regulation-6-replaced.md)
-- [Section 114: Regulation 7 repealed](sections/0114-regulation-7-repealed.md)
+- [Section 114: Regulation 7 revoked](sections/0114-regulation-7-revoked.md)
 - [Section 115: Fee subsidy](sections/0115-fee-subsidy.md)
 - [Section 116: Mortgage diversion facility](sections/0116-mortgage-diversion-facility.md)
 - [Section 117: What scheme provider must do to participate in mortgage diversion facility](sections/0117-what-scheme-provider-must-do-to-participate-in-mortgage-diversion-faci.md)

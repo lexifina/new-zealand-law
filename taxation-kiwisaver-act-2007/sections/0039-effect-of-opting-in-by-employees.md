@@ -2,7 +2,7 @@
 
 In section 36(1),—
 
-- **(a)** in the words before paragraph (a), opts in is replaced by opts in under section 34(1)(a) or (b):
+- **(a)** in the words before paragraph (a), opts in is replaced by opts in under section 34(1)﻿(a) or (b):
 
 - **(b)** in paragraph (a),—
 
@@ -14,4 +14,4 @@ In section 36(1),—
 
 - **(c)** after subsection (1), the following is added:
 
-- **(1B)** If an employee to whom subsection (1)(a)(i) applies has more than 1 employer who pays salary or wages to them, then, despite subsection (1)(a)(i), they may choose 1 or more employers who must make deductions of contributions from salary or wages in accordance with subpart 1 of Part 3.
+- **(1B)** If an employee to whom subsection (1)﻿(a)﻿(i) applies has more than 1 employer who pays salary or wages to them, then, despite subsection (1)﻿(a)﻿(i), they may choose 1 or more employers who must make deductions of contributions from salary or wages in accordance with subpart 1 of Part 3.

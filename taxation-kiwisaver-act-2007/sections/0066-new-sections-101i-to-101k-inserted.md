@@ -28,7 +28,7 @@ After section 101H, the following is inserted:
 
   - **(h)** show other information required by the Commissioner.
 
-- **(5)** If the employer does not pay the liable amount in the period specified in subsection (4)(c) and the employer has not objected to the Government Actuary's decision under subsection (1) within the time allowed under section 186, the Government Actuary must immediately—
+- **(5)** If the employer does not pay the liable amount in the period specified in subsection (4)﻿(c) and the employer has not objected to the Government Actuary's decision under subsection (1) within the time allowed under section 186, the Government Actuary must immediately—
 
   - **(a)** give to the Commissioner a notice showing the information described in subsection (6); and
 

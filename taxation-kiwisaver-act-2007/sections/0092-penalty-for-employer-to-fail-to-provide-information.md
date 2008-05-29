@@ -1,6 +1,6 @@
 # Section 92: Penalty for employer to fail to provide information
 
-- **(1)** Section 215(2)(a) is replaced by the following:
+- **(1)** Section 215(2)﻿(a) is replaced by the following:
 
   - **(a)** nil if the Commissioner has not given notice to the employer, within the preceding 12 months, that—
 

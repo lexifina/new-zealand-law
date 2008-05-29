@@ -20,9 +20,9 @@
 
     - **(iii)** the employee—
 
-      - **(A)** is employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+      - **(A)** is employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
 
-      - **(B)** is covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+      - **(B)** is covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
 
       - **(C)** has had defined benefit contributions paid or credited to the contributions scheme or a prior scheme for the contributions scheme by a previous employer, and those contributions met the requirements of this definition; and
 
@@ -72,17 +72,17 @@
 
 - **(8)** In the definition of *independent trustee*,—
 
-  - **(a)** in paragraph (a)(i), , administration manager, or investment manager is omitted:
+  - **(a)** in paragraph (a)﻿(i), , administration manager, or investment manager is omitted:
 
-  - **(b)** paragraph (a)(ii) and (iii) is replaced by the following:
+  - **(b)** paragraph (a)﻿(ii) and (iii) is replaced by the following:
 
     - **(ii)** is not a related company of a corporate trustee that is an investment manager, promoter, or another trustee of the scheme; and
 
     :
 
-  - **(c)** in paragraph (a)(viii), does not have a director to whom any of subparagraphs (i) to (vii) would apply is replaced by has no director that would fail to meet any of the requirements described in subparagraphs (i) to (vii)
+  - **(c)** in paragraph (a)﻿(viii), does not have a director to whom any of subparagraphs (i) to (vii) would apply is replaced by has no director that would fail to meet any of the requirements described in subparagraphs (i) to (vii)
 
-  - **(d)** in paragraph (b), does not have a director to whom any of paragraph (a)(i) to (vii) would apply is replaced by has a director that would meet any of the requirements described in paragraph (a)(i) to (vii).
+  - **(d)** in paragraph (b), does not have a director to whom any of paragraph (a)﻿(i) to (vii) would apply is replaced by has a director that would meet any of the requirements described in paragraph (a)﻿(i) to (vii).
 
 - **(9)** In the definition of *KiwiSaver scheme*, section 137 is replaced by section 137 or a scheme that is included in the register only under section 161.
 
@@ -112,7 +112,7 @@
 
       - **(i)** salary or wages described in subparagraphs (iv), (v), (ix), or (xi) of paragraph (b) of that definition in that Act; and
 
-      - **(ii)** payments that are income under section CF (1)(b) to (e), (g), or (h) of that Act:
+      - **(ii)** payments that are income under section CF (1)﻿(b) to (e), (g), or (h) of that Act:
 
     :
 
@@ -120,9 +120,9 @@
 
   - **(a)** it excludes—
 
-    - **(i)** salary or wages described in sections RD 5(4), (6)(b), and (6)(c) and RD 68 of the Income Tax Act 2007; and
+    - **(i)** salary or wages described in sections RD 5(4), (6)﻿(b), and (6)﻿(c) and RD 68 of the Income Tax Act 2007; and
 
-    - **(ii)** payments that are income under section CF (1)(b) to (e), (g), or (h) of that Act; and
+    - **(ii)** payments that are income under section CF (1)﻿(b) to (e), (g), or (h) of that Act; and
 
     - **(iii)** expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
 
@@ -130,7 +130,7 @@
 
     - **(v)** for the purposes of subpart 3A of Part 3 of this Act,—
 
-      - **(A)** salary or wages described in section RD 5(1)(b)(iii) and (7) of the Income Tax Act 2007; and
+      - **(A)** salary or wages described in section RD 5(1)﻿(b)﻿(iii) and (7) of the Income Tax Act 2007; and
 
       - **(B)** payments of weekly compensation, as defined in the Injury Prevention, Rehabilitation, and Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of *salary or wages*:
 

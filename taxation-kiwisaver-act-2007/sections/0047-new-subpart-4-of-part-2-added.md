@@ -78,14 +78,14 @@ This subpart applies when, because of a mistake,—
 
   - **(b)** the contributions held in respect of the person in the holding account described in section 72, net of interest under section 84:
 
-  - **(c)** the total amount of interest that the Commissioner would be liable for under section 84 on contributions described in paragraphs (a) and (b), excluding amounts described in paragraph (a)(i) to (iii) on a first-in first-out basis.
+  - **(c)** the total amount of interest that the Commissioner would be liable for under section 84 on contributions described in paragraphs (a) and (b), excluding amounts described in paragraph (a)﻿(i) to (iii) on a first-in first-out basis.
     For the purposes of calculating the amount of interest payable on the relevant contributions, the *interest period* in section 87 is treated as the number of days in the period—
 
     - **(i)** beginning on the day the Commissioner received the contribution or the provider received the contribution (if the contribution was not via the Commissioner):
 
     - **(ii)** ending with the day that the Commissioner pays the refund amount under this section.
 
-- **(4)** The refund amount must be paid to the person, their employer, the Crown, and any other person making a contribution in respect of the person, in proportion to the Commissioner's best estimate of what they contributed, taking into account amounts described in paragraph (a)(i) and (ii).
+- **(4)** The refund amount must be paid to the person, their employer, the Crown, and any other person making a contribution in respect of the person, in proportion to the Commissioner's best estimate of what they contributed, taking into account amounts described in paragraph (a)﻿(i) and (ii).
 
 - **(5)** When the Commissioner has paid the refund amount, the amount of member's accumulation for the person previously paid to the Commissioner (the **accumulation money**), and the contributions held by the Commissioner in respect of the person in the holding account described in section 72 including interest under section 84 (the **holding account money**) are treated in the following ways:
 

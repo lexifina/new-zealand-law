@@ -2,7 +2,7 @@
 
 - **(1)** In the heading to section 11, *new employment* is replaced by *new employment and secondee*.
 
-- **(2)** In section 11(1)(c), employment. is replaced by employment; and, and the following is inserted:
+- **(2)** In section 11(1)﻿(c), employment. is replaced by employment; and, and the following is inserted:
 
   - **(d)** does not include employment, at the end of a secondment, by the employer from which a secondee was seconded.
 

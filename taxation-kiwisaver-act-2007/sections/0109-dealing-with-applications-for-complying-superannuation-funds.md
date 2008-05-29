@@ -1,8 +1,8 @@
 # Section 109: Dealing with applications for complying superannuation funds
 
-- **(1)** In section 35(1)(a), evidence is replaced by contain.
+- **(1)** In section 35(1)﻿(a), evidence is replaced by contain.
 
-- **(2)** Section 35(1)(e) is replaced by the following:
+- **(2)** Section 35(1)﻿(e) is replaced by the following:
 
   - **(e)** any relevant participation agreement is—
 
@@ -12,7 +12,7 @@
 
 - **(3)** After section 35(4), the following is added:
 
-  - **(5)** For the purposes of subsection (1)(e),—
+  - **(5)** For the purposes of subsection (1)﻿(e),—
 
     - **(a)** **participation agreement** includes a trust deed:
 
