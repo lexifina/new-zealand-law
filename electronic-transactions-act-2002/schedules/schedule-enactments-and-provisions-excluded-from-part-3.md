@@ -24,32 +24,47 @@
 | *Citizenship Regulations 1978* (SR 1978/181) |  |
 | *Citizenship Regulations 2002* (SR 2002/73) | Regulation 10 |
 | *Civil Aviation Act 1990* (1990 No 98) | Section 11(2) and (6)(b) |
+| *Corrections Regulations 2005* (SR 2005/53) | Regulation 133 |
 | *Credit (Repossession) Act 1997* (1997 No 85) | Sections 8, 9, 17, 20, 21, 29(2)(a), 33, and 38 |
 | *Criminal Justice Regulations 1985* (SR 1985/232) |  |
-| *Dental Act 1988* (1988 No 150) | Sections 37(2) and (6) and 38(4) |
-| *Dietitians Act 1950* (1950 No 44) | Section 23(6) |
 | *Disabled Persons Community Welfare Act 1975* (1975 No 122) | Section 25F(4) |
 | *Door to Door Sales Act 1967* (1967 No 126) | Section 6(1) |
 | *Fisheries Act 1996* (1996 No 88) | Part VIII |
-| *Health Act 1956* (1956 No 65) | Section 89 |
-| *Human Tissue Act 1964* (1964 No 19) | Section 3 |
-| *Medical Practitioners Act 1995* (1995 No 95) | Sections 80(1), (2), and (5) and 81(4) |
 | *Medicines Regulations 1984* (SR 1984/143) | Regulations 41 and 42 |
-| *Mental Health (Compulsory Assessment and Treatment) Act 1992* (1992 No 46) | Sections 31, 59 to 61, and 64 |
 | *Misuse of Drugs Amendment Act 1978* (1978 No 65) | Section 13C |
-| *Occupational Therapy Act 1949* (1949 No 9) | Section 23(6) |
 | *Passports Act 1992* (1992 No 92) | Section 12 |
-| *Penal Institutions Regulations 2000* (SR 2000/81) | Regulation 161 |
-| *Pharmacy Act 1970* (1970 No 143) | Sections 26(1) and (4) and 26A(4) |
-| *Physiotherapy Act 1949* (1949 No 8) | Section 22(6) |
-| *Tuberculosis Act 1948* (1948 No 36) | Sections 9, 10, and 16 |
-| *Venereal Diseases Regulations 1982* (SR 1982/215) | Regulations 7(4) and 8 |
 
 > The item relating to the Citizenship Regulations 1978 was omitted, as from 21 November 2003, by clause 3(1)(a) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 
 > The item relating to the Citizenship Regulations 2002 was inserted, as from 21 November 2003, by clause 3(1)(a) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 
+> Schedule Part 2 Corrections Regulations 2005: inserted, on 6 June 2008, by clause 4(2) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
 > The item relating to the Criminal Justice Regulations 1985 was omitted, as from 21 November 2003, by clause 3(1)(b) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+
+> Schedule Part 2 Dental Act 1988: repealed, on 6 June 2008, by clause 4(1)(a) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Dieticians Act 1950: repealed, on 6 June 2008, by clause 4(1)(b) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Health Act 1956: repealed, on 6 June 2008, by clause 4(1)(c) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Human Tissue Act 1964: repealed, on 6 June 2008, by clause 4(1)(d) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Medical Practitioners Act 1995: repealed, on 6 June 2008, by clause 4(1)(e) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Mental Health (Compulsory Assessment and Treatment) Act 1992: repealed, on 6 June 2008, by clause 4(1)(f) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Occupational Therapy Act 1949: repealed, on 6 June 2008, by clause 4(1)(g) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Penal Institutions Regulations 2000: repealed, on 6 June 2008, by clause 4(1)(h) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Pharmacy Act 1970: repealed, on 6 June 2008, by clause 4(1)(i) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Physiotherapy Act 1949: repealed, on 6 June 2008, by clause 4(1)(j) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Tuberculosis Act 1948: repealed, on 6 June 2008, by clause 4(1)(k) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 2 Venereal Diseases Regulations 1982: repealed, on 6 June 2008, by clause 4(1)(l) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
 ### 3: Descriptions of provisions of enactments
 
@@ -71,9 +86,9 @@ Provisions of enactments that relate to the following:
 
 - **(h)** bills of lading:
 
-- **(i)** instruments or any other documents presented to, deposited with, entered on the register or filed by, the Registrar-General of Land or the Registrar of Deeds:
+- **(i)**
 
-- **(j)** notices or certificates required to be given to a patient or proposed patient under the Mental Health (Compulsory Assessment and Treatment) Act 1992 or the Mental Health (Forms) Regulations 1992 or regulation 2 of the Health (Infirm and Neglected Persons) Regulations 1958 regarding assessments, treatments, alterations to treatments, or any review process:
+- **(j)**
 
 - **(k)** requirements to produce or serve a warrant or other document that authorises—
 
@@ -85,7 +100,13 @@ Provisions of enactments that relate to the following:
 
 - **(l)** information required in respect of any goods or services by a consumer information standard or a product safety standard or a services safety standard prescribed under the Fair Trading Act 1986:
 
-- **(m)** instruments or any other documents lodged with the Registrar of Ships in respect of the New Zealand Register of Ships established under the Ship Registration Act 1992.
+- **(m)**
+
+> Schedule Part 3 item (i): repealed, on 6 June 2008, by clause 5 of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 3 item (j): repealed, on 6 June 2008, by clause 5 of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 3 item (m): repealed, on 6 June 2008, by clause 5 of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
 ### 4: Provisions of enactments relating to certain courts and tribunals
 
@@ -117,7 +138,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 - **(l2)** Land Valuation Tribunals established under the Land Valuation Proceedings Act 1948:
 
-- **(13)** Motor Vehicle Disputes Tribunals established under the Motor Vehicle Dealers Act 1975:
+- **(13)** Motor Vehicle Disputes Tribunals established under the Motor Vehicle Sales Act 2003:
 
 - **(14)** the Refugee Status Appeals Authority and the Removal Review Authority continued by, and the Residence Review Board established under, the Immigration Act 1987:
 
@@ -133,21 +154,21 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 - **(20)** the Waitangi Tribunal established under the Treaty of Waitangi Act 1975:
 
-- **(21)** the Dental Technicians Board and the Dental Council of New Zealand continued by, the Dentists Disciplinary Tribunal, the Clinical Dental Technicians Disciplinary Tribunal, and the Dental Technicians Disciplinary Tribunal constituted under, and Complaints Assessment Committees appointed under, the Dental Act 1988:
+- **(21)** Review Tribunals established under the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 
-- **(22)** the Dietitians Board continued by, and the Penal Cases Committee appointed under, the Dietitians Act 1950:
+- **(22)**
 
-- **(23)** the Medical Laboratory Technologists Board, the Medical Radiation Technologists Board, and the Podiatrists Board, continued by the Medical Auxiliaries Act 1966:
+- **(23)**
 
-- **(24)** the Medical Council of New Zealand continued by, the Medical Practitioners Disciplinary Tribunal constituted under, and Complaints Assessment Committees appointed under, the Medical Practitioners Act 1995:
+- **(24)**
 
-- **(25)** the Nursing Council of New Zealand continued by, and the Preliminary Proceedings Committee appointed under, the Nurses Act 1977:
+- **(25)**
 
-- **(26)** the Opticians Board continued by, and the Penal Cases Committee appointed under, the Optometrists and Dispensing Opticians Act 1976:
+- **(26)**
 
-- **(27)** the Pharmaceutical Society of New Zealand continued by, and the Disciplinary Committee of the Pharmaceutical Society of New Zealand appointed under, the Pharmacy Act 1970:
+- **(27)**
 
-- **(28)** the Physiotherapy Board continued by, and the Director of Proceedings, as defined in, the Physiotherapy Act 1949:
+- **(28)**
 
 - **(29)** the Plumbers, Gasfitters, and Drainlayers Board constituted under the Plumbers, Gasfitters, and Drainlayers Act 1976:
 
@@ -157,6 +178,24 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 > Item 11 of Part 4 was omitted, as from 21 November 2003, by clause 3(2) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 
+> Schedule Part 4 item 13: substituted, on 6 June 2008, by clause 6(1) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
 > Item 14 of Part 4 was amended, as from 9 September 2003, by section 12(3) Immigration Amendment Act (No 2) 2003 (2003 No 47) by substituting the words Residence Review Board for the words Residence Appeal Authority.
 
 > Item 17 of Part 4 was omitted, as from 21 November 2003, by clause 3(2) Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
+
+> Schedule Part 4 item 21: substituted, on 6 June 2008, by clause 6(2) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 4 item 22: repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 4 item 23: repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 4 item 24: repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 4 item 25: repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 4 item 26: repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 4 item 27: repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
+
+> Schedule Part 4 item 28: repealed, on 6 June 2008, by clause 6(3) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
