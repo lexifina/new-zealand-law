@@ -1,10 +1,12 @@
 # Section 8: Declaring land subject to the Forests Act 1949 to be Crown land subject to the Land Act 1948
 
-Whereas the land described in subsection (2) of this section is set apart as State forest land under the Forests Act 1949:
+Whereas the land described in subsection (2) is set apart as State forest land under the Forests Act 1949:
+
 And whereas it is desired that it should be declared to be Crown land subject to the Land Act 1948:
+
 Be it therefore enacted as follows:
 
-- **(1)** The setting apart of the land described in subsection (2) of this section as State forest land is hereby revoked and the land is hereby declared to be Crown land subject to the Land Act 1948.
+- **(1)** The setting apart of the land described in subsection (2) as State forest land is hereby revoked and the land is hereby declared to be Crown land subject to the Land Act 1948.
 
 - **(2)** This section relates to the following land:
 
