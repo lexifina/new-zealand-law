@@ -48,6 +48,12 @@
 
 > Serious drug offence: this definition was inserted, as from 1 January 1998, by section 2 Summary Offences Amendment Act 1997 (1997 No 97).
 
+  **spraycan** means a container (made of any material or materials) that—
+
+  - **(a)** contains paint, dye, ink, or some other pigment; and
+
+  - **(b)** is so designed that the pigment it contains can be propelled from it (whether by a compressed or liquefied gas, or by mechanical means)
+
   **Traffic officer** means a traffic officer who is an officer of the Ministry of Transport or of a local authority; and includes any other person whose appointment as a traffic officer has been approved by the Minister of Transport
 
   **Unlawful weapon**
@@ -57,3 +63,7 @@
 - **(2)** Without limiting the definition of the term *public place* in subsection (1) of this section, for the purposes of this Act, a person is in a public place if he is in any aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle, which is in a public place.
 
 - **(3)** When it is provided in this Act that any person is liable to any punishment for doing or omitting to do any act, every person doing or omitting to do that act is, subject to the provisions of this Act, guilty of an offence.
+
+## History
+
+- Section 2(1) *spraycan*: inserted, on 26 June 2008, by section 5(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).

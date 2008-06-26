@@ -22,15 +22,23 @@
 
 ### Part : Offences Against Persons or Property
 
+> Heading: inserted, on 26 June 2008, by section 5(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+
 - [Section 9: Common assault](sections/0009-common-assault.md)
 - [Section 10: Assault on Police, prison, or traffic officer](sections/0010-assault-on-police-prison-or-traffic-officer.md)
 - [Section 10A: Ill-treatment or wilful neglect of child](sections/0010a-ill-treatment-or-wilful-neglect-of-child.md)
 - [Section 10B: Leaving child without reasonable supervision and care](sections/0010b-leaving-child-without-reasonable-supervision-and-care.md)
 - [Section 11: Wilful damage](sections/0011-wilful-damage.md)
+- [Section 11A: Graffiti vandalism, tagging, defacing, etc](sections/0011a-graffiti-vandalism-tagging-defacing-etc.md)
+- [Section 11B: Possession of graffiti implements](sections/0011b-possession-of-graffiti-implements.md)
 - [Section 12: Acts endangering safety](sections/0012-acts-endangering-safety.md)
 - [Section 13: Things endangering safety](sections/0013-things-endangering-safety.md)
 - [Section 13A: Possession of knives](sections/0013a-possession-of-knives.md)
 - [Section 14: Possession of burglary tools](sections/0014-possession-of-burglary-tools.md)
+
+*Spraycans*
+
+- [Section 14A: Sale of spraycans to people under 18 prohibited](sections/0014a-sale-of-spraycans-to-people-under-18-prohibited.md)
 
 ### Part : Offences Resembling Forgery or Fraud
 
@@ -70,7 +78,7 @@
 ### Part : Offences Resembling Nuisance
 
 - [Section 32: Excreting in public place](sections/0032-excreting-in-public-place.md)
-- [Section 33: Billsticking, defacing, etc](sections/0033-billsticking-defacing-etc.md)
+- [Section 33: Billsticking](sections/0033-billsticking.md)
 - [Section 34: Throwing stones](sections/0034-throwing-stones.md)
 - [Section 35: Setting off or throwing fireworks](sections/0035-setting-off-or-throwing-fireworks.md)
 - [Section 36: Lighting fires](sections/0036-lighting-fires.md)
