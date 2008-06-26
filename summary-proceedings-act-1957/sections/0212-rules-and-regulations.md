@@ -34,6 +34,10 @@
 
   - **(eb)** Providing for information about proceedings under this Act to be transferred between courts, where that information is relevant to proceedings under the Domestic Violence Act 1995 or the Harassment Act 1997, including (without limitation) provision for such information to be transferred between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising original jurisdiction and courts exercising appellate jurisdiction:
 
+  - **(ec)** amending Schedule 1 by adding offences to, or removing offences from, Part 1 or Part 2 of that schedule:
+
+  - **(ed)** prescribing transitional arrangements for the trial and sentencing of persons charged with offences that are added to or removed from Part 1 or Part 2 of Schedule 1
+
   - **(f)** Providing for any other matters in respect of which regulations are contemplated under this Act.
 
 - **(3)**
@@ -45,4 +49,6 @@
 - Subsection (2)(ea) was inserted, as from 23 November 1973, by section 25 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Subsection (2)(eb) was inserted, as from 1 July 1996, by section 5 Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87). *See* clause 2 Summary Proceedings Amendment Act Commencement Order (No 2) 1996 (SR 1996/147).
 - Subsection (2)(eb) was amended, as from 1 January 1998, by section 44 Harassment Act 1997 (1997 No 92) by inserting the words or the Harassment Act 1997.
+- Section 212(2)(ec): inserted, on 26 June 2008, by section 13 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+- Section 212(2)(ed): inserted, on 26 June 2008, by section 13 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (3) was repealed, as from 19 December 1989, by section 11 Regulations (Disallowance) Act 1989 (1989 No 143).

@@ -14,15 +14,15 @@
 
   - **(a)** Where—
 
-    - **(i)** The offence is an indictable offence referred to in section 6(2) of this Act; or
+    - **(i)** the defendant elected under section 66 to be tried by a jury; or
 
-    - **(ii)** The offence is an indictable offence described in any of the enactments referred to in Schedule 1 to this Act; or
+    - **(ii)** the offence is an indictable offence under any enactment (other than an offence referred to in Part 2 of Schedule 1A of the District Courts Act 1947); or
 
-    - **(iii)** The defendant elected under section 66 of this Act to be tried by a jury; or
+    - **(iii)** the offence is an offence to which section 28A(1)(d), (e), or (f) of the District Courts Act 1947 applies,—
 
-    - **(iv)** The offence is an indictable offence referred to in Part 1 of Schedule 1A to the District Courts Act 1947; or
+    - **(iv)**
 
-    - **(v)** The offence is an indictable offence referred to in Part 2 of Schedule 1A to the District Courts Act 1947,—
+    - **(v)**
 
     the Court shall record the plea and adjourn the proceedings for the sentencing of the defendant in accordance with section 28F of the District Courts Act 1947, and section 47 of this Act and section 50 of the Bail Act 2000 shall apply on every such adjournment; or
 
@@ -43,6 +43,11 @@
 - The original subsection (6) was substituted by section 10 Summary Proceedings Amendment Act 1980 (1980 No 84). It was amended by section 150(1) Criminal Justice Act 1985 (1985 No 120) and section 6(1) Summary Proceedings Amendment Act 1991 (1991 No 62) by omitting the words and section 39D of the Criminal Justice Act 1954 and by inserting the words or where the offence is an indictable offence referred to in Part 1 of Schedule IA to the District Courts Act 1947, respectively.
 - Subsection (6) was substituted, as from 2 September 1996, by section 3 Summary Proceedings Amendment Act (No 2) 1996 (1996 No 146).
 - Subsection (6) was amended, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38), by inserting, after the expression section 47 of this Act, the expression and section 50 of the Bail Act 2000. *See* section 75 of that Act as to the savings provisions.
+- Section 153A(6)(a)(i): substituted, on 26 June 2008, by section 4(3) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 153A(6)(a)(ii): substituted, on 26 June 2008, by section 4(3) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 153A(6)(a)(iii): substituted, on 26 June 2008, by section 4(3) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 153A(6)(a)(iv): repealed, on 26 June 2008, by section 4(3) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
+- Section 153A(6)(a)(v): repealed, on 26 June 2008, by section 4(3) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
 - Subsection (6A) was inserted by section 10 Summary Proceedings Amendment Act 1980 (1980 No 84), and amended by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting the words section 142 of the Criminal Justice Act 1985 for the words section 47 of the Criminal Justice Act 1954.
 - Subsection (6B) was inserted, as from 1 December 1991, by section 18 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
 - Subsection (6B) was substituted, as from 30 June 1998, by section 31(1) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

@@ -2,6 +2,8 @@
 
 - **(1)** Where on the determination by a District Court of any information the defendant is convicted and sentenced, the informant may appeal to the High Court against the sentence passed on the conviction, unless the sentence is one fixed by law.
 
+- **(1A)** The informant may appeal to the High Court against a sentence imposed under section 28F(4) of the District Courts Act 1947 if the sentence appealed against is a term of imprisonment or a fine that does not exceed the maximum term of imprisonment or the maximum fine that may be imposed by a District Court under section 7 (which is a term of imprisonment not exceeding 5 years or a fine not exceeding $10,000, or both).
+
 - **(2)** No appeal shall be brought under this section unless the consent of the Solicitor-General has first been obtained and is lodged with the notice of appeal:
 
   Provided that any document evidencing the Solicitor-General's consent may be signed on his behalf by a person purporting to be a Crown Counsel.
@@ -22,6 +24,7 @@
 ## History
 
 - Section 115A was inserted by section 5(1) Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115A(1A): inserted, on 26 June 2008, by section 10 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Subsection (2) proviso was inserted by section 13 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Subsection (2A) was inserted, as from 18 October 2002, by section 32 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 - Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).

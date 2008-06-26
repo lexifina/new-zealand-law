@@ -236,6 +236,7 @@
 - [Section 115C: Right of appeal against decisions relating to publication of reports of proceedings or identifying particulars](sections/0115c-right-of-appeal-against-decisions-relating-to-publication-of-reports-o.md)
 - [Section 115D: Rights of appeal against decisions relating to bail](sections/0115d-rights-of-appeal-against-decisions-relating-to-bail.md) *(repealed)*
 - [Section 115DA: Right of appeal against order for costs](sections/0115da-right-of-appeal-against-order-for-costs.md)
+- [Section 115DB: Rights of appeal subject to Crimes Act 1961](sections/0115db-rights-of-appeal-subject-to-crimes-act-1961.md)
 - [Section 115E: Procedural provisions applying to appeals under section 115D](sections/0115e-procedural-provisions-applying-to-appeals-under-section-115d.md) *(repealed)*
 - [Section 116: Notice of appeal](sections/0116-notice-of-appeal.md)
 - [Section 117: Transmission of notice of appeal to High Court](sections/0117-transmission-of-notice-of-appeal-to-high-court.md)

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2), the Court to which a defendant must be committed for trial under section 168 or section 172 is as follows:
 
-  - **(a)** In respect of any offence that a District Court has jurisdiction to try by virtue of any of paragraphs (a) to (d) of section 28A(1) of the District Courts Act 1947, either—
+  - **(a)** In respect of any offence that a District Court has jurisdiction to try by virtue of any of paragraphs (a), (b), and (d) to (f) of section 28A(1) of the District Courts Act 1947, either—
 
     - **(i)** The District Court exercising that jurisdiction nearest to the committing Court; or
 
@@ -36,3 +36,4 @@
 - Section 168A was substituted, as from 11 June 1985, by section 2 Summary Proceedings Amendment Act (No 3) 1985 (1985 No 99).
 - Section 168A was substituted, and sections 168AA and 168AB were inserted, as from 1 October 1991, by section 8(1) Summary Proceedings Amendment Act 1991 (1991 No 62).
 - Subsections (1) and (2) were substituted, as from 3 June 1998, by section 4 Summary Proceedings Amendment Act 1998 (1998 No 61).
+- Section 168A(1)(a): amended, on 26 June 2008, by section 4(4) of the District Courts Amendment Act (No 2) 2008 (2008 No 39).
