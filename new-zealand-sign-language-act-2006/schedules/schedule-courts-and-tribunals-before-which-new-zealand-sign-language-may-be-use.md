@@ -1,8 +1,8 @@
-# Schedule : Courts and tribunals before which New Zealand Sign Language may be used
+# Schedule: Courts and tribunals before which New Zealand Sign Language may be used
 
 *Made under s 4*
 
-### A. Courts
+*A. Courts*
 
 The Supreme Court
 
@@ -10,13 +10,13 @@ The Court of Appeal
 
 The High Court
 
-District Courts
+District courts
 
 The Employment Court
 
-Family Courts
+Family courts
 
-Youth Courts
+Youth courts
 
 The Maori Land Court
 
@@ -24,7 +24,7 @@ The Maori Appellate Court
 
 The Environment Court
 
-### B. Tribunals
+*B. Tribunals*
 
 The Waitangi Tribunal
 

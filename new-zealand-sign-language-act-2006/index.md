@@ -38,4 +38,4 @@
 
 ### Schedules
 
-- [Schedule : Courts and tribunals before which New Zealand Sign Language may be used](schedules/9999-courts-and-tribunals-before-which-new-zealand-sign-language-may-be-use.md)
+- [Schedule: Courts and tribunals before which New Zealand Sign Language may be used](schedules/schedule-courts-and-tribunals-before-which-new-zealand-sign-language-may-be-use.md)
