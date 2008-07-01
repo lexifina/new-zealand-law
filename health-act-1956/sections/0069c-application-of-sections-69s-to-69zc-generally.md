@@ -1,0 +1,31 @@
+# Section 69C: Application of sections 69S to 69ZC generally
+
+- **(1)** A drinking-water supplier who, on or after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council, commences supplying drinking water using a new drinking-water supply that is a large, medium, minor, small, neighbourhood, or rural agricultural drinking-water supply, must comply with sections 69S to 69ZC in respect of that drinking-water supply, on and after the commencement of supply.
+
+- **(2)** A networked supplier or operator of a designated port or airport who uses a large drinking-water supply must comply with sections 69S to 69ZC in respect of that supply, on and after 1 July 2009 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+
+- **(3)** A networked supplier or operator of a designated port or airport who uses a medium drinking-water supply must comply with sections 69S to 69ZC in respect of that supply, on and after 1 July 2010 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+
+- **(4)** A networked supplier or operator of a designated port or airport who uses a minor drinking-water supply must comply with sections 69S to 69ZC in respect of that supply, on and after 1 July 2011 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+
+- **(5)** A networked supplier or operator of a designated port or airport who uses a small drinking-water supply must comply with sections 69S to 69ZC in respect of that supply, on and after 1 July 2012 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+
+- **(6)** A networked supplier or operator of a designated port or airport who uses a neighbourhood drinking-water supply must comply with sections 69S to 69ZC in respect of that supply, on and after 1 July 2013 or any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+
+- **(7)** Despite subsections (2) to (6), a networked supplier or operator of a designated port or airport who uses a rural agricultural drinking-water supply must comply with sections 69S to 69ZC in respect of that supply on the latest of the following dates:
+
+  - **(a)** 1 July 2013:
+
+  - **(b)** the date on which the drinking-water standards are amended to make specific provision in respect of rural agricultural drinking-water supplies:
+
+  - **(c)** any later date appointed for the purposes of this subsection by the Governor-General by Order in Council.
+
+- **(8)** sections 69S to 69ZC do not apply to a drinking-water supplier who—
+
+  - **(a)** supplies drinking water from a supply that is smaller than a neighbourhood drinking-water supply; and
+
+  - **(b)** is not a water carrier.
+
+## History
+
+- Section 69C: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

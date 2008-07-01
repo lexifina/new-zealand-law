@@ -19,4 +19,4 @@
 - Subsection (1) was amended, as from 1 July 1993, by section 24 Health Amendment Act 1993 (1993 No 24) by omitting or with an area health board or a Hospital Board.
 - Subsection (1)(a) amended, as from 1 January 1989, by section 46 Coroners Act 1988 (1988 No 111) by adding and for making good for burial dead bodies on which such post-mortem examinations have been carried out.
 - The reference to the Coroners Act 1988 in subsection (1)(a) was substituted, as from 1 January 1989, for a reference to the Coroners Act 1951 pursuant to section 47 Coroners Act 1988 (1988 No 111).
-- Subsection (1)(a) was substituted, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
+- Section 84(1)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

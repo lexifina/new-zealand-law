@@ -10,6 +10,8 @@
 
 - **(5)** In granting leave to bring any such proceedings as aforesaid, the Judge may limit the time within which such leave may be exercised.
 
+- **(6)** This section does not apply in respect of any person who does or omits to do any act in connection with the performance or exercise of a function or power under Part 2A.
+
 ## History
 
 - Subsection (1) was amended, as from 9 December 1994, by section 3(a) Health Amendment Act (No 3) 1994 (1994 No 137) by substituting the words , in pursuance or intended pursuance of any of the provisions of this Act, does any act, or fails or refuses to do any act, for the words does any act in pursuance or intended pursuance of any of the provisions of this Act.
@@ -18,3 +20,4 @@
 - Subsection (2) was amended, as from 9 December 1994, by section 3(b) Health Amendment Act (No 3) 1994 (1994 No 137) by inserting the words , or failed or refused to act,.
 - Subsection (2) was amended, as from 9 December 1994, by section 3(c) Health Amendment Act (No 3) 1994 (1994 No 137) by substituting the words act, failure, or refusal, to which subsection (1) of this section applies for the words such act.
 - Subsection (4) was amended, as from 9 December 1994, by section 3(d) Health Amendment Act (No 3) 1994 (1994 No 137) by inserting the words , failure, or refusal,.
+- Section 129(6): added, on 1 July 2008, by section 9 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
