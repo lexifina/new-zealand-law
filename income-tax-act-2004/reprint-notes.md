@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2004.
-It incorporates all the amendments to the Income Tax Act 2004 as at 1 April 2008.
+It incorporates all the amendments to the Income Tax Act 2004 as at 1 July 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 10 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -47,3 +47,5 @@ Insolvency Act 2006 (2006 No 55): section 445
 
 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3):
 Part 1
+
+Charities Act 2005 (2005 No 39): sections 65–68

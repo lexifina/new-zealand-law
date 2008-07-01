@@ -20,8 +20,15 @@
 
 ### Registration as charitable entity not required until end of income year that follows income year in which deceased died
 
-- **(4)**
+- **(4)** An amount of income derived by a deceased's executor or administrator that is derived during the period beginning on the deceased's date of death and ending at the end of the income year that follows the income year in which the deceased died is not prevented from being exempt income under this section merely because the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
 
-- **(5)**
+- **(5)** For the purposes of subsection (4), until the end of the income year that follows the income year in which the deceased died, the requirements in sections CW 34 and CW 35 for the trustee or trustees of the trust, the society, or the institution to be registered as a charitable entity must be disregarded when applying those sections for the purposes of this section.
 
-- **(6)**
+- **(6)** This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
+
+## History
+
+- Section CW 36(4) heading: added, on 1 July 2008, by section 67 of the Charities Act 2005 (2005 No 39).
+- Section CW 36(4): added, on 1 July 2008, by section 67 of the Charities Act 2005 (2005 No 39).
+- Section CW 36(5): added, on 1 July 2008, by section 67 of the Charities Act 2005 (2005 No 39).
+- Section CW 36(6): added, on 1 July 2008, by section 67 of the Charities Act 2005 (2005 No 39).

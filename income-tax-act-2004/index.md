@@ -254,6 +254,8 @@
 
 > This heading was inserted, as from 1 April 2006, by section 17 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
+> Heading: added, on 1 July 2008, by section 14 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
 
 *Employment income*
 
@@ -283,7 +285,7 @@
 
 *Tax credits*
 
-- [Section CE 12: Tax credits under section LD 1B added to caregiver's income](sections/ce-0012-tax-credits-under-section-ld-1b-added-to-caregiver-s-income.md) *(repealed)*
+- [Section CE 12: Tax credits under section LD 1B added to provider's income](sections/ce-0012-tax-credits-under-section-ld-1b-added-to-provider-s-income.md)
 
 #### Subpart CF: Income from living allowances, compensation, and government grants
 
@@ -496,7 +498,7 @@
 - [Section CW 26: Maintenance payments](sections/cw-0026-maintenance-payments.md)
 - [Section CW 27: Allowances and benefits](sections/cw-0027-allowances-and-benefits.md)
 - [Section CW 28: Compensation payments](sections/cw-0028-compensation-payments.md)
-- [Section CW 28B: Payment to claimant of certain accident compensation payments](sections/cw-0028b-payment-to-claimant-of-certain-accident-compensation-payments.md) *(repealed)*
+- [Section CW 28B: Payment of certain accident compensation payments](sections/cw-0028b-payment-of-certain-accident-compensation-payments.md)
 - [Section CW 29: Scholarships and bursaries](sections/cw-0029-scholarships-and-bursaries.md)
 - [Section CW 30: Film production grants](sections/cw-0030-film-production-grants.md)
 
@@ -875,12 +877,14 @@
 
 - [Section DE 12: Mileage rate method](sections/de-0012-mileage-rate-method.md)
 
-#### Subpart DF: Government grants
+#### Subpart DF: Government grants and compensation
+
+> Heading: amended, on 1 July 2008, by section 36 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 - [Section DF 1: Government grants to businesses](sections/df-0001-government-grants-to-businesses.md)
 - [Section DF 2: Repayment of grant-related suspensory loans](sections/df-0002-repayment-of-grant-related-suspensory-loans.md)
 - [Section DF 3: Identifying expenditure for purposes of sections DF 1 and DF 2](sections/df-0003-identifying-expenditure-for-purposes-of-sections-df-1-and-df-2.md)
-- [Section DF 4: Payment for attendant care by claimant receiving type of accident compensation payments](sections/df-0004-payment-for-attendant-care-by-claimant-receiving-type-of-accident-comp.md) *(repealed)*
+- [Section DF 4: Payment by claimant receiving personal service rehabilitation payment](sections/df-0004-payment-by-claimant-receiving-personal-service-rehabilitation-payment.md)
 
 #### Subpart DN: Attributed losses from foreign equity
 
@@ -2752,6 +2756,8 @@
 #### Subpart LD: Credit for tax paid or withheld
 
 - [Section LD 1: Tax deductions to be credited against tax assessed](sections/ld-0001-tax-deductions-to-be-credited-against-tax-assessed.md)
+- [Section LD 1B: Tax deductions from certain accident compensation payments: credit allowed to provider](sections/ld-0001b-tax-deductions-from-certain-accident-compensation-payments-credit-allo.md)
+- [Section LD 1C: Tax deductions from certain accident compensation payments: credit allowed to claimant](sections/ld-0001c-tax-deductions-from-certain-accident-compensation-payments-credit-allo.md)
 - [Section LD 2: Non-resident withholding tax: credit allowed](sections/ld-0002-non-resident-withholding-tax-credit-allowed.md)
 - [Section LD 3: Resident withholding tax payments to be credited against income tax assessed](sections/ld-0003-resident-withholding-tax-payments-to-be-credited-against-income-tax-as.md)
 - [Section LD 3A: Maori authority credit to be credited against income tax assessed](sections/ld-0003a-maori-authority-credit-to-be-credited-against-income-tax-assessed.md)
@@ -3409,7 +3415,7 @@
 #### Subpart OB: General definitions
 
 - [Section OB 1: Definitions](sections/ob-0001-definitions.md)
-- [Section OB 2: Meaning of source deduction payment: shareholder employees of close companies](sections/ob-0002-meaning-of-source-deduction-payment-shareholder-employees-of-close-com.md)
+- [Section OB 2: Meaning of source deduction payment](sections/ob-0002-meaning-of-source-deduction-payment.md)
 - [Section OB 3: Meaning of qualifying company](sections/ob-0003-meaning-of-qualifying-company.md)
 - [Section OB 3A: Extended meaning of charitable purpose](sections/ob-0003a-extended-meaning-of-charitable-purpose.md)
 - [Section OB 6: Meaning of income tax](sections/ob-0006-meaning-of-income-tax.md)

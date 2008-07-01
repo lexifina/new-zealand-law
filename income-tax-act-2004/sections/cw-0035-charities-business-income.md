@@ -6,7 +6,7 @@
 
   - **(a)** the trust, society, or institution carries out its charitable purposes in New Zealand; and
 
-  - **(ab)**
+  - **(ab)** the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, registered as a charitable entity; and.
 
   - **(b)** no person with some control over the business is able to direct or divert, to their own benefit or advantage, an amount derived from the business.
 
@@ -121,6 +121,7 @@
 
 ## History
 
+- Section CW 35(1)(ab): inserted, on 1 July 2008, by section 66 of the Charities Act 2005 (2005 No 39).
 - Section CW 35(2): substituted (with effect from 1 April 2005), on 19 December 2007, by section 24 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (8)(a), (b)(ix), and (c) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
 - Subsection (8)(b)(i) to (viii) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.

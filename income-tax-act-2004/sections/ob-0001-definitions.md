@@ -5266,6 +5266,8 @@ where—
 
 **registered** is defined in section HC 1(12) (Special partnerships) for the purposes of that section
 
+**registered as a charitable entity** means registered as a charitable entity under the Charities Act 2005.
+
 **registered bank** means a registered bank as defined in section 2 of the Reserve Bank of New Zealand Act 1989
 
 > registered bank: this definition was inserted, as from 1 July 2005, by section 87(30) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
@@ -7198,6 +7200,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *NZIAS 41*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(30) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *old company tax rate*: inserted (with effect from 1 October 2007), on 19 December 2007, by section 182(31) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *PAYE period*: substituted, on 1 April 2008, by section 12(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section OB 1 *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 182(32) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *petroleum mining operations*: substituted (with effect from 1 April 2005), on 19 December 2007, by section 182(33) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *portfolio allocation period*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *portfoilio calculation period*: inserted, on 1 October 2007, by section 155(35) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -7274,6 +7277,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *refundable credit* paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(45) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *refundable credit* paragraph (e): added (with effect from 1 April 2007), on 19 December 2007, by section 182(45) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *refundable rebate*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(46) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *registered as a charitable entity*: inserted, on 1 July 2008, by section 68 of the Charities Act 2005 (2005 No 39).
 - Section OB 1 *resident*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(47) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *residual income tax*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(48)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *residual income tax* paragraph (jb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(48)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

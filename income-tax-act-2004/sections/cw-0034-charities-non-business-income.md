@@ -10,7 +10,7 @@
 
 ### Exclusion: trustees, society, or institution not registered
 
-- **(1B)**
+- **(1B)** This section does not apply to an amount of income if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
 
 ### Exclusion: business income
 
@@ -29,4 +29,6 @@
 ## History
 
 - Subsection (1)(a) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; and.
+- Section CW 34(1B) heading: inserted, on 1 July 2008, by section 65 of the Charities Act 2005 (2005 No 39).
+- Section CW 34(1B): inserted, on 1 July 2008, by section 65 of the Charities Act 2005 (2005 No 39).
 - Section CW 34(3): substituted (with effect from 1 April 2005), on 19 December 2007, by section 23 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
