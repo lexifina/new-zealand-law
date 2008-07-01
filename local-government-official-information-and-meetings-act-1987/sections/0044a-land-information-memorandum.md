@@ -12,6 +12,16 @@
 
   - **(b)** Information on private and public stormwater and sewerage drains as shown in the territorial authority's records:
 
+  - **(ba)** any information that has been notified to the territorial authority by a drinking-water supplier under section 69ZH of the Health Act 1956:
+
+  - **(bb)** information on—
+
+    - **(i)** whether the land is supplied with drinking water and if so, whether the supplier is the owner of the land or a networked supplier:
+
+    - **(ii)** if the land is supplied with drinking water by a networked supplier, any conditions that are applicable to that supply:
+
+    - **(iii)** if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
+
   - **(c)** Information relating to any rates owing in relation to the land:
 
   - **(d)** Information concerning any consent, certificate, notice, order, or requisition affecting the land or any building on the land previously issued by the territorial authority (whether under the Building Act 1991, the Building Act 2004, or any other Act):
@@ -37,6 +47,8 @@
 ## History
 
 - Section 44A and heading Land information memoranda were inserted, as from 1 December 1992, by section 2 Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
+- Section 44A(2)(ba): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)(bb): inserted, on 1 July 2008, by section 18 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Subsection (2)(d) was amended, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72) by inserting the words , the Building Act 2004, after the words Building Act 1991. *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - Subsection (2)(e) was amended, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72) by inserting the words or the Building Act 2004. *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 - Subsection (2)(ea) was inserted, as from 1 April 2007, by section 127(5) Weathertight Homes Resolution Services Act 2006 (2006 No 84). *See* sections 128 to 160 of that Act for the transitional provisions. *See* clause 2 Weathertight Homes Resolution Services Act 2006 Commencement Order 2007 (SR 2007/21).
