@@ -48,7 +48,7 @@
 
   - **(f)** a payment under the Injury Prevention, Rehabilitation, and Compensation Act 2001 by the Corporation of weekly compensation that is not recovered or recoverable under section 248 of that Act:
 
-  - **(g)** a payment under section 81(1)(b) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 paid by the Corporation, as defined in that Act, for attendant care as defined in schedule 1, clause 12 of that Act
+  - **(g)** a personal service rehabilitation payment for a person under the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
   **education grant** means a basic grant or an independent circumstances grant under regulations made under section 303 of the Education Act 1989
 
@@ -58,4 +58,9 @@
 
   - **(b)** does not include a payment made to the person because of, and within 1 year after, the death of that parent, child, spouse, civil union partner or de facto partner, former spouse, civil union partner or de facto partner, or dependant.
 
-*Defined in this Act: accident compensation payment, amount, chief executive of the administering department, education grant, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, pension, veteran’s pension, year*
+*Defined in this Act: accident compensation payment, amount, chief executive of the administering department, education grant, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, pension, personal service rehabilitation payment, veteran’s pension, year*
+
+## History
+
+- Section CF 1(2)(g): substituted, on 1 July 2008, by section 320(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CF 1 list of defined terms *personal service rehabilitation payment*: inserted, on 1 July 2008, by section 320(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

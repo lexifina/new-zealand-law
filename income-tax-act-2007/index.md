@@ -305,7 +305,7 @@
 
 *Tax credits*
 
-- [Section CE 12: Tax credits added to caregiver’s income](sections/ce-0012-tax-credits-added-to-caregivers-income.md)
+- [Section CE 12: Tax credits for personal service rehabilitation payments](sections/ce-0012-tax-credits-for-personal-service-rehabilitation-payments.md)
 
 #### Subpart CF: Income from living allowances, compensation, and government grants
 
@@ -550,7 +550,7 @@
 - [Section CW 32: Maintenance payments](sections/cw-0032-maintenance-payments.md)
 - [Section CW 33: Allowances and benefits](sections/cw-0033-allowances-and-benefits.md)
 - [Section CW 34: Compensation payments](sections/cw-0034-compensation-payments.md)
-- [Section CW 35: Payment to claimant of certain accident compensation payments](sections/cw-0035-payment-to-claimant-of-certain-accident-compensation-payments.md)
+- [Section CW 35: Personal service rehabilitation payments](sections/cw-0035-personal-service-rehabilitation-payments.md)
 - [Section CW 36: Scholarships and bursaries](sections/cw-0036-scholarships-and-bursaries.md)
 - [Section CW 37: Film production grants](sections/cw-0037-film-production-grants.md)
 
@@ -574,6 +574,7 @@
 - [Section CW 53: Distributions from complying trusts](sections/cw-0053-distributions-from-complying-trusts.md)
 - [Section CW 54: Foreign-sourced amounts derived by trustees](sections/cw-0054-foreign-sourced-amounts-derived-by-trustees.md)
 - [Section CW 55: Maori authority distributions](sections/cw-0055-maori-authority-distributions.md)
+- [Section CW 55BA: Tertiary education institutions](sections/cw-0055ba-tertiary-education-institutions.md)
 
 *Partners and partnerships*
 
@@ -944,7 +945,7 @@
 - [Section DF 1: Government grants to businesses](sections/df-0001-government-grants-to-businesses.md)
 - [Section DF 2: Repayment of grant-related suspensory loans](sections/df-0002-repayment-of-grant-related-suspensory-loans.md)
 - [Section DF 3: Identifying expenditure for purposes of sections DF 1 and DF 2](sections/df-0003-identifying-expenditure-for-purposes-of-sections-df-1-and-df-2.md)
-- [Section DF 4: Accident compensation payment for attendant care](sections/df-0004-accident-compensation-payment-for-attendant-care.md)
+- [Section DF 4: Payments for social rehabilitation](sections/df-0004-payments-for-social-rehabilitation.md)
 
 #### Subpart DN: Attributed losses from foreign equity
 
@@ -3092,6 +3093,8 @@
 - [Section LB 4: Tax credits for families](sections/lb-0004-tax-credits-for-families.md)
 - [Section LB 5: Tax credits for non-resident withholding tax](sections/lb-0005-tax-credits-for-non-resident-withholding-tax.md)
 - [Section LB 6: Tax credits for RSCT](sections/lb-0006-tax-credits-for-rsct.md)
+- [Section LB 7: Tax credits related to personal service rehabilitation payments: providers](sections/lb-0007-tax-credits-related-to-personal-service-rehabilitation-payments-provid.md)
+- [Section LB 8: Tax credits related to personal service rehabilitation payments: payers](sections/lb-0008-tax-credits-related-to-personal-service-rehabilitation-payments-payers.md)
 
 #### Subpart LC: Tax credits for natural persons
 

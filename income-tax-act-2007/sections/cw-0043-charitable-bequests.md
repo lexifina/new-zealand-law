@@ -20,14 +20,22 @@
 
 ### Timing of registration as charitable entity
 
-- **(4)** An amount of income derived by a deceased’s executor or administrator that is derived during the period beginning on the deceased’s date of death and ending at the end of the income year that follows the income year in which the deceased died is not prevented from being exempt income under this section merely because the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
+- **(4)** An amount of income derived by a deceased’s executor or administrator that is derived during the period beginning on the deceased’s date of death and ending at the end of the income year that follows the income year in which the deceased died is not prevented from being exempt income under this section merely because the trustee or trustees of the trust, the society, or the institution is not, or are not, a tax charity.
 
 ### Requirements of sections CW 41 and CW 42 disregarded
 
-- **(5)** For the purposes of subsection (4), until the end of the income year that follows the income year in which the deceased died, the requirements of sections CW 41 and CW 42 for the trustee or trustees of the trust, the society, or the institution to be registered as a charitable entity must be disregarded when applying those sections for the purposes of this section.
+- **(5)** For the purposes of subsection (4), until the end of the income year that follows the income year in which the deceased died, the requirements of sections CW 41 and CW 42 for the trustee or trustees of the trust, the society, or the institution to be a tax charity must be disregarded when applying those sections for the purposes of this section.
 
 ### Amounts derived after end of certain period
 
-- **(6)** This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, registered as a charitable entity.
+- **(6)** This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, a tax charity.
 
-*Defined in this Act: amount, business, distribution, exempt income, income, New Zealand, registered as a charitable entity*
+*Defined in this Act: amount, business, distribution, exempt income, income, New Zealand, *
+
+## History
+
+- Section CW 43(4): amended, on 1 July 2008, by section 22(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43(5): amended, on 1 July 2008, by section 22(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43(6): amended, on 1 July 2008, by section 22(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43 list of defined terms *registered as a charitable entity*: repealed, on 1 July 2008, by section 22(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section CW 43 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 22(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

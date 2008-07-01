@@ -6,7 +6,7 @@
 
   - **(a)** the trust, society, or institution carries out its charitable purposes in New Zealand; and
 
-  - **(b)** the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, registered as a charitable entity; and
+  - **(b)** the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, a tax charity; and
 
   - **(c)** no person with some control over the business is able to direct or divert, to their own benefit or advantage, an amount derived from the business.
     Subsections (3) to (8) expand on this subsection.
@@ -120,4 +120,6 @@
 
 ## History
 
+- Section CW 42(1)(b): amended, on 1 July 2008, by section 21(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 42(2): substituted, on 1 April 2008, by section 332 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CW 42 list of defined terms *tax charity*: inserted, on 1 July 2008, by section 21(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

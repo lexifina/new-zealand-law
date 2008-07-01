@@ -18,8 +18,17 @@
 
   - **(b)** a public institution maintained exclusively for any 1 or more of the purposes within New Zealand set out in paragraph (a):
 
+  - **(bb)** a Board of Trustees that is constituted under Part 9 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+
+  - **(bc)** a tertiary education institution that is established under Part 14 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+
   - **(c)** a fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a), by a society, institution, association, organisation, or trust that is not carried on for the private pecuniary profit of an individual:
 
   - **(d)** a public fund established and maintained exclusively for the purpose of providing money for any 1 or more of the purposes within New Zealand set out in paragraph (a).
 
 *Defined in this Act: charitable or other public benefit, charitable purpose, gift, New Zealand, pay*
+
+## History
+
+- Section LD 3(2)(bb): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section LD 3(2)(bc): inserted, on 1 July 2008, by section 31 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

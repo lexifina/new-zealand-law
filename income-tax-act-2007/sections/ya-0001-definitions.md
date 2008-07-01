@@ -3849,6 +3849,14 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(d)** portfolio investment-linked life fund
 
+**portfolio investment-linked life fund** means a separate identifiable fund forming part of a life insurer, that—
+
+- **(a)** holds investments subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund; and
+
+- **(b)** has become a portfolio investment entity under section HL 13 (Becoming portfolio investment entity); and
+
+- **(c)** has not ceased to be a portfolio investment entity under section HL 15 (Ceasing to be portfolio investment entity)
+
 **portfolio investor allocated income** is defined in section HL 26 (Portfolio investor allocated income and portfolio investor allocated loss)
 
 **portfolio investor allocated loss** is defined in section HL 26 (Portfolio investor allocated income and portfolio investor allocated loss)
@@ -4266,8 +4274,6 @@ Australian wine producer rebate) for the purposes of that section
 - **(c)** a tax credit under subpart LO (Tax credits for Maori authority credits):
 
 - **(d)** a tax credit under section HL 22(5) (Payments of tax by portfolio tax rate entity making no election)
-
-**registered as a charitable entity** means registered as a charitable entity under the Charities Act 2005
 
 **registered bank** means a registered bank as defined in section 2 of the Reserve Bank of New Zealand Act 1989
 
@@ -5149,6 +5155,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **tax-base property** is defined in section FC 1(2) (What this subpart does) for the purposes of subpart FC (Distribution, transmission, and gifts of property)
 
+**tax charity** is defined in section CW 41(5) for the purposes of that section and sections CW 42 and CW 43
+
 **tax code**, for an employee, means the employee’s tax code under section 24B of the Tax Administration Act 1994
 
 **tax credit**—
@@ -5672,6 +5680,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *portfolio entity investment*: amended, on 1 April 2008, by section 550(40) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investment entity* paragraph (c): amended, on 1 April 2008, by section 550(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investment entity* paragraph (d): inserted, on 1 April 2008, by section 550(41) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *portfolio investment-linked life fund*: inserted, on 1 July 2008, by section 550(42) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investor class*: substituted, on 1 April 2008, by section 550(43) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investor exit period* paragraph (b)(ii): substituted, on 1 April 2008, by section 550(44) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *portfolio investor rate*: substituted, on 1 April 2008, by section 550(45) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -5690,6 +5699,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *redundancy payment*: inserted, on 1 April 2008, by section 550(51) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *refundable tax credit* paragraph (a): amended, on 1 April 2008, by section 550(52) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *refundable tax credit* paragraph (bb): inserted, on 1 April 2008, by section 550(52) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *registered as a charitable entity*: repealed, on 1 July 2008, by section 48(4) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 *relative* paragraph (a): amended, on 1 April 2008, by section 23(12) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *reporting standard*: amended, on 1 April 2008, by section 550(53) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *research*: amended, on 1 April 2008, by section 550(54) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -5709,6 +5719,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *sound commercial reason*: inserted, on 1 April 2008, by section 550(61) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *superannuation scheme* paragraph (ii): repealed, on 1 April 2008, by section 135(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *systematic, investigative, and experimental activities*: inserted, on 1 April 2008, by section 550(62) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *tax charity*: inserted, on 1 July 2008, by section 48(5) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 *technology*: inserted, on 1 April 2008, by section 550(63) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *tertiary institution*: inserted, on 1 April 2008, by section 550(64) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *Tokelau International Trust Fund*: inserted, on 1 April 2008, by section 550(65) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
