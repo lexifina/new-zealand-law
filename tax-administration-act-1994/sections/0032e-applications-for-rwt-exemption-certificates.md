@@ -40,6 +40,10 @@
 
   - **(k)** a person who derives in a tax year an amount that is exempt income under sections CW 38(2), CW 39(2), CW 40 to CW 52, and CW 63 of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
 
+  - **(kb)** a Board of Trustees that is constituted under Part 9 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+
+  - **(kc)** a tertiary education institution that is established under Part 14 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+
   - **(l)** a person to whom section DV 8 of the Income Tax Act 2007 applies and who would, but for that section, have net income of an amount less than the amount set out in the section for their most recently ended accounting year.
 
 - **(3)** The person must apply in writing to the Commissioner, and the application must—
@@ -53,3 +57,5 @@
 ## History
 
 - Section 32E: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 32E(2)(kb): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(2)(kc): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

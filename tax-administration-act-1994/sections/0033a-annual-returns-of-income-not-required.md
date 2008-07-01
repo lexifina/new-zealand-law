@@ -12,9 +12,9 @@
 
     - **(iiib)** a taxable Maori authority distribution; or
 
-    - **(iiic)**
+    - **(iiic)** a personal service rehabilitation payment for a claimant under the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
 
-    - **(iv)** a source or sources other than those listed in subparagraphs (i) to (iiib) and the total amount derived is $200 or less; and
+    - **(iv)** a source or sources other than those listed in subparagraphs (i) to (iiic) and the total amount derived is $200 or less; and
 
     - **(iv)**
 
@@ -102,7 +102,11 @@
 
   - **(d)** received total income of more than $200 that included—
 
-    - **(i)** a schedular payment, not being an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
+    - **(i)** a schedular payment, if it is not—
+
+      - **(A)** an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
+
+      - **(B)** income that is a personal service rehabilitation payment for a claimantunder the Injury Prevention, Rehabilitation, and Compensation Act 2001:
 
     - **(ii)** beneficiary income; or
 
@@ -168,7 +172,9 @@
 - Subsection (1)(a) (the part before subpara (i)) was amended, as from 1 April 2005, by section 183 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting assessable income for gross income.
 - Subsection (1)(a)(iii) was amended by section 75(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) by substituting or for and with application as from the 2002-03 income year.
 - Subsection (1)(a)(iiib) was inserted by section 107(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2004-05 income year.
+- Section 33A(1)(a)(iiic): inserted, on 1 July 2008, by section 197(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(a)(iv) was inserted by section 75(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2002-03 income year.
+- Section 33A(1)(a)(iv): amended, on 1 July 2008, by section 197(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (1)(a)(iv), as inserted by section 75(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002, was amended by section 107(3) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting subparagraphs (i) to (iiib) for subparagraphs (i) to (iii) with application as from the 2004-05 income year.
 - A second subsection (1)(a)(iv) was inserted, as from 26 March 2003, by section 90(1) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004-05 income year.
 - Subsection (1)(a)(iv), as inserted by section 90(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003, was repealed by section 107(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2004-05 income year.
@@ -242,6 +248,7 @@
 - 
 - Second subsection (2)(d) was repealed by section 107(5) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application as from the 2002-03 income year.
 - Subsection (2)(d) was substituted by section 75(3) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application as from the 2001-02 income year.
+- Section 33A(2)(d)(i): substituted, on 1 July 2008, by section 197(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(2)(db): repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(db): inserted, on 19 December 2007, by section 197(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - First section 33A(2)(e): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

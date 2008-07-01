@@ -188,6 +188,7 @@
 - [Section 33: Returns of income](sections/0033-returns-of-income.md)
 - [Section 33A: Annual returns of income not required](sections/0033a-annual-returns-of-income-not-required.md)
 - [Section 33B: Return not required for certain scheduler gross income](sections/0033b-return-not-required-for-certain-scheduler-gross-income.md) *(repealed)*
+- [Section 33C: Return not required for certain providers of personal services](sections/0033c-return-not-required-for-certain-providers-of-personal-services.md)
 - [Section 34: Presumption as to authority of person making return](sections/0034-presumption-as-to-authority-of-person-making-return.md)
 - [Section 34B: Commissioner to list tax agents](sections/0034b-commissioner-to-list-tax-agents.md)
 - [Section 35: Power of Commissioner to prescribe forms](sections/0035-power-of-commissioner-to-prescribe-forms.md)
