@@ -320,6 +320,8 @@ District Health Boards
 
 District Health Boards New Zealand Incorporated
 
+Drinking-water assessors appointed under section 69ZK of the Health Act 1956
+
 Drug Free Sport New Zealand
 
 The Earthquake Commission
@@ -651,6 +653,8 @@ Te Waka Toi
 > District Legal Services Committees: this item was inserted, as from 1 February 1992, by section 159(1) Legal Services Act 1991 (1991 No 71).
 
 > District Legal Services Committees: this item was omitted, as from 1 February 2001, by section 128 Legal Services Act 2000 (2000 No 42).
+
+> Schedule 1 Part 2 Drinking-water assessors: inserted, on 1 July 2008, by section 19 of the Health (Drinking Water) Amendment Act 2007 (SR 2007/92).
 
 > Drug Free Sport New Zealand: this item was inserted, as from 1 July 2007, by section 61 Sports Anti-Doping Act 2006 (2006 No 58).
 
