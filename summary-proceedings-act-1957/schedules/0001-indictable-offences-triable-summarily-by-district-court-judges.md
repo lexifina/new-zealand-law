@@ -287,6 +287,8 @@
 |  | The Friendly Societies Act 1909 | 75 | Wrongful supply of rules of society or branch |
 |  | The Gambling Act 2003 | 353 | Offences involving counterfeit chips |
 |  | The Harbours Act 1950 |  |  |
+|  | Health Act 1956 | 69ZZR(1) | Offences against sections in Part 2A |
+|  |  | 69ZZT | Offences involving deception |
 |  | Human Assisted Reproductive Technology Act 2004 | 8(1) | Taking an action described in Schedule 1 |
 |  |  | 8(2) | Importing or exporting an in vitro gamete, any kind of in vitro embryo or in vitro foetus, or in vitro being formed by an action described in Schedule 1 |
 |  |  | 8(3) | Possessing a gamete, any kind of embryo or foetus, or being formed by an action described in Schedule 1 |
@@ -542,6 +544,8 @@
 > The reference to the Harbours Act 1950 was impliedly repealed by section 10 Local Government Amendment Act (No 2) 1999 (1999 No 24).
 
 > The reference to the Hauraki Plains Act 1926 was repealed by section 14(15) Reserves and Other Lands Disposal Act 1961 (1961 No 128).
+
+> Schedule 1 Part 2 Health Act 1956: inserted, on 1 July 2008, by section 19 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 > The reference to the Hospitals Act 1957 was inserted by section 4(3) Hospitals Amendment Act 1980 (1980 No 25). This reference was repealed by section 32 Hospitals Amendment Act 1993 (1993 No 26).
 
