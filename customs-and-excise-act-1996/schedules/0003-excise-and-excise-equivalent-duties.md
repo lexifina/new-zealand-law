@@ -2,7 +2,7 @@
 
 *Made under Sections 68, 70, 73, 75*
 
-| *The complete“Schedule 3” is not available on this website. For the latest version of “Schedule 3” see www.customs.govt.nz.* |
+| *The complete Schedule 3 is not available on this website. For the latest version of Schedule 3 see www.customs.govt.nz.* |
 | --- |
 
 | Notes— |  |
@@ -16,6 +16,8 @@
 ### A: Goods manufactured in New Zealand
 
 ### B: Imported goods
+
+> Schedule 3: amended, on 1 July 2008, by clause 3 of the Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124).
 
 > Schedule 3: amended, on 1 January 2008, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345).
 
