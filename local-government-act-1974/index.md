@@ -1870,16 +1870,16 @@
 
 - [Section 617: Council may borrow for improvement of public reserves managed and controlled by it](sections/0617-council-may-borrow-for-improvement-of-public-reserves-managed-and-cont.md) *(repealed)*
 - [Section 618: Surplus money appropriated for any reserve may be expended on other reserves](sections/0618-surplus-money-appropriated-for-any-reserve-may-be-expended-on-other-re.md) *(repealed)*
-- [Section 619: Powers of Wellington Regional Council in relation to regional parks and reserves](sections/0619-powers-of-wellington-regional-council-in-relation-to-regional-parks-an.md)
+- [Section 619: Powers of Wellington Regional Council in relation to regional parks and reserves](sections/0619-powers-of-wellington-regional-council-in-relation-to-regional-parks-an.md) *(repealed)*
 - [Section 619A: Auckland catchment land](sections/0619a-auckland-catchment-land.md) *(repealed)*
 - [Section 619B: Auckland regional parks and reserves](sections/0619b-auckland-regional-parks-and-reserves.md) *(repealed)*
-- [Section 619C: Wellington regional parks](sections/0619c-wellington-regional-parks.md)
-- [Section 619D: Management plans for regional parks](sections/0619d-management-plans-for-regional-parks.md)
-- [Section 619E: Contents of management plans](sections/0619e-contents-of-management-plans.md)
-- [Section 619F: Public notice of preparation of first management plan](sections/0619f-public-notice-of-preparation-of-first-management-plan.md)
-- [Section 619G: Public notice of draft management plan](sections/0619g-public-notice-of-draft-management-plan.md)
-- [Section 619H: Obligation to consider submissions and make amendments](sections/0619h-obligation-to-consider-submissions-and-make-amendments.md)
-- [Section 619I: Review and change of management plans](sections/0619i-review-and-change-of-management-plans.md)
+- [Section 619C: Wellington regional parks](sections/0619c-wellington-regional-parks.md) *(repealed)*
+- [Section 619D: Management plans for regional parks](sections/0619d-management-plans-for-regional-parks.md) *(repealed)*
+- [Section 619E: Contents of management plans](sections/0619e-contents-of-management-plans.md) *(repealed)*
+- [Section 619F: Public notice of preparation of first management plan](sections/0619f-public-notice-of-preparation-of-first-management-plan.md) *(repealed)*
+- [Section 619G: Public notice of draft management plan](sections/0619g-public-notice-of-draft-management-plan.md) *(repealed)*
+- [Section 619H: Obligation to consider submissions and make amendments](sections/0619h-obligation-to-consider-submissions-and-make-amendments.md) *(repealed)*
+- [Section 619I: Review and change of management plans](sections/0619i-review-and-change-of-management-plans.md) *(repealed)*
 
 *Tree planting, gardens, and lawns*
 
