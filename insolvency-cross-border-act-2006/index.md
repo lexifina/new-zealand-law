@@ -20,5 +20,5 @@
 
 ### Schedules
 
-- [Schedule 1: Rules applying to cross-border insolvency proceedings](schedules/0001-rules-applying-to-cross-border-insolvency-proceedings.md)
+- [Schedule 1: Rules applying to cross-border insolvency proceedings](schedules/0001-rules-applying-to-cross-border-insolvency-proceedings/index.md)
 - [Schedule 2: Consequential amendments](schedules/0002-consequential-amendments.md)
