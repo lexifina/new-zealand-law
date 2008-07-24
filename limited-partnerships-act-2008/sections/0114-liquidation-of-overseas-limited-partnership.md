@@ -1,6 +1,6 @@
 # Section 114: Liquidation of overseas limited partnership
 
-- **(1)** Subject to subsection (3), Part 16 of the Companies Act 1993 (except sections 241(1) to (4), 268, and 313(4)) applies, with such modifications as may be necessary, in relation to the liquidation of the assets in New Zealand of an overseas limited partnership and as if references to—
+- **(1)** Subject to subsection (3), Part 16 of the Companies Act 1993 (except sections 241(1) to (4), 268, and 313(4)) applies, with such modifications as may be necessary, in relation to the liquidation of an overseas limited partnership and as if references to—
 
   - **(a)** a company registered under that Act were references to an overseas limited partnership:
 
@@ -29,3 +29,7 @@
   - **(b)** to bring an action in New Zealand in relation to the balance of a debt remaining unpaid after the completion of the liquidation.
 
 - **(5)** On the commencement of section 13 of the Insolvency (Cross-Border) Act 2006, the Governor-General may, by Order in Council, amend subsection (1) to omit the words the assets in New Zealand of.
+
+## History
+
+- Section 114(1): amended, on 24 July 2008, by clause 3 of the Limited Partnerships Act Amendment Order 2008 (SR 2008/172).
