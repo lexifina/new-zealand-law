@@ -54,7 +54,15 @@
 
 - **(1C)** The Minister may only make a recommendation under subsection (1B) if the Minister is satisfied that the type of receiver concerned will or may compromise the optimal utilisation of the radio frequency spectrum.
 
+- **(1D)** The power to regulate in relation to interfering equipment, susceptible equipment, or other equipment under subsection (1)(g) includes the power to regulate in relation to such equipment that is, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement.
+
 - **(2)** Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person or because it authorises the Secretary or any other person to give any consent or approval or to set any standard on or subject to conditions to be approved by the Secretary.
+
+- **(3)** The Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement may be incorporated by reference in regulations made in reliance on subsection (1D).
+
+- **(4)** The provisions of Schedule 8 apply to material incorporated by reference in regulations made in reliance on subsection (1D).
+
+- **(5)** In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
 
 ## History
 
@@ -64,3 +72,7 @@
 - Subsection (1)(j) was substituted, and subsection (1)(ja) and (jb) was inserted, as from 12 October 2001, by section 47(3) Radiocommunications Amendment Act 2000 (2000 No 8). *See* clause 2 Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
 - Subsection (1)(jb) was substituted, as from 31 October 2006, by section 30(2) Radiocommunications Amendment Act 2006 (2006 No 54).
 - Subsections (1A) to (1C) were inserted, as from 31 October 2006, by section 30(3) Radiocommunications Amendment Act 2006 (2006 No 54).
+- Section 134(1D): inserted, on 29 July 2008, by section 5(1) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(3): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(4): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).
+- Section 134(5): added, on 29 July 2008, by section 5(2) of the Radiocommunications Amendment Act (No 2) 2008 (2008 No 51).

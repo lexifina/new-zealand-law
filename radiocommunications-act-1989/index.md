@@ -390,3 +390,4 @@
 - [Schedule 5: AMPS B band](schedules/0005-amps-b-band.md)
 - [Schedule 6: 2 frequency land mobile frequencies](schedules/0006-2-frequency-land-mobile-frequencies.md)
 - [Schedule 7: Entitlements to specific licences](schedules/0007-entitlements-to-specific-licences.md)
+- [Schedule 8: General provisions relating to material incorporated by reference in regulations](schedules/0008-general-provisions-relating-to-material-incorporated-by-reference-in-r/index.md)
