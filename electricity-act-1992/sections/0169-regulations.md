@@ -10,9 +10,9 @@
 
     - **(a)** Authorising, controlling, and prescribing conditions in respect of the design, construction, installation, maintenance, use, management, inspection, and testing of works, electrical installations, or associated equipment:
 
-    - **(b)** Authorising, controlling, and prescribing conditions in respect of the design, installation, manufacture, maintenance, use, inspection, importation, sale, and testing of fittings and electrical appliances used or intended to be used in the application of electricity:
+    - **(b)** Authorising, controlling, and prescribing conditions in respect of the design, installation, manufacture, maintenance, use, inspection, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and testing of fittings and electrical appliances used or intended to be used in the application of electricity (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
 
-    - **(c)** Prohibiting, or providing for the prohibition of, the manufacture, importation, sale, and use of such fittings and electrical appliances as do not satisfy any prescribed tests, standards, or safety criteria:
+    - **(c)** Prohibiting, or providing for the prohibition of, the manufacture, importation, exportation from New Zealand pursuant to the Conformity Cooperation Agreement, sale, and use of such fittings and electrical appliances as do not satisfy any prescribed tests, standards, or safety criteria (including fittings and electrical appliances intended to be used in China after their exportation from New Zealand pursuant to the Conformity Cooperation Agreement):
 
     - **(d)** Requiring such types or categories of fittings and electrical appliances as are specified in the regulations, or as are from time to time declared by the Secretary by public notice to be subject to the regulations, to be approved by the Secretary before being offered for sale in New Zealand; providing for the giving of such approval, for the specifying by the Secretary of conditions subject to which such approval may be given, for the variation or withdrawal of any such approval, and for the revocation, variation, or addition of any condition of any such approval; and prescribing circumstances in which types or categories of fittings and electrical appliances are deemed to be approved by the Secretary for the purposes of the regulations:
 
@@ -64,15 +64,21 @@
 
   - **(7)** Prescribing the requirements for standardisation of systems of supply and the preservation of the quality of electricity supplied in New Zealand:
 
+  - **(7A)** providing that fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement must comply with requirements relating to the preservation of the quality of electricity supplied in China:
+
   - **(8)** Authorising the Secretary—
 
     - **(a)** In cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity:
 
       Provided that any such instruction, order, or requirement shall remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
 
+    - **(aa)** in cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity to the extent that such injuries are caused by fittings or electrical appliances that are, or may be, exported pursuant to the Conformity Cooperation Agreement:
+
+      Provided that any such instruction, order, or requirement must remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
+
     - **(b)**
 
-    - **(c)** To carry out tests on works, electrical installations, fittings, electrical appliances, and associated equipment:
+    - **(c)** To carry out tests on works, electrical installations, fittings, electrical appliances, and associated equipment (including fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement):
 
   - **(9)** authorising the Secretary or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific works, electrical installations, fittings, electrical appliances, associated equipment, persons, or things from requirements imposed by regulations made under paragraphs (1) to (7), subject to any conditions that the Secretary or, as the case may be, the chief executive thinks fit:
 
@@ -164,6 +170,8 @@
 
 - **(2B)** That official standard (or the specified part), as it existed on the date of the inclusion (but with any specified additions or variations), is then deemed to form part of the regulations.
 
+- **(2C)** In subsections (2), (2A), and (2B), **official standard** may be treated as including, for the purposes of subsections (1)(2)(b) and (c), (7A), and (8)(aa) and (c), the Conformity Cooperation Agreement (including any amendments made to that agreement in accordance with it) and any standards or rules referred to in the Conformity Cooperation Agreement.
+
 - **(3)** Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person, or because it authorises the Secretary or any other person—
 
   - **(a)** To give any consent or approval on or subject to conditions to be imposed or approved by the Secretary or any other person; or
@@ -172,13 +180,24 @@
 
 - **(4)** Notwithstanding section 1(3) of this Act, and without limiting section 12 of the Acts Interpretation Act 1924, no regulations made under this section may be expressed to come into force before the 1st day of April 1993.
 
+- **(5)** In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
+
 ## History
 
+- Section 169(1)(2)(b): amended, on 29 July 2008, by section 7(1)(a) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(2)(b): amended, on 29 July 2008, by section 7(1)(b) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(2)(c): amended, on 29 July 2008, by section 7(2)(a) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(2)(c): amended, on 29 July 2008, by section 7(2)(b) of the Electricity Amendment Act 2008 (2008 No 53).
 - Subsection (1)(3A) was inserted, as from 5 December 2006, by section 26(1) Electricity Amendment Act 2006 (2006 No 70). *See* sections 29 to 42 of that Act for the transitional provisions.
+- Section 169(1)(7A): inserted, on 29 July 2008, by section 7(3) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(1)(8)(aa): inserted, on 29 July 2008, by section 7(4) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(1)(8)(b): repealed, on 20 September 2007, by section 4(1) of the Electricity Amendment Act 2007 (2007 No 53).
+- Section 169(1)(8)(c): amended, on 29 July 2008, by section 7(5) of the Electricity Amendment Act 2008 (2008 No 53).
 - Subsection (1)(9) was substituted, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72). *See* subpart 4 of Part 5 of that Act (sections 416 to 451) for the transitional provisions.
 - Section 169(1)(23A) heading: inserted, on 20 September 2007, by section 4(2) of the Electricity Amendment Act 2007 (2007 No 53).
 - Section 169(1)(23A): inserted, on 20 September 2007, by section 4(2) of the Electricity Amendment Act 2007 (2007 No 53).
 - Subsection (2)(a) was amended, as from 27 September 2001, by section 4 Electricity Amendment Act (No 2) 2001 (2001 No 64) by adding the words or any official standard.
 - Subsection (2)(b)(ia) was inserted, as from 27 September 2001, by section 4 Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Subsections (2A) and (2B) were inserted, as from 27 September 2001, by section 4 Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2C): inserted, on 29 July 2008, by section 7(6) of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 169(5): added, on 29 July 2008, by section 7(7) of the Electricity Amendment Act 2008 (2008 No 53).
