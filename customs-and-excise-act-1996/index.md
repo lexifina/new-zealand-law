@@ -209,6 +209,9 @@
 *Origin and Preferential Tariff provisions*
 
 - [Section 64: Origin of fish or other produce of the sea](sections/0064-origin-of-fish-or-other-produce-of-the-sea.md)
+- [Section 64A: New Zealand certificates of origin for goods for export to China](sections/0064a-new-zealand-certificates-of-origin-for-goods-for-export-to-china.md)
+- [Section 64B: Bodies authorised to issue New Zealand certificates of origin](sections/0064b-bodies-authorised-to-issue-new-zealand-certificates-of-origin.md)
+- [Section 64C: Regulations relating to New Zealand certificates of origin and certification bodies](sections/0064c-regulations-relating-to-new-zealand-certificates-of-origin-and-certifi.md)
 - [Section 65: Regulations for determining country of produce or manufacture](sections/0065-regulations-for-determining-country-of-produce-or-manufacture.md)
 - [Section 66: Conditions precedent to entry of goods at preferential rates of duty](sections/0066-conditions-precedent-to-entry-of-goods-at-preferential-rates-of-duty.md)
 - [Section 67: Unsubstantiated preference claims](sections/0067-unsubstantiated-preference-claims.md)
