@@ -1,0 +1,13 @@
+# Section 45: Non-attendance or refusal to co-operate
+
+- **(1)** Every person commits an offence who, after being summoned to attend to give evidence before the Tribunal or to produce to the Tribunal any papers, documents, records, or things, without sufficient cause,—
+
+  - **(a)** fails to attend in accordance with the summons; or
+
+  - **(b)** refuses to be sworn or to give evidence, or, having been sworn, refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the proceedings; or
+
+  - **(c)** fails to produce that paper, document, record, or thing.
+
+- **(2)** Every person who commits an offence against subsection (1) is liable on summary conviction to a fine not exceeding $1,500.
+
+- **(3)** No person summoned to attend before the Tribunal may be convicted of an offence against subsection (1) unless travelling expenses were tendered or paid to that person in accordance with section 43.
