@@ -136,7 +136,9 @@
 
 ### Part 6: Amendments to Law Practitioners Act 1982
 
-- [Section 88: Amendments to Law Practitioners Act 1982](sections/0088-amendments-to-law-practitioners-act-1982.md)
+> Part 6: repealed, on 1 August 2008, by section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+- [Section 88: Amendments to Law Practitioners Act 1982](sections/0088-amendments-to-law-practitioners-act-1982.md) *(repealed)*
 
 ### Schedules
 

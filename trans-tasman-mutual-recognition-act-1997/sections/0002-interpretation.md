@@ -98,7 +98,7 @@
 
     - **(i)** In relation to admission as a barrister and solicitor, a Registrar or Deputy Registrar of the High Court; and
 
-    - **(ii)** In relation to the issue of a practising certificate, a District Law Society:
+    - **(ii)** in relation to the issue of a practising certificate, the New Zealand Law Society
 
   **The Minister** means the Minister of Commerce
 
@@ -180,3 +180,7 @@
   This subsection applies despite anything in the Acts Interpretation Act 1924, but is subject to section 76(1) and (2).
 
 - **(3)** The Governor-General may, from time to time, by Order in Council, declare an entity to be an organism for the purposes of paragraph (e) of the definition of *law relating to quarantine* in subsection (1).
+
+## History
+
+- Section 2(1) *local registration authority* paragraph (b)(ii): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
