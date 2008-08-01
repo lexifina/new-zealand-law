@@ -4,23 +4,7 @@
 
   **Articulated vehicle** means any motor vehicle with a semi-trailer attached so that part of the trailer is superimposed upon the motor vehicle and a substantial part of the weight of the trailer and of its load is borne by the motor vehicle
 
-  **Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
-
-> Authority: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
-
-> Authority: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words continued by section 184 of the Land Transport Act 1998 for the words established by section 15 of the Land Transport Act 1993.
-
-> Authority: this definition was substituted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-
   **Design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
-
-  **Director** means the Director of Land Transport appointed under section 186 of the Land Transport Act 1998
-
-> Director: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
-
-> Director: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110), by substituting the words section 186 of the Land Transport Act 1998 for the words section 24 of the Land Transport Act 1993.
-
-> Director: this definition was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word Safety. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
   **Disabled person's vehicle**
 
@@ -72,19 +56,9 @@
 
   - **(g)** A pedestrian-controlled forklift; or
 
-  - **(h)** a vehicle that the Director has declared is not a motor vehicle under section 168A of the Land Transport Act 1998; or
+  - **(h)** a vehicle that the Agency has declared is not a motor vehicle under section 168A of the Land Transport Act 1998; or
 
   - **(i)** a mobility device
-
-> Motor vehicle: paragraph (b) of this definition was repealed, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-> Motor vehicle: paragraph (g) of this definition was amended, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-> Motor vehicle: paragraphs (h) and (i) were inserted, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-  **Officer of the Authority** includes an employee of the Authority
-
-> Officer of the Authority: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
 
   **Owner**, in relation to a motor vehicle, means the person lawfully entitled to possession of the motor vehicle, except where—
 
@@ -98,15 +72,11 @@
 
 > Prescribed fees: this definition was inserted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
-  **Registrar** means the Secretary, and includes, where appropriate,—
+  **Registrar** means the person appointed by the Minister to be the Registrar of Motor Vehicles, and includes, where appropriate,—
 
-  - **(a)** Any person to whom the Secretary has delegated any of the powers, duties, or functions of the Registrar under this Act:
+  - **(a)** any person to whom the Registrar has delegated any of the powers, duties, or functions of the Registrar under this Act:
 
-  - **(b)** Any person for the time being authorised by the Secretary to perform any specified function of the Registrar under this Act:
-
-> Registrar: this definition was substituted, as from 1 April 1987, by section 32(1) State Owned-Enterprises Act 1986 (1986 No 124).
-
-> Registrar: this definition was substituted, as from 30 April 1997, by section 2(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
+  - **(b)** any person for the time being authorised by the Registrar to perform any specified function of the Registrar under this Act
 
   **Registration plate** means any registration plate issued under the Transport Act 1962 or this Act
 
@@ -175,3 +145,16 @@
 > Vehicle: paragraph (d) of this definition was repealed, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 
 - **(2)** Except in proceedings for an offence against this Act or any regulations under this Act, if any question arises whether any vehicle is designed as a motorcar, a goods-service vehicle, or any other type of motor vehicle for the purposes of this Act or of any regulations under this Act, that question shall be determined by the Secretary.
+
+## History
+
+- Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Motor vehicle: paragraph (b) of this definition was repealed, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraph (g) of this definition was amended, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraphs (h) and (i) were inserted, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 2(1) *motor vehicle* paragraph (h): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Officer of the Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Registrar*: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Registrar: this definition was substituted, as from 1 April 1987, by section 32(1) State Owned-Enterprises Act 1986 (1986 No 124).
+- Registrar: this definition was substituted, as from 30 April 1997, by section 2(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).

@@ -64,7 +64,8 @@
 
 *Fees and charges*
 
-- [Section 36: Application of fees and charges](sections/0036-application-of-fees-and-charges.md)
+- [Section 36: Land transport revenue to be paid into national land transport fund](sections/0036-land-transport-revenue-to-be-paid-into-national-land-transport-fund.md)
+- [Section 36AA: Other prescribed fees received under this Act](sections/0036aa-other-prescribed-fees-received-under-this-act.md)
 - [Section 36A: Exemption, waiver, or discount for fees or charges relating to supply of information from register](sections/0036a-exemption-waiver-or-discount-for-fees-or-charges-relating-to-supply-of.md)
 
 ### Part 2: Licensing of drivers of motor vehicles
