@@ -60,7 +60,7 @@
 - [Section 33: ARC to monitor ARTA's and ARH's administration costs](sections/0033-arc-to-monitor-arta-s-and-arh-s-administration-costs.md)
 - [Section 34: Application of funds by ARC](sections/0034-application-of-funds-by-arc.md)
 - [Section 35: ARC to fund liabilities for transport grants vested in ARTA](sections/0035-arc-to-fund-liabilities-for-transport-grants-vested-in-arta.md)
-- [Section 36: Auckland regional land transport strategy](sections/0036-auckland-regional-land-transport-strategy.md)
+- [Section 36: Auckland regional land transport strategy](sections/0036-auckland-regional-land-transport-strategy.md) *(repealed)*
 - [Section 37: Delegation of roading functions and powers to ARTA](sections/0037-delegation-of-roading-functions-and-powers-to-arta.md)
 
 *Changes to Auckland policy statements and plans under the Resource Management Act 1991*

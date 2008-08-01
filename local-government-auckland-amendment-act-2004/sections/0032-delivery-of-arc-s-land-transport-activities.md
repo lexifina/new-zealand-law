@@ -10,8 +10,13 @@
 
 - **(2)** However, subsection (1)(a) does not apply in relation to—
 
-  - **(a)** the exercise of powers under sections 175 to 182 of the Land Transport Act 1998; or
+  - **(a)** the exercise of powers under Schedule 7 of the Land Transport Management Act 2003; or
 
-  - **(b)** the raising of funds from sources other than the national land transport account for land transport purposes.
+  - **(b)** the raising of funds from sources other than the national land transport fund for land transport purposes.
 
 - **(3)** ARC is not required to use the special consultative procedure in making amendments to its long-term council community plan to make the plan consistent with subsection (1) and section 31(1).
+
+## History
+
+- Section 32(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 32(2)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

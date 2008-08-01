@@ -4,7 +4,7 @@
 
   - **(a)** Part 21 of the Local Government Act 1974; or
 
-  - **(b)** Part 4 of the Transit New Zealand Act 1989, other than the power under section 62 to delegate.
+  - **(b)** Part 4 of the Government Roading Powers Act 1989, other than the power under section 62 to delegate.
 
 - **(2)** While functions, duties, or powers are delegated to ARTA under subsection (1),—
 
@@ -25,3 +25,7 @@
   - **(a)** must, when reasonably requested to do so, produce evidence of its authority to act; and
 
   - **(b)** is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+
+## History
+
+- Section 37(1)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

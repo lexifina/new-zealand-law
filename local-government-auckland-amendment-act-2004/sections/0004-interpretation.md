@@ -72,4 +72,8 @@
 
   **transport grant** means a legally enforceable agreement to give money to be used for land transport purposes.
 
-- **(2)** In this Act, unless the context otherwise requires, **activity**, **activity class**, **affected community**, **approved activity**, **approved organisation**, **land transport**, **land transport disbursement account**, **land transport options and alternatives**, **land transport programme**, **national land transport account**, **national land transport programme**, **public transport service**, **regional land transport strategy**, **Transfund**, and **Transit**, have the same meaning as in section 5 of the Land Transport Management Act 2003.
+- **(2)** In this Act, unless the context otherwise requires, **activity**, **activity class**, **affected community**, **approved activity**, **approved organisation**, **balance of the fund,** **land transport**, **land transport disbursement account**, **land transport options and alternatives**, **land transport programme**, **national land transport fund,** **national land transport programme**, **public transport service**, and **regional land transport strategy**, have the same meaning as in section 5 of the Land Transport Management Act 2003.
+
+## History
+
+- Section 4(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

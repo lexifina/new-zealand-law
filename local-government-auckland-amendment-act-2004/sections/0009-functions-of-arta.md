@@ -14,9 +14,9 @@
 
   - **(b)** in relation to the financial year that commenced on 1 July 2004, to complete (as if it were ARC before the commencement of this section) the land transport programme for the Auckland land transport system under the Land Transport Management Act 2003 for the next financial year; and
 
-  - **(c)** in relation to each financial year commencing on or after 1 July 2005, to prepare for the next financial year a land transport programme for the Auckland land transport system that includes all of ARTA' s activities under this Act in accordance with the Land Transport Management Act 2003; and
+  - **(c)** to prepare and approve a regional land transport programme for the Auckland land transport system that includes all of ARTA' s activities under this Act in accordance with the Land Transport Management Act 2003; and
 
-  - **(d)** to seek and receive funding for the Auckland regional land transport system from sources other than the national land transport account; and
+  - **(d)** to seek and receive funding for the Auckland regional land transport system from sources other than the national land transport fund; and
 
   - **(e)** on and from 1 January 2005, to make payments from the Auckland Regional Land Transport Fund as authorised by this Act or the Land Transport Management Act 2003; and
 
@@ -26,6 +26,13 @@
 
   - **(h)** to undertake any other functions that are given to it by this Act or any other Act, or that are incidental and related to, or consequential upon, any of its functions under this Act or any other Act.
 
-- **(2)** In determining whether to include a particular activity in its land transport programme, ARTA must exercise its judgment independently and in accordance with its statutory obligations.
+- **(2)** In determining whether to include a particular activity in its regional land transport programme, ARTA must exercise its judgment independently and in accordance with its statutory obligations.
 
-- **(3)** Nothing in this Act, the principal Act, the Land Transport Act 1998, the Land Transport Management Act 2003, or any other Act authorises ARC to direct ARTA in relation to its land transport programme.
+- **(3)** Nothing in this Act, the principal Act, the Land Transport Act 1998, the Land Transport Management Act 2003, or any other Act authorises ARC to direct ARTA in relation to its regional land transport programme.
+
+## History
+
+- Section 9(1)(c): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(1)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
