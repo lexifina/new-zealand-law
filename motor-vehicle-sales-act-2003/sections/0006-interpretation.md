@@ -114,11 +114,9 @@
 
   - **(a)** means a motor vehicle running on 2 wheels, or on not more than 3 wheels when fitted with a sidecar; and
 
-  - **(b)** includes any vehicle with motor cycle controls declared by the Director of Land Transport to be a motor cycle; but
+  - **(b)** includes any vehicle with motor cycle controls declared by the New Zealand Transport Agency to be a motor cycle; but
 
   - **(c)** does not include a moped
-
-> motor cycle: paragraph (b) of this definition was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word Safety. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
   **motor vehicle** —
 
@@ -295,3 +293,5 @@
 - Section 6(1) *hire purchase agreement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - hire purchase agreement: this definition was amended, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2(1) of the Hire Purchase Act 1971. *See* sections 141 to 143 of that Act as to the transitional provisions.
 - hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- motor cycle: paragraph (b) of this definition was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word Safety. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 6(1) *motor cycle* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
