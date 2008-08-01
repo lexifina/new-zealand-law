@@ -58,13 +58,15 @@ The person designated under clause 5 is, in this schedule, referred to as the **
 
 ## 9: Negotiators
 
-- **(1)** No barrister or solicitor who holds a practising certificate for the time being in force under the Law Practitioners Act 1982, whether that barrister or solicitor is acting under a power of attorney or otherwise, is allowed to act as a negotiator unless the parties agree.
+- **(1)** No barrister or solicitor who holds a practising certificate for the time being in force under the Lawyers and Conveyancers Act 2006, whether that barrister or solicitor is acting under a power of attorney or otherwise, is allowed to act as a negotiator unless the parties agree.
 
 - **(2)** Nothing in subclause (1) prevents a person acting as a negotiator where that person is acting substantially as an employer or employee rather than as a barrister or solicitor.
 
 - **(3)** The mediator may permit any other person to act for a negotiator who is unable to attend any negotiations.
 
 - **(4)** The powers and functions of the parties to negotiate the claim, and of the mediator, are not affected by any vacancy in the office of negotiator for either party.
+
+> Schedule 3 clause 9(1): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 ## 10: Powers and functions of mediator
 
