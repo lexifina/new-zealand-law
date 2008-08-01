@@ -10,11 +10,11 @@
 
 - **(5)** All rents and profits derived from land under this section shall—
 
-  - **(a)** Be paid into a Crown Bank Account or a Departmental Bank Account in accordance with the Public Finance Act 1989; or
+  - **(a)** be paid into a Crown Bank Account or a Departmental Bank Account in accordance with the Public Finance Act 1989; or
 
-  - **(b)** Be paid into the bank account of the Crown agency (within the meaning of the Public Finance Act 1989) holding or managing the land; or
+  - **(b)** be paid into the bank account of the Crown agency (within the meaning of the Public Finance Act 1989) holding or managing the land; or
 
-  - **(c)** Be paid into the general revenues of the local authority or controlling authority—
+  - **(c)** be paid into the general revenues of the local authority or controlling authority—
 
   as the case may require.
 
@@ -22,5 +22,8 @@
 
 ## History
 
-- Subsections (2) to (4) were repealed, as from 29 July 1995, by section 8(2) Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Subsection (5) was substituted, as from 8 August 1991, by section 3 Public Works Amendment Act 1991 (1991 No 87). The definition of Crown agency referred to in paragraph (b) was repealed, as from 21 December 1992, by section 3(6) Public Finance Amendment Act 1992 (1992 No 142).
+- Section 45(2): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 45(3): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 45(4): repealed, on 29 July 1995, by section 8(2) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 45(5): substituted, on 8 August 1991, by section 3 of the Public Works Amendment Act 1991 (1991 No 87).
+- Section 45(5)(b): amended, on 21 December 1992, pursuant to section 3(6) of the Public Finance Amendment Act 1992 (1992 No 142).

@@ -2,17 +2,17 @@
 
 - **(1)** If the land in respect of which compensation is awarded or compensation or purchase money is paid is subject to any rent charge—
 
-  - **(a)** The owner of the land and the party entitled to the rent charge may agree; or
+  - **(a)** the owner of the land and the party entitled to the rent charge may agree; or
 
-  - **(b)** Failing agreement, the Tribunal shall determine—
+  - **(b)** failing agreement, the Tribunal shall determine—
 
   what part of the compensation or purchase money shall be paid to the party entitled to rent charge in redemption of it.
 
 - **(2)** If the land is part of land subject to any rent charge—
 
-  - **(a)** The owner of the land and the party entitled to the rent charge may agree; or
+  - **(a)** the owner of the land and the party entitled to the rent charge may agree; or
 
-  - **(b)** Failing agreement, the Tribunal shall determine—
+  - **(b)** failing agreement, the Tribunal shall determine—
 
   what part of the rent charge shall be redeemed and what part of the compensation or purchase money shall be paid in its redemption, so that the remaining part of the land subject to the rent charge shall be as good security as before for the part of the rent charge remaining unredeemed.
 

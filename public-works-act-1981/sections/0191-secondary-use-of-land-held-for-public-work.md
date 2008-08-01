@@ -14,15 +14,15 @@
 
 - **(7)** If the secondary use authorised by any such notice includes the general characteristics of a reserve within the meaning of the Reserves Act 1977 or of a National Park within the meaning of the National Parks Act 1980, the Minister, by the same or another notice, may specify which (if any) of the provisions of either of those Acts shall apply to the land, and may vest the control of it in—
 
-  - **(a)** Any local authority;
+  - **(a)** any local authority;
 
-  - **(b)** The Minister of Internal Affairs;
+  - **(b)** the Minister of Internal Affairs;
 
-  - **(c)** The Director-General of Conservation:
+  - **(c)** the Director-General of Conservation:
 
-  - **(d)** Any trustees empowered by or under any Act or any other lawful authority; or
+  - **(d)** any trustees empowered by or under any Act or any other lawful authority; or
 
-  - **(e)** Any persons acting as trustees for the inhabitants of the locality—
+  - **(e)** any persons acting as trustees for the inhabitants of the locality—
 
   on such conditions as may be prescribed in the notice, and may make such other provisions in respect of such control as he thinks fit, having regard to the continued and future use of the land for the public work for which it was acquired.
 
@@ -32,8 +32,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1988, by section 51(a) Public Works Amendment Act 1988 (1988 No 43) by inserting the words having control of any public work.
-- Subsection (1) was amended, as from 1 April 1988, by section 51(b) Public Works Amendment Act 1988 (1988 No 43) by substituting the word that for the words a public.
-- Subsection (7)(b) was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by omitting the words Minister of Lands or the.
-- Subsection (7)(c) was substituted, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65).
-- Subsection (9) was substituted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
+- Section 191(1): amended, on 1 April 1988, by section 51(a) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 191(1): amended, on 1 April 1988, by section 51(b) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 191(7)(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 191(7)(c): substituted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 191(9): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

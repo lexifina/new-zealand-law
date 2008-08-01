@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 107(7)*
+*Made under s 107(7)*
 
 ## History
 
-- Schedule 6 was repealed, as from 16 December 1983, by section 4(10) Public Works Amendment Act 1983 (1983 No 150).
+- Schedule 6: repealed, on 16 December 1983, by section 4(10) of the Public Works Amendment Act 1983 (1983 No 150).

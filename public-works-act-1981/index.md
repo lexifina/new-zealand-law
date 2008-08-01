@@ -17,17 +17,19 @@
 
 ### Part 1: Establishment and functions of Ministry of Works and Development
 
-- [Section 5](sections/0005.md) *(repealed)*
-- [Section 6](sections/0006.md) *(repealed)*
-- [Section 7](sections/0007.md) *(repealed)*
-- [Section 8](sections/0008.md) *(repealed)*
-- [Section 9](sections/0009.md) *(repealed)*
-- [Section 10](sections/0010.md) *(repealed)*
-- [Section 11](sections/0011.md) *(repealed)*
-- [Section 12](sections/0012.md) *(repealed)*
-- [Section 13](sections/0013.md) *(repealed)*
-- [Section 14](sections/0014.md) *(repealed)*
-- [Section 15](sections/0015.md) *(repealed)*
+> Part 1: repealed, on 1 April 1988, pursuant to section 5(2) of the Public Works Amendment Act 1988 (1988 No 43).
+
+- [Section 5: Ministry of Works and Development](sections/0005-ministry-of-works-and-development.md) *(repealed)*
+- [Section 6: Functions of Ministry](sections/0006-functions-of-ministry.md) *(repealed)*
+- [Section 7: Powers of Minister](sections/0007-powers-of-minister.md) *(repealed)*
+- [Section 8: Other powers and functions not affected](sections/0008-other-powers-and-functions-not-affected.md) *(repealed)*
+- [Section 9: Execution of contracts for Government works, etc](sections/0009-execution-of-contracts-for-government-works-etc.md) *(repealed)*
+- [Section 10: Annual report](sections/0010-annual-report.md) *(repealed)*
+- [Section 11: Committees](sections/0011-committees.md) *(repealed)*
+- [Section 12: Commissioner of Works and Assistant Commissioners of Works](sections/0012-commissioner-of-works-and-assistant-commissioners-of-works.md) *(repealed)*
+- [Section 13: Other officers and employees of Ministry](sections/0013-other-officers-and-employees-of-ministry.md) *(repealed)*
+- [Section 14: Delegation of Minister's powers](sections/0014-delegation-of-minister-s-powers.md) *(repealed)*
+- [Section 15: Delegation of powers by Commissioner of Works](sections/0015-delegation-of-powers-by-commissioner-of-works.md) *(repealed)*
 
 ### Part 2: Acquisition of land for public works
 
@@ -196,8 +198,6 @@
 
 ### Part 9: Roads
 
-> Sections 121 to 132 were repealed, as from 1 October 1989, by section 116(1) Transit New Zealand Act 1989 (1989 No 75). *See* Part 4 of that Act.
-
 - [Section 121: Interpretation](sections/0121-interpretation.md) *(repealed)*
 - [Section 122: Certain roads vested in Crown](sections/0122-certain-roads-vested-in-crown.md) *(repealed)*
 - [Section 123: Certain roads vested in Crown](sections/0123-certain-roads-vested-in-crown.md) *(repealed)*
@@ -224,37 +224,39 @@
 
 ### Part 11: Motorways
 
-- [Section 137A](sections/0137a.md) *(repealed)*
-- [Section 138](sections/0138.md) *(repealed)*
-- [Section 139](sections/0139.md) *(repealed)*
-- [Section 140](sections/0140.md) *(repealed)*
-- [Section 141](sections/0141.md) *(repealed)*
-- [Section 142](sections/0142.md) *(repealed)*
-- [Section 143](sections/0143.md) *(repealed)*
-- [Section 144](sections/0144.md) *(repealed)*
-- [Section 145](sections/0145.md) *(repealed)*
-- [Section 146](sections/0146.md) *(repealed)*
-- [Section 147](sections/0147.md) *(repealed)*
-- [Section 148](sections/0148.md) *(repealed)*
-- [Section 149](sections/0149.md) *(repealed)*
-- [Section 150](sections/0150.md) *(repealed)*
-- [Section 151](sections/0151.md) *(repealed)*
-- [Section 152](sections/0152.md) *(repealed)*
+- [Section 137A: Interpretation](sections/0137a-interpretation.md) *(repealed)*
+- [Section 138: Governor-General may authorise and declare motorways](sections/0138-governor-general-may-authorise-and-declare-motorways.md) *(repealed)*
+- [Section 139: Middle line procedures](sections/0139-middle-line-procedures.md) *(repealed)*
+- [Section 140: Power to make motorways](sections/0140-power-to-make-motorways.md) *(repealed)*
+- [Section 141: Land may be temporarily occupied](sections/0141-land-may-be-temporarily-occupied.md) *(repealed)*
+- [Section 142: Compensation where road interfered with or wholly closed](sections/0142-compensation-where-road-interfered-with-or-wholly-closed.md) *(repealed)*
+- [Section 143: Access to land cut off from road or separated by motorway](sections/0143-access-to-land-cut-off-from-road-or-separated-by-motorway.md) *(repealed)*
+- [Section 144: Alterations to roads, drains, etc](sections/0144-alterations-to-roads-drains-etc.md) *(repealed)*
+- [Section 145: Restrictions on poles, etc, on motorways](sections/0145-restrictions-on-poles-etc-on-motorways.md) *(repealed)*
+- [Section 146: Availability for traffic](sections/0146-availability-for-traffic.md) *(repealed)*
+- [Section 147: Maintenance and control of motorways](sections/0147-maintenance-and-control-of-motorways.md) *(repealed)*
+- [Section 148: Restrictions on use of motorways](sections/0148-restrictions-on-use-of-motorways.md) *(repealed)*
+- [Section 148A: Vehicles which may be operated on motorways](sections/0148a-vehicles-which-may-be-operated-on-motorways.md) *(repealed)*
+- [Section 148B: Restrictions on access to motorways](sections/0148b-restrictions-on-access-to-motorways.md) *(repealed)*
+- [Section 149: Construction of buildings and facilities on, over, under, or adjacent to motorways](sections/0149-construction-of-buildings-and-facilities-on-over-under-or-adjacent-to.md) *(repealed)*
+- [Section 150: Motorway deemed to be road](sections/0150-motorway-deemed-to-be-road.md) *(repealed)*
+- [Section 151: Application of Impounding Act 1955](sections/0151-application-of-impounding-act-1955.md) *(repealed)*
+- [Section 152: Offences](sections/0152-offences.md) *(repealed)*
 
 ### Part 12: Limited access roads
 
-- [Section 152A](sections/0152a.md) *(repealed)*
-- [Section 153](sections/0153.md) *(repealed)*
-- [Section 154](sections/0154.md) *(repealed)*
-- [Section 155](sections/0155.md) *(repealed)*
-- [Section 156](sections/0156.md) *(repealed)*
-- [Section 157](sections/0157.md) *(repealed)*
-- [Section 158](sections/0158.md) *(repealed)*
-- [Section 159](sections/0159.md) *(repealed)*
-- [Section 160](sections/0160.md) *(repealed)*
-- [Section 161](sections/0161.md) *(repealed)*
-- [Section 162](sections/0162.md) *(repealed)*
-- [Section 163](sections/0163.md) *(repealed)*
+- [Section 152A: Interpretation](sections/0152a-interpretation.md) *(repealed)*
+- [Section 153: Creation and revocation of limited access roads](sections/0153-creation-and-revocation-of-limited-access-roads.md) *(repealed)*
+- [Section 154: Provisions of Acts relating to roads to apply to limited access roads](sections/0154-provisions-of-acts-relating-to-roads-to-apply-to-limited-access-roads.md) *(repealed)*
+- [Section 155: Access to and from land](sections/0155-access-to-and-from-land.md) *(repealed)*
+- [Section 156: Authorisation of crossing places](sections/0156-authorisation-of-crossing-places.md) *(repealed)*
+- [Section 157: Restricting movement to or from a limited access road](sections/0157-restricting-movement-to-or-from-a-limited-access-road.md) *(repealed)*
+- [Section 158: Limited access road not a road for certain purposes](sections/0158-limited-access-road-not-a-road-for-certain-purposes.md) *(repealed)*
+- [Section 159: Requirements relating to declaration of limited access road](sections/0159-requirements-relating-to-declaration-of-limited-access-road.md) *(repealed)*
+- [Section 160: Certificate of land affected to be forwarded to District Land Registrar](sections/0160-certificate-of-land-affected-to-be-forwarded-to-district-land-registra.md) *(repealed)*
+- [Section 161: Administration of limited access roads](sections/0161-administration-of-limited-access-roads.md) *(repealed)*
+- [Section 162: Offences](sections/0162-offences.md) *(repealed)*
+- [Section 163: Compensation](sections/0163-compensation.md) *(repealed)*
 
 ### Part 13: Railways
 
@@ -273,7 +275,7 @@
 
 ### Part 14: Railways and tramways regulation and inspection
 
-> This heading was substituted, as from 1 April 1982, pursuant to section 120(5) New Zealand Railways Corporation Act 1981 (1981 No 119).
+> Heading: substituted, on 1 April 1982, pursuant to section 120(5) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 
 
 *New Zealand Railways Corporation railways*
@@ -298,12 +300,12 @@
 
 ### Part 16: Protection of public works (including aerodromes)
 
-- [Section 185A](sections/0185a.md) *(repealed)*
-- [Section 186](sections/0186.md) *(repealed)*
-- [Section 187](sections/0187.md) *(repealed)*
-- [Section 187A](sections/0187a.md) *(repealed)*
-- [Section 188](sections/0188.md) *(repealed)*
-- [Section 189](sections/0189.md) *(repealed)*
+- [Section 185A: Interpretation](sections/0185a-interpretation.md) *(repealed)*
+- [Section 186: This Part not to derogate from Town and Country Planning Act 1977](sections/0186-this-part-not-to-derogate-from-town-and-country-planning-act-1977.md) *(repealed)*
+- [Section 187: Control of use of land in vicinity of essential works](sections/0187-control-of-use-of-land-in-vicinity-of-essential-works.md) *(repealed)*
+- [Section 187A: Control of use of land to be transferred to State enterprises](sections/0187a-control-of-use-of-land-to-be-transferred-to-state-enterprises.md) *(repealed)*
+- [Section 188: Removal of trees, buildings, etc, interfering with use of aerodrome](sections/0188-removal-of-trees-buildings-etc-interfering-with-use-of-aerodrome.md) *(repealed)*
+- [Section 189: Minister may direct local authority or airport authority to serve notice under this Part and in default may serve notice on its behalf](sections/0189-minister-may-direct-local-authority-or-airport-authority-to-serve-noti.md) *(repealed)*
 
 ### Part 17: Artificial lakes and secondary use of public works land
 
@@ -321,8 +323,8 @@
 
 ### Part 18: Government drains
 
-- [Section 194](sections/0194.md) *(repealed)*
-- [Section 195](sections/0195.md) *(repealed)*
+- [Section 194: Minister to have powers of territorial authority](sections/0194-minister-to-have-powers-of-territorial-authority.md) *(repealed)*
+- [Section 195: Government drains](sections/0195-government-drains.md) *(repealed)*
 
 ### Part 19: Irrigation
 
@@ -332,7 +334,7 @@
 - [Section 198: Minister may appoint territorial authority or catchment board as his agent](sections/0198-minister-may-appoint-territorial-authority-or-catchment-board-as-his-a.md)
 - [Section 199: Minister may supply water to any person from water supply works](sections/0199-minister-may-supply-water-to-any-person-from-water-supply-works.md)
 - [Section 200: Notification of investigation of proposed irrigation scheme](sections/0200-notification-of-investigation-of-proposed-irrigation-scheme.md)
-- [Section 201](sections/0201.md) *(repealed)*
+- [Section 201: Report of National Authority on proposed irrigation scheme](sections/0201-report-of-national-authority-on-proposed-irrigation-scheme.md) *(repealed)*
 - [Section 202: Notification of proposed irrigation scheme](sections/0202-notification-of-proposed-irrigation-scheme.md)
 - [Section 203: Poll for proposed irrigation scheme](sections/0203-poll-for-proposed-irrigation-scheme.md)
 - [Section 204: Preparation of rolls](sections/0204-preparation-of-rolls.md)
@@ -365,7 +367,7 @@
 ### Part 21: General provisions
 
 - [Section 225: Licences and authorities may be held by the Crown](sections/0225-licences-and-authorities-may-be-held-by-the-crown.md)
-- [Section 225A](sections/0225a.md) *(repealed)*
+- [Section 225A: Inventions, etc, by employees](sections/0225a-inventions-etc-by-employees.md) *(repealed)*
 - [Section 226: Shares in building-unit companies](sections/0226-shares-in-building-unit-companies.md)
 - [Section 227: Advances for purchase of plant and equipment](sections/0227-advances-for-purchase-of-plant-and-equipment.md)
 - [Section 228: Authorising Government to construct public works outside New Zealand](sections/0228-authorising-government-to-construct-public-works-outside-new-zealand.md)
@@ -385,19 +387,19 @@
 - [Section 242: Offences and penalties](sections/0242-offences-and-penalties.md)
 - [Section 243: Regulations](sections/0243-regulations.md)
 - [Section 244: Amendments to Town and Country Planning Act 1977](sections/0244-amendments-to-town-and-country-planning-act-1977.md)
-- [Section 245](sections/0245.md) *(repealed)*
-- [Section 246](sections/0246.md) *(repealed)*
+- [Section 245: Requirements for certain public works to be removed](sections/0245-requirements-for-certain-public-works-to-be-removed.md) *(repealed)*
+- [Section 246: Requirements and designations for certain public works to be removed](sections/0246-requirements-and-designations-for-certain-public-works-to-be-removed.md) *(repealed)*
 - [Section 247: Amendments to other Acts](sections/0247-amendments-to-other-acts.md)
 - [Section 248: Repeals, revocation, and savings](sections/0248-repeals-revocation-and-savings.md)
 - [Section 249: Transitional provision](sections/0249-transitional-provision.md)
 
 ### Schedules
 
-- [Schedule 1: Notice of intention to take land for [*Insert description of* *public* *work*] in [*Insert name of district*]](schedules/0001-notice-of-intention-to-take-land-for-insert-description-of-public-work.md)
+- [Schedule 1: Notice of intention to take land for [*insert description of* *public* *work*] in [*insert name of district*]](schedules/0001-notice-of-intention-to-take-land-for-insert-description-of-public-work.md)
 - [Schedule 2: Statutory declaration](schedules/0002-statutory-declaration.md)
 - [Schedule 3](schedules/0003.md)
-- [Schedule 4](schedules/0004.md)
-- [Schedule 5](schedules/0005.md)
+- [Schedule 4: Notice requiring claim to be heard by Land Valuation Tribunal](schedules/0004-notice-requiring-claim-to-be-heard-by-land-valuation-tribunal.md)
+- [Schedule 5: Certificate under section 107(7) of the Public Works Act 1981 for grant of land under section 105 or section 106 of that Act](schedules/0005-certificate-under-section-107-7-of-the-public-works-act-1981-for-grant.md)
 - [Schedule 6: Certificate under section 107(7) of the Public Works Act 1981 for grant of land under section 106 of that Act](schedules/0006-certificate-under-section-107-7-of-the-public-works-act-1981-for-grant.md) *(repealed)*
 - [Schedule 7: Act administered by Ministry of Works and Development](schedules/0007-act-administered-by-ministry-of-works-and-development.md) *(repealed)*
 - [Schedule 8: Enactments repealed](schedules/0008-enactments-repealed.md)

@@ -1,221 +1,201 @@
 # Schedule 8: Enactments repealed
 
-*Made under Section 248(1)*
+*Made under s 248(1)*
 
-1928, No 21-The Public Works Act 1928.
-(Reprinted 1975, Vol 3, p 2283.)
+### Finance Act (No 2) 1930 (1930 No 40) (Reprinted 1975, Vol 3, p 2472)
 
-1929, No 22-The Railways Authorisation Act 1929.
-(Reprinted 1975, Vol 3, p 2471.)
+*Amendment(s) incorporated in the Act(s).*
 
-1930, No 40-The Finance Act 1930 (No 2):
-Section 32.
-(Reprinted 1975, Vol 3, p 2472.)
+### Finance Act (No 2) 1933 (1933 No 41) (Reprinted 1975, Vol 3, p 2472)
 
-1933, No 41-The Finance Act 1933 (No 2):
-Part 3.
-(Reprinted 1975, Vol 3, p 2472.)
+*Amendment(s) incorporated in the Act(s).*
 
-1935, No 27-The Public Works Amendment Act 1935.
-(Reprinted 1975, Vol 3, p 2480.)
+### Finance Act (No 2) 1936 (1936 No 36) (Reprinted 1975, Vol 3, p 2490)
 
-1936, No 36-The Finance Act (No 2) 1936:
-Sections 29 and 30.
-(Reprinted 1975, Vol 3, p 2490.)
+*Amendment(s) incorporated in the Act(s).*
 
-1936, No 38-The Railways Authorisation Act 1936.
-(Reprinted 1975, Vol 3, p 2492.)
+### Finance Act 1937 (1937 No 17) (Reprinted 1975, Vol 2, p 2493)
 
-1937, No 17-The Finance Act 1937:
-Section 60.
-(Reprinted 1975, Vol 2, p 2493.)
+*Amendment(s) incorporated in the Act(s).*
 
-1938, No 13-The Finance Act 1938:
-Section 33.
-(Reprinted 1975, Vol 3, p 2493.)
+### Finance Act 1938 (1938 No 13) (Reprinted 1975, Vol 3, p 2493)
 
-1939, No 38-The Finance Act (No 2) 1939:
-Sections 38 and 39.
-(Reprinted 1975, Vol 3, p 2497.)
+*Amendment(s) incorporated in the Act(s).*
 
-1939, No 39-The Statutes Amendment Act 1939:
-Sections 60 to 64.
-(Reprinted 1975, Vol 2, p 2500.)
+### Finance Act (No 2) 1939 (1939 No 38) (Reprinted 1975, Vol 3, p 2497)
 
-1943, No 3-The Ministry of Works Act 1943.
-(Reprinted 1975, Vol 3, p 2502.)
+*Amendment(s) incorporated in the Act(s).*
 
-1944, No 31-The Finance Act (No 3) 1944:
-Part 6.
-(Reprinted 1975, Vol 3, p 2504.)
+### Finance Act (No 3) 1944 (1944 No 31) (Reprinted 1975, Vol 3, p 2504)
 
-1945, No 45-The Finance Act (No 2) 1945:
-Part 4.
-(Reprinted 1975, Vol 3, p 2517.)
+*Amendment(s) incorporated in the Act(s).*
 
-1946, No 16-The Finance Act 1946:
-Section 23.
-(Reprinted 1975, Vol 3, p 2519.)
+### Finance Act (No 2) 1945 (1945 No 45) (Reprinted 1975, Vol 3, p 2517)
 
-1946, No 41-The Finance Act (No 2) 1946:
-Section 5 and the Schedule.
-(Reprinted 1975, Vol 3, p 2520.)
+*Amendment(s) incorporated in the Act(s).*
 
-1947, No 46-The Public Works Amendment Act 1947.
-(Reprinted 1975, Vol 3, p 2521.)
+### Finance Act 1946 (1946 No 16) (Reprinted 1975, Vol 3, p 2519)
 
-1948, No 39-The Public Works Amendment Act 1948.
-(Reprinted 1975, Vol 3, p 2429.)
+*Amendment(s) incorporated in the Act(s).*
 
-1949, No 39-The Finance Act 1949:
-Sections 19 and 23 and the Schedule.
-(Reprinted 1975, Vol 3, p 2560.)
+### Finance Act (No 2) 1946 (1946 No 41) (Reprinted 1975, Vol 3, p 2520)
 
-1950, No 34-The Harbours Act 1950:
-Section 141.
-(RS Vol 2, p 551.)
+*Amendment(s) incorporated in the Act(s).*
 
-1950, No 93-The Finance Act 1950:
-Sections 45 and 46 and Schedule 3.
-(Reprinted 1975, Vol 3, p 2562.)
+### Finance Act 1949 (1949 No 39) (Reprinted 1975, Vol 3, p 2560)
 
-1951, No 78-The Finance Act 1951:
-Section 34 and the Schedule.
-(Reprinted 1975, Vol 3, p 2564.)
+*Amendment(s) incorporated in the Act(s).*
 
-1951, No 81-The Statutes Amendment Act 1951:
-Section 23.
-(Reprinted 1975, Vol 3, p 2565.)
+### Finance Act 1950 (1950 No 93) (Reprinted 1975, Vol 3, p 2562)
 
-1952, No 58-The Public Works Amendment Act 1952.
-(Reprinted 1975, Vol 3, p 2566.)
+### Finance Act 1951 (1951 No 78) (Reprinted 1975, Vol 3, p 2564)
 
-1952, No 81-The Finance Act (No 2) 1952:
-Section 26.
-(Reprinted 1975, Vol 3, p 2576.)
+*Amendment(s) incorporated in the Act(s).*
 
-1953, No 9-The Finance Act 1953:
-Section 2 and the Schedule.
-(Reprinted 1975, Vol 3, p 2576.)
+### Finance Act (No 2) 1952 (1952 No 81) (Reprinted 1975, Vol 3, p 2576)
 
-1953, No 23-The Public Works Amendment Act 1953.
-(Reprinted 1975, Vol 3, p 2577.)
+*Amendment(s) incorporated in the Act(s).*
 
-1953, No 90-The Licensing Amendment Act (No 2) 1953:
-Section 40.
-(RS Vol 3, p 275.)
+### Finance Act 1953 (1953 No 9) (Reprinted 1975, Vol 3, p 2576)
 
-1953, No 115-The Finance Act (No 2) 1953:
-Section 26.
-(Reprinted 1975, Vol 3, p 2578.)
+*Amendment(s) incorporated in the Act(s).*
 
-1954, No 85-The Public Works Amendment Act 1954.
-(Reprinted 1975, Vol 3, p 2578.)
+### Finance Act (No 2) 1953 (1953 No 115) (Reprinted 1975, Vol 3, p 2578)
 
-1955, No 59-The Public Works Amendment Act 1955.
-(Reprinted 1975, Vol 3, p 2583.)
+*Amendment(s) incorporated in the Act(s).*
 
-1955, No 103-The Finance Act (No 2) 1955:
-Sections 17 and 18 and Schedules 3 and 4.
-(Reprinted 1975, Vol 3, p 2584.)
+### Finance Act (No 2) 1955 (1955 No 103) (Reprinted 1975, Vol 3, p 2584)
 
-1955, No 108-The Impounding Act 1955:
-Section 68(3).
-(Reprinted 1957, Vol 6, p 335.)
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 39-The Public Works Amendment Act 1956.
-(Reprinted 1975, Vol 3, p 2586.)
+### Finance Act 1957 (1957 No 106) (Reprinted 1975, Vol 3, p 2588)
 
-1957, No 106-The Finance Act 1957:
-Section 4 and Schedule 1.(Reprinted 1975, Vol 3, p 2588.)
+*Amendment(s) incorporated in the Act(s).*
 
-1958, No 28-The Public Works Amendment Act 1958.
-(Reprinted 1975, Vol 3, p 2589.)
+### Finance Act 1958 (1958 No 38) (Reprinted 1975, Vol 3, p 2590)
 
-1958, No 38-The Finance Act 1958:
-Section 6 and the Schedule.
-(Reprinted 1975, Vol 3, p 2590.)
+*Amendment(s) incorporated in the Act(s).*
 
-1959, No 96-The Finance Act 1959:
-Section 4.
-(Reprinted 1975, Vol 3, p 2591.)
+### Finance Act 1959 (1959 No 96) (Reprinted 1975, Vol 3, p 2591)
 
-1960, No 105-The Public Works Amendment Act 1960.
-(Reprinted 1975, Vol 3, p 2592.)
+*Amendment(s) incorporated in the Act(s).*
 
-1961, No 32-The Public Works Amendment Act 1961.
-(Reprinted 1975, Vol 3, p 2600.)
+### Finance Act (No 2) 1964 (1964 No 121) (Reprinted 1975, Vol 3, p 2607)
 
-1962, No 41-The Public Works Amendment Act 1962.
-(Reprinted 1975, Vol 3, p 2601.)
+*Amendment(s) incorporated in the Act(s).*
 
-1963, No 42-The Public Works Amendment Act 1963.
-(Reprinted 1975, Vol 3, p 2601.)
+### Finance Act 1965 (1965 No 126) (Reprinted 1975, Vol 3, p 2609)
 
-1964, No 107-The Public Works Amendment Act 1964.
-(Reprinted 1975, Vol 3, p 2607.)
+*Amendment(s) incorporated in the Act(s).*
 
-1964, No 121-The Finance Act (No 2) 1964:
-Section 2 and the Schedule.(Reprinted 1975, Vol 3, p 2607.)
+### Finance Act 1971 (1971 No 55) (Reprinted 1975, Vol 3, p 2613)
 
-1965, No 26-The Public Works Amendment Act 1965.
-(Reprinted 1975, Vol 3, p 2608.)
+*Amendment(s) incorporated in the Act(s).*
 
-1965, No 126-The Finance Act 1965:
-Section 6 and the Schedule.
-(Reprinted 1975, Vol 3, p 2609.)
+### Harbours Act 1950 (1950 No 34) (RS Vol 2, p 551)
 
-1967, No 31-The Public Works Amendment Act 1967.
-(Reprinted 1975, Vol 3, p 2610.)
+*Amendment(s) incorporated in the Act(s).*
 
-1968, No 42-The Land Valuation Proceedings Amendment Act 1968:
-So much of Schedule 2 as relates to the Public Works Act 1928 and the Finance Act (No 3) 1944.
-(Reprinted 1968, Vol 2, p 1619.)
+### Impounding Act 1955 (1955 No 108) (Reprinted 1957, Vol 6, p 335)
 
-1970, No 145-The Public Works Amendment Act 1970.
-(Reprinted 1975, Vol 3, p 2611.)
+*Amendment(s) incorporated in the Act(s).*
 
-1971, No 25-The Mining Act 1971:
-So much of Schedule 1 as relates to the Public Works Act 1928, the Public Works Amendment Act 1948, and the Public Works Amendment Act 1970, and so much of Schedule 2 as relates to the Finance Act (No 2) 1933, the Public Works Amendment Act 1935, the Public Works Amendment Act 1948, and the Public Works Amendment Act 1960.
+### Land Valuation Proceedings Amendment Act 1968 (1968 No 42) (Reprinted 1968, Vol 2, p 1619)
 
-1971, No 55-The Finance Act 1971:
-Section 2 and the Schedule.
-(Reprinted 1975, Vol 3, p 2613.)
+*Amendment(s) incorporated in the Act(s).*
 
-1971, No 124-The Public Works Amendment Act 1971.
-(Reprint 1975, Vol 3, p 2614.)
+### Land Valuation Proceedings Amendment Act 1977 (1977 No 15)
 
-1972, No 96-The Public Works Amendment Act 1972.
-(Reprinted 1975, Vol 3, p 2614.)
+*Amendment(s) incorporated in the Act(s).*
 
-1973, No 44-The Public Works Amendment Act 1973.
-(Reprinted 1975, Vol 3, p 2616.)
+### Licensing Amendment Act (No 2) 1953 (1953 No 90) (RS Vol 3, p 275)
 
-1974, No 16-The Public Works Amendment Act 1974.
-(Reprinted 1975, Vol 3, p 2620.)
+*Amendment(s) incorporated in the Act(s).*
 
-1974, No 144-The Maori Purposes Act 1974:
-Section 12.
-(Reprinted 1975, Vol 3, p 2620.)
+### Local Government Amendment Act (No 3) 1977 (1977 No 122)
 
-1975, No 138-The Public Works Amendment Act 1975.
-(Reprinted 1975, Vol 3, p 2621.)
+*Amendment(s) incorporated in the Act(s).*
 
-1976, No 165-The Public Works Amendment Act 1976.
+### Local Government Amendment Act 1978 (1978 No 43)
 
-1977, No 15-The Land Valuation Proceedings Amendment Act 1977:
-Part 2 of the Schedule.
+*Amendment(s) incorporated in the Act(s).*
 
-1977, No 65-The Public Finance Act 1977:
-So much of Schedule 3 as relates to the Public Works Amendment Act 1948.
+### Local Government Amendment Act 1979 (1979 No 59)
 
-1977, No 122-The Local Government Amendment Act (No 3) 1977:
-So much of Part 2 of Schedule 3 as relates to the Public Works Act 1928.
+*Amendment(s) incorporated in the Act(s).*
 
-1977, No 169-The Public Works Amendment Act 1977.
+### Maori Purposes Act 1974 (1974 No 144) (Reprinted 1975, Vol 3, p 2620)
 
-1978, No 43-The Local Government Amendment Act 1978:
-Part 2 of Schedule 2.
+*Amendment(s) incorporated in the Act(s).*
 
-1979, No 59-The Local Government Amendment Act 1979:
-So much of Part 3 of Schedule 3 as relates to the Public Works Act 1928, the Finance Act 1938, the Public Works Amendment Act 1947, the Public Works Amendment Act 1948, and the Public Works Amendment Act 1960.
+### Mining Act 1971 (1971 No 25)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Ministry of Works Act 1943 (1943 No 3) (Reprinted 1975, Vol 3, p 2502)
+
+### Public Finance Act 1977 (1977 No 65)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Public Works Act 1928 (1928 No 21) (Reprinted 1975, Vol 3, p 2283)
+
+### Public Works Amendment Act 1935 (1935 No 27) (Reprinted 1975, Vol 3, p 2480)
+
+### Public Works Amendment Act 1947 (1947 No 46) (Reprinted 1975, Vol 3, p 2521)
+
+### Public Works Amendment Act 1948 (1948 No 39) (Reprinted 1975, Vol 3, p 2429)
+
+### Public Works Amendment Act 1952 (1952 No 58) (Reprinted 1975, Vol 3, p 2566)
+
+### Public Works Amendment Act 1953 (1953 No 23) (Reprinted 1975, Vol 3, p 2577)
+
+### Public Works Amendment Act 1954 (1954 No 85) (Reprinted 1975, Vol 3, p 2578)
+
+### Public Works Amendment Act 1955 (1955 No 59) (Reprinted 1975, Vol 3, p 2583)
+
+### Public Works Amendment Act 1956 (1956 No 39) (Reprinted 1975, Vol 3, p 2586)
+
+### Public Works Amendment Act 1958 (1958 No 28) (Reprinted 1975, Vol 3, p 2589)
+
+### Public Works Amendment Act 1960 (1960 No 105) (Reprinted 1975, Vol 3, p 2592)
+
+### Public Works Amendment Act 1961 (1961 No 32) (Reprinted 1975, Vol 3, p 2600)
+
+### Public Works Amendment Act 1962 (1962 No 41) (Reprinted 1975, Vol 3, p 2601)
+
+### Public Works Amendment Act 1963 (1963 No 42) (Reprinted 1975, Vol 3, p 2601)
+
+### Public Works Amendment Act 1964 (1964 No 107) (Reprinted 1975, Vol 3, p 2607)
+
+### Public Works Amendment Act 1965 (1965 No 26) (Reprinted 1975, Vol 3, p 2608)
+
+### Public Works Amendment Act 1967 (1967 No 31) (Reprinted 1975, Vol 3, p 2610)
+
+### Public Works Amendment Act 1970 (1970 No 145) (Reprinted 1975, Vol 3, p 2611)
+
+### Public Works Amendment Act 1971 (1971 No 124) (Reprint 1975, Vol 3, p 2614)
+
+### Public Works Amendment Act 1972 (1972 No 96) (Reprinted 1975, Vol 3, p 2614)
+
+### Public Works Amendment Act 1973 (1973 No 44) (Reprinted 1975, Vol 3, p 2616)
+
+### Public Works Amendment Act 1974 (1974 No 16) (Reprinted 1975, Vol 3, p 2620)
+
+### Public Works Amendment Act 1975 (1975 No 138) (Reprinted 1975, Vol 3, p 2621)
+
+### Public Works Amendment Act 1976 (1976 No 165)
+
+### Public Works Amendment Act 1977 (1977 No 169)
+
+### Railways Authorisation Act 1929 (1929 No 22) (Reprinted 1975, Vol 3, p 2471)
+
+### Railways Authorisation Act 1936 (1936 No 38) (Reprinted 1975, Vol 3, p 2492)
+
+### Statutes Amendment Act 1939 (1939 No 39) (Reprinted 1975, Vol 2, p 2500)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1951 (1951 No 81) (Reprinted 1975, Vol 3, p 2565)
+
+*Amendment(s) incorporated in the Act(s).*

@@ -8,16 +8,18 @@
 
 - **(4)** In determining from time to time the irrigable area of land, the Minister shall take into consideration any request made in writing by an occupier as to the irrigable area of any part of his land.
 
-- **(5)** Where any occupier is dissatisfied with any determination of the Minister under this section, the occupier and the Authority shall each appoint an assessor to determine the matter, and, subject to subsection (6) of this section, the decision of the assessors shall be final.
+- **(5)** Where any occupier is dissatisfied with any determination of the Minister under this section, the occupier and the Authority shall each appoint an assessor to determine the matter, and, subject to subsection (6), the decision of the assessors shall be final.
 
-- **(6)** Where the assessors appointed under subsection (5) of this section are unable to agree on the irrigable area of the land of any occupier the assessors shall—
+- **(6)** Where the assessors appointed under subsection (5) are unable to agree on the irrigable area of the land of any occupier the assessors shall—
 
-  - **(a)** Appoint an adjudicator; or
+  - **(a)** appoint an adjudicator; or
 
-  - **(b)** Where they cannot agree on the appointment of an adjudicator, apply to the District Court nearest to the land concerned for the appointment of an adjudicator—
+  - **(b)** where they cannot agree on the appointment of an adjudicator, apply to the District Court nearest to the land concerned for the appointment of an adjudicator—
 
   and the decision of the adjudicator shall be final.
 
 ## History
 
-- Subsections (1), (4) and (5) were amended, as from 1 April 1988, by section 63 Public Works Amendment Act 1988 (1988 No 43) by substituting the word Minister for the words National Authority and Authority.
+- Section 215(1): amended, on 1 April 1988, by section 63 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 215(4): amended, on 1 April 1988, by section 63 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 215(5): amended, on 1 April 1988, by section 63 of the Public Works Amendment Act 1988 (1988 No 43).

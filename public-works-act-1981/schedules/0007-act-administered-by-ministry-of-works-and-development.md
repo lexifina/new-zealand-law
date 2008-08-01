@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 5*
+*Made under s 5*
 
 ## History
 
-- Schedule 7 was repealed, as from 16 December 1983, by section 84(5) Public Works Amendment Act 1988 (1988 No 43).
+- Schedule 7: repealed, on 1 April 1988, by section 84(5) of the Public Works Amendment Act 1988 (1988 No 43).

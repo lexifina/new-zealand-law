@@ -4,4 +4,4 @@ In all cases where under this Act, or any former Public Works Act, any money is 
 
 ## History
 
-- Section 231 was amended, as from 1 April 1988, by section 75 Public Works Amendment Act 1988 (1988 No 43) by substituting the words any Minister of the Crown for the words the Minister where they secondly occur.
+- Section 231: amended, on 1 April 1988, by section 75 of the Public Works Amendment Act 1988 (1988 No 43).

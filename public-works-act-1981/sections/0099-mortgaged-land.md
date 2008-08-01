@@ -2,9 +2,9 @@
 
 - **(1)** If the land in respect of which compensation is awarded, or compensation or purchase money is agreed to be paid, is subject to a mortgage, the compensation or purchase money or so much of it as is required for the purpose shall, on the application of the mortgagee, be paid in discharge of the mortgage debt, or part of it, so far as the compensation or purchase money will go; and if the land is part of land subject to a mortgage debt, and the mortgagee requires a part of the debt to be discharged—
 
-  - **(a)** The mortgagor and mortgagee may agree; or
+  - **(a)** the mortgagor and mortgagee may agree; or
 
-  - **(b)** Failing agreement, the Tribunal shall determine—
+  - **(b)** failing agreement, the Tribunal shall determine—
 
   what part of the compensation or purchase money shall be paid in discharge of part of the mortgage debt, so that the remaining part of the mortgaged land constitutes as good security as before for the part of the mortgage debt remaining undischarged.
 

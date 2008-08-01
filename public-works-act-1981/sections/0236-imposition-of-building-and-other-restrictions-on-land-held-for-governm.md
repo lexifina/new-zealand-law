@@ -1,6 +1,6 @@
 # Section 236: Imposition of building and other restrictions on land held for Government work
 
-- **(1)** Subject to subsection (2) of this section, the Minister having control of any land held for a Government work or the Minister of Lands in respect of any Crown land, may, by notice in the *Gazette*, impose on any such land any restriction, prohibition, or requirement relating to the height or siting of any tree, shrub, hedge, building, tower, hoarding, fence, or other structure on the whole or any specified part of the land.
+- **(1)** Subject to subsection (2), the Minister having control of any land held for a Government work or the Minister of Lands in respect of any Crown land, may, by notice in the *Gazette*, impose on any such land any restriction, prohibition, or requirement relating to the height or siting of any tree, shrub, hedge, building, tower, hoarding, fence, or other structure on the whole or any specified part of the land.
 
 - **(2)** If any such land is occupied otherwise than by the Crown, no such restriction, prohibition, or requirement shall be imposed except with the consent of the occupier.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1988, by section 79 Public Works Amendment Act 1988 (1988 No 43) by substituting the words having control of any land held for a Government work or for the words , with the consent of the Minister having control of any land held for a Government work, or with the consent of.
+- Section 236(1): amended, on 1 April 1988, by section 79 of the Public Works Amendment Act 1988 (1988 No 43).

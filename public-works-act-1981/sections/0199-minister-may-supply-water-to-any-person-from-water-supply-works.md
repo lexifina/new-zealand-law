@@ -4,4 +4,4 @@ The Minister, for and on behalf of the Crown, may supply water from any water su
 
 ## History
 
-- Section 199 was amended, as from 1 April 1988, by section 54 Public Works Amendment Act 1988 (1988 No 43) by omitting the words and, after considering the advice of the national Authority.
+- Section 199: amended, on 1 April 1988, by section 54 of the Public Works Amendment Act 1988 (1988 No 43).

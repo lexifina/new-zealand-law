@@ -4,5 +4,5 @@ Any Minister of the Crown may from time to time appoint any person to conduct th
 
 ## History
 
-- Section 230 was amended, as from 1 April 1988, by section 74(a) Public Works Amendment Act 1988 (1988 No 43) by substituting the words Any Minister of the Crown for the words The Minister.
-- Section 230 was amended, as from 1 April 1988, by section 74(b) Public Works Amendment Act 1988 (1988 No 43) by omitting the words land or.
+- Section 230: amended, on 1 April 1988, by section 74(a) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 230: amended, on 1 April 1988, by section 74(b) of the Public Works Amendment Act 1988 (1988 No 43).

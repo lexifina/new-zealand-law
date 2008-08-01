@@ -4,4 +4,4 @@ Where land is taken or acquired from any person for the purpose of constructing 
 
 ## History
 
-- Section 64 was amended, as from 31 March 1987, by section 2(7) Public Works Amendment Act (No 2) 1987 (1987 No 67) by substituting the word public for the word essential in both places it occurs.
+- Section 64: amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).

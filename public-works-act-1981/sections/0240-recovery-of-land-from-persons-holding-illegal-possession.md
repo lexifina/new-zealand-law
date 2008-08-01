@@ -4,9 +4,9 @@
 
 - **(2)** If, on the hearing of any such action,—
 
-  - **(a)** The defendant does not appear; or
+  - **(a)** the defendant does not appear; or
 
-  - **(b)** It is shown to the satisfaction of the Court that the title under which the defendant claims has, as between himself and the Crown or the local authority, as the case may be, expired or become liable to forfeiture or cancellation—
+  - **(b)** it is shown to the satisfaction of the Court that the title under which the defendant claims has, as between himself and the Crown or the local authority, as the case may be, expired or become liable to forfeiture or cancellation—
 
   the Court shall declare such title to be extinguished, and may order that possession of the land be given by the defendant to the plaintiff, either forthwith or on or before such day as the Court thinks fit to name; and that the defendant pay damages for use and occupation and the costs of the action.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1988, by section 82 Public Works Amendment Act 1988 (1988 No 43) by omitting the words or the Minister of Works and Development.
+- Section 240(1): amended, on 1 April 1988, by section 82 of the Public Works Amendment Act 1988 (1988 No 43).

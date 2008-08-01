@@ -4,10 +4,10 @@
 
 - **(2)** No person shall be entitled to compensation under this section unless—
 
-  - **(a)** He was not a willing party to the taking or acquisition; or
+  - **(a)** he was not a willing party to the taking or acquisition; or
 
-  - **(b)** He was a willing party to the taking or acquisition principally because the land had been notified.
+  - **(b)** he was a willing party to the taking or acquisition principally because the land had been notified.
 
 ## History
 
-- Subsection (1) was amended, as from 31 March 1987, by section 2(7) Public Works Amendment Act (No 2) 1987 (1987 No 67) by substituting the words a public for the words an essential.
+- Section 65(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
