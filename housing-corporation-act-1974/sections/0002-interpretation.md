@@ -66,9 +66,7 @@ In this Act, unless the context otherwise requires,—
 
 > Security: this definition was inserted, as from 8 August 1991, by section 2(3) Housing Corporation Amendment Act 1991 (1991 No 91).
 
-**Solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the Law Practitioners Act 1982 and who holds a current practising certificate as a solicitor or as a barrister and solicitor under that Act.
-
-> Solicitor: this definition was inserted, as from 14 August 1986, by section 2 Housing Corporation Amendment Act 1987 (1987 No 68).
+**solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the Lawyers and Conveyancers Act 2006 and who holds a current practising certificate as a barrister and solicitor under that Act
 
 **statement of intent** means a statement of intent under section 139 of the Crown Entities Act 2004
 
@@ -91,3 +89,8 @@ In this Act, unless the context otherwise requires,—
 - **(b)** in relation to an asset or liability of the Crown, means the day on which an order under section 53 relating to that asset or liability comes into force.
 
 > Vesting day: this definition was inserted, as from 1 July 2001, by section 4 Housing Corporation Amendment Act 2001 (2001 No 37).
+
+## History
+
+- Section 2 *solicitor*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Solicitor: this definition was inserted, as from 14 August 1986, by section 2 Housing Corporation Amendment Act 1987 (1987 No 68).
