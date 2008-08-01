@@ -368,8 +368,6 @@ Kordia Group Limited
 
 Landcorp Farming Limited
 
-Land Transport New Zealand
-
 Law Commission
 
 Learning Media Limited
@@ -450,6 +448,8 @@ New Zealand Tourism Board
 
 New Zealand Trade and Enterprise and any subsidiary of New Zealand Trade and Enterprise
 
+New Zealand Transport Agency
+
 New Zealand Venture Investment Fund Limited
 
 The Office of Film and Literature Classification
@@ -511,8 +511,6 @@ Testing Laboratory Registration Council
 Timberlands West Coast Limited
 
 The Transitional New Zealand Fish and Game Council
-
-Transit New Zealand
 
 The Transport Accident Investigation Commission
 
@@ -764,6 +762,8 @@ Te Waka Toi
 
 > Land Settlement Board: this item was omitted, as from 1 February 1990, by section 6 Survey Amendment Act (No 3) 1989 (1989 No 139).
 
+> Schedule 1 Part 2 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
 > Land Transport New Zealand: this item was inserted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
 > Land Transport Safety Authority of New Zealand: this item was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
@@ -901,6 +901,8 @@ Te Waka Toi
 > The New Zealand Trade Development Board: this item was omitted, as from 1 July 2003, by section 84 New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 
 > The New Zealand Trades Certification Board: this item was omitted, as from 1 January 2003, by clause 4(1) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+
+> Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > New Zealand Venture Investment Fund: this item was inserted, as from 1 January 2003, by clause 4(4) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
 
@@ -1067,6 +1069,8 @@ Te Waka Toi
 > Transfund New Zealand: this item was inserted, as from 1 July 1996, by section 29 Transit New Zealand Amendment Act 1995 (1995 No 42).
 
 > Transfund New Zealand: this item was omitted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+
+> Schedule 1 Part 2 Transit New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Transit New Zealand: this item was inserted, as from 1 October 1989, by section 116(4) Transit New Zealand Act 1989 (1989 No 75).
 
