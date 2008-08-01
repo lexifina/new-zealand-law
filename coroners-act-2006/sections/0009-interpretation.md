@@ -108,7 +108,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(h)** an inspector appointed under section 29(1) of the Health and Safety in Employment Act 1992:
 
-- **(i)** Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003:
+- **(i)** the New Zealand Transport Agency established by section 93 of the Land Transport Management Act 2003:
 
 - **(j)** a Medical Officer of Health under the Health Act 1956:
 
@@ -146,4 +146,5 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 9 *other investigating authority* paragraph (i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 *other investigating authority* paragraph (l): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
