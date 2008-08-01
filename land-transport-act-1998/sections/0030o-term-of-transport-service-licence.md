@@ -8,7 +8,7 @@
 
   - **(c)** revoked under section 30S.
 
-- **(2)** The holder of a transport service licence may surrender the transport service licence at any time by written notice to the Director.
+- **(2)** The holder of a transport service licence may surrender the transport service licence at any time by written notice to the Agency.
 
 - **(3)** If no vehicle has been operated under a transport service licence for a period of 2 years, the licence is deemed to have been surrendered.
 
@@ -20,8 +20,10 @@
 
   - **(c)** the police; or
 
-  - **(d)** any emergency service organisation approved by the Director for the purposes of this section.
+  - **(d)** any emergency service organisation approved by the Agency for the purposes of this section.
 
 ## History
 
 - Section 30O: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30O(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30O(4)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

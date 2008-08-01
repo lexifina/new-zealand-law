@@ -52,10 +52,11 @@
 
 - **(4C)** Subsection (4B)(c) does not apply if the learner licence or the restricted licence adds a class to an existing licence.
 
-- **(5)** The Authority must store the photographic image used for each licence until the licence expires.
+- **(5)** The Agency must store the photographic image used for each licence until the licence expires.
 
 ## History
 
 - Subsection (1)(g) was amended, as from 16 January 2006, by section 14(1) Land Transport Amendment Act 2005 (2005 No 77) by inserting the word original before the word date. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (4) was amended, as from 16 January 2006, by section 14(2) Land Transport Amendment Act 2005 (2005 No 77) by adding the words , subject to subsections (4A), (4B), and (4C). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsections (4A) to (4C) were inserted, as from 16 January 2006, by section 14(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 28(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -1,6 +1,6 @@
 # Section 146: Evidence of testing and accuracy of speed-measuring devices, etc
 
-- **(1)** In proceedings for a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the Road User Charges Act 1977, the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a sworn or non-sworn member of the Police authorised for the purpose by the Commissioner or by a person authorised for the purpose by the Director, as to the testing and accuracy of any equipment or device to which this section applies that is referred to in the certificate, is, in the absence of proof to the contrary, sufficient proof that the equipment or device referred to was tested on the date specified in the certificate and was accurate on the date of the alleged offence.
+- **(1)** In proceedings for a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the Road User Charges Act 1977, the production of a certificate (or a document purporting to be a copy of the certificate) purporting to be signed by a sworn or non-sworn member of the Police authorised for the purpose by the Commissioner or by a person authorised for the purpose by the Agency, as to the testing and accuracy of any equipment or device to which this section applies that is referred to in the certificate, is, in the absence of proof to the contrary, sufficient proof that the equipment or device referred to was tested on the date specified in the certificate and was accurate on the date of the alleged offence.
 
 - **(2)** Every document purporting to be a copy of a certificate issued under this section is, in the absence of proof to the contrary, to be presumed to be a true copy.
 
@@ -15,5 +15,6 @@
 
 ## History
 
+- Section 146(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1) was amended, as from 19 December 2001, by section 11 Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words a speeding offence against any bylaws or enactment, any other offence against this Act, or an offence against the Road User Charges Act 1977 for the words an offence against this Act. *See* section 15 of that Act for savings provisions relating to certificates of accuracy.
 - Subsection (1) was amended, as from 22 June 2005, by section 74 Land Transport Amendment Act 2005 (2005 No 77) by substituting the word proof for the word evidence. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

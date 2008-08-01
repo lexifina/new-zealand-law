@@ -22,7 +22,7 @@
 
 - **(4)** If an application is made to the Court of Appeal for leave to appeal to that court against a sentence of a District Court or the High Court that is or includes an order of disqualification, the High Court may, if it thinks fit, defer the operation of the order pending the application for leave to appeal and, if leave is granted, pending the determination of the appeal.
 
-- **(5)** If any such appeal to the High Court or Court of Appeal is allowed, whether in whole or in part, the Registrar of the High Court must notify the Director of the result of the appeal.
+- **(5)** If any such appeal to the High Court or Court of Appeal is allowed, whether in whole or in part, the Registrar of the High Court must notify the Agency of the result of the appeal.
 
 - **(6)** In determining the period for which a person is disqualified from holding or obtaining a licence, any time during which the operation of the disqualification order is deferred under this section must be disregarded.
 
@@ -30,3 +30,4 @@
 
 - Subsections (1) and (2) were substituted, as from 22 June 2005, by section 60 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsections (2A) and (2B) were inserted, as from 22 June 2005, by section 60 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 107(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

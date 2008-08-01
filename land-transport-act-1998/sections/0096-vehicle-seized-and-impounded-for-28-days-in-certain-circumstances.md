@@ -88,7 +88,7 @@
 
   - **(b)** The driving occurs in the course of his or her attendance at that course or programme, either,—
 
-    - **(i)** In the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Director under the regulations or the rules:
+    - **(i)** In the case of a motorcyclist, under the supervision of a person who holds a current certificate of approval as a driving instructor issued by the Agency under the regulations or the rules:
 
     - **(ii)** In any other case, while accompanied by a person who holds a certificate referred to in subparagraph (i).
 
@@ -106,4 +106,5 @@
 - Subsection (6A) was inserted, as from 16 January 2006, by section 50(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (8)(a) was amended, as from 16 January 2006, by section 50(4) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words an approved course or programme for the words a traffic improvement school. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (8)(b) was amended, as from 16 January 2006, by section 50(5) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words course or programme for the word school. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 96(8)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (9) was inserted, as from 2 May 2003, by section 8(5) Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).

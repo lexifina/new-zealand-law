@@ -1,9 +1,7 @@
 # Section 172: Currency of national land transport strategy
 
-- **(1)** The national land transport strategy must—
+*[repealed]*
 
-  - **(a)** Take effect on the 28th day after the date of its notification in the *Gazette* or on any later date specified in the strategy; and
+## History
 
-  - **(b)** Subject to section 173, remain current for 10 years or any lesser period specified in the strategy.
-
-- **(2)** The Minister must ensure that, at all times after the completion of the first national land transport strategy, there is a current national land transport strategy.
+- Section 172: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

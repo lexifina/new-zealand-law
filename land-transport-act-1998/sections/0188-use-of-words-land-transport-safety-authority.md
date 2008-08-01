@@ -1,4 +1,4 @@
-# Section 188: Use of words *Land Transport Safety Authority*
+# Section 188: Use of words Land Transport Safety Authority
 
 *[repealed]*
 

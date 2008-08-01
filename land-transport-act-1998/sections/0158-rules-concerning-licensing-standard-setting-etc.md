@@ -52,9 +52,9 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
   - **(vii)** set out categories of safety performance for transport service operators and approved taxi organisations and provide the means for assessing (and re-assessing) and publishing levels of safety performance in relation to those categories:
 
-  - **(viii)** empower the Director to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or area knowledge certificates or other certificates:
+  - **(viii)** empower the Agency to approve tests, courses, and course providers for the purpose of issuing certificates of knowledge of law and practice or area knowledge certificates or other certificates:
 
-  - **(ix)** specify the circumstances in which the Director can require an applicant for, or the holder of, a certificate of knowledge of law and practice or an area knowledge certificate or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
+  - **(ix)** specify the circumstances in which the Agency can require an applicant for, or the holder of, a certificate of knowledge of law and practice or an area knowledge certificate or other certificates to undergo such tests, including (but not limited to) a second or subsequent test:
 
   - **(x)** specify the drivers involved in transport services that must display or wear a photographic identification card and the details of such a card:
 
@@ -87,3 +87,5 @@ Without limiting the general power to make rules under section 152, ordinary rul
 - Paragraph (a)(ix) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words (other than the rail transport system) after the words land transport system wherever they appear. *See* sections 105 to 111 of that Act as to the transitional provisions.
 - Paragraph (b)(vi)(A) was amended, as from 22 June 2005, by section 76(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words work time and rest time for the words on-duty time, the off-duty periods, and rest periods. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Paragraph (b)(vii) to (xx) was inserted, as from 22 June 2005, by section 76(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 158(b)(viii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 158(b)(ix): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

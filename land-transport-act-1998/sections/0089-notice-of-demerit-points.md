@@ -1,6 +1,6 @@
 # Section 89: Notice of demerit points
 
-- **(1)** If 50 or more demerit points have been recorded against a person, the Director must, when reasonably practicable, send that person a notice in writing telling the person—
+- **(1)** If 50 or more demerit points have been recorded against a person, the Agency must, when reasonably practicable, send that person a notice in writing telling the person—
 
   - **(a)** The number of demerit points recorded against that person; and
 
@@ -13,3 +13,7 @@
   - **(b)** A notice given under that subsection was not received by that person or was received by that person after the imposition of that suspension or disqualification.
 
 - **(3)** If a notice given under subsection (1) is sent by ordinary post addressed to the defendant at the defendant's last known place of residence or business or postal address, then, unless the contrary is shown, the notice is served when the notice would have been delivered in the ordinary course of post, and in proving service it is sufficient to prove that the notice was properly addressed and posted.
+
+## History
+
+- Section 89(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -34,7 +34,7 @@
 
   - **(b)** Otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-- **(6)** If the court makes an order under this section, the Director must, despite anything in this Act to the contrary but otherwise subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the terms of the order.
+- **(6)** If the court makes an order under this section, the Agency must, despite anything in this Act to the contrary but otherwise subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the terms of the order.
 
 - **(7)** If the holder of a limited licence, or a person who is authorised to obtain a limited licence but has not become the holder of such a licence, is convicted of an offence for which an order of disqualification is imposed,—
 
@@ -42,10 +42,12 @@
 
   - **(b)** Unless the court orders otherwise, the period of disqualification under the revived order of disqualification runs concurrently with the order of disqualification in respect of the second offence.
 
-- **(8)** The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Authority.
+- **(8)** The holder of a limited licence that is revoked under subsection (7) must immediately, and whether demand is made on the holder or not, surrender his or her licence to the court by which he or she is convicted or to an enforcement officer or at an office of the Agency.
 
 - **(9)** Despite section 104(3)(b), the court may not make an order under this section unless the applicant satisfies the court that no more than 20 of the demerit points were accumulated while driving in a passenger service.
 
 ## History
 
+- Section 105(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (9) was inserted, as from 22 June 2005, by section 59 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

@@ -2,7 +2,7 @@
 
 In sections 30W to 30Y, unless the context otherwise requires,—
 
-**adverse decision** means any decision of the Director—
+**adverse decision** means any decision of the Agency—
 
 - **(a)** that a person is not a fit and proper person under subpart 2; or
 
@@ -36,8 +36,10 @@ In sections 30W to 30Y, unless the context otherwise requires,—
 
 **person directly affected**, in relation to any adverse decision, means the person who would be entitled under section 106 to appeal against that adverse decision
 
-**person on the basis of whose character the adverse decision arises**, in relation to any adverse decision made or proposed to be made on the ground that any person is not a fit and proper person for the purposes of the relevant service, licence, or other matter to which the decision relates, means the person whom the Director assesses as not being a fit and proper person.
+**person on the basis of whose character the adverse decision arises**, in relation to any adverse decision made or proposed to be made on the ground that any person is not a fit and proper person for the purposes of the relevant service, licence, or other matter to which the decision relates, means the person whom the Agency assesses as not being a fit and proper person.
 
 ## History
 
 - Section 30V: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30V *adverse decision*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30V *person on the basis of whose character the adverse decision arises*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

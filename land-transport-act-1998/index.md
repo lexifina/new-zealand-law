@@ -44,9 +44,9 @@
 - [Section 15: Persons not to impersonate enforcement officers](sections/0015-persons-not-to-impersonate-enforcement-officers.md)
 - [Section 16: Heavy motor vehicles not to be overloaded](sections/0016-heavy-motor-vehicles-not-to-be-overloaded.md)
 - [Section 17: Distance recorders not to be altered](sections/0017-distance-recorders-not-to-be-altered.md)
-- [Section 18: Doctors and optometrists to give Director medical reports of persons unfit to drive](sections/0018-doctors-and-optometrists-to-give-director-medical-reports-of-persons-u.md)
+- [Section 18: Doctors and optometrists to give Agency medical reports of persons unfit to drive](sections/0018-doctors-and-optometrists-to-give-agency-medical-reports-of-persons-unf.md)
 - [Section 19: Licences of certain persons subject to Mental Health (Compulsory Assessment and Treatment) Act 1992 to be suspended](sections/0019-licences-of-certain-persons-subject-to-mental-health-compulsory-assess.md)
-- [Section 20: Traffic surveys not to be conducted unless approved by Director](sections/0020-traffic-surveys-not-to-be-conducted-unless-approved-by-director.md)
+- [Section 20: Traffic surveys not to be conducted unless approved by Agency](sections/0020-traffic-surveys-not-to-be-conducted-unless-approved-by-agency.md)
 - [Section 21: Enforcement officers to ameliorate hazards](sections/0021-enforcement-officers-to-ameliorate-hazards.md)
 - [Section 22: Driver's duties where accident occurs](sections/0022-driver-s-duties-where-accident-occurs.md)
 - [Section 22A: Persons not to engage in unauthorised street or drag racing, or other related prohibited activities on roads](sections/0022a-persons-not-to-engage-in-unauthorised-street-or-drag-racing-or-other-r.md)
@@ -59,7 +59,7 @@
 ### Part 4: Driver licensing
 
 - [Section 23: Issue of driver licences](sections/0023-issue-of-driver-licences.md)
-- [Section 24: Director may issue temporary driver licences](sections/0024-director-may-issue-temporary-driver-licences.md)
+- [Section 24: Agency may issue temporary driver licences](sections/0024-agency-may-issue-temporary-driver-licences.md)
 - [Section 25: Minimum age for driver licensing](sections/0025-minimum-age-for-driver-licensing.md)
 - [Section 26: Drivers may be tested and examined](sections/0026-drivers-may-be-tested-and-examined.md)
 - [Section 27: Suspension and revocation of licences](sections/0027-suspension-and-revocation-of-licences.md)
@@ -68,7 +68,7 @@
 - [Section 29: Certain driver licences have no effect](sections/0029-certain-driver-licences-have-no-effect.md)
 - [Section 29A: Persons convicted of specified serious offences prohibited from holding passenger endorsement](sections/0029a-persons-convicted-of-specified-serious-offences-prohibited-from-holdin.md)
 - [Section 29B: Passenger endorsement may be reinstated in certain cases](sections/0029b-passenger-endorsement-may-be-reinstated-in-certain-cases.md)
-- [Section 30: Driver licences are property of Director and are to be surrendered in certain circumstances](sections/0030-driver-licences-are-property-of-director-and-are-to-be-surrendered-in.md)
+- [Section 30: Driver licences are property of Agency and are to be surrendered in certain circumstances](sections/0030-driver-licences-are-property-of-agency-and-are-to-be-surrendered-in-ce.md)
 
 ### Part 4A: Transport services licensing
 
@@ -100,9 +100,9 @@
 
 *Information requirements*
 
-- [Section 30G: Director may require information for fit and proper person assessment](sections/0030g-director-may-require-information-for-fit-and-proper-person-assessment.md)
-- [Section 30H: Director's duties concerning prejudicial information](sections/0030h-director-s-duties-concerning-prejudicial-information.md)
-- [Section 30I: Non-disclosure by Director of information for safety reasons](sections/0030i-non-disclosure-by-director-of-information-for-safety-reasons.md)
+- [Section 30G: Agency may require information for fit and proper person assessment](sections/0030g-agency-may-require-information-for-fit-and-proper-person-assessment.md)
+- [Section 30H: Agency’s duties concerning prejudicial information](sections/0030h-agencys-duties-concerning-prejudicial-information.md)
+- [Section 30I: Non-disclosure by Agency of information for safety reasons](sections/0030i-non-disclosure-by-agency-of-information-for-safety-reasons.md)
 
 #### Subpart 3: Licensing of transport services
 
@@ -114,16 +114,16 @@
 - [Section 30M: Conditions of transport service licences](sections/0030m-conditions-of-transport-service-licences.md)
 - [Section 30N: Transfer, assignment, or lease of transport service licence prohibited](sections/0030n-transfer-assignment-or-lease-of-transport-service-licence-prohibited.md)
 - [Section 30O: Term of transport service licence](sections/0030o-term-of-transport-service-licence.md)
-- [Section 30P: Director may grant applications for approved taxi organisations](sections/0030p-director-may-grant-applications-for-approved-taxi-organisations.md)
-- [Section 30Q: Circumstances in which Director must grant applications for approved taxi organisations](sections/0030q-circumstances-in-which-director-must-grant-applications-for-approved-t.md)
-- [Section 30R: Director may revoke approval](sections/0030r-director-may-revoke-approval.md)
+- [Section 30P: Agency may grant applications for approved taxi organisations](sections/0030p-agency-may-grant-applications-for-approved-taxi-organisations.md)
+- [Section 30Q: Circumstances in which Agency must grant applications for approved taxi organisations](sections/0030q-circumstances-in-which-agency-must-grant-applications-for-approved-tax.md)
+- [Section 30R: Agency may revoke approval](sections/0030r-agency-may-revoke-approval.md)
 
 #### Subpart 4: Revocation of transport service licences
 
 > Subpart 4 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
-- [Section 30S: When Director may revoke transport service licence](sections/0030s-when-director-may-revoke-transport-service-licence.md)
-- [Section 30T: Procedure Director must follow before revoking transport service licence](sections/0030t-procedure-director-must-follow-before-revoking-transport-service-licen.md)
+- [Section 30S: When Agency may revoke transport service licence](sections/0030s-when-agency-may-revoke-transport-service-licence.md)
+- [Section 30T: Procedure Agency must follow before revoking transport service licence](sections/0030t-procedure-agency-must-follow-before-revoking-transport-service-licence.md)
 - [Section 30U: Suspension of transport service licence](sections/0030u-suspension-of-transport-service-licence.md)
 
 #### Subpart 5: Adverse decisions
@@ -131,16 +131,16 @@
 > Subpart 5 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30V: Interpretation](sections/0030v-interpretation.md)
-- [Section 30W: Director to notify proposal to make adverse decision](sections/0030w-director-to-notify-proposal-to-make-adverse-decision.md)
+- [Section 30W: Agency to notify proposal to make adverse decision](sections/0030w-agency-to-notify-proposal-to-make-adverse-decision.md)
 - [Section 30X: Procedure for consideration of information](sections/0030x-procedure-for-consideration-of-information.md)
-- [Section 30Y: Director's determination](sections/0030y-director-s-determination.md)
+- [Section 30Y: Agency’s determination](sections/0030y-agencys-determination.md)
 
 ### Part 4B: Work time and logbooks
 
 > Part 4B: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30Z: Application of Part](sections/0030z-application-of-part.md)
-- [Section 30ZA: Director may grant exemptions or approve alternative fatigue management schemes](sections/0030za-director-may-grant-exemptions-or-approve-alternative-fatigue-managemen.md)
+- [Section 30ZA: Agency may grant exemptions or approve alternative fatigue management schemes](sections/0030za-agency-may-grant-exemptions-or-approve-alternative-fatigue-management.md)
 
 #### Subpart 1: Work time
 
@@ -156,7 +156,7 @@
 
 - [Section 30ZE: Application of subpart](sections/0030ze-application-of-subpart.md)
 - [Section 30ZF: Drivers must maintain logbooks](sections/0030zf-drivers-must-maintain-logbooks.md)
-- [Section 30ZG: Director may approve or revoke alternative means of recording matters](sections/0030zg-director-may-approve-or-revoke-alternative-means-of-recording-matters.md)
+- [Section 30ZG: Agency may approve or revoke alternative means of recording matters](sections/0030zg-agency-may-approve-or-revoke-alternative-means-of-recording-matters.md)
 - [Section 30ZH: Duties regarding logbooks](sections/0030zh-duties-regarding-logbooks.md)
 
 #### Subpart 3: Evidence in proceedings
@@ -326,7 +326,7 @@
 - [Section 84: New licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes](sections/0084-new-licence-or-endorsement-to-be-issued-if-disqualified-driver-qualifi.md)
 - [Section 85: When disqualification starts](sections/0085-when-disqualification-starts.md)
 - [Section 86: Term of disqualification if person already disqualified](sections/0086-term-of-disqualification-if-person-already-disqualified.md)
-- [Section 87: Particulars of court orders relating to disqualification to be sent to Director and offender](sections/0087-particulars-of-court-orders-relating-to-disqualification-to-be-sent-to.md)
+- [Section 87: Particulars of court orders relating to disqualification to be sent to Agency and offender](sections/0087-particulars-of-court-orders-relating-to-disqualification-to-be-sent-to.md)
 
 *Disqualification of transport service driver and other persons*
 
@@ -346,7 +346,7 @@
 
 *Demerit points system*
 
-- [Section 88: Demerit points to be recorded by Director](sections/0088-demerit-points-to-be-recorded-by-director.md)
+- [Section 88: Demerit points to be recorded by Agency](sections/0088-demerit-points-to-be-recorded-by-agency.md)
 - [Section 89: Notice of demerit points](sections/0089-notice-of-demerit-points.md)
 - [Section 90: Suspension of licence or disqualification from driving under demerit points system](sections/0090-suspension-of-licence-or-disqualification-from-driving-under-demerit-p.md)
 - [Section 91: Cancellation and reinstatement of demerit points](sections/0091-cancellation-and-reinstatement-of-demerit-points.md)
@@ -374,12 +374,12 @@
 *Removal of disqualifications*
 
 - [Section 99: Court may reduce disqualification](sections/0099-court-may-reduce-disqualification.md)
-- [Section 99A: Director may approve programmes](sections/0099a-director-may-approve-programmes.md)
-- [Section 100: Director to remove certain disqualifications](sections/0100-director-to-remove-certain-disqualifications.md)
+- [Section 99A: Agency may approve programmes](sections/0099a-agency-may-approve-programmes.md)
+- [Section 100: Agency to remove certain disqualifications](sections/0100-agency-to-remove-certain-disqualifications.md)
 
 *Removal of licence suspension and return of impounded vehicles*
 
-- [Section 101: Appeal to Director against mandatory suspension of driver licence](sections/0101-appeal-to-director-against-mandatory-suspension-of-driver-licence.md)
+- [Section 101: Appeal to Agency against mandatory suspension of driver licence](sections/0101-appeal-to-agency-against-mandatory-suspension-of-driver-licence.md)
 - [Section 102: Appeal to Police against impoundment of vehicle](sections/0102-appeal-to-police-against-impoundment-of-vehicle.md)
 
 *Grant of limited licence*
@@ -392,8 +392,8 @@
 
 - [Section 106: General right of appeal to District Court](sections/0106-general-right-of-appeal-to-district-court.md)
 - [Section 107: Appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification](sections/0107-appeals-against-court-orders-relating-to-disqualification-or-grant-of.md)
-- [Section 108: Appeal against Director's refusal to remove disqualification](sections/0108-appeal-against-director-s-refusal-to-remove-disqualification.md)
-- [Section 109: Appeal against refusal of Director to remove suspension of driver licence](sections/0109-appeal-against-refusal-of-director-to-remove-suspension-of-driver-lice.md)
+- [Section 108: Appeal against Agency’s refusal to remove disqualification](sections/0108-appeal-against-agencys-refusal-to-remove-disqualification.md)
+- [Section 109: Appeal against refusal of Agency to remove suspension of driver licence](sections/0109-appeal-against-refusal-of-agency-to-remove-suspension-of-driver-licenc.md)
 - [Section 110: Appeal against refusal of Police to direct release of impounded vehicle](sections/0110-appeal-against-refusal-of-police-to-direct-release-of-impounded-vehicl.md)
 - [Section 111: Procedure](sections/0111-procedure.md)
 - [Section 111A: Appeal to High Court on question of law](sections/0111a-appeal-to-high-court-on-question-of-law.md)
@@ -491,20 +491,21 @@
 
 *Emergency rules*
 
-- [Section 162: Director may make emergency rules](sections/0162-director-may-make-emergency-rules.md)
+- [Section 162: Agency may make emergency rules](sections/0162-agency-may-make-emergency-rules.md)
 - [Section 163: Procedure for making emergency rules](sections/0163-procedure-for-making-emergency-rules.md)
 
 *General provisions concerning making of rules*
 
 - [Section 164: Matters to be taken into account in making rules](sections/0164-matters-to-be-taken-into-account-in-making-rules.md)
 - [Section 165: Incorporation by reference](sections/0165-incorporation-by-reference.md)
-- [Section 166: Director may grant exemptions](sections/0166-director-may-grant-exemptions.md)
+- [Section 166: Agency may grant exemptions](sections/0166-agency-may-grant-exemptions.md)
 
 *Regulations*
 
 - [Section 167: Regulations](sections/0167-regulations.md)
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)
-- [Section 168A: Director may declare that vehicle is mobility device or is not motor vehicle](sections/0168a-director-may-declare-that-vehicle-is-mobility-device-or-is-not-motor-v.md)
+- [Section 168A: Agency may declare that vehicle is mobility device or is not motor vehicle](sections/0168a-agency-may-declare-that-vehicle-is-mobility-device-or-is-not-motor-veh.md)
+- [Section 168B: Order in Council for certain land transport revenue](sections/0168b-order-in-council-for-certain-land-transport-revenue.md)
 
 ### Part 12: The Crown and land transport
 
@@ -513,30 +514,36 @@
 
 ### Part 13: Land transport strategies
 
+> Part 13: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
 
 *National land transport strategy*
 
-- [Section 170: National land transport strategy](sections/0170-national-land-transport-strategy.md)
-- [Section 171: Procedure for completing national land transport strategy](sections/0171-procedure-for-completing-national-land-transport-strategy.md)
-- [Section 172: Currency of national land transport strategy](sections/0172-currency-of-national-land-transport-strategy.md)
-- [Section 173: Amendment or revocation of national land transport strategy](sections/0173-amendment-or-revocation-of-national-land-transport-strategy.md)
-- [Section 174: Effect of national land transport strategy](sections/0174-effect-of-national-land-transport-strategy.md)
+- [Section 170: National land transport strategy](sections/0170-national-land-transport-strategy.md) *(repealed)*
+- [Section 171: Procedure for completing national land transport strategy](sections/0171-procedure-for-completing-national-land-transport-strategy.md) *(repealed)*
+- [Section 172: Currency of national land transport strategy](sections/0172-currency-of-national-land-transport-strategy.md) *(repealed)*
+- [Section 173: Amendment or revocation of national land transport strategy](sections/0173-amendment-or-revocation-of-national-land-transport-strategy.md) *(repealed)*
+- [Section 174: Effect of national land transport strategy](sections/0174-effect-of-national-land-transport-strategy.md) *(repealed)*
 
 *Regional land transport strategies*
 
-- [Section 175: Regional land transport strategies](sections/0175-regional-land-transport-strategies.md)
-- [Section 176: Currency of regional land transport strategies](sections/0176-currency-of-regional-land-transport-strategies.md)
-- [Section 177: Copies of regional land transport strategy to be made available to certain persons](sections/0177-copies-of-regional-land-transport-strategy-to-be-made-available-to-cer.md)
-- [Section 178: Regional land transport committees](sections/0178-regional-land-transport-committees.md)
-- [Section 179: Consultation requirements for preparation of regional land transport strategies](sections/0179-consultation-requirements-for-preparation-of-regional-land-transport-s.md)
-- [Section 180: Regional councils to consider contracting out functions under this Act](sections/0180-regional-councils-to-consider-contracting-out-functions-under-this-act.md)
-- [Section 181: Effect of regional land transport strategies](sections/0181-effect-of-regional-land-transport-strategies.md)
-- [Section 182: Annual reports on regional land transport strategy](sections/0182-annual-reports-on-regional-land-transport-strategy.md)
-- [Section 183: Certain territorial authorities to prepare land transport strategy](sections/0183-certain-territorial-authorities-to-prepare-land-transport-strategy.md)
+- [Section 175: Regional land transport strategies](sections/0175-regional-land-transport-strategies.md) *(repealed)*
+- [Section 176: Currency of regional land transport strategies](sections/0176-currency-of-regional-land-transport-strategies.md) *(repealed)*
+- [Section 177: Copies of regional land transport strategy to be made available to certain persons](sections/0177-copies-of-regional-land-transport-strategy-to-be-made-available-to-cer.md) *(repealed)*
+- [Section 178: Regional land transport committees](sections/0178-regional-land-transport-committees.md) *(repealed)*
+- [Section 179: Consultation requirements for preparation of regional land transport strategies](sections/0179-consultation-requirements-for-preparation-of-regional-land-transport-s.md) *(repealed)*
+- [Section 180: Regional councils to consider contracting out functions under this Act](sections/0180-regional-councils-to-consider-contracting-out-functions-under-this-act.md) *(repealed)*
+- [Section 181: Effect of regional land transport strategies](sections/0181-effect-of-regional-land-transport-strategies.md) *(repealed)*
+- [Section 182: Annual reports on regional land transport strategy](sections/0182-annual-reports-on-regional-land-transport-strategy.md) *(repealed)*
+- [Section 183: Certain territorial authorities to prepare land transport strategy](sections/0183-certain-territorial-authorities-to-prepare-land-transport-strategy.md) *(repealed)*
 
-### Part 14: Director of Land Transport
+### Part 14: Administrative provisions
 
-> This heading was substituted for the heading Land Transport Safety Authority of New Zealand, as from 1 December 2004, by section 10 Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
+> Part 14 heading: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > This heading was repealed, as from 1 December 2004, by section 11(1)(f) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
 
@@ -546,9 +553,9 @@
 
 - [Section 184: Land Transport Safety Authority of New Zealand continued](sections/0184-land-transport-safety-authority-of-new-zealand-continued.md) *(repealed)*
 - [Section 185: Authority to be Crown entity](sections/0185-authority-to-be-crown-entity.md) *(repealed)*
-- [Section 186: Director of Land Transport](sections/0186-director-of-land-transport.md)
-- [Section 187: Acting Director](sections/0187-acting-director.md)
-- [Section 188: Use of words *Land Transport Safety Authority*](sections/0188-use-of-words-land-transport-safety-authority.md) *(repealed)*
+- [Section 186: Director of Land Transport](sections/0186-director-of-land-transport.md) *(repealed)*
+- [Section 187: Acting Director](sections/0187-acting-director.md) *(repealed)*
+- [Section 188: Use of words Land Transport Safety Authority](sections/0188-use-of-words-land-transport-safety-authority.md) *(repealed)*
 
 *Role of Land Transport Safety Authority and Director*
 
@@ -563,9 +570,9 @@
 *Powers and additional functions of Authority and Director*
 
 - [Section 196: Authority to have powers of natural person](sections/0196-authority-to-have-powers-of-natural-person.md) *(repealed)*
-- [Section 197: Functions and powers of Director](sections/0197-functions-and-powers-of-director.md)
+- [Section 197: Functions and powers of Director](sections/0197-functions-and-powers-of-director.md) *(repealed)*
 - [Section 198: Inspections and audits](sections/0198-inspections-and-audits.md)
-- [Section 199: Authority to maintain register of driver licences](sections/0199-authority-to-maintain-register-of-driver-licences.md)
+- [Section 199: Agency to maintain register of driver licences](sections/0199-agency-to-maintain-register-of-driver-licences.md)
 - [Section 199A: Register of transport service licences](sections/0199a-register-of-transport-service-licences.md)
 - [Section 200: Restrictions on access to photographic images of driver licence holders](sections/0200-restrictions-on-access-to-photographic-images-of-driver-licence-holder.md)
 
@@ -577,10 +584,10 @@
 *Delegations*
 
 - [Section 203: Authority may delegate functions or powers to employees](sections/0203-authority-may-delegate-functions-or-powers-to-employees.md) *(repealed)*
-- [Section 204: Director may delegate functions or powers to employees of Authority](sections/0204-director-may-delegate-functions-or-powers-to-employees-of-authority.md)
-- [Section 205: Director may delegate functions or powers to persons outside Authority](sections/0205-director-may-delegate-functions-or-powers-to-persons-outside-authority.md)
-- [Section 206: General provisions concerning delegations under sections 204 and 205](sections/0206-general-provisions-concerning-delegations-under-sections-204-and-205.md)
-- [Section 207: Delegation of Minister's functions or powers to Authority](sections/0207-delegation-of-minister-s-functions-or-powers-to-authority.md)
+- [Section 204: Director may delegate functions or powers to employees of Authority](sections/0204-director-may-delegate-functions-or-powers-to-employees-of-authority.md) *(repealed)*
+- [Section 205: Director may delegate functions or powers to persons outside Authority](sections/0205-director-may-delegate-functions-or-powers-to-persons-outside-authority.md) *(repealed)*
+- [Section 206: General provisions concerning delegations under sections 204 and 205](sections/0206-general-provisions-concerning-delegations-under-sections-204-and-205.md) *(repealed)*
+- [Section 207: Delegation of Minister's functions or powers to Agency](sections/0207-delegation-of-minister-s-functions-or-powers-to-agency.md)
 
 ### Part 15: Miscellaneous provisions
 
@@ -589,7 +596,7 @@
 - [Section 210: Service of notices](sections/0210-service-of-notices.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)
 - [Section 211A: Payment of fees](sections/0211a-payment-of-fees.md)
-- [Section 212: Authority to pay sum to Assessment Centres](sections/0212-authority-to-pay-sum-to-assessment-centres.md)
+- [Section 212: Agency to pay sum to Assessment Centres](sections/0212-agency-to-pay-sum-to-assessment-centres.md)
 - [Section 213: Customs control over imported vehicles](sections/0213-customs-control-over-imported-vehicles.md)
 - [Section 213A: Public right of way at level crossings](sections/0213a-public-right-of-way-at-level-crossings.md)
 
@@ -604,14 +611,14 @@
 - [Section 220: Rules having effect under this Act](sections/0220-rules-having-effect-under-this-act.md)
 - [Section 221: Appointments](sections/0221-appointments.md)
 - [Section 222: Saving of certain land transport documents](sections/0222-saving-of-certain-land-transport-documents.md)
-- [Section 223: Transfer provisions for certain employees of Land Transport Safety Authority](sections/0223-transfer-provisions-for-certain-employees-of-land-transport-safety-aut.md)
+- [Section 223: Transfer provisions for certain employees of Land Transport Safety Agency](sections/0223-transfer-provisions-for-certain-employees-of-land-transport-safety-age.md)
 - [Section 224: Saving of certain notices issued by enforcement officers](sections/0224-saving-of-certain-notices-issued-by-enforcement-officers.md)
 - [Section 225: Savings relating to court orders, proceedings, etc](sections/0225-savings-relating-to-court-orders-proceedings-etc.md)
 - [Section 226: Saving of notices suspending driver licences](sections/0226-saving-of-notices-suspending-driver-licences.md)
 - [Section 227: Saving of demerit points](sections/0227-saving-of-demerit-points.md)
 - [Section 228: Saving of certain applications under Transport Act 1962](sections/0228-saving-of-certain-applications-under-transport-act-1962.md)
 - [Section 229: Savings relating to rules and land transport strategies](sections/0229-savings-relating-to-rules-and-land-transport-strategies.md)
-- [Section 230: Savings relating to functions of Authority](sections/0230-savings-relating-to-functions-of-authority.md)
+- [Section 230: Savings relating to functions of Agency](sections/0230-savings-relating-to-functions-of-agency.md)
 - [Section 231: Savings relating to blood specimens taken under Transport Act 1962](sections/0231-savings-relating-to-blood-specimens-taken-under-transport-act-1962.md)
 - [Section 232: Savings relating to blood specimens taken under this Act and posted in accordance with Transport Act 1962](sections/0232-savings-relating-to-blood-specimens-taken-under-this-act-and-posted-in.md)
 

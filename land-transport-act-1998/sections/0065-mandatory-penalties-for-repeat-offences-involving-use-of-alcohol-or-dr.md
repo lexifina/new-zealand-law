@@ -8,7 +8,7 @@
 
   - **(b)** The person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court,—
 
-  the court must (unless prevented by subsection (3)) make an order requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the Director removes that disqualification under section 100.
+  the court must (unless prevented by subsection (3)) make an order requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the Agency removes that disqualification under section 100.
 
 - **(3)** The court may not make an order referred to in subsection (2) unless at least 1 of the offences was—
 
@@ -20,7 +20,7 @@
 
   - **(b)** An offence against section 59 or section 60 (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
 
-- **(4)** The court must make an order that requires a person to attend an Assessment Centre and that disqualifies that person from holding or obtaining a driver licence until the Director removes that disqualification under section 100 if—
+- **(4)** The court must make an order that requires a person to attend an Assessment Centre and that disqualifies that person from holding or obtaining a driver licence until the Agency removes that disqualification under section 100 if—
 
   - **(a)** the court convicts that person of a third or subsequent offence to which this section applies; and
 
@@ -30,4 +30,6 @@
 
 ## History
 
+- Section 65(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4) was substituted, as from 16 January 2006, by section 36 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 65(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

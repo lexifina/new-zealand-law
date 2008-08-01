@@ -4,6 +4,8 @@
 
   **Accompany**, in relation to the accompanying of an enforcement officer to a place, includes remaining with an enforcement officer at a place whether or not a journey is involved
 
+  **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
+
   **Alternative fuel system** means a fuel storage and conducting system that is used to provide liquid petroleum gas, compressed natural gas, or any other pressurised liquid or gaseous fuel (other than petrol or diesel) for the purpose of propulsion of a vehicle
 
   **Ambulance** means a motor vehicle designed and used principally for the carriage of sick or injured persons
@@ -20,15 +22,11 @@
 
   **Approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
 
-  **approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Director under this Act, the regulations, or the rules
+  **approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Agency under this Act, the regulations, or the rules
 
   **Approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
 
   **Assessment Centre** means an establishment for the time being approved as an Assessment Centre for the purposes of this Act by the chief executive of the Ministry of Health
-
-  **Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
-
-> Authority: this definition was substituted, as from 1 December 2004, by section 3(1) and (2) Land Transport Amendment Act 2004 (2004 No 96). *See* section 12 of that Act for the transitional provisions relating to rules.
 
   **Axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and, except as the provisions of this Act or of the rules otherwise provide, the following provisions apply for the purposes of this Act and the regulations and rules
 
@@ -96,10 +94,6 @@
 
   **Design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
-  **Director** means the Director of Land Transport appointed under section 186
-
-> Director: this definition was amended, as from 1 December 2004, by section 3(3) Land Transport Amendment Act 2004 (2004 No 96) by omitting the word Safety. *See* section 12 of that Act for the transitional provisions relating to rules.
-
   **Doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given
 
 > Doctor's surgery: this definition was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
@@ -114,13 +108,9 @@
 
   - **(a)** the New Zealand Police, in any case:
 
-  - **(b)** the Authority, in the case of an infringement offence for which an infringement notice is issued by an employee of the Authority or on behalf of the Authority:
+  - **(b)** the Agency, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or on behalf of the Agency:
 
-  - **(c)** Transit, in the case of an infringement offence—
-
-    - **(i)** that relates to the use of a special vehicle lane; and
-
-    - **(ii)** for which an infringement notice is issued by an employee of Transit or on behalf of Transit:
+  - **(c)**
 
   - **(d)** a local authority, in the case of an infringement offence—
 
@@ -129,10 +119,6 @@
     - **(ii)** for which an infringement notice is issued by an employee of the local authority or on behalf of the local authority:
 
   - **(e)** a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under section 46 of the Land Transport Management Act 2003, in the case of an infringement offence that is a toll offence.
-
-> Enforcement authority: paragraph (c) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
-
-> Enforcement authority: this definition was substituted, as from 28 June 2006, by section 4(1) Land Transport Amendment Act (No 2) 2006 (2006 No 30). *See* sections 2(1) and 6(1)(a) of that Act as to the repeal of paras (c) and (d) of this definition on 1 July 2009. Section 6(2) of that Act provides that the repeal does not affect any proceedings commenced by a local authority or Transit, or any infringement fees collected (or to be collected) by a local authority, before that date.
 
   **Enforcement officer** means—
 
@@ -148,7 +134,7 @@
 
   **Evidential breath-testing device** means a device of a kind approved for the purpose of evidential breath tests by the Minister of Police, by notice in the *Gazette*
 
-  **Financial year**, in relation to the Authority, means the period of 12 months commencing on 1 July and ending with the close of 30 June
+  **Financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July and ending with the close of 30 June
 
   **Fire brigade** includes—
 
@@ -234,13 +220,13 @@
 
   **Land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
-  **Land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Transit New Zealand Act 1989, the Transport Services Licensing Act 1989, or this Act
+  **Land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Government Roading Powers Act 1989, the Transport Services Licensing Act 1989, or this Act
 
   **Land Transport Register** includes—
 
   - **(a)** Registers kept under this Act, the Railways Act 2005, ; and
 
-  - **(b)** Other information and records relating to vehicle and operator licensing kept by the Authority:
+  - **(b)** Other information and records relating to vehicle and operator licensing kept by the Agency:
 
   **large passenger service vehicle** means any passenger service vehicle that is designed or adapted to carry more than 12 persons (including the driver)
 
@@ -272,7 +258,7 @@
 
 > Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  **Logbook** means a logbook that is in a form approved by the Director in accordance with the rules, and includes any alternative means approved under section 30ZG
+  **Logbook** means a logbook that is in a form approved by the Agency in accordance with the rules, and includes any alternative means approved under section 30ZG
 
   **Mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
 
@@ -298,9 +284,7 @@
 
 > medical practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-  **Member** means a person appointed as a member of the Authority
-
-> Member: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words under section 184 of this Act.
+  **Member** means a person appointed as a member of the Agency
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act or the relevant Part or provision of this Act
 
@@ -318,9 +302,7 @@
 
     - **(ii)** is powered solely by a motor that has a maximum power output not exceeding 1 500 W; or
 
-  - **(b)** a vehicle that the Director has declared under section 168A(1) to be a mobility device
-
-> mobility device: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+  - **(b)** a vehicle that the Agency has declared under section 168A(1) to be a mobility device
 
   **Motor vehicle**—
 
@@ -342,15 +324,9 @@
 
     - **(vi)** A pedestrian-controlled machine; or
 
-    - **(vii)** a vehicle that the Director has declared under section 168A is not a motor vehicle; or
+    - **(vii)** a vehicle that the Agency has declared under section 168A is not a motor vehicle; or
 
     - **(viii)** a mobility device
-
-> Motor vehicle: paragraph (c)(ii) of this definition was repealed, as from 22 June 2005, by section 4(9) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-> Motor vehicle: paragraph (c)(vi) of this definition was amended, as from 22 June 2005, by section 4(10) Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-> Motor vehicle: paragraphs (c)(vii) and (viii) of this definition were inserted, as from 22 June 2005, by section 4(10) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 
   **Moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
 
@@ -365,8 +341,6 @@
 > Moving vehicle offence: paragraph (c) of this definition was amended, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118) by inserting the expression ; or. *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 
 > Moving vehicle offence: paragraph (d) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
-
-  **National land transport strategy** or **strategy** means a national land transport strategy completed by the Minister under section 170 of this Act, as from time to time amended under section 173 of this Act
 
   **Novice driver** has the meaning specified by the rules
 
@@ -388,7 +362,7 @@
 
   - **(b)** has the acquisition of income or assets by means of a continuing course of criminal conduct as one of its objects
 
-  **Outputs** means the goods and services that are produced by the Authority
+  **Outputs** means the goods and services that are produced by the Agency
 
   **Overloading offence** means an offence against any enactment that is specified as an overloading offence by the regulations
 
@@ -494,8 +468,6 @@
 
 > Regional council: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
-  **Regional land transport strategy** means a regional land transport strategy prepared under section 175
-
   **Register of Motor Vehicles** means a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
   **Registered**, in relation to a vehicle, means registered under the Transport (Vehicle and Driver Registration and Licensing) Act 1986
@@ -576,9 +548,7 @@
 
 > special vehicle lane: this definition was inserted, as from 28 June 2006, by section 4(2) Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 
-  **Speed limit** means a speed limit set by or under this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules
-
-> Speed limit: this definition was amended, as from 19 December 2001, by section 4(3) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules for the words the Transport Act 1962 or the rules.
+  **Speed limit** means a speed limit set by or under this Act, the Transport Act 1962, the Local Government Act 1974, the Government Roading Powers Act 1989, or the rules
 
   **Speeding offence** means an offence which consists solely of exceeding a speed limit
 
@@ -629,10 +599,6 @@
   **Transit New Zealand**
 
 > Transit New Zealand: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
-
-  **Transit** and **Transit New Zealand** mean the body corporate called Transit that is continued by section 75 of the Land Transport Management Act 2003.
-
-> Transit and Transit New Zealand: this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 
   **transport service**—
 
@@ -744,7 +710,7 @@
 
     - **(vi)** routine towing services operated by New Zealand Defence Force personnel in areas where there is no suitable and available commercial towing service nearby; or
 
-    - **(vii)** any service where the Director has provided the transport service operator with a written notice that—
+    - **(vii)** any service where the Agency has provided the transport service operator with a written notice that—
 
       - **(A)** must be carried in the vehicle used in the service; and
 
@@ -804,37 +770,63 @@
 
 ## History
 
+- Section 2(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *approved taxi organisation*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *approved taxi organisation*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Enforcement authority: this definition was substituted, as from 28 June 2006, by section 4(1) Land Transport Amendment Act (No 2) 2006 (2006 No 30). *See* sections 2(1) and 6(1)(a) of that Act as to the repeal of paras (c) and (d) of this definition on 1 July 2009. Section 6(2) of that Act provides that the repeal does not affect any proceedings commenced by a local authority or Transit, or any infringement fees collected (or to be collected) by a local authority, before that date.
+- Section 2(1) *enforcement authority* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *enforcement authority* paragraph (c): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *goods service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *infringement offence* paragraph (ba): inserted, on 1 October 2007, by section 4(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Infringement offence: paragraph (ca) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+- Section 2(1) *land transport documents*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *Land Transport Register* paragraph (a): amended, on 1 October 2007, by section 4(7) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Land Transport Register: paragraph (a) of this definition was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words , the Railways Act 2005, after the words this Act. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 2(1) *Land Transport Register* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *large passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *logbook*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *member*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Member: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words under section 184 of this Act.
+- mobility device: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 2(1) *mobility device* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Motor vehicle: paragraph (c)(ii) of this definition was repealed, as from 22 June 2005, by section 4(9) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraph (c)(vi) of this definition was amended, as from 22 June 2005, by section 4(10) Land Transport Amendment Act 2005 (2005 No 77) by adding the word ; or. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Motor vehicle: paragraphs (c)(vii) and (viii) of this definition were inserted, as from 22 June 2005, by section 4(10) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 2(1) *motor vehicle* paragraph (c)(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *outputs*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *passenger service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *regional land transport strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *rental service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *speed limit*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Speed limit: this definition was amended, as from 19 December 2001, by section 4(3) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules for the words the Transport Act 1962 or the rules.
 - Section 2(1) *taxi*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *taxi service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *Transit* and *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service operator*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *vehicle recovery service* paragraph (b)(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *vehicle recovery service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *work time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).

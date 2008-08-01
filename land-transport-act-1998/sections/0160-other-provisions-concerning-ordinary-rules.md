@@ -8,7 +8,7 @@
 
 - **(4)** An ordinary rule may—
 
-  - **(a)** Require or provide for a matter to be determined, undertaken, or approved by the Authority, the Director, or any other person, and empower the Authority or Director or any other person to impose requirements or conditions as to the performance of activities:
+  - **(a)** Require or provide for a matter to be determined, undertaken, or approved by the Agency or any other person, and empower the Agency or any other person to impose requirements or conditions as to the performance of activities:
 
   - **(b)** Specify standards, procedures, and requirements for the purposes of the rules:
 
@@ -27,3 +27,7 @@
 - **(7)** If a bylaw of a local authority is inconsistent with or repugnant to any ordinary rules in force in the same locality, the rules override the bylaws.
 
 - **(8)** Despite section 28 of the State Sector Act 1988, the Minister may not delegate his or her power to make ordinary rules under this Act.
+
+## History
+
+- Section 160(4)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

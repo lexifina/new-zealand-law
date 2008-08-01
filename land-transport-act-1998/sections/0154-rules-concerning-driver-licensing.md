@@ -16,10 +16,14 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 - **(g)** Provide for the use of aids or the driving of vehicles that are specially adapted or have particular features:
 
-- **(h)** Provide for the issue of driver identification cards; and provide for driver identification cards to remain the property of the Director:
+- **(h)** Provide for the issue of driver identification cards; and provide for driver identification cards to remain the property of the Agency:
 
 - **(i)** Provide for the recognition of driver licences issued outside New Zealand:
 
 - **(j)** Prescribe the form and content of temporary driver licences for the purposes of this Act:
 
 - **(k)** Give effect to any international convention concerning the recognition of driver licences and permits issued outside New Zealand and the recognition of international driving permits.
+
+## History
+
+- Section 154(h): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

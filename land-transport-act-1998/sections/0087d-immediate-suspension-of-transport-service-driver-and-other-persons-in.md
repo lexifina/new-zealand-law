@@ -1,6 +1,6 @@
 # Section 87D: Immediate suspension of transport service driver and other persons in interests of public safety
 
-- **(1)** If the circumstances described in subsection (2) apply, the Director may, by notice in writing to the person concerned, suspend that person from—
+- **(1)** If the circumstances described in subsection (2) apply, the Agency may, by notice in writing to the person concerned, suspend that person from—
 
   - **(a)** driving any vehicle used in a transport service (other than a rental service) or a specified class of transport service:
 
@@ -8,7 +8,7 @@
 
 - **(2)** The circumstances referred to in subsection (1) are—
 
-  - **(a)** the Director considers that—
+  - **(a)** the Agency considers that—
 
     - **(i)** the person concerned is not a fit and proper person within the meaning of subpart 2 of Part 4A to drive a transport service vehicle or to be a driving instructor or testing officer, as the case may be; and
 
@@ -25,3 +25,5 @@
 ## History
 
 - Section 87D: inserted, on 1 October 2007, by section 45 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 87D(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 87D(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

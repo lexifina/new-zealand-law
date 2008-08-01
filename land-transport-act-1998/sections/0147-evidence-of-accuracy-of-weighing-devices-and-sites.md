@@ -16,7 +16,7 @@
 
   - **(b)** On a specified date, being a date not more than 5 years earlier than the date of the alleged offence, a site referred to in the certificate was tested or surveyed, and found to be accurate, by—
 
-    - **(i)** An employee of the Authority; or
+    - **(i)** An employee of the Agency; or
 
     - **(ii)** A sworn or non-sworn member of the Police; or
 
@@ -41,3 +41,4 @@
 ## History
 
 - Subsection (1) and (7) were amended, as from 19 December 2001, by section 12 Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words by inserting after the words an offence against this Act, the words or an offence against the Road User Charges Act 1977. *See* section 15 of that Act for savings provisions relating to certificates of accuracy.
+- Section 147(2)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

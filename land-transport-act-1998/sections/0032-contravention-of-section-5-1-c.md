@@ -10,7 +10,7 @@
 
 - **(2)** Nothing in subsection (1) applies to any person—
 
-  - **(a)** Who has been ordered by a court to attend an approved driving improvement course under section 92(1) or a programme approved by the Director under section 99A or to undergo any test or examination prescribed for a driver licence or endorsement; and
+  - **(a)** Who has been ordered by a court to attend an approved driving improvement course under section 92(1) or a programme approved by the Agency under section 99A or to undergo any test or examination prescribed for a driver licence or endorsement; and
 
   - **(b)** Who, in the course of his or her attendance at that course or programme or while undergoing such a test or examination,—
 
@@ -36,6 +36,7 @@
 
 ## History
 
+- Section 32(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(a) was amended, as from 16 January 2006, by section 21(1) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words an approved driving improvement course under section 92(1) or a programme approved by the Director under section 99A for the words a traffic improvement school. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (2)(b) was amended, as from 16 January 2006, by section 21(2) Land Transport Amendment Act 2005 (2005 No 77) by substituting the words course or programme for the word school. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Subsection (2)(b)(i) and (ii) were substituted, as from 16 January 2006, by section 21(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

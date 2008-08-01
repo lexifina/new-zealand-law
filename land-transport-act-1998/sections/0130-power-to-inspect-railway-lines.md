@@ -26,7 +26,7 @@
 
   - **(b)** Evidence of that person's identity.
 
-- **(5)** A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Director or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
+- **(5)** A dangerous goods enforcement officer may, if authorised (either generally or specifically) in writing for the purpose by the Agency or the Commissioner, take a person or animal onto the premises to assist the officer with an inspection, and a person assisting the officer has the powers conferred on a dangerous goods enforcement officer by this section.
 
 - **(6)** Nothing in this section limits or affects the privilege against self incrimination.
 
@@ -36,3 +36,4 @@
 - Subsections (1)(a) and (2) were amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words rail vehicle for the words rail service vehicle wherever they appear. *See* sections 105 to 111 of that Act as to the transitional provisions.
 - Subsection (2)(b) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words rail operator for the words rail service operator. *See* sections 105 to 111 of that Act as to the transitional provisions.
 - Subsection (3)(a) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words rail vehicle for the word train. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 130(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

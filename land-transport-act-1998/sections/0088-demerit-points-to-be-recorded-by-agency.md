@@ -1,8 +1,8 @@
-# Section 88: Demerit points to be recorded by Director
+# Section 88: Demerit points to be recorded by Agency
 
-- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Director must record in respect of that person such number of points (*demerit points*) as may be prescribed for that offence.
+- **(1)** If a person is convicted of an offence (other than an offence detected by approved vehicle surveillance equipment) concerning the driving of a motor vehicle, the Agency must record in respect of that person such number of points (*demerit points*) as may be prescribed for that offence.
 
-- **(2)** The Registrar of the court must send to the Director particulars of convictions to which subsection (1) applies.
+- **(2)** The Registrar of the court must send to the Agency particulars of convictions to which subsection (1) applies.
 
 - **(3)** If a person is convicted of 2 or more offences arising out of the same set of circumstances,—
 
@@ -20,4 +20,7 @@
 
 ## History
 
+- Section 88 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 88(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 88(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (5) was substituted, as from 16 January 2006, by section 46 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

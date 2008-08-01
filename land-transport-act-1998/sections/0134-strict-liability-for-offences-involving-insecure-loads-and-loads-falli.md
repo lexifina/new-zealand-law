@@ -22,10 +22,11 @@
 
 - **(4)** In proceedings for an offence against section 42, the court must, in determining whether or not the operator of a vehicle has been at fault, have regard to any of the following provisions if the court considers the operator was or should have been aware of them:
 
-  - **(a)** Until the close of 30 June 2009, unless the provisions are sooner revoked, the provisions of any code of practice issued by the Authority (or any amendment or addition to any such code):
+  - **(a)** Until the close of 30 June 2009, unless the provisions are sooner revoked, the provisions of any code of practice issued by the Agency (or any amendment or addition to any such code):
 
   - **(b)** The provisions of the rules.
 
 ## History
 
+- Section 134(4)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4)(a) was amended, as from 22 June 2005, by section 70 Land Transport Amendment Act 2005 (2005 No 77) by substituting the expression 2009 for the expression 2005. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.

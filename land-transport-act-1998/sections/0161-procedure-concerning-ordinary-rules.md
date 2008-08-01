@@ -16,6 +16,10 @@
 
   - **(c)** Consult with such persons, representative groups within the land transport system or elsewhere, Government departments, and Crown entities as the Minister in each case considers appropriate.
 
-- **(3)** Every ordinary rule must be notified in the *Gazette* and be made available by the Authority for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
+- **(3)** Every ordinary rule must be notified in the *Gazette* and be made available by the Agency for purchase by members of the public at a reasonable price, and the notification must specify a place where the rule is available for inspection free of charge and for purchase.
 
 - **(4)** Every ordinary rule comes into force 28 days after the date of its notification in the *Gazette*, or on such later day as may be specified in the rule or under section 163(3).
+
+## History
+
+- Section 161(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

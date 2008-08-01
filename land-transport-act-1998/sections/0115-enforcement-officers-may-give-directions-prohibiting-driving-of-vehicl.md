@@ -2,17 +2,17 @@
 
 - **(1)** An enforcement officer who believes on reasonable grounds that a vehicle does not comply with the regulations or the rules or a particular requirement of the regulations or the rules, may—
 
-  - **(a)** affix or cause to be affixed to the vehicle a notice in the form approved by the Authority by notice in the *Gazette* directing that the vehicle must not be driven on a road; and
+  - **(a)** affix or cause to be affixed to the vehicle a notice in the form approved by the Agency by notice in the *Gazette* directing that the vehicle must not be driven on a road; and
 
-  - **(b)** give the driver or owner of the vehicle a notice in a form approved by the Authority by notice in the *Gazette* directing that the vehicle must not be driven on a road.
+  - **(b)** give the driver or owner of the vehicle a notice in a form approved by the Agency by notice in the *Gazette* directing that the vehicle must not be driven on a road.
 
 - **(2)** A notice given under subsection (1) continues in force until the vehicle—
 
-  - **(a)** has been inspected by a person authorised by the Director; and
+  - **(a)** has been inspected by a person authorised by the Agency; and
 
   - **(b)** the person is satisfied that the vehicle has been made to comply with the regulations and the rules or with the particular requirement of the regulations or the rules; and
 
-  - **(c)** new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
+  - **(c)** new evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Agency and is displayed on that vehicle.
 
 - **(2A)** Despite subsection (2), the enforcement officer may specify that the notice in subsection (1) continues in force until—
 
@@ -22,23 +22,32 @@
 
 - **(3)** An enforcement officer who believes on reasonable grounds that a vehicle on a road is not in a safe condition to be driven on the road, may—
 
-  - **(a)** Affix or cause to be affixed to the vehicle a notice to that effect in a form approved by the Authority by notice in the *Gazette*; and
+  - **(a)** Affix or cause to be affixed to the vehicle a notice to that effect in a form approved by the Agency by notice in the *Gazette*; and
 
-  - **(b)** Give the driver or owner of the vehicle a notice in a form approved by the Authority by notice in the *Gazette* stating that the vehicle must be removed from the road and may not be driven on a road until—
+  - **(b)** Give the driver or owner of the vehicle a notice in a form approved by the Agency by notice in the *Gazette* stating that the vehicle must be removed from the road and may not be driven on a road until—
 
-    - **(i)** It has been inspected by a person authorised by the Director; and
+    - **(i)** It has been inspected by a person authorised by the Agency; and
 
     - **(ii)** The person is satisfied that the vehicle is in a safe condition for driving on the road; and
 
-    - **(iii)** New evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Director and is displayed on that vehicle.
+    - **(iii)** New evidence of vehicle inspection has been issued for the vehicle by a person authorised by the Agency and is displayed on that vehicle.
 
 - **(4)** A notice under subsection (1) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair or may continue to be driven for a given time or under limitations as to speed or route or otherwise.
 
 - **(5)** A notice under subsection (3) may include a condition to the effect that the vehicle may continue to be driven to reach a specified place for repair.
 
-- **(6)** A notice given by the Authority in the *Gazette* for any purpose specified in this section, and a corresponding notice given under any former enactment and continued in force by this Act, may be amended from time to time, or revoked, by the Authority in the same manner.
+- **(6)** A notice given by the Agency in the *Gazette* for any purpose specified in this section, and a corresponding notice given under any former enactment and continued in force by this Act, may be amended from time to time, or revoked, by the Agency in the same manner.
 
 ## History
 
 - Subsections (1) and (2) were substituted, as from 16 January 2006, by section 65 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 115(1)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(1)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(2)(c): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2A) was inserted, as from 16 January 2006, by section 65 Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 115(3)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(3)(b)(iii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 115(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

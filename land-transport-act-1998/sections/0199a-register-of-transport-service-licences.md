@@ -1,6 +1,6 @@
 # Section 199A: Register of transport service licences
 
-- **(1)** The Authority must continue and maintain the register of transport service licences that was established under section 29 of the Transport Services Licensing Act 1989.
+- **(1)** The Agency must continue and maintain the register of transport service licences that was established under section 29 of the Transport Services Licensing Act 1989.
 
 - **(2)** The register must show for each licence the following information:
 
@@ -46,7 +46,7 @@
 
   - **(g)** the safety rating (if any) of the approved taxi organisation.
 
-- **(4)** A person who applies to the Director and pays the prescribed fee (if any)—
+- **(4)** A person who applies to the Agency and pays the prescribed fee (if any)—
 
   - **(a)** is, with the consent of the holder of the transport service licence named in the application, entitled to the information stored in the register in respect of the licence holder; but
 
@@ -60,10 +60,13 @@
 
   - **(a)** may be made in writing or electronically or orally; and
 
-  - **(b)** must describe the person named with sufficient particularity to enable the Director to identify the person and the licences concerned.
+  - **(b)** must describe the person named with sufficient particularity to enable the Agency to identify the person and the licences concerned.
 
 - **(6)** Information requested under subsection (4) may be given in writing or electronically or orally.
 
 ## History
 
 - Section 199A: inserted, on 1 October 2007, by section 83 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 199A(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199A(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199A(5)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
