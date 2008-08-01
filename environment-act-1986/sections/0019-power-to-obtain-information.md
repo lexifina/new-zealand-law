@@ -7,23 +7,23 @@
 
 - **(3)** Any person who is bound by the provisions of any enactment (other than the State Sector Act 1988 and the Official Information Act 1982) to maintain secrecy in relation to any matter or not to disclose any matter shall not be required to—
 
-  - **(a)** Supply any information to the Commissioner; or
+  - **(a)** supply any information to the Commissioner; or
 
-  - **(b)** Answer any question put by the Commissioner; or
+  - **(b)** answer any question put by the Commissioner; or
 
-  - **(c)** Produce any document, paper, or thing to the Commissioner—
+  - **(c)** produce any document, paper, or thing to the Commissioner—
 
   if compliance with the requirement would be in breach of the obligation of secrecy or non-disclosure.
 
-- **(4)** Every person shall have the same privileges in relation to the giving of information, the answering of questions, and the production of documents and papers and things in accordance with this section as witnesses have in any Court.
+- **(4)** Every person shall have the same privileges in relation to the giving of information, the answering of questions, and the production of documents and papers and things in accordance with this section as witnesses have in any court.
 
-- **(5)** Except on the trial of any person for perjury within the meaning of the Crimes Act 1961 in respect of his or her sworn testimony, no statement made or answer given by that or any other person in the course of any inquiry by or any proceedings before the Commissioner shall be admissible in evidence against any person in any Court or at any inquiry or in any other proceedings, and no evidence in respect of proceedings before the Commissioner shall be given against any person.
+- **(5)** Except on the trial of any person for perjury within the meaning of the Crimes Act 1961 in respect of his or her sworn testimony, no statement made or answer given by that or any other person in the course of any inquiry by or any proceedings before the Commissioner shall be admissible in evidence against any person in any court or at any inquiry or in any other proceedings, and no evidence in respect of proceedings before the Commissioner shall be given against any person.
 
 - **(6)** No person shall be liable to prosecution for an offence against any enactment, other than this Act, by reason of compliance with any requirement of the Commissioner under this section.
 
-- **(7)** Where any person is required by the Commissioner to attend before the Commissioner for the purposes of this section, that person shall be entitled to the same fees, allowances, and expenses as if he or she were a witness in a Court, and the provision of any regulations in force under the Summary Proceedings Act 1957 shall apply accordingly.
-  For the purposes of this subsection the Commissioner shall have the powers of a Court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
+- **(7)** Where any person is required by the Commissioner to attend before the Commissioner for the purposes of this section, that person shall be entitled to the same fees, allowances, and expenses as if he or she were a witness in a court, and the provision of any regulations in force under the Summary Proceedings Act 1957 shall apply accordingly.
+  For the purposes of this subsection the Commissioner shall have the powers of a court under any such regulations to fix or disallow, in whole or in part, or increase the amounts payable thereunder.
 
 ## History
 
-- Subsection (3) was amended, as from 1 April 1988, by section 90(a) State Sector Act 1988 (1988 No 20) by substituting the reference to the State Services Act 1962 for a reference to the State Sector Act 1988.
+- Section 19(3): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).

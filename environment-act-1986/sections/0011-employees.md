@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 11 was substituted, as from 1 April 1996, by section 2 Environment Amendment Act 1996 (1996 No 11).
-- Subsection (2) was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 11: substituted, on 1 April 1996, by section 2 of the Environment Amendment Act 1996 (1996 No 11).
+- Section 11(2): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

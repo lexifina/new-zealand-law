@@ -10,9 +10,9 @@
 
 - **(5)** There may, if the Minister so directs, be paid to any member of a committee, out of money appropriated by Parliament for the purpose,—
 
-  - **(a)** Remuneration by way of fees, salary, or allowances in accordance with the Fees and Travelling Allowances Act 1951; and
+  - **(a)** remuneration by way of fees, salary, or allowances in accordance with the Fees and Travelling Allowances Act 1951; and
 
-  - **(b)** Travelling allowances and travelling expenses in accordance with that Act in respect of time spent travelling in the service of such committee—
+  - **(b)** travelling allowances and travelling expenses in accordance with that Act in respect of time spent travelling in the service of such committee—
 
   and the provisions of that Act shall apply accordingly.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (6) was amended, as from 1 April 1988, by section 90(a) State Sector Act 1988 (1988 No 20) by substituting the reference to the State Services Act 1962 for a reference to the State Sector Act 1988.
+- Section 33(6): amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).

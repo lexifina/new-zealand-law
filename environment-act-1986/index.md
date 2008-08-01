@@ -38,7 +38,7 @@
 - [Section 22A: Proceedings privileged](sections/0022a-proceedings-privileged.md)
 - [Section 23: Annual report](sections/0023-annual-report.md)
 - [Section 24: Offences](sections/0024-offences.md)
-- [Section 25: Money to be appropriated by Parliament for purposes of this Part of Act](sections/0025-money-to-be-appropriated-by-parliament-for-purposes-of-this-part-of-ac.md)
+- [Section 25: Money to be appropriated by Parliament for purposes of this Part](sections/0025-money-to-be-appropriated-by-parliament-for-purposes-of-this-part.md)
 - [Section 26: Audit](sections/0026-audit.md)
 - [Section 27: Amending Official Information Act 1982](sections/0027-amending-official-information-act-1982.md) *(repealed)*
 

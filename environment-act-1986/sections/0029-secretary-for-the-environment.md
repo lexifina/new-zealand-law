@@ -4,4 +4,4 @@ There shall from time to time be appointed, under the State Sector Act 1988, a S
 
 ## History
 
-- This section was amended, as from 1 April 1988, by section 90(a) State Sector Act 1988 (1988 No 20) by substituting the reference to the State Services Act 1962 for a reference to the State Sector Act 1988.
+- Section 29: amended, on 1 April 1988, pursuant to section 88(2) of the State Sector Act 1988 (1988 No 20).

@@ -4,8 +4,8 @@
 
 - **(2)** Where the term for which the Commissioner has been appointed expires, the Commissioner, unless sooner resigning from office or removed from office, shall continue to hold office, by virtue of the appointment for the term that has expired, until—
 
-  - **(a)** The Commissioner is reappointed; or
+  - **(a)** the Commissioner is reappointed; or
 
-  - **(b)** A successor to the Commissioner is appointed.
+  - **(b)** a successor to the Commissioner is appointed.
 
 - **(3)** The Commissioner may at any time resign from office by writing addressed to the Speaker of the House of Representatives, or to the Prime Minister if there is no Speaker or if the Speaker is absent from New Zealand.
