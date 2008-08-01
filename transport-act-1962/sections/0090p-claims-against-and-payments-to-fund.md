@@ -8,9 +8,9 @@
 
   **Premium income**, in respect of any claims year, means the amount of the premiums paid to an insurance company by the Deputy Registrar pursuant to section 88 of this Act.
 
-- **(2)** When all claims incurred by an insurance company in respect of a claims year have been finally settled, or determined by a Court of competent jurisdiction, and paid by that insurance company, or at such earlier time as the Minister may (by notice in writing to the company) require in relation to a specified claims year, that company shall, as soon as practicable, submit to the Director an audited statement setting out its income and the payments relating to that year.
+- **(2)** When all claims incurred by an insurance company in respect of a claims year have been finally settled, or determined by a Court of competent jurisdiction, and paid by that insurance company, or at such earlier time as the Minister may (by notice in writing to the company) require in relation to a specified claims year, that company shall, as soon as practicable, submit to the Agency an audited statement setting out its income and the payments relating to that year.
 
-- **(3)** Where a statement is submitted to the Director by an insurance company in accordance with subsection (2) of this section,—
+- **(3)** Where a statement is submitted to the Agency by an insurance company in accordance with subsection (2) of this section,—
 
   - **(a)** If the statement shows an excess of income over payments and the amount of that excess is greater than 2 ½ percent of the premium income for the year to which the statement relates, the amount by which that excess is greater than 2 ½ percent of the premium income shall forthwith be paid into the Fund by the insurance company:
 
@@ -31,9 +31,9 @@
 
 - **(4A)** Without in any way derogating from the provisions of this section, where all claims incurred by an insurance company in respect of a claims year have not been finally settled, or determined by a Court of competent jurisdiction, but the payments already made in respect of that year by the company exceed the income of the company in respect of that year,—
 
-  - **(a)** The company may submit to the Director an audited statement setting out its income and the payments already made by it in respect of that year; and
+  - **(a)** The company may submit to the Agency an audited statement setting out its income and the payments already made by it in respect of that year; and
 
-  - **(b)** There shall be paid from the Fund to the company such part (if any) of the excess of payments over income disclosed in the statement as the Director, in his absolute discretion, determines.
+  - **(b)** There shall be paid from the Fund to the company such part (if any) of the excess of payments over income disclosed in the statement as the Agency, in its absolute discretion, determines.
 
   Any amount paid to the company from the Fund pursuant to paragraph (b) of this subsection shall be taken into account in any later statement under this section relating to that year.
 
@@ -42,5 +42,9 @@
 ## History
 
 - Part 6A, comprising sections 90J to 90S, was inserted, as from 16 November 1973, by section 7 Transport Amendment Act 1973 (1973 No 35).
-- This section was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word Director for the word Secretary.
+- Section 90P(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90P(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4A) was inserted, as from 9 December 1976, by section 2 Transport Amendment Act 1976 (1976 No 126).
+- Section 90P(4A)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 90P(4A)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- This section was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word Director for the word Secretary.

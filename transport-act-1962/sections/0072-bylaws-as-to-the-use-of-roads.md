@@ -54,7 +54,7 @@
 
   commits an offence, and (where no penalty is prescribed in respect thereof in the bylaws of the local authority) is liable to a fine not exceeding $20).
 
-- **(7)** In this section and in sections 73 and 74 of this Act the expression **local authority** includes Transit New Zealand.
+- **(7)** In this section and in sections 73 and 74 of this Act the expression **local authority** includes the Agency.
 
 ## History
 
@@ -74,4 +74,5 @@
 - Subsection (1)(l) was amended, as from 2 December 1970, by section 3(1) Transport Amendment Act 1970 (1970 No 136) by substituting the expression not exceeding $200 for the expression not exceeding one hundred dollars.
 - Subsection (1)(l) was amended, as from 1 August 1987, by section 25(2) Transport Amendment Act 1987 (1987 No 96) by substituting the expression not exceeding $500 for the expression not exceeding $200.
 - Subsection (6A) was inserted, as from 1 April 1981, by section 8(8) Transport Amendment Act 1980 (1980 No 96).
+- Section 72(7): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (7) was amended, as from 1 October 1989, by section 116(4) Transit New Zealand Act 1989 (1989 No 75) by substituting the words Transit New Zealand for the words the National Roads Board.

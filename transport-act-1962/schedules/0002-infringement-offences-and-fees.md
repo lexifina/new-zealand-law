@@ -260,11 +260,13 @@
 
 > Part 10 was amended, as from 3 May 1999, by section 2 Transport (Offences) Order 1999 (SR 1999/94) by omitting the item relating to the Transport (Drivers Licensing) Regulations 1987 (SR 1987/94).
 
+> Schedule 2 Part 10 Government Roading Powers Act 1989: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
 > The item relating to section 87(1)(a) Transit New Zealand Act 1989 was inserted, as from 22 June 2005, by section 94(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 
 | Provision | Brief Description of Offence | Infringement Fee $ |
 | --- | --- | --- |
-| Section 87(1)(a), Transit New Zealand Act 1989 | Acts in contravention of or fails to comply in any respect with any provision of section 82 of the Transit New Zealand Act 1989 (restrictions on use of motorways). | 250 |
+| Section 87(1)(a), Government Roading Powers Act 1989 | Acts in contravention of or fails to comply in any respect with any provision of section 82 of the Government Roading Powers Act 1989 (restrictions on use of motorways). | 250 |
 | Section 5, Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Using, etc, unlicensed motor vehicle or motor vehicle that does not have registration plates affixed in the prescribed manner | 200 |
 | Section 17, Transport (Vehicle and Driver Registration and Licensing) Act 1986 | Unauthorised, deceptive, or obscured registration plates or unauthorised licence, etc | 200 |
 | Regulations 11(1), (2), and (3) and 18, Goods Service Vehicle (Constructional) Regulations 1936 | Failure to comply with any provision of the regulations, and related offences | 280 |

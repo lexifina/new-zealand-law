@@ -18,7 +18,7 @@
 
     - **(iii)** A goods service vehicle used for commercial purposes; and
 
-  - **(b)** Is made to an employee of the Authority authorised for the purpose in writing by the Director; and
+  - **(b)** Is made to an employee of the Agency authorised for the purpose in writing by the Agency; and
 
   - **(c)** Relates to any matter that is or ought to be specified in any logbook—
 
@@ -29,4 +29,5 @@
 - Section 196A was inserted, as from 1 August 1987, by section 35 Transport Amendment Act 1987 (1987 No 96)
 - Section 196A was amended, as from 1 July 1992, by section 31 Transport Amendment Act (No 2) 1992 (1992 No 67) by inserting the words constable or.
 - Subsection (2) was inserted, as from 29 July 1995, by section 10 Transport Amendment Act 1995 (1995 No 44). *See* section 14 of that Act as to the transitional provisions.
+- Section 196A(2)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(b) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words employee of the Authority for the words officer of the Authority.

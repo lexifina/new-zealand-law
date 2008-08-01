@@ -222,7 +222,7 @@
 - [Section 76C: Traffic surveys](sections/0076c-traffic-surveys.md) *(repealed)*
 - [Section 77: Regulations](sections/0077-regulations.md)
 - [Section 77A: Regulations relating to seat belts and child restraints](sections/0077a-regulations-relating-to-seat-belts-and-child-restraints.md)
-- [Section 77B: Power of Director to approve child restraints and seat belts](sections/0077b-power-of-director-to-approve-child-restraints-and-seat-belts.md)
+- [Section 77B: Power of Agency to approve child restraints and seat belts](sections/0077b-power-of-agency-to-approve-child-restraints-and-seat-belts.md)
 - [Section 77C: Manufacture or sale of devices, fittings, or equipment requiring approval](sections/0077c-manufacture-or-sale-of-devices-fittings-or-equipment-requiring-approva.md)
 - [Section 78: Experimental traffic control signs, lights, notices, and markings](sections/0078-experimental-traffic-control-signs-lights-notices-and-markings.md)
 - [Section 78A: Piloting fees](sections/0078a-piloting-fees.md)
@@ -267,9 +267,9 @@
 - [Section 90L: Owners to pay indemnity surcharge with licence fees](sections/0090l-owners-to-pay-indemnity-surcharge-with-licence-fees.md)
 - [Section 90M: Change of ownership](sections/0090m-change-of-ownership.md)
 - [Section 90N: Application of money received by way of indemnity surcharge](sections/0090n-application-of-money-received-by-way-of-indemnity-surcharge.md)
-- [Section 90O: Statement to be supplied to Director by insurance companies](sections/0090o-statement-to-be-supplied-to-director-by-insurance-companies.md)
+- [Section 90O: Statement to be supplied to Agency by insurance companies](sections/0090o-statement-to-be-supplied-to-agency-by-insurance-companies.md)
 - [Section 90P: Claims against and payments to Fund](sections/0090p-claims-against-and-payments-to-fund.md)
-- [Section 90Q: Director may inspect accounts](sections/0090q-director-may-inspect-accounts.md)
+- [Section 90Q: Agency may inspect accounts](sections/0090q-agency-may-inspect-accounts.md)
 - [Section 90R: Vesting of Motor Vehicles (Third-party Risks) Indemnity Fund in Accident Compensation Corporation](sections/0090r-vesting-of-motor-vehicles-third-party-risks-indemnity-fund-in-accident.md)
 - [Section 90S: Regulations](sections/0090s-regulations.md)
 

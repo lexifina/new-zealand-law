@@ -8,6 +8,8 @@
 
   **Adjoining** means contiguous, or contiguous except for a separation by a river, stream, drain, canal, or other watercourse, or by a road, motorway, or railway
 
+  **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
+
   **Agricultural operation**
 
 > Agricultural operation: this definition was repealed, as from 30 April 1986, by section 58(1) Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
@@ -56,14 +58,6 @@
 > Assessment Centre: this definition was inserted, as from 3 November 1983, by section 2 Transport Amendment Act (No 3) 1983 (1983 No 35).
 
 > Assessment Centre: this definition was repealed, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
-
-  **Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
-
-> Authority: this definition was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-
-> Authority: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110), by substituting the words continued by section 184 of the Land Transport Act 1998 for the words established by section 15 of the Land Transport Act 1993.
-
-> Authority: this definition was substituted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
   **Axle** has the same meaning as it has in section 2(1) of the Land Transport Act 1998
 
@@ -126,14 +120,6 @@
   **Design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
 > Design: this definition was inserted, as from 24 October 1969, by section 2 Transport Amendment Act (No 2) 1969 (1969 No 137).
-
-  **Director** means the Director of Land Transport appointed under section 186 of the Land Transport Act 1998
-
-> Director: this definition was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-
-> Director: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (No 1998 No 110) by substituting the words section 186 of the Land Transport Act 1998 for the words section 24 of the Land Transport Act 1993.
-
-> Director: this definition was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word Safety. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
   **District**
 
@@ -589,10 +575,6 @@
 
   - **(b)** A vehicle normally propelled by mechanical power while it is being temporarily towed without the use of its own power:
 
-  **Transit** means the body corporate called Transit that is continued by section 75 of the Land Transport Management Act 2003.
-
-> Transit: this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118).
-
   **Transit New Zealand**
 
 > Transit New Zealand: this definition was inserted, as from 1 October 1989, by section 2(1) Transport Amendment Act 1989 (1989 No 77).
@@ -647,6 +629,9 @@
 
 ## History
 
+- Section 2(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *goods service* and *goods service licence*: amended, on 1 October 2007, by section 91(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Goods service: this definition was repealed, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
 - Goods service and goods service licence: this definition was inserted, as from 1 November 1989, by section 2(3) Transport Amendment Act 1989 (1989 No 77).
@@ -658,6 +643,7 @@
 - Section 2(1) *rental service*, *rental service licence*, and *rental service vehicle*: amended, on 1 October 2007, by section 91(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *small passenger service vehicle*: amended, on 1 October 2007, by section 91(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Small passenger service vehicle: this definition was inserted, as from 1 November 1989, by section 2(7) Transport Amendment Act 1989 (1989 No 77).
+- Section 2(1) *Transit*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Transport service, transport service licence, and transport service vehicle: this definition was substituted for the definition of transport licence, as from 1 November 1989, by section 2(8) Transport Amendment Act 1989 (1989 No 77).
 - Section 2(1) *transport service*, *transport service licence*, and *transport service vehicle*: amended, on 1 October 2007, by section 91(8) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Vehicle recovery service, vehicle recovery service licence, and vehicle recovery service vehicle: this definition was inserted, as from 1 November 1989, by section 2(9) Transport Amendment Act 1989 (1989 No 77).
