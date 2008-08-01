@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Tax Administration Act 1994.
-It incorporates all the amendments to the Tax Administration Act 1994 as at 1 July 2008.
+It incorporates all the amendments to the Tax Administration Act 1994 as at 1 August 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -40,3 +40,5 @@ Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): sect
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 176, 180, 182, 184, 185, 188, 196, 197, 198, 199
 
 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 210(4)-(8), (10), (12), (14), (17), (18), 217, 218, 241–251, 258–260
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
