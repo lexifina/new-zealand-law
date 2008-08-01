@@ -20,4 +20,8 @@
 
 - **(3B)**
 
-- **(4)** This section shall apply notwithstanding anything to the contrary in section 52 of the Transit New Zealand Act 1989.
+- **(4)** This section shall apply notwithstanding anything to the contrary in section 52 of the Government Roading Powers Act 1989.
+
+## History
+
+- Section 9(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

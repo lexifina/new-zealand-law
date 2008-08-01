@@ -55,7 +55,7 @@
 - [Section 32: Rights of entry in respect of level crossings](sections/0032-rights-of-entry-in-respect-of-level-crossings.md)
 - [Section 33: Local authority, etc, may require fittings to be moved](sections/0033-local-authority-etc-may-require-fittings-to-be-moved.md)
 - [Section 34: Cost of work required under section 33](sections/0034-cost-of-work-required-under-section-33.md)
-- [Section 35: Transit New Zealand Act 1989 not to apply](sections/0035-transit-new-zealand-act-1989-not-to-apply.md)
+- [Section 35: Government Roading Powers Act 1989 not to apply](sections/0035-government-roading-powers-act-1989-not-to-apply.md)
 - [Section 36: Owners and occupiers of private land and buildings may move fittings](sections/0036-owners-and-occupiers-of-private-land-and-buildings-may-move-fittings.md)
 
 ### Part 4: Gas codes of practice

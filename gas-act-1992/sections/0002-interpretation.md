@@ -152,19 +152,15 @@
 
   **Relocatable building** means any structure designed or adapted for human occupation that is designed to be relocatable; but does not include any tent
 
-  **Road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of section 2(1) of the Transit New Zealand Act 1989; but does not include—
+  **Road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of section 2(1) of the Government Roading Powers Act 1989; but does not include—
 
   - **(a)** A private road within the meaning of section 315 of the Local Government Act 1974; or
 
-  - **(b)** A motorway within the meaning of the Transit New Zealand Act 1989; or
+  - **(b)** A motorway within the meaning of the Government Roading Powers Act 1989; or
 
   - **(c)** Any roadway laid out by order of the Maori Land Court under Part 27 of the Maori Affairs Act 1953 or under any former Act, except where that order has been cancelled, or where the roadway has been declared under section 421 of that Act to be a road; or
 
   - **(d)** Any level crossing:
-
-> Road: this definition was amended, as from 28 July 1997, by section 2(1) Gas Amendment Act 1997 (1997 No 46) by inserting the words and also includes a public footpath;.
-
-> Road: paragraph (a) was substituted, as from 28 July 1997, by section 2(2) Gas Amendment Act 1997 (1997 No 46).
 
   **Roading structure** means any bridge, underpass, overpass, culvert, or tunnel
 
@@ -205,4 +201,8 @@
 
 ## History
 
+- Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Road: this definition was amended, as from 28 July 1997, by section 2(1) Gas Amendment Act 1997 (1997 No 46) by inserting the words and also includes a public footpath;.
+- Road: paragraph (a) was substituted, as from 28 July 1997, by section 2(2) Gas Amendment Act 1997 (1997 No 46).
+- Section 2(1) *road* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was repealed, as from 28 September 1993, by section 2(2) Gas Amendment Act 1993 (1993 No 144).
