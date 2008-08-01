@@ -18,11 +18,11 @@
 
     or any person which is—
 
-    - **(iii)** a solicitors' nominee company to which rules made by the Council of the New Zealand Law Society under section 17(2)(g) of the Law Practitioners Act 1982 apply; or
+    - **(iii)** a nominee company that is subject to practice rules made by the Council of the New Zealand Law Society pursuant to section 96 of the Lawyers and Conveyancers Act 2006 and is operated by a barrister and solicitor or an incorporated law firm; or
 
     - **(iv)** a broker's nominee company to which the Securities Act (Contributory Mortgage) Regulations 1988 apply:
 
-  - **(f)** any solicitor in relation to the operations of that solicitor's trust account, being a trust account maintained in accordance with section 89 of the Law Practitioners Act 1982:
+  - **(f)** any practitioner (within the meaning of the Lawyers and Conveyancers Act 2006) or incorporated firm (within the meaning of that Act) in relation to the operation of that practitioner's or incorporated firm's trust account, being a trust account maintained in accordance with section 112 of that Act:
 
   - **(g)** any person who has furnished all returns of income that that person is required to furnish under the Income Tax Act 1976, the Income Tax Act 1994, or the Tax Administration Act 1994 within the time period prescribed in the relevant Act (or within such further time as the Commissioner has allowed), and who has for the tax year to which that person's most recently furnished income tax return relates annual gross income in excess of $2,000,000:
 
@@ -91,4 +91,6 @@
 ## History
 
 - Section NF 9(1)(c): inserted, on 1 October 2007, by section 150 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section NF 9(1)(e)(iii): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section NF 9(1)(f): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsection (1)(i) was amended, as from 1 October 2005, by section 85 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the expression CW 44 for the expression CW 43 with application as from the 2005–06 income year.
