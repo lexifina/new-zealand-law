@@ -6,6 +6,8 @@
 
 > Administration: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
 
+  **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
+
   **Approved**
 
 > Approved: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
@@ -13,14 +15,6 @@
   **Approved safety (administration) programme**
 
 > Approved safety (administration) programme: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
-
-  **Authority** means the body corporate called Transit New Zealand that is continued by section 75 of the Land Transport Management Act 2003
-
-> Authority: this definition was substituted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
-
-  **Board** means the body corporate called Transfund New Zealand that is continued by section 66 of the Land Transport Management Act 2003.
-
-> Board: this definition was substituted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
 
   **Capital project**
 
@@ -39,10 +33,6 @@
 > council-controlled organisation: this definition was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
   **Crown Bank Account** has the same meaning as in the Public Finance Act 1989
-
-  **Director of Land Transport** means the person appointed under section 186 of the Land Transport Act 1998
-
-> Director of Land Transport: this definition was inserted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
   **Director of Land Transport Safety**
 
@@ -70,15 +60,11 @@
 
 > Fees and charges: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
 
-  **Financial year**, in relation to the Board and the Authority, means the period of 12 months commencing on the 1st day of July in any year and ending with the close of the 30th day of June in the next year
+  **Financial year**, in relation to the Agency, means the period of 12 months commencing on the 1st day of July in any year and ending with the close of the 30th day of June in the next year
 
   **land transport** has the same meaning as in section 5 of the Land Transport Management Act 2003
 
 > Land transport: this definition was substituted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
-
-  **Land Transport Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003.
-
-> Land Transport Authority: this definition was inserted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
   **Land Transport Safety Authority**
 
@@ -107,10 +93,6 @@
   - **(b)** Includes all bridges, drains, culverts, or other structures or works forming part of any motorway so declared; but
 
   - **(c)** Does not include any local road, access way, or service lane (or the supports of any such road, way, or lane) that crosses over or under a motorway on a different level:
-
-  **National land transport strategy** or **strategy** means a national land transport strategy completed and signed by the Minister under section 171 of the Land Transport Act 1998, as from time to time amended under section 173 of that Act
-
-> National land transport strategy or strategy: this definition was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
   **National roading programme**
 
@@ -154,12 +136,6 @@
 
 > Regional land transport committee: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words section 178 of the Land Transport Act 1998 for the words section 29I of the Land Transport Act 1993.
 
-  **Regional land transport strategy** means a regional land transport strategy prepared under section 175 of the Land Transport Act 1998
-
-> Regional land transport strategy: this definition was inserted, as from 1 July 1992, by section 2(3) Transit New Zealand Amendment Act 1992 (1992 No 70).
-
-> Regional land transport strategy: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words section 175 of the Land Transport Act 1998 for the words section 29F of the Land Transport Act 1993.
-
   **Regional programme**
 
 > Regional programme: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
@@ -180,7 +156,7 @@
 
   **Secretary** means the Secretary for Transport
 
-  **State highway** means a State highway declared as such under section 11 of the National Roads Act 1953 or by the Authority under this Act; and, for the purposes of any payments from the Account, also includes any proposed State highway
+  **State highway** has the same meaning as in section 5 of the Land Transport Management Act 2003
 
   **State Highways Account**
 
@@ -206,19 +182,32 @@
 
 - **(3)**
 
-- **(4)** Every reference in this Act to a road or a State highway shall, unless the context otherwise requires, include the land on which the road or State highway exists, and shall also include all bridges, culverts, ferries, fords, or other structures forming or intended by the territorial authority or the Authority to form part of the road, State highway, or land.
+- **(4)** Every reference in this Act to a road or a State highway shall, unless the context otherwise requires, include the land on which the road or State highway exists, and shall also include all bridges, culverts, ferries, fords, signs, signals, barriers, or other structures forming or intended by the territorial authority or the Agency to form part of the road, State highway, or land.
 
-- **(5)** For the purposes of exercising any function or performing any power in relation to the construction, maintenance, financial assistance, or control under this Act, the Authority or the Board (as the case may be within their respective jurisdictions) may from time to time determine, either generally or in relation to any specified road or to any portion or side of any specified road, what part of a road is a carriageway, footway, water table, drain, dividing strip, traffic island, safety zone, plantation, verge, shoulder, parking space, curb, channel, or other thing, and every such determination of the Authority or the Board shall be final but may at any time be amended or revoked by the Authority or the Board (as the case may be).
+- **(5)** For the purposes of exercising any function or performing any power in relation to the construction, maintenance, financial assistance, or control under this Act, the Agency may from time to time determine, either generally or in relation to any specified road or to any portion or side of any specified road, what part of a road is a carriageway, footway, water table, drain, dividing strip, traffic island, safety zone, plantation, verge, shoulder, parking space, curb, channel, or other thing, and every such determination of the Agency is final but may at any time be amended or revoked by the Agency.
 
-- **(6)** A determination by the Authority or the Board for the purposes of subsection (5) of this section in relation to any road or portion of a road may be made by express resolution of the Authority or the Board (as the case may be) or by way of approval of a plan that delineates the several parts of the road or portion of the road.
+- **(6)** A determination by the Agency for the purposes of subsection (5) of this section in relation to any road or portion of a road may be made by express resolution of the Agency or by way of approval of a plan that delineates the several parts of the road or portion of the road.
 
-- **(7)** All references to a main highway in any other Act, or in any regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, declaration, or other document whatsoever shall, unless inconsistent with the context or with the provisions of this Act, be read as references to a State highway.
+- **(7)** All references to a main highway in any other Act or the Land Transport Management Act 2003, or in any regulation, rule, bylaw, order, or other enactment, or in any contract, agreement, deed, instrument, application, licence, notice, declaration, or other document whatsoever shall, unless inconsistent with the context or with the provisions of this Act, be read as references to a State highway.
 
 ## History
 
 - Subsection (1) was substituted, as from 1 July 1996, by section 13(1) Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 2(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Board*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Director of Land Transport*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Land Transport Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *regional land transport strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *State highway*: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was repealed, as from 1 July 1996, by section 13(2) Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Subsection (3) was amended, as from 1 July 1996, by section 13(3) Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the word Board for the word Authority.
 - Subsection (3) was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
+- Section 2(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (5) was substituted, as from 1 July 1996, by section 13(4) Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 2(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (6) was substituted, as from 1 July 1996, by section 13(4) Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 2(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(7): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

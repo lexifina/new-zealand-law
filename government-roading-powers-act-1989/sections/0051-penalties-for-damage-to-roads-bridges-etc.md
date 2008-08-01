@@ -2,7 +2,7 @@
 
 - **(1)** In this section the expression **road** means a State highway or a road under the control of the Minister; and includes any work or thing in, on, over, or under a road.
 
-- **(2)** Every person commits an offence who, without the written permission of the Authority (in the case of a State highway) or of the Minister (in the case of a road under the Minister's control),—
+- **(2)** Every person commits an offence who, without the written permission of the Agency (in the case of a State highway) or of the Minister (in the case of a road under the Minister's control),—
 
   - **(a)** Encroaches on a road by making or erecting any building, fence, pole, ditch, or other obstacle or work of any kind upon, over, or under the road, or by planting any tree or shrub on it; or
 
@@ -32,17 +32,22 @@
 
   and is liable on summary conviction to a fine not exceeding $1,000 and to a further fine not exceeding $50 for each day or part of a day during which the offence is continued.
 
-- **(3)** Every person who commits an offence against this section may, in addition to any penalty for the offence, be ordered by the Court to pay the cost incurred by the Authority or the Minister in removing any such encroachment, obstruction, hazard, disfigurement, or matter, or in repairing any such damage.
+- **(3)** Every person who commits an offence against this section may, in addition to any penalty for the offence, be ordered by the Court to pay the cost incurred by the Agency or the Minister in removing any such encroachment, obstruction, hazard, disfigurement, or matter, or in repairing any such damage.
 
 - **(4)** A fine shall not be imposed, and an order for payment of costs incurred shall not be made, under this section unless the information or complaint is laid—
 
-  - **(a)** By authority of the Authority or of the Minister or of the Commissioner; or
+  - **(a)** By authority of the Agency or of the Minister or of the Commissioner; or
 
-  - **(b)** By an officer of the Authority or an employee of the Ministry or a traffic officer or a constable.
+  - **(b)** By an officer of the Agency or an employee of the Ministry or a traffic officer or a constable.
 
-- **(5)** Any permission under this section may be given subject to such conditions and payment of rent as the Authority or Minister thinks fit, and unless otherwise agreed may be revoked without compensation on not less than 3 months' notice in writing.
+- **(5)** Any permission under this section may be given subject to such conditions and payment of rent as the Agency or Minister thinks fit, and unless otherwise agreed may be revoked without compensation on not less than 3 months' notice in writing.
 
 ## History
 
+- Section 51(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was amended, as from 29 July 1995, by section 6(1) Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the words $1,000 and to a further fine not exceeding $50 for each day or part of a day during which the offence is continued for the expression $500.
+- Section 51(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4) was substituted, as from 29 July 1995, by section 6(2) Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 51(4)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 51(4)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 51(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

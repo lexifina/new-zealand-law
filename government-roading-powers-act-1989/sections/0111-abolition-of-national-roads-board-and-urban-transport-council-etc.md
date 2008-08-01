@@ -19,3 +19,9 @@
   - **(c)** All liabilities, contracts, and engagements, and all rights and authorities of any nature whatever, of the National Roads Board or the Urban Transport Council shall become liabilities, contracts, engagements, rights, and authorities of the Authority:
 
   - **(d)** All proceedings pending by or against the National Roads Board or the Urban Transport Council may be carried on, completed, and enforced by or against the Authority.
+
+- **(4)** On and from 1 July 2008, the Agency has all the rights and obligations conferred on the Authority by subsection (3).
+
+## History
+
+- Section 111(4): added, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

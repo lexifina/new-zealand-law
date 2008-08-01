@@ -1,6 +1,6 @@
 # Section 91: Authorisation of crossing places
 
-- **(1)** The Authority, in the case of any limited access road under its control, may from time to time—
+- **(1)** The Agency, in the case of any limited access road under its control, may from time to time—
 
   - **(a)** By notice to the owner of the parcel of land affected—
 
@@ -14,7 +14,7 @@
 
   - **(b)** Construct any road or service lane that it may be expedient to construct to give access, whether additional or not, to any land adjoining or near the limited access road.
 
-- **(2)** Any notice given by the Authority under this section may be registered by the Authority under the Land Transfer Act 1952 against every certificate of title, provisional register, or other instrument of title registered or lodged in the District Land Registrar's office that is affected by the notice by lodging with the District Land Registrar two copies of the notice.
+- **(2)** Any notice given by the Agency under this section may be registered by the Agency under the Land Transfer Act 1952 against every certificate of title, provisional register, or other instrument of title registered or lodged in the District Land Registrar's office that is affected by the notice by lodging with the District Land Registrar two copies of the notice.
 
 - **(3)** Each copy of any notice given under this section shall identify the land to which it relates, including the certificate of title reference for the land affected by the notice.
 
@@ -26,12 +26,16 @@
 
   - **(c)** Enter on every certificate of title, provisional register, or other instrument of title registered or lodged in his or her office that is affected by the notice, the fact of the notice; and
 
-  - **(d)** Return the remaining copy to the Authority.
+  - **(d)** Return the remaining copy to the Agency.
 
 - **(5)** The entry by the District Land Registrar on a certificate of title, provisional register, or other instrument of title registered or lodged in his or her office of the particulars of a notice is evidence of the existence of the notice but does not create any estate or interest under the Land Transfer Act 1952.
 
-- **(6)** Any notice entered by the District Land Registrar under subsection (4)(c) of this section may be cancelled or varied upon production by the Authority of a notice of cancellation or notice of variation.
+- **(6)** Any notice entered by the District Land Registrar under subsection (4)(c) of this section may be cancelled or varied upon production by the Agency of a notice of cancellation or notice of variation.
 
 ## History
 
+- Section 91(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsections (2) to (6) were inserted, as from 29 July 1995, by section 11 Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 91(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(4)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

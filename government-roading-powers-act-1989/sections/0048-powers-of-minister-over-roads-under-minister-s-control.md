@@ -34,7 +34,7 @@
 
 - **(4)** Entry shall not be made under subsection (3) of this section without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
 
-- **(5)** Before entering on any land pursuant to any power conferred by subsection (3) of this section, the Minister or an officer of Land Transport New Zealand acting on the Minister's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
+- **(5)** Before entering on any land pursuant to any power conferred by subsection (3) of this section, the Minister or an officer of the Agency acting on the Minister's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
 
   - **(a)** A description of the land affected; and
 
@@ -66,6 +66,7 @@
 
 ## History
 
+- Section 48(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (5) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the words Land Transport Authority for the word Ministry.
 - Subsection (5) was further amended, as from 1 July 1996, by section 19(1) Transit New Zealand Amendment Act 1995 (1995 No 42) by substituting the words Land Transport Safety Authority for the words Land Transport Authority.
 - Subsection (5) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport New Zealand for the words the Land Transport Safety Authority. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.

@@ -1,5 +1,5 @@
-# Transit New Zealand Act 1989: long title
+# Government Roading Powers Act 1989: long title
 
-An Act to constitute Transit New Zealand and define its functions and powers
+> Title: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 BE IT ENACTED by the Parliament of New Zealand as follows:

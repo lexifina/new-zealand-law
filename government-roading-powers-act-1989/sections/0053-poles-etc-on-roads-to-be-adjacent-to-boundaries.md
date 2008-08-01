@@ -12,7 +12,7 @@
 
 - **(2)** Subsection (1) of this section shall not apply in any case—
 
-  - **(a)** When the Director of Land Transport determines (after consultation with the authority having control of the road and the authority proposing to erect or re-erect a pole or tower) that the proposed position of any pole or tower, although not complying with that subsection, is such that the pole or tower will not be dangerous to vehicles and persons in them using any road; or
+  - **(a)** When the Agency determines (after consultation with the authority having control of the road and the authority proposing to erect or re-erect a pole or tower) that the proposed position of any pole or tower, although not complying with that subsection, is such that the pole or tower will not be dangerous to vehicles and persons in them using any road; or
 
   - **(b)** If, in the public interest, it is essential that any pole or tower be re-erected without delay; or
 
@@ -20,5 +20,6 @@
 
 ## History
 
+- Section 53(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(a) was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the words Director of Land Transport Safety for the word Secretary.
 - Subsection (2)(a) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word Safety. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.

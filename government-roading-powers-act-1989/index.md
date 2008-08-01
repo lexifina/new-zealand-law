@@ -1,4 +1,4 @@
-# Transit New Zealand Act 1989
+# Government Roading Powers Act 1989
 
 - Act 1989 No 75
 
@@ -27,18 +27,24 @@
 
 ### Part 1: Transfund and Transit
 
-> Part 1 (comprising sections 4 to 7E) was substituted by a new Part 1 (comprising sections 4 to 8), as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 92 to 113 of that Act as to the savings provisions.
+> Part 1: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Heading: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 *Overview*
 
-- [Section 4: Overview](sections/0004-overview.md)
+- [Section 4: Overview](sections/0004-overview.md) *(repealed)*
 
 *Governance*
 
-- [Section 5: Transfund](sections/0005-transfund.md)
-- [Section 6: Transit](sections/0006-transit.md)
-- [Section 7: Functions, duties, and powers](sections/0007-functions-duties-and-powers.md)
+- [Section 5: Transfund](sections/0005-transfund.md) *(repealed)*
+- [Section 6: Transit](sections/0006-transit.md) *(repealed)*
+- [Section 7: Functions, duties, and powers](sections/0007-functions-duties-and-powers.md) *(repealed)*
 - [Section 7A: Authority to have powers of natural person](sections/0007a-authority-to-have-powers-of-natural-person.md) *(repealed)*
 - [Section 7B: Completion of performance agreements by Board and Authority](sections/0007b-completion-of-performance-agreements-by-board-and-authority.md) *(repealed)*
 - [Section 7C: Authority to consider delegating or contracting out functions and powers](sections/0007c-authority-to-consider-delegating-or-contracting-out-functions-and-powe.md) *(repealed)*
@@ -47,7 +53,7 @@
 
 *Land transport funding*
 
-- [Section 8: Funding system](sections/0008-funding-system.md)
+- [Section 8: Funding system](sections/0008-funding-system.md) *(repealed)*
 
 ### Part 2: Funding of capital projects and outputs
 
@@ -168,15 +174,15 @@
 
 *State highways*
 
-- [Section 60: Authority may declare State highways](sections/0060-authority-may-declare-state-highways.md)
-- [Section 61: Powers and duties of Authority in relation to State highways](sections/0061-powers-and-duties-of-authority-in-relation-to-state-highways.md)
+- [Section 60: Authority may declare State highways](sections/0060-authority-may-declare-state-highways.md) *(repealed)*
+- [Section 61: Powers and duties of Agency in relation to State highways](sections/0061-powers-and-duties-of-agency-in-relation-to-state-highways.md)
 - [Section 61A: Controlling authority may grant lease, etc, of certain land](sections/0061a-controlling-authority-may-grant-lease-etc-of-certain-land.md)
 - [Section 62: Delegation of powers and duties to territorial authorities](sections/0062-delegation-of-powers-and-duties-to-territorial-authorities.md)
 - [Section 63: Delegations](sections/0063-delegations.md)
 - [Section 64: Territorial authority may surrender delegated powers and duties](sections/0064-territorial-authority-may-surrender-delegated-powers-and-duties.md)
-- [Section 65: Authority may require territorial authority to relinquish property in State highway](sections/0065-authority-may-require-territorial-authority-to-relinquish-property-in.md)
-- [Section 66: State highway policy to remain with Authority](sections/0066-state-highway-policy-to-remain-with-authority.md)
-- [Section 67: Whole cost of construction and maintenance of State highways to be paid out of State Highways Account](sections/0067-whole-cost-of-construction-and-maintenance-of-state-highways-to-be-pai.md)
+- [Section 65: Agency may require territorial authority to relinquish property in State highway](sections/0065-agency-may-require-territorial-authority-to-relinquish-property-in-sta.md)
+- [Section 66: State highway policy to remain with Agency](sections/0066-state-highway-policy-to-remain-with-agency.md)
+- [Section 67: Whole cost of construction and maintenance of State highways to be paid out of State Highways Account](sections/0067-whole-cost-of-construction-and-maintenance-of-state-highways-to-be-pai.md) *(repealed)*
 - [Section 68: Provision of other facilities](sections/0068-provision-of-other-facilities.md)
 - [Section 69: Classification of State highways and roads](sections/0069-classification-of-state-highways-and-roads.md)
 - [Section 70: Bylaws](sections/0070-bylaws.md)
@@ -231,7 +237,7 @@
 - [Section 104: Special purpose roads](sections/0104-special-purpose-roads.md) *(repealed)*
 - [Section 104A: Grants from Infrastructure Auckland](sections/0104a-grants-from-infrastructure-auckland.md) *(repealed)*
 - [Section 105: Public availability of documents](sections/0105-public-availability-of-documents.md)
-- [Section 106: Power of Board to direct roading work](sections/0106-power-of-board-to-direct-roading-work.md)
+- [Section 106: Power of Agency to direct roading work](sections/0106-power-of-agency-to-direct-roading-work.md)
 - [Section 107: Application of Act to Chatham Islands](sections/0107-application-of-act-to-chatham-islands.md)
 - [Section 108: Supply of information](sections/0108-supply-of-information.md)
 - [Section 109: Penalty for breach of bylaws](sections/0109-penalty-for-breach-of-bylaws.md)
@@ -239,8 +245,8 @@
 - [Section 111: Abolition of National Roads Board and Urban Transport Council, etc](sections/0111-abolition-of-national-roads-board-and-urban-transport-council-etc.md)
 - [Section 112: Matters pending to lapse](sections/0112-matters-pending-to-lapse.md)
 - [Section 113: Transitional provision in respect of loans by Urban Transport Council or National Roads Board](sections/0113-transitional-provision-in-respect-of-loans-by-urban-transport-council.md)
-- [Section 114: Transitional financial provisions](sections/0114-transitional-financial-provisions.md)
-- [Section 115: Regional advisory committees](sections/0115-regional-advisory-committees.md)
+- [Section 114: Transitional financial provisions](sections/0114-transitional-financial-provisions.md) *(repealed)*
+- [Section 115: Regional advisory committees](sections/0115-regional-advisory-committees.md) *(repealed)*
 - [Section 116: Repeals, savings, and consequential amendments](sections/0116-repeals-savings-and-consequential-amendments.md)
 - [Section 117: Confirmation of Order in Council fixing refunds of excise duty](sections/0117-confirmation-of-order-in-council-fixing-refunds-of-excise-duty.md)
 

@@ -1,6 +1,6 @@
 # Section 74: Land may be temporarily occupied
 
-- **(1)** Subject to the conditions specified in this section, the Authority may temporarily occupy or use any land for the purpose of constructing, reconstructing, or repairing a motorway, and may do the following things on the land:
+- **(1)** Subject to the conditions specified in this section, the Agency may temporarily occupy or use any land for the purpose of constructing, reconstructing, or repairing a motorway, and may do the following things on the land:
 
   - **(a)** Deposit any construction materials:
 
@@ -33,3 +33,7 @@
   - **(b)** Direct that the land be occupied and used in such manner and subject to such limitations and restrictions as it thinks fit,—
 
   and all persons concerned shall be bound by any such order.
+
+## History
+
+- Section 74(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

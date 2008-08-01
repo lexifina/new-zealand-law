@@ -2,7 +2,7 @@
 
 - **(1)** In this section, unless the context otherwise requires,—
 
-  **Controlling authority**, in relation to any road, means the authority in which is vested the control of the road; and includes the Minister or the Authority, as the case may be, where the control of the road is vested in the Minister or the Authority
+  **Controlling authority**, in relation to any road, means the authority in which is vested the control of the road; and includes the Minister or the Agency, as the case may be, where the control of the road is vested in the Minister or the Agency
 
   **Road** includes any motorway or service lane
 
@@ -52,3 +52,7 @@
 - **(8)** If the utility authority, after receiving notice under subsection (2) of this section, fails within the period so determined to remove the structure that is the subject of the notice, the controlling authority, after giving 10 working days' further notice of its intention to do so, may apply to a District Court for an order requiring the utility authority to remove the structure within such period as may be specified in the order; and in any such case, if the District Court orders the removal of the structure, the whole cost of carrying out the removal and re-erection of the structure shall be borne by the utility authority and shall be recoverable from it by the controlling authority as a debt.
 
 - **(9)** Nothing in the Limitation Act 1950 or in any other Act or any rule of law shall cause or be deemed to have caused the right or title of the controlling authority of the road or of the authority in which the road is vested to be extinguished by reason of the road being occupied by any structure, and nothing in this or in any other Act or any rule of law shall entitle any utility authority to compensation otherwise than under this section for the removal of any structure from any road or in respect of the re-erection of any such structure (or equivalent structure), or in respect of any alteration of any road that necessitates any such removal or re-erection.
+
+## History
+
+- Section 54(1) *controlling authority*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
