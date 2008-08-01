@@ -40,13 +40,17 @@
 
     - **(v)** Providing financial services that involve the transfer or exchange of funds, including (without limitation) payment services, foreign exchange services, or risk management services (such as the provision of forward foreign exchange contracts); but not including the provision of financial services that consist solely of the provision of financial advice:
 
-  - **(l)** A lawyer, but only to the extent that the lawyer receives funds in the course of that person's business—
+  - **(l)** a lawyer or an incorporated law firm, but only to the extent that the lawyer or incorporated law firm receives funds in the course of his, her, or its business—
 
-    - **(i)** For the purposes of deposit or investment; or
+    - **(i)** for the purposes of deposit or investment; or
 
-    - **(ii)** For the purpose of settling real estate transactions:
+    - **(ii)** for the purpose of settling real estate transactions:
 
-  - **(la)**
+  - **(la)** a conveyancing practitioner or incorporated conveyancing firm, but only to the extent that the conveyancing practitioner or incorporated conveyancing firm receives funds in the course of his, her, or its business—
+
+    - **(i)** for the purposes of deposit or investment; or
+
+    - **(ii)** for the purpose of settling real estate transactions:
 
   - **(m)** An accountant, but only to the extent that the accountant receives funds in the course of that person's business for the purposes of deposit or investment.
 
@@ -56,3 +60,5 @@
 
 - Subsection (1)(e) was substituted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
 - Subsection (1)(j) was substituted, as from 1 August 2003, by section 69(1) Racing Act 2003 (2003 No 3). *See* sections 71 to 81 of that Act as to the transitional provisions. *See* clause 2 Racing Act Commencement Order 2003 (SR 2003/134).
+- Section 3(1)(l): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1)(la): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

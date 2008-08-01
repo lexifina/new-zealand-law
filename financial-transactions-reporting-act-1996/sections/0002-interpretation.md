@@ -28,7 +28,7 @@
 
 > Control of the Customs: this definition was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words section 20 of the Customs and Excise Act 1996 for the words section 16 of the Customs Act 1966.
 
-  **conveyancing practitioner**
+  **conveyancing practitioner** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
   **Customs officer** has the same meaning as it has in section 2(1) of the Customs and Excise Act 1996
 
@@ -68,13 +68,13 @@
 
   **Financial institution** has the meaning given to it by section 3 of this Act
 
-  **incorporated conveyancing firm**
+  **incorporated conveyancing firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
-  **incorporated law firm**
+  **incorporated law firm** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
   **Industry organisation** means any organisation the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of financial institution
 
-  **Lawyer** means a practitioner within the meaning of section 2 of the Law Practitioners Act 1982
+  **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
   **Life insurance policy** means a policy within the meaning of section 2 of the Life Insurance Act 1908
 
@@ -102,11 +102,17 @@
 
   **Real estate agent** has the same meaning as it has in section 3 of the Real Estate Agents Act 1976
 
-  **Real estate transaction** means any matter that involves any work that, by virtue of section 65 of the Law Practitioners Act 1982, may be done only—
+  **real estate transaction** means any matter that involves any work that, by virtue of sections 35 and 36(2) of the Lawyers and Conveyancers Act 2006, may be done only—
 
-  - **(a)** By or under the supervision of a lawyer who holds a current practising certificate; or
+  - **(a)** by or under the supervision of a lawyer; or
 
-  - **(b)** By a real estate agent who holds a licence in force under the Real Estate Agents Act 1976:
+  - **(b)** by an incorporated law firm; or
+
+  - **(c)** by or under the supervision of a conveyancing practitioner; or
+
+  - **(d)** by an incorporated conveyancing firm; or
+
+  - **(e)** by a real estate agent who holds a licence in force under the Real Estate Agents Act 1976
 
   **Search warrant** means a warrant issued under section 44 of this Act
 
@@ -151,3 +157,11 @@
 > Transaction: paragraph (c)(ii) was substituted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
 
 - **(2)** For the purposes of this Act, a person becomes a facility holder in relation to a facility when that person is first able to use the facility to conduct transactions.
+
+## History
+
+- Section 2(1) *conveyancing practitioner*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *incorporated conveyancing firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *incorporated law firm*: inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 2(1) *real estate transaction*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
