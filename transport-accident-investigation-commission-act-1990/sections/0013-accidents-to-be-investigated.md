@@ -32,7 +32,7 @@
 
   direct the Commission to investigate the accident or incident, and in any such case, the Commission shall do so.
 
-- **(7)** Where the Commission intends to undertake an investigation under this section, the Commission shall notify the Civil Aviation Authority, Land Transport New Zealand, or Maritime New Zealand, as the case may require, of its intention as soon as practicable.
+- **(7)** Where the Commission intends to undertake an investigation under this section, the Commission shall notify the Civil Aviation Authority, the New Zealand Transport Agency, or Maritime New Zealand, as the case may require, of its intention as soon as practicable.
 
 - **(8)** For the purpose of subsection (3) of this section, **military** means with respect to any transport related thing, a transport related thing operated by the New Zealand Defence Force or a visiting force.
 
@@ -46,5 +46,6 @@
 - Subsection (1)(a) was repealed, as from 10 September 1999, by section 5 Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section 8 of that Act as to the savings provisions.
 - Subsection (3) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by omitting the word service. *See* sections 105 to 111 of that Act as to the transitional provisions.
 - Subsections (4), (5) and (6) were amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words section 13(4) of the Railways Act 2005 for the words section 39C of the Transport Services Licensing Act 1989. *See* sections 105 to 111 of that Act as to the transitional provisions.
+- Section 13(7): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (7) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport New Zealand for the words the Land Transport Safety Authority. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 - Subsection (7) was amended, as from 1 July 2005, by section 11(3) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words Maritime New Zealand for the words the Maritime Safety Authority. *See* sections 11 and 12 of that Act as to the transitional provisions.

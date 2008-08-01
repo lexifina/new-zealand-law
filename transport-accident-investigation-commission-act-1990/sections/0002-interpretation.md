@@ -60,13 +60,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 > Incident: paragraph (b) of this definition was substituted, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
-**Land Transport Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
-
-> Land Transport Authority: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
-
-> Land transport authority: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words continued by section 184 of the Land Transport Act 1998 for the words established by section 15 of the Land Transport Act 1993.
-
-> Land Transport Authority: this definition was substituted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+**Land Transport Authority** means the New Zealand Transport Agency established by section 93 of the Land Transport Management Act 2003
 
 **Maritime New Zealand** means the authority continued by section 429 of the Maritime Transport Act 1994
 
@@ -101,3 +95,10 @@ In this Part of this Act, unless the context otherwise requires,—
 **Warship** has the same meaning as in section 2(1) of the Maritime Transport Act 1994.
 
 > Warship: this definition was inserted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+
+## History
+
+- Land Transport Authority: this definition was inserted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88).
+- Land transport authority: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words continued by section 184 of the Land Transport Act 1998 for the words established by section 15 of the Land Transport Act 1993.
+- Land Transport Authority: this definition was substituted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 2 *Land Transport Authority*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

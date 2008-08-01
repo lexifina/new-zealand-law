@@ -4,7 +4,7 @@
 
 - **(2)** The Commission shall permit the participation or representation of such foreign organisations in any investigation as is provided for in the Convention.
 
-- **(3)** Except with the consent of the Commission, which consent shall not be unreasonably withheld no other person (including the Civil Aviation Authority, Land Transport New Zealand, and Maritime New Zealand) shall—
+- **(3)** Except with the consent of the Commission, which consent shall not be unreasonably withheld no other person (including the Civil Aviation Authority, the New Zealand Transport Agency, and Maritime New Zealand) shall—
 
   - **(a)** Participate in any investigation being undertaken by the Commission; or
 
@@ -30,6 +30,7 @@
 
 ## History
 
+- Section 14(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (3) amended, as from 10 August 1992, by section 39 Civil Aviation Amendment Act 1992 (1992 No 75) by substituting the word Authority for the word Secretary.
 - Subsection (3) was amended, as from 1 April 1993, by section 10 Transport Accident Investigation Commission Amendment Act 1992 (1992 No 112) by inserting, after the word Authority, the words and the Secretary, and by inserting the words which consent shall not be unreasonably withheld.
 - Reference to the Secretary in subsection (3) was substituted, as from 20 August 1993, by section 35 Land Transport Act 1993 (1993 No 88) by a reference to the Land Transport Authority.

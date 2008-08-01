@@ -9,4 +9,4 @@ No findings or recommendations published, or report made after an investigation 
 ## History
 
 - Sections 14A to 14R and the preceeding heading were inserted, as from 10 September 1999, by section 7 Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113). *See* section 8 of that Act as to the savings provisions.
-- Paragraph (a) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting inquiry for inquest.
+- Section 14N(a): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

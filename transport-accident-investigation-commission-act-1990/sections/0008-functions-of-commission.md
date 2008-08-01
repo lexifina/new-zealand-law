@@ -22,7 +22,7 @@
 
     - **(iii)** A notification under section 60 of the Maritime Transport Act 1994—
 
-    has not been received, to request from the Civil Aviation Authority, Land Transport New Zealand, or Maritime New Zealand, as the case may be, such further information as it considers appropriate regarding any accident that the Commission believes is required to be investigated under section 13(1) or section 13(2) of this Act:
+    has not been received, to request from the Civil Aviation Authority, the New Zealand Transport Agency, or Maritime New Zealand, as the case may be, such further information as it considers appropriate regarding any accident that the Commission believes is required to be investigated under section 13(1) or section 13(2) of this Act:
 
   - **(g)** To perform any other function or duty conferred on it by this or any other Act.
 
@@ -36,6 +36,7 @@
 
 - Subsection (2)(f) was substituted, as from 20 August 1993 by section 35 Land Transport Act 1993 (1993 No 88).
 - Subsection (2)(f) was substituted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+- Section 8(2)(f): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(f) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport New Zealand for the words the Land Transport Authority. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 - Subsection (2)(f) was amended, as from 1 July 2005, by section 11(3) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words Maritime New Zealand for the words the Maritime Safety Authority. *See* sections 11 and 12 of that Act as to the transitional provisions.
 - Subsection (2)(f)(ii) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by substituting the words section 13(4) of the Railways Act 2005 for the words section 39C of the Transport Services Licensing Act 1989. *See* sections 105 to 111 of that Act as to the transitional provisions.
