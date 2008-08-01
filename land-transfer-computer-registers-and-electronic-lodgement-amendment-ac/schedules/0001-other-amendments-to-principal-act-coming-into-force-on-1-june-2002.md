@@ -116,7 +116,7 @@ Add:
 
 Repeal subsection (3) and substitute:
 
-- **(3)** If any instrument is returned as provided in subsection (1)﻿(a), the Registrar may determine that either—
+- **(3)** If any instrument is returned as provided in subsection (1)(a), the Registrar may determine that either—
 
   - **(a)** any fees paid to the Registrar in respect of the instrument are forfeited; or
 
@@ -199,12 +199,6 @@ Omit the word imposed and substitute words , function, or power imposed or confe
 
 Insert, after the word Department, the words or person to whom a delegation has been made under section 5.
 
-### Section 175
-
-Omit from subsections (1A) and (1B) the word solicitor wherever it appears and substitute in each case the word conveyancer.
-
-Omit from subsection (1A) the word solicitor's and substitute the word conveyancer's.
-
 ### Section 183(1)
 
 Omit the words Land Transfer (Automation) Amendment Act 1998 in both places where they appear and substitute in each case the words Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
@@ -239,7 +233,7 @@ Insert, after the words his records, the words or any computer register.
 
 ### Section 225(1)
 
-Repeal paragraph (ab)﻿(i) and substitute:
+Repeal paragraph (ab)(i) and substitute:
 
 - **(i)** the recording, lodgement, presentation, or registration of any information, instrument, matter or thing under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; or
 
@@ -255,8 +249,10 @@ Omit from paragraphs (a), (c), and (f) the words any former Land Transfer Act an
 
 Omit from paragraphs (fa) and (fb) the words any information under the Land Transfer (Automation) Amendment Act 1998 and substitute in each case the words any instrument or other document or information under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
 
-Omit from paragraph (fc)﻿(i) the words Land Transfer (Automation) Amendment Act 1998 and substitute the words Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
+Omit from paragraph (fc)(i) the words Land Transfer (Automation) Amendment Act 1998 and substitute the words Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
 
 Add the expression ; or and add:
 
 - **(h)** gives a fraudulent certificate under section 164A.
+
+> Schedule 1: item repealed, on 1 August 2008, by section 345(2) of the Lawyers and Conveyancers Act 2006 (2006 No 1).

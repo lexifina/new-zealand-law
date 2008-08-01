@@ -28,11 +28,11 @@ The principal Act is amended by repealing section 236, and substituting the foll
 
   - **(i)** prescribing the manner in which paper instruments must be executed, witnessed, or attested for the purposes of section 157:
 
-  - **(j)** specifying classes of paper instrument that may be certified under section 164A(2)﻿(b):
+  - **(j)** specifying classes of paper instrument that may be certified under section 164A(2)(b):
 
-  - **(k)** specifying the parties for the purpose of section 164A(3)﻿(a) (which relates to a certifier's authority to act):
+  - **(k)** specifying the parties for the purpose of section 164A(3)(a) (which relates to a certifier's authority to act):
 
-  - **(l)** prescribing time periods for which evidence must be held under section 164A(3)﻿(d):
+  - **(l)** prescribing time periods for which evidence must be held under section 164A(3)(d):
 
   - **(m)** prescribing the form of certifications under section 164A:
 
@@ -46,7 +46,7 @@ The principal Act is amended by repealing section 236, and substituting the foll
 
   - **(r)** providing for any other matters contemplated by this Act or the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002, necessary for their administration, or necessary for giving them full effect.
 
-- **(2)** Without limiting subsection (1)﻿(d), regulations made under that provision may—
+- **(2)** Without limiting subsection (1)(d), regulations made under that provision may—
 
   - **(a)** express a specification in terms of how an instrument is associated with other instruments when presented for registration:
 
@@ -62,4 +62,4 @@ The principal Act is amended by repealing section 236, and substituting the foll
 
     - **(v)** the purpose for which an interest is held.
 
-- **(3)** In subsection (2)﻿(b), **interest** includes land, estates, rights, covenants, and conditions.
+- **(3)** In subsection (2)(b), **interest** includes land, estates, rights, covenants, and conditions.

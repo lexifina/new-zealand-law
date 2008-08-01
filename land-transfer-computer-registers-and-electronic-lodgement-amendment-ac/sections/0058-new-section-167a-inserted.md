@@ -34,7 +34,7 @@ The principal Act is amended by inserting, after section 167, the following sect
 
   - **(c)** indicates that person's approval or consent to the deposit of the plan.
 
-- **(7)** For the purposes of regulations made under section 236(1)﻿(d), and for the purposes of sections 20 to 25 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002, a form specified under subsection (1)—
+- **(7)** For the purposes of regulations made under section 236(1)(d), and for the purposes of sections 20 to 25 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002, a form specified under subsection (1)—
 
   - **(a)** may take the form of an electronic instrument; but
 

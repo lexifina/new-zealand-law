@@ -40,7 +40,7 @@ The principal Act is amended by inserting, after section 164, the following sect
 
 - **(4)** The Registrar may reinstate the right of a person to give certifications if the Registrar is satisfied that the person will—
 
-  - **(a)** give certifications that are not of the kinds referred to in subsection (2)﻿(a) and (b); and
+  - **(a)** give certifications that are not of the kinds referred to in subsection (2)(a) and (b); and
 
   - **(b)** comply with requirements under section 164C.
 

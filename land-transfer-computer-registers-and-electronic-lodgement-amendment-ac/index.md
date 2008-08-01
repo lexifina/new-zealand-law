@@ -48,7 +48,7 @@
 
 - [Section 22: Electronic workspace facilities](sections/0022-electronic-workspace-facilities.md)
 - [Section 23: When electronic instruments are in order for registration](sections/0023-when-electronic-instruments-are-in-order-for-registration.md)
-- [Section 24: Electronic lodgement may be made compulsory for conveyancers](sections/0024-electronic-lodgement-may-be-made-compulsory-for-conveyancers.md)
+- [Section 24: Electronic lodgement may be made compulsory for practitioners](sections/0024-electronic-lodgement-may-be-made-compulsory-for-practitioners.md)
 - [Section 25: Electronic transactions land](sections/0025-electronic-transactions-land.md)
 - [Section 26: Acceptable forms for electronic instruments](sections/0026-acceptable-forms-for-electronic-instruments.md)
 

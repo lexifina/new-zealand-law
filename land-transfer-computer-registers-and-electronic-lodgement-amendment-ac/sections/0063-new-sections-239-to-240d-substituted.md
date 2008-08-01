@@ -68,7 +68,7 @@ If this Act specifies that a person must give a notice to the Registrar but does
 
   - **(c)** if sent by electronic mail or similar means or to or from an electronic workspace facility, at the time a record of the transmission indicates it was received in the relevant electronic communications system.
 
-- **(2)** For the purposes of subsection (1)﻿(c),—
+- **(2)** For the purposes of subsection (1)(c),—
 
   - **(a)** **relevant electronic communications system** means,—
 

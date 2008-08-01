@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to land subject to this Act that is not electronic transactions land.
 
-- **(2)** When acting under section 16(2), (3), (4)﻿(a), or (4)﻿(b), the Registrar must—
+- **(2)** When acting under section 16(2), (3), (4)(a), or (4)(b), the Registrar must—
 
   - **(a)** prepare a new certificate of title; and
 

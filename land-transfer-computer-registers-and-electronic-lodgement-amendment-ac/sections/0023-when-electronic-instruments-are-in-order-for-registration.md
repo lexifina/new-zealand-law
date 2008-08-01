@@ -12,6 +12,6 @@
 
 - **(2)** If an electronic instrument is not in order for registration,—
 
-  - **(a)** the Registrar must notify the person who submitted the instrument, and that notification constitutes an effective return of the instrument under section 43(1)﻿(a) of the principal Act; and
+  - **(a)** the Registrar must notify the person who submitted the instrument, and that notification constitutes an effective return of the instrument under section 43(1)(a) of the principal Act; and
 
   - **(b)** section 43 of the principal Act applies with any necessary modifications.
