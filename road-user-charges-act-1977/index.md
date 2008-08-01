@@ -51,7 +51,8 @@
 - [Section 20: Power to alter rates of road user charges by Order in Council](sections/0020-power-to-alter-rates-of-road-user-charges-by-order-in-council.md)
 - [Section 21: Distance and supplementary licences become invalid 1 month after road user charge altered](sections/0021-distance-and-supplementary-licences-become-invalid-1-month-after-road.md) *(repealed)*
 - [Section 21A: Additional charges for default in payment of amounts due](sections/0021a-additional-charges-for-default-in-payment-of-amounts-due.md)
-- [Section 22: Road user charges to be paid into Land Transport Fund](sections/0022-road-user-charges-to-be-paid-into-land-transport-fund.md)
+- [Section 22: Road user charges to be paid into national land transport fund](sections/0022-road-user-charges-to-be-paid-into-national-land-transport-fund.md)
+- [Section 22AA: Other amounts received under this Act](sections/0022aa-other-amounts-received-under-this-act.md)
 - [Section 22A: Restrictions on fitting and repair of hubodometers](sections/0022a-restrictions-on-fitting-and-repair-of-hubodometers.md)
 - [Section 22B: Restrictions on sale of hubodometers](sections/0022b-restrictions-on-sale-of-hubodometers.md)
 - [Section 23: Offences](sections/0023-offences.md)

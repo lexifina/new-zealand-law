@@ -1,11 +1,10 @@
-# Section 22: Road user charges to be paid into Land Transport Fund
+# Section 22: Road user charges to be paid into national land transport fund
 
-- **(1)** All road user charges, additional charges under section 21A of this Act, assessments under section 18C or section 18D of this Act, and other amounts received under this Act must, subject to section 9(3) of the Land Transport Management Act 2003, be paid into the Crown Bank Account and are land transport revenue within the meaning of section 6 of that Act.
-
-- **(2)** All refunds of road user charges or additional charges payable under this Act shall be paid out of the Crown Bank Account and debited to that account without further appropriation than this section.
+All road user charges (excluding applicable refunds, and goods and services tax payable under the Goods and Services Tax Act 1985), any additional charges under section 21A, and any assessments under section 18C or 18D must be paid into a Crown Bank Account and treated as land transport revenue.
 
 ## History
 
+- Section 22: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was substituted and subsection (3) was inserted, as from 23 November 1979, by section 10 Road User Charges Amendment Act 1979 (1979 No 65).
 - Subsection (2) was amended, as from 22 December 1980, by 7(2) Road User Charges Amendment Act 1980 (1980 No 71) by inserting the words assessments under section 18(c) of this Act.
 - Subsection (2) was amended, as from 28 October 1986, by section 10(3) Road User Charges Amendment Act 1986 (1986 No 77) by inserting the words or section 18D.
