@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting inquiry for inquest.
+- Section 48(2): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

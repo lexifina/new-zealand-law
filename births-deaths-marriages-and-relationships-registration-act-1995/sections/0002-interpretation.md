@@ -60,10 +60,6 @@ and, in relation to any person, means a birth certificate containing registered 
 
 **Coroner's order**, in relation to a body, means an authorisation by a coroner for the release of the body
 
-> Coroner's order: this definition was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting authorisation by for order by.
-
-> Coroner's order: this definition was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting release for disposal.
-
 **Dead foetus** means a foetus that, whether or not the umbilical cord had been severed or the placenta had detached, at no time after issuing completely from its mother breathed or showed any other sign of life (such as beating of the heart, pulsation of the umbilical cord, or definite movement of the voluntary muscles)
 
 **Death** does not include a miscarriage or a still-birth
@@ -171,3 +167,7 @@ and **to register** and **registered** have corresponding meanings
 **Unavailable** means dead, unknown, missing, of unsound mind, or unable to act by virtue of a medical condition
 
 **Working day**, in relation to the office of the Registrar-General or a Registrar, means any day of the week on which the office is open for business; but does not include a Saturday.
+
+> Section 2 *Coroner's order*: amended , on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+
+> Section 2 *Coroner's order*: amended , on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

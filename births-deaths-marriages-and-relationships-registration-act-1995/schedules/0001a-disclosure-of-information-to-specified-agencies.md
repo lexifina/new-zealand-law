@@ -19,7 +19,7 @@
 |  |  | (a) | the tax file number of the person: |
 |  |  | (b) | the details of an applicant for child support |
 |  | Death information | To identify deceased taxpayers and verify their details |  |
-| Land Transport New Zealand | Birth information and civil union information | To verify details supplied by an applicant for a driver licence |  |
+| New Zealand Transport Agency | Birth information and civil union information | To verify details supplied by an applicant for a driver licence |  |
 |  | Marriage information | To verify the change of name of the holder of a driver licence |  |
 |  | Death information | To identify deceased holders of driver licences |  |
 | Department of Labour | Birth information | To verify— |  |
@@ -50,3 +50,5 @@
 - The item relating to Land Transport New Zealand was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport New Zealand for the words Land Transport Safety Authority of New Zealand. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 - The item relating to the Land Transport Safety Authority of New Zealand was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by inserting, in the second column, the words and civil union information.
 - The item relating to the Ministry of Education was inserted, as from 19 December 2002, by section 3(3) Births, Deaths, and Marriages Registration Amendment Act 2002 (2002 No 59).
+- Schedule 1A Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 1A New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -30,5 +30,5 @@
 
 ## History
 
-- Subsection (2)(b)(ii) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting directed for authorised.
+- Section 40(2)(b)(ii): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b)(iii) was substituted, as from 28 July 1997, by section 3 Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).

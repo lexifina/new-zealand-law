@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 37 was substituted, as from 15 November 2000, by section 4 Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54).
-- Subsection (3) was substituted, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
+- Section 37: substituted, on 15 November 2000, by section 4 of the Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54) .
+- Section 37(3): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
