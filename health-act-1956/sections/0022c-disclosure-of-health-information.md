@@ -36,7 +36,7 @@
 
   - **(h)** Any employee of the Ministry of Agriculture and Forestry authorised by the chief executive of that Ministry to receive the information, for the purposes of administering the Meat Act 1981 or the Animal Products Act 1999:
 
-  - **(i)** Any employee of Land Transport New Zealand, for statistical or research purposes in relation to road safety or the environment:
+  - **(i)** Any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
 
   - **(j)** any employee of a district health board, for the purposes of exercising or performing any of that board's powers, duties, or functions under the New Zealand Public Health and Disability Act 2000.
 
@@ -56,6 +56,7 @@
 - Subsection (2)(b) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96), by substituting the words department for the time being responsible for the administration of the Social Security Act 1964, for the words Department of Social Welfare.
 - Subsection (2)(b) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words any enactment for the words that Act. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 - Subsection (2)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words Corrections Act 2004 for the words Criminal Justice Act 1985. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 22C(2)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2)(i) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110), by substituting the words Land Transport Safety Authority of New Zealand for the words Ministry of Transport.
 - Subsection (2)(i) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport for the words the Land Transport Safety Authority of. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 - Subsection (2)(j) was substituted, as from 30 June 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
