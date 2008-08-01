@@ -42,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 **judicial officer** means a Judge, or other person who holds a judicial office (for example, a Justice of the Peace or Community Magistrate), exercising jurisdiction in criminal cases and, in relation to proceedings in court, means the judicial officer presiding over the proceedings
 
-**lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982
+**lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
 **offence**, in relation to a victim,—
 
@@ -117,3 +117,7 @@ In this Act, unless the context otherwise requires,—
 **young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
 
 > young person: this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by adding the words or in a civil union.
+
+## History
+
+- Section 4 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
