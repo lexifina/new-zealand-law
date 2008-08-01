@@ -2,10 +2,8 @@
 
 An Act to—
 
-- **(a)** Provide for the transfer of the undertakings of savings bank companies to their parent banks; and
+- **(a)** provide for the transfer of the undertakings of savings bank companies to their parent banks; and
 
-- **(b)** Provide for the dissolution of those companies; and
+- **(b)** provide for the dissolution of those companies; and
 
-- **(c)** Repeal the Private Savings Banks Act 1983
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+- **(c)** repeal the Private Savings Banks Act 1983
