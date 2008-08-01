@@ -16,7 +16,7 @@
 
     - **(v)** ensures environmental sustainability; and
 
-  - **(c)** take into account any current national land transport strategy, relevant regional land transport strategy, and National Energy Efficiency and Conservation Strategy; and
+  - **(c)** take into account any current national land transport strategy, relevant regional land transport strategy, any relevant GPS, and National Energy Efficiency and Conservation Strategy; and
 
   - **(d)** take into account the availability of alternative land transport options and the impact of the activity on those options; and
 
@@ -38,10 +38,12 @@
 
 - **(3)** The fact that an approval has been granted under section 56 in respect of an activity does not of itself make the activity an approved activity.
 
-- **(4)** If the Authority has assessed an activity against any criterion in subsection (1) in the course of performing its functions and duties under section 19 or section 20, the Minister is entitled to rely on that assessment and need not separately assess the activity against that criterion for the purpose of this section.
+- **(4)** If the Agency has assessed an activity against any criterion in subsection (1) in the course of performing its functions and duties under section 19 or section 20, the Minister is entitled to rely on that assessment and need not separately assess the activity against that criterion for the purpose of this section.
 
 - **(5)** The application of subsection (2)(a)(i) is subject to section 109.
 
 ## History
 
+- Section 58(1)(c): amended, on 1 August 2008, by section 38(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 58(4): amended, on 1 August 2008, by section 38(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.

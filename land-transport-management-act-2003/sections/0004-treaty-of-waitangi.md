@@ -1,3 +1,7 @@
 # Section 4: Treaty of Waitangi
 
-In order to recognise and respect the Crown's responsibility to take appropriate account of the principles of the Treaty of Waitangi and to maintain and improve opportunities for Maori to contribute to land transport decision-making processes, sections 15, 16, 18, 28, 49, and 59, clause 58 of Schedule 4, and clauses 13 and 24 of Schedule 5 provide principles and requirements which are intended to facilitate participation by Maori in land transport decision-making processes.
+In order to recognise and respect the Crown’s responsibility to take appropriate account of the principles of the Treaty of Waitangi and to maintain and improve opportunities for Māori to contribute to land transport decision-making processes, sections 18, 18A, 18G, 18H, 49, 59, 65H, 65I, 78, and 100(1)(f) and clause 6 of Schedule 7 provide principles and requirements that are intended to facilitate participation by Māori in land transport decision-making processes.
+
+## History
+
+- Section 4: substituted, on 1 August 2008, by section 5 of the Land Transport Management Amendment Act 2008 (2008 No 47).

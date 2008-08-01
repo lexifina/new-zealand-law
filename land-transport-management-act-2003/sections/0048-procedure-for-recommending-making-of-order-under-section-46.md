@@ -18,7 +18,7 @@
 
   - **(c)** he or she has taken into account—
 
-    - **(i)** any current national land transport strategy, relevant regional land transport strategies, and National Energy Efficiency and Conservation Strategy; and
+    - **(i)** any current national land transport strategy, relevant regional land transport strategies, any relevant GPS, and National Energy Efficiency and Conservation Strategy; and
 
     - **(ii)** the availability of alternative land transport options and the impact of the activity on those options; and
 
@@ -42,7 +42,7 @@
 
 - **(2)** The Minister, must not recommend that an existing road or part of it be tolled unless he or she is satisfied that the existing road or part is located near, and is physically or operationally integral to, the new road in respect of which the tolling revenue will be applied.
 
-- **(3)** If the Authority has assessed an activity against any criterion in subsection (1) in the course of performing its functions and duties under section 19 or section 20, the Minister is entitled to rely on that assessment and need not separately assess the activity against that criterion for the purpose of this section.
+- **(3)** If the Agency has assessed an activity against any criterion in subsection (1) in the course of performing its functions and duties under section 19 or section 20, the Minister is entitled to rely on that assessment and need not separately assess the activity against that criterion for the purpose of this section.
 
 - **(4)** The Minister may, at his or her discretion,—
 
@@ -54,4 +54,6 @@
 
 ## History
 
+- Section 48(1)(c)(i): amended, on 1 August 2008, by section 36(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(3): amended, on 1 August 2008, by section 36(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (3) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.

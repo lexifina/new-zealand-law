@@ -4,7 +4,7 @@
 
   - **(a)** Part 21 of the Local Government Act 1974; or
 
-  - **(b)** Part 4 of the Transit New Zealand Act 1989, other than the power under section 61(3) to make bylaws or the power under section 62 to delegate.
+  - **(b)** Part 4 of the Government Roading Powers Act, other than the power under section 61(3) to make bylaws or the power under section 62 to delegate.
 
 - **(2)** While functions or powers of a road controlling authority are delegated to a concessionaire under subsection (1),—
 
@@ -16,4 +16,9 @@
 
 - **(3)** A concessionaire to whom any functions or powers are delegated under subsection (1) may, with the prior approval in writing of the Minister and the road controlling authority, delegate to any other person such of those functions or powers as are so approved.
 
-- **(4)** Nothing in this section affects the right of Transit to delegate under clause 20 or clause 21 of Schedule 4.
+- **(4)**
+
+## History
+
+- Section 61(1)(b): amended, on 1 August 2008, by section 41(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(4): repealed, on 1 August 2008, by section 41(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).

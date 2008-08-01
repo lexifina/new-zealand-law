@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister,—
 
-  - **(a)** approve any public organisation for the purpose of section 10(2)(e):
+  - **(a)** approve any public organisation for the purpose of section 10(3)(f):
 
   - **(b)** revoke any approval given under this subsection.
 
@@ -22,4 +22,5 @@
 
 ## History
 
+- Section 23(1)(a): amended, on 1 August 2008, by section 21 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4) was amended, as from 1 December 2004, by section 45 Local Government (Auckland) Amendment Act 2004 (2004 No 57) by inserting the words and ARTA after the word Board. *See* clause 2 Local Government (Auckland) Amendment Act Commencement Order 2004 (SR 2004/399).

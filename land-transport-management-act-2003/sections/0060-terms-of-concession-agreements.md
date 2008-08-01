@@ -6,4 +6,8 @@
 
   - **(b)** the provisions of, or requirements under, this Act or any other enactment.
 
-- **(2)** In addition, a concession agreement must include the functions, duties, and powers under Part 21 of the Local Government Act 1974 or Part 4 of the Transit New Zealand Act 1989 that are delegated under section 61.
+- **(2)** In addition, a concession agreement must include the functions, duties, and powers under Part 21 of the Local Government Act 1974 or Part 4 of the Government Roading Powers Act 1989 that are delegated under section 61.
+
+## History
+
+- Section 60(2): amended, on 1 August 2008, by section 40 of the Land Transport Management Amendment Act 2008 (2008 No 47).
