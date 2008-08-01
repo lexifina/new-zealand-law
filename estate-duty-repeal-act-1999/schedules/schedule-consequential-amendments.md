@@ -21,10 +21,11 @@
 |  |  |
 | 1977, No 102—Queen Elizabeth the Second National Trust Act 1977 (RS Vol 27, p 815) | By repealing section 30(3). |
 | 1979, No 33—Civil List Act 1979 (RS Vol 38, p 415) | By repealing section 7(2)(b)(i). |
-| 1982, No 123—Law Practitioners Act 1982 (RS Vol 37, p 277) | By repealing section 73(4). |
 | 1987, No 13—Sport, Fitness, and Leisure Act 1987 (RS Vol 28, p 867) | By repealing section 35(4). |
 | 1993, No 4—Maori Land Act 1993 | By repealing section 105. |
 | 1996, No 39—Institute of Chartered Accountants of New Zealand Act 1996 | By repealing clause 10 of Schedule 1. |
+
+> Schedule *Law Practitioners Act 1982*: item repealed, on 1 August 2008, by section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 > Part 1 of this Schedule was amended, as from 1 February 2002, by section 64(3) Property (Relationships) Amendment Act 2001 (2001 No 5) by repealing so much as relates to s 48(4) Matrimonial Property Act 1976 (1976 No 166). The words removed were By omitting from section 48(4) the words of the Estate and Gift Duties Act 1968 or.
 
