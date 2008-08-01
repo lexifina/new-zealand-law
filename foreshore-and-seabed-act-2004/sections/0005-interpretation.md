@@ -120,7 +120,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** has the same meaning as in section 315(1) of the Local Government Act 1974; and
 
-- **(b)** includes a motorway within the meaning of section 2(1) of the Transit New Zealand Act 1989
+- **(b)** includes a motorway within the meaning of section 2(1) of the Government Roading Powers Act 1989
 
 **specified freehold interest** means an interest that, immediately before the commencement of this section, a person other than the Crown or a local authority has as the owner of—
 
@@ -141,3 +141,7 @@ In this Act, unless the context otherwise requires,—
 **tikanga Maori** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
 
 **wahi tapu** has the same meaning as in section 2 of the Historic Places Act 1993
+
+## History
+
+- Section 5 *road* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
