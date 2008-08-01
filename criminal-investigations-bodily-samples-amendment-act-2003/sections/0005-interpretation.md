@@ -60,11 +60,7 @@
 
   .
 
-- **(7)** Section 2(1) of the principal Act is amended by inserting, after the definition of *juvenile compulsion order*, the following definition:
-
-  **lawyer** means a barrister or solicitor as those terms are defined in section 2 of the Law Practitioners Act 1982
-
-  .
+- **(7)**
 
 - **(8)** Section 2(1) of the principal Act is amended by omitting from paragraph (c) of the definition of *parent* the word blood, and substituting the word bodily.
 
@@ -119,3 +115,7 @@
     - **(ii)** any person specified in paragraph (a)(ii) to (iv) who has undergone training in taking and dealing with buccal samples in accordance with the training criteria determined by the approved agency
 
   .
+
+## History
+
+- Section 5(7): repealed, on 1 August 2008, by section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
