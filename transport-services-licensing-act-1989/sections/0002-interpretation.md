@@ -8,21 +8,15 @@
 
 > Accident: this definition was repealed, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
+  **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
+
   **Approved safety system**
 
 > Approved safety system: this definition was inserted, as from 1 April 1993, by section 2 Transport Services Licensing Amendment Act (No 3) 1992 (1992 No 109).
 
 > Approved safety system: this definition was repealed, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.
 
-  **Approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Director under section 21 of this Act
-
-  **Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
-
-> Authority: this definition was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-
-> Authority: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words continued by section 184 of the Land Transport Act 1998 for the words established by section 15 of the Land Transport Act 1993.
-
-> Authority: this definition was substituted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+  **Approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Agency under section 21 of this Act
 
   **Business location**, in relation to any matter required by this Act to be displayed on any vehicle, means—
 
@@ -34,22 +28,13 @@
 
   **Designated stand** means an area designated by a territorial authority as an area in which small passenger service vehicles, being vehicles that are identified by signs as taxis and that are indicating their availability for hire, may wait for hires
 
-  **Director** means the Director of Land Transport appointed under section 186 of the Land Transport Act 1998
-
-> Director: this definition was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-
-> Director: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words section 186 of the Land Transport Act 1998 for the words section 24 of the Land Transport Act 1993.
-
-> Director: this definition was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word Safety. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-
   **Driver identification card** means the driver identification card required by section 19 of this Act to be held by the driver of a small passenger service vehicle or a vehicle recovery service vehicle
 
-  **Enforcement officer** means the Director or any constable or traffic officer; and includes any officer of the Authority acting pursuant to a delegation from the Director.
-  Any person claiming or appearing to be acting pursuant to any such delegation shall, in the absence of evidence to the contrary, be presumed to be so acting
+  **enforcement officer**—
 
-> Enforcement officer: this definition was amended, as from 1 July 1992, by section 2(1) Transport Services Licensing Amendment Act (No 2) 1992 (1992 No 69) by substituting the word constable for the words member of the Police.
+  - **(a)** means any constable or traffic officer; and
 
-> Enforcement officer: this definition was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word Authority for the word Ministry.
+  - **(b)** includes any officer of the Agency acting pursuant to a delegation from the Agency, and any person claiming or appearing to be acting pursuant to any such delegation is, in the absence of evidence to the contrary, presumed to be so acting
 
   **Goods service**—
 
@@ -211,10 +196,6 @@
 
 > Traffic officer: this definition was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
-  **Transit** means the body corporate called Transit that is continued by section 75 of the Land Transport Management Act 2003.
-
-> Transit: this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118).
-
   **Transit New Zealand**
 
 > Transit New Zealand: this definition was repealed, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118).
@@ -269,7 +250,7 @@
 
   - **(c)** The towing or carrying of a vehicle by a person who owns the vehicle; or
 
-  - **(d)** Any service where the Director has in writing notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
+  - **(d)** Any service where the Agency has in writing notified the operator that the nature of the service is such that the carriage of vehicles should be treated as the carriage of goods; or
 
   - **(e)** Any service specified as an exempt service in Part 1 of Schedule 1 to this Act or in regulations referred to in that Part:
 
@@ -284,4 +265,13 @@
 ## History
 
 - Section 2 was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word Director for the words Secretary and Secretary for Transport, wherever either term occurred.
+- Section 2(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *approved taxi organisation*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *enforcement officer*: substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Enforcement officer: this definition was amended, as from 1 July 1992, by section 2(1) Transport Services Licensing Amendment Act (No 2) 1992 (1992 No 69) by substituting the word constable for the words member of the Police.
+- Enforcement officer: this definition was amended, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88) by substituting the word Authority for the word Ministry.
+- Section 2(1) *Transit*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *vehicle recovery service* paragraph (d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words the Land Transport Act 1998 for the words the Transport Act 1962.
