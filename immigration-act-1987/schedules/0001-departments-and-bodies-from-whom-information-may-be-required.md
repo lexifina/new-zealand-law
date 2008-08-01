@@ -10,7 +10,7 @@
 |  |  |
 | The department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964 |  |
 |  |  |
-| Land Transport New Zealand |  |
+| New Zealand Transport Agency |  |
 | Power supply authorities | Customer names and addresses |
 | Local authorities | Customer names and addresses |
 | Energy companies under the Energy Companies Act 1992 | Customer names and addresses |
@@ -22,9 +22,13 @@
 
 > Department of Social Welfare: this item was omitted, as from 1 October 2001, by section 12(1) State Sector Amendment Act 2003 (2003 No 41).
 
+> Schedule 1 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
 > Land Transport New Zealand: this item was inserted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
 > Land Transport Safety Authority: this item was omitted, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+
+> Schedule 1 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 ## History
 

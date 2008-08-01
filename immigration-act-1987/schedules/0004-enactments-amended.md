@@ -23,6 +23,6 @@
 
 > Criminal Justice Act 1985: omitted, as from 1 September 1993, by section 43(2)(b) Criminal Justice Amendment Act 1993 (1993 No 43).
 
-> Electoral Act 1956: omitted, as from 1 July 1994, by section 284 Electoral Act 1993 (1993 No 87).
+> Schedule 4 item Electoral Act 1956: repealed, on 1 July 1994, by section 284 of the Electoral Act 1993 (1993 No 87).
 
-> The Electoral Amendment Act 1980 (1980 No 29) was repealed, as from 1 July 1994, by section 284 Electoral Act 1993 (1993 No 87).
+> Schedule 4 item Electoral Amendment Act 1980 (1980 No 29): repealed, on 1 July 1994, by section 284 of the Electoral Act 1993 (1993 No 87).
