@@ -90,7 +90,7 @@
 
     - **(v)** New Zealand Fire Service Commission; or
 
-    - **(vi)** Transit New Zealand:
+    - **(vi)** New Zealand Transport Agency:
 
   - **(d)** Land forming the consideration or part consideration for a disposal referred to in section 50(g) or (k); and
 
@@ -99,8 +99,6 @@
     - **(i)** Land that Te Runanga o Ngai Tahu acquires pursuant to those processes; and
 
     - **(ii)** Land in respect of which the Office of Treaty Settlements is the Vendor Agency specified in the last column of attachment 5.1 of the deed of settlement:
-
-> Relevant land: paragraph (c)﻿(iv) was amended, as from 12 April 2001, by clause 4 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23) by substituting the words Landcorp Farming Limited for the words Land Corporation Limited in each place where they occur.
 
   **Special land** means relevant land that is classified as special land pursuant to section 57(1) or section 63(1)
 
@@ -113,3 +111,8 @@
   - **(b)** A day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
 - **(2)** For the purposes of this Part, terms of disposal or of a contract or offer to dispose of relevant land are more favourable compared to other terms of disposal or of a contract or offer to dispose of relevant land if, from a purchaser's point of view, the first-mentioned terms of disposal or of the contract or offer to dispose of the relevant land (taken as a whole and including price) are more favourable compared to the second-mentioned terms of disposal or the contract or offer to dispose of the relevant land (taken as a whole and including price).
+
+## History
+
+- Relevant land: paragraph (c)﻿(iv) was amended, as from 12 April 2001, by clause 4 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23) by substituting the words Landcorp Farming Limited for the words Land Corporation Limited in each place where they occur.
+- Section 48(1) *relevant land* paragraph (c)﻿(vi): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
