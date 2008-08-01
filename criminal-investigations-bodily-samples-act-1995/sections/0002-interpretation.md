@@ -110,9 +110,7 @@
 
   **Juvenile compulsion order** means an order made under section 23 of this Act
 
-  **lawyer** means a barrister or solicitor as those terms are defined in section 2 of the Law Practitioners Act 1982
-
-> lawyer: this definition was inserted, as from 15 April 2004, by section 5(7) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+  **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -220,4 +218,6 @@
 
 - Section 2(1) *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - home detention: this definition was inserted, as from 15 April 2004, by section 5(6) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- lawyer: this definition was inserted, as from 15 April 2004, by section 5(7) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
 - Section 2(1) *video record*: inserted, on 27 March 2008, by section 4 of the Criminal Investigations (Bodily Samples) Amendment Act 2008 (2008 No 9).
