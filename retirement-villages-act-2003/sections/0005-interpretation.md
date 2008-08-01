@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in respect of whom the operator or the operator's agent has a current address, or sufficient other contact details to enable the operator to send notices to that person
 
-**lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982
+**lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006.
 
 **Minister** means the Minister of the Crown who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -141,3 +141,7 @@ In this Act, unless the context otherwise requires,—
 **statutory manager** means a statutory manager of the operator of a retirement village appointed under the Corporations (Investigation and Management) Act 1989
 
 **statutory supervisor**, in relation to a retirement village, means a person appointed under section 38.
+
+## History
+
+- Section 5 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
