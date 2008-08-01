@@ -28,15 +28,11 @@
 
   **Public authority** means—
 
-  - **(a)** A territorial authority, Transit New Zealand, the Auckland Regional Authority, the Wellington Regional Water Board, the Auckland Harbour Bridge Authority, a harbour board, an airport authority within the meaning of section 2 of the Airport Authorities Act 1966, and an administering body within the meaning of section 2 of the Reserves Act 1977:
+  - **(a)** A territorial authority, the New Zealand Transport Agency, the Auckland Regional Authority, the Wellington Regional Water Board, the Auckland Harbour Bridge Authority, a harbour board, an airport authority within the meaning of section 2 of the Airport Authorities Act 1966, and an administering body within the meaning of section 2 of the Reserves Act 1977:
 
   - **(b)** In relation to any cemetery, any persons for the time being holding office as trustees of that cemetery under the Burial and Cremation Act 1964:
 
   - **(c)** All other bodies or classes of bodies which by any Act, or by the Governor-General in Council, are from time to time declared to be public authorities for the purposes of this Act:
-
-> Public authority: paragraph (a) of this definition was amended, as from 1 April 1981, by section 80(1) National Parks Act 1980 (1980 No 66) by omitting the words a Board constituted under section 15 of the National Parks Act 1952.
-
-> Public Authority: the words Transit New Zealand in paragraph (a) were substituted, as from 1 October 1989, for the words National Roads Board pursuant to section 116(3)(a) Transit New Zealand Act 1989 (1989 No 75). This amendment was repealed, as from 1 July 1996, by section 29 Transit New Zealand Amendment Act 1995 (1995 No 42).
 
   **Public place** includes—
 
@@ -81,3 +77,9 @@
 > Traffic officer: this definition was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
 - **(2)** Any appointment made by the Governor-General in Council pursuant to paragraph (c) of the definition of the term *public authority* in subsection (1) of this section may, in like manner, be varied or revoked at any time.
+
+## History
+
+- Section 2(1) *public authority* paragraph (a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Public authority: paragraph (a) of this definition was amended, as from 1 April 1981, by section 80(1) National Parks Act 1980 (1980 No 66) by omitting the words a Board constituted under section 15 of the National Parks Act 1952.
+- Public Authority: the words Transit New Zealand in paragraph (a) were substituted, as from 1 October 1989, for the words National Roads Board pursuant to section 116(3)(a) Transit New Zealand Act 1989 (1989 No 75). This amendment was repealed, as from 1 July 1996, by section 29 Transit New Zealand Amendment Act 1995 (1995 No 42).
