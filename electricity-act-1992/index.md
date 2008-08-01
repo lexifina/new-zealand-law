@@ -62,7 +62,7 @@
 - [Section 31: Rights of entry in respect of level crossings](sections/0031-rights-of-entry-in-respect-of-level-crossings.md)
 - [Section 32: Local authority, etc, may require works to be moved](sections/0032-local-authority-etc-may-require-works-to-be-moved.md)
 - [Section 33: Cost of work required under section 32](sections/0033-cost-of-work-required-under-section-32.md)
-- [Section 34: Transit New Zealand Act 1989 not to apply](sections/0034-transit-new-zealand-act-1989-not-to-apply.md)
+- [Section 34: Government Roading Powers Act 1989 not to apply](sections/0034-government-roading-powers-act-1989-not-to-apply.md)
 - [Section 35: Owners and occupiers of private land may move works](sections/0035-owners-and-occupiers-of-private-land-may-move-works.md)
 
 ### Part 4: Electrical codes of practice

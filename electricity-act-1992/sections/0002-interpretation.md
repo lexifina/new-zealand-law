@@ -346,21 +346,15 @@
 
 > reserve energy: this definition was inserted, as from 18 October 2004, by section 4(2) Electricity Amendment Act 2004 (2004 No 80). *See* sections 27 to 29 of that Act for the transitional provision.
 
-  **Road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of section 2(1) of the Transit New Zealand Act 1989; but does not include—
+  **Road** has the same meaning as in section 315 of the Local Government Act 1974; and includes a road under the jurisdiction of any local authority; and also includes a public footpath; and also includes a State highway within the meaning of section 2(1) of the Government Roading Powers Act 1989; but does not include—
 
   - **(a)** A private road within the meaning of section 315 of the Local Government Act 1974; or
 
-  - **(b)** A motorway within the meaning of the Transit New Zealand Act 1989; or
+  - **(b)** A motorway within the meaning of the Government Roading Powers Act 1989; or
 
   - **(c)** Any roadway laid out by order of the Maori Land Court under sections 315 to 327 of Te Ture Whenua Maori Act 1993 or under any former Act, except where that order has been cancelled, or where the roadway has been declared under section 320 of that Act to be a road; or
 
   - **(d)** Any level crossing:
-
-> Road: this definition was amended, as from 28 July 1997, by section 2(2) Electricity Amendment Act 1997 (1997 No 42) by inserting the words and also includes a public footpath;.
-
-> Road: paragraph (a) of this definition was substituted, as from 28 July 1997, by section 2(3) Electricity Amendment Act 1997 (1997 No 42).
-
-> Road: in paragraph (c) of this definition the references to sections 315 to 327 of Te Ture Whenua Maori Act 1993 and section 320 have been substituted for the references to Part 27 of the Maori Affairs Act 1953 and section 421.
 
   **Roading structure** means any bridge, underpass, overpass, culvert, or tunnel
 
@@ -520,5 +514,10 @@
 
 ## History
 
+- Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Road: this definition was amended, as from 28 July 1997, by section 2(2) Electricity Amendment Act 1997 (1997 No 42) by inserting the words and also includes a public footpath;.
+- Road: paragraph (a) of this definition was substituted, as from 28 July 1997, by section 2(3) Electricity Amendment Act 1997 (1997 No 42).
+- Section 2(1) *road* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Road: in paragraph (c) of this definition the references to sections 315 to 327 of Te Ture Whenua Maori Act 1993 and section 320 have been substituted for the references to Part 27 of the Maori Affairs Act 1953 and section 421.
 - Subsection (3) was repealed, as from 28 September 1993, by section 2(1) Electricity Amendment Act 1993 (1993 No 143).
 - Subsections (3) to (5) were inserted, as from 8 August 2001, by section 7(3) Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).

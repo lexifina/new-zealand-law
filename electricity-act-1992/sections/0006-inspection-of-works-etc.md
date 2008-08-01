@@ -14,4 +14,8 @@
 
   - **(c)** Require any person who has control of the works, electrical installation, electrical appliance, or associated equipment to produce any document required by this Act or any regulations made under section 169 or section 170 of this Act to be kept by that person, and may examine and make copies of, or take extracts from, any such document.
 
-- **(5)** This section shall apply notwithstanding anything to the contrary in section 52 of the Transit New Zealand Act 1989.
+- **(5)** This section shall apply notwithstanding anything to the contrary in section 52 of the Government Roading Powers Act 1989.
+
+## History
+
+- Section 6(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

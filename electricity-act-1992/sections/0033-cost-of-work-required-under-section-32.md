@@ -26,7 +26,7 @@
 
 - **(3)** Where any person requires any work to be done under section 32(1) of this Act, no claim by or against that person for betterment shall be allowed in respect of that work.
 
-- **(4)** Where a controlling authority within the meaning of section 54(1) of the Transit New Zealand Act 1989 requires any work to be done under section 32(1) of this Act in relation to any works, subsections (1) to (3) of this section shall apply subject to the following provisions:
+- **(4)** Where a controlling authority within the meaning of section 54(1) of the Government Roading Powers Act 1989 requires any work to be done under section 32(1) of this Act in relation to any works, subsections (1) to (3) of this section shall apply subject to the following provisions:
 
   - **(a)** In all cases the cost of all fittings that are used in the carrying out of the required work (other than fittings used only during the course of construction) shall be paid by the owner of the works:
 
@@ -61,3 +61,4 @@
 ## History
 
 - Subsection 33(2)(a)(iv) was substituted, as from 25 December 2002, by section 52 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 33(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
