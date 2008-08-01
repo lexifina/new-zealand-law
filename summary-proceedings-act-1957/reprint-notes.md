@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Summary Proceedings Act 1957 as at 1 July 2008.
+It incorporates all the amendments to the Summary Proceedings Act 1957 as at 1 August 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -41,3 +41,5 @@ Immigration Advisers Licensing Act 2007 (2007 No 15): section 97
 Insolvency Act 2006 (2006 No 55): section 445
 
 Securities Markets Amendment Act 2006 (2006 No 47): section 14
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): section 348

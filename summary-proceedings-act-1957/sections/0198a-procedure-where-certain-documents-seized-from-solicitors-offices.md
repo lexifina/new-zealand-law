@@ -1,10 +1,14 @@
 # Section 198A: Procedure where certain documents seized from solicitors' offices
 
-- **(1)** This section applies to books of account and accounting records kept by a solicitor in relation to—
+- **(1)** This section applies to books of account and accounting records kept—
 
-  - **(a)** Any trust account money, being money that is subject to section 89 of the Law Practitioners Act 1982; or
+  - **(a)** by a practitioner (within the meaning of the Lawyers and Conveyancers Act 2006) or an incorporated firm (within the meaning of that Act) in relation to any trust account money, being money that is subject to section 112 of that Act; or
 
-  - **(b)** Any solicitors' nominee company operated by a solicitor with the consent of the relevant District Law Society as a nominee in respect of securities and documents of title held for clients.
+  - **(b)** by a nominee company that—
+
+    - **(i)** is subject to practice rules made by the Council of the New Zealand Law Society pursuant to section 96 of the Lawyers and Conveyancers Act 2006; and
+
+    - **(ii)** is operated by a barrister and solicitor or an incorporated law firm as a nominee in respect of securities and documents of title held for clients.
 
 - **(2)** Where, on the execution of any warrant issued under section 198 of this Act, any document to which this section applies is seized, the following provisions shall apply:
 
@@ -43,3 +47,4 @@
 ## History
 
 - Section 198A was inserted by section 2 Summary Proceedings Amendment Act (No 2) 1985 (1985 No 55).
+- Section 198A(1): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
