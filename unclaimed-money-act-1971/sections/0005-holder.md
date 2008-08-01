@@ -18,7 +18,7 @@
 
   - **(h)** Any real estate agent within the meaning of the Real Estate Agents Act 1976, whether or not a company, in respect of money held in a trust account:
 
-  - **(ha)**
+  - **(ha)** any conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006, in respect of money held in a trust account:
 
   - **(i)** Any sharebroker within the meaning of the Sharebrokers Act 1908, whether or not a company, in respect of money held on behalf of clients:
 
@@ -38,6 +38,7 @@
 
 - The reference to the Government Life Insurance Corporation in subsection (1)(f) was substituted, as from 1 April 1987, for a reference to the Government Life Insurance Office pursuant to section 34(3) Government Life Insurance Corporation Act 1987 (1987 No 70). That Act was repealed, as from 20 August 1990, by section 31(1) Tower Corporation Act 1990 (1990 No 2 (Private)).
 - The reference to the Real Estate Agents Act 1976 in subsection (1)(h) was substituted, as from 1 April 1977, for a reference to the Real Estate Agents Act 1963 pursuant to section 125(a) Real Estate Agents Act 1976 (1976 No 9).
+- Section 5(1)(ha): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsection (1)(j) was substituted, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - The reference in subsection (1)(k) to the Motor Vehicle Dealers Act 1975 and section 59 of that Act was substituted, as from 6 February 1976, for a reference to the Motor Vehicle Dealers Act 1958 and section 19 of that Act pursuant to section 149 Motor Vehicle Dealers Act 1975 (1975 No 127).
 - Subsection (1)(k) was substituted, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
