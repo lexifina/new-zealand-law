@@ -58,9 +58,9 @@
 
 - **(8)** In this section—
 
-  **Law practitioner** means a barrister or solicitor of the High Court; and includes a firm in which any such law practitioner is a partner or is held out to be a partner
+  **law practitioner** means a barrister or solicitor of the High Court, and includes a firm or an incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which the law practitioner is, or is held out to be, a partner, director, or shareholder
 
-  **Trust account**, in relation to a law practitioner, has the same meaning as in section 2 of the Law Practitioners Act 1982.
+  **trust account,** in relation to a law practitioner, has the same meaning as in section 6 of the Lawyers and Conveyancers Act 2006.
 
 ## History
 
@@ -84,3 +84,4 @@
 - Subsection (6) was amended, as from 17 September 1997, by section 4(5)(b) Social Security Amendment Act (No 4) 1997 (1997 No 63) by inserting the words or any other person to whom the information or document relates.
 - Subsection (7) was repealed, as from 17 September 1997, by section 4(6) Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - As from 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11(8): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
