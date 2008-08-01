@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Customs and Excise Act 1996.
-It incorporates all the amendments to the Customs and Excise Act 1996 as at 29 July 2008.
+It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 August 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -26,6 +26,8 @@ For more information about officialisation, please see Making online legislation
 
 Customs and Excise Amendment Act 2008
 
+Land Transport Management Amendment Act 2008 (2008 No 47) section 49
+
 Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124): clause 3
 
 Customs and Excise (Social Assistance) Amendment Act 2008
@@ -33,3 +35,5 @@ Customs and Excise (Social Assistance) Amendment Act 2008
 Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345): clause 3
 
 Insolvency Act 2006 (2006 No 55): section 445
+
+Lawyers and Conveyancers Act 2006 (2006 No 1): section 348

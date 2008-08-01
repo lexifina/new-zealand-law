@@ -231,7 +231,7 @@
 - [Section 77: Modification of rates of excise duty and excise-equivalent duty](sections/0077-modification-of-rates-of-excise-duty-and-excise-equivalent-duty.md)
 - [Section 78: Power to amend Schedule 3 for certain purposes](sections/0078-power-to-amend-schedule-3-for-certain-purposes.md)
 - [Section 79: Indexation of rates of excise duty and excise-equivalent duty on alcoholic beverages and tobacco products](sections/0079-indexation-of-rates-of-excise-duty-and-excise-equivalent-duty-on-alcoh.md)
-- [Section 79A: Indexation of rates of excise duty and excise-equivalent duty on motor spirits by reference to diversion amounts](sections/0079a-indexation-of-rates-of-excise-duty-and-excise-equivalent-duty-on-motor.md)
+- [Section 79A: Power to alter rates of excise duty and excise-equivalent duty on motor spirits by Order in Council](sections/0079a-power-to-alter-rates-of-excise-duty-and-excise-equivalent-duty-on-moto.md)
 - [Section 80: Certain Orders in Council subject to confirmation](sections/0080-certain-orders-in-council-subject-to-confirmation.md)
 - [Section 81: Power of Governor-General in Council to suspend, remit, refund, or create exemptions from excise duties and excise-equivalent duties on goods supplied to certain organisations and their members](sections/0081-power-of-governor-general-in-council-to-suspend-remit-refund-or-create.md)
 
