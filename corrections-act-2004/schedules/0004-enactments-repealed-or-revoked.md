@@ -6,8 +6,6 @@
 
 ### Coroners Act 1988 (1988 No 111)
 
-> Coroners Act 1988: this item was repealed, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
-
 ### Crimes Amendment Act (No 2) 1997 (1997 No 93)
 
 So much of the Schedule as relates to the Penal Institutions Act 1954.
@@ -45,6 +43,8 @@ The heading above section 186 and section 186.
 So much of the Schedule as relates to the Penal Institutions Act 1954.
 
 ### Penal Institutions Act 1954 (1954 No 51)
+
+> Schedule 4 *Coroners Act 1988*: repealed, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 
 ### Part 2: Regulations revoked
 

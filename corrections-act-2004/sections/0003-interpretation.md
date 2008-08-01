@@ -144,7 +144,7 @@
 
   **legal adviser**—
 
-  - **(a)** means a person holding a current practising certificate under section 57 of the Law Practitioners Act 1982 who represents a prisoner; and
+  - **(a)** means a lawyer (within the meaning of the Lawyers and Conveyancers Act 2006) who represents a prisoner; and
 
   - **(b)** includes, in relation to any member of the armed forces detained in a prison, any other member of the armed forces responsible for representing that member at a court-martial or other proceedings
 
@@ -396,6 +396,7 @@
 
 - Subsection (1) was amended, as from 15 December 2005, by section 3 Corrections Amendment Act 2005 (2005 No 97) by substituting Act for section where it first appears.
 - Section 3(1) *Independent Police Conduct Authority*: inserted, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) *legal adviser* paragraph (a): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) *official agency* paragraph (i): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 3(1) *person under control or supervision* second paragraph (a): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 3(1) *person under control or supervision* second paragraph (b): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

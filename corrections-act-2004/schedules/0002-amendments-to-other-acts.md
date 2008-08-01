@@ -66,8 +66,6 @@ Omit from section 13A(2)(b) the words Superintendent of any penal institution an
 
 ### Coroners Act 1988 (1988 No 111)
 
-> Coroners Act 1988: this item was repealed, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
-
 ### Courts Martial Appeals Act 1953 (1953 No 100)
 
 Omit from section 21(b) the expression Penal Institutions Act 1954 and substitute the expression Corrections Act 2004.
@@ -599,3 +597,5 @@ Omit from section 35(3)(a) the words section 13 or section 26 of the Penal Insti
 ### War Pensions Act 1954 (1954 No 54)
 
 Omit from section 87(1) the words penal institution and substitute the word prison.
+
+> Schedule 2 *Coroners Act 1988*: repealed, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38) .
