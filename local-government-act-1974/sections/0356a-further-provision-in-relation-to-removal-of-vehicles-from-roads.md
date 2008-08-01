@@ -64,8 +64,9 @@
 
   - **(b)** open to, or being used by, the public, whether or not there is a charge for admission
 
-  **territorial authority**, in relation to a State highway that is under the control of Transit New Zealand, means Transit New Zealand.
+  **territorial authority**, in relation to a State highway that is under the control of the New Zealand Transport Agency, means the New Zealand Transport Agency.
 
 ## History
 
 - Sections 356A and 356B were inserted, as from 28 June 2006, by section 5 Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356A(11) *territorial authority*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

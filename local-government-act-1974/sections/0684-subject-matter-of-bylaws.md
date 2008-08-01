@@ -100,9 +100,9 @@
 
   - **(40)**
 
-  - **(41)** Subject in the case of a State highway to the prior consent of Transit New Zealand and to any conditions imposed by that Authority, permitting hawkers, pedlars, keepers of stalls (including vehicles used as stalls) and keepers of mobile or travelling shops to occupy stands in such roads, public places, and State highways as the council thinks fit, and fixing charges in respect of those permits:
+  - **(41)** Subject in the case of a State highway to the prior consent of the New Zealand Transport Agency and to any conditions imposed by the Agency, permitting hawkers, pedlars, keepers of stalls (including vehicles used as stalls) and keepers of mobile or travelling shops to occupy stands in such roads, public places, and State highways as the council thinks fit, and fixing charges in respect of those permits:
 
-  - **(41A)** Subject in the case of a State highway to the prior consent of Transit New Zealand, prohibiting hawkers, pedlars, keepers of stalls (including vehicles used as stalls), and keepers of mobile or travelling shops to occupy stands—
+  - **(41A)** Subject in the case of a State highway to the prior consent of the New Zealand Transport Agency, prohibiting hawkers, pedlars, keepers of stalls (including vehicles used as stalls), and keepers of mobile or travelling shops to occupy stands—
 
     - **(a)** In specified roads or State highways or parts of specified roads or State highways; or
 
@@ -149,8 +149,10 @@
 - Subsection (1)(37) was amended, as from 10 April 1990, by section 37 Conservation Law Reform Act 1990 (1990 No 31) by substituting the word Conservation for the word Forests.
 - Subsection (1)(37) was repealed, as from 1 January 2000, by section 198 Animal Welfare Act 1999 (1999 No 142). *See* section 200 of that Act as to certain bylaws continuing in force.
 - Subsection (1)(41) was substituted, as from 1 April 1980, by section 49(1) Local Government Amendment Act 1980 (1980 No 82).
+- Section 684(1)(41): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(41) was amended, as from 1 October 1989, by section 116(3)(a) Transit New Zealand Act 1989 (1989 No 75) by substituting the words Transit New Zealand for the words the National Roads Board, and by substituting the word Authority for the word Board
 - Subsection (1)(41A) was inserted, as from 1 April 1980, by section 49(1) Local Government Amendment Act 1980 (1980 No 82).
+- Section 684(1)(41A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (1)(41A) was amended, as from 1 October 1989, by 116(3)(a) Transit New Zealand Act 1989 (1989 No 75) by substituting the words Transit New Zealand for the words the National Roads Board, and by substituting the word Authority for the word Board.
 - Subsection (1)(49) was repealed, by section 26(2) Local Government Amendment Act (No 2) 1982.
 - Subsection (3) was amended, as from 1 April 1980, by section 49(2) Local Government Amendment Act 1980 (1980 No 82) by substituting the expression (39) to (41A) for the expression (39), (40), and (41).

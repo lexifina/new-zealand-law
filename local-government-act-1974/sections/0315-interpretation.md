@@ -44,11 +44,7 @@
 
   - **(g)** Every square or place intended for use of the public generally, and every bridge, culvert, drain, ford, gate, building, or other thing belonging thereto or lying upon the line or within the limits thereof;—
 
-  but, except as provided in the Public Works Act 1981 or in any regulations under that Act, does not include a motorway within the meaning of that Act
-
-> Road: paragraph (f) of this definition was amended, as from 12 December 1979, by section 7(1) Local Government Amendment Act 1979 (1979 No 59) by inserting the words or is laid out or constructed by or vested in any council as an access way or service lane. It was further amended, as from 1 April 1988, by section 15(d) Local Government Amendment Act 1988 (1988 No 71) by inserting the words or is declared by the Minister of Lands as an access way or service lane on or after the 1st day of April 1988.
-
-> Road: paragraph (g) of this definition was amended, as from 1 February 1982, by section 248 Public Works Act 1981 (1981 No 35) by substituting the expression Public Works Act 1981 for the expression Public Works Amendment Act 1947.
+  but, except as provided in the Public Works Act 1981 or in any regulations under that Act, does not include a motorway within the meaning of that Act or the Government Roading Powers Act 1989
 
   **Scheme plan**
 
@@ -73,4 +69,7 @@
 ## History
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
+- Section 315(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Road: paragraph (f) of this definition was amended, as from 12 December 1979, by section 7(1) Local Government Amendment Act 1979 (1979 No 59) by inserting the words or is laid out or constructed by or vested in any council as an access way or service lane. It was further amended, as from 1 April 1988, by section 15(d) Local Government Amendment Act 1988 (1988 No 71) by inserting the words or is declared by the Minister of Lands as an access way or service lane on or after the 1st day of April 1988.
+- Road: paragraph (g) of this definition was amended, as from 1 February 1982, by section 248 Public Works Act 1981 (1981 No 35) by substituting the expression Public Works Act 1981 for the expression Public Works Amendment Act 1947.
 - Subsection (2) was repealed, as from 1 April 1980 by section 9(1) Local Government Amendment Act 1979 (1979 No 59).

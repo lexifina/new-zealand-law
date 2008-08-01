@@ -499,9 +499,7 @@
 
 > Special order: this definition was repealed, as from 7 July 2004, by section 3(4) Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 
-  **State highway** means a State highway declared under section 60 of the Transit New Zealand Act 1989
-
-> State highway: this definition was inserted, as from 20 October 1978, by section 3(2) Local Government Amendment Act 1978 (1978 No 43), and amended by section 116(4) Transit New Zealand Act 1989 (1989 No 75).
+  **State highway** means a State highway declared under section 60 of the Government Roading Powers Act 1989
 
   **Subdivision**
 
@@ -589,6 +587,8 @@
 
 ## History
 
+- State highway: this definition was inserted, as from 20 October 1978, by section 3(2) Local Government Amendment Act 1978 (1978 No 43), and amended by section 116(4) Transit New Zealand Act 1989 (1989 No 75).
+- Section 2(1) *State highway*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2) was inserted, as from 6 June 1989, by section 2(18) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Subsection (3) was repealed, as from 6 June 1989, by section 2(18) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Subsection (4) was amended, as from 25 November 1976, by section 3(1) Local Government Amendment Act 1976 (1976 No 55) by omitting the words and in the case of districts of territorial authorities, notwithstanding that they may be separated by the whole or part of not more than one other district of a territorial authority.

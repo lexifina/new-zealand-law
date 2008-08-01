@@ -52,7 +52,7 @@
 
     - **(ii)** A number plate and a licence label that expired not more than 6 months before the council took possession of the vehicle.
 
-- **(6)** For the purposes of this section, **council**, in relation to a State highway that is under the control of Transit New Zealand, means Transit New Zealand.
+- **(6)** For the purposes of this section, **council**, in relation to a State highway that is under the control of the New Zealand Transport Agency, means the New Zealand Transport Agency.
 
 - **(7)** Nothing in this section limits or affects anything in section 239 of the Public Works Act 1981.
 
@@ -64,3 +64,4 @@
 - Subsection (2)(a) was amended, as from 28 June 2006, by section 4(1) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by substituting the words may, or may authorise any person to, for the words may authorise any person to.
 - Subsection (2)(b) was amended, as from 28 June 2006, by section 4(2) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by omitting the words authorised by the council.
 - Subsection (2)(h) was amended, as from 28 June 2006, by section 4(3) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by omitting the words by the council in the first place where it appears.
+- Section 356(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
