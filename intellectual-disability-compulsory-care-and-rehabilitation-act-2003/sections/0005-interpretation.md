@@ -42,7 +42,7 @@
 
   **intellectual disability** has the meaning given to it by section 7
 
-  **lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982
+  **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
   **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -101,3 +101,7 @@
   **medical practitioner** means a medical practitioner registered under the Medical Practitioners Act 1995
 
   **psychologist** means a psychologist registered under the Psychologists Act 1981.
+
+## History
+
+- Section 5(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
