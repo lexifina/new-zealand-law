@@ -12,7 +12,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
 
 - **(e)** Justices who have agreed to make themselves available from time to time to exercise the summary jurisdiction of District Courts:
 
-- **(f)** Barristers and solicitors holding current practising certificates under the Law Practitioners Act 1955:
+- **(f)** lawyers within the meaning of the Lawyers and Conveyancers Act 2006:
 
 - **(g)** Members of the Police, and Traffic Officers:
 
@@ -42,6 +42,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
 - Paragraph (c) was amended, as from 30 July 2000, by omitting Judges and members of the Arbitration Court and substituting the words Masters of the High Court, Judges of the Employment Court pursuant to section 6(1) Juries Amendment Act 2000 (2000 No 2). *See* section 17 of that Act for transitional provisions relating to jury lists and panels in existence before the commencement of that Act.
 - Paragraph (d) was amended, as from 1 October 1985, by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting Parole Board for Prisons Parole Board.
 - Paragraph (d) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting Corrections Act 2004 for Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 8(f): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Paragraph (h) was substituted, as from 30 July 2000, by section 6(2) Juries Amendment Act 2000 (2000 No 2).
 - Paragraph (ha) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting section 166 of the Corrections Act 2004 for section 36G of that Act. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Paragraph (hb) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting section 3(1) of the Corrections Act 2004 for section 2(1) of the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
