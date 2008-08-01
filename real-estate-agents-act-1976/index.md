@@ -100,7 +100,7 @@
 
 *Miscellaneous duties*
 
-- [Section 61: Real estate agent not to act as land broker in connection with same transaction](sections/0061-real-estate-agent-not-to-act-as-land-broker-in-connection-with-same-tr.md)
+- [Section 61: Real estate agent not to act as land broker in connection with same transaction](sections/0061-real-estate-agent-not-to-act-as-land-broker-in-connection-with-same-tr.md) *(repealed)*
 - [Section 62: Real estate agent to have written contract of agency](sections/0062-real-estate-agent-to-have-written-contract-of-agency.md)
 - [Section 63: Purchase or lease by agent voidable](sections/0063-purchase-or-lease-by-agent-voidable.md)
 - [Section 64: Real estate agent to provide valuation](sections/0064-real-estate-agent-to-provide-valuation.md)

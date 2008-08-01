@@ -4,7 +4,7 @@
 
 - **(2)** Notwithstanding subsection (1) of this section, no person shall be deemed to be a real estate agent for the purposes of this Act by reason only of the fact that—
 
-  - **(a)** Being a solicitor, he or she acts, in the course of his or her business as a solicitor, as agent in respect of the sale or purchase or other disposal or acquisition of land or of businesses (either with or without any interest in land) or in respect of the leasing or letting of land, unless he or she is remunerated for so acting by commission in addition to, or instead of, his or her professional charges:
+  - **(a)**
 
   - **(b)** He or she sells or offers to sell any land by auction:
 
@@ -44,12 +44,35 @@
 
   - **(b)** Be deemed not to be carrying on the business of a real estate agent.
 
-- **(7)**
+- **(7)** Despite anything to the contrary in this Act, any person who is—
 
-- **(8)**
+  - **(a)** a lawyer within the meaning of the Lawyers and Conveyancers Act 2006 or a person acting under the supervision of such a lawyer; or
+
+  - **(b)** a conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006 or a person acting under the supervision of such a conveyancing practitioner,—
+
+  may undertake the work of a real estate agent but, in respect of the sale or other disposal of any land or business, is not entitled to be remunerated for that work by commission in addition to, or instead of, the professional charges of that lawyer or conveyancing practitioner.
+
+- **(8)** When any person to whom subsection (7) applies is undertaking the work of a real estate agent, that person—
+
+  - **(a)** is deemed not to be doing so as a real estate agent; and
+
+  - **(b)** is not subject to any of the provisions of this Act; but
+
+  - **(c)** is deemed to be acting in his or her capacity—
+
+    - **(i)** as a lawyer within the meaning of the Lawyers and Conveyancers Act 2006; or
+
+    - **(ii)** as a person acting under the supervision of a lawyer within the meaning of the Lawyers and Conveyancers Act 2006; or
+
+    - **(iii)** as a conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006; or
+
+    - **(iv)** as a person acting under the supervision of a conveyancing practitioner within the meaning of the Lawyers and Conveyancers Act 2006; and
+
+  - **(d)** is subject accordingly to the provisions of the Lawyers and Conveyancers Act 2006.
 
 ## History
 
+- Section 3(2)(a): repealed, on 1 August 2008, by section 340(1) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Subsection (2)(d) was inserted, as from 1 April 1987, by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124).
 - Subsection (2)(d) was amended, as from 12 April 2001, by clause 4 State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23) by substituting the words Landcorp Farming Limited for the words Land Corporation Limited.
 - Subsection (2)(e) was inserted, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117). *See* section 14(1) Finance Act (No 2) 1988 (1988 No 128) as to the repeal of this paragraph by Order in Council.
@@ -60,3 +83,5 @@
 - insertion of or she after He and he: section 3(2).
 - insertion of or her after his: section 3(2)(a).
 - insertion of or her after him: section 3(2)(c).
+- Section 3(7): added, on 1 August 2008, by section 340(2) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(8): added, on 1 August 2008, by section 340(2) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
