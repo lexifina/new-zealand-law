@@ -30,11 +30,11 @@
 
 - **(6)** For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the Public Finance Act 1989, any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
-- **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 7(3) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (and prescribed in Part 1 of Schedule 2 to that Act), and any annual licence fee paid pursuant to section 10(2) of that Act (and prescribed in Part 2 of Schedule 2 to that Act), shall be deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by Land Transport New Zealand.
+- **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 7(3) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (and prescribed in Part 1 of Schedule 2 to that Act), and any annual licence fee paid pursuant to section 10(2) of that Act (and prescribed in Part 2 of Schedule 2 to that Act), shall be deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 - **(6AB)** For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under section 48 of the Fire Service Act 1975 and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
 
-- **(6B)** For the purposes of this Act, any amount of road user charge paid on or after the 26th day of April 1993 pursuant to section 9 of the Road User Charges Act 1977 shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by Land Transport New Zealand.
+- **(6B)** For the purposes of this Act, any amount of road user charge paid on or after the 26th day of April 1993 pursuant to section 9 of the Road User Charges Act 1977 shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 - **(6C)** For the purposes of this Act, the amount of any deposit specified in, and paid under, section 127A or section 144 or section 146F of the Electoral Act 1993 is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Electoral Act 1993 in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section 127A(3) or section 144(3) or section 146F(3) of that Act.
 
@@ -202,6 +202,7 @@
 - Subsection (6) the words in respect of an appropriation of public money were omitted, as from 1 July 1989, by section 4(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Subsection (6) was substituted, as from 10 April 1995, by section 3(1) Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Subsection (6A) was inserted, as from 3 December 1985, by section 5(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 5(6A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (6A) was amended, as from 1 April 1987, by section 16(4) State Services Conditions of Employment Amendment Act 1987 (1987 No 17) by omitting the words by the post office
 - Subsection (6A) was amended, as from 1 October 1989, by section 116(4) Transit New Zealand Act 1989 (1989 No 75) by inserting the words carried on by the person who collects the fees so paid
 - Subsection (6A) was amended, as from 1 October 1989, by section 2(1) Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131 by substituting the words carried on by the Ministry of Transport for the words carried on by the person who collects the fees so paid
@@ -211,6 +212,7 @@
 - Subsection (6B) was inserted, as from 3 December 1985, by section 5(1) Goods and Service Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6B) was substituted, as from 1 October 1989, by section 116(4) Transit New Zealand Act 1989 (1989 No 75).
 - Subsection (6B) was substituted, as from 26 April 1993, by section 3(1) Goods and Services Tax Amendment Act 1993 (1993 No 10), with respect to road user charges paid on or after that date.
+- Section 5(6B): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (6B) was amended, as from 10 April 1995, by section 3(2)(b) Goods and Services Tax Amendment Act 1995 (1995 No 22) by substituting the words Land Transport Safety Authority for the words Ministry of Transport.
 - Subsection (6B) was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words Land Transport New Zealand for the words the Land Transport Safety Authority. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 - Subsection (6C) was inserted, as from 28 July 1988, by section 3 Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125).
