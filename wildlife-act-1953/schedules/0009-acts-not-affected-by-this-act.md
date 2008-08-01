@@ -8,8 +8,8 @@ The Tramways Act 1908.
 The Fisheries Act 1908.
 (Reprinted 1976, Vol 5, p 3705.)
 
-The Transit New Zealand Act 1989.
-(1989, No 75)
+The Government Roading Powers Act 1989.
+(1989 No 75)
 
 The Coal Mines Act 1979.
 (1979, No 21.)
@@ -49,6 +49,10 @@ The Government Railways Act 1949.
 
 The National Parks Act 1980.
 (1980, No 66.)
+
+> Schedule 9 Government Roading Powers Act 1989: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Schedule 9 Transit New Zealand Act 1989: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > This Schedule has been amended by omitting the items relating to the Land Act 1948 and Forests Act 1949.
 
