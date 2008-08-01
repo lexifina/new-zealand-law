@@ -8,7 +8,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a person authorised to undertake trading activities on a stock exchange's market; or
 
-- **(b)** A solicitor (as defined in section 2 of the Law Practitioners Act 1982) in practice on his or her own account; or
+- **(b)** A solicitor (as defined in section 6 of the Lawyers and Conveyancers Act 2006) in practice on his or her own account; or
 
 - **(c)** A chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996); or
 
@@ -19,10 +19,6 @@ In this Act, unless the context otherwise requires,—
 - **(f)** An authorised public securities dealer—
 
 acting in the ordinary course of business as such
-
-> Authorised transaction: paragraph (a) of this definition was substituted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
-
-> Authorised transaction: paragraph (c) of this definition was substituted, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 
 **Brokers transfer** means a document in, or to the effect of, the form set out in Schedule 2 to this Act
 
@@ -99,3 +95,9 @@ that are transferable and registered
 as the case may be.
 
 > Unlimited company: this definition was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+
+## History
+
+- Authorised transaction: paragraph (a) of this definition was substituted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2 *authorised transaction* paragraph (b): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Authorised transaction: paragraph (c) of this definition was substituted, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
