@@ -42,8 +42,11 @@ In this Act, unless the context otherwise requires,—
 
 **Repair** includes trimming, keeping, and maintaining a live fence, keeping an electric fence in working order, and cleaning, deepening, straightening, altering, or enlarging the course of a natural or artificial watercourse or any ditch or channel or raised ground that serves as a fence
 
-**Road** means a road within the meaning of section 43 of the Transit New Zealand Act 1989; and includes any motorway, limited access road, street, access way, service lane, and other public highway
-
-> The reference to section 43 of the Transit New Zealand Act 1989 replaces an earlier reference to section 110 of the Public Works Act 1928. That Act was repealed, as from 1 February 1982, by section 248(1) Public Works Act 1981 (section 121 of that Act replaced section 110 of the 1928 Act).
+**Road** means a road within the meaning of section 43 of the Government Roading Powers Act 1989; and includes any motorway, limited access road, street, access way, service lane, and other public highway
 
 **Work** and **work on a fence** include the erection, replacement, repair, and maintenance of a fence in whole or in part, and the preparation of the land along or on either side of a boundary between adjoining occupiers for any such purpose; and include any survey work necessary to determine that boundary.
+
+## History
+
+- Section 2 *Road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- The reference to section 43 of the Transit New Zealand Act 1989 replaces an earlier reference to section 110 of the Public Works Act 1928. That Act was repealed, as from 1 February 1982, by section 248(1) Public Works Act 1981 (section 121 of that Act replaced section 110 of the 1928 Act).
