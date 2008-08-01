@@ -23,7 +23,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Health Research Council of New Zealand |  |  |  |  |  |
 | Health Sponsorship Council |  |  |  |  |  |
 | Housing New Zealand Corporation |  |  |  |  |  |
-| Land Transport New Zealand |  |  |  |  | ✓ |
 | Legal Services Agency |  |  |  |  |  |
 | Maritime Safety Authority of New Zealand |  |  |  |  | ✓ |
 | New Zealand Antarctic Institute |  |  |  |  |  |
@@ -32,16 +31,22 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | New Zealand Qualifications Authority |  |  |  |  | ✓ |
 | New Zealand Tourism Board |  |  |  |  |  |
 | New Zealand Trade and Enterprise |  |  |  |  |  |
+| New Zealand Transport Agency |  |  |  |  |  |
 | Pharmaceutical Management Agency |  |  |  |  |  |
 |  |  |  |  |  |  |
 | Social Workers Registration Board |  |  |  |  |  |
 | Sport and Recreation New Zealand |  |  |  |  | ✓ |
 | Tertiary Education Commission |  |  |  |  |  |
-| Transit New Zealand |  |  |  |  | ✓ |
 
 > Crown Health Financing Agency was inserted, as from 17 May 2005, by section 5(2) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
+> Schedule 1 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Schedule 1 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
 > Residual Health Management Unit was repealed, as from 17 May 2005, by section 5(2) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+
+> Schedule 1 Transit New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 ### Part 2: Autonomous Crown entities
 
