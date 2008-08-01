@@ -27,7 +27,7 @@
 
 ## History
 
-- In subsection (3) the references to the Land Valuation Tribunal were substituted by section 2(4) of the Land Valuation Proceedings Amendment Act 1968 (as amended by section 6(7A) of the Land Valuation Proceedings Amendment Act 1977, as inserted by section 2 of the Land Valuation Proceedings Amendment Act (No 2) 1977) for references to the Administrative Division of the Supreme Court which by section 2(4) of the Land Valuation Proceedings Amendment Act 1968 had been substituted for references to the Land Valuation Court which had been inserted by section 38 of the Statutes Amendment Act 1949.
-- Subsection (3) was amended, as from 1 April 1980, pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124) by substituting the words High Court for the words Supreme Court in both places they appear.
-- Subsection (3) was substituted, as from 10 April 2006, by section 4 New Zealand Council of Law Reporting Amendment Act 2006 (2006 No 17).
-- Subsections (4) to (6) were inserted, as from 10 April 2006, by section 4 New Zealand Council of Law Reporting Amendment Act 2006 (2006 No 17).
+- Section 12(3): replaced, on 10 April 2006, by section 4 of the New Zealand Council of Law Reporting Amendment Act 2006 (2006 No 17).
+- Section 12(4): inserted, on 10 April 2006, by section 4 of the New Zealand Council of Law Reporting Amendment Act 2006 (2006 No 17).
+- Section 12(5): inserted, on 10 April 2006, by section 4 of the New Zealand Council of Law Reporting Amendment Act 2006 (2006 No 17).
+- Section 12(6): inserted, on 10 April 2006, by section 4 of the New Zealand Council of Law Reporting Amendment Act 2006 (2006 No 17).

@@ -11,4 +11,4 @@
 
 ## History
 
-- In subsection (4) the Stamp and Cheque Duties Act 1971 has been substituted for the repealed Stamp Duties Act 1923. The exemption given by subsection (4) is confirmed by section 10 of the Stamp and Cheque Duties Act 1971.
+- Section 5(4): amended, on 1 January 1972, pursuant to section 101(1) of the Stamp and Cheque Duties Act 1971 (1971 No 51).

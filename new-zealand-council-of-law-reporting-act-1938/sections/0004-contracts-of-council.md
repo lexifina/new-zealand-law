@@ -6,4 +6,4 @@
 
 - **(3)** Any contract which if made between private persons may be made verbally without writing may, when made by the Council, be made verbally without writing by any person acting on behalf of and under the express or implied authority of the Council.
 
-- **(4)** The common seal of the Council shall not be affixed to any document except pursuant to a resolution of the Council, and the execution of any document so sealed shall be attested by 2 members of the Council.
+- **(4)** The common seal of the Council shall not be affixed to any document except pursuant to a resolution of the Council, and the execution of any document so sealed shall be attested by 2 members of the Council.

@@ -8,16 +8,16 @@
 
 - **(4)** The office of Deputy Chairperson becomes vacant in any of the following circumstances:
 
-  - **(a)** If the Deputy Chairperson dies; or
+  - **(a)** if the Deputy Chairperson dies; or
 
-  - **(b)** If the Council removes the Deputy Chairperson from office; or
+  - **(b)** if the Council removes the Deputy Chairperson from office; or
 
-  - **(c)** If the Deputy Chairperson resigns, by writing addressed to the Chairperson of the Council, or to the principal administrative officer of the Council; or
+  - **(c)** if the Deputy Chairperson resigns, by writing addressed to the Chairperson of the Council, or to the principal administrative officer of the Council; or
 
-  - **(d)** If the Deputy Chairperson ceases to be a member of the Council.
+  - **(d)** if the Deputy Chairperson ceases to be a member of the Council.
 
 - **(5)** Where the office of Deputy Chairperson becomes vacant, an election to fill the vacancy must be held as soon as is reasonably practicable after its occurrence.
 
 ## History
 
-- Sections 10A to 10D were inserted, as from 28 July 1997, by section 2 New Zealand Council of Law Reporting Amendment Act 1997 (1997 No 51).
+- Sections 10A: inserted, on 28 July 1997, by section 2 of the New Zealand Council of Law Reporting Amendment Act 1997 (1997 No 51).

@@ -7,4 +7,5 @@
 
 ## History
 
-- In subsection (1) the Law Practitioners Act 1955 was substituted for the repealed Law Practitioners Act 1931.
+- Section 6(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 6(1): amended, on 1 January 1956, pursuant to section 124(1) of the Law Practitioners Act 1955 (1955 No 101).
