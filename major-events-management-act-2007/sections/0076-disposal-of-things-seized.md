@@ -2,7 +2,7 @@
 
 - **(1)** In any proceedings for an offence relating to any thing seized under warrant, a court may order, either at the trial or hearing or on an application, that it be delivered to the person appearing to the court to be entitled to it, or that it be otherwise disposed of in any manner that the court thinks fit.
 
-- **(2)** Any member of the police or an enforcement officer may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
+- **(2)** Any member of the Police or an enforcement officer may, at any time, unless an order has been made under subsection (1), return the thing to the person from whom it was seized, or apply to a Judge for an order for its disposal.
 
 - **(3)** An application under subsection (2) must be made on notice to any person known to have an interest in the thing.
 
@@ -14,4 +14,4 @@
 
   - **(a)** adjourn the application, on any terms that he or she thinks fit, for proceedings to be brought; or
 
-  - **(b)** make any order that a court may make under subsection (1).
+  - **(b)** make any order that a court may make under subsection (1).

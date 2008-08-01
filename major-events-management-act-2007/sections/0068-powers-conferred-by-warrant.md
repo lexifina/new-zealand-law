@@ -16,7 +16,7 @@
 
   - **(g)** if necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce in usable form, information recorded or stored in a document.
 
-- **(2)** The power in subsection (1) to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising the power, the enforcement officer is accompanied by a member of the police.
+- **(2)** The power in subsection (1) to enter and search a place, vehicle, or thing must not be exercised by an enforcement officer unless, when exercising the power, the enforcement officer is accompanied by a member of the Police.
 
 - **(3)** A person assisting the person executing the warrant also has the powers referred to in subsection (1)(c) to (f).
 

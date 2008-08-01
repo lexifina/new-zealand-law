@@ -6,7 +6,7 @@
 
   - **(b)** persons who assist enforcement officers in accordance with section 68(3):
 
-  - **(c)** police officers who perform any of the functions of an enforcement officer under section 48.
+  - **(c)** Police officers who perform any of the functions of an enforcement officer under section 48.
 
 - **(2)** No action may be taken against a person to whom this section applies in relation to the exercise of his or her powers under this Act if he or she exercised those powers—
 

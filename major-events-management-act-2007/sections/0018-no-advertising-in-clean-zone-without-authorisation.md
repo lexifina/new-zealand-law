@@ -27,4 +27,4 @@ No person may advertise in a clean zone during a clean period without the writte
 >
 > Both Company A and Company B are in breach of section 18.
 >
-> The people giving away the T-shirts are not in breach of section 18.
+> The people giving away the T-shirts are not in breach of section 18.

@@ -1,6 +1,6 @@
 # Section 32: Defence to offence against section 28
 
-It is a defence to a prosecution for an offence against section 28, in relation to a breach of section 28 committed by the publication of an advertisement, if the defendant proves—
+It is a defence to a prosecution for an offence against section 28, in relation to a breach of section 28 committed by the publication of an advertisement, if the defendant proves—
 
 - **(a)** that the defendant's business includes publishing or arranging for the publication of advertisements; and
 

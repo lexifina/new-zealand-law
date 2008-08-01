@@ -6,9 +6,9 @@ A search warrant must—
 
 - **(b)** be directed to—
 
-  - **(i)** a member of the police by name; or
+  - **(i)** a member of the Police by name; or
 
-  - **(ii)** any member of the police; or
+  - **(ii)** any member of the Police; or
 
   - **(iii)** an enforcement officer; and
 

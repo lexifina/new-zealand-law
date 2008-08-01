@@ -26,7 +26,7 @@
 
   - **(b)** take all steps that are practicable in the circumstances to ensure that as little damage as possible is caused.
 
-- **(6)** The powers to seize or cover things in this section are in addition to the powers of enforcement officers under subpart 6 to—
+- **(6)** The powers to seize or cover things in this section are in addition to the powers of enforcement officers under subpart 6 to—
 
   - **(a)** enter and search any place, vehicle, or thing, whether that place, vehicle, or thing is part of, or within, a clean zone, or outside a clean zone; and
 

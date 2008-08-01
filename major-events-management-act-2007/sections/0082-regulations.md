@@ -6,7 +6,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(b)** prescribing the form of a warrant of appointment of an enforcement officer and any particulars that the warrant must contain for the purposes of section 39:
 
-- **(c)** prescribing the form of formal warnings, and specifying the manner in which they must be issued under section 46:
+- **(c)** prescribing the form of formal warnings, and specifying the manner in which they must be issued under section 46:
 
 - **(d)** prescribing the form of a search warrant for the purposes of section 69(a):
 

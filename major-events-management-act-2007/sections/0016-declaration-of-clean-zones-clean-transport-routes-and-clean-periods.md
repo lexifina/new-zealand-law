@@ -32,7 +32,7 @@
 
   - **(b)** consists of, or is directly proximate to, either—
 
-    - **(i)** a motorway or State highway (as those terms are defined in section 2(1) of the Transit New Zealand Act 1989); or
+    - **(i)** a motorway or State highway (as those terms are defined in section 2(1) of the Government Roading Powers Act 1989); or
 
     - **(ii)** a railway line (as that term is defined in section 2(1) of the New Zealand Railways Corporation Act 1981); and
 
@@ -58,7 +58,7 @@
 >
 > The final game of the Football World Cup is to be held at the rugby stadium located in Phillipstown in Christchurch between 3 pm and 7 pm on Saturday, 9 June 2007.
 >
-> The police and the Christchurch City Council have decided, in the particular circumstances of this major event activity, that in order to host safely the final game of the Football World Cup, it is necessary to close Stevens Street, Talfourd Place, and Lismore Street to vehicles from 12.01 am to 11.59 pm on Saturday, 9 June 2007.
+> The Police and the Christchurch City Council have decided, in the particular circumstances of this major event activity, that in order to host safely the final game of the Football World Cup, it is necessary to close Stevens Street, Talfourd Place, and Lismore Street to vehicles from 12.01 am to 11.59 pm on Saturday, 9 June 2007.
 > Falsgrove Street (between Lismore Street and Stevens Street) will also be closed for parts of that day.
 >
 > After taking into account the matters set out in section 16(2) and looking at the requirements of the particular event, the Economic Development Minister decides to declare a clean zone and a clean period for the final game of the Football World Cup in accordance with section 16(1).
@@ -85,3 +85,7 @@
 > Therefore, the Minister decides not to declare this railway line to be a clean transport route.
 >
 > The clean period for the clean transport routes is declared to start at 8 am on Saturday, 9 June 2007 and finish at 11 pm on Saturday, 9 June 2007.
+
+## History
+
+- Section 16(4)(b)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

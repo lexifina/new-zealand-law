@@ -87,7 +87,7 @@
 - [Section 45: Return of things seized under section 42](sections/0045-return-of-things-seized-under-section-42.md)
 - [Section 46: Enforcement officers may issue formal warnings](sections/0046-enforcement-officers-may-issue-formal-warnings.md)
 - [Section 47: No liability if powers are exercised in good faith](sections/0047-no-liability-if-powers-are-exercised-in-good-faith.md)
-- [Section 48: Functions and powers of police](sections/0048-functions-and-powers-of-police.md)
+- [Section 48: Functions and powers of Police](sections/0048-functions-and-powers-of-police.md)
 
 #### Subpart 4: Civil proceedings
 

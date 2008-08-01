@@ -2,7 +2,7 @@
 
 An enforcement officer must, to the extent reasonably practicable, ensure compliance with this Act by carrying out the following functions:
 
-- **(a)** identifying breaches or potential breaches of sections 10, 17 to 20, and 25 and offences under sections 13, 23, and 26:
+- **(a)** identifying breaches or potential breaches of sections 10, 17 to 20, and 25 and offences under sections 13, 23, and 26:
 
 - **(b)** issuing formal warnings in accordance with section 46:
 
