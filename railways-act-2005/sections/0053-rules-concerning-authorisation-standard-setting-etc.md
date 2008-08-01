@@ -24,7 +24,7 @@
 
   - **(f)** provide for—
 
-    - **(i)** the issue by the Director of identification cards containing any or all of the following:
+    - **(i)** the issue by the Agency of identification cards containing any or all of the following:
 
       - **(A)** photographic images:
 
@@ -36,7 +36,7 @@
 
       - **(E)** any other features for the purpose of verifying or protecting the integrity of the cards; and
 
-    - **(ii)** the cards to remain the property of the Director:
+    - **(ii)** the cards to remain the property of the Agency:
 
   - **(g)** specify the medical standards that any or all rail personnel must meet:
 
@@ -66,7 +66,7 @@
 
   - **(a)** provide for the appointment or approval of persons or organisations who are to carry out safety assessments or examinations or tests, certify things, issue rail documents, and provide other services under this Act:
 
-  - **(b)** require a person who applies for or holds a rail document to satisfy the Director that the person (or individual) is a fit and proper person, and—
+  - **(b)** require a person who applies for or holds a rail document to satisfy the Agency that the person (or individual) is a fit and proper person, and—
 
     - **(i)** specify which of the criteria set out in the rules made under section 159(3) of the Land Transport Act 1998, and any other criteria, are to be applied in determining whether a person is a fit and proper person:
 
@@ -74,4 +74,11 @@
 
   - **(c)** provide for the issue, endorsement, alteration, replacement, surrender, expiry, suspension, and revocation of rail documents.
 
-- **(4)** Subject to the rules, a rail document may be issued, or a document may be recognised as a rail document, by the Director for a period, and subject to the conditions, that the Director considers appropriate in each particular case.
+- **(4)** Subject to the rules, a rail document may be issued, or a document may be recognised as a rail document, by the Agency for a period, and subject to the conditions, that the Agency considers appropriate in each particular case.
+
+## History
+
+- Section 53(1)(f)(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 53(1)(f)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 53(3)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 53(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

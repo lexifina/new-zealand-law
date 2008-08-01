@@ -30,6 +30,8 @@
 
 #### Subpart 2: Licensing of rail participants
 
+> Heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
 - [Section 15: Certain rail participants must be licensed](sections/0015-certain-rail-participants-must-be-licensed.md)
 - [Section 16: Application for licence](sections/0016-application-for-licence.md)
 - [Section 17: Grant of licences](sections/0017-grant-of-licences.md)
@@ -44,18 +46,18 @@
 
 *Suspensions, revocations, and other conditions of licences*
 
-- [Section 23: Power of Director to suspend licence or impose temporary conditions](sections/0023-power-of-director-to-suspend-licence-or-impose-temporary-conditions.md)
-- [Section 24: Power of Director to revoke licence or impose permanent conditions](sections/0024-power-of-director-to-revoke-licence-or-impose-permanent-conditions.md)
+- [Section 23: Power of Agency to suspend licence or impose temporary conditions](sections/0023-power-of-agency-to-suspend-licence-or-impose-temporary-conditions.md)
+- [Section 24: Power of Agency to revoke licence or impose permanent conditions](sections/0024-power-of-agency-to-revoke-licence-or-impose-permanent-conditions.md)
 - [Section 25: Matters relating to action taken under section 23 or section 24](sections/0025-matters-relating-to-action-taken-under-section-23-or-section-24.md)
-- [Section 26: Power of Director to amend or revoke licences in other cases](sections/0026-power-of-director-to-amend-or-revoke-licences-in-other-cases.md)
+- [Section 26: Power of Agency to amend or revoke licences in other cases](sections/0026-power-of-agency-to-amend-or-revoke-licences-in-other-cases.md)
 
 *Adverse decisions*
 
 - [Section 27: Rights of persons affected in relation to adverse decisions](sections/0027-rights-of-persons-affected-in-relation-to-adverse-decisions.md)
 
-*Further powers of Director*
+*Further powers of Agency*
 
-- [Section 28: Power of Director to prohibit operation, impose conditions, or detain or immobilise rail vehicles or railway infrastructure](sections/0028-power-of-director-to-prohibit-operation-impose-conditions-or-detain-or.md)
+- [Section 28: Power of Agency to prohibit operation, impose conditions, or detain or immobilise rail vehicles or railway infrastructure](sections/0028-power-of-agency-to-prohibit-operation-impose-conditions-or-detain-or-i.md)
 
 #### Subpart 3: Safety cases, safety systems, and improvement plans
 
@@ -64,7 +66,7 @@
 - [Section 31: Matters to be taken into account in considering proposed safety case](sections/0031-matters-to-be-taken-into-account-in-considering-proposed-safety-case.md)
 - [Section 32: Approval of safety case](sections/0032-approval-of-safety-case.md)
 - [Section 33: Application to replace or vary approved safety case](sections/0033-application-to-replace-or-vary-approved-safety-case.md)
-- [Section 34: Requirement by Director to replace or vary approved safety case](sections/0034-requirement-by-director-to-replace-or-vary-approved-safety-case.md)
+- [Section 34: Requirement by Agency to replace or vary approved safety case](sections/0034-requirement-by-agency-to-replace-or-vary-approved-safety-case.md)
 - [Section 35: Procedure for replacement or variation of approved safety case](sections/0035-procedure-for-replacement-or-variation-of-approved-safety-case.md)
 - [Section 36: Safety improvement plans](sections/0036-safety-improvement-plans.md)
 
@@ -101,7 +103,7 @@
 - [Section 53: Rules concerning authorisation, standard-setting, etc](sections/0053-rules-concerning-authorisation-standard-setting-etc.md)
 - [Section 54: Other provisions concerning ordinary rules](sections/0054-other-provisions-concerning-ordinary-rules.md)
 - [Section 55: Procedure concerning ordinary rules](sections/0055-procedure-concerning-ordinary-rules.md)
-- [Section 56: Director may make emergency rules](sections/0056-director-may-make-emergency-rules.md)
+- [Section 56: Agency may make emergency rules](sections/0056-agency-may-make-emergency-rules.md)
 - [Section 57: General provisions concerning making of rules](sections/0057-general-provisions-concerning-making-of-rules.md)
 - [Section 58: Evidence of rules](sections/0058-evidence-of-rules.md)
 
@@ -124,7 +126,7 @@
 
 - [Section 68: Appeal to District Court](sections/0068-appeal-to-district-court.md)
 - [Section 69: Procedure](sections/0069-procedure.md)
-- [Section 70: Decision of Director to continue in force pending appeal, etc](sections/0070-decision-of-director-to-continue-in-force-pending-appeal-etc.md)
+- [Section 70: Decision of Agency to continue in force pending appeal, etc](sections/0070-decision-of-agency-to-continue-in-force-pending-appeal-etc.md)
 - [Section 71: Appeal to High Court on question of law](sections/0071-appeal-to-high-court-on-question-of-law.md)
 - [Section 72: Further appeal to Court of Appeal](sections/0072-further-appeal-to-court-of-appeal.md)
 
@@ -186,7 +188,7 @@
 - [Section 105: Issue of licences to persons holding rail service licences under Transport Services Licensing Act 1989](sections/0105-issue-of-licences-to-persons-holding-rail-service-licences-under-trans.md)
 - [Section 106: Provisions relating to persons requiring licences who do not hold rail service licences under Transport Services Licensing Act 1989](sections/0106-provisions-relating-to-persons-requiring-licences-who-do-not-hold-rail.md)
 - [Section 107: Safety audits under Transport Services Licensing Act 1989](sections/0107-safety-audits-under-transport-services-licensing-act-1989.md)
-- [Section 108: Decisions of Director under Transport Services Licensing Act 1989](sections/0108-decisions-of-director-under-transport-services-licensing-act-1989.md)
+- [Section 108: Decisions of Agency under Transport Services Licensing Act 1989](sections/0108-decisions-of-agency-under-transport-services-licensing-act-1989.md)
 - [Section 109: Applications under Transport Services Licensing Act 1989](sections/0109-applications-under-transport-services-licensing-act-1989.md)
 - [Section 110: Court proceedings under Transport Services Licensing Act 1989](sections/0110-court-proceedings-under-transport-services-licensing-act-1989.md)
 - [Section 111: Application of Transport Services Licensing Regulations 1989 to licences issued under this Act](sections/0111-application-of-transport-services-licensing-regulations-1989-to-licenc.md)

@@ -1,6 +1,6 @@
 # Section 45: Appointment of safety assessors
 
-- **(1)** The Director may appoint 1 or more persons as safety assessors.
+- **(1)** The Agency may appoint 1 or more persons as safety assessors.
 
 - **(2)** An appointment as a safety assessor may be—
 
@@ -10,4 +10,9 @@
 
 - **(3)** An appointment as a safety assessor may state particular matters that the appointed person is to consider or assess.
 
-- **(4)** Before appointing a person as a safety assessor, the Director must be satisfied that the person has the training, knowledge, expertise, and experience to carry out any safety assessment to which that person's appointment relates.
+- **(4)** Before appointing a person as a safety assessor, the Agency must be satisfied that the person has the training, knowledge, expertise, and experience to carry out any safety assessment to which that person's appointment relates.
+
+## History
+
+- Section 45(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 45(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

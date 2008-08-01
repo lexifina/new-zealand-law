@@ -18,14 +18,22 @@
 
   - **(b)** the rail participant that engages that rail personnel (if not done so under paragraph (a)).
 
-- **(3)** The rail operator or access provider concerned must ensure, as soon as practicable, that the Director, or any other person that the Director has designated for this purpose,—
+- **(3)** The rail operator or access provider concerned must ensure, as soon as practicable, that the Agency, or any other person that the Agency has designated for this purpose,—
 
   - **(a)** is notified of any accident or incident; and
 
-  - **(b)** is provided with the information about the accident or incident that the rules require or that the Director reasonably requires.
+  - **(b)** is provided with the information about the accident or incident that the rules require or that the Agency reasonably requires.
 
-- **(4)** As soon as practicable after the Director is notified of any accident or incident, the Director must,—
+- **(4)** As soon as practicable after the Agency is notified of any accident or incident, the Agency must,—
 
-  - **(a)** in the case of an accident, notify the Commission of the accident, and give to the Commission the information about the accident known to the Director that the Commission reasonably requires:
+  - **(a)** in the case of an accident, notify the Commission of the accident, and give to the Commission the information about the accident known to the Agency that the Commission reasonably requires:
 
-  - **(b)** in the case of an incident that the Director considers that the Commission should investigate, notify the Commission that the Director has been notified of the incident, and give to the Commission the information about the incident known to the Director that the Commission reasonably requires.
+  - **(b)** in the case of an incident that the Agency considers that the Commission should investigate, notify the Commission that the Agency has been notified of the incident, and give to the Commission the information about the incident known to the Agency that the Commission reasonably requires.
+
+## History
+
+- Section 13(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(3)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(4)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(4)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

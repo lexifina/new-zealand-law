@@ -10,13 +10,11 @@
 
   - **(b)** significant damage to property
 
-  **approved safety case** means a safety case that the Director has approved under section 32; and includes any variation approved or confirmed under section 35
+  **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
-  **Authority** means Land Transport New Zealand established by section 66 of the Land Transport Management Act 2003
+  **approved safety case** means a safety case that the Agency has approved under section 32; and includes any variation approved or confirmed under section 35
 
   **Commission** means the Transport Accident Investigation Commission established under section 3 of the Transport Accident Investigation Commission Act 1990
-
-  **Director** means the Director of Land Transport appointed under section 186 of the Land Transport Act 1998
 
   **director**,—
 
@@ -90,7 +88,7 @@
 
   **network controller** means a person who authorises entry onto, occupancy of, or movement of rail vehicles on a railway line, whether or not that person engages rail personnel to do so on that person's behalf; but does not include that rail personnel
 
-  **ordinary safety assessment** means a safety assessment undertaken of all parts or any part of a rail participant's rail activities to enable the Director—
+  **ordinary safety assessment** means a safety assessment undertaken of all parts or any part of a rail participant's rail activities to enable the Agency—
 
   - **(a)** to gain appropriate assurances that those rail activities will continue to be conducted safely; or
 
@@ -204,13 +202,13 @@
 
     - **(i)** a road under the jurisdiction of a local authority; and
 
-    - **(ii)** a State highway within the meaning of section 2(1) of the Transit New Zealand Act 1989; but
+    - **(ii)** a State highway within the meaning of section 2(1) of the Government Roading Powers Act 1989; but
 
   - **(b)** does not include—
 
     - **(i)** a footpath or private road within the meaning of section 315 of the Local Government Act 1974; or
 
-    - **(ii)** a motorway within the meaning of section 2(1) of the Transit New Zealand Act 1989; or
+    - **(ii)** a motorway within the meaning of section 2(1) of the Government Roading Powers Act 1989; or
 
     - **(iii)** a roadway laid out by order of the Maori Land Court under Part 27 of the Maori Affairs Act 1953 (repealed) or any former Act, unless—
 
@@ -234,7 +232,7 @@
 
   **safety system**, in relation to a rail participant, means a written record of all the rail participant's management and operational policies and practices that relate to the safe conduct of its rail activities; and includes the rail participant's operational and training manuals
 
-  **special safety assessment** means a safety assessment undertaken of all parts or any parts of a rail participant's rail activities when the Director believes, on reasonable grounds, that—
+  **special safety assessment** means a safety assessment undertaken of all parts or any parts of a rail participant's rail activities when the Agency believes, on reasonable grounds, that—
 
   - **(a)** those rail activities could cause—
 
@@ -242,7 +240,7 @@
 
     - **(ii)** significant damage to property; and
 
-  - **(b)** there is a need for an early determination of the nature and extent of the action that the Director would require the rail participant to take to mitigate that risk.
+  - **(b)** there is a need for an early determination of the nature and extent of the action that the Agency would require the rail participant to take to mitigate that risk.
 
 - **(2)** In this Act, the **rail activities** of a rail participant, or for which a rail participant is responsible, are as follows:
 
@@ -263,3 +261,15 @@
   - **(h)** in the case of a network controller, the authorisation of rail vehicles occupying or moving on a railway line:
 
   - **(i)** in the case of a class of person prescribed as a rail participant by regulations, the activities prescribed by regulations as being the rail activities of persons of that class.
+
+## History
+
+- Section 4(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *approved safety case*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *ordinary safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *road* paragraph (a)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *road* paragraph (b)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *special safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *special safety assessment* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
