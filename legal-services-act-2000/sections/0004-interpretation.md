@@ -88,7 +88,7 @@
 
 > interim repayment: this definition was inserted, as from 1 March 2007, by section 4(2) Legal Services Amendment Act 2006 (2006 No 5). *See* clause 2 Legal Services Amendment Act 2006 Commencement Order 2006 (SR 2006/179).
 
-  **lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982
+  **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
   **lead provider**, in relation to a grant of legal aid, means the listed provider identified in the grant as the lead provider for that matter
 
@@ -174,7 +174,7 @@
 
   - **(d)** an approved scheme
 
-  **Special Fund** means the New Zealand Law Society Special Fund established under Part 6A of the Law Practitioners Act 1982
+  **Special Fund** means the Lawyers and Conveyancers Special Fund continued by section 289(1) of the Lawyers and Conveyancers Act 2006
 
   **transition date** means 1 February 2001
 
@@ -187,3 +187,8 @@
 - **(2)** In this Act, a reference to an application by a person, or a grant to a person includes a reference to an application made by one person on behalf of another, or a grant made in respect of a person other than the person to whom the grant is made.
 
 - **(3)** In this Act, and in any regulations made under it, references to such things as fees, charges, disbursements, grants, and rates, are references to those things GST inclusive.
+
+## History
+
+- Section 4(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4(1) *Special Fund*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

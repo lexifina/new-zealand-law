@@ -44,34 +44,6 @@ Omit from section 26J(3)(a) the words , an application for offenders legal aid,.
 
 ### Law Practitioners Act 1982 (1982 No 123)
 
-Insert in section 91A, immediately before the definition of *Fund*:
-
-**Board** means the Board of the Legal Services Agency established under the Legal Services Act 2000
-
-.
-
-Repeal the definition of *Legal Services Board* or *Board* from section 91A.
-
-Omit from section 91F(1) the words for the purposes specified in section 95(1)(e)(i) of the Legal Services Act 1991 and substitute the words to fund community law centres.
-
-Omit paragraph (b) of section 91F(2) and substitute:
-
-- **(b)** any surplus money remaining after the specified amount (if any) has been paid to the Board in accordance with paragraph (a) must be paid to the Foundation, to be used—
-
-  - **(i)** for the purposes of funding law libraries, legal research, and providing practical legal training for practitioners and law students; and
-
-  - **(ii)** for the purposes of funding the Council of Legal Education; and
-
-  - **(iii)** for funding such other matters as are referred to in clause 12 of the deed of trust referred to in section 91A.
-
-Repeal sections 91F(4) to (7).
-
-Repeal section 143(d).
-
-Repeal section 157(3)(b) and substitute:
-
-- **(b)** acting under either the duty solicitor or police detention legal assistance scheme administered by the Legal Services Agency under the Legal Services Act 2000.
-
 ### Ombudsmen Act 1975 (1975 No 9)
 
 ### Privacy Act 1993 (1993 No 28)
@@ -111,6 +83,8 @@ Repeal section 66A(2)(b)(i) and substitute:
 Omit from section 98(4) the words appropriate District Legal Services Committee and substitute Legal Services Agency.
 
 Omit from subsection (5) of section 98 the expression 1991 and substitute the expression 2000.
+
+> Schedule 3 *Law Practitioners Act 1982*: repealed, on 1 August 2008, by section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 
 > Schedule 3 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting so much as relates to the Ombudsmen Act 1975.
 
