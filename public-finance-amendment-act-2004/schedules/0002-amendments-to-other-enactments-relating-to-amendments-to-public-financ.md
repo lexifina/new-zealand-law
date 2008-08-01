@@ -2,7 +2,7 @@
 
 *Made under s 37*
 
-### 1: Acts amended
+### Part 1: Acts amended
 
 ### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
 
@@ -157,18 +157,6 @@ Repeal section 8(1) and substitute:
 - **(1)** All land transport revenue must, as soon as practicable after its receipt by the relevant collecting body, be paid into a Crown Bank Account and be identified as being part of the national land transport fund.
 
 Omit from section 34(1) the words section 30 of the State Sector Act 1988 and substitute the words section 43 of the Public Finance Act 1989.
-
-### Law Practitioners Act 1982 (1982 No 123)
-
-Repeal section 31A(3) and substitute:
-
-- **(3)** Sections 153 to 156 of the Crown Entities Act 2004 apply to the Council as if it were a Crown entity within the meaning of that Act.
-
-Omit from section 42H the words pursuant to section 25 of the Public Finance Act 1989 and substitute the words subject to the restrictions in section 161 of the Crown Entities Act 2004.
-
-Omit from section 42K(2) the words Part 5 of the Public Finance Act 1989 and substitute the words Part 4 of the Crown Entities Act 2004.
-
-Omit from section 42K(3) the words section 44 of the Public Finance Act 1989 and substitute the words section 150(3) of the Crown Entities Act 2004.
 
 ### Local Government Act 2002 (2002 No 84)
 
@@ -510,7 +498,9 @@ Repeal section 44K(2) and substitute:
 
 - **(2)** The Minister must present a copy of the report to the House of Representatives in accordance with section 150(3) of the Crown Entities Act 2004.
 
-### 2: Regulations amended
+> Schedule 2 Part 1 *Law Practitioners Act 1982*: repealed, on 1 August 2008, by section 349 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+
+### Part 2: Regulations amended
 
 ### Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001 (SR 2001/373)
 
