@@ -2,11 +2,11 @@
 
 - **(1)** Nothing in section 9 prevents—
 
-  - **(a)** a lawyer from being employed by a person other than a person described in paragraphs (a) to (h) of section 9(1); or
+  - **(a)** a lawyer from being employed by a person other than a person described in paragraphs (a) to (j) of section 9(1); or
 
   - **(b)** a conveyancing practitioner from being employed by a person other than a person described in paragraphs (a) to (i) of section 9(2); or
 
-  - **(c)** a lawyer who is employed by a person other than a person described in paragraphs (a) to (h) of section 9(1) from providing in the course of his or her employment regulated services to his or her employer; or
+  - **(c)** a lawyer who is employed by a person other than a person described in paragraphs (a) to (j) of section 9(1) from providing in the course of his or her employment regulated services to his or her employer; or
 
   - **(d)** a conveyancing practitioner who is employed by a person other than a person described in paragraphs (a) to (i) of section 9(2) from providing in the course of his or her employment regulated services to his or her employer; or
 
@@ -36,7 +36,7 @@
 
 - **(3)** Nothing in section 9 prevents a lawyer who is both an employee and a lawyer practising on his or her own account from providing regulated services to the public in his or her capacity as a lawyer practising on his or her own account.
 
-- **(4)** Despite subsections (1) to (3), nothing in section 9 or this section permits a lawyer who is employed by a person other than a person described in paragraphs (a) to (h) of section 9(1) to assist or enable his or her employer to provide regulated services to a person with whom the lawyer has a lawyer and client relationship.
+- **(4)** Despite subsections (1) to (3), nothing in section 9 or this section permits a lawyer who is employed by a person other than a person described in paragraphs (a) to (j) of section 9(1) to assist or enable his or her employer to provide regulated services to a person with whom the lawyer has a lawyer and client relationship.
 
 - **(5)** Nothing in section 9 prevents a lawyer who is not an employee of a community law centre or citizens advice bureau from providing legal services to the public under the auspices of a community law centre or citizens advice bureau.
 
@@ -45,3 +45,9 @@
   - **(a)** the application of section 7 to a lawyer who is an employee or statutory officer; or
 
   - **(b)** the application of section 8 to a conveyancing practitioner who is an employee or statutory officer.
+
+## History
+
+- Section 10(1)(a): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 10(1)(c): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 10(4): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

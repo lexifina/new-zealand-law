@@ -116,6 +116,12 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to the Police of New Zealand, a member of the police
 
+**employer organisation** means an organisation—
+
+- **(a)** whose members consist of employers; and
+
+- **(b)** whose purpose is or includes the promotion of the interests of its members as employers
+
 **executive director of the New Zealand Law Society** means the person for the time being appointed to hold that position by the Council of the New Zealand Law Society
 
 **fundamental obligations** means,—
@@ -125,6 +131,16 @@ In this Act, unless the context otherwise requires,—
 - **(b)** in relation to conveyancing practitioners, the fundamental obligations set out in section 5
 
 **government-related organisation** has the meaning given to it by section 4 of the Crown Organisations (Criminal Liability) Act 2002
+
+**health professional organisation** means an organisation—
+
+- **(a)** whose members consist of health practitioners within the meaning of the Health Practitioners Competence Assurance Act 2003; and
+
+- **(b)** whose purpose is or includes the promotion of—
+
+  - **(i)** the professional standards of its members; and
+
+  - **(ii)** the interests of its members in their capacity as health practitioners
 
 **High Court** means the High Court of New Zealand; and includes a Judge of that Court
 
@@ -400,6 +416,18 @@ whether of New Zealand or any other country
 
 **trustee company** means a trustee company within the meaning of the Trustee Companies Act 1967
 
+**union**—
+
+- **(a)** has the same meaning as in section 5 of the Employment Relations Act 2000; and
+
+- **(b)** includes an organisation—
+
+  - **(i)** whose members consist of unions; and
+
+  - **(ii)** whose purpose is or includes the promotion of the interests of its members as unions; and
+
+- **(c)** includes a health professional organisation
+
 **unsatisfactory conduct** has,—
 
 - **(a)** in relation to a lawyer (whether in practice on his or her own account or not), the meaning given to it by section 12; and
@@ -411,3 +439,9 @@ whether of New Zealand or any other country
 - **(d)** in relation to an incorporated conveyancing firm, the meaning given to it by section 13; and
 
 - **(e)** in relation to a person who is not a practitioner but who is an employee of a practitioner or an incorporated firm, the meaning given to it by section 14.
+
+## History
+
+- Section 6 *employer organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 *health professional organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 *union*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

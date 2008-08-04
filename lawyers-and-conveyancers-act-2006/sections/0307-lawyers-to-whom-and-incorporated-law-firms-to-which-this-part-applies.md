@@ -40,4 +40,14 @@
 
   - **(c)** provides legal services to the public under a scheme within the meaning of the Legal Services Act 2000; or
 
-  - **(d)** provides to the public, in his or her capacity as an employee of Public Trust or of the Maori Trustee or of a trustee company, regulated services that his or her employer is entitled to provide to the public.
+  - **(d)** provides to the public, in his or her capacity as an employee of Public Trust or of the Maori Trustee or of a trustee company, regulated services that his or her employer is entitled to provide to the public; or
+
+  - **(e)** provides, in his or her capacity as an employee of an employer organisation, regulated services to that organisation or to a member of that organisation; or
+
+  - **(f)** provides, in his or her capacity as an employee of a union, regulated services to that union or to a member of that union.
+
+## History
+
+- Section 307(4)(d): amended (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 307(4)(e): added (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 307(4)(f): added (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
