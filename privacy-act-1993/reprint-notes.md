@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Privacy Act 1993.
-It incorporates all the amendments to the Privacy Act 1993 as at 1 August 2008.
+It incorporates all the amendments to the Privacy Act 1993 as at 8 August 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -29,6 +29,8 @@ Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): section 7
 
 Limited Partnerships Act 2008 (2008 No 1): section 120
+
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 296 to 298
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
