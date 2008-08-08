@@ -78,6 +78,14 @@
 
     - **(ii)** that the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that person to carry out any duty lawfully conferred on that person relating to the exercise of the Charities Commission's powers or the performance of its functions and duties:
 
+  - **(fc)** communicating to a person who is a member, employee, or agent, of the New Zealand Customs Service, information that—
+
+    - **(i)** the person is authorised by the New Zealand Customs Service to receive; and
+
+    - **(ii)** relates to a person who is liable to pay financial support under the Child Support Act 1991; and
+
+    - **(iii)** the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in sections 280K and 280L of the Customs and Excise Act 1996:
+
   - **(g)** Communicating to any authorised person under section 62 of the Student Loan Scheme Act 1992 any information required for the purpose specified in subsection (2), (2AA), or (2A) of that section:
 
   - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 62A of the Student Loan Scheme Act 1992 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section.
@@ -166,6 +174,7 @@
 - Subsection (4)(f)(ii) was amended, as from 26 September 2006, by section 51(1) Child Support Amendment Act 2006 (2006 No 42) by adding the words or section 85K.
 - Subsection (4)(fa) was inserted, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114).
 - Subsection (4)(fb) was inserted, as from 1 November 2006, by section 71 Charities Act 2005 (2005 No 39). *See* clause 2 Charities Act Commencement Order 2006 (SR 2006/300).
+- Section 81(4)(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Subsection (4)(g) was amended, as from 26 November 1998, by section 27 Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107) by inserting the expression or (2A).
 - Subsection (4)(g) was amended, as from 15 December 2000, by section 16 Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96) by inserting, after the expression subsection (2), the expression , (2AA),.
 - Subsection (4)(gb) was inserted, as from 28 March 2007, by section 44(3) Student Loan Scheme Amendment Act 2007 (2007 No 13).
