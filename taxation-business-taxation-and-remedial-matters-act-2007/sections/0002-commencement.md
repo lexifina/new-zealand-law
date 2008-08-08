@@ -58,3 +58,4 @@
 
 - Section 2(20): amended (with effect from 19 December 2007), on 29 May 2008, by section 60(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 2(21): amended (with effect from 19 December 2007), on 29 May 2008, by section 60(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 2(22): sections 220(1), 293, 297 and 296 brought into force, on 8 August 2008, by the Taxation (Business Taxation and Remedial Matters) Act Commencement Order 2008 (SR 2008/242).
