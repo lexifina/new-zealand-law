@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 **Parliamentary Corporation** or **Corporation** means the body corporate established by section 27
 
-**parliamentary precincts** means all of the following
+**parliamentary precincts** means all of the following:
 
 - **(a)** the land described in Schedule 3:
 

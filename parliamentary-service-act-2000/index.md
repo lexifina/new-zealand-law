@@ -16,12 +16,16 @@
 ### Part 2: Delivery of services and funding entitlements for House of Representatives and its members
 
 
-*Parliamentary service*
+*Parliamentary Service*
 
 - [Section 6: Parliamentary Service](sections/0006-parliamentary-service.md)
 - [Section 7: Principal duties of Parliamentary Service](sections/0007-principal-duties-of-parliamentary-service.md)
 - [Section 8: Services provided in accordance with Speaker's directions](sections/0008-services-provided-in-accordance-with-speaker-s-directions.md)
 - [Section 9: Other functions of Parliamentary Service](sections/0009-other-functions-of-parliamentary-service.md)
+- [Section 9A: Application of section 9C to electoral candidates](sections/0009a-application-of-section-9c-to-electoral-candidates.md)
+- [Section 9B: Speaker may give directions for provision of services and funding for parliamentary purposes in relation to certain electoral candidates](sections/0009b-speaker-may-give-directions-for-provision-of-services-and-funding-for.md)
+- [Section 9C: Provision of services and funding for parliamentary purposes in relation to certain electoral candidates](sections/0009c-provision-of-services-and-funding-for-parliamentary-purposes-in-relati.md)
+- [Section 9D: Speaker to take into account advice and recommendations of Commission](sections/0009d-speaker-to-take-into-account-advice-and-recommendations-of-commission.md)
 
 *General Manager of Parliamentary Service*
 
@@ -92,8 +96,8 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying in respect of Parliamentary Service](schedules/0001-provisions-applying-in-respect-of-parliamentary-service.md)
-- [Schedule 2: Provisions applying in respect of Parliamentary Service Commission](schedules/0002-provisions-applying-in-respect-of-parliamentary-service-commission.md)
+- [Schedule 1: Provisions applying in respect of Parliamentary Service](schedules/0001-provisions-applying-in-respect-of-parliamentary-service/index.md)
+- [Schedule 2: Provisions applying in respect of Parliamentary Service Commission](schedules/0002-provisions-applying-in-respect-of-parliamentary-service-commission/index.md)
 - [Schedule 3: Description of land vested in Her Majesty the Queen for parliamentary purposes](schedules/0003-description-of-land-vested-in-her-majesty-the-queen-for-parliamentary.md)
-- [Schedule 4: Provisions applying in respect of Parliamentary Corporation](schedules/0004-provisions-applying-in-respect-of-parliamentary-corporation.md)
+- [Schedule 4: Provisions applying in respect of Parliamentary Corporation](schedules/0004-provisions-applying-in-respect-of-parliamentary-corporation/index.md)
 - [Schedule 5: Enactments repealed](schedules/0005-enactments-repealed.md)

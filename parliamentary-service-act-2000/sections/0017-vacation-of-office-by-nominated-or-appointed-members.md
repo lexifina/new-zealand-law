@@ -1,6 +1,6 @@
 # Section 17: Vacation of office by nominated or appointed members
 
-- **(1)** A member of the Parliamentary Service Commission who holds office because of a nomination under section 15(1)(b) or (c) ceases to be a member of the Commission if 1 of the following events occurs:
+- **(1)** A member of the Parliamentary Service Commission who holds office because of a nomination under section 15(1)(b) or (c) ceases to be a member of the Commission if one of the following events occurs:
 
   - **(a)** the person by whom that member was nominated revokes the nomination of that member or nominates, instead of that member, another member of Parliament:
 
@@ -8,7 +8,7 @@
 
   - **(c)** the member ceases to be a member of Parliament before Parliament is dissolved or expires.
 
-- **(2)** A member of the Commission who holds office under section 15(1)(d) ceases to be a member of the Commission if 1 of the following events occurs:
+- **(2)** A member of the Commission who holds office under section 15(1)(d) ceases to be a member of the Commission if one of the following events occurs:
 
   - **(a)** the House of Representatives rescinds the resolution by which the member was appointed or resolves to appoint to the Commission, instead of that member, another member of Parliament:
 

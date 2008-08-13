@@ -6,9 +6,9 @@
 
   - **(b)** the General Manager:
 
-  - **(c)** two members of the Parliamentary Service Commission (other than the Speaker) appointed by the Commission.
+  - **(c)** 2 members of the Parliamentary Service Commission (other than the Speaker) appointed by the Commission.
 
-- **(2)** A member of the Corporation who holds office under subsection (1)(c) ceases to be a member if 1 of the following events occurs:
+- **(2)** A member of the Corporation who holds office under subsection (1)(c) ceases to be a member if one of the following events occurs:
 
   - **(a)** the Parliamentary Service Commission revokes the appointment of the member or appoints, instead of that member, another person:
 
