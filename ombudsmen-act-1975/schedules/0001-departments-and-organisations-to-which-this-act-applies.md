@@ -416,6 +416,8 @@ The New Zealand Conservation Authority
 
 New Zealand Defence Force
 
+New Zealand Fast Forward Limited
+
 New Zealand Film Commission
 
 The New Zealand Fire Service Commission
@@ -845,6 +847,8 @@ Te Waka Toi
 > New Zealand Council for Recreation and Sport: this item was omitted, as from 1 April 1987, by section 40(1)(f) Recreation and Sport Act 1987 (1987 No 13).
 
 > New Zealand Army, New Zealand Defence Council, New Zealand Naval Board, New Zealand Naval Forces, and Royal New Zealand Air Force: these items were omitted, as from 1 July 1993, by section 5(2) Ombudsmen Amendment Act 1993 (1993 No 34).
+
+> Schedule 1 Part 2 New Zealand Fast Forward Limited: inserted, on 1 September 2008, by clause 3 of the Ombudsmen Act (Schedule 1) Order 2008 (SR 2008/264).
 
 > New Zealand Film Commission: this item was inserted, as from 25 January 2005, by section 131(1) Crown Entities Act 2004 (2004 No 115).
 
