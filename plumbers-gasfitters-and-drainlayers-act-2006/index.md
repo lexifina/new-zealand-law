@@ -272,7 +272,7 @@
 - [Section 164: Procedure on appeal](sections/0164-procedure-on-appeal.md)
 - [Section 165: Court may refer appeals back for reconsideration](sections/0165-court-may-refer-appeals-back-for-reconsideration.md)
 - [Section 166: Costs](sections/0166-costs.md)
-- [Section 167: Power of Court to prohibit publication of person’s name or affairs](sections/0167-power-of-court-to-prohibit-publication-of-persons-name-or-affairs.md)
+- [Section 167: Power of court to prohibit publication of person’s name or affairs](sections/0167-power-of-court-to-prohibit-publication-of-persons-name-or-affairs.md)
 - [Section 168: Decision to continue in force pending appeal](sections/0168-decision-to-continue-in-force-pending-appeal.md)
 - [Section 169: Appeal on question of law](sections/0169-appeal-on-question-of-law.md)
 

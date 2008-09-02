@@ -1,15 +1,15 @@
 # Section 139: Power to amend or revoke
 
-- **((1))** The Board’s power to make, issue, give, or publish any order, notice, exemption, or other instrument includes the power to—
+- **(1)** The Board’s power to make, issue, give, or publish any order, notice, exemption, or other instrument includes the power to—
 
-  - **((a))** amend or revoke it:
+  - **(a)** amend or revoke it:
 
-  - **((b))** revoke it and replace it with another.
+  - **(b)** revoke it and replace it with another.
 
-- **((2))** The Board’s power to impose any terms or conditions includes the power to—
+- **(2)** The Board’s power to impose any terms or conditions includes the power to—
 
-  - **((a))** amend or revoke those terms or conditions:
+  - **(a)** amend or revoke those terms or conditions:
 
-  - **((b))** revoke those terms or conditions and replace them with other terms or conditions.
+  - **(b)** revoke those terms or conditions and replace them with other terms or conditions.
 
-- **((3))** This section does not limit section 15 of the Interpretation Act 1999.
+- **(3)** This section does not limit section 15 of the Interpretation Act 1999.

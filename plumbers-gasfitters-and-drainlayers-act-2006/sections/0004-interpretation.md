@@ -2,11 +2,11 @@
 
 In this Act, unless the context otherwise requires,—
 
-**applicable minimum standards for registration** means the minimum standards for registration that—
+**applicable minimum standards for registration**means the minimum standards for registration that—
 
-- **((a))** apply in relation to the relevant class of registration; and
+- **(a)** apply in relation to the relevant class of registration; and
 
-- **((b))** are prescribed under Part 2
+- **(b)** are prescribed under Part 2
 
 **Board** means the Plumbers, Gasfitters, and Drainlayers Board continued under Part 4
 
@@ -22,23 +22,23 @@ In this Act, unless the context otherwise requires,—
 
 **drain**—
 
-- **((a))** means a pipe or series of pipes constructed or laid for the conveyance of foul water, stormwater, or industrial liquid waste; but
+- **(a)** means a pipe or series of pipes constructed or laid for the conveyance of foul water, stormwater, or industrial liquid waste; but
 
-- **((b))** does not include—
+- **(b)** does not include—
 
-  - **((i))** a pipe or series of pipes that is vested in or under the control of or maintained by the Crown or by a local authority; or
+  - **(i)** a pipe or series of pipes that is vested in or under the control of or maintained by the Crown or by a local authority; or
 
-  - **((ii))** an open-jointed or perforated drain for the collection and removal of ground water or a downpipe for the conveyance of water from the roof of a building
+  - **(ii)** an open jointed or perforated drain for the collection and removal of ground water or a downpipe for the conveyance of water from the roof of a building
 
 **drainlaying** means—
 
-- **((a))** laying a drain:
+- **(a)** laying a drain:
 
-- **((b))** altering, reconstructing, extending, repairing, opening-up, or renewing a drain or a fitting connected to a drain:
+- **(b)** altering, reconstructing, extending, repairing, opening-up, or renewing a drain or a fitting connected to a drain:
 
-- **((c))** fixing or unfixing a drain to or from a sewage tank:
+- **(c)** fixing or unfixing a drain to or from a sewage tank:
 
-- **((d))** fixing or unfixing a gully-trap or other trap in connection with a drain or sewage tank
+- **(d)** fixing or unfixing a gully-trap or other trap in connection with a drain or sewage tank
 
 **dwellinghouse** means any building or part of a building occupied as a separate dwelling
 
@@ -50,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 **fittings**, when that word is used in connection with gas, has the same meaning as in section 2(1) of the Gas Act 1992
 
-**fixing** includes installing, connecting, repairing, and altering; and unfixing includes removing and disconnecting
+**fixing** includes installing, connecting, repairing, and altering; and **unfixing** includes removing and disconnecting
 
 **former Act** means the Plumbers, Gasfitters, and Drainlayers Act 1976
 
@@ -70,9 +70,9 @@ In this Act, unless the context otherwise requires,—
 
 **infringement offence** means—
 
-- **((a))** an offence under section 123:
+- **(a)** an offence under section 123:
 
-- **((b))** an offence prescribed as an infringement offence
+- **(b)** an offence prescribed as an infringement offence
 
 **investigator**, in relation to a complaint, means the person appointed under Part 3 to investigate the complaint
 
@@ -92,9 +92,9 @@ In this Act, unless the context otherwise requires,—
 
 **registered person** means a person who, for the time being,—
 
-- **((a))** is registered under subpart 1 of Part 2; or
+- **(a)** is registered under subpart 1 of Part 2; or
 
-- **((b))** is deemed to be registered under that subpart
+- **(b)** is deemed to be registered under that subpart
 
 **Registrar** means the Registrar of Plumbers, Gasfitters, and Drainlayers appointed under section 140
 
@@ -102,38 +102,38 @@ In this Act, unless the context otherwise requires,—
 
 **sanitary appliance**—
 
-- **((a))** means an appliance that is used, or intended to be used, for sanitation and that is not a sanitary fixture; and
+- **(a)** means an appliance that is used, or intended to be used, for sanitation and that is not a sanitary fixture; and
 
-- **((b))** includes a washing machine and a dishwasher
+- **(b)** includes a washing machine and a dishwasher
 
 **sanitary fixture**—
 
-- **((a))** means a fixture that is used, or intended to be used, for sanitation; and
+- **(a)** means a fixture that is used, or intended to be used, for sanitation; and
 
-- **((b))** includes a bath, a shower, a sink, a basin, a toilet pan, a bidet, a urinal, and a laundry tub
+- **(b)** includes a bath, a shower, a sink, a basin, a toilet pan, a bidet, a urinal, and a laundry tub
 
 **sanitary plumbing** has the meaning set out in section 6
 
 **serious harm** means—
 
-- **((a))** death; or
+- **(a)** death; or
 
-- **((b))** harm that incapacitates, or is likely to incapacitate, the person suffering harm for 48 hours or more; or
+- **(b)** harm that incapacitates, or is likely to incapacitate, the person suffering harm for 48 hours or more; or
 
-- **((c))** harm that incapacitates, or is likely to incapacitate, the person suffering harm due to the inhalation of carbon monoxide; or
+- **(c)** harm that incapacitates, or is likely to incapacitate, the person suffering harm due to the inhalation of carbon monoxide; or
 
-- **((d))** harm of the kinds and descriptions that are serious harm under the Health and Safety in Employment Act 1992
+- **(d)** harm of the kinds and descriptions that are serious harm under the Health and Safety in Employment Act 1992
 
 **supervision**, in relation to any work, means that the work is undertaken under the control and direction of a person authorised under this Act to do the work or, in the case of sections 19, 21, 22, and 25, a person authorised to supervise work under those sections as is sufficient to ensure—
 
-- **((a))** that the work is performed competently; and
+- **(a)** that the work is performed competently; and
 
-- **((b))** that while the work is being undertaken, appropriate safety measures are adopted; and
+- **(b)** that while the work is being undertaken, appropriate safety measures are adopted; and
 
-- **((c))** that the completed work complies with the requirements of—
+- **(c)** that the completed work complies with the requirements of—
 
-  - **((i))** regulations; and
+  - **(i)** regulations; and
 
-  - **((ii))** in the case of sanitary plumbing or drainlaying, regulations under the Building Act 2004; and
+  - **(ii)** in the case of sanitary plumbing or drainlaying, regulations under the Building Act 2004; and
 
-  - **((iii))** in the case of gasfitting, regulations under the Gas Act 1992.
+  - **(iii)** in the case of gasfitting, regulations under the Gas Act 1992.

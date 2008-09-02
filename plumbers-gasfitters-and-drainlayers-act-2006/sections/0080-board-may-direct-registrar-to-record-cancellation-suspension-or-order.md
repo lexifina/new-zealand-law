@@ -2,8 +2,8 @@
 
 The Board may direct the Registrar to enter in the register information relating to—
 
-- **((a))** a cancellation of registration or of a licence; or
+- **(a)** a cancellation of registration or of a licence; or
 
-- **((b))** a suspension of registration or of a licence; or
+- **(b)** a suspension of registration or of a licence; or
 
-- **((c))** any decision, direction, or order made under section 66 or Part 3.
+- **(c)** any decision, direction, or order made under section 66 or Part 3.
