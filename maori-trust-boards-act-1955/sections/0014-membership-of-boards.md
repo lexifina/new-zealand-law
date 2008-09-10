@@ -6,7 +6,7 @@
 
 - **(3)** No person shall be appointed as a member of a Board who is—
 
-  - **(a)** A person who is mentally disordered within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+  - **(a)** a person who is subject to a personal order or a property order made under the Protection of Personal and Property Rights Act 1988 or for whom a trustee corporation is acting as manager under section 32 or 33 of that Act; or
 
   - **(b)** A bankrupt who has not obtained his order of discharge, or whose order of discharge is suspended for a term not yet expired, or is subject to conditions not yet fulfilled; or
 
@@ -20,6 +20,7 @@
 
 ## History
 
+- Section 14(3)(a): substituted, on 10 September 2008, by section 8(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - In subsection (3)(a) the Mental Health (Compulsory Assessment and Treatment) Act 1992 was substituted for the repealed Mental Health Act 1911.
 - In subsection (3)(a) the expression who is mentally disordered has been substituted for the expression of unsound mind pursuant to section 129(4) Mental Health Act 1969.
 - Subsections (4) to (6) were inserted by section 2(1) of 1983 No 19.

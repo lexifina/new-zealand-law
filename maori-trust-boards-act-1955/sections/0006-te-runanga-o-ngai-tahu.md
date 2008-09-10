@@ -2,7 +2,7 @@
 
 - **(1)**
 
-- **(2)** There shall, without further appropriation than this section, be paid out of public money to Te Runanga o Ngai Tahu on the 1st day of April in each year the sum of $20,000.
+- **(2)**
 
 - **(3)**
 
