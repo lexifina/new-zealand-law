@@ -20,11 +20,21 @@ The person appointed as the Maritime Appeal Authority shall cease to hold office
 
 - **(a)** Is adjudged bankrupt; or
 
-- **(b)** Is convicted of any offence punishable by imprisonment; or
+- **(b)** Is convicted of any offence punishable by imprisonment,—
 
-- **(c)** Becomes a mentally disordered person within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992,—
+- **(c)**
 
 and, if by reason of disability that person becomes incapable of performing the functions of the office, that person may be removed from office by the Minister.
+
+> Schedule 2 clause 4(b): amended, on 10 September 2008, by section 9(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+> Schedule 2 clause 4(c): repealed, on 10 September 2008, by section 9(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+
+## 4A
+
+For the purposes of clause 4, **disability** has the meaning given by section 21(1)(h) of the Human Rights Act 1993.
+
+> Schedule 2 clause 4A: inserted, on 10 September 2008, by section 9(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 ## 5
 
