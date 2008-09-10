@@ -26,7 +26,7 @@
 
   - **(j)** Appropriate any part of the property in or towards satisfaction of any legacy payable thereout or any share thereof (whether settled, contingent, or absolute) to which any person is entitled, and for that purpose value the whole or any part of the property in accordance with section 28 of this Act:
 
-    Provided that before any such appropriation is effectual notice thereof shall be given to all persons of full age and full mental capacity who are interested in the appropriation, and any such person may within one calendar month after receipt of the notice apply to the Court to vary the same, and the appropriation shall be conclusive save as otherwise directed by the Court:
+    Provided that before any such appropriation is effectual notice thereof shall be given to all persons who are interested in the appropriation, and any such person may within one calendar month after receipt of the notice apply to the Court to vary the same, and the appropriation shall be conclusive save as otherwise directed by the Court:
 
     Provided also that where the person interested is out of the jurisdiction the said period of one month may be extended by the Court for such period as the Court thinks fit, on the application of the trustee or of any person interested:
 
@@ -43,3 +43,4 @@
 - In subsection (1)(b) a proviso was repealed, as from 8 August 1977, by section 3 of the Trustee Amendment Act 1977 (1977 No 21).
 - In subsection (1)(e), section 4 of the Fencing Act 1978 has been substituted, as from 1 April 1979, for section 6 of the repealed Fencing Act 1908.
 - The second proviso to subsection (1)(g) was substituted, as from 1 October 1988, by section 5 Trustee Amendment Act 1988 (1988 No 119).
+- Section 15(1)(j) first proviso: amended, on 10 September 2008, by section 22(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
