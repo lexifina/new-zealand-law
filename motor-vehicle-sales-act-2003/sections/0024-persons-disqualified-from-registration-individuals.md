@@ -36,10 +36,11 @@ An individual is disqualified from registration if he or she is—
 
 - **(k)** a person who has been convicted of an offence against sections 17 to 22 or 24 to 26 of the Fair Trading Act 1986 within the preceding 5 years; or
 
-- **(l)** subject to a compulsory treatment order under Part 2 of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+- **(l)**
 
 - **(m)** subject to a property order made under section 30 or section 31 of the Protection of Personal and Property Rights Act 1988.
 
 ## History
 
 - Paragraph (i) was substituted, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).
+- Section 24(l): repealed, on 10 September 2008, by section 10(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

@@ -10,4 +10,10 @@
 
   - **(d)** has ceased to carry on the business of motor vehicle trading.
 
+- **(1A)** Subsection (1)(c) does not apply in respect of a motor vehicle trader who is disqualified from registration by virtue only of the making of a property order under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders).
+
 - **(2)** A motor vehicle trader has the right to appeal, under section 64, the Registrar's decision to cancel the trader's registration.
+
+## History
+
+- Section 42(1A): inserted, on 10 September 2008, by section 10(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
