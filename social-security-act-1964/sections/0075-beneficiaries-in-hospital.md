@@ -8,9 +8,9 @@
 
 - **(4)** Notwithstanding the provisions of subsection (3) of this section, the chief executive may in the chief executive's discretion—
 
-  - **(a)** Pay to any patient to whom that subsection applies a higher rate than the rate specified in the Twenty-second Schedule to this Act after having regard to the patient's personal financial circumstances; or
+  - **(a)** Pay to any patient to whom that subsection applies a higher rate than the rate specified in the Twenty-second Schedule to this Act after having regard to the patient's personal financial circumstances.
 
-  - **(b)** Pay to any such patient a lower rate than the rate so specified after having regard to the patient's capacity to appreciate the payments.
+  - **(b)**
 
 - **(5)** If, after 13 weeks' hospitalisation, the benefit of a person who is married or in a civil union or in a de facto relationship is reduced under subsection (3) or subsection (4), and that person's spouse or partner either is not in hospital or has been in hospital for less than 13 weeks, any benefit payable to or in respect of the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
 
@@ -44,8 +44,9 @@
 - Subsection (3) was amended, as from 30 June 1993, by section 18 Social Security Amendment Act (No 3) 1993 (1993 No 57) by inserting or a person who is a patient in a hospital receiving residential care disability services which have been purchased by or with the assistance of a purchaser, and whose financial means to pay for those services have been assessed under section 69F of this Act.
 - Subsection (3) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting that are wholly or partly funded under the New Zealand Public Health and Disability Act 2000 for which have been purchased by or with the assistance of a purchaser. The words purchased and purchaser had already been replaced by the words funded and funder, respectively, by section 3 Social Security Amendment Act 2000 (2000 No 81).
 - Subsection (3) was amended, as from 1 July 2005, by section 4(3) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101) by substituting a person who is a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142 for a person who is a patient in a hospital receiving residential care disability services that are wholly or partly funded under the New Zealand Public Health and Disability Act 2000, and whose financial means to pay for those services have been assessed under section 69F of this Act. *See* sections 7 to 11 of that Act for the transitional provisions.
+- Section 75(4)(a): amended, on 10 September 2008, by section 18(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (4)(a) was amended, as from 6 November 1985, by section 17(2)(a) Social Security Amendment Act (No 2) 1985 (1985 No 159) by substituting the rate specified in Schedule 22 to this Act for $10 a week
-- Subsection (4)(b) was amended, as from 6 November 1985, by section 17(2)(b) Social Security Amendment (No 2) Act 1985 (1985 No 159) by substituting the rate so specified for $10 a week.
+- Section 75(4)(b): repealed, on 10 September 2008, by section 18(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (5) was substituted, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21).
 - Subsection (5) was amended, as from 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union in both places it appears.
 - Subsection (7) was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting a single person or a couple who are married or in a civil union for an unmarried person or a married couple.
