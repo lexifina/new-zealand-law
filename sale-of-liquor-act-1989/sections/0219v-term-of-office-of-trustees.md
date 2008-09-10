@@ -8,6 +8,12 @@
 
 - **(4)** A trustee is to be treated as having resigned office as a trustee if at any time the trustee is, under section 219W, not capable of holding office as trustee of a community trust.
 
+- **(4A)** If a property order is made in respect of a trustee under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
+
+  - **(a)** subsection (4) does not apply to the trustee by virtue only of the making of that order; but
+
+  - **(b)** while the order remains in force, the trustee is deemed to have been granted leave of absence and is not capable of acting as a trustee of the community trust during that period.
+
 - **(5)** A trustee may be removed from office at any time by the Minister, by notice in writing,—
 
   - **(a)** because the trustee is unable to perform his or her duties adequately; or
@@ -21,3 +27,4 @@
 ## History
 
 - Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section 8(1) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219V(4A): inserted, on 10 September 2008, by section 17(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

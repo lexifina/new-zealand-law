@@ -10,7 +10,7 @@
 
   - **(d)** A person who is the owner of an estate in fee simple or any less estate in any licensed premises, or who is a member or employee or the husband or wife or de facto partner (whether of the same or different sex) of a member or employee of an incorporated company that owns any such estate:
 
-  - **(e)** A person who is mentally disordered within the meaning of the Mental Health Act 1969:
+  - **(e)** a person who is subject to a property order made under section 30 or 31 of the Protection of Personal and Property Rights Act 1988:
 
   - **(f)** A bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired or is subject to conditions not yet fulfilled:
 
@@ -44,5 +44,6 @@
 - Subsection (1)(b) was repealed, as from 1 July 2001, by section 151 Local Electoral Act 2001 (2001 No 35). *See* sections 153 to 157 of that Act as to the transitional provisions. *See* clause 2 Local Electoral Act Commencement Order 2001 (SR 2001/144).
 - Subsections (1)(c) and (d) were amended, as from 1 January 2002, by section 68 Human Rights Amendment Act 2001 (2001 No 96), by inserting the words or de facto partner (whether of the same or different sex) after the words husband or wife.
 - Subsection (1)(c) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words , civil union partner, or de facto partner for the words or de facto partner (whether of the same or different sex).
+- Section 200(1)(e): substituted, on 10 September 2008, by section 17(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (1A) was inserted, as from 1 July 1994, by section 3(1) Sale of Liquor Amendment Act 1994 (1994 No 61). *See* also section 3(2) of that Act as to the savings provision.
 - Subsection (1A) was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by omitting the words in New Zealand.

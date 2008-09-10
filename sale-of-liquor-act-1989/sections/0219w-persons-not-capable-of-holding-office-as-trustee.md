@@ -14,10 +14,11 @@ The following persons are not capable of being elected or of holding office as a
 
 - **(d)** a person to whom an order made under section 199L of the Companies Act 1955 applies (or would apply but for the repeal of that Act) or to whom an order made under section 383 of the Companies Act 1993 applies:
 
-- **(e)** a patient within the meaning of paragraph (b) or paragraph (c) of the definition of patient in the Mental Health (Compulsory Assessment and Treatment) Act 1992:
+- **(e)**
 
 - **(f)** any person who is the subject of an order under the Protection of Personal and Property Rights Act 1988.
 
 ## History
 
 - Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section 8(1) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219W(e): repealed, on 10 September 2008, by section 17(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
