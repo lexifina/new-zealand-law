@@ -4,7 +4,7 @@
 
   - **(a)**
 
-  - **(b)** Is mentally disordered (within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992); or
+  - **(b)**
 
   - **(c)** is an undischarged bankrupt; or
 
@@ -48,6 +48,7 @@
 
 - The reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 in subsection (1)(b) was substituted, as from 1 November 1992, for a reference to the Mental Health Act 1969 pursuant to section 137 Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Subsection (1)(a) was repealed, as from 8 July 2000, by section 17 Education Amendment Act 2000 (2000 No 21).
+- Section 103(1)(b): repealed, on 10 September 2008, by section 4(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (1)(c) and (1)(d) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 - Subsection (1)(d) was substituted, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).
 - Subsection (1)(da) was inserted, as from 1 January 1992, by section 19(1) Education Amendment Act (No 4) 1991 (1991 No 136).

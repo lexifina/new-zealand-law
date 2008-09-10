@@ -48,7 +48,13 @@
 
   - **(a)**
 
-  - **(b)** the person is subject to a compulsory treatment order that is an inpatient order, or becomes a special patient under the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+  - **(b)** the person is subject to a property order under the Protection of Personal and Property Rights Act 1988; or
+
+  - **(ba)** the person is a person in respect of whom a personal order has been made under that Act that reflects adversely on his or her—
+
+    - **(i)** competence to manage his or her own affairs in relation to his or her property; or
+
+    - **(ii)** capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare; or
 
   - **(c)** The person is a bankrupt who has not obtained his or her order of discharge or whose order of discharge has been suspended for a term not yet expired or is subject to conditions not yet fulfilled.
 
@@ -88,7 +94,9 @@
 - Subsection (2)(e) was substituted, and subsection (2)(ea) was inserted, as from 11 August 1998, by section 3(1) Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
 - Subsection (2)(e) was substituted, and subsection (2)(ea) was repealed, as from 8 July 2000, by section 24(1) Education Amendment Act 2000 (2000 No 21).
 - Subsection (6)(a) was repealed, as from 25 October 2001, by section 44(1) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+- Section 171(6)(b): substituted, on 10 September 2008, by section 4(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (6)(b) was substituted, as from 25 October 2001, by section 44(2) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
 - The reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 in subsection (6)(b) was substituted, as from 1 November 1992, for a reference to the Mental Health Act 1969 pursuant to section 137 Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 171(6)(ba): inserted, on 10 September 2008, by section 4(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (8) was substituted, and subsection (8A) was inserted, as from 11 August 1998, by section 3(2) Education (Tertiary Students Association Voluntary Membership) Amendment Act 1998 (1998 No 90).
 - Subsections (8) and (8A) were repealed, as from 8 July 2000, by section 24(2) Education Amendment Act 2000 (2000 No 21).

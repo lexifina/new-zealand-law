@@ -12,6 +12,12 @@
 
   the trustee's office becomes vacant.
 
+- **(1A)** If a property order is made in respect of a trustee under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders),—
+
+  - **(a)** subsection (1)(d) does not apply to the trustee by virtue only of the making of that order; but
+
+  - **(b)** while the order remains in force, the trustee is deemed to have been granted leave of absence by the Board and is not capable of acting as a trustee during that period.
+
 - **(2)** When a trustee elected by the Board staff ceases to be a member of the Board staff, the trustee's office becomes vacant.
 
 - **(3)** On any day when—
@@ -36,4 +42,5 @@
 
 ## History
 
+- Section 104(1A): inserted, on 10 September 2008, by section 4(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (6) was amended, as from 19 December 1998, by section 28 Education Amendment Act (No 2) 1998 (1998 No 118) by substituting the words on the day on which the elected trustees take office for the words on the day of the election. *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.
