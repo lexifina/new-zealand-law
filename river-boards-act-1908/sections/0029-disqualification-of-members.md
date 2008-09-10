@@ -4,11 +4,11 @@
 
   - **(a)** Is convicted of any offence punishable by death or a term of imprisonment of 2 years or more, unless (in the case of a person seeking election) he has obtained a pardon or has served his sentence or otherwise suffered the penalty imposed on him:
 
-  - **(b)** Is detained in a hospital under the Mental Health Act 1969—
+  - **(b)**
 
   shall be capable of being elected to be a member of a Board or of remaining as a member of a Board.
 
-- **(2)** In any case to which subsection (1)(a) of this section applies—
+- **(2)** In any case to which subsection (1) of this section applies—
 
   - **(a)** The disqualification shall not take effect until the expiration of the time for appealing against the conviction and, in the event of an appeal against the conviction, until the appeal is determined; and
 
@@ -21,3 +21,5 @@
 - Subsection (1)(e) was repealed by section 9(1) Local Authorities (Members' Contracts) Act 1934.
 - Subsections (2) and (3) were inserted, as from 1 January 1955, by section 54(4) Criminal Justice Act 1954 (1954 No 50).
 - Section 29 was substituted, as from 17 June 1986, by section 12 Local Government Amendment Act 1986 (1986 No 21).
+- Section 29(1)(b): repealed, on 10 September 2008, by section 16(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 29(2): amended, on 10 September 2008, by section 16(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
