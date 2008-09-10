@@ -4,4 +4,4 @@ The Council may in any financial year out of its income available for general pu
 
 ## History
 
-- Section 31 was amended, as from 9 December 1976, by section 2 New Zealand Council for Educational Research Amendment Act 1976 (1976 No 108) by substituting the expression $500 for the expression $100.
+- Section 31: amended, on 9 December 1976, by section 2 of the New Zealand Council for Educational Research Amendment Act 1976 (1976 No 108).

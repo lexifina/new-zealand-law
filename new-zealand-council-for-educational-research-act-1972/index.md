@@ -7,7 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part : Constitution of New Zealand Council for Educational Research
+*Constitution of New Zealand Council for Educational Research*
 
 - [Section 3: New Zealand Council for Educational Research](sections/0003-new-zealand-council-for-educational-research.md)
 - [Section 4: Eligibility for membership of Council](sections/0004-eligibility-for-membership-of-council.md)
@@ -15,12 +15,12 @@
 - [Section 6: Constitution of Council](sections/0006-constitution-of-council.md)
 - [Section 7: Extraordinary vacancies on Council](sections/0007-extraordinary-vacancies-on-council.md)
 - [Section 8: Term of office of members of Council](sections/0008-term-of-office-of-members-of-council.md)
-- [Section 9: Chairman, Deputy Chairman, and Treasurer](sections/0009-chairman-deputy-chairman-and-treasurer.md)
+- [Section 9: Chairman, deputy chairman, and treasurer](sections/0009-chairman-deputy-chairman-and-treasurer.md)
 - [Section 10: Meetings of Council](sections/0010-meetings-of-council.md)
 - [Section 11: Passing of resolutions by Council without a meeting](sections/0011-passing-of-resolutions-by-council-without-a-meeting.md)
 - [Section 12: Powers of Council unaffected by informality, etc](sections/0012-powers-of-council-unaffected-by-informality-etc.md)
 
-### Part : Functions and powers of Council
+*Functions and powers of Council*
 
 - [Section 13: Functions of Council](sections/0013-functions-of-council.md)
 - [Section 14: Powers of Council](sections/0014-powers-of-council.md)
@@ -32,11 +32,11 @@
 - [Section 20: Power to acquire plant, etc](sections/0020-power-to-acquire-plant-etc.md)
 - [Section 20A: Delegation of powers](sections/0020a-delegation-of-powers.md)
 
-### Part : Electoral college
+*Electoral college*
 
 - [Section 21: Electoral college](sections/0021-electoral-college.md)
 
-### Part : Financial provisions
+*Financial provisions*
 
 - [Section 22: Grants to Council](sections/0022-grants-to-council.md)
 - [Section 23: Funds and property of Council](sections/0023-funds-and-property-of-council.md)
@@ -49,7 +49,7 @@
 - [Section 30: Remuneration and travelling expenses of members of the Council and of committees](sections/0030-remuneration-and-travelling-expenses-of-members-of-the-council-and-of.md)
 - [Section 31: Unauthorised expenditure](sections/0031-unauthorised-expenditure.md)
 
-### Part : Miscellaneous provisions
+*Miscellaneous provisions*
 
 - [Section 32: Annual report](sections/0032-annual-report.md)
 - [Section 33: Rules](sections/0033-rules.md)

@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 20A was inserted, as from 27 September 2001, by section 4 New Zealand Council For Educational Research Amendment Act 2001 (2001 No 74).
+- Section 20A: inserted, on 27 September 2001, by section 4 of the New Zealand Council for Educational Research Amendment Act 2001 (2001 No 74).

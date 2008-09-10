@@ -1,14 +1,8 @@
 # Section 34: Consequential amendments, savings, and repeals
 
-- **(1)** Part 2 of Schedule 1 to the Public Bodies Contracts Act 1959 is hereby amended by inserting in its appropriate alphabetical order the following item:
+- **(1)** *Amendment(s) incorporated in the principal Act(s).*
 
-| The New Zealand Council for Educational Research | 1972, No 35–The New Zealand Council For Educational Research Act 1972. |
-| --- | --- |
-
-- **(2)** Part 2 of Schedule 1 to the Local Authorities (Member's Interests) Act 1968 is hereby amended by omitting so much of that Part as relates to the New Zealand Council for Educational Research, and substituting the following item:
-
-| The New Zealand Council for Educational Research | 1972, No 35–The New Zealand Council For Educational Research Act 1972. |
-| --- | --- |
+- **(2)** *Amendment(s) incorporated in the principal Act(s).*
 
 - **(3)**
 
@@ -20,5 +14,6 @@
 
 ## History
 
-- Subsection (3) was repealed, as from 24 May 1999, by section 17 Estate Duty Repeal Act 1999 (1999 No 64).
-- Subsections (4) and (5) were repealed, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 34(3): repealed, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 34(4): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 34(5): repealed, on 20 May 1999 (applying to instruments executed after 20 May 1999 and instruments executed between 20 May 1991 and 20 May 1999 (both dates inclusive) if the transactions to which the instruments relate are not completed or, in the case of leases are not carried into effect, on or before 20 May 1999), by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

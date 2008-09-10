@@ -1,6 +1,6 @@
 # Section 18: Power to sell or exchange land
 
-- **(1)** Subject to subsections (2) and (3) of this section, the Council may with the approval of the Minister sell or exchange any land vested in the Council, and in receiving any land by way of exchange may pay or receive any money by way of equality of exchange.
+- **(1)** Subject to subsections (2) and (3), the Council may with the approval of the Minister sell or exchange any land vested in the Council, and in receiving any land by way of exchange may pay or receive any money by way of equality of exchange.
 
 - **(2)** Nothing in this section shall authorise the sale or exchange of any land granted by the Crown or under any Act as an endowment to the Council.
 
