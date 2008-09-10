@@ -6,9 +6,9 @@
 
 - **(3)** The Governor-General may remove a trustee from office if—
 
-  - **(a)** Disability in relation to the performance of his or her duties as a trustee, neglect of duty, or misconduct is proved to the satisfaction of the Governor-General; or
+  - **(a)** disability in relation to the performance of his or her duties as a trustee, neglect of duty, or misconduct is proved to the satisfaction of the Governor-General; or
 
-  - **(b)** The Governor-General is satisfied on reasonable grounds that the trustee has acted or is acting in a manner which is, or is likely to be, prejudicial to the interests of the Trust.
+  - **(b)** the Governor-General is satisfied on reasonable grounds that the trustee has acted or is acting in a manner which is, or is likely to be, prejudicial to the interests of the trust.
 
 - **(4)** If a trustee dies, resigns, or ceases to hold office, the office of the trustee becomes vacant and must be filled in the manner prescribed by the trust deed.
 

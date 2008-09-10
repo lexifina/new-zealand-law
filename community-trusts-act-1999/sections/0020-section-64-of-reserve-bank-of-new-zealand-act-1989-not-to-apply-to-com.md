@@ -2,6 +2,6 @@
 
 Section 64 of the Reserve Bank of New Zealand Act 1989 does not apply to—
 
-- **(a)** A community trust:
+- **(a)** a community trust:
 
-- **(b)** The incorporation of the trustees of a community trust under Part 2 of the Charitable Trusts Act 1957.
+- **(b)** the incorporation of the trustees of a community trust under Part 2 of the Charitable Trusts Act 1957.

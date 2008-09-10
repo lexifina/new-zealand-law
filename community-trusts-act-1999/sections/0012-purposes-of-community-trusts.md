@@ -2,9 +2,9 @@
 
 - **(1)** Property vested in, or belonging to, a community trust must be—
 
-  - **(a)** Held on trust to be applied for charitable, cultural, philanthropic, recreational, and other purposes; and
+  - **(a)** held on trust to be applied for charitable, cultural, philanthropic, recreational, and other purposes; and
 
-  - **(b)** Applied for purposes that are beneficial to the community principally in the area or region of the trust.
+  - **(b)** applied for purposes that are beneficial to the community principally in the area or region of the trust.
 
 - **(2)** The purposes of a community trust are deemed to be charitable for the purposes of the application to a community trust of any enactment or rule of law.
 
