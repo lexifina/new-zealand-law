@@ -9,7 +9,7 @@
 - **(4)** The rest of this subpart provides rules relating to compulsory employer contributions to complying superannuation funds.
   Also, subpart 3 provides some rules for employer contributions to KiwiSaver schemes.
 
-- **(5)** For the purposes of this subpart, a private domestic worker who is an employer under paragraph (c) of the definition of *employer* is treated as making payments of salary or wages to themselves in the capacity of employee.
+- **(5)** For the purposes of this subpart, a private domestic worker who is an employer under paragraph (c) of the definition of employer is treated as making payments of salary or wages to themselves in the capacity of employee.
   Consequently, for the purposes of this subpart, the private domestic worker may be both employer and employee, if the worker chooses.
 
 ## History

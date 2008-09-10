@@ -16,9 +16,9 @@
 
     - **(ii)** $250 if the employer is not a small employer.
 
-- **(3)** However, an employer is not liable for more than one penalty per month.
+- **(3)** However, an employer is not liable for more than 1 penalty per month.
 
-- **(4)** In this section and section 216, a person is a **small employer** —
+- **(4)** In this section and section 216, a person is a *small employer*—
 
   - **(a)** if the person was an employer in the preceding tax year in respect of whom gross tax deductions or withholdings payable and ESCT payable in that preceding tax year were, in total, less than $100,000; or
 

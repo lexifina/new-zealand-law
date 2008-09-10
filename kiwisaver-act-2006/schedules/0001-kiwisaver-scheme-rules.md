@@ -70,9 +70,9 @@ The KiwiSaver scheme rules are enforceable by the trustees or any member of the 
 
   - **(b)** the provider gives notice to the member that the person's membership is terminated.
 
-> Subclause (2)(b) was amended, as from 1 July 2007, by section 227(a) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting years; or for years.
+> Schedule 1 clause 4(2)(b): amended, on 1 July 2007, by section 227(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
-> Subclause (2)(c) was inserted, as from 1 July 2007, by section 227(b) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Schedule 1 clause 4(2)(c): added, on 1 July 2007, by section 227(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 > Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -200,8 +200,6 @@ If a member dies, the trustees must, on application by the member's personal rep
 
 > Schedule 1 clause 12(2): amended, on 19 December 2007, by section 102(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Subclause (2) was amended, as from 1 July 2007, by section 69(1) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting calculating the amount of the Crown contribution, and disregarding any part of that contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 for calculating the amount of the Crown contribution.
-
 > Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 13: Application for withdrawal for significant financial hardship or serious illness
@@ -238,7 +236,7 @@ If a member dies, the trustees must, on application by the member's personal rep
 
 - **(4)** The trustees may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
 
-> Subclause (1) was amended, as from 1 July 2007, by section 69(2) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting accumulation less the amount of the Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) for accumulation.
+> Schedule 1 clause 14(1): amended, on 1 July 2007, by section 69(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
 > Schedule 1 clause 14(2): amended, on 1 April 2008, by section 102(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
@@ -264,4 +262,4 @@ Despite rules 4 to 14, the amount of the Crown contribution arising from a tax c
 
 - **(b)** to the extent to which the *fund provider* has notice that their claim for a tax credit is wrong, because the number of *included days* under section KJ 3 of the Income Tax Act 2004 is wrong.
 
-> Clause 17 was inserted, as from 1 July 2007, by section 69(3) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+> Schedule 1 clause 17: added, on 1 July 2007, by section 69(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

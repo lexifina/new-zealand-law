@@ -126,6 +126,8 @@ New definitions: insert, after the definition of *joint venture agreement* in se
 
 **KiwiSaver scheme** is defined in section NE 3(6) (Specified superannuation contribution withholding tax to be deducted) for the purposes of that section
 
+.
+
 Definition of *remittance certificate* in section OB 1: insert after paragraph (f):
 
 - **(fb)** the total KiwiSaver contribution deductions made under subpart 1 of Part 3 of the KiwiSaver Act 2006; and
@@ -138,7 +140,9 @@ Paragraph (g) of the definition of *remittance certificate* in section OB 1: ins
 
 Add to the definition of *salary or wages* in section OB 1 as paragraph (d):
 
-- **(d)** is defined in section NE 3(6) (Specified superannuation contribution withholding tax to be deducted) for the purposes of that section
+- **(d)** is defined in section NE 3(6) (Specified uperannuation contribution withholding tax to be deducted) for the purposes of that section
+
+.
 
 Paragraph (c) of the definition of *specified superannuation contribution* in section OB 1: add or, in the case of a contribution under the KiwiSaver Act 2006, is paid to the Commissioner for payment to the superannuation fund.
 
@@ -160,7 +164,7 @@ Section 123(2): insert after paragraph (i):
 
 ### Insolvency Act 1967 (1967 No 54)
 
-Section 104(1)(d): insert after subparagraph (vi):
+Section104(1)(d): insert after subparagraph (vi):
 
 - **(via)** all amounts payable to the Commissioner of Inland Revenue in accordance with section 167(2) of the Tax Administration Act 1994 as applied by section 67 of the KiwiSaver Act 2006:
 
@@ -304,7 +308,7 @@ Section 4A(2): insert after paragraph (b):
 
 .
 
-Section 4A(2)(c) and (d): insert or paragraph (bb) after or paragraph (b).
+Section 4A(2)(c) and (d) : insert or paragraph (bb) after or paragraph (b).
 
 Insert in section 4A(3), after paragraph (b):
 

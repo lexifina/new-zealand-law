@@ -2,7 +2,7 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **address**, in relation to a person, means all or any of the following
+  **address**, in relation to a person, means all or any of the following:
 
   - **(a)** the person's last known street address or post office box number:
 
@@ -14,15 +14,13 @@
 
   **complying superannuation fund** has the same meaning as in section OB 1 of the Income Tax Act 2004
 
-> complying superannuation fund: this definition was inserted, as from 1 July 2007, by section 221 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-
   **contribution** means any contribution to a KiwiSaver scheme, including an employer contribution and a Crown contribution
 
   **contribution rate**, in relation to an employer and a particular employee, has the meaning given by section 64
 
   **contributions holiday**, in respect of an employee, means a period in respect of which the deduction of contributions is not required to be made from his or her salary or wages in accordance with subpart 4 of Part 3
 
-  **Court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined
+  **court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined
 
   **Crown**, for the avoidance of doubt, includes a Minister of the Crown, a Government department, and the Commissioner
 
@@ -31,8 +29,6 @@
   - **(a)** the contribution made by the Crown under section 226:
 
   - **(b)** the amount of tax credit under section KJ 1 of the Income Tax Act 2004 that is treated as a Crown contribution for a member under section KJ 5(2) of that Act
-
-> Crown contribution: this definition was substituted, as from 1 July 2007, by section 58 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
   **deduction rate** means the rate at which deductions must be made under section 66 or 66A, as the case may be
 
@@ -210,7 +206,7 @@
 
   **participation agreement** means an agreement or any instrument in writing related to an arrangement between an employer and a provider of a scheme that determines some of the conditions on which the employer's employees may be members of the scheme as amended from time to time
 
-  **pay period** has the same meaning as in section YA 1 of the Income Tax Act 2007)
+  **pay period** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **PAYE period** has the same meaning as in paragraph (a) of the definition of payment period in section MK 10 of the Income Tax Act 2007
 
@@ -240,7 +236,7 @@
 
   - **(a)** it excludes—
 
-    - **(i)** salary or wages described in sections RD 5(4), (6)(b), and (6)(c) and RD 68 of the Income Tax Act 2007; and
+    - **(i)** salary or wages described in section RD 5(4), (6)(b), and (6)(c) and RD 68 of the Income Tax Act 2007; and
 
     - **(ib)** allowances paid in place of a benefit under section CE 1(c) of that Act; and
 
@@ -254,13 +250,13 @@
 
       - **(A)** salary or wages described in section RD 5(1)(b)(iii) and (7) of the Income Tax Act 2007; and
 
-      - **(B)** payments of weekly compensation, as defined in the Injury Prevention, Rehabilitation, and Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of *salary or wages*:
+      - **(B)** payments of weekly compensation, as defined in the Injury Prevention, Rehabilitation, and Compensation Act 2001, made by an employer, unless the employer chooses to not exclude the payments from this definition of salary or wages:
 
   - **(b)** it includes extra pay (as defined in section YA 1 of the Income Tax Act 2007), unless—
 
     - **(i)** otherwise excluded under paragraph (a) of this definition; or
 
-    - **(ii)** the amount is a *redundancy payment* (as defined in section YA 1 of the Income Tax Act 2007)
+    - **(ii)** the amount is a *redundancy payment* (as defined in section YA 1of the Income Tax Act 2007)
 
   **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -292,6 +288,8 @@
 
 ## History
 
+- Section 4(1) *complying superannuation fund*: inserted, on 1 July 2007, by section 221 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -308,20 +306,15 @@
 - Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *PAYE period*: substituted, on 1 April 2008, by section 27(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *PAYE period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *pay period*: amended, on 1 April 2008, bysection ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *private domestic worker*: inserted (with effect from 1 July 2007), on 19 December 2007, by section 27(11) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *remittance certificate*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *salary or wages* paragraph (a): substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(13)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a)(ib): inserted (with effect from 1 April 2008), on 29 May 2008, by section 58(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *salary or wages* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(2): substituted, on 1 April 2008, by section 27(14) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

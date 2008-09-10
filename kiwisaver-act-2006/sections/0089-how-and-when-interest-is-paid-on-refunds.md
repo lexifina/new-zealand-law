@@ -4,6 +4,6 @@
 
 - **(2)** Interest must be paid with the refund.
 
-- **(3)** However, no interest is payable if the amount of the interest in respect of that refund is less than $5:
+- **(3)** However, no interest is payable if the amount of the interest in respect of that refund is less than $5.
 
 - **(4)** The Governor-General may, by Order in Council, increase the amount in subsection (3).

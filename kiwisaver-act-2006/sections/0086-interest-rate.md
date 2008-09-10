@@ -8,7 +8,7 @@
 
   **Commissioner's paying rate** is the rate of interest established and notified as the Commissioner's paying rate by an Order in Council made under section 120H of the Tax Administration Act 1994 as the Commissioner's paying rate applying on the day on which the contribution is received or treated as received
 
-  **lowest tax rate** is the tax rate in schedule 1, part A, table 1, row 1, column 2 of the Income Tax Act 2007.
+  **lowest tax rate** is the tax rate in Schedule 1, Part A, table 1, row 1, column 2 of the Income Tax Act 2007.
 
 - **(2)** The interest rate calculated using the formula is expressed as a percentage, rounded to 2 decimal places, with numbers at the midpoint or greater being rounded up and other numbers being rounded down.
 

@@ -8,7 +8,7 @@
 
   - **(c)** to supply any return or to give any certificate or information.
 
-- **(2)** For the purposes of sections 15A, 16, and 17 of the Superannuation Schemes Act 1989, as applied by section 122 of this Act,—
+- **(2)** For the purposes of sections 15A, 16, and 17 of the Superannuation Schemes Act 1989 , as applied by section 122 of this Act,—
 
   - **(a)** requests must be made to the trustees of the KiwiSaver scheme to which the request relates; and
 

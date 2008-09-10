@@ -1,6 +1,6 @@
 # Section 148: Trustees may submit proposal to establish KiwiSaver scheme under umbrella trust that also governs registered superannuation scheme
 
-- **(1)** The trustees of a registered superannuation scheme may submit to the Government Actuary a proposal to establish a KiwiSaver scheme under an umbrella trust that governs by one trust deed and the same trustees, as separate schemes,—
+- **(1)** The trustees of a registered superannuation scheme may submit to the Government Actuary a proposal to establish a KiwiSaver scheme under an umbrella trust that governs by 1 trust deed and the same trustees, as separate schemes,—
 
   - **(a)** a superannuation scheme registered under the Superannuation Schemes Act 1989; and
 

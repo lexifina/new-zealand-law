@@ -30,4 +30,4 @@
 
   - **(b)** to whom the automatic enrolment rules would apply, but for the application of this section.
 
-> permanent employees: this definition was substituted, as from 21 May 2007, by section 61 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+> Section 25(3) *permanent employees*: substituted, on 21 May 2007, by section 61 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

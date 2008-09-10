@@ -34,15 +34,10 @@
 >
 > The scheme complies with the rule as to the 4% minimum contribution as follows:
 >
-> Minimum amount employee member must contribute
->
-> 1%
->
-> Maximum amount that employer must contribute in respect of employee member
->
-> 3%
->
-> 4%
+> | Minimum amount employee member must contribute | 1% |
+> | --- | --- |
+> | Maximum amount that employer must contribute in respect of employee member | 3% |
+> |  | 4% |
 
 ## History
 

@@ -2,7 +2,7 @@
 
 *Made under ss 133, 134, 136, 137, 140, 149, 150*
 
-### 1: Matters to be specified in application for registration of KiwiSaver scheme
+### Part 1: Matters to be specified in application for registration of KiwiSaver scheme
 
 - **(1)** The name of the proposed KiwiSaver scheme (the **scheme**).
 
@@ -40,7 +40,7 @@
 
   - **(c)** does not contain any provision that is contrary to the KiwiSaver scheme rules (as implied by section 126 and Schedule 1).
 
-### 2: Matters to be specified in proposal to convert registered superannuation scheme to KiwiSaver scheme
+### Part 2: Matters to be specified in proposal to convert registered superannuation scheme to KiwiSaver scheme
 
 - **(1)** The name of the proposed KiwiSaver scheme (the **scheme**).
 
@@ -76,7 +76,7 @@
 
   - **(c)** does not contain any provision that is contrary to the KiwiSaver scheme rules (as implied by section 126 and Schedule 1).
 
-### 3: Matters to be specified in proposal to establish KiwiSaver scheme under umbrella scheme
+### Part 3: Matters to be specified in proposal to establish KiwiSaver scheme under umbrella scheme
 
 - **(1)** The name of the proposed KiwiSaver scheme and whether it is proposed to change the name of the existing registered superannuation scheme.
 

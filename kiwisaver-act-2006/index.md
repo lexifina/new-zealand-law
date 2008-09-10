@@ -49,7 +49,7 @@
 - [Section 24: Purpose of being exempt employer](sections/0024-purpose-of-being-exempt-employer.md)
 - [Section 25: Eligibility to be exempt employer](sections/0025-eligibility-to-be-exempt-employer.md)
 - [Section 26: How 4% minimum amount may be calculated for exempt employer defined contribution schemes](sections/0026-how-4-minimum-amount-may-be-calculated-for-exempt-employer-defined-con.md)
-- [Section 27: Eligibility of employers who provide access to more than one scheme](sections/0027-eligibility-of-employers-who-provide-access-to-more-than-one-scheme.md)
+- [Section 27: Eligibility of employers who provide access to more than 1 scheme](sections/0027-eligibility-of-employers-who-provide-access-to-more-than-1-scheme.md)
 - [Section 28: Eligibility of employers who have schemes established under master trusts](sections/0028-eligibility-of-employers-who-have-schemes-established-under-master-tru.md)
 - [Section 29: How to apply to be exempt employer](sections/0029-how-to-apply-to-be-exempt-employer.md)
 - [Section 30: How applications to be exempt employer must be dealt with](sections/0030-how-applications-to-be-exempt-employer-must-be-dealt-with.md)
@@ -103,7 +103,7 @@
 
 #### Subpart 3: Transfers between KiwiSaver schemes and between complying superannuation fund and KiwiSaver scheme
 
-> This heading was amended, as from 1 July 2007, by section 222 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting KiwiSaver schemes and between complying superannuation fund and KiwiSaver scheme for KiwiSaver schemes.
+> Heading: amended, on 1 July 2007, by section 222 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 - [Section 54: Application](sections/0054-application.md)
 

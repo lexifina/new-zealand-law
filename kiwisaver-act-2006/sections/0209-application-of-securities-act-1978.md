@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 2007, by section 67 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting in respect of KiwiSaver schemes and complying superannuation funds for under this Act.
+- Section 209(2): amended, on 1 July 2007, by section 67 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

@@ -10,4 +10,4 @@
 
   **integrated school** has the same meaning as in section 145 of the Education Act 1989
 
-  **state school** has the same meaning as in section 2(1) of the Education Act 1989.
+  **state school** has the same meaning as in section 2(1) of the Education Act 1989 .

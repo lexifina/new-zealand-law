@@ -15,9 +15,3 @@
 ## History
 
 - Section 93: substituted, on 1 April 2008, by section 60 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- The heading to section 93 was amended, as from 1 July 2007, by section 64(1) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting *may only* for *may*.
-- Section 93(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 July 2007, by section 64(2) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting may only for may.
-- Section 93(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 93(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 93(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

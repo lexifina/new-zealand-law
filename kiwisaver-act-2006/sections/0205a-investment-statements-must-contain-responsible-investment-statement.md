@@ -11,7 +11,9 @@
 
 - **(2)** Every investment statement relating to a KiwiSaver scheme or a complying superannuation fund must contain a statement in the following form if it is a scheme that does not take responsible investment, including environmental, social, and governance considerations, into account in the investment policies and procedures of the scheme:
 
-  Responsible investment, including environmental, social, and governance considerations, is not taken into account in the investment policies and procedures of the scheme as at the date of this investment statement.
+  Responsible investment, including environmental, social, and governance considerations, is not taken into account in the investment policies and procedures of the scheme as at the date of this investment statement
+
+  .
 
 - **(3)** The statements required by this section must be included at the end of the Who is involved in providing it for me? section of the investment statement.
 

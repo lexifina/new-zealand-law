@@ -6,5 +6,5 @@
 
 ## History
 
-- The heading to section 55 was amended, as from 1 July 2007, by section 224(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting KiwiSaver schemes and between complying superannuation fund and KiwiSaver scheme for KiwiSaver schemes.
-- Subsection (1) was amended, as from 1 July 2007, by section 224(2) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting a KiwiSaver scheme or a complying superannuation fund (an **old scheme**) to a new KiwiSaver scheme for one KiwiSaver scheme (an **old scheme**) to another KiwiSaver scheme.
+- Section 55 heading: amended, on 1 July 2007, by section 224(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(1) : amended, on 1 July 2007, by section 224(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

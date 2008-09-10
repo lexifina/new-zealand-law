@@ -12,7 +12,7 @@
 
 - **(2)** If this section applies,—
 
-  - **(a)** any resulting duty of the trustees (as issuer) or any other person to repay subscriptions or any other amount under section 37(5), 37(6), 37A(6), 37A(7), 38F(9)(b), 38F(13), 44(6)(b), or 44(7) of the Securities Act 1978 does not apply; but
+  - **(a)** any resulting duty of the trustees (as issuer) or any other person to repay subscriptions or any other amount under section 37(5), 37(6), 37A(7), 38F(9)(b), 38F(13), 44(6)(b), or 44(7) of the Securities Act 1978 does not apply; but
 
   - **(b)** the trustees must instead provide the Commissioner with a notice of—
 
@@ -22,7 +22,7 @@
 
     - **(iii)** the name, address, and tax file number of the member.
 
-- **(3)** If subsection (2) applies, a process for a person to be allocated to a new scheme (see sections 50 to 52, and section 211) and a process for a person to be transferred to a new scheme (*see* section 57) both apply.
+- **(3)** If subsection (2) applies, a process for a person to be allocated to a new scheme (*see* sections 50 to 52, and section 211) and a process for a person to be transferred to a new scheme (*see* section 57) both apply.
 
 ## History
 

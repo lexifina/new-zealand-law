@@ -25,8 +25,10 @@
 ## History
 
 - Section 6(1)(a): amended, on 1 April 2008, by section 29(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Subsection (1)(a) was amended, as from 21 May 2007, by section 59 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) by substituting who is— for who is serving outside New Zealand; and.
-- Subsection (1)(a)(i) to (iii) were inserted, as from 21 May 2007, by section 59 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19) .
+- Section 6(1)(a): amended, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 6(1)(a)(i): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 6(1)(a)(ii): added, on 21 May 2007, bysection 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 6(1)(a)(iii): added, on 21 May 2007, by section 59 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 6(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(2)(b): amended, on 1 April 2008, by section 29(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 6(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

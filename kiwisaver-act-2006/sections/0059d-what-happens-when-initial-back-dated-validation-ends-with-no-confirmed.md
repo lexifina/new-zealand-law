@@ -14,7 +14,7 @@
 
   - **(b)** pay the member's accumulation for the person to the Commissioner, if the provider has not already done so.
 
-- **(3)** The Commissioner must pay, in accordance with subsection (4), as soon as practicable and without further authority than this section, an amount (the refund amount) equal to the total of—
+- **(3)** The Commissioner must pay, in accordance with subsection (4), as soon as practicable and without further authority than this section, an amount (the *refund amount*) equal to the total of—
 
   - **(a)** the contributions received by the provider (whether directly or via the Commissioner), less the total of—
 
@@ -27,7 +27,7 @@
   - **(b)** the contributions held in respect of the person in the holding account described in section 72, net of interest under section 84:
 
   - **(c)** the total amount of interest that the Commissioner would be liable for under section 84 on contributions described in paragraphs (a) and (b), excluding amounts described in paragraph (a)(i) to (iii) on a first-in first-out basis.
-    For the purposes of calculating the amount of interest payable on the relevant contributions, the *interest period* in section 87 is treated as the number of days in the period—
+    For the purposes of calculating the amount of interest payable on the relevant contributions, the interest period in section 87 is treated as the number of days in the period—
 
     - **(i)** beginning on the day the Commissioner received the contribution or the provider received the contribution (if the contribution was not via the Commissioner):
 
@@ -39,7 +39,7 @@
 
   - **(a)** the accumulation money and the holding account money are public money, and are not trust money for the purposes of sections 66 to 68 of the Public Finance Act 1989:
 
-  - **(b)** Subpart 2 of Part 3 does not apply to the accumulation money and holding account money, and the Commissioner must pay the money into the Crown Bank account.
+  - **(b)** subpart 2 of Part 3 does not apply to the accumulation money and holding account money, and the Commissioner must pay the money into the Crown Bank account.
 
 ## History
 
