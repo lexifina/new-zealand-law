@@ -12,14 +12,13 @@
 
   **Crown land** has the same meaning as in the Public Works Act 1981
 
-  **Private land** means any land other than Crown land, and includes Maori land and any former Crown land reserved for any public purpose whatsoever, whether or not the land so reserved has been vested in any trustees or body corporate.
-
-> Subsection (5) Private land: the word Maori was substituted for the word Native by section 2(2) Maori Purposes Act 1947.
+  **private land** means any land other than Crown land, and includes Maori land and any former Crown land reserved for any public purpose whatsoever, whether or not the land so reserved has been vested in any trustees or body corporate.
 
 ## History
 
-- The word Authority in subsection (1) was substituted, as from 1 April 1984, for the word Council pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (1) was substituted, as from 1 April 1988, by section 6(1) Soil Conservation and River Control Amendment Act 1988 (1988 No 48).
-- Subsections (1) to (3) were repealed, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
-- Subsection (4) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (4) was further amended, as from 1 April 1988, by section 6(2) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 16(1): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 16(2): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 16(3): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 16(4): amended, on 1 April 1988, by section 6(2) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 16(5) *Crown land*: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 16(5) *private land*: amended, on 27 November 1947, pursuant to section 2 of the Maori Purposes Act 1947 (1947 No 59).

@@ -11,8 +11,5 @@
 
 ## History
 
-- Section 33A was inserted, as from 2 October 1958, by section 2 Soil Conservation and Rivers Control Amendment Act 1958 (1958 No 93).
-- Subsection (2) of the original section 33A was substituted, and subsections (3) and (4) were inserted, as from 16 December 1983, by section 12 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- The word Authority in the original section 33A was substituted, as from 1 April 1984, for the word Council pursuant to section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Section 33A was substituted, as from 1 April 1988, by section 18 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
-- Subsection (1) was amended by section 362 Resource Management Act 1991 (1991 No 69) by omitting the words or the Water and Soil Conservation Act 1967. *See* section 43(3) and (4) Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33A: replaced, on 1 April 1988, by section 18(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 33A(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

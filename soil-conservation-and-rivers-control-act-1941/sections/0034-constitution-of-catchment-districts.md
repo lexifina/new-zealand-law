@@ -4,4 +4,4 @@ The Governor-General may, if on the recommendation of the Minister he thinks fit
 
 ## History
 
-- Section 34 was amended, as from 1 April 1988, by section 23 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 34: amended, on 1 April 1988, by section 23 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

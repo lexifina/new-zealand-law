@@ -2,11 +2,11 @@
 
 - **(1)** Every Catchment Board shall, as soon as may be after it has been constituted and not later than such date as may be appointed by the Minister of Local Government, prepare and submit to that Minister a report as to the advisability of—
 
-  - **(a)** Altering the boundaries of, or abolishing, any internal drainage district or river district; or
+  - **(a)** altering the boundaries of, or abolishing, any internal drainage district or river district; or
 
-  - **(b)** Uniting any 2 or more internal drainage districts or river districts; or
+  - **(b)** uniting any 2 or more internal drainage districts or river districts; or
 
-  - **(c)** Constituting any new internal drainage district or river district.
+  - **(c)** constituting any new internal drainage district or river district.
 
 - **(2)** Any Catchment Board may at any subsequent time prepare and submit a further report to the Minister of Local Government as to any of the matters referred to in the last preceding subsection.
 
@@ -16,4 +16,9 @@
 
 ## History
 
-- Subsections (1) to (4) were amended, as from 1 April 1988, by section 34 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(1): amended, on 1 April 1988, by section 34(a) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(1): amended, on 1 April 1988, by section 34(b) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(2): amended, on 1 April 1988, by section 34(a) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(3): amended, on 1 April 1988, by section 34(a) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(4): amended, on 1 April 1988, by section 34(a) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 141(4): amended, on 1 April 1988, by section 34(b) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

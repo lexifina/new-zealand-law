@@ -4,4 +4,4 @@ The Board shall give to each constituent local authority a copy of the administr
 
 ## History
 
-- Section 129A was inserted by section 24 Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 129A: inserted, on 21 October 1959, by section 24 of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).

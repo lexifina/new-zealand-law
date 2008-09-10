@@ -1,4 +1,4 @@
-# Section 122: Boards may enter into contracts for purposes of Act. Tenders
+# Section 122: Boards may enter into contracts for purposes of Act
 
 - **(1)** A Board may enter into any contract for any of the purposes of this Act.
 
@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was amended by section 5(1) Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 122(3): amended, on 13 October 1972, by section 5(1) of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).

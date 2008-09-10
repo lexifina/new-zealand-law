@@ -13,6 +13,7 @@
 
 ## History
 
-- Subsections (2) and (4) were amended, as from 19 November 1940, by section 2(2) Soil Conservation and Rivers Control Amendment Act 1940 (1948 No 40).
-- Subsection (3) was amended, as from 22 August 1969, by section 3 Soil Conservation and Rivers Control Amendment Act 1969 (1969 No 14).
-- Subsection (5) was inserted, as from 22 October 1952, by section 4(1) Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+- Section 58(2): amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 58(3): amended, on 22 August 1969, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1969 (1969 No 14).
+- Section 58(4): amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 58(5): inserted, on 22 October 1952, by section 4(1) of the Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).

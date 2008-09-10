@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 132 substituted, as from 16 December 1983, by section 14 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
+- Section 132: replaced, on 16 December 1983, by section 14 of the Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).

@@ -10,7 +10,8 @@
 
 ## History
 
-- Subsection (1) was amended by section 2(2), 1948 No 40, and by section 14(1) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48), as from 21 October 1959.
-- Subsection (2) was amended, as from 21 October 1959, by section 14(2) Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
-- Subsection (3) was amended, as from 19 November 1948, by section 2(2) Soil Conservation Amendment Act 1948 (1948 No 40).
-- Subsection (4) was substituted, as from 1 March 1988, by section 57 Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 75(1): amended, on 21 October 1959, by section 14(1) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 75(1): amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 75(2): amended, on 21 October 1959, by section 14(2) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 75(3): amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 75(4): replaced, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).

@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 19 November 1948, by section 2(2) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
-- Subsection (2) was amended, as from 14 December 1962, by section 6 Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
+- Section 66(1): amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 66(2): amended, on 14 December 1962, by section 6 of the Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).

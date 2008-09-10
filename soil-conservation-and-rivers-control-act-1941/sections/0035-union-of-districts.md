@@ -1,6 +1,6 @@
 # Section 35: Union of districts
 
-- **(1)** The Governor-General may, if on the recommendation of the Minister he thinks fit so to do, by Order in Council declare any 2 or more districts to be united, and to form one district, with such name as he thinks fit.
+- **(1)** The Governor-General may, if on the recommendation of the Minister he thinks fit so to do, by Order in Council declare any 2 or more districts to be united, and to form 1 district, with such name as he thinks fit.
 
 - **(2)** Every such united district shall be deemed to be a district constituted under this Act, and the provisions of this Act shall apply thereto accordingly.
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 35 was amended, as from 1 April 1988, by section 23 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 35(1): amended, on 1 April 1988, by section 23 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

@@ -15,5 +15,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 14 December 1979, by section 2 Soil Conservation and Rivers Control Amendment Act 1979 (1979 No 110).
-- Subsection (6) was inserted, as from 13 October 1972, by section 3 Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).
+- Section 72(1): amended, on 14 December 1979, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1979 (1979 No 110).
+- Section 72(6): inserted, on 13 October 1972, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1972 (1972 No 26).

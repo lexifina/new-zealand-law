@@ -6,4 +6,7 @@
 
 ## History
 
-- Subsections (1) and (2) were amended by section 31 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 129 heading: amended, on 1 April 1988, pursuant to section 31 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 129(1): amended, on 1 April 1988, by section 31(a) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 129(1): amended, on 1 April 1988, by section 31(b) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 129(2): amended, on 1 April 1988, by section 31(c) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

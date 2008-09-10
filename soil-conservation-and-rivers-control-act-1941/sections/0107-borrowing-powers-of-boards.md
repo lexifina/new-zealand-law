@@ -10,6 +10,6 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Subsection (3) was repealed by section 135(1) Local Authorities Loans Act 1956.
-- Subsection (4) was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 107(2): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 107(3): repealed, on 1 April 1957, by section 135(1) of the Local Authorities Loans Act 1956 (1956 No 63).
+- Section 107(4): replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

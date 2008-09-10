@@ -1,6 +1,6 @@
 # Section 142: Reorganisation and abolition of internal drainage and river districts
 
-- **(1)** Notwithstanding anything to the contrary in the Land Drainage Act 1908, or the River Boards Act 1908, any internal drainage districts or river districts may be constituted, united, abolished, or altered upon the petition of a Catchment Board presented pursuant to the last preceding section.
+- **(1)** Notwithstanding anything to the contrary in the Land Drainage Act 1908 or the River Boards Act 1908, any internal drainage districts or river districts may be constituted, united, abolished, or altered upon the petition of a Catchment Board presented pursuant to the last preceding section.
 
 - **(2)** The Land Drainage Act 1908 and the River Boards Act 1908 shall, so far as applicable and with the necessary modifications, apply to any such petition, and proceedings may be taken thereon as if the petition were a petition to the like effect presented by a Drainage Board or River Board, or by persons entitled pursuant to either of those Acts to present such a petition.
 

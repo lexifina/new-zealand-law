@@ -1,0 +1,7 @@
+# Section 27: Recovery by Minister of cost
+
+*[repealed]*
+
+## History
+
+- Section 27: repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

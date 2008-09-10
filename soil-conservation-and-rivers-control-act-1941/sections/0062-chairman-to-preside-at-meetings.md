@@ -7,4 +7,4 @@
 
 ## History
 
-- Subsection (2) as substituted, as from 22 October 1952, by section 4(2) Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).
+- Section 62(2): replaced, on 22 October 1952, by section 4(2) of the Soil Conservation and Rivers Control Amendment Act 1952 (1952 No 38).

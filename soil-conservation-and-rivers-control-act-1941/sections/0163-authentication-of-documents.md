@@ -4,4 +4,4 @@ Every order, notice, or other document, requiring authentication by any Board sh
 
 ## History
 
-- Section 163 was amended by section 2(2) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 163: amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).

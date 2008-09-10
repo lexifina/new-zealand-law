@@ -2,11 +2,11 @@
 
 - **(1)** This section applies in respect of every assessor appointed under—
 
-  - **(a)** Section 137 of this Act; or
+  - **(a)** section 137; or
 
-  - **(b)** Section 11 of the Soil Conservation and Rivers Control Amendment Act 1948; or
+  - **(b)** section 11 of the Soil Conservation and Rivers Control Amendment Act 1948; or
 
-  - **(c)** Section 34 or section 36 of the Soil Conservation and Rivers Control Amendment Act 1959.
+  - **(c)** section 34 or section 36 of the Soil Conservation and Rivers Control Amendment Act 1959.
 
 - **(2)** There shall be paid to every assessor, out of the Board's funds, remuneration by way of fees or allowances and travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951; and the provisions of that Act shall apply accordingly as if the assessor were a member of a statutory Board within the meaning of that Act.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 113A was inserted by section 26 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 113A: inserted, on 1 April 1988, by section 26 of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

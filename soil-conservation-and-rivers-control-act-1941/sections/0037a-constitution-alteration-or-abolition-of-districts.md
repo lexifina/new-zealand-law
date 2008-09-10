@@ -4,4 +4,4 @@ In the constitution, alteration, or abolition of a catchment district, proper re
 
 ## History
 
-- Section 37A inserted, as from 14 December 1962, by section 4 Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).
+- Section 37A: inserted, on 14 December 1962, by section 4 of the Soil Conservation and Rivers Control Amendment Act 1962 (1962 No 125).

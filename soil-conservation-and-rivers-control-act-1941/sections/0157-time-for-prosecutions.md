@@ -4,4 +4,4 @@ Section 14 of the Summary Proceedings Act 1957 shall not apply with respect to a
 
 ## History
 
-- Section 157 was substituted by section 31 Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
+- Section 157: replaced, on 21 October 1959, by section 31 of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).

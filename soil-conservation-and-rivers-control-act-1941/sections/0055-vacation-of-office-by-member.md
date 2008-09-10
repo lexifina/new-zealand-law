@@ -2,31 +2,32 @@
 
 - **(1)** The office of a member shall become vacant, and the vacancy shall be an extraordinary vacancy, if the member—
 
-  - **(a)** Dies; or
+  - **(a)** dies; or
 
-  - **(b)** Resigns the office by writing under the member's hand delivered to the Secretary or Chairman of the Board, or is ousted from office; or
+  - **(b)** resigns the office by writing under the member's hand delivered to the Secretary or Chairman of the Board, or is ousted from office; or
 
-  - **(c)** Is detained in a hospital under the Mental Health Act 1969; or
+  - **(c)** is or becomes, due to disability, unable to carry out his or her duties as a member; or
 
-  - **(d)** Is convicted of any offence punishable by death or imprisonment for a term of 2 years or more; or
+  - **(d)** is convicted of any offence punishable by death or imprisonment for a term of 2 years or more; or
 
-  - **(e)** Is absent without leave from 4 consecutive meetings of the Board.
+  - **(e)** is absent without leave from 4 consecutive meetings of the Board.
 
-- **(2)** In any case to which subsection (1)(d) of this section applies—
+- **(2)** In any case to which subsection (1)(d) applies—
 
-  - **(a)** The disqualification shall not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
+  - **(a)** the disqualification shall not take effect until the expiration of the time for appealing against conviction and, in the event of an appeal against conviction, until the appeal is determined; and
 
-  - **(b)** The member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
+  - **(b)** the member concerned shall be deemed to have been granted leave of absence until the expiration of that time, and shall not be capable of acting as a member during the period of that leave of absence.
 
-- **(3)** If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c) of this section) or while on leave of absence under subsection (2) of this section, the person commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+- **(3)** If any person does any act as a member after the person's office has become vacant under this section (other than under subsection (1)(c)) or while on leave of absence under subsection (2), the person commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+
+- **(4)** For the purposes of subsection (1)—
+
+  - **(a)** **disability** has the meaning given by section 21(1)(h) of the Human Rights Act 1993; and
+
+  - **(b)** a person who becomes subject to a property order made under section 31 of the Protection of Personal and Property Rights Act 1988 is to be treated as falling within subsection (1)(c) (whether or not the person has a disability).
 
 ## History
 
-- Subsection (1)(b) was amended by section 2(2) Soil Conservation and Rivers Control Amendment Act 1948, by substituting the reference to the Secretary for a reference to the Clerk.
-- Subsection (1)(c) was amended, as from 10 July 1967, by section 14(1) Decimal Currency Amendment Act 1965, by substituting the expression 100c in the $1 for the words twenty shillings in the pound.
-- Subsections (1)(e) and (1)(ee) were substituted by section 54(4) Criminal Justice Act 1954 (as amended by section 23 of the Criminal Justice Amendment Act 1975). The Criminal Justice Act 1954 was repealed and replaced by the Criminal Justice Act 1985.
-- Subsection (1)(g) was repealed by section 103(1) Local Elections and Polls Act 1953.
-- Subsection (1)(h) was repealed by section 2(3) Local Authorities (Member's Contracts) Amendment Act 1957.
-- Subsections (1A) and (1B) were inserted by section 54(4) Criminal Justice Act 1954 (as amended by section 23 of the Criminal Justice Amendment Act 1975). The Criminal Justice Act 1954 was repealed and replaced by the Criminal Justice Act 1985.
-- Subsection (2) was amended by section 54(4) Criminal Justice Act 1954 (as amended by section 23 Criminal Justice Amendment Act 1975), by inserting the words or while on leave …. of this section. The Criminal Justice Act 1954 was repealed and replaced by the Criminal Justice Act 1985.
-- Sections 53 to 55 were substituted, as from 17 June 1986, by section 12 Local Government Amendment Act 1986 (1986 No 21).
+- Section 55: replaced, on 17 June 1986, by section 12 of the Local Government Amendment Act 1986 (1986 No 21).
+- Section 55(1)(c): replaced, on 10 September 2008, by section 19(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 55(4): inserted, on 10 September 2008, by section 19(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 19 November 1948, by section 2(2) Soil Conservation Amendment Act 1948 (1948 No 40).
+- Section 70(1): amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).

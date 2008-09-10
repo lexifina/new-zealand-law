@@ -4,4 +4,4 @@ Any summons, writ, or other legal proceeding requiring to be served on any Board
 
 ## History
 
-- Section 161 was amended, as from 19 November 1948, by section 2(2) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).
+- Section 161: amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).

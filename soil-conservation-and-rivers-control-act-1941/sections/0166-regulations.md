@@ -4,4 +4,4 @@
 
 - **(2)** The Governor-General may, by any such regulations, prescribe fines for the breach of any regulation, not exceeding $10 for any one offence.
 
-- **(3)** Nothing in this section shall prejudice or affect the powers contained in sections 14 and 15 of this Act.
+- **(3)** Nothing in this section shall prejudice or affect the powers contained in sections 14 and 15.

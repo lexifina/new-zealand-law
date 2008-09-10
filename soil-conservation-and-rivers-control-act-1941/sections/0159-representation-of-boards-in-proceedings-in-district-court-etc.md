@@ -4,5 +4,7 @@ In all proceedings in which any Board is concerned under any Act relating to ban
 
 ## History
 
-- Section 159 was amended by section 2(2) Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40), and section 18(2) District Courts Amendment Act 1979 (1979 No 125).
-- Section 159 was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting the words or Community Magistrate.
+- Section 159 heading: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 159: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 159: amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 159: amended, on 19 November 1948, by section 2(2) of the Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40).

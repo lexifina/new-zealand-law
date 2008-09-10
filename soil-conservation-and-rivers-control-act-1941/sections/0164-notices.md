@@ -17,4 +17,5 @@
 
 ## History
 
-- Subsections (3) and (4) were amended by section 12 Judicature Amendment Act 1979 (1979 No 124).
+- Section 164(3): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 164(4): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).

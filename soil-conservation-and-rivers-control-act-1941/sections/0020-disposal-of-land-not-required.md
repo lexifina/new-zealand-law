@@ -10,15 +10,15 @@
 
 - **(5)** Any land taken or otherwise acquired under the last preceding section may be dealt with or disposed of under the Land Act 1948.
 
-- **(6)** Such amounts as may be mutually agreed upon by the Board and the Minister of Lands in respect of any land which, pursuant to either of the last two preceding subsections may be dealt with or disposed of as Crown land shall be transferred from the Crown Bank Account to such other account as the Minister of Finance shall determine.
+- **(6)** Such amounts as may be mutually agreed upon by the Board and the Minister of Lands in respect of any land which, pursuant to either of the last 2 preceding subsections, may be dealt with or disposed of as Crown land shall be transferred from a Crown Bank Account to such other account as the Minister of Finance shall determine.
 
 ## History
 
-- In subsection (2) the Coal Mines Act 1979, being the corresponding enactment in force, was substituted for the repealed Coal Mines Act 1925; and the words or mining privilege under the Mining Act 1926 were omitted by section 245 Mining Act 1971.
-- Subsection (2) was amended, as from 1 April 1988, by section 10(1) Soil Conservation and River Control Amendment Act 1988 (1988 No 48) by substituting the word Board for the word Authority.
-- Subsection (2) was substituted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
-- Subsection (3) was amended by section 245 Mining Act 1971 (1971 No 25), and section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152).
-- Subsection (6) was amended, by section 155(a) Public Finance Act 1977, by substituting the words the Consolidated Account for the reference to Land Settlement Account.
-- Subsection (6) was amended by section 155(a) Public Finance Act 1977 (1977 No 65). The term Consolidated Account was abolished by section 83(1) Public Finance Act 1989 and should now be read as a reference to the Crown Bank Account.
-- Subsection (6) amended by section 6(6) Public Revenues Amendment Act 1963.
-- Subsections (2), (3), (4), and (6) were amended by section 10 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 20(2): replaced, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 20(3): amended, on 1 April 1988, by section 10(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 20(3): amended, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).
+- Section 20(4): amended, on 1 April 1988, by section 10(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 20(4): amended, on 1 April 1949, pursuant to section 185(1) of the Land Act 1948 (1948 No 64).
+- Section 20(5): amended, on 1 April 1949, pursuant to section 185(1) of the Land Act 1948 (1948 No 64).
+- Section 20(6): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 20(6): amended, on 1 April 1988, by section 10(1) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).

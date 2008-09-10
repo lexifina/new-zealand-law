@@ -10,10 +10,9 @@
 
 - **(5)**
 
-- **(6)** Nothing in subsection (3) of this section shall apply with respect to the carrying out of urgent work to meet an emergency.
+- **(6)** Nothing in subsection (3) shall apply with respect to the carrying out of urgent work to meet an emergency.
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59), by inserting the words , the Local Government Act 1979.
-- Subsection (5) was amended, as from 1 April 1984, by section 7(1) Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152) by substituting the word Authority for the word Council.
-- Subsection (5) was repealed, as from 16 December 1988, by section 2(c) Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).
+- Section 143(2): amended, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 143(5): repealed, on 16 December 1988, by section 2(c) of the Soil Conservation and Rivers Control Amendment Act (No 2) 1988 (1988 No 212).

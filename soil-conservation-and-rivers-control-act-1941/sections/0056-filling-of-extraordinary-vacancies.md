@@ -8,14 +8,14 @@
 
 - **(4)** Any member appointed under this section shall hold office only for the unexpired portion of the term of office of his predecessor.
 
-- **(5)** Notwithstanding anything in subsections (1) to (4) of this section, if any such extraordinary vacancy occurs within 6 months before the date fixed for the next triennial election of members of Catchment Boards, the Board, with the written consent of—
+- **(5)** Notwithstanding anything in subsections (1) to (4), if any such extraordinary vacancy occurs within 6 months before the date fixed for the next triennial election of members of Catchment Boards, the Board, with the written consent of—
 
-  - **(a)** The local authority of the constituent district whose representative has vacated office; or
+  - **(a)** the local authority of the constituent district whose representative has vacated office; or
 
-  - **(b)** The local authorities of the constituent districts included in the combined district whose representative has vacated office—
+  - **(b)** the local authorities of the constituent districts included in the combined district whose representative has vacated office—
 
   as the case may require, may by resolution determine that the vacancy shall not be filled; and in any such case, the provisions of the said subsections shall not apply in respect of the vacancy.
 
 ## History
 
-- Subsection (5) was inserted, as from 13 November 1970, by section 3 Soil Conservation and Rivers Control Amendment Act 1970 (1970 No 43).
+- Section 56(5): inserted, on 13 November 1970, by section 3 of the Soil Conservation and Rivers Control Amendment Act 1970 (1970 No 43).
