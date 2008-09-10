@@ -4,4 +4,5 @@ The Universities Entrance Board shall, as soon as practicable in each year, tran
 
 ## History
 
-- Section 13 was substituted for the original section 13 by section 3 of the Taranaki Scholarships Trust Board Amendment Act 1962. The words and the Universities Bursaries Examination were added by section 3 of the Taranaki Scholarships Trust Board Amendment Act 1969.
+- Section 13: replaced, on 1 January 1963, by section 3 of the Taranaki Scholarships Trust Board Amendment Act 1962 (1962 No 28).
+- Section 13: amended, on 23 October 1969, by section 3 of the Taranaki Scholarships Trust Board Amendment Act 1969 (1969 No 107).

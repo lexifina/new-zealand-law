@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 23 was repealed by section 60 Universities Act 1961.
+- Section 23: repealed, on 1 January 1962, by section 60 of the Universities Act 1961 (1961 No 54).
