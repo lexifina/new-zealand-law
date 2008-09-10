@@ -4,7 +4,7 @@
 
   - **(a)** The nature of that person's occupation or business, or of any special and pressing commitment arising in the course of that person's occupation or business; or
 
-  - **(aa)** That person's physical disability; or
+  - **(aa)** That person's disability; or
 
   - **(b)** That person's state of health, or family commitments, or other personal circumstances,—
 
@@ -27,4 +27,5 @@
 ## History
 
 - Subsection (1)(aa) was inserted, as from 30 July 2000, pursuant to section 9(1) Juries Amendment Act 2000 (2000 No 2). *See* section 17 of that Act for transitional provisions relating to jury lists and panels in existence before the commencement of that Act.
+- Section 15(1)(aa): amended, on 10 September 2008, by section 5(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Subsection (2)(aa) was inserted, as from 30 July 2000, pursuant to section 9(2) Juries Amendment Act 2000 (2000 No 2).

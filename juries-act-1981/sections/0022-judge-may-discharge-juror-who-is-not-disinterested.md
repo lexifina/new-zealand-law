@@ -4,7 +4,7 @@
 
   - **(a)** the juror is personally concerned with the facts of the case, or is closely connected with one of the parties or with one of the prospective witnesses; or
 
-  - **(b)** the juror is not capable of acting effectively as a juror in the proceedings because of physical disability.
+  - **(b)** the juror is not capable of acting effectively as a juror in the proceedings because of disability.
 
 - **(1A)** When considering whether to discharge a juror, the Judge may conduct the hearing, and may consider such evidence, as he or she thinks fit.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Subsection (1) was substituted, and subsections (1A) and (1B) were inserted, as from 30 July 2000, by section 12 Juries Amendment Act 2000 (2000 No 2).
+- Section 22(1)(b): amended, on 10 September 2008, by section 5(8) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

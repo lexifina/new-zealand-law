@@ -27,7 +27,7 @@
 - [Section 14: Inspection of jury panel](sections/0014-inspection-of-jury-panel.md)
 - [Section 15: Registrar may excuse from jury service](sections/0015-registrar-may-excuse-from-jury-service.md)
 - [Section 16: Judge may excuse from jury service](sections/0016-judge-may-excuse-from-jury-service.md)
-- [Section 16AA: Judge may discharge summons of person with physical disability](sections/0016aa-judge-may-discharge-summons-of-person-with-physical-disability.md)
+- [Section 16AA: Judge may discharge summons of person with disability](sections/0016aa-judge-may-discharge-summons-of-person-with-disability.md)
 - [Section 16A: Judge may order removal of trial if no courtroom available](sections/0016a-judge-may-order-removal-of-trial-if-no-courtroom-available.md)
 
 ### Part : Constitution of jury

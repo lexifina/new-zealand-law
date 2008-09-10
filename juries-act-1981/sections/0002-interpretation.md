@@ -10,6 +10,8 @@ In this Act, unless the context otherwise requires,—
 
 > chief registrar of electors: this definition was substituted, as from 15 December 1994, by section 2(1) Juries Amendment Act 1994 (1994 No 152).
 
+**disability** includes visual or aural impairment
+
 **General electoral district** and **Maori electoral district**
 
 > General electoral district and Maori electoral district: these definitions were substituted, as from 15 December 1994, by section 2(1) Juries Amendment Act 1994 (1994 No 152).
@@ -48,10 +50,6 @@ In this Act, unless the context otherwise requires,—
 
 > penal institution: this definition was repealed, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 
-**physical disability** includes visual or aural impairment
-
-> physical disability: this definition was inserted, as from 30 July 2000, by section 3(1) Juries Amendment Act 2000 (2000 No 2).
-
 **pre-release hostel**
 
 > pre-release hostel: this definition was repealed, as from 1 October 1985, by section 23(1) Penal Institutions Amendment Act 1985 (1985 No 123).
@@ -73,3 +71,8 @@ In this Act, unless the context otherwise requires,—
 **trial** includes, in civil cases, an inquiry or assessment of damages
 
 **view** means a visual inspection by jurors of any place or premises, a view of which is considered by the Court to be proper or necessary for the better understanding of the evidence that may be given at the trial before the jurors, or material to the proper determination of the question in dispute.
+
+## History
+
+- Section 2 *disability*: inserted, on 10 September 2008, by section 5(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 2 *physical disability*: repealed, on 10 September 2008, by section 5(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

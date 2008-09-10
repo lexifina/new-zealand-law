@@ -30,7 +30,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
 
 - **(hb)** a security officer within the meaning of section 3(1) of the Corrections Act 2004.
 
-- **(i)** persons with a mental disorder:
+- **(i)**
 
 - **(j)**
 
@@ -50,6 +50,6 @@ The following persons shall not serve on any jury in any Court on any occasion:
 - Paragraph (h)(iii) was amended, as from 1 October 1985, by section 23(2) Penal Institutions Amendment Act 1985 (1985 No 123) by omitting or pre-release hostel.
 - Paragraph (h)(iii) was repealed, as from 1 October 2003, by section 12(2) State Sector Amendment Act 2003 (2003 No 41).
 - Paragraphs (ha) and (hb) were inserted, as from 30 July 2000, by section 6(2) Juries Amendment Act 2000 (2000 No 2).
-- Paragraph (i) was substituted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 8(i): repealed, on 10 September 2008, by section 5(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Paragraph (j) was repealed, as from 30 July 2000, by section 6(3) Juries Amendment Act 2000 (2000 No 2).
 - Paragraph (k) was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
