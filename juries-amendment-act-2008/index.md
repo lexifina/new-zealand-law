@@ -16,7 +16,7 @@
 - [Section 10: New section 14A inserted](sections/0010-new-section-14a-inserted.md)
 - [Section 11: New sections 14B and 14C inserted](sections/0011-new-sections-14b-and-14c-inserted.md)
 - [Section 12: Registrar may excuse from jury service](sections/0012-registrar-may-excuse-from-jury-service.md)
-- [Section 13: Judge may discharge summons of person with physical disability](sections/0013-judge-may-discharge-summons-of-person-with-physical-disability.md)
+- [Section 13: Judge may discharge summons of person with disability](sections/0013-judge-may-discharge-summons-of-person-with-disability.md)
 - [Section 14: Foreman](sections/0014-foreman.md)
 - [Section 15: New sections 22 to 22C substituted](sections/0015-new-sections-22-to-22c-substituted.md)
 - [Section 16: Amendments and repeals consequential on new sections 22 to 22C substituted](sections/0016-amendments-and-repeals-consequential-on-new-sections-22-to-22c-substit.md)

@@ -24,7 +24,7 @@
 
   - **(a)** the nature of that person's occupation or business, or of any special and pressing commitment arising in the course of that person's occupation or business:
 
-  - **(b)** that person's physical disability:
+  - **(b)** that person's disability:
 
   - **(c)** that person's state of health, or family commitments, or other personal circumstances.
 
@@ -75,3 +75,7 @@
     - **(ii)** an application under section 15 or 16 to be excused from jury service:
 
   .
+
+## History
+
+- Section 11(1): amended, on 10 September 2008, by section 6(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
