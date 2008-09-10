@@ -18,10 +18,10 @@
 
   - **(g)** any other matters that may be prescribed in regulations.
 
-- **(3)** For the purposes of subsection (2)(g) of this section, the Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing additional matters to which the Bank shall have regard in considering applications for registration.
+- **(3)** For the purposes of subsection (2)(g), the Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank, make regulations prescribing additional matters to which the Bank shall have regard in considering applications for registration.
 
 - **(4)** The Bank shall give notice in the *Gazette* of the registration of any person as a registered bank under this section.
 
 ## History
 
-- Subsection (2) was substituted, as from 21 August 2003, by section 14 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 73(2): substituted, on 21 August 2003, by section 14 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

@@ -24,7 +24,7 @@
 
   - **(h)** section 89C(1)(b) (which relates to failing to publish a disclosure statement that contains information that was previously omitted after being required to do so under section 83):
 
-  - **(i)** section 89C(1)(c) (which relates to failing to take the corrective action specified by the Bank in a notice given under section 83 after being required to do so under that section):
+  - **(i)** 8section 9C(1)(c) (which relates to failing to take the corrective action specified by the Bank in a notice given under section 83 after being required to do so under that section):
 
   - **(j)** section 95 (which relates to failing to supply a report required by the Bank):
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Sections 156AA to 156AC to were inserted, as from 21 August 2003, by section 40 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 156AC: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

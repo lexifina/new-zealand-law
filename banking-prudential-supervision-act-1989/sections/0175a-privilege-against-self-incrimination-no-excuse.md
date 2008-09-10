@@ -4,4 +4,4 @@ A person is not excused from answering any question, supplying any information, 
 
 ## History
 
-- Sections 175A and 175B were inserted, as from 21 August 2003, by section 44 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 175A: inserted, on 21 August 2003, by section 44 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

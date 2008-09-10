@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 116 was substituted, as from 21 August 2003, by section 31 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 116: substituted, on 21 August 2003, by section 31 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

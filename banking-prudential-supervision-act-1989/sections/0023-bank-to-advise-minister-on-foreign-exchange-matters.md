@@ -2,10 +2,10 @@
 
 The Bank shall, from time to time, advise the Minister on—
 
-- **(a)** Foreign exchange rate systems:
+- **(a)** foreign exchange rate systems:
 
-- **(b)** The management of foreign reserves:
+- **(b)** the management of foreign reserves:
 
-- **(c)** The operation of the foreign exchange market:
+- **(c)** the operation of the foreign exchange market:
 
-- **(d)** Any other matters relating to foreign exchange.
+- **(d)** any other matters relating to foreign exchange.

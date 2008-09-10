@@ -6,8 +6,8 @@
 
 - **(3)** Consent may be given—
 
-  - **(a)** In respect of such transactions, instruments, or persons or classes of transactions, instruments, or persons as the Minister or the Bank may determine, or in respect of any specified transaction, instrument, or person:
+  - **(a)** in respect of such transactions, instruments, or persons or classes of transactions, instruments, or persons as the Minister or the Bank may determine, or in respect of any specified transaction, instrument, or person:
 
-  - **(b)** Wholly or partly and either unconditionally or subject to such conditions as the Minister or the Bank thinks fit.
+  - **(b)** wholly or partly and either unconditionally or subject to such conditions as the Minister or the Bank thinks fit.
 
 - **(4)** A consent to the entry into any transaction or the execution of any instrument shall be deemed to be a consent given under the regulations requiring consent.

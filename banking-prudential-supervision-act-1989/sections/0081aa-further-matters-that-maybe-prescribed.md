@@ -8,7 +8,7 @@
 
   - **(c)** about any individual member of its banking group, whether or not the member is incorporated, domiciled, or resident in New Zealand:
 
-    - **(d)** about a body incorporated in New Zealand, or an overseas company registered under section 337 of the Companies Act 1993, in which a holding company of the registered bank has a substantial interest.
+  - **(d)** about a body incorporated in New Zealand, or an overseas company registered under section 337 of the Companies Act 1993, in which a holding company of the registered bank has a substantial interest.
 
 - **(2)** An Order in Council made under section 81 may also—
 
@@ -26,8 +26,18 @@
 
     - **(i)** the directors of the registered bank or persons authorised in writing by the directors of the bank; and
 
-    - **(ii)** in the case of an overseas incorporated registered bank, its New Zealand chief executive officer.
+    - **(ii)** in the case of an overseas incorporated registered bank, its New Zealand chief executive officer:
+
+  - **(g)** incorporate by reference a framework, standard, specification, or requirement that is published by, or on behalf of, any body or person in any country—
+
+    - **(i)** in whole or in part; and
+
+    - **(ii)** with any modifications, additions, or variations specified in the Order in Council.
+
+- **(3)** Schedule 3 applies to any material incorporated by reference in an Order in Council made under section 81.
 
 ## History
 
-- Sections 81AA to 81AC were inserted, as from 21 August 2003, by section 21 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 81AA: inserted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 81AA(2)(g): added, on 10 September 2008, by section 16(1) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 81AA(3): added, on 10 September 2008, by section 16(2) of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

@@ -10,6 +10,8 @@
 
 - **(2)** The report must contain—
 
+  - **(aaa)** an assessment against the intentions, measures, and standards set out in the statement of intent prepared at the beginning of the financial year; and
+
   - **(a)** information on the remuneration, compensation, and other benefits (including indemnities and insurance cover) provided or granted, during the financial year, to—
 
     - **(i)** each member of the Board or a committee of the Board (whose identity must be disclosed in the report for the purposes of this section); and
@@ -26,4 +28,5 @@
 
 ## History
 
-- Section 163 was substituted, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 163: substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 163(2)(aaa): inserted, on 10 September 2008, by section 27 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).

@@ -4,8 +4,8 @@
 
 - **(2)** The management statement shall comprise:
 
-  - **(a)** A statement of the management's responsibility for the preparation of the annual financial statements and the judgments used in them:
+  - **(a)** a statement of the management's responsibility for the preparation of the annual financial statements and the judgments used in them:
 
-  - **(b)** A statement of the management's responsibility for establishing and maintaining a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting:
+  - **(b)** a statement of the management's responsibility for establishing and maintaining a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting:
 
-  - **(c)** A statement that, in the opinion of the management, the annual financial statements for the financial year fairly reflect the financial position and operations of the Bank.
+  - **(c)** a statement that, in the opinion of the management, the annual financial statements for the financial year fairly reflect the financial position and operations of the Bank.

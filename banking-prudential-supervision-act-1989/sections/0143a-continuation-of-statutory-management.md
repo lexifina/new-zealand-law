@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 143A was inserted, as from 21 August 2003, by section 37 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 143A: inserted, on 21 August 2003, by section 37 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

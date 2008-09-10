@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 179 was substituted, as from 21 August 2003, by section 46 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsection (1)(c) was amended, as from 1 November 2006, by section 9 Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51) by adding the expression ; and
-- Subsection (1)(d) was inserted, as from 1 November 2006, by section 9 Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179: substituted, on 21 August 2003, by section 46 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 179(1)(c): amended, on 1 November 2006, by section 9 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179(1)(d): added, on 1 November 2006, by section 9 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).

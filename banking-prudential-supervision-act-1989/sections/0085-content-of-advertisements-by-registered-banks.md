@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 85 was repealed, as from 24 March 1995, by section 8 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 85: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).

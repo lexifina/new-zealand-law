@@ -1,15 +1,15 @@
 # Section 104: Requirements to be complied with by person carrying out investigation
 
-- **(1)** Any person who exercises any powers conferred by section 102(1) of this Act shall, if requested, produce the instrument of that person's appointment under section 101 of this Act.
+- **(1)** Any person who exercises any powers conferred by section 102(1) shall, if requested, produce the instrument of that person's appointment under section 101.
 
-- **(2)** No person who exercises any powers conferred by section 102(2) of this Act shall enter and search any premises, or inspect, remove, and take copies of any documents or extracts from documents, or require the reproduction in usable form of any information recorded or stored in documents, unless—
+- **(2)** No person who exercises any powers conferred by section 102(2) shall enter and search any premises, or inspect, remove, and take copies of any documents or extracts from documents, or require the reproduction in usable form of any information recorded or stored in documents, unless—
 
-  - **(a)** The occupier of the premises, or the person who has possession of the documents, agrees; or
+  - **(a)** the occupier of the premises, or the person who has possession of the documents, agrees; or
 
-  - **(b)** That person obtains a warrant under section 106 of this Act.
+  - **(b)** that person obtains a warrant under section 106.
 
-- **(3)** Every person authorised to enter and search any premises pursuant to a warrant obtained under section 106 of this Act shall, on first entering those premises and, if requested, at any subsequent time, produce—
+- **(3)** Every person authorised to enter and search any premises pursuant to a warrant obtained under section 106 shall, on first entering those premises and, if requested, at any subsequent time, produce—
 
-  - **(a)** Evidence of that person's authority to enter the premises; and
+  - **(a)** evidence of that person's authority to enter the premises; and
 
-  - **(b)** Evidence of that person's identity.
+  - **(b)** evidence of that person's identity.

@@ -18,4 +18,4 @@ In determining an application from an overseas person, the Bank must, in additio
 
 ## History
 
-- Sections 73A and 73A were inserted, as from 21 August 2003, by section 15 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 73A: inserted, on 21 August 2003, by section 15 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

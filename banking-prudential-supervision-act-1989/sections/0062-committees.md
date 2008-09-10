@@ -1,12 +1,12 @@
 # Section 62: Committees
 
-- **(1)** The Board may, from time to time, appoint committees of 1 or more directors and may delegate any of its functions and powers, except this power of delegation, to such committees.
+- **(1)** The Board may, from time to time, appoint committees of 1 or more directors and may delegate any of its functions and powers, except this power of delegation, to such committees.
 
 - **(2)** The Board may from time to time—
 
-  - **(a)** Discharge, alter, or reconstitute a committee; or
+  - **(a)** discharge, alter, or reconstitute a committee; or
 
-  - **(b)** Discharge a member of a committee and appoint another member in that member's place.
+  - **(b)** discharge a member of a committee and appoint another member in that member's place.
 
 - **(3)** Subject to any direction given by the Board, the functions and powers delegated to a committee may be performed or exercised with the same effect as if they had been conferred by this Act and not by delegation.
 

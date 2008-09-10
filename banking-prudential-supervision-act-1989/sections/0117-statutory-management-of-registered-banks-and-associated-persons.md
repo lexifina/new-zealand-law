@@ -2,15 +2,15 @@
 
 - **(1)** The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Bank,—
 
-  - **(a)** Declare that—
+  - **(a)** declare that—
 
-    - **(i)** Any registered bank:
+    - **(i)** any registered bank:
 
-    - **(ii)** Any associated person of a registered bank—
+    - **(ii)** any associated person of a registered bank—
 
     is subject to statutory management; and
 
-  - **(b)** Appoint one or more persons as statutory manager or statutory managers of that registered bank or associated person for a specified period.
+  - **(b)** appoint 1 or more persons as statutory manager or statutory managers of that registered bank or associated person for a specified period.
 
 - **(1A)** If any question arises as to whether, on the date on which a statutory manager was appointed, an act was done or a transaction was entered into or effected before or after the appointment, that act or transaction must, in the absence of proof to the contrary, be treated as having been done or entered into or effected, as the case may be, after the appointment of the statutory manager.
 
@@ -18,7 +18,7 @@
 
 - **(2A)** If a registered bank acquires a subsidiary after it has been declared to be subject to statutory management under subsection (1), that subsidiary is not subject to statutory management unless a further Order in Council is made declaring that subsidiary to be subject to statutory management.
 
-- **(3)** Where a registered bank or an associated person of a registered bank that is declared to be subject to statutory management or a subsidiary of a registered bank that becomes subject to statutory management under subsection (2) of this section, is incorporated outside New Zealand or is an unincorporated body having its head office or principal place of business outside New Zealand, the provisions of this Part of this Act relating to statutory management shall apply to the property, rights, assets and liabilities relating to its New Zealand business.
+- **(3)** Where a registered bank or an associated person of a registered bank that is declared to be subject to statutory management or a subsidiary of a registered bank that becomes subject to statutory management under subsection (2), is incorporated outside New Zealand or is an unincorporated body having its head office or principal place of business outside New Zealand, the provisions of this Part relating to statutory management shall apply to the property, rights, assets and liabilities relating to its New Zealand business.
 
 - **(4)** Every Order in Council made under subsection (1) must specify the date on which, and the time at which, the Order in Council comes into force.
 
@@ -34,9 +34,10 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 21 August 2003, by section 32(2) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by inserting the words for a specified period. *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsection (1A) was inserted, as from 21 August 2003, by section 32(1) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsection (2) was substituted, as from 21 August 2003, by section 32(3) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsection (2A) was inserted, as from 21 August 2003, by section 32(3) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsections (4) and (5) were inserted, as from 26 April 1999, by section 2 Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
-- Subsection (6) was inserted, as from 21 August 2003, by section 32(4) Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 117(1)(b): amended, on 21 August 2003, by section 32(2) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(1A): inserted, on 21 August 2003, by section 32(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(2): substituted, on 21 August 2003, by section 32(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(2A): inserted, on 21 August 2003, by section 32(3) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 117(4): added, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 117(5): added, on 26 April 1999, by section 2 of the Reserve Bank of New Zealand Amendment Act 1999 (1999 No 22).
+- Section 117(6): added, on 21 August 2003, by section 32(4) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 121A was inserted, as from 15 December 2006, by section 8 Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51). *See* clause 2 Reserve Bank of New Zealand Amendment Act 2006 Commencement Order 2006 (SR 2006/372).
+- Section 121A: inserted, on 15 December 2006, by section 8 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).

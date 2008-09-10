@@ -24,12 +24,13 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 1 October 1997, by section 6(6) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (2) expired , as from 31 March 1990 pursuant to subsection (3) of this section.
-- Subsections (3), (4) and (5) were repealed, as from 1 October 1997, by section 6(6) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (6) expired as from the close of 30 June 1996. *See* clause 2 Reserve Bank of New Zealand Act Commencement Order 1995 (SR 1995/249).
-- Subsection (7) was repealed, as from 1 October 1997, by section 6(6) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act for transitional provisions relating to its application.
-- Subsection (8) was substituted by section 11 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5). *See* clause 3 Reserve Bank of New Zealand Act Commencement Order 1995 (SR 1995/249) as to the new subsection (8) coming into force as from 1 July 1996.
-- Subsection (8) was repealed, as from 1 October 1997, by section 6(6) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act as to transitional provisions relating to its application.
-- Subsection (9) was repealed, as from 1 October 1997, by section 6(6) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act as to transitional provisions relating to its application.
-- Subsection (10) was repealed, as from 1 October 1997, by section 16(2)(b) Securities Amendment Act 1996 (1996 No 100). *See* section 2 of that Act as to transitional provisions relating to its application.
+- Section 181(1): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(2): expired, on 31 March 1990, by section 181(3).
+- Section 181(3): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(4): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(5): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(6): expired, on 30 June 1996, by clause 2 of the Reserve Bank of New Zealand Act Commencement Order 1995 (SR 1995/249).
+- Section 181(7): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(8): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(9): repealed, on 1 October 1997, by section 6(6) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 181(10): repealed, on 1 October 1997, by section 16(2)(b) of the Securities Amendment Act 1996 (1996 No 100).

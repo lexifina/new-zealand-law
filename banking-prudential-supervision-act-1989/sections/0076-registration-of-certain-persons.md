@@ -4,4 +4,4 @@
 
 - **(2)** If that person was registered, or deemed to have been registered, under that Act subject to any conditions, those conditions shall continue to apply as if they had been imposed under section 74 of this Act.
 
-- **(3)** Nothing in subsection (1) or subsection (2) of this section limits any other provisions of this Part of this Act.
+- **(3)** Nothing in subsection (1) or subsection (2) limits any other provisions of this Part.

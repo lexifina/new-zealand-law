@@ -4,16 +4,16 @@
 
 - **(2)** No person who is a party to the defacement, disfigurement, or mutilation of any bank note, shall—
 
-  - **(a)** Pay away; or
+  - **(a)** pay away; or
 
-  - **(b)** Part with; or
+  - **(b)** part with; or
 
-  - **(c)** Put in circulation; or
+  - **(c)** put in circulation; or
 
-  - **(d)** Demand payment of; or
+  - **(d)** demand payment of; or
 
-  - **(e)** Deposit or offer to deposit in any bank,—
+  - **(e)** deposit or offer to deposit in any bank,—
 
   that bank note.
 
-- **(3)** Every person who contravenes subsection (1) or subsection (2) of this section commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000.
+- **(3)** Every person who contravenes subsection (1) or subsection (2) commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000.

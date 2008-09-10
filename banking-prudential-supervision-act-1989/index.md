@@ -5,6 +5,7 @@
 ## Contents
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1A: Purpose](sections/0001a-purpose.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Interpretation of provisions relating to false or misleading information](sections/0003-interpretation-of-provisions-relating-to-false-or-misleading-informati.md)
 - [Section 4: Act to bind the Crown](sections/0004-act-to-bind-the-crown.md)
@@ -57,7 +58,7 @@
 
 - [Section 31: Bank to act as lender of last resort](sections/0031-bank-to-act-as-lender-of-last-resort.md)
 - [Section 32: Bank may provide settlement account services](sections/0032-bank-may-provide-settlement-account-services.md)
-- [Section 33: Financial sector policy advice](sections/0033-financial-sector-policy-advice.md)
+- [Section 33: Policy advice](sections/0033-policy-advice.md)
 - [Section 34: Government banking business](sections/0034-government-banking-business.md)
 - [Section 35: Securities registry services](sections/0035-securities-registry-services.md)
 - [Section 36: Bank may require financial institution to supply information](sections/0036-bank-may-require-financial-institution-to-supply-information.md)
@@ -103,9 +104,17 @@
 - [Section 62: Committees](sections/0062-committees.md)
 - [Section 63: Fees and expenses of non-executive directors](sections/0063-fees-and-expenses-of-non-executive-directors.md)
 
-### Part 4: Use of words *bank*, *banker*, and *banking*
+### Part 4: Use of words ‘bank’, ‘banker’, and ‘banking’
 
-> Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section 10 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). The heading to the previous Part 4 read Use of Words *bank*, *banker*, and *banking*. *See* sections 49 to 52 of that Act as to the transitional provisions.
+> Part 4: substituted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 
 *Limit on use of restricted words in name or title*
@@ -138,18 +147,21 @@
 
 ### Part 5: Registration of banks and prudential supervision of registered banks
 
-> The heading Provisions Applying to Disclosure Statements was substituted for the heading Provisions Applying to Disclosure Statements and Advertisements, as from 24 March 1995, by section 9 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+> Heading: repealed, on 24 March 1995, by section 8 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
-> The heading Access to information by home country supervisor was inserted, as from 21 August 2003, by section 26 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+> Heading: substituted, on 24 March 1995, by section 9 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 
-> The heading Reserve Bank may give directions was substituted for the heading Registered banks may be required to consult with Reserve Bank, as from 21 August 2003, by section 29 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+> Heading: inserted, on 21 August 2003, by section 26 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
-> The heading Penalties for offences against this Part was inserted, as from 21 August 2003, by section 40 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+> Heading: substituted, on 21 August 2003, by section 29 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 - [Section 67A: Interpretation in this Part](sections/0067a-interpretation-in-this-part.md)
 - [Section 67: Registration and prudential supervision](sections/0067-registration-and-prudential-supervision.md)
 - [Section 68: Exercise of powers under this Part](sections/0068-exercise-of-powers-under-this-part.md)
 - [Section 68A: Trans-Tasman co-operation](sections/0068a-trans-tasman-co-operation.md)
+- [Section 68B: Bank to have regard to directions about government policy objectives](sections/0068b-bank-to-have-regard-to-directions-about-government-policy-objectives.md)
 
 *Registration of banks*
 
@@ -179,6 +191,9 @@
 - [Section 81A: Bank to consult](sections/0081a-bank-to-consult.md)
 - [Section 82: Disclosure statements must be signed](sections/0082-disclosure-statements-must-be-signed.md)
 - [Section 83: Bank may require disclosure statement to be corrected](sections/0083-bank-may-require-disclosure-statement-to-be-corrected.md)
+
+*Advertising by registered banks*
+
 - [Section 84: Interpretation](sections/0084-interpretation.md) *(repealed)*
 - [Section 85: Content of advertisements by registered banks](sections/0085-content-of-advertisements-by-registered-banks.md) *(repealed)*
 - [Section 86: Regulations](sections/0086-regulations.md) *(repealed)*
@@ -301,13 +316,21 @@
 
 ### Part 5A: Retention of documents by banks
 
-> Part 5A was inserted, as from 30 June 1995, by section 2 Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
+> Part 5A: inserted, on 30 June 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act (No 2) 1995 (1995 No 34).
 
 - [Section 156A: Retention of documents by banks](sections/0156a-retention-of-documents-by-banks.md)
 
 ### Part 5B: Oversight of payment systems
 
-> Part 5B (comprising sections 156B to 156J) was inserted, as from 21 August 2003, by section 42 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+> Part 5B: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 
 *General*
@@ -333,7 +356,19 @@
 
 ### Part 5C: Designated payment systems
 
-> Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section 42 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+> Part 5C: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+
+> Heading: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 
 
 *General*
@@ -375,26 +410,168 @@
 - [Section 156ZD: Supply of information relating to designated payment system](sections/0156zd-supply-of-information-relating-to-designated-payment-system.md)
 - [Section 156ZE: Contact person must be notified of insolvency](sections/0156ze-contact-person-must-be-notified-of-insolvency.md)
 
-### Part 6: Financial and other matters
+### Part 5D: Deposit takers
+
+> Part 5D: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+
+*Preliminary provisions*
+
+- [Section 157A: Exercise of powers under this Part](sections/0157a-exercise-of-powers-under-this-part.md)
+- [Section 157B: Interpretation](sections/0157b-interpretation.md)
+- [Section 157C: Deposit taker defined](sections/0157c-deposit-taker-defined.md)
+- [Section 157D: Application of Part](sections/0157d-application-of-part.md)
+- [Section 157E: Bank to consult before recommending making of regulations under this Part](sections/0157e-bank-to-consult-before-recommending-making-of-regulations-under-this-p.md)
+- [Section 157F: Principles to be taken into account under this Part](sections/0157f-principles-to-be-taken-into-account-under-this-part.md)
+- [Section 157G: Exemptions from Part](sections/0157g-exemptions-from-part.md)
+- [Section 157H: Effect of exemption](sections/0157h-effect-of-exemption.md)
+
+*Credit ratings*
+
+- [Section 157J: Bank may approve rating agencies](sections/0157j-bank-may-approve-rating-agencies.md)
+- [Section 157K: Regulations relating to credit ratings](sections/0157k-regulations-relating-to-credit-ratings.md)
+
+*Minimum capital requirement*
+
+- [Section 157P: Regulations may impose requirement that trust deed sets out minimum capital that deposit taker is required to maintain](sections/0157p-regulations-may-impose-requirement-that-trust-deed-sets-out-minimum-ca.md)
+- [Section 157Q: Deposit takers and trustees must ensure trust deed sets out minimum capital deposit taker is required to maintain](sections/0157q-deposit-takers-and-trustees-must-ensure-trust-deed-sets-out-minimum-ca.md)
+- [Section 157R: Deposit taker must maintain not less than minimum capital prescribed](sections/0157r-deposit-taker-must-maintain-not-less-than-minimum-capital-prescribed.md)
+
+*Capital ratio requirement*
+
+- [Section 157S: Regulations may impose requirement that trust deed includes capital ratio](sections/0157s-regulations-may-impose-requirement-that-trust-deed-includes-capital-ra.md)
+- [Section 157T: Deposit takers and trustees must ensure capital ratio included in trust deed](sections/0157t-deposit-takers-and-trustees-must-ensure-capital-ratio-included-in-trus.md)
+- [Section 157U: Deposit taker must maintain capital ratio required to be included in trust deed](sections/0157u-deposit-taker-must-maintain-capital-ratio-required-to-be-included-in-t.md)
+
+*Restrictions on related party exposures*
+
+- [Section 157V: Regulations may impose requirement that trust deed includes maximum limit on exposures to related parties](sections/0157v-regulations-may-impose-requirement-that-trust-deed-includes-maximum-li.md)
+- [Section 157W: Regulations may incorporate by reference framework for calculation of maximum limit on exposures to related parties](sections/0157w-regulations-may-incorporate-by-reference-framework-for-calculation-of.md)
+- [Section 157X: Deposit takers and trustees must ensure maximum limit on exposures to related parties is included in trust deed](sections/0157x-deposit-takers-and-trustees-must-ensure-maximum-limit-on-exposures-to.md)
+- [Section 157Y: Deposit taker must not exceed maximum limit on related party exposures](sections/0157y-deposit-taker-must-not-exceed-maximum-limit-on-related-party-exposures.md)
+
+*Liquidity requirements*
+
+- [Section 157Z: Regulations may impose requirement that liquidity requirements be included in trust deed](sections/0157z-regulations-may-impose-requirement-that-liquidity-requirements-be-incl.md)
+- [Section 157ZA: Deposit takers and trustees must ensure liquidity requirements are included in trust deeds](sections/0157za-deposit-takers-and-trustees-must-ensure-liquidity-requirements-are-inc.md)
+- [Section 157ZB: Deposit takers must comply with liquidity requirements in trust deeds](sections/0157zb-deposit-takers-must-comply-with-liquidity-requirements-in-trust-deeds.md)
+
+*Other matters relating to trust deeds*
+
+- [Section 157ZC: Amendment to trust deed must be treated as if authorised to be made](sections/0157zc-amendment-to-trust-deed-must-be-treated-as-if-authorised-to-be-made.md)
+- [Section 157ZD: Trustee may execute amendment to trust deed](sections/0157zd-trustee-may-execute-amendment-to-trust-deed.md)
+
+*Obligations of trustees to Bank*
+
+- [Section 157ZE: Bank may require trustee to attest as to deposit taker’s compliance with requirements](sections/0157ze-bank-may-require-trustee-to-attest-as-to-deposit-takers-compliance-wit.md)
+- [Section 157ZF: Trustee must report to Bank non-compliance or likely non-compliance by deposit taker](sections/0157zf-trustee-must-report-to-bank-non-compliance-or-likely-non-compliance-by.md)
+- [Section 157ZG: Obligation on trustees to disclose information to Bank in certain circumstances](sections/0157zg-obligation-on-trustees-to-disclose-information-to-bank-in-certain-circ.md)
+- [Section 157ZH: Protection of trustees](sections/0157zh-protection-of-trustees.md)
+
+*Investigation and enforcement powers of Bank*
+
+- [Section 157ZI: Bank may require report relating to deposit taker](sections/0157zi-bank-may-require-report-relating-to-deposit-taker.md)
+- [Section 157ZJ: Power to obtain information and documents](sections/0157zj-power-to-obtain-information-and-documents.md)
+- [Section 157ZK: Limitation on information to be provided](sections/0157zk-limitation-on-information-to-be-provided.md)
+- [Section 157ZL: Limitations on entering and searching place](sections/0157zl-limitations-on-entering-and-searching-place.md)
+- [Section 157ZM: Search warrant may be issued](sections/0157zm-search-warrant-may-be-issued.md)
+- [Section 157ZN: Privileges](sections/0157zn-privileges.md)
+
+*Confidentiality of information*
+
+- [Section 157ZO: Confidentiality of information](sections/0157zo-confidentiality-of-information.md)
+- [Section 157ZP: Person who does not comply with section 157ZO commits offence](sections/0157zp-person-who-does-not-comply-with-section-157zo-commits-offence.md)
+- [Section 157ZQ: Application of Official Information Act 1982, etc](sections/0157zq-application-of-official-information-act-1982-etc.md)
+
+*Offences and penalties*
+
+- [Section 157ZR: Offences by deposit takers against this Part](sections/0157zr-offences-by-deposit-takers-against-this-part.md)
+- [Section 157ZS: Other offences by deposit takers against this Part](sections/0157zs-other-offences-by-deposit-takers-against-this-part.md)
+- [Section 157ZT: Defence for deposit takers charged with offences against this Part](sections/0157zt-defence-for-deposit-takers-charged-with-offences-against-this-part.md)
+- [Section 157ZU: Power of court to discharge deposit taker](sections/0157zu-power-of-court-to-discharge-deposit-taker.md)
+- [Section 157ZV: Liability of directors](sections/0157zv-liability-of-directors.md)
+- [Section 157ZW: Offences by trustees against this Part](sections/0157zw-offences-by-trustees-against-this-part.md)
+- [Section 157ZX: Penalties for offences](sections/0157zx-penalties-for-offences.md)
+
+*Miscellaneous*
+
+- [Section 157ZY: Matters relating to regulation-making powers under this Part](sections/0157zy-matters-relating-to-regulation-making-powers-under-this-part.md)
+- [Section 157ZZ: Bank must review and report on operation of this Part](sections/0157zz-bank-must-review-and-report-on-operation-of-this-part.md)
+
+### Part 6: Financial and accountability matters
+
+> Part 6 heading: substituted, on 10 September 2008, by section 21 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 22 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 23 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 26 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 28 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
+> Heading: inserted, on 10 September 2008, by section 29 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 - [Section 157: Financial year](sections/0157-financial-year.md)
 
 *Income and expenditure*
 
-- [Section 158: Meaning of notional surplus income](sections/0158-meaning-of-notional-surplus-income.md)
+- [Section 158: Meaning of notional surplus income](sections/0158-meaning-of-notional-surplus-income.md) *(repealed)*
 - [Section 159: Funding agreements](sections/0159-funding-agreements.md)
 - [Section 160: Contents of funding agreements](sections/0160-contents-of-funding-agreements.md)
 - [Section 161: Funding agreements to be ratified by House of Representatives](sections/0161-funding-agreements-to-be-ratified-by-house-of-representatives.md)
-- [Section 162: Application of surplus income](sections/0162-application-of-surplus-income.md)
+- [Section 162: Determination of annual dividend](sections/0162-determination-of-annual-dividend.md)
+
+*Accountability documents*
+
+- [Section 162AA: Purpose of accountability documents](sections/0162aa-purpose-of-accountability-documents.md)
+- [Section 162AB: Assessment of regulatory impacts of policies](sections/0162ab-assessment-of-regulatory-impacts-of-policies.md)
+
+*Statement of intent*
+
 - [Section 162A: Obligation to provide statement of intent](sections/0162a-obligation-to-provide-statement-of-intent.md)
 - [Section 162B: Content of statement of intent](sections/0162b-content-of-statement-of-intent.md)
 - [Section 162C: Process for providing statement of intent to Minister](sections/0162c-process-for-providing-statement-of-intent-to-minister.md)
 - [Section 162D: Amendments by Bank to statement of intent](sections/0162d-amendments-by-bank-to-statement-of-intent.md)
 - [Section 162E: Statement of intent stands referred to House of Representatives](sections/0162e-statement-of-intent-stands-referred-to-house-of-representatives.md)
+
+*Annual reports*
+
 - [Section 163: Annual reports and accounts](sections/0163-annual-reports-and-accounts.md)
 - [Section 163A: Bank not Crown entity](sections/0163a-bank-not-crown-entity.md)
 - [Section 164: Contents of financial statements](sections/0164-contents-of-financial-statements.md)
 - [Section 165: Management statements](sections/0165-management-statements.md)
+
+*Financial stability reports*
+
+- [Section 165A: Financial stability reports](sections/0165a-financial-stability-reports.md)
+
+*Audits*
+
 - [Section 166: Auditor-General to be auditor of Bank](sections/0166-auditor-general-to-be-auditor-of-bank.md)
 - [Section 167: Performance audit](sections/0167-performance-audit.md)
 
@@ -433,3 +610,5 @@
 
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
+- [Schedule 3: General provisions relating to material incorporated by reference](schedules/0003-general-provisions-relating-to-material-incorporated-by-reference/index.md)
+- [Schedule 4: General provisions relating to search warrants issued under Part 5D](schedules/0004-general-provisions-relating-to-search-warrants-issued-under-part-5d/index.md)

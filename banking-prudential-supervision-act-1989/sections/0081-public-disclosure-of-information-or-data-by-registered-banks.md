@@ -1,6 +1,6 @@
 # Section 81: Public disclosure of information or data by registered banks
 
-- **(1)** The Governor-General may, by Order in Council made on the advice of the Minister that is given in accordance with a recommendation of the Bank, prescribe information or data that must be published by
+- **(1)** The Governor-General may, by Order in Council made on the advice of the Minister that is given in accordance with a recommendation of the Bank, prescribe information or data that must be published by—
 
   - **(a)** all registered banks; or
 
@@ -28,5 +28,4 @@
 
 ## History
 
-- Section 81 was substituted, and section 81A was inserted, as from 24 March 1995, by section 7 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
-- Section 81 was substituted, as from 21 August 2003, by section 21 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 81: substituted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

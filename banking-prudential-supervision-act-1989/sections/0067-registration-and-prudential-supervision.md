@@ -1,7 +1,7 @@
 # Section 67: Registration and prudential supervision
 
-The Bank shall in accordance with this Part of this Act—
+The Bank shall in accordance with this Part—
 
-- **(a)** Register banks; and
+- **(a)** register banks; and
 
-- **(b)** Undertake prudential supervision of registered banks.
+- **(b)** undertake prudential supervision of registered banks.

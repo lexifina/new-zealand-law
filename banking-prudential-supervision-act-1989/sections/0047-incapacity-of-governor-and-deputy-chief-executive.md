@@ -4,17 +4,17 @@
 
 - **(2)** In the case of the absence or incapacity of the Governor and the Deputy Chief Executive, the Minister shall, on the recommendation of the Board, appoint—
 
-  - **(a)** A director of the Bank; or
+  - **(a)** a director of the Bank; or
 
-  - **(b)** An officer of the Bank—
+  - **(b)** an officer of the Bank—
 
   to act as Governor.
 
-- **(3)** If the Minister is unable to make an appointment under subsection (2) of this section by reason of the fact that, in the circumstances, it is impracticable for a meeting of the Board to be held, the Minister shall appoint—
+- **(3)** If the Minister is unable to make an appointment under subsection (2) by reason of the fact that, in the circumstances, it is impracticable for a meeting of the Board to be held, the Minister shall appoint—
 
-  - **(a)** A director of the Bank; or
+  - **(a)** a director of the Bank; or
 
-  - **(b)** An officer of the Bank—
+  - **(b)** an officer of the Bank—
 
   to act as Governor for a period not exceeding 28 days.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Subsection (5) was substituted, as from 21 August 2003, by section 4 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 47(5): substituted, on 21 August 2003, by section 4 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

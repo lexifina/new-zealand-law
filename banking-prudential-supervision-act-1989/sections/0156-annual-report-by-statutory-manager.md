@@ -6,8 +6,8 @@
 
 - **(3)** The report, accounts, and the auditor's report on them shall within 14 days after submission to the Minister be filed—
 
-  - **(a)** In the case of a registered bank which is a company, with the Registrar of Companies:
+  - **(a)** in the case of a registered bank which is a company, with the Registrar of Companies:
 
-  - **(b)** In the case of a registered bank which is a building society, with the Registrar of Building Societies:
+  - **(b)** in the case of a registered bank which is a building society, with the Registrar of Building Societies:
 
-  - **(c)** In the case of any other body corporate, with the person exercising functions corresponding with those of the Registrar of Companies or the Registrar of Building Societies.
+  - **(c)** in the case of any other body corporate, with the person exercising functions corresponding with those of the Registrar of Companies or the Registrar of Building Societies.

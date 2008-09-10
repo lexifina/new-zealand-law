@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 156AA to 156AC to were inserted, as from 21 August 2003, by section 40 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 156AA: inserted, on 21 August 2003, by section 40 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

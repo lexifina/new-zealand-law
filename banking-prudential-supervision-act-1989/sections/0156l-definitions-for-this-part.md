@@ -68,13 +68,13 @@ In this Part, unless the context otherwise requires,—
 
   - **(ii)** that is on a gross basis or that uses netting; and
 
-    - **(iii)** whether by way of book entry on the accounts of a central bank or the operator of a designated payment system or otherwise; or
+  - **(iii)** whether by way of book entry on the accounts of a central bank or the operator of a designated payment system or otherwise; or
 
 - **(b)** any other act that discharges a payment obligation in accordance with a payment instruction.
 
 ## History
 
+- Section 156L: inserted, on 21 August 2003, by section 42 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 156L *insolvency* paragraph (a)(ia): inserted, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 156L *insolvency* paragraph (a)(iv): amended, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 156L *insolvency* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
-- Part 5C (comprising sections 156K to 156ZE) was inserted, as from 21 August 2003, by section 42 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.

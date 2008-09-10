@@ -24,9 +24,9 @@
 
   - **(b)** impose both of the following conditions:
 
-  - **(i)** the condition that the person use a particular name or title approved by the Bank; and
+    - **(i)** the condition that the person use a particular name or title approved by the Bank; and
 
-  - **(ii)** the condition that the person carry on in New Zealand only those activities specified by the Bank in the notice.
+    - **(ii)** the condition that the person carry on in New Zealand only those activities specified by the Bank in the notice.
 
 - **(3)** In the case of an authorisation under subsection (1)(b), the Bank must—
 
@@ -52,6 +52,4 @@
 
 ## History
 
-- The original subsection (2): pursuant to section 13 Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21), as from 8 April 1992, nothing in this section applies to a company to which the Private Savings Bank Act 1983 has ceased to apply.
-- The original subsection (9) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Part 4 (comprising sections 64 to 66) was substituted by a new Part 4 (comprising sections 64 to 66M), as from 21 August 2003, by section 10 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* section 50 of that Act for savings relating to the use of a restricted word. *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 65: substituted, on 21 August 2003, by section 10 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

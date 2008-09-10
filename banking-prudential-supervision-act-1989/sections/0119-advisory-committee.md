@@ -1,12 +1,12 @@
 # Section 119: Advisory committee
 
-- **(1)** Where an Order in Council is made under section 117 of this Act declaring a registered bank or an associated person to be subject to statutory management, the Minister may, by notice in writing to the statutory manager of that registered bank or associated person, on the recommendation of the Bank, appoint the persons specified in the recommendation as an advisory committee.
+- **(1)** Where an Order in Council is made under section 117 declaring a registered bank or an associated person to be subject to statutory management, the Minister may, by notice in writing to the statutory manager of that registered bank or associated person, on the recommendation of the Bank, appoint the persons specified in the recommendation as an advisory committee.
 
 - **(2)** The functions of an advisory committee shall be—
 
-  - **(a)** To advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part of this Act:
+  - **(a)** to advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part:
 
-  - **(b)** To do such other things as may be specified by the Minister, from time to time, by notice in the *Gazette*.
+  - **(b)** to do such other things as may be specified by the Minister, from time to time, by notice in the *Gazette*.
 
 - **(3)** The members of an advisory committee shall be appointed for such period as is specified in the notice of appointment.
 
@@ -24,7 +24,9 @@
 
 ## History
 
-- Subsection (1) was amended, as from 21 August 2003, by section 41 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words in writing to the statutory manager of that registered bank or associated person for the words in the *Gazette*. *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsections (4) and (5) were amended, as from 21 August 2003, by section 41 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46) by substituting the words in writing for the words in the *Gazette*. *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsection (6) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
-- Subsections (8) and (9) were inserted, as from 21 August 2003, by section 41 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 119(1): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(4): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(5): amended, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(6): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 119(8): added, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 119(9): added, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

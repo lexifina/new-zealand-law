@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 179A was inserted, as from 21 August 2003, by section 47 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsection (2)(f) was inserted, as from 1 November 2006, by section 10 Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
+- Section 179A: inserted, on 21 August 2003, by section 47 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 179A(2)(f): added, on 1 November 2006, by section 10 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).

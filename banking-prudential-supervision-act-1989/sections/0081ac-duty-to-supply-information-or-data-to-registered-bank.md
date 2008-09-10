@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 81AA to 81AC were inserted, as from 21 August 2003, by section 21 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 81AC: inserted, on 21 August 2003, by section 21 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

@@ -6,9 +6,9 @@
 
 - **(2A)** The penalty for an offence against this section is set out in section 156AC.
 
-- **(3)** Nothing in subsection (2) of this section shall prevent the issue of an injunction or the making of any order to prevent any property or assets being removed from New Zealand.
+- **(3)** Nothing in subsection (2) shall prevent the issue of an injunction or the making of any order to prevent any property or assets being removed from New Zealand.
 
 ## History
 
-- Subsection (2) was substituted, as from 21 August 2003, by section 41 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
-- Subsection (2A) was inserted, as from 21 August 2003, by section 41 Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46). *See* sections 49 to 52 of that Act as to the transitional provisions.
+- Section 126(2): substituted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 126(2A): inserted, on 21 August 2003, by section 41 of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

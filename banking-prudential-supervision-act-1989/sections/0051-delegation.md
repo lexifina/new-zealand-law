@@ -1,12 +1,12 @@
 # Section 51: Delegation
 
-- **(1)** The Governor may, at any time, delegate to the Deputy Chief Executive any of the Governor's functions and powers including the power of delegation under subsection (2) of this section.
+- **(1)** The Governor may, at any time, delegate to the Deputy Chief Executive any of the Governor's functions and powers including the power of delegation under subsection (2).
 
 - **(2)** The Governor may, at any time, delegate any of the Governor's functions and powers—
 
-  - **(a)** If there is more than 1 Deputy Governor of the Bank, to the Deputy Governor who is not the Deputy Chief Executive:
+  - **(a)** if there is more than 1 Deputy Governor of the Bank, to the Deputy Governor who is not the Deputy Chief Executive:
 
-  - **(b)** To any officer of the Bank.
+  - **(b)** to any officer of the Bank.
 
 - **(3)** The fact that the Deputy Chief Executive exercises any powers or functions of the Governor shall be conclusive proof of the authority to do so, and no person shall be concerned to inquire whether the occasion for doing so has arisen or has ceased.
 
