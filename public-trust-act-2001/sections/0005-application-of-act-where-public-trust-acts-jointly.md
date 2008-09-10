@@ -38,4 +38,4 @@
 
 ## History
 
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words the provisions of the Crown Entities Act 2004 or after the word do.
+- Section 5(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

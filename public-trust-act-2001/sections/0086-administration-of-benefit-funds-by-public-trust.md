@@ -12,11 +12,11 @@
 
   - **(b)** after conferring with the committee (if any), Public Trust may apply to the High Court for directions as to the administration of the fund, and for that purpose must submit a scheme of administration:
 
-  - **(c)** the Court may approve the scheme with or without modification as it thinks fit:
+  - **(c)** the court may approve the scheme with or without modification as it thinks fit:
 
   - **(d)** Public Trust must administer the fund in accordance with the scheme as approved:
 
-  - **(e)** on the application of the Attorney-General, Public Trust, a member of the committee, or person claiming an interest in the fund, the Court may at any time—
+  - **(e)** on the application of the Attorney-General, Public Trust, a member of the committee, or person claiming an interest in the fund, the court may at any time—
 
     - **(i)** vary the scheme so far as it relates to the powers of Public Trust in respect of the fund and the mode of administering the fund:
 
@@ -30,8 +30,8 @@
 
     - **(ii)** any 1 or more of them to the exclusion of the others,—
 
-  in such shares and proportions and generally in such manner as Public Trust thinks fit.
-  Public Trust may apply money in accordance with such provisions notwithstanding that only 1 of the persons remains alive.
+    in such shares and proportions and generally in such manner as Public Trust thinks fit.
+    Public Trust may apply money in accordance with such provisions notwithstanding that only 1 of the persons remains alive.
 
 - **(3)** If the fund does not exceed $40,000, or such higher amount as is prescribed by regulations,—
 

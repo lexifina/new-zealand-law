@@ -10,6 +10,6 @@
 
   - **(a)** the grant of administration is applied for by some other person in New Zealand who would be entitled to the grant of administration were it not for this section; and
 
-  - **(b)** the Court grants administration to that person.
+  - **(b)** the court grants administration to that person.
 
-- **(3)** Public Trust need not give notice of an application under subsection (1) to a person who would otherwise be entitled to the grant of administration, and the Court may not require Public Trust to do so.
+- **(3)** Public Trust need not give notice of an application under subsection (1) to a person who would otherwise be entitled to the grant of administration, and the court may not require Public Trust to do so.

@@ -12,6 +12,10 @@
 
   - **(a)** is acting in the trusts of that estate; and
 
-  - **(b)** is not a special patient or subject to a compulsory treatment order that is an inpatient order under the Mental Health (Compulsory Assessment and Treatment) Act 1992.
+  - **(b)** is neither subject to a property order made under section 30 or 31 of the Protection of Personal and Property Rights Act 1988 nor a person for whom a trustee corporation is acting as manager under section 32 or 33 of that Act.
 
 - **(4)** Amounts invested under this section are not part of the common fund, but nothing in this section prevents them from being reinvested in the common fund at a later time.
+
+## History
+
+- Section 59(3)(b): substituted, on 10 September 2008, by section 14(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

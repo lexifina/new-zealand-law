@@ -2,7 +2,7 @@
 
 - **(1)** A Registrar of Deeds, Registrar General of Land, or any other person charged with keeping books or registers is not required to change the name of the Public Trustee or the Public Trust Office to Public Trust in the books or registers, or in a document, solely because of the provisions of this Act.
 
-- **(2)** If Public Trust presents an instrument referred to in subsection (3) to a registrar or other person, the presentation of that instrument by Public Trust is, in the absence of proof to the contrary, sufficient evidence that the property is vested in Public Trust.
+- **(2)** If Public Trust presents an instrument referred to in subsection (3) to a Registrar or other person, the presentation of that instrument by Public Trust is, in the absence of proof to the contrary, sufficient evidence that the property is vested in Public Trust.
 
 - **(3)** For the purposes of this section, the instrument need not be an instrument of transfer, but must—
 

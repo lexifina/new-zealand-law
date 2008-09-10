@@ -8,4 +8,4 @@
 
 - **(4)** For the purposes of applying the Government Superannuation Fund Act 1956 in accordance with subsection (2), **controlling authority**, in relation to that employee, means Public Trust.
 
-- **(5)** In this section, *employee* includes the Public Trustee.
+- **(5)** In this section, **employee** includes the Public Trustee.

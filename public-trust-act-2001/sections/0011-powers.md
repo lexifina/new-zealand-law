@@ -20,7 +20,7 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Public Trust may exercise its capacity or any of its rights, powers, and privileges for the words Public Trust is not to exercise its capacity or any of its rights, powers, and privileges except.
-- Subsection (2)(a) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 11(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(2)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

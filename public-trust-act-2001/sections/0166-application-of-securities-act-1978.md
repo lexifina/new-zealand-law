@@ -1,6 +1,6 @@
 # Section 166: Application of Securities Act 1978
 
-- **(1)** For the purposes of the Securities Act 1978, Public Trust is to be treated as a Government department until the expiry of 3 months after the appointed day.
+- **(1)** For the purposes of the Securities Act 1978, Public Trust is to be treated as a government department until the expiry of 3 months after the appointed day.
 
 - **(2)** Despite subsection (1),—
 

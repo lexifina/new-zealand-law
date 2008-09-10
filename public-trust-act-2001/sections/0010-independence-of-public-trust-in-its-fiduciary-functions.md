@@ -4,4 +4,4 @@ Despite anything in this Act or the Crown Entities Act 2004, in managing and adm
 
 ## History
 
-- Section 10 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words or the Crown Entities Act 2004 after the words in this Act.
+- Section 10: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

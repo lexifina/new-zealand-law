@@ -16,6 +16,8 @@
 
 ### Part 2: Establishment of Public Trust
 
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 - [Section 7: Establishment of Public Trust](sections/0007-establishment-of-public-trust.md)
 - [Section 7A: Application of Crown Entities Act 2004](sections/0007a-application-of-crown-entities-act-2004.md)
 - [Section 8: Functions of Public Trust](sections/0008-functions-of-public-trust.md)
@@ -119,7 +121,7 @@
 - [Section 70: Reimbursement of expenses](sections/0070-reimbursement-of-expenses.md)
 - [Section 71: Management fees](sections/0071-management-fees.md)
 - [Section 72: Powers of Public Trust in respect of group investment funds](sections/0072-powers-of-public-trust-in-respect-of-group-investment-funds.md)
-- [Section 72B: Powers to adjust interest in trust property of Fund that is portfolio investment entity](sections/0072b-powers-to-adjust-interest-in-trust-property-of-fund-that-is-portfolio.md)
+- [Section 72B: Powers to adjust interest in trust property of fund that is portfolio investment entity](sections/0072b-powers-to-adjust-interest-in-trust-property-of-fund-that-is-portfolio.md)
 - [Section 73: Examination of group investment funds](sections/0073-examination-of-group-investment-funds.md)
 - [Section 74: Duties, etc, of Public Trust not affected by sections 63 to 73](sections/0074-duties-etc-of-public-trust-not-affected-by-sections-63-to-73.md)
 
@@ -173,7 +175,7 @@
 *Miscellaneous provisions*
 
 - [Section 110: Public Trust to have discretion as to exercise of powers](sections/0110-public-trust-to-have-discretion-as-to-exercise-of-powers.md)
-- [Section 111: Public Trust may apply to Court for directions](sections/0111-public-trust-may-apply-to-court-for-directions.md)
+- [Section 111: Public Trust may apply to court for directions](sections/0111-public-trust-may-apply-to-court-for-directions.md)
 - [Section 112: Deficiency in recovery of remuneration and expenses of Public Trust](sections/0112-deficiency-in-recovery-of-remuneration-and-expenses-of-public-trust.md)
 - [Section 113: Documents executed by Public Trust](sections/0113-documents-executed-by-public-trust.md)
 - [Section 114: Order or notice not affected by mistake of fact](sections/0114-order-or-notice-not-affected-by-mistake-of-fact.md)
@@ -255,7 +257,7 @@
 - [Section 169: Revocations](sections/0169-revocations.md)
 - [Section 170: Amendments to other enactments](sections/0170-amendments-to-other-enactments.md)
 - [Section 171: Transitional provision in relation to existing investments in group investment funds](sections/0171-transitional-provision-in-relation-to-existing-investments-in-group-in.md)
-- [Section 172: Financial statement and report on operations for period commencing 1 July 2001](sections/0172-financial-statement-and-report-on-operations-for-period-commencing-1-j.md)
+- [Section 172: Financial statement and report on operations for period commencing 1 July 2001](sections/0172-financial-statement-and-report-on-operations-for-period-commencing-1-j.md)
 
 ### Schedules
 

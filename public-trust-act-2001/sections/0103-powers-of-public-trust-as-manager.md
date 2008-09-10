@@ -26,7 +26,7 @@
 
   - **(j)** exercise as if it were the trustee of the property all powers that, as trustee, it could exercise without court consent under the Trustee Act 1956 or any other enactment or law:
 
-  - **(k)** exercise in respect of the property all other powers that may be conferred on it by the Court (whether or not powers that could be conferred on a trustee under the Trustee Act 1956 or any other enactment or law):
+  - **(k)** exercise in respect of the property all other powers that may be conferred on it by the court (whether or not powers that could be conferred on a trustee under the Trustee Act 1956 or any other enactment or law):
 
   - **(l)** pay or retain expenditure incurred by it as manager of the property and fees, remuneration, and charges in accordance with sections 122 to 125.
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Subsection (1)(b)(i) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words (including civil union partner) after the word partner.
+- Section 103(1)(b)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

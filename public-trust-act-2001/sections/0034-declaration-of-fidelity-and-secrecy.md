@@ -12,4 +12,4 @@ Every member of the board of Public Trust, every member of a committee, and ever
 
 ## History
 
-- Section 34 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words appointed under section 17.
+- Section 34: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

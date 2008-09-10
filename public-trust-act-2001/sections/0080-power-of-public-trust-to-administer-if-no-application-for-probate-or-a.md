@@ -4,15 +4,15 @@
 
   - **(a)** a person dies testate; and
 
-  - **(b)** application for probate or letters of administration with the will annexed is not made in New Zealand within 3 months after the date of the person's death.
+  - **(b)** application for probate or letters of administration with the will annexed is not made in New Zealand within 3 months after the date of the person's death.
 
-- **(2)** The Court must make the grant applied for, unless the person entitled to probate or letters of administration with the will annexed either—
+- **(2)** The court must make the grant applied for, unless the person entitled to probate or letters of administration with the will annexed either—
 
   - **(a)** applies for probate or letters of administration with the will annexed; or
 
-  - **(b)** satisfies the Court that the delay in making the application has been and still is unavoidable or accidental.
+  - **(b)** satisfies the court that the delay in making the application has been and still is unavoidable or accidental.
 
-- **(3)** The Court may nevertheless, on application of the person or his or her attorney, grant probate or letters of administration to—
+- **(3)** The court may nevertheless, on application of the person or his or her attorney, grant probate or letters of administration to—
 
   - **(a)** a person entitled to probate or letters of administration with the will annexed who—
 
@@ -22,7 +22,7 @@
 
   - **(b)** the attorney of such a person.
 
-  The grant may be in such manner and subject to such limitations or conditions as the Court thinks proper.
+  The grant may be in such manner and subject to such limitations or conditions as the court thinks proper.
 
 - **(4)** An application under subsection (3) may be made only if at least 14 days' notice in writing of the intention to apply has been left at the office of Public Trust at Wellington.
 

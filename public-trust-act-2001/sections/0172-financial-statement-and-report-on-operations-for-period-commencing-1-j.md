@@ -1,6 +1,6 @@
-# Section 172: Financial statement and report on operations for period commencing 1 July 2001
+# Section 172: Financial statement and report on operations for period commencing 1 July 2001
 
-- **(1)** As soon as possible after the day on which this Act comes into force under section 2(1), Public Trust must prepare a balance sheet, profit and loss account, and profit and loss appropriation account relating to the operations of the Public Trust Office for the period commencing on 1 July 2001 and ending with the close of the day preceding that on which this Act comes into force (the *broken period*), as if—
+- **(1)** As soon as possible after the day on which this Act comes into force under section 2(1), Public Trust must prepare a balance sheet, profit and loss account, and profit and loss appropriation account relating to the operations of the Public Trust Office for the period commencing on 1 July 2001 and ending with the close of the day preceding that on which this Act comes into force (the **broken period**), as if—
 
   - **(a)** section 22 of the Public Trust Office Act 1957 were still in force; and
 

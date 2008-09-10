@@ -12,4 +12,8 @@
 
   - **(b)** all fees, costs, commission, charges, interest, and expenses incurred by or payable to it as manager of the property,—
 
-  the amount of the deficiency is to be met out of the Crown Bank Account without further appropriation than this section.
+  the amount of the deficiency is to be met out of a Crown Bank Account without further appropriation than this section.
+
+## History
+
+- Section 112(4): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

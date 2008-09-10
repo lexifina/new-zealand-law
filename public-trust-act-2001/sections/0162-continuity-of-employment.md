@@ -1,6 +1,6 @@
 # Section 162: Continuity of employment
 
-For the purposes of every enactment, law, determination, contract, and agreement relating to a transferred employee (including the deed dated 31 March 1993 establishing the Public Trust Office Superannuation Fund),—
+For the purposes of every enactment, law, determination, contract, and agreement relating to a transferred employee (including the deed dated 31 March 1993 establishing the Public Trust Office Superannuation Fund),—
 
 - **(a)** the contract of employment of that employee that applied immediately before the transfer in respect of that person's employment in the Public Trust Office is deemed to have been unbroken; and
 

@@ -10,6 +10,6 @@
 
 - **(2)** Before making the election, Public Trust must advertise its intention to do so in a newspaper circulating in the locality where the property is situated (if appropriate) or in 1 or more newspapers circulating in the main metropolitan areas.
 
-- **(3)** On notification of the election in the *Gazette*, Public Trust becomes the manager of the property without need for an order of the Court under section 100.
+- **(3)** On notification of the election in the *Gazette*, Public Trust becomes the manager of the property without need for an order of the court under section 100.
 
 - **(4)** No property vests in Public Trust by reason only of the fact that it becomes manager of the property under this section.

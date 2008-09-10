@@ -4,4 +4,4 @@
 
 - **(2)** Such an appointment of Public Trust may be made by the trustees appointed under the will, codicil, deed, or other instrument, or by any other person having power to appoint new trustees, without obtaining the consent of the High Court.
 
-- **(3)** In this section, *trustees* does not include personal representatives as such.
+- **(3)** In this section, **trustees** does not include personal representatives as such.

@@ -10,7 +10,7 @@
 
 - **(2)** Public Trust may direct the person to give up possession of the land if—
 
-  - **(a)** the person fails to observe any of the duties or obligations attaching to the person as tenant for life, or imposed by Public Trust or the Court; or
+  - **(a)** the person fails to observe any of the duties or obligations attaching to the person as tenant for life, or imposed by Public Trust or the court; or
 
   - **(b)** for any other reason Public Trust determines it to be necessary or expedient to enter into possession of the land.
 
@@ -28,6 +28,6 @@
 
   - **(c)** it is no defence in such proceedings that the person sought to be ejected is a legal or equitable life tenant of the land.
 
-- **(5)** The application of this section in any particular case is subject to any order of the Court.
+- **(5)** The application of this section in any particular case is subject to any order of the court.
 
-- **(6)** Subsection (1) does not authorise Public Trust to impose terms and conditions other than those that the Court could impose on an appropriate application.
+- **(6)** Subsection (1) does not authorise Public Trust to impose terms and conditions other than those that the court could impose on an appropriate application.

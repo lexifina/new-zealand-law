@@ -4,6 +4,6 @@
 
 - **(2)** Where Public Trust is manager of any property under this Part—
 
-  - **(a)** it has complete discretion, subject to any direction of the Court, as to whether or not it exercises any of the powers conferred on it by this Part; and
+  - **(a)** it has complete discretion, subject to any direction of the court, as to whether or not it exercises any of the powers conferred on it by this Part; and
 
   - **(b)** it is not liable for anything done or omitted to be done by it in good faith in exercise of its discretion or powers under this Part.

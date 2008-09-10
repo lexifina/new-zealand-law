@@ -6,7 +6,7 @@
 
     - **(i)** when determining the adjusted tax value of depreciable assets, and in calculating disposal gains and losses in respect of depreciable assets; and
 
-    - **(ii)** in relation to the treatment of accrual expenditure in respect of which there is an unexpired portion within the meaning of section EF 1 of the Income Tax Act 1994; and
+    - **(ii)** in relation to the treatment of accrual expenditure in respect of which there is an unexpired portion within the meaning of section EF 1 of the Income Tax Act 1994; and
 
   - **(b)** the vesting of financial arrangements under section 149 of this Act is to be treated as a sale of those arrangements.
 

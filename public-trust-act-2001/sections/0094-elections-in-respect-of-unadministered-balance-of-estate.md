@@ -8,7 +8,7 @@
 
   - **(c)** the gross value of the property situated in New Zealand left unadministered, as estimated by Public Trust at the time of the election under this section, does not exceed $120,000, or such higher amount as is prescribed by regulations; and
 
-  - **(d)** No person has, since the death of the last administrator, taken out letters of administration *de bonis non* in New Zealand in respect of the estate.
+  - **(d)** no person has, since the death of the last administrator, taken out letters of administration *de bonis non* in New Zealand in respect of the estate.
 
 - **(2)** In such a case Public Trust may, instead of applying for an order to administer *de bonis non* in New Zealand, file in the High Court an election in writing to administer the part of the estate left unadministered.
 
@@ -26,4 +26,4 @@
 
   - **(a)** as soon as practicable file in the same registry of the High Court a memorandum stating that fact; and
 
-  - **(b)** then proceed in the ordinary manner to obtain in New Zealand an order to administer *de bonis non* in respect of the estate (for which purpose Public Trust may uplift from the Court any will or exemplification filed with the election).
+  - **(b)** then proceed in the ordinary manner to obtain in New Zealand an order to administer *de bonis non* in respect of the estate (for which purpose Public Trust may uplift from the court any will or exemplification filed with the election).

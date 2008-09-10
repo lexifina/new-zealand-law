@@ -6,7 +6,7 @@
 
   - **(b)** the gross value of the property, as estimated by Public Trust at the time of the election under this section, does not exceed $120,000, or such higher amount as is prescribed by regulations; and
 
-  - **(c)** No person has obtained a grant of administration in New Zealand; and
+  - **(c)** no person has obtained a grant of administration in New Zealand; and
 
   - **(d)** Public Trust would under Part 5 be entitled to obtain a grant of administration.
 
@@ -38,11 +38,11 @@
 
   - **(a)** as soon as practicable file a memorandum stating that fact, in the registry of the High Court in which the election was filed; and
 
-  - **(b)** then proceed in the ordinary manner to obtain a grant of administration in New Zealand (for which purpose Public Trust may uplift from the Court any will or exemplification filed with the election).
+  - **(b)** then proceed in the ordinary manner to obtain a grant of administration in New Zealand (for which purpose Public Trust may uplift from the court any will or exemplification filed with the election).
 
 - **(8)** An election may be filed under this section relating to a written informal will to which subpart 3 of Part 2 of the Wills Act 2007 or the Wills Amendment Act 1955 applies.
   This section does not apply to any other informal will.
 
 ## History
 
-- Section 93(8): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).
+- Section 93(8): substituted, on 1 November 2007, by section 41 of the Wills Act 2007 (2007 No 36).

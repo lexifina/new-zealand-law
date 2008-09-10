@@ -16,6 +16,6 @@
 
   - **(a)** out of the estate or funds or property the subject of the proceedings; or
 
-  - **(b)** in such other manner as the Court directs.
+  - **(b)** in such other manner as the court directs.
 
 - **(4)** Subject to this section, Public Trust may charge, demand, and receive remuneration, fees, or other amounts for its services in accordance with sections 122 to 125.

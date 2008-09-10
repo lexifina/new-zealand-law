@@ -24,7 +24,7 @@
 
   - **(c)** there was no trustee in existence at the date of the appointment under this section.
 
-- **(5)** In any case where there is more than 1 executor, administrator, trustee, or person having power to appoint a trustee, any 1 of those persons may, with the consent of the proposed appointee or appointees, apply to the High Court—
+- **(5)** In any case where there is more than 1 executor, administrator, trustee, or person having power to appoint a trustee, any one of those persons may, with the consent of the proposed appointee or appointees, apply to the High Court—
 
   - **(a)** to have Public Trust appointed as sole executor, administrator, or trustee; or
 

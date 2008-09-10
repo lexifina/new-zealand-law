@@ -28,8 +28,8 @@ In this Part, unless the context otherwise requires,—
 
 **Public Trust** means Public Trust established by section 7
 
-**Public Trustee** means the Public Trustee constituted under the Public Trust Office Act 1957, as that Act was in force immediately before the appointed day
-
 **Public Trust Office** means the Public Trust Office referred to in the Public Trust Office Act 1957 as that Act was in force immediately before the appointed day
+
+**Public Trustee** means the Public Trustee constituted under the Public Trust Office Act 1957, as that Act was in force immediately before the appointed day
 
 **transferred employee** means a person employed in the Public Trust Office immediately before the appointed day who becomes an employee of Public Trust on the appointed day.

@@ -18,7 +18,7 @@
 
     - **(i)** the filing of an election under Part 6:
 
-    - **(ii)** certifying as a correct copy under the seal of the Court a copy of an election under Part 6:
+    - **(ii)** certifying as a correct copy under the seal of the court a copy of an election under Part 6:
 
   - **(e)** such other matters as may be contemplated by or necessary or desirable for the purposes of this Act.
 
