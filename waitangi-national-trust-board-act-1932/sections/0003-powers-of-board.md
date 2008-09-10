@@ -12,7 +12,7 @@
 
 ## History
 
-- Subsection (2) was inserted by section 3 of the Waitangi National Trust Board Amendment Act 1958.
-- Subsection (3) was inserted by section 2 of the Waitangi National Trust Board Amendment Act 1968.
-- Subsection (4) was inserted by section 2(1) of the Waitangi National Trust Board Amendment Act 1979.
-- Subsection (5) was inserted by section 2 Waitangi National Trust Board Amendment Act 1982 (1982 No 108).
+- Section 3(2): inserted, on 2 October 1958, by section 3 of the Waitangi National Trust Board Amendment Act 1958 (1958 No 102).
+- Section 3(3): inserted, on 13 December 1968, by section 2 of the Waitangi National Trust Board Amendment Act 1968 (1968 No 116).
+- Section 3(4): inserted, on 13 December 1979, by section 2(1) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).
+- Section 3(5): inserted, on 23 November 1982, by section 2 of the Waitangi National Trust Board Amendment Act 1982 (1982 No 108).

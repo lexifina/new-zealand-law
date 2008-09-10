@@ -8,4 +8,4 @@
 
 ## History
 
-- In subsection (2) the reference to the High Court was substituted for a reference to the Supreme Court pursuant to section 12 Judicature Amendment Act 1979.
+- Section 5(2): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
