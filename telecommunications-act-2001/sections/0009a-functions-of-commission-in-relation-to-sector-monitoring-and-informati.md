@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 9A was inserted, as from 22 December 2006, by section 7 Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
+- Section 9A: inserted, on 22 December 2006, by section 7 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

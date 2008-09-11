@@ -28,6 +28,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 22 December 2006, by section 43(1)(a) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words a draft determination referred to in section 88 and a final determination referred to in section 91 for the words a draft determination referred to in section 88 and a final determination referred to in section 92.
-- Subsection (1)(a) and (b) was amended, as from 22 December 2006, by section 43(1)(b) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words section 88(1)(a) or (b) or section 91(1)(a) or (b) for the words section 88(a)(ii) or (b)(i) or section 92(a)(ii) or (b)(i).
-- Subsection (4)(b) was amended, as from 22 December 2006, by section 43(2) by substituting the expression TSO provider for the expression TSP.
+- Section 85(1): amended, on 22 December 2006, by section 43(1)(a) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 85(1)(a): amended, on 22 December 2006, by section 43(1)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 85(1)(b): amended, on 22 December 2006, by section 43(1)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 85(4)(b): amended, on 22 December 2006, by section 43(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

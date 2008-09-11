@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 111A was inserted, as from 22 December 2006, by section 53 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 111A: inserted, on 22 December 2006, by section 53 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

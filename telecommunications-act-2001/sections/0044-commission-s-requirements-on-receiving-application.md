@@ -12,4 +12,4 @@ On receiving an application made in accordance with section 43, the Commission m
 
 ## History
 
-- Paragraph (b) was amended, as from 22 December 2006, by section 19 Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words party or parties to the determination (as the case requires) for the words party to the determination.
+- Section 44(b): amended, on 22 December 2006, by section 19 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

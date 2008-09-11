@@ -10,15 +10,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** means, in relation to a service that is supplied under a registered undertaking, the person that provided the undertaking under Schedule 3A
 
-> access provider: this definition was substituted, as from 22 December 2006, by section 5(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
-
 **access seeker**—
 
 - **(a)** means, in relation to a designated service or specified service, the person named or described in Part 2, or Part 3, of Schedule 1 as the access seeker for the designated service or specified service; and
 
 - **(b)** means, in relation to a service that is supplied under a registered undertaking, a service provider who seeks access to the service and who complies with any conditions set out in the registered undertaking for eligibility as an access seeker
-
-> access seeker: this definition was substituted, as from 22 December 2006, by section 5(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
 
 **applicable access principles**, in relation to a designated access service or specified service, means the access principles described in subpart 1 of Part 2, or Part 3, of Schedule 1 as the access principles for the designated access service or specified service
 
@@ -70,23 +66,19 @@ In this Act, unless the context otherwise requires,—
 
 **existing lines**—
 
-- **(a)** means any lines constructed by Telecom or any of its former subsidiaries before 1 April 1989; and
+- **(a)** means any lines constructed by Telecom or any of its former subsidiaries before 1 April 1989; and
 
-- **(b)** includes any lines that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 April 1989
+- **(b)** includes any lines that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 April 1989
 
 **existing works**—
 
-- **(a)** means any works relating to the provision of telecommunications under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; and
+- **(a)** means any works relating to the provision of telecommunications under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; and
 
-- **(b)** includes, for the purposes of subpart 2 of Part 4, any works relating to any conveyance that constitutes broadcasting under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; but
+- **(b)** includes, for the purposes of subpart 2 of Part 4, any works relating to any conveyance that constitutes broadcasting under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; but
 
 - **(c)** does not include any works that, after that date, have been altered or moved or added to in a way that substantially alters their character or location, as the case may be
 
-> existing works: this definition was substituted, as from 17 May 2005, by section 3(1) Telecommunications Amendment Act 2005 (2005 No 70).
-
-**financial year**, in relation to a TSO provider, means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year during some or all of which a TSO provider supplies services under a TSO instrument
-
-> financial year: this definition was substituted, as from 22 December 2006, by section 5(3) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
+**financial year**, in relation to a TSO provider, means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year during some or all of which a TSO provider supplies services under a TSO instrument
 
 **fixed PDN**—
 
@@ -106,15 +98,15 @@ In this Act, unless the context otherwise requires,—
 
 **KSO**—
 
-- **(a)** means the obligations that were set out in clause 5 of Schedule 1 of the constitution of Telecom (as it read immediately before the commencement of this Act); and
+- **(a)** means the obligations that were set out in clause 5 of the First Schedule of the constitution of Telecom (as it read immediately before the commencement of this Act); and
 
 - **(b)** includes—
 
-  - **(i)** the letter of 1 October 1997 headed TELECOM DIRECTORY ASSISTANCE PROPOSAL, from the Minister of Finance to Telecom; and
+  - **(i)** the letter of 1 October 1997 headed *TELECOM DIRECTORY ASSISTANCE PROPOSAL*, from the Minister of Finance to Telecom; and
 
-  - **(ii)** the letter of 15 September 1999 headed TELECOM 0867 INITIATIVE, from the Minister of Finance to Telecom; and
+  - **(ii)** the letter of 15 September 1999 headed *TELECOM 0867 INITIATIVE*, from the Minister of Finance to Telecom; and
 
-  - **(iii)** the letter of 15 September 1999 headed TELECOM 0867 INITIATIVE, from Telecom to the Minister of Finance
+  - **(iii)** the letter of 15 September 1999 headed *TELECOM 0867 INITIATIVE*, from Telecom to the Minister of Finance
 
 **liable person**, in relation to a TSO instrument, means (except when they are the TSO provider),—
 
@@ -126,17 +118,13 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** who provides a telecommunications service in New Zealand to end-users by means of some component of a PSTN that is operated by the person
 
-> liable person: this definition was amended, as from 22 December 2006, by section 5(4) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP. *See* sections 62 to 66 of that Act for the transitional provisions.
-
-**liable person's TSO-qualified revenue** means the amount of revenue that, during the financial year, each liable person receives for supplying all or any of the following
+**liable person's TSO-qualified revenue** means the amount of revenue that, during the financial year, each liable person receives for supplying all or any of the following:
 
 - **(a)** telecommunications services by means of its PSTN:
 
 - **(b)** telecommunications services by means that rely primarily on the existence of its PSTN or any other PSTN:
 
 - **(c)** directory services in respect of PSTN numbers
-
-> liable person's TSO-qualified revenue: this definition was inserted, as from 22 December 2006, by section 5(5) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
 
 **line**—
 
@@ -149,12 +137,6 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** any part of a line
 
 **local authority** means a local authority within the meaning of the Local Government Act 2002
-
-> Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-**local loop network**
-
-> local loop network: this definition was repealed, as from 22 December 2006, by section 5(6) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -174,11 +156,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes—
 
-  - **(i)** the letter of 1 October 1997 headed TELECOM DIRECTORY ASSISTANCE PROPOSAL, from the Minister of Finance to Telecom; and
+  - **(i)** the letter of 1 October 1997 headed *TELECOM DIRECTORY ASSISTANCE PROPOSAL*, from the Minister of Finance to Telecom; and
 
-  - **(ii)** the letter of 15 September 1999 headed TELECOM 0867 INITIATIVE, from the Minister of Finance to Telecom; and
+  - **(ii)** the letter of 15 September 1999 headed *TELECOM 0867 INITIATIVE*, from the Minister of Finance to Telecom; and
 
-  - **(iii)** the letter of 15 September 1999 headed TELECOM 0867 INITIATIVE, from Telecom to the Minister of Finance
+  - **(iii)** the letter of 15 September 1999 headed *TELECOM 0867 INITIATIVE*, from Telecom to the Minister of Finance
 
 **party** or **parties** means,—
 
@@ -188,9 +170,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** for a registered undertaking under Schedule 3A, the access provider of the service and the Commission
 
-> party or parties: this definition was substituted, as from 22 December 2006, by section 5(7) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
-
-**PDN or public data network** means a data network used, or intended for use, in whole or in part, by the public
+**PDN** or **public data network** means a data network used, or intended for use, in whole or in part, by the public
 
 **price** includes—
 
@@ -204,17 +184,15 @@ In this Act, unless the context otherwise requires,—
 
 **proposed omission** has the meaning set out in clause 8(1)(a) of Schedule 3
 
-**PSTN or public switched telephone network** means a dial-up telephone network used, or intended for use, in whole or in part, by the public for the purposes of providing telecommunication between telephone devices
+**PSTN** or **public switched telephone network** means a dial-up telephone network used, or intended for use, in whole or in part, by the public for the purposes of providing telecommunication between telephone devices
 
 **public notice** has the meaning set out in section 6
 
 **qualified auditor** means a person who is qualified for appointment as an auditor in accordance with any prescribed requirements or, if there are no prescribed requirements, any requirements of the Commission
 
-**radio frequency** means electromagnetic waves of frequencies between 9 kilohertz and 3000 gigahertz, propagated in space without artificial guide
+**radio frequency** means electromagnetic waves of frequencies between 9 kilohertz and 3 000 gigahertz, propagated in space without artificial guide
 
 **registered undertaking** has the meaning set out in clause 1 of Schedule 3A
-
-> registered undertaking: this definition was inserted, as from 22 December 2006, by section 5(8) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
 
 **road** includes—
 
@@ -227,8 +205,6 @@ In this Act, unless the context otherwise requires,—
 **service provider** means a provider of a telecommunications service
 
 **specified amount** has the meaning set out in section 71A
-
-> specified amount: this definition was amended, as from 22 December 2006, by section 5(9) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression section 71A for the expression section 70(5). *See* sections 62 to 66 of that Act for the transitional provisions.
 
 **specified service** means a service described in Part 3 of Schedule 1
 
@@ -248,8 +224,6 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** for all other purposes, does not include any conveyance that constitutes broadcasting
 
-> telecommunication: this definition was substituted, as from 17 May 2005, by section 3(2) Telecommunications Amendment Act 2005 (2005 No 70).
-
 **telecommunication link** means any line, radio frequency, or other medium used for telecommunication
 
 **telecommunications access code** has the meaning set out in section 7(1)
@@ -258,15 +232,13 @@ In this Act, unless the context otherwise requires,—
 
 **telecommunications service** means any goods, services, equipment, and facilities that enable or facilitate telecommunication
 
+**telephone device** means any terminal device capable of being used for transmitting or receiving any communications over a network designed for the transmission of voice frequency communication
+
 **TSO** or **telecommunications service obligations** means obligations in relation to a TSO instrument
 
 **TSO cost allocation determination** means a determination prepared by the Commission in accordance with sections 87 to 91
 
-> TSO cost allocation determination: this definition was inserted, as from 22 December 2006, by section 5(10) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
-
 **TSO cost calculation determination** means a determination prepared by the Commission in accordance with sections 92 to 93E
-
-> TSO cost calculation determination: this definition was inserted, as from 22 December 2006, by section 5(10) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
 
 **TSO instrument** or **telecommunications service obligation instrument**—
 
@@ -276,9 +248,7 @@ In this Act, unless the context otherwise requires,—
 
 **TSO provider** or **telecommunications service obligation provider** means a provider of a telecommunications service under a TSO instrument
 
-> TSO provider or telecommunications service obligation provider: this definition was inserted, as from 22 December 2006, by section 5(11) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
-
-**TSO provider's TSO-qualified revenue** means the amount of revenue that, during the financial year, each TSO provider receives for supplying all or any of the following
+**TSO provider's TSO-qualified revenue** means the amount of revenue that, during the financial year, each TSO provider receives for supplying all or any of the following:
 
 - **(a)** telecommunications services by means of its PSTN:
 
@@ -286,28 +256,40 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** directory services in respect of PSTN numbers
 
-> TSO provider's TSO-qualified revenue: this definition was inserted, as from 22 December 2006, by section 5(11) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
-
-**TSP** or **telecommunications service provider**
-
-> TSP or telecommunications service provider: this definition was repealed, as from 22 December 2006, by section 5(11) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
-
-**telephone device** means any terminal device capable of being used for transmitting or receiving any communications over a network designed for the transmission of voice frequency communication
-
 **working day** means a day of the week other than—
 
-- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, Labour Day, and Waitangi Day; and
+- **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms part; and
 
-- **(c)** a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
+- **(c)** a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 
-- **(d)** if 1 January in any year falls on a Friday, the following Monday; and
+- **(d)** if 1 January in any year falls on a Friday, the following Monday; and
 
-- **(e)** if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday
+- **(e)** if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday
 
 **works** includes—
 
 - **(a)** a line and any instrument, furniture, plant, office, building, machinery, engine, excavation, or work, of whatever description, used in relation to, or in any way connected with, a line; and
 
 - **(b)** a fixed radio station.
+
+## History
+
+- Section 5 *access provider*: substituted, on 22 December 2006, by section 5(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *access seeker*: substituted, on 22 December 2006, by section 5(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *existing works*: substituted, on 17 May 2005, by section 3(1) of the Telecommunications Amendment Act 2005 (2005 No 70).
+- Section 5 *financial year*: substituted, on 22 December 2006, by section 5(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *liable person*: amended, on 22 December 2006, by section 5(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *liable person's TSO-qualified revenue*: inserted, on 22 December 2006, by section 5(5) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5 *local loop network*: repealed, on 22 December 2006, by section 5(6) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *party* or *parties*: substituted, on 22 December 2006, by section 5(7) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *registered undertaking*: inserted, on 22 December 2006, by section 5(8) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *specified amount*: amended, on 22 December 2006, by section 5(9) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *telecommunication*: substituted, on 17 May 2005, by section 3(2) of the Telecommunications Amendment Act 2005 (2005 No 70).
+- Section 5 *TSO cost allocation determination*: inserted, on 22 December 2006, by section 5(10) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSO cost calculation determination*: inserted, on 22 December 2006, by section 5(10) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSO provider* or *telecommunications service obligation provider*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSO provider's TSO-qualified revenue*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSP* or *telecommunications service provider*: repealed, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

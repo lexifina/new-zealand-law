@@ -8,5 +8,6 @@ Not later than 60 working days after the end of each financial year of a TSO pro
 
 ## History
 
-- Section 80 was amended, as from 22 December 2006, by section 37(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP wherever it appears.
-- Paragraph (a) was amended, as from 22 December 2006, by section 37(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider's for the expression TSP's.
+- Section 80: amended, on 22 December 2006, by section 37(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 80(a): amended, on 22 December 2006, by section 37(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 80(b): amended, on 22 December 2006, by section 37(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

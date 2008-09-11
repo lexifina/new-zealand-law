@@ -10,4 +10,4 @@ The Commission must make reasonable efforts to do the following things not later
 
 ## History
 
-- Section 35 was amended, as from 22 December 2006, by section 16 Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the word matter for the word application. *See* sections 62 to 66 of that Act for the transitional provisions.
+- Section 35: amended, on 22 December 2006, by section 16 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -4,5 +4,5 @@ If there is a Telecommunications Commissioner, the Telecommunications Commission
 
 ## History
 
-- The heading to section 17 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Section 17 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 73 of the Crown Entities Act 2004 for the words section 105 of the Commerce Act 1986.
+- Section 17 heading: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

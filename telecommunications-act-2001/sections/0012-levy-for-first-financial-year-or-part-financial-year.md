@@ -6,7 +6,7 @@
 
   - **(b)** the preparation of the exercise of, and the exercise of, the Commission's powers under this Act.
 
-- **(2)** The levy for the first financial year or part financial year may include the costs incurred from 30 June 2001 by the Commission for, or in connection with, the matters set out in subsection (1)(a) or (b).
+- **(2)** The levy for the first financial year or part financial year may include the costs incurred from 30 June 2001 by the Commission for, or in connection with, the matters set out in subsection (1)(a) or (b).
 
 - **(3)** Subsections (1) and (2) apply irrespective of the fact that the regulations are made and come into effect after the date on which the first financial year or part financial year commences.
 

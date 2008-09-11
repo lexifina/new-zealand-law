@@ -8,7 +8,7 @@ An application under section 42 must—
 
   - **(i)** for a determination made under section 27, the date on which the person received the copy of the determination; and
 
-  - **(ii)** for a standard terms determination made under section 30M, the date on which public notice of that determination is given under section 30M(c).
+  - **(ii)** for a standard terms determination made under section 30M, the date on which public notice of that determination is given under section 30M(c):
 
 - **(c)** be given in the prescribed manner, if any; and
 
@@ -18,4 +18,4 @@ An application under section 42 must—
 
 ## History
 
-- Paragraph (b) was substituted, as from 22 December 2006, by section 18 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 43(b): substituted, on 22 December 2006, by section 18 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

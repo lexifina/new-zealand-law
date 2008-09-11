@@ -2,13 +2,13 @@
 
 - **(1)** For the purposes of this Part, any 2 or more bodies corporate must be treated as 1 person if—
 
-  - **(a)** 1 of them is a body corporate of which the others are subsidiaries; or
+  - **(a)** one of them is a body corporate of which the others are subsidiaries; or
 
   - **(b)** all of them are subsidiaries of the same body corporate; or
 
   - **(c)** all of them are associates of each other; or
 
-  - **(d)** 1 of them owns or controls shares that in the aggregate carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of the others; or
+  - **(d)** one of them owns or controls shares that in the aggregate carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of the others; or
 
   - **(e)** a third person owns or controls shares in each of them that carry the right to exercise or control the exercise of 20% or more of the voting power at meetings of each of them.
 
@@ -18,8 +18,8 @@
 
   - **(a)** those bodies corporate are in competition in the same market; or
 
-  - **(b)** 1 of them supplies goods or services to the other.
+  - **(b)** one of them supplies goods or services to the other.
 
 ## History
 
-- Section 79 was substituted, as from 22 December 2006, by section 36 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 79: substituted, on 22 December 2006, by section 36 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

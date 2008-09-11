@@ -8,4 +8,4 @@
 
   - **(c)** is in any way, directly or indirectly, knowingly concerned in, or party to, the contravention of that section.
 
-- **(2)** An action under subsection (1) may be commenced at any time within 3 years from the time when the cause of action arose.
+- **(2)** An action under subsection (1) may be commenced at any time within 3 years from the time when the cause of action arose.

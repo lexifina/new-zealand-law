@@ -30,10 +30,10 @@ Section 156B applies to a person who commits any of the following breaches:
 
 - **(l)** knowingly provides false or misleading information or documents under section 83:
 
-- **(m)** fails , without reasonable excuse, to comply with section 111A:
+- **(m)** fails, without reasonable excuse, to comply with section 111A:
 
 - **(n)** fails, without reasonable excuse, to comply with any regulations made under section 157(ch) in relation to emergency call services.
 
 ## History
 
-- Part 4A (sections 156A to 156R) was inserted, as from 22 December 2006, by section 54 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156A: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

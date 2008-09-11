@@ -1,6 +1,6 @@
 # Section 156L: Pecuniary penalty
 
-- **(1)** The High Court may order a person to pay to the Crown any pecuniary penalty that the Court determines to be appropriate if the High Court is satisfied, on the application of the Commission, that—
+- **(1)** The High Court may order a person to pay to the Crown any pecuniary penalty that the court determines to be appropriate if the High Court is satisfied, on the application of the Commission, that—
 
   - **(a)** the person has failed, without reasonable excuse, to comply with a separation undertaking under Part 2A; or
 
@@ -8,7 +8,7 @@
 
 - **(2)** In determining an appropriate penalty to be imposed under this section, the High Court must have regard to all relevant matters, including the nature and extent of any commercial gain.
 
-- **(3)** The amount of ally pecuniary penalty for each act or omission must not exceed—
+- **(3)** The amount of any pecuniary penalty for each act or omission must not exceed—
 
   - **(a)** $10 million for a breach referred to in subsection (1)(a); and
 
@@ -18,7 +18,7 @@
 
 - **(4)** The standard of proof in proceedings under this section is the standard of proof that applies in civil proceedings.
 
-- **(5)** Proceedings under this section may be commenced within 3 years after the matter giving rise to the breach was discovered or ought reasonably to have been discovered.
+- **(5)** Proceedings under this section may be commenced within 3 years after the matter giving rise to the breach was discovered or ought reasonably to have been discovered.
 
 - **(6)** If conduct by a person constitutes a breach of 2 or more provisions referred to in subsection (1), proceedings may be commenced under this section against that person in relation to the breach of any 1 or more of those provisions.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Part 4A (sections 156A to 156R) was inserted, as from 22 December 2006, by section 54 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156L: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

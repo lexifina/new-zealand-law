@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 22 December 2006, by section 24 Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by inserting the words a standard terms determination or after the word except.
+- Section 54(1): amended, on 22 December 2006, by section 24 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

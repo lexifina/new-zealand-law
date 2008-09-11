@@ -12,4 +12,4 @@
 
 ## History
 
-- Part 4A (sections 156A to 156R) was inserted, as from 22 December 2006, by section 54 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156J: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

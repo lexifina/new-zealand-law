@@ -20,10 +20,11 @@
 
   **established telecommunications services** means telecommunications services that are not new telecommunications services
 
-  **new telecommunications services** means telecommunications services that were first provided in New Zealand within 5 years before the commencement of the financial year to which the calculation of the net cost relates.
+  **new telecommunications services** means telecommunications services that were first provided in New Zealand within 5 years before the commencement of the financial year to which the calculation of the net cost relates.
 
 ## History
 
-- Subsection (1) was amended, as from 22 December 2006, by section 42(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words section 93A, and determining the net cost under section 93E for the words section 88, and determining the net cost under section 92.
-- Subsection (2) was amended, as from 22 December 2006, by section 42(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words section 93A and determining the net cost under section 93E for the words section 88 and determining the net cost under section 92.
-- Subsections (2) and (3) were amended, as from 22 December 2006, by section 42(3) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP wherever it appears.
+- Section 84(1): amended, on 22 December 2006, by section 42(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 84(2): amended, on 22 December 2006, by section 42(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 84(2)(b): amended, on 22 December 2006, by section 42(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 84(3): amended, on 22 December 2006, by section 42(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

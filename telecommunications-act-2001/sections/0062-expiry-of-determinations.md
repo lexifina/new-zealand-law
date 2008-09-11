@@ -8,4 +8,4 @@ Every determination expires on the earlier of—
 
 ## History
 
-- Section 62 was substituted, as from 22 December 2006, by section 29 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 62: substituted, on 22 December 2006, by section 29 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

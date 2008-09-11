@@ -6,4 +6,4 @@
 
 ## History
 
-- Part 2B (comprising sections 69Y to 69ZH) was inserted, as from 22 December 2006, by section 32 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69ZH: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -82,7 +82,21 @@
 
 #### Subpart 2A: Standard terms determinations for designated access services and specified services
 
-> Subpart 2A (comprising sections 30A to 30ZD) was inserted, as from 22 December 2006, by section 13 Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* section 62(2)(b) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) for the transitional provision
+> Subpart 2A: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Preliminary*
@@ -138,7 +152,7 @@
 
 #### Subpart 3: Determinations for designated multinetwork services
 
-> This heading was inserted, as from 22 December 2006, by section 14 Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
+> Heading: inserted, on 22 December 2006, by section 14 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Commission may initiate process for designated multinetwork service determination on own initiative*
@@ -229,7 +243,19 @@
 
 ### Part 2A: Operational separation of Telecom
 
-> Part 2A (comprising sections 69A to 69X) was inserted, as from 22 December 2006, by section 32 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Part 2A: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Preliminary provisions*
@@ -263,7 +289,7 @@
 *Statutory provisions for enforcement of separation plan*
 
 - [Section 69Q: Enforcement and remedies under Part 4A](sections/0069q-enforcement-and-remedies-under-part-4a.md)
-- [Section 69R: Power of Court to grant relief in respect of separation undertakings](sections/0069r-power-of-court-to-grant-relief-in-respect-of-separation-undertakings.md)
+- [Section 69R: Power of court to grant relief in respect of separation undertakings](sections/0069r-power-of-court-to-grant-relief-in-respect-of-separation-undertakings.md)
 - [Section 69S: Interrelationship of remedies](sections/0069s-interrelationship-of-remedies.md)
 
 *Variation of separation plan*
@@ -276,7 +302,7 @@
 
 ### Part 2B: Information disclosure requirements
 
-> Part 2B (comprising sections 69Y to 69ZH) was inserted, as from 22 December 2006, by section 32 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Part 2B: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 - [Section 69Y: Purpose](sections/0069y-purpose.md)
 - [Section 69Z: Parameters of Part](sections/0069z-parameters-of-part.md)
@@ -308,17 +334,17 @@
 
 #### Subpart 2: Annual procedure for determining amounts payable by liable persons
 
-> This heading was inserted, as from 22 December 2006, by section 38 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 38 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> This heading was substituted for the heading Draft determination, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: substituted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> This heading was inserted, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> This heading was inserted, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> This heading was inserted, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
-> This heading was inserted, as from 22 December 2006, by section 46 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 46 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Assessment of compliance*
@@ -368,7 +394,7 @@
 
 *Calculation of amount payable by TSO provider*
 
-- [Section 94A: ISO provider must meet residual amount from calculation of TSO charge](sections/0094a-iso-provider-must-meet-residual-amount-from-calculation-of-tso-charge.md)
+- [Section 94A: TSO provider must meet residual amount from calculation of TSO charge](sections/0094a-tso-provider-must-meet-residual-amount-from-calculation-of-tso-charge.md)
 
 #### Subpart 3: Remedies and miscellaneous
 
@@ -376,7 +402,7 @@
 *Remedies*
 
 - [Section 95: Application of sections 96 to 98 to TSO instruments that are company constitutions](sections/0095-application-of-sections-96-to-98-to-tso-instruments-that-are-company-c.md)
-- [Section 96: Power of Court to grant relief in respect of TSO instrument](sections/0096-power-of-court-to-grant-relief-in-respect-of-tso-instrument.md)
+- [Section 96: Power of court to grant relief in respect of TSO instrument](sections/0096-power-of-court-to-grant-relief-in-respect-of-tso-instrument.md)
 - [Section 97: Court must take public interest into account](sections/0097-court-must-take-public-interest-into-account.md)
 - [Section 98: Certain matters not to prevent making of order under section 96](sections/0098-certain-matters-not-to-prevent-making-of-order-under-section-96.md)
 - [Section 99: Amounts identifying particular TSOs in invoices not permitted](sections/0099-amounts-identifying-particular-tsos-in-invoices-not-permitted.md)
@@ -394,7 +420,7 @@
 
 #### Subpart 1: Network operators and networks generally
 
-> This heading was inserted, as from 22 December 2006, by section 53 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: inserted, on 22 December 2006, by section 53 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Declarations of network operator status*
@@ -494,10 +520,18 @@
 
 ### Part 4A: Enforcement
 
-> Part 4A (sections 156A to 156R) was inserted, as from 22 December 2006, by section 54 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Part 4A: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 #### Subpart 1: Enforcement of statutory and regulatory provisions
+
+> Subpart 1: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Heading: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 
 
 *Preliminary*
@@ -524,44 +558,13 @@
 
 #### Subpart 2: Enforcement of determinations, approved codes, and registered undertakings
 
+> Subpart 2: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
 - [Section 156N: Interpretation](sections/0156n-interpretation.md)
 - [Section 156O: Complaints of breach of enforceable matter](sections/0156o-complaints-of-breach-of-enforceable-matter.md)
 - [Section 156P: Enforcement by High Court](sections/0156p-enforcement-by-high-court.md)
 - [Section 156Q: Remedies for breach of enforceable matter](sections/0156q-remedies-for-breach-of-enforceable-matter.md)
 - [Section 156R: Limit on amount of pecuniary penalty](sections/0156r-limit-on-amount-of-pecuniary-penalty.md)
-
-### Part 4B: Consumer complaints
-
-
-#### Subpart 1: Preliminary
-
-- [Section 156S: Commencement of this Part](sections/0156s-commencement-of-this-part.md) *(repealed)*
-- [Section 156T: Process to apply before Part may be commenced](sections/0156t-process-to-apply-before-part-may-be-commenced.md) *(repealed)*
-- [Section 156U: Purpose of this Part](sections/0156u-purpose-of-this-part.md) *(repealed)*
-- [Section 156V: Interpretation](sections/0156v-interpretation.md) *(repealed)*
-- [Section 156W: Power to exempt service providers from application of consumer complaints system](sections/0156w-power-to-exempt-service-providers-from-application-of-consumer-complai.md) *(repealed)*
-- [Section 156X: Objectives of consumer complaints system](sections/0156x-objectives-of-consumer-complaints-system.md) *(repealed)*
-- [Section 156Y: Requirements for consumer complaints system](sections/0156y-requirements-for-consumer-complaints-system.md) *(repealed)*
-
-#### Subpart 2: Consumer complaints adjudicator
-
-- [Section 156Z: Appointment of consumer complaints adjudicator](sections/0156z-appointment-of-consumer-complaints-adjudicator.md) *(repealed)*
-- [Section 156ZA: Qualification for appointment as consumer complaints adjudicator](sections/0156za-qualification-for-appointment-as-consumer-complaints-adjudicator.md) *(repealed)*
-- [Section 156ZB: Revocation of appointment](sections/0156zb-revocation-of-appointment.md) *(repealed)*
-- [Section 156ZC: Functions and duties of consumer complaints adjudicator](sections/0156zc-functions-and-duties-of-consumer-complaints-adjudicator.md) *(repealed)*
-- [Section 156ZD: Powers of consumer complaints adjudicator in relation to complaints](sections/0156zd-powers-of-consumer-complaints-adjudicator-in-relation-to-complaints.md) *(repealed)*
-- [Section 156ZE: Consumer complaints adjudicator may seek agreed settlement or order compensation](sections/0156ze-consumer-complaints-adjudicator-may-seek-agreed-settlement-or-order-co.md) *(repealed)*
-- [Section 156ZF: Right of appeal](sections/0156zf-right-of-appeal.md) *(repealed)*
-
-#### Subpart 3: Consumer complaints levy
-
-- [Section 156ZG: Purpose of subpart](sections/0156zg-purpose-of-subpart.md) *(repealed)*
-- [Section 156ZH: Consumer complaints levy](sections/0156zh-consumer-complaints-levy.md) *(repealed)*
-- [Section 156ZI: Late payment of consumer complaints levy](sections/0156zi-late-payment-of-consumer-complaints-levy.md) *(repealed)*
-
-#### Subpart 4: Miscellaneous
-
-- [Section 156ZJ: Consultation requirements for making Order in Council or regulation under this Part](sections/0156zj-consultation-requirements-for-making-order-in-council-or-regulation-un.md) *(repealed)*
 
 ### Part 5: Miscellaneous
 
@@ -574,7 +577,7 @@
 ### Schedules
 
 - [Schedule 1: Designated services and specified services](schedules/0001-designated-services-and-specified-services.md)
-- [Schedule 2: Telecommunications access codes](schedules/0002-telecommunications-access-codes.md)
-- [Schedule 3: Procedure for altering regulated services](schedules/0003-procedure-for-altering-regulated-services.md)
-- [Schedule 3A: Undertakings](schedules/0003a-undertakings.md)
+- [Schedule 2: Telecommunications access codes](schedules/0002-telecommunications-access-codes/index.md)
+- [Schedule 3: Procedure for altering regulated services](schedules/0003-procedure-for-altering-regulated-services/index.md)
+- [Schedule 3A: Undertakings](schedules/0003a-undertakings/index.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)

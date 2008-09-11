@@ -28,5 +28,5 @@
 
 ## History
 
-- Subsection (1)(d) was substituted, as from 22 December 2006, by section 51(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Subsection (2) was amended, as from 22 December 2006, by section 51(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP.
+- Section 101(1)(d): substituted, on 22 December 2006, by section 51(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 101(2)(a): amended, on 22 December 2006, by section 51(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

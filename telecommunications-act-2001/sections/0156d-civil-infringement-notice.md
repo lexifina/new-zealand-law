@@ -1,6 +1,6 @@
 # Section 156D: Civil infringement notice
 
-- **(1)** A civil infringement notice must be served within 12 months after the day on which a breach of any of the provisions set out in section 156A is alleged to have been committed.
+- **(1)** A civil infringement notice must be served within 12 months after the day on which a breach of any of the provisions set out in section 156A is alleged to have been committed.
 
 - **(2)** A civil infringement notice must be in the prescribed form and must contain the following particulars:
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Part 4A (sections 156A to 156R) was inserted, as from 22 December 2006, by section 54 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156D: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

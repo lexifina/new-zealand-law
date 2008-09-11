@@ -22,4 +22,4 @@ The amount payable by a liable person in relation to a TSO instrument that must 
 
 ## History
 
-- Sections 93A to 93F were inserted, as from 22 December 2006, by section 44 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 93F: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

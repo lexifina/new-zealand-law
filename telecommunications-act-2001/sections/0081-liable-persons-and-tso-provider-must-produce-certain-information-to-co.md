@@ -12,7 +12,7 @@ Not later than 60 working days after the end of each financial year of a TSO pro
 
 ## History
 
-- The heading to section 81 was amended, as from 22 December 2006, by section 39(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP.
-- Section 81 was amended, as from 22 December 2006, by section 39(2)(a) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words section 88(1)(a) and (b) for the words section 88(a)(ii) and (b)(i).
-- Section 81 was amended, as from 22 December 2006, by section 39(2)(b) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words section 91(1)(a) and (b) for the words section 92(a)(ii) and (b)(i).
-- Section 81 was amended, as from 22 December 2006, by section 39(2)(c) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP in both places it appears.
+- Section 81 heading: amended, on 22 December 2006, by section 39(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 81: amended, on 22 December 2006, by section 39(2)(c) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 81(a): amended, on 22 December 2006, by section 39(2)(a) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 81(b): amended, on 22 December 2006, by section 39(2)(b) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

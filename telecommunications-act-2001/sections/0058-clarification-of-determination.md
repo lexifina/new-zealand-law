@@ -6,10 +6,10 @@
 
   - **(b)**
 
-  - **(c)** No appeal is pending in respect of the determination.
+  - **(c)** no appeal is pending in respect of the determination.
 
 - **(2)** The Commission must give public notice of an amendment to a determination made under subsection (1).
 
 ## History
 
-- Subsection (1)(b) was repealed, as from 22 December 2006, by section 26 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 58(1)(b): repealed, on 22 December 2006, by section 26 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -10,5 +10,5 @@ If the Commission or the Minister (as the case may be) is required under this Pa
 
 ## History
 
-- Section 19 was amended, as from 22 December 2006, by section 8(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words Schedules 1, 3, and 3A for the words Schedules 1 to 3. *See* sections 62 to 66 of that Act for the transitional provisions.
-- Paragraph (c) was amended, as from 22 December 2006, by section 8(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the word Commission for the word Commissioner. *See* sections 62 to 66 of that Act for the transitional provisions.
+- Section 19: amended, on 22 December 2006, by section 8(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 19(c): amended, on 22 December 2006, by section 8(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

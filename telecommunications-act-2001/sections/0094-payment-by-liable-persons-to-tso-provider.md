@@ -10,5 +10,7 @@
 
 ## History
 
-- The heading to section 94 was amended, as from 22 December 2006, by section 45(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP.
-- Section 94 was amended, as from 22 December 2006, by section 45(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP wherever it appears.
+- Section 94 heading: amended, on 22 December 2006, by section 45(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 94(1): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 94(2): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 94(3): amended, on 22 December 2006, by section 45(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

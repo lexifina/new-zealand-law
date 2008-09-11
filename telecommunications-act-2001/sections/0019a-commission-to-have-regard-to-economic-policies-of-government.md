@@ -4,7 +4,7 @@
 
 - **(2)** The Minister must, as soon as practicable after transmitting a statement of economic policy of the Government to the Commission under subsection (1),—
 
-  - **(a)** arrange for a copy of that statement to be published in the *Gazette* ; and
+  - **(a)** arrange for a copy of that statement to be published in the *Gazette*; and
 
   - **(b)** present a copy of that statement to the House of Representatives.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 19A was inserted, as from 22 December 2006, by section 9 Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
+- Section 19A: inserted, on 22 December 2006, by section 9 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

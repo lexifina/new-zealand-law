@@ -22,8 +22,8 @@
 
 - **(5)** A determination is deemed to be a regulation for the purpose of the Regulations (Disallowance) Act 1989 but not for the purpose of the Acts and Regulations Publication Act 1989.
 
-- **(6)** The Minister must present a copy of the determination to the House of Representatives in accordance with section 4 of the Regulations (Disallowance) Act 1989 (.
+- **(6)** The Minister must present a copy of the determination to the House of Representatives in accordance with section 4 of the Regulations (Disallowance) Act 1989.
 
 ## History
 
-- Part 2A (comprising sections 69A to 69X) was inserted, as from 22 December 2006, by section 32 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69G: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

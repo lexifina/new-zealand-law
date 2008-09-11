@@ -10,10 +10,10 @@
 
   - **(a)** the unpaid portion of the pecuniary penalty; and
 
-  - **(b)** the actual and reasonable costs of recovery awarded against the person by that Court.
+  - **(b)** the actual and reasonable costs of recovery awarded against the person by that court.
 
 - **(3)** In any proceedings for the recovery of a debt under this section, the District Court must not enter judgment in favour of the Commission unless it is satisfied that the circumstances referred to in subsection (1) exist.
 
 ## History
 
-- Part 4A (sections 156A to 156R) was inserted, as from 22 December 2006, by section 54 Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156H: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

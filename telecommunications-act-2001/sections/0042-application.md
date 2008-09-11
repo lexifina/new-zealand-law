@@ -12,5 +12,7 @@
 
 ## History
 
-- Section 42 was amended, as from 22 December 2006, by section 17(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by inserting the words or section 30M after the expression section 27 wherever it appears. *See* sections 62 to 66 of that Act for the transitional provisions.
-- Subsection (1A) was inserted, as from 22 December 2006, by section 17(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
+- Section 42(1): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 42(1A): inserted, on 22 December 2006, by section 17(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 42(2): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 42(3): amended, on 22 December 2006, by section 17(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

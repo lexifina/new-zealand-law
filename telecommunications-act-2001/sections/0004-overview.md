@@ -36,7 +36,9 @@ In this Act,—
 
 ## History
 
-- Paragraph (c)(ii) was amended, as from 22 December 2006, by section 4(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by inserting the words prepared by the Commission on its own initiative or after the expression (Schedule 2). *See* sections 62 to 66 of that Act for the transitional provisions.
-- Paragraph (e) was amended, as from 22 December 2006, by section 4(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the words Schedules 3 and 3A for the expression Schedule 3. *See* sections 62 to 66 of that Act for the transitional provisions.
-- Paragraphs (ea) and (eb) were inserted, as from 22 December 2006, by section 4(3) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
-- Paragraphs (ga) and (gb) were inserted, as from 22 December 2006, by section 4(4) Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
+- Section 4(c)(ii): amended, on 22 December 2006, by section 4(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(e): amended, on 22 December 2006, by section 4(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(ea): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(eb): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(ga): inserted, on 22 December 2006, by section 4(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(gb): inserted, on 22 December 2006, by section 4(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

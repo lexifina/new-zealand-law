@@ -10,7 +10,7 @@
 
 - **(3)** A scoping workshop must be—
 
-  - **(a)** open to all parties to the standard tells determination; and
+  - **(a)** open to all parties to the standard terms determination; and
 
   - **(b)** conducted by an employee or agent of the Commission in a manner, and within the time, that the Commission thinks fit.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Subpart 2A (comprising sections 30A to 30ZD) was inserted, as from 22 December 2006, by section 13 Telecommunications Amendment Act (No 2) 2006 (2006 No 83). *See* sections 62 to 66 of that Act for the transitional provisions.
+- Section 30E: inserted, on 22 December 2006, by section 13 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

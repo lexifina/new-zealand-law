@@ -14,8 +14,10 @@
 
 ## History
 
-- Subsection (1) was amended, as from 22 December 2006, by section 49(1) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression TSO provider for the expression TSP wherever it appears.
-- Subsection (1)(a) was amended, as from 22 December 2006, by section 49(2) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression section 93E(a) for the expression section 92(a)(i).
-- Subsection (1)(b) was amended, as from 22 December 2006, by section 49(3) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression section 91(1)(a) for the expression section 92(a)(ii).
-- Subsection (1)(c) was amended, as from 22 December 2006, by section 49(4) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression section 91(1)(b) for the expression section 92(b)(i).
-- Subsection (1)(d) was amended, as from 22 December 2006, by section 49(5) Telecommunications Amendment Act (No 2) 2006 (2006 No 83) by substituting the expression section 93E(c) for the expression section 92(b)(ii).
+- Section 100(1)(a): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(a): amended, on 22 December 2006, by section 49(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(b): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(b): amended, on 22 December 2006, by section 49(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(c): amended, on 22 December 2006, by section 49(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(d): amended, on 22 December 2006, by section 49(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100(1)(d): amended, on 22 December 2006, by section 49(5) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
