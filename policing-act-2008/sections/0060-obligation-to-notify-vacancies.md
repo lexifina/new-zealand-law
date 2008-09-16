@@ -1,0 +1,5 @@
+# Section 60: Obligation to notify vacancies
+
+- **(1)** If the Commissioner intends to fill a position that is vacant or is to become vacant in the Police, the Commissioner must, wherever practicable, notify the vacancy or prospective vacancy in a manner sufficient to enable suitably qualified people to apply for the position.
+
+- **(2)** This section is subject to sections 64 and 65.
