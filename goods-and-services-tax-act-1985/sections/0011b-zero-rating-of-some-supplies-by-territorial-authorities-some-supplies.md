@@ -6,6 +6,10 @@
 
 - **(1C)** If a supply under section 5(7C) of goods and services by a person to a local authority is chargeable with tax under section 8, the supply must be charged at the rate of 0% if the local authority is a registered person.
 
+- **(1D)** If a supply under section 5(7D) of goods and services by a territorial authority to a registered person is chargeable with tax under section 8, the supply must be charged at the rate of 0% to the extent that the contribution made by the registered person to the territorial authority consists of land.
+
+- **(1E)** If a supply under section 5(7E) of goods and services by a person to a territorial authority is chargeable with tax under section 8, the supply must be charged at the rate of 0% if the territorial authority is a registered person.
+
 - **(2)** For the purpose of subsection (1)—
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
@@ -19,3 +23,5 @@
 - Section 11B was inserted by section 90(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - The heading to section 11B was amended, as from 25 November 2003, by section 151(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words some supplies by territorial authorities, some supplies involving contributions to local authorities for the words supply by territorial authority.
 - Subsections (1B) and (1C) were inserted by section 151(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) with application to contributions that are made as from 25 November 2003.
+- Section 11B(1D): inserted, on 17 September 2008, by section 36(3) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Section 11B(1E): inserted, on 17 September 2008, by section 36(3) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).

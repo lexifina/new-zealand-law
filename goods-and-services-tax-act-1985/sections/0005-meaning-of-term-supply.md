@@ -82,6 +82,12 @@
 
   - **(b)** a development contribution under the Local Government Act 2002.
 
+- **(7D)** For the purposes of this Act, a territorial authority is treated as supplying goods and services to a person if the territorial authority requires the person to give it land or money under the provisions of its affordable housing policy that reflect section 11 of the Affordable Housing:
+  Enabling Territorial Authorities Act 2008.
+
+- **(7E)** For the purposes of this Act, a person who gives a territorial authority land under the provisions of the authority's affordable housing policy that reflect section 11 of the Affordable Housing:
+  Enabling Territorial Authorities Act 2008 is treated as supplying goods and services to the territorial authority.
+
 - **(8)** Despite any other provision of this Act, for the purposes of this Act, if any racing betting or sports betting (within the meaning of section 5 of the Racing Act 2003) is conducted by the Board (as defined in section 5 of the Racing Act 2003), the betting must be regarded as a supply of services by the Board.
 
 - **(9)**
@@ -233,6 +239,8 @@
 - Subsection (7)(a) proviso was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 - Subsection (7)(b) was substituted by section 86(3) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 November 1995.
 - Subsections (7B) and (7C) were inserted, as from 25 November 2003, by section 144(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* section 144(2) and (3) of that Act as to their application under the Resource Management Act 1991 and the Local Government Act 2002.
+- Section 5(7D): inserted, on 17 September 2008, by section 36(2) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
+- Section 5(7E): inserted, on 17 September 2008, by section 36(2) of the Affordable Housing: Enabling Territorial Authorities Act 2008 (2008 No 67).
 - Subsection (8)(a) was substituted, as from 19 December 1989, by section 4(3) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Subsection (8)(a)(iii) was amended by section 3(3)(a) Goods and Services Tax Amendment Act 1995 (1995 No 22) with application in respect of supplies made on or after 1 August 1992 by substituting the expression (f) and (g) for the expression (e) and (f).
 - Subsection (8)(b)(i) was substituted, as from 19 December 1989, by section 4(4) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
