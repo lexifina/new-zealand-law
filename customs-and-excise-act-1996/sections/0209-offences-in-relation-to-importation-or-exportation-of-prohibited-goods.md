@@ -18,7 +18,11 @@
 
   - **(g)** Is knowingly concerned in a breach or failure to comply to which paragraph (f) of this subsection applies.
 
-- **(1A)** Every person commits an offence who does any act referred to in paragraph (c) or paragraph (e) of subsection (1) in respect of an objectionable publication.
+- **(1A)** Every person commits an offence who—
+
+  - **(a)** is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of an objectionable publication; or
+
+  - **(b)** is knowingly concerned in the removal from a Customs controlled area of an objectionable publication or conspires to remove an objectionable publication from a Customs controlled area.
 
 - **(1B)** In this section, **objectionable publication** means, as the case requires, a publication as defined in section 2 of the Films, Videos, and Publications Classification Act 1993—
 
@@ -60,6 +64,7 @@
 - Subsection (1)(ca) was inserted, as from 6 March 2007, by section 20(1) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (1)(d) and (e) was amended, as from 22 February 2005, by section 42(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting by or under section 54 for under section 54 of this Act.
 - Subsection (1)(e) was amended, as from 22 February 2005, by section 42(4) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by inserting (other than objectionable publications) after goods.
+- Section 209(1A): substituted, on 17 September 2008, by section 12 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Subsections (1A) and (1B) were inserted, as from 22 February 2005, by section 42(3) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Subsection (3) was amended, as from 6 March 2007, by section 20(2) Customs and Excise Amendment Act 2007 (2007 No 9) by inserting (ca) after (b).
 - Subsection (4A) was inserted, as from 6 March 2007, by section 20(3) Customs and Excise Amendment Act 2007 (2007 No 9).

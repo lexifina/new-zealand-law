@@ -1,6 +1,6 @@
 # Section 148B: Detention of persons committing or about to commit certain offences
 
-- **(1)** A Customs officer and, in the case of paragraph (b), a member of the police may detain a person who, the Customs officer or, if applicable, the member of the police believes on reasonable grounds is committing, or is about to commit, an offence under section 180 by,—
+- **(1)** A Customs officer and, in the case of paragraph (b), a member of the police may detain a person who, the Customs officer or, if applicable, the member of the police believes on reasonable grounds is committing, or is about to commit, an offence under section 180 or 191(1)(e) by,—
 
   - **(a)** if a craft has arrived at a nominated Customs place or a Customs controlled area within that place under section 24, leaving or boarding the craft without the authority of a Customs officer before an inward report is made under section 26 (in contravention of section 24(2)); or
 
@@ -35,6 +35,7 @@
 ## History
 
 - Sections 148A and 148B were inserted, as from 2 July 2004, by section 30 Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 148B(1): amended, on 17 September 2008, by section 10 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Subsection (1)(e) was amended, as from 6 March 2007, by section 29(1) Customs and Excise Amendment Act 2007 (2007 No 9) by adding ; or.
 - Subsection (1)(f) was inserted, as from 6 March 2007, by section 29(1) Customs and Excise Amendment Act 2007 (2007 No 9).
 - Subsection (3) was repealed, as from 6 March 2007, by section 29(2) Customs and Excise Amendment Act 2007 (2007 No 9).
