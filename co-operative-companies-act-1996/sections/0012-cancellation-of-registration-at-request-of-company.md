@@ -4,9 +4,9 @@
 
 - **(2)** Every application must be—
 
-  - **(a)** In the prescribed form; and
+  - **(a)** in the prescribed form; and
 
-  - **(b)** Signed by a person acting with the express or implied authority of the company.
+  - **(b)** signed by a person acting with the express or implied authority of the company.
 
 - **(3)** Every application must be authorised by a special resolution of the shareholders of the company and must be accompanied by a copy of the resolution.
 

@@ -9,13 +9,13 @@
 ### Part 1: Interpretation
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *co-operative activity*](sections/0003-meaning-of-co-operative-activity.md)
-- [Section 4: Meaning of *transacting shareholder*](sections/0004-meaning-of-transacting-shareholder.md)
+- [Section 3: Meaning of co-operative activity](sections/0003-meaning-of-co-operative-activity.md)
+- [Section 4: Meaning of transacting shareholder](sections/0004-meaning-of-transacting-shareholder.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 
 ### Part 2: Co-operative companies
 
-> This heading was amended, as from 15 April 2004, by section 3 Co-operative Companies Amendment Act 2004 (2004 No 25) by inserting the words and Securities Act 1978
+> Heading: amended, on 15 April 2004, by section 3 of the Co-operative Companies Amendment Act 2004 (2004 No 25).
 
 
 *Registration of co-operative companies*
@@ -28,7 +28,7 @@
 - [Section 11: Registrar may cancel registration](sections/0011-registrar-may-cancel-registration.md)
 - [Section 12: Cancellation of registration at request of company](sections/0012-cancellation-of-registration-at-request-of-company.md)
 - [Section 13: Provisions relating to cancellation of registration](sections/0013-provisions-relating-to-cancellation-of-registration.md)
-- [Section 14: Use of word *co-operative* in name of company](sections/0014-use-of-word-co-operative-in-name-of-company.md)
+- [Section 14: Use of word co-operative in name of company](sections/0014-use-of-word-co-operative-in-name-of-company.md)
 
 *Nominal value shares*
 
@@ -63,7 +63,7 @@
 
 - [Section 34: Interpretation](sections/0034-interpretation.md)
 - [Section 35: Registration of co-operative dairy companies](sections/0035-registration-of-co-operative-dairy-companies.md)
-- [Section 36: Simultaneous registration under Companies Act 1993 and this Part of this Act](sections/0036-simultaneous-registration-under-companies-act-1993-and-this-part-of-th.md)
+- [Section 36: Simultaneous registration under Companies Act 1993 and this Part](sections/0036-simultaneous-registration-under-companies-act-1993-and-this-part.md)
 - [Section 37: Simultaneous registration of existing co-operative companies](sections/0037-simultaneous-registration-of-existing-co-operative-companies.md)
 - [Section 38: Registration of existing companies](sections/0038-registration-of-existing-companies.md)
 - [Section 39: Suppliers to be shareholders](sections/0039-suppliers-to-be-shareholders.md)

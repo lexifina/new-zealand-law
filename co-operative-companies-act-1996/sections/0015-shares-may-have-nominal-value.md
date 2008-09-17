@@ -6,8 +6,8 @@
 
 - **(3)** The constitution of the company may, with the prior approval of the board, be amended by—
 
-  - **(a)** Altering the nominal value of shares or any class of shares in the company; or
+  - **(a)** altering the nominal value of shares or any class of shares in the company; or
 
-  - **(b)** Removing any provision that specifies the nominal value of shares or any class of shares in the company.
+  - **(b)** removing any provision that specifies the nominal value of shares or any class of shares in the company.
 
 - **(4)** The constitution of a company registered under this Act may, by ordinary resolution of the shareholders of the company, be amended by subdividing or consolidating shares having a nominal value.

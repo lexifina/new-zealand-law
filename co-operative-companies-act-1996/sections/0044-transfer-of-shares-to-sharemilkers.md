@@ -18,5 +18,4 @@
 
 ## History
 
-- Subsection (3) was substituted, as from 18 December 1998, by section 3 Co-operative Companies Amendment Act 1998 (1998 No 117). *See* section 5 of that Act as to a person deemed to be a supplying Shareholder. *See* section 6 of that Act as to a company deemed to be a qualifying company.
-- Section 44 was substituted, as from 25 October 2001, by section 160 and section 2(2) Dairy Industry Restructuring Act 2001 (2001 No 51).
+- Section 44: substituted, on 26 October 2001, by section 160(2) of the Dairy Industry Restructuring Act 2001 (2001 No 51).
