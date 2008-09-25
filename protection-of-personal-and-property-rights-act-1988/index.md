@@ -133,21 +133,37 @@
 
 ### Part 9: Enduring powers of attorney
 
+- [Section 93A: Purpose of this Part](sections/0093a-purpose-of-this-part.md)
+- [Section 93B: Presumption of competence](sections/0093b-presumption-of-competence.md)
 - [Section 94: Interpretation](sections/0094-interpretation.md)
+- [Section 94A: Creation of enduring power of attorney](sections/0094a-creation-of-enduring-power-of-attorney.md)
 - [Section 95: When power of attorney is an enduring power of attorney](sections/0095-when-power-of-attorney-is-an-enduring-power-of-attorney.md)
 - [Section 96: Enduring power of attorney not revoked by donor's subsequent mental incapacity](sections/0096-enduring-power-of-attorney-not-revoked-by-donor-s-subsequent-mental-in.md)
 - [Section 97: Enduring power of attorney in relation to property](sections/0097-enduring-power-of-attorney-in-relation-to-property.md)
+- [Section 97A: Exercise of enduring power of attorney in relation to property](sections/0097a-exercise-of-enduring-power-of-attorney-in-relation-to-property.md)
 - [Section 98: Enduring power of attorney in relation to personal care and welfare](sections/0098-enduring-power-of-attorney-in-relation-to-personal-care-and-welfare.md)
+- [Section 98A: Exercise of enduring power of attorney in relation to personal care and welfare](sections/0098a-exercise-of-enduring-power-of-attorney-in-relation-to-personal-care-an.md)
 - [Section 99: Both kinds of powers may be given](sections/0099-both-kinds-of-powers-may-be-given.md)
+- [Section 99A: Attorney's duty to consult](sections/0099a-attorney-s-duty-to-consult.md)
+- [Section 99B: Attorney must provide information on exercise of powers](sections/0099b-attorney-must-provide-information-on-exercise-of-powers.md)
+- [Section 99C: Attorney as to property must keep records](sections/0099c-attorney-as-to-property-must-keep-records.md)
+- [Section 99D: Medical certification of incapacity](sections/0099d-medical-certification-of-incapacity.md)
 - [Section 100: Enduring powers of attorney subject to personal order and property order](sections/0100-enduring-powers-of-attorney-subject-to-personal-order-and-property-ord.md)
+- [Section 100A: Suspension of attorney's power to act](sections/0100a-suspension-of-attorney-s-power-to-act.md)
 - [Section 101: Attorney may seek directions from Court](sections/0101-attorney-may-seek-directions-from-court.md)
 - [Section 102: Court's jurisdiction in respect of an enduring power of attorney](sections/0102-court-s-jurisdiction-in-respect-of-an-enduring-power-of-attorney.md)
+- [Section 102A: Persons who may apply for exercise of Court's jurisdiction](sections/0102a-persons-who-may-apply-for-exercise-of-court-s-jurisdiction.md)
 - [Section 103: Review of attorney's decisions](sections/0103-review-of-attorney-s-decisions.md)
+- [Section 103A: Validity of actions under power of attorney not meeting requirements of section 94A or 95](sections/0103a-validity-of-actions-under-power-of-attorney-not-meeting-requirements-o.md)
+- [Section 103B: Effect of attorney's decision on third parties](sections/0103b-effect-of-attorney-s-decision-on-third-parties.md)
+- [Section 103C: Effect of attorney's actions, etc, before notice of revocation or suspension received](sections/0103c-effect-of-attorney-s-actions-etc-before-notice-of-revocation-or-suspen.md)
 - [Section 104: Disclaimer by attorney](sections/0104-disclaimer-by-attorney.md)
 - [Section 105: Court may revoke appointment of attorney](sections/0105-court-may-revoke-appointment-of-attorney.md)
 - [Section 106: Circumstances in which enduring power of attorney shall cease to have effect](sections/0106-circumstances-in-which-enduring-power-of-attorney-shall-cease-to-have.md)
 - [Section 107: Attorney's power to benefit self and others](sections/0107-attorney-s-power-to-benefit-self-and-others.md)
 - [Section 108: Procedure](sections/0108-procedure.md)
+- [Section 108AA: Enduring powers of attorney created before Protection of Personal and Property Rights Amendment Act 2007](sections/0108aa-enduring-powers-of-attorney-created-before-protection-of-personal-and.md)
+- [Section 108AAB: Review of Protection of Personal and Property Rights Amendment Act 2007](sections/0108aab-review-of-protection-of-personal-and-property-rights-amendment-act-200.md)
 
 ### Part 9A: Payment of money or damages
 
@@ -178,5 +194,5 @@
 
 - [Schedule 1: Powers of managers](schedules/0001-powers-of-managers.md)
 - [Schedule 2: Further powers of Public Trust as manager](schedules/0002-further-powers-of-public-trust-as-manager.md)
-- [Schedule 3: Form of enduring power of attorney in relation to property](schedules/0003-form-of-enduring-power-of-attorney-in-relation-to-property.md)
+- [Schedule 3: Form of enduring power of attorney in relation to property](schedules/0003-form-of-enduring-power-of-attorney-in-relation-to-property.md) *(repealed)*
 - [Schedule 4: Enactments repealed](schedules/0004-enactments-repealed.md)

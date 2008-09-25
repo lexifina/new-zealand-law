@@ -2,7 +2,7 @@
 
 - **(1)** An enduring power of attorney shall cease to have effect when—
 
-  - **(a)** The donor revokes the power while mentally capable of doing so; or
+  - **(a)** The donor, by notice in writing to the attorney, revokes the power while mentally capable of doing so; or
 
   - **(b)** The donor dies; or
 
@@ -15,3 +15,7 @@
   - **(f)** A Court revokes the appointment of the attorney pursuant to section 105 of this Act.
 
 - **(2)** In any case where the enduring power of attorney provides for successive attorneys, the appointment of one being conditional upon the cessation of the appointment of another, the provisions of paragraphs (c) to (f) of subsection (1) of this section shall apply only in respect of the last such attorney.
+
+## History
+
+- Section 106(1)(a): amended, on 25 September 2008, by section 21 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

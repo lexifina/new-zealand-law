@@ -1,14 +1,12 @@
 # Section 95: When power of attorney is an enduring power of attorney
 
-- **(1)** Subject to the provisions of this section, a power of attorney is an enduring power of attorney if the instrument that creates the power—
+- **(1)** Except as otherwise provided in this section, a power of attorney that meets the requirements of section 94A is an enduring power of attorney.
 
-  - **(a)** Is in a form set out in Schedule 3 to this Act; and
+- **(2)** A power of attorney purporting to be an enduring power of attorney has effect even though it is not in the prescribed form, but only if—
 
-  - **(b)** Is signed by the donor, or by some other person in the presence of the donor and by the direction of the donor, whose signature is attested by a witness to the signing, not being the attorney; and
+  - **(a)** no prescribed provision is substantially omitted; and
 
-  - **(c)** Is signed by the attorney (or, if more than one, each attorney) whose signature is attested by a witness to the signing, not being the donor.
-
-- **(2)** A power of attorney purporting to be an enduring power of attorney shall have effect notwithstanding that it is in a form different from a form set out in Schedule 3 to this Act, if, but only if, the differences are immaterial.
+  - **(b)** the differences are immaterial.
 
 - **(3)** A power of attorney shall not have effect as an enduring power of attorney unless the attorney, when signing the instrument creating it, is—
 
@@ -24,4 +22,6 @@
 
 ## History
 
+- Section 95(1): substituted, on 25 September 2008, by section 8(1) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Subsection (1)(b) was amended, as from 1 July 1994, by section 10 Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54) by inserting the words , or by some other person in the presence of the donor and by the direction of the donor,.
+- Section 95(2): substituted, on 25 September 2008, by section 8(2) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

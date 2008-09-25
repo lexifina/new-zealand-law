@@ -1,15 +1,29 @@
 # Section 107: Attorney's power to benefit self and others
 
-- **(1)** Subject to the terms of, and any conditions or restrictions in, an enduring power of attorney, at any time while the donor is mentally incapable the attorney may act to the benefit of the attorney or persons other than the donor if, but only if, and only to the extent that, the donor might be expected to provide for the needs of the attorney or those other persons.
+- **(1)** An attorney under an enduring power of attorney must not, at any time while the donor is mentally incapable, act to the benefit of the attorney or of a person other than the donor, or recover any expenses from the donor's property, unless and only to the extent that—
 
-- **(2)** Without limiting the generality of subsection (1) of this section, but subject to the terms of, and any conditions or restrictions in, the enduring power of attorney, the attorney may dispose of the property of the donor by way of gift if, but only if, the gift is—
+  - **(a)** the donor has specified a power to so act in the enduring power of attorney; or
 
-  - **(a)** Of a seasonal nature or at a time or an anniversary of a birth or marriage or civil union to a person (including the attorney) who is a relative of the donor; or
+  - **(b)** the Court authorises the attorney to so act in an order under section 102(2)(g) or (ga); or
 
-  - **(b)** To a charity to which the donor made or might be expected to make gifts,—
+  - **(c)** the attorney's actions relate to one or more of the following matters and the enduring power of attorney does not expressly provide otherwise:
 
-  and the value of the gift is not unreasonable having regard to all the circumstances and, in particular, the size of the donor's estate.
+    - **(i)** if the attorney and donor are married to, or in a civil union or de facto relationship with, each other, and are living together and sharing their incomes, any action taken by the attorney in respect of real or personal property that the donor and the attorney own jointly and not as tenants in common:
+
+    - **(ii)** any payments of a kind described in subsection (2):
+
+    - **(iii)** if acting under an enduring power of attorney in relation to the donor's property, any loan or advance or other investment of the donor's property that a trustee could make of trust funds under section 13A of the Trustee Act 1956.
+
+- **(2)** The payments referred to in subsection (1)(c)(ii) are payments (being payments for which receipts or other evidence are provided by the attorney) of—
+
+  - **(a)** out-of-pocket expenses (other than lost wages or remuneration) reasonably incurred by an attorney; or
+
+  - **(b)** professional fees and expenses reasonably incurred by an attorney who—
+
+    - **(i)** has accepted appointment in a professional capacity; or
+
+    - **(ii)** has undertaken work in any professional capacity to give effect to the decisions taken under the enduring power of attorney.
 
 ## History
 
-- Subsection (2)(a) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words or civil union after the word marriage.
+- Section 107: substituted, on 25 September 2008, by section 22 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).

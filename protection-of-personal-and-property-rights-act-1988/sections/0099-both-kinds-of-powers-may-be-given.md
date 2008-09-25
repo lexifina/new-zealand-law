@@ -10,4 +10,15 @@
 
   - **(b)** Giving an enduring power of attorney to any person or persons for the purposes described in subparagraph (i) of paragraph (a) of this subsection, and, whether in the same or in a separate document, to another person for the purposes described in subparagraph (ii) of that paragraph.
 
-- **(2)** In any case to which subsection (1)(b) of this section applies, in the event of any conflict arising between the exercise of the powers of the attorney appointed for the purposes described in subparagraph (i) of paragraph (a) of subsection (1) of this section and the exercise of the powers of the attorney appointed for the purposes of subparagraph (ii) of that paragraph, the latter shall prevail unless a Court, on the application of either attorney, otherwise directs in any particular case.
+- **(2)** If subsection (1)(b) applies, the attorney responsible for the donor's property must give the attorney responsible for the donor's personal care and welfare any financial support required by that attorney to carry out his or her duties in relation to the donor's personal care and welfare.
+
+- **(3)** Subsection (2) is subject to—
+
+  - **(a)** the enduring power of attorney; and
+
+  - **(b)** any direction of the Court under section 101 made on the application of either attorney.
+
+## History
+
+- Section 99(2): substituted, on 25 September 2008, by section 13 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 99(3): inserted, on 25 September 2008, by section 13 of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
