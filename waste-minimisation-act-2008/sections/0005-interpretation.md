@@ -1,0 +1,127 @@
+# Section 5: Interpretation
+
+- **(1)** In this Act, unless the context requires another meaning,—
+
+  **accredited scheme** means a product stewardship scheme accredited by the Minister under section 15
+
+  **appointed levy collector** means a person appointed in accordance with section 40(1)(a) to collect the levy
+
+  **auditor** means a person appointed under section 87(1)
+
+  **disposal** has the meaning set out in section 6
+
+  **disposal facility** has the meaning set out in section 7
+
+  **diverted material** means any thing that is no longer required for its original purpose and, but for commercial or other waste minimisation activities, would be disposed of or discarded
+
+  **enforcement officer** means a person appointed as an enforcement officer under section 76(1) or (2)
+
+  **environment** has the same meaning as in section 2(1) of the Resource Management Act 1991
+
+  **financial year** means a period of 12 months ending with 30 June
+
+  **infringement fee** means the amount prescribed as the infringement fee for the infringement offence concerned
+
+  **infringement offence** means an offence prescribed as an infringement offence under section 59(a)
+
+  **judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Registrar (not being a member of the police)
+
+  **levy** means the levy imposed by section 26
+
+  **levy collector**, in relation to a disposal facility, means—
+
+  - **(a)** the Secretary, if there is no appointed levy collector for the facility; or
+
+  - **(b)** the appointed levy collector for the facility
+
+  **levy money** means the money paid as levy
+
+  **Medical Officer of Health** has the same meaning as in section 2(1) of the Health Act 1956
+
+  **Minister** means the Minister for the Environment
+
+  **nuisance** has the same meaning as in section 29 of the Health Act 1956
+
+  **objectives**, in relation to a product stewardship scheme, means the objectives for the product to which the scheme relates as set under section 14(c)(i)
+
+  **operator** means the person in control of a disposal facility or other facility
+
+  **prescribed** means prescribed by regulations made under this Act
+
+  **priority product** means a product declared to be a priority product in accordance with section 9
+
+  **producer** means a person who—
+
+  - **(a)** manufactures a product and sells it in New Zealand under the person’s own brand; or
+
+  - **(b)** is the owner or licence holder of a trademark under which a product is sold in New Zealand; or
+
+  - **(c)** imports a product for sale in New Zealand; or
+
+  - **(d)** manufactures or imports a product for use in trade by the person or the person’s agent
+
+  **product** includes—
+
+  - **(a)** packaging; and
+
+  - **(b)** a class of product
+
+  **recovery**—
+
+  - **(a)** means extraction of materials or energy from waste or diverted material for further use or processing; and
+
+  - **(b)** includes making waste or diverted material into compost
+
+  **recycling** means the reprocessing of waste or diverted material to produce new materials
+
+  **reduction** means—
+
+  - **(a)** lessening waste generation, including by using products more efficiently or by redesigning products; and
+
+  - **(b)** in relation to a product, lessening waste generation in relation to the product
+
+  **reuse** means the further use of waste or diverted material in its existing form for the original purpose of the materials or products that constitute the waste or diverted material, or for a similar purpose
+
+  **sale** includes—
+
+  - **(a)** an offer for sale; and
+
+  - **(b)** distribution or delivery, whether or not for valuable consideration (including delivery to an agent for sale on consignment)
+
+  **scheme manager** means the contact person for an accredited scheme
+
+  **Secretary** means the Secretary for the Environment appointed in accordance with section 29 of the Environment Act 1986
+
+  **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002
+
+  **treatment**—
+
+  - **(a)** means subjecting waste to any physical, biological, or chemical process to change its volume or character so that it may be disposed of with no or reduced adverse effect on the environment; but
+
+  - **(b)** does not include dilution of waste
+
+  **waste**—
+
+  - **(a)** means any thing disposed of or discarded; and
+
+  - **(b)** includes a type of waste that is defined by its composition or source (for example, organic waste, electronic waste, or construction and demolition waste); and
+
+  - **(c)** to avoid doubt, includes any component or element of diverted material, if the component or element is disposed of or discarded
+
+  **Waste Advisory Board** or *Board* means the Waste Advisory Board established by section 89
+
+  **waste management and minimisation** means waste minimisation and treatment and disposal of waste
+
+  **waste management and minimisation plan** or **plan** means a waste management and minimisation plan adopted by a territorial authority under section 43
+
+  **waste minimisation** means—
+
+  - **(a)** the reduction of waste; and
+
+  - **(b)** the reuse, recycling, and recovery of waste and diverted material.
+
+- **(2)** In this Act,—
+
+  - **(a)** *benefits* expected from implementing regulations, or from reduction, reuse, recycling, recovery, or treatment of a product, include both monetary and non-monetary benefits:
+
+  - **(b)** *costs* expected from implementing regulations include both monetary and non-monetary costs.
