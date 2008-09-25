@@ -39,6 +39,7 @@
 *Spraycans*
 
 - [Section 14A: Sale of spraycans to people under 18 prohibited](sections/0014a-sale-of-spraycans-to-people-under-18-prohibited.md)
+- [Section 14B: Access to spraycans in shops to be restricted](sections/0014b-access-to-spraycans-in-shops-to-be-restricted.md)
 
 ### Part : Offences Resembling Forgery or Fraud
 

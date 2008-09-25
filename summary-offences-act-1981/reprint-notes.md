@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Offences Act 1981.
-It incorporates all the amendments to the Summary Offences Act 1981 as at 26 June 2008.
+It incorporates all the amendments to the Summary Offences Act 1981 as at 25 September 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 

@@ -48,6 +48,16 @@
 
 > Serious drug offence: this definition was inserted, as from 1 January 1998, by section 2 Summary Offences Amendment Act 1997 (1997 No 97).
 
+  **shop** means a building, place, or part of a building or place, where goods are sold by retail, or kept or offered for sale by retail; and—
+
+  - **(a)** includes—
+
+    - **(i)** an auction mart; and
+
+    - **(ii)** a barrow, stall, or other subdivision of a market; but
+
+  - **(b)** does not include a building, place, or part of a building or place, where the only business carried on is that of selling goods to people who are dealers, and buy the goods to sell them again
+
   **spraycan** means a container (made of any material or materials) that—
 
   - **(a)** contains paint, dye, ink, or some other pigment; and
@@ -66,4 +76,5 @@
 
 ## History
 
+- Section 2(1) *shop*: inserted, on 25 September 2008, by section 6(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 - Section 2(1) *spraycan*: inserted, on 26 June 2008, by section 5(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
