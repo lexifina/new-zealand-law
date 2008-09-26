@@ -74,6 +74,8 @@
 
 > This heading was inserted, as from 21 June 2005, by section 5 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
+> Heading: added, on 26 September 2008, by section 58 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
 
 *Business generally*
 
@@ -151,6 +153,10 @@
 *Stolen property*
 
 - [Section CB 28: Property obtained by theft](sections/cb-0028-property-obtained-by-theft.md)
+
+*Emissions trading scheme*
+
+- [Section CB 29: Disposal of ETS units](sections/cb-0029-disposal-of-ets-units.md)
 
 #### Subpart CC: Income from holding property (excluding equity)
 
@@ -454,6 +460,7 @@
 - [Section CW 1: Forestry companies established by Crown, Maori owners, and holding companies buying land with standing timber from founders](sections/cw-0001-forestry-companies-established-by-crown-maori-owners-and-holding-compa.md)
 - [Section CW 2: Forestry encouragement agreements](sections/cw-0002-forestry-encouragement-agreements.md)
 - [Section CW 3: Forestry companies and Maori investment companies](sections/cw-0003-forestry-companies-and-maori-investment-companies.md)
+- [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md)
 
 *Income from holding property (excluding equity)*
 
@@ -663,6 +670,7 @@
 - [Section CX 44C: Proceeds from disposal of certain shares by portfolio investment entities or New Zealand Superannuation Fund](sections/cx-0044c-proceeds-from-disposal-of-certain-shares-by-portfolio-investment-entit.md)
 - [Section CX 44D: Portfolio investor allocated income and distributions of income by portfolio investment entities](sections/cx-0044d-portfolio-investor-allocated-income-and-distributions-of-income-by-por.md)
 - [Section CX 44E: Rebates of certain fees by portfolio tax rate entities](sections/cx-0044e-rebates-of-certain-fees-by-portfolio-tax-rate-entities.md)
+- [Section CX 44F: Issue of post-1989 forest land units](sections/cx-0044f-issue-of-post-1989-forest-land-units.md)
 
 *Income excluded under Parts F to I*
 
@@ -714,6 +722,8 @@
 > This heading was inserted, as from 1 October 2005, by section 180 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 > This heading was inserted, as from 1 April 2006, by section 45(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for expenditure incurred as from 1 April 2006.
+
+> Heading: added, on 26 September 2008, by section 61 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
 *Taxes*
@@ -818,6 +828,11 @@
 *Use of motor vehicle under certain arrangements*
 
 - [Section DB 45: Expenditure incurred in operating motor vehicle under agreement or arrangement affected by section CX 6B](sections/db-0045-expenditure-incurred-in-operating-motor-vehicle-under-agreement-or-arr.md)
+
+*Emissions trading scheme*
+
+- [Section DB 46: Acquisition of ETS units](sections/db-0046-acquisition-of-ets-units.md)
+- [Section DB 47: Surrender of pre-1990 forest land units for post-1989 forest land deforestation](sections/db-0047-surrender-of-pre-1990-forest-land-units-for-post-1989-forest-land-defo.md)
 
 #### Subpart DC: Employee or contractor expenditure
 
@@ -2338,6 +2353,7 @@
 - [Section GD 13: Cross-border arrangements between associated persons](sections/gd-0013-cross-border-arrangements-between-associated-persons.md)
 - [Section GD 14: Attributing interests in FIFs](sections/gd-0014-attributing-interests-in-fifs.md)
 - [Section GD 15: Disposal of timber, or right to take timber, or standing timber to associated person](sections/gd-0015-disposal-of-timber-or-right-to-take-timber-or-standing-timber-to-assoc.md)
+- [Section GD 16: Disposals of ETS units at below market value](sections/gd-0016-disposals-of-ets-units-at-below-market-value.md)
 
 #### Subpart GE: Non-market transactions: specific
 

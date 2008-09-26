@@ -1014,6 +1014,8 @@ CFCs)
 
 **controlling shareholder** is defined in section HK 11(10) (Liability for tax payable by company left with insufficient assets) for the purposes of that section
 
+**convert**, for a New Zealand unit, is defined in section 4(1) of the Climate Change Response Act 2002
+
 **convertible credit** means a credit that a person is allowed under Part L (Credits)—
 
 - **(a)** as an imputation credit; or
@@ -1853,6 +1855,14 @@ where—
 
 > estimated useful life: paragraph (d) of this definition was inserted, as from 3 April 2006, by section 191(14) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application to expenditure incurred on and after 1 April 2005.
 
+**ETS unit** means:
+
+- **(a)** a New Zealand unit:
+
+- **(b)** an approved overseas unit, as defined in section 4(1) of the Climate Change Response Act 2002:
+
+- **(c)** a Kyoto unit
+
 **excepted financial arrangement**—
 
 - **(a)** is defined in section EW 5 (What is an excepted financial arrangement?) for the purposes of this Act except the old financial arrangements rules; and
@@ -2360,6 +2370,8 @@ where—
   - **(i)** is deducted from an amount of resident withholding income; and
 
   - **(ii)** is of substantially the same nature as non-resident withholding tax
+
+**forest land unit** means a pre-1990 forest land unit or a post-1989 forest land unit
 
 **forester** is defined in section EH 3(1)(c) (Persons to whom main income equalisation scheme applies)
 
@@ -3087,6 +3099,8 @@ where—
 > KiwiSaver scheme: this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
 
 > KiwiSaver scheme: this definition was substituted, as from 1 July 2007, by section 155(27) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+
+**Kyoto unit** is defined in section 4(1) of the Climate Change Response Act 2002
 
 **land**,—
 
@@ -4036,6 +4050,8 @@ where—
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
 
+**New Zealand unit** is defined in section 4(1) of the Climate Change Response Act 2002
+
 **nil period** —
 
 - **(a)** is defined in section MZ 5(4) (Application of excess tax to nil period) for the purposes of that section:
@@ -4814,7 +4830,23 @@ where—
 
 **possession** includes a use that is in fact or effect substantially exclusive, whether by virtue of a right of exclusive occupation or not
 
+**post-1989 forest land** is defined in section 4(1) of the Climate Change Response Act 2002
+
+**post-1989 forest land unit**, for a person, means a unit—
+
+- **(a)** issued to the person under section 64 of the Climate Change Response Act 2002 for removals for post-1989 forest land; and
+
+- **(b)** held continuously by the person since the issue
+
 **pre-1983 mortgage repayment insurance policy** means a single premium non-profit life insurance policy issued on or before 31 March 1983, under which the amount assured is related to the amount outstanding on a mortgage of land
+
+**pre-1990 forest land** is defined in section 4(1) of the Climate Change Response Act 2002
+
+**pre-1990 forest land unit**, for a person, means a unit—
+
+- **(a)** issued to the person under an allocation plan under section 73 of the Climate Change Response Act 2002; and
+
+- **(b)** held continuously by the person since the issue
 
 **pre-1991 budget security** means a fixed rate share, or a debenture to which section FC 1 (Floating rate of interest on debentures) or FC 2 (Interest on debentures issued in substitution for shares) applies, that—
 
@@ -5396,6 +5428,16 @@ where—
 
 > replaced area fraction: this definition was inserted, as from 1 October 2005, by section 261(28) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
+**replacement ETS unit** means an ETS unit acquired by a person if—
+
+- **(a)** the person has previously disposed of an ETS unit; and
+
+- **(b)** the ETS unit disposed of was a post-1989 forest land unit; and
+
+- **(c)** the person has not, since the disposal, acquired another ETS unit that replaces the unit disposed of; and
+
+- **(d)** when paragraph (c) is applied, an acquisition following the disposal is treated as resulting in a replacement for the unit except to the extent treated as resulting in a replacement for another forest land ETS unit disposed of at the same time
+
 **replacement payment** means, for a returning share transfer, a payment to a person of an amount that is—
 
 - **(a)** economically equivalent to a dividend or part of a dividend for an original share:
@@ -5613,7 +5655,9 @@ where—
 
 - **(a)** property that is trading stock of the person; or
 
-- **(b)** property that would produce income for the person if they disposed of it (not including income under section EE 41 (Effect of disposal or event))
+- **(b)** property that would produce income for the person if they disposed of it (not including income under section EE 41 (Effect of disposal or event));
+
+- **(c)** an ETS unit of the person
 
 **right**, in sections EW 32 (Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease) and EW 34 (Consideration in foreign currency), and in the definitions of *short-term agreement for the sale and purchase of property* or *services and short-term option*,—
 
@@ -6471,6 +6515,8 @@ short-term agreement for the sale and purchase of property or services means an 
 
 **surplus refundable credits**, for a person and for a tax year, means any excess credits that are refundable credits and that have not been dealt with otherwise under section BC 10(2) (Surplus credits)
 
+**surrender**, for an ETS unit, is defined in section 4(1) of the Climate Change Response Act 2002
+
 **tax**—
 
 - **(a)** means income tax, except in sections BB 3(2)(b) and (c) (Overriding effect of certain matters) and BH 1(4)(b) and (c) (Double tax agreements):
@@ -7128,6 +7174,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *complying fund rules* paragraph (l): amended, on 1 April 2008, by section 12(2)(f) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *compulsory employer contribution*: inserted, on 1 April 2008, by section 12(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *consolidation rules* paragraph (a)(vii): amended, on 1 October 2007, by section 191(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section OB 1 *convert*: inserted, on 26 September 2008, by section 66(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *creditable membership*: inserted (with effect from 1 July 2007), on 19 December 2007, by section 12(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section OB 1 *elected period*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - eligible period: paragraph (b) of this definition was substituted, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11).
@@ -7147,6 +7194,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *employment* paragraph (e): amended (with effect from 1 April 2007), on 19 December 2007, by section 182(11) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - employment: paragraph (e) of this definition was amended, as from 18 December 2006, by section 155(14) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting that section and section KD 3A (Rules for family tax credit) for that section.
 - Section OB 1 *equity instrument*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(12) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *ETS unit*: inserted, on 26 September 2008, by section 66(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *fair value method*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(13) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *family plus*: repealed (with effect from 1 April 2007), on 19 December 2007, by section 182(14) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - family plus: paragraph (a) of this definition was substituted, as from 1 April 2006, by section 19(2) Taxation (Working for Families) Act 2004 (2004 No 52).
@@ -7163,6 +7211,7 @@ Australian wine producer rebate) for the purposes of that section
 - financial statements: this definition was amended, as from 1 April 2007, by section 155(18) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by inserting , section EG 3 (Allocation of income and deductions by portfolio tax rate entity), before and section ME 5 with application for income years beginning as from 1 October 2007.
 - Section OB 1 *first instalment date*: repealed, on 1 October 2007, by section 191(16) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *foreign investment vehicle*: inserted, on 1 October 2007, by section 155(20) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OB 1 *forest land unit*: inserted, on 26 September 2008, by section 66(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *gifting settlor*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(20) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *group of companies*: amended, on 19 December 2007, by section 182(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *GST ratio*: inserted, on 1 October 2007, by section 191(26) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -7178,6 +7227,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *in-work payment*: repealed (with effect from 1 April 2007), on 19 December 2007, by section 182(24) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - in-work payment: this definition was inserted, as from 1 April 2006, by section 19(3) Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section OB 1 *in-work tax credit*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(24) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *Kyoto unit*: inserted, on 26 September 2008, by section 66(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *land* paragraph (a)(i): repealed (with effect from 1 April 2005), on 19 December 2007, by section 182(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - lease: paragraph (ab) of this definition was inserted, as from 1 April 2006, by section 191(31) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a person's liability for fringe benefit tax for a period beginning on or after 1 April 2006.
 - lease: paragraph (ab) of this definition was repealed, as from 18 December 2006, by section 155(28) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -7189,6 +7239,7 @@ Australian wine producer rebate) for the purposes of that section
 - member credit contributions: this definition was inserted, as from 1 July 2007, by section 49(9) Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *minimum family tax credit*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *new tax rate person*: inserted, on 1 October 2007, by section 49(10) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section OB 1 *New Zealand unit*: inserted, on 26 September 2008, by section 66(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *Niue International Trust Fund*: inserted (with effect from 1 April 2005), on 19 December 2007, by section 182(28) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *non-integral fee*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(29) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *non-refundable credit* paragraph (ab): inserted, on 1 October 2007, by section 155(30) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -7255,6 +7306,10 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *portfolio tax rate entity* paragraph (d): substituted, on 1 October 2007, by section 49(16) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *portfolio tax rate entity* paragraph (d): amended (with effect from 1 October 2007), on 19 December 2007, by section 182(42) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *portfolio tax rate entity* paragraph (e): added (with effect from 1 October 2007), on 19 December 2007, by section 182(42) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *post-1989 forest land*: inserted, on 26 September 2008, by section 66(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 *post-1989 forest land unit*: inserted, on 26 September 2008, by section 66(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 *pre-1990 forest land*: inserted, on 26 September 2008, by section 66(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 *pre-1990 forest land unit*: inserted, on 26 September 2008, by section 66(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *prescribed investor rate*: inserted, on 1 October 2007, by section 155(37) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section OB 1 *prescribed investor rate* paragraph (a): amended, on 1 October 2007, by section 49(17)(a) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section OB 1 *prescribed investor rate* paragraph (b)(ii): amended, on 1 October 2007, by section 49(17)(b) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -7278,6 +7333,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *refundable credit* paragraph (e): added (with effect from 1 April 2007), on 19 December 2007, by section 182(45) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *refundable rebate*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(46) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *registered as a charitable entity*: inserted, on 1 July 2008, by section 68 of the Charities Act 2005 (2005 No 39).
+- Section OB 1 *replacement ETS unit*: inserted, on 26 September 2008, by section 66(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *resident*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(47) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *residual income tax*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(48)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *residual income tax* paragraph (jb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(48)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -7287,6 +7343,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *retirement scheme contributor*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *retirement scheme prescribed rate*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *retirement scheme withholding rate*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 1 *revenue account property* paragraph (b): amended, on 26 September 2008, by section 66(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section OB 1 *revenue account property* paragraph (c): added, on 26 September 2008, by section 66(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *RSCWT rules*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 182(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - salary or wages: paragraph (b)(v) of this definition was amended, as from 26 April 2005, by section 3(1) Income Tax Amendment Act 2005 (2005 No 11) by substituting wife, husband, civil union partner for wife or husband.
 - salary or wages: paragraph (b)(v) of this definition was amended, as from 1 April 2007, by section 3(2) Income Tax Amendment Act 2005 (2005 No 11) by substituting wife, husband, civil union partner, de facto partner for wife, husband, civil union partner.
@@ -7304,6 +7362,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *spouse*: amended (with effect from 1 April 2007), on 19 December 2007, by section 182(54) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 *superannuation scheme* paragraph (a)(ib): repealed, on 19 December 2007, by section 12(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - superannuation scheme: paragraph (a)(ib) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section OB 1 *surrender*: inserted, on 26 September 2008, by section 66(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section OB 1 *taxable period*: substituted, on 1 October 2007, by section 191(65) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *third instalment date*: repealed, on 1 October 2007, by section 191(66) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 *Tokelau International Trust Fund*: inserted (with effect from 1 April 2005), on 19 December 2007, by section 182(55) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

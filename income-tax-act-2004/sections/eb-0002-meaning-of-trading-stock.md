@@ -42,7 +42,9 @@
 
   - **(f)** consumable aids to be used in the process of producing trading stock:
 
-  - **(g)** a spare part not held for sale or exchange.
+  - **(g)** a spare part not held for sale or exchange:
+
+  - **(h)** an ETS unit.
 
 ## History
 
@@ -51,3 +53,5 @@
 - Subsection (3)(a) to (f) was amended, as from 21 December 2004, by section 270 Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting : for ; or.
 - Section EB 2(3)(db): amended, on 1 October 2007, by section 13 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section EB 2(3)(db): inserted, on 1 October 2007, by section 28 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section EB 2(3)(g): amended, on 26 September 2008, by section 62 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EB 2(3)(h): added, on 26 September 2008, by section 62 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -47,6 +47,10 @@
 
 - **(5)** If an excepted financial arrangement has no present or likely future market value and has been written off as worthless, its closing value is zero.
 
+### Closing value for replacement ETS unit
+
+- **(5B)** A replacement ETS unit has a closing value of zero for each income year.
+
 ### Use of value
 
 - **(6)** The value determined under this section is—
@@ -60,8 +64,11 @@
 - The heading to subsection (1) was substituted, as from 1 July 2006, by section 66(1) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Subsections (1B) to (1D) were inserted, as from 1 July 2006, by section 66(2) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section ED 1(3): amended (with effect from 1 April 2007), on 19 December 2007, by section 49(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- The list of defined terms was amended, as from 1 July 2006, by section 66(3)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting identical share..
+- Section ED 1(5B) heading: inserted, on 26 September 2008, by section 63(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section ED 1(5B): inserted, on 26 September 2008, by section 63(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section ED 1 list of defined terms *NZIAS 8*: inserted (with effect from 1 April 2007), on 19 December 2007, by section 49(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1 list of defined terms *replacement ETS unit*: inserted, on 26 September 2008, by section 63(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- The list of defined terms was amended, as from 1 July 2006, by section 66(3)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting identical share..
 - The list of defined terms was amended, as from 1 July 2006, by section 66(3)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting original share..
 - The list of defined terms was amended, as from 1 July 2006, by section 66(3)(c) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share-lending arrangement..
 - The list of defined terms was amended, as from 1 July 2006, by section 66(3)(d) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by inserting share-lending right..
