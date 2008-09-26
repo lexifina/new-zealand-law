@@ -102,6 +102,56 @@
 - [Section 61A: Electricity generators and electricity distributors must have safety management systems](sections/0061a-electricity-generators-and-electricity-distributors-must-have-safety-m.md) *(repealed)*
 - [Section 62: Continuance of supply](sections/0062-continuance-of-supply.md)
 
+### Part 6A: Restriction on new fossil-fuelled thermal electricity generating capacity
+
+> Part 6A: inserted, on 26 September 2008, by section 4 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+
+> Heading: inserted, on 26 September 2008, by section 4 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+
+> Heading: inserted, on 26 September 2008, by section 4 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+
+> Heading: inserted, on 26 September 2008, by section 4 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+
+> Heading: inserted, on 26 September 2008, by section 4 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+
+> Heading: inserted, on 26 September 2008, by section 4 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+
+> Heading: inserted, on 26 September 2008, by section 4 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+
+
+*Preliminary provisions*
+
+- [Section 62A: Purpose of this Part](sections/0062a-purpose-of-this-part.md)
+- [Section 62B: Expiry of this Part](sections/0062b-expiry-of-this-part.md)
+- [Section 62C: Interpretation](sections/0062c-interpretation.md)
+
+*Restriction on connection and operation of specified generation plant*
+
+- [Section 62D: Restriction on connection and operation of specified generation plant](sections/0062d-restriction-on-connection-and-operation-of-specified-generation-plant.md)
+- [Section 62E: Additional penalty for breach involving commercial gain](sections/0062e-additional-penalty-for-breach-involving-commercial-gain.md)
+
+*Exemptions*
+
+- [Section 62F: Minister of Energy may grant exemption](sections/0062f-minister-of-energy-may-grant-exemption.md)
+- [Section 62G: Minister of Energy may only grant exemption if satisfied of certain matters](sections/0062g-minister-of-energy-may-only-grant-exemption-if-satisfied-of-certain-ma.md)
+- [Section 62H: Grounds and terms and conditions of exemption](sections/0062h-grounds-and-terms-and-conditions-of-exemption.md)
+- [Section 62I: Public consultation on recommendations](sections/0062i-public-consultation-on-recommendations.md)
+- [Section 62J: Publication of exemption and reasons](sections/0062j-publication-of-exemption-and-reasons.md)
+- [Section 62K: Revocation of exemption](sections/0062k-revocation-of-exemption.md)
+- [Section 62L: Commission may grant temporary emergency exemption](sections/0062l-commission-may-grant-temporary-emergency-exemption.md)
+
+*Enforcement*
+
+- [Section 62M: Commission must monitor compliance](sections/0062m-commission-must-monitor-compliance.md)
+
+*Commission may use information collected or provided under regulations or rules*
+
+- [Section 62N: Commission may use information collected or provided under regulations or rules](sections/0062n-commission-may-use-information-collected-or-provided-under-regulations.md)
+
+*Regulations*
+
+- [Section 62O: Regulations for purposes of this Part](sections/0062o-regulations-for-purposes-of-this-part.md)
+
 ### Part 7: Price restraint
 
 - [Section 63: Regulations relating to price of electricity](sections/0063-regulations-relating-to-price-of-electricity.md) *(repealed)*

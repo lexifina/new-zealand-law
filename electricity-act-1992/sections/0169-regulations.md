@@ -126,7 +126,7 @@
 
   - **(24)** Regulating the procedure of the Board, or Committees, or both:
 
-  - **(25)** Prescribing the forms of applications, certificates, licences, and other documents required under this Act, or authorising the Board or the Secretary to prescribe or approve forms, and requiring the use of such forms:
+  - **(25)** Prescribing the forms of applications, certificates, licences, and other documents required under this Act, or authorising the Board, the Commission, or the Secretary to prescribe or approve forms, and requiring the use of such forms:
 
   - **(26)** Prescribing the form of the registers to be kept, and the particulars to be entered in them:
 
@@ -146,7 +146,7 @@
 
   - **(29)** Exempting or providing for the exemption of any person or class of persons from liability to pay any fees payable under this Act:
 
-  - **(30)** Authorising the waiver, refund, or remission, in such circumstances as in accordance with the regulations the Board or the Secretary thinks fit, of the whole or part of any fees payable under this Act:
+  - **(30)** Authorising the waiver, refund, or remission, in such circumstances as in accordance with the regulations the Board, the Commission, or the Secretary thinks fit, of the whole or part of any fees payable under this Act:
 
   - **(31)** Prescribing offences in respect of the contravention of or non-compliance with any regulations made under this section, and the amount of the fine that may be imposed in respect of any such offence, which fine shall be an amount not exceeding $10,000 and, where the offence is a continuing one, a further amount not exceeding $2,000 for every day or part of a day during which the offence has continued:
 
@@ -196,6 +196,8 @@
 - Subsection (1)(9) was substituted, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72). *See* subpart 4 of Part 5 of that Act (sections 416 to 451) for the transitional provisions.
 - Section 169(1)(23A) heading: inserted, on 20 September 2007, by section 4(2) of the Electricity Amendment Act 2007 (2007 No 53).
 - Section 169(1)(23A): inserted, on 20 September 2007, by section 4(2) of the Electricity Amendment Act 2007 (2007 No 53).
+- Section 169(1)(25): amended, on 26 September 2008, by section 5(1) of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+- Section 169(1)(30): amended, on 26 September 2008, by section 5(3) of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
 - Subsection (2)(a) was amended, as from 27 September 2001, by section 4 Electricity Amendment Act (No 2) 2001 (2001 No 64) by adding the words or any official standard.
 - Subsection (2)(b)(ia) was inserted, as from 27 September 2001, by section 4 Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Subsections (2A) and (2B) were inserted, as from 27 September 2001, by section 4 Electricity Amendment Act (No 2) 2001 (2001 No 64).

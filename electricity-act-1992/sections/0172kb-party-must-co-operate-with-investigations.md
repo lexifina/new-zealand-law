@@ -1,6 +1,6 @@
 # Section 172KB: Party must co-operate with investigations
 
-Every industry participant must co-operate fully with any investigation carried out, for the purposes of monitoring or enforcing any electricity governance regulations or rules, by the Commission, or by an investigator appointed under those regulations,—
+Every industry participant must co-operate fully with any investigation carried out, for the purposes of monitoring or enforcing Part 6A or any electricity governance regulations or rules, by the Commission, or by an investigator appointed under those regulations,—
 
 - **(a)** by providing, within any reasonable time specified by the Commission or the investigator, all information, papers, recordings, and documents concerning the matter that are in the possession, or under the control, of the industry participant and that are requested for the purpose of the investigation; and
 
@@ -13,3 +13,4 @@ Every industry participant must co-operate fully with any investigation carried 
 ## History
 
 - Sections 172KA to 172KQ were inserted, as from 18 October 2004, by section 12(1) Electricity Amendment Act 2004 (2004 No 80).
+- Section 172KB: amended, on 26 September 2008, by section 6 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
