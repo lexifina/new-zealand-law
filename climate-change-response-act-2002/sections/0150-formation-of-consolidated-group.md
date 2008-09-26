@@ -1,0 +1,37 @@
+# Section 150: Formation of consolidated group
+
+- **(1)** Any 2 or more participants who are members of a group may, in respect of any activity or activities listed in Schedule 3 or 4, elect to form and be treated as a consolidated group for the purposes of this Part and Part 5.
+
+- **(2)** A consolidated group may, in addition to participants who are members of the group, include a member of the group that is not a participant, if that entity is to act as the nominated entity.
+
+- **(3)** An election under subsection (1) must be made by giving notice to the chief executive in the prescribed form.
+
+- **(4)** A notice given under subsection (3) must—
+
+  - **(a)** include—
+
+    - **(i)** the names of each of the entities that are to be members of the consolidated group (and contact details of any member that is not registered as a participant); and
+
+    - **(ii)** the activities in respect of which the members elect to be treated as a consolidated group; and
+
+  - **(b)** nominate one of the entities listed in the notice (the *nominated entity*) as the agent of the consolidated group in respect of the activities specified in the notice and this Part and Part 5; and
+
+  - **(c)** contain an agreement by each entity listed in the notice as a member of the consolidated group—
+
+    - **(i)** to be jointly and severally liable with the other members of the consolidated group for any obligations under this Part or Part 5 in respect of emissions and removals resulting from the activities specified in the notice; and
+
+    - **(ii)** to the transfer to the consolidated group's holding account on behalf of the group of any units to which any member of the consolidated group may become entitled in respect of any removal activity listed in the notice.
+
+- **(5)** The chief executive must acknowledge the formation of a consolidated group by notice to all members of the group given within 1 month after the chief executive’s receipt of a notice under subsection (3).
+
+- **(6)** If 2 or more participants have elected under subsection (1) to form a consolidated group, those participants must be treated for the purposes of this Part and Part 5 as being members of a consolidated group,—
+
+  - **(a)** if notice of the formation of the group is received by the chief executive by 30 September in any year, from the beginning of the following year:
+
+  - **(b)** if notice of the formation of the group is received by the chief executive after 30 September in any year, from the beginning of the year following the next year.
+
+- **(7)** To avoid doubt, a participant may be a member of more than 1 consolidated group in relation to different activities.
+
+## History
+
+- Section 150: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

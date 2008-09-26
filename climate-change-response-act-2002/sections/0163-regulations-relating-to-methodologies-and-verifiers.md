@@ -1,0 +1,61 @@
+# Section 163: Regulations relating to methodologies and verifiers
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for 1 or more of the following purposes:
+
+  - **(a)** prescribing the data or other information that must be collected under section 62(a) in respect of an activity, and, if relevant, the mechanism or method by which the data or information must be collected; and
+
+  - **(b)** prescribing a methodology or methodologies for calculating emissions or removals from an activity for the purposes of section 62(b); and
+
+  - **(c)** prescribing the data or other information, or the calculations of emissions or removals, that must be verified by a person or organisation recognised by the chief executive under section 92; and
+
+  - **(d)** authorising the chief executive to issue guidelines or standards by notice in the *Gazette* in relation to the data or information prescribed under paragraph (a), and providing that compliance with the guidelines or standards is to be treated as compliance with the relevant requirements in the regulations; and
+
+  - **(e)** prescribing, for the purposes of section 92,—
+
+    - **(i)** the process by which a person or organisation may be recognised as being able to verify information or calculations for the purposes of section 62(a) or (c) or unique emissions factors for the purposes of regulations made under section 164; and
+
+    - **(ii)** the expertise, technical competence, or qualifications required for recognition as a person or organisation able to verify unique emissions factors or information relating to 1 or more types of data or information, the calculations of certain types of emissions or removals, or 1 or more activities; and
+
+    - **(iii)** any additional—
+
+      - **(A)** requirements for recognition of an organisation; and
+
+      - **(B)** restrictions on the employees of the organisation who may carry out the duties of the organisation in respect of the recognition; and
+
+    - **(iv)** the period for which a person or organisation may be recognised, and the process for the renewal of recognition; and
+
+    - **(v)** conditions of recognition, which may include (but are not limited to) ongoing competency and professional standard requirements, membership of a professional body, and the provision of reports to the chief executive; and
+
+    - **(vi)** the procedure for, and circumstances in which, recognition may be suspended or revoked; and
+
+    - **(vii)** fees for recognition of a person or organisation, which may vary depending on the class of persons or organisations, or the type of verification in respect of which recognition is sought.
+
+- **(2)** A regulation made under subsection (1) may apply—
+
+  - **(a)** generally or with respect to different classes of activity, persons, parts of New Zealand, or other things; or
+
+  - **(b)** in respect of the same classes of activity, persons, parts of New Zealand, or other things, in different circumstances; or
+
+  - **(c)** generally or at any specified time of each year.
+
+- **(3)** A regulation made under subsection (1)(a) to (d) may have retrospective effect if the regulation is expressed to apply from the commencement of the year in which it is made, or in respect of a period after any particular date within the year in which it is made.
+
+- **(4)** A regulation made under subsection (1)(b), and any associated regulations made under other paragraphs of subsection (1),—
+
+  - **(a)** may, without limiting subsection (1), relate to emissions or removals that—
+
+    - **(i)** stem directly from an activity; or
+
+    - **(ii)** are associated with a product or other thing that is the subject of the activity; and
+
+  - **(b)** may require the use of a computer programme available via the Internet site of the department of the chief executive; and
+
+  - **(c)** must not cover any emissions in respect of which another person is required to surrender units or any removals of greenhouse gases in respect of which another person is entitled to a transfer of New Zealand units under this Act.
+
+- **(5)** In making a recommendation in relation to a regulation under subsection (1)(a) or (b), the Minister must have regard to New Zealand’s international obligations (if any) in respect of the collection of data and information relating to, and the measurement of, emissions and removals from the activity.
+
+- **(6)** Any guidelines or standards issued by the chief executive under regulations made under subsection (1)(d) are regulations for the purposes of the Regulations (Disallowance) Act 1989, but not for the purposes of the Acts and Regulations Publication Act 1989.
+
+## History
+
+- Section 163: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

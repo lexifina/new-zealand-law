@@ -1,0 +1,27 @@
+# Section 138: Obligation to pay penalty not suspended by appeal
+
+- **(1)** The obligation to pay and the right to receive and recover any excess emissions penalty or interest imposed under section 134, 136, or 137, and the obligation to surrender any additional units under section 136, are not suspended by any review or appeal.
+
+- **(2)** If the applicant or appellant is successful in the review or appeal, the amount of any excess emissions penalty or interest paid by the applicant must be refunded to the applicant or appellant by the chief executive, and any units not required to be surrendered must be reimbursed in accordance with the procedure specified in section 124.
+
+- **(3)** However, any obligation on the chief executive under subsection (2) is suspended pending the outcome of any appeal filed under section 146.
+
+- **(4)** The chief executive must pay interest on any refunded excess emissions penalty and interest calculated in accordance with the following formula:
+
+> ((X × Y) ÷ 365) × Z
+
+  where—
+
+  - **(X)** is the number of days in the period that—
+
+    - **(a)** commences on the day on which the relevant penalty is lodged to the credit of the chief executive; and
+
+    - **(b)** ends on the day on which the relevant penalty is refunded by the chief executive; and
+
+  - **(Y)** is the amount of penalty and interest that, having been paid, is caused to be refunded in accordance with the outcome of a successful appeal; and
+
+  - **(Z)** is the rate of interest specified by the Governor-General by Order in Council made under section 137(2)(a).
+
+## History
+
+- Section 138: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

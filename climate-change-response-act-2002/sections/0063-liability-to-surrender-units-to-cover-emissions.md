@@ -1,0 +1,13 @@
+# Section 63: Liability to surrender units to cover emissions
+
+- **(1)** A participant is liable to surrender 1 unit for each whole tonne of emissions from each activity listed in Schedule 3 or 4 that the participant carries out,—
+
+  - **(a)** as calculated in accordance with this Act; and
+
+  - **(b)** at the times required under this Act.
+
+- **(2)** If a participant is liable to surrender units under this Act, the participant must make an application under section 18C to transfer the required number of units from the participant’s holding account to a surrender account designated by the chief executive.
+
+## History
+
+- Section 63: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -1,0 +1,11 @@
+# Section 115: Appeal from decisions of chief executive
+
+- **(1)** An applicant who is dissatisfied with an emissions ruling, or a decision to decline to make an emissions ruling, may, within 20 working days after the date on which notice of the ruling or decision is given, appeal to a District Court against the ruling or decision.
+
+- **(2)** The District Court may confirm, reverse, or modify the emissions ruling or decision appealed against.
+
+- **(3)** An emissions ruling or decision appealed against under this section continues in force pending the determination of the appeal, and no person is excused from complying with any of the provisions of this Act on the ground that any appeal is pending.
+
+## History
+
+- Section 115: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

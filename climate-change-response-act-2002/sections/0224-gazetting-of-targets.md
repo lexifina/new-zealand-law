@@ -1,0 +1,19 @@
+# Section 224: Gazetting of targets
+
+- **(1)** The Minister responsible for the administration of this Act must set a target.
+
+- **(2)** The Minister responsible for the administration of the Act may set a target, or amend or revoke an existing target, at any time.
+
+- **(3)** As soon as practicable after setting, amending, or revoking a target under this section, the Minister must—
+
+  - **(a)** publicly notify the target or revocation of the target in the *Gazette*; and
+
+  - **(b)** make the target or revocation of the target publicly accessible via the Internet site of the department of the chief executive responsible for the administration of this Act.
+
+- **(4)** To avoid doubt, the *Gazette* notice in subsection (1) may not be treated as a regulation for the purposes of the Regulations (Disallowance) Act 1989 or the Acts and Regulations Publications Act 1989.
+
+- **(5)** To avoid doubt, any number of targets may be set using the process under this section.
+
+## History
+
+- Section 224: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

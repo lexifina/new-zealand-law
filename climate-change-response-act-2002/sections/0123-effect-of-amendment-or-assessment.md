@@ -1,0 +1,27 @@
+# Section 123: Effect of amendment or assessment
+
+- **(1)** If the chief executive makes an amendment under section 120 or an assessment under section 121, the chief executive must, as soon as practicable after making the amendment or assessment, notify the participant of—
+
+  - **(a)** the particulars of the amendment or assessment; and
+
+  - **(b)** any grounds or information upon which the amendment or assessment was based; and
+
+  - **(c)** the right of the person to seek a review of the decision under section 144.
+
+- **(2)** A notice under subsection (1) must, if relevant, be accompanied by a penalty notice under section 134(3)(b).
+
+- **(3)** If the amendment or assessment results in a liability for the person to surrender units or any additional units, the participant must surrender those units within 90 days after the date of the notice under subsection (1).
+
+- **(4)** If the amendment shows that a participant has surrendered too many units, the chief executive must, within 20 working days after the date of the notice under subsection (1), arrange for reimbursement to the participant, in accordance with section 124, of the number of units incorrectly surrendered.
+
+- **(5)** If the amendment or assessment results in an entitlement for a participant to receive New Zealand units for the participant’s removal activities, the chief executive must notify the Minister of Finance under section 64(2) of the entitlement.
+
+- **(6)** If the amendment shows that a participant was transferred too many New Zealand units for the participant’s removal activities, the participant must, within 90 days after the date of the notice under subsection (1), repay the number of units to which the amendment shows the participant was not entitled by transferring them to a Crown holding account designated by the chief executive.
+
+- **(7)** Units repaid by any person under subsection (6) must be of a type that may be transferred to a surrender account at the time the unit is repaid.
+
+- **(8)** The chief executive is not required to meet the time frame in subsection (4) if consultation under section 124(6) on the units to be reimbursed makes this impracticable.
+
+## History
+
+- Section 123: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

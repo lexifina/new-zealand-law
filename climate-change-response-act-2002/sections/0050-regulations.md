@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations for any or all of the following purposes:
 
-  - **(a)** procedures and requirements relating to any powers of the Minister of Finance under subpart 1 of Part 2:
+  - **(a)**
 
   - **(b)** prescribing agencies whose employees may act as inspectors under section 36, being—
 
@@ -10,65 +10,27 @@
 
     - **(ii)** a Crown Research Institute within the meaning of the Crown Research Institutes Act 1992:
 
-  - **(c)** prescribing matters, including (but not limited to) limitations, restrictions, conditions, exemptions, requirements, or prohibitions, in respect of—
+  - **(c)**
 
-    - **(i)** the transfer of units, including (but not limited to)—
+  - **(ca)**
 
-      - **(A)** the transfer of units from an account holder's holding account to another account in an overseas registry:
+  - **(d)**
 
-      - **(B)** the transfer of units within the unit register:
+  - **(e)**
 
-      - **(C)** the transfer of units from an overseas registry:
+  - **(f)**
 
-      - **(D)** prohibitions on the transfer of units for the purposes of holding those units in an account in the Registry:
+  - **(g)**
 
-    - **(ii)** the opening or closing of holding accounts:
+  - **(h)**
 
-  - **(ca)** prescribing matters in respect of the holding, cancellation, and carry-over of units, including (but not limited to) limitations, restrictions, conditions, exemptions, requirements, procedures, or thresholds:
+  - **(i)** prescribing forms and notices for the purposes of this Part:
 
-  - **(d)** prescribing procedures, requirements, and other matters in respect of the unit register and its operation, including, but not limited to, matters relating to—
+  - **(j)** for the purposes of, and subject to, Part 2, giving effect to the terms of the Convention and the Protocol, including any decisions, rules, guidelines, principles, measures, methodologies, modalities, procedures, mechanisms, or other matters adopted, agreed on, made, or approved in accordance with the Convention or the Protocol:
 
-    - **(i)** access to the unit register:
+  - **(k)** providing for the matters that are contemplated by, or necessary for, giving full effect to this Part and for its due administration.
 
-    - **(ii)** the location of the unit register:
-
-    - **(iii)** the hours of access to the unit register:
-
-    - **(iv)** the format of unique numbers to be used in the unit register:
-
-    - **(v)** the exchange of data between—
-
-      - **(A)** the Registry and overseas registries:
-
-      - **(B)** the Registry and the independent transactions log:
-
-    - **(vi)** the registration of transactions:
-
-    - **(vii)** the form and content of the unit register:
-
-  - **(e)** prescribing matters in respect of which fees are payable under this Act and the amounts of those fees:
-
-  - **(f)** prescribing procedures for the payment of prescribed fees:
-
-  - **(g)** prescribing procedures, requirements, and other matters in respect of the form, use, and manner of obtaining electronic verification statements to confirm a registration:
-
-  - **(h)** prescribing procedures, requirements, and other matters in respect of searching the unit register, including, but not limited to,—
-
-    - **(i)** the criteria by which a search may be conducted:
-
-      - **(ii)** the method of disclosure:
-
-      - **(iii)** the form of search results:
-
-      - **(iv)** the abbreviations, expansions, or symbols that may be used in search results:
-
-  - **(i)** prescribing forms and notices for the purposes of this Act:
-
-    - **(j)** for the purposes of, and subject to, Part 2, giving effect to the terms of the Convention and the Protocol, including any decisions, rules, guidelines, principles, measures, methodologies, modalities, procedures, mechanisms, or other matters adopted, agreed on, made, or approved in accordance with the Convention or the Protocol:
-
-    - **(k)** providing for the matters that are contemplated by, or necessary for, giving full effect to this Act and for its due administration.
-
-- **(2)** If recommended by the Minister responsible for the inventory agency, the Governor-General may, by Order in Council, make regulations requiring persons to keep and provide information to the inventory agency for the purpose of estimating New Zealand's human-induced emissions by sources and removals by sinks of greenhouse gases on any or all of the following:
+- **(2)** If recommended by the Minister, the Governor-General may, by Order in Council, make regulations requiring persons to keep and provide information to the inventory agency for the purpose of estimating New Zealand's human-induced emissions by sources and removals by sinks of greenhouse gases on any or all of the following:
 
   - **(a)** emissions of greenhouse gases into the atmosphere from industrial or trade premises:
 
@@ -92,13 +54,13 @@
 
   - **(k)** native and planted trees, the amount of harvesting, the area of land in scrub, and the area of land in other land uses that are necessary to determine land use change under Article 3.3 or Article 3.4 of the Protocol.
 
-- **(3)** If recommended by the Minister responsible for the inventory agency, the Governor-General may, by Order in Council, make regulations requiring persons to provide to the inventory agency information that the person holds on any matter specified in subsection (2) for any year from 1989 to the current reporting year.
+- **(3)** If recommended by the Minister, the Governor-General may, by Order in Council, make regulations requiring persons to provide to the inventory agency information that the person holds on any matter specified in subsection (2) for any year from 1989 to the current reporting year.
 
 - **(4)** Regulations made under subsection (2) may specify the manner and form in which records must be kept and provided, including specifying that those records must be declared as true, the form of that declaration, and who must sign that declaration.
 
-- **(5)** Regulations made under subsection (1) or subsection (2) may be made in respect of different persons, transactions, classes of persons, or classes of transactions.
+- **(5)** Regulations made under subsection (1) or (2) may be made in respect of different persons or classes of persons.
 
-  (6) For the purposes of subsection (5), **classes of persons** includes local authorities.
+- **(6)** For the purposes of subsection (5), **classes of persons** includes local authorities.
 
 - **(7)** Any regulations made under this section must be consistent with—
 
@@ -110,7 +72,16 @@
 
 ## History
 
-- Subsection (1)(c) was substituted, as from 14 November 2006, by section 29(1) Climate Change Response Amendment Act 2006 (2006 No 59).
-- Subsection (1)(ca) was inserted, as from 14 November 2006, by section 29(1) Climate Change Response Amendment Act 2006 (2006 No 59).
-- Subsection (1)(d)(vii) was inserted, as from 14 November 2006, by section 29(2) Climate Change Response Amendment Act 2006 (2006 No 59).
-- Subsection (1)(e) was amended, as from 14 November 2006, by section 29(3) Climate Change Response Amendment Act 2006 (2006 No 59) by substituting the words this Act for the expression section 28(1).
+- Section 50(1)(a): repealed, on 26 September 2008, by section 47(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(c): repealed, on 26 September 2008, by section 47(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(ca): repealed, on 26 September 2008, by section 47(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(d): repealed, on 26 September 2008, by section 47(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(e): repealed, on 26 September 2008, by section 47(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(f): repealed, on 26 September 2008, by section 47(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(g): repealed, on 26 September 2008, by section 47(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(h): repealed, on 26 September 2008, by section 47(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(i): amended, on 26 September 2008, by section 47(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(k): amended, on 26 September 2008, by section 47(10) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(2): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(3): amended, on 26 September 2008, by section 47(11) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(5): substituted, on 26 September 2008, by section 47(12) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

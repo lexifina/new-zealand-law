@@ -1,0 +1,19 @@
+# Section 181: When deforestation to be treated as occurring in respect of pre-1990 forest land
+
+- **(1)** Subject to subsection (3), a landowner (or in the circumstances in section 180(2), a third party) converting a hectare of pre-1990 forest land to land that is not forest land, is to be treated as carrying out an activity listed in Part 1 of Schedule 3 on the date the hectare is cleared as part of the deforestation process.
+
+- **(2)** Subsection (3) applies to a landowner converting a hectare of pre-1990 forest land that was cleared but not deforested prior to—
+
+  - **(a)** the forest land being transferred to the landowner; or
+
+  - **(b)** control of the forest land reverting to that landowner following the expiry or termination of a forestry right, Crown forestry licence, lease, or other agreement that relates to the land.
+
+- **(3)** A landowner to whom this subsection applies is to be treated as carrying out an activity listed in Part 1 of Schedule 3 on the date of the first action on the hectare of pre-1990 forest land following—
+
+  - **(a)** the date of transfer of the land that is inconsistent with the hectare remaining forest land; or
+
+  - **(b)** the date of the expiry or termination of the forestry right, Crown forestry licence, lease, or other agreement relating to the land that is inconsistent with the hectare remaining forest land.
+
+## History
+
+- Section 181: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

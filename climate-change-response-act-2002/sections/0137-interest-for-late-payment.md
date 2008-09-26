@@ -1,0 +1,49 @@
+# Section 137: Interest for late payment
+
+- **(1)** This section applies if a person—
+
+  - **(a)** has failed to surrender or repay units when required to do so and is liable to pay an excess emissions penalty in relation to those units under section 134(2)(b)(i) or (iii); or
+
+  - **(b)** is required to surrender or repay units under section 123 and is liable to pay an excess emissions penalty in relation to those units under section 134(2)(b)(ii); or
+
+  - **(c)** is required to surrender units and pay an excess emissions penalty under section 136; or
+
+  - **(d)** does not comply, or comply in full, with the requirement to surrender or repay units and to pay the penalty by the relevant date.
+
+- **(2)** If this section applies, the person is liable to pay interest on the full amount of the excess emissions penalty—
+
+  - **(a)** at the rate prescribed by the Governor-General by Order in Council; and
+
+  - **(b)** for the period from the date by which the penalty was due to be paid until the associated liability to surrender or repay units (or to pay any associated debt under section 159) has been met, and until the penalty and any interest due have been paid in full.
+
+- **(3)** To avoid doubt, interest accrues under subsection (2) even if the amount of the excess emissions penalty in a penalty notice has been paid in full if the associated requirement to surrender or repay units (or to pay any associated debt under section 159) has not been met in full.
+
+- **(4)** Despite anything in this section, the chief executive may remit any amount of interest that has accrued under this section, if the chief executive is satisfied that—
+
+  - **(a)** the failure of the person to comply with the requirement to surrender or repay units and pay the penalty in full arises as a result of an event or circumstance beyond the control of that person; and
+
+  - **(b)** as a consequence of that event or circumstance, the person has a reasonable justification or excuse for the non-compliance; and
+
+  - **(c)** the person corrected the failure to comply as soon as practicable.
+
+- **(5)** Without limiting the chief executive’s discretion under subsection (4), an event or circumstance may include—
+
+  - **(a)** an accident or a disaster; or
+
+  - **(b)** illness or emotional or mental distress.
+
+- **(6)** Despite anything in this section, the chief executive may remit part of an amount of interest that has accrued under this section if the chief executive is satisfied that it would be manifestly unfair or unjust to impose the full amount.
+
+- **(7)** For the purposes of this section, an **event or circumstance** does not include—
+
+  - **(a)** an act or omission of an agent of a person, unless the chief executive is satisfied that the act or omission was caused by an event or circumstance beyond the control of the agent—
+
+    - **(i)** that could not have been anticipated; and
+
+    - **(ii)** the effect of which could not have been avoided by compliance with accepted standards of business organisation and professional conduct; or
+
+  - **(b)** a person’s financial position.
+
+## History
+
+- Section 137: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

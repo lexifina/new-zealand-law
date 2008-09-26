@@ -1,6 +1,10 @@
 # Section 25: Correction of unit register
 
-- **(1)** An account holder who has registered a transaction or the Minister of Finance may submit a request to the Registrar to correct any inaccuracy recorded in the unit register in relation to that transaction.
+- **(1)** If the unit register records a transaction inaccurately, and the inaccuracy is the result of an error or omission made by the Registrar when registering the transaction, then a request to correct the inaccuracy may be submitted by—
+
+  - **(a)** the Minister of Finance, if the Registrar registered the transaction following receipt of a direction from the Minister of Finance; or
+
+  - **(b)** the account holder who applied to register the transaction.
 
 - **(2)** The request—
 
@@ -14,7 +18,7 @@
 
   - **(c)** must be in the form, and accompanied by the fees (if any), prescribed in regulations made under this Act.
 
-- **(3)** If the Registrar is satisfied that the unit register is inaccurate in any respect, the Registrar must—
+- **(3)** If the Registrar is satisfied that the unit register is inaccurate in any respect, the Registrar may—
 
   - **(a)** correct the unit register accordingly; and
 
@@ -28,10 +32,14 @@
 
     - **(i)** any person whom the Registrar considers to be affected by the correction; and
 
-    - **(ii)** the independent transaction log; and
+    - **(ii)** the international transaction log (if required to do so); and
 
-    - **(iii)** any other persons, by posting it on the Registry's Internet site.
+    - **(iii)** an overseas registry (if required to do so).
 
 ## History
 
 - Section 25: substituted, on 19 November 2007, by section 20 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 25(1): substituted, on 26 September 2008, by section 29(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 25(3): amended, on 26 September 2008, by section 29(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 25(3)(c)(ii): substituted, on 26 September 2008, by section 29(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 25(3)(c)(iii): substituted, on 26 September 2008, by section 29(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

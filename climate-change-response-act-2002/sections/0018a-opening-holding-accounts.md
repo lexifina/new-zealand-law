@@ -8,7 +8,7 @@
 
   - **(a)** open a holding account in the applicant's name; and
 
-  - **(b)** provide the applicant with a representative identifier.
+  - **(b)** provide the applicant with an account number.
 
 - **(4)** If the application is incomplete, the Registrar must, as soon as practicable, ask the applicant to provide the information or fee (if any) that is required to make the application complete.
 
@@ -19,3 +19,4 @@
 ## History
 
 - Section 18A: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18A(3)(b): amended, on 26 September 2008, by section 17 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

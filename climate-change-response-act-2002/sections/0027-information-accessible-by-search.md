@@ -1,61 +1,112 @@
 # Section 27: Information accessible by search
 
-The following information must be accessible by a search of the unit register via the Registry's Internet site:
+- **(1)** The following information must be accessible by a search of the unit register:
 
-- **(a)** up-to-date information for each account, including, but not limited to,—
+  - **(a)** the following up-to-date information for each account:
 
-  - **(i)** the name of the account holder; and
+    - **(i)** the name of the account holder; and
 
-  - **(ii)** the type of account; and
+    - **(ii)** the type of account; and
 
-  - **(iii)** the relevant commitment period of any—
+    - **(iii)** the account number; and
 
-    - **(A)** general cancellation account or retirement account; and
+    - **(iv)** the full name, mailing address, telephone number, fax number, and email address of any primary representatives of the account holder; and
 
-    - **(B)** long-term certified emission reduction replacement account or temporary certified emission reduction replacement account.
+  - **(b)** a list of account holders; and
 
-  - **(iv)** the representative identifier; and
+  - **(c)** the relevant commitment period of any—
 
-  - **(v)** the full name, mailing address, telephone number, fax number, and email address of the representative of the account holder; and
+    - **(i)** general cancellation account or retirement account; and
 
-- **(b)** holding and transactional information for each calendar year, including, but not limited to,—
+    - **(ii)** long-term certified emission reduction replacement account or temporary certified emission reduction replacement account; and
 
-  - **(i)** the total quantity of units in each account at the beginning of the year; and
+  - **(d)** any other information prescribed in regulations made under this Part.
 
-  - **(ii)** the total quantity of assigned amount units issued on the basis of the initial assigned amount; and
+- **(2)** The following information must be made accessible by a search of the unit register, and be available by 31 January in each year, in a form that shows the relevant totals at the end of the previous year:
 
-  - **(iii)** the total quantity of emission reduction units issued on the basis of a joint implementation project; and
+  - **(a)** the total holdings of Kyoto units in the Registry; and
 
-  - **(iv)** the total quantity of units transferred from other registries, and the identity of the transferring accounts and registries; and
+  - **(b)** the total holdings of assigned amount units, emission reduction units, certified emission reduction units, long-term certified emission reduction units, temporary certified emission reduction units, and removal units in the Registry; and
 
-  - **(v)** the total quantity of removal units issued in relation to sink activities; and
+  - **(c)** the total quantity of New Zealand units issued during that year; and
 
-  - **(vi)** the total quantity of units transferred to other registries, and the identity of the acquiring accounts and registries; and
+  - **(d)** the total quantity of New Zealand units transferred for each removal activity during that year; and
 
-  - **(vii)** the total quantity of units transferred to the sink cancellation account; and
+  - **(e)** the total holdings of New Zealand units in the Registry; and
 
-  - **(viii)** the total quantity of units transferred to the non-compliance cancellation account; and
+  - **(f)** the total holdings of approved overseas units in the Registry; and
 
-  - **(ix)** the total quantity of units transferred to the general cancellation account; and
+  - **(g)** the total holdings of each type of approved overseas units in the Registry; and
 
-  - **(x)** the total quantity of units retired; and
+  - **(h)** the total quantity of assigned amount units issued on the basis of New Zealand’s initial assigned amount during that year; and
 
-  - **(xi)** the total quantity of assigned amount units, certified emission reduction units, and emission reduction units carried over from a previous commitment period; and
+  - **(i)** the total quantity of emission reduction units issued on the basis of a joint implementation project during that year; and
 
-  - **(xia)** the total quantity of long-term certified emission reduction units in each account; and
+  - **(j)** the following information in relation to units transferred to the Registry from overseas registries during that year:
 
-  - **(xib)** the total quantity of temporary certified emission reduction units in each account; and
+    - **(i)** the total quantity of units transferred; and
 
-  - **(xic)** the expiry date of each long-term certified emission reduction unit and each temporary certified emission reduction unit; and
+    - **(ii)** the total quantity of each type of unit transferred; and
 
-  - **(xii)**
+    - **(iii)** the identity of the transferring overseas registries, including the total quantity of—
 
-- **(c)** a list of account holders; and
+      - **(A)** units transferred from each overseas registry; and
 
-- **(d)** any other information prescribed in regulations made under this Act.
+      - **(B)** each type of unit transferred from each overseas registry; and
+
+  - **(k)** the following information in relation to units transferred from the Registry to overseas registries during that year:
+
+    - **(i)** the total quantity of units transferred; and
+
+    - **(ii)** the total quantity of each type of unit transferred; and
+
+    - **(iii)** the identity of the acquiring overseas registries, including the total quantity of—
+
+      - **(A)** units transferred to each overseas registry; and
+
+      - **(B)** each type of unit transferred to each overseas registry; and
+
+  - **(l)** the total quantity of units transferred between holding accounts in the Registry during that year; and
+
+  - **(m)** the total quantity of each type of unit transferred between holding accounts in the Registry during that year; and
+
+  - **(n)** the total quantity of removal units issued in relation to sink activities during that year; and
+
+  - **(o)** the total quantity of Kyoto units transferred to the sink cancellation account during that year; and
+
+  - **(p)** the total quantity of Kyoto units transferred to the non-compliance cancellation account during that year; and
+
+  - **(q)** the total quantity of units transferred to the general cancellation account during that year; and
+
+  - **(r)** the total quantity of Kyoto units retired during that year; and
+
+  - **(s)** the total quantity of units surrendered during that year; and
+
+  - **(t)** the total quantity of each type of unit surrendered during that year; and
+
+  - **(u)** the following information in relation to New Zealand units transferred to the conversion account during that year:
+
+    - **(i)** the total quantity of New Zealand units converted; and
+
+    - **(ii)** the total quantity of New Zealand units converted for the purpose of transferring designated assigned amount units to—
+
+      - **(A)** an account in an overseas registry; or
+
+      - **(B)** the general cancellation account; and
+
+  - **(v)** the total quantity of assigned amount units, certified emission reduction units, and emission reduction units carried-over from a previous commitment period during that year; and
+
+  - **(w)** the expiry date of each long-term certified emission reduction unit and each temporary certified emission reduction unit held in the Registry.
+
+- **(3)** The following information must be accessible by a search of the unit register in a form that shows the relevant totals at the beginning of the previous year:
+
+  - **(a)** the total holdings of Kyoto units in each holding account in the Registry (including any holding account held by the Crown); and
+
+  - **(b)** the total holdings of assigned amount units, emission reduction units, certified emission reduction units, long-term certified emission reduction units, temporary certified emission reduction units, and removal units in each holding account in the Registry (including any holding account held by the Crown).
 
 ## History
 
+- Section 27: substituted, on 26 September 2008, by section 31 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 27: amended, on 19 November 2007, by section 22(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 27(a)(iii): substituted, on 19 November 2007, by section 22(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 27(b): amended, on 19 November 2007, by section 22(3) of the Climate Change Response Amendment Act 2006 (2006 No 59).

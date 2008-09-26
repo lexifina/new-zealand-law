@@ -2,21 +2,21 @@
 
 - **(1)** An account holder may submit a request to the Registrar to close 1 or more of that account holder's holding accounts in the unit register by using the form and paying the fee (if any) prescribed in regulations made under this Act.
 
-- **(2)** The Minister responsible for the Registry may give a direction to the Registrar to close an account holder's holding account—
+- **(2)** The chief executive may give a direction to the Registrar to close an account holder's holding account—
 
-  - **(a)** if the Minister responsible for the Registry has the written consent of the account holder; or
+  - **(a)** if the chief executive has the written consent of the account holder; or
 
   - **(b)** where written consent is not given,—
 
-    - **(i)** if the Minister responsible for the Registry has given the account holder reasonable notice; and
+    - **(i)** if the chief executive has given the account holder reasonable notice; and
 
     - **(ii)** if—
 
       - **(A)** the closure is required to comply with New Zealand's obligations under the Protocol; or
 
-      - **(B)** the account holder has failed to comply with this Act or any regulations made under this Act; or
+      - **(B)** the account holder has failed to comply with this Part or any regulations made regarding the matters specified in section 30G; or
 
-      - **(C)** the Minister responsible for the Registry is satisfied that the account holder no longer requires the account.
+      - **(C)** the chief executive is satisfied that the account holder no longer requires the account.
 
 - **(3)** If there are any units remaining in a holding account when it is closed,—
 
@@ -28,8 +28,21 @@
 
 - **(5)** The Registrar may not close a holding account if the account holder provides an incomplete request.
 
-- **(6)** For the purposes of subsection (2)(b)(i), **reasonable notice** means sufficient opportunity in the circumstances to transfer the units to another account before the holding account that is the subject of the closure direction is closed.
+- **(6)** For the purposes of subsection (2)(b)(i), **reasonable notice** means sufficient opportunity in the circumstances to—
+
+  - **(a)** transfer the units to another account before the holding account that is the subject of the closure direction is closed; or
+
+  - **(b)** in the case of non-compliance, comply with this Part or any regulations made under section 30G; or
+
+  - **(c)** if the chief executive is satisfied that an account holder no longer requires a holding account, make a written submission to the chief executive, before the account is closed, regarding the account holder’s need to retain the account.
 
 ## History
 
 - Section 18B: inserted, on 19 November 2007, by section 14 of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 18B(2): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(a): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(b)(i): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(b)(ii)(B): amended, on 26 September 2008, by section 18(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(b)(ii)(B): amended, on 26 September 2008, by section 18(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(2)(b)(ii)(C): amended, on 26 September 2008, by section 18(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 18B(6): substituted, on 26 September 2008, by section 18(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -1,0 +1,35 @@
+# Section 153: Effect of being member of consolidated group
+
+- **(1)** The nominated entity of a consolidated group must—
+
+  - **(a)** have a holding account in the name of the consolidated group for the purposes of meeting the members’ obligations under this Part and Part 5; and
+
+  - **(b)** record in that holding account the names of all the members of the consolidated group; and
+
+  - **(c)** submit a single annual emissions return for the consolidated group in respect of a year, which must—
+
+    - **(i)** meet the requirements of section 65(2) in respect of the activities listed in the notice under section 150(4)(a)(ii) or 151(2)(a)(ii) carried out by each member of the consolidated group:
+
+    - **(ii)** be signed by the nominated entity in accordance with section 65(2)(f) on behalf of the consolidated group.
+
+- **(2)** Each member of a consolidated group is jointly and severally liable to surrender the amount of units assessed in relation to the consolidated group in any year, and that joint and several liability is in substitution for any liability of those members under this Part or Part 5 individually in respect of units to be surrendered for that year (to the extent that the surrender obligation relates to a period when the entity is a member of the consolidated group).
+
+- **(3)** The liability of every member of the consolidated group to surrender units in respect of any year is met by the transfer of the units assessed in relation to the consolidated group from the consolidated group’s holding account to a surrender account designated by the chief executive.
+
+- **(4)** Each member of a consolidated group is jointly entitled to any New Zealand units assessed in relation to the removal activities of the consolidated group in any year, and that joint entitlement is in substitution for any entitlement of those members under this Part or Part 5 individually in respect of units to be transferred for that year (to the extent that the entitlement relates to a period when the entity is a member of the consolidated group).
+
+- **(5)** The entitlement of every member of the consolidated group to be transferred units for removal activities in respect of any year must be met by the transfer of the number of units assessed in relation to the consolidated group to the consolidated group’s holding account.
+
+- **(6)** This section—
+
+  - **(a)** does not prevent the nominated entity submitting—
+
+    - **(i)** a quarterly emissions return under section 66 for other removal activities of the consolidated group; or
+
+    - **(ii)** submitting an emissions return under section 118 in respect of a participant who is a member of the consolidated group; and
+
+  - **(b)** applies with any necessary modifications to the period of an emissions return in either of those circumstances.
+
+## History
+
+- Section 153: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

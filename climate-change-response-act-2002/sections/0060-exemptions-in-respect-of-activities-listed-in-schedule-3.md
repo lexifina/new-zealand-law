@@ -1,0 +1,55 @@
+# Section 60: Exemptions in respect of activities listed in Schedule 3
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, exempt any person or class of persons carrying out an activity listed in Schedule 3 from being a participant under this Act in respect of—
+
+  - **(a)** an activity; or
+
+  - **(b)** part of an activity; or
+
+  - **(c)** a proportion of the emissions from an activity; or
+
+  - **(d)** a combination of the matters specified in paragraphs (a) to (c).
+
+- **(2)** Before recommending the making of an order under subsection (1), the Minister must be satisfied that—
+
+  - **(a)** the order will not materially undermine the environmental integrity of the greenhouse gas emissions trading scheme established under this Act; and
+
+  - **(b)** the costs of making the order do not exceed the benefits of not making the order.
+
+- **(3)** In determining whether to recommend the making of an order under subsection (1), the Minister must have regard to the following matters:
+
+  - **(a)** the need to maintain the environmental integrity of the greenhouse gas emissions trading scheme established under this Act; and
+
+  - **(b)** the desirability of minimising any compliance and administrative costs associated with the greenhouse gas emissions trading scheme established under this Act; and
+
+  - **(c)** the relative costs of giving the exemption or not giving it, and who bears the costs; and
+
+  - **(d)** any alternatives that are available for achieving the objectives of the Minister in respect of giving the exemption; and
+
+  - **(e)** any other matters the Minister considers relevant.
+
+- **(4)** While an order made under this section is in force, any person or class of persons in respect of whom the order is made is not required to comply with the obligations imposed on participants under this Part and Part 5 in respect of the matters covered by the order.
+
+- **(5)** Before recommending the making or revocation of an order under this section, the Minister must—
+
+  - **(a)** consult with persons that the Minister considers are likely to be substantially affected by the making of the order; and
+
+  - **(b)** give those persons the opportunity to make submissions; and
+
+  - **(c)** consider those submissions.
+
+- **(6)** Despite anything in subsection (2) or (3), the Minister may make a recommendation for the making of an order under subsection (1) in respect of a person with whom the Crown has signed a negotiated greenhouse agreement if—
+
+  - **(a)** the negotiated greenhouse agreement was signed before 31 December 2005; and
+
+  - **(b)** the order relates to an activity of the person that is covered by the negotiated greenhouse agreement; and
+
+  - **(c)** the order is in force for a period not exceeding the term of the negotiated greenhouse agreement, including any extension of the term made in accordance with the agreement.
+
+- **(7)** The Minister is not required to comply with subsection (5) before recommending the making of an order under subsection (1) in respect of a person with whom the Crown has signed a negotiated greenhouse agreement.
+
+- **(8)** A failure to comply with subsection (5) does not affect the validity of any order made.
+
+## History
+
+- Section 60: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

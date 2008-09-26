@@ -1,0 +1,31 @@
+# Section 217: Transitional provision for penalties
+
+- **(1)** This section applies to a participant who submits an annual emissions return in respect of the activity in—
+
+  - **(a)** Part 1 of Schedule 3 that relates to the period from 1 January 2008 to 31 December 2009; or
+
+  - **(b)** Part 2 of Schedule 3 or Part 3 of Schedule 4 that relates to the year from 1 January 2011 to 31 December 2011; or
+
+  - **(c)** Part 3 of Schedule 3, subpart 1 of Part 4 of Schedule 3, and Part 4 of Schedule 4 that relates to the year from 1 January 2010 to 31 December 2010; or
+
+  - **(d)** subpart 2 of Part 4 of Schedule 3, Part 5 or 6 of Schedule 3, or Part 5 of Schedule 4 that relates to the year from 1 January 2013 to 31 December 2013.
+
+- **(2)** Despite anything in this Act,—
+
+  - **(a)** a participant to whom subsection (1)(a) applies is not liable under section 129(1)(a) for a failure to comply with section 62 in relation to the period before—
+
+    - **(i)** section 62 comes into force; and
+
+    - **(ii)** any regulations setting out the data or other prescribed information to be collected in relation to an activity listed in Part 1 of Schedule 3 come into force:
+
+  - **(b)** if the emissions return of a participant to whom subsection (1) applies is amended by the chief executive under section 120, the participant—
+
+    - **(i)** is liable to surrender any units or additional units required to be surrendered under section 123(3); but
+
+    - **(ii)** is not liable to pay an excess emissions penalty under section 134(2)(b)(ii) in relation to those units:
+
+  - **(c)** if a participant to whom subsection (1) applies fails to surrender units or additional units as required under section 123(3), section 159(1)(a) applies as if the date of the notice given under section 123(3) were the date of the penalty notice given under section 134 or 136.
+
+## History
+
+- Section 217: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

@@ -22,7 +22,7 @@
 
     - **(ii)** collection from government agencies and other agencies that hold relevant information; and
 
-    - **(iii)** collection in accordance with regulations made under this Act (if any); and
+    - **(iii)** collection in accordance with regulations made under this Part (if any); and
 
   - **(c)** estimate the emissions and removals by sinks for each source category; and
 
@@ -35,3 +35,4 @@
 ## History
 
 - Subsection (1)(b)(i) was amended, as from 14 November 2006, by section 25 Climate Change Response Amendment Act 2006 (2006 No 59) by adding the words , including (but not limited to) the quantities of long-term certified emission reduction units and temporary certified emission reduction units that have expired or have been replaced, retired, or cancelled.
+- Section 32(2)(b)(iii): amended, on 26 September 2008, by section 36 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
