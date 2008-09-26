@@ -1603,21 +1603,17 @@
 
 ### Part 31: Waste management
 
-> Part 31 (comprising section 537 to 548) was inserted, as from 1 April 1980, by section 2 Local Government Amendment Act 1979 (1979 No 59).
+> Part 31: repealed, on 26 September 2008, by section 61 of the Waste Minimisation Act 2008 (2008 No 89).
 
-> Sections 545 to 548, and the preceding heading, were repealed, as from 1 July 1992, by section 50 Local Government Amendment Act 1992 (1992 No 42).
-
-> Part 31 (comprising sections 537 to 544) was substituted, as from 8 August 1996, by section 2 Local Government Amendment Act (No 4) 1996 (1996 No 84). The previous heading to Part 31 read: Refuse collection and disposal.
-
-- [Section 537: Interpretation](sections/0537-interpretation.md)
-- [Section 538: Duty of territorial authority to encourage efficient waste management](sections/0538-duty-of-territorial-authority-to-encourage-efficient-waste-management.md)
-- [Section 539: Waste management plan](sections/0539-waste-management-plan.md)
-- [Section 540: Powers in respect of waste management](sections/0540-powers-in-respect-of-waste-management.md)
-- [Section 540A: Collection and disposal of waste](sections/0540a-collection-and-disposal-of-waste.md)
-- [Section 541: Waste management operations and facilities](sections/0541-waste-management-operations-and-facilities.md)
-- [Section 542: Bylaws](sections/0542-bylaws.md)
-- [Section 543: Grants](sections/0543-grants.md)
-- [Section 544: Allocation of costs](sections/0544-allocation-of-costs.md)
+- [Section 537: Interpretation](sections/0537-interpretation.md) *(repealed)*
+- [Section 538: Duty of territorial authority to encourage efficient waste management](sections/0538-duty-of-territorial-authority-to-encourage-efficient-waste-management.md) *(repealed)*
+- [Section 539: Waste management plan](sections/0539-waste-management-plan.md) *(repealed)*
+- [Section 540: Powers in respect of waste management](sections/0540-powers-in-respect-of-waste-management.md) *(repealed)*
+- [Section 540A: Collection and disposal of waste](sections/0540a-collection-and-disposal-of-waste.md) *(repealed)*
+- [Section 541: Waste management operations and facilities](sections/0541-waste-management-operations-and-facilities.md) *(repealed)*
+- [Section 542: Bylaws](sections/0542-bylaws.md) *(repealed)*
+- [Section 543: Grants](sections/0543-grants.md) *(repealed)*
+- [Section 544: Allocation of costs](sections/0544-allocation-of-costs.md) *(repealed)*
 - [Section 545: Meaning of *council*](sections/0545-meaning-of-council.md) *(repealed)*
 - [Section 546: Council may operate refuse collection and disposal services](sections/0546-council-may-operate-refuse-collection-and-disposal-services.md) *(repealed)*
 - [Section 547: Powers of council in respect of refuse collection and disposal service](sections/0547-powers-of-council-in-respect-of-refuse-collection-and-disposal-service.md) *(repealed)*
