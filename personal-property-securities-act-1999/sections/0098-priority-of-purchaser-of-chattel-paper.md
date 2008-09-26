@@ -2,9 +2,9 @@
 
 The interest of a purchaser of chattel paper who takes possession of the chattel paper in the ordinary course of the purchaser's business and for new value has priority over a security interest in the chattel paper—
 
-- **(a)** That was perfected, if the purchaser took possession of the chattel paper without knowledge of the security interest; or
+- **(a)** that was perfected, if the purchaser took possession of the chattel paper without knowledge of the security interest; or
 
-- **(b)** That has attached to proceeds of inventory, whether or not the purchaser took possession of the chattel paper without knowledge of the security interest.
+- **(b)** that has attached to proceeds of inventory, whether or not the purchaser took possession of the chattel paper without knowledge of the security interest.
 
 > Example
 >

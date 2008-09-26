@@ -4,4 +4,4 @@ The Registrar may, with the consent of the secured party, correct any clerical e
 
 ## History
 
-- Section 170A was inserted, as from 15 April 2004, by section 23 Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 170A: inserted, on 15 April 2004, by section 23 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

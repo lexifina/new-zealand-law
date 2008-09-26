@@ -2,11 +2,11 @@
 
 - **(1)** A security interest attaches to collateral when—
 
-  - **(a)** Value is given by the secured party; and
+  - **(a)** value is given by the secured party; and
 
-  - **(b)** The debtor has rights in the collateral; and
+  - **(b)** the debtor has rights in the collateral; and
 
-  - **(c)** Except for the purpose of enforcing rights between the parties to the security agreement, the security agreement is enforceable against third parties within the meaning of section 36.
+  - **(c)** except for the purpose of enforcing rights between the parties to the security agreement, the security agreement is enforceable against third parties within the meaning of section 36.
 
 - **(2)** Subsection (1) does not apply if the parties to a security agreement have agreed that a security interest attaches at a later time, in which case the security interest attaches at the time specified in the agreement.
 

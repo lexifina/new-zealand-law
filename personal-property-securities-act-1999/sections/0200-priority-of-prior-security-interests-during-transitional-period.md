@@ -2,19 +2,19 @@
 
 - **(1)** During the transitional period,—
 
-  - **(a)** Priority between prior security interests will be determined by the prior law:
+  - **(a)** priority between prior security interests will be determined by the prior law:
 
 > Example
 >
 > During the transitional period, priority between 2 company charges that were in existence before the commencement of this Act will be determined in accordance with the law that was in force before that commencement.
 
-  - **(b)** Priority between a prior security interest that is deemed to be perfected by registration under section 195 or section 196 and a security interest perfected in accordance with this Act will be determined by this Act:
+  - **(b)** priority between a prior security interest that is deemed to be perfected by registration under section 195 or section 196 and a security interest perfected in accordance with this Act will be determined by this Act:
 
 > Example
 >
 > During the transitional period, priority between a company charge registered in accordance with the Companies (Registration of Charges) Act 1993 and a security interest perfected under this Act will be determined in accordance with this Act.
 
-  - **(c)** Priority between an unperfected prior security interest and another unperfected security interest will be determined by the order in which attachment occurred.
+  - **(c)** priority between an unperfected prior security interest and another unperfected security interest will be determined by the order in which attachment occurred.
 
 > Example
 >

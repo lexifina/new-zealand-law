@@ -6,6 +6,6 @@
 
 - **(3)** A security interest is not created only by an agreement or undertaking to postpone or subordinate the following:
 
-  - **(a)** The right of a person to performance of all or any part of an obligation to the right of another person to the performance of all or any part of another obligation of the same debtor:
+  - **(a)** the right of a person to performance of all or any part of an obligation to the right of another person to the performance of all or any part of another obligation of the same debtor:
 
-  - **(b)** All or any part of the rights of a secured party under a security agreement to all or any part of the rights of another secured party under another security agreement with the same debtor.
+  - **(b)** all or any part of the rights of a secured party under a security agreement to all or any part of the rights of another secured party under another security agreement with the same debtor.

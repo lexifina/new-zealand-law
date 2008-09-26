@@ -15,12 +15,12 @@
 - [Section 6: Part 2 (Preliminary provisions)](sections/0006-part-2-preliminary-provisions.md)
 - [Section 7: Part 3 (Principles relating to enforceability of security interests)](sections/0007-part-3-principles-relating-to-enforceability-of-security-interests.md)
 - [Section 8: Part 4 (Attachment and perfection of security interests in particular kinds of personal property)](sections/0008-part-4-attachment-and-perfection-of-security-interests-in-particular-k.md)
-- [Section 9: Part 5 (when buyers or lessees of goods or other collateral take goods or other collateral free of unperfected security interests)](sections/0009-part-5-when-buyers-or-lessees-of-goods-or-other-collateral-take-goods.md)
-- [Section 9A: Part 6 (additional provisions relating to when buyers or lessees of motor vehicles take motor vehicles free of security interest)—](sections/0009a-part-6-additional-provisions-relating-to-when-buyers-or-lessees-of-mot.md)
+- [Section 9: Part 5 (When buyers or lessees of goods or other collateral take goods or other collateral free of unperfected security interests)](sections/0009-part-5-when-buyers-or-lessees-of-goods-or-other-collateral-take-goods.md)
+- [Section 9A: Part 6 (Additional provisions relating to when buyers or lessees of motor vehicles take motor vehicles free of security interest)](sections/0009a-part-6-additional-provisions-relating-to-when-buyers-or-lessees-of-mot.md)
 - [Section 10: Part 7 (Priority between security interests)](sections/0010-part-7-priority-between-security-interests.md)
 - [Section 11: Part 8 (Priority of other interests in collateral)](sections/0011-part-8-priority-of-other-interests-in-collateral.md)
 - [Section 12: Part 9 (Enforcement of security interests)](sections/0012-part-9-enforcement-of-security-interests.md)
-- [Section 13: Part 10 (Personal Property Securities Register)](sections/0013-part-10-personal-property-securities-register.md)
+- [Section 13: Part 10 (Personal property securities register)](sections/0013-part-10-personal-property-securities-register.md)
 - [Section 14: Part 11 (Miscellaneous)](sections/0014-part-11-miscellaneous.md)
 - [Section 15: Part 12 (Transitional provisions)](sections/0015-part-12-transitional-provisions.md)
 
@@ -30,10 +30,10 @@
 *Interpretation*
 
 - [Section 16: Interpretation](sections/0016-interpretation.md)
-- [Section 17: Meaning of *security interest*](sections/0017-meaning-of-security-interest.md)
+- [Section 17: Meaning of security interest](sections/0017-meaning-of-security-interest.md)
 - [Section 17A: Subordinated trusts not security interests](sections/0017a-subordinated-trusts-not-security-interests.md)
-- [Section 18: Meaning of **possession** in certain cases](sections/0018-meaning-of-possession-in-certain-cases.md)
-- [Section 19: Meaning of **knowledge**](sections/0019-meaning-of-knowledge.md)
+- [Section 18: Meaning of possession in certain cases](sections/0018-meaning-of-possession-in-certain-cases.md)
+- [Section 19: Meaning of knowledge](sections/0019-meaning-of-knowledge.md)
 - [Section 20: Registration of financing statement not to constitute notice or knowledge](sections/0020-registration-of-financing-statement-not-to-constitute-notice-or-knowle.md)
 - [Section 21: Status of examples](sections/0021-status-of-examples.md)
 
@@ -111,7 +111,7 @@
 
 ### Part 5: When buyers or lessees of goods or other collateral take goods or other collateral free of security interest
 
-> The heading to Part 5 was amended, as from 15 April 2004, by section 13 Personal Property Securities Amendment Act 2004 (2004 No 30) by inserting the words or other collateral after the word goods in both places where it appears.
+> Part 5 heading: amended, on 15 April 2004, by section 13 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 
 - [Section 52: Buyer or lessee of collateral takes collateral free of unperfected security interests](sections/0052-buyer-or-lessee-of-collateral-takes-collateral-free-of-unperfected-sec.md)
 - [Section 53: Buyer or lessee of goods sold or leased in ordinary course of business takes goods free of certain security interests](sections/0053-buyer-or-lessee-of-goods-sold-or-leased-in-ordinary-course-of-business.md)
@@ -124,7 +124,7 @@
 - [Section 57: Interpretation](sections/0057-interpretation.md)
 - [Section 58: Buyer or lessee of motor vehicle acquired from registered trader takes motor vehicle free of security interest](sections/0058-buyer-or-lessee-of-motor-vehicle-acquired-from-registered-trader-takes.md)
 - [Section 59: Reimbursement of secured party by registered trader](sections/0059-reimbursement-of-secured-party-by-registered-trader.md)
-- [Section 60: Reimbursement of secured party by Fund](sections/0060-reimbursement-of-secured-party-by-fund.md) *(repealed)*
+- [Section 60: Reimbursement of secured party by fund](sections/0060-reimbursement-of-secured-party-by-fund.md) *(repealed)*
 - [Section 61: Procedure for making claims for reimbursement](sections/0061-procedure-for-making-claims-for-reimbursement.md)
 - [Section 62: Subrogation of rights of action against debtor and registered trader](sections/0062-subrogation-of-rights-of-action-against-debtor-and-registered-trader.md)
 - [Section 63: District Court Judge may declare certain persons responsible for repayment to registered trader](sections/0063-district-court-judge-may-declare-certain-persons-responsible-for-repay.md)
@@ -211,7 +211,7 @@
 
 *Interpretation*
 
-- [Section 104: Meaning of **surplus**](sections/0104-meaning-of-surplus.md)
+- [Section 104: Meaning of surplus](sections/0104-meaning-of-surplus.md)
 
 *Application*
 
@@ -265,14 +265,14 @@
 
 ### Part 10: Personal property securities register
 
-> This heading was substituted for the heading Removal of data from register, as from 15 April 2004, by section 23 Personal Property Securities Amendment Act 2004 (2004 No 30).
+> Heading: substituted, on 15 April 2004, by section 23 of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 
 
 *Interpretation*
 
 - [Section 135: Interpretation](sections/0135-interpretation.md)
 
-*Registrar of personal property securities*
+*Registrar of Personal Property Securities*
 
 - [Section 136: Appointment of Registrar](sections/0136-appointment-of-registrar.md)
 - [Section 137: Power of Registrar to delegate](sections/0137-power-of-registrar-to-delegate.md)
@@ -405,4 +405,4 @@
 - [Schedule 1: Acts amended](schedules/0001-acts-amended.md)
 - [Schedule 2: Regulations amended](schedules/0002-regulations-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
-- [Schedule 4: Regulations and Orders revoked](schedules/0004-regulations-and-orders-revoked.md)
+- [Schedule 4: Regulations and orders revoked](schedules/0004-regulations-and-orders-revoked.md)

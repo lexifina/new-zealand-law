@@ -1,6 +1,6 @@
 # Section 73: Priority of purchase money security interest in collateral or its proceeds, other than inventory or intangibles
 
-A purchase money security interest in collateral or its proceeds, other than inventory or intangibles, has priority over a non-purchase money security interest in the same collateral given by the same debtor if the purchase money security interest in the collateral or its proceeds is perfected not later than 10 working days after the day on which the debtor, or another person at the request of the debtor, obtained possession of the collateral, whichever is earlier.
+A purchase money security interest in collateral or its proceeds, other than inventory or intangibles, has priority over a non-purchase money security interest in the same collateral given by the same debtor if the purchase money security interest in the collateral or its proceeds is perfected not later than 10 working days after the day on which the debtor, or another person at the request of the debtor, obtained possession of the collateral, whichever is earlier.
 
 > Example
 >

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 15 April 2004, by section 28 Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 198(2): added, on 15 April 2004, by section 28 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

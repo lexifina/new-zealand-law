@@ -8,4 +8,4 @@ Despite anything to the contrary in any other Act or rule of law, a District Cou
 
 ## History
 
-- Section 63 was substituted, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
+- Section 63: substituted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).

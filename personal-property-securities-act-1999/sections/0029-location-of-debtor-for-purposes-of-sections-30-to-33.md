@@ -2,12 +2,12 @@
 
 For the purposes of sections 30 to 33,—
 
-- **(a)** A debtor that is a body corporate is located in the country of incorporation; and
+- **(a)** a debtor that is a body corporate is located in the country of incorporation; and
 
-- **(b)** A debtor that is not a body corporate is located at—
+- **(b)** a debtor that is not a body corporate is located at—
 
-  - **(i)** The debtor's place of business; or
+  - **(i)** the debtor's place of business; or
 
-  - **(ii)** The debtor's principal place of business (if the debtor has more than 1 place of business); or
+  - **(ii)** the debtor's principal place of business (if the debtor has more than 1 place of business); or
 
-  - **(iii)** The debtor's principal residence (if the debtor has no place of business).
+  - **(iii)** the debtor's principal residence (if the debtor has no place of business).

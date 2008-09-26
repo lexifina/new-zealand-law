@@ -1,22 +1,22 @@
 # Section 114: Notice of sale of collateral
 
-- **(1)** A secured party who intends to sell collateral under section 109 must, not less than 10 working days before selling the collateral, give notice to the following persons:
+- **(1)** A secured party who intends to sell collateral under section 109 must, not less than 10 working days before selling the collateral, give notice to the following persons:
 
-  - **(a)** The debtor:
+  - **(a)** the debtor:
 
-  - **(b)** Any person who has registered a financing statement in respect of the collateral that is effective at the time the secured party took possession of the collateral:
+  - **(b)** any person who has registered a financing statement in respect of the collateral that is effective at the time the secured party took possession of the collateral:
 
-  - **(c)** Any other person that has given the secured party notice that that person claims an interest in the collateral.
+  - **(c)** any other person that has given the secured party notice that that person claims an interest in the collateral.
 
 - **(2)** Subsection (1) does not apply if—
 
-  - **(a)** The collateral may perish within 10 working days of the secured party taking possession, or
+  - **(a)** the collateral may perish within 10 working days of the secured party taking possession; or
 
-  - **(b)** The secured party believes on reasonable grounds that the collateral will decline substantially in value if it is not disposed of immediately; or
+  - **(b)** the secured party believes on reasonable grounds that the collateral will decline substantially in value if it is not disposed of immediately; or
 
-  - **(c)** The cost of care and storage of the collateral is disproportionately large in relation to its value; or
+  - **(c)** the cost of care and storage of the collateral is disproportionately large in relation to its value; or
 
-  - **(d)** The collateral is foreign currency; or
+  - **(d)** the collateral is foreign currency; or
 
   - **(e)** the collateral consists of inventory; or
 
@@ -28,7 +28,7 @@
 
 - **(3)** If a security interest is over collateral and some, but not all, of the collateral is described in subsection (2), the secured party may sell the collateral described in subsection (2) under section 109 without complying with subsection (1).
 
-- **(4)** If the security interest is created or provided for by a mortgage over goods,
+- **(4)** If the security interest is created or provided for by a mortgage over goods,—
 
   - **(a)** sections 128 to 136 of the Property Law Act 2007 apply; and
 
@@ -42,11 +42,11 @@
 
 ## History
 
-- Section 114(2)(b): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(2)(e): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(2)(f): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(2)(g): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(2)(h): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(3): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(4): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 114(5): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(b): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(e): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(f): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(g): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(2)(h): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(3): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(4): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 114(5): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

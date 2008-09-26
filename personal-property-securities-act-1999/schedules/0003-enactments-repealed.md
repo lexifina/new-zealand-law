@@ -1,103 +1,97 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 192(1)*
+*Made under s 192(1)*
 
-1908, No 89—The Judicature Act 1908:
-Section 23A(1A) and (2).
-(RS Vol 22, p 107.)
+### Chattels Transfer Act 1924 (1924 No 49) (RS Vol 15, p 33)
 
-1924, No 49—The Chattels Transfer Act 1924.
-(RS Vol 15, p 33.)
+### Chattels Transfer Amendment Act 1925 (1925 No 21) (RS Vol 15, p 75)
 
-1925, No 21—The Chattels Transfer Amendment Act 1925.
-(RS Vol 15, p 75.)
+### Chattels Transfer Amendment Act 1931 (1931 No 34) (RS Vol 15, p 76)
 
-1931, No 34—The Chattels Transfer Amendment Act 1931.
-(RS Vol 15, p 76.)
+### Chattels Transfer Amendment Act 1952 (1952 No 25) (RS Vol 15, p 81)
 
-1936, No 58—The Statutes Amendment Act 1936:
-Section 16.
-(RS Vol 15, p 78.)
+### Chattels Transfer Amendment Act 1953 (1953 No 79) (RS Vol 15, p 81)
 
-1939, No 39—The Statutes Amendment Act 1939:
-Section 6.
-(RS Vol 15, p 78.)
+### Chattels Transfer Amendment Act 1963 (1963 No 78) (RS Vol 15, p 82)
 
-1940, No 18—The Statutes Amendment Act 1940:
-Section 5.
-(RS Vol 15, p 79.)
+### Chattels Transfer Amendment Act 1967 (1967 No 60) (RS Vol 15, p 82)
 
-1943, No 20—The Statutes Amendment Act 1943:
-Section 5.
-(RS Vol 15, p 80.)
+### Chattels Transfer Amendment Act 1969 (1969 No 71) (RS Vol 15, p 83)
 
-1945, No 40—The Statutes Amendment Act 1945:
-Section 5 (RS Vol 15, p 80.)
+### Chattels Transfer Amendment Act 1970 (1970 No 29) (RS Vol 15, p 84)
 
-> Statutes Amendment Act 1945: this item was amended, as from 1 May 2002, by section 14(1) Personal Property Securities Amendment Act 2001 (2001 No 23) by inserting, after the expression 1945, the expression : Section 5. *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
+### Chattels Transfer Amendment Act 1973 (1973 No 52) (RS Vol 15, p 86)
 
-1952, No 25—The Chattels Transfer Amendment Act 1952.
-(RS Vol 15, p 81.)
+### Chattels Transfer Amendment Act 1974 (1974 No 70) (RS Vol 15, p 88)
 
-1952, No 45—The Industrial and Provident Societies Amendment Act 1952:
-Part 2.
-(RS Vol 7, p 445.)
+### Chattels Transfer Amendment Act 1985 (1985 No 6)
 
-1953, No 79—The Chattels Transfer Amendment Act 1953.
-(RS Vol 15, p 81.)
+### Chattels Transfer Amendment Act 1990 (1990 No 19)
 
-1963, No 78—The Chattels Transfer Amendment Act 1963.
-(RS Vol 15, p 82.)
+### Chattels Transfer Amendment Act 1996 (1996 No 111)
 
-1967, No 60—The Chattels Transfer Amendment Act 1967.
-(RS Vol 15, p 82.)
+### Companies (Registration of Charges) Act 1993 (1993 No 125)
 
-1969, No 71—The Chattels Transfer Amendment Act 1969.
-(RS Vol 15, p 83.)
+### Companies (Registration of Charges) Amendment Act 1994 (1994 No 9)
 
-1970, No 29—The Chattels Transfer Amendment Act 1970.
-(RS Vol 15, p 84.)
+### Companies (Registration of Charges) Amendment Act 1997 (1997 No 15)
 
-1973, No 52—The Chattels Transfer Amendment Act 1973.
-(RS Vol 15, p 86.)
+### Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
 
-1974, No 70—The Chattels Transfer Amendment Act 1974.
-(RS Vol 15, p 88.)
+*Amendment(s) incorporated in the Act(s).*
 
-1985, No 6—The Chattels Transfer Amendment Act 1985.
+### Credit (Repossession) Act 1997 (1997 No 85)
 
-1989, No 14—The Motor Vehicle Securities Act 1989.
+*Amendment(s) incorporated in the Act(s).*
 
-1989, No 125—The Motor Vehicle Securities Amendment Act 1989.
+### Department of Justice (Restructuring) Act 1995 (1995 No 39)
 
-1989, No 148—The Radiocommunications Act 1989:
-So much of Schedule 2 as relates to the Industrial and Provident Societies Amendment Act 1952.
+*Amendment(s) incorporated in the Act(s).*
 
-1990, No 19—The Chattels Transfer Amendment Act 1990.
+### Industrial and Provident Societies Amendment Act 1952 (1952 No 45)
 
-1992, No 89—The Ship Registration Act 1992:
-So much of Part 2 of the Schedule as relates to the Chattels Transfer Act 1924.
+*Amendment(s) incorporated in the Act(s).*
 
-1993, No 125—The Companies (Registration of Charges) Act 1993.
+### Judicature Act 1908 (1908 No 89) (RS Vol 22, p 107)
 
-1994, No 9—The Companies (Registration of Charges) Amendment Act 1994.
+*Amendment(s) incorporated in the Act(s).*
 
-1994, No 16—The Company Law Reform (Transitional Provisions) Act 1994:
-So much of Schedule 1 as relates to the Chattels Transfer Act 1924 and to the Motor Vehicle Securities Act 1989.
+### Maritime Transport Act 1994 (1994 No 104)
 
-1994, No 47—The Motor Vehicle Securities Amendment Act 1994.
+*Amendment(s) incorporated in the Act(s).*
 
-1994, No 104—The Maritime Transport Act 1994:
-So much of Schedule 4 as relates to the Chattels Transfer Act 1924.
+### Motor Vehicle Securities Act 1989 (1989 No 14)
 
-1994, No 154—The Motor Vehicle Securities Amendment Act (No 2) 1994.
+### Motor Vehicle Securities Amendment Act 1989 (1989 No 125)
 
-1995, No 39—The Department of Justice (Restructuring) Act 1995:
-So much of Schedule 2 as relates to the Motor Vehicle Securities Act 1989.
+### Motor Vehicle Securities Amendment Act 1994 (1994 No 47)
 
-1996, No 111—The Chattels Transfer Amendment Act 1996.
+### Motor Vehicle Securities Amendment Act (No 2) 1994 (1994 No 154)
 
-1997, No 15—The Companies (Registration of Charges) Amendment Act 1997.
+### Radiocommunications Act 1989 (1989 No 148)
 
-1997, No 85—The Credit (Repossession) Act 1997:
-Section 45.
+*Amendment(s) incorporated in the Act(s).*
+
+### Ship Registration Act 1992 (1992 No 89)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1936 (1936 No 58) (RS Vol 15, p 78)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1939 (1939 No 39) (RS Vol 15, p 78)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1940 (1940 No 18) (RS Vol 15, p 79)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1943 (1943 No 20) (RS Vol 15, p 80)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1945 (1945 No 40) (RS Vol 15, p 80)
+
+*Amendment(s) incorporated in the Act(s).*

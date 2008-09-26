@@ -2,7 +2,7 @@
 
 If this Act provides no other way of determining priority between security interests in the same collateral,—
 
-- **(a)** A perfected security interest has priority over an unperfected security interest in the same collateral:
+- **(a)** a perfected security interest has priority over an unperfected security interest in the same collateral:
 
 > Example
 >
@@ -12,13 +12,13 @@ If this Act provides no other way of determining priority between security inter
 >
 > Person A's perfected security interest in person B's car has priority over person C's unperfected security interest in person B's car.
 
-- **(b)** Priority between perfected security interests in the same collateral (where perfection has been continuous) is to be determined by the order of whichever of the following first occurs in relation to a particular security interest:
+- **(b)** priority between perfected security interests in the same collateral (where perfection has been continuous) is to be determined by the order of whichever of the following first occurs in relation to a particular security interest:
 
-  - **(i)** The registration of a financing statement:
+  - **(i)** the registration of a financing statement:
 
-  - **(ii)** The secured party, or another person on the secured party's behalf, taking possession of the collateral (except where possession is a result of seizure or repossession):
+  - **(ii)** the secured party, or another person on the secured party's behalf, taking possession of the collateral (except where possession is a result of seizure or repossession):
 
-  - **(iii)** The temporary perfection of the security interest in accordance with this Act:
+  - **(iii)** the temporary perfection of the security interest in accordance with this Act:
 
 > Example
 >
@@ -26,7 +26,7 @@ If this Act provides no other way of determining priority between security inter
 >
 > Person A's perfected security interest has priority over person C's perfected security interest in the same collateral.
 
-- **(c)** Priority between unperfected security interests in the same collateral is to be determined by the order of attachment of the security interests.
+- **(c)** priority between unperfected security interests in the same collateral is to be determined by the order of attachment of the security interests.
 
 > Example
 >

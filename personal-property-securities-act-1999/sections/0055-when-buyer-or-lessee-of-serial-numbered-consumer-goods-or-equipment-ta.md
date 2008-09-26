@@ -2,11 +2,11 @@
 
 A buyer or lessee of goods that are acquired as consumer goods or equipment, as the case may be, takes the consumer goods or equipment free of a security interest perfected by registration, if—
 
-- **(a)** The buyer bought, or the lessee leased, the consumer goods or the equipment without knowledge of the security interest; and
+- **(a)** the buyer bought, or the lessee leased, the consumer goods or the equipment without knowledge of the security interest; and
 
-- **(b)** The consumer goods are, or the equipment is, of a kind that is required by the regulations to be described by serial number in a financing statement; and
+- **(b)** the consumer goods are, or the equipment is, of a kind that is required by the regulations to be described by serial number in a financing statement; and
 
-- **(c)** The consumer goods were, or the equipment was, not correctly described by serial number in the financing statement relating to the security interest.
+- **(c)** the consumer goods were, or the equipment was, not correctly described by serial number in the financing statement relating to the security interest.
 
 > Example
 >

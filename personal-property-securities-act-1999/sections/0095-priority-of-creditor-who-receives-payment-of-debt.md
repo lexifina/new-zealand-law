@@ -2,21 +2,21 @@
 
 - **(1)** A creditor who receives payment of a debt owing by a debtor through a debtor-initiated payment has priority over a security interest in—
 
-  - **(a)** The funds paid:
+  - **(a)** the funds paid:
 
-  - **(b)** The intangible that was the source of the payment:
+  - **(b)** the intangible that was the source of the payment:
 
-  - **(c)** A negotiable instrument used to effect the payment.
+  - **(c)** a negotiable instrument used to effect the payment.
 
 - **(2)** Subsection (1) applies whether or not the creditor had knowledge of the security interest at the time of the payment.
 
 - **(3)** In subsection (1), **debtor-initiated payment** means a payment made by the debtor through the use of—
 
-  - **(a)** A negotiable instrument; or
+  - **(a)** a negotiable instrument; or
 
-  - **(b)** An electronic funds transfer; or
+  - **(b)** an electronic funds transfer; or
 
-  - **(c)** A debit, a transfer order, an authorisation, or a similar written payment mechanism executed by the debtor when the payment was made.
+  - **(c)** a debit, a transfer order, an authorisation, or a similar written payment mechanism executed by the debtor when the payment was made.
 
 > Example
 >

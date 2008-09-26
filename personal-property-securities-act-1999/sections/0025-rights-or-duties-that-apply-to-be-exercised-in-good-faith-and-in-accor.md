@@ -6,4 +6,4 @@
 
 ## History
 
-- The heading to section 25 was amended, as from 15 April 2004, by section 9 Personal Property Securities Amendment Act 2004 (2004 No 30) by substituting the words accordance with reasonable standards of commercial practice for the words commercially reasonable manner.
+- Section 25 heading: amended, on 15 April 2004, by section 9 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

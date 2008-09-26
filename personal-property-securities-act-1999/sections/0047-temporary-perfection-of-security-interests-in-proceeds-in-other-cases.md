@@ -2,9 +2,9 @@
 
 A security interest in proceeds is temporarily perfected until the expiration of 10 working days after the security interest in the original collateral attached to the proceeds, if—
 
-- **(a)** The security interest in the original collateral is perfected; and
+- **(a)** the security interest in the original collateral is perfected; and
 
-- **(b)** The security interest in the proceeds is not continuously perfected under section 46.
+- **(b)** the security interest in the proceeds is not continuously perfected under section 46.
 
 > Example
 >

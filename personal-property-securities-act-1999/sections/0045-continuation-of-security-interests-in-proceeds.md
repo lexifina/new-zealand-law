@@ -2,9 +2,9 @@
 
 - **(1)** Except as otherwise provided in this Act, a security interest in collateral that is dealt with or otherwise gives rise to proceeds—
 
-  - **(a)** Continues in the collateral, unless the secured party expressly or impliedly authorised the dealing; and
+  - **(a)** continues in the collateral, unless the secured party expressly or impliedly authorised the dealing; and
 
-  - **(b)** Extends to the proceeds.
+  - **(b)** extends to the proceeds.
 
 > Example
 >

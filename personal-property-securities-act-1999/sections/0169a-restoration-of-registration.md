@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 169A was inserted, as from 15 April 2004, by section 22 Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 169A: inserted, on 15 April 2004, by section 22 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

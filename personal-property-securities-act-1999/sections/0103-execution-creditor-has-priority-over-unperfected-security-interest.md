@@ -12,5 +12,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 15 April 2004, by section 18(1) Personal Property Securities Amendment Act 2004 (2004 No 30) by substituting the words in any for the words who has seized.
-- Subsection (1A) was inserted, as from 15 April 2004, by section 18(2) Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 103(1): amended, on 15 April 2004, by section 18(1) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 103(1A): inserted, on 15 April 2004, by section 18(2) of the Personal Property Securities Amendment Act 2004 (2004 No 30).

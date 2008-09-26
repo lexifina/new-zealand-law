@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 75A was inserted, as from 15 April 2004, by section 15 Personal Property Securities Amendment Act 2004 (2004 No 30).
+- Section 75A: inserted, on 15 April 2004, by section 15 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

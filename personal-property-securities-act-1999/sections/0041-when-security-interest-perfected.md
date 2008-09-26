@@ -2,11 +2,11 @@
 
 - **(1)** Except as otherwise provided in this Act, a security interest is perfected when—
 
-  - **(a)** The security interest has attached; and
+  - **(a)** the security interest has attached; and
 
-  - **(b)** Either—
+  - **(b)** either—
 
-    - **(i)** A financing statement has been registered in respect of the security interest; or
+    - **(i)** a financing statement has been registered in respect of the security interest; or
 
 > Example
 >
@@ -16,13 +16,13 @@
 >
 > Person A's security interest is perfected.
 
-    - **(ii)** The secured party, or another person on the secured party's behalf, has possession of the collateral (except where possession is a result of seizure or repossession).
+    - **(ii)** the secured party, or another person on the secured party's behalf, has possession of the collateral (except where possession is a result of seizure or repossession).
 
 > Example
 >
 > Person A's security interest in person B's hire purchase agreement (chattel paper) has attached.
 >
-> Person A takes possession of the hire purchase agreement
+> Person A takes possession of the hire purchase agreement.
 >
 > Person A's security interest is perfected.
 

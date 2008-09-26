@@ -4,4 +4,4 @@ The secured party who registered a financing statement or financing change state
 
 ## History
 
-- Section 148 was amended, as from 15 April 2004, by section 21 Personal Property Securities Amendment Act 2004 (2004 No 30) by inserting the words , or on whose behalf a financing statement or financing change statement has been registered, after the words financing change statement.
+- Section 148: amended, on 15 April 2004, by section 21 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

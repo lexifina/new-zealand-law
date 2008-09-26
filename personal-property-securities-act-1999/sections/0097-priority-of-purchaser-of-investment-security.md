@@ -2,11 +2,11 @@
 
 - **(1)** The interest of a purchaser of an investment security has priority over a perfected security interest in the investment security if the purchaser—
 
-  - **(a)** Gave value for the investment security; and
+  - **(a)** gave value for the investment security; and
 
-  - **(b)** Acquired the investment security without knowledge of the security interest; and
+  - **(b)** acquired the investment security without knowledge of the security interest; and
 
-  - **(c)** Took possession of the investment security.
+  - **(c)** took possession of the investment security.
 
 - **(2)** For the purposes of subsection (1), the purchaser of an investment security who acquired it under a transaction entered into in the ordinary course of the transferor's business has knowledge only if the purchaser acquired the interest with knowledge that the transaction is a breach of the security agreement to which the security interest relates.
 

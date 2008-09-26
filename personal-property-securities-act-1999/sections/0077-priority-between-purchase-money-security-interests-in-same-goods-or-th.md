@@ -12,4 +12,4 @@ Priority between purchase money security interests in the same goods or their pr
 >
 > Person C registers a financing statement in respect of person B's new car after person A has registered its financing statement in respect of the same car.
 >
-> Person A's perfected purchase money security interest in person B s new car has priority over person C's perfected purchase money security interest in person B's new car.
+> Person A's perfected purchase money security interest in person B's new car has priority over person C's perfected purchase money security interest in person B's new car.

@@ -8,4 +8,4 @@ A prior security interest (other than a prior security interest to which section
 
 ## History
 
-- Section 196 was amended, as from 15 April 2004, by section 27 Personal Property Securities Amendment Act 2004 (2004 No 30) by substituting the words every other prior security interest (if any) for the words any other prior security interest.
+- Section 196: amended, on 15 April 2004, by section 27 of the Personal Property Securities Amendment Act 2004 (2004 No 30).

@@ -2,9 +2,9 @@
 
 - **(1)** The interest of a holder of a negotiable document of title has priority over a perfected security interest in the document of title if the holder—
 
-  - **(a)** Gave value for the document of title; and
+  - **(a)** gave value for the document of title; and
 
-  - **(b)** Acquired the document of title without knowledge of the security interest.
+  - **(b)** acquired the document of title without knowledge of the security interest.
 
 - **(2)** For the purposes of subsection (1), the holder of a negotiable document of title who acquired it under a transaction entered into in the ordinary course of the transferor's business has knowledge only if the holder acquired the interest with knowledge that the transaction is a breach of the security agreement to which the security interest relates.
 

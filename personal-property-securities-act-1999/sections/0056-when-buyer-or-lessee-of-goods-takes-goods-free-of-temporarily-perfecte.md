@@ -2,9 +2,9 @@
 
 A buyer or lessee of goods takes the goods free of a security interest that is temporarily perfected under section 28 or section 47 or section 49 if—
 
-- **(a)** The buyer or lessee gave new value for the interest acquired; and
+- **(a)** the buyer or lessee gave new value for the interest acquired; and
 
-- **(b)** The buyer bought, or the lessee leased, the goods without knowledge of the security interest.
+- **(b)** the buyer bought, or the lessee leased, the goods without knowledge of the security interest.
 
 > Example
 >

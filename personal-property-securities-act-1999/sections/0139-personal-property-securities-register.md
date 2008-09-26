@@ -4,12 +4,12 @@
 
 - **(2)** The register is to be—
 
-  - **(a)** An electronic register; and
+  - **(a)** an electronic register; and
 
-  - **(b)** Maintained for the purposes of registrations under this Act; and
+  - **(b)** maintained for the purposes of registrations under this Act; and
 
-  - **(c)** Operated at all times, unless—
+  - **(c)** operated at all times, unless—
 
-    - **(i)** The Registrar suspends the operation of the register, in whole or in part, in accordance with section 138; or
+    - **(i)** the Registrar suspends the operation of the register, in whole or in part, in accordance with section 138; or
 
-    - **(ii)** Otherwise provided in the regulations.
+    - **(ii)** otherwise provided in the regulations.

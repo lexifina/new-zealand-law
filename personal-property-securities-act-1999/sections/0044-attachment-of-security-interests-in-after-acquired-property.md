@@ -2,9 +2,9 @@
 
 A security interest in after-acquired property attaches without specific appropriation by the debtor, unless the after-acquired property is consumer goods where—
 
-- **(a)** Those consumer goods are not an accession or do not replace the collateral described in the security agreement; or
+- **(a)** those consumer goods are not an accession or do not replace the collateral described in the security agreement; or
 
-- **(b)** The security interest in those consumer goods is not a purchase money security interest.
+- **(b)** the security interest in those consumer goods is not a purchase money security interest.
 
 > Example
 >

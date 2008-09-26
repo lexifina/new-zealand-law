@@ -20,7 +20,7 @@
 
   - **(h)** receive notice of the removal of an accession under section 129:
 
-  - **(i)** apply to the Court for an order concerning the removal of an accession under section 131:
+  - **(i)** apply to the court for an order concerning the removal of an accession under section 131.
 
   - **(j)**
 
@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 107 was substituted, as from 1 May 2002, by section 9 Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
-- Section 107(1): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 107(2)(b): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 107(2)(j): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 107(4): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 107: substituted, on 1 May 2002, by section 9 of the Personal Property Securities Amendment Act 2001 (2001 No 23).
+- Section 107(1): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 107(2)(b): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 107(2)(j): repealed, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 107(4): added, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

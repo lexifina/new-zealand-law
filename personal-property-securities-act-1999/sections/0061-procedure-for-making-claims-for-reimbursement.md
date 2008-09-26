@@ -16,6 +16,5 @@ Every claim for payment made by a secured party under section 59 must be accompa
 
 ## History
 
-- Section 61 was substituted, as from 1 May 2002, by section 6 Personal Property Securities Amendment Act 2001 (2001 No 23). *See* clause 2 Personal Property Securities Amendment Act Commencement Order 2002 (SR 2002/63).
-- Section 61 was amended, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12) by omitting the words or section 60. *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
-- Paragraph (b) was amended, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12) by substituting the words registered trader for the word dealer.
+- Section 61: substituted, on 1 May 2002, by section 6 of the Personal Property Securities Amendment Act 2001 (2001 No 23).
+- Section 61: amended, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).

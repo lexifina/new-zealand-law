@@ -2,6 +2,6 @@
 
 A financing statement may be registered before or after—
 
-- **(a)** A security agreement is made; or
+- **(a)** a security agreement is made; or
 
-- **(b)** A security interest has attached.
+- **(b)** a security interest has attached.
