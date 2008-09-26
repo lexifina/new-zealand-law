@@ -27,6 +27,10 @@
 
   - **(c)** gambling, including a New Zealand lottery, as those terms are defined in section 4(1) of the Gambling Act 2003.
 
+### Emissions unit
+
+- **(3B)** An ETS unit is an excepted financial arrangement.
+
 ### Employment contract
 
 - **(4)** An employment contract is an excepted financial arrangement.
@@ -156,4 +160,10 @@
 
 - **(25)** A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under section EW 8, if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
-*Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, excepted financial arrangement, farm-out arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, New Zealand, New Zealand resident, non-resident, pay, property, share, share-lending arrangement, short-term agreement for sale and purchase, short-term option, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
+*Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, ETS unit, excepted financial arrangement, farm-out arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, New Zealand, New Zealand resident, non-resident, pay, property, share, share-lending arrangement, short-term agreement for sale and purchase, short-term option, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
+
+## History
+
+- Section EW 5(3B) heading: inserted, on 26 September 2008, by section 74(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EW 5(3B): inserted, on 26 September 2008, by section 74(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EW 5 list of defined terms *ETS unit*: inserted, on 26 September 2008, by section 74(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

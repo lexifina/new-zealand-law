@@ -46,6 +46,10 @@
 
 - **(8)** If an excepted financial arrangement has no present or likely future market value and has been written off as worthless, its closing value is zero.
 
+### Closing value for replacement ETS unit
+
+- **(8B)** A replacement ETS unit has a closing value of zero for each income year.
+
 ### Use of value
 
 - **(9)** The value determined under this section is—
@@ -54,9 +58,12 @@
 
   - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
-*Defined in this Act: excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
+*Defined in this Act: excepted financial arrangement, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, replacement ETS unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
 
 ## History
 
 - Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1(8B) heading: inserted, on 26 September 2008, by section 73(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section ED 1(8B): inserted, on 26 September 2008, by section 73(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section ED 1 list of defined terms *NZIAS 8*: amended, on 1 April 2008, by section 355(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section ED 1 list of defined terms *replacement ETS unit*: inserted, on 26 September 2008, by section 73(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

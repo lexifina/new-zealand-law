@@ -42,6 +42,14 @@
 
   - **(g)** consumable aids to be used in the process of producing trading stock:
 
-  - **(h)** a spare part not held for sale or exchange.
+  - **(h)** a spare part not held for sale or exchange:
 
-*Defined in this Act: business, depreciable property, excepted financial arrangement, financial arrangement, hire purchase agreement, income, land, lessor, life insurer, trading stock*
+  - **(i)** an ETS unit.
+
+*Defined in this Act: business, depreciable property, ETS unit, excepted financial arrangement, financial arrangement, hire purchase agreement, income, land, lessor, life insurer, trading stock*
+
+## History
+
+- Section EB 2(3)(h): amended, on 26 September 2008, by section 72(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EB 2(3)(i): added, on 26 September 2008, by section 72(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section EB 2 list of defined terms *ETS unit*: inserted, on 26 September 2008, by section 72(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

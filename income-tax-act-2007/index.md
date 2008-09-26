@@ -73,6 +73,8 @@
 
 > Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
+> Heading: added, on 26 September 2008, by section 68 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+
 
 *Business generally*
 
@@ -164,6 +166,10 @@
 *Partners and partnerships*
 
 - [Section CB 35: Amounts of income for partners](sections/cb-0035-amounts-of-income-for-partners.md)
+
+*Emissions trading scheme*
+
+- [Section CB 36: Disposal of ETS units](sections/cb-0036-disposal-of-ets-units.md)
 
 #### Subpart CC: Income from holding property (excluding equity)
 
@@ -504,6 +510,7 @@
 - [Section CW 1: Forestry companies established by the Crown, Maori owners, and holding companies buying land with standing timber from founders](sections/cw-0001-forestry-companies-established-by-the-crown-maori-owners-and-holding-c.md)
 - [Section CW 2: Forestry encouragement agreements](sections/cw-0002-forestry-encouragement-agreements.md)
 - [Section CW 3: Forestry companies and Maori investment companies](sections/cw-0003-forestry-companies-and-maori-investment-companies.md)
+- [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md)
 
 *Income from holding property (excluding equity)*
 
@@ -675,6 +682,7 @@
 
 - [Section CX 47: Government grants to businesses](sections/cx-0047-government-grants-to-businesses.md)
 - [Section CX 48: Amounts remitted as condition of new start grant](sections/cx-0048-amounts-remitted-as-condition-of-new-start-grant.md)
+- [Section CX 48B: Issue of post-1989 forest land units](sections/cx-0048b-issue-of-post-1989-forest-land-units.md)
 
 *Superannuation and savings*
 
@@ -759,6 +767,8 @@
 #### Subpart DB: Specific rules for expenditure types
 
 > Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Heading: added, on 26 September 2008, by section 71 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
 *Taxes*
@@ -880,6 +890,11 @@
 
 - [Section DB 58: Adjustment for avoidance arrangements](sections/db-0058-adjustment-for-avoidance-arrangements.md)
 - [Section DB 59: Market value substituted](sections/db-0059-market-value-substituted.md)
+
+*Emissions trading scheme*
+
+- [Section DB 60: Acquisition of ETS units](sections/db-0060-acquisition-of-ets-units.md)
+- [Section DB 61: Surrender of pre-1990 forest land units for post-1989 forest land emissions](sections/db-0061-surrender-of-pre-1990-forest-land-units-for-post-1989-forest-land-emis.md)
 
 #### Subpart DC: Employee or contractor expenditure
 
@@ -2580,6 +2595,7 @@
 - [Section GC 2: Disposals of timber rights or standing timber](sections/gc-0002-disposals-of-timber-rights-or-standing-timber.md)
 - [Section GC 3: Disposals by life insurers](sections/gc-0003-disposals-by-life-insurers.md)
 - [Section GC 4: Disposals and acquisitions of FIF attributing interests](sections/gc-0004-disposals-and-acquisitions-of-fif-attributing-interests.md)
+- [Section GC 4B: Disposals of ETS units at below market value](sections/gc-0004b-disposals-of-ets-units-at-below-market-value.md)
 
 *Leases*
 
