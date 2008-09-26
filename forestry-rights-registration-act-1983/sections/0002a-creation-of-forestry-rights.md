@@ -2,25 +2,25 @@
 
 - **(1)** A forestry right may be created by the proprietor of land—
 
-  - **(a)** By creating in accordance with subsection (3); or
+  - **(a)** by creating in accordance with subsection (3); or
 
-  - **(b)** By granting to any other person; or
+  - **(b)** by granting to any other person; or
 
-  - **(c)** By reserving to the proprietor on the sale of the land,—
+  - **(c)** by reserving to the proprietor on the sale of the land,—
 
   the right to—
 
-  - **(d)** Establish, maintain, and harvest; or
+  - **(d)** establish, maintain, and harvest; or
 
-  - **(e)** Maintain and harvest,—
+  - **(e)** maintain and harvest,—
 
   a crop of trees on that land.
 
 - **(2)** The forestry right may also—
 
-  - **(a)** Grant or reserve rights of access and rights of construction and use of tracks, culverts, bridges, buildings, and other works and facilities if those rights are ancillary to and necessary for the purposes of subsection (1):
+  - **(a)** grant or reserve rights of access and rights of construction and use of tracks, culverts, bridges, buildings, and other works and facilities if those rights are ancillary to and necessary for the purposes of subsection (1):
 
-  - **(b)** Provide for charges, payments, royalties, or division of the crop or the proceeds of the crop including units based on carbon sequestration that are received in accordance with a forest sink covenant,—
+  - **(b)** provide for charges, payments, royalties, or division of the crop or the proceeds of the crop including the right to receive and the obligation to surrender units,—
 
   whether or not such rights or provisions are coupled with an obligation.
 
@@ -30,5 +30,6 @@
 
 ## History
 
-- Section 2A was inserted, as from 3 June 1998, by section 3 Forestry Rights Registration Amendment Act 1998 (1998 No 47).
-- Subsection (2)(b) was amended, as from 14 November 2006, by section 32(2) Climate Change Response Amendment Act 2006 (2006 No 59) by inserting the words including units based on carbon sequestration that are received in accordance with a forest sink covenant after the word crop in the second place it appears.
+- Section 2A: inserted, on 3 June 1998, by section 3 of the Forestry Rights Registration Amendment Act 1998 (1998 No 47).
+- Section 2A(2)(b): amended, on 26 September 2008, by section 55(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 2A(2)(b): amended, on 14 November 2006, by section 32(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
