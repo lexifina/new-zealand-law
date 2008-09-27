@@ -1,0 +1,21 @@
+# Section 138: Right of appeal
+
+- **(1)** A person affected may appeal to a District Court against any decision of—
+
+  - **(a)** the Commission to—
+
+    - **(i)** decline authorisation under section 55(4); or
+
+    - **(ii)** decline QFE status under section 67(4): or
+
+    - **(iii)** take any action referred to in section 59(2) or 71(2); or
+
+    - **(iv)** give a direction under section 61 or 73; or
+
+  - **(b)** the disciplinary committee to take any action referred to in section 101(3) or (5).
+
+- **(2)** An appeal—
+
+  - **(a)** must be brought to the District Court by way of notice of appeal in accordance with the rules of court; and
+
+  - **(b)** must be lodged within 20 working days after notice of the decision is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after the period expires.
