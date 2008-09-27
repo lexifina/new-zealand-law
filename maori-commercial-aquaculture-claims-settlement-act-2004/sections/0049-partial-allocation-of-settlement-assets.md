@@ -1,6 +1,6 @@
 # Section 49: Partial allocation of settlement assets
 
-- **(1)** An iwi aquaculture organisation may request the trustee to make a partial allocation of settlement assets if the iwi' s allocation entitlement for the settlement assets has been determined, but the entitlement of 1 or more other iwi to the settlement assets is yet to be determined.
+- **(1)** An iwi aquaculture organisation may request the trustee to make a partial allocation of settlement assets if the iwi's allocation entitlement for the settlement assets has been determined, but the entitlement of 1 or more other iwi to the settlement assets is yet to be determined.
 
 - **(2)** The trustee may make a partial allocation of settlement assets only in accordance with—
 

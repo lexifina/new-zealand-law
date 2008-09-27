@@ -7,14 +7,14 @@
 - [Section 1: Title](sections/0001-title.md)
 - [Section 2: Commencement](sections/0002-commencement.md)
 
-### Part : Preliminary provisions
+*Preliminary provisions*
 
 - [Section 3: Purpose of Act](sections/0003-purpose-of-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of settlement assets](sections/0005-meaning-of-settlement-assets.md)
 - [Section 6: Settlement of claims](sections/0006-settlement-of-claims.md)
 
-### Part : Allocation of authorisations to trustee for new space for aquaculture activities
+*Allocation of authorisations to trustee for new space for aquaculture activities*
 
 - [Section 7: Purpose of sections 9 to 18](sections/0007-purpose-of-sections-9-to-18.md)
 - [Section 8: Sections 9 to 18 not to apply in certain cases](sections/0008-sections-9-to-18-not-to-apply-in-certain-cases.md)
@@ -29,7 +29,7 @@
 - [Section 17: Expiry, lapsing, or cancellation of coastal permit to occupy space for aquaculture activities](sections/0017-expiry-lapsing-or-cancellation-of-coastal-permit-to-occupy-space-for-a.md)
 - [Section 18: Limitations on disposal of settlement assets](sections/0018-limitations-on-disposal-of-settlement-assets.md)
 
-### Part : Allocation of aquaculture space, or financial equivalent, to trustee equivalent to 20% of pre-commencement space in coastal marine area
+*Allocation of aquaculture space, or financial equivalent, to trustee equivalent to 20% of pre-commencement space in coastal marine area*
 
 - [Section 19: Purpose of sections 20 to 31](sections/0019-purpose-of-sections-20-to-31.md)
 - [Section 20: Interpretation](sections/0020-interpretation.md)
@@ -45,12 +45,12 @@
 - [Section 30: Entry on iwi aquaculture register](sections/0030-entry-on-iwi-aquaculture-register.md)
 - [Section 31: Registered entitlements to settlement assets](sections/0031-registered-entitlements-to-settlement-assets.md)
 
-### Part : Iwi aquaculture organisations
+*Iwi aquaculture organisations*
 
 - [Section 32: Functions and powers of iwi aquaculture organisations](sections/0032-functions-and-powers-of-iwi-aquaculture-organisations.md)
 - [Section 33: Recognition of iwi aquaculture organisations](sections/0033-recognition-of-iwi-aquaculture-organisations.md)
 
-### Part : Maori Commercial Aquaculture Settlement Trust
+*Maori Commercial Aquaculture Settlement Trust*
 
 - [Section 34: Maori Commercial Aquaculture Settlement Trust established](sections/0034-maori-commercial-aquaculture-settlement-trust-established.md)
 - [Section 35: Purpose of trust](sections/0035-purpose-of-trust.md)
@@ -63,7 +63,7 @@
 - [Section 42: Documentation relating to iwi aquaculture register](sections/0042-documentation-relating-to-iwi-aquaculture-register.md)
 - [Section 43: Access to iwi aquaculture register](sections/0043-access-to-iwi-aquaculture-register.md)
 
-### Part : Allocation of settlement assets
+*Allocation of settlement assets*
 
 - [Section 44: Entitlements to be determined and allocations to be made on regional basis](sections/0044-entitlements-to-be-determined-and-allocations-to-be-made-on-regional-b.md)
 - [Section 45: Allocation of assets to iwi of region](sections/0045-allocation-of-assets-to-iwi-of-region.md)
@@ -74,14 +74,14 @@
 - [Section 50: Transfer of authorisations or coastal permits](sections/0050-transfer-of-authorisations-or-coastal-permits.md)
 - [Section 51: Transfer of settlement assets to be entered on iwi aquaculture register](sections/0051-transfer-of-settlement-assets-to-be-entered-on-iwi-aquaculture-registe.md)
 
-### Part : Dispute resolution
+*Dispute resolution*
 
 - [Section 52: Application](sections/0052-application.md)
 - [Section 53: Resolution of disputes](sections/0053-resolution-of-disputes.md)
 - [Section 54: Reference to Maori Land Court](sections/0054-reference-to-maori-land-court.md)
 - [Section 55: Effect of right to make reference to Maori Land Court](sections/0055-effect-of-right-to-make-reference-to-maori-land-court.md)
 
-### Part : Miscellaneous provisions
+*Miscellaneous provisions*
 
 - [Section 56: Further redress if disproportionate reduction in space in relation to settlement assets](sections/0056-further-redress-if-disproportionate-reduction-in-space-in-relation-to.md)
 - [Section 57: Aquaculture settlement register](sections/0057-aquaculture-settlement-register.md)
@@ -91,5 +91,5 @@
 
 ### Schedules
 
-- [Schedule 1: Methodology for determination of settlement assets allocation entitlements](schedules/0001-methodology-for-determination-of-settlement-assets-allocation-entitlem.md)
+- [Schedule 1: Methodology for determination of settlement assets allocation entitlements](schedules/0001-methodology-for-determination-of-settlement-assets-allocation-entitlem/index.md)
 - [Schedule 2: Harbours and harbour entrance points](schedules/0002-harbours-and-harbour-entrance-points.md)

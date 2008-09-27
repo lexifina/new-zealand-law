@@ -6,7 +6,7 @@
 
 - **(3)** The new space identified under subsection (1) must be representative of all the new space being established in the region by the regional coastal plan or the change to the regional coastal plan.
 
-- **(4)** The regional council must allocate to the trustee authorisations for the new space identified under subsection (1) as soon as practicable after the date on which the new space becomes available for applications. for coastal permits or allocation of authorisations.
+- **(4)** The regional council must allocate to the trustee authorisations for the new space identified under subsection (1) as soon as practicable after the date on which the new space becomes available for applications for coastal permits or allocation of authorisations.
 
 - **(5)** For the purposes of this section, new space that is subject to an application to which section 150B(2) of the Resource Management Act 1991 applies must be treated as available for allocation of authorisations on the operative date of the regional coastal plan concerned.
 

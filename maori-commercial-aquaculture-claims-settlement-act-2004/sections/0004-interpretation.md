@@ -32,17 +32,19 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** available space as defined in section 165A of the Resource Management Act 1991; and
 
-  - **(ii)** space in the aquaculture management area that, at the date on which the relevant regional coastal plan becomes operative, is subject to an application to which section 150B(2) of the Resource Management Act 1991 applies; but
+  - **(ii)** space in the aquaculture management area that, at the date on which the relevant regional council identifies the new space under section 9(1), is subject to—
 
-- **(b)** does not include space referred to in paragraph (a)(ii) if the moratorium under Part 6A of the Resource Management Act 1991 came to an end before 31 December 2004; and
+    - **(A)** an application for occupation of the coastal marine area for the purpose of an aquaculture activity that was made after 31 December 2004 and before the close of 9 May 2006; or
 
-- **(c)** does not include space that, at any time since the establishment of the aquaculture management area, has been the subject of—
+    - **(B)** an application to which section 150B(2) of the Resource Management Act 1991 applies; but
 
-  - **(i)** a coastal permit authorising occupation for aquaculture activities; or
+- **(b)** does not include space that is pre-commencement space as defined in section 20; and
 
-  - **(ii)** a deemed coastal permit under the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; and
+- **(c)**
 
-- **(d)** does not include space that, at any time since the establishment of the aquaculture management area, has been available for applications for coastal permits or allocation of authorisations whether or not a coastal permit was granted or an authorisation was allocated for that space; and
+- **(d)** does not include space in an aquaculture management area if, before the space is made available for applications for coastal permits or allocations of authorisations, the regional council complied with section 9(1); and
+
+- **(da)** does not include space in an aquaculture management area if the space is in a proposed regional coastal plan or in a proposed change to a regional coastal plan, and the space is in an aquaculture management area in the operative regional coastal plan; and
 
 - **(e)** does not include space in an aquaculture management area if—
 
@@ -50,13 +52,29 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** the space may be used only by registered fish farmers who hold coastal permits to undertake aquaculture activities in the coastal marine area; and
 
-  - **(iii)** the space may be used by the fish farmers referred to in subparagraph (ii) only while the space to which their coastal permits relate cannot be used for aquaculture activities
+  - **(iii)** the space may be used by the fish farmers referred to in subparagraph (ii) only while the space to which their coastal permits relate cannot be used for aquaculture activities; but
+
+- **(f)** does include space if—
+
+  - **(i)** the space was in an aquaculture management area in a regional coastal plan; and
+
+  - **(ii)** the space was new space for the purposes of section 9(1); and
+
+  - **(iii)** authorisations and coastal permits have been allocated or granted in respect of the space, including the trustee; and
+
+  - **(iv)** the space subsequently ceases to be in an aquaculture management area; and
+
+  - **(v)** all coastal permits granted in respect of the space have expired and no further coastal permits have been granted in respect of the space; and
+
+  - **(vi)** the space is included in an aquaculture management area in a subsequent regional coastal plan
 
 **occupy** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **public notice** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **recognised iwi organisation** has the same meaning as in section 5 of the Maori Fisheries Act 2004
+
+**regional council** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **reservation** has the same meaning as in section 186C of the Fisheries Act 1996
 
@@ -77,3 +95,14 @@ In this Act, unless the context otherwise requires,—
 **space** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **trustee** means Te Ohu Kai Moana Trustee Limited, a company established in accordance with section 33 of the Maori Fisheries Act 2004.
+
+## History
+
+- Section 4 *new space* paragraph (a)(ii): substituted, on 28 September 2008, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *new space* paragraph (b): substituted, on 28 September 2008, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *new space* paragraph (c): repealed, on 28 September 2008, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *new space* paragraph (d): substituted, on 28 September 2008, by section 4(3) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *new space* paragraph (da): inserted, on 28 September 2008, by section 4(4) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *new space* paragraph (e)(iii): amended, on 28 September 2008, by section 4(5) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *new space* paragraph (f): added, on 28 September 2008, by section 4(5) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *regional council*: inserted, on 28 September 2008, by section 4(6) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
