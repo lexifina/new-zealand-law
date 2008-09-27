@@ -8,6 +8,6 @@
 
   - **(c)** any person who has an interest in the decision greater than the public generally.
 
-- **(2)** An appeal must be filed within 3 months after public notification of the aquaculture decision.
+- **(2)** An appeal must be filed within 3 months after public notification of the aquaculture decision.
 
 - **(3)** The High Court may confirm or modify the aquaculture decision appealed against or substitute a different aquaculture decision.

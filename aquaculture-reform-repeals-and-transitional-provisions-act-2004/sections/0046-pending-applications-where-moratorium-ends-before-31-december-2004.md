@@ -1,4 +1,4 @@
-# Section 46: Pending applications where moratorium ends before 31 December 2004
+# Section 46: Pending applications where moratorium ends before 31 December 2004
 
 - **(1)** This section applies to an application—
 

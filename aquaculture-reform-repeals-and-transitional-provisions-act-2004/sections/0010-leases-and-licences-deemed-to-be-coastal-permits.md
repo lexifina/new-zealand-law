@@ -26,9 +26,9 @@
 
 - **(7)** Sections 23 and 24 apply to a decision made by a consent authority under subsection (4), and that provision applies accordingly with all necessary modifications.
 
-- **(8)** A deemed coastal permit is to be treated as if it had been granted for a term of 20 years beginning on the commencement of this Act.
+- **(8)** A deemed coastal permit is to be treated as if it had been granted for a term of 20 years beginning on the commencement of this Act.
 
-- **(9)** A, deemed coastal permit is to be treated as if it—
+- **(9)** A deemed coastal permit is to be treated as if it—
 
   - **(a)** authorises the holder to undertake aquaculture activities in the area specified in the lease or licence concerned to the extent consistent with the lease or licence as in force immediately before the date specified in subsection (2); and
 
@@ -50,4 +50,4 @@
 
   - **(b)** a coastal permit granted under the Resource Management Act 1991; or
 
-  - **(c)** a variation granted before 1 October 1991.
+  - **(c)** a variation granted before 1 October 1991.

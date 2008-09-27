@@ -16,9 +16,9 @@
 
   - **(b)** the coastal permit has expired and—
 
-  - **(i)** the holder of the permit has not applied for a new coastal permit to occupy the same area to undertake an aquaculture activity; or
+    - **(i)** the holder of the permit has not applied for a new coastal permit to occupy the same area to undertake an aquaculture activity; or
 
-  - **(ii)** the holder of the permit has applied for a new coastal permit for the same area and the application has been refused and all appeals against the refusal have been withdrawn or dismissed; or
+    - **(ii)** the holder of the permit has applied for a new coastal permit for the same area and the application has been refused and all appeals against the refusal have been withdrawn or dismissed; or
 
   - **(c)** the coastal permit has lapsed under section 125 of the principal Act; or
 

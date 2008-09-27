@@ -1,6 +1,6 @@
 # Section 33: Revocation of Freshwater Fish Farming Regulations 1983
 
-- **(1)** The Freshwater Fish Farming Regulations 1983 (SR 1983/278) are revoked.
+- **(1)** The Freshwater Fish Farming Regulations 1983 (SR 1983/278) are revoked.
 
 - **(2)** All licences granted under the Freshwater Fish Farming Regulations 1983 are revoked.
 

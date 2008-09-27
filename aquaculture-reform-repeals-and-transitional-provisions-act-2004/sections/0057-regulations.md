@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 57: expired, on 31 December 2006, by section 58.
+- Section 57: expired, on 1 January 2007, by section 58.

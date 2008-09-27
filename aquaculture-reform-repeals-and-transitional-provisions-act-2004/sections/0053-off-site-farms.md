@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a deemed coastal permit under any of sections 10, 20, or 21 for which the actual space is not the authorised space.
 
-- **(2)** The holder of a deemed coastal permit may, within 2 years after the commencement of this Act, apply in writing to the consent authority to amend the permit to reflect the actual space.
+- **(2)** The holder of a deemed coastal permit may, within 2 years after the commencement of this Act, apply in writing to the consent authority to amend the permit to reflect the actual space.
 
 - **(3)** An application under this section must include—
 

@@ -20,6 +20,6 @@
 
     - **(ii)** the provisions of the plan or proposed plan adequately address the adverse effects (including cumulative effects) on the environment (other than fisheries resources) of the occupation of a coastal area and of aquaculture activities.
 
-- **(3)** The Minister must make a recommendation under subsection (1) within 3 months after receiving a request if the Minister is not prevented by subsection (2) from making the recommendation.
+- **(3)** The Minister must make a recommendation under subsection (1) within 3 months after receiving a request if the Minister is not prevented by subsection (2) from making the recommendation.
 
 - **(4)** For the purposes of subsection (3), section 37 of the principal Act applies, with all necessary modifications, as if the Minister were acting as a consent authority.

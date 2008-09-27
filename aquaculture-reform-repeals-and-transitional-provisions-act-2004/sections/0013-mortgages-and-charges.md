@@ -4,4 +4,4 @@
 
 - **(2)** A mortgage referred to in subsection (1) is to be treated as if it were a charge over a coastal permit, and section 122(3) and (4) of the Resource Management Act 1991 applies accordingly.
 
-- **(3)** If a mortgage referred to in subsection (1) is registered under the Personal Property Securities Act 1999, within 1 year after the commencement of this Act, no fee is payable for the registration.
+- **(3)** If a mortgage referred to in subsection (1) is registered under the Personal Property Securities Act 1999, within 1 year after the commencement of this Act, no fee is payable for the registration.

@@ -1,6 +1,6 @@
 # Section 38: Chief executive to make aquaculture decision
 
-- **(1)** Within 6 months after receiving a request for an aquaculture decision under section 37, the chief executive must—
+- **(1)** Within 6 months after receiving a request for an aquaculture decision under section 37, the chief executive must—
 
   - **(a)** make a determination; or
 

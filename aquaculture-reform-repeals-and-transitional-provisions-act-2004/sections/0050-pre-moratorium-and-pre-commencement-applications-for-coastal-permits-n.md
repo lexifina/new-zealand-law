@@ -8,7 +8,7 @@
 
   - **(c)** has not been determined or withdrawn before the commencement of this Act.
 
-- **(2)** An application to which this subsection applies must be determined under the principal Act as if the Resource Management Amendment Act (No 2) 2004 had not been passed.
+- **(2)** An application to which this subsection applies must be determined under the principal Act as if the Resource Management Amendment Act (No 2) 2004 had not been passed.
 
 - **(3)** A person who has made an application that subsection (2) applies to may apply, or continue with an application, for a marine farming permit under section 67J of the Fisheries Act 1983 or a spat catching permit under section 67Q(2) of that Act if the application under that Act relates to all or part of the area, and 1 or more of the species of fish, aquatic life, or seaweed, that the application that subsection (2) applies to relates to.
 

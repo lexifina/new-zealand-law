@@ -8,7 +8,7 @@
 
 - **(2)** On and from the commencement of this Act, each marine farming permit is deemed to be a coastal permit granted under the Resource Management Act 1991 for the species of fish, aquatic life, or seaweed and area referred to in the permit and on the same conditions as applied to the permit immediately before the commencement of this Act.
 
-- **(3)** The consent authority may, within 12 months after the commencement of this Act,—
+- **(3)** The consent authority may, within 12 months after the commencement of this Act,—
 
   - **(a)** commence a review of the conditions of a coastal permit referred to in subsection (2); and
 
