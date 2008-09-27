@@ -1,0 +1,13 @@
+# Section 4: New section 186D substituted
+
+Section 186D is repealed and the following section substituted:
+
+## 186D: Request for aquaculture decision
+
+- **(1)** A regional council may request the chief executive to make—
+
+  - **(a)** an aquaculture decision in relation to an area to be included as an aquaculture management area in a proposed regional coastal plan:
+
+  - **(b)** a further aquaculture decision for the purposes of section 186H(1)(d)(ii) of this Act or section 41(1)(d)(ii) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004.
+
+- **(2)** However, the regional council must not make a request under subsection (1)(a) if the area is an area in relation to which section 186F precludes the chief executive from making an aquaculture decision.
