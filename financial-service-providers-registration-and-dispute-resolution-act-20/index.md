@@ -1,0 +1,191 @@
+# Financial Service Providers (Registration and Dispute Resolution) Act 2008
+
+- Act 2008 No 97
+
+## Contents
+
+- [Section 1: Title](sections/0001-title.md)
+- [Section 2: Commencement](sections/0002-commencement.md)
+
+### Part 1: Preliminary provisions
+
+- [Section 3: Overview](sections/0003-overview.md)
+- [Section 4: Interpretation](sections/0004-interpretation.md)
+- [Section 5: Meaning of financial service](sections/0005-meaning-of-financial-service.md)
+- [Section 6: Meaning of in the business of providing a financial service](sections/0006-meaning-of-in-the-business-of-providing-a-financial-service.md)
+- [Section 7: Application of Act](sections/0007-application-of-act.md)
+- [Section 8: Act binds the Crown](sections/0008-act-binds-the-crown.md)
+
+### Part 2: Registration
+
+- [Section 9: Purpose of this Part](sections/0009-purpose-of-this-part.md)
+- [Section 10: Registration and deregistration](sections/0010-registration-and-deregistration.md)
+
+#### Subpart 1: No holding out or being in business of providing financial service unless registered
+
+- [Section 11: No being in business of providing financial service unless registered](sections/0011-no-being-in-business-of-providing-financial-service-unless-registered.md)
+- [Section 12: No holding out that in business of providing financial service unless registered](sections/0012-no-holding-out-that-in-business-of-providing-financial-service-unless.md)
+
+#### Subpart 2: Registration of financial service provider
+
+- [Section 13: Qualifications for registration as financial service provider](sections/0013-qualifications-for-registration-as-financial-service-provider.md)
+- [Section 14: Disqualified person](sections/0014-disqualified-person.md)
+
+*Application for registration as financial service provider*
+
+- [Section 15: Application to be registered as financial service provider](sections/0015-application-to-be-registered-as-financial-service-provider.md)
+- [Section 16: Registration of financial service provider](sections/0016-registration-of-financial-service-provider.md)
+
+*Changes relating to financial service provider*
+
+- [Section 17: Duty to notify changes relating to financial service provider](sections/0017-duty-to-notify-changes-relating-to-financial-service-provider.md)
+
+*Deregistration of financial service provider*
+
+- [Section 18: Deregistration of financial service provider](sections/0018-deregistration-of-financial-service-provider.md)
+- [Section 19: Notice of intention to deregister](sections/0019-notice-of-intention-to-deregister.md)
+- [Section 20: Objection to proposed deregistration of financial service provider](sections/0020-objection-to-proposed-deregistration-of-financial-service-provider.md)
+- [Section 21: Notification of deregistration of financial service provider](sections/0021-notification-of-deregistration-of-financial-service-provider.md)
+
+*Reregistration of financial service provider*
+
+- [Section 22: Reregistration of financial service provider](sections/0022-reregistration-of-financial-service-provider.md)
+
+*Responsible financial service provider*
+
+- [Section 23: Responsible financial service provider](sections/0023-responsible-financial-service-provider.md)
+
+#### Subpart 3: Register of financial service providers
+
+
+*Register established*
+
+- [Section 24: Register of financial service providers](sections/0024-register-of-financial-service-providers.md)
+- [Section 25: Operation of and access to register](sections/0025-operation-of-and-access-to-register.md)
+- [Section 26: Purposes of register](sections/0026-purposes-of-register.md)
+- [Section 27: Contents of register](sections/0027-contents-of-register.md)
+- [Section 28: Annual confirmation](sections/0028-annual-confirmation.md)
+- [Section 29: Registrar must amend register in certain circumstances](sections/0029-registrar-must-amend-register-in-certain-circumstances.md)
+- [Section 30: Registrar may refuse to accept document](sections/0030-registrar-may-refuse-to-accept-document.md)
+
+*Searches of register*
+
+- [Section 31: Searches of register](sections/0031-searches-of-register.md)
+- [Section 32: Search purposes](sections/0032-search-purposes.md)
+- [Section 33: When search breaches information privacy principle](sections/0033-when-search-breaches-information-privacy-principle.md)
+
+*Information sharing*
+
+- [Section 34: Sharing information with other persons or bodies](sections/0034-sharing-information-with-other-persons-or-bodies.md)
+
+*Registrar of Financial Service Providers*
+
+- [Section 35: Appointment of Registrar](sections/0035-appointment-of-registrar.md)
+- [Section 36: Power of Registrar to delegate](sections/0036-power-of-registrar-to-delegate.md)
+
+#### Subpart 4: Registrar’s inspection powers
+
+- [Section 37: Registrar’s inspection powers](sections/0037-registrars-inspection-powers.md)
+- [Section 38: Disclosure of information and reports](sections/0038-disclosure-of-information-and-reports.md)
+- [Section 39: Exercise of powers under section 37 not affected by appeal](sections/0039-exercise-of-powers-under-section-37-not-affected-by-appeal.md)
+
+#### Subpart 5: Miscellaneous
+
+- [Section 40: Offence also committed by director](sections/0040-offence-also-committed-by-director.md)
+- [Section 41: Offence to make false or misleading representation](sections/0041-offence-to-make-false-or-misleading-representation.md)
+- [Section 42: Appeals from Registrar’s decisions](sections/0042-appeals-from-registrars-decisions.md)
+- [Section 43: Decisions continue in effect until appeal](sections/0043-decisions-continue-in-effect-until-appeal.md)
+- [Section 44: Regulations under Part 1 and this Part](sections/0044-regulations-under-part-1-and-this-part.md)
+
+*Review and report on operation of this Part*
+
+- [Section 45: Ministry must review and report on operation of this Part](sections/0045-ministry-must-review-and-report-on-operation-of-this-part.md)
+- [Section 46: Territorial scope](sections/0046-territorial-scope.md)
+
+### Part 3: Dispute resolution
+
+- [Section 47: Purpose of this Part](sections/0047-purpose-of-this-part.md)
+
+#### Subpart 1: Financial service provider must be member of dispute resolution scheme
+
+- [Section 48: Financial service provider must be member of dispute resolution scheme](sections/0048-financial-service-provider-must-be-member-of-dispute-resolution-scheme.md)
+- [Section 49: Meaning of reference to providing financial service to public](sections/0049-meaning-of-reference-to-providing-financial-service-to-public.md)
+
+#### Subpart 2: Approval of dispute resolution schemes
+
+- [Section 50: Meaning of approved dispute resolution scheme](sections/0050-meaning-of-approved-dispute-resolution-scheme.md)
+
+*Approval of dispute resolution schemes*
+
+- [Section 51: Application for approval](sections/0051-application-for-approval.md)
+- [Section 52: Mandatory considerations for approval](sections/0052-mandatory-considerations-for-approval.md)
+- [Section 53: Minister must decide application for approval](sections/0053-minister-must-decide-application-for-approval.md)
+- [Section 54: Notification and publication of decision](sections/0054-notification-and-publication-of-decision.md)
+- [Section 55: Reapplication by unsuccessful applicant](sections/0055-reapplication-by-unsuccessful-applicant.md)
+
+*Withdrawal of approval*
+
+- [Section 56: Withdrawal of approval](sections/0056-withdrawal-of-approval.md)
+- [Section 57: Notice of intention to withdraw approval](sections/0057-notice-of-intention-to-withdraw-approval.md)
+- [Section 58: Objection to intended withdrawal of approval](sections/0058-objection-to-intended-withdrawal-of-approval.md)
+- [Section 59: Approval is withdrawn from date person responsible for scheme is notified](sections/0059-approval-is-withdrawn-from-date-person-responsible-for-scheme-is-notif.md)
+- [Section 60: Notification and publication of withdrawal of approval](sections/0060-notification-and-publication-of-withdrawal-of-approval.md)
+- [Section 61: Effect of withdrawal of approval on members of dispute resolution scheme](sections/0061-effect-of-withdrawal-of-approval-on-members-of-dispute-resolution-sche.md)
+
+*List of members of approved dispute resolution scheme*
+
+- [Section 62: List of members](sections/0062-list-of-members.md)
+
+*Rules about approved dispute resolution scheme*
+
+- [Section 63: Rules about approved dispute resolution scheme](sections/0063-rules-about-approved-dispute-resolution-scheme.md)
+- [Section 64: Obligation to publish rules](sections/0064-obligation-to-publish-rules.md)
+- [Section 65: Duty to notify change to rules](sections/0065-duty-to-notify-change-to-rules.md)
+- [Section 66: Minister's consideration of change of rules](sections/0066-minister-s-consideration-of-change-of-rules.md)
+- [Section 67: Duty to co-operate and communicate information in certain circumstances](sections/0067-duty-to-co-operate-and-communicate-information-in-certain-circumstance.md)
+
+*Annual reports and information requests by Minister*
+
+- [Section 68: Annual report](sections/0068-annual-report.md)
+- [Section 69: Person responsible for approved dispute resolution scheme must supply further information on Minister’s request](sections/0069-person-responsible-for-approved-dispute-resolution-scheme-must-supply.md)
+- [Section 70: Annual report and information requested by Minister to be publicly available](sections/0070-annual-report-and-information-requested-by-minister-to-be-publicly-ava.md)
+
+#### Subpart 3: Reserve scheme
+
+- [Section 71: Reserve scheme](sections/0071-reserve-scheme.md)
+
+*Appointment of reserve scheme*
+
+- [Section 72: Appointment of reserve scheme](sections/0072-appointment-of-reserve-scheme.md)
+- [Section 73: Revocation of appointment as reserve scheme](sections/0073-revocation-of-appointment-as-reserve-scheme.md)
+- [Section 74: Notice of intention to recommend revocation of appointment as reserve scheme under section 73(2)(a) or (b)](sections/0074-notice-of-intention-to-recommend-revocation-of-appointment-as-reserve.md)
+- [Section 75: Objection to intended recommendation for revocation](sections/0075-objection-to-intended-recommendation-for-revocation.md)
+- [Section 76: Duty to co-operate and communicate information in certain circumstances](sections/0076-duty-to-co-operate-and-communicate-information-in-certain-circumstance.md)
+
+*Levy to fund reserve scheme*
+
+- [Section 77: Levy to fund reserve scheme](sections/0077-levy-to-fund-reserve-scheme.md)
+
+#### Subpart 4: Miscellaneous
+
+
+*Publication of details relating to approved dispute resolution schemes and reserve scheme*
+
+- [Section 78: Publication of details relating to approved dispute resolution schemes and reserve scheme](sections/0078-publication-of-details-relating-to-approved-dispute-resolution-schemes.md)
+
+*Regulations under this Part*
+
+- [Section 79: Regulations under this Part](sections/0079-regulations-under-this-part.md)
+
+*Review and report on operation of this Part*
+
+- [Section 80: Ministry must review and report on operation of this Part](sections/0080-ministry-must-review-and-report-on-operation-of-this-part.md)
+
+*Consequential amendment*
+
+- [Section 81: Consequential amendment](sections/0081-consequential-amendment.md)
+
+### Schedules
+
+- [Schedule 1: Consequential amendment](schedules/0001-consequential-amendment.md)
+- [Schedule 2: Licensing authorities and licensed providers](schedules/0002-licensing-authorities-and-licensed-providers.md)

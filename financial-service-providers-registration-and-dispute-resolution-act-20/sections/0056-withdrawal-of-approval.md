@@ -1,0 +1,31 @@
+# Section 56: Withdrawal of approval
+
+- **(1)** The Minister may withdraw the approval of an approved dispute resolution scheme after a notice period in accordance with sections 57 and 58 for any or all of the following reasons:
+
+  - **(a)** there has been a breach of a prescribed requirement:
+
+  - **(b)** there has been a failure to comply with the rules about the scheme:
+
+  - **(c)** the person responsible for the scheme has not maintained or published a list of current members as required by section 62:
+
+  - **(d)** the person responsible for the scheme has not published the rules as required by section 64:
+
+  - **(e)** the person responsible for the scheme has not supplied the Minister with any of the following:
+
+    - **(i)** an annual report as required by section 68:
+
+    - **(ii)** any further information requested by the Minister under section 69:
+
+    - **(iii)** an independent review as required by the rule described in section 63(q):
+
+  - **(f)** the person responsible for the scheme has not notified the Minister in accordance with section 65 before changing the rules about the scheme:
+
+  - **(g)** the person responsible for the scheme has not complied with section 67:
+
+  - **(h)** the scheme no longer satisfies the principles in section 52(2).
+
+- **(2)** When considering whether to withdraw an approval, the Minister must have regard to the considerations referred to in section 52(1)(a) to (g) in light of the principles listed in section 52(2).
+
+- **(3)** The Minister must withdraw the approval of an approved dispute resolution scheme if the person responsible for the scheme so requests, with effect from any future date requested.
+
+- **(4)** For the purposes of this section and sections 57 and 58, **notice period** means 20 working days from the date of the Minister’s notification under section 57(1).
