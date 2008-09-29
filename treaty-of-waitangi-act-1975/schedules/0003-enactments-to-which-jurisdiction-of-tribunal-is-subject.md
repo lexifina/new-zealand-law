@@ -2,6 +2,8 @@
 
 *Made under s 6(8)(a)*
 
+Central North Island Forests Land Collective Settlement Act 2008, section 7.
+
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4).
 
 Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4).
@@ -22,9 +24,15 @@ Pouakani Claims Settlement Act 2000, section 12(3) and (4).
 
 Te Arawa Lakes Settlement Act 2006, section 15(4) and (5).
 
+Te Roroa Claims Settlement Act 2008, section 13(2) and (3)
+
 Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4).
 
 Waikato Raupatu Claims Settlement Act 1995, section 9(2).
+
+> Schedule 3 Central North Island Forests Land Collective Settlement Act 2008: inserted, on 30 September 2008, by section 33(2) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
+
+> Schedule 3 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by section 14 of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 
 ## History
 
