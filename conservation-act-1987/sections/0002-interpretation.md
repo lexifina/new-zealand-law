@@ -454,10 +454,6 @@
 
 > Vehicle: this definition was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words Land Transport Act 1998 for the words Transport Act 1962.
 
-  **Walkway** has the same meaning as in section 2 of the New Zealand Walkways Act 1990.
-
-> Walkway: this definition was inserted, as from 10 April 1990, by section 3(1) Conservation Law Reform Act 1990 (1990 No 31).
-
   **Warranted officer** means a person—
 
   - **(a)** Who—
@@ -486,4 +482,5 @@
 
 ## History
 
+- Section 2(1) *walkway*: repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Subsection (3) was inserted, as from 10 April 1990, by section 3(2) Conservation Law Reform Act 1990 (1990 No 31).

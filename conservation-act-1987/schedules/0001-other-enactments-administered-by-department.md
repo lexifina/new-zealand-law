@@ -23,8 +23,6 @@ The National Parks Act 1980
 
 The Native Plants Protection Act 1934
 
-The New Zealand Walkways Act 1990
-
 The Ngai Tahu (Tutaepatu Lagoon Vesting) Act 1998
 
 The Queen Elizabeth the Second National Trust Act 1977
@@ -64,6 +62,8 @@ The Wildlife Act 1953
 > Historic Places Act 1993: this item was repealed, as from 1 October 2000, by section 12 Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
 > Nature Conservation Council Act 1962: this item was omitted, as from 19 July 1990, by section 38 Conservation Law Reform Act 1990 (1990 No 31).
+
+> Schedule 1 New Zealand Walkways Act 1990: repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
 > New Zealand Walkways Act 1990: this item was substituted, as from 10 April 1990, for the New Zealand Walkways Act 1975 by section 31(1) New Zealand Walkways Act 1990 (1990 No 32).
 

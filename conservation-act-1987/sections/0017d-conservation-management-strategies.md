@@ -1,6 +1,6 @@
 # Section 17D: Conservation management strategies
 
-- **(1)** The purpose of a conservation management strategy is to implement general policies and establish objectives for the integrated management of natural and historic resources, including any species, managed by the Department under the Wildlife Act 1953, the Marine Reserves Act 1971, the Reserves Act 1977, the Wild Animal Control Act 1977, the Marine Mammals Protection Act 1978, the National Parks Act 1980, the New Zealand Walkways Act 1990, the Hauraki Gulf Marine Park Act 2000 or this Act, or any of them, and for recreation, tourism, and other conservation purposes.
+- **(1)** The purpose of a conservation management strategy is to implement general policies and establish objectives for the integrated management of natural and historic resources, including any species, managed by the Department under the Wildlife Act 1953, the Marine Reserves Act 1971, the Reserves Act 1977, the Wild Animal Control Act 1977, the Marine Mammals Protection Act 1978, the National Parks Act 1980, the Hauraki Gulf Marine Park Act 2000 or this Act, or any of them, and for recreation, tourism, and other conservation purposes.
 
 - **(2)** Within 5 years after the commencement of this section, such conservation management strategies as may be necessary to establish such objectives for all areas managed by the Department shall be prepared by the Director-General for approval by the Conservation Authority in accordance with section 17F of this Act.
 
@@ -25,5 +25,6 @@
 ## History
 
 - Part 3A, comprising sections 17A to 17N, was inserted, as from 10 April 1990, by section 13(1) Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17D(1): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 - Subsection (1) was amended, as from 27 February 2000, by section 49 Hauraki Gulf Marine Park Act 2000 (2000 No 1) by inserting the words Hauraki Gulf Marine Park Act 2000.
 - Subsection (8) was amended, as from 1 July 1996, by section 4 Conservation Amendment Act 1996 (1996 No 1) by inserting, after the words have regard to, the words any relevant concessions for the time being in force and to.

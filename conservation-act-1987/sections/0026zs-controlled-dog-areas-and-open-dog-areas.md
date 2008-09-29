@@ -12,7 +12,7 @@
 
   - **(d)** The Waitangi Endowment Act 1932–33:
 
-  - **(e)** The New Zealand Walkways Act 1990:
+  - **(e)**
 
   - **(f)** The Wildlife Act 1953:
 
@@ -27,3 +27,4 @@
 - Part 5C (comprising sections 26ZS to 26ZZT) was inserted, as from 2 May 1996, by section 3 Conservation Amendment Act (No 2) 1996 (1996 No 14).
 - Subsection (1)(a) was amended, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93) by inserting the words so far as it is saved by section 30(2) of the Foreshore and Seabed Act 2004 after the expression 1991.
 - Subsection (1)(ab) was inserted, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 26ZS(1)(e): repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).

@@ -14,7 +14,7 @@
 
     - **(ii)** On any other conservation matter relating to any area within the jurisdiction of the Board:
 
-  - **(e)** To advise the Conservation Authority and the Director-General on proposals for new walkways in any area within the jurisdiction of the Board:
+  - **(e)**
 
   - **(f)** To liaise with any Fish and Game Council on matters within the jurisdiction of the Board:
 
@@ -25,3 +25,4 @@
 ## History
 
 - This Part, except sections 6A and 6L, was inserted, as from 10 April 1990, by section 5 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6M(1)(e): repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
