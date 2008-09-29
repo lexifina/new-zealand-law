@@ -58,15 +58,9 @@
 
   - **(k)** Any National Park constituted under the National Parks Act 1980:
 
-  - **(l)** Any other place whether public or private in the open air, including any walkway within the meaning of section 2 of the New Zealand Walkways Act 1975, to which the public has access, whether with or without payment of any fee,—
+  - **(l)** Any other place whether public or private in the open air, including any walkway within the meaning of section 4 of the Walking Access Act 2008, to which the public has access, whether with or without payment of any fee,—
 
   but does not include any site for the disposal of litter, or any receptacle installed in any such public place pursuant to this Act or any other Act
-
-> Public place: paragraph (g) of this definition was substituted, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65).
-
-> Public place: paragraph (j) of this definition was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words section 5(1) of the Local Government Act 2002 for the words section 2 of the Local Authorities Loans Act 1956. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-> Public place: paragraph (k) of this definition was amended, as from 1 April 1981, by section 80(1) National Parks Act 1980 (1980 No 66) by substituting the words National Parks Act 1980 for the words National Parks Act 1952.
 
   **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
@@ -83,3 +77,7 @@
 - Section 2(1) *public authority* paragraph (a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Public authority: paragraph (a) of this definition was amended, as from 1 April 1981, by section 80(1) National Parks Act 1980 (1980 No 66) by omitting the words a Board constituted under section 15 of the National Parks Act 1952.
 - Public Authority: the words Transit New Zealand in paragraph (a) were substituted, as from 1 October 1989, for the words National Roads Board pursuant to section 116(3)(a) Transit New Zealand Act 1989 (1989 No 75). This amendment was repealed, as from 1 July 1996, by section 29 Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Public place: paragraph (g) of this definition was substituted, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65).
+- Public place: paragraph (j) of this definition was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words section 5(1) of the Local Government Act 2002 for the words section 2 of the Local Authorities Loans Act 1956. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Public place: paragraph (k) of this definition was amended, as from 1 April 1981, by section 80(1) National Parks Act 1980 (1980 No 66) by substituting the words National Parks Act 1980 for the words National Parks Act 1952.
+- Section 2(1) *public place* paragraph (l): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
