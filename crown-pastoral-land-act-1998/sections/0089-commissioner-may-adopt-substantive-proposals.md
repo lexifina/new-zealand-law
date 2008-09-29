@@ -12,20 +12,20 @@
 
 - **(6)** Where—
 
-  - **(a)** Within the time provided by section 17 of the Land Act 1948 1 or more holders entitled by subsection (2) to do so apply under that section for a rehearing of a decision to adopt a substantive proposal under subsection (1); but
+  - **(a)** within the time provided by section 17 of the Land Act 1948 1 or more holders entitled by subsection (2) to do so apply under that section for a rehearing of a decision to adopt a substantive proposal under subsection (1); but
 
-  - **(b)** The Commissioner then decides not to rehear the decision,—
+  - **(b)** the Commissioner then decides not to rehear the decision,—
 
   the adoption of the proposal then takes effect.
 
 - **(7)** Where the Commissioner rehears under section 17 of the Land Act 1948 a decision to adopt a substantive proposal under subsection (1),—
 
-  - **(a)** If the Commissioner reverses the decision, the adoption of the proposal has no effect:
+  - **(a)** if the Commissioner reverses the decision, the adoption of the proposal has no effect:
 
-  - **(b)** The Commissioner may alter or modify the decision by adopting an altered or modified substantive proposal under subsection (1); and if the Commissioner does so,—
+  - **(b)** the Commissioner may alter or modify the decision by adopting an altered or modified substantive proposal under subsection (1); and if the Commissioner does so,—
 
-    - **(i)** Subsection (3) applies; and
+    - **(i)** subsection (3) applies; and
 
-    - **(ii)** The altered or modified proposal takes effect immediately:
+    - **(ii)** the altered or modified proposal takes effect immediately:
 
   - **(c)** If the Commissioner confirms the decision, it takes effect on confirmation.

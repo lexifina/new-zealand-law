@@ -15,8 +15,8 @@
 
 - [Section 4: Tenure](sections/0004-tenure.md)
 - [Section 5: Term](sections/0005-term.md)
-- [Section 6: Special provisions relating to calculation of rent payable for first 11 years of first renewal of pastoral lease granted before 30 November 1979](sections/0006-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
-- [Section 7: Special provisions relating to calculation of rent payable for first 11 years of pastoral lease granted after 29 November 1979](sections/0007-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
+- [Section 6: Special provisions relating to calculation of rent payable for first 11 years of first renewal of pastoral lease granted before 30 November 1979](sections/0006-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
+- [Section 7: Special provisions relating to calculation of rent payable for first 11 years of pastoral lease granted after 29 November 1979](sections/0007-special-provisions-relating-to-calculation-of-rent-payable-for-first-1.md)
 - [Section 8: Calculation of rent payable under pastoral leases after first 11 years](sections/0008-calculation-of-rent-payable-under-pastoral-leases-after-first-11-years.md)
 - [Section 9: Stock limitations](sections/0009-stock-limitations.md)
 - [Section 10: Renewal of lease after expiry](sections/0010-renewal-of-lease-after-expiry.md)
@@ -44,6 +44,8 @@
 - [Section 23: Application of Land Act 1948](sections/0023-application-of-land-act-1948.md)
 
 ### Part 2: Tenure reviews
+
+> Heading: amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
 
 *General*
@@ -105,9 +107,9 @@
 
 - [Section 58: Proposed disposal of reserve otherwise than by concession](sections/0058-proposed-disposal-of-reserve-otherwise-than-by-concession.md)
 
-*Powers of Minister of Conservation in relation to proposed creation of certain easements and covenants*
+*Powers in relation to proposed creation of certain easements and covenants*
 
-- [Section 59: Consent of Minister of Conservation needed for some designations](sections/0059-consent-of-minister-of-conservation-needed-for-some-designations.md)
+- [Section 59: Consent needed for some designations](sections/0059-consent-needed-for-some-designations.md)
 
 *Acceptance of substantive proposals, and consequences of acceptance*
 
@@ -177,5 +179,5 @@
 
 ### Schedules
 
-- [Schedule 1: Consequential Amendments to Land Act 1948](schedules/0001-consequential-amendments-to-land-act-1948.md)
-- [Schedule 2: Consequential Repeals](schedules/0002-consequential-repeals.md)
+- [Schedule 1: Consequential amendments to Land Act 1948](schedules/0001-consequential-amendments-to-land-act-1948.md)
+- [Schedule 2: Consequential repeals](schedules/0002-consequential-repeals.md)

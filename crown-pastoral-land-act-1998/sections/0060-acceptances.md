@@ -6,9 +6,9 @@
 
 - **(3)** If the substantive proposal—
 
-  - **(a)** Relates to land held under 2 or more reviewable instruments; and
+  - **(a)** relates to land held under 2 or more reviewable instruments; and
 
-  - **(b)** Is, so far as any holder is concerned, conditional on its ultimate acceptance by some other holder or holders,—
+  - **(b)** is, so far as any holder is concerned, conditional on its ultimate acceptance by some other holder or holders,—
 
   its acceptance by that holder does not take effect unless it is also accepted by that other holder or those other holders.
 

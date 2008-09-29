@@ -2,33 +2,33 @@
 
 - **(1)** This section applies to—
 
-  - **(a)** Land held under a reviewable instrument; and
+  - **(a)** land held under a reviewable instrument; and
 
-  - **(b)** Land held in fee simple; and
+  - **(b)** land held in fee simple; and
 
-  - **(c)** Unused Crown land.
+  - **(c)** unused Crown land.
 
 - **(2)** A preliminary proposal may designate all or any part of any land to which this section applies as—
 
-  - **(a)** Land to be restored to or retained in full Crown ownership and control—
+  - **(a)** land to be restored to or retained in full Crown ownership and control—
 
-    - **(i)** As conservation area; or
+    - **(i)** as conservation area; or
 
-    - **(ii)** As a reserve, to be held for a purpose specified in the proposal; or
+    - **(ii)** as a reserve, to be held for a purpose specified in the proposal; or
 
-    - **(iii)** For some specified Crown purpose; or
+    - **(iii)** for some specified Crown purpose; or
 
-  - **(b)** Land to be restored to or retained in Crown control—
+  - **(b)** land to be restored to or retained in Crown control—
 
-    - **(i)** As conservation area; or
+    - **(i)** as conservation area; or
 
-    - **(ii)** As a reserve, to be held for a purpose specified in the proposal; or
+    - **(ii)** as a reserve, to be held for a purpose specified in the proposal; or
 
-    - **(iii)** For some specified Crown purpose; or
+    - **(iii)** for some specified Crown purpose; or
 
-    - **(iv)** Under the Land Act 1948; or
+    - **(iv)** under the Land Act 1948; or
 
-  - **(c)** Land that may be disposed of to any person.
+  - **(c)** land that may be disposed of to any person.
 
 - **(3)** A preliminary proposal may designate all or any part of any Crown land to which this section applies as land to be disposed of by freehold disposal to a person specified in the proposal.
 

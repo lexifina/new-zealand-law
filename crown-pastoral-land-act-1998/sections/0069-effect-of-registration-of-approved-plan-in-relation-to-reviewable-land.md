@@ -6,6 +6,6 @@
 
 - **(3)** When an approved plan designating land as land that may be disposed of to any person has been registered,—
 
-  - **(a)** The instrument is deemed to have been surrendered in respect of the land; and
+  - **(a)** the instrument is deemed to have been surrendered in respect of the land; and
 
-  - **(b)** The Commissioner must try to dispose of the land under the Land Act 1948.
+  - **(b)** the Commissioner must try to dispose of the land under the Land Act 1948.

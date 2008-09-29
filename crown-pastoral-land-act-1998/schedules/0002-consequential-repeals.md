@@ -1,15 +1,17 @@
-# Schedule 2: Consequential Repeals
+# Schedule 2: Consequential repeals
 
-*Made under Section 104*
+*Made under s 104*
 
-1948, No 64—The Land Act 1948:
-Sections 51(1)(d), 62(b), 66, 66AA, 106 to 110, and 126A (RS Vol 23, p 559.)
+### Land Act 1948 (1948 No 64) (RS Vol 23, p 559)
 
-1972, No 73—The Land Amendment Act 1972.
-(RS Vol 23, p 731.)
+*Amendment(s) incorporated in the Act(s).*
 
-1977, No 51—The Land Amendment Act 1977:
-Section 5 (RS Vol 23, p 733)
+### Land Amendment Act 1972 (1972 No 73) (RS Vol 23, p 731)
 
-1979, No 57—The Land Amendment Act 1979:
-Sections 3 and 4 (RS Vol 23, p 734.)
+### Land Amendment Act 1977 (1977 No 51) (RS Vol 23, p 733)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Land Amendment Act 1979 (1979 No 57) (RS Vol 23, p 734)
+
+*Amendment(s) incorporated in the Act(s).*

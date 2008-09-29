@@ -6,8 +6,8 @@
 
 - **(3)** The actions are—
 
-  - **(a)** Undertaking a review under section 27:
+  - **(a)** undertaking a review under section 27:
 
-  - **(b)** Putting a preliminary proposal to a person under section 34(1):
+  - **(b)** putting a preliminary proposal to a person under section 34(1):
 
-  - **(c)** Putting a substantive proposal to a person under section 46.
+  - **(c)** putting a substantive proposal to a person under section 46.

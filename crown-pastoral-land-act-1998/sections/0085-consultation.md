@@ -6,8 +6,8 @@
 
 - **(3)** The actions are—
 
-  - **(a)** Undertaking a review under section 86(1); and
+  - **(a)** undertaking a review under section 86(1); and
 
-  - **(b)** Devising a preliminary proposal under section 86(4); and
+  - **(b)** devising a preliminary proposal under section 86(4); and
 
-  - **(c)** Adopting a substantive proposal under section 89.
+  - **(c)** adopting a substantive proposal under section 89.
