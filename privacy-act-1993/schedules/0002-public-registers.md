@@ -26,6 +26,7 @@
 | Dog Control and Hydatids Act 1982 |  |
 | Electoral Act 1956 |  |
 | Electoral Act 1993 | Sections 100, 101, 103, 104, 105, 106, 107, 108, 109, 211, and 212 |
+| Financial Service Providers (Registration and Dispute Resolution) Act 2008 | Section 24 |
 | Fisheries Act 1996 | Sections 98, 124 |
 | Friendly Societies and Credit Unions Act 1982 | Sections 5, 40, and 130 |
 | Gambling Act 2003 | section 204 |
@@ -117,6 +118,8 @@
 > The item relating to the Electoral Act 1956 was repealed, as from 6 December 1995, by section 96 Electoral Amendment Act (No 2) 1995 (1995 No 61).
 
 > The item relating to the Electoral Act 1993 was inserted, as from 6 December 1995, by section 96 Electoral Amendment Act (No 2) 1995 (1995 No 61).
+
+> Schedule 2 Part 1 Financial Service Providers (Registration and Dispute Resolution) Act 2008: inserted, on 30 September 2008, by section 81 of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97).
 
 > The item relating to the Fisheries Act 1996 was inserted, as from 1 October 2001, by section 316 (Schedule 12, Part 4) Fisheries Act 1996 (1996 No 88). *See* clause 2(4) Fisheries Act Commencement Order (No 2) 2001 (SR 2001/179).
 
