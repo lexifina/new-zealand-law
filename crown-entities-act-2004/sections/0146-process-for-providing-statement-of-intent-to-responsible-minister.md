@@ -8,7 +8,7 @@
 
     - **(i)** 30 days before the start of each financial year; or
 
-    - **(ii)** if the Crown entity's financial year ends on 30 June, the date that the first Appropriation Bill relating to a financial year is introduced into the House of Representatives in accordance with section 12 of the Public Finance Act 1989; and
+    - **(ii)** if the Crown entity's financial year ends on 30 June, the date that the first Appropriation Bill relating to a financial year is introduced into the House of Representatives in accordance with section 12 of the Public Finance Act 1989; and
 
   - **(b)** the responsible Minister must provide to the entity any comments that he or she may have on the draft no later than—
 

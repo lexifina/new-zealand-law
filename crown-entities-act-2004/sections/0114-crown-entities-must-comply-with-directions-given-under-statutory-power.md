@@ -6,7 +6,7 @@
 
   - **(b)** any whole of government direction given to it under section 107.
 
-- **(2)** Comply, in this section, means to give effect to the direction or to have regard to the direction, as the context requires.
+- **(2)** **Comply**, in this section, means to give effect to the direction or to have regard to the direction, as the context requires.
 
 - **(3)** Subsection (1) applies—
 

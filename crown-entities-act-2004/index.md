@@ -212,7 +212,7 @@
 - [Section 116: Employment of employees](sections/0116-employment-of-employees.md)
 - [Section 117: Employment of chief executive](sections/0117-employment-of-chief-executive.md)
 - [Section 118: Crown entity to be good employer](sections/0118-crown-entity-to-be-good-employer.md)
-- [Section 119: Application of sections 84 to 84B of State Sector Act 1988](sections/0119-application-of-sections-84-to-84b-of-state-sector-act-1988.md)
+- [Section 119: Application of sections 84 to 84B of the State Sector Act 1988](sections/0119-application-of-sections-84-to-84b-of-the-state-sector-act-1988.md)
 
 #### Subpart 2: Statutory entities
 
@@ -340,9 +340,9 @@
 - [Section 193: Other existing things protected](sections/0193-other-existing-things-protected.md)
 - [Section 194: Existing shareholdings in Crown entity subsidiaries](sections/0194-existing-shareholdings-in-crown-entity-subsidiaries.md)
 - [Section 195: Existing bank accounts](sections/0195-existing-bank-accounts.md)
-- [Section 196: Existing law on securities, borrowing, guarantees, indemnities, and derivative transactions continues to apply until 1 April 2005](sections/0196-existing-law-on-securities-borrowing-guarantees-indemnities-and-deriva.md)
-- [Section 197: Continuation of pre-1 April 2005 securities, borrowing, guarantees, indemnities, and derivative transactions](sections/0197-continuation-of-pre-1-april-2005-securities-borrowing-guarantees-indem.md)
-- [Section 198: Reporting obligations in respect of financial years ending before 1 July 2006](sections/0198-reporting-obligations-in-respect-of-financial-years-ending-before-1-ju.md)
+- [Section 196: Existing law on securities, borrowing, guarantees, indemnities, and derivative transactions continues to apply until 1 April 2005](sections/0196-existing-law-on-securities-borrowing-guarantees-indemnities-and-deriva.md)
+- [Section 197: Continuation of pre-1 April 2005 securities, borrowing, guarantees, indemnities, and derivative transactions](sections/0197-continuation-of-pre-1-april-2005-securities-borrowing-guarantees-indem.md)
+- [Section 198: Reporting obligations in respect of financial years ending before 1 July 2006](sections/0198-reporting-obligations-in-respect-of-financial-years-ending-before-1-ju.md)
 - [Section 199: Regulations for transitional, savings, and general purposes](sections/0199-regulations-for-transitional-savings-and-general-purposes.md)
 
 *Amendments to other enactments*
@@ -356,5 +356,5 @@
 - [Schedule 2: Crown entity companies](schedules/0002-crown-entity-companies.md)
 - [Schedule 3: Application of Crown Entities Act 2004 to School Boards of Trustees](schedules/0003-application-of-crown-entities-act-2004-to-school-boards-of-trustees.md)
 - [Schedule 4: Application of Crown Entities Act 2004 to Tertiary Education Institutions](schedules/0004-application-of-crown-entities-act-2004-to-tertiary-education-instituti.md)
-- [Schedule 5: Board procedure for statutory entities (other than corporations sole)](schedules/0005-board-procedure-for-statutory-entities-other-than-corporations-sole.md)
+- [Schedule 5: Board procedure for statutory entities (other than corporations sole)](schedules/0005-board-procedure-for-statutory-entities-other-than-corporations-sole/index.md)
 - [Schedule 6: Amendments to other Acts arising from Crown entity reforms](schedules/0006-amendments-to-other-acts-arising-from-crown-entity-reforms.md)

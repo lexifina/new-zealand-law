@@ -14,4 +14,4 @@
 
   - **(f)** details of any insurance cover effected by the entity during the financial year in respect of the liability or costs of any member, office holder, or employee.
 
-- **(2)** In subsection (1), member and office holder and employee include a person who was a member or office holder or employee at any time after the commencement of this Act but who is no longer a member, office holder, or employee.
+- **(2)** In subsection (1), **member** and **office holder** and **employee** include a person who was a member or office holder or employee at any time after the commencement of this Act but who is no longer a member, office holder, or employee.

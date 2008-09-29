@@ -1,6 +1,6 @@
 # Section 58: Accountability for collective board duties
 
-- **(1)** The duties of the board and members of a statutory entity under sections 49 to 52 (collective duties) are duties owed to the responsible Minister.
+- **(1)** The duties of the board and members of a statutory entity under sections 49 to 52 (**collective duties**) are duties owed to the responsible Minister.
 
 - **(2)** If a board does not comply with any of its collective duties, all or any of the members may be removed from office (subject to any requirements in sections 36 to 42, or in the entity's Act, that are applicable to the member).
 

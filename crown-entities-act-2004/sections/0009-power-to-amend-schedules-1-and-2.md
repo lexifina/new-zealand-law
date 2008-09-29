@@ -6,7 +6,7 @@
 
   - **(b)** add to Schedule 2 the name of a Crown entity company:
 
-  - **(c)** omit the name of a Crown agent from Part 1 of Schedule 1 and add that name to another Part of that schedule:
+  - **(c)** omit the name of a Crown agent from Part 1 of Schedule 1 and add that name to another Part of that schedule:
 
   - **(d)** omit the name of an autonomous Crown entity from Part 2 of Schedule 1 and add that name to Part 3 of that schedule:
 

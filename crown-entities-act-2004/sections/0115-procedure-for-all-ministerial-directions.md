@@ -4,7 +4,7 @@
 
 - **(2)** As soon as practicable after giving the direction, a Minister must—
 
-  - **(a)** publish it in the *Gazette* ; and
+  - **(a)** publish it in the *Gazette*; and
 
   - **(b)** present a copy of it to the House of Representatives.
 

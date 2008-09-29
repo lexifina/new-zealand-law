@@ -8,7 +8,7 @@
 
   - **(b)** the intentions and undertakings in the statement of intent are significantly altered or affected by—
 
-    - **(i)** a direction given to the Crown entity by a Minister or by a whole of Government direction; or
+    - **(i)** a direction given to the Crown entity by a Minister or by a whole of government direction; or
 
     - **(ii)** any change in the law; or
 

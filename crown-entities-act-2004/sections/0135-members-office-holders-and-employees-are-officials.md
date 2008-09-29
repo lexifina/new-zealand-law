@@ -16,8 +16,8 @@
 
     - **(i)** a tertiary education institution:
 
-    - **(ii)** a Crown entity subsidiary that is wholly owned by 1 or more tertiary education institutions or by 1 or more tertiary education institutions and 1 or more Crown entities referred to in paragraph (a)(i) to (iii).
+    - **(ii)** a Crown entity subsidiary that is wholly owned by 1 or more tertiary education institutions or by 1 or more tertiary education institutions and 1 or more Crown entities referred to in paragraph (a)(i) to (iii)
 
 - **(2)** A person to whom this section applies is an official for the purposes of sections 105 and 105A of the Crimes Act 1961.
 
-- **(3)** This section does not limit the meaning of *official* in section 99 of the Crimes Act 1961.
+- **(3)** This section does not limit the meaning of official in section 99 of the Crimes Act 1961.

@@ -8,7 +8,7 @@
 
   - **(c)** ensure its compliance with that policy (including its equal employment opportunities programme) and report in its annual report on the extent of its compliance.
 
-- **(2)** For the purposes of this section, a good employer is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
+- **(2)** For the purposes of this section, a *good employer* is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
   - **(a)** good and safe working conditions; and
 
@@ -18,11 +18,11 @@
 
   - **(d)** recognition of—
 
-    - **(i)** the aims and aspirations of Maori; and
+    - **(i)** the aims and aspirations of Māori; and
 
-    - **(ii)** the employment requirements of Maori; and
+    - **(ii)** the employment requirements of Māori; and
 
-    - **(iii)** the need for involvement of Maori as employees of the entity; and
+    - **(iii)** the need for involvement of Māori as employees of the entity; and
 
   - **(e)** opportunities for the enhancement of the abilities of individual employees; and
 
@@ -32,4 +32,4 @@
 
   - **(h)** recognition of the employment requirements of persons with disabilities.
 
-- **(3)** For the purposes of this section, an equal employment opportunities programme means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+- **(3)** For the purposes of this section, an **equal employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.

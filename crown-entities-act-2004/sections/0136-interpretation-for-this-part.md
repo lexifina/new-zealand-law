@@ -18,7 +18,7 @@
 
   - **(a)** a Crown entity; and
 
-  - **(b)** its Crown entity subsidiaries under paragraph (a) of the definition of *Crown entity subsidiaries* in column 2 of section 7(1)(c); and
+  - **(b)** its Crown entity subsidiaries under paragraph (a) of the definition of Crown entity subsidiaries in column 2 of section 7(1)(c); and
 
   - **(c)** any entity that is its subsidiary for the purpose of any financial reporting standard that applies to the Crown entity under generally accepted accounting practice
 
@@ -38,7 +38,7 @@
 
   - **(a)** in relation to a school board of trustees or a tertiary education institution, an academic year as defined in section 159(1) of the Education Act 1989; and
 
-  - **(b)** in relation to any other Crown entity, the 12 months ending on the close of 30 June or any other date determined for that entity by the Minister of Finance
+  - **(b)** in relation to any other Crown entity, the 12 months ending on the close of 30 June or any other date determined for that entity by the Minister of Finance
 
   **forecast financial statements** has the meaning set out in section 2(1) of the Public Finance Act 1989
 

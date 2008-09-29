@@ -6,7 +6,7 @@
 
   - **(a)** the parent Crown entity must prepare a statement of intent for the Crown entity group as if—
 
-    - **(i)** section 142(1)(a) required 2 forecast financial statements, 1 for the parent Crown entity and 1 for the Crown entity group; and
+    - **(i)** section 142(1)(a) required 2 forecast financial statements, 1 for the parent Crown entity and 1 for the Crown entity group; and
 
     - **(ii)** sections 138 to 142 otherwise required consolidated information in respect of the Crown entity group (rather than a single Crown entity); and
 

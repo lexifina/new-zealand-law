@@ -1,6 +1,6 @@
 # Section 94: Accountability for collective board duties
 
-- **(1)** The duties of the board and members of a Crown entity company under sections 92 and 93 (collective duties) are duties owed to the shareholding Ministers.
+- **(1)** The duties of the board and members of a Crown entity company under sections 92 and 93 (**collective duties**) are duties owed to the shareholding Ministers.
 
 - **(2)** If a board does not comply with any of its collective duties, all or any of the members may be removed from office.
 

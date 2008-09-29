@@ -1,6 +1,6 @@
 # Section 59: Accountability for individual duties
 
-- **(1)** The duties of the members of a statutory entity under sections 53 to 57 (individual duties) are duties owed to the responsible Minister and the statutory entity.
+- **(1)** The duties of the members of a statutory entity under sections 53 to 57 (**individual duties**) are duties owed to the responsible Minister and the statutory entity.
 
 - **(2)** If a member does not comply with his or her individual duties, that member may be removed from office (subject to any requirements in sections 36 to 42, or in the entity's Act, that are applicable to the member).
 

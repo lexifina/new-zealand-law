@@ -1,6 +1,6 @@
 # Section 97: Subsidiaries: rules applying to all Crown entities
 
-A Crown entity (the parent) must ensure, to the extent of its powers, that each of its Crown entity subsidiaries—
+A Crown entity (the **parent**) must ensure, to the extent of its powers, that each of its Crown entity subsidiaries—
 
 - **(a)** does not do anything that the parent itself does not have the power to do; and
 

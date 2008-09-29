@@ -12,6 +12,6 @@
 
   - **(b)** no other member of the Crown entity group needs to prepare an annual report.
 
-- **(3)** A responsible Minister of a Crown entity must present the entity's annual report to the House of Representatives within 5 working days after receiving the annual report or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
+- **(3)** A responsible Minister of a Crown entity must present the entity's annual report to the House of Representatives within 5 working days after receiving the annual report or, if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
 - **(4)** A Crown entity must publish its annual report as soon as practicable after it has been presented to the House of Representatives, but in any case not later than 10 working days after the annual report is received by the Minister, in a manner consistent with any instructions given under section 174.

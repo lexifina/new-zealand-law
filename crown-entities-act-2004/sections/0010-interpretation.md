@@ -90,7 +90,7 @@
 
   **independent Crown entity** means a statutory entity named in Part 3 of Schedule 1
 
-  **interested or interests** has the meaning set out in section 62
+  **interested**or **interests** has the meaning set out in section 62
 
   **member**—
 
@@ -112,7 +112,7 @@
 
   **Minister** means a Minister of the Crown
 
-  **multi-parent subsidiary** means a Crown entity that is a Crown entity subsidiary only because 2 or more Crown entities are treated as 1 entity under paragraph (b) of the definition of the term *Crown entity subsidiaries* in column 2 of section 7(1)(c)
+  **multi-parent subsidiary** means a Crown entity that is a Crown entity subsidiary only because 2 or more Crown entities are treated as 1 entity under paragraph (b) of the definition of the term Crown entity subsidiaries in column 2 of section 7(1)(c)
 
   **natural person act** has the meaning set out in section 24
 

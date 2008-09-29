@@ -1,12 +1,12 @@
 # Section 62: When interests must be disclosed
 
-- **(1)** In this section, matter means—
+- **(1)** In this section, *matter* means—
 
   - **(a)** a statutory entity's performance of its functions or exercise of its powers; or
 
   - **(b)** an arrangement, agreement, or contract made or entered into, or proposed to be entered into, by the entity.
 
-- **(2)** A person is interested in a matter if he or she—
+- **(2)** A person is **interested** in a matter if he or she—
 
   - **(a)** may derive a financial benefit from the matter; or
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Subsection (2)(b) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words civil union partner, de facto partner for the words de facto partner (whether of the same or different sex).
+- Section 62(2)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

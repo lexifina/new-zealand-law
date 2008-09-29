@@ -1,6 +1,6 @@
 # Section 98: Subsidiaries: rules applying only to statutory entities
 
-- **(1)** A statutory entity (the parent) must ensure, to the extent of its powers, that each of its Crown entity subsidiaries—
+- **(1)** A statutory entity (the **parent**) must ensure, to the extent of its powers, that each of its Crown entity subsidiaries—
 
   - **(a)** performs its functions efficiently and effectively and in a manner consistent with the spirit of service to the public; and
 

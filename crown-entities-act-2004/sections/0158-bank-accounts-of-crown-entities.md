@@ -4,9 +4,9 @@
 
   - **(a)** a registered bank or registered building society that satisfies a relevant credit-rating test specified in either regulations made under this Part or a notice in the *Gazette* published by the Minister of Finance; or
 
-  - **(b)** a registered bank or registered building society that meets the conditions of any relevant approval given by the Minister of Finance by notice in the *Gazette* ; or
+  - **(b)** a registered bank or registered building society that meets the conditions of any relevant approval given by the Minister of Finance by notice in the *Gazette*; or
 
-  - **(c)** a bank outside New Zealand that meets the conditions of any relevant approval given by the Minister of Finance by notice in the *Gazette* ; or
+  - **(c)** a bank outside New Zealand that meets the conditions of any relevant approval given by the Minister of Finance by notice in the *Gazette*; or
 
   - **(d)** a bank outside New Zealand if the conditions specified in subsection (2) are met.
 

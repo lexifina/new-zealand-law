@@ -1,6 +1,6 @@
-# Section 196: Existing law on securities, borrowing, guarantees, indemnities, and derivative transactions continues to apply until 1 April 2005
+# Section 196: Existing law on securities, borrowing, guarantees, indemnities, and derivative transactions continues to apply until 1 April 2005
 
-- **(1)** This section applies to the period between the date on which this section comes into force and the start of 1 April 2005 (which is the date on which the new rules in sections 160 to 164 relating to securities, borrowing, guarantees, indemnities, and derivative transactions apply) (the transitional period).
+- **(1)** This section applies to the period between the date on which this section comes into force and the start of 1 April 2005 (which is the date on which the new rules in sections 160 to 164 relating to securities, borrowing, guarantees, indemnities, and derivative transactions apply) (the *transitional period*).
 
 - **(2)** The rules relating to securities, borrowing, guarantees, indemnities, and derivative transactions that would have applied if this Act and the Public Finance Amendment Act 2004 had not been enacted continue to apply during the transitional period.
 

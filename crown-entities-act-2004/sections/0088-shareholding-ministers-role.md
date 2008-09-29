@@ -8,7 +8,7 @@
 
   - **(c)** to request information from the entity under subpart 3 of Part 3, whether for a review or otherwise; and
 
-  - **(d)** to participate in the process of setting and monitoring the company's strategic direction and targets under Part 4; and
+  - **(d)** to participate in the process of setting and monitoring the company's strategic direction and targets under Part 4; and
 
   - **(e)** to do other things under this Act or another Act or the company's constitution.
 

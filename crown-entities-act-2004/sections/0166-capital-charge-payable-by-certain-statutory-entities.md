@@ -6,7 +6,7 @@
 
 - **(3)** Unless otherwise compensated by the Crown, the Minister of Finance may not require a statutory entity to pay a capital charge in respect of the net value of assets acquired by way of gift from any person other than the Crown or an entity described in section 27(3) of the Public Finance Act 1989.
 
-- **(4)** In this section, net assets means, in relation to a Crown entity, the total assets of the entity, less its total liabilities, as defined in accordance with generally accepted accounting practice.
+- **(4)** In this section, **net assets** means, in relation to a Crown entity, the total assets of the entity, less its total liabilities, as defined in accordance with generally accepted accounting practice.
 
 - **(5)** The Minister of Finance must—
 

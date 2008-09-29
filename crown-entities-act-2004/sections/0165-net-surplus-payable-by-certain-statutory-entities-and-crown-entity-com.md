@@ -2,7 +2,7 @@
 
 - **(1)** Unless an exemption is granted in Schedule 1 or Schedule 2, the Minister of Finance may, in writing, require a statutory entity or Crown entity company to pay to the Crown a sum equal to the whole or any part of a net surplus of the statutory entity or Crown entity company, or its Crown entity group, as determined in accordance with generally accepted accounting practice or any other basis that may be agreed between that Minister and the entity.
 
-- **(2)** In this section, net surplus includes both an annual profit and an accumulated surplus.
+- **(2)** In this section, *net surplus* includes both an annual profit and an accumulated surplus.
 
 - **(3)** Before the Minister of Finance issues a requirement under this section,—
 

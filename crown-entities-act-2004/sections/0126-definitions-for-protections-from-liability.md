@@ -10,7 +10,7 @@ In sections 120 to 125,—
 
 **excluded act or omission** means an act or omission by the member, office holder, or employee in good faith and in performance or intended performance of the entity's functions
 
-**indemnify** includes relieve or excuse from liability, whether before or after the liability arises, and indemnity has a corresponding meaning
+**indemnify** includes relieve or excuse from liability, whether before or after the liability arises, and **indemnity** has a corresponding meaning
 
 **member** includes a person who was a member at any time after the commencement of this Act but who is no longer a member
 

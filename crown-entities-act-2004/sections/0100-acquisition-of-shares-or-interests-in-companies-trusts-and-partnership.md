@@ -16,6 +16,6 @@
 
   - **(f)** for the purpose of the Crown entity carrying out any of its functions, and acting consistently with its objectives, under any Act and its constitution (if any).
 
-- **(2)** Substantial influence, in relation to a company, means the capacity to affect substantially either the financial or operating policies, or both, of the company.
+- **(2)** **Substantial influence**, in relation to a company, means the capacity to affect substantially either the financial or operating policies, or both, of the company.
 
 - **(3)** This section does not apply if the entity acquires a Crown entity subsidiary (in which case section 96 applies).

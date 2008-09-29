@@ -4,4 +4,4 @@
 
 - **(2)** An ex officio member is not entitled to any compensation or other payment or benefit relating to his or her ceasing to be an ex officio member under this section.
 
-- **(3)** In this section and sections 183, 185, and 186, an ex officio member is a member who holds office as a member because he or she is a representative of any part of the Public Service.
+- **(3)** In this section and sections 183, 185, and 186, an *ex officio member* is a member who holds office as a member because he or she is a representative of any part of the Public Service.
