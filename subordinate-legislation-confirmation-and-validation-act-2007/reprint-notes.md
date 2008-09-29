@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Subordinate Legislation (Confirmation and Validation) Act 2007.
-The reprint incorporates all the amendments to the Subordinate Legislation (Confirmation and Validation) Act 2007 as at 3 December 2007, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Subordinate Legislation (Confirmation and Validation) Act 2007 as at 30 September 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -39,9 +39,9 @@ For a detailed list of the editorial conventions, *see* http://www.pco.parliamen
 Section 17C of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in sections 17D and 17E of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice.
 Changes that would alter the effect of the legislation are not permitted.
 
-A new format of legislation was introduced on 1 January 2000.
+A new format of legislation was introduced on 1 January 2000.
 Changes to legislative drafting style have also been made since 1997, and are ongoing.
-To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
 In outline, the editorial changes made in reprints under the authority of section 17C of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
@@ -57,7 +57,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of definitions (eg, the defined term now appears in bold type, without quotation marks)
 
-- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
+- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
 
 - **(•)** position of the date of assent (it now appears on the front page of each Act)
 
@@ -78,3 +78,5 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Subordinate Legislation (Confirmation and Validation) Act 2008 (2008 No 102): section 6
