@@ -1,8 +1,8 @@
 # Section 28: Appointment and functions of administering authority
 
-- **(1)** The constituent parties may, from time to time by agreement with the appointee, appoint 1 of their number to be the administering authority for the purposes of this Part for a period of no less than 3 years.
+- **(1)** The constituent parties may, from time to time by agreement with the appointee, appoint one of their number to be the administering authority for the purposes of this Part for a period of no less than 3 years.
 
-- **(2)** If, at the first meeting of the Forum or at the first meeting of the Forum after the term of an appointment of an administering authority has expired, the constituent parties fail to make an appointment, the Minister must appoint 1 of the constituent parties to be the administering authority.
+- **(2)** If, at the first meeting of the Forum or at the first meeting of the Forum after the term of an appointment of an administering authority has expired, the constituent parties fail to make an appointment, the Minister must appoint one of the constituent parties to be the administering authority.
 
 - **(3)** A constituent party appointed as the administering authority may be reappointed.
 

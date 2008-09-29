@@ -22,7 +22,7 @@
 - [Section 13: Obligation to have particular regard to sections 7 and 8](sections/0013-obligation-to-have-particular-regard-to-sections-7-and-8.md)
 - [Section 14: Preservation of existing rights](sections/0014-preservation-of-existing-rights.md)
 
-### Part 2: Hauraki Gulf forum
+### Part 2: Hauraki Gulf Forum
 
 - [Section 15: Purposes of Forum](sections/0015-purposes-of-forum.md)
 - [Section 16: Establishment of Forum](sections/0016-establishment-of-forum.md)
@@ -51,7 +51,7 @@
 - [Section 36: Inclusion of certain fisheries in Park](sections/0036-inclusion-of-certain-fisheries-in-park.md)
 - [Section 37: Effect of Park](sections/0037-effect-of-park.md)
 
-*Removal of land, foreshore, seabed, waters, or fisheries from park*
+*Removal of land, foreshore, seabed, waters, or fisheries from Park*
 
 - [Section 38: Removal of Crown-owned land from Park by Order in Council](sections/0038-removal-of-crown-owned-land-from-park-by-order-in-council.md)
 - [Section 39: Removal of Crown-owned land from Park by change of status of land](sections/0039-removal-of-crown-owned-land-from-park-by-change-of-status-of-land.md)

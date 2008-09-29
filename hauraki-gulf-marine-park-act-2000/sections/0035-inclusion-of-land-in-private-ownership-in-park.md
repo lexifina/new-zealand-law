@@ -16,4 +16,4 @@
 
   - **(f)** land controlled and managed by a Minister or an administering body for the purposes of the Reserves Act 1977 where the owner has agreed to the use of land for that purpose in accordance with section 38 of that Act:
 
-  - **(g)** any land in the Hauraki Gulf, other than land owned by the Crown, whether or not it is subject to a covenant referred to in paragraphs (a) to (d), within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971.
+  - **(g)** any land in the Hauraki Gulf, other than land owned by the Crown, whether or not it is subject to a covenant referred to in paragraphs (a) to (d), within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971.

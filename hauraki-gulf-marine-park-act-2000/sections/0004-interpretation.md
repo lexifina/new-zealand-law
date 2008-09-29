@@ -48,27 +48,25 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** amenity values; and
 
-- **(d)** the social, economic, aesthetic, and cultural conditions which affect the matters stated in paragraphs (a) to (c) of this definition or which are affected by those matters
+- **(d)** the social, economic, aesthetic, and cultural conditions which affect the matters stated in paragraphs (a) to (c) or which are affected by those matters
 
 **foreshore** means such parts of the bed, shore, or banks of the sea or a river as are covered and uncovered by the flow and ebb of the tide at mean spring tides
 
-**Hauraki Gulf or Gulf** (which is generally referred to by Maori by the names Tikapa Moana and Te Moananui a Toi)—
+**Hauraki Gulf** or **Gulf** (which is generally referred to by Maori by the names Tikapa Moana and Te Moananui a Toi)—
 
 - **(a)** means the coastal marine area on the east coast of—
 
-  - **(i)** the Auckland Region, as constituted by the Local Government (Auckland Region) Reorganisation Order 1989, *Gazette* 1989, Vol III, p 2247; and
+  - **(i)** the Auckland Region, as constituted by the Local Government (Auckland Region) Reorganisation Order 1989, *Gazette* 1989, Vol III, p 2247; and
 
-  - **(ii)** the Waikato Region, as constituted by the Local Government (Waikato Region) Reorganisation Order 1989, *Gazette* 1989, Vol III, p 2460; and
+  - **(ii)** the Waikato Region, as constituted by the Local Government (Waikato Region) Reorganisation Order 1989, *Gazette* 1989, Vol III, p 2460; and
 
 - **(b)** includes estuaries and the tidal parts of rivers and creeks on the east coast of the Auckland Region and the east coast of the Waikato Region
 
-**Hauraki Gulf Forum or Forum** means the body established under section 16
+**Hauraki Gulf Forum** or **Forum** means the body established under section 16
 
-**Hauraki Gulf Marine Park or Park** means the Park established under section 33
+**Hauraki Gulf Marine Park** or **Park** means the Park established under section 33
 
 **local authority** means a local authority within the meaning of the Local Government Act 2002
-
-> local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **Maori land** and **Maori customary land** have the same meaning as in Te Ture Whenua Maori Act 1993
 
@@ -82,8 +80,6 @@ In this Act, unless the context otherwise requires,—
 
 **regional council** means a regional council within the meaning of the Local Government Act 2002
 
-> regional council: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
 **regional park** means a regional park created under the Local Government Act 1974
 
 **reserve** has the same meaning as in the Reserves Act 1977 or in any corresponding former Act; and includes any reserve established by any other Act
@@ -92,8 +88,12 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
-> territorial authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
 **wildlife refuge** has the same meaning as in the Wildlife Act 1953
 
 **wildlife sanctuary** has the same meaning as in the Wildlife Act 1953.
+
+> Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+
+> Section 4 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+
+> Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

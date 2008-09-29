@@ -4,13 +4,13 @@
 
 - **(2)** The Forum consists of the following representatives:
 
-  - **(a)** 1 representative appointed by the Minister:
+  - **(a)** 1 representative appointed by the Minister:
 
-  - **(b)** 1 representative appointed by the Minister of Fisheries:
+  - **(b)** 1 representative appointed by the Minister of Fisheries:
 
-  - **(c)** 1 representative appointed by the Minister of Maori Affairs:
+  - **(c)** 1 representative appointed by the Minister of Maori Affairs:
 
-  - **(d)** 1 representative appointed by each of the following local authorities:
+  - **(d)** 1 representative appointed by each of the following local authorities:
 
     - **(i)** Auckland City Council:
 
@@ -48,4 +48,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84), by substituting the words Local Electoral Act 2001 for the words Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 16(3): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -4,7 +4,7 @@
 
   - **(a)** a majority of the representatives agrees to undertake the activity; and
 
-  - **(b)** one or more of the constituent parties (other than tangata whenua representatives) agree in advance to pay the costs of the activity.
+  - **(b)** 1 or more of the constituent parties (other than tangata whenua representatives) agree in advance to pay the costs of the activity.
 
 - **(2)** If the costs of an activity are not agreed in advance, the Forum must not proceed with the activity.
 

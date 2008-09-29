@@ -12,7 +12,7 @@
 
   - **(d)** all seawater within the Hauraki Gulf:
 
-  - **(e)** all land of the Crown in the Hauraki Gulf, within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
+  - **(e)** all land of the Crown in the Hauraki Gulf, within a wetland approved by the Minister of Foreign Affairs and notified to the Bureau of the Convention on Wetlands of International Importance done at Ramsar on 2 February 1971:
 
   - **(f)** all land included in the Park in accordance with section 34 or section 35:
 
@@ -40,4 +40,4 @@
 
 - **(7)** Despite any provision of the Defence Act 1990 and subsection (6), the Minister of Defence may administer and manage the land or any part of the land in Part 2 of Schedule 4 jointly with the Commissioner or an administering body for the purposes of the Park as if it were a recreation reserve under section 17 of the Reserves Act 1977.
 
-- **(8)** For the purposes of subsection (7), Commissioner has the same meaning as in section 2 of the Reserves Act 1977.
+- **(8)** For the purposes of subsection (7), **Commissioner** has the same meaning as in section 2 of the Reserves Act 1977.
