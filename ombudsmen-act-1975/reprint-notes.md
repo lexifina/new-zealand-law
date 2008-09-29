@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Ombudsmen Act 1975.
-It incorporates all the amendments to the Ombudsmen Act 1975 as at 1 September 2008.
+It incorporates all the amendments to the Ombudsmen Act 1975 as at 30 September 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -23,6 +23,8 @@ This eprint has not been officialised.
 For more information about officialisation, please see Making online legislation official under Status of legislation on this site in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Walking Access Act 2008 (2008 No 101): section 82
 
 Ombudsmen Act (Schedule 1) Order 2008
 

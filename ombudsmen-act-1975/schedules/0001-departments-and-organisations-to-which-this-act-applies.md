@@ -454,6 +454,8 @@ New Zealand Transport Agency
 
 New Zealand Venture Investment Fund Limited
 
+New Zealand Walking Access Commission
+
 The Office of Film and Literature Classification
 
 The Pacific Islands Polynesian Education Foundation Board
@@ -909,6 +911,8 @@ Te Waka Toi
 > Schedule 1 Part 2 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > New Zealand Venture Investment Fund: this item was inserted, as from 1 January 2003, by clause 4(4) Ombudsmen (First Schedule) Order 2002 (SR 2002/385).
+
+> Schedule 1 Part 2 New Zealand Walking Access Commission: inserted, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
 
 > Office of Film and Literature Classification: this item was inserted, as from 1 October 1994, by section 150(1) Films, Videos, and Publications Classification Act 1993 Act (1993 No 94).
 
