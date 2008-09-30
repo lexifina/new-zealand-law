@@ -1,0 +1,11 @@
+# Section 12: Purpose of this Part
+
+- **(1)** The purpose of this Part is to ensure—
+
+  - **(a)** that toxic chemicals and their precursors are only developed, produced, otherwise acquired, retained, transferred, or used for purposes not prohibited under the Convention; and
+
+  - **(b)** that the Secretary has knowledge of dealings with chemicals that facilitates the making of New Zealand's periodic declarations under the Convention; and
+
+  - **(c)** that New Zealand is otherwise able to fulfil its obligations under the Convention.
+
+- **(2)** Any power under this Part may be exercised only for that purpose.
