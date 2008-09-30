@@ -4,4 +4,8 @@
 
 - **(2)** The maximum penalty on conviction for an offence against subsection (1) is a fine not exceeding $10,000.
 
-- **(3)** Subsection (1) does not affect section 51 of the Police Act 1958.
+- **(3)** Subsection (1) does not affect section 48 of the Policing Act 2008.
+
+## History
+
+- Section 54(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

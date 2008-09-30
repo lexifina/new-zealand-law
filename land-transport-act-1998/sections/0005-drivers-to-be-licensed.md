@@ -24,10 +24,14 @@
 
   - **(b)** Is a member of a fire brigade and drives a motor vehicle used by a fire brigade for attendance at emergencies, so long as the vehicle being used at the time is used on urgent fire brigade service and it is impracticable for an appropriately licensed person to drive the vehicle; or
 
-  - **(c)** Is a member of the Police and drives a motor vehicle in an emergency requiring Police attendance, and—
+  - **(c)** Is a Police employee and drives a motor vehicle in an emergency requiring Police attendance, and—
 
     - **(i)** The emergency is not reasonably foreseeable; and
 
     - **(ii)** The driving is necessary in the interests of safety or public order; and
 
     - **(iii)** An appropriately licensed person is not readily available.
+
+## History
+
+- Section 5(5)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

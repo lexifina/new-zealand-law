@@ -10,4 +10,8 @@
 
 - **(3)** The fee referred to in subsection (1) is, despite section 24(1) of the Official Information Act 1982 and section 35 of the Privacy Act 1993, payable by every person (including a natural person to whom the report relates) applying for a copy of a traffic accident report.
 
-- **(4)** In this section, **traffic accident report** means a written report prepared by an enforcement officer who is a sworn or non-sworn member of the Police that relates to an investigation of a traffic accident.
+- **(4)** In this section, **traffic accident report** means a written report prepared by an enforcement officer who is a Police employee that relates to an investigation of a traffic accident.
+
+## History
+
+- Section 211(4): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
