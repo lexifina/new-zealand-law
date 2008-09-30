@@ -7,20 +7,20 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part : Contraception
+*Contraception*
 
 - [Section 3: Sale or disposal, etc, of contraceptives to children](sections/0003-sale-or-disposal-etc-of-contraceptives-to-children.md) *(repealed)*
 - [Section 4: Administering of contraceptives to mentally subnormal females](sections/0004-administering-of-contraceptives-to-mentally-subnormal-females.md)
 - [Section 5: Supply of contraceptives to sexual violation complainants](sections/0005-supply-of-contraceptives-to-sexual-violation-complainants.md)
 - [Section 6: Standards for manufacture of condoms](sections/0006-standards-for-manufacture-of-condoms.md)
 
-### Part : Sterilisation
+*Sterilisation*
 
 - [Section 7: Consent to sterilisation operation](sections/0007-consent-to-sterilisation-operation.md)
 - [Section 8: Reports on sterilisations](sections/0008-reports-on-sterilisations.md)
 - [Section 9: Conditions relating to sterility not to be attached to loans or employment](sections/0009-conditions-relating-to-sterility-not-to-be-attached-to-loans-or-employ.md)
 
-### Part : Abortion
+*Abortion*
 
 - [Section 10: Constitution of Abortion Supervisory Committee](sections/0010-constitution-of-abortion-supervisory-committee.md)
 - [Section 11: Term of office of members of Supervisory Committee](sections/0011-term-of-office-of-members-of-supervisory-committee.md)

@@ -6,4 +6,6 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60).
+- Section 28 heading: amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 28(1): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 28(2): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60).

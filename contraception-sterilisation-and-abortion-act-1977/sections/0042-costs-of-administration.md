@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 1989, by section 86 Public Finance Act 1989 (1989 No 44) by substituting the words a Departmental Bank Account for the words the Public Account.
+- Section 42(2): amended (with effect on 1 July 1989), on 26 July 1989, by section 86(1) of the Public Finance Act 1989 (1989 No 44).
