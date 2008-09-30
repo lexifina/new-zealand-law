@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Customs and Excise Act 1996.
-It incorporates all the amendments to the Customs and Excise Act 1996 as at 17 September 2008.
+It incorporates all the amendments to the Customs and Excise Act 1996 as at 1 October 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,6 +25,10 @@ For more information about officialisation, please see Making online legislation
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Customs and Excise Amendment Act (No 3) 2008
+
+Customs and Excise Amendment Act (No 2) 2008
+
+Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008
 
 Customs and Excise Amendment Act 2008
 

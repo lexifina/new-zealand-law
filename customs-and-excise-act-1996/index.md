@@ -219,6 +219,7 @@
 ### Part 7: Excise and excise-equivalent duties
 
 - [Section 68: Manufacture of excisable goods](sections/0068-manufacture-of-excisable-goods.md)
+- [Section 68A: Exemption for tobacco manufactured for personal use](sections/0068a-exemption-for-tobacco-manufactured-for-personal-use.md)
 - [Section 69: Goods deemed to have been manufactured](sections/0069-goods-deemed-to-have-been-manufactured.md)
 - [Section 70: Entry of excisable goods](sections/0070-entry-of-excisable-goods.md)
 - [Section 71: Regulations relating to entry of excisable goods](sections/0071-regulations-relating-to-entry-of-excisable-goods.md)

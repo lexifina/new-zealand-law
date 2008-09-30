@@ -6,4 +6,11 @@
 
   - **(a)** That are manufactured in an area that pursuant to a direction of the Chief Executive under section 12(4) of this Act is not required to be licensed; or
 
-  - **(b)** That are covered by an exemption prescribed under section 10 of this Act.
+  - **(b)** That are covered by an exemption prescribed under section 10 of this Act; or
+
+  - **(c)** that are manufactured in accordance with the conditions specified by section 68A.
+
+## History
+
+- Section 74(2)(b): amended, on 1 October 2008, by section 9 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Section 74(2)(c): added, on 1 October 2008, by section 9 of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).

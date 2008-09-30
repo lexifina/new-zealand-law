@@ -2,7 +2,11 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-  - **(a)** Prescribing purposes in respect of which areas used for those purposes are required to be licensed as Customs controlled areas; and prescribing areas that are exempted from the requirement in section 10 of this Act to be licensed as a Customs controlled area:
+  - **(a)** prescribing purposes in respect of which areas used for those purposes are or are not required to be licensed as Customs controlled areas; and prescribing circumstances in respect of which areas used in any or all of those circumstances are—
+
+    - **(i)** exempted from the requirement to be licensed as a Customs controlled area (whether or not the exemption is on terms and conditions set by the Chief Executive):
+
+    - **(ii)** required to be licensed as a Customs controlled area:
 
   - **(b)** Prescribing the form and content of, and the procedure to be followed in making, an application for an area to be licensed as a Customs controlled area:
 
@@ -88,6 +92,7 @@
 
 ## History
 
+- Section 286(1)(a): substituted, on 1 October 2008, by section 6 of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Subsection (1)(ba) was inserted, as from 2 July 2004, by section 44(1) Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsection (1)(ga) was inserted, as from 2 July 2004, by section 44(2) Customs and Excise Amendment Act 2004 (2004 No 55).
 - Subsection (1)(gb) and (gc) was inserted, as from 1 October 2004, by section 44(3) Customs and Excise Amendment Act 2004 (2004 No 55).

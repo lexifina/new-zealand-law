@@ -17,9 +17,35 @@
 
 ### B: Imported goods
 
+> Schedule 3 note 2: amended, on 1 October 2008, by section 7(1) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
 > Schedule 3: amended, on 1 July 2008, by clause 3 of the Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008 (SR 2008/124).
 
 > Schedule 3: amended, on 1 January 2008, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345).
+
+> Schedule 3 Part A: amended, on 1 October 2008, by section 7(2) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part A: amended, on 1 October 2008, by section 7(3) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part A: amended, on 1 October 2008, by section 7(4) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part A: amended, on 1 October 2008, by clause 3 of the Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008 (SR 2008/260).
+
+> Schedule 3 Part B: amended, on 1 October 2008, by section 7(5) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part B: amended, on 1 October 2008, by section 7(6) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part B: amended, on 1 October 2008, by section 7(7) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part B: amended, on 1 October 2008, by section 7(8)(a) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part B: amended, on 1 October 2008, by section 7(8)(b) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part B: amended, on 1 October 2008, by section 7(8)(c) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part B: amended, on 1 October 2008, by section 7(9) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+
+> Schedule 3 Part B: amended, on 1 October 2008, by clause 4 of the Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008 (SR 2008/260).
 
 > Schedule 3 was amended, as from 15 May 1998, by section 2(1) Customs and Excise Amendment Act 1998 (1998 No 18).
 

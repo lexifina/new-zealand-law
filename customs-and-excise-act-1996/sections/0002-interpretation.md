@@ -184,9 +184,7 @@
 
   - **(e)** levies imposed by section 213(2)(c) of the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-> duty: paragraph (c) of this definition was amended, as from 22 November 2006, by section 6(2) Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63) by substituting 17, 17A, or 17B for or 17.
-
-> duty: paragraph (e) of this definition was inserted, as from 1 July 2003, by section 13(1) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+  - **(f)** levies imposed by the Energy (Fuels, Levies, and References) Act 1989
 
   **electronic publication** means a thing (including, but not limited to, a disc, or an electronic or computer file) on which is recorded or stored information that, by the use of a computer or other electronic device, is capable of being reproduced or shown as 1 or more (or a combination of 1 or more) images, representations, signs, statements, or words
 
@@ -372,9 +370,9 @@
 
   - **(c)** The expressions **percent volume** and **% vol** are used to express alcoholic strength in parts of alcohol per 100 parts of the mixture:
 
-  - **(d)** The term **per litre**, in respect of the levying of excise duty, in the case of petroleum products of excise items 99.75.15C, 99.75.18H, and 99.75.65K in Part A of Schedule 3 to this Act, means the quantity of product expressed in litres at a temperature of 15ºC:
+  - **(d)** the term ‘per litre’, in respect of the levying of excise duty, for all Excise items under the heading **Fuels** in Part A of Schedule 3, means the quantity of product expressed in litres at a temperature of 15°C:
 
-  - **(e)** The term **per litre**, in respect of the levying of excise-equivalent duty, in the case of petroleum products of excise items 2710.00.18, 2710.00.28, and 2905.11.09 in Part B of Schedule 3 to this Act, means the quantity of product expressed in litres at a temperature of 15ºC.
+  - **(e)** the term ‘per litre’, in respect of the levying of excise-equivalent duty, for all Tariff items under the heading **Fuels** in Part B of Schedule 3, means the quantity of product expressed in litres at a temperature of 15°C.
 
 - **(3)** For the purposes of paragraph (c)(ii) of the definition of *manufacture* in subsection (1), the term *ancillary process*, in relation to the manufacture of goods specified in Schedule 3 that are neither tobacco nor a fuel, means any 1 or more of the following processes:
 
@@ -386,4 +384,9 @@
 
 ## History
 
+- duty: paragraph (c) of this definition was amended, as from 22 November 2006, by section 6(2) Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63) by substituting 17, 17A, or 17B for or 17.
+- duty: paragraph (e) of this definition was inserted, as from 1 July 2003, by section 13(1) Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 2(1) *duty* paragraph (f): added, on 1 October 2008, by section 4(1) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Section 2(2)(d): substituted, on 1 October 2008, by section 4(2) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
+- Section 2(2)(e): substituted, on 1 October 2008, by section 4(2) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 - Subsection (3) was inserted, as from 9 October 2002, by section 3(4) Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
