@@ -26,4 +26,4 @@
 
 ## History
 
-- Subsection (1)(c) was amended, as from 17 May 2005, by section 3 Health and Disability Services (Safety) Amendment Act 2005 (2005 No 56) by omitting the word Services.
+- Section 5(1)(c): amended, on 17 May 2005, by section 3 of the Health and Disability Services (Safety) Amendment Act 2005 (2005 No 56).

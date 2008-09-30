@@ -17,7 +17,7 @@
 - [Section 8: Services to which Act does not apply](sections/0008-services-to-which-act-does-not-apply.md)
 - [Section 9: Providers of health care services to meet service standards](sections/0009-providers-of-health-care-services-to-meet-service-standards.md)
 - [Section 10: Certification not to have effect as professional qualification](sections/0010-certification-not-to-have-effect-as-professional-qualification.md)
-- [Section 11: Transitional arrangements for existing providers](sections/0011-transitional-arrangements-for-existing-providers.md)
+- [Section 11: Transitional arrangements for existing providers](sections/0011-transitional-arrangements-for-existing-providers.md) *(repealed)*
 - [Section 12: Act binds the Crown](sections/0012-act-binds-the-crown.md)
 
 ### Part 2: Service standards, and certification and audit of providers
@@ -25,7 +25,7 @@
 
 *Service standards*
 
-- [Section 13: Minister May Approve Service Standards](sections/0013-minister-may-approve-service-standards.md)
+- [Section 13: Minister may approve service standards](sections/0013-minister-may-approve-service-standards.md)
 - [Section 14: Amendments and revocations](sections/0014-amendments-and-revocations.md)
 - [Section 15: Power not to be delegated](sections/0015-power-not-to-be-delegated.md)
 - [Section 16: Status of notices](sections/0016-status-of-notices.md)
@@ -82,6 +82,8 @@
 
 ### Part 4: Miscellaneous
 
+> Heading: expired, on 1 October 2004, pursuant to section 57(4).
+
 
 *Appeals*
 
@@ -100,7 +102,7 @@
 
 *Limitations on licensing and registration*
 
-- [Section 57: Limitations on licensing and registration after 30 September 2002](sections/0057-limitations-on-licensing-and-registration-after-30-september-2002.md)
+- [Section 57: Limitations on licensing and registration after 30 September 2002](sections/0057-limitations-on-licensing-and-registration-after-30-september-2002.md) *(repealed)*
 
 *Amendments, repeals, revocations, and savings*
 

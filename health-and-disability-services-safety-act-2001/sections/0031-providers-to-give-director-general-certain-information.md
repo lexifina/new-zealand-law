@@ -24,10 +24,11 @@
 
   - **(a)** any incident or situation (for example, a fire, flood, or failure of equipment or facilities) that has put at risk, may have put at risk, puts at risk, or may be putting at risk the health or safety of people for whom the person was or is providing the services; and
 
-  - **(b)** any investigation commenced by a member of the police into any aspect of the services, their provision, or any premises in which they were provided; and
+  - **(b)** any investigation commenced by a constable into any aspect of the services, their provision, or any premises in which they were provided; and
 
   - **(c)** any death of a person to whom the person was providing the services, or occurring in any premises in which they were provided, that is required to be reported to a coroner under the Coroners Act 2006.
 
 ## History
 
-- Subsection (5)(c) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting Coroners Act 2006 for Coroners Act 1988.
+- Section 31(5)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 31(5)(c): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

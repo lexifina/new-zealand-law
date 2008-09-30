@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words (or by or through a civil union or a de facto relationship) for the words (or a relationship in the nature of marriage}.
+- Section 6(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

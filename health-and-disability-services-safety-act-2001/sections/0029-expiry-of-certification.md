@@ -1,6 +1,6 @@
 # Section 29: Expiry of certification
 
-- **(1)** The day on which a notice under section 26 expires may be any day (no later than 5 years after it takes effect) that the Director-General in his or her absolute discretion decides.
+- **(1)** The day on which a notice under section 26 expires may be any day (no later than 5 years after it takes effect) that the Director-General in his or her absolute discretion decides.
 
 - **(2)** The Director-General must not decide a day more than 3 years after the notice takes effect unless—
 

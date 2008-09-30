@@ -6,6 +6,6 @@
 
 - **(3)** A person in respect of whom a cessation order or a closing order is served may appeal to a District Court against it.
 
-- **(4)** An appeal against a cessation order or a closing order must be brought within 14 days after it is served.
+- **(4)** An appeal against a cessation order or a closing order must be brought within 14 days after it is served.
 
-- **(5)** The Court's decision is final.
+- **(5)** The court's decision is final.

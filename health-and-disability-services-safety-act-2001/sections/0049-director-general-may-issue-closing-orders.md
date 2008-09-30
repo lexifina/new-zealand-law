@@ -36,7 +36,7 @@
 
   - **(a)** to every resident of the place concerned for whom health care services were being provided in the place; and
 
-  - **(b)** (b) to—
+  - **(b)** to—
 
     - **(i)** a person who has been nominated to the provider as the person to be notified in the case of an emergency involving the resident; or
 
@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 49(1)(c)(iii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 49(1)(c)(iii): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

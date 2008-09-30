@@ -4,7 +4,7 @@ In any proceedings for an offence against section 54, the burden of proving any 
 
 - **(a)** that at any time a person was certified by the Director-General to provide health care services of any kind:
 
-- **(b)** that a person who was in any premises for a continuous period of 24 hours or longer was not then provided with health care services:
+- **(b)** that a person who was in any premises for a continuous period of 24 hours or longer was not then provided with health care services:
 
 - **(c)** that at any time premises in which hospital care services were provided were a licensed hospital within the meaning of section 118 of the Hospitals Act 1957:
 

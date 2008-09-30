@@ -6,8 +6,6 @@
 
   **affected providers**, in relation to any service standards or proposed service standards for providing health or disability services of any kind, means people providing services of that kind
 
-  **auditing agency** means a person for the time being designated under section 32(1)
-
   **audit report** means a written report, prepared by an auditing agency, on the provision of health care services of a particular kind; and—
 
   - **(a)** in relation to an auditing agency and a certified provider, means an audit report by the agency on the person's present and likely future provision of health care services of a kind the person is certified to provide, prepared in the light of—
@@ -21,6 +19,8 @@
     - **(iv)** any conditions subject to which the person is exempted from an element of those standards; and
 
   - **(b)** in relation to an auditing agency and a person intending to provide but not yet certified to provide health care services of any kind, means an audit report by the agency on the person's likely future provision of services of that kind, prepared in the light of the relevant service standards
+
+  **auditing agency** means a person for the time being designated under section 32(1)
 
   **authorised person**—
 
@@ -64,7 +64,7 @@
 
   **rest home care** has the meaning given to it by section 6(2)
 
-  **service standards** means standards for the time being approved under section 13 (as from time to time amended by amendments approved under section 14(1)).
+  **service standards** means standards for the time being approved under section 13 (as from time to time amended by amendments approved under section 14(1))
 
   **specified health or disability services**, means services of any kind declared under section 7 to be services to which this Act applies.
 

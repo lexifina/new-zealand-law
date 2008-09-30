@@ -4,9 +4,9 @@
 
 - **(2)** At any time after an appeal against a cessation order or a closing order has been lodged, the District Court may suspend the operation of the order until the appeal has been disposed of, if (and only if) it is satisfied that it is not necessary in the public interest for the person to be prevented from providing health care services of the kind concerned or (as the case may be) using the place concerned until then.
 
-- **(3)** A suspension may be unconditional, or subject to any conditions the Court thinks fit.
+- **(3)** A suspension may be unconditional, or subject to any conditions the court thinks fit.
 
-- **(4)** The Court may at any time cancel the suspension.
+- **(4)** The court may at any time cancel the suspension.
 
 - **(5)** Except as provided in subsections (1) and (2),—
 

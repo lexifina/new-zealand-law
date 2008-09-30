@@ -2,80 +2,54 @@
 
 *Made under s 58(3)*
 
-### Abortion Regulations 1978 (SR 1978/50)
+### Abortion Regulations 1978 (SR 1978/50)
 
-Omit from form 1 in the Schedule the words licensed hospital within the meaning of the *Hospitals Act 1957* and substitute the word *hospital*.
+*Amendment(s) incorporated in the regulations.*
 
-Omit from item 2 of form 1 in the Schedule the word licensed in both places where it occurs.
+### Children, Young Persons, and Their Families Rules 1989 (SR 1989/295)
 
-Omit paragraph (a) of Note 1 to form 1 in the Schedule and substitute:
+*Amendment(s) incorporated in the rules.*
 
-- **(a)** in the case of a hospital, the person for the time being in charge of providing hospital care services (within the meaning of the Health and Disability Services (Safety) Act 2001) there; or
+### Dietitians Regulations 1987 (SR 1987/63)
 
-Omit the note to form 2 in the Schedule and substitute:
+*Amendment(s) incorporated in the regulations.*
 
-Section 2 of the Act provides that the holder, in relation to a licence, means the person for the time being in charge of the institution for which it was issued (whether or not the person was in charge of the institution when the licence was issued).
+### Health (Burial) Regulations 1946 (SR 1946/132)
 
-### Children, Young Persons, and Their Families Rules 1989 (SR 1989/295)
+*Amendment(s) incorporated in the regulations.*
 
-Omit from form 5 in Schedule 1 the words a home registered under the Disabled Persons Community Welfare Act 1975 and substitute the words a residential disability care institution (within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001).
+### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
-### Dietitians Regulations 1987 (SR 1987/63)
+*Amendment(s) incorporated in the regulations.*
 
-> Dietitians Regulations 1987: this item was repealed, as from 18 September 2004, by section 175(4) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+### Health (Retention of Health Information) Regulations 1996 (SR 1996/343)
 
-### Health (Burial) Regulations 1946 (SR 1946/132)
+*Amendment(s) incorporated in the regulations.*
 
-Omit from the definition in regulation 3 of *mortuary* the words one or more of the following ways—namely, by a Hospital Board or separate institution established under the Hospitals and Charitable Institutions Act 1926, or in connection with a private hospital licensed under that Act and substitute the words or in connection with a hospital care institution (within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001).
+### Medical Laboratory Technologists Regulations 1989 (SR 1989/282)
 
-### Health Entitlement Cards Regulations 1993 (SR 1993/169)
+*Amendment(s) incorporated in the regulations.*
 
-Omit from regulation 2(1) the definition of *licensed hospital* and substitute:
+### Medical Radiation Technologists Regulations 1995 (SR 1995/32)
 
-**licensed hospital** means a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001.
+*Amendment(s) incorporated in the regulations.*
 
-### Health (Retention of Health Information) Regulations 1996 (SR 1996/343)
+### Medicines Regulations 1984 (SR 1984/143)
 
-Revoke paragraphs (a) to (d) of regulation 4 and substitute:
+*Amendment(s) incorporated in the regulations.*
 
-- **(a)** a hospital care operator within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001:
+### Misuse of Drugs Regulations 1977 (SR 1977/37)
 
-- **(c)** a rest home operator within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001:
+*Amendment(s) incorporated in the regulations.*
 
-- **(d)** a residential disability care operator (within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001):.
+### Obstetric Regulations 1986 (SR 1986/75)
 
-### Medical Laboratory Technologists Regulations 1989 (SR 1989/282)
+*Amendment(s) incorporated in the regulations.*
 
-> Medical Laboratory Technologists Regulations 1989: this item was repealed, as from 18 September 2004, by section 175(4) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+### Old People's Homes Regulations 1987 (SR 1987/336)
 
-### Medical Radiation Technologists Regulations 1995 (SR 1995/32)
+*Amendment(s) incorporated in the regulations.*
 
-> Medical Radiation Technologists Regulations 1995: this item was repealed, as from 18 September 2004, by section 175(4) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+### Pharmacy Regulations 1975 (SR 1975/269)
 
-### Medicines Regulations 1984 (SR 1984/143)
-
-Revoke paragraphs (d) and (e) of regulation 44 and substitute:
-
-- **(d)** a hospital care operator within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001; or
-
-- **(e)** a pharmacist in control of any pharmacy, or any dispensary in a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001; or.
-
-Omit from regulation 44(d) the words licensed hospital, the licensee and substitute the words hospital, the hospital care operator (within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001).
-
-### Misuse of Drugs Regulations 1977 (SR 1977/37)
-
-Revoke the definition in regulation 2(1) of *hospital* and substitute:
-
-**hospital** means a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001.
-
-### Obstetric Regulations 1986 (SR 1986/75)
-
-Omit from the definition of *domiciliary practice* in regulation 2(1) the words licensed hospital within the meaning of Part 5 of the Hospitals Act 1957 and substitute the words hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001
-
-### Old People's Homes Regulations 1987 (SR 1987/336)
-
-Omit from the definition of *home* in regulation 2 the words licensed hospital within the meaning of the Hospitals Act 1957 or a hospital within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992 and substitute the words hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001.
-
-### Pharmacy Regulations 1975 (SR 1975/269)
-
-> Pharmacy Regulations 1975: this item was repealed, as from 18 September 2004, by section 175(4) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+*Amendment(s) incorporated in the regulations.*
