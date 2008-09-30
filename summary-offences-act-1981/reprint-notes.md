@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Offences Act 1981.
-It incorporates all the amendments to the Summary Offences Act 1981 as at 25 September 2008.
+It incorporates all the amendments to the Summary Offences Act 1981 as at 1 October 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -23,5 +23,7 @@ This eprint has not been officialised.
 For more information about officialisation, please see Making online legislation official under Status of legislation on this site in the About section of this website.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Policing Act 2008 (2008 No 72): sections 127 to 128 and 130(1)
 
 Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008

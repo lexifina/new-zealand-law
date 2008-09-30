@@ -2,7 +2,7 @@
 
 Every person is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000 who,—
 
-- **(a)** Contrary to the fact and without a belief in the truth of the statement, makes or causes to be made to any constable any written or verbal statement alleging that an offence has been committed; or
+- **(a)** Contrary to the fact and without a belief in the truth of the statement, makes or causes to be made to any Police employee any written or verbal statement alleging that an offence has been committed; or
 
 - **(b)** With the intention of causing wasteful deployment, or of diverting deployment, of Police personnel or resources, or being reckless as to that result,—
 
@@ -13,3 +13,4 @@ Every person is liable to imprisonment for a term not exceeding 3 months or a fi
 ## History
 
 - Section 24 was amended, as from 1 January 1998, by section 7 Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression $2,000 for the expression $1,000.
+- Section 24(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

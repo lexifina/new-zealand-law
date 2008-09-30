@@ -4,6 +4,8 @@
 
   **Assault** means the act of intentionally applying or attempting to apply force to the person of another, directly or indirectly, or threatening by any act or gesture to apply such force to the person of another, if the person making the threat has, or causes the other person to believe on reasonable grounds that he has, present ability to effect his purpose; and **to assault** has a corresponding meaning
 
+  **authorised officer** has the meaning given in section 4 of the Policing Act 2008
+
   **claim of right** has the same meaning as it has in section 2(1) of the Crimes Act 1961
 
 > claim of right: this definition was inserted, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39).
@@ -12,7 +14,7 @@
 
 > Colour of right: this definition was repealed, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39).
 
-  **Constable** includes any member of the Police
+  **constable** has the meaning given in section 4 of the Policing Act 2008
 
   **Crime** means an offence for which the offender may be proceeded against by indictment
 
@@ -33,6 +35,10 @@
 > medical practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
   **Newspaper** means any paper containing public news or observations on public news which is printed for sale or distribution and is published in New Zealand periodically at intervals not exceeding 40 days; but does not include any paper containing only matter wholly of a commercial nature
+
+  **Police dog** has the meaning given in section 4 of the Policing Act 2008
+
+  **Police dog handler** has the meaning given in section 4 of the Policing Act 2008
 
   **Prison officer** means an officer within the meaning of section 3(1) of the Corrections Act 2004; and includes a *security officer* within the meaning of that section
 
@@ -76,5 +82,9 @@
 
 ## History
 
+- Section 2(1) *authorised officer*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *constable*: substituted, on 1 October 2008, by section 127(2) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *Police dog*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) *Police dog handler*: inserted, on 1 October 2008, by section 127(1) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *shop*: inserted, on 25 September 2008, by section 6(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
 - Section 2(1) *spraycan*: inserted, on 26 June 2008, by section 5(2) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
