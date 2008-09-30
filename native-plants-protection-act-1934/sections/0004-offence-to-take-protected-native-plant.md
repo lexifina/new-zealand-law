@@ -4,8 +4,8 @@
 
 - **(2)** Nothing in the foregoing provisions of this section shall apply to the taking, in reasonable quantities, of any protected native plants required or intended for medicinal purposes or for purposes of bona fide scientific research or nature study in schools or elsewhere or for propagation in private or school gardens:
 
-  Provided that nothing herein shall be deemed to authorise the taking of any protected native plant in such a manner as to deplete the species of that plant in any one habitat.
+  provided that nothing herein shall be deemed to authorise the taking of any protected native plant in such a manner as to deplete the species of that plant in any one habitat.
 
 ## History
 
-- In subsection (1) the reference to State forest land was substituted for a reference to State forest by section 18(5) of the Forests Act 1949.
+- Section 4(1): amended, on 1 January 1950, pursuant to section 18(5) of the Forests Act 1949 (1949 No 19).
