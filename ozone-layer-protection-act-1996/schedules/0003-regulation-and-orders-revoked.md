@@ -1,13 +1,17 @@
 # Schedule 3: Regulation and orders revoked
 
-*Made under Section 31(2)*
+*Made under s 31(2)*
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Ozone Layer Protection (Prescribed Form) Regulations 1990 | 1990/306 |
-| The Ozone Layer Protection Order 1991 | 1991/109 |
-| The Ozone Layer Protection Order 1992 | 1992/59 |
-| The Ozone Layer Protection Order 1993 | 1993/116 |
-| The Ozone Layer Protection (Import Prohibition) Order 1993 | 1993/117 |
-| The Import Control (Methyl Bromide) Conditional Prohibition Order 1994 | 1994/267 |
-| The Import Control (Hydrochlorofluorocarbons) Conditional Prohibition Order 1995 | 1995/283 |
+### Import Control (Hydrochlorofluorocarbons) Conditional Prohibition Order 1995 (SR 1995/283)
+
+### Import Control (Methyl Bromide) Conditional Prohibition Order 1994 (SR 1994/267)
+
+### Ozone Layer Protection (Import Prohibition) Order 1993 (SR 1993/117)
+
+### Ozone Layer Protection Order 1991 (SR 1991/109)
+
+### Ozone Layer Protection Order 1992 (SR 1992/59)
+
+### Ozone Layer Protection Order 1993 (SR 1993/116)
+
+### Ozone Layer Protection (Prescribed Form) Regulations 1990 (SR 1990/306)

@@ -1,9 +1,9 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 31(1)*
+*Made under s 31(1)*
 
-1990, No 50—The Ozone Layer Protection Act 1990.
+### Ozone Layer Protection Act 1990 (1990 No 50)
 
-1993, No 3—The Ozone Layer Protection Amendment Act 1993.
+### Ozone Layer Protection Amendment Act 1993 (1993 No 3)
 
-1994, No 1—The Ozone Layer Protection Amendment Act 1994.
+### Ozone Layer Protection Amendment Act 1994 (1994 No 1)

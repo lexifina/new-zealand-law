@@ -70,6 +70,6 @@
 
 ### Schedules
 
-- [Schedule 1](schedules/0001.md)
+- [Schedule 1: Vienna Convention for the Protection of the Ozone Layer](schedules/0001-vienna-convention-for-the-protection-of-the-ozone-layer.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: Regulation and orders revoked](schedules/0003-regulation-and-orders-revoked.md)

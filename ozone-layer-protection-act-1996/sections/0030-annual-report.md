@@ -6,6 +6,6 @@
 
 - **(3)** Every such report shall, among other things, specify—
 
-  - **(a)** The details of any exemptions granted during the year under this Act; and
+  - **(a)** the details of any exemptions granted during the year under this Act; and
 
-  - **(b)** Such other matters as may be prescribed.
+  - **(b)** such other matters as may be prescribed.
