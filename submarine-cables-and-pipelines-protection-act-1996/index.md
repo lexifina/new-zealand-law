@@ -62,7 +62,7 @@
 
 - [Section 24: Custody of property seized](sections/0024-custody-of-property-seized.md)
 - [Section 25: Release of property by Minister](sections/0025-release-of-property-by-minister.md)
-- [Section 26: Release of property by Court](sections/0026-release-of-property-by-court.md)
+- [Section 26: Release of property by court](sections/0026-release-of-property-by-court.md)
 
 *Proceedings for offences, etc*
 

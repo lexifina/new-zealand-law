@@ -1,15 +1,15 @@
 # Schedule: Enactments repealed
 
-*Made under Section 37(1)*
+*Made under s 37(1)*
 
-1966, No 5—The Submarine Cables and Pipelines Protection Act 1966.
-(RS Vol 13, p 629.)
+### Electricity Act 1992 (1992 No 122)
 
-1977, No 28—The Territorial Sea and Exclusive Economic Zone Act 1977.
-(RS Vol 27, p 877.):
-So much of the Schedule as relates to the Submarine Cables and Pipelines Protection Act 1966.
+*Amendment(s) incorporated in the Act(s).*
 
-1977, No 96—The Submarine Cables and Pipelines Protection Amendment Act 1977.
+### Submarine Cables and Pipelines Protection Act 1966 (1966 No 5) (RS Vol 13, p 629)
 
-1992, No 122—The Electricity Act 1992:
-So much of Schedule 4 as relates to the Submarine Cables and Pipelines Protection Act 1966.
+### Submarine Cables and Pipelines Protection Amendment Act 1977 (1977 No 96)
+
+### Territorial Sea and Exclusive Economic Zone Act 1977 (1977 No 28) (RS Vol 27, p 877)
+
+*Amendment(s) incorporated in the Act(s).*
