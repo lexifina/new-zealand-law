@@ -4,4 +4,4 @@
 
 - **(2)** All expenses reasonably incurred by a territorial authority in destroying an animal under section 139 are recoverable from the owner or person in charge or appearing to be in charge of the animal.
 
-- **(3)** Those expenses are recoverable as a debt or, where the person from whom they are recoverable is convicted of an offence against this Act in respect of the animal, may be assessed by the Court and be recoverable from the defendant in the same manner as a fine.
+- **(3)** Those expenses are recoverable as a debt or, where the person from whom they are recoverable is convicted of an offence against this Act in respect of the animal, may be assessed by the court and be recoverable from the defendant in the same manner as a fine.

@@ -1,40 +1,40 @@
 # Schedule 2: Provisions applying in respect of accreditation and accredited reviewers
 
-*Made under Section 113*
+*Made under s 113*
 
 ## 1: Grant of accreditation
 
 - **(1)** Where the Director-General decides to grant an application under section 109, the Director-General must supply to the successful applicant a notice of accreditation that specifies—
 
-  - **(a)** The full name and address of the person accredited; and
+  - **(a)** the full name and address of the person accredited; and
 
-  - **(b)** Any conditions applying under clause 3; and
+  - **(b)** any conditions applying under clause 3; and
 
-  - **(c)** The duration of the accreditation.
+  - **(c)** the duration of the accreditation.
 
 - **(2)** The Director-General may specify in any terms of accreditation that the accreditation is to have effect indefinitely or for a stated period or until a stated date.
 
 - **(3)** Every grant of accreditation—
 
-  - **(a)** Comes into force on the date specified in the notice of accreditation; and
+  - **(a)** comes into force on the date specified in the notice of accreditation; and
 
-  - **(b)** Continues in force until—
+  - **(b)** continues in force until—
 
-    - **(i)** It is withdrawn under clause 5; or
+    - **(i)** it is withdrawn under clause 5; or
 
-    - **(ii)** It is surrendered under clause 6; or
+    - **(ii)** it is surrendered under clause 6; or
 
-    - **(iii)** In the case of accreditation granted for a stated period or until a stated date, the expiry of that period or the passing of that date.
+    - **(iii)** in the case of accreditation granted for a stated period or until a stated date, the expiry of that period or the passing of that date.
 
 ## 2: Refusal to grant accreditation
 
 - **(1)** If the Director-General proposes to refuse to grant an application under section 109, the Director-General must give the applicant—
 
-  - **(a)** A notice containing such particulars as will clearly inform the applicant of the substance of the grounds on which the Director-General proposes to refuse to accredit the applicant; and
+  - **(a)** a notice containing such particulars as will clearly inform the applicant of the substance of the grounds on which the Director-General proposes to refuse to accredit the applicant; and
 
-  - **(b)** A copy of any information on which the Director-General relies in proposing to refuse to grant accreditation; and
+  - **(b)** a copy of any information on which the Director-General relies in proposing to refuse to grant accreditation; and
 
-  - **(c)** A reasonable opportunity to make written submissions or be heard in respect of the matter.
+  - **(c)** a reasonable opportunity to make written submissions or be heard in respect of the matter.
 
 - **(2)** Where the Director-General finally decides to refuse to grant an application under section 109, the Director-General must, as soon as practicable, notify that fact to the applicant in writing, giving reasons.
 
@@ -58,19 +58,19 @@
 
 - **(1)** The Director-General may at any time, by notice in writing to an accredited reviewer, withdraw his or her accreditation if satisfied—
 
-  - **(a)** That the person is not a fit and proper person to carry out independent reviews under section 105; or
+  - **(a)** that the person is not a fit and proper person to carry out independent reviews under section 105; or
 
-  - **(b)** That the person has failed to comply with any term or condition of the accreditation; or
+  - **(b)** that the person has failed to comply with any term or condition of the accreditation; or
 
-  - **(c)** That the person has contravened, or failed to comply with, any requirement of this Act in any particular that, in the opinion of the Director-General, casts doubt on the person's fitness or competency to carry out independent reviews under section 105.
+  - **(c)** that the person has contravened, or failed to comply with, any requirement of this Act in any particular that, in the opinion of the Director-General, casts doubt on the person's fitness or competency to carry out independent reviews under section 105.
 
 - **(2)** The Director-General may not withdraw accreditation unless he or she has first given the person concerned an opportunity to be heard.
 
 - **(3)** Where accreditation is withdrawn under this clause, the person whose accreditation is withdrawn must, as soon as practicable,—
 
-  - **(a)** Surrender to the Director-General his or her notice of accreditation; and
+  - **(a)** surrender to the Director-General his or her notice of accreditation; and
 
-  - **(b)** Take all reasonable steps to notify the fact of the withdrawal of accreditation to each person who was a client of the person (in that person's capacity as an accredited reviewer) immediately before the withdrawal.
+  - **(b)** take all reasonable steps to notify the fact of the withdrawal of accreditation to each person who was a client of the person (in that person's capacity as an accredited reviewer) immediately before the withdrawal.
 
 ## 6: Surrender of accreditation
 
@@ -84,9 +84,9 @@
 
 The Director-General may, if he or she thinks fit, and on payment of the prescribed fee (if any), cancel an existing notice of accreditation granted under clause 1, and issue a new notice in substitution for it,—
 
-- **(a)** If the terms or conditions of the accreditation are to be or have been varied under clause 3; or
+- **(a)** if the terms or conditions of the accreditation are to be or have been varied under clause 3; or
 
-- **(b)** If the existing notice has become disfigured or dilapidated, or contains a mistake, or if the Director-General is satisfied that the existing notice has been lost or destroyed.
+- **(b)** if the existing notice has become disfigured or dilapidated, or contains a mistake, or if the Director-General is satisfied that the existing notice has been lost or destroyed.
 
 ## 8: List of accredited reviewers
 
@@ -94,17 +94,17 @@ The Director-General may, if he or she thinks fit, and on payment of the prescri
 
 - **(2)** The Director-General must—
 
-  - **(a)** Make the list available for public inspection, without fee, at reasonable hours at the head office of the Ministry at Wellington; and
+  - **(a)** make the list available for public inspection, without fee, at reasonable hours at the head office of the Ministry at Wellington; and
 
-  - **(b)** Supply to any person, on request and on payment of the prescribed fee (if any), a copy of that list.
+  - **(b)** supply to any person, on request and on payment of the prescribed fee (if any), a copy of that list.
 
 - **(3)** The list may be kept in such manner as the Director-General thinks fit, including, either wholly or partly, by means of a device or facility—
 
-  - **(a)** That records or stores information electronically or by other means; and
+  - **(a)** that records or stores information electronically or by other means; and
 
-  - **(b)** That permits the information so recorded to be readily inspected or reproduced in usable form; and
+  - **(b)** that permits the information so recorded to be readily inspected or reproduced in usable form; and
 
-  - **(c)** That permits the information to be accessed by electronic means, including (without limitation) by means of remote log on access.
+  - **(c)** that permits the information to be accessed by electronic means, including (without limitation) by means of remote log on access.
 
 ## 9: Audit of accredited reviewers
 
@@ -112,8 +112,8 @@ The Director-General may, if he or she thinks fit, and on payment of the prescri
 
 - **(2)** For the purposes of an audit under subclause (1), the Director-General is entitled, at any convenient time,—
 
-  - **(a)** To have full access to all books and records in the possession or under the control of the accredited reviewer (being books and records kept for the purposes of an independent review under section 105), and to any place where any such books or records are kept:
+  - **(a)** to have full access to all books and records in the possession or under the control of the accredited reviewer (being books and records kept for the purposes of an independent review under section 105), and to any place where any such books or records are kept:
 
-  - **(b)** To examine or audit any books or records of the kind specified in paragraph (a):
+  - **(b)** to examine or audit any books or records of the kind specified in paragraph (a):
 
-  - **(c)** To require any accredited reviewer to produce for inspection within a reasonable period specified by the Director-General any books or records of the kind specified in paragraph (a), and to take copies of, or extracts from, any such books or records.
+  - **(c)** to require any accredited reviewer to produce for inspection within a reasonable period specified by the Director-General any books or records of the kind specified in paragraph (a), and to take copies of, or extracts from, any such books or records.

@@ -2,6 +2,6 @@
 
 Except as provided in section 148 (which relates to temporary enforcement orders), before deciding an application for an enforcement order, the District Court must hear—
 
-- **(a)** The applicant; and
+- **(a)** the applicant; and
 
-- **(b)** Any person against whom the order is sought who wishes to be heard.
+- **(b)** any person against whom the order is sought who wishes to be heard.

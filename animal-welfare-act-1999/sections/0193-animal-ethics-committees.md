@@ -1,4 +1,4 @@
-# Section 193: Animal Ethics Committees
+# Section 193: Animal ethics committees
 
 - **(1)** Where a code holder in respect of a code of ethical conduct to which section 192 applies has, before the commencement of this Act, appointed an animal ethics committee that is in existence on the commencement of this Act, that animal ethics committee, even if its membership does not comply with section 101, may, for the period for which the code of ethical conduct is deemed to have been approved under section 91, continue in existence as if it were an animal ethics committee appointed under this Act.
 

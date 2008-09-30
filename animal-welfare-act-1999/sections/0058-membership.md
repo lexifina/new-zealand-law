@@ -4,30 +4,30 @@
 
 - **(2)** Those members comprise—
 
-  - **(a)** A chairperson appointed by the Minister; and
+  - **(a)** a chairperson appointed by the Minister; and
 
-  - **(b)** Such other members (not exceeding 9) as are appointed by the Minister in accordance with subsection (3); and
+  - **(b)** such other members (not exceeding 9) as are appointed by the Minister in accordance with subsection (3); and
 
-  - **(c)** The chairperson of the National Animal Ethics Advisory Committee.
+  - **(c)** the chairperson of the National Animal Ethics Advisory Committee.
 
 - **(3)** The Minister must, in making appointments under subsection (2)(b), have regard to the need for the Committee to possess knowledge and experience in the following areas:
 
-  - **(a)** Veterinary science:
+  - **(a)** veterinary science:
 
-  - **(b)** Agricultural science:
+  - **(b)** agricultural science:
 
-  - **(c)** Animal science:
+  - **(c)** animal science:
 
-  - **(d)** The commercial use of animals:
+  - **(d)** the commercial use of animals:
 
-  - **(e)** The care, breeding, and management of companion animals:
+  - **(e)** the care, breeding, and management of companion animals:
 
-  - **(f)** Ethical standards and conduct in respect of animals:
+  - **(f)** ethical standards and conduct in respect of animals:
 
-  - **(g)** Animal welfare advocacy:
+  - **(g)** animal welfare advocacy:
 
-  - **(h)** The public interest in respect of animals:
+  - **(h)** the public interest in respect of animals:
 
-  - **(i)** Environmental and conservation management:
+  - **(i)** environmental and conservation management:
 
-  - **(j)** Any other area the Minister considers relevant.
+  - **(j)** any other area the Minister considers relevant.

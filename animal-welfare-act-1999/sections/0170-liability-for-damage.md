@@ -1,6 +1,6 @@
 # Section 170: Liability for damage
 
-- **(1)** If a person is convicted of an offence against this Act, the Court may order that that person pay to any other person such sum as the Court thinks fit by way of compensation for any loss of property suffered by that second-mentioned person through or by means of the offence.
+- **(1)** If a person is convicted of an offence against this Act, the court may order that that person pay to any other person such sum as the court thinks fit by way of compensation for any loss of property suffered by that second-mentioned person through or by means of the offence.
 
 - **(2)** An order for a payment under this section may be enforced in the same manner as a fine.
 

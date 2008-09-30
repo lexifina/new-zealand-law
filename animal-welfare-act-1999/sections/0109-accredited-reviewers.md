@@ -4,11 +4,11 @@
 
 - **(2)** Before granting accreditation, the Director-General must be satisfied that the person is a fit and proper person to conduct reviews under section 105, having regard to—
 
-  - **(a)** The relevant competencies possessed by the person; and
+  - **(a)** the relevant competencies possessed by the person; and
 
-  - **(b)** The person's character or reputation; and
+  - **(b)** the person's character or reputation; and
 
-  - **(c)** The person's ability to maintain an appropriate degree of impartiality and independence in conducting reviews under section 105.
+  - **(c)** the person's ability to maintain an appropriate degree of impartiality and independence in conducting reviews under section 105.
 
 - **(3)** The Director-General may from time to time, after consultation with the National Animal Ethics Advisory Committee, specify, by notice in the *Gazette*, the qualifications, experience, or other requirements to be met by persons wishing to become accredited reviewers.
 

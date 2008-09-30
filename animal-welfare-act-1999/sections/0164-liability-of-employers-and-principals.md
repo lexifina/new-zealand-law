@@ -6,14 +6,14 @@
 
 - **(3)** In any proceedings for an offence against this Act or any regulations made under this Act against any person in respect of any offence alleged to have been committed against this Act or any regulations made under this Act by an employee of that person, it is a defence for that person to prove,—
 
-  - **(a)** In the case of a natural person,—
+  - **(a)** in the case of a natural person,—
 
-    - **(i)** That he or she did not know nor could reasonably be expected to have known that the offence was to be or was being committed and that he or she took such steps as were reasonable in all the circumstances to mitigate or remedy the effects of the action or event after it occurred; or
+    - **(i)** that he or she did not know nor could reasonably be expected to have known that the offence was to be or was being committed and that he or she took such steps as were reasonable in all the circumstances to mitigate or remedy the effects of the action or event after it occurred; or
 
-    - **(ii)** That he or she took such steps as were reasonably practicable to prevent the commission of the offence and that he or she took such steps as were reasonable in all the circumstances to mitigate or remedy the effects of the action or event after it occurred:
+    - **(ii)** that he or she took such steps as were reasonably practicable to prevent the commission of the offence and that he or she took such steps as were reasonable in all the circumstances to mitigate or remedy the effects of the action or event after it occurred:
 
-  - **(b)** In the case of a body corporate,—
+  - **(b)** in the case of a body corporate,—
 
-    - **(i)** That neither the directors nor any person involved in the management of the body corporate knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
+    - **(i)** that neither the directors nor any person involved in the management of the body corporate knew, or could reasonably be expected to have known, that the offence was to be or was being committed; and
 
-    - **(ii)** The body corporate took such steps as were reasonable in all the circumstances to investigate or remedy the effects of the action or event after it occurred.
+    - **(ii)** the body corporate took such steps as were reasonable in all the circumstances to investigate or remedy the effects of the action or event after it occurred.

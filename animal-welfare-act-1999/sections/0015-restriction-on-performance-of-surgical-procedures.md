@@ -2,9 +2,9 @@
 
 - **(1)** Except as provided in section 18(1), no person may perform any significant surgical procedure on an animal unless that person is—
 
-  - **(a)** A veterinarian; or
+  - **(a)** a veterinarian; or
 
-  - **(b)** A person who is acting under the direct supervision of a veterinarian and who is being taught veterinary science at undergraduate level.
+  - **(b)** a person who is acting under the direct supervision of a veterinarian and who is being taught veterinary science at undergraduate level.
 
 - **(2)** A veterinarian who, for the purpose of teaching veterinary science, supervises the performance of a significant surgical procedure, must be present throughout the performance of that surgical procedure.
 

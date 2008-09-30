@@ -4,16 +4,16 @@
 
 - **(2)** The National Animal Welfare Advisory Committee will, among other things,—
 
-  - **(a)** Advise the Minister on issues relating to the welfare of animals; and
+  - **(a)** advise the Minister on issues relating to the welfare of animals; and
 
-  - **(b)** Develop, and advise the Minister on, codes of welfare.
+  - **(b)** develop, and advise the Minister on, codes of welfare.
 
 - **(3)** The National Animal Ethics Advisory Committee will, among other things,—
 
-  - **(a)** Advise the Minister and the Director-General on—
+  - **(a)** advise the Minister and the Director-General on—
 
-    - **(i)** Ethical issues and animal welfare issues arising from research, testing, and teaching; and
+    - **(i)** ethical issues and animal welfare issues arising from research, testing, and teaching; and
 
-    - **(ii)** Codes of ethical conduct; and
+    - **(ii)** codes of ethical conduct; and
 
-  - **(b)** Recommend, for approval by the Director-General under section 109, such persons as are, in the opinion of the committee, suitable for appointment as accredited reviewers.
+  - **(b)** recommend, for approval by the Director-General under section 109, such persons as are, in the opinion of the Committee, suitable for appointment as accredited reviewers.

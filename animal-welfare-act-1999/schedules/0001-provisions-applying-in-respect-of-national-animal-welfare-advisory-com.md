@@ -1,6 +1,6 @@
 # Schedule 1: Provisions applying in respect of National Animal Welfare Advisory Committee and National Animal Ethics Advisory Committee
 
-*Made under Sections 61, 67*
+*Made under ss 61, 67*
 
 ## 1: Interpretation
 
@@ -16,7 +16,7 @@ In this schedule, **advisory committee** means the National Animal Welfare Advis
 
 - **(4)** An extraordinary vacancy must be filled in the manner in which the appointment to the vacant office was originally made.
 
-- **(5)** The powers of an advisory committee are not affected by any vacancy in its membership
+- **(5)** The powers of an advisory committee are not affected by any vacancy in its membership.
 
 ## 3: Deputy chairperson
 
@@ -76,17 +76,17 @@ A resolution in writing signed, or assented to by letter, facsimile, electronic 
 
 - **(1)** The contemporaneous linking together by telephone or other means of communication of a number of members of an advisory committee, being not less than the relevant quorum provided by clause 5(3), whether or not 1 or more of the members is out of New Zealand, is deemed to constitute a meeting of the advisory committee; and all of the provisions of this schedule apply to that meeting, if the following conditions are met:
 
-  - **(a)** Notice must have been given, by telephone or other means of communication, to every member of the advisory committee for the time being entitled to receive notice of a meeting of the advisory committee; and
+  - **(a)** notice must have been given, by telephone or other means of communication, to every member of the advisory committee for the time being entitled to receive notice of a meeting of the advisory committee; and
 
-  - **(b)** Each of the members taking part in the meeting by telephone or other means of communication must—
+  - **(b)** each of the members taking part in the meeting by telephone or other means of communication must—
 
-    - **(i)** Be linked by telephone or such other means for the purposes of the meeting; and
+    - **(i)** be linked by telephone or such other means for the purposes of the meeting; and
 
-    - **(ii)** At the commencement of the meeting acknowledge, to all the other members taking part, the member's presence for the purpose of a meeting of the advisory committee; and
+    - **(ii)** at the commencement of the meeting acknowledge, to all the other members taking part, the member's presence for the purpose of a meeting of the advisory committee; and
 
-    - **(iii)** Be able, throughout the meeting, to hear each of the other members taking part; and
+    - **(iii)** be able, throughout the meeting, to hear each of the other members taking part; and
 
-    - **(iv)** On any vote, individually express his or her vote to the meeting.
+    - **(iv)** on any vote, individually express his or her vote to the meeting.
 
 - **(2)** A member must not leave a meeting held under subclause (1) by disconnecting the member's telephone or other means of communication unless the member has previously obtained the express consent of the chairperson or other person presiding at the meeting.
   A member is conclusively presumed to have been present, and to have formed part of the quorum, at all times during the meeting by telephone or other means of communication unless the member previously obtained the express consent of the chairperson or other person presiding to leave the meeting.
@@ -105,7 +105,7 @@ Subject to the provisions of this Act, an advisory committee may regulate its pr
 
 ## 10: Fees and allowances
 
-- **(1)** An advisory committee, and each subcommittee appointed by an advisory committee, is a statutory Board for the purposes of the Fees and Travelling Allowances Act 1951.
+- **(1)** An advisory committee, and each subcommittee appointed by an advisory committee, is a statutory board for the purposes of the Fees and Travelling Allowances Act 1951.
 
 - **(2)** There may be paid, out of public money to the members of an advisory committee, and to the members of any subcommittee appointed by an advisory committee, remuneration by way of fees, salary, or allowances and travelling allowances and travelling expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act apply accordingly.
 

@@ -38,4 +38,7 @@
 
 ## History
 
-- Subsections (2) to (5) were inserted, as from 19 December 2002, by section 15(1) Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199(2): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199(3): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199(4): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 199(5): added, on 19 December 2002, by section 15(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).

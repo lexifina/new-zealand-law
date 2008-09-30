@@ -6,8 +6,8 @@
 
 - **(3)** For the purposes of subsection (1), where—
 
-  - **(a)** A code holder assigns the assets and goodwill of the code holder's business to another person; or
+  - **(a)** a code holder assigns the assets and goodwill of the code holder's business to another person; or
 
-  - **(b)** A transfer of all or some of the share capital of the code holder has the effect of transferring control of the code holder's business to another person,—
+  - **(b)** a transfer of all or some of the share capital of the code holder has the effect of transferring control of the code holder's business to another person,—
 
   every such assignment or transfer has the effect of revoking the approval of the code of ethical conduct held by the code holder unless that assignment or transfer is effected with the consent of the Director-General.

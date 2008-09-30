@@ -4,6 +4,6 @@
 
 - **(2)** A person who commits an offence against subsection (1) is liable on summary conviction,—
 
-  - **(a)** In the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both; or
+  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000 or to both; or
 
-  - **(b)** In the case of a body corporate, to a fine not exceeding $25,000.
+  - **(b)** in the case of a body corporate, to a fine not exceeding $25,000.

@@ -2,11 +2,11 @@
 
 - **(1)** Any notice or other document required or authorised by this Act to be served on or given to any person must be in writing and is sufficiently served or given if—
 
-  - **(a)** It is delivered to that person; or
+  - **(a)** it is delivered to that person; or
 
-  - **(b)** It is left at that person's usual or last known place of abode or business or at an address specified for that purpose in any document received from that person; or
+  - **(b)** it is left at that person's usual or last known place of abode or business or at an address specified for that purpose in any document received from that person; or
 
-  - **(c)** It is posted in a letter addressed to that person by name at that place of abode or business or address.
+  - **(c)** it is posted in a letter addressed to that person by name at that place of abode or business or address.
 
 - **(2)** If the person is absent from New Zealand, the notice or other document may be served on or given to the person's agent in New Zealand.
 

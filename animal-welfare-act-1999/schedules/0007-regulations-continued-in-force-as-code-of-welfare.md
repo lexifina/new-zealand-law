@@ -1,8 +1,7 @@
 # Schedule 7: Regulations continued in force as code of welfare
 
-*Made under Section 199*
+*Made under s 199*
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| Animals Protection (Docking of Tails) Regulations 1972 | 1972/45 |
-| Animals Protection (Docking of Tails) Regulations 1972, Amendment No 1 | 1976/10 |
+### Animals Protection (Docking of Tails) Regulations 1972 (SR 1972/45)
+
+### Animals Protection (Docking of Tails) Regulations 1972, Amendment No 1 (SR 1976/10)

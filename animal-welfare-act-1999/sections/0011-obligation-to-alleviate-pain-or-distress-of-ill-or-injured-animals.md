@@ -4,6 +4,6 @@
 
 - **(2)** This section does not—
 
-  - **(a)** Limit section 10; or
+  - **(a)** limit section 10; or
 
-  - **(b)** Require a person to keep an animal alive when it is in such a condition that it is suffering unreasonable or unnecessary pain or distress.
+  - **(b)** require a person to keep an animal alive when it is in such a condition that it is suffering unreasonable or unnecessary pain or distress.

@@ -8,4 +8,4 @@ Despite section 14 of the Summary Proceedings Act 1957, an information in respec
 
 ## History
 
-- Section 167 was substituted, as from 15 December 2005, by section 3 Animal Welfare Amendment Act 2005 (2005 No 90).
+- Section 167: substituted, on 15 December 2005, by section 3 of the Animal Welfare Amendment Act 2005 (2005 No 90).

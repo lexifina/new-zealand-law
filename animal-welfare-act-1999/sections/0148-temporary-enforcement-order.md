@@ -6,6 +6,6 @@
 
 - **(3)** Where an enforcement order is made on an application without notice, the respondent may,—
 
-  - **(a)** Notify the Court that he or she wishes to be heard on whether a final order should be substituted for the temporary order; or
+  - **(a)** notify the court that he or she wishes to be heard on whether a final order should be substituted for the temporary order; or
 
-  - **(b)** Apply for the enforcement order to be discharged.
+  - **(b)** apply for the enforcement order to be discharged.

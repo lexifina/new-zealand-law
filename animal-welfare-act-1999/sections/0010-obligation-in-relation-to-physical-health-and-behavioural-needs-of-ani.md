@@ -2,6 +2,6 @@
 
 The owner of an animal, and every person in charge of an animal, must ensure that the physical, health, and behavioural needs of the animal are met in a manner that is in accordance with both—
 
-- **(a)** Good practice; and
+- **(a)** good practice; and
 
-- **(b)** Scientific knowledge.
+- **(b)** scientific knowledge.

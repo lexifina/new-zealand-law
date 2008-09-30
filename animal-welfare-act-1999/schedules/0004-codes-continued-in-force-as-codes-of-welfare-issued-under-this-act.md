@@ -1,27 +1,15 @@
 # Schedule 4: Codes continued in force as codes of welfare issued under this Act
 
-*Made under Section 191*
+*Made under s 191*
 
-## 1
+- **(1)** Code of Recommendations for the Welfare of Circus Animals and Information for Circus Operators.
 
-Code of Recommendations for the Welfare of Circus Animals and Information for Circus Operators.
+- **(2)** Code of Recommendations and Minimum Standards for the Welfare of Animals Used in Rodeo Events.
 
-## 2
+- **(3)** Code of Recommendations for the Welfare of Exhibit Animals and Information for Animal Exhibit Operators.
 
-Code of Recommendations and Minimum Standards for the Welfare of Animals Used in Rodeo Events.
+- **(4)** Code of Recommendations and Minimum Standards for the Welfare of Pigs.
 
-## 3
+- **(5)** Code of Recommendations and Minimum Standards for the Welfare of Layer Hens.
 
-Code of Recommendations for the Welfare of Exhibit Animals and Information for Animal Exhibit Operators.
-
-## 4
-
-Code of Recommendations and Minimum Standards for the Welfare of Pigs.
-
-## 5
-
-Code of Recommendations and Minimum Standards for the Welfare of Layer Hens.
-
-## 6
-
-Code of Recommendations and Minimum Standards for the Welfare of Broiler Chickens.
+- **(6)** Code of Recommendations and Minimum Standards for the Welfare of Broiler Chickens.

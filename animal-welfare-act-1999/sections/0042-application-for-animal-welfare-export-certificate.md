@@ -4,13 +4,13 @@
 
 - **(2)** The application must—
 
-  - **(a)** Be made on a form provided by the Director-General for the purpose; and
+  - **(a)** be made on a form provided by the Director-General for the purpose; and
 
-  - **(b)** Contain, or be accompanied by, such information as the Director-General requires; and
+  - **(b)** contain, or be accompanied by, such information as the Director-General requires; and
 
-  - **(c)** Be accompanied by the prescribed fee (if any); and
+  - **(c)** be accompanied by the prescribed fee (if any); and
 
-  - **(d)** Be made to the Director-General at least 20 working days before the date on which the applicant proposes that the animal leave New Zealand.
+  - **(d)** be made to the Director-General at least 20 working days before the date on which the applicant proposes that the animal leave New Zealand.
 
 - **(3)** The Director-General may permit an application to be made other than in accordance with subsection (2)(d) if he or she is satisfied that unforeseen or unusual circumstances prevented the application from being made in accordance with subsection (2)(d).
 

@@ -4,12 +4,12 @@
 
 - **(2)** Nothing in subsection (1) applies if the exportation of the animal—
 
-  - **(a)** Is exempted from the requirements of that subsection by a notice published under section 48(1); or
+  - **(a)** is exempted from the requirements of that subsection by a notice published under section 48(1); or
 
-  - **(b)** Is being effected under the authority of a permit, certificate, or other authorisation issued under the Conservation Act 1987 or any Act listed in Schedule 1 of that Act.
+  - **(b)** is being effected under the authority of a permit, certificate, or other authorisation issued under the Conservation Act 1987 or any Act listed in Schedule 1 of that Act.
 
 - **(3)** A person who commits an offence against subsection (1) is liable on summary conviction,—
 
-  - **(a)** In the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; or
+  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $25,000 or to both; or
 
-  - **(b)** In the case of a body corporate, to a fine not exceeding $25,000.
+  - **(b)** in the case of a body corporate, to a fine not exceeding $125,000.

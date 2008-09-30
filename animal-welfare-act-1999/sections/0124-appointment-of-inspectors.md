@@ -6,35 +6,35 @@
 
 - **(3)** Every inspector appointed under subsection (2)—
 
-  - **(a)** Must be appointed either—
+  - **(a)** must be appointed either—
 
-    - **(i)** For particular purposes of this Act (which particular purposes must be specified in the inspector's instrument of appointment); or
+    - **(i)** for particular purposes of this Act (which particular purposes must be specified in the inspector's instrument of appointment); or
 
-    - **(ii)** For the general purposes of this Act; and
+    - **(ii)** for the general purposes of this Act; and
 
-  - **(b)** Must be appointed either—
+  - **(b)** must be appointed either—
 
-    - **(i)** For a particular district or part or parts of New Zealand; or
+    - **(i)** for a particular district or part or parts of New Zealand; or
 
-    - **(ii)** To act generally throughout New Zealand.
+    - **(ii)** to act generally throughout New Zealand.
 
 - **(4)** The Minister may appoint a person to be an inspector under subsection (2) only where the Minister is satisfied that the person has the experience, technical competence, and other qualifications to undertake the functions of an inspector.
 
-- **(5)** Every member of the police is, by virtue of his or her office, deemed to be an inspector appointed to act generally throughout New Zealand for the general purposes of this Act.
+- **(5)** Every constable is, by virtue of his or her office, deemed to be an inspector appointed to act generally throughout New Zealand for the general purposes of this Act.
 
 - **(6)** Every inspector appointed under subsection (2)—
 
-  - **(a)** Is appointed for such term, not exceeding 3 years, as the Minister thinks fit, and is eligible for reappointment from time to time:
+  - **(a)** is appointed for such term, not exceeding 3 years, as the Minister thinks fit, and is eligible for reappointment from time to time:
 
-  - **(b)** May at any time be removed from office by the Minister for incapacity affecting performance of duty, neglect of duty, or misconduct proved to the satisfaction of the Minister:
+  - **(b)** may at any time be removed from office by the Minister for incapacity affecting performance of duty, neglect of duty, or misconduct proved to the satisfaction of the Minister:
 
-  - **(c)** May resign his or her office by giving written notice to that effect to the Minister:
+  - **(c)** may resign his or her office by giving written notice to that effect to the Minister:
 
-  - **(d)** Must on the expiration of the term of his or her appointment, or on the sooner expiry of his or her appointment by removal from office or resignation, surrender to the Minister his or her instrument of appointment.
+  - **(d)** must on the expiration of the term of his or her appointment, or on the sooner expiry of his or her appointment by removal from office or resignation, surrender to the Minister his or her instrument of appointment.
 
 - **(7)** Without limiting subsection (6)(b), it is declared that where an approved organisation informs the Minister in writing that an inspector who was appointed on the recommendation of that approved organisation is no longer acting for that approved organisation or for an incorporated society that is a branch or member of that approved organisation in that capacity or in the particular district or part or parts of New Zealand for which the inspector was appointed, the Minister may, by written notice to that inspector, invite that inspector to both resign his or her office in accordance with subsection (6)(c) and surrender his or her instrument of appointment in accordance with subsection (6)(d) by a date specified in the notice, and, if that inspector fails to do so by that date, the Minister may revoke that inspector's appointment.
 
-- **(8)** No person appointed by the Minister under subsection (2) to be an inspector is by virtue of that appointment employed in the public service for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
+- **(8)** No person appointed by the Minister under subsection (2) to be an inspector is by virtue of that appointment employed in the Public Service for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
 
 - **(9)** The Director-General may from time to time establish performance standards and technical standards for inspectors appointed under subsection (1).
 
@@ -42,4 +42,5 @@
 
 ## History
 
-- Subsection (7) was amended, as from 27 September 2001, by section 4 Animal Welfare Amendment Act 2001 (2001 No 52), by substituting the expression that is a branch or member of for the expression affiliated to.
+- Section 124(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 124(7): amended, on 27 September 2001, by section 4 of the Animal Welfare Amendment Act 2001 (2001 No 52).

@@ -2,19 +2,19 @@
 
 - **(1)** For the purposes of this Act, the Governor-General may from time to time, by Order in Council, made on the advice of the Minister tendered after consultation by that Minister with the National Animal Welfare Advisory Committee, declare any trap or device to be—
 
-  - **(a)** A prohibited trap or a prohibited device; or
+  - **(a)** a prohibited trap or a prohibited device; or
 
-  - **(b)** A restricted trap or a restricted device.
+  - **(b)** a restricted trap or a restricted device.
 
 - **(2)** Subsection (1) does not authorise the making of an order in respect of any trap or device used for fishing.
 
 - **(3)** Subsection (2) does not derogate from the provisions of—
 
-  - **(a)** The Wildlife Act 1953; or
+  - **(a)** the Wildlife Act 1953; or
 
-  - **(b)** The Marine Mammals Protection Act 1978; or
+  - **(b)** the Marine Mammals Protection Act 1978; or
 
-  - **(c)** The Fisheries Act 1996.
+  - **(c)** the Fisheries Act 1996.
 
 - **(4)** Where the order declares any trap to be a restricted trap or any device to be a restricted device, the order may contain provisions regulating the sale or use of the trap or device.
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Subsection (5) was substituted, as from 19 December 2002, by section 7 Animal Welfare Amendment Act 2002 (2002 No 53).
-- Subsection (5A) was inserted, as from 19 December 2002, by section 7 Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 32(5): substituted, on 19 December 2002, by section 7 of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 32(5A): inserted, on 19 December 2002, by section 7 of the Animal Welfare Amendment Act 2002 (2002 No 53).

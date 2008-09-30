@@ -4,7 +4,7 @@
 
 - **(2)** Every such application must be in writing and must state the reason why the code of ethical conduct should be amended, suspended, or revoked.
 
-- **(3)** The Director-General must refer to the National Animal Ethics Advisory Committee for its comments every application made under subsection (1) for his or her approval to the amendment of a code of ethical conduct and must consult with that committee with regard to every such application.
+- **(3)** The Director-General must refer to the National Animal Ethics Advisory Committee for its comments every application made under subsection (1) for his or her approval to the amendment of a code of ethical conduct and must consult with that Committee with regard to every such application.
 
 - **(4)** Despite subsections (1) to (3), nothing in this section prevents a code holder from making minor amendments to a code of ethical conduct (being minor amendments that would not materially affect the purposes of the code) without the approval of the Director-General.
 

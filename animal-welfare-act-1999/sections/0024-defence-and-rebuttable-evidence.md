@@ -4,11 +4,11 @@
 
 - **(2)** It is a defence in any prosecution for an offence against section 21(1)(b) or section 22(2) or section 23(1) or section 23(2) if the defendant proves—
 
-  - **(a)** That there was in existence at the time of the alleged offence a relevant code of welfare; and
+  - **(a)** that there was in existence at the time of the alleged offence a relevant code of welfare; and
 
-  - **(b)** That the minimum standards established by the code of welfare were in all respects equalled or exceeded.
+  - **(b)** that the minimum standards established by the code of welfare were in all respects equalled or exceeded.
 
 ## History
 
-- The heading to section 24 was amended, as from 19 December 2002, by section 5(2) Animal Welfare Amendment Act 2002 (2002 No 53) by inserting the words and rebuttable evidence.
-- Subsection (1) was inserted, as from 19 December 2002, by section 5(3) Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 24 heading: amended, on 19 December 2002, by section 5(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 24(1): inserted, on 19 December 2002, by section 5(3) of the Animal Welfare Amendment Act 2002 (2002 No 53).

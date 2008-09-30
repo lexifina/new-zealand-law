@@ -1,17 +1,43 @@
 # Schedule 5: Enactments amended
 
-*Made under Section 194*
+*Made under s 194*
 
-| Act Amended | Amendment |  |
-| --- | --- | --- |
-| 1955, No 108—The Impounding Act 1955 (RS Vol 7, p 339) | By repealing section 52, and substituting the following section:52Destruction of worthless or suffering animals1Notwithstanding section 46, but subject to subsection (2), if—aAny Justice, constable, Inspector of Stock, or registered veterinarian (being a person not interested in the matter) certifies in writing that an impounded animal—iIs so diseased, injured, or sick that it is in a state of continual suffering; oriiIs of insufficient value to defray the poundage and sustenance fees of keeping the animal during the time prescribed by this Act; andbThe local authority having jurisdiction over the pound is unable to find the owner of the animal within a reasonable time after the Justice, constable, Inspector of Stock, or registered veterinarian has given such a certificate,—the local authority may arrange for the destruction of the animal and the disposal of the carcass in such manner as it thinks fit.2The local authority may not destroy an impounded animal to which subsection (1)(a)(ii) relates, unless—aThe local authority has given written notice to the owner of its intention to destroy the animal; andbThe owner of the animal has not, within 48 hours after the giving of the notice, paid to that local authority all fees, trespass rates, and charges necessary to secure the release of the animal from the pound.3Any proceeds from the sale of a carcass of an animal destroyed under subsection (1) must be dealt with in the same manner as is provided in sections 54, 55, and 65 in respect of the proceeds of the sale of impounded stock. |  |
-| 1957, No 87—The Summary Proceedings Act 1957 (RS Vol 9, p 583) | By inserting in section 2(1) in the definition of the term *infringement notice* (as substituted by section 79 of the Dog Control Act 1996), after paragraph (f), the following paragraph:faSection 162 of the Animal Welfare Act l999:. By inserting in Part 2 of Schedule 1 in the appropriate columns and in the appropriate alphabetical order the following item: |  |
-|  | “The Animal Welfare Act 1999 | 28Wilful ill-treatment of animals”. |
-| 1977, No 111—The Wild Animal Control Act 1977 (RS Vol 33, p 957) | By repealing subsection (5) of section 12 and substituting the following subsections:5Except as authorised by a permit or licence that is effective for the purposes of subsection (1), no person may, without a permit issued by the Director-General,—aCapture or convey or keep in captivity any thar, chamois, possum, or wallaby; orbExcept for the purposes of farming or operating a safari park, capture or convey or keep in captivity any deer.5AThe Director-General must not issue, under subsection (5), any permit to keep an animal in captivity unless the Director-General is satisfied that—aThe enclosure or land on which, or the conveyance in which, the animal will be kept or conveyed is suitable to contain the animal in a manner that will prevent its escape; orbThe animal will be secured with some suitable restraining device to prevent its escape. By omitting from section 40(1)(e) the words or exporting. |  |
-| 1978, No 80—The Marine Mammals Protection Act 1978 (RS Vol 34, p 709) | By repealing paragraph (a) of section 20, and substituting the following paragraph:aThe Animal Welfare Act 1999:. |  |
-| 1980, No 66—The National Parks Act 1980 (RS Vol 36, p 517) | By omitting from the definition of the term owner in section 2(1) the words Animals Protection Act 1960 in both places where they appear, and substituting in each case the words Animal Welfare Act 1999. |  |
-| 1987, No 65—The Conservation Act 1987 (RS Vol 36, p 1) | By omitting from the definition of the term owner in section 2(1) the words Animals Protection Act 1960 in both places where they appear, and substituting in each case the words Animal Welfare Act 1999. By omitting from section 26ZZN(2)(e) the words Animals Protection Act 1960, and substituting the words Animal Welfare Act 1999. |  |
-| 1993, No 95—The Biosecurity Act 1993 | By omitting from section 7(2) the words Animals Protection Act 1960, and substituting the words Animal Welfare Act 1999. |  |
-| 1996, No 13—The Dog Control Act 1996 | By omitting from the definition of the term owner in section 2 the words Animals Protection Act 1960 in both places where they appear, and substituting in each case the words Animal Welfare Act 1999. By omitting from section 21(1) the words section 3 or section 4 of the Animals Protection Act 1960, and substituting the words Part 1 or Part 2 of the Animal Welfare Act 1999. By omitting from section 25(1) the words section 3 or section 4 of the Animals Protection Act 1960, and substituting the words Part 1 or Part 2 of the Animal Welfare Act 1999. By omitting from section 35(2)(e) the words Animals Protection Act 1960, and substituting the words Animal Welfare Act 1999. By adding to section 69 the following subsection:8This section does not limit or affect the power of the territorial authority to destroy a dog under section 139 of the Animal Welfare Act 1999. By repealing so much of Schedule 2 as relates to the Animals Protection Act 1960. |  |
-| 1997, No 87—The Agricultural Compounds and Veterinary Medicines Act 1997 | By omitting from section 79 the words Animals Protection Act 1960, and substituting the words Animal Welfare Act 1999. |  |
-| 1999, No 93—The Animal Products Act 1999 | By inserting in section 161(5)(a), after subparagraph (xi), the following subparagraphxiaThe Animal Welfare Act 1999:. |  |
+### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Animal Products Act 1999 (1999 No 93)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Biosecurity Act 1993 (1993 No 95)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Conservation Act 1987 (1987 No 65) (RS Vol 36, p 1)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Dog Control Act 1996 (1996 No 13)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Impounding Act 1955 (1955 No 108) (RS Vol 7, p 339)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Marine Mammals Protection Act 1978 (1978 No 80) (RS Vol 34, p 709)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### National Parks Act 1980 (1980 No 66) (RS Vol 36, p 517)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Wild Animal Control Act 1977 (1977 No 111) (RS Vol 33, p 957)
+
+*Amendment(s) incorporated in the Act(s).*

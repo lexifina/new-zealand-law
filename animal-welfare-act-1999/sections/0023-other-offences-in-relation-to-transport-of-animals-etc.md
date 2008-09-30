@@ -4,10 +4,10 @@
 
 - **(2)** A person commits an offence who, being the owner of, or the person in charge of, an animal, permits that animal, without reasonable excuse,—
 
-  - **(a)** To be driven or led on a road; or
+  - **(a)** to be driven or led on a road; or
 
-  - **(b)** To be ridden; or
+  - **(b)** to be ridden; or
 
-  - **(c)** To be transported in or on a vehicle, an aircraft, or a ship,—
+  - **(c)** to be transported in or on a vehicle, an aircraft, or a ship,—
 
   while the condition or health of that animal is such as to render it unfit to be so driven, led, ridden, or transported.

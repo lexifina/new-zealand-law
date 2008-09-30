@@ -6,16 +6,16 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Definition of *manipulation*](sections/0003-definition-of-manipulation.md)
-- [Section 4: Definition of *physical, health, and behavioural needs*](sections/0004-definition-of-physical-health-and-behavioural-needs.md)
-- [Section 5: Definition of *research, testing, and teaching*](sections/0005-definition-of-research-testing-and-teaching.md)
-- [Section 6: Definition of *significant surgical procedure*](sections/0006-definition-of-significant-surgical-procedure.md)
+- [Section 3: Definition of manipulation](sections/0003-definition-of-manipulation.md)
+- [Section 4: Definition of physical, health, and behavioural needs](sections/0004-definition-of-physical-health-and-behavioural-needs.md)
+- [Section 5: Definition of research, testing, and teaching](sections/0005-definition-of-research-testing-and-teaching.md)
+- [Section 6: Definition of significant surgical procedure](sections/0006-definition-of-significant-surgical-procedure.md)
 - [Section 7: Notice of making of Order in Council](sections/0007-notice-of-making-of-order-in-council.md)
 - [Section 8: Act to bind the Crown](sections/0008-act-to-bind-the-crown.md)
 
 ### Part 1: Care of animals
 
-> The heading Defence was amended, as from 19 December 2002, by section 5(1) Animal Welfare Amendment Act 2002 (2002 No 53) by inserting the words and rebuttable evidence.
+> Heading: amended, on 19 December 2002, by section 5(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
 
 - [Section 9: Purpose](sections/0009-purpose.md)
 
@@ -174,17 +174,17 @@
 - [Section 96: Amendment, suspension, or revocation](sections/0096-amendment-suspension-or-revocation.md)
 - [Section 97: Review of decisions](sections/0097-review-of-decisions.md)
 
-*Animal Ethics Committees*
+*Animal ethics committees*
 
-- [Section 98: Establishment of Animal Ethics Committees](sections/0098-establishment-of-animal-ethics-committees.md)
+- [Section 98: Establishment of animal ethics committees](sections/0098-establishment-of-animal-ethics-committees.md)
 - [Section 99: Functions and powers](sections/0099-functions-and-powers.md)
 - [Section 100: Criteria](sections/0100-criteria.md)
 - [Section 101: Membership](sections/0101-membership.md)
 - [Section 102: Procedure](sections/0102-procedure.md)
 - [Section 103: Report of non-compliance](sections/0103-report-of-non-compliance.md)
-- [Section 104: Protection of members of Animal Ethics Committees](sections/0104-protection-of-members-of-animal-ethics-committees.md)
+- [Section 104: Protection of members of animal ethics committees](sections/0104-protection-of-members-of-animal-ethics-committees.md)
 
-*Reviews of code holders and Animal Ethics Committees*
+*Reviews of code holders and animal ethics committees*
 
 - [Section 105: Independent reviews](sections/0105-independent-reviews.md)
 - [Section 106: Purpose](sections/0106-purpose.md)
@@ -298,7 +298,7 @@
 - [Section 169: Power to disqualify persons from having custody of animals](sections/0169-power-to-disqualify-persons-from-having-custody-of-animals.md)
 - [Section 170: Liability for damage](sections/0170-liability-for-damage.md)
 - [Section 171: Application of fines recovered in respect of offences](sections/0171-application-of-fines-recovered-in-respect-of-offences.md)
-- [Section 172: Power of Court to order that certain animals be forfeited to the Crown](sections/0172-power-of-court-to-order-that-certain-animals-be-forfeited-to-the-crown.md)
+- [Section 172: Power of court to order that certain animals be forfeited to the Crown](sections/0172-power-of-court-to-order-that-certain-animals-be-forfeited-to-the-crown.md)
 - [Section 173: Expenses incurred by inspectors and territorial authorities](sections/0173-expenses-incurred-by-inspectors-and-territorial-authorities.md)
 - [Section 174: Certain offences against Dog Control Act 1996 to be treated as offences against this Act](sections/0174-certain-offences-against-dog-control-act-1996-to-be-treated-as-offence.md)
 
@@ -346,7 +346,7 @@
 - [Section 190: Transitional provision relating to branch and member societies](sections/0190-transitional-provision-relating-to-branch-and-member-societies.md)
 - [Section 191: Deemed codes of welfare](sections/0191-deemed-codes-of-welfare.md)
 - [Section 192: Codes of ethical conduct](sections/0192-codes-of-ethical-conduct.md)
-- [Section 193: Animal Ethics Committees](sections/0193-animal-ethics-committees.md)
+- [Section 193: Animal ethics committees](sections/0193-animal-ethics-committees.md)
 
 *Amendments and repeals*
 

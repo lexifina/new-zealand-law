@@ -4,8 +4,8 @@
 
 - **(2)** The application must include—
 
-  - **(a)** The full name and address of the applicant; and
+  - **(a)** the full name and address of the applicant; and
 
-  - **(b)** The area in which the applicant will, if declared to be an approved organisation, operate as an approved organisation; and
+  - **(b)** the area in which the applicant will, if declared to be an approved organisation, operate as an approved organisation; and
 
-  - **(c)** Information that will enable the Minister to assess whether the organisation meets the criteria set out in section 122.
+  - **(c)** information that will enable the Minister to assess whether the organisation meets the criteria set out in section 122.

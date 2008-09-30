@@ -2,6 +2,6 @@
 
 A person commits an offence who, without reasonable excuse and for the purpose of killing, managing, entrapping, capturing, entangling, restraining, or immobilising an animal,—
 
-- **(a)** Uses a prohibited trap or a prohibited device; or
+- **(a)** uses a prohibited trap or a prohibited device; or
 
-- **(b)** Uses a restricted trap or a restricted device in contravention of any provision of an Order in Council made under section 32.
+- **(b)** uses a restricted trap or a restricted device in contravention of any provision of an Order in Council made under section 32.

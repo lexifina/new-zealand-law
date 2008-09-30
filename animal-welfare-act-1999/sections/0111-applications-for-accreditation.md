@@ -2,11 +2,11 @@
 
 - **(1)** Every application for accreditation under section 109 must—
 
-  - **(a)** Be made in writing to the Director-General; and
+  - **(a)** be made in writing to the Director-General; and
 
-  - **(b)** Be made on a form provided by the Director-General and in a manner approved by the Director-General; and
+  - **(b)** be made on a form provided by the Director-General and in a manner approved by the Director-General; and
 
-  - **(c)** Be accompanied by the prescribed fee (if any).
+  - **(c)** be accompanied by the prescribed fee (if any).
 
 - **(2)** For the purpose of assessing the matters specified in section 109(2), the Director-General may require an applicant to supply information additional to that contained in the application.
 

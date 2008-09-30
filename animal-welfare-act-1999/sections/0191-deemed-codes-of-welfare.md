@@ -30,5 +30,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 19 December 2002, by section 14(1) Animal Welfare Amendment Act 2002 (2002 No 53) by substituting the words 4 years (or such longer period as may be specified by the Governor-General by Order in Council under subsection (4)) for the words 3 years.
-- Subsections (4) to (7) were inserted, as from 19 December 2002, by section 14(2) Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(1): amended, on 19 December 2002, by section 14(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(4): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(5): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(6): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 191(7): added, on 19 December 2002, by section 14(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).

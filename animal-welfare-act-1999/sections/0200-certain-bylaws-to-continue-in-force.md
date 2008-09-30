@@ -22,5 +22,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 19 December 2002, by section 16(1) Animal Welfare Amendment Act 2002 (2002 No 53) by substituting the words 6 years (or such longer period as may be specified by the Governor-General by Order in Council under subsection (4)) for the words 3 years.
-- Subsections (4) and (5) were inserted, as from 19 December 2002, by section 16(2) Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 200(1): amended, on 19 December 2002, by section 16(1) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 200(4): added, on 19 December 2002, by section 16(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
+- Section 200(5): added, on 19 December 2002, by section 16(2) of the Animal Welfare Amendment Act 2002 (2002 No 53).
