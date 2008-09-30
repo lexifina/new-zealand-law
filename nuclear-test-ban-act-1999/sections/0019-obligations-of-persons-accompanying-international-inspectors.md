@@ -22,4 +22,4 @@
 
   - **(c)** the name of every person entering.
 
-- **(3)** If a person appointed under section 15 discovers any offence or suspected offence under this Act as a result of accompanying an international inspector on an on-site inspection, the person must report that offence or suspected offence to the police as soon as practicable after the completion of that inspection.
+- **(3)** If a person appointed under section 15 discovers any offence or suspected offence under this Act as a result of accompanying an international inspector on an on-site inspection, the person must report that offence or suspected offence to the Police as soon as practicable after the completion of that inspection.

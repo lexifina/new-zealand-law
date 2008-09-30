@@ -10,6 +10,6 @@
 
   **Secretary** means the Secretary of Foreign Affairs and Trade
 
-  **Treaty** means the Comprehensive Nuclear-Test-Ban Treaty, done at New York on 24 September 1996 (a copy of extracts from the English text of which is set out in the Schedule); and includes the Annexes to the Treaty, the Protocol to the Treaty, and the Annexes to the Protocol, and any amendments to, or substitutions of, those documents, that are, or will become, binding on New Zealand from time to time.
+  **Treaty** means the Comprehensive Nuclear-Test-Ban Treaty, done at New York on 24 September 1996 (a copy of extracts from the English text of which is set out in the Schedule); and includes the Annexes to the Treaty, the Protocol to the Treaty, and the Annexes to the Protocol, and any amendments to, or substitutions of, those documents, that are, or will become, binding on New Zealand from time to time.
 
 - **(2)** Terms and expressions used and not defined in this Act, unless the context otherwise requires, have the same meaning as in the Treaty.

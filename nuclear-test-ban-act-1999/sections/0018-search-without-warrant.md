@@ -1,11 +1,16 @@
 # Section 18: Search without warrant
 
-- **(1)** In the circumstances set out in subsection (2) an international inspector (and any member of the police, or person appointed under section 15) may exercise the powers in section 17(4) in respect of a place as if a warrant under section 17(1) had been issued in respect of the place.
+- **(1)** In the circumstances set out in subsection (2) an international inspector (and any constable, or person appointed under section 15) may exercise the powers in section 17(4) in respect of a place as if a warrant under section 17(1) had been issued in respect of the place.
 
-- **(2)** The circumstances referred to in subsection (1) are that a member of the police, or person appointed under section 15, is satisfied that there are reasonable grounds for believing, in respect of the place, that—
+- **(2)** The circumstances referred to in subsection (1) are that a constable, or person appointed under section 15, is satisfied that there are reasonable grounds for believing, in respect of the place, that—
 
   - **(a)** there are grounds for the issue of a warrant under section 17(1); and
 
   - **(b)** it is not practicable to obtain possession of a warrant immediately; and
 
   - **(c)** delaying entry until a warrant can be obtained would create a real risk that the exercise of a function contemplated, or a power provided for, in the Treaty, would be frustrated.
+
+## History
+
+- Section 18(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 18(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

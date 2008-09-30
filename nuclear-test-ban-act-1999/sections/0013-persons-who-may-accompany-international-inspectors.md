@@ -6,4 +6,8 @@ To facilitate on-site inspections, an international inspector may be accompanied
 
 - **(b)** a person appointed by the Minister under section 15:
 
-- **(c)** a member of the police.
+- **(c)** a constable.
+
+## History
+
+- Section 13(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -1,6 +1,6 @@
 # Section 17: Search warrants
 
-- **(1)** A District Court Judge, Justice, Community Magistrate, or Registrar (not being a member of the police) may, on an application, issue a search warrant in respect of a place in New Zealand if satisfied that there are reasonable grounds for believing that—
+- **(1)** A District Court Judge, Justice, Community Magistrate, or Registrar (not being a constable) may, on an application, issue a search warrant in respect of a place in New Zealand if satisfied that there are reasonable grounds for believing that—
 
   - **(a)** the place is within an on-site inspection area; and
 
@@ -10,7 +10,7 @@
 
   - **(a)** may not be made unless the consent of a person in control of the place is not, or may not be, obtainable; and
 
-  - **(b)** must be made in writing by a member of the police or person appointed under section 15; and
+  - **(b)** must be made in writing by a constable or person appointed under section 15; and
 
   - **(c)** must include a copy of relevant provisions of the Treaty and a copy of the inspection mandate.
 
@@ -20,6 +20,12 @@
 
   - **(a)** authorises the international inspector (and any person authorised to accompany or assist the inspector) to enter the place, at any time within 14 days of the issue of the warrant (or within such further time as the Judge, Justice, Community Magistrate, or Registrar may specify in the warrant) for the purpose of exercising any function contemplated, or any power provided for, in the Treaty:
 
-  - **(b)** authorises a member of the police, or person appointed under section 15, who accompanies the international inspector, to use such force as is reasonable in the circumstances for effecting entry to or inspection of a place specified in the warrant (including force to break down a door or break open anything in the place):
+  - **(b)** authorises a constable, or person appointed under section 15, who accompanies the international inspector, to use such force as is reasonable in the circumstances for effecting entry to or inspection of a place specified in the warrant (including force to break down a door or break open anything in the place):
 
   - **(c)** may be issued without conditions or subject to any conditions the Judge, Justice, Community Magistrate, or Registrar thinks fit.
+
+## History
+
+- Section 17(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 17(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 17(4)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

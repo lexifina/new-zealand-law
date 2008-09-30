@@ -39,7 +39,7 @@
 ### Part 5: On-site inspections
 
 
-*Purpose of this part*
+*Purpose of this Part*
 
 - [Section 11: Purpose of this Part](sections/0011-purpose-of-this-part.md)
 
@@ -67,7 +67,7 @@
 ### Part 6: Miscellaneous provisions
 
 
-*Self-Incrimination*
+*Self-incrimination*
 
 - [Section 21: Self-incrimination](sections/0021-self-incrimination.md)
 
@@ -85,4 +85,4 @@
 
 ### Schedules
 
-- [Schedule: Extracts from the English text of The Comprehensive Nuclear-Test-Ban Treaty](schedules/schedule-extracts-from-the-english-text-of-the-comprehensive-nuclear-test-ban-t.md)
+- [Schedule: Extracts from the English text of the Comprehensive Nuclear-Test-Ban Treaty](schedules/schedule-extracts-from-the-english-text-of-the-comprehensive-nuclear-test-ban-t.md)

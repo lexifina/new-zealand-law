@@ -1,42 +1,72 @@
-# Schedule: Extracts from the English text of The Comprehensive Nuclear-Test-Ban Treaty
+# Schedule: Extracts from the English text of the Comprehensive Nuclear-Test-Ban Treaty
 
 *Made under s 2(1)*
 
-### The Comprehensive Nuclear-Test-Ban Treaty
+| *Contents* |
+| --- |
+| [*This table is not part of the Treaty and is included for convenience*] |
 
-| [*This table is not part of the Treaty and is included for convenience*] |  |
-| --- | --- |
-|  | *Page* |
-| Preamble |  |
-| 1. Basic Obligations |  |
-| 2. The Organization |  |
-| 3. National Implementation Measures |  |
-| 4. Verification |  |
-| 5. Measures to Redress a Situation and to Ensure Compliance, Including Sanctions |  |
-| 6. Settlement of Disputes |  |
-| 7. Amendments |  |
-| 8. Review of the Treaty |  |
-| 9. Duration and Withdrawal |  |
-| 10. Status of the Protocol and Annexes |  |
-| 11. Signature |  |
-| 12. Ratification |  |
-| 13. Accession |  |
-| 14. Entry into Force |  |
-| 15. Reservations |  |
-| 16. Depositary |  |
-| 17. Authentic Texts |  |
-| Annex 1 to the Treaty – List of States Pursuant to Article II, Paragraph 28 |  |
-| Annex 2 to the Treaty – List of States Pursuant to Article XIV |  |
-| Protocol |  |
-| 1. The International Monitoring System and International Data Centre functions |  |
-| 2. On-site Inspections |  |
-| 3. Confidence-Building Measures |  |
-| Annex 1 to the Protocol (*extracts only*) – Tables listing stations and laboratories |  |
-| Annex 2 to the Protocol – List of Characterization Parameters for International Data Centre Standard Event Screening |  |
+|  |  |  | *Page* |
+| --- | --- | --- | --- |
+|  | Preamble |  | 16 |
+| 1. | Basic obligations |  | 17 |
+| 2. | The Organization |  | 18 |
+| 3. | National implementation measures |  | 31 |
+| 4. | Verification |  | 32 |
+| 5. | Measures to redress a situation and to ensure compliance including sanctions |  | 51 |
+| 6. | Settlement of disputes |  | 52 |
+| 7. | Amendments |  | 53 |
+| 8. | Review of the Treaty |  | 55 |
+| 9. | Duration and withdrawal |  | 56 |
+| 10. | Status of the Protocol and the Annexes |  | 56 |
+| 11. | Signature |  | 57 |
+| 12. | Ratification |  | 57 |
+| 13. | Accession |  | 57 |
+| 14. | Entry into force |  | 57 |
+| 15. | Reservations |  | 58 |
+| 16. | Depositary |  | 58 |
+| 17. | Authentic texts |  | 58 |
+| Annex 1 to the Treaty – List of States pursuant to Article II, paragraph 28 |  | 59 |  |
+| Annex 2 to the Treaty – List of States pursuant to Article XIV |  | 60 |  |
+|  |  |  |  |
+| Protocol |  | 61 |  |
+| 1. | The International Monitoring System and International Data Centre functions |  | 61 |
+| 2. | On-site inspections |  | 69 |
+| 3. | Confidence-building measures |  | 95 |
+| Annex 1 to the Protocol (*extracts only*) – Tables listing stations and laboratories |  | 96 |  |
+| Annex 2 to the Protocol – List of characterization parameters for International Data Centre standard event screening |  | 98 |  |
+|  |  |  |  |
 
-PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States Parties),*Welcoming* the international agreements and other positive measures of recent years in the field of nuclear disarmament, including reductions in arsenals of nuclear weapons, as well as in the field of the prevention of nuclear proliferation in all its aspects,*Underlining* the importance of the full and prompt implementation of such agreements and measures,*Convinced* that the present international situation provides an opportunity to take further effective measures towards nuclear disarmament and against the proliferation of nuclear weapons in all its aspects, and declaring their intention to take such measures,*Stressing* therefore the need for continued systematic and progressive efforts to reduce nuclear weapons globally, with the ultimate goal of eliminating those weapons, and of general and complete disarmament under strict and effective international control,*Recognizing* that the cessation of all nuclear weapon test explosions and all other nuclear explosions, by constraining the development and qualitative improvement of nuclear weapons and ending the development of advanced new types of nuclear weapons, constitutes an effective measure of nuclear disarmament and non-proliferation in all its aspects,*Further* recognizing that an end to all such nuclear explosions will thus constitute a meaningful step in the realization of a systematic process to achieve nuclear disarmament,*Convinced* that the most effective way to achieve an end to nuclear testing is through the conclusion of a universal and internationally and effectively verifiable comprehensive nuclear test-ban treaty, which has long been one of the highest priority objectives of the international community in the field of disarmament and non-proliferation,*Noting* the aspirations expressed by the Parties to the 1963 Treaty Banning Nuclear Weapon Tests in the Atmosphere, in Outer Space and Under Water to seek to achieve the discontinuance of all test explosions of nuclear weapons for all time,*Noting* also the views expressed that this Treaty could contribute to the protection of the environment,*Affirming* the purpose of attracting the adherence of all States to this Treaty and its objective to contribute effectively to the prevention of the proliferation of nuclear weapons in all its aspects, to the process of nuclear disarmament and therefore to the enhancement of international peace and security,*Have agreed* as follows:
+| *The Comprehensive Nuclear-Test-Ban Treaty* |
+| --- |
 
-### Article I: Basic Obligations
+### Preamble
+
+The States Parties to this Treaty (hereinafter referred to as the States Parties),
+
+*Welcoming* the international agreements and other positive measures of recent years in the field of nuclear disarmament, including reductions in arsenals of nuclear weapons, as well as in the field of the prevention of nuclear proliferation in all its aspects,
+
+*Underlining* the importance of the full and prompt implementation of such agreements and measures,
+
+*Convinced* that the present international situation provides an opportunity to take further effective measures towards nuclear disarmament and against the proliferation of nuclear weapons in all its aspects, and *declaring* their intention to take such measures,
+
+*Stressing* therefore the need for continued systematic and progressive efforts to reduce nuclear weapons globally, with the ultimate goal of eliminating those weapons, and of general and complete disarmament under strict and effective international control,
+
+*Recognizing* that the cessation of all nuclear weapon test explosions and all other nuclear explosions, by constraining the development and qualitative improvement of nuclear weapons and ending the development of advanced new types of nuclear weapons, constitutes an effective measure of nuclear disarmament and non-proliferation in all its aspects,
+
+*Further* recognizing that an end to all such nuclear explosions will thus constitute a meaningful step in the realization of a systematic process to achieve nuclear disarmament,
+
+*Convinced* that the most effective way to achieve an end to nuclear testing is through the conclusion of a universal and internationally and effectively verifiable comprehensive nuclear test-ban treaty, which has long been one of the highest priority objectives of the international community in the field of disarmament and non-proliferation,
+
+*Noting* the aspirations expressed by the Parties to the 1963 Treaty Banning Nuclear Weapon Tests in the Atmosphere, in Outer Space and Under Water to seek to achieve the discontinuance of all test explosions of nuclear weapons for all time,
+
+*Noting also* the views expressed that this Treaty could contribute to the protection of the environment,
+
+*Affirming* the purpose of attracting the adherence of all States to this Treaty and its objective to contribute effectively to the prevention of the proliferation of nuclear weapons in all its aspects, to the process of nuclear disarmament and therefore to the enhancement of international peace and security,
+
+*Have agreed* as follows:
+
+### Article I: Basic obligations
 
 - **(1.)** Each State Party undertakes not to carry out any nuclear weapon test explosion or any other nuclear explosion, and to prohibit and prevent any such nuclear explosion at any place under its jurisdiction or control.
 
@@ -44,9 +74,9 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 ### Article II: The Organization
 
-### A. General Provisions
+### A. General provisions
 
-- **(1.)** The States Parties hereby establish the Comprehensive Nuclear Test-Ban Treaty Organization (hereinafter referred to as *the Organization*) to achieve the object and purpose of this Treaty, to ensure the implementation of its provisions, including those for international verification of compliance with it, and to provide a forum for consultation and cooperation among States Parties.
+- **(1.)** The States Parties hereby establish the Comprehensive Nuclear Test-Ban Treaty Organization (hereinafter referred to as the Organization) to achieve the object and purpose of this Treaty, to ensure the implementation of its provisions, including those for international verification of compliance with it, and to provide a forum for consultation and cooperation among States Parties.
 
 - **(2.)** All States Parties shall be members of the Organization.
   A State Party shall not be deprived of its membership in the Organization.
@@ -77,9 +107,9 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 ### B. The Conference of the States Parties
 
-### Composition, Procedures and Decision-making
+### Composition, procedures and decision-making
 
-- **(12.)** The Conference of the States Parties (hereinafter referred to as *the Conference*) shall be composed of all States Parties.
+- **(12.)** The Conference of the States Parties (hereinafter referred to as the Conference) shall be composed of all States Parties.
   Each State Party shall have one representative in the Conference, who may be accompanied by alternates and advisers.
 
 - **(13.)** The initial session of the Conference shall be convened by the Depositary no later than 30 days after the entry into force of this Treaty.
@@ -88,11 +118,11 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(15.)** A special session of the Conference shall be convened:
 
-  - **((a))** when decided by the Conference;
+  - **((a))** When decided by the Conference;
 
-  - **((b))** when requested by the Executive Council; or
+  - **((b))** When requested by the Executive Council; or
 
-  - **((c))** when requested by any State Party and supported by a majority of the States Parties.
+  - **((c))** When requested by any State Party and supported by a majority of the States Parties.
 
   The special session shall be convened no later than 30 days after the decision of the Conference, the request of the Executive Council, or the attainment of the necessary support, unless specified otherwise in the decision or request.
 
@@ -119,7 +149,7 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 - **(23.)** When exercising its function under paragraph 26(k), the Conference shall take a decision to add any State to the list of States contained in Annex 1 to this Treaty in accordance with the procedure for decisions on matters of substance set out in paragraph 22.
   Notwithstanding paragraph 22, the Conference shall take decisions on any other change to Annex 1 to this Treaty by consensus.
 
-### Powers and Functions
+### Powers and functions
 
 - **(24.)** The Conference shall be the principal organ of the Organization.
   It shall consider any questions, matters or issues within the scope of this Treaty, including those relating to the powers and functions of the Executive Council and the Technical Secretariat, in accordance with this Treaty.
@@ -130,50 +160,50 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(26.)** The Conference shall:
 
-  - **((a))** consider and adopt the report of the Organization on the implementation of this Treaty and the annual programme and budget of the Organization, submitted by the Executive Council, as well as consider other reports;
+  - **((a))** Consider and adopt the report of the Organization on the implementation of this Treaty and the annual programme and budget of the Organization, submitted by the Executive Council, as well as consider other reports;
 
-  - **((b))** decide on the scale of financial contributions to be paid by States Parties in accordance with paragraph 9;
+  - **((b))** Decide on the scale of financial contributions to be paid by States Parties in accordance with paragraph 9;
 
-  - **((c))** elect the members of the Executive Council;
+  - **((c))** Elect the members of the Executive Council;
 
-  - **((d))** appoint the Director-General of the Technical Secretariat (hereinafter referred to as *the Director-General*);
+  - **((d))** Appoint the Director-General of the Technical Secretariat (hereinafter referred to as the Director-General);
 
-  - **((e))** consider and approve the rules of procedure of the Executive Council submitted by the latter;
+  - **((e))** Consider and approve the rules of procedure of the Executive Council submitted by the latter;
 
-  - **((f))** consider and review scientific and technological developments that could affect the operation of this Treaty.
+  - **((f))** Consider and review scientific and technological developments that could affect the operation of this Treaty.
     In this context, the Conference may direct the Director-General to establish a Scientific Advisory Board to enable him or her, in the performance of his or her functions, to render specialized advice in areas of science and technology relevant to this Treaty to the Conference, to the Executive Council, or to States Parties.
     In that case, the Scientific Advisory Board shall be composed of independent experts serving in their individual capacity and appointed, in accordance with terms of reference adopted by the Conference, on the basis of their expertise and experience in the particular scientific fields relevant to the implementation of this Treaty;
 
-  - **((g))** take the necessary measures to ensure compliance with this Treaty and to redress and remedy any situation that contravenes the provisions of this Treaty, in accordance with Article V;
+  - **((g))** Take the necessary measures to ensure compliance with this Treaty and to redress and remedy any situation that contravenes the provisions of this Treaty, in accordance with Article V;
 
-  - **((h))** consider and approve at its initial session any draft agreements, arrangements, provisions, procedures, operational manuals, guidelines and any other documents developed and recommended by the Preparatory Commission;
+  - **((h))** Consider and approve at its initial session any draft agreements, arrangements, provisions, procedures, operational manuals, guidelines and any other documents developed and recommended by the Preparatory Commission;
 
-  - **((i))** consider and approve agreements or arrangements negotiated by the Technical Secretariat with States Parties, other States and international organizations to be concluded by the Executive Council on behalf of the Organization in accordance with paragraph 38(h);
+  - **((i))** Consider and approve agreements or arrangements negotiated by the Technical Secretariat with States Parties, other States and international organizations to be concluded by the Executive Council on behalf of the Organization in accordance with paragraph 38(h);
 
-  - **((j))** establish such subsidiary organs as it finds necessary for the exercise of its functions in accordance with this Treaty; and
+  - **((j))** Establish such subsidiary organs as it finds necessary for the exercise of its functions in accordance with this Treaty; and
 
-  - **((k))** update Annex 1 to this Treaty, as appropriate, in accordance with paragraph 23.
+  - **((k))** Update Annex 1 to this Treaty, as appropriate, in accordance with paragraph 23.
 
 ### C. The Executive Council
 
-### Composition, Procedures and Decision-making
+### Composition, procedures and decision-making
 
 - **(27.)** The Executive Council shall consist of 51 members.
   Each State Party shall have the right, in accordance with the provisions of this Article, to serve on the Executive Council.
 
 - **(28.)** Taking into account the need for equitable geographical distribution the Executive Council shall comprise:
 
-  - **((a))** ten States Parties from Africa;
+  - **((a))** Ten States Parties from Africa;
 
-  - **((b))** seven States Parties from Eastern Europe;
+  - **((b))** Seven States Parties from Eastern Europe;
 
-  - **((c))** nine States Parties from Latin America and the Caribbean;
+  - **((c))** Nine States Parties from Latin America and the Caribbean;
 
-  - **((d))** seven States Parties from the Middle East and South Asia;
+  - **((d))** Seven States Parties from the Middle East and South Asia;
 
-  - **((e))** ten States Parties from North America and Western Europe; and
+  - **((e))** Ten States Parties from North America and Western Europe; and
 
-  - **((f))** eight States Parties from South-East Asia, the Pacific and the Far East.
+  - **((f))** Eight States Parties from South-East Asia, the Pacific and the Far East.
 
   All States in each of the above geographical regions are listed in Annex 1 to this Treaty.
   Annex 1 to this Treaty shall be updated, as appropriate, by the Conference in accordance with paragraphs 23 and 26(k).
@@ -182,19 +212,19 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 - **(29.)** The members of the Executive Council shall be elected by the Conference.
   In this connection, each geographical region shall designate States Parties from that region for election as members of the Executive Council as follows:
 
-  - **((a))** at least one-third of the seats allocated to each geographical region shall be filled, taking into account political and security interests, by States Parties in that region designated on the basis of the nuclear capabilities relevant to the Treaty as determined by international data as well as all or any of the following indicative criteria in the order of priority determined by each region:
+  - **((a))** At least one-third of the seats allocated to each geographical region shall be filled, taking into account political and security interests, by States Parties in that region designated on the basis of the nuclear capabilities relevant to the Treaty as determined by international data as well as all or any of the following indicative criteria in the order of priority determined by each region:
 
-    - **((i))** number of monitoring facilities of the International Monitoring System;
+    - **((i))** Number of monitoring facilities of the International Monitoring System;
 
-    - **((ii))** expertise and experience in monitoring technology; and
+    - **((ii))** Expertise and experience in monitoring technology; and
 
-    - **((iii))** contribution to the annual budget of the Organization;
+    - **((iii))** Contribution to the annual budget of the Organization;
 
-  - **((b))** one of the seats allocated to each geographical region shall be filled on a rotational basis by the State Party that is first in the English alphabetical order among the States Parties in that region that have not served as members of the Executive Council for the longest period of time since becoming States Parties or since their last term, whichever is shorter.
+  - **((b))** One of the seats allocated to each geographical region shall be filled on a rotational basis by the State Party that is first in the English alphabetical order among the States Parties in that region that have not served as members of the Executive Council for the longest period of time since becoming States Parties or since their last term, whichever is shorter.
     A State Party designated on this basis may decide to forgo its seat.
     In that case, such a State Party shall submit a letter of renunciation to the Director-General, and the seat shall be filled by the State Party following next-in-order according to this sub-paragraph; and
 
-  - **((c))** the remaining seats allocated to each geographical region shall be filled by States Parties designated from among all the States Parties in that region by rotation or elections.
+  - **((c))** The remaining seats allocated to each geographical region shall be filled by States Parties designated from among all the States Parties in that region by rotation or elections.
 
 - **(30.)** Each member of the Executive Council shall have one representative on the Executive Council, who may be accompanied by alternates and advisers.
 
@@ -213,7 +243,7 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
   The Executive Council shall take decisions on matters of substance by a two-thirds majority of all its members unless specified otherwise in this Treaty.
   When the issue arises as to whether the question is one of substance or not, that question shall be treated as a matter of substance unless otherwise decided by the majority required for decisions on matters of substance.
 
-### Powers and Functions
+### Powers and functions
 
 - **(37.)** The Executive Council shall be the executive organ of the Organization.
   It shall be responsible to the Conference.
@@ -222,45 +252,45 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(38.)** The Executive Council shall:
 
-  - **((a))** promote effective implementation of, and compliance with, this Treaty;
+  - **((a))** Promote effective implementation of, and compliance with, this Treaty;
 
-  - **((b))** supervise the activities of the Technical Secretariat;
+  - **((b))** Supervise the activities of the Technical Secretariat;
 
-  - **((c))** make recommendations as necessary to the Conference for consideration of further proposals for promoting the object and purpose of this Treaty;
+  - **((c))** Make recommendations as necessary to the Conference for consideration of further proposals for promoting the object and purpose of this Treaty;
 
-  - **((d))** cooperate with the National Authority of each State Party;
+  - **((d))** Cooperate with the National Authority of each State Party;
 
-  - **((e))** consider and submit to the Conference the draft annual programme and budget of the Organization, the draft report of the Organization on the implementation of this Treaty, the report on the performance of its own activities and such other reports as it deems necessary or that the Conference may request;
+  - **((e))** Consider and submit to the Conference the draft annual programme and budget of the Organization, the draft report of the Organization on the implementation of this Treaty, the report on the performance of its own activities and such other reports as it deems necessary or that the Conference may request;
 
-  - **((f))** make arrangements for the sessions of the Conference, including the preparation of the draft agenda;
+  - **((f))** Make arrangements for the sessions of the Conference, including the preparation of the draft agenda;
 
-  - **((g))** examine proposals for changes, on matters of an administrative or technical nature, to the Protocol or the Annexes thereto, pursuant to Article VII, and make recommendations to the States Parties regarding their adoption;
+  - **((g))** Examine proposals for changes, on matters of an administrative or technical nature, to the Protocol or the Annexes thereto, pursuant to Article VII, and make recommendations to the States Parties regarding their adoption;
 
-  - **((h))** conclude, subject to prior approval of the Conference, agreements or arrangements with States Parties, other States and international organizations on behalf of the Organization and supervise their implementation, with the exception of agreements or arrangements referred to in sub-paragraph (i);
+  - **((h))** Conclude, subject to prior approval of the Conference, agreements or arrangements with States Parties, other States and international organizations on behalf of the Organization and supervise their implementation, with the exception of agreements or arrangements referred to in sub-paragraph (i);
 
-  - **((i))** approve and supervise the operation of agreements or arrangements relating to the implementation of verification activities with States Parties and other States; and
+  - **((i))** Approve and supervise the operation of agreements or arrangements relating to the implementation of verification activities with States Parties and other States; and
 
-  - **((j))** approve any new operational manuals and any changes to the existing operational manuals that may be proposed by the Technical Secretariat.
+  - **((j))** Approve any new operational manuals and any changes to the existing operational manuals that may be proposed by the Technical Secretariat.
 
 - **(39.)** The Executive Council may request a special session of the Conference.
 
 - **(40.)** The Executive Council shall:
 
-  - **((a))** facilitate cooperation among States Parties, and between States Parties and the Technical Secretariat, relating to the implementation of this Treaty through information exchanges;
+  - **((a))** Facilitate cooperation among States Parties, and between States Parties and the Technical Secretariat, relating to the implementation of this Treaty through information exchanges;
 
-  - **((b))** facilitate consultation and clarification among States Parties in accordance with Article IV; and
+  - **((b))** Facilitate consultation and clarification among States Parties in accordance with Article IV; and
 
-  - **((c))** receive, consider and take action on requests for, and reports on, on-site inspections in accordance with Article IV.
+  - **((c))** Receive, consider and take action on requests for, and reports on, on-site inspections in accordance with Article IV.
 
 - **(41.)** The Executive Council shall consider any concern raised by a State Party about possible non-compliance with this Treaty and abuse of the rights established by this Treaty.
   In doing so, the Executive Council shall consult with the States Parties involved and, as appropriate, request a State Party to take measures to redress the situation within a specified time.
   To the extent that the Executive Council considers further action to be necessary, it shall take, *inter alia*, one or more of the following measures:
 
-  - **((a))** notify all States Parties of the issue or matter;
+  - **((a))** Notify all States Parties of the issue or matter;
 
-  - **((b))** bring the issue or matter to the attention of the Conference;
+  - **((b))** Bring the issue or matter to the attention of the Conference;
 
-  - **((c))** make recommendations to the Conference or take action, as appropriate, regarding measures to redress the situation and to ensure compliance in accordance with Article V.
+  - **((c))** Make recommendations to the Conference or take action, as appropriate, regarding measures to redress the situation and to ensure compliance in accordance with Article V.
 
 ### D. The Technical Secretariat
 
@@ -271,21 +301,21 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(43.)** The functions of the Technical Secretariat with regard to verification of compliance with this Treaty shall, in accordance with Article IV and the Protocol, include *inter alia*:
 
-  - **((a))** being responsible for supervising and coordinating the operation of the International Monitoring System;
+  - **((a))** Being responsible for supervising and coordinating the operation of the International Monitoring System;
 
-  - **((b))** operating the International Data Centre;
+  - **((b))** Operating the International Data Centre;
 
-  - **((c))** routinely receiving, processing, analysing and reporting on International Monitoring System data;
+  - **((c))** Routinely receiving, processing, analysing and reporting on International Monitoring System data;
 
-  - **((d))** providing technical assistance in, and support for, the installation and operation of monitoring stations;
+  - **((d))** Providing technical assistance in, and support for, the installation and operation of monitoring stations;
 
-  - **((e))** assisting the Executive Council in facilitating consultation and clarification among States Parties;
+  - **((e))** Assisting the Executive Council in facilitating consultation and clarification among States Parties;
 
-  - **((f))** receiving requests for on-site inspections and processing them, facilitating Executive Council consideration of such requests, carrying out the preparations for, and providing technical support during, the conduct of on-site inspections, and reporting to the Executive Council;
+  - **((f))** Receiving requests for on-site inspections and processing them, facilitating Executive Council consideration of such requests, carrying out the preparations for, and providing technical support during, the conduct of on-site inspections, and reporting to the Executive Council;
 
-  - **((g))** negotiating agreements or arrangements with States Parties, other States and international organizations and concluding, subject to prior approval by the Executive Council, any such agreements or arrangements relating to verification activities with States Parties or other States; and
+  - **((g))** Negotiating agreements or arrangements with States Parties, other States and international organizations and concluding, subject to prior approval by the Executive Council, any such agreements or arrangements relating to verification activities with States Parties or other States; and
 
-  - **((h))** assisting the States Parties through their National Authorities on other issues of verification under this Treaty.
+  - **((h))** Assisting the States Parties through their National Authorities on other issues of verification under this Treaty.
 
 - **(44.)** The Technical Secretariat shall develop and maintain, subject to approval by the Executive Council, operational manuals to guide the operation of the various components of the verification regime, in accordance with Article IV and the Protocol.
   These manuals shall not constitute integral parts of this Treaty or the Protocol and may be changed by the Technical Secretariat subject to approval by the Executive Council.
@@ -293,15 +323,15 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(45.)** The functions of the Technical Secretariat with respect to administrative matters shall include:
 
-  - **((a))** preparing and submitting to the Executive Council the draft programme and budget of the Organization;
+  - **((a))** Preparing and submitting to the Executive Council the draft programme and budget of the Organization;
 
-  - **((b))** preparing and submitting to the Executive Council the draft report of the Organization on the implementation of this Treaty and such other reports as the Conference or the Executive Council may request;
+  - **((b))** Preparing and submitting to the Executive Council the draft report of the Organization on the implementation of this Treaty and such other reports as the Conference or the Executive Council may request;
 
-  - **((c))** providing administrative and technical support to the Conference, the Executive Council and other subsidiary organs;
+  - **((c))** Providing administrative and technical support to the Conference, the Executive Council and other subsidiary organs;
 
-  - **((d))** addressing and receiving communications on behalf of the Organization relating to the implementation of this Treaty; and
+  - **((d))** Addressing and receiving communications on behalf of the Organization relating to the implementation of this Treaty; and
 
-  - **((e))** carrying out the administrative responsibilities related to any agreements between the Organization and other international organizations.
+  - **((e))** Carrying out the administrative responsibilities related to any agreements between the Organization and other international organizations.
 
 - **(46.)** All requests and notifications by States Parties to the Organization shall be transmitted through their National Authorities to the Director-General.
   Requests and notifications shall be in one of the official languages of this Treaty.
@@ -330,7 +360,7 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(53.)** Each State Party shall respect the exclusively international character of the responsibilities of the Director-General, the inspectors, the inspection assistants and the members of the staff and shall not seek to influence them in the discharge of their responsibilities.
 
-### E. Privileges and Immunities
+### E. Privileges and immunities
 
 - **(54.)** The Organization shall enjoy on the territory and in any other place under the jurisdiction or control of a State Party such legal capacity and such privileges and immunities as are necessary for the exercise of its functions.
 
@@ -341,16 +371,16 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(57.)** Notwithstanding paragraphs 54 and 55, the privileges and immunities enjoyed by the Director-General, the inspectors, the inspection assistants and the members of the staff of the Technical Secretariat during the conduct of verification activities shall be those set forth in the Protocol.
 
-### Article III: National Implementation Measures
+### Article III: National implementation measures
 
 - **(1.)** Each State Party shall, in accordance with its constitutional processes, take any necessary measures to implement its obligations under this Treaty.
   In particular, it shall take any necessary measures:
 
-  - **((a))** to prohibit natural and legal persons anywhere on its territory or in any other place under its jurisdiction as recognized by international law from undertaking any activity prohibited to a State Party under this Treaty;
+  - **((a))** To prohibit natural and legal persons anywhere on its territory or in any other place under its jurisdiction as recognized by international law from undertaking any activity prohibited to a State Party under this Treaty;
 
-  - **((b))** to prohibit natural and legal persons from undertaking any such activity anywhere under its control; and
+  - **((b))** To prohibit natural and legal persons from undertaking any such activity anywhere under its control; and
 
-  - **((c))** to prohibit, in conformity with international law, natural persons possessing its nationality from undertaking any such activity anywhere.
+  - **((c))** To prohibit, in conformity with international law, natural persons possessing its nationality from undertaking any such activity anywhere.
 
 - **(2.)** Each State Party shall cooperate with other States Parties and afford the appropriate form of legal assistance to facilitate the implementation of the obligations under paragraph 1.
 
@@ -361,17 +391,17 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 ### Article IV: Verification
 
-### A. General Provisions
+### A. General provisions
 
 - **(1.)** In order to verify compliance with this Treaty, a verification regime shall be established consisting of the following elements:
 
-  - **((a))** an International Monitoring System;
+  - **((a))** An International Monitoring System;
 
-  - **((b))** consultation and clarification;
+  - **((b))** Consultation and clarification;
 
-  - **((c))** on-site inspections; and
+  - **((c))** On-site inspections; and
 
-  - **((d))** confidence-building measures.
+  - **((d))** Confidence-building measures.
 
   At entry into force of this Treaty, the verification regime shall be capable of meeting the verification requirements of this Treaty.
 
@@ -380,15 +410,15 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(3.)** Each State Party undertakes in accordance with this Treaty to cooperate, through its National Authority established pursuant to Article III, paragraph 4, with the Organization and with other States Parties to facilitate the verification of compliance with this Treaty by *inter alia*:
 
-  - **((a))** establishing the necessary facilities to participate in these verification measures and establishing the necessary communication;
+  - **((a))** Establishing the necessary facilities to participate in these verification measures and establishing the necessary communication;
 
-  - **((b))** providing data obtained from national stations that are part of the International Monitoring System;
+  - **((b))** Providing data obtained from national stations that are part of the International Monitoring System;
 
-  - **((c))** participating, as appropriate, in a consultation and clarification process;
+  - **((c))** Participating, as appropriate, in a consultation and clarification process;
 
-  - **((d))** permitting the conduct of on-site inspections; and
+  - **((d))** Permitting the conduct of on-site inspections; and
 
-  - **((e))** participating, as appropriate, in confidence-building measures.
+  - **((e))** Participating, as appropriate, in confidence-building measures.
 
 - **(4.)** All States Parties, irrespective of their technical and financial capabilities, shall enjoy the equal right of verification and assume the equal obligation to accept verification.
 
@@ -411,39 +441,39 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(13.)** The provisions of this Treaty shall be implemented in a manner which avoids hampering the economic and technological development of the States Parties for further development of the application of atomic energy for peaceful purposes.
 
-### Verification Responsibilities of the Technical Secretariat
+### Verification responsibilities of the Technical Secretariat
 
 - **(14.)** In discharging its responsibilities in the area of verification specified in this Treaty and the Protocol, in cooperation with the States Parties the Technical Secretariat shall, for the purpose of this Treaty:
 
-  - **((a))** make arrangements to receive and distribute data and reporting products relevant to the verification of this Treaty in accordance with its provisions, and to maintain a global communications infrastructure appropriate to this task;
+  - **((a))** Make arrangements to receive and distribute data and reporting products relevant to the verification of this Treaty in accordance with its provisions, and to maintain a global communications infrastructure appropriate to this task;
 
-  - **((b))** routinely through its International Data Centre, which shall in principle be the focal point within the Technical Secretariat for data storage and data processing:
+  - **((b))** Routinely through its International Data Centre, which shall in principle be the focal point within the Technical Secretariat for data storage and data processing:
 
-    - **((i))** receive and initiate requests for data from the International Monitoring System;
+    - **((i))** Receive and initiate requests for data from the International Monitoring System;
 
-    - **((ii))** receive data, as appropriate, resulting from the process of consultation and clarification, from on-site inspections, and from confidence-building measures; and
+    - **((ii))** Receive data, as appropriate, resulting from the process of consultation and clarification, from on-site inspections, and from confidence-building measures; and
 
-    - **((iii))** receive other relevant data from States Parties and international organizations in accordance with this Treaty and the Protocol;
+    - **((iii))** Receive other relevant data from States Parties and international organizations in accordance with this Treaty and the Protocol;
 
-  - **((c))** supervise, coordinate and ensure the operation of the International Monitoring System and its component elements, and of the International Data Centre, in accordance with the relevant operational manuals;
+  - **((c))** Supervise, coordinate and ensure the operation of the International Monitoring System and its component elements, and of the International Data Centre, in accordance with the relevant operational manuals;
 
-  - **((d))** routinely process, analyse and report on International Monitoring System data according to agreed procedures so as to permit the effective international verification of this Treaty and to contribute to the early resolution of compliance concerns;
+  - **((d))** Routinely process, analyse and report on International Monitoring System data according to agreed procedures so as to permit the effective international verification of this Treaty and to contribute to the early resolution of compliance concerns;
 
-  - **((e))** make available all data, both raw and processed, and any reporting products, to all States Parties, each State Party taking responsibility for the use of International Monitoring System data in accordance with Article II, paragraph 7, and with paragraphs 8 and 13 of this Article;
+  - **((e))** Make available all data, both raw and processed, and any reporting products, to all States Parties, each State Party taking responsibility for the use of International Monitoring System data in accordance with Article II, paragraph 7, and with paragraphs 8 and 13 of this Article;
 
-  - **((f))** provide to all States Parties equal, open, convenient and timely access to all stored data;
+  - **((f))** Provide to all States Parties equal, open, convenient and timely access to all stored data;
 
-  - **((g))** store all data, both raw and processed, and reporting products;
+  - **((g))** Store all data, both raw and processed, and reporting products;
 
-  - **((h))** coordinate and facilitate requests for additional data from the International Monitoring System;
+  - **((h))** Coordinate and facilitate requests for additional data from the International Monitoring System;
 
-  - **((i))** coordinate requests for additional data from one State Party to another State Party;
+  - **((i))** Coordinate requests for additional data from one State Party to another State Party;
 
-  - **((j))** provide technical assistance in, and support for, the installation and operation of monitoring facilities and respective communication means, where such assistance and support are required by the State concerned;
+  - **((j))** Provide technical assistance in, and support for, the installation and operation of monitoring facilities and respective communication means, where such assistance and support are required by the State concerned;
 
-  - **((k))** make available to any State Party, upon its request, techniques utilized by the Technical Secretariat and its International Data Centre in compiling, storing, processing, analysing and reporting on data from the verification regime; and
+  - **((k))** Make available to any State Party, upon its request, techniques utilized by the Technical Secretariat and its International Data Centre in compiling, storing, processing, analysing and reporting on data from the verification regime; and
 
-  - **((l))** monitor, assess and report on the overall performance of the International Monitoring System and of the International Data Centre.
+  - **((l))** Monitor, assess and report on the overall performance of the International Monitoring System and of the International Data Centre.
 
 - **(15.)** The agreed procedures to be used by the Technical Secretariat in discharging the verification responsibilities referred to in paragraph 14 and detailed in the Protocol shall be elaborated in the relevant operational manuals.
 
@@ -461,25 +491,25 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(19.)** For facilities incorporated into the International Monitoring System and specified in Tables 1-A, 2-A, 3 and 4 of Annex 1 to the Protocol, and for their functioning, to the extent that such facilities are agreed by the relevant State and the Organization to provide data to the International Data Centre in accordance with the technical requirements of the Protocol and relevant operational manuals, the Organization, as specified in agreements or arrangements pursuant to Part I, paragraph 4 of the Protocol, shall meet the costs of:
 
-  - **((a))** establishing any new facilities and upgrading existing facilities, unless the State responsible for such facilities meets these costs itself;
+  - **((a))** Establishing any new facilities and upgrading existing facilities, unless the State responsible for such facilities meets these costs itself;
 
-  - **((b))** operating and maintaining International Monitoring System facilities, including facility physical security if appropriate, and application of agreed data authentication procedures;
+  - **((b))** Operating and maintaining International Monitoring System facilities, including facility physical security if appropriate, and application of agreed data authentication procedures;
 
-  - **((c))** transmitting International Monitoring System data (raw or processed) to the International Data Centre by the most direct and cost effective means available, including, if necessary, via appropriate communications nodes, from monitoring stations, laboratories, analytical facilities or from national data centres; or such data (including samples where appropriate) to laboratory and analytical facilities from monitoring stations; and
+  - **((c))** Transmitting International Monitoring System data (raw or processed) to the International Data Centre by the most direct and cost effective means available, including, if necessary, via appropriate communications nodes, from monitoring stations, laboratories, analytical facilities or from national data centres; or such data (including samples where appropriate) to laboratory and analytical facilities from monitoring stations; and
 
-  - **((d))** analysing samples on behalf of the Organization.
+  - **((d))** Analysing samples on behalf of the Organization.
 
 - **(20.)** For auxiliary network seismic stations specified in Table 1-B of Annex 1 to the Protocol the Organization, as specified in agreements or arrangements pursuant to Part I, paragraph 4 of the Protocol, shall meet the costs only of:
 
-  - **((a))** transmitting data to the International Data Centre;
+  - **((a))** Transmitting data to the International Data Centre;
 
-  - **((b))** authenticating data from such stations;
+  - **((b))** Authenticating data from such stations;
 
-  - **((c))** upgrading stations to the required technical standard, unless the State responsible for such facilities meets these costs itself;
+  - **((c))** Upgrading stations to the required technical standard, unless the State responsible for such facilities meets these costs itself;
 
-  - **((d))** if necessary, establishing new stations for the purposes of this Treaty where no appropriate facilities currently exist, unless the State responsible for such facilities meets these costs itself; and
+  - **((d))** If necessary, establishing new stations for the purposes of this Treaty where no appropriate facilities currently exist, unless the State responsible for such facilities meets these costs itself; and
 
-  - **((e))** any other costs related to the provision of data required by the Organization as specified in the relevant operational manuals.
+  - **((e))** Any other costs related to the provision of data required by the Organization as specified in the relevant operational manuals.
 
 - **(21.)** The Organization shall also meet the cost of provision to each State Party of its requested selection from the standard range of International Data Centre reporting products and services, as specified in Part I, Section F of the Protocol.
   The cost of preparation and transmission of any additional data or products shall be met by the requesting State Party.
@@ -496,42 +526,44 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(24.)** The following changes to the International Monitoring System, subject to the agreement of those States directly affected, shall be regarded as matters of an administrative or technical nature pursuant to Article VII, paragraphs 7 and 8:
 
-  - **((a))** changes to the number of facilities specified in the Protocol for a given monitoring technology; and
+  - **((a))** Changes to the number of facilities specified in the Protocol for a given monitoring technology; and
 
-  - **((b))** changes to other details for particular facilities as reflected in the Tables of Annex I to the Protocol (including, inter alia, State responsible for the facility; location; name of facility; type of facility; and attribution of a facility between the primary and auxiliary seismic networks).
+  - **((b))** Changes to other details for particular facilities as reflected in the Tables of Annex I to the Protocol (including, *inter alia*, State responsible for the facility; location; name of facility; type of facility; and attribution of a facility between the primary and auxiliary seismic networks).
+
+  If the Executive Council recommends, pursuant to Article VII, paragraph 8(d), that such changes be adopted, it shall as a rule also recommend pursuant to Article VII, paragraph 8(g), that such changes enter into force upon notification by the Director-General of their approval.
 
 - **(25.)** The Director-General, in submitting to the Executive Council and States Parties information and evaluation in accordance with Article VII, paragraph 8(b), shall include in the case of any proposal made pursuant to paragraph 24:
 
-  - **((a))** a technical evaluation of the proposal;
+  - **((a))** A technical evaluation of the proposal;
 
-  - **((b))** a statement on the administrative and financial impact of the proposal; and
+  - **((b))** A statement on the administrative and financial impact of the proposal; and
 
-  - **((c))** a report on consultations with States directly affected by the proposal, including indication of their agreement.
+  - **((c))** A report on consultations with States directly affected by the proposal, including indication of their agreement.
 
-### Temporary Arrangements
+### Temporary arrangements
 
 - **(26.)** In cases of significant or irretrievable breakdown of a monitoring facility specified in the Tables of Annex 1 to the Protocol, or in order to cover other temporary reductions of monitoring coverage, the Director-General shall, in consultation and agreement with those States directly affected, and with the approval of the Executive Council, initiate temporary arrangements of no more than one year's duration, renewable if necessary by agreement of the Executive Council and of the States directly affected for another year.
   Such arrangements shall not cause the number of operational facilities of the International Monitoring System to exceed the number specified for the relevant network; shall meet as far as possible the technical and operational requirements specified in the operational manual for the relevant network; and shall be conducted within the budget of the Organization.
   The Director-General shall furthermore take steps to rectify the situation and make proposals for its permanent resolution.
   The Director-General shall notify all States Parties of any decision taken pursuant to this paragraph.
 
-### Cooperating National Facilities
+### Cooperating national facilities
 
 - **(27.)** States Parties may also separately establish cooperative arrangements with the Organization, in order to make available to the International Data Centre supplementary data from national monitoring stations that are not formally part of the International Monitoring System.
 
 - **(28.)** Such cooperative arrangements may be established as follows:
 
-  - **((a))** upon request by a State Party, and at the expense of that State, the Technical Secretariat shall take the steps required to certify that a given monitoring facility meets the technical and operational requirements specified in the relevant operational manuals for an International Monitoring System facility, and make arrangements for the authentication of its data.
+  - **((a))** Upon request by a State Party, and at the expense of that State, the Technical Secretariat shall take the steps required to certify that a given monitoring facility meets the technical and operational requirements specified in the relevant operational manuals for an International Monitoring System facility, and make arrangements for the authentication of its data.
     Subject to the agreement of the Executive Council, the Technical Secretariat shall then formally designate such a facility as a cooperating national facility.
     The Technical Secretariat shall take the steps required to revalidate its certification as appropriate;
 
-  - **((b))** the Technical Secretariat shall maintain a current list of cooperating national facilities and shall distribute it to all States Parties; and
+  - **((b))** The Technical Secretariat shall maintain a current list of cooperating national facilities and shall distribute it to all States Parties; and
 
-  - **((c))** the International Data Centre shall call upon data from cooperating national facilities, if so requested by a State Party, for the purposes of facilitating consultation and clarification and the consideration of on-site inspection requests, data transmission costs being borne by that State Party.
+  - **((c))** The International Data Centre shall call upon data from cooperating national facilities, if so requested by a State Party, for the purposes of facilitating consultation and clarification and the consideration of on-site inspection requests, data transmission costs being borne by that State Party.
 
   The conditions under which supplementary data from such facilities are made available, and under which the International Data Centre may request further or expedited reporting, or clarifications, shall be elaborated in the operational manual for the respective monitoring network.
 
-### C. Consultation and Clarification
+### C. Consultation and clarification
 
 - **(29.)** Without prejudice to the right of any State Party to request an on-site inspection, States Parties should, whenever possible, first make every effort to clarify and resolve, among themselves or with or through the Organization, any matter which may cause concern about possible non-compliance with the basic obligations of this Treaty.
 
@@ -545,24 +577,24 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 - **(32.)** A State Party shall have the right to request the Executive Council to obtain clarification from another State Party on any matter which may cause concern about possible non-compliance with the basic obligations of this Treaty.
   In such a case, the following shall apply:
 
-  - **((a))** the Executive Council shall forward the request for clarification to the requested State Party through the Director-General no later than 24 hours after its receipt;
+  - **((a))** The Executive Council shall forward the request for clarification to the requested State Party through the Director-General no later than 24 hours after its receipt;
 
-  - **((b))** the requested State Party shall provide the clarification to the Executive Council as soon as possible, but in any case no later than 48 hours after receipt of the request;
+  - **((b))** The requested State Party shall provide the clarification to the Executive Council as soon as possible, but in any case no later than 48 hours after receipt of the request;
 
-  - **((c))** the Executive Council shall take note of the clarification and forward it to the requesting State Party no later than 24 hours after its receipt;
+  - **((c))** The Executive Council shall take note of the clarification and forward it to the requesting State Party no later than 24 hours after its receipt;
 
-  - **((d))** if the requesting State Party deems the clarification to be inadequate, it shall have the right to request the Executive Council to obtain further clarification from the requested State Party.
+  - **((d))** If the requesting State Party deems the clarification to be inadequate, it shall have the right to request the Executive Council to obtain further clarification from the requested State Party.
 
   The Executive Council shall inform without delay all other States Parties about any request for clarification pursuant to this paragraph as well as any response provided by the requested State Party.
 
 - **(33.)** If the requesting State Party considers the clarification obtained under paragraph 32(d) to be unsatisfactory, it shall have the right to request a meeting of the Executive Council in which States Parties involved that are not members of the Executive Council shall be entitled to take part.
   At such a meeting, the Executive Council shall consider the matter and may recommend any measure in accordance with Article V.
 
-### D. On-site Inspections
+### D. On-site inspections
 
-### Request for an On-Site Inspection
+### Request for an on-site inspection
 
-- **(34.)** Each State Party has the right to request an on-site inspection in accordance with the provisions of this Article and Part 2 of the Protocol in the territory or in any other place under the jurisdiction or control of any State Party, or in any area beyond the jurisdiction or control of any State.
+- **(34.)** Each State Party has the right to request an on-site inspection in accordance with the provisions of this Article and Part II of the Protocol in the territory or in any other place under the jurisdiction or control of any State Party, or in any area beyond the jurisdiction or control of any State.
 
 - **(35.)** The sole purpose of an on-site inspection shall be to clarify whether a nuclear weapon test explosion or any other nuclear explosion has been carried out in violation of Article I and, to the extent possible, to gather any facts which might assist in identifying any possible violator.
 
@@ -574,7 +606,7 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(38.)** The requesting State Party shall present the on-site inspection request to the Executive Council and at the same time to the Director-General for the latter to begin immediate processing.
 
-### Follow-up After Submission of an On-Site Inspection Request
+### Follow-up after submission of an on-site inspection request
 
 - **(39.)** The Executive Council shall begin its consideration immediately upon receipt of the on-site inspection request.
 
@@ -591,7 +623,7 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(45.)** Unless the requesting State Party considers the concern raised in the on-site inspection request to be resolved and withdraws the request, the Executive Council shall take a decision on the request in accordance with paragraph 46.
 
-### Executive Council Decisions
+### Executive Council decisions
 
 - **(46.)** The Executive Council shall take a decision on the on-site inspection request no later than 96 hours after receipt of the request from the requesting State Party.
   The decision to approve the on-site inspection shall be made by at least 30 affirmative votes of members of the Executive Council.
@@ -619,7 +651,7 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(52.)** The Director-General shall notify all States Parties within 24 hours about any decision by and reports, proposals, requests and recommendations to the Executive Council pursuant to paragraphs 46 to 50.
 
-### Follow-up after Executive Council Approval of an On-Site Inspection
+### Follow-up after Executive Council approval of an on-site inspection
 
 - **(53.)** An on-site inspection approved by the Executive Council shall be conducted without delay by an inspection team designated by the Director-General and in accordance with the provisions of this Treaty and the Protocol.
   The inspection team shall arrive at the point of entry no later than six days following the receipt by the Executive Council of the on-site inspection request from the requesting State Party.
@@ -627,25 +659,24 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 - **(54.)** The Director-General shall issue an inspection mandate for the conduct of the on-site inspection.
   The inspection mandate shall contain the information specified in Part II, paragraph 42 of the Protocol.
 
-- **(54.)** The Director-General shall issue an inspection mandate for the conduct of the on-site inspection.
-  The inspection mandate shall contain the information specified in Part II, paragraph 42 of the Protocol.
+- **(55)** The Director-General shall notify the inspected State Party of the inspection no less than 24 hours before the planned arrival of the inspection team at the point of entry, in accordance with Part II, paragraph 43 of the Protocol.
 
-### The Conduct of an On-Site Inspection
+### The conduct of an on-site inspection
 
 - **(56.)** Each State Party shall permit the Organization to conduct an on-site inspection on its territory or at places under its jurisdiction or control in accordance with the provisions of this Treaty and the Protocol.
   However, no State Party shall have to accept simultaneous on-site inspections on its territory or at places under its jurisdiction or control.
 
 - **(57.)** In accordance with the provisions of this Treaty and the Protocol, the inspected State Party shall have:
 
-  - **((a))** the right and the obligation to make every reasonable effort to demonstrate its compliance with this Treaty and, to this end, to enable the inspection team to fulfil its mandate;
+  - **((a))** The right and the obligation to make every reasonable effort to demonstrate its compliance with this Treaty and, to this end, to enable the inspection team to fulfil its mandate;
 
-  - **((b))** the right to take measures it deems necessary to protect national security interests and to prevent disclosure of confidential information not related to the purpose of the inspection;
+  - **((b))** The right to take measures it deems necessary to protect national security interests and to prevent disclosure of confidential information not related to the purpose of the inspection;
 
-  - **((c))** the obligation to provide access within the inspection area for the sole purpose of determining facts relevant to the purpose of the inspection, taking into account sub-paragraph (b) and any constitutional obligations it may have with regard to proprietary rights or searches and seizures;
+  - **((c))** The obligation to provide access within the inspection area for the sole purpose of determining facts relevant to the purpose of the inspection, taking into account sub-paragraph (b) and any constitutional obligations it may have with regard to proprietary rights or searches and seizures;
 
-  - **((d))** the obligation not to invoke this paragraph or Part II, paragraph 88 of the Protocol to conceal any violation of its obligations under Article I; and
+  - **((d))** The obligation not to invoke this paragraph or Part II, paragraph 88 of the Protocol to conceal any violation of its obligations under Article I; and
 
-  - **((e))** the obligation not to impede the ability of the inspection team to move within the inspection area and to carry out inspection activities in accordance with this Treaty and the Protocol.
+  - **((e))** The obligation not to impede the ability of the inspection team to move within the inspection area and to carry out inspection activities in accordance with this Treaty and the Protocol.
 
   Access, in the context of an on-site inspection, means both the physical access of the inspection team and the inspection equipment to, and the conduct of inspection activities within, the inspection area.
 
@@ -661,29 +692,29 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(61.)** With regard to an observer, the following shall apply:
 
-  - **((a))** the requesting State Party, subject to the agreement of the inspected State Party, may send a representative, who shall be a national either of the requesting State Party or of a third State Party, to observe the conduct of the on-site inspection;
+  - **((a))** The requesting State Party, subject to the agreement of the inspected State Party, may send a representative, who shall be a national either of the requesting State Party or of a third State Party, to observe the conduct of the on-site inspection;
 
-  - **((b))** the inspected State Party shall notify its acceptance or non-acceptance of the proposed observer to the Director-General within 12 hours after approval of the on-site inspection by the Executive Council;
+  - **((b))** The inspected State Party shall notify its acceptance or non-acceptance of the proposed observer to the Director-General within 12 hours after approval of the on-site inspection by the Executive Council;
 
-  - **((c))** in case of acceptance, the inspected State Party shall grant access to the observer in accordance with the Protocol;
+  - **((c))** In case of acceptance, the inspected State Party shall grant access to the observer in accordance with the Protocol;
 
-  - **((d))** the inspected State Party shall, as a rule, accept the proposed observer, but if the inspected State Party exercises a refusal, that fact shall be recorded in the inspection report.
+  - **((d))** The inspected State Party shall, as a rule, accept the proposed observer, but if the inspected State Party exercises a refusal, that fact shall be recorded in the inspection report.
 
   There shall be no more than three observers from an aggregate of requesting States Parties.
 
-### Reports of an On-Site Inspection
+### Reports of an on-site inspection
 
 - **(62.)** Inspection reports shall contain:
 
-  - **((a))** a description of the activities conducted by the inspection team;
+  - **((a))** A description of the activities conducted by the inspection team;
 
-  - **((b))** the factual findings of the inspection team relevant to the purpose of the inspection;
+  - **((b))** The factual findings of the inspection team relevant to the purpose of the inspection;
 
-  - **((c))** an account of the cooperation granted during the on-site inspection;
+  - **((c))** An account of the cooperation granted during the on-site inspection;
 
-  - **((d))** a factual description of the extent of the access granted, including the alternative means provided to the team, during the on-site inspection; and
+  - **((d))** A factual description of the extent of the access granted, including the alternative means provided to the team, during the on-site inspection; and
 
-  - **((e))** any other details relevant to the purpose of the inspection.
+  - **((e))** Any other details relevant to the purpose of the inspection.
 
   Differing observations made by inspectors may be attached to the report.
 
@@ -698,33 +729,33 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(65.)** The Executive Council, in accordance with its powers and functions, shall review the inspection report and any material provided pursuant to paragraph 64, and shall address any concerns as to:
 
-  - **((a))** whether any non-compliance with this Treaty has occurred; and
+  - **((a))** Whether any non-compliance with this Treaty has occurred; and
 
-  - **((b))** whether the right to request an on-site inspection has been abused.
+  - **((b))** Whether the right to request an on-site inspection has been abused.
 
 - **(66.)** If the Executive Council reaches the conclusion, in keeping with its powers and functions, that further action may be necessary with regard to paragraph 65, it shall take the appropriate measures in accordance with Article V.
 
-### Frivolous or Abusive On-Site Inspection Requests
+### Frivolous or abusive on-site inspection requests
 
 - **(67.)** If the Executive Council does not approve the on-site inspection on the basis that the on-site inspection request is frivolous or abusive, or if the inspection is terminated for the same reasons, the Executive Council shall consider and decide on whether to implement appropriate measures to redress the situation, including the following:
 
-  - **((a))** requiring the requesting State Party to pay for the cost of any preparations made by the Technical Secretariat;
+  - **((a))** Requiring the requesting State Party to pay for the cost of any preparations made by the Technical Secretariat;
 
-  - **((b))** suspending the right of the requesting State Party to request an on-site inspection for a period of time, as determined by the Executive Council; and
+  - **((b))** Suspending the right of the requesting State Party to request an on-site inspection for a period of time, as determined by the Executive Council; and
 
-  - **((c))** suspending the right of the requesting State Party to serve on the Executive Council for a period of time.
+  - **((c))** Suspending the right of the requesting State Party to serve on the Executive Council for a period of time.
 
-### E. Confidence-building Measures
+### E. Confidence-building measures
 
 - **(68.)** In order to:
 
-  - **((a))** contribute to the timely resolution of any compliance concerns arising from possible misinterpretation of verification data relating to chemical explosions; and
+  - **((a))** Contribute to the timely resolution of any compliance concerns arising from possible misinterpretation of verification data relating to chemical explosions; and
 
-  - **((b))** assist in the calibration of the stations that are part of the component networks of the International Monitoring System,
+  - **((b))** Assist in the calibration of the stations that are part of the component networks of the International Monitoring System,
 
-  each State Party undertakes to cooperate with the Organization and with other States Parties in implementing relevant measures as set out in Part 3 of the Protocol.
+  each State Party undertakes to cooperate with the Organization and with other States Parties in implementing relevant measures as set out in Part III of the Protocol.
 
-### Article V: Measures to Redress a Situation and to Ensure Compliance, Including Sanctions
+### Article V: Measures to redress a situation and to ensure compliance, including sanctions
 
 - **(1.)** The Conference, taking into account, *inter alia*, the recommendations of the Executive Council, shall take the necessary measures, as set forth in paragraphs 2 and 3, to ensure compliance with this Treaty and to redress and remedy any situation which contravenes the provisions of this Treaty.
 
@@ -734,7 +765,7 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(4.)** The Conference, or alternatively, if the case is urgent, the Executive Council, may bring the issue, including relevant information and conclusions, to the attention of the United Nations.
 
-### Article VI: Settlement of Disputes
+### Article VI: Settlement of disputes
 
 - **(1.)** Disputes that may arise concerning the application or the interpretation of this Treaty shall be settled in accordance with the relevant provisions of this Treaty and in conformity with the provisions of the Charter of the United Nations.
 
@@ -770,29 +801,29 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(6.)** Amendments shall enter into force for all States Parties 30 days after deposit of the instruments of ratification or acceptance by all those States Parties casting a positive vote at the Amendment Conference.
 
-- **(7.)** In order to ensure the viability and effectiveness of this Treaty, Parts 1 and 3 of the Protocol and Annexes 1 and 2 to the Protocol shall be subject to changes in accordance with paragraph 8, if the proposed changes are related only to matters of an administrative or technical nature.
+- **(7.)** In order to ensure the viability and effectiveness of this Treaty, Parts I and III of the Protocol and Annexes 1 and 2 to the Protocol shall be subject to changes in accordance with paragraph 8, if the proposed changes are related only to matters of an administrative or technical nature.
   All other provisions of the Protocol and the Annexes thereto shall not be subject to changes in accordance with paragraph 8.
 
 - **(8)** Proposed changes referred to in paragraph 7 shall be made in accordance with the following procedures:
 
-  - **((a))** the text of the proposed changes shall be transmitted together with the necessary information to the Director-General.
+  - **((a))** The text of the proposed changes shall be transmitted together with the necessary information to the Director-General.
     Additional information for the evaluation of the proposal may be provided by any State Party and the Director-General.
     The Director-General shall promptly communicate any such proposals and information to all States Parties, the Executive Council and the Depositary;
 
-  - **((b))** no later than 60 days after its receipt, the Director-General shall evaluate the proposal to determine all its possible consequences for the provisions of this Treaty and its implementation and shall communicate any such information to all States Parties and the Executive Council;
+  - **((b))** No later than 60 days after its receipt, the Director-General shall evaluate the proposal to determine all its possible consequences for the provisions of this Treaty and its implementation and shall communicate any such information to all States Parties and the Executive Council;
 
-  - **((c))** the Executive Council shall examine the proposal in the light of all information available to it, including whether the proposal fulfils the requirements of paragraph 7.
+  - **((c))** The Executive Council shall examine the proposal in the light of all information available to it, including whether the proposal fulfils the requirements of paragraph 7.
     No later than 90 days after its receipt, the Executive Council shall notify its recommendation, with appropriate explanations, to all States Parties for consideration.
     States Parties shall acknowledge receipt within 10 days;
 
-  - **((d))** if the Executive Council recommends to all States Parties that the proposal be adopted, it shall be considered approved if no State Party objects to it within 90 days after receipt of the recommendation.
+  - **((d))** If the Executive Council recommends to all States Parties that the proposal be adopted, it shall be considered approved if no State Party objects to it within 90 days after receipt of the recommendation.
     If the Executive Council recommends that the proposal be rejected, it shall be considered rejected if no State Party objects to the rejection within 90 days after receipt of the recommendation;
 
-  - **((e))** if a recommendation of the Executive Council does not meet with the acceptance required under sub-paragraph (d), a decision on the proposal, including whether it fulfils the requirements of paragraph 7, shall be taken as a matter of substance by the Conference at its next session;
+  - **((e))** If a recommendation of the Executive Council does not meet with the acceptance required under sub-paragraph (d), a decision on the proposal, including whether it fulfils the requirements of paragraph 7, shall be taken as a matter of substance by the Conference at its next session;
 
-  - **((f))** the Director-General shall notify all States Parties and the Depositary of any decision under this paragraph;
+  - **((f))** The Director-General shall notify all States Parties and the Depositary of any decision under this paragraph;
 
-  - **((g))** changes approved under this procedure shall enter into force for all States Parties 180 days after the date of notification by the Director-General of their approval unless another time period is recommended by the Executive Council or decided by the Conference.
+  - **((g))** Changes approved under this procedure shall enter into force for all States Parties 180 days after the date of notification by the Director-General of their approval unless another time period is recommended by the Executive Council or decided by the Conference.
 
 ### Article VIII: Review of the Treaty
 
@@ -807,12 +838,11 @@ PREAMBLEThe States Parties to this Treaty (hereinafter referred to as the States
 
 - **(3.)** Normally, any Review Conference shall be held immediately following the regular annual session of the Conference provided for in Article II.
 
-### Article IX: Duration and Withdrawal
+### Article IX: Duration and withdrawal
 
 - **(1.)** This Treaty shall be of unlimited duration.
 
-- **(2.)** At intervals of ten years thereafter, further Review Conferences may be convened with the same objective, if the Conference so decides as a matter of procedure in the preceding year.
-  Such Conferences may be convened after an interval of less than ten years if so decided by the Conference as a matter of substance.
+- **(2.)** Each State Party shall, in exercising its national sovereignty, have the right to withdraw from this Treaty if it decides that extraordinary events related to the subject matter of this Treaty have jeopardized its supreme interests.
 
 - **(3.)** Withdrawal shall be effected by giving notice six months in advance to all other States Parties, the Executive Council, the Depositary and the United Nations Security Council.
   Notice of withdrawal shall include a statement of the extraordinary event or events which a State Party regards as jeopardizing its supreme interests.
@@ -834,7 +864,7 @@ This Treaty shall be subject to ratification by States Signatories according to 
 
 Any State which does not sign this Treaty before its entry into force may accede to it at any time thereafter.
 
-### Article XIV: Entry Into Force
+### Article XIV: Entry into force
 
 - **(1.)** This Treaty shall enter into force 180 days after the date of deposit of the instruments of ratification by all States listed in Annex 2 to this Treaty, but in no case earlier than two years after its opening for signature.
 
@@ -862,15 +892,15 @@ The provisions of the Protocol to this Treaty and the Annexes to the Protocol sh
 
 - **(4.)** This Treaty shall be registered by the Depositary pursuant to Article 102 of the Charter of the United Nations.
 
-### Article XVII: Authentic Texts
+### Article XVII: Authentic texts
 
 This Treaty, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations.
 
-### Annex 1 to the Treaty: List of States Pursuant to Article II, Paragraph 28
+### Annex 1 to the Treaty: List of States pursuant to Article II, paragraph 28
 
 ### Africa
 
-Algeria, Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape Verde, Central African Republic, Chad, Comoros, Congo, Cote d'Ivoire, Djibouti, Egypt, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Libyan Arab Jamahiriya, Madagascar, Malawi, Mali, Mauritania, Mauritius, Morocco, Mozambique, Namibia, Niger, Nigeria, Rwanda, Sao Tome & Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, Sudan, Swaziland, Togo, Tunisia, Uganda, United Republic of Tanzania, Zaire, Zambia, Zimbabwe.
+Algeria, Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape Verde, Central African Republic, Chad, Comoros, Congo, Côte d'Ivoire, Djibouti, Egypt, Equatorial Guinea, Eritrea, Ethiopia, Gabon, Gambia, Ghana, Guinea, Guinea-Bissau, Kenya, Lesotho, Liberia, Libyan Arab Jamahiriya, Madagascar, Malawi, Mali, Mauritania, Mauritius, Morocco, Mozambique, Namibia, Niger, Nigeria, Rwanda, Sao Tome & Principe, Senegal, Seychelles, Sierra Leone, Somalia, South Africa, Sudan, Swaziland, Togo, Tunisia, Uganda, United Republic of Tanzania, Zaire, Zambia, Zimbabwe.
 
 ### Eastern Europe
 
@@ -892,17 +922,17 @@ Andorra, Austria, Belgium, Canada, Cyprus, Denmark, Finland, France, Germany, Gr
 
 Australia, Brunei Darussalam, Cambodia, China, Cook Islands, Democratic People's Republic of Korea, Fiji, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Malaysia, Marshall Islands, Micronesia (Federated States of), Mongolia, Myanmar, Nauru, New Zealand, Niue, Palau, Papua New Guinea, Philippines, Republic of Korea, Samoa, Singapore, Solomon Islands, Thailand, Tonga, Tuvalu, Vanuatu, Viet Nam.
 
-### Annex 2 to the Treaty: List of States Pursuant to Article XIV
+### Annex 2 to the Treaty: List of States pursuant to Article XIV
 
-List of States members of the Conference on Disarmament as at 18 June 1996 which formally participated in the work of the 1996 session of the Conference and which appear in Table 1 of the International Atomic Energy Agency's April 1996 edition of *Nuclear Power Reactors in the World*, and of States members of the Conference on Disarmament as at 18 June 1996 which formally participated in the work of the 1996 session of the Conference and which appear in Table 1 of the International Atomic Energy Agency's December 1995 edition of *Nuclear Research Reactors in the World*:
+List of States members of the Conference on Disarmament as at 18 June 1996 which formally participated in the work of the 1996 session of the Conference and which appear in Table 1 of the International Atomic Energy Agency's April 1996 edition of Nuclear Power Reactors in the World, and of States members of the Conference on Disarmament as at 18 June 1996 which formally participated in the work of the 1996 session of the Conference and which appear in Table 1 of the International Atomic Energy Agency's December 1995 edition of Nuclear Research Reactors in the World:
 
 Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, Canada, Chile, China, Colombia, Democratic People's Republic of Korea, Egypt, Finland, France, Germany, Hungary, India, Indonesia, Iran (Islamic Republic of), Israel, Italy, Japan, Mexico, Netherlands, Norway, Pakistan, Peru, Poland, Romania, Republic of Korea, Russian Federation, Slovakia, South Africa, Spain, Sweden, Switzerland, Turkey, Ukraine, United Kingdom of Great Britain and Northern Ireland, United States of America, Viet Nam, Zaire.
 
-### Protocol to the Comprehensive Nuclear Test-Ban Treaty
+### Protocol to the comprehensive Nuclear Test-Ban Treaty
 
-### Part I: The International Monitoring System and International Data Centre Functions
+### Part I: The International Monitoring System and International Data Centre functions
 
-### A. General Provisions
+### A. General provisions
 
 - **(1.)** The International Monitoring System shall comprise monitoring facilities as set out in Article IV, paragraph 16, and respective means of communication.
 
@@ -918,7 +948,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(5.)** Modalities for such cooperation between the Organization and States Parties or States hosting or otherwise taking responsibility for facilities of the International Monitoring System shall be set out in agreements or arrangements as appropriate in each case.
 
-### B. Seismological Monitoring
+### B. Seismological monitoring
 
 - **(6.)** Each State Party undertakes to cooperate in an international exchange of seismological data to assist in the verification of compliance with this Treaty.
   This cooperation shall include the establishment and operation of a global network of primary and auxiliary seismological monitoring stations.
@@ -933,7 +963,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
   The auxiliary stations shall fulfill the technical and operational requirements specified in the Operational Manual for Seismological Monitoring and the International Exchange of Seismological Data.
   Data from the auxiliary stations may at any time be requested by the International Data Centre and shall be immediately available through on-line computer connections.
 
-### C. Radionuclide Monitoring
+### C. Radionuclide monitoring
 
 - **(9.)** Each State Party undertakes to cooperate in an international exchange of data on radionuclides in the atmosphere to assist in the verification of compliance with this Treaty.
   This cooperation shall include the establishment and operation of a global network of radionuclide monitoring stations and certified laboratories.
@@ -952,7 +982,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
   With the agreement of the Executive Council, further laboratories may be certified by the Technical Secretariat to perform the routine analysis of samples from manual monitoring stations where necessary.
   All certified laboratories shall provide the results of such analysis to the International Data Centre, and in so doing shall fulfil the technical and operational requirements specified in the Operational Manual on Radionuclide Monitoring and the International Exchange of Radionuclide Data.
 
-### D. Hydroacoustic Monitoring
+### D. Hydroacoustic monitoring
 
 - **(12.)** Each State Party undertakes to cooperate in an international exchange of hydroacoustic data to assist in the verification of compliance with this Treaty.
   This cooperation shall include the establishment and operation of a global network of hydroacoustic monitoring stations.
@@ -961,7 +991,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 - **(13.)** The network of hydroacoustic stations shall consist of the stations specified in Table 3 of Annex 1 to this Protocol, and shall comprise an overall network of six hydrophone and five T-phase stations.
   These stations shall fulfil the technical and operational requirements specified in the Operational Manual for Hydroacoustic Monitoring and the International Exchange of Hydroacoustic Data.
 
-### E. Infrasound Monitoring
+### E. Infrasound monitoring
 
 - **(14.)** Each State Party undertakes to cooperate in an international exchange of infrasound data to assist in the verification of compliance with this Treaty.
   This cooperation shall include the establishment and operation of a global network of infrasound monitoring stations.
@@ -970,68 +1000,68 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 - **(15.)** The network of infrasound stations shall consist of the stations specified in Table 4 of Annex 1 to this Protocol, and shall comprise an overall network of 60 stations.
   These stations shall fulfil the technical an operational requirements specified in the Operational Manual for Infrasound Monitoring and the International Exchange of Infrasound Data.
 
-### F. International Data Centre Functions
+### F. International Data Centre functions
 
 - **(16.)** The International Data Centre shall receive, collect, process, analyse, report on and archive data from International Monitoring System facilities, including the results of analysis conducted at certified laboratories.
 
 - **(17.)** The procedures and standard event screening criteria to be used by the International Data Centre in carrying out its agreed functions, in particular for the production of standard reporting products and for the performance of standard range of services for States Parties, shall be elaborated in the Operational Manual for the International Data Centre and shall be progressively developed.
   The procedures and criteria developed initially by the Preparatory Commission shall be approved by the Conference at its initial session.
 
-### International Data Centre Standard Products
+### International Data Centre standard products
 
 - **(18.)** The International Data Centre shall apply on a routine basis automatic processing methods and interactive human analysis to raw International Monitoring System data in order to produce and archive standard International Data Centre products on behalf of all States Parties.
   These products shall be provided at no cost to States Parties and shall be without prejudice to final judgements with regard to the nature of any event, which shall remain the responsibility of States Parties, and shall include:
 
-  - **((a))** integrated lists of all signals detected by the International Monitoring System, as well as standard event lists and bulletins, including the values and associated uncertainties calculated for each event located by the International Data Centre, based on a set of standard parameters;
+  - **((a))** Integrated lists of all signals detected by the International Monitoring System, as well as standard event lists and bulletins, including the values and associated uncertainties calculated for each event located by the International Data Centre, based on a set of standard parameters;
 
-  - **((b))** standard screened event bulletins that result from the application to each event by the International Data Centre of standard event screening criteria, making, use of the characterization parameters specified in Annex 2 to this Protocol, with the objective of characterising, highlighting in the standard event bulletin, and thereby screening out, events considered to be consistent with natural phenomena or non-nuclear, man-made phenomena.
+  - **((b))** Standard screened event bulletins that result from the application to each event by the International Data Centre of standard event screening criteria, making use of the characterization parameters specified in Annex 2 to this Protocol, with the objective of characterising, highlighting in the standard event bulletin, and thereby screening out, events considered to be consistent with natural phenomena or non-nuclear, man-made phenomena.
     The standard event bulletin shall indicate numerically for each event the degree to which that event meets or does not meet the event screening criteria.
     In applying standard event screening, the International Data Centre shall use both global and supplementary screening criteria to take account of regional variations where applicable.
     The International Data Centre shall progressively enhance its technical capabilities as experience is gained in the operation of the International Monitoring System;
 
-  - **((c))** executive summaries, which summarize the data acquired and archived by the International Data Centre, the products of the International Data Centre, and the performance and operational status of the International Monitoring System and International Data Centre; and
+  - **((c))** Executive summaries, which summarize the data acquired and archived by the International Data Centre, the products of the International Data Centre, and the performance and operational status of the International Monitoring System and International Data Centre; and
 
-  - **((d))** extracts or subsets of the standard International Data Centre products specified in sub-paragraphs (a) to (c), selected according to the request of an individual State Party.
+  - **((d))** Extracts or subsets of the standard International Data Centre products specified in sub-paragraphs (a) to (c), selected according to the request of an individual State Party.
 
 - **(19.)** The International Data Centre shall carry out, at no cost to States Parties, special studies to provide in-depth, technical review by expert analysis of data from the International Monitoring System, if requested by the Organization or by a State Party, to improve the estimated values for the standard signal and event parameters.
 
-### International Data Centre Services to States Parties
+### International Data Centre services to States Parties
 
 - **(20.)** The International Data Centre shall provide States Parties with open, equal, timely and convenient access to all International Monitoring System data, raw or processed, all International Data Centre products, and all other International Monitoring System data in the archive of the International Data Centre or, through the International Data Centre, of International Monitoring System facilities.
   The methods for supporting data access and the provision of data shall include the following services:
 
-  - **((a))** automatic and regular forwarding to a State Party of the products of the International Data Centre or the selection by the State Party thereof, and, as requested, the selection by the State Party of International Monitoring System data;
+  - **((a))** Automatic and regular forwarding to a State Party of the products of the International Data Centre or the selection by the State Party thereof, and, as requested, the selection by the State Party of International Monitoring System data;
 
-  - **((b))** the provision of the data or products generated in response to ad hoc requests by States Parties for the retrieval from the International Data Centre and International Monitoring System facility archives of data and products, including interactive electronic access to the International Data Centre data base; and
+  - **((b))** The provision of the data or products generated in response to ad hoc requests by States Parties for the retrieval from the International Data Centre and International Monitoring System facility archives of data and products, including interactive electronic access to the International Data Centre data base; and
 
-  - **((c))** assisting individual States Parties, at their request and at no cost for reasonable efforts, with expert technical analysis of International Monitoring System data and other relevant data provided by the requesting State Party, in order to help the State Party concerned to identify the source of specific events.
+  - **((c))** Assisting individual States Parties, at their request and at no cost for reasonable efforts, with expert technical analysis of International Monitoring System data and other relevant data provided by the requesting State Party, in order to help the State Party concerned to identify the source of specific events.
     The output of any such technical analysis shall be considered a product of the requesting State Party, but shall be available to all States Parties.
 
   The International Data Centre services specified in sub-paragraphs (a) and (b) shall be made available at no cost to each State Party.
   The volumes and formats of data shall be set out in the Operational Manual for the International Data Centre.
 
-### National Event Screening
+### National event screening
 
 - **(21.)** The International Data Centre shall, if requested by a State Party, apply to any of its standard products, on a regular and automatic basis, national event screening criteria established by that State Party, and provide the results of such analysis to that State Party.
   This service shall be undertaken at no cost to the requesting State Party.
   The output of such national event screening processes shall be considered a product of the requesting State Party.
 
-### Technical Assistance
+### Technical assistance
 
 - **(22.)** The International Data Centre shall, where required, provide technical assistance to individual States Parties:
 
-  - **((a))** in formulating their requirements for selection and screening of data and products;
+  - **((a))** In formulating their requirements for selection and screening of data and products;
 
-  - **((b))** by installing at the International Data Centre, at no cost to a requesting State Party for reasonable efforts, computer algorithms or software provided by that State Party to compute new signal and event parameters that are not included in the Operational Manual for the International Data Centre, the output being considered products of the requesting State Party; and
+  - **((b))** By installing at the International Data Centre, at no cost to a requesting State Party for reasonable efforts, computer algorithms or software provided by that State Party to compute new signal and event parameters that are not included in the Operational Manual for the International Data Centre, the output being considered products of the requesting State Party; and
 
-  - **((c))** by assisting States Parties to develop the capability to receive, process and analyse International Monitoring System data at a national data centre.
+  - **((c))** By assisting States Parties to develop the capability to receive, process and analyse International Monitoring System data at a national data centre.
 
 - **(23.)** The International Data Centre shall continuously monitor and report on the operational status of the International Monitoring System facilities, of communications links, and of its own processing systems.
   It shall provide immediate notification to those responsible should the operational performance of any component fail to meet agreed levels set out in the relevant operational manual.
 
-### Part II: On-Site Inspections
+### Part II: On-site inspections
 
-### A. General Provisions
+### A. General provisions
 
 - **(1.)** The procedures in this Part shall be implemented pursuant to the provisions for on-site inspections set out in Article IV.
 
@@ -1067,9 +1097,9 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(13.)** Procedures for the implementation of on-site inspections shall be detailed in the Operational Manual for On-Site Inspections.
 
-### B. Standing Arrangements
+### B. Standing arrangements
 
-### Designation of Inspectors and Inspection Assistants
+### Designation of inspectors and inspection assistants
 
 - **(14.)** An inspection team may consist of inspectors and inspection assistants.
   An on-site inspection shall only be carried out by qualified inspectors specially designated for this function.
@@ -1109,7 +1139,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
   Such training shall be provided by the Technical Secretariat pursuant to the procedures specified in the Operational Manual for On-Site Inspections.
   The Technical Secretariat shall co-ordinate, in agreement with the States Parties, a schedule of training for the inspectors.
 
-### Privileges and Immunities
+### Privileges and immunities
 
 - **(26.)** Following acceptance of the initial list of inspectors and inspection assistants as provided for in paragraph 18 or as subsequently altered in accordance with paragraph 19, each State Party shall be obliged to issue, in accordance with its national procedures and upon application by an inspector or inspection assistant, multiple entry/exit and/or transit visas and other relevant documents to enable each inspector and inspection assistant to enter and to remain on the territory of that State Party for the sole purpose of carrying out inspection activities.
   Each State Party shall issue the necessary visa or travel documents for this purpose no later than 48 hours after receipt of the application or immediately upon arrival of the inspection team at the point of entry on the territory of the State Party.
@@ -1119,25 +1149,25 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
   Privileges and immunities shall be granted to members of the inspection team for the sake of this Treaty and not for the personal benefit of the individuals themselves.
   Such privileges and immunities shall be accorded to them for the entire period between arrival on and departure from the territory of the inspected State Party, and thereafter with respect to acts previously performed in the exercise of their official functions.
 
-  - **((a))** the members of the inspection team shall be accorded the inviolability enjoyed by diplomatic agents pursuant to Article 29 of the Vienna Convention on Diplomatic Relations of 18 April 1961;
+  - **((a))** The members of the inspection team shall be accorded the inviolability enjoyed by diplomatic agents pursuant to Article 29 of the Vienna Convention on Diplomatic Relations of 18 April 1961;
 
-  - **((b))** the living quarters and office premises occupied by the inspection team carrying out inspection activities pursuant to this Treaty shall be accorded the inviolability and protection accorded to the premises of diplomatic agents pursuant to Article 30, paragraph 1, of the Vienna Convention on Diplomatic Relations;
+  - **((b))** The living quarters and office premises occupied by the inspection team carrying out inspection activities pursuant to this Treaty shall be accorded the inviolability and protection accorded to the premises of diplomatic agents pursuant to Article 30, paragraph 1, of the Vienna Convention on Diplomatic Relations;
 
-  - **((c))** the papers and correspondence, including records, of the inspection team shall enjoy the inviolability accorded to all papers and correspondence of diplomatic agents pursuant to Article 30, paragraph 2, of the Vienna Convention on Diplomatic Relations.
+  - **((c))** The papers and correspondence, including records, of the inspection team shall enjoy the inviolability accorded to all papers and correspondence of diplomatic agents pursuant to Article 30, paragraph 2, of the Vienna Convention on Diplomatic Relations.
     The inspection team shall have the right to use codes for their communications with the Technical Secretariat;
 
-  - **((d))** samples and approved equipment carried by members of the inspection team shall be inviolable subject to provisions contained in this Treaty and exempt from all customs duties.
+  - **((d))** Samples and approved equipment carried by members of the inspection team shall be inviolable subject to provisions contained in this Treaty and exempt from all customs duties.
     Hazardous samples shall be transported in accordance with relevant regulations;
 
-  - **((e))** the members of the inspection team shall be accorded the immunities accorded to diplomatic agents pursuant to Article 31, paragraphs 1, 2 and 3, of the Vienna Convention on Diplomatic Relations;
+  - **((e))** The members of the inspection team shall be accorded the immunities accorded to diplomatic agents pursuant to Article 31, paragraphs 1, 2 and 3, of the Vienna Convention on Diplomatic Relations;
 
-  - **((f))** the members of the inspection team carrying out prescribed activities pursuant to this Treaty shall be accorded the exemption from dues and taxes accorded to diplomatic agents pursuant to Article 34 of the Vienna Convention on Diplomatic Relations;
+  - **((f))** The members of the inspection team carrying out prescribed activities pursuant to this Treaty shall be accorded the exemption from dues and taxes accorded to diplomatic agents pursuant to Article 34 of the Vienna Convention on Diplomatic Relations;
 
-  - **((g))** the members of the inspection team shall be permitted to bring into the territory of the inspected State Party, without payment of any customs duties or related charges, articles for personal use, with the exception of articles the import or export of which is prohibited by law or controlled by quarantine regulations;
+  - **((g))** The members of the inspection team shall be permitted to bring into the territory of the inspected State Party, without payment of any customs duties or related charges, articles for personal use, with the exception of articles the import or export of which is prohibited by law or controlled by quarantine regulations;
 
-  - **((h))** the members of the inspection team shall be accorded the same currency and exchange facilities as are accorded to representatives of foreign Governments on temporary official missions; and
+  - **((h))** The members of the inspection team shall be accorded the same currency and exchange facilities as are accorded to representatives of foreign Governments on temporary official missions; and
 
-  - **((i))** the members of the inspection team shall not engage in any professional or commercial activity for personal profit on the territory of the inspected State Party.
+  - **((i))** The members of the inspection team shall not engage in any professional or commercial activity for personal profit on the territory of the inspected State Party.
 
 - **(28.)** When transiting the territory of States Parties other than the inspected State Party, the members of the inspection team shall be accorded the privileges and immunities enjoyed by diplomatic agents pursuant to Article 40, paragraph 1, of the Vienna Convention on Diplomatic Relations.
   Papers and correspondence, including records, and samples and approved equipment carried by them, shall be accorded the privileges and immunities set forth in paragraph 27(c) and (d).
@@ -1150,7 +1180,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(31.)** Observers shall be accorded the same privileges and immunities accorded to members of the inspection team pursuant to this section, except for those accorded pursuant to paragraph 27(d).
 
-### Points of Entry
+### Points of entry
 
 - **(32.)** Each State Party shall designate its points of entry and shall supply the required information to the Technical Secretariat no later than 30 days after this Treaty enters into force for it.
   These points of entry shall be such that the inspection team can reach any inspection area from at least one point of entry within 24 hours.
@@ -1162,13 +1192,13 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(34.)** If the Technical Secretariat considers that there are insufficient points of entry for the timely conduct of inspections or that changes to the points of entry proposed by a State Party would hamper such timely conduct of inspections, it shall enter into consultations with the State Party concerned to resolve the problem.
 
-### Arrangements for Use of Non-Scheduled Aircraft
+### Arrangements for use of non-scheduled aircraft
 
 - **(35.)** Where timely travel to the point of entry is not feasible using scheduled commercial flights, an inspection team may utilize non-scheduled aircraft.
   No later than 30 days after this Treaty enters into force for it, each State Party shall inform the Technical Secretariat of the standing diplomatic clearance number for non-scheduled aircraft transporting an inspection team and equipment necessary for inspection.
   Aircraft routings shall be along established international airways that are agreed upon between the State Party and the Technical Secretariat as the basis for such diplomatic clearance.
 
-### Approved Inspection Equipment
+### Approved inspection equipment
 
 - **(36.)** The Conference, at its initial session, shall consider and approve a list of equipment for use during on-site inspections.
   Each State Party may submit proposals for the inclusion of equipment in the list.
@@ -1180,81 +1210,80 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
   When required for an on-site inspection, the Technical Secretariat shall duly certify that the equipment has been calibrated, maintained and protected.
   To facilitate the checking of the equipment at the point of entry by the inspected State Party, the Technical Secretariat shall provide documentation and attach seals to authenticate the certification.
 
-- **(39.)** The Technical Secretariat shall ensure that all types of approved equipment are available for on-site inspections when required.
-  When required for an on-site inspection, the Technical Secretariat shall duly certify that the equipment has been calibrated, maintained and protected.
-  To facilitate the checking of the equipment at the point of entry by the inspected State Party, the Technical Secretariat shall provide documentation and attach seals to authenticate the certification.
+- **(39.)** Any permanently held equipment shall be in the custody of the Technical Secretariat.
+  The Technical Secretariat shall be responsible for the maintenance and calibration of such equipment.
 
 - **(40.)** As appropriate, the Technical Secretariat shall make arrangements with States Parties to provide equipment mentioned in the list.
   Such States Parties shall be responsible for the maintenance and calibration of such equipment.
 
-### C. On-site Inspection Request, Inspection Mandate and Notification of Inspection
+### C. On-site inspection request, inspection mandate and notification of inspection
 
-### On-Site Inspection Request
+### On-site inspection request
 
 - **(41.)** Pursuant to Article IV, paragraph 37, the on-site inspection request shall contain at least the following information:
 
-  - **((a))** the estimated geographical and vertical coordinates of the location of the event that triggered the request with an indication of the possible margin of error;
+  - **((a))** The estimated geographical and vertical coordinates of the location of the event that triggered the request with an indication of the possible margin of error;
 
-  - **((b))** the proposed boundaries of the area to be inspected, specified on a map and in accordance with paragraphs 2 and 3;
+  - **((b))** The proposed boundaries of the area to be inspected, specified on a map and in accordance with paragraphs 2 and 3;
 
-  - **((c))** the State Party or States Parties to be inspected or an indication that the area to be inspected or part thereof is beyond the jurisdiction or control of any State;
+  - **((c))** The State Party or States Parties to be inspected or an indication that the area to be inspected or part thereof is beyond the jurisdiction or control of any State;
 
-  - **((d))** the probable environment of the event that triggered the request;
+  - **((d))** The probable environment of the event that triggered the request;
 
-  - **((e))** the estimated time of the event that triggered the request, with an indication of the possible margin of error;
+  - **((e))** The estimated time of the event that triggered the request, with an indication of the possible margin of error;
 
-  - **((f))** all data upon which the request is based;
+  - **((f))** All data upon which the request is based;
 
-  - **((g))** the personal details of the proposed observer, if any; and
+  - **((g))** The personal details of the proposed observer, if any; and
 
-  - **((h))** the results of a consultation and clarification process in accordance with Article IV, or an explanation, if relevant, of the reasons why such a consultation and clarification process has not been carried out.
+  - **((h))** The results of a consultation and clarification process in accordance with Article IV, or an explanation, if relevant, of the reasons why such a consultation and clarification process has not been carried out.
 
-### Inspection Mandate
+### Inspection mandate
 
 - **(42.)** The mandate for an on-site inspection shall contain:
 
-  - **((a))** the decision of the Executive Council on the on-site inspection request;
+  - **((a))** The decision of the Executive Council on the on-site inspection request;
 
-  - **((b))** the name of the State Party or States Parties to be inspected or an indication that the inspection area or part thereof is beyond the jurisdiction or control of any State;
+  - **((b))** The name of the State Party or States Parties to be inspected or an indication that the inspection area or part thereof is beyond the jurisdiction or control of any State;
 
-  - **((c))** the location and boundaries of the inspection area specified on a map, taking into account all information on which the request was based and all other available technical information, in consultation with the requesting State Party;
+  - **((c))** The location and boundaries of the inspection area specified on a map, taking into account all information on which the request was based and all other available technical information, in consultation with the requesting State Party;
 
-  - **((d))** the planned types of activity of the inspection team in the inspection area;
+  - **((d))** The planned types of activity of the inspection team in the inspection area;
 
-  - **((e))** the point of entry to be used by the inspection team;
+  - **((e))** The point of entry to be used by the inspection team;
 
-  - **((f))** any transit or basing points, as appropriate;
+  - **((f))** Any transit or basing points, as appropriate;
 
-  - **((g))** the name of the head of the inspection team;
+  - **((g))** The name of the head of the inspection team;
 
-  - **((h))** the names of members of the inspection team;
+  - **((h))** The names of members of the inspection team;
 
-  - **((i))** the name of the proposed observer, if any; and
+  - **((i))** The name of the proposed observer, if any; and
 
-  - **((j))** the list of equipment to be used in the inspection area.
+  - **((j))** The list of equipment to be used in the inspection area.
 
   If a decision by the Executive Council pursuant to Article IV, paragraphs 46 to 49, necessitates a modification of the inspection mandate, the Director-General may update the mandate with respect to sub-paragraphs (d), (h) and (j), as appropriate.
   The Director-General shall immediately notify the inspected State Party of any such modification.
 
-### Notification of Inspection
+### Notification of inspection
 
 - **(43.)** The notification made by the Director-General pursuant to Article IV, paragraph 55 shall include the following information:
 
-  - **((a))** the inspection mandate;
+  - **((a))** The inspection mandate;
 
-  - **((b))** the date and estimated time of arrival of the inspection team at the point of entry;
+  - **((b))** The date and estimated time of arrival of the inspection team at the point of entry;
 
-  - **((c))** the means of arrival at the point of entry;
+  - **((c))** The means of arrival at the point of entry;
 
-  - **((d))** if appropriate, the standing diplomatic clearance number for non-scheduled aircraft; and
+  - **((d))** If appropriate, the standing diplomatic clearance number for non-scheduled aircraft; and
 
-  - **((e))** a list of any equipment which the Director-General requests the inspected State Party to make available to the inspection team for use in the inspection area.
+  - **((e))** A list of any equipment which the Director-General requests the inspected State Party to make available to the inspection team for use in the inspection area.
 
 - **(44.)** The inspected State Party shall acknowledge receipt of the notification by the Director-General no later than 12 hours after having received the notification.
 
-### D. Pre-inspection Activities
+### D. Pre-inspection activities
 
-### Entry Into the Territory of the Inspected State Party, Activities at the Point of Entry and Transfer to the Inspection Area
+### Entry into the territory of the inspected State Party, activities at the point of entry and transfer to the inspection area
 
 - **(45.)** The inspected State Party that has been notified of the arrival of the inspection team shall ensure the immediate entry of the inspection team into its territory.
 
@@ -1289,9 +1318,9 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 - **(55.)** To confirm that the area to which the inspection team has been transported corresponds to the inspection area specified in the inspection mandate, the inspection team shall have the right to use approved location-finding equipment.
   The inspected State Party shall assist the inspection team in this task.
 
-### E. Conduct of Inspections
+### E. Conduct of inspections
 
-### General Rules
+### General rules
 
 - **(56.)** The inspection team shall discharge its functions in accordance with the provisions of the Treaty and this Protocol.
 
@@ -1301,46 +1330,46 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(59.)** In cases where the inspected State Party has been requested, pursuant to paragraph 43(e) or in the course of the inspection, to make available any equipment for use by the inspection team in the inspection area, the inspected State Party shall comply with the request to the extent it can.
 
-- **(60.)** During the on-site inspection the inspection team shall have, inter alia:
+- **(60.)** During the on-site inspection the inspection team shall have, *inter alia*:
 
-  - **((a))** the right to determine how the inspection will proceed, consistent with the inspection mandate and taking into account any steps taken by the inspected State Party consistent with the provisions on managed access;
+  - **((a))** The right to determine how the inspection will proceed, consistent with the inspection mandate and taking into account any steps taken by the inspected State Party consistent with the provisions on managed access;
 
-  - **((b))** the right to modify the inspection plan, as necessary, to ensure the effective execution of the inspection;
+  - **((b))** The right to modify the inspection plan, as necessary, to ensure the effective execution of the inspection;
 
-  - **((c))** the obligation to take into account the recommendations and suggested modifications by the inspected State Party to the inspection plan;
+  - **((c))** The obligation to take into account the recommendations and suggested modifications by the inspected State Party to the inspection plan;
 
-  - **((d))** the right to request clarifications in connection with ambiguities that may arise during the inspection;
+  - **((d))** The right to request clarifications in connection with ambiguities that may arise during the inspection;
 
-  - **((e))** the obligation to use only those techniques specified in paragraph 69 and to refrain from activities that are not relevant to the purpose of the inspection.
+  - **((e))** The obligation to use only those techniques specified in paragraph 69 and to refrain from activities that are not relevant to the purpose of the inspection.
     The team shall collect and document such facts as are related to the purpose of the inspection, but shall neither seek nor document information that is clearly unrelated thereto.
     Any material collected and subsequently found not to be relevant shall be returned to the inspected State Party;
 
-  - **((f))** the obligation to take into account and include in its report data and explanations on the nature of the event that triggered the request, provided by the inspected State Party from the national monitoring networks of the inspected State Party and from other sources;
+  - **((f))** The obligation to take into account and include in its report data and explanations on the nature of the event that triggered the request, provided by the inspected State Party from the national monitoring networks of the inspected State Party and from other sources;
 
-  - **((g))** the obligation to provide the inspected State Party, at its request, with copies of the information and data collected in the inspection area; and
+  - **((g))** The obligation to provide the inspected State Party, at its request, with copies of the information and data collected in the inspection area; and
 
-  - **((h))** the obligation to respect the confidentiality and the safety and health regulations of the inspected State Party.
+  - **((h))** The obligation to respect the confidentiality and the safety and health regulations of the inspected State Party.
 
 - **(61.)** During the on-site inspection the inspected State Party shall have, *inter alia*:
 
-  - **((a))** the right to make recommendations at any time to the inspection team regarding possible modification of the inspection plan;
+  - **((a))** The right to make recommendations at any time to the inspection team regarding possible modification of the inspection plan;
 
-  - **((b))** the right and the obligation to provide a representative to liaise with the inspection team;
+  - **((b))** The right and the obligation to provide a representative to liaise with the inspection team;
 
-  - **((c))** the right to have representatives accompany the inspection team during the performance of its duties and observe all inspection activities carried out by the inspection team.
+  - **((c))** The right to have representatives accompany the inspection team during the performance of its duties and observe all inspection activities carried out by the inspection team.
     This shall not delay or otherwise hinder the inspection team in the exercise of its functions;
 
-  - **((d))** the right to provide additional information and to request the collection and documentation of additional facts it believes are relevant to the inspection;
+  - **((d))** The right to provide additional information and to request the collection and documentation of additional facts it believes are relevant to the inspection;
 
-  - **((e))** the right to examine all photographic and measurement products as well as samples and to retain any photographs or parts thereof showing sensitive sites not related to the purpose of the inspection.
+  - **((e))** The right to examine all photographic and measurement products as well as samples and to retain any photographs or parts thereof showing sensitive sites not related to the purpose of the inspection.
     The inspected State Party shall have the right to receive duplicate copies of all photographic and measurement products.
     The inspected State Party shall have the right to retain photographic originals and first-generation photographic products and to put photographs or parts thereof under joint seal within its territory.
     The inspected State Party shall have the right to provide its own camera operator to take still/video photographs as requested by the inspection team.
     Otherwise, these functions shall be performed by members of the inspection team;
 
-  - **((f))** the right to provide the inspection team, from its national monitoring networks and from other sources, with data and explanations on the nature of the event that triggered the request; and
+  - **((f))** The right to provide the inspection team, from its national monitoring networks and from other sources, with data and explanations on the nature of the event that triggered the request; and
 
-  - **((g))** the obligation to provide the inspection team with such clarification as may be necessary to resolve any ambiguities that arise during the inspection.
+  - **((g))** The obligation to provide the inspection team with such clarification as may be necessary to resolve any ambiguities that arise during the inspection.
 
 ### Communications
 
@@ -1362,25 +1391,25 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 - **(68.)** Throughout the inspection, the inspected State Party shall provide or arrange for the amenities necessary for the observer similar to those enjoyed by the inspection team as described in paragraph 11.
   All costs in connection with the stay of the observer on the territory of the inspected State Party shall be borne by the requesting State Party.
 
-### Inspection Activities and Techniques
+### Inspection activities and techniques
 
 - **(69.)** The following inspection activities may be conducted and techniques used, in accordance with the provisions on managed access, on collection, handling and analysis of samples, and on overflights:
 
-  - **((a))** position finding from the air and at the surface to confirm the boundaries of the inspection area and establish coordinates of locations therein, in support of the inspection activities;
+  - **((a))** Position finding from the air and at the surface to confirm the boundaries of the inspection area and establish coordinates of locations therein, in support of the inspection activities;
 
-  - **((b))** visual observation, video and still photography and multi-spectral imaging, including infrared measurements, at and below the surface, and from the air, to search for anomalies or artifacts;
+  - **((b))** Visual observation, video and still photography and multi-spectral imaging, including infrared measurements, at and below the surface, and from the air, to search for anomalies or artifacts;
 
-  - **((c))** measurement of levels of radioactivity above, at and below the surface, using gamma radiation monitoring and energy resolution analysis from the air, and at or under the surface, to search for and identify radiation anomalies;
+  - **((c))** Measurement of levels of radioactivity above, at and below the surface, using gamma radiation monitoring and energy resolution analysis from the air, and at or under the surface, to search for and identify radiation anomalies;
 
-  - **((d))** environmental sampling and analysis of solids, liquids and gases from above, at and below the surface to detect anomalies;
+  - **((d))** Environmental sampling and analysis of solids, liquids and gases from above, at and below the surface to detect anomalies;
 
-  - **((e))** passive seismological monitoring for aftershocks to localize the search area and facilitate determination of the nature of an event;
+  - **((e))** Passive seismological monitoring for aftershocks to localize the search area and facilitate determination of the nature of an event;
 
-  - **((f))** resonance seismometry and active seismic surveys to search for and locate underground anomalies, including cavities and rubble zones;
+  - **((f))** Resonance seismometry and active seismic surveys to search for and locate underground anomalies, including cavities and rubble zones;
 
-  - **((g))** magnetic and gravitational field mapping, ground penetrating radar and electrical conductivity measurements at the surface and from the air, as appropriate, to detect anomalies or artifacts; and
+  - **((g))** Magnetic and gravitational field mapping, ground penetrating radar and electrical conductivity measurements at the surface and from the air, as appropriate, to detect anomalies or artifacts; and
 
-  - **((h))** drilling to obtain radioactive samples.
+  - **((h))** Drilling to obtain radioactive samples.
 
 - **(70.)** Up to 25 days after the approval of the on-site inspection in accordance with Article IV, paragraph 46, the inspection team shall have the right to conduct any of the activities and use any of the techniques listed in paragraph 69(a) to (e).
   Following the approval of the continuation of the inspection in accordance with Article IV, paragraph 47, the inspection team shall have the right to conduct any of the activities and use any of the techniques listed in paragraph 69(a) to (g).
@@ -1412,21 +1441,21 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(79.)** For the overflight conducted pursuant to paragraphs 71 and 72, the following equipment may be used on board the aircraft:
 
-  - **((a))** field glasses;
+  - **((a))** Field glasses;
 
-  - **((b))** passive location-finding equipment;
+  - **((b))** Passive location-finding equipment;
 
-  - **((c))** video cameras; and
+  - **((c))** Video cameras; and
 
-  - **((d))** hand-held still cameras.
+  - **((d))** Hand-held still cameras.
 
 - **(80.)** For any additional overflights conducted pursuant to paragraph 73, inspectors on board the aircraft may also use portable, easily installed equipment for:
 
-  - **((a))** multi-spectral (including infrared) imagery;
+  - **((a))** Multi-spectral (including infrared) imagery;
 
-  - **((b))** gamma spectroscopy; and
+  - **((b))** Gamma spectroscopy; and
 
-  - **((c))** magnetic field mapping.
+  - **((c))** Magnetic field mapping.
 
 - **(81.)** Overflights shall be conducted with a relatively slow fixed or rotary wing aircraft.
   The aircraft shall afford a broad, unobstructed view of the surface below.
@@ -1439,19 +1468,19 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(84.)** Personnel on board the aircraft shall consist of:
 
-  - **((a))** the minimum number of flight crew consistent with the safe operation of the aircraft;
+  - **((a))** The minimum number of flight crew consistent with the safe operation of the aircraft;
 
-  - **((b))** up to four members of the inspection team;
+  - **((b))** Up to four members of the inspection team;
 
-  - **((c))** up to two representatives of the inspected State Party;
+  - **((c))** Up to two representatives of the inspected State Party;
 
-  - **((d))** an observer, if any, subject to the agreement of the inspected State Party; and
+  - **((d))** An observer, if any, subject to the agreement of the inspected State Party; and
 
-  - **((e))** an interpreter, if necessary.
+  - **((e))** An interpreter, if necessary.
 
 - **(85.)** Procedures for the implementation of overflights shall be detailed in the Operational Manual for On-Site Inspections.
 
-### Managed Access
+### Managed access
 
 - **(86.)** The inspection team shall have the right to access the inspection area in accordance with the provisions of the Treaty and this Protocol.
 
@@ -1459,25 +1488,25 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(88.)** Pursuant to Article IV, paragraph 57 and paragraph 86 above, the rights and obligations of the inspected State Party shall include:
 
-  - **((a))** the right to take measures to protect sensitive installations and locations in accordance with this Protocol;
+  - **((a))** The right to take measures to protect sensitive installations and locations in accordance with this Protocol;
 
-  - **((b))** the obligation, when access is restricted within the inspection area, to make every reasonable effort to satisfy the requirements of the inspection mandate through alternative means.
+  - **((b))** The obligation, when access is restricted within the inspection area, to make every reasonable effort to satisfy the requirements of the inspection mandate through alternative means.
     Resolving any questions regarding one or more aspects of the inspection shall not delay or interfere with the conduct of the inspection team of other aspects of the inspection; and
 
-  - **((c))** the right to make the final decision regarding any access of the inspection team, taking into account its obligations under this Treaty and the provisions on managed access.
+  - **((c))** The right to make the final decision regarding any access of the inspection team, taking into account its obligations under this Treaty and the provisions on managed access.
 
 - **(89.)** Pursuant to Article IV, paragraph 57(b) and paragraph 88(a) above, the inspected State Party shall have the right throughout the inspection area to take measures to protect sensitive installations and locations and to prevent disclosure of confidential information not related to the purpose of the inspection.
   Such measures may include, *inter alia*:
 
-  - **((a))** shrouding of sensitive displays, stores, and equipment;
+  - **((a))** Shrouding of sensitive displays, stores, and equipment;
 
-  - **((b))** restricting measurements of radionuclide activity and nuclear radiation to determining the presence or absence of those types and energies of radiation relevant to the purpose of the inspection;
+  - **((b))** Restricting measurements of radionuclide activity and nuclear radiation to determining the presence or absence of those types and energies of radiation relevant to the purpose of the inspection;
 
-  - **((c))** restricting the taking of or analysing of samples to determining the presence or absence of radioactive or other products relevant to the purpose of the inspection;
+  - **((c))** Restricting the taking of or analysing of samples to determining the presence or absence of radioactive or other products relevant to the purpose of the inspection;
 
-  - **((d))** managing access to buildings and other structures in accordance with paragraphs 90 and 91; and
+  - **((d))** Managing access to buildings and other structures in accordance with paragraphs 90 and 91; and
 
-  - **((e))** declaring restricted-access sites in accordance with paragraphs 92 to 96.
+  - **((e))** Declaring restricted-access sites in accordance with paragraphs 92 to 96.
 
 - **(90.)** Access to buildings and other structures shall be deferred until after the approval of the continuation of the on-site inspection in accordance with Article IV, paragraph 47, except for access to buildings and other structures housing the entrance to a mine, other excavations, or caverns of large volume not otherwise accessible.
   For such buildings and structures, the inspection team shall have the right only of transit, as directed by the inspected State Party, in order to enter such mines, caverns or other excavations.
@@ -1504,7 +1533,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
   The number of inspectors shall be kept to the minimum necessary to complete the tasks related to the inspection.
   The modalities for such access shall be subject to negotiation between the inspection team and the inspected State Party.
 
-### Collection, Handling and Analysis of Samples
+### Collection, handling and analysis of samples
 
 - **(97.)** Subject to paragraphs 86 to 96 and 98 to 100, the inspection team shall have the right to collect and remove relevant samples from the inspection area.
 
@@ -1524,15 +1553,15 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
   The Director-General shall do so in accordance with procedures contained in the Operational Manual for On-Site Inspections.
   The Director-General shall, in any case:
 
-  - **((a))** establish a stringent regime governing the collection, handling, transport and analysis of samples;
+  - **((a))** Establish a stringent regime governing the collection, handling, transport and analysis of samples;
 
-  - **((b))** certify the laboratories designated to perform different types of analysis;
+  - **((b))** Certify the laboratories designated to perform different types of analysis;
 
-  - **((c))** oversee the standardization of equipment and procedures at these designated laboratories and of mobile analytical equipment and procedures;
+  - **((c))** Oversee the standardization of equipment and procedures at these designated laboratories and of mobile analytical equipment and procedures;
 
-  - **((d))** monitor quality control and overall standards in relation to the certification of these laboratories and in relation to mobile equipment and procedures; and
+  - **((d))** Monitor quality control and overall standards in relation to the certification of these laboratories and in relation to mobile equipment and procedures; and
 
-  - **((e))** select from among the designated laboratories those which shall perform analytical or other functions in relation to specific investigations.
+  - **((e))** Select from among the designated laboratories those which shall perform analytical or other functions in relation to specific investigations.
 
 - **(103.)** When off-site analysis is to be performed, samples shall be analyzed in at least two designated laboratories.
   The Technical Secretariat shall ensure the expeditious processing of the analysis.
@@ -1541,7 +1570,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 - **(104.)** The Technical Secretariat shall compile the results of the laboratory analysis of samples relevant to the purpose of the inspection.
   Pursuant to Article IV, paragraph 63, the Director-General shall transmit any such results promptly to the inspected State Party for comments and thereafter to the Executive Council and to all other States Parties and shall include detailed information concerning the equipment and methodology employed by the designated laboratories.
 
-### Conduct of Inspections in Areas beyond the Jurisdiction or Control of any State
+### Conduct of inspections in areas beyond the jurisdiction or control of any State
 
 - **(105.)** In case of an on-site inspection in an area beyond the jurisdiction or control of any State, the Director-General shall consult with the appropriate States Parties and agree on any transit or basing points to facilitate a speedy arrival of the inspection team in the inspection area.
 
@@ -1552,7 +1581,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 - **(108.)** In cases where one or more States Parties have conducted an investigation of an ambiguous event in an area beyond the jurisdiction or control of any State before a request is made for an on-site inspection in that area, any results of such investigation may be taken into account by the Executive Council in its deliberations pursuant to Article IV.
 
-### Post-Inspection Procedures
+### Post-inspection procedures
 
 - **(109.)** Upon conclusion of the inspection, the inspection team shall meet with the representative of the inspected State Party to review the preliminary findings of the inspection team and to clarify any ambiguities.
   The inspection team shall provide the representative of the inspected State Party with its preliminary findings in written form according to a standardized format, together with a list of any samples and other material taken from the inspection area pursuant to paragraph 98.
@@ -1566,7 +1595,7 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
   The inspected State Party shall do everything in its power to provide assistance and to ensure the safe conduct of the inspection team, equipment and baggage to the point of exit.
   Unless agreed otherwise by the inspected State Party and the inspection team, the point of exit used shall be the same as the point of entry.
 
-### Part III: Confidence-Building Measures
+### Part III: Confidence-building measures
 
 - **(1.)** Pursuant to Article IV, paragraph 68, each State Party shall, on a voluntary basis, provide the Technical Secretariat with notification of any chemical explosion using 300 tonnes or greater of TNT-equivalent blasting material detonated as a single explosion anywhere on its territory, or at any place under its jurisdiction or control.
   If possible, such notification shall be provided in advance.
@@ -1575,11 +1604,11 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 - **(2.)** Each State Party shall, on a voluntary basis, as soon as possible after the entry into force of this Treaty provide to the Technical Secretariat, and at annual intervals thereafter update, information related to its national use of all other chemical explosions greater than 300 tonnes TNT-equivalent.
   In particular, the State Party shall seek to advise:
 
-  - **((a))** the geographic locations of sites where the explosions originate;
+  - **((a))** The geographic locations of sites where the explosions originate;
 
-  - **((b))** the nature of activities producing them and the general profile and frequency of such explosions;
+  - **((b))** The nature of activities producing them and the general profile and frequency of such explosions;
 
-  - **((c))** any other relevant detail, if available;
+  - **((c))** Any other relevant detail, if available;
 
   and to assist the Technical Secretariat in clarifying the origins of any such event detected by the International Monitoring System.
 
@@ -1589,33 +1618,68 @@ Algeria, Argentina, Australia, Austria, Bangladesh, Belgium, Brazil, Bulgaria, C
 
 ### Annex 1 to the Protocol
 
-|  |
+### Table 1-A List of seismological stations comprising the primary network
+
+| ______ |
 | --- |
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
+### Table 1-B List of seismological stations comprising the auxiliary network
+
+| ______ |
+| --- |
+
 |  | State responsible for station | Location | Latitude | Longitude | Type |
-| 69 | New Zealand | EWZ Erewhon, South Island | 43.5 S | 170.9 E | 3-C |
-| 70 | New Zealand | RAO Raoul Island | 29.2 S | 177.9 W | 3-C |
-| 71 | New Zealand | URZ Urewera, North Island | 38.3 S | 177.1 E | 3-C |
-|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| 69 | New Zealand | EWZErewhon,South Island | 43.5 S | 170.9 E | 3-C |
+| 70 | New Zealand | RAORaoul Island | 29.2 S | 177.9 W | 3-C |
+| 71 | New Zealand | URZUrewera,North Island | 38.3 S | 177.1 E | 3-C |
 
-|  |  |  |
-| --- | --- | --- |
-|  | State responsible for laboratory | Name and place of laboratory |
-| 12 | New Zealand | National Radiation Laboratory, Christchurch |
-|  |  |  |
-
-|  |
+| ______ |
 | --- |
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | State responsible for station | Location | Latitude | Longitude |
-| 36 | New Zealand | Chatham Island | 44.0 S | 176.5 W |
-|  |  |  |  |  |
+### Table 2-A List of radionuclide stations
 
-### Annex 2 to the Protocol: List of Characterization Parameters for International Data Centre Standard Event Screening
+| ______ |
+| --- |
+
+|  | State responsible for station | Location | Latitude | Longitude |
+| --- | --- | --- | --- | --- |
+| 46 | New Zealand | Chatham Island | 44.0 S | 176.5 W |
+| 47 | New Zealand | Kaitaia | 35.1 S | 173.3 E |
+
+| ______ |
+| --- |
+
+### Table 2-B List of radionuclide laboratories
+
+| ______ |
+| --- |
+
+|  | State responsible for laboratory | Name and place of laboratory |
+| --- | --- | --- |
+| 12 | New Zealand | National Radiation Laboratory, Christchurch |
+
+| ______ |
+| --- |
+
+### Table 3 List of hydroacoustic stations
+
+| ______ |
+| --- |
+
+### Table 4 List of infrasound stations
+
+| ______ |
+| --- |
+
+|  | State responsible for station | Location | Latitude | Longitude |
+| --- | --- | --- | --- | --- |
+| 36 | New Zealand | Chatham Island | 44.0 S | 176.5 W |
+
+| ______ |
+| --- |
+
+### Annex 2 to the Protocol: List of characterization parameters for International Data Centre standard event screening
 
 - **(1.)** The International Data Centre standard event screening criteria shall be based on the standard event characterization parameters determined during the combined processing of data from all the monitoring technologies in the International Monitoring System.
   Standard event screening shall make use of both global and supplementary screening criteria to take account of regional variations where applicable.
