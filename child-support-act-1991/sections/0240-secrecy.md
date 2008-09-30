@@ -36,7 +36,7 @@
 
   - **(db)** the communication, to the chief executive of the Ministry of Justice or any officer of the Ministry of Justice authorised in that behalf, of information for the purpose of carrying into effect subpart 4 of Part 5A:
 
-  - **(dc)** the communication, to the Commissioner of Police or any member of the New Zealand Police authorised in that behalf, of information for the purpose of carrying into effect subpart 4 of Part 5A:
+  - **(dc)** the communication, to the Commissioner of Police or any Police employee authorised in that behalf, of information for the purpose of carrying into effect subpart 4 of Part 5A:
 
   - **(e)** The communication, to the chief executive of the Department for Courts or any officer of the Department for Courts authorised in that behalf, of information for the purposes of—
 
@@ -111,6 +111,7 @@
 - Subsection (2)(d) was amended, as from 15 April 2003, by section 12(1) War Pensions Amendment Act 2003 (2003 No 18) by inserting the words or Part 6 of the War Pensions Act 1954 after the words the Social Welfare (Transitional Provisions) Act 1990.
 - Subsection (2)(d) was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting the words New Zealand Superannuation and Retirement Income Act 2001 for the words New Zealand Superannuation Act 2001.
 - Subsection (2)(db) and (dc) was inserted, as from 26 September 2006, by section 45(1) Child Support Amendment Act 2006 (2006 No 42). *See* sections 46 to 49 of that Act as to the transitional provisions.
+- Section 240(2)(dc): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (2)(e) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words chief executive of the Department for Courts or any officer of the Department for Courts for the words Secretary for Justice or any officer of the Department of Justice.
 - Subsection (6)(a) was amended, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting the words department for the time being responsible for the administration of the Social Security Act 1964 for the words Department of Social Welfare.
 - Subsection (6)(b) was amended, as from 1 July 1995, by section 10(1) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Department for Courts for the words Department of Justice.
