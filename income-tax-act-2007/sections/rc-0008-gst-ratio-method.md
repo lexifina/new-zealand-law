@@ -89,7 +89,7 @@
 
 ### Modification
 
-- **(9)** Section RZ 4 (GST ratio method: 2008–09 and 2009–10 income years) modifies this section.
+- **(9)** Sections RZ 4 and RZ 5C (which relate to tax rate changes) modify this section.
 
 *Defined in this Act: amount, assessment, base amount, Commissioner, corresponding income year, GST, GST ratio, income tax, instalment date, pay, provisional tax, residual income tax, return, tax year, taxable supply, total taxable supplies, transitional year*
 
@@ -99,3 +99,4 @@
 - Section RC 8(3B): inserted, on 1 April 2008, by section 528(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(7B) heading: inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(7B): inserted, on 1 April 2008, by section 528(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 8(9): amended, on 1 October 2008, by section 40 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

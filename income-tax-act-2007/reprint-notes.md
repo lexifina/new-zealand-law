@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-It incorporates all the amendments to the Act as at 26 September 2008.
+It incorporates all the amendments to the Act as at 1 October 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -26,7 +26,7 @@ For more information about officialisation, please see Making online legislation
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5–8, 20–52
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5–8, 13–16, 20–52
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 4–26
 

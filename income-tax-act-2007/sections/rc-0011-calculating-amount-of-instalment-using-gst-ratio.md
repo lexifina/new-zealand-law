@@ -16,6 +16,10 @@
 
 ### Modification
 
-- **(4)** Section RZ 4 (GST ratio method: 2008–09 and 2009–10 income years) modifies this section.
+- **(4)** Sections RZ 4 and RZ 5C (which relate to tax rate changes) modify this section.
 
 *Defined in this Act: amount, GST, GST ratio, instalment date, pay, provisional tax, tax year, taxable period, taxable supply, total taxable supplies*
+
+## History
+
+- Section RC 11(4): amended, on 1 October 2008, by section 42 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

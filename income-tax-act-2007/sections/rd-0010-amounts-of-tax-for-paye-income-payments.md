@@ -9,7 +9,7 @@
 
 - **(2)** An employee who notifies their employer of their tax code may choose to have the amount of tax for an extra pay fixed as follows
 
-  - **(a)** for an employee whose taxable income for the income year is expected to be no more than $60,000, the rate set out in schedule 2, part B, table 1, row 2; or
+  - **(a)** for an employee whose taxable income for the income year is expected to be no more than $70,000, the rate set out in schedule 2, part B, table 1, row 2; or
 
   - **(b)** for other employees, the rate set out in schedule 2, part B, table 1, row 3.
 
@@ -30,3 +30,7 @@
 - **(4)** The Commissioner may provide tables for the calculation of an amount of tax for a PAYE income payment that may incorporate other relevant information.
 
 *Defined in this Act: amount, amount of tax, Commissioner, employee, employer, extra pay, gross, income, income tax liability, income year, notify, pay, PAYE income payment, schedular payment, tax code, taxable income*
+
+## History
+
+- Section RD 10(2)(a): amended, on 1 October 2008, by section 14(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

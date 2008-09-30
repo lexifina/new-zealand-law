@@ -24,7 +24,7 @@
 ### Relationships and modification of standard method
 
 - **(4)** Subsections (5) to (7) override subsection (3).
-  Section RZ 3 (Standard method: 2008–09 and 2009–10 income years) modifies subsection (3).
+  Sections RZ 3 and RZ 5B (which relate to tax rate changes) modify subsections (2) and (3).
 
 ### Estimation method
 
@@ -45,3 +45,7 @@
   In particular, they must detail the extent to which the amount of provisional tax relates to the policyholder base.
 
 *Defined in this Act: amount, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, residual income tax, return of income, tax year*
+
+## History
+
+- Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

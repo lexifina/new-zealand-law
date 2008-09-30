@@ -44,7 +44,7 @@
 
   - **(a)** the income year is 1 of the 4 income years before the income year in which the withdrawal is made; and
 
-  - **(b)** in the corresponding tax year, the total of the member’s taxable income and the employer’s superannuation contributions to the fund for the member’s benefit is less than $60,000.
+  - **(b)** in the corresponding tax year, the total of the member’s taxable income and the employer’s superannuation contributions to the fund for the member’s benefit is less than $70,000.
 
 ### Timing of income
 
@@ -64,3 +64,4 @@
 
 - Section CS 1(6) *Tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CS 1(6) *Tax rate*: amended, on 1 April 2008, by section 324 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CS 1(7)(b): amended, on 1 October 2008, by section 13(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
