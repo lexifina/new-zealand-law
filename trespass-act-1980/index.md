@@ -16,5 +16,6 @@
 - [Section 10: Informations](sections/0010-informations.md)
 - [Section 11: Offences and penalties](sections/0011-offences-and-penalties.md)
 - [Section 12: Weapons](sections/0012-weapons.md)
+- [Section 12A: Application of Act to public bars](sections/0012a-application-of-act-to-public-bars.md)
 - [Section 13: Savings](sections/0013-savings.md)
 - [Section 14: Repeal](sections/0014-repeal.md)
