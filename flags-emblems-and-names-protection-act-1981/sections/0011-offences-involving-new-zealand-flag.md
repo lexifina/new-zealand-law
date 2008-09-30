@@ -2,10 +2,10 @@
 
 - **(1)** Every person commits an offence against this Act who,—
 
-  - **(a)** Without lawful authority, alters the New Zealand Flag by the placement thereon of any letter, emblem, or representation:
+  - **(a)** without lawful authority, alters the New Zealand Flag by the placement thereon of any letter, emblem, or representation:
 
-  - **(b)** In or within view of any public place, uses, displays, destroys, or damages the New Zealand Flag in any manner with the intention of dishonouring it.
+  - **(b)** in or within view of any public place, uses, displays, destroys, or damages the New Zealand Flag in any manner with the intention of dishonouring it.
 
-- **(2)** In this section **the New Zealand Flag** means any flag of the design depicted in Schedule 1 to this Act or of any other design that so closely resembles it as to be likely to cause any person to believe that it is the design depicted in that Schedule.
+- **(2)** In this section **the New Zealand Flag** means any flag of the design depicted in Schedule 1 or of any other design that so closely resembles it as to be likely to cause any person to believe that it is the design depicted in that schedule.
 
-- **(3)** In any prosecution for an offence against this section the onus of proving that any alteration of the New Zealand flag was lawfully authorised shall be on the defendant.
+- **(3)** In any prosecution for an offence against this section the onus of proving that any alteration of the New Zealand Flag was lawfully authorised shall be on the defendant.

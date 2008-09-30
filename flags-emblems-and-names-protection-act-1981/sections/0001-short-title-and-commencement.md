@@ -2,4 +2,4 @@
 
 - **(1)** This Act may be cited as the Flags, Emblems, and Names Protection Act 1981.
 
-- **(2)** This Act shall come into force on the 1st day of January 1982.
+- **(2)** This Act shall come into force on 1 January 1982.
