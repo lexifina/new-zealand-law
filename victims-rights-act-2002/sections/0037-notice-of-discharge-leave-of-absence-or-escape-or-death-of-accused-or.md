@@ -24,10 +24,11 @@
 
 ## History
 
-- The heading to section 37 was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words or facility. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (1) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words or facility after the word hospital in both places where it occurs. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (1)(a) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words or as a special care recipient as defined in section 6(2) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 after the words Mental Health (Compulsory Assessment and Treatment) Act 1992. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (1)(b) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by substituting the words section 25(1)(a) or (b) or section 34(1)(b) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 for the words section 115(2)(a) or section 118(1) of the Criminal Justice Act 1985. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2)(b)(i) and (ii) was substituted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2)(b)(iii) was repealed, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (2)(d) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the words or facility after the word hospital. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 37 heading: amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(1): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(1)(a): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(1)(b): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(2)(b)(i): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(2)(b)(ii): substituted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(2)(b)(iii): repealed, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 37(2)(d): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).

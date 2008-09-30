@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 33A was inserted, as from 4 June 2005, by section 77 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 33A: inserted, on 4 June 2005, by section 77 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).

@@ -4,11 +4,9 @@ In this Act, unless the context otherwise requires,—
 
 **accused** or **person accused of the offence**, in relation to a victim, means a person charged (whether as a principal or party or accessory after the fact or otherwise) with the commission of the offence that affected the victim
 
-**child** means a boy or girl under the age of 14 years
+**child** means a boy or girl under the age of 14 years
 
 **facility** has the same meaning as in section 9 of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; and includes a secure facility within the meaning of that section
-
-> facility: this definition was inserted, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
 
 **hospital** has the same meaning as in section 2(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
@@ -26,9 +24,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** a parent or step-parent of the victim; or
 
-  - **(v)** a grandparent of the victim.
-
-> immediate family: paragraph (b) of this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+  - **(v)** a grandparent of the victim
 
 **incapable**, in relation to a person,—
 
@@ -72,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** the victim is a child or young person who is in the custody or under the guardianship or in the care of the chief executive or another person under that Act; or
 
-  - **(ii)** the victim is a child who is not married or in a civil union and who is placed under the guardianship of the Court by an order under section 31(1)(a) of the Care of Children Act 2004, and the Social Worker is appointed the agent of the Court by an order under section 31(1)(b) or section 33(1)(c)(ii) of that Act:
+  - **(ii)** the victim is a child who is not married or in a civil union and who is placed under the guardianship of the court by an order under section 31(1)(a) of the Care of Children Act 2004, and the Social Worker is appointed the agent of the court by an order under section 31(1)(b) or section 33(1)(c)(ii) of that Act:
 
 - **(d)** a welfare guardian of the victim, or manager of the property of the victim, appointed under the Protection of Personal and Property Rights Act 1988:
 
@@ -82,15 +78,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** the occasion for the attorney to act has arisen under section 98(3) of that Act
 
-> support person: paragraph (a) of this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
-
-> support person: paragraph (c)(ii) of this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words a child who is not married or in a civil union and who is for the words an unmarried child.
-
-> support person: paragraph (c)(ii) of this definition was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the words section 31(1)(a) of the Care of Children Act 2004 for the words section 10B(1)(a) of the Guardianship Act 1968.
-
-> support person: paragraph (c)(ii) of this definition was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the words section 31(1)(b) or section 33(1)(c)(ii) for the words section 10B(1)(b) or section 10D(1)(c)(ii).
-
-**victim** —
+**victim**—
 
 - **(a)** means—
 
@@ -114,10 +102,14 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** an offence relating to the same incident or series of incidents as that crime or offence
 
-**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
-
-> young person: this definition was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by adding the words or in a civil union.
+**young person** means a boy or girl of or over the age of 14 years but under 17 years; but does not include a person who is or has been married or in a civil union.
 
 ## History
 
-- Section 4 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4 *facility*: inserted, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 4 *immediate family* paragraph (b): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 4 *support person* paragraph (a): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 *support person* paragraph (c)(ii): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 4 *support person* paragraph (c)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4 *young person*: amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -4,4 +4,4 @@ A victim to whom this section applies may participate in the process for making 
 
 ## History
 
-- Section 47: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 47: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).

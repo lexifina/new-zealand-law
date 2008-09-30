@@ -10,4 +10,4 @@
 
   - **(a)** must make all reasonable efforts to ensure that any views the victim has on the application are ascertained; and
 
-  - **(b)** must inform the Court of any views ascertained under paragraph (a).
+  - **(b)** must inform the court of any views ascertained under paragraph (a).

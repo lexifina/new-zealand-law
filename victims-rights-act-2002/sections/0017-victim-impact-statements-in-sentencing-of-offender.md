@@ -8,4 +8,4 @@
 
   - **(c)** any other effects of the offence on the victim.
 
-- **(2)** When a person is a victim because of paragraph (a)(iii) of the definition of that term in section 4, then a reference in subsection (1)(a) to (c) of this section to **the victim** includes a reference to the child or young person concerned.
+- **(2)** When a person is a victim because of paragraph (a)(iii) of the definition of that term in section 4, then a reference in subsection (1)(a) to (c) of this section to the victim includes a reference to the child or young person concerned.

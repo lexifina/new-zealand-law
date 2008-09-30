@@ -70,7 +70,7 @@
 
 - [Section 31: Application of sections 32 to 38 and 47](sections/0031-application-of-sections-32-to-38-and-47.md)
 
-*Duties of police in relation to notice under sections 34 to 39*
+*Duties of Police in relation to notice under sections 34 to 39*
 
 - [Section 32: Police to give information about right to ask for notice and appointment of representative](sections/0032-police-to-give-information-about-right-to-ask-for-notice-and-appointme.md)
 
@@ -135,4 +135,4 @@
 
 ### Schedules
 
-- [Schedule: Enactments amended](schedules/schedule-enactments-amended.md)
+- [Schedule : Enactments amended](schedules/9999-enactments-amended.md)

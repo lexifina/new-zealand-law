@@ -1,6 +1,6 @@
 # Section 5: Directions about members of immediate family
 
-- **(1)** This section applies when an offence committed by a person results in the death of another person (person A) or in that other person being incapable.
+- **(1)** This section applies when an offence committed by a person results in the death of another person (**person A**) or in that other person being incapable.
 
 - **(2)** On an application for the purpose by or on behalf of a person who is not a member of person A's immediate family for the purposes of this Act, a judicial officer may give a direction that the person must be treated as if he or she were a member of person A's immediate family for the purposes of this Act.
 

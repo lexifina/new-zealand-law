@@ -4,4 +4,4 @@ If a person accused of the offence or, as the case requires, the offender, appli
 
 - **(a)** must make all reasonable efforts to ensure that any views the victim has about the release on bail of the person accused of the offence or, as the case requires, the offender, are ascertained; and
 
-- **(b)** must inform the Court of any views ascertained under paragraph (a).
+- **(b)** must inform the court of any views ascertained under paragraph (a).

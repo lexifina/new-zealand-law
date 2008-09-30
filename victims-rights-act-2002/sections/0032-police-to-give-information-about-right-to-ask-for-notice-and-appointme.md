@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 4 June 2005, by section 76 Prisoners’ and Victims’ Claims Act 2005 (2005 No 74) by inserting the words of this Act, or under section 20 of the Prisoners' and Victims' Claims Act 2005 after the expression section 39.
+- Section 32(1)(a): amended, on 4 June 2005, by section 76 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).

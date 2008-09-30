@@ -10,6 +10,10 @@
 
 - **(3)** Subsection (1) does not apply to—
 
-  - **(a)** the victim concerned, a member of court staff, member of the police, probation officer, or prosecutor; and
+  - **(a)** the victim concerned, a member of court staff, Police employee, probation officer, or prosecutor; and
 
   - **(b)** any other person (other than the offender) if the judicial officer, in his or her discretion and on an application for the purpose, orders that the other person need not return the copy or copies of the statement.
+
+## History
+
+- Section 24(3)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
