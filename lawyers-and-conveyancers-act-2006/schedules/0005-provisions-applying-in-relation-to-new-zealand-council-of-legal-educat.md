@@ -88,11 +88,11 @@ The members of the Council, and the members of any committee appointed by the Co
 
   - **(d)** recognition of—
 
-    - **(i)** the aims and aspirations of Maori; and
+    - **(i)** the aims and aspirations of Māori; and
 
-    - **(ii)** the employment requirements of Maori; and
+    - **(ii)** the employment requirements of Māori; and
 
-    - **(iii)** the need for involvement of Maori as employees of the employer operating the policy; and
+    - **(iii)** the need for involvement of Māori as employees of the employer operating the policy; and
 
   - **(e)** opportunities for the enhancement of the abilities of individual employees; and
 
@@ -166,7 +166,7 @@ Any money which belongs to the Council and which is not immediately required for
 
   - **(b)** by 2 members of the Council.
 
-- **(4)** The common seal of the Council must be judicially noticed in all Courts and for all purposes.
+- **(4)** The common seal of the Council must be judicially noticed in all courts and for all purposes.
 
 ## 16: Exemption from income tax
 

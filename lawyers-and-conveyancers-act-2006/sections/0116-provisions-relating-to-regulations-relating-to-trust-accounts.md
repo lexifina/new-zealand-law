@@ -40,4 +40,4 @@
 
 - **(5)** Regulations made under section 115 do not limit or derogate from the disciplinary powers of a Standards Committee or the Disciplinary Tribunal under this Act or of the Appeals Council under the Institute of Chartered Accountants of New Zealand Act 1996.
 
-- **(6)** Without prejudice to subsection (5) of this section, wilful failure to comply with any regulations made under section 115 is, if the High Court thinks fit, ground for the exercise of the High Court's summary jurisdiction under this Act.
+- **(6)** Without prejudice to subsection (5), wilful failure to comply with any regulations made under section 115 is, if the High Court thinks fit, ground for the exercise of the High Court's summary jurisdiction under this Act.

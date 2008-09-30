@@ -22,7 +22,7 @@
 
 - **(3)** The person appointed as the Legal Complaints Review Officer may, at any time, resign his or her office by giving notice in writing to that effect to the Minister.
 
-> Schedule 3 clause 2(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+> Schedule 3 clause 2(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 ## 3: Deputy Legal Complaints Review Officer
 
@@ -92,7 +92,7 @@ There is to be paid to the Legal Complaints Review Officer and the Deputy Legal 
 
   as witnesses have in a court of law.
 
-- **(2)** In this section, Legal Complaints Review Officer includes an investigator and any other person acting on behalf of, or as the delegate of, the Legal Complaints Review Officer.
+- **(2)** In this section, **Legal Complaints Review Officer** includes an investigator and any other person acting on behalf of, or as the delegate of, the Legal Complaints Review Officer.
 
 ## 9: Privileges and immunities of counsel
 
@@ -120,11 +120,13 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 
     - **(iv)** the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or
 
-  - **(c)** to a member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty; or
+  - **(c)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 
   - **(d)** to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 1952 or any other enactment; or
 
   - **(e)** in evidence in any court.
+
+> Schedule 3 clause 10(c): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
 
 ## 11: Legal Complaints Review Officer not personally liable
 

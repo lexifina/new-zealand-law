@@ -1,6 +1,6 @@
 # Section 8: Misconduct defined in relation to conveyancing practitioner and incorporated conveyancing firm
 
-- **(1)** In this Act, misconduct, in relation to a conveyancing practitioner or an incorporated conveyancing firm,—
+- **(1)** In this Act, **misconduct**, in relation to a conveyancing practitioner or an incorporated conveyancing firm,—
 
   - **(a)** means conduct of the conveyancing practitioner or incorporated conveyancing firm that occurs at a time when he or she or it is providing regulated services and is conduct—
 

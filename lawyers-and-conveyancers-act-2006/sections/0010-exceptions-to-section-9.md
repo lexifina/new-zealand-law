@@ -48,6 +48,6 @@
 
 ## History
 
-- Section 10(1)(a): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 10(1)(c): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 10(4): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 10(1)(a): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 10(1)(c): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 10(4): amended (with effect from 1 August 2008), on 4 August 2008, by section 7 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

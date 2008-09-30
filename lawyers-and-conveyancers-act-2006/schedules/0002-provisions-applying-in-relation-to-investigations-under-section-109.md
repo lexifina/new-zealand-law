@@ -1,6 +1,6 @@
 # Schedule 2: Provisions applying in relation to investigations under section 109
 
-*Made under s 109(5)*
+*Made under s 109(5)*
 
 ## 1: Power to examine accounts
 
@@ -62,11 +62,13 @@ A person appointed under section 109 must not communicate any matter that may co
 
 - **(f)** to the Legal Complaints Review Officer; or
 
-- **(g)** to a member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty; or
+- **(g)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
 
 - **(h)** to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 1952 or any other enactment; or
 
 - **(i)** in evidence in any court.
+
+> Schedule 2 clause 4(g): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
 
 ## 5: Restrictions on publication by New Zealand Law Society and New Zealand Society of Conveyancers
 
@@ -86,9 +88,11 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 
 - **(d)** to the Council of the Institute of Chartered Accountants of New Zealand:
 
-- **(e)** to a member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty:
+- **(e)** to a constable or member of the Serious Fraud Office acting in the performance of his or her duty:
 
 - **(f)** to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the Land Transfer Act 1952 or any other enactment.
+
+> Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
 
 ## 7: Power to give information to client
 

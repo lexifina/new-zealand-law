@@ -12,4 +12,4 @@
 
   - **(a)** section 165(2); and
 
-  - **(b)** any order made by the Court under this Part.
+  - **(b)** any order made by the court under this Part.

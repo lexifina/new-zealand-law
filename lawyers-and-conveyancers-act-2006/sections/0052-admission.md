@@ -8,7 +8,7 @@
 
   - **(b)** the candidate has taken the following oath:
 
-    I, AB, swear that I will truly and honestly conduct myself in the practice of a barrister and solicitor according to the best of my knowledge and ability.
+    “I, AB, swear that I will truly and honestly conduct myself in the practice of a barrister and solicitor according to the best of my knowledge and ability.”
 
 - **(3)** A candidate seeking admission on the ground that he or she is qualified under section 49(4) must apply to the High Court.
 

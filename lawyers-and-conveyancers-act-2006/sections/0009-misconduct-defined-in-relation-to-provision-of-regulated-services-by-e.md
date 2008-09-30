@@ -80,8 +80,8 @@
 
 ## History
 
-- Section 9(1)(h): amended (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 9(1)(i): added (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 9(1)(j): added (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 9(1A): inserted (with effect from 1 August 2008), on 4 August 2008, by section 6(2) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 9(1B): inserted (with effect from 1 August 2008), on 4 August 2008, by section 6(2) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1)(h): amended (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1)(i): added (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1)(j): added (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1A): inserted (with effect from 1 August 2008), on 4 August 2008, by section 6(2) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 9(1B): inserted (with effect from 1 August 2008), on 4 August 2008, by section 6(2) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

@@ -8,4 +8,8 @@
 
   - **(b)** that any money or other property entrusted to the practitioner or former practitioner or a related person or entity or any records or documents belonging to the practitioner or former practitioner or a related person or entity or held in the possession of the practitioner or former practitioner or under the control of the practitioner or former practitioner or related person or entity in the course of the practitioner's or former practitioner's practice are or may be held on the premises in respect of which the warrant is issued.
 
-- **(3)** Where any person is empowered by a warrant issued under subsection (1) to enter upon any premises, that person may be accompanied when so entering by a member of the police and must be so accompanied when so entering a dwellinghouse.
+- **(3)** Where any person is empowered by a warrant issued under subsection (1) to enter upon any premises, that person may be accompanied when so entering by a constable and must be so accompanied when so entering a dwellinghouse.
+
+## History
+
+- Section 172(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

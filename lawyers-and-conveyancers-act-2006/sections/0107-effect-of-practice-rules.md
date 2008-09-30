@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 107(1): amended (with effect from 1 August 2008), on 4 August 2008, by section 10 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 107(1): amended (with effect from 1 August 2008), on 4 August 2008, by section 10 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

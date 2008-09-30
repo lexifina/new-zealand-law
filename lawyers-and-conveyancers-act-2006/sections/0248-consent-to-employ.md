@@ -28,7 +28,7 @@
 
   - **(d)** the work on which that person will be employed and the extent to which, and the manner in which, the carrying out of that work by that person will be supervised:
 
-  - **(e)** the previous record, in relation to disciplinary matters; of that person:
+  - **(e)** the previous record, in relation to disciplinary matters, of that person:
 
   - **(f)** the relevance of the nature of the penalty imposed on that person by way of suspension, striking off, cancellation of registration, or disqualification.
 

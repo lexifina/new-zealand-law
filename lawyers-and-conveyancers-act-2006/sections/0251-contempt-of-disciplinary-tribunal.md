@@ -8,4 +8,8 @@
 
   - **(c)** wilfully and without lawful excuse disobeys any order or direction of the Disciplinary Tribunal in the course of the hearing of any proceedings.
 
-- **(2)** A member of the Disciplinary Tribunal may order the exclusion from a sitting of the Disciplinary Tribunal of any person whose behaviour, in that member's opinion, constitutes an offence against subsection (1), whether or not that person is charged with the offence; and any member of the police may take such steps as are reasonably necessary to enforce such an exclusion.
+- **(2)** A member of the Disciplinary Tribunal may order the exclusion from a sitting of the Disciplinary Tribunal of any person whose behaviour, in that member's opinion, constitutes an offence against subsection (1), whether or not that person is charged with the offence; and any constable may take such steps as are reasonably necessary to enforce such an exclusion.
+
+## History
+
+- Section 251(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -54,7 +54,7 @@
 
 - **(6)** In this section,—
 
-  **company** —
+  **company**—
 
   - **(a)** means a company registered under the Companies Act 1955 or the Companies Act 1993, as the case may be; and
 

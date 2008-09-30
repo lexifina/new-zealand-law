@@ -46,4 +46,4 @@
 
   - **(d)** any book, map, plan, graph, or drawing:
 
-  - **(e)** any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced.
+  - **(e)** any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced.

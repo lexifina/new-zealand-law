@@ -12,8 +12,7 @@ The functions of the New Zealand Society of Conveyancers, in administering the c
 
 - **(e)** to ensure throughout New Zealand both the consistency and the quality of the complaints service:
 
-- **(f)** to provide assistance to.
-  Conveyancing Practitioners Standards Committees and to the office of each such committee:
+- **(f)** to provide assistance to Conveyancing Practitioners Standards Committees and to the office of each such committee:
 
 - **(g)** to provide to the Legal Complaints Review Officer copies of any complaints that the New Zealand Society of Conveyancers receives about the operation of the complaints service:
 

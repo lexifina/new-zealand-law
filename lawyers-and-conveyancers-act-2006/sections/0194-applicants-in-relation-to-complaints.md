@@ -1,6 +1,6 @@
 # Section 194: Applicants in relation to complaints
 
-- **(1)** This section applies to any determination, requirement, or order made, or direction given, by a Standards Committee (or by any person on its behalf or with its authority)
+- **(1)** This section applies to any determination, requirement, or order made, or direction given, by a Standards Committee (or by any person on its behalf or with its authority)—
 
   - **(a)** in relation to a complaint (including a decision to take no action or no further action on a complaint); or
 

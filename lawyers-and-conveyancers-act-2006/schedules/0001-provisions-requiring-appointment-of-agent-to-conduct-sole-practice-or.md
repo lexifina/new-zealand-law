@@ -2,7 +2,7 @@
 
 *Made under s 44*
 
-### Appointment of agent to conduct sole practice or act as board of incorporated firm
+### *Appointment of agent to conduct sole practice or act as board of incorporated firm*
 
 ## 1: Interpretation
 
@@ -190,9 +190,9 @@ Nothing in this Act prevents—
 
 Clauses 2 to 17 apply despite anything to the contrary in the Property Law Act 2007 or the Companies Act 1993 or any rule of law.
 
-> Schedule 1 clause 18 heading: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+> Schedule 1 clause 18 heading: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 
-> Schedule 1 clause 18: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+> Schedule 1 clause 18: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 
 ## 19: Powers of manager or administrator of estate of mentally disordered or deceased practitioner
 

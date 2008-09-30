@@ -2,7 +2,7 @@
 
 - **(1)** Subject to this Act, the Council may, from time to time, by resolution, make, alter, or revoke any regulations not inconsistent with this Act that are necessary or expedient in respect of—
 
-  - **(a)** any course of study and the practical training and experience of candidates for admission as barristers and solicitors of the Court:
+  - **(a)** any course of study and the practical training and experience of candidates for admission as barristers and solicitors of the court:
 
   - **(b)** any matters that by this Act are required or permitted to be prescribed, or with respect to which regulations are necessary or expedient for giving effect to the provisions of this Act, in relation to legal education.
 

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 284(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 284(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

@@ -88,13 +88,13 @@ In this Act, unless the context otherwise requires,—
 
 **department** has the meaning given to it by section 2(1) of the Public Finance Act 1989
 
-**director**, in relation to an incorporated firm, means a director as defined in section 126 of the Companies Act 1993
-
 **direct supervision** has,—
 
 - **(a)** in relation to a lawyer who provides regulated services, the meaning given to it by the practice rules of the New Zealand Law Society; and
 
 - **(b)** in relation to a conveyancing practitioner who provides regulated services, the meaning given to it by the practice rules of the New Zealand Society of Conveyancers
+
+**director**, in relation to an incorporated firm, means a director as defined in section 126 of the Companies Act 1993
 
 **Disciplinary Tribunal** means the New Zealand Lawyers and Conveyancers Disciplinary Tribunal established by section 226
 
@@ -114,7 +114,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** in relation to the New Zealand Defence Force, a member of the Armed Forces; and
 
-- **(b)** in relation to the Police of New Zealand, a member of the police
+- **(b)** in relation to the Police of New Zealand, a constable
 
 **employer organisation** means an organisation—
 
@@ -142,7 +142,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** the interests of its members in their capacity as health practitioners
 
-**High Court** means the High Court of New Zealand; and includes a Judge of that Court
+**High Court** means the High Court of New Zealand; and includes a Judge of that court
 
 **incorporated conveyancing firm** means, subject to sections 15 and 16, a company that—
 
@@ -350,7 +350,7 @@ whether of New Zealand or any other country
 
   - **(ii)** is a director or shareholder of an incorporated law firm or incorporated conveyancing firm in which the practitioner practices
 
-**relative**, in relation to a conveyancing practitioner or lawyer, means, for the purposes of the definitions in this section of *incorporated conveyancing firm* and *incorporated law firm*, any of the following
+**relative**, in relation to a conveyancing practitioner or lawyer, means, for the purposes of the definitions in this section of incorporated conveyancing firm and incorporated law firm, any of the following:
 
 - **(a)** a spouse, civil union partner, or de facto partner of the conveyancing practitioner or lawyer:
 
@@ -442,6 +442,7 @@ whether of New Zealand or any other country
 
 ## History
 
-- Section 6 *employer organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 6 *health professional organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
-- Section 6 *union*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 *employee*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 6 *employer organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 *health professional organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 6 *union*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

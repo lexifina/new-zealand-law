@@ -3,15 +3,16 @@
 In this Part, unless the context otherwise requires,—
 
 **agent** means any of the following classes of persons:
-(a) in relation to a lawyer,—
 
-- **(i)** any person who is, in relation to the lawyer, a related person or entity:
+- **(a)** in relation to a lawyer,—
 
-- **(ii)** any agent, employer, or employee of the lawyer (whether or not that agent, employer, or employee is a lawyer):
+  - **(i)** any person who is, in relation to the lawyer, a related person or entity:
 
-- **(iii)** any agent or employee of a person who is, in relation to the lawyer, a related person or entity (whether or not that agent or employee is a lawyer):
+  - **(ii)** any agent, employer, or employee of the lawyer (whether or not that agent, employer, or employee is a lawyer):
 
-- **(iv)** any partner or director or other person who controls or manages a body that is, in relation to the lawyer, a related entity:
+  - **(iii)** any agent or employee of a person who is, in relation to the lawyer, a related person or entity (whether or not that agent or employee is a lawyer):
+
+  - **(iv)** any partner or director or other person who controls or manages a body that is, in relation to the lawyer, a related entity:
 
 - **(b)** in relation to a conveyancing practitioner,—
 

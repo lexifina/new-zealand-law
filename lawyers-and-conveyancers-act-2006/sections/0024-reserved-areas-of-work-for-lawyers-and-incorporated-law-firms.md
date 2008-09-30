@@ -2,9 +2,9 @@
 
 - **(1)** A person commits an offence—
 
-  - **(a)** who, for gain or reward (whether direct or indirect) and not being a lawyer or an incorporated law firm, carries out work of a kind described in paragraph (a) of the definition of *reserved areas of work* (as set out in section 6); or
+  - **(a)** who, for gain or reward (whether direct or indirect) and not being a lawyer or an incorporated law firm, carries out work of a kind described in paragraph (a) of the definition of reserved areas of work (as set out in section 6); or
 
-  - **(b)** who, not being a lawyer, carries out work of a kind described in paragraph (b) or paragraph (c) or paragraph (d) of the definition of *reserved areas of work* (as set out in section 6).
+  - **(b)** who, not being a lawyer, carries out work of a kind described in paragraph (b) or paragraph (c) or paragraph (d) of the definition of reserved areas of work (as set out in section 6).
 
 - **(1A)** For the purposes of subsection (1), an employer organisation or a union does not carry out work of the kind referred to in paragraph (a) or (b) of that subsection merely because—
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 24(1A): inserted (with effect from 1 August 2008), on 4 August 2008, by section 8 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
+- Section 24(1A): inserted (with effect from 1 August 2008), on 4 August 2008, by section 8 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

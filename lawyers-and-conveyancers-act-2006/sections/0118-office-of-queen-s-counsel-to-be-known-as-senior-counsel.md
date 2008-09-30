@@ -24,7 +24,7 @@
 
 - **(4)** Nothing in this section prevents any barrister who held the rank of Queen's Counsel immediately before the commencement of this section from using, in relation to himself or herself, after the commencement of this section,—
 
-  - **(a)** the words Queen's Counsel or the abbreviation QC ; or
+  - **(a)** the words Queen's Counsel or the abbreviation QC; or
 
   - **(b)** if the Sovereign for the time being is a King, the words King's Counsel or the abbreviation KC.
 

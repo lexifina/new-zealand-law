@@ -1,6 +1,6 @@
 # Schedule 4: Provisions applying in relation to Disciplinary Tribunal
 
-*Made under s 260*
+*Made under s 260*
 
 ## 1: Oath of office
 
@@ -42,7 +42,7 @@ Each member of the Disciplinary Tribunal must, before entering on the performanc
 
 - **(7)** The powers of the Disciplinary Tribunal are not affected by any vacancy in its membership.
 
-> Schedule 4 clause 3(3): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+> Schedule 4 clause 3(3): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
 ## 4: Remuneration of chairperson, deputy chairperson, and lay members
 

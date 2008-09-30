@@ -1,6 +1,6 @@
 # Section 286: Chairperson
 
-- **(1)** Subject to subsection (2), the Council may, from time to time, appoint 1 of its members to be the chairperson of the Council.
+- **(1)** Subject to subsection (2), the Council may, from time to time, appoint one of its members to be the chairperson of the Council.
 
 - **(2)** If the Chief Justice is a member, the Chief Justice is to be the chairperson unless he or she otherwise determines.
 

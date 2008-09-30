@@ -1,6 +1,6 @@
 # Section 159: Power to notify Registrar-General of Land
 
-- **(1)** If a Standards Committee makes a determination of the kind described in section 152(2)(a) or (b), that Standards Committee may give written notice of the making of the determination to the Registrar-General of Land if the Standards Committee considers that, the giving of notice of the making of that determination to the Registrar-General is or may be relevant to the discharge by the Registrar-General of his or her duties under the Land Transfer Act 1952 or any other enactment.
+- **(1)** If a Standards Committee makes a determination of the kind described in section 152(2)(a) or (b), that Standards Committee may give written notice of the making of the determination to the Registrar-General of Land if the Standards Committee considers that the giving of notice of the making of that determination to the Registrar-General is or may be relevant to the discharge by the Registrar-General of his or her duties under the Land Transfer Act 1952 or any other enactment.
 
 - **(2)** If the determination is of the kind described in section 152(2)(a), the notice must—
 

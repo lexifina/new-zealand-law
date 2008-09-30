@@ -12,7 +12,7 @@
 
   - **(b)** may order that the barrister and solicitor be suspended from practice as a barrister or as a solicitor or as both until the decision of the Court of Appeal on the application is given.
 
-- **(3)** If a case is reserved for the consideration of the Court of Appeal, that Court—
+- **(3)** If a case is reserved for the consideration of the Court of Appeal, that court—
 
   - **(a)** must, as soon as practicable, consider the application and grant or dismiss it; and
 

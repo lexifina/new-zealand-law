@@ -18,8 +18,12 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 - **(f)** a chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants of New Zealand Act 1996):
 
-- **(g)** any member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty:
+- **(g)** any Police employee or member of the Serious Fraud Office acting in the performance of his or her duty:
 
 - **(h)** the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 1952 or any other enactment:
 
 - **(i)** any client of the practitioner or former practitioner to whom, or of the incorporated firm or former incorporated firm to which, the report relates.
+
+## History
+
+- Section 150(g): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

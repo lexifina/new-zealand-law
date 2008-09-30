@@ -6,4 +6,4 @@
 
   - **(a)** section 168; and
 
-  - **(b)** any order made by the Court under any provision of this Part.
+  - **(b)** any order made by the court under any provision of this Part.

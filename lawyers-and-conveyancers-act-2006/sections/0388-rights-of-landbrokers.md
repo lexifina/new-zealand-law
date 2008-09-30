@@ -12,15 +12,15 @@
 
   - **(a)** the registration of that person as a conveyancer; or
 
-  - **(b)** the close of the period of 12 months referred to in subsection (2) of this section.
+  - **(b)** the close of the period of 12 months referred to in subsection (2).
 
 - **(4)** Nothing in this Act prevents a person to whom this section applies from acting as a landbroker in the period beginning with the date on which this Act received the Royal assent and ending with the earlier of—
 
   - **(a)** the registration of that person as a conveyancer; or
 
-  - **(b)** the close of the period of 12 months referred to in subsection (2) of this section.
+  - **(b)** the close of the period of 12 months referred to in subsection (2).
 
-- **(5)** Nothing in sections 32, 33, and 35 prevents a person to whom this section applies from carrying out, in the period beginning with the date on which this Act received the Royal assent and ending with the close of the period of 12 months referred to in subsection (2) of this section, any of the following actions:
+- **(5)** Nothing in sections 32, 33, and 35 prevents a person to whom this section applies from carrying out, in the period beginning with the date on which this Act received the Royal assent and ending with the close of the period of 12 months referred to in subsection (2), any of the following actions:
 
   - **(a)** providing conveyancing services in New Zealand and describing himself or herself as a conveyancing practitioner, conveyancer, or landbroker:
 

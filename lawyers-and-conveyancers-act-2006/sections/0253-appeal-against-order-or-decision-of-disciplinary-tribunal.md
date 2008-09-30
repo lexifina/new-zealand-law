@@ -24,8 +24,8 @@
 
   - **(a)** must be by way of rehearing; and
 
-  - **(b)** must be made within such time and in such form as may be prescribed by rules of Court; and
+  - **(b)** must be made within such time and in such form as may be prescribed by rules of court; and
 
-  - **(c)** must be heard in such manner as may be prescribed by rules of Court.
+  - **(c)** must be heard in such manner as may be prescribed by rules of court.
 
 - **(4)** On hearing an appeal under subsection (1), the High Court may confirm, reverse, or modify the order or decision appealed against.

@@ -20,7 +20,7 @@ The functions of the Disciplinary Tribunal are—
 
   - **(iii)** has had his or her registration as a conveyancing practitioner cancelled by an order made under this Act; or
 
-  - **(iv)** is disqualified, by an order made under section 242(1)(h), from employment in connection with a practitioner's or incorporated flutes practice:
+  - **(iv)** is disqualified, by an order made under section 242(1)(h), from employment in connection with a practitioner's or incorporated firm's practice:
 
 - **(g)** to make rules, not inconsistent with this Act, in respect of the making, hearing, and determination of applications, inquiries, appeals, and other proceedings before the Disciplinary Tribunal:
 

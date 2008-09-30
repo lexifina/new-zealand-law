@@ -8,7 +8,7 @@
 
     - **(ii)** provides regulated services to the public; and
 
-    - **(iii)** is a conveyancing practitioner who is obliged by section 112(1) to keep records in respect. of trust accounts and valuable property:
+    - **(iii)** is a conveyancing practitioner who is obliged by section 112(1) to keep records in respect of trust accounts and valuable property:
 
   - **(b)** every incorporated conveyancing firm that—
 

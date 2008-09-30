@@ -2,7 +2,7 @@
 
 - **(1)** Practice rules made by the New Zealand Law Society—
 
-  - **(a)** must provide for the issue of practising certificates to persons as *barristers* or *barristers and solicitors*:
+  - **(a)** must provide for the issue of practising certificates to persons as barristers or barristers and solicitors:
 
   - **(b)** may require lawyers, or any class of lawyers, to undertake ongoing legal education relating to the law or the practice of law.
 

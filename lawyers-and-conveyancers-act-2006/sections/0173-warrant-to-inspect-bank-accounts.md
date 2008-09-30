@@ -4,7 +4,7 @@
 
   - **(a)** to examine or audit the account of any person in any bank; and
 
-  - **(b)** for the purpose of the examination or audit—
+  - **(b)** for the purpose of the examination or audit,—
 
     - **(i)** to require any officer of the bank to produce any document or provide any information that relates to that account and is in the bank's custody, care, or control; and
 

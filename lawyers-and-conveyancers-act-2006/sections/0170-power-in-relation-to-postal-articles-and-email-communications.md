@@ -6,7 +6,7 @@
 
   - **(b)** on any postal operator or on any person in charge of a mail distribution centre operated by or on behalf of a postal operator or on both a notice requiring the postal operator or person or both to cause to be delivered to the Standards Committee all postal articles addressed to the practitioner or former practitioner at the practitioner's or former practitioner's office address:
 
-  - **(c)** on any internet service provider a notice requiring the internet service provider to cause to be delivered to the Standards Committee exact copies of all emails addressed to the practitioner at any email address used at any time by the practitioner or former practitioner for business purposes.
+  - **(c)** on any Internet service provider a notice requiring the Internet service provider to cause to be delivered to the Standards Committee exact copies of all emails addressed to the practitioner at any email address used at any time by the practitioner or former practitioner for business purposes.
 
 - **(2)** Every person who is served with a notice under subsection (1) must comply with that notice.
 

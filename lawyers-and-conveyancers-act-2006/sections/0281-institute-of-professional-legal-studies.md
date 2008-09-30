@@ -14,7 +14,7 @@
 
     - **(i)** to disestablish the Institute of Professional Legal Studies and any branches of that institute; and
 
-    - **(ii)** to establish or incorporate, or to join in establishing or incorporating, a body, whether corporate or not, that has, among other things, the capacity to carry out functions and activities comparable f to those that, at the commencement of this section, are being discharged and carried out by the Institute of Professional Legal Studies; and
+    - **(ii)** to establish or incorporate, or to join in establishing or incorporating, a body, whether corporate or not, that has, among other things, the capacity to carry out functions and activities comparable to those that, at the commencement of this section, are being discharged and carried out by the Institute of Professional Legal Studies; and
 
     - **(iii)** to transfer to any body corporate of the kind referred to in subparagraph (ii), on such terms and conditions as the Council thinks fit, such of the funds of the Council and such of the other property of the Council as the Council considers appropriate, having regard to the manner in which the Council may be required to discharge its own functions; or
 

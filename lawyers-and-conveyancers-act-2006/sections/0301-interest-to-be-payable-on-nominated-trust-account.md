@@ -8,7 +8,7 @@
 
   - **(b)** if the bank held no such interest-bearing deposit account in that practitioner's or incorporated firm's name during that month, the rate of interest that would have been paid by that bank, during that month, in respect of the money in that nominated trust account if that money had been deposited, at call, in an interest-bearing deposit account at that bank.
 
-- **(3)** Interest payable on a nominated trust account is payable on the daily balance of that account (as that account stands at the close of business of each day or, where the bank is not open for business on any day; at the close of that day), and must be calculated monthly.
+- **(3)** Interest payable on a nominated trust account is payable on the daily balance of that account (as that account stands at the close of business of each day or, where the bank is not open for business on any day, at the close of that day), and must be calculated monthly.
 
 - **(4)** Where the rate of interest required to be applied for the purposes of subsection (1) varies during any month, the rate of interest to be applied is to be the average rate of interest for that month (as determined in accordance with subsection (2)).
 

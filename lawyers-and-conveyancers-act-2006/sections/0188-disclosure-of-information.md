@@ -12,7 +12,7 @@
 
   - **(e)** any person, being an employee or former employee or officer or former officer of a person or body that is employed or has been employed under section 147(2)(c).
 
-- **(2)** No person to whom this section applies may Communicate any matter that came to the knowledge of that person or the employer of that person in the course of the exercise by that person, or the employer of that person, of powers conferred by this Act on that person, or the employer of that person, in relation to any complaint made, or inquiry or investigation conducted, under this Act except—
+- **(2)** No person to whom this section applies may communicate any matter that came to the knowledge of that person or the employer of that person in the course of the exercise by that person, or the employer of that person, of powers conferred by this Act on that person, or the employer of that person, in relation to any complaint made, or inquiry or investigation conducted, under this Act except—
 
   - **(a)** for the purposes of the inquiry or investigation; or
 
@@ -30,7 +30,7 @@
 
     - **(iv)** the Disciplinary Tribunal of the Institute of Chartered Accountants of New Zealand; or
 
-  - **(e)** to a member of the New Zealand Police or the Serious Fraud Office acting in the performance of his or her duty; or
+  - **(e)** to a Police employee or member of the Serious Fraud Office acting in the performance of his or her duty; or
 
   - **(f)** to any person who—
 
@@ -41,3 +41,7 @@
   - **(g)** to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the Land Transfer Act 1952 or any other enactment; or
 
   - **(h)** in evidence in any court.
+
+## History
+
+- Section 188(2)(e): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
