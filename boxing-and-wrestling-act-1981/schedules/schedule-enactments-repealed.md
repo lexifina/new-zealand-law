@@ -1,19 +1,23 @@
 # Schedule: Enactments repealed
 
-*Made under Section 12(1)*
+*Made under s 12(1)*
 
-1927, No 35— The Police Offences Act 1927: sections 64 to 72.
-(Reprinted 1973, Vol 2, p 1577)
+### Police Offences Act 1927 (1927 No 35) (Reprinted 1973, Vol 2, p 1577)
 
-1956, No 57— The Police Offences Amendment Act 1956: section 5.
-(Reprinted 1973, Vol 2, p 1639)
+*Amendment(s) incorporated in the Act(s)*.
 
-57, No 87— The Summary Proceedings Act 1957:
-So much of Schedule 3 as relates to section 68 of the Police Offences Act 1927.
-(Reprinted 1975, Vol 4, p 3107)
+### Police Offences Amendment Act 1956 (1956 No 57) (Reprinted 1973, Vol 2, p 1639)
 
-1965, No 7— The Police Offences Amendment Act 1965: section 6.
-(Reprinted 1973, Vol 2, p 1641)
+*Amendment(s) incorporated in the Act(s)*.
 
-1967, No 154— The Police Offences Amendment Act 1967: so much of Schedule 1 as relates to section 68 of the Police Offences Act 1927.
-(Reprinted 1973, Vol 2, p 1642)
+### Police Offences Amendment Act 1965 (1965 No 7) (Reprinted 1973, Vol 2, p 1641)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Police Offences Amendment Act 1967 (1967 No 154) (Reprinted 1973, Vol 2, p 1642)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Summary Proceedings Act 1957 (1957 No 87) (Reprinted 1975, Vol 4, p 3107)
+
+*Amendment(s) incorporated in the Act(s)*.

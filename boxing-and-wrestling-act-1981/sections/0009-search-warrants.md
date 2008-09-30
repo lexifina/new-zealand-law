@@ -4,4 +4,4 @@ Any District Court Judge or Justice or Community Magistrate, or any Registrar of
 
 ## History
 
-- Section 9 was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting the words or Community Magistrate.
+- Section 9: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
