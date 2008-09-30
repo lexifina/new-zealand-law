@@ -12,4 +12,4 @@ Where an employee resumes service with the same employer at the end of a period 
 
 ## History
 
-- Sections 7A and 7B were inserted, as from 1 April 2004, by section 9 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 7A: inserted, on 1 April 2004, by section 9 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

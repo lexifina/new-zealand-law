@@ -1,11 +1,11 @@
 # Schedule 1: Enactments repealed
 
-*Made under Section 17(1)*
+*Made under s 17(1)*
 
-1961, No 116—The National Military Service Act 1961.
+### National Military Service Act 1961 (1961 No 116)
 
-1964, No 25—The National Military Service Amendment Act 1964.
+### National Military Service Amendment Act 1964 (1964 No 25)
 
-1968, No 9—The National Military Service Amendment Act 1968.
+### National Military Service Amendment Act 1968 (1968 No 9)
 
-1969, No 60—The National Military Service Amendment Act 1969.
+### National Military Service Amendment Act 1969 (1969 No 60)

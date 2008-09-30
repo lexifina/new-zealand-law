@@ -22,10 +22,10 @@
 
   - **(a)** in accordance with the terms of the employee's employment; or
 
-  - **(b)** by reference to the employee's hours of work before any period of leave without pay began, in the case of a period of leave without pay that started longer than 12 months ago.
+  - **(b)** by reference to the employee's hours of work before any period of leave without pay began, in the case of a period of leave without pay that started longer than 12 months ago.
 
 - **(4)** **Week** means the employee's ordinary working week.
 
 ## History
 
-- Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 14ZP: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

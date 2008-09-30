@@ -16,7 +16,9 @@
 
   - **(a)** after the expiration of 26 weeks from the date on which the subject matter of the complaint arose; or
 
-  - **(b)** after the expiration of 8 weeks from the expiry of any period of volunteers leave taken by the employee,—whichever is the later.
+  - **(b)** after the expiration of 8 weeks from the expiry of any period of volunteers leave taken by the employee,—
+
+  whichever is the later.
 
 - **(3)** The procedures provided in sections 14ZG to 14ZL may be used before or after the making of an interim order under section 14ZE.
 
@@ -24,4 +26,4 @@
 
 ## History
 
-- Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 14ZF: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

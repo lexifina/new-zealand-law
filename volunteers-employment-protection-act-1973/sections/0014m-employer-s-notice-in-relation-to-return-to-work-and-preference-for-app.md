@@ -14,16 +14,16 @@ Within 21 days after the beginning of an employee's leave under this Part, the e
 
   - **(i)** the employee's obligations under section 14N; and
 
-  - **(ii)** the employee's rights under section 14T(1)(a) and the employee's obligations under section 14T(2)(a); and
+  - **(ii)** the employee's rights under section 14T(1)(a) and the employee's obligations under section 14T(2)(a); and
 
   - **(iii)** the employee's rights under section 14U; and
 
 - **(d)** where paragraph (b)(ii) applies,—
 
-  - **(i)** the employee's rights under section 14T(1)(b) and the employee's obligations under section 14T(2)(b); and
+  - **(i)** the employee's rights under section 14T(1)(b) and the employee's obligations under section 14T(2)(b); and
 
   - **(ii)** the employee's rights under section 14U.
 
 ## History
 
-- Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 14M: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

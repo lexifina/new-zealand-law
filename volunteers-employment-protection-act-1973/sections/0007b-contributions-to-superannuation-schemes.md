@@ -8,4 +8,4 @@ Nothing in section 7A(b)(ii)—
 
 ## History
 
-- Sections 7A and 7B were inserted, as from 1 April 2004, by section 9 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 7B: inserted, on 1 April 2004, by section 9 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

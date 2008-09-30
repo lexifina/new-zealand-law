@@ -4,7 +4,7 @@
 
 ## 1
 
-If a trade or business or an undertaking (whether or not it is an undertaking established by or under an Act) is transferred from one person to another (whether before or after the date of the commencement of the Volunteers Employment Protection Amendment Act 2004),—
+If a trade or business or an undertaking (whether or not it is an undertaking established by or under an Act) is transferred from 1 person to another (whether before or after the date of the commencement of the Volunteers Employment Protection Amendment Act 2004),—
 
 - **(a)** the period of employment of an employee in the trade or business or undertaking at the time of the transfer counts as a period of employment with the transferee; and
 
@@ -54,8 +54,8 @@ If (whether before or after the commencement of the Volunteers Employment Protec
 
 ## 6
 
-For the purposes of clause 5 of this schedule, any 2 employers are to be treated as associated if one is a company of which the other (directly or indirectly) has control, or if both are companies of which a third person (directly or indirectly) has control; and the expression associated employer is to be construed accordingly.
+For the purposes of clause 5, any 2 employers are to be treated as *associated* if one is a company of which the other (directly or indirectly) has control, or if both are companies of which a third person (directly or indirectly) has control; and the expression *associated employer* is to be construed accordingly.
 
 ## History
 
-- Schedule 2 was inserted, as from 1 April 2004, by section 14 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Schedule 2: added, on 1 April 2004, by section 14 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

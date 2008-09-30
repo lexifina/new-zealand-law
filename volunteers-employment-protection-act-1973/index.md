@@ -6,12 +6,12 @@
 
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
+- [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 3A: Application of this Act to employees who have non-statutory rights to volunteers leave](sections/0003a-application-of-this-act-to-employees-who-have-non-statutory-rights-to.md)
 
 ### Part 1: Protected voluntary service or training
 
-> The heading to Part 1 was inserted, as from 1 April 2004, by section 7 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+> Part 1 heading: inserted, on 1 April 2004, by section 7 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 
 - [Section 4: Employee deemed to have leave of absence from employment](sections/0004-employee-deemed-to-have-leave-of-absence-from-employment.md)
 - [Section 5: Resumption of employment after leave of absence](sections/0005-resumption-of-employment-after-leave-of-absence.md)
@@ -22,14 +22,14 @@
 - [Section 8: Annual holidays](sections/0008-annual-holidays.md)
 - [Section 9: Other holidays](sections/0009-other-holidays.md)
 - [Section 10: Apprentices](sections/0010-apprentices.md) *(repealed)*
-- [Section 11: Workers to notify employers before commencing protected voluntary service or training](sections/0011-workers-to-notify-employers-before-commencing-protected-voluntary-serv.md)
+- [Section 11: Employees to notify employers before commencing protected voluntary service or training](sections/0011-employees-to-notify-employers-before-commencing-protected-voluntary-se.md)
 - [Section 12: Applications for postponement of service or training](sections/0012-applications-for-postponement-of-service-or-training.md)
 - [Section 13: Proceedings may be taken by Labour Inspector](sections/0013-proceedings-may-be-taken-by-labour-inspector.md) *(repealed)*
 - [Section 14: Evidence](sections/0014-evidence.md)
 
 ### Part 2: Service in time of war or emergency
 
-> Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+> Part 2: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 
 - [Section 14A: Employees to whom this Part applies](sections/0014a-employees-to-whom-this-part-applies.md)
 - [Section 14B: Entitlement to leave](sections/0014b-entitlement-to-leave.md)
@@ -40,7 +40,7 @@
 
 ### Part 3: Service in situation of national interest
 
-> Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+> Part 3: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 
 - [Section 14G: Employees to whom this Part applies](sections/0014g-employees-to-whom-this-part-applies.md)
 - [Section 14H: Entitlement to leave](sections/0014h-entitlement-to-leave.md)
@@ -52,7 +52,7 @@
 
 ### Part 4: Provisions applying in relation to employees taking leave under Part 2 or Part 3
 
-> Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+> Part 4: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 
 - [Section 14N: Employee's notice in relation to return to work](sections/0014n-employee-s-notice-in-relation-to-return-to-work.md)
 - [Section 14O: Presumption that employee's position can be kept open](sections/0014o-presumption-that-employee-s-position-can-be-kept-open.md)
@@ -68,7 +68,7 @@
 
 ### Part 5: Protection of employment
 
-> Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+> Part 5: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 
 - [Section 14Y: Termination of employment and discrimination prohibited](sections/0014y-termination-of-employment-and-discrimination-prohibited.md)
 - [Section 14Z: Special defences relating to termination of employment](sections/0014z-special-defences-relating-to-termination-of-employment.md)
@@ -79,7 +79,7 @@
 
 ### Part 6: Remedies available to employees
 
-> Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+> Part 6: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 
 - [Section 14ZE: Interim order](sections/0014ze-interim-order.md)
 - [Section 14ZF: Volunteers leave complaints](sections/0014zf-volunteers-leave-complaints.md)
@@ -102,7 +102,7 @@
 
 ### Part 7: Miscellaneous provisions
 
-> Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+> Part 7: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 
 - [Section 14ZW: Regulations](sections/0014zw-regulations.md)
 - [Section 14ZX: Compensation for employers](sections/0014zx-compensation-for-employers.md)

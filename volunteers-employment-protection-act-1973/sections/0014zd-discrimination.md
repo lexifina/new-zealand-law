@@ -6,7 +6,7 @@
 
   - **(b)** subjects that employee to any detriment, in circumstances in which other employees employed by that employer on work of that description are not or would not be subjected to such detriment.
 
-- **(2)** For the purposes of this section, **detriment** —
+- **(2)** For the purposes of this section, **detriment**—
 
   - **(a)** includes anything that has a detrimental effect on the employee's employment, job performance, or job satisfaction; but
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 14ZD: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

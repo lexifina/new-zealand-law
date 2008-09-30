@@ -1,3 +1,0 @@
-# Section 3: Act to bind Crown
-
-This Act shall bind the Crown.

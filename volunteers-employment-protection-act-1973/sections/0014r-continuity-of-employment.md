@@ -1,6 +1,6 @@
 # Section 14R: Continuity of employment
 
-Where an employee resumes service with the same employer at the end of a period of leave under Part 2 or Part 3 or while the employee is entitled, following leave under Part 2 or Part 3, to preference in obtaining employment with the employee's employer,—
+Where an employee resumes service with the same employer at the end of a period of leave under Part 2 or Part 3 or while the employee is entitled, following leave under Part 2 or Part 3, to preference in obtaining employment with the employee's employer,—
 
 - **(a)** the employee's service, for the purpose of any rights and benefits that are conditional on unbroken service, are not broken—
 
@@ -18,4 +18,4 @@ Where an employee resumes service with the same employer at the end of a period 
 
 ## History
 
-- Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 14R: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

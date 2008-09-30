@@ -4,4 +4,4 @@ Where any employee who is employed by any employer performs or undergoes any pro
 
 ## History
 
-- Section 9 was amended, as from 1 April 2004, by section 5(1) Volunteers Employment Protection Amendment Act 2004 (2004 No 12) by substituting the word employee for the word worker wherever it occurs.
+- Section 9: amended, on 1 April 2004, by section 5(1) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

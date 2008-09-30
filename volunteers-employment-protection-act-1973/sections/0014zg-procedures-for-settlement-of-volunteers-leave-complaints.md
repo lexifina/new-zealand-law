@@ -1,6 +1,6 @@
 # Section 14ZG: Procedures for settlement of volunteers leave complaints
 
-- **(1)** The procedures for the settlement of a volunteers leave complaint must be in accordance with this section and sections 14ZH to 14ZL.
+- **(1)** The procedures for the settlement of a volunteers leave complaint must be in accordance with this section and sections 14ZH to 14ZL.
 
 - **(2)** As soon as practicable after a volunteers leave complaint arises, the employee must submit the complaint to the employee's immediate supervisor, affording the immediate supervisor an opportunity to remedy the cause of the complaint, the intent being that it is desirable, if the circumstances permit it, to settle the complaint rapidly and as near as possible to the point of origin.
 
@@ -17,4 +17,4 @@
 
 ## History
 
-- Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 14ZG: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

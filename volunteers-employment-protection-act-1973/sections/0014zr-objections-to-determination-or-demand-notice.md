@@ -4,7 +4,7 @@
 
 - **(2)** An objection must be lodged with the Authority within 28 days after the determination or demand notice is served on the employer or employee who makes the objection.
 
-- **(3)** A demand notice has the consequences specified in section 14ZS—
+- **(3)** A demand notice has the consequences specified in section 14ZS—
 
   - **(a)** if no objection is lodged before the close of the period specified in subsection (2); or
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Parts 2 to 7 (comprising sections 14A to 14ZX) were inserted, as from 1 April 2004, by section 12 Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 14ZR: inserted, on 1 April 2004, by section 12 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

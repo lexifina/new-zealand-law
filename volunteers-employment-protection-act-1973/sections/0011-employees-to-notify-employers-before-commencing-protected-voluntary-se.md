@@ -1,4 +1,4 @@
-# Section 11: Workers to notify employers before commencing protected voluntary service or training
+# Section 11: Employees to notify employers before commencing protected voluntary service or training
 
 - **(1)** Where any employee volunteers for any protected voluntary service or training which will necessitate his absence from work, he shall notify his employer thereof not less than 14 days before undertaking that service or training.
 
@@ -6,4 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2004, by section 5(1) Volunteers Employment Protection Amendment Act 2004 (2004 No 12) by substituting the word employee for the word worker.
+- Section 11 heading: amended, on 1 April 2004, pursuant to section 5(1) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 11(1): amended, on 1 April 2004, by section 5(1) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
