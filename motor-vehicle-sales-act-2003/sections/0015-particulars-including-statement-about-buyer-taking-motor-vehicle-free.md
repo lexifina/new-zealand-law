@@ -3,7 +3,7 @@
 - **(1)** All of the following particulars must be contained in every notice that, in accordance with section 14(1), must be attached to a used motor vehicle:
 
   - **(a)** a statement that sets out the effect of section 58 of the Personal Property Securities Act 1999.
-    That section, as amended by section 145 of this Act, is as follows:
+    That section, as amended by section 145, is as follows:
 
 ## 58: Buyer or lessee of motor vehicle acquired from registered trader takes motor vehicle free of security interest
 
@@ -17,9 +17,9 @@ A buyer or lessee of a motor vehicle who acquires the motor vehicle for value ta
 
   - **(i)** in the case of a used motor vehicle, disclosed in accordance with sections 14 and 15 of the Motor Vehicle Sales Act 2003; or
 
-  - **(ii)** in any other case, disclosed in writing to the buyer or lessee:
+  - **(ii)** in any other case, disclosed in writing to the buyer or lessee.
 
-    .
+    :
 
   - **(b)** particulars (if any) that are contained in a consumer information standard prescribed by regulations made under section 27 of the Fair Trading Act 1986:
 

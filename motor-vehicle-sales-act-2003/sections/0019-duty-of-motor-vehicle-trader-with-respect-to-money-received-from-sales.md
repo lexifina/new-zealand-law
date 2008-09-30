@@ -1,6 +1,6 @@
 # Section 19: Duty of motor vehicle trader with respect to money received from sales on consignment of used motor vehicles
 
-- **(1)** This section and section 20 apply if a motor vehicle trader acts as an agent for another person (the principal) in the sale on consignment of a used motor vehicle.
+- **(1)** This section and section 20 apply if a motor vehicle trader acts as an agent for another person (the *principal*) in the sale on consignment of a used motor vehicle.
 
 - **(2)** If this section applies, the motor vehicle trader must pay to the principal all money received by the motor vehicle trader for the sale on consignment of the motor vehicle (less any fee or commission that the motor vehicle trader may lawfully charge for the sale)—
 
@@ -24,7 +24,7 @@
 
     - **(ii)** in the case of a motor vehicle trader that is a company, to the liquidator of that company.
 
-- **(6)** In this section and section 20, **sale on consignment** —
+- **(6)** In this section and section 20, **sale on consignment**—
 
   - **(a)** means the sale of a used motor vehicle that has been delivered into the custody of a motor vehicle trader for the purpose of sale; but
 

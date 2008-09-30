@@ -34,4 +34,4 @@
 
 ## History
 
-- Subsection (1)(f) was amended, as from 1 April 2005, by section 89 Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70) by substituting the words a licensed secondhand dealer under the Secondhand Dealers and Pawnbrokers Act 2004 for the words the holder of a secondhand dealer's licence granted under the Secondhand Dealers Act 1963.
+- Section 9(1)(f): amended, on 1 April 2005, by section 89 of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).

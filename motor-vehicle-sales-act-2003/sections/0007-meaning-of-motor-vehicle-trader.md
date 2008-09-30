@@ -1,6 +1,6 @@
 # Section 7: Meaning of motor vehicle trader
 
-In this Act, **motor vehicle trader** —
+In this Act, **motor vehicle trader**—
 
 - **(a)** means any person who carries on the business of motor vehicle trading (whether or not that person carries on any other business); and
 

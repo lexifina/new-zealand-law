@@ -2,7 +2,7 @@
 
 - **(1)** In any proceedings under section 69, the District Court may,—
 
-  - **(a)** by order, award to any party costs that the Court considers reasonable; and
+  - **(a)** by order, award to any party costs that the court considers reasonable; and
 
   - **(b)** direct how and to which parties the costs must be paid.
 

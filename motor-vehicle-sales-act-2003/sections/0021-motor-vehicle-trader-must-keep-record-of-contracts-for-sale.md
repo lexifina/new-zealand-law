@@ -12,6 +12,8 @@
 
     - **(i)** the Registrar, or any person authorised by the Registrar, who asks to see it in accordance with section 125:
 
-    - **(ii)** any member of the police (who may make copies of it as he or she thinks fit); and
+    - **(ii)** any constable (who may make copies of it as he or she thinks fit); and
 
   - **(d)** may be kept in electronic form so long as it is readily retrievable.
+
+> Section 21(2)(c)(ii): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

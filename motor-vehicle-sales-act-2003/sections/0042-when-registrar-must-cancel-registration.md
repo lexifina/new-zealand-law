@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 42(1A): inserted, on 10 September 2008, by section 10(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 42(1A): inserted, on 10 September 2008, by section 10(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

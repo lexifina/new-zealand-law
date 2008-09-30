@@ -10,7 +10,7 @@
 
     - **(iii)** the Consumer Guarantees Act 1993; and
 
-  - **(b)** make any order that a Court or a Disputes Tribunal constituted under the Disputes Tribunals Act 1988 may make under,—
+  - **(b)** make any order that a court or a Disputes Tribunal constituted under the Disputes Tribunals Act 1988 may make under,—
 
     - **(i)** in the case of proceedings under the Sale of Goods Act 1908, section 53 of that Act; or
 
@@ -24,12 +24,12 @@
 
   - **(b)** the motor vehicle trader is a party to that contract for sale; and
 
-  - **(c)** either 1 of the following circumstances applies:
+  - **(c)** either one of the following circumstances applies:
 
     - **(i)** the buyer exercises the right conferred by the Consumer Guarantees Act 1993 to reject that motor vehicle and, on a claim by the buyer under section 47(1) of that Act, the Disputes Tribunal orders the motor vehicle trader to refund any money paid, or other consideration provided, for that motor vehicle; or
 
     - **(ii)** the Disputes Tribunal finds that the buyer has suffered, or is likely to suffer, loss or damage by the conduct of the motor vehicle trader that constitutes, or would constitute, any of the conduct referred to in section 43(1) of the Fair Trading Act 1986 and the Disputes Tribunal makes an order under section 43(2) of that Act declaring the whole or any part of the contract for sale to be void.
 
-- **(3)** For the purposes of subsection (2), collateral credit agreement, in relation to a contract for the sale of a motor vehicle, means a contract or agreement arranged or procured by the motor vehicle trader or the buyer for the provision of credit by a person other than by the motor vehicle trader to enable the buyer to pay the price reserved by the contract for sale in respect of the motor vehicle.
+- **(3)** For the purposes of subsection (2), **collateral credit agreement**, in relation to a contract for the sale of a motor vehicle, means a contract or agreement arranged or procured by the motor vehicle trader or the buyer for the provision of credit by a person other than by the motor vehicle trader to enable the buyer to pay the price reserved by the contract for sale in respect of the motor vehicle.
 
 - **(4)** This section is subject to section 90.

@@ -8,7 +8,7 @@
 
   - **(c)** a motor vehicle trader registered under this Act.
 
-  (2) In this section, **change in circumstances** —
+- **(2)** In this section, **change in circumstances**—
 
   - **(a)** means—
 

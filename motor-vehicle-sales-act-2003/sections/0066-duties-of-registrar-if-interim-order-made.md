@@ -10,4 +10,4 @@
 
     - **(ii)** if the interim order is made after the cancellation takes effect, restore that person's name on the register.
 
-- **(2)** To enable the Registrar to fulfil the duties imposed by this section, the Registrar of the Court in which the interim order is made must send a copy of the order to the Registrar as soon as practicable.
+- **(2)** To enable the Registrar to fulfil the duties imposed by this section, the Registrar of the court in which the interim order is made must send a copy of the order to the Registrar as soon as practicable.

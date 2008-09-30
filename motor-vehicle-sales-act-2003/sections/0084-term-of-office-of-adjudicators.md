@@ -4,7 +4,7 @@
 
   - **(a)** must hold office for a term not exceeding 5 years; and
 
-  - **(b)** may be reappointed for 1 further term not exceeding 5 years.
+  - **(b)** may be reappointed for 1 further term not exceeding 5 years.
 
 - **(2)** Unless an adjudicator sooner vacates office under section 85, every adjudicator whose term of office has expired must continue to hold office until—
 

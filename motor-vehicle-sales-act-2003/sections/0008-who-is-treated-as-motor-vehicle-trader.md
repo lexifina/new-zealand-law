@@ -6,9 +6,7 @@
 
   - **(b)** in any specified period, the person sells more than 6 motor vehicles, unless that person proves that those motor vehicles were not sold for the primary purpose of gain; or
 
-  - **(c)** in any specified period, the person imports more than 3 motor
-
-  vehicles, unless that person proves that those motor vehicles were not imported to be sold for the primary purpose of gain.
+  - **(c)** in any specified period, the person imports more than 3 motor vehicles, unless that person proves that those motor vehicles were not imported to be sold for the primary purpose of gain.
 
 - **(2)** For the purposes of subsection (1)(a), a person holds out that the person is carrying on the business of motor vehicle trading if that person—
 

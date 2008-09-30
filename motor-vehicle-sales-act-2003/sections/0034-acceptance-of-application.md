@@ -2,7 +2,7 @@
 
 - **(1)** The Registrar must accept an application for registration if the Registrar is satisfied that—
 
-  - **(a)** 1 of the following circumstances applies:
+  - **(a)** one of the following circumstances applies:
 
     - **(i)** if the application is made by an individual, that person is not disqualified from registration:
 

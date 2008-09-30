@@ -18,8 +18,6 @@
 
   - **(e)** section 99 (which relates to tampering with odometers):
 
-  - **(f)** section 107(1)(a) (which relates to making a false statutory
-
-  declaration to the Registrar):
+  - **(f)** section 107(1)(a) (which relates to making a false statutory declaration to the Registrar):
 
   - **(g)** section 107(1)(b) (which relates to supplying false or misleading information to the Registrar).

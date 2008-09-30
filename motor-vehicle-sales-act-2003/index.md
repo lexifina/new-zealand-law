@@ -175,7 +175,7 @@
 
 - [Section 68: Persons banned from participating in business of motor vehicle trading](sections/0068-persons-banned-from-participating-in-business-of-motor-vehicle-trading.md)
 
-*Ban ordered by Court*
+*Ban ordered by court*
 
 - [Section 69: Power to ban certain persons from participating in business of motor vehicle trading](sections/0069-power-to-ban-certain-persons-from-participating-in-business-of-motor-v.md)
 - [Section 70: Notice of hearing](sections/0070-notice-of-hearing.md)
@@ -238,7 +238,7 @@
 *Offences relating to banned persons*
 
 - [Section 96: Offence for banned person to participate in business of motor vehicle trading](sections/0096-offence-for-banned-person-to-participate-in-business-of-motor-vehicle.md)
-- [Section 97: Offence to contravene conditions imposed on banned person by Court](sections/0097-offence-to-contravene-conditions-imposed-on-banned-person-by-court.md)
+- [Section 97: Offence to contravene conditions imposed on banned person by court](sections/0097-offence-to-contravene-conditions-imposed-on-banned-person-by-court.md)
 - [Section 98: Offence to employ or engage banned persons](sections/0098-offence-to-employ-or-engage-banned-persons.md)
 
 *Offence relating to tampering with odometers*
@@ -386,5 +386,5 @@
 
 ### Schedules
 
-- [Schedule 1: Procedure of Disputes Tribunals](schedules/0001-procedure-of-disputes-tribunals.md)
+- [Schedule 1: Procedure of Disputes Tribunals](schedules/0001-procedure-of-disputes-tribunals/index.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)

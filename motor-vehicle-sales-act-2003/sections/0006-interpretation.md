@@ -22,7 +22,7 @@
 
   - **(b)** does not relate solely to the structural, material, or mechanical condition of the motor vehicle
 
-  **car market operator** —
+  **car market operator**—
 
   - **(a)** means a person—
 
@@ -38,7 +38,7 @@
 
   **Customs** means the New Zealand Customs Service
 
-  **Customs information** —
+  **Customs information**—
 
   - **(a)** means information about any person whom the Comptroller of Customs believes has imported more than 3 motor vehicles during a specified period; and
 
@@ -82,17 +82,13 @@
 
   **Fund** means the Motor Vehicle Dealers Fidelity Guarantee Fund established under section 30 of the former Act
 
-  **hire purchase agreement** has the meaning given to it by section YA 1 of the Income Tax Act 2007
+  **hire purchase agreement** has the meaning given to it by section YA 1 of the Income Tax Act 2007
 
   **importer** means a person who carries on the business of importing motor vehicles into New Zealand
 
   **infringement offence** means an offence against any of the provisions listed in section 116(2)
 
   **Institute** means the Motor Vehicle Dealers Institute Incorporated referred to in the former Act
-
-  **invalid carriage**
-
-> invalid carriage: this definition was repealed, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 
   **licensee** has the corresponding meaning to the definition of licence set out in section 2(1) of the former Act
 
@@ -106,11 +102,9 @@
 
   **mobility device** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
-> mobility device: this definition was inserted, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
   **moped** has the meaning given to it by section 2(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
-  **motor cycle** —
+  **motor cycle**—
 
   - **(a)** means a motor vehicle running on 2 wheels, or on not more than 3 wheels when fitted with a sidecar; and
 
@@ -118,7 +112,7 @@
 
   - **(c)** does not include a moped
 
-  **motor vehicle** —
+  **motor vehicle**—
 
   - **(a)** means any of the following:
 
@@ -132,7 +126,7 @@
 
     - **(ii)** a moped:
 
-    - **(iii)** a motor cycle, the total cylinder capacity of which does not exceed 60 cubic centimeters:
+    - **(iii)** a motor cycle, the total cylinder capacity of which does not exceed 60 cubic centimeters:
 
     - **(iv)** a tractor or farm machinery:
 
@@ -143,12 +137,6 @@
     - **(vii)** a vehicle that the Director has declared is not a motor vehicle under section 168A of the Land Transport Act 1998:
 
     - **(viii)** a mobility device
-
-> motor vehicle: paragraph (b)(i) of this definition was repealed, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-> motor vehicle: paragraph (b)(vi) of this definition was amended, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77) by adding the expression :. *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
-
-> motor vehicle: paragraphs (vii) and (viii) were inserted, as from 22 June 2005, by section 95(5) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 
   **motor vehicle trader** has the meaning given to it by section 7
 
@@ -174,7 +162,7 @@
 
   **sales by auction** has the meaning given to it by section 2 of the Auctioneers Act 1928
 
-  **specified offence** means any of the following offences
+  **specified offence** means any of the following offences:
 
   - **(a)** an offence against—
 
@@ -204,7 +192,7 @@
 
   - **(b)** to remove the odometer
 
-  **trailer** —
+  **trailer**—
 
   - **(a)** means a vehicle without motive power that is drawn or propelled or is capable of being drawn or propelled by a motor vehicle from which it is readily detachable; and
 
@@ -216,7 +204,7 @@
 
   - **(b)** a later date fixed by Order in Council
 
-  **used motor vehicle** —
+  **used motor vehicle**—
 
   - **(a)** means a motor vehicle that has, at any time before being offered or displayed for sale,—
 
@@ -232,15 +220,9 @@
 
   - **(b)** includes a motor vehicle that has been used for the purpose of demonstration in connection with the sale of another motor vehicle
 
-> used motor vehicle: paragraph (a) of this definition was amended, as from 17 May 2005, by section 3(1) Motor Vehicle Sales Amendment Act 2005 (2005 No 61) by inserting the word motor after the words means a.
-
-> used motor vehicle: paragraph (b) of this definition was amended, as from 17 May 2005, by section 3(2)(a) Motor Vehicle Sales Amendment Act 2005 (2005 No 61) by inserting the word motor after the words includes a.
-
-> used motor vehicle: paragraph (b) of this definition was amended, as from 17 May 2005, by section 3(2)(b) Motor Vehicle Sales Amendment Act 2005 (2005 No 61) by inserting the word motor after the word another.
-
   **vehicle** means a machine that is equipped with wheels or revolving runners upon which it moves or is moved
 
-  **vehicle registration information** —
+  **vehicle registration information**—
 
   - **(a)** means information about any person whom the Secretary for Transport believes has sold more than 6 motor vehicles during a specified period; and
 
@@ -260,11 +242,11 @@
 
   **working day** means any day other than—
 
-  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
+  - **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
   - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
-  - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
+  - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
 
 - **(2)** Unless the context otherwise requires, a reference in this Act to a person concerned in the management of a company means—
 
@@ -290,8 +272,14 @@
 
 ## History
 
-- Section 6(1) *hire purchase agreement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- hire purchase agreement: this definition was amended, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2(1) of the Hire Purchase Act 1971. *See* sections 141 to 143 of that Act as to the transitional provisions.
-- hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- motor cycle: paragraph (b) of this definition was amended, as from 1 December 2004, by section 19(1) Land Transport Management Amendment Act 2004 (2004 No 97) by omitting the word Safety. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Section 6(1) *motor cycle* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 6(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6(1) *invalid carriage*: repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor cycle* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 6(1) *motor vehicle* paragraph (b)(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *motor vehicle* paragraph (b)(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *used motor vehicle* paragraph (a): amended, on 17 May 2005, by section 3(1) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(b) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).

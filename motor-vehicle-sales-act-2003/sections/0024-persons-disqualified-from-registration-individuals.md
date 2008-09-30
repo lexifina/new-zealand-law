@@ -10,15 +10,15 @@ An individual is disqualified from registration if he or she is—
 
 - **(d)** a person whose motor vehicle dealer's licence has been cancelled, or who has been suspended as a licensee, under the former Act within,—
 
-  - **(i)** in the case of a cancellation, the preceding 5 years; or
+  - **(i)** in the case of a cancellation, the preceding 5 years; or
 
-  - **(ii)** in the case of a suspension, the preceding 12 months; or
+  - **(ii)** in the case of a suspension, the preceding 12 months; or
 
 - **(e)** a person whose salesman's registration or certificate of approval has been cancelled, or who has been suspended as a salesman, under the former Act within,—
 
-  - **(i)** in the case of a cancellation, the preceding 5 years; or
+  - **(i)** in the case of a cancellation, the preceding 5 years; or
 
-  - **(ii)** in the case of a suspension, the preceding 12 months; or
+  - **(ii)** in the case of a suspension, the preceding 12 months; or
 
 - **(f)** a person who is an officer of a licensee company, a chief executive officer of a licensee company, or a branch manager and—
 
@@ -28,7 +28,7 @@ An individual is disqualified from registration if he or she is—
 
 - **(g)** a person who held a motor vehicle dealer's licence under the former Act and who is also a person against whom the Institute may exercise its right of subrogation under section 42 of that Act in relation to any payment out of the Fund arising from a claim against the Fund within the preceding 5 years for any act or thing done or omitted to be done by that person; or
 
-- **(h)** a person whose registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years; or
+- **(h)** a person whose registration as a motor vehicle trader has been cancelled under section 42 within the preceding 5 years; or
 
 - **(i)** a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Securities Act 1978, or the Securities Markets Act 1988, or the Takeovers Act 1993; or
 
@@ -42,5 +42,5 @@ An individual is disqualified from registration if he or she is—
 
 ## History
 
-- Paragraph (i) was substituted, as from 25 October 2006, by section 25 Securities Amendment Act 2006 (2006 No 46).
-- Section 24(l): repealed, on 10 September 2008, by section 10(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 24(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 24(l): repealed, on 10 September 2008, by section 10(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

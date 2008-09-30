@@ -1,6 +1,6 @@
 # Section 94: Disputes Tribunal must direct publication of privileged statements in certain cases
 
-- **(1)** A Disputes Tribunal must, for the purpose of protecting the public, direct the chief executive of the Department for Courts to publish a notice in the *Gazette* if—
+- **(1)** A Disputes Tribunal must, for the purpose of protecting the public, direct the Chief Executive of the Ministry of Justice to publish a notice in the *Gazette* if—
 
   - **(a)** an application is made to the Disputes Tribunal about a matter that falls within its jurisdiction; and
 
@@ -10,7 +10,7 @@
 
   - **(a)** that it is made under this Act; and
 
-  - **(b)** either 1 of the following:
+  - **(b)** either one of the following:
 
     - **(i)** in the case of a motor vehicle trader who is an individual, the full name of that individual and the trading name of his or her motor vehicle trading business:
 
@@ -30,4 +30,9 @@
 
   - **(b)** is protected by qualified privilege.
 
-- **(4)** A Disputes Tribunal may, at any time, direct the chief executive of the Department for Courts to give the news media a copy of the Disputes Tribunal's decision on the application referred to in subsection (1).
+- **(4)** A Disputes Tribunal may, at any time, direct the Chief Executive of the Ministry of Justice to give the news media a copy of the Disputes Tribunal's decision on the application referred to in subsection (1).
+
+## History
+
+- Section 94(1): amended, on 15 December 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 94(4): amended, on 15 December 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
