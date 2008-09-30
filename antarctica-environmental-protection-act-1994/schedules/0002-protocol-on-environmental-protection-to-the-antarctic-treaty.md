@@ -1,34 +1,134 @@
-# Schedule 2
+# Schedule 2: Protocol on Environmental Protection to the Antarctic Treaty
 
-*Made under Section 7(1)*
+*Made under s 7(1)*
 
-### Protocol on environmental protection to the Antarctic Treaty
+### Contents
+
+*[*This table is not part of the Protocol and is included for convenience*]*
+
+|  | Preamble |  |
+| --- | --- | --- |
+| 1. | Definitions |  |
+| 2. | Objective and designation |  |
+| 3. | Environmental principles |  |
+| 4. | Relationship with the other components of the Antarctic Treaty system |  |
+| 5. | Consistency with the other components of the Antarctic Treaty system |  |
+| 6. | Co-operation |  |
+| 7. | Prohibition of mineral resource activities |  |
+| 8. | Environmental impact assessment |  |
+| 9. | Annexes |  |
+| 10. | Antarctic Treaty Consultative Meetings |  |
+| 11. | Committee for Environmental Protection |  |
+| 12. | Functions of the Committee |  |
+| 13. | Compliance with this Protocol |  |
+| 14. | Inspection |  |
+| 15. | Emergency response action |  |
+| 16. | Liability |  |
+| 17. | Annual report by Parties |  |
+| 18. | Dispute settlement |  |
+| 19. | Choice of dispute settlement procedure |  |
+| 20. | Dispute settlement procedure |  |
+| 21. | Signature |  |
+| 22. | Ratification, acceptance, approval or accession |  |
+| 23. | Entry into force |  |
+| 24. | Reservations |  |
+| 25. | Modification or amendment |  |
+| 26. | Notifications by the Depositary |  |
+| 27. | Authentic texts and registration with the United Nations |  |
+|  | *Schedule to the Protocol* |  |
+|  | Arbitration |  |
+|  | *Annex I**Environmental impact assessment* |  |
+| 1. | Preliminary stage |  |
+| 2. | Initial Environmental Evaluation |  |
+| 3. | Comprehensive Environmental Evaluation |  |
+| 4. | Decisions to be based on Comprehensive Environmental Evaluations |  |
+| 5. | Monitoring |  |
+| 6. | Circulation of information |  |
+| 7. | Cases of emergency |  |
+| 8. | Amendment or modification |  |
+|  | *Annex II**Conservation of Antarctic fauna and flora* |  |
+| 1. | Definitions |  |
+| 2. | Cases of emergency |  |
+| 3. | Protection of native fauna and flora |  |
+| 4. | Introduction of non-native species, parasites and diseases |  |
+| 5. | Information |  |
+| 6. | Exchange of information |  |
+| 7. | Relationship with other agreements outside the Antarctic Treaty system |  |
+| 8. | Review |  |
+| 9. | Amendment or modification |  |
+|  | *Appendices to the Annex* |  |
+| A. | Specially protected species |  |
+| B. | Importation of animals and plants |  |
+| C. | Precautions to prevent introduction of micro-organisms |  |
+|  | *Annex III**Waste disposal and waste management* |  |
+| 1. | General obligations |  |
+| 2. | Waste disposal by removal from the Antarctic Treaty area |  |
+| 3. | Waste disposal by incineration |  |
+| 4. | Other waste disposal on land |  |
+| 5. | Disposal of waste in the sea |  |
+| 6. | Storage of waste |  |
+| 7. | Prohibited products |  |
+| 8. | Waste management planning |  |
+| 9. | Circulation and review of waste management plans |  |
+| 10. | Management practices |  |
+| 11. | Review |  |
+| 12. | Cases of emergency |  |
+| 13. | Amendment or modification |  |
+|  | *Annex IV**Prevention of marine pollution* |  |
+| 1. | Definitions |  |
+| 2. | Application |  |
+| 3. | Discharge of oil |  |
+| 4. | Discharge of noxious liquid substances |  |
+| 5. | Disposal of garbage |  |
+| 6. | Discharge of sewage |  |
+| 7. | Cases of emergency |  |
+| 8. | Effect on dependent and associated ecosystems |  |
+| 9. | Ship retention capacity and reception facilities |  |
+| 10. | Design, construction, manning and equipment of ships |  |
+| 11. | Sovereign immunity |  |
+| 12. | Preventive measures and emergency preparedness and response |  |
+| 13. | Review |  |
+| 14. | Relationship with MARPOL 73/78 |  |
+| 15. | Amendment or modification |  |
+|  | *Annex V**Area protection and management* |  |
+| 1. | Definitions |  |
+| 2. | Objectives |  |
+| 3. | Antarctic Specially Protected Areas |  |
+| 4. | Antarctic Specially Managed Areas |  |
+| 5. | Management Plans |  |
+| 6. | Designation procedures |  |
+| 7. | Permits |  |
+| 8. | Historic Sites and Monuments |  |
+| 9. | Information and publicity |  |
+| 10. | Exchange of information |  |
+| 11. | Cases of emergency |  |
+| 12. | Amendment or modification |  |
 
 PreambleThe States Parties to this Protocol to the Antarctic Treaty, hereinafter referred to as the Parties,Convinced of the need to enhance the protection of the Antarctic environment and dependent and associated ecosystems;Convinced of the need to strengthen the Antarctic Treaty system so as to ensure that Antarctica shall continue forever to be used exclusively for peaceful purposes and shall not become the scene or object of international discord;Bearing in mind the special legal and political status of Antarctica and the special responsibility of the Antarctic Treaty Consultative Parties to ensure that all activities in Antarctica are consistent with the purposes and principles of the Antarctic Treaty;Recalling the designation of Antarctica as a Special Conservation Area and other measures adopted under the Antarctic Treaty system to protect the Antarctic environment and dependent and associated ecosystems;Acknowledging further the unique opportunities Antarctica offers for scientific monitoring of and research on processes of global as well as regional importance;Reaffirming the conservation principles of the Convention on the Conservation of Antarctic Marine Living Resources;Convinced that the development of a comprehensive regime for the protection of the Antarctic environment and dependent and associated ecosystems is in the interest of mankind as a whole;Desiring to supplement the Antarctic Treaty to this end;Have agreed as follows:
 
-## Article 1: Definitions
+### Article 1: Definitions
 
 For the purposes of this Protocol:
 
-- **(a)** **The Antarctic Treaty** means the Antarctic Treaty done at Washington on 1 December 1959;
+- **(a)** The Antarctic Treaty means the Antarctic Treaty done at Washington on 1 December 1959;
 
-- **(b)** **Antarctic Treaty area** means the area to which the provisions of the Antarctic Treaty apply in accordance with Article VI of that Treaty;
+- **(b)** Antarctic Treaty area means the area to which the provisions of the Antarctic Treaty apply in accordance with Article VI of that Treaty;
 
-- **(c)** **Antarctic Treaty Consultative Meetings** means the meetings referred to in Article IX of the Antarctic Treaty;
+- **(c)** Antarctic Treaty Consultative Meetings means the meetings referred to in Article IX of the Antarctic Treaty;
 
-- **(d)** **Antarctic Treaty Consultative Parties** means the Contracting Parties to the Antarctic Treaty entitled to appoint representatives to participate in the meetings referred to in Article IX of that Treaty;
+- **(d)** Antarctic Treaty Consultative Parties means the Contracting Parties to the Antarctic Treaty entitled to appoint representatives to participate in the meetings referred to in Article IX of that Treaty;
 
-- **(e)** **Antarctic Treaty system** means the Antarctic Treaty, the measures in effect under that Treaty, its associated separate international instruments in force and the measures in effect under those instruments;
+- **(e)** Antarctic Treaty system means the Antarctic Treaty, the measures in effect under that Treaty, its associated separate international instruments in force and the measures in effect under those instruments;
 
-- **(f)** **Arbitral Tribunal** means the Arbitral Tribunal established in accordance with the Schedule to this Protocol, which forms an integral part thereof;
+- **(f)** Arbitral Tribunal means the Arbitral Tribunal established in accordance with the Schedule to this Protocol, which forms an integral part thereof;
 
-- **(g)** **Committee** means the Committee for Environmental Protection established in accordance with Article 11.
+- **(g)** Committee means the Committee for Environmental Protection established in accordance with Article 11.
 
-## Article 2: Objective and Designation
+### Article 2: Objective and designation
 
 The Parties commit themselves to the comprehensive protection of the Antarctic environment and dependent and associated ecosystems and hereby designate Antarctica as a natural reserve, devoted to peace and science.
 
-## Article 3: Environmental Principles
+### Article 3: Environmental principles
 
 - **(1.)** The protection of the Antarctic environment and dependent and associated ecosystems and the intrinsic value of Antarctica, including its wilderness and aesthetic values and its value as an area for the conduct of scientific research, in particular research essential to understanding the global environment, shall be fundamental considerations in the planning and conduct of all activities in the Antarctic Treaty area.
 
@@ -76,17 +176,17 @@ The Parties commit themselves to the comprehensive protection of the Antarctic e
 
   - **(b)** be modified, suspended or cancelled if they result in or threaten to result in impacts upon the Antarctic environment or dependent or associated ecosystems inconsistent with those principles.
 
-## Article 4: Relationship with the other Components of the Antarctic Treaty System
+### Article 4: Relationship with the other components of the Antarctic Treaty system
 
 - **(1.)** This Protocol shall supplement the Antarctic Treaty and shall neither modify nor amend that Treaty.
 
 - **(2.)** Nothing in this Protocol shall derogate from the rights and obligations of the Parties to this Protocol under the other international instruments in force within the Antarctic Treaty system.
 
-## Article 5: Consistency with the other Components of the Antarctic Treaty System
+### Article 5: Consistency with the other components of the Antarctic Treaty system
 
 The Parties shall consult and co-operate with the Contracting Parties to the other international instruments in force within the Antarctic Treaty system and their respective institutions with a view to ensuring the achievement of the objectives and principles of this Protocol and avoiding any interference with the achievement of the objectives and principles of those instruments or any inconsistency between the implementation of those instruments and of this Protocol.
 
-## Article 6: Co-operation
+### Article 6: Co-operation
 
 - **(1.)** The Parties shall co-operate in the planning and conduct of activities in the Antarctic Treaty area.
   To this end, each Party shall endeavour to:
@@ -107,13 +207,13 @@ The Parties shall consult and co-operate with the Contracting Parties to the oth
 
 - **(3.)** The Parties shall co-operate with those Parties which may exercise jurisdiction in areas adjacent to the Antarctic Treaty area with a view to ensuring that activities in the Antarctic Treaty area do not have adverse environmental impacts on those areas.
 
-## Article 7: Prohibition of Mineral Resource Activities
+### Article 7: Prohibition of mineral resource activities
 
 Any activity relating to mineral resources, other than scientific research, shall be prohibited.
 
-## Article 8: Environmental Impact Assessment
+### Article 8: Environmental impact assessment
 
-- **(1.)** Proposed activities referred to in paragraph 2 below shall be subject to the procedures set out in Annex I for prior assessment of the impacts of those activities on the Antarctic environment or on dependent or associated ecosystems according to whether those activities are identified as having:
+- **(1.)** Proposed activities referred to in paragraph 2 below shall be subject to the procedures set out in Annex I for prior assessment of the impacts of those activities on the Antarctic environment or on dependent or associated ecosystems according to whether those activities are identified as having:
 
   - **(a)** less than a minor or transitory impact;
 
@@ -125,13 +225,13 @@ Any activity relating to mineral resources, other than scientific research, shal
 
 - **(3.)** The assessment procedures set out in Annex I shall apply to any change in an activity whether the change arises from an increase or decrease in the intensity of an existing activity, from the addition of an activity, the decommissioning of a facility, or otherwise.
 
-- **(4.)** Where activities are planned jointly by more than one Party, the Parties involved shall nominate one of their number to coordinate the implementation of the environmental impact assessment procedures set out in Annex I.
+- **(4.)** Where activities are planned jointly by more than one Party, the Parties involved shall nominate one of their number to coordinate the implementation of the environmental impact assessment procedures set out in Annex I.
 
-## Article 9: Annexes
+### Article 9: Annexes
 
 - **(1.)** The Annexes to this Protocol shall form an integral part thereof.
 
-- **(2.)** Annexes, additional to Annexes I-IV, may be adopted and become effective in accordance with Article IX of the Antarctic Treaty.
+- **(2.)** Annexes, additional to Annexes I–IV, may be adopted and become effective in accordance with Article IX of the Antarctic Treaty.
 
 - **(3.)** Amendments and modifications to Annexes may be adopted and become effective in accordance with Article IX of the Antarctic Treaty, provided that any Annex may itself make provision for amendments and modifications to become effective on an accelerated basis.
 
@@ -139,7 +239,7 @@ Any activity relating to mineral resources, other than scientific research, shal
 
 - **(5.)** Annexes shall, except to the extent that an Annex provides otherwise, be subject to the procedures for dispute settlement set out in Articles 18 to 20.
 
-## Article 10: Antarctic Treaty Consultative Meetings
+### Article 10: Antarctic Treaty Consultative Meetings
 
 - **(1.)** Antarctic Treaty Consultative Meetings shall, drawing upon the best scientific and technical advice available:
 
@@ -149,7 +249,7 @@ Any activity relating to mineral resources, other than scientific research, shal
 
 - **(2.)** Antarctic Treaty Consultative Meetings shall review the work of the Committee and shall draw fully upon its advice and recommendations in carrying out the tasks referred to in paragraph 1 above, as well as upon the advice of the Scientific Committee on Antarctic Research.
 
-## Article 11: Committee for Environmental Protection
+### Article 11: Committee for Environmental Protection
 
 - **(1.)** There is hereby established the Committee for Environmental Protection.
 
@@ -166,7 +266,7 @@ Any activity relating to mineral resources, other than scientific research, shal
 
 - **(6.)** The Committee shall adopt its rules of procedure which shall be subject to approval by the Antarctic Treaty Consultative Meeting.
 
-## Article 12: Functions of the Committee
+### Article 12: Functions of the Committee
 
 - **(1.)** The functions of the Committee shall be to provide advice and formulate recommendations to the Parties in connection with the implementation of this Protocol, including the operation of its Annexes, for consideration at Antarctic Treaty Consultative Meetings, and to perform such other functions as may be referred to it by the Antarctic Treaty Consultative Meetings.
   In particular, it shall provide advice on:
@@ -195,7 +295,7 @@ Any activity relating to mineral resources, other than scientific research, shal
 
 - **(2.)** In carrying out its functions, the Committee shall, as appropriate, consult with the Scientific Committee on Antarctic Research, the Scientific Committee for the Conservation of Antarctic Marine Living Resources and other relevant scientific, environmental and technical organizations.
 
-## Article 13: Compliance with this Protocol
+### Article 13: Compliance with this Protocol
 
 - **(1.)** Each Party shall take appropriate measures within its competence, including the adoption of laws and regulations, administrative actions and enforcement measures, to ensure compliance with this Protocol.
 
@@ -207,7 +307,7 @@ Any activity relating to mineral resources, other than scientific research, shal
 
 - **(5.)** The Antarctic Treaty Consultative Meetings shall draw the attention of any State which is not a Party to this Protocol to any activity undertaken by that State, its agencies, instrumentalities, natural or juridical persons, ships, aircraft or other means of transport which affects the implementation of the objectives and principles of this Protocol.
 
-## Article 14: Inspection
+### Article 14: Inspection
 
 - **(1.)** In order to promote the protection of the Antarctic environment and dependent and associated ecosystems, and to ensure compliance with this Protocol, the Antarctic Treaty Consultative Parties shall arrange, individually or collectively, for inspections by observers to be made in accordance with Article VII of the Antarctic Treaty.
 
@@ -222,7 +322,7 @@ Any activity relating to mineral resources, other than scientific research, shal
 - **(4.)** Reports of inspections shall be sent to the Parties whose stations, installations, equipment, ships or aircraft are covered by the reports.
   After those Parties have been given the opportunity to comment, the reports and any comments thereon shall be circulated to all the Parties and the Committee, considered at the next Antarctic Treaty Consultative Meeting, and thereafter made publicly available.
 
-## Article 15: Emergency Response Action
+### Article 15: Emergency response action
 
 - **(1.)** In order to respond to environmental emergencies in the Antarctic Treaty area, each Party agrees to:
 
@@ -238,23 +338,23 @@ Any activity relating to mineral resources, other than scientific research, shal
 
 - **(3.)** In the implementation of this Article, the Parties shall draw upon the advice of the appropriate international organisations.
 
-## Article 16: Liability
+### Article 16: Liability
 
 Consistent with the objectives of this Protocol for the comprehensive protection of the Antarctic environment and dependent and associated ecosystems, the Parties undertake to elaborate rules and procedures relating to liability for damage arising from activities taking place in the Antarctic Treaty area and covered by this Protocol.
 Those rules and procedures shall be included in one or more Annexes to be adopted in accordance with Article 9(2).
 
-## Article 17: Annual Report by Parties
+### Article 17: Annual report by Parties
 
 - **(1.)** Each Party shall report annually on the steps taken to implement this Protocol.
   Such reports shall include notifications made in accordance with Article 13(3), contingency plans established in accordance with Article 15 and any other notifications and information called for pursuant to this Protocol for which there is no other provision concerning the circulation and exchange of information.
 
 - **(2.)** Reports made in accordance with paragraph 1 above shall be circulated to all Parties and to the Committee, considered at the next Antarctic Treaty Consultative Meeting, and made publicly available.
 
-## Article 18: Dispute Settlement
+### Article 18: Dispute settlement
 
 If a dispute arises concerning the interpretation or application of this Protocol, the parties to the dispute shall, at the request of any one of them, consult among themselves as soon as possible with a view to having the dispute resolved by negotiation, inquiry, mediation, conciliation, arbitration, judicial settlement or other peaceful means to which the parties to the dispute agree.
 
-## Article 19: Choice of Dispute Settlement Procedure
+### Article 19: Choice of dispute settlement procedure
 
 - **(1.)** Each Party, when signing, ratifying, accepting, approving or acceding to this Protocol, or at any time thereafter, may choose, by written declaration, one or both of the following means for the settlement of disputes concerning the interpretation or application of Articles 7, 8 and 15 and, except to the extent that an Annex provides otherwise, the provisions of any Annex and, insofar as it relates to these Articles and provisions, Article 13:
 
@@ -276,18 +376,18 @@ If a dispute arises concerning the interpretation or application of this Protoco
 
 - **(8.)** Declarations and notices referred to in this Article shall be deposited with the Depositary who shall transmit copies thereof to all Parties.
 
-## Article 20: Dispute Settlement Procedure
+### Article 20: Dispute settlement procedure
 
 - **(1.)** If the parties to a dispute concerning the interpretation or application of Articles 7, 8 or 15 or, except to the extent that an Annex provides otherwise, the provisions of any Annex or, insofar as it relates to these Articles and provisions, Article 13, have not agreed on a means for resolving it within 12 months of the request for consultation pursuant to Article 18, the dispute shall be referred, at the request of any party to the dispute, for settlement in accordance with the procedure determined by Article 19(4) and (5).
 
 - **(2.)** The Arbitral Tribunal shall not be competent to decide or rule upon any matter within the scope of Article IV of the Antarctic Treaty.
   In addition, nothing in this Protocol shall be interpreted as conferring competence or jurisdiction on the International Court of Justice or any other tribunal established for the purpose of settling disputes between Parties to decide or otherwise rule upon any matter within the scope of Article IV of the Antarctic Treaty.
 
-## Article 21: Signature
+### Article 21: Signature
 
 This Protocol shall be open for signature at Madrid on the 4th of October 1991 and thereafter at Washington until the 3rd of October 1992 by any State which is a Contracting Party to the Antarctic Treaty.
 
-## Article 22: Ratification, Acceptance, Approval or Accession
+### Article 22: Ratification, acceptance, approval or accession
 
 - **(1.)** This Protocol is subject to ratification, acceptance or approval by signatory States.
 
@@ -297,17 +397,17 @@ This Protocol shall be open for signature at Madrid on the 4th of October 1991 a
 
 - **(4.)** After the date on which this Protocol has entered into force, the Antarctic Treaty Consultative Parties shall not act upon a notification regarding the entitlement of a Contracting Party to the Antarctic Treaty to appoint representatives to participate in Antarctic Treaty Consultative Meetings in accordance with Article IX(2) of the Antarctic Treaty unless that Contracting Party has first ratified, accepted, approved or acceded to this Protocol.
 
-## Article 23: Entry into Force
+### Article 23: Entry into force
 
 - **(1.)** This Protocol shall enter into force on the thirtieth day following the date of deposit of instruments of ratification, acceptance, approval or accession by all States which are Antarctic Treaty Consultative Parties at the date on which this Protocol is adopted.
 
 - **(2.)** For each Contracting Party to the Antarctic Treaty which, subsequent to the date of entry into force of this Protocol, deposits an instrument of ratification, acceptance, approval or accession, this Protocol shall enter into force on the thirtieth day following such deposit.
 
-## Article 24: Reservations
+### Article 24: Reservations
 
 Reservations to this Protocol shall not be permitted.
 
-## Article 25: Modification or Amendment
+### Article 25: Modification or amendment
 
 - **(1.)** Without prejudice to the provisions of Article 9, this Protocol may be modified or amended at any time in accordance with the procedures set forth in Article XII(1)(a) and (b) of the Antarctic Treaty.
 
@@ -317,15 +417,10 @@ Reservations to this Protocol shall not be permitted.
 
 - **(4.)** A modification or amendment adopted pursuant to paragraph 3 above shall enter into force upon ratification, acceptance, approval or accession by 3/4 of the Antarctic Treaty Consultative Parties, including ratification, acceptance, approval or accession by all States which are Antarctic Treaty Consultative Parties at the time of adoption of this Protocol.
 
-- **(5.)**
+| 5. | aWith respect to Article 7, the prohibition on Antarctic mineral resource activities contained therein shall continue unless there is in force a binding legal regime on Antarctic mineral resource activities that includes an agreed means for determining whether, and, if so, under which conditions, any such activities would be acceptable. This regime shall fully safeguard the interests of all States referred to in Article IV of the Antarctic Treaty and apply the principles thereof. Therefore, if a modification or amendment to Article 7 is proposed at a Review Conference referred to in paragraph 2 above, it shall include such a binding legal regime.bIf any such modification or amendment has not entered into force within 3 years of the date of its adoption, any Party may at any time thereafter notify to the Depositary of its withdrawal from this Protocol, and such withdrawal shall take effect 2 years after receipt of the notification by the Depositary. |
+| --- | --- |
 
-  - **(a)** With respect to Article 7, the prohibition on Antarctic mineral resource activities contained therein shall continue unless there is in force a binding legal regime on Antarctic mineral resource activities that includes an agreed means for determining whether, and, if so, under which conditions, any such activities would be acceptable.
-    This regime shall fully safeguard the interests of all States referred to in Article IV of the Antarctic Treaty and apply the principles thereof.
-    Therefore, if a modification or amendment to Article 7 is proposed at a Review Conference referred to in paragraph 2 above, it shall include such a binding legal regime.
-
-  - **(b)** If any such modification or amendment has not entered into force within 3 years of the date of its adoption, any Party may at any time thereafter notify to the Depositary of its withdrawal from this Protocol, and such withdrawal shall take effect 2 years after receipt of the notification by the Depositary.
-
-## Article 26: Notifications by The Depositary
+### Article 26: Notifications by the Depositary
 
 The Depositary shall notify all Contracting Parties to the Antarctic Treaty of the following:
 
@@ -339,27 +434,27 @@ The Depositary shall notify all Contracting Parties to the Antarctic Treaty of t
 
 - **(e)** any notification received pursuant to Article 25(5)(b).
 
-## Article 27: Authentic Texts and Registration With the United Nations
+### Article 27: Authentic texts and registration with the United Nations
 
 - **(1.)** This Protocol, done in the English, French, Russian and Spanish languages, each version being equally authentic, shall be deposited in the archives of the Government of the United States of America, which shall transmit duly certified copies thereof to all Contracting Parties to the Antarctic Treaty.
 
 - **(2.)** This Protocol shall be registered by the Depositary pursuant to Article 102 of the Charter of the United Nations.
 
-  IN WITNESS WHEREOF, the undersigned Plenipotentiaries, duly authorised, have signed the present Protocol.
+IN WITNESS WHEREOF, the undersigned Plenipotentiaries, duly authorised, have signed the present Protocol.
 
-  DONE at Madrid this fourth day of October, one thousand nine hundred and ninety-one.
+DONE at Madrid this fourth day of October, one thousand nine hundred and ninety-one.
 
-### to the Protocol
+### Schedule to the Protocol
 
-### ARBITRATION
+### Arbitration
 
-## Article 1
+### Article 1
 
 - **(1.)** The Arbitral Tribunal shall be constituted and shall function in accordance with the Protocol, including this Schedule.
 
 - **(2.)** The Secretary referred to in this Schedule is the Secretary General of the Permanent Court of Arbitration.
 
-## Article 2
+### Article 2
 
 - **(1.)** Each Party shall be entitled to designate up to three Arbitrators, at least one of whom shall be designated within three months of the entry into force of the Protocol for that Party.
   Each Arbitrator shall be experienced in Antarctic affairs, have thorough knowledge of international law and enjoy the highest reputation for fairness, competence and integrity.
@@ -374,12 +469,12 @@ The Depositary shall notify all Contracting Parties to the Antarctic Treaty of t
 
 - **(4.)** The Secretary shall ensure that an up-to-date list is maintained of the Arbitrators designated pursuant to this Article.
 
-## Article 3
+### Article 3
 
 - **(1.)** The Arbitral Tribunal shall be composed of three Arbitrators who shall be appointed as follows:
 
   - **(a)** The party to the dispute commencing the proceedings shall appoint one Arbitrator, who may be its national, from the list referred to in Article 2.
-    This appointment shall be included in the notification referred to in Article 4.
+    This appointment shall be included in the notification referred to in Article 4.
 
   - **(b)** Within 40 days of the receipt of that notification, the other party to the dispute shall appoint the second Arbitrator, who may be its national, from the list referred to in Article 2.
 
@@ -397,13 +492,13 @@ The Depositary shall notify all Contracting Parties to the Antarctic Treaty of t
 
 - **(3.)** In any dispute involving more than two Parties, those Parties having the same interest shall appoint one Arbitrator by agreement within the period specified in paragraph 1(b) above.
 
-## Article 4
+### Article 4
 
 The party to the dispute commencing proceedings shall so notify the other party or parties to the dispute and the Secretary in writing.
 Such notification shall include a statement of the claim and the grounds on which it is based.
 The notification shall be transmitted by the Secretary to all Parties.
 
-## Article 5
+### Article 5
 
 - **(1.)** Unless the parties to the dispute agree otherwise, arbitration shall take place at The Hague, where the records of the Arbitral Tribunal shall be kept.
   The Arbitral Tribunal shall adopt its own rules of procedure.
@@ -411,7 +506,7 @@ The notification shall be transmitted by the Secretary to all Parties.
 
 - **(2.)** The Arbitral Tribunal may hear and decide counterclaims arising out of the dispute.
 
-## Article 6
+### Article 6
 
 - **(1.)** The Arbitral Tribunal, where it considers that *prima facie* it has jurisdiction under the Protocol, may:
 
@@ -427,25 +522,25 @@ The notification shall be transmitted by the Secretary to all Parties.
 
 - **(4.)** Following a decision by the Arbitral Tribunal upon a request for emergency provisional measures in accordance with paragraph 3 above, settlement of the dispute shall proceed in accordance with Articles 18, 19 and 20 of the Protocol.
 
-## Article 7
+### Article 7
 
 Any party which believes it has a legal interest, whether general or individual, which may be substantially affected by the award of an Arbitral Tribunal, may, unless the Arbitral Tribunal decides otherwise, intervene in the proceedings.
 
-## Article 8
+### Article 8
 
 The parties to the dispute shall facilitate the work of the Arbitral Tribunal and, in particular, in accordance with their law and using all means at their disposal, shall provide it with all relevant documents and information, and enable it, when necessary, to call witnesses or experts and receive their evidence.
 
-## Article 9
+### Article 9
 
 If one of the parties to the dispute does not appear before the Arbitral Tribunal or fails to defend its case, any other party to the dispute may request the Arbitral Tribunal to continue the proceedings and make its award.
 
-## Article 10
+### Article 10
 
 - **(1.)** The Arbitral Tribunal shall, on the basis of the provisions of the Protocol and other applicable rules and principles of international law that are not incompatible with such provisions, decide such disputes as are submitted to it.
 
 - **(2.)** The Arbitral Tribunal may decide, *ex aequo et bono*, a dispute submitted to it, if the parties to the dispute so agree.
 
-## Article 11
+### Article 11
 
 - **(1.)** Before making its award, the Arbitral Tribunal shall satisfy itself that it has competence in respect of the dispute and that the claim or counterclaim is well founded in fact and law.
 
@@ -458,11 +553,11 @@ If one of the parties to the dispute does not appear before the Arbitral Tribuna
 
 - **(5.)** Unless the Arbitral Tribunal decides otherwise, the expenses of the Arbitral Tribunal, including the remuneration of the Arbitrators, shall be borne by the parties to the dispute in equal shares.
 
-## Article 12
+### Article 12
 
 All decisions of the Arbitral Tribunal, including those referred to in Articles 5, 6 and 11, shall be made by a majority of the Arbitrators who may not abstain from voting.
 
-## Article 13
+### Article 13
 
 - **(1.)** This Schedule may be amended or modified by a measure adopted in accordance with Article IX(1) of the Antarctic Treaty.
   Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative Parties notifies the Depositary, within that time period, that it wishes an extension of that period or that it is unable to approve the measure.
@@ -471,15 +566,15 @@ All decisions of the Arbitral Tribunal, including those referred to in Articles 
 
 ### Annex I to the Protocol on Environmental Protection to the Antarctic Treaty
 
-### Environmental Impact Assessment
+### Environmental impact assessment
 
-## Article 1: Preliminary Stage
+### Article 1: Preliminary stage
 
 - **(1.)** The environmental impacts of proposed activities referred to in Article 8 of the Protocol shall, before their commencement, be considered in accordance with appropriate national procedures.
 
 - **(2.)** If an activity is determined as having less than a minor or transitory impact, the activity may proceed forthwith.
 
-## Article 2: Initial Environmental Evaluation
+### Article 2: Initial Environmental Evaluation
 
 - **(1.)** Unless it has been determined that an activity will have less than a minor or transitory impact, or unless a Comprehensive Environmental Evaluation is being prepared in accordance with Article 3, an Initial Environmental Evaluation shall be prepared.
   It shall contain sufficient detail to assess whether a proposed activity may have more than a minor or transitory impact and shall include:
@@ -490,7 +585,7 @@ All decisions of the Arbitral Tribunal, including those referred to in Articles 
 
 - **(2.)** If an Initial Environmental Evaluation indicates that a proposed activity is likely to have no more than a minor or transitory impact, the activity may proceed, provided that appropriate procedures, which may include monitoring, are put in place to assess and verify the impact of the activity.
 
-## Article 3: Comprehensive Environmental Evaluation
+### Article 3: Comprehensive Environmental Evaluation
 
 - **(1.)** If an Initial Environmental Evaluation indicates or if it is otherwise determined that a proposed activity is likely to have more than a minor or transitory impact, a Comprehensive Environmental Evaluation shall be prepared.
 
@@ -530,11 +625,11 @@ All decisions of the Arbitral Tribunal, including those referred to in Articles 
 - **(6.)** A final Comprehensive Environmental Evaluation shall address and shall include or summarise comments received on the draft Comprehensive Environmental Evaluation.
   The final Comprehensive Environmental Evaluation, notice of any decisions relating thereto, and any evaluation of the significance of the predicted impacts in relation to the advantages of the proposed activity, shall be circulated to all Parties, which shall also make them publicly available, at least 60 days before the commencement of the proposed activity in the Antarctic Treaty area.
 
-## Article 4: Decisions to be Based on Comprehensive Environmental Evaluations
+### Article 4: Decisions to be based on Comprehensive Environmental Evaluations
 
 Any decision on whether a proposed activity, to which Article 3 applies, should proceed, and, if so, whether in its original or in a modified form, shall be based on the Comprehensive Environmental Evaluation as well as other relevant considerations.
 
-## Article 5: Monitoring
+### Article 5: Monitoring
 
 - **(1.)** Procedures shall be put in place, including appropriate monitoring of key environmental indicators, to assess and verify the impact of any activity that proceeds following the completion of a Comprehensive Environmental Evaluation.
 
@@ -544,7 +639,7 @@ Any decision on whether a proposed activity, to which Article 3 applies, should 
 
   - **(b)** provide information useful for minimising or mitigating impacts, and, where appropriate, information on the need for suspension, cancellation or modification of the activity.
 
-## Article 6: Circulation of Information
+### Article 6: Circulation of information
 
 - **(1.)** The following information shall be circulated to the Parties, forwarded to the Committee and made publicly available:
 
@@ -552,19 +647,19 @@ Any decision on whether a proposed activity, to which Article 3 applies, should 
 
   - **(b)** an annual list of any Initial Environmental Evaluations prepared in accordance with Article 2 and any decisions taken in consequence thereof;
 
-  - **(c)** significant information obtained, and any action taken in consequence thereof, from procedures put in place in accordance with Articles 2(2) and 5; and
+  - **(c)** significant information obtained, and any action taken in consequence thereof, from procedures put in place in accordance with Articles 2(2) and (5); and
 
   - **(d)** information referred to in Article 3(6).
 
 - **(2.)** Any Initial Environmental Evaluation prepared in accordance with Article 2 shall be made available on request.
 
-## Article 7: Cases of Emergency
+### Article 7: Cases of emergency
 
 - **(1.)** This Annex shall not apply in cases of emergency relating to the safety of human life or of ships, aircraft or equipment and facilities of high value, or the protection of the environment, which require an activity to be undertaken without completion of the procedures set out in this Annex.
 
 - **(2.)** Notice of activities undertaken in cases of emergency, which would otherwise have required preparation of a Comprehensive Environmental Evaluation, shall be circulated immediately to all Parties and to the Committee and a full explanation of the activities carried out shall be provided within 90 days of those activities.
 
-## Article 8: Amendment or Modification
+### Article 8: Amendment or modification
 
 - **(1.)** This Annex may be amended or modified by a measure adopted in accordance with Article IX(1) of the Antarctic Treaty.
   Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative Parties notifies the Depositary, within that period, that it wishes an extension of that period or that it is unable to approve the measure.
@@ -573,27 +668,27 @@ Any decision on whether a proposed activity, to which Article 3 applies, should 
 
 ### Annex II to the Protocol on Environmental Protection to the Antarctic Treaty
 
-### Conservation of Antarctic Fauna and Flora
+### Conservation of Antarctic fauna and flora
 
-## Article 1: Definitions
+### Article 1: Definitions
 
 For the purposes of this Annex:
 
-- **(a)** **native mammal** means any member of any species belonging to the Class Mammalia, indigenous to the Antarctic Treaty area or occurring there seasonally through natural migrations;
+- **(a)** native mammal means any member of any species belonging to the Class Mammalia, indigenous to the Antarctic Treaty area or occurring there seasonally through natural migrations;
 
-- **(b)** **native bird** means any member, at any stage of its life cycle (including eggs), of any species of the Class Aves indigenous to the Antarctic Treaty area or occurring there seasonally through natural migrations;
+- **(b)** native bird means any member, at any stage of its life cycle (including eggs), of any species of the Class Aves indigenous to the Antarctic Treaty area or occurring there seasonally through natural migrations;
 
-- **(c)** **native plant** means any terrestrial or freshwater vegetation, including bryophytes, lichens, fungi and algae, at any stage of its life cycle (including seeds, and other propagules), indigenous to the Antarctic Treaty area;
+- **(c)** native plant means any terrestrial or freshwater vegetation, including bryophytes, lichens, fungi and algae, at any stage of its life cycle (including seeds, and other propagules), indigenous to the Antarctic Treaty area;
 
-- **(d)** **native invertebrate** means any terrestrial or freshwater invertebrate, at any stage of its life cycle, indigenous to the Antarctic Treaty area;
+- **(d)** native invertebrate means any terrestrial or freshwater invertebrate, at any stage of its life cycle, indigenous to the Antarctic Treaty area;
 
-- **(e)** **appropriate authority** means any person or agency authorized by a Party to issue permits under this Annex;
+- **(e)** appropriate authority means any person or agency authorized by a Party to issue permits under this Annex;
 
-- **(f)** **permit** means a formal permission in writing issued by an appropriate authority;
+- **(f)** permit means a formal permission in writing issued by an appropriate authority;
 
-- **(g)** **take** or **taking** means to kill, injure, capture, handle or molest, a native mammal or bird, or to remove or damage such quantities of native plants that their local distribution or abundance would be significantly affected;
+- **(g)** take or taking means to kill, injure, capture, handle or molest, a native mammal or bird, or to remove or damage such quantities of native plants that their local distribution or abundance would be significantly affected;
 
-- **(h)** **harmful interference** means:
+- **(h)** harmful interference means:
 
   - **(i)** flying or landing helicopters or other aircraft in a manner that disturbs concentrations of birds and seals;
 
@@ -607,15 +702,15 @@ For the purposes of this Annex:
 
   - **(vi)** any activity that results in the significant adverse modification of habitats of any species or population of native mammal, bird, plant or invertebrate.
 
-- **(i)** **International Convention for the Regulation of Whaling** means the Convention done at Washington on 2 December 1946.
+- **(i)** International Convention for the Regulation of Whaling means the Convention done at Washington on 2 December 1946.
 
-## Article 2: Cases of Emergency
+### Article 2: Cases of emergency
 
 - **(1.)** This Annex shall not apply in cases of emergency relating to the safety of human life or of ships, aircraft, or equipment and facilities of high value, or the protection of the environment.
 
 - **(2.)** Notice of activities undertaken in cases of emergency shall be circulated immediately to all Parties and to the Committee.
 
-## Article 3: Protection of Native Fauna and Flora
+### Article 3: Protection of native fauna and flora
 
 - **(1.)** Taking or harmful interference shall be prohibited, except in accordance with a permit.
 
@@ -635,7 +730,7 @@ For the purposes of this Annex:
 
   - **(c)** the diversity of species, as well as the habitats essential to their existence, and the balance of the ecological systems existing within the Antarctic Treaty area are maintained.
 
-- **(4.)** Any species of native mammals, birds and plants listed in Appendix A to this Annex shall be designated *Specially Protected Species*, and shall be accorded special protection by the Parties.
+- **(4.)** Any species of native mammals, birds and plants listed in Appendix A to this Annex shall be designated Specially Protected Species, and shall be accorded special protection by the Parties.
 
 - **(5.)** A permit shall not be issued to take a Specially Protected Species unless the taking:
 
@@ -647,11 +742,11 @@ For the purposes of this Annex:
 
 - **(6.)** All taking of native mammals and birds shall be done in the manner that involves the least degree of pain and suffering practicable.
 
-## Article 4: Introduction of Non-native Species, Parasites and Diseases
+### Article 4: Introduction of non-native species, parasites and diseases
 
 - **(1.)** No species of animal or plant not native to the Antarctic Treaty area shall be introduced onto land or ice shelves, or into water in the Antarctic Treaty area except in accordance with a permit.
 
-- **(2.)** Dogs shall not be introduced onto land or ice shelves and dogs currently in those areas shall be removed by April 1, 1994.
+- **(2.)** Dogs shall not be introduced onto land or ice shelves and dogs currently in those areas shall be removed by April 1, 1994.
 
 - **(3.)** Permits under paragraph 1 above shall be issued to allow the importation only of the animals and plants listed in Appendix B to this Annex and shall specify the species, numbers and, if appropriate, age and sex and precautions to be taken to prevent escape or contact with native fauna and flora.
 
@@ -661,13 +756,13 @@ For the purposes of this Annex:
 
 - **(5.)** Nothing in this Article shall apply to the importation of food into the Antarctic Treaty area provided that no live animals are imported for this purpose and all plants and animal parts and products are kept under carefully controlled conditions and disposed of in accordance with Annex III to the Protocol and Appendix C to this Annex.
 
-- **(6.)** Each Party shall require that precautions, including those listed in Appendix C to this Annex, be taken to prevent the introduction of micro-organisms (eg, viruses, bacteria, parasites, yeasts, fungi) not present in the native fauna and flora.
+- **(6.)** Each Party shall require that precautions, including those listed in Appendix C to this Annex, be taken to prevent the introduction of micro-organisms (e.g., viruses, bacteria, parasites, yeasts, fungi) not present in the native fauna and flora.
 
-## Article 5: Information
+### Article 5: Information
 
 Each Party shall prepare and make available information setting forth, in particular, prohibited activities and providing lists of Specially Protected Species and relevant Protected Areas to all those persons present in or intending to enter the Antarctic Treaty area with a view to ensuring that such persons understand and observe the provisions of this Annex.
 
-## Article 6: Exchange of Information
+### Article 6: Exchange of information
 
 - **(1.)** The Parties shall make arrangements for:
 
@@ -679,28 +774,28 @@ Each Party shall prepare and make available information setting forth, in partic
 
 - **(2.)** Each Party shall inform the other Parties as well as the Committee before the end of November of each year of any step taken pursuant to paragraph 1 above and of the number and nature of permits issued under this Annex in the preceding period of 1st July to 30th June.
 
-## Article 7: Relationship With Other Agreements Outside the Antarctic Treaty System
+### Article 7: Relationship with other agreements outside the Antarctic Treaty system
 
 Nothing in this Annex shall derogate from the rights and obligations of Parties under the International Convention for the Regulation of Whaling.
 
-## Article 8: Review
+### Article 8: Review
 
 The Parties shall keep under continuing review measures for the conservation of Antarctic fauna and flora, taking into account any recommendations from the Committee.
 
-## Article 9: Amendment or Modification
+### Article 9: Amendment or modification
 
 - **(1.)** This Annex may be amended or modified by a measure adopted in accordance with Article IX(1) of the Antarctic Treaty.
-  Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative parties notifies the Depositary, within that time period, that it wishes an extension of that period or that it is unable to approve the measure.
+  Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative Parties notifies the Depositary, within that time period, that it wishes an extension of that period or that it is unable to approve the measure.
 
-- **(2.)** Any amendment or modification of this Annex which becomes effective in accordance with paragraph 1 above shall thereafter become effective as to any other Party when notice of approval by it has been received by the Depositary.
+- **(2.)** Any amendment or modification of this Annex which becomes effective in accordance with paragraph 1 above shall thereafter become effective as to any other Party when notice of approval by it has been received by the Depositary.
 
 ### Appendices to the Annex
 
-### A:: Specially Protected Species
+### Appendix A: Specially protected species
 
 All species of the genus *Arctocephalus*, Fur Seals. *Ommatophoca rossii*, Ross Seal.
 
-### B:: Importation of Animals and Plants
+### Appendix B: Importation of animals and plants
 
 The following animals and plants may be imported into the Antarctic Treaty area in accordance with permits issued under Article 4 of this Annex:
 
@@ -708,7 +803,7 @@ The following animals and plants may be imported into the Antarctic Treaty area 
 
 - **(b)** laboratory animals and plants including viruses, bacteria, yeasts and fungi.
 
-### C:: Precautions to Prevent Introduction of Micro-organisms
+### Appendix C: Precautions to prevent introduction of micro-organisms
 
 - **(1)** Poultry.
   No live poultry of other living birds shall be brought into the Antarctic Treaty area.
@@ -719,9 +814,9 @@ The following animals and plants may be imported into the Antarctic Treaty area 
 
 ### Annex III to the Protocol on Environmental Protection to the Antarctic Treaty
 
-### Waste Disposal and Waste Management
+### Waste disposal and waste management
 
-## Article 1: General Obligations
+### Article 1: General obligations
 
 - **(1.)** This Annex shall apply to activities undertaken in the Antarctic Treaty area pursuant to scientific research programmes, tourism and all other governmental and non-governmental activities in the Antarctic Treaty area for which advance notice is required under Article VII(5) of the Antarctic Treaty, including associated logistic support activities.
 
@@ -738,7 +833,7 @@ The following animals and plants may be imported into the Antarctic Treaty area 
 
   - **(b)** the removal of any structure or waste material in circumstances where the removal by any practical option would result in greater adverse environmental impact than leaving the structure or waste material in its existing location.
 
-## Article 2: Waste Disposal by Removal From the Antarctic Treaty Area
+### Article 2: Waste disposal by removal from the Antarctic Treaty area
 
 - **(1.)** The following wastes, if generated after entry into force of this Annex, shall be removed from the Antarctic Treaty area by the generator of such wastes:
 
@@ -770,7 +865,7 @@ The following animals and plants may be imported into the Antarctic Treaty area 
 
   - **(c)** introduced avian products.
 
-## Article 3: Waste Disposal by Incineration
+### Article 3: Waste disposal by incineration
 
 - **(1.)** Subject to paragraph 2 below, combustible wastes, other than those referred to in Article 2(1), which are not removed from the Antarctic Treaty area shall be burnt in incinerators which to the maximum extent practicable reduce harmful emissions.
   Any emission standards and equipment guidelines which may be recommended by, inter alia, the Committee and the Scientific Committee on Antarctic Research shall be taken into account.
@@ -779,7 +874,7 @@ The following animals and plants may be imported into the Antarctic Treaty area 
 - **(2.)** All open burning of wastes shall be phased out as soon as practicable, but no later than the end of the 1998/1999 season.
   Pending the completion of such phase-out, when it is necessary to dispose of wastes by open burning, allowance shall be made for the wind direction and speed and the type of wastes to be burnt to limit particulate deposition and to avoid such deposition over areas of special biological, scientific, historic, aesthetic or wilderness significance including, in particular, areas accorded protection under the Antarctic Treaty.
 
-## Article 4: Other Waste Disposal on Land
+### Article 4: Other waste disposal on land
 
 - **(1.)** Wastes not removed or disposed of in accordance with Articles 2 and 3 shall not be disposed of onto ice-free areas or into fresh water systems.
 
@@ -788,7 +883,7 @@ The following animals and plants may be imported into the Antarctic Treaty area 
 
 - **(3.)** Wastes generated at field camps shall, to the maximum extent practicable, be removed by the generator of such wastes to supporting stations or ships for disposal in accordance with this Annex.
 
-## Article 5: Disposal of Waste in the Sea
+### Article 5: Disposal of waste in the sea
 
 - **(1.)** Sewage and domestic liquid wastes may be discharged directly into the sea, taking into account the assimilative capacity of the receiving marine environment and provided that:
 
@@ -798,15 +893,15 @@ The following animals and plants may be imported into the Antarctic Treaty area 
 
 - **(2.)** The by-product of sewage treatment by the Rotary Biological Contacter process or similar processes may be disposed of into the sea provided that such disposal does not adversely affect the local environment, and provided also that any such disposal at sea shall be in accordance with Annex IV to the Protocol.
 
-## Article 6: Storage of Waste
+### Article 6: Storage of waste
 
 All wastes to be removed from the Antarctic Treaty area, or otherwise disposed of, shall be stored in such a way as to prevent their dispersal into the environment.
 
-## Article 7: Prohibited Products
+### Article 7: Prohibited products
 
 No polychlorinated biphenyls (PCBs), non-sterile soil, polystyrene beads, chips or similar forms of packaging, or pesticides (other than those required for scientific, medical or hygiene purposes) shall be introduced onto land or ice shelves or into water in the Antarctic Treaty area.
 
-## Article 8: Waste Management Planning
+### Article 8: Waste management planning
 
 - **(1.)** Each Party which itself conducts activities in the Antarctic Treaty area shall, in respect of those activities, establish a waste disposal classification system as a basis for recording wastes and to facilitate studies aimed at evaluating the environmental impacts of scientific activity and associated logistic support.
   To that end, wastes produced shall be classified as:
@@ -833,7 +928,7 @@ No polychlorinated biphenyls (PCBs), non-sterile soil, polystyrene beads, chips 
 
 - **(3.)** Each such Party shall, as far as is practicable, also prepare an inventory of locations of past activities (such as traverses, fuel depots, field bases, crashed aircraft) before the information is lost, so that such locations can be taken into account in planning future scientific programmes (such as snow chemistry, pollutants in lichens or ice core drilling).
 
-## Article 9: Circulation and Review of Waste Management Plans
+### Article 9: Circulation and review of waste management plans
 
 - **(1.)** The waste management plans prepared in accordance with Article 8, reports on their implementation, and the inventories referred to in Article 8(3), shall be included in the annual exchanges of information in accordance with Articles III and VII of the Antarctic Treaty and related Recommendations under Article IX of the Antarctic Treaty.
 
@@ -843,7 +938,7 @@ No polychlorinated biphenyls (PCBs), non-sterile soil, polystyrene beads, chips 
 
 - **(4.)** The Parties may exchange information and provide advice on, inter alia, available low waste technologies, reconversion of existing installations, special requirements for effluents, and appropriate disposal and discharge methods.
 
-## Article 10: Management Practices
+### Article 10: Management practices
 
 Each Party shall:
 
@@ -853,17 +948,17 @@ Each Party shall:
 
 - **(c)** discourage the use of poly-vinyl chloride (PVC) products and ensure that its expeditions to the Antarctic Treaty area are advised of any PVC products they may introduce into that area in order that these products may be removed subsequently in accordance with this Annex.
 
-## Article 11: Review
+### Article 11: Review
 
 This Annex shall be subject to regular review in order to ensure that it is updated to reflect improvement in waste disposal technology and procedures and to ensure thereby maximum protection of the Antarctic environment.
 
-## Article 12: Cases of Emergency
+### Article 12: Cases of emergency
 
 - **(1.)** This Annex shall not apply in cases of emergency relating to the safety of human life or of ships, aircraft or equipment and facilities of high value, or the protection of the environment.
 
 - **(2.)** Notice of activities undertaken in cases of emergency, shall be circulated immediately to all Parties and to the Committee.
 
-## Article 13: Amendment or Modification
+### Article 13: Amendment or modification
 
 - **(1.)** This Annex may be amended or modified by a measure adopted in accordance with Article IX(1) of the Antarctic Treaty.
   Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative Parties notifies the Depositary, within that time period, that it wishes an extension of that period or that it is unable to approve the amendment.
@@ -872,35 +967,35 @@ This Annex shall be subject to regular review in order to ensure that it is upda
 
 ### Annex IV to the Protocol on Environmental Protection to the Antarctic Treaty
 
-### Prevention of Marine Pollution
+### Prevention of marine pollution
 
-## Article 1: Definitions
+### Article 1: Definitions
 
 For the purposes of this Annex:
 
-- **(a)** **discharge** means any release howsoever caused from a ship and includes any escape, disposal, spilling, leaking, pumping, emitting or emptying;
+- **(a)** discharge means any release howsoever caused from a ship and includes any escape, disposal, spilling, leaking, pumping, emitting or emptying;
 
-- **(b)** **garbage** means all kinds of victual, domestic and operational waste excluding fresh fish and parts thereof, generated during the normal operation of the ship, except those substances which are covered by Articles 3 and 4;
+- **(b)** garbage means all kinds of victual, domestic and operational waste excluding fresh fish and parts thereof, generated during the normal operation of the ship, except those substances which are covered by Articles 3 and 4;
 
-- **(c)** **MARPOL 73/78** means the International Convention for the Prevention of Pollution from Ships, 1973, as amended by the Protocol of 1978 relating thereto and by any other amendment in force thereafter;
+- **(c)** MARPOL 73/78 means the International Convention for the Prevention of Pollution from Ships, 1973, as amended by the Protocol of 1978 relating thereto and by any other amendment in force thereafter;
 
-- **(d)** **noxious liquid substance** means any noxious liquid substance as defined in Annex II of MARPOL 73/78;
+- **(d)** noxious liquid substance means any noxious liquid substance as defined in Annex II of MARPOL 73/78;
 
-- **(e)** **oil** means petroleum in any form including crude oil, fuel oil, sludge, oil refuse and refined oil products (other than petrochemicals which are subject to the provisions of Article 4);
+- **(e)** oil means petroleum in any form including crude oil, fuel oil, sludge, oil refuse and refined oil products (other than petrochemicals which are subject to the provisions of Article 4);
 
-- **(f)** **oily mixture** means a mixture with any oil content; and
+- **(f)** oily mixture means a mixture with any oil content; and
 
-- **(g)** **ship** means a vessel of any type whatsoever operating in the marine environment and includes hydrofoil boats, air-cushion vehicles, submersibles, floating craft and fixed or floating platforms.
+- **(g)** ship means a vessel of any type whatsoever operating in the marine environment and includes hydrofoil boats, air-cushion vehicles, submersibles, floating craft and fixed or floating platforms.
 
-## Article 2: Application
+### Article 2: Application
 
 This Annex applies, with respect to each Party, to ships entitled to fly its flag and to any other ship engaged in or supporting its Antarctic operations, while operating in the Antarctic Treaty area.
 
-## Article 3: Discharge of Oil
+### Article 3: Discharge of oil
 
 - **(1.)** Any discharge into the sea of oil or oily mixture shall be prohibited, except in cases permitted under Annex I of MARPOL 73/78.
   While operating in the Antarctic Treaty area, ships shall retain on board all sludge, dirty ballast, tank washing waters and other oily residues and mixtures which may not be discharged into the sea.
-  Ships shall discharge these residues only outside the Antarctic Treaty area, at reception facilities or as otherwise permitted under Annex I of MARPOL 73/78.
+  Ships shall discharge these residues only outside the Antarctic Treaty area, at reception facilities or as otherwise permitted under Annex I of MARPOL 73/78.
 
 - **(2.)** This Article shall not apply to:
 
@@ -912,11 +1007,11 @@ This Annex applies, with respect to each Party, to ships entitled to fly its fla
 
   - **(b)** the discharge into the sea of substances containing oil which are being used for the purpose of combating specific pollution incidents in order to minimise the damage from pollution.
 
-## Article 4: Discharge of Noxious Liquid Substances
+### Article 4: Discharge of noxious liquid substances
 
 The discharge into the sea of any noxious liquid substance, and any other chemical or other substances, in quantities or concentrations that are harmful to the marine environment, shall be prohibited.
 
-## Article 5: Disposal of Garbage
+### Article 5: Disposal of garbage
 
 - **(1.)** The disposal into the sea of all plastics, including but not limited to synthetic ropes, synthetic fishing nets, and plastic garbage bags, shall be prohibited.
 
@@ -935,11 +1030,11 @@ The discharge into the sea of any noxious liquid substance, and any other chemic
 
 - **(6.)** The Parties shall, where appropriate, require the use of garbage record books.
 
-## Article 6: Discharge of Sewage
+### Article 6: Discharge of sewage
 
 - **(1.)** Except where it would unduly impair Antarctic operations:
 
-  - **(a)** each Party shall eliminate all discharge into the sea of untreated sewage (*sewage* being defined in Annex IV of MARPOL 73/78) within 12 nautical miles of land or ice shelves;
+  - **(a)** each Party shall eliminate all discharge into the sea of untreated sewage (sewage being defined in Annex IV of MARPOL 73/78) within 12 nautical miles of land or ice shelves;
 
   - **(b)** beyond such distance, sewage stored in a holding tank shall not be discharged instantaneously but at a moderate rate and, where practicable, while the ship is en route at a speed of no less than 4 knots.
 
@@ -947,17 +1042,17 @@ The discharge into the sea of any noxious liquid substance, and any other chemic
 
 - **(2.)** The Parties shall, where appropriate, require the use of sewage record books.
 
-## Article 7: Cases of Emergency
+### Article 7: Cases of emergency
 
 - **(1.)** Articles 3, 4, 5 and 6 of this Annex shall not apply in cases of emergency relating to the safety of a ship and those on board or saving life at sea.
 
 - **(2.)** Notice of activities undertaken in cases of emergency, shall be circulated immediately to all Parties and to the Committee.
 
-## Article 8: Effect on Dependent and Associated Ecosystems
+### Article 8: Effect on dependent and associated ecosystems
 
 In implementing the provisions of this Annex, due consideration shall be given to the need to avoid detrimental effects on dependent and associated ecosystems, outside the Antarctic Treaty area.
 
-## Article 9: Ship Retention Capacity and Reception Facilities
+### Article 9: Ship retention capacity and reception facilities
 
 - **(1.)** Each Party shall undertake to ensure that all ships entitled to fly its flag and any other ship engaged in or supporting its Antarctic operations, before entering the Antarctic Treaty area, are fitted with a tank or tanks of sufficient capacity on board for the retention of all sludge, dirty ballast, tank washing water and other oily residues and mixtures, and have sufficient capacity on board for the retention of garbage, while operating in the Antarctic Treaty area and have concluded arrangements to discharge such oily residues and garbage at a reception facility after leaving that area.
   Ships shall also have sufficient capacity on board for the retention of noxious liquid substances.
@@ -966,11 +1061,11 @@ In implementing the provisions of this Annex, due consideration shall be given t
 
 - **(3.)** Parties operating ships which depart to or arrive from the Antarctic Treaty area at ports of other Parties shall consult with those Parties with a view to ensuring that the establishment of port reception facilities does not place an inequitable burden on Parties adjacent to the Antarctic Treaty area.
 
-## Article 10: Design, Construction, Manning and Equipment of Ships
+### Article 10: Design, construction, manning and equipment of ships
 
 In the design, construction, manning and equipment of ships engaged in or supporting Antarctic operations, each Party shall take into account the objectives of this Annex.
 
-## Article 11: Sovereign Immunity
+### Article 11: Sovereign immunity
 
 - **(1.)** This Annex shall not apply to any warship, naval auxiliary or other ship owned or operated by a State and used, for the time being, only on government non-commercial service.
   However, each Party shall ensure by the adoption of appropriate measures not impairing the operations or operational capabilities of such ships owned or operated by it, that such ships act in a manner consistent, so far as is reasonable and practicable, with this Annex.
@@ -981,7 +1076,7 @@ In the design, construction, manning and equipment of ships engaged in or suppor
 
 - **(4.)** The dispute settlement procedure set out in Articles 18 to 20 of the Protocol shall not apply to this Article.
 
-## Article 12: Preventive Measures and Emergency Preparedness and Response
+### Article 12: Preventive measures and emergency preparedness and response
 
 - **(1.)** In order to respond more effectively to marine pollution emergencies or the threat thereof in the Antarctic Treaty area, the Parties, in accordance with Article 15 of the Protocol, shall develop contingency plans for marine pollution response in the Antarctic Treaty area, including contingency plans for ships (other than small boats that are part of the operations of fixed sites or of ships) operating in the Antarctic Treaty area, particularly ships carrying oil as cargo, and for oil spills, originating from coastal installations, which enter into the marine environment.
   To this end they shall:
@@ -992,15 +1087,15 @@ In the design, construction, manning and equipment of ships engaged in or suppor
 
 - **(2.)** The Parties shall also establish procedures for co-operative response to pollution emergencies and shall take appropriate response actions in accordance with such procedures.
 
-## Article 13: Review
+### Article 13: Review
 
 The Parties shall keep under continuous review the provisions of this Annex and other measures to prevent, reduce and respond to pollution of the Antarctic marine environment, including any amendments and new regulations adopted under MARPOL 73/78, with a view to achieving the objectives of this Annex.
 
-## Article 14: Relationship With Marpol 73/78
+### Article 14: Relationship with MARPOL 73/78
 
 With respect to those Parties which are also Parties to MARPOL 73/78, nothing in this Annex shall derogate from the specific rights and obligations thereunder.
 
-## Article 15: Amendment or Modification
+### Article 15: Amendment or modification
 
 - **(1.)** This Annex may be amended or modified by a measure adopted in accordance with Article IX(1) of the Antarctic Treaty.
   Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative Parties notifies the Depositary, within that time period, that it wishes an extension of that period or that it is unable to approve the measure.
@@ -1009,24 +1104,24 @@ With respect to those Parties which are also Parties to MARPOL 73/78, nothing in
 
 ### Annex V to the Protocol on Environmental Protection to the Antarctic Treaty
 
-### Area Protection and Management
+### Area protection and management
 
-## Article 1: Definitions
+### Article 1: Definitions
 
 For the purposes of this Annex:
 
-- **(a)** **appropriate authority** means any person or agency authorised by a Party to issue permits under this Annex;
+- **(a)** appropriate authority means any person or agency authorised by a Party to issue permits under this Annex;
 
-- **(b)** **permit** means a formal permission in writing issued by an appropriate authority;
+- **(b)** permit means a formal permission in writing issued by an appropriate authority;
 
-- **(c)** **Management Plan** means a plan to manage the activities and protect the special value or values in an Antarctic Specially Protected Area or an Antarctic Specially Managed Area.
+- **(c)** Management Plan means a plan to manage the activities and protect the special value or values in an Antarctic Specially Protected Area or an Antarctic Specially Managed Area.
 
-## Article 2: Objectives
+### Article 2: Objectives
 
 For the purposes set out in this Annex, any area, including any marine area, may be designated as an Antarctic Specially Protected Area or an Antarctic Specially Managed Area.
 Activities in those Areas shall be prohibited, restricted or managed in accordance with Management Plans adopted under the provisions of this Annex.
 
-## Article 3: Antarctic Specially Protected Areas
+### Article 3: Antarctic Specially Protected Areas
 
 - **(1.)** Any area, including any marine area, may be designated as an Antarctic Specially Protected Area to protect outstanding environmental, scientific, historic, aesthetic or wilderness values, any combination of those values, or ongoing or planned scientific research.
 
@@ -1052,9 +1147,9 @@ Activities in those Areas shall be prohibited, restricted or managed in accordan
 
 - **(3.)** Specially Protected Areas and Sites of Special Scientific Interest designated as such by past Antarctic Treaty Consultative Meetings are hereby designated as Antarctic Specially Protected Areas and shall be renamed and renumbered accordingly.
 
-- **(4.)** Entry into an Antarctic Specially Protected Area shall be prohibited except in accordance with a permit issued under Article 7.
+- **(4.)** Entry into an Antarctic Specially Protected Area shall be prohibited except in accordance with a permit issued under Article 7.
 
-## Article 4: Antarctic Specially Managed Areas
+### Article 4: Antarctic Specially Managed Areas
 
 - **(1.)** Any area, including any marine area, where activities are being conducted or may in the future be conducted, may be designated as an Antarctic Specially Managed Area to assist in the planning and co-ordination of activities, avoid possible conflicts, improve co-operation between Parties or minimise environmental impacts.
 
@@ -1068,7 +1163,7 @@ Activities in those Areas shall be prohibited, restricted or managed in accordan
 
 - **(4.)** Notwithstanding paragraph 3 above, an Antarctic Specially Managed Area may contain one or more Antarctic Specially Protected Areas, entry into which shall be prohibited except in accordance with a permit issued under Article 7.
 
-## Article 5: Management Plans
+### Article 5: Management Plans
 
 - **(1.)** Any Party, the Committee, the Scientific Committee for Antarctic Research or the Commission for the Conservation of Antarctic Marine Living Resources may propose an area for designation as an Antarctic Specially Protected Area or an Antarctic Specially Managed Area by submitting a proposed Management Plan to the Antarctic Treaty Consultative Meeting.
 
@@ -1142,7 +1237,7 @@ Activities in those Areas shall be prohibited, restricted or managed in accordan
 
   - **(k)** provisions relating to the circumstances in which parties should seek to exchange information in advance of activities which they propose to conduct.
 
-## Article 6: Designation Procedures
+### Article 6: Designation procedures
 
 - **(1.)** Proposed Management Plans shall be forwarded to the Committee, the Scientific Committee on Antarctic Research and, as appropriate, to the Commission for the Conservation of Antarctic Marine Living Resources.
   In formulating its advice to the Antarctic Treaty Consultative Meeting, the Committee shall take into account any comments provided by the Scientific Committee on Antarctic Research and, as appropriate, by the Commission for the Conservation of Antarctic Marine Living Resources.
@@ -1160,7 +1255,7 @@ Activities in those Areas shall be prohibited, restricted or managed in accordan
 - **(5.)** Upon approval Management Plans shall be circulated promptly by the Depositary to all Parties.
   The Depositary shall maintain a record of all currently approved Management Plans.
 
-## Article 7: Permits
+### Article 7: Permits
 
 - **(1.)** Each Party shall appoint an appropriate authority to issue permits to enter and engage in activities within an Antarctic Specially Protected Area in accordance with the requirements of the Management Plan relating to that Area.
   The permit shall be accompanied by the relevant sections of the Management Plan and shall specify the extent and location of the Area, the authorised activities and when, where and by whom the activities are authorised and any other conditions imposed by the Management Plan.
@@ -1169,7 +1264,7 @@ Activities in those Areas shall be prohibited, restricted or managed in accordan
 
 - **(3.)** Each Party shall require a permit-holder to carry a copy of the permit while in the Antarctic Specially Protected Area concerned.
 
-## Article 8: Historic Sites and Monuments
+### Article 8: Historic Sites and Monuments
 
 - **(1.)** Sites or monuments of recognised historic value which have been designated as Antarctic Specially Protected Areas or Antarctic Specially Managed Areas, or which are located within such Areas, shall be listed as Historic Sites and Monuments.
 
@@ -1184,7 +1279,7 @@ Activities in those Areas shall be prohibited, restricted or managed in accordan
 - **(5.)** The list of Historic Sites and Monuments may be amended in accordance with paragraph 2 above.
   The Depositary shall maintain a list of current Historic Sites and Monuments.
 
-## Article 9: Information and Publicity
+### Article 9: Information and publicity
 
 - **(1.)** With a view to ensuring that all persons visiting or proposing to visit Antarctica understand and observe the provisions of this Annex, each Party shall make available information setting forth, in particular:
 
@@ -1200,7 +1295,7 @@ Activities in those Areas shall be prohibited, restricted or managed in accordan
 
 - **(3.)** Parties shall co-operate to ensure that, where appropriate, the boundaries of Antarctic Specially Protected Areas, Antarctic Specially Managed Areas and Historic Sites and Monuments are suitably marked on the site.
 
-## Article 10: Exchange of Information
+### Article 10: Exchange of information
 
 - **(1.)** The Parties shall make arrangements for:
 
@@ -1216,13 +1311,13 @@ Activities in those Areas shall be prohibited, restricted or managed in accordan
 
 - **(4.)** Each Party shall inform the other Parties and the Committee before the end of November each year of measures it has taken to implement this Annex, including any site inspections and any steps it has taken to address instances of activities in contravention of the provisions of the approved Management Plan for an Antarctic Specially Protected Area or Antarctic Specially Managed Area.
 
-## Article 11: Cases of Emergency
+### Article 11: Cases of emergency
 
 - **(1.)** The restrictions laid down and authorised by this Annex shall not apply in cases of emergency involving safety of human life or of ships, aircraft, or equipment and facilities of high value or the protection of the environment.
 
 - **(2.)** Notice of activities undertaken in cases of emergency shall be circulated immediately to all Parties and to the Committee.
 
-## Article 12: Amendment or Modification
+### Article 12: Amendment or modification
 
 - **(1.)** This Annex may be amended or modified by a measure adopted in accordance with Article IX(1) of the Antarctic Treaty.
   Unless the measure specifies otherwise, the amendment or modification shall be deemed to have been approved, and shall become effective, one year after the close of the Antarctic Treaty Consultative Meeting at which it was adopted, unless one or more of the Antarctic Treaty Consultative Parties notifies the Depositary, within that time period, that it wishes an extension of that period or that it is unable to approve the measure.

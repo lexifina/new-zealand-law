@@ -23,7 +23,7 @@
 - [Section 11: Prohibition of mineral resource activities](sections/0011-prohibition-of-mineral-resource-activities.md)
 - [Section 12: Additional prohibition of mineral resource activities by New Zealanders](sections/0012-additional-prohibition-of-mineral-resource-activities-by-new-zealander.md)
 - [Section 13: Additional prohibition of mineral resource activities in Ross Dependency](sections/0013-additional-prohibition-of-mineral-resource-activities-in-ross-dependen.md)
-- [Section 14: Meaning of **mineral resource activities**](sections/0014-meaning-of-mineral-resource-activities.md)
+- [Section 14: Meaning of mineral resource activities](sections/0014-meaning-of-mineral-resource-activities.md)
 - [Section 15: Penalties](sections/0015-penalties.md)
 
 ### Part 3: Environmental impact assessment
@@ -92,4 +92,4 @@
 ### Schedules
 
 - [Schedule 1: Enactments amended](schedules/0001-enactments-amended.md)
-- [Schedule 2](schedules/0002.md)
+- [Schedule 2: Protocol on Environmental Protection to the Antarctic Treaty](schedules/0002-protocol-on-environmental-protection-to-the-antarctic-treaty.md)

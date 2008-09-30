@@ -4,10 +4,10 @@
 
 - **(2)** Every person in Antarctica shall refrain from damaging, removing, or destroying any Historic Site or Historic Monument or its contents.
 
-- **(3)** Notwithstanding subsection (2) of this section, any part of, or the contents of, any Historic Site or Historic Monument may be removed,—
+- **(3)** Notwithstanding subsection (2), any part of, or the contents of, any Historic Site or Historic Monument may be removed,—
 
-  - **(a)** In accordance with the written authorisation of the Minister, for the purpose of restoration or protection; or
+  - **(a)** in accordance with the written authorisation of the Minister, for the purpose of restoration or protection; or
 
-  - **(b)** In an emergency, for the purpose of protection.
+  - **(b)** in an emergency, for the purpose of protection.
 
 - **(4)** Every person commits an offence who does any act in contravention of this section.

@@ -2,12 +2,16 @@
 
 Nothing in this Act shall derogate from the provisions of—
 
-- **(a)** The Antarctic Marine Living Resources Act 1981:
+- **(a)** the Antarctic Marine Living Resources Act 1981:
 
-- **(b)** The Marine Mammals Protection Act 1978:
+- **(b)** the Marine Mammals Protection Act 1978:
 
-- **(c)** The Antarctica Act 1960:
+- **(c)** the Antarctica Act 1960:
 
-- **(d)** The Territorial Sea and Exclusive Economic Zone Act 1977:
+- **(d)** the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977:
 
-- **(e)** The Ross Dependency Whaling Regulations 1929, as published in the *Gazette* on the 31st day of October 1929 at pages 2747 and 2748:
+- **(e)** Ross Dependency Whaling Regulations 1929, as published in the *Gazette* on 31 October 1929 at pages 2747 and 2748.
+
+## History
+
+- Section 53(d): amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).

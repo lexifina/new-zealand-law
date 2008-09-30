@@ -4,17 +4,17 @@
 
 - **(2)** The preliminary environmental evaluation shall contain—
 
-  - **(a)** A description of the proposed activity, including its purpose, location, duration, and intensity; and
+  - **(a)** a description of the proposed activity, including its purpose, location, duration, and intensity; and
 
-  - **(b)** A statement as to whether or not the person considers that the activity has less than a minor or transitory effect on the Antarctic environment; and
+  - **(b)** a statement as to whether or not the person considers that the activity has less than a minor or transitory effect on the Antarctic environment; and
 
-  - **(c)** A statement as to whether or not another Contracting Party is applying, or has applied, the environmental assessment procedures set out in Annex I of the Protocol to the activity; and
+  - **(c)** a statement as to whether or not another Contracting Party is applying, or has applied, the environmental assessment procedures set out in Annex I of the Protocol to the activity; and
 
-  - **(d)** The name and contact address in New Zealand of the person; and
+  - **(d)** the name and contact address in New Zealand of the person; and
 
-  - **(e)** The number of persons in the expedition likely to carry out the activity; and
+  - **(e)** the number of persons in the expedition likely to carry out the activity; and
 
-  - **(f)** The date and place of final departure for Antarctica.
+  - **(f)** the date and place of final departure for Antarctica.
 
 - **(3)** The preliminary environmental evaluation shall be sent to the Minister for consideration.
 
