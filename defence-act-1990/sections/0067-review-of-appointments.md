@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 28 July 1997, by section 16 Defence Amendment Act 1997 (1997 No 41) by substituting the words to positions in for the word within.
+- Section 67(1): amended, on 28 July 1997, by section 16 of the Defence Amendment Act 1997 (1997 No 41).

@@ -10,4 +10,4 @@ The Governor-General may from time to time, by Order in Council published in the
 
 ## History
 
-- Sections 50A and 50B were inserted, as from 1 April 2004, by section 6 Defence Amendment Act 2004 (2004 No 13).
+- Section 50A: inserted, on 1 April 2004, by section 6 of the Defence Amendment Act 2004 (2004 No 13).

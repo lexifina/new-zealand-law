@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 33 was substituted, as from 27 September 2001, by section 3 Defence Amendment Act 2001 (2001 No 62).
+- Section 33: substituted, on 27 September 2001, by section 3 of the Defence Amendment Act 2001 (2001 No 62).

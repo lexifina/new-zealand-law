@@ -4,4 +4,4 @@
 
 ## History
 
-- This section was repealed, as from 28 July 1997, by section 9 Defence Amendment Act 1997 (1997 No 41).
+- Section 48: repealed, on 28 July 1997, by section 9 of the Defence Amendment Act 1997 (1997 No 41).

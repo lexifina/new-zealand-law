@@ -38,7 +38,7 @@
 
 ### Part 3: Secretary of Defence, Chief of Defence Force, and Chiefs of Service
 
-> Part 3 heading: amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+> Part 3 heading: amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
 
 - [Section 24: Secretary of Defence](sections/0024-secretary-of-defence.md)
 - [Section 25: Chief of Defence Force](sections/0025-chief-of-defence-force.md)
@@ -51,7 +51,7 @@
 
 ### Part 4: Terms and conditions of service in the armed forces
 
-> Section 57A and heading were inserted, as from 10 August 1993, by section 145 Human Rights Act 1993 (1993 No 82).
+> Heading: inserted, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).
 
 
 *Appointments and enlistments*
@@ -111,7 +111,7 @@
 
 ### Part 5: Terms and conditions of service in the Civil Staff
 
-> The heading Application of Employment Relations Act 2000 was substituted for the heading Application of Employment Contracts Act 1991, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+> Heading: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 
 - [Section 59: General principles](sections/0059-general-principles.md)
 - [Section 60: Code of conduct](sections/0060-code-of-conduct.md)
@@ -135,7 +135,7 @@
 
 ### Part 5A: Superannuation
 
-> Part 5A (comprising sections 73A-73F) was inserted, as from 30 June 1992, by section 2 Defence Amendment Act 1992 (1992 No 62).
+> Part 5A: inserted, on 1 July 1992, by section 2 of the Defence Amendment Act 1992 (1992 No 62).
 
 - [Section 73A: Interpretation](sections/0073a-interpretation.md)
 - [Section 73B: Chief of Defence Force may establish superannuation schemes for members of Defence Force](sections/0073b-chief-of-defence-force-may-establish-superannuation-schemes-for-member.md)
@@ -166,10 +166,10 @@
 - [Section 88: Giving false certificate, etc](sections/0088-giving-false-certificate-etc.md)
 - [Section 89: Bringing liquor into defence areas, etc](sections/0089-bringing-liquor-into-defence-areas-etc.md)
 - [Section 90: Evidence](sections/0090-evidence.md)
-- [Section 90A: Locally employed civilians](sections/0090a-locally-employed-civilians.md)
 
 ### Part 8: Miscellaneous provisions
 
+- [Section 90A: Locally employed civilians](sections/0090a-locally-employed-civilians.md)
 - [Section 91: Annual report](sections/0091-annual-report.md)
 - [Section 91A: Territorial Forces Employer Support Council](sections/0091a-territorial-forces-employer-support-council.md)
 - [Section 92: Arms, etc, to remain property of the Crown](sections/0092-arms-etc-to-remain-property-of-the-crown.md)

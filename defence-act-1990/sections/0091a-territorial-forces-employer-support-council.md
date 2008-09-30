@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 91A was inserted, as from 1 April 2004, by section 7 Defence Amendment Act 2004 (2004 No 13).
+- Section 91A: inserted, on 1 April 2004, by section 7 of the Defence Amendment Act 2004 (2004 No 13).

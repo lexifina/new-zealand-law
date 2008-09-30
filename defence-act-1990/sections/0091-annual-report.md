@@ -8,4 +8,4 @@ As soon as practicable after the end of each financial year, the Chief of Defenc
 
 ## History
 
-- Section 91 was substituted, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
+- Section 91: substituted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

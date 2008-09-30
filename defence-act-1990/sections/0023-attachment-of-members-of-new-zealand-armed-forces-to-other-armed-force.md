@@ -12,10 +12,10 @@
 
     - **(ii)** liable to serve outside New Zealand under an offer under section 50.
 
-- **(3)** Except in time of war or other like emergency, or in the event of an actual or imminent emergency involving the deployment of members of the Armed Forces outside New Zealand, a member of the Armed Forces may not be dealt with under subsection (2)(b)(ii) without that member's consent.
+- **(3)** Except in time of war or other like emergency, or in the event of an actual or imminent emergency involving the deployment of members of the Armed Forces outside New Zealand, a member of the Armed Forces may not be dealt with under subsection (2)(b)(ii) without that member’s consent.
 
 - **(4)** A member of the Armed Forces attached to the armed forces of another State under subsection (1) remains subject to this Act and the Armed Forces Discipline Act 1971 and to the law applicable to those forces.
 
 ## History
 
-- Section 23 was substituted, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+- Section 23: substituted, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).

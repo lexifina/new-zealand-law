@@ -1,6 +1,6 @@
 # Section 30: Delegation of functions, duties, and powers
 
-- **(1)** The Minister may, from time to time, by writing under the Minister's hand, either generally or particularly, delegate to the Chief of Defence Force any of the Minister's functions, duties, or powers, including functions, duties, or powers delegated to the Minister under this Act or any other enactment.
+- **(1)** The Minister may, from time to time, by writing under the Minister’s hand, either generally or particularly, delegate to the Chief of Defence Force any of the Minister’s functions, duties, or powers, including functions, duties, or powers delegated to the Minister under this Act or any other enactment.
 
 - **(2)** The Chief of Defence Force may, from time to time, by writing under his or her hand, either generally or particularly, delegate to any member of the Defence Force, any of the functions, duties, and powers of the Chief of Defence Force, including any functions, duties, and powers delegated to the Chief of Defence Force by the Minister.
 
@@ -14,7 +14,7 @@
 
 - **(7)** Any such delegation may at any time be revoked in whole or in part by the delegating authority, but no such revocation shall affect anything done under the delegation.
 
-- **(8)** No delegation under this section shall prevent the exercise by the delegating authority of the delegating authority's functions, duties, or powers.
+- **(8)** No delegation under this section shall prevent the exercise by the delegating authority of the delegating authority’s functions, duties, or powers.
 
 - **(9)** The fact that a person purports to exercise any function, duty, or power pursuant to a delegation made under this section shall, in the absence of proof to the contrary, be sufficient evidence that the person is acting within the scope of the authority conferred by the delegation.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 30(3): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).
+- Section 30(3): amended, on 20 September 2007, by section 4 of the Defence Amendment Act 2007 (2007 No 51).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 95 was repealed, as from 7 May 1999, by section 2 Defence Amendment Act 1999 (1999 No 31).
+- Section 95: repealed, on 7 May 1999, by section 2 of the Defence Amendment Act 1999 (1999 No 31).

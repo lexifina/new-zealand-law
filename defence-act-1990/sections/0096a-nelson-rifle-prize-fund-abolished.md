@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 96A was inserted, as from 15 December 2005, by section 4 Defence Amendment Act (No 2) 2005 (2005 No 100).
+- Section 96A: inserted, on 15 December 2005, by section 4 of the Defence Amendment Act (No 2) 2005 (2005 No 100).

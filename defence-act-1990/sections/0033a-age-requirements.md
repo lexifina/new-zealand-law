@@ -4,4 +4,4 @@ Nothing in section 22 of the Human Rights Act 1993 shall apply to age requiremen
 
 ## History
 
-- This section was inserted, as from 10 August 1993, by section 145 Human Rights Act 1993 (1993 No 82).
+- Section 33A: inserted, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).

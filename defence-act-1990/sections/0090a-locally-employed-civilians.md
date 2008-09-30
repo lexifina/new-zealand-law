@@ -4,4 +4,4 @@ The Chief of Defence Force may employ persons who are outside New Zealand to und
 
 ## History
 
-- Section 90A was inserted, as from 27 September 2001, by section 6 Defence Amendment Act 2001 (2001 No 62).
+- Section 90A: inserted, on 27 September 2001, by section 6 of the Defence Amendment Act 2001 (2001 No 62).

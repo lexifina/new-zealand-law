@@ -2,14 +2,14 @@
 
 The Chief of Defence Force may—
 
-- **(a)** Arrange for any superannuation scheme or schemes to be established for members of the Defence Force:
+- **(a)** arrange for any superannuation scheme or schemes to be established for members of the Defence Force:
 
-- **(b)** Join with any other employer (whether or not in the State services) in arranging for any superannuation scheme or trust arrangement which is part of a superannuation scheme to be established for the purpose of providing, or facilitating the provision of, superannuation for members of the Defence Force:
+- **(b)** join with any other employer (whether or not in the State services) in arranging for any superannuation scheme or trust arrangement which is part of a superannuation scheme to be established for the purpose of providing, or facilitating the provision of, superannuation for members of the Defence Force:
 
-- **(c)** Arrange for members of the Defence Force to become members of any established superannuation scheme:
+- **(c)** arrange for members of the Defence Force to become members of any established superannuation scheme:
 
-- **(d)** Provide arrangements in respect of the superannuation of any individual member of the Defence Force.
+- **(d)** provide arrangements in respect of the superannuation of any individual member of the Defence Force.
 
 ## History
 
-- Part 5A (comprising sections 73A-73F) was inserted, as from 30 June 1992, by section 2 Defence Amendment Act 1992 (1992 No 62).
+- Section 73B: inserted, on 1 July 1992, by section 2 of the Defence Amendment Act 1992 (1992 No 62).

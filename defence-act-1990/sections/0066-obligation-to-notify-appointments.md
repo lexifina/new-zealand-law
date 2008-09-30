@@ -4,4 +4,4 @@ The Chief of Defence Force shall notify to the members of the Civil Staff every 
 
 ## History
 
-- This section was were amended, as from 28 July 1997, by section 15 Defence Amendment Act 1997 (1997 No 41) by omitting the words office or.
+- Section 66: amended, on 28 July 1997, by section 15 of the Defence Amendment Act 1997 (1997 No 41).

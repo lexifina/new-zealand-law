@@ -8,6 +8,4 @@ Despite the provisions of sections 61A and 70,—
 
 ## History
 
-- Sections 69 to 73 were substituted, as from 7 May 1991, by section 154 Employment Contracts Act 1991 (1991 No 22)
-- The previous section was 71 was amended, as from 28 July 1997, by section 3(2)(c) Defence Amendment Act 1997 (1997 No 41) by substituting the expression sections 61A for the expression sections 14.
-- Sections 69 to 71 were substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+- Section 71: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

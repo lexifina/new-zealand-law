@@ -4,4 +4,4 @@ The Chief of Defence Force, in making an appointment to any position in the Civi
 
 ## History
 
-- This section was amended, as from 28 July 1997, by section 13 Defence Amendment Act 1997 (1997 No 41) by inserting the words any position in.
+- Section 62: amended, on 28 July 1997, by section 13 of the Defence Amendment Act 1997 (1997 No 41).

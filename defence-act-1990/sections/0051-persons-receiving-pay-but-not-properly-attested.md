@@ -8,4 +8,4 @@ A person who, without having been properly attested, has accepted pay as a membe
 
 ## History
 
-- Section 51 was substituted, as from 22 October 2003, by section 4 Defence Amendment Act 2003 (2003 No 69).
+- Section 51: substituted, on 22 October 2003, by section 4 of the Defence Amendment Act 2003 (2003 No 69).
