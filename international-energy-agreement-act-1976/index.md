@@ -18,4 +18,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/schedule.md)
+- [Schedule: Agreement of an International Energy Program](schedules/schedule-agreement-of-an-international-energy-program.md)
