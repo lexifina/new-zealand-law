@@ -10,13 +10,14 @@
 
 - **(4)** The person so appointed to make any examination of accounts for the purposes of this section shall not, otherwise than in the course of his or her report to the Council, communicate to any person any matter that may come to his or her knowledge in the course of his or her examination.
 
-- **(5)** The Council shall consider the report in committee, but may disclose the contents to any member of the Police, or to the Council of the Institute of Chartered Accountants of New Zealand.
+- **(5)** The Council shall consider the report in committee, but may disclose the contents to any Police employee, or to the Council of the Institute of Chartered Accountants of New Zealand.
 
 - **(6)** No member or officer of the Council shall communicate to any person any information disclosed in the report, except in the performance of his or her duty.
 
 ## History
 
 - Subsection (1) was amended, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words chartered accountant (within the meaning of section 19 of the Institute of Chartered Accountants Act 1996 ) for the words member of the New Zealand Society of Accountants.
+- Section 91(5): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (5) was amended, as from 1 October 1996, by section 23 Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39) by substituting the words Institute of Chartered Accountants of New Zealand for the words New Zealand Society of Accountants.
 - See section 3(3), (4) and (7) Real Estate Agents Amendment Act 1992 (1992 No 12) for the following amendments, as from 23 March 1992:—
 - insertion of or she after He and he: section 91(3).
