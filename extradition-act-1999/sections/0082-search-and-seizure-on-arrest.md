@@ -4,4 +4,8 @@
 
 - **(2)** If there is no suitable searcher available at the place where the search is to take place, the person to be searched may be taken to another place to be searched.
 
-- **(3)** Nothing in this section limits or affects the right at common law of a constable to search a person on that person's arrest or any power under section 57A of the Police Act 1958.
+- **(3)** Nothing in this section limits or affects the right at common law of a constable to search a person on that person's arrest or any power under section 37 of the Policing Act 2008.
+
+## History
+
+- Section 82(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
