@@ -10,7 +10,7 @@
 
   - **(b)** the applicant is a fit and proper person to operate a wine business, taking into account whether the applicant or any directors or managers of the business concerned have been convicted, whether in New Zealand or overseas, of any offence relating to fraud or dishonesty, or relating to management control or business activities in respect of any wine business (whether in New Zealand or elsewhere); and
 
-  - **(c)** the business, or its operator, is resident in New Zealand within the meaning of section OE 1 or section OE 2 of the Income Tax Act 1994.
+  - **(c)** the business, or its operator, is resident in New Zealand within the meaning of section OE 1 or section OE 2 of the Income Tax Act 1994.
 
 - **(2)** Registration may be subject to such reasonable conditions as the Director-General may specify, including conditions relating to the commencement of operations under the plan.
 

@@ -114,7 +114,7 @@
 - [Section 63: Power to examine, etc](sections/0063-power-to-examine-etc.md)
 - [Section 64: Power to interrupt operations, etc](sections/0064-power-to-interrupt-operations-etc.md)
 - [Section 65: Issue of search warrant](sections/0065-issue-of-search-warrant.md)
-- [Section 66: Powers of police and wine officers under warrant](sections/0066-powers-of-police-and-wine-officers-under-warrant.md)
+- [Section 66: Powers of Police and wine officers under warrant](sections/0066-powers-of-police-and-wine-officers-under-warrant.md)
 - [Section 67: Requirements when executing warrant](sections/0067-requirements-when-executing-warrant.md)
 - [Section 68: Disposal of property seized under search warrant](sections/0068-disposal-of-property-seized-under-search-warrant.md)
 

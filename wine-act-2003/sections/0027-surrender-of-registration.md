@@ -6,7 +6,7 @@
 
   - **(a)** notify the Director-General in writing of that fact; and
 
-  - **(b)** surrender the notice of registration to the Director General; and
+  - **(b)** surrender the notice of registration to the Director-General; and
 
   - **(c)** notify the appropriate recognised verifying agency of that fact.
 

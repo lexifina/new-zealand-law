@@ -2,7 +2,7 @@
 
 - **(1)** The Director-General may, for the purpose of examining, reclassifying, rectifying, or disposing of any wine that is not fit for its intended purpose or that he or she has good reason to believe is not fit for its intended purpose, or that is mislabelled or incorrectly identified, issue a notice in writing directing the recall of that wine and requiring the wine to be taken to a place specified in the notice, or a place agreed to between the Director-General and the recipient of the notice.
 
-- **(2)** A notice under this section (a recall notice) may also specify any requirements that may be imposed under section 59.
+- **(2)** A notice under this section (a **recall notice**) may also specify any requirements that may be imposed under section 59.
 
 - **(3)** A recall notice may be directed to any 1 or more persons who own or have control over the wine in question.
 

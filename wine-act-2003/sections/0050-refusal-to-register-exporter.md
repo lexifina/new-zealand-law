@@ -8,7 +8,7 @@
 
   - **(c)** a reasonable opportunity to make written submissions or be heard in respect of the matter.
 
-- **(2)** Where the Director-General finally determines to refuse to register a person as an exporter, the Director-General must as soon as practicable notify the person, in writing, of
+- **(2)** Where the Director-General finally determines to refuse to register a person as an exporter, the Director-General must as soon as practicable notify the person, in writing, of—
 
   - **(a)** the decision; and
 

@@ -1,6 +1,6 @@
 # Section 15: Multi-business wine standards management plans
 
-- **(1)** A registered wine standards management plan may apply to more than one business, if the Director-General approves.
+- **(1)** A registered wine standards management plan may apply to more than 1 business, if the Director-General approves.
 
 - **(2)** The Director-General may approve one person's wine standards management plan applying to all or part of the business or businesses of 1 or more other persons if satisfied that—
 

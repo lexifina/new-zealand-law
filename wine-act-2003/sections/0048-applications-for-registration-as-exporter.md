@@ -14,7 +14,7 @@
 
 - **(3)** No person may be registered as an exporter unless—
 
-  - **(a)** they area New Zealand resident within the meaning of section OE 1 or section OE 2 of the Income Tax Act 1994; or
+  - **(a)** they are a New Zealand resident within the meaning of section OE 1 or section OE 2 of the Income Tax Act 1994; or
 
   - **(b)** they have an agent who is a New Zealand resident within the meaning of those sections.
 

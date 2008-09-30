@@ -4,7 +4,7 @@
 
   - **(a)** section 14 of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 applies to increase the amount payable; and
 
-  - **(b)** section 15 of that Act applies to allow the Director-General , in appropriate cases, to waive the payment of all or any of the amount of any such increase; and
+  - **(b)** section 15 of that Act applies to allow the Director-General, in appropriate cases, to waive the payment of all or any of the amount of any such increase; and
 
   - **(c)** section 16 of that Act applies to allow the Director-General to withdraw, or refuse to provide the person in default with, any service of the kind to which the debt relates.
 

@@ -6,4 +6,4 @@
 
   - **(b)** are necessary or desirable to amplify the manner in which any such standard may or must be achieved.
 
-- **(2)** The Director-General may set specifications under this section only after having regard to the matters specified in section 34(1) and after appropriate consultation earned out in accordance with section 115.
+- **(2)** The Director-General may set specifications under this section only after having regard to the matters specified in section 34(1) and after appropriate consultation carried out in accordance with section 115.

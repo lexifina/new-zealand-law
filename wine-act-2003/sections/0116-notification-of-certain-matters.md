@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to notices issued by the Director-General that are of a kind listed in section 120.
 
-- **(2)** Where any notice to. which this section applies affects only 1 person or a small number of persons, and the identity of those persons is known, the Director-General must—
+- **(2)** Where any notice to which this section applies affects only 1 person or a small number of persons, and the identity of those persons is known, the Director-General must—
 
   - **(a)** notify the persons of the matter individually in accordance with section 117; and
 
@@ -14,7 +14,7 @@
 
 - **(3)** Where it is not possible or practicable to notify a matter to which this section applies in accordance with subsection (2), the Director-General must—
 
-  - **(a)** either publish the specifications, requirements, exemption, or other matter concerned in the *Gazette*, or notify their making or existence in the Gazette; and
+  - **(a)** either publish the specifications, requirements, exemption, or other matter concerned in the *Gazette*, or notify their making or existence in the *Gazette*; and
 
   - **(b)** where the Director-General considers it practicable, cause them to be brought to the attention of persons likely to be affected by them by notice or publication in any newspaper or trade journal, or by any other practicable means (including electronic means).
 

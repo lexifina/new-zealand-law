@@ -10,7 +10,7 @@
 
   **exporter** means a person who exports any wine from New Zealand for reward or for purposes of trade; and includes the New Zealand agent or representative of that exporter
 
-  **financial year** means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year
+  **financial year** means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year
 
   **fit for intended purpose**, used in relation to wine, is described in subsection (2)
 
@@ -136,11 +136,11 @@
 
   - **(b)** exports wine
 
-  **wine officer**, or officer, means a person appointed as a wine officer under section 55; and includes the Director-General
+  **wine officer**, or **officer**, means a person appointed as a wine officer under section 55; and includes the Director-General
 
-  **wine product**, subject to subsection (3), means a food (as defined in the Food Act 1981) containing no less than 700 ml/L of wine which has been formulated, processed, modified, or mixed with other foods such that it is not wine
+  **wine product**, subject to subsection (3), means a food (as defined in the Food Act 1981) containing no less than 700 ml/L of wine which has been formulated, processed, modified, or mixed with other foods such that it is not wine
 
-  **wine standard**, or standard, means a standard prescribed under subpart 2 of Part 2 that specifies criteria that must be met to determine fitness for its intended purpose of any class or description of wine
+  **wine standard**, or **standard**, means a standard prescribed under subpart 2 of Part 2 that specifies criteria that must be met to determine fitness for its intended purpose of any class or description of wine
 
   **wine standards management plan** has the meaning given by section 8, and, except in subpart 1 of Part 2, is to be taken to refer to a registered wine standards management plan
 
@@ -148,6 +148,6 @@
 
 - **(2)** In this Act, **fit for intended purpose**, used in relation to wine, means wine that has been made in accordance with the requirements of this Act and that meets any relevant wine standards and associated specifications set under subpart 2 of Part 2 and any relevant New Zealand food standards.
 
-- **(3)** The Governor-General may, by Order in Council, amend or substitute the definitions of *fruit wine or vegetable wine*, *grape wine*, *label*, *mead*, and *wine product* to ensure consistency with New Zealand food standards.
+- **(3)** The Governor-General may, by Order in Council, amend or substitute the definitions of fruit wine or vegetable wine, grape wine, label, mead, and wine product to ensure consistency with New Zealand food standards.
 
-- **(4)** Nothing in the definitions of *fruit wine or vegetable wine*, *grape wine*, *mead*, or *wine product* prevents the addition of any foods, food additives, or processing aids to such products if that addition to the particular product is permitted under the Food Act 1981.
+- **(4)** Nothing in the definitions of fruit wine or vegetable wine, grape wine, mead, or wine product prevents the addition of any foods, food additives, or processing aids to such products if that addition to the particular product is permitted under the Food Act 1981.

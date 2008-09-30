@@ -1,6 +1,3 @@
 # Section 126: Privacy Act 1993 amended
 
-Part 1 of Schedule 2 of the Privacy Act 1993 is amended by adding the following item:
-
-| Wine Act 2003 | Sections 17, 47, and 73 |
-| --- | --- |
+*Amendment(s) incorporated in the Act(s)*.

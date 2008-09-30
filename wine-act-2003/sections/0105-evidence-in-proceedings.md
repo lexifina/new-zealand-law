@@ -2,7 +2,7 @@
 
 - **(1)** In any proceedings for an offence under this Act, a certificate or document (including electronic copy) of any of the following kinds is admissible in evidence and, in the absence of proof to the contrary, is sufficient evidence of the matter stated in the certificate or of the contents of the document, as the case may require:
 
-  - **(a)** a certificate purporting to be signed by the Director-General , or by a delegate of the Director-General, to the effect that, at any specified date or period,—
+  - **(a)** a certificate purporting to be signed by the Director-General, or by a delegate of the Director-General, to the effect that, at any specified date or period,—
 
     - **(i)** a named person or body is or was, or is not or was not, a wine officer, a recognised verifying agency, a recognised person, a recognised agency, or an employee of the Ministry; or
 

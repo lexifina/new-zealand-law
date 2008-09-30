@@ -32,7 +32,7 @@
 
     - **(i)** any relevant standard or other requirement prescribed by regulations made under this Act, and any relevant New Zealand food standard:
 
-    - **(ii)** any relevant specifications set by the Director General under this Act (including location of reference material and documents recording specific procedures):
+    - **(ii)** any relevant specifications set by the Director-General under this Act (including location of reference material and documents recording specific procedures):
 
   - **(f)** cover all winemaking components and processes, and all premises and equipment:
 

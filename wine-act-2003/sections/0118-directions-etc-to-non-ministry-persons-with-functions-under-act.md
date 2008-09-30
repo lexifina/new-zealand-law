@@ -1,6 +1,6 @@
 # Section 118: Directions, etc, to non-Ministry persons with functions under Act
 
-- **(1)** This section applies in the case where the Director-General wishes to issue any notice, direction, or instruction or otherwise communicate any requirement (a notification) to a person or body (the relevant person) who—
+- **(1)** This section applies in the case where the Director-General wishes to issue any notice, direction, or instruction or otherwise communicate any requirement (a *notification*) to a person or body (the *relevant person*) who—
 
   - **(a)** has functions for the purposes of the administration of this Act, whether as a recognised person or recognised agency or otherwise; and
 
@@ -22,7 +22,7 @@
 
   - **(c)** the employer is under a duty to inform the relevant person, or all persons of the relevant class, of the content of the notification as soon as reasonably practicable having regard to the tenor of the notification.
 
-- **(5)** For the purposes of subsections (3) and (4), **within a reasonable time** means
+- **(5)** For the purposes of subsections (3) and (4), **within a reasonable time** means—
 
   - **(a)** within 7 days; or
 

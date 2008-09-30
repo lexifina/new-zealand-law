@@ -16,7 +16,7 @@
 
   - **(g)** has reasonable grounds to believe that a person is exporting, has exported, or is about to export wine that does not meet relevant export eligibility requirements.
 
-- **(2)** In a situation to which this section applies, the Director-General may, whether immediately before, at the same time as, or after taking any relevant action referred to in subsection (1)—
+- **(2)** In a situation to which this section applies, the Director-General may, whether immediately before, at the same time as, or after taking any relevant action referred to in subsection (1),—
 
   - **(a)** give directions to the relevant operator, person in charge (or person who reasonably appears to be in charge), owner of the wine, or exporter, or any of them, on the handling, storage, further processing, transport, identification, classification, reclassification, verification, condemnation, destruction, or disposal of the wine affected by the deregistration, surrender, suspension, or failure to register; and
 

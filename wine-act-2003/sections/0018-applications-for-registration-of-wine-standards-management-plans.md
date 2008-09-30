@@ -30,4 +30,4 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 15 December 2005, by section 3 Wine Amendment Act 2005 (2005 No 119).
+- Section 18(1A): inserted, on 15 December 2005, by section 3 of the Wine Amendment Act 2005 (2005 No 119).

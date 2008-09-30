@@ -4,7 +4,7 @@
 
   - **(a)** any amount held in such an account that is due to be paid to the Director-General by the levy collector is to be treated as levy money held on trust for the Director-General; and
 
-  - **(b)** any amount so held on trust is not available for the payment of any creditor (other than the Director-General ) of the levy collector, and is not liable to be attached or taken in execution at the instance of any such creditor; and
+  - **(b)** any amount so held on trust is not available for the payment of any creditor (other than the Director-General) of the levy collector, and is not liable to be attached or taken in execution at the instance of any such creditor; and
 
   - **(c)** a person who ceases to be a person responsible for collecting a levy must continue to maintain the trust account until all the levy money payable to the Director-General in respect of the period during which the person was responsible for collecting the levy has been paid.
 

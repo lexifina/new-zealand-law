@@ -4,6 +4,8 @@
 
 - **(2)** The production of—
 
-  - **(a)** a document presented by a wine officer purporting to be a notice or an extract from a notice issued by the Director-General in accordance with section 116 or section 120, or a copy, of any such notice or extract; and
+  - **(a)** a document presented by a wine officer purporting to be a notice or an extract from a notice issued by the Director-General in accordance with section 116 or section 120, or a copy of any such notice or extract; and
 
-  - **(b)** a copy of the *Gazette* in which the notice was notified is in all courts and in all proceedings sufficient evidence, until the contrary is proved, of the existence, notification, and contents of the notice.
+  - **(b)** a copy of the *Gazette* in which the notice was notified—
+
+  is in all courts and in all proceedings sufficient evidence, until the contrary is proved, of the existence, notification, and contents of the notice.

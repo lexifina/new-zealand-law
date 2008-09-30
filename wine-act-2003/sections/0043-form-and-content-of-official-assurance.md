@@ -4,11 +4,11 @@
 
 - **(2)** An official assurance may relate to—
 
-  - **(a)** one or more consignments of wine; or
+  - **(a)** 1 or more consignments of wine; or
 
-  - **(b)** one or more makers or exporters of wine; or
+  - **(b)** 1 or more makers or exporters of wine; or
 
-  - **(c)** one or more export destinations; or
+  - **(c)** 1 or more export destinations; or
 
   - **(d)** any combination of the above.
 

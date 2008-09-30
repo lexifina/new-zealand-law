@@ -20,9 +20,9 @@
 
     - **(i)** whether or not any person is required to pay, or collect, the levy concerned; or
 
-    - **(ii)** the amount of levy any person is required to pay or collect;
+    - **(ii)** the amount of levy any person is required to pay or collect;—
 
-  and provide for related matters, including procedures and remuneration for arbitrators or mediators.
+    and provide for related matters, including procedures and remuneration for arbitrators or mediators.
 
 - **(4)** The Minister may not recommend the making of regulations under this section unless satisfied that, to the extent appropriate in the circumstances, the requirements of sections 84 and 86 have been met.
 

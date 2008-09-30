@@ -20,7 +20,7 @@
 
   - **(e)** any conditions or requirements in relation to the suspension.
 
-- **(4)** If the Director-General considers it necessary in the circumstances, and after having notified the operator of the proposed extension and the reasons for it, and having given the operator a reasonable opportunity to be heard, the period of suspension may be extended once for such further period not exceeding 3 months as the Director-General notifies to the operator in writing before the expiry of the original suspension.
+- **(4)** If the Director-General considers it necessary in the circumstances, and after having notified the operator of the proposed extension and the reasons for it, and having given the operator a reasonable opportunity to be heard, the period of suspension may be extended once for such further period not exceeding 3 months as the Director-General notifies to the operator in writing before the expiry of the original suspension.
 
 - **(5)** The Director-General must notify the appropriate recognised verifying agency of a suspension under this section.
 

@@ -32,4 +32,4 @@
 
 ## History
 
-- Subsection (3)(c) was amended, as from 15 December 2005, by section 4 Wine Amendment Act 2005 (2005 No 119) by substituting the expression section 18(1)(b) for the expression section 18(2)(b).
+- Section 69(3)(c): amended, on 15 December 2005, by section 4 of the Wine Amendment Act 2005 (2005 No 119).
