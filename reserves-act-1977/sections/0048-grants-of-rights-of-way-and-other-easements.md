@@ -6,7 +6,7 @@
 
   - **(b)** Providing access to any area included in an agreement, lease, or licence granted under the powers conferred by this Act; or
 
-  - **(c)** The distribution or transmission by pipeline of natural or manufactured gas, petroleum, or geothermal energy; or
+  - **(c)** The distribution or transmission by pipeline of natural or manufactured gas, petroleum, biofuel, or geothermal energy; or
 
   - **(d)** An electrical installation or work, as defined in section 2 of the Electricity Act 1992; or
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 48(1)(c): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (1)(f) was substituted, as from 1 April 1980, by section 2 Reserves Amendment Act 1980 (1980 No 35). The Petroleum Act 1937 referred to was repealed, as from 1 April 1993, by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
 - Subsection (1A) was inserted, as from 1 January 1980, by section 16 Reserves Amendment Act 1979 (1979 No 63).
 - Subsection (4) was inserted, as from 27 December 1983, by section 5 Reserves Amendment Act 1983 (1983 No 43).
