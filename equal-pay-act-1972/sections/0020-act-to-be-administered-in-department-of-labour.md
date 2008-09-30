@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 20 was repealed, as from 14 December 1979, by section 2(3) Labour Department Amendment Act 1979 (1979 No 95).
+- Section 20: repealed, on 14 December 1979, by section 2(3) of the Labour Department Amendment Act 1979 (1979 No 95).

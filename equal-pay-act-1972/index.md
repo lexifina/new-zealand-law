@@ -14,7 +14,7 @@
 - [Section 7: Implementation of equal pay in other instruments](sections/0007-implementation-of-equal-pay-in-other-instruments.md)
 - [Section 8: New classification of work](sections/0008-new-classification-of-work.md)
 - [Section 9: Court may state principles for implementation of equal pay](sections/0009-court-may-state-principles-for-implementation-of-equal-pay.md)
-- [Section 10: Approval by Court or Employment Relations Authority of instruments or proposed instruments](sections/0010-approval-by-court-or-employment-relations-authority-of-instruments-or.md)
+- [Section 10: Approval by court or Employment Relations Authority of instruments or proposed instruments](sections/0010-approval-by-court-or-employment-relations-authority-of-instruments-or.md)
 - [Section 11: Court may make partial award](sections/0011-court-may-make-partial-award.md)
 - [Section 12: Further powers of Employment Relations Authority](sections/0012-further-powers-of-employment-relations-authority.md)
 - [Section 13: Recovery of remuneration based on equal pay](sections/0013-recovery-of-remuneration-based-on-equal-pay.md)

@@ -8,9 +8,11 @@
 
 ## History
 
-- Subsection (1) was amended, as from 2 October 1973, by section 5 Equal Pay Amendment Act 1973 (1973 No 23) by substituting the words fixed by the Court of Arbitration or by the Commission for the words fixed by the Court of Arbitration. The words Industrial Commission or by the Arbitration Court were substituted, as from 17 April 1978, for the word Commission by section 6(2) Equal Pay Amendment Act 1977 (1977 No 108).
-- Subsection (1) was amended, as from 2 October 1973, by section 5 Equal Pay Amendment Act 1973 by substituting the words decision of the Court of Arbitration or of the Industrial Court, as the case may be, for the words decision of the Court of Arbitration. The words Arbitration Court were substituted for the words Industrial Court, as from 17 April 1978, by section 6(2) Equal Pay Amendment Act 1977 (1977 No 108).
-- Subsection (1) was amended, as from 15 May 1991, by section 6(1) Equal Pay Amendment Act 1991 (1991 No 25) by substituting the words the Employment Tribunal for the words any Court.
-- Subsections (2) and (3) were substituted, as from 15 May 1991, by section 6(2) Equal Pay Amendment Act 1991 (1991 No 25).
-- Subsection (2) was amended, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24) by substituting the words section 131 of the Employment Relations Act 2000 for the words section 48 of the Employment Contracts Act 1991.
-- Section 13 was amended, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24) by substituting the words Employment Relations Authority for the words Employment Tribunal wherever they appear.
+- Section 13(1): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 13(1): amended, on 15 May 1991, by section 6(1) of the Equal Pay Amendment Act 1991 (1991 No 25).
+- Section 13(1): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 13(1): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
+- Section 13(2): replaced, on 15 May 1991, by section 6(2) of the Equal Pay Amendment Act 1991 (1991 No 25).
+- Section 13(2): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 13(3): replaced, on 15 May 1991, by section 6(2) of the Equal Pay Amendment Act 1991 (1991 No 25).
+- Section 13(3): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
