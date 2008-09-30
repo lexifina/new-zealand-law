@@ -8,6 +8,6 @@
 
 - **(4)** In the application of this Act to Tokelau, unless the context otherwise requires,—
 
-  - **(a)** A reference in this Act to New Zealand (when used as a territorial description) is a reference to Tokelau:
+  - **(a)** a reference in this Act to New Zealand (when used as a territorial description) is a reference to Tokelau:
 
-  - **(b)** The reference to the Minister in section 20 is a reference to the Council of Faipule.
+  - **(b)** the reference to the Minister in section 20 is a reference to the Council of Faipule.

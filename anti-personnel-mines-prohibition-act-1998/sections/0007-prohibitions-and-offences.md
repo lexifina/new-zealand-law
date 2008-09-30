@@ -2,15 +2,15 @@
 
 - **(1)** No person may—
 
-  - **(a)** Use an anti-personnel mine; or
+  - **(a)** use an anti-personnel mine; or
 
-  - **(b)** Develop, produce, or otherwise acquire an anti-personnel mine; or
+  - **(b)** develop, produce, or otherwise acquire an anti-personnel mine; or
 
-  - **(c)** Possess, retain, or stockpile an anti-personnel mine; or
+  - **(c)** possess, retain, or stockpile an anti-personnel mine; or
 
-  - **(d)** Transfer to anyone, directly or indirectly, an antipersonnel mine; or
+  - **(d)** transfer to anyone, directly or indirectly, an antipersonnel mine; or
 
-  - **(e)** Assist, encourage, or induce, in any way, anyone to engage in conduct referred to in paragraphs (a) to (d).
+  - **(e)** assist, encourage, or induce, in any way, anyone to engage in conduct referred to in paragraphs (a) to (d).
 
 - **(2)** Every person who engages in conduct prohibited by subsection (1) commits an offence.
 
@@ -18,8 +18,8 @@
 
 - **(4)** Nothing in this section limits—
 
-  - **(a)** The Explosives Act 1957; or
+  - **(a)** the Explosives Act 1957; or
 
-  - **(b)** The provisions of the Arms Act 1983 relating to restricted weapons; or
+  - **(b)** the provisions of the Arms Act 1983 relating to restricted weapons; or
 
-  - **(c)** The Hazardous Substances and New Organisms Act 1996.
+  - **(c)** the Hazardous Substances and New Organisms Act 1996.

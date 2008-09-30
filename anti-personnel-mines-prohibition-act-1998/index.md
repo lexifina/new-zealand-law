@@ -71,7 +71,7 @@
 ### Part 6: Miscellaneous provisions
 
 
-*Self-Incrimination*
+*Self-incrimination*
 
 - [Section 25: Self-incrimination](sections/0025-self-incrimination.md)
 
@@ -91,4 +91,4 @@
 
 ### Schedules
 
-- [Schedule](schedules/schedule.md)
+- [Schedule: Convention on the Prohibition of the Use, Stockpiling, Production and Transfer of Anti-Personnel Mines and on their Destruction](schedules/schedule-convention-on-the-prohibition-of-the-use-stockpiling-production-and-tr.md)

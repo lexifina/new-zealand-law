@@ -2,17 +2,17 @@
 
 - **(1)** This section applies if the Secretary considers that any person is capable of giving information that is relevant to—
 
-  - **(a)** A report or clarification required to be given by New Zealand to the Secretary-General under the Convention; or
+  - **(a)** a report or clarification required to be given by New Zealand to the Secretary-General under the Convention; or
 
-  - **(b)** The implementation of the Convention or the enforcement of this Act.
+  - **(b)** the implementation of the Convention or the enforcement of this Act.
 
 - **(2)** The Secretary may, by written notice given to a person, require the person to give to the Secretary such information as is specified in the notice, within such reasonable period and in such manner as is specified in the notice.
 
 - **(3)** Information required by a notice under subsection (2) must be given in writing and,—
 
-  - **(a)** If given by a natural person, must be signed by the person; and
+  - **(a)** if given by a natural person, must be signed by the person; and
 
-  - **(b)** If given by a body corporate, must be signed by an officer authorised to sign on behalf of the body corporate.
+  - **(b)** if given by a body corporate, must be signed by an officer authorised to sign on behalf of the body corporate.
 
 - **(4)** The Secretary may, by written notice given to a person, require the person to give to the Secretary particular documents, or documents of a particular kind, specified in the notice, within such reasonable period as is specified in the notice.
 
