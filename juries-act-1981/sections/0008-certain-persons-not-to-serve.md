@@ -14,7 +14,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
 
 - **(f)** lawyers within the meaning of the Lawyers and Conveyancers Act 2006:
 
-- **(g)** Members of the Police, and Traffic Officers:
+- **(g)** employees of the Police, and Traffic Officers:
 
 - **(h)** an employee of the Public Service who is employed—
 
@@ -43,6 +43,7 @@ The following persons shall not serve on any jury in any Court on any occasion:
 - Paragraph (d) was amended, as from 1 October 1985, by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting Parole Board for Prisons Parole Board.
 - Paragraph (d) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting Corrections Act 2004 for Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Section 8(f): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 8(g): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Paragraph (h) was substituted, as from 30 July 2000, by section 6(2) Juries Amendment Act 2000 (2000 No 2).
 - Paragraph (ha) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting section 166 of the Corrections Act 2004 for section 36G of that Act. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Paragraph (hb) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting section 3(1) of the Corrections Act 2004 for section 2(1) of the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
