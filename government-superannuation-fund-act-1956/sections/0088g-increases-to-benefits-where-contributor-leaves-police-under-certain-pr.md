@@ -1,6 +1,6 @@
 # Section 88G: Increases to benefits where contributor leaves Police under certain provisions due to lack of fitness
 
-- **(1)** Where any contributor under this Part of this Act leaves the Police under section 28C or section 28D of the Police Act 1958 before attaining the age of 50 years, the contributor shall be entitled to exercise any of the options conferred by paragraphs (b), (c), and (d) of section 61S(1) of this Act (as applied by section 88H of this Act) or to receive a refund of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund) increased by 0.25 percent for every month during which the contributor was a contributor under this Part or Part 2A of this Act, or as a member of the Police under Part 2 of the Government Superannuation Fund Amendment Act 1962 or any earlier scheme administered under any other Act.
+- **(1)** Where any contributor under this Part of this Act left the police under section 28C or 28D of the Police Act 1958, or leaves the police under section 74 or 76 of the Policing Act 2008 before attaining the age of 50 years, the contributor shall be entitled to exercise any of the options conferred by paragraphs (b), (c), and (d) of section 61S(1) of this Act (as applied by section 88H of this Act) or to receive a refund of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund) increased by 0.25 percent for every month during which the contributor was a contributor under this Part or Part 2A of this Act, or as a member of the Police under Part 2 of the Government Superannuation Fund Amendment Act 1962 or any earlier scheme administered under any other Act.
 
 - **(2)** The refund payable under subsection (1) of this section to any person who has 5 or more years' service in the Police and who was a contributor to the Fund under Part 2 of the Government Superannuation Fund Amendment Act 1962 shall be further increased in accordance with the following formula:
 
@@ -59,3 +59,4 @@
 ## History
 
 - Part 6A, comprising sections 88A to 88M, was inserted, as from 29 March 1985, by section 2 Government Superannuation Fund Amendment Act (No 2) 1985 (1985 No 63).
+- Section 88G(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

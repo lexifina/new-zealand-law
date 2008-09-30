@@ -2,9 +2,11 @@
 
 - **(1)** The retiring allowance of every contributor to the Fund under this Part of this Act—
 
-  - **(a)** Who elects or is required to retire from the Police under section 27 or section 28 of the Police Act 1958; or
+  - **(a)** who elected or was required to retire from the police under section 27 or 28 of the Police Act 1958; or
 
-  - **(b)** Who elects or is required to retire from the Police under section 28C or section 28D of the Police Act 1958 on or after attaining the age of 50 years—
+  - **(b)** who elected or was required to retire from the police under section 28C or 28D of the Police Act 1958 on or after attaining the age of 50 years; or
+
+  - **(c)** who elects or is required to leave the police under section 74 or 76 of the Policing Act 2008 on or after attaining the age of 50 years—
 
   shall be an amount equal to the pension percentage of the contributor's final average earnings.
 
@@ -61,8 +63,14 @@
 ## History
 
 - Part 6A, comprising sections 88A to 88M, was inserted, as from 29 March 1985, by section 2 Government Superannuation Fund Amendment Act (No 2) 1985 (1985 No 63).
+- Subsection (1) was substituted, as from 1 April 1990, by section 27 Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Section 88F(1)(a): substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 88F(1)(b): substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 88F(1)(c): added, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Subsection (2) was substituted, as from 1 April 1990, by section 27 Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - The original subsection (2) was amended, as from 25 December 1986, by substituting a proviso for the words less, in respect of every month or part of a month after the date of retirement and during which the contributor is under the age of 55 years, 0.004 percent of the contributor's final average earnings.
-- Subsections (1) and (2) were substituted, and subsections (2A) and (2B) were inserted, as from 1 April 1990, by section 27 Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Subsection (2A) was inserted, as from 1 April 1990, by section 27 Government Superannuation Fund Amendment Act 1990 (1990 No 30).
+- Subsection (2B) was inserted, as from 1 April 1990, by section 27 Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 - Subsections (3), (5) and (6) were amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
 - Subsections (3) and (5) were amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
 - Subsection (5) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
