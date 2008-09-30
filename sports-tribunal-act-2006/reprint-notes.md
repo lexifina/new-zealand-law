@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Sports Anti-Doping Act 2006.
-The reprint incorporates all the amendments to the Sports Anti-Doping Act 2006 as at 30 July 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Sports Anti-Doping Act 2006 as at 1 October 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -78,3 +78,5 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Policing Act 2008 (2008 No 72): section 130(1)
