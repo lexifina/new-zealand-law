@@ -2,9 +2,9 @@
 
 - **(1)** Where any postal article—
 
-  - **(a)** Is detained under section 5(1) by a postal operator; and
+  - **(a)** is detained under section 5(1) by a postal operator; and
 
-  - **(b)** On being opened or examined under this Act, is found to have been posted in contravention of section 21 or section 22 or section 24,—
+  - **(b)** on being opened or examined under this Act, is found to have been posted in contravention of section 21 or section 22 or section 24,—
 
   the postal operator may seize the postal article, and in any such case the provisions of subsections (2) to (6) and sections 7 and 8 apply.
 
@@ -12,9 +12,9 @@
 
 - **(3)** If the postal operator believes, on reasonable grounds,—
 
-  - **(a)** That the postal article is likely to die, rot, spoil, or otherwise perish; or
+  - **(a)** that the postal article is likely to die, rot, spoil, or otherwise perish; or
 
-  - **(b)** That the postal article is or is about to become dangerous and that it is necessary, in order to avoid the threat of harm to any persons or property, to destroy or otherwise dispose of the postal article immediately,—
+  - **(b)** that the postal article is or is about to become dangerous and that it is necessary, in order to avoid the threat of harm to any persons or property, to destroy or otherwise dispose of the postal article immediately,—
 
   the postal operator may destroy or otherwise dispose of the postal article as the postal operator thinks fit.
 

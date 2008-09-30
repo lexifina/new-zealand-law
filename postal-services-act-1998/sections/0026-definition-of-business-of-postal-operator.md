@@ -4,6 +4,6 @@
 
 - **(2)** Nothing in this section applies to the carriage of letters by any person—
 
-  - **(a)** As an employee or agent of a postal operator; or
+  - **(a)** as an employee or agent of a postal operator; or
 
-  - **(b)** Under a contract for services with a postal operator.
+  - **(b)** under a contract for services with a postal operator.

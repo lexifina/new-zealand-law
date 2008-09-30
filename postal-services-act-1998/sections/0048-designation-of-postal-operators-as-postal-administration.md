@@ -4,9 +4,9 @@
 
 - **(2)** Any designation under subsection (1)—
 
-  - **(a)** May be indefinite or for such period as is specified for that purpose in the notice:
+  - **(a)** may be indefinite or for such period as is specified for that purpose in the notice:
 
-  - **(b)** May be unconditional or subject to such conditions as the Minister thinks fit and specifies in the notice.
+  - **(b)** may be unconditional or subject to such conditions as the Minister thinks fit and specifies in the notice.
 
 - **(3)** The Minister may designate 1 or more postal operators under subsection (1).
 

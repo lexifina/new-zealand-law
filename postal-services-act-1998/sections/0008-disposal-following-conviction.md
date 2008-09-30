@@ -4,9 +4,9 @@
 
 - **(2)** Before making an order under subsection (1), the court must give—
 
-  - **(a)** The person convicted; and
+  - **(a)** the person convicted; and
 
-  - **(b)** Any other person who, in the opinion of the court, would be directly affected by the making of the order—
+  - **(b)** any other person who, in the opinion of the court, would be directly affected by the making of the order—
 
   an opportunity to be heard.
 

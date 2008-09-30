@@ -4,6 +4,6 @@
 
 - **(2)** Every postal operator must cause to be made and kept—
 
-  - **(a)** A list of all postal articles that are detained under section 5(1) by that postal operator and to which subsection (1) of this section applies; and
+  - **(a)** a list of all postal articles that are detained under section 5(1) by that postal operator and to which subsection (1) of this section applies; and
 
-  - **(b)** In relation to each such postal article, a memorandum of its contents.
+  - **(b)** in relation to each such postal article, a memorandum of its contents.

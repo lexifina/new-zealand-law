@@ -2,13 +2,13 @@
 
 - **(1)** If a person ceases to carry on business as a postal operator, that person must ensure that, as soon as practicable,—
 
-  - **(a)** Every public letterbox that, immediately before that person ceased to carry on business as a postal operator, was provided by that person for the receipt of postal articles is dismantled or rendered incapable of use as a public letterbox; and
+  - **(a)** every public letterbox that, immediately before that person ceased to carry on business as a postal operator, was provided by that person for the receipt of postal articles is dismantled or rendered incapable of use as a public letterbox; and
 
-  - **(b)** All postal articles—
+  - **(b)** all postal articles—
 
-    - **(i)** That have been accepted by that person for the purpose of being conveyed by post; and
+    - **(i)** that have been accepted by that person for the purpose of being conveyed by post; and
 
-    - **(ii)** That have not been delivered—
+    - **(ii)** that have not been delivered—
 
     are delivered or are otherwise dealt with under this Act.
 

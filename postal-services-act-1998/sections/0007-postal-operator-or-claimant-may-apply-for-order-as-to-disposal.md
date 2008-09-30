@@ -8,12 +8,12 @@
 
 - **(4)** On an application made under subsection (2), the District Court Judge may do any of the following things:
 
-  - **(a)** Make any order that a Judge may make under subsection (3):
+  - **(a)** make any order that a Judge may make under subsection (3):
 
-  - **(b)** Adjourn the application, on such terms as the Judge thinks fit,—
+  - **(b)** adjourn the application, on such terms as the Judge thinks fit,—
 
-    - **(i)** For proceedings to be brought against any person for the offence in respect of which the postal article was seized; or
+    - **(i)** for proceedings to be brought against any person for the offence in respect of which the postal article was seized; or
 
-    - **(ii)** If the Judge considers it necessary that the postal article be preserved as evidence in any proceedings:
+    - **(ii)** if the Judge considers it necessary that the postal article be preserved as evidence in any proceedings:
 
-  - **(c)** Dismiss the application.
+  - **(c)** dismiss the application.

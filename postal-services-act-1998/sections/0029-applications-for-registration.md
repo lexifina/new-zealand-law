@@ -4,9 +4,9 @@
 
 - **(2)** Every application for registration must—
 
-  - **(a)** Be in the form provided for the purpose by the Secretary; and
+  - **(a)** be in the form provided for the purpose by the Secretary; and
 
-  - **(b)** Be accompanied by the prescribed fee (if any).
+  - **(b)** be accompanied by the prescribed fee (if any).
 
 - **(3)** On receiving an application that complies with the requirements of this section, the Secretary must register the applicant unless the Secretary declines, under subsection (4), to register the applicant.
 

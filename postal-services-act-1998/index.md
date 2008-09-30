@@ -134,15 +134,15 @@
 
 - [Section 60: Regulations](sections/0060-regulations.md)
 
-*Regulations—information disclosure*
+*Regulations—Information disclosure*
 
 - [Section 61: Regulations requiring disclosure of information](sections/0061-regulations-requiring-disclosure-of-information.md)
 
-*Consequential Amendments and Repeals*
+*Consequential amendments and repeals*
 
 - [Section 62: Consequential amendments and repeals](sections/0062-consequential-amendments-and-repeals.md)
 
-*Transitional Provisions*
+*Transitional provisions*
 
 - [Section 63: NZ Post to be registered postal operator](sections/0063-nz-post-to-be-registered-postal-operator.md)
 - [Section 64: Application to postal articles posted in contravention of Postal Services Act 1987](sections/0064-application-to-postal-articles-posted-in-contravention-of-postal-servi.md)
@@ -150,4 +150,4 @@
 
 ### Schedules
 
-- [Schedule: Enactments Amended](schedules/schedule-enactments-amended.md)
+- [Schedule: Enactments amended](schedules/schedule-enactments-amended.md)

@@ -6,8 +6,8 @@
 
 - **(3)** Every notification under subsection (1) or subsection (2) must—
 
-  - **(a)** Be in writing; and
+  - **(a)** be in writing; and
 
-  - **(b)** Be accompanied by the prescribed fee (if any).
+  - **(b)** be accompanied by the prescribed fee (if any).
 
 - **(4)** Every person commits an offence and is liable to a fine of not more than $1,000 who fails, without reasonable excuse, to comply with the requirements of subsection (1) or subsection (2).
