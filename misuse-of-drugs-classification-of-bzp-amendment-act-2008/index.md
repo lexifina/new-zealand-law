@@ -10,6 +10,8 @@
 
 ### Part 1: Amendments to principal Act and amnesty provision
 
+> Heading: repealed, on 1 October 2008, pursuant to section 6(3).
+
 
 *Amendments to principal Act*
 
@@ -18,7 +20,7 @@
 
 *Amnesty provision*
 
-- [Section 6: Amnesty in relation to use and possession for personal use of BZP](sections/0006-amnesty-in-relation-to-use-and-possession-for-personal-use-of-bzp.md)
+- [Section 6: Amnesty in relation to use and possession for personal use of BZP](sections/0006-amnesty-in-relation-to-use-and-possession-for-personal-use-of-bzp.md) *(repealed)*
 
 ### Part 2: Amendment to Misuse of Drugs Amendment Act 2005
 
