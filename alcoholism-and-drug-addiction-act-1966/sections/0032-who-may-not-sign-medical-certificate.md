@@ -1,14 +1,14 @@
 # Section 32: Who may not sign medical certificate
 
-- **(1)** A medical certificate given for the purposes of section 9 of this Act shall not be signed by any of the following persons:
+- **(1)** A medical certificate given for the purposes of section 9 shall not be signed by any of the following persons:
 
-  - **(a)** The applicant for the order:
+  - **(a)** the applicant for the order:
 
-  - **(b)** The superintendent, or a medical officer of the institution into which (if granted) the order would authorise the alleged alcoholic to be received:
+  - **(b)** the superintendent, or a medical officer of the institution into which (if granted) the order would authorise the alleged alcoholic to be received:
 
   - **(c)** a relative, business partner, principal, or assistant of the applicant or of the alleged alcoholic or the guardian or trustee of the alleged alcoholic:
 
-  - **(d)** Any person by whom the order is made.
+  - **(d)** any person by whom the order is made.
 
 - **(2)** A medical practitioner who certifies the medical certificate may not be a relative, business partner, principal, or assistant of the other certifying medical practitioner.
 
@@ -42,11 +42,12 @@
 
 ## History
 
-- Subsection (1)(c) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
-- Subsection (2) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
-- The previous subsection (4) was amended, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23) by substituting the words licensed hospital within the meaning of for the words hospital under.
-- Subsection (4) was substituted, as from 1 October 2002 by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
-- Subsection (4) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the word business before the word partner wherever it appears.
-- Subsection (5) was inserted, as from 1 October 2002 by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
-- Subsection (5) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the word business before the word partner wherever it appears.
-- Subsection (6) was inserted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(1)(c): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(2): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(4): substituted, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 32(4)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(4)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(5): added, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 32(5)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(5)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 32(6): added, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

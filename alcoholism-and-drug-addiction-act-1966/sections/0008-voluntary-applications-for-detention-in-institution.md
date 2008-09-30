@@ -10,4 +10,6 @@
 
 ## History
 
-- References to the District Court and to a District Court Judge were substituted for references to the Magistrates' Court and to a Magistrate or Stipendiary Magistrate by section 18(2) District Courts Amendment Act 1979 (1979 No 125).
+- Section 8(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 8(3): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 8(4): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

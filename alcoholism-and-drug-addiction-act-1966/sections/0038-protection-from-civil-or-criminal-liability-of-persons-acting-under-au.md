@@ -4,4 +4,4 @@ A person who does any act in pursuance or intended pursuance of any of the provi
 
 ## History
 
-- The reference to section 124 Mental Health Act 1969 (1969 No 16) replaced an earlier reference to subsections (2) to (6A) of section 6 of the repealed Mental Health Amendment Act 1935. The Mental Health Act 1969 was repealed by section 137(1) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46). The new Act does not contain an equivalent provision to section 124 of the 1969 Act.
+- Section 38 : amended, on 1 April 1970, pursuant to section 129(1) of the Mental Health Act 1969 (1969 No 16).

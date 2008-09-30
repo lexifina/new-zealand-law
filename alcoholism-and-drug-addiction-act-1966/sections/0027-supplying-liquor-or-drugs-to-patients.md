@@ -4,4 +4,4 @@ Every person commits an offence against this Act who, not being a medical practi
 
 ## History
 
-- Section 27 was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered in both places where it occured. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 27: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

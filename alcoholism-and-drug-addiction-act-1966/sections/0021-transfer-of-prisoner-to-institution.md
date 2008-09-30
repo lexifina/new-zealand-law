@@ -11,17 +11,19 @@
 
 - **(5)** The following provisions shall apply in respect of every person detained under this section:
 
-  - **(a)** The provisions of section 10 of this Act shall apply as if the transfer under this section were an order for detention made under this Act:
+  - **(a)** the provisions of section 10 shall apply as if the transfer under this section were an order for detention made under this Act:
 
-  - **(b)** If every sentence of detention applicable to that person expires, or he is discharged thereunder, before the expiry of the period of 2 years referred to in the said section 10, he shall be discharged from the institution under this Act:
+  - **(b)** if every sentence of detention applicable to that person expires, or he is discharged thereunder, before the expiry of the period of 2 years referred to in the said section 10, he shall be discharged from the institution under this Act:
 
-  - **(c)** If on the expiry of the said period of 2 years he is still liable to detention under any such sentence, he shall be returned to such prison as the Minister of the Crown who is responsible for the Department of Corrections directs.
+  - **(c)** if on the expiry of the said period of 2 years he is still liable to detention under any such sentence, he shall be returned to such prison as the Minister of the Crown who is responsible for the Department of Corrections directs.
 
 ## History
 
-- Subsection (1) was amended by section 10(2) Criminal Justice Amendment Act (No 2) 1980 (1980 No 76) by substituting the words corrective training for the words borstal training.
-- Subsection (1) was amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Minister of the Crown who is responsible for the Department of Corrections for the words Minister of Justice.
-- Subsection (1) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9) by omitting the words or corrective training or preventive detention. *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (1) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (2), (4), and (5)(c) were amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Minister of the Crown who is responsible for the Department of Corrections for the words Minister of Justice.
-- Subsections (2) and (5)(c) were amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 21(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 21(1): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 21(1): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 21(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 21(2): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 21(4): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 21(5)(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 21(5)(c): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
