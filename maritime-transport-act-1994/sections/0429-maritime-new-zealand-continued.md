@@ -20,11 +20,18 @@
 
 - **(10)**
 
-- **(11)** The provisions of Schedule 1 to this Act shall apply in relation to the Authority.
+- **(11)** The provisions of Schedule 1 shall apply in relation to the Authority.
 
 ## History
 
-- The heading was amended, as from 1 July 2005, by section 11(2) Maritime Transport Amendment Act 2004 (2004 No 98) by omitting the words Safety Authority of.
-- Subsection (1) was amended, as from 1 July 2005, by section 11(2) Maritime Transport Amendment Act 2004 (2004 No 98) by omitting the words Safety Authority of.
-- Subsections (2) to (4) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (5) to (10) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 429 heading: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 429(1): amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 429(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429(7): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429(8): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429(9): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 429(10): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

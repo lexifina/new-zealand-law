@@ -6,25 +6,25 @@
 
 - **(3)** The Authority may—
 
-  - **(a)** Erect or place any navigational aid:
+  - **(a)** erect or place any navigational aid:
 
-  - **(b)** Add to, alter, remove, or maintain any navigational aid:
+  - **(b)** add to, alter, remove, or maintain any navigational aid:
 
-  - **(c)** Inspect any navigational aid or property related to any navigational aid.
+  - **(c)** inspect any navigational aid or property related to any navigational aid.
 
 - **(4)** Any person who is authorised by the Director for that purpose either generally or specially may inspect and examine any navigational aid that is under the management of an operator, and may for that purpose enter, with such assistants as he or she may deem necessary, any such navigational aid and any premises and property that is appurtenant to the navigational aid.
 
 - **(5)** An operator who operates a port must, as and when required by the Director, do such of the following in or for that port as the Director may require:
 
-  - **(a)** Erect lights, lay down buoys and beacons, and replace, remove, or discontinue any harbour light, signal, buoy, beacon, or other sea mark:
+  - **(a)** erect lights, lay down buoys and beacons, and replace, remove, or discontinue any harbour light, signal, buoy, beacon, or other sea mark:
 
-  - **(b)** Make any variation in the character of any harbour light, signal, buoy, beacon, or other sea mark or in the mode of exhibiting it.
+  - **(b)** make any variation in the character of any harbour light, signal, buoy, beacon, or other sea mark or in the mode of exhibiting it.
 
 - **(6)** If an operator fails or neglects to comply with a requisition made under subsection (5) within a reasonable period to be stated in the requisition,—
 
-  - **(a)** The Director may take all such steps and do all such acts as may be necessary to give effect to the requisition; and
+  - **(a)** the Director may take all such steps and do all such acts as may be necessary to give effect to the requisition; and
 
-  - **(b)** The cost and charges of so doing are a debt due from the operator to the Crown, and may be recovered accordingly.
+  - **(b)** the cost and charges of so doing are a debt due from the operator to the Crown, and may be recovered accordingly.
 
 - **(7)** No person may erect or place a navigational aid, alter the character of a navigational aid, or alter or remove the position of a navigational aid, without the approval of the Director.
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 200 was substituted, as from 9 June 1999, by section 21 Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 200: substituted, on 9 June 1999, by section 21 of the Maritime Transport Amendment Act 1999 (1999 No 68).

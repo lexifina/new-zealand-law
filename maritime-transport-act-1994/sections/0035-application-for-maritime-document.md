@@ -4,7 +4,7 @@
 
 - **(2)** Every applicant for a maritime document shall include in his or her application his or her address for service in New Zealand including, where applicable, telephone and facsimile numbers.
 
-- **(3)** It shall be the duty of every holder of a maritime document to maintain the currency of the information provided under subsection (2) of this section by promptly notifying the Director of any changes to the address, telephone number, or facsimile number.
+- **(3)** It shall be the duty of every holder of a maritime document to maintain the currency of the information provided under subsection (2) by promptly notifying the Director of any changes to the address, telephone number, or facsimile number.
 
 - **(4)** The Director shall ensure that a record of all information provided under this section is maintained at the Maritime Registry.
 

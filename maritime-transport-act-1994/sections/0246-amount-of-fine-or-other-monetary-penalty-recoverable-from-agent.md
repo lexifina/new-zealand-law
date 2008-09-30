@@ -2,9 +2,9 @@
 
 - **(1)** Notwithstanding any enactment or rule of law to the contrary, if any master or owner of a ship—
 
-  - **(a)** Is convicted of an offence against section 237 of this Act; and
+  - **(a)** is convicted of an offence against section 237; and
 
-  - **(b)** Makes default in the payment of any fine or other monetary penalty imposed by the Court under section 244 of this Act,—
+  - **(b)** makes default in the payment of any fine or other monetary penalty imposed by the court under section 244,—
 
   the Crown may recover as a debt from the agent of the ship such amount of that fine or monetary penalty as remains unpaid.
 

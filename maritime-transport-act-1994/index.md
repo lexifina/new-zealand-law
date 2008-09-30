@@ -17,7 +17,17 @@
 
 ### Part 2: Duties relating to health and safety on ships
 
-> Part 2 (comprising sections 6 to 16) was repealed, as from 5 May 2003, by section 35(1)(c) Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Part 2: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+
+> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+
+> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+
+> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+
+> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+
+> Heading: repealed, on 5 May 2003, by section 35(1)(c) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 
 *Duties of employers relating to health and safety of seafarers*
@@ -59,8 +69,8 @@
 
 *Duties in relation to crewing*
 
-- [Section 22: Employer's duties in relation to seafarers of New Zealand ships on overseas voyages](sections/0022-employer-s-duties-in-relation-to-seafarers-of-new-zealand-ships-on-ove.md)
-- [Section 23: Employer's duties in relation to seafarers on New Zealand ships](sections/0023-employer-s-duties-in-relation-to-seafarers-on-new-zealand-ships.md)
+- [Section 22: Employer’s duties in relation to seafarers of New Zealand ships on overseas voyages](sections/0022-employers-duties-in-relation-to-seafarers-of-new-zealand-ships-on-over.md)
+- [Section 23: Employer’s duties in relation to seafarers on New Zealand ships](sections/0023-employers-duties-in-relation-to-seafarers-on-new-zealand-ships.md)
 - [Section 24: Inspection of provisions](sections/0024-inspection-of-provisions.md)
 - [Section 25: Body and effects of deceased seafarer](sections/0025-body-and-effects-of-deceased-seafarer.md)
 - [Section 26: Provisions relating to crewing of New Zealand ships and young persons](sections/0026-provisions-relating-to-crewing-of-new-zealand-ships-and-young-persons.md)
@@ -95,6 +105,10 @@
 - [Section 40: Further provisions relating to rules](sections/0040-further-provisions-relating-to-rules.md)
 
 ### Part 5: Powers and duties of Director of Maritime New Zealand in relation to maritime activity
+
+> Part 5 heading: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+
+> Heading: inserted, on 9 June 1999, by section 8 of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
 
 *Powers in relation to maritime documents*
@@ -135,6 +149,12 @@
 - [Section 60B: Limitation of liability where pilot engaged](sections/0060b-limitation-of-liability-where-pilot-engaged.md)
 
 ### Part 6: Offences in relation to maritime activity
+
+> Heading: repealed, on 5 May 2003, pursuant to section 35(1)(d) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+
+> Heading: repealed, on 5 May 2003, pursuant to section 35(1)(e) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+
+> Heading: repealed, on 5 May 2003, pursuant to section 35(1)(f) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 
 *Offences against health and safety on ships*
@@ -196,7 +216,7 @@
 - [Section 90: Part owners to account in respect of damages](sections/0090-part-owners-to-account-in-respect-of-damages.md)
 - [Section 91: Release of ship where security given](sections/0091-release-of-ship-where-security-given.md)
 
-### Part 8: Liability where two or more ships involved
+### Part 8: Liability where 2 or more ships involved
 
 - [Section 92: Application of this Part](sections/0092-application-of-this-part.md)
 - [Section 93: Interpretation](sections/0093-interpretation.md)
@@ -207,18 +227,26 @@
 
 ### Part 9: Wreck of ships and aircraft
 
-> This heading was amended, as from 16 October 2003, by section 12 Maritime Transport Amendment Act 1999 (1999 No 68) by omitting the words , and salvage. *See* clause 2 Maritime Transport Act Commencement Order 2003 (SR 2003/259).
+> Part 9 heading: amended, on 16 October 2003, by section 12 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+
+> Heading: repealed, on 9 June 1999, pursuant to section 20(1)(j) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+
+> Heading: repealed, on 16 October 2003, pursuant to section 20(1)(l) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+
+> Heading: repealed, on 16 October 2003, by section 20(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+
+> Heading: repealed, on 9 June 1999, by section 20(1)(m) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 
 - [Section 98: Interpretation](sections/0098-interpretation.md)
 - [Section 99: Director may appoint Receivers](sections/0099-director-may-appoint-receivers.md) *(repealed)*
 
 *Ships and aircraft in distress*
 
-- [Section 100: Powers and duties of Director where ship or aircraft in distress—](sections/0100-powers-and-duties-of-director-where-ship-or-aircraft-in-distress.md)
+- [Section 100: Powers and duties of Director where ship or aircraft in distress](sections/0100-powers-and-duties-of-director-where-ship-or-aircraft-in-distress.md)
 - [Section 100A: Responsibility of owner of ship or aircraft in distress](sections/0100a-responsibility-of-owner-of-ship-or-aircraft-in-distress.md)
 - [Section 101: Right of passage over adjoining lands](sections/0101-right-of-passage-over-adjoining-lands.md)
 - [Section 102: Receiver to suppress plunder and disorder](sections/0102-receiver-to-suppress-plunder-and-disorder.md) *(repealed)*
-- [Section 103: In Receiver's absence, who to act](sections/0103-in-receiver-s-absence-who-to-act.md) *(repealed)*
+- [Section 103: In Receiver’s absence, who to act](sections/0103-in-receivers-absence-who-to-act.md) *(repealed)*
 - [Section 104: Receiver to make inquiry](sections/0104-receiver-to-make-inquiry.md) *(repealed)*
 
 *Dealing with wreck*
@@ -255,6 +283,9 @@
 - [Section 122: High Court may apportion](sections/0122-high-court-may-apportion.md) *(repealed)*
 - [Section 123: Salvage claims against the Crown](sections/0123-salvage-claims-against-the-crown.md) *(repealed)*
 - [Section 124: Salvage claims by the Crown](sections/0124-salvage-claims-by-the-crown.md) *(repealed)*
+
+*Fees of Receivers*
+
 - [Section 125: Fees to be paid to Receiver](sections/0125-fees-to-be-paid-to-receiver.md) *(repealed)*
 
 *Duties on wreck*
@@ -263,6 +294,16 @@
 - [Section 127: Penalties](sections/0127-penalties.md)
 
 ### Part 10: Construction, survey, and equipment
+
+> Part 10: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
+
+> Heading: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
+
+> Heading: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
+
+> Heading: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
+
+> Heading: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
 
 - [Section 128: Interpretation](sections/0128-interpretation.md) *(repealed)*
 - [Section 129: Application of this Part](sections/0129-application-of-this-part.md) *(repealed)*
@@ -292,7 +333,7 @@
 - [Section 144: Requirement to hold appropriate certificate](sections/0144-requirement-to-hold-appropriate-certificate.md) *(repealed)*
 - [Section 145: Dispensation from having appropriate certificate](sections/0145-dispensation-from-having-appropriate-certificate.md) *(repealed)*
 - [Section 146: Conditions in respect of certificates](sections/0146-conditions-in-respect-of-certificates.md) *(repealed)*
-- [Section 147: More than one certificate in respect of same ship](sections/0147-more-than-one-certificate-in-respect-of-same-ship.md) *(repealed)*
+- [Section 147: More than 1 certificate in respect of same ship](sections/0147-more-than-1-certificate-in-respect-of-same-ship.md) *(repealed)*
 - [Section 148: Duration of Safety Convention certificates](sections/0148-duration-of-safety-convention-certificates.md) *(repealed)*
 - [Section 149: Duration of certificate of survey](sections/0149-duration-of-certificate-of-survey.md) *(repealed)*
 - [Section 150: Display of certificates](sections/0150-display-of-certificates.md) *(repealed)*
@@ -308,6 +349,8 @@
 
 ### Part 11: Load lines
 
+> Part 11: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
+
 - [Section 157: Interpretation](sections/0157-interpretation.md) *(repealed)*
 - [Section 158: Application of this Part](sections/0158-application-of-this-part.md) *(repealed)*
 - [Section 159: Load line ships and certificates](sections/0159-load-line-ships-and-certificates.md) *(repealed)*
@@ -321,6 +364,12 @@
 - [Section 167: Submersion lines on ships not subject to Load Line Regulations](sections/0167-submersion-lines-on-ships-not-subject-to-load-line-regulations.md) *(repealed)*
 
 ### Part 12: Safety at sea
+
+> Part 12: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
+
+> Heading: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
+
+> Heading: repealed, on 2 February 1998 (after expiring on 1 February 1998), by section 187.
 
 - [Section 168: Interpretation](sections/0168-interpretation.md) *(repealed)*
 
@@ -354,9 +403,9 @@
 
 ### Part 14: General provisions relating to shipping
 
-> The heading Provisions relating to special maritime events was inserted, as from 19 December 1998, by section 2 Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+> Heading: inserted, on 19 December 1998, by section 2 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 
-> The heading Dangerous goods was inserted, as from 19 December 1998, by section 2 Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
+> Heading: inserted, on 19 December 1998, by section 2 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).
 
 
 *Duty of assistance*
@@ -407,7 +456,7 @@
 
 - [Section 202: Repeals and revocations](sections/0202-repeals-and-revocations.md)
 - [Section 203: Amendments to other enactments](sections/0203-amendments-to-other-enactments.md)
-- [Section 204: Regulations, etc, deemed made under this Act](sections/0204-regulations-etc-deemed-made-under-this-act.md)
+- [Section 204: Regulations, etc, deemed made under this Act](sections/0204-regulations-etc-deemed-made-under-this-act.md) *(repealed)*
 - [Section 205: Expiry of section 204](sections/0205-expiry-of-section-204.md)
 - [Section 206: Dispensing powers of Director](sections/0206-dispensing-powers-of-director.md)
 - [Section 207: Abolition of Marine Council and Marine Advisory Committee, etc](sections/0207-abolition-of-marine-council-and-marine-advisory-committee-etc.md)
@@ -416,7 +465,7 @@
 
 - [Section 208: Interpretation](sections/0208-interpretation.md)
 - [Section 209: Hague Rules to have force of law](sections/0209-hague-rules-to-have-force-of-law.md)
-- [Section 210: Jurisdiction of New Zealand Courts](sections/0210-jurisdiction-of-new-zealand-courts.md)
+- [Section 210: Jurisdiction of New Zealand courts](sections/0210-jurisdiction-of-new-zealand-courts.md)
 - [Section 211: Contracting parties to the Rules](sections/0211-contracting-parties-to-the-rules.md)
 - [Section 212: Repeals](sections/0212-repeals.md)
 - [Section 213: Savings](sections/0213-savings.md)
@@ -437,7 +486,7 @@
 - [Section 221: Commencement of provisions relating to marine pollution](sections/0221-commencement-of-provisions-relating-to-marine-pollution.md)
 - [Section 222: Interpretation](sections/0222-interpretation.md)
 - [Section 223: Application of Parts 19 to 27 to ships of New Zealand Defence Force](sections/0223-application-of-parts-19-to-27-to-ships-of-new-zealand-defence-force.md)
-- [Section 224: Application of certain provisions of Parts 19 to 28 of this Act](sections/0224-application-of-certain-provisions-of-parts-19-to-28-of-this-act.md)
+- [Section 224: Application of certain provisions of Parts 19 to 28](sections/0224-application-of-certain-provisions-of-parts-19-to-28.md)
 
 ### Part 19: Protection of marine environment from harmful substances
 
@@ -490,7 +539,7 @@
 - [Section 252: Compliance with instructions](sections/0252-compliance-with-instructions.md)
 - [Section 253: Offences](sections/0253-offences.md)
 - [Section 254: Instructions under this Part that conflict with other instructions](sections/0254-instructions-under-this-part-that-conflict-with-other-instructions.md)
-- [Section 255: Minister's power of direction](sections/0255-minister-s-power-of-direction.md)
+- [Section 255: Minister’s power of direction](sections/0255-ministers-power-of-direction.md)
 - [Section 256: Protection of Director and other persons](sections/0256-protection-of-director-and-other-persons.md)
 
 ### Part 21: Protection of marine environment from dumping, incineration, and storing of wastes
@@ -596,7 +645,7 @@
 - [Section 307: Compensation payable where property requisitioned](sections/0307-compensation-payable-where-property-requisitioned.md)
 - [Section 308: Compensation for loss or damage to personal property](sections/0308-compensation-for-loss-or-damage-to-personal-property.md)
 - [Section 309: Absence from duty not to affect employment rights](sections/0309-absence-from-duty-not-to-affect-employment-rights.md)
-- [Section 310: Minister's power of direction](sections/0310-minister-s-power-of-direction.md)
+- [Section 310: Minister’s power of direction](sections/0310-ministers-power-of-direction.md)
 - [Section 311: Additional powers of on-scene commander](sections/0311-additional-powers-of-on-scene-commander.md)
 - [Section 312: Limits on powers of on-scene commander](sections/0312-limits-on-powers-of-on-scene-commander.md)
 
@@ -655,8 +704,8 @@
 - [Section 345: Liability of shipowners for pollution damage](sections/0345-liability-of-shipowners-for-pollution-damage.md)
 - [Section 346: Liability for unattributable pollution damage from ships](sections/0346-liability-for-unattributable-pollution-damage-from-ships.md)
 - [Section 347: Maximum amount of liability of shipowners for pollution damage](sections/0347-maximum-amount-of-liability-of-shipowners-for-pollution-damage.md)
-- [Section 348: Defences to shipowner's liability for pollution damage](sections/0348-defences-to-shipowner-s-liability-for-pollution-damage.md)
-- [Section 349: Reduction of shipowner's liability for pollution damage where contributory negligence](sections/0349-reduction-of-shipowner-s-liability-for-pollution-damage-where-contribu.md)
+- [Section 348: Defences to shipowner’s liability for pollution damage](sections/0348-defences-to-shipowners-liability-for-pollution-damage.md)
+- [Section 349: Reduction of shipowner’s liability for pollution damage where contributory negligence](sections/0349-reduction-of-shipowners-liability-for-pollution-damage-where-contribut.md)
 - [Section 350: Proceedings against third parties in respect of pollution from ships](sections/0350-proceedings-against-third-parties-in-respect-of-pollution-from-ships.md)
 - [Section 351: Distribution of amounts paid in satisfaction of liability](sections/0351-distribution-of-amounts-paid-in-satisfaction-of-liability.md)
 - [Section 352: Liability of shipowners for damages for pollution damage only under this Act](sections/0352-liability-of-shipowners-for-damages-for-pollution-damage-only-under-th.md)
@@ -692,6 +741,8 @@
 
 ### Part 26: Compensation from International Oil Pollution Compensation Fund for pollution damage
 
+> Heading: repealed, on 25 June 1999, pursuant to section 17 of the Maritime Transport Amendment Act 1998 (1998 No 53).
+
 - [Section 370: Interpretation](sections/0370-interpretation.md)
 
 *Compensation and indemnity from International Oil Pollution Fund*
@@ -699,15 +750,15 @@
 - [Section 371: International Oil Pollution Fund to have legal personality](sections/0371-international-oil-pollution-fund-to-have-legal-personality.md)
 - [Section 372: Compensation from International Oil Pollution Fund for certain pollution damage](sections/0372-compensation-from-international-oil-pollution-fund-for-certain-polluti.md)
 - [Section 373: Maximum amount of liability of International Oil Pollution Fund](sections/0373-maximum-amount-of-liability-of-international-oil-pollution-fund.md)
-- [Section 374: International Oil Pollution Fund's liability for compensation avoided or limited in certain cases](sections/0374-international-oil-pollution-fund-s-liability-for-compensation-avoided.md)
+- [Section 374: International Oil Pollution Fund’s liability for compensation avoided or limited in certain cases](sections/0374-international-oil-pollution-funds-liability-for-compensation-avoided-o.md)
 - [Section 375: Several claims for compensation from International Oil Pollution Fund](sections/0375-several-claims-for-compensation-from-international-oil-pollution-fund.md)
 - [Section 376: International Oil Pollution Fund to indemnify certain shipowners](sections/0376-international-oil-pollution-fund-to-indemnify-certain-shipowners.md) *(repealed)*
-- [Section 377: International Oil Pollution Fund's liability to indemnify limited or avoided in certain cases](sections/0377-international-oil-pollution-fund-s-liability-to-indemnify-limited-or-a.md) *(repealed)*
+- [Section 377: International Oil Pollution Fund’s liability to indemnify limited or avoided in certain cases](sections/0377-international-oil-pollution-funds-liability-to-indemnify-limited-or-av.md) *(repealed)*
 
 *Provisions in respect of proceedings against International Oil Pollution Fund*
 
 - [Section 378: Time for bringing proceedings against International Oil Pollution Fund](sections/0378-time-for-bringing-proceedings-against-international-oil-pollution-fund.md)
-- [Section 379: Jurisdiction of Court in respect of claims against International Oil Pollution Fund](sections/0379-jurisdiction-of-court-in-respect-of-claims-against-international-oil-p.md)
+- [Section 379: Jurisdiction of court in respect of claims against International Oil Pollution Fund](sections/0379-jurisdiction-of-court-in-respect-of-claims-against-international-oil-p.md)
 - [Section 380: Notice of proceedings against International Oil Pollution Fund](sections/0380-notice-of-proceedings-against-international-oil-pollution-fund.md)
 - [Section 381: Notice to and joining of International Oil Pollution Fund in certain proceedings](sections/0381-notice-to-and-joining-of-international-oil-pollution-fund-in-certain-p.md)
 - [Section 382: Reciprocal enforcement of judgments against International Oil Pollution Fund](sections/0382-reciprocal-enforcement-of-judgments-against-international-oil-pollutio.md)
@@ -748,7 +799,7 @@
 
 *Offences*
 
-- [Section 399: Failure to comply with Director's inspection or audit requirements](sections/0399-failure-to-comply-with-director-s-inspection-or-audit-requirements.md)
+- [Section 399: Failure to comply with Director’s inspection or audit requirements](sections/0399-failure-to-comply-with-directors-inspection-or-audit-requirements.md)
 - [Section 400: Contravention of prohibition or conditions](sections/0400-contravention-of-prohibition-or-conditions.md)
 - [Section 401: Contravention of emergency marine protection rule](sections/0401-contravention-of-emergency-marine-protection-rule.md)
 
@@ -781,7 +832,7 @@
 - [Section 417: Evidence and proof](sections/0417-evidence-and-proof.md)
 - [Section 418: Mode of service of summons on master or owner](sections/0418-mode-of-service-of-summons-on-master-or-owner.md)
 - [Section 419: Proceedings for offences](sections/0419-proceedings-for-offences.md)
-- [Section 420: Offence under more than one enactment](sections/0420-offence-under-more-than-one-enactment.md)
+- [Section 420: Offence under more than 1 enactment](sections/0420-offence-under-more-than-1-enactment.md)
 - [Section 421: Application of fines](sections/0421-application-of-fines.md)
 
 *Infringement offences*
@@ -799,7 +850,7 @@
 
 ### Part 29: Maritime New Zealand
 
-> This heading was amended, as from 1 July 2005, by section 11(2) Maritime Transport Amendment Act 2004 (2004 No 98) by omitting the words Safety Authority of.
+> Part 29 heading: amended, on 1 July 2005, by section 11(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 
 
 *Provisions relating to Authority*
@@ -814,16 +865,16 @@
 - [Section 435: Authority to consider delegating or contracting out of functions and powers](sections/0435-authority-to-consider-delegating-or-contracting-out-of-functions-and-p.md)
 - [Section 436: Extra information to be included in statement of intent](sections/0436-extra-information-to-be-included-in-statement-of-intent.md)
 - [Section 437: Service charter](sections/0437-service-charter.md)
-- [Section 438: Use of words *Maritime Safety Authority*and *Maritime New Zealand*](sections/0438-use-of-words-maritime-safety-authority-and-maritime-new-zealand.md)
+- [Section 438: Use of words Maritime Safety Authority and Maritime New Zealand](sections/0438-use-of-words-maritime-safety-authority-and-maritime-new-zealand.md)
 - [Section 439: Director of Maritime New Zealand](sections/0439-director-of-maritime-new-zealand.md)
 - [Section 440: Acting Director of Maritime New Zealand](sections/0440-acting-director-of-maritime-new-zealand.md)
 
 *General provisions*
 
-- [Section 441: Delegation of Minister's functions or powers to Authority](sections/0441-delegation-of-minister-s-functions-or-powers-to-authority.md)
+- [Section 441: Delegation of Minister’s functions or powers to Authority](sections/0441-delegation-of-ministers-functions-or-powers-to-authority.md)
 - [Section 442: Restriction on delegation of functions and powers by Authority](sections/0442-restriction-on-delegation-of-functions-and-powers-by-authority.md)
-- [Section 443: Delegation of Director's functions or powers to employees of Authority](sections/0443-delegation-of-director-s-functions-or-powers-to-employees-of-authority.md)
-- [Section 444: Delegation of Director's functions or powers to persons outside Authority](sections/0444-delegation-of-director-s-functions-or-powers-to-persons-outside-author.md)
+- [Section 443: Delegation of Director’s functions or powers to employees of Authority](sections/0443-delegation-of-directors-functions-or-powers-to-employees-of-authority.md)
+- [Section 444: Delegation of Director’s functions or powers to persons outside Authority](sections/0444-delegation-of-directors-functions-or-powers-to-persons-outside-authori.md)
 
 ### Part 30: Miscellaneous provisions applying to this Act generally
 
@@ -861,14 +912,14 @@
 - [Section 461: Consular officer to be notified of detention of foreign ship](sections/0461-consular-officer-to-be-notified-of-detention-of-foreign-ship.md)
 - [Section 462: Cost of detention and inspection to be paid by owner](sections/0462-cost-of-detention-and-inspection-to-be-paid-by-owner.md)
 - [Section 463: Detention in lieu of security for civil claims](sections/0463-detention-in-lieu-of-security-for-civil-claims.md)
-- [Section 464: Agents' contracts of indemnity](sections/0464-agents-contracts-of-indemnity.md)
+- [Section 464: Agents’ contracts of indemnity](sections/0464-agents-contracts-of-indemnity.md)
 - [Section 465: Designation of parties to conventions](sections/0465-designation-of-parties-to-conventions.md)
 - [Section 466: Other enactments not affected](sections/0466-other-enactments-not-affected.md)
 - [Section 467: Provisions of Resource Management Act 1991 not to apply](sections/0467-provisions-of-resource-management-act-1991-not-to-apply.md)
 
 ### Part 31: Consequential amendments, transitional provisions, and repeals
 
-> The heading Amendment to Local Government Act 1974 was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
+> Heading: repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).
 
 - [Section 468: Savings relating to Shipping and Seamen Act 1952](sections/0468-savings-relating-to-shipping-and-seamen-act-1952.md)
 - [Section 469: Permits and other documents issued under Marine Pollution Act 1974](sections/0469-permits-and-other-documents-issued-under-marine-pollution-act-1974.md)
@@ -903,14 +954,10 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions relating to Maritime New Zealand](schedules/0001-provisions-relating-to-maritime-new-zealand.md)
+- [Schedule 1: Provisions relating to Maritime New Zealand](schedules/0001-provisions-relating-to-maritime-new-zealand/index.md)
 - [Schedule 2: Provisions applying in respect of Maritime Appeal Authority](schedules/0002-provisions-applying-in-respect-of-maritime-appeal-authority.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
-- [Schedule 5](schedules/0005.md)
-- [Schedule 6](schedules/0006.md)
+- [Schedule 5: The Amended Hague Rules](schedules/0005-the-amended-hague-rules.md)
+- [Schedule 6: International Convention on Salvage, 1989](schedules/0006-international-convention-on-salvage-1989.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)
-
-## Other content
-
-> This heading was amended, as from 1 July 2005, by section 11(2) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words Maritime New Zealand for the words Maritime Safety New Zealand.

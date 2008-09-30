@@ -6,12 +6,12 @@
 
 - **(3)** Every owner or occupier of land commits an offence who—
 
-  - **(a)** Impedes or hinders any person in the exercise of the rights given by this section, by locking his or her gates, or refusing upon request to open the same, or otherwise; or
+  - **(a)** impedes or hinders any person in the exercise of the rights given by this section, by locking his or her gates, or refusing upon request to open the same, or otherwise; or
 
-  - **(b)** Impedes or hinders the deposit on the land of any cargo or other article recovered from the ship or aircraft as aforesaid; or
+  - **(b)** impedes or hinders the deposit on the land of any cargo or other article recovered from the ship or aircraft as aforesaid; or
 
-  - **(c)** Prevents or endeavours to prevent any such cargo or other article from remaining deposited on the land for a reasonable time until it can be removed to a safe place of public deposit.
+  - **(c)** prevents or endeavours to prevent any such cargo or other article from remaining deposited on the land for a reasonable time until it can be removed to a safe place of public deposit.
 
 ## History
 
-- Subsection (2) was amended, as from 9 June 1999, by section 16 Maritime Transport Amendment Act 1999 (1999 No 68) by omitting the words ; and the amount payable in respect of the damage shall in case of dispute be determined, and shall in default of payment be recoverable, in the same manner as the amount of salvage is under this Part of this Act determined or recoverable.
+- Section 101(2): amended, on 9 June 1999, by section 16 of the Maritime Transport Amendment Act 1999 (1999 No 68).

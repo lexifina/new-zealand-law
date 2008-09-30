@@ -4,10 +4,10 @@
 
 - **(2)** Where any person is alleged to have committed an infringement offence, that person may either—
 
-  - **(a)** Be proceeded against summarily for the alleged offence; or
+  - **(a)** be proceeded against summarily for the alleged offence; or
 
-  - **(b)** Be served with an infringement notice as provided in section 423 of this Act.
+  - **(b)** be served with an infringement notice as provided in section 423.
 
 ## History
 
-- Subsection (1) was amended, as from 19 December 1998, by section 5 Maritime Transport Amendment Act (No 2) 1998 (1998 No 116) by inserting the words this Act or.
+- Section 422(1): amended, on 19 December 1998, by section 5 of the Maritime Transport Amendment Act (No 2) 1998 (1998 No 116).

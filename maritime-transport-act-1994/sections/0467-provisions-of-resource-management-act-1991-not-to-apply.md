@@ -2,20 +2,20 @@
 
 The provisions of sections 9, 12, 13, 14, 15, 15A, 15B, and 15C of the Resource Management Act 1991 shall not apply to—
 
-- **(a)** Anything done by or on behalf of the Director under section 248 or section 249 of this Act or by or on behalf of any person in accordance with any instructions under either of those sections of this Act; or
+- **(a)** anything done by or on behalf of the Director under section 248 or section 249 or by or on behalf of any person in accordance with any instructions under either of those sections; or
 
-- **(b)** Anything done by or on behalf of an on-scene commander—
+- **(b)** anything done by or on behalf of an on-scene commander—
 
-  - **(i)** Under section 305 or section 311 of this Act; or
+  - **(i)** under section 305 or section 311; or
 
-  - **(ii)** In accordance with a direction given under section 310 of this Act; or
+  - **(ii)** in accordance with a direction given under section 310; or
 
-- **(c)** Anything done by or on behalf of the master or owner of any ship, or the owner or operator of any oil storage or transfer site or offshore installation or any other person in accordance with a direction given under section 305 or section 311 of this Act; or
+- **(c)** anything done by or on behalf of the master or owner of any ship, or the owner or operator of any oil storage or transfer site or offshore installation or any other person in accordance with a direction given under section 305 or section 311; or
 
-- **(d)** Anything done—
+- **(d)** anything done—
 
-  - **(i)** By or on behalf of the Director; or
+  - **(i)** by or on behalf of the Director; or
 
-  - **(ii)** By any person in accordance with any instructions issued by the Director—
+  - **(ii)** by any person in accordance with any instructions issued by the Director—
 
-  under section 305 or section 311 of this Act.
+  under section 305 or section 311.

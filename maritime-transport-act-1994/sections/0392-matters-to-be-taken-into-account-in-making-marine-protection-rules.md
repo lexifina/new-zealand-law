@@ -18,16 +18,16 @@ In making any marine protection rules, the Minister or the Director, as the case
 
   - **(iv)** ensures environmental sustainability:
 
-- **(b)** The recommended international practices of the International Maritime Organisation relating to protection of the marine environment:
+- **(b)** the recommended international practices of the International Maritime Organisation relating to protection of the marine environment:
 
 - **(c)** the costs of implementing measures for which the rule is being proposed:
 
-- **(d)** The risk to the marine environment if the proposed rule is not made:
+- **(d)** the risk to the marine environment if the proposed rule is not made:
 
-- **(e)** Such other matters as the Minister or the Director, as the case may be, considers appropriate in the circumstances.
+- **(e)** such other matters as the Minister or the Director, as the case may be, considers appropriate in the circumstances.
 
 ## History
 
-- Paragraph (a) was substituted, as from 1 December 2004, by section 7(1) Maritime Transport Amendment Act 2004 (2004 No 98). *See* sections 11 and 12 of that Act as to the transitional provisions.
-- Paragraph (ab) was inserted, as from 1 December 2004, by section 7(1) Maritime Transport Amendment Act 2004 (2004 No 98). *See* sections 11 and 12 of that Act as to the transitional provisions.
-- Paragraph (c) was substituted, as from 1 December 2004, by section 7(2) Maritime Transport Amendment Act 2004 (2004 No 98). *See* sections 11 and 12 of that Act as to the transitional provisions.
+- Section 392(a): substituted, on 1 December 2004, by section 7(1) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 392(ab): inserted, on 1 December 2004, by section 7(1) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 392(c): substituted, on 1 December 2004, by section 7(2) of the Maritime Transport Amendment Act 2004 (2004 No 98).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 356 was substituted, as from 17 May 2005, by section 10 Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 356: substituted, on 17 May 2005, by section 10 of the Maritime Transport Amendment Act 2005 (2005 No 59).

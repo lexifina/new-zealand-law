@@ -4,6 +4,6 @@
 
 - **(2)** Regulations made under this Act may—
 
-  - **(a)** Exempt any ship or class or description of ship or any ship used for a purpose specified in the regulations from liability in respect of marine safety charges, either totally or partially, and subject to such conditions, as may be imposed in the regulations:
+  - **(a)** exempt any ship or class or description of ship or any ship used for a purpose specified in the regulations from liability in respect of marine safety charges, either totally or partially, and subject to such conditions, as may be imposed in the regulations:
 
-  - **(b)** Specify circumstances in which any ship or class or description of ship is exempt from liability in respect of marine safety charges, either totally or partially.
+  - **(b)** specify circumstances in which any ship or class or description of ship is exempt from liability in respect of marine safety charges, either totally or partially.

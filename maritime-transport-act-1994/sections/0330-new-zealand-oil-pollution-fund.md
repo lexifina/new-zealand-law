@@ -2,11 +2,11 @@
 
 - **(1)** The Authority shall establish and administer a fund to be known as the New Zealand Oil Pollution Fund.
 
-- **(2)** The oil pollution levies payable under section 333 of this Act, and any other money that is lawfully payable to the Fund, shall be paid into the Fund.
+- **(2)** The oil pollution levies payable under section 333, and any other money that is lawfully payable to the Fund, shall be paid into the Fund.
 
 - **(3)** All money payable to the Fund shall be paid to the credit of a bank account established under section 158(1) of the Crown Entities Act 2004 for the purpose.
 
-- **(4)** The Authority shall invest the Fund in accordance with any powers to acquire securities it may have under sections 160 and 161 of the Crown Entities Act 2004..
+- **(4)** The Authority shall invest the Fund in accordance with its investment powers, but subject to the restrictions in section 161 of the Crown Entities Act 2004.
 
 - **(5)** All income of the Fund shall be added to and form part of the Fund.
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words a bank account established under section 158(1) of the Crown Entities Act 2004 for the purpose for the words an account established by the Authority for the purpose at such bank as the Authority may from time to time determine.
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words any powers to acquire securities it may have under sections 160 and 161 of the Crown Entities Act 2004. for the words its investment powers under section 25 of the Public Finance Act 1989.
+- Section 330(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 330(4): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

@@ -4,13 +4,13 @@
 
 - **(2)** In making any maritime rule, the Minister or the Director, as the case may be, shall have regard to, and shall give such weight as he or she considers appropriate in each case to, the following:
 
-  - **(a)** The recommended international practices relating to maritime safety and to the health and welfare of seafarers:
+  - **(a)** the recommended international practices relating to maritime safety and to the health and welfare of seafarers:
 
-  - **(b)** The level of risk existing to maritime safety in each proposed activity or service:
+  - **(b)** the level of risk existing to maritime safety in each proposed activity or service:
 
-  - **(c)** The nature of the particular activity or service for which the rule is being established:
+  - **(c)** the nature of the particular activity or service for which the rule is being established:
 
-  - **(d)** The level of risk existing to maritime safety in New Zealand in general:
+  - **(d)** the level of risk existing to maritime safety in New Zealand in general:
 
   - **(e)** the need to maintain and improve maritime safety and security, including (but not limited to) personal security:
 
@@ -26,11 +26,12 @@
 
   - **(fa)** the costs of implementing measures for which the rule is being proposed:
 
-  - **(g)** The international circumstances in respect of maritime safety:
+  - **(g)** the international circumstances in respect of maritime safety:
 
-  - **(h)** Such other matters as the Minister or the Director, as the case may be, considers appropriate in the circumstances.
+  - **(h)** such other matters as the Minister or the Director, as the case may be, considers appropriate in the circumstances.
 
 ## History
 
-- Subsection (2)(e) and (f) was substituted, as from 1 December 2004, by section 6 Maritime Transport Amendment Act 2004 (2004 No 98). *See* sections 11 and 12 of that Act as to the transitional provisions.
-- Subsection (2)(fa) was inserted, as from 1 December 2004, by section 6 Maritime Transport Amendment Act 2004 (2004 No 98). *See* sections 11 and 12 of that Act as to the transitional provisions.
+- Section 39(2)(e): substituted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 39(2)(f): substituted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 39(2)(fa): inserted, on 1 December 2004, by section 6 of the Maritime Transport Amendment Act 2004 (2004 No 98).

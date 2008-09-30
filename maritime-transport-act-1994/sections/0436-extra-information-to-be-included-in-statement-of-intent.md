@@ -4,13 +4,13 @@
 
   - **(a)** a statement of any new borrowings or financial leases, or similar liabilities the Authority intends to incur during that year; and
 
-  - **(b)** a statement of the Authority's best estimate of—
+  - **(b)** a statement of the Authority’s best estimate of—
 
     - **(i)** both the various impacts the outputs described in the statement of intent will have, and the consequences of those outputs, for a safe maritime system in New Zealand during the year to which the statement of intent relates; and
 
     - **(ii)** the impacts of those outputs on, and consequences of those outputs for, a safe maritime system in New Zealand for later years; and
 
-  - **(c)** a statement of the Authority's assessment of the impact and consequences that the outputs will have for New Zealand's preparedness to respond to marine oil pollution.
+  - **(c)** a statement of the Authority’s assessment of the impact and consequences that the outputs will have for New Zealand’s preparedness to respond to marine oil pollution.
 
 - **(2)** The Minister may direct the Authority to amend any provision that is included in the statement of intent under this section, and section 147 of the Crown Entities Act 2004 applies accordingly.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 436 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 436: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

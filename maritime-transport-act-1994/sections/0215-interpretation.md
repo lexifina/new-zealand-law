@@ -1,11 +1,11 @@
 # Section 215: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
-**Coastal or inland waters** means New Zealand waters
+**coastal or inland waters** means New Zealand waters
 
-**Convention** means the International Convention on Salvage, 1989, as set out in Schedule 6 to this Act
+**Convention** means the International Convention on Salvage, 1989, as set out in Schedule 6
 
-**Court** means the High Court and every District Court
+**court** means the High Court and every District Court
 
-**Freight at risk** includes payments due to an owner or charterer for the carriage of cargo.
+**freight at risk** includes payments due to an owner or charterer for the carriage of cargo.

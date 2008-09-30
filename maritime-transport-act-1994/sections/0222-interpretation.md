@@ -1,161 +1,160 @@
 # Section 222: Interpretation
 
-- **(1)** In this Part of this Act and in Parts 19 to 28 of this Act, unless the context otherwise requires,—
+- **(1)** In this Part and in Parts 19 to 28, unless the context otherwise requires,—
 
-  **Agent** or **agent of the ship**, in relation to a ship, means—
+  **agent** or **agent of the ship**, in relation to a ship, means—
 
-  - **(a)** Any agent in New Zealand of the owner of the ship; and
+  - **(a)** any agent in New Zealand of the owner of the ship; and
 
-  - **(b)** Any agent for the ship:
+  - **(b)** any agent for the ship
 
-  **Civil Liability Convention** has the meaning given to it by section 342 of this Act
+  **Civil Liability Convention** has the meaning given to it by section 342
 
-  **CLC owner** has the meaning given to it by section 342 of this Act
+  **CLC owner** has the meaning given to it by section 342
 
-  **CLC ship** has the meaning given to it by section 342 of this Act
+  **CLC ship** has the meaning given to it by section 342
 
-  **CLC State** has the meaning given to it by section 342 of this Act
+  **CLC State** has the meaning given to it by section 342
 
-  **Controlled offshore installation** has the meaning given to it by section 257 of this Act
+  **controlled offshore installation** has the meaning given to it by section 257
 
-  **Discharge** has the meaning given to it by section 225 of this Act
+  **discharge** has the meaning given to it by section 225
 
-  **Dumping** has the meaning given to it by section 257 of this Act
+  **dumping** has the meaning given to it by section 257
 
-  **Exclusive economic zone of New Zealand** has the meaning given to it by section 9 of the Territorial Sea and Exclusive Economic Zone Act 1977; and **exclusive economic zone** has the same meaning
+  **exclusive economic zone of New Zealand** has the meaning given to it by section 9 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977; and **exclusive economic zone** has the same meaning
 
-  **Fund Convention** has the meaning given to it by section 370 of this Act
+  **Fund Convention** has the meaning given to it by section 370
 
-  **Harbourmaster**, in relation to a port, includes any person appointed as a harbourmaster of that port and, where no such person has been appointed, means the regional council within whose region the port is located
+  **harbourmaster**, in relation to a port, includes any person appointed as a harbourmaster of that port and, where no such person has been appointed, means the regional council within whose region the port is located
 
-> Subsection (1) harbourmaster: this definition was amended, as from 9 June 1999, by section 24 Maritime Transport Amendment Act 1999 (1999 No 68) by omitting the words under section 42 of the Harbours Act 1950.
+  **harmful substance** has the meaning given to it by section 225
 
-  **Harmful substance** has the meaning given to it by section 225 of this Act
+  **London Convention** has the meaning given to it by section 257
 
-  **London Convention** has the meaning given to it by section 257 of this Act
+  **marine incineration facility** has the meaning given to it by section 257
 
-  **Marine incineration facility** has the meaning given to it by section 257 of this Act
+  **marine oil spill contingency plan** has the meaning given to it by section 281
 
-  **Marine oil spill contingency plan** has the meaning given to it by section 281 of this Act
+  **marine operations** means any operations or operation for, or connected with, the exploration for, or the exploitation or associated processing of, any mineral in the sea or the seabed
 
-  **Marine operations** means any operations or operation for, or connected with, the exploration for, or the exploitation or associated processing of, any mineral in the sea or the seabed
+  **marine protection convention**, in relation to this Part and Parts 19 to 27, means any international convention, protocol, or agreement relating to the protection of the marine environment from pollution that is declared for the purposes of any such Part by Order in Council pursuant to subsection (4); and includes every amendment to, or revision of, any such instrument, being an amendment or revision to which New Zealand is a party that is declared in the same manner
 
-  **Marine protection convention**, in relation to this Part and Parts 19 to 27 of this Act, means any international convention, protocol, or agreement relating to the protection of the marine environment from pollution that is declared for the purposes of any such Part by Order in Council pursuant to subsection (4) of this section; and includes every amendment to, or revision of, any such instrument, being an amendment or revision to which New Zealand is a party that is declared in the same manner
+  **marine protection document** means—
 
-  **Marine protection document** means—
+  - **(a)** any permit issued by the Director under section 262:
 
-  - **(a)** Any permit issued by the Director under section 262 of this Act:
+  - **(b)** any certificate of insurance issued, recognised, or accepted by the Director under section 363 or section 364:
 
-  - **(b)** Any certificate of insurance issued, recognised, or accepted by the Director under section 363 or section 364 of this Act:
+  - **(c)** any permit, certificate, licence, or other document issued or recognised by the Director under section 270 or any permit, certificate, licence, or other document issued by another person and accepted by the Director under section 271
 
-  - **(c)** Any permit, certificate, licence, or other document issued or recognised by the Director under section 270 of this Act or any permit, certificate, licence, or other document issued by another person and accepted by the Director under section 271 of this Act:
+  **marine protection product** has the meaning given to it by section 225
 
-  **Marine protection product** has the meaning given to it by section 225 of this Act
+  **marine protection rules** means the marine protection rules made by the Minister or the Director under Part 27
 
-  **Marine protection rules** means the marine protection rules made by the Minister or the Director under Part 27 of this Act
+  **MARPOL** has the meaning given to it by section 225
 
-  **MARPOL** has the meaning given to it by section 225 of this Act
+  **mineral** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
 
-  **Mineral** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
+  **National On-Scene Commander** has the meaning given to it by section 281
 
-  **National On-Scene Commander** has the meaning given to it by section 281 of this Act
-
-  **New Zealand aircraft** has the same meaning as the term *New Zealand registered aircraft* is given by section 2 of the Civil Aviation Act 1990
+  **New Zealand aircraft** has the same meaning as the term New Zealand registered aircraft is given by section 2 of the Civil Aviation Act 1990
 
   **New Zealand continental waters** means—
 
   - **(a)** New Zealand marine waters; and
 
-  - **(b)** The waters beyond the outer limits of the exclusive economic zone of New Zealand but over the continental shelf of New Zealand:
+  - **(b)** the waters beyond the outer limits of the exclusive economic zone of New Zealand but over the continental shelf of New Zealand
 
   **New Zealand marine waters** means—
 
-  - **(a)** The territorial sea of New Zealand; and
+  - **(a)** the territorial sea of New Zealand; and
 
-  - **(b)** The waters of the exclusive economic zone of New Zealand:
+  - **(b)** the waters of the exclusive economic zone of New Zealand
 
-  **New Zealand Oil Pollution Fund** has the meaning given to it by section 281 of this Act
+  **New Zealand Oil Pollution Fund** has the meaning given to it by section 281
 
-  **Noxious liquid substance** has the meaning given to it by section 225 of this Act
+  **noxious liquid substance** has the meaning given to it by section 225
 
-  **Offshore installation** or **installation** includes any artificial structure (including a floating structure other than a ship) used or intended to be used in or on, or anchored or attached to, the seabed for the purpose of the exploration for, or the exploitation or associated processing of, any mineral; but does not include a pipeline
+  **offshore installation** or **installation** includes any artificial structure (including a floating structure other than a ship) used or intended to be used in or on, or anchored or attached to, the seabed for the purpose of the exploration for, or the exploitation or associated processing of, any mineral; but does not include a pipeline
 
-  **Offshore terminal** means any place in the sea where cargo is loaded or unloaded
+  **offshore terminal** means any place in the sea where cargo is loaded or unloaded
 
-  **Oil**, except in Parts 25 and 26 of this Act, means petroleum in any form including crude oil, fuel oil, sludge, oil refuse, and refined products (other than petrochemicals that are subject to the provisions of Annex II of MARPOL); and includes any substance declared to be oil for the purposes of this definition by the marine protection rules
+  **oil**, except in Parts 25 and 26, means petroleum in any form including crude oil, fuel oil, sludge, oil refuse, and refined products (other than petrochemicals that are subject to the provisions of Annex II of MARPOL); and includes any substance declared to be oil for the purposes of this definition by the marine protection rules
 
-  **Oil transfer site** has the meaning given to it by section 281 of this Act
+  **oil transfer site** has the meaning given to it by section 281
 
-  **On-scene commander** has the meaning given to it by section 281 of this Act
+  **on-scene commander** has the meaning given to it by section 281
 
-  **Owner** has the meaning given to it by subsection (2) of this section
+  **owner** has the meaning given to it by subsection (2)
 
-  **Pipeline** means a pipeline constructed or used to convey any matter or substance; and includes all machinery, tanks, and fittings connected to the pipeline
+  **pipeline** means a pipeline constructed or used to convey any matter or substance; and includes all machinery, tanks, and fittings connected to the pipeline
 
-  **Pollution incident** has the meaning given to it by section 225 of this Act
+  **pollution incident** has the meaning given to it by section 225
 
-  **Reception facility** has the meaning given to it by section 225 of this Act
+  **reception facility** has the meaning given to it by section 225
 
   **region** means a region within the meaning of the Local Government Act 2002
 
-> Region: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-  **regional council** or council means a regional council within the meaning of the Local Government Act 2002; and includes—
+  **regional council** or **council** means a regional council within the meaning of the Local Government Act 2002; and includes—
 
   - **(a)** any territorial authority that has, by reason of the transfer to it under section 17 of the Local Government Act 2002 of a responsibility of a regional council, the functions powers and duties of a regional council; and
 
   - **(b)** the Chatham Islands Council
 
-> Regional council or council: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+  **regional marine oil spill contingency plan** has the meaning given to it by section 281
 
-  **Regional marine oil spill contingency plan** has the meaning given to it by section 281 of this Act
+  **regulated oil tanker** has the meaning given to it by section 342
 
-  **Regulated oil tanker** has the meaning given to it by section 342 of this Act
+  **regulated ship** has the meaning given to it by section 342
 
-  **Regulated ship** has the meaning given to it by section 342 of this Act
+  **seabed** includes the subsoil of the seabed
 
-  **Seabed** includes the subsoil of the seabed
+  **shipboard marine oil spill contingency plan** has the meaning given to it by section 281
 
-  **Shipboard marine oil spill contingency plan** has the meaning given to it by section 281 of this Act
+  **site marine oil spill contingency plan** has the meaning given to it by section 281
 
-  **Site marine oil spill contingency plan** has the meaning given to it by section 281 of this Act
+  **toxic or hazardous waste** has the meaning given to it by section 257
 
-  **Toxic or hazardous waste** has the meaning given to it by section 257 of this Act
+  **transfer**, in relation to oil or any other harmful substance, means transfer to or from a cargo or fuel tank
 
-  **Transfer**, in relation to oil or any other harmful substance, means transfer to or from a cargo or fuel tank
+  **transfer facility** has the meaning given to it by section 225
 
-  **Transfer facility** has the meaning given to it by section 225 of this Act
+  **waste or other matter** has the meaning given to it by section 257.
 
-  **Waste or other matter** has the meaning given to it by section 257 of this Act.
+- **(2)** In this Part, Parts 19 to 27, and section 418, unless the context otherwise requires, **owner**,—
 
-- **(2)**
+  - **(a)** in relation to any ship (except in the circumstances, and to the extent, provided in sections 343 and 370), includes—
 
-  In this Part of this Act, Parts 19 to 27, and section 418 of this Act, unless the context otherwise requires, **owner**,—
+    - **(i)** any person who is the legal or equitable owner, or both, of the ship; and
 
-  - **(a)** In relation to any ship (except in the circumstances, and to the extent, provided in sections 343 and 370 of this Act), includes—
+    - **(ii)** any person in possession of the ship; and in Parts 19, 20, and 21 and section 344, includes any salvor in possession of the ship, and any servant or agent of any salvor in possession of the ship; and
 
-    - **(i)** Any person who is the legal or equitable owner, or both, of the ship; and
+    - **(iii)** any charterer, manager, or operator of the ship, or any other person (other than a pilot) responsible for the navigation or management of the ship:
 
-    - **(ii)** Any person in possession of the ship; and in Parts XIX, XX, and XXI and section 344 of this Act, includes any salvor in possession of the ship, and any servant or agent of any salvor in possession of the ship; and
+  - **(b)** in relation to an offshore installation, includes—
 
-    - **(iii)** Any charterer, manager, or operator of the ship, or any other person (other than a pilot) responsible for the navigation or management of the ship:
+    - **(i)** the person having any right, privilege, or licence to explore for or exploit minerals in connection with which the installation is being, has been, or is to be used; and
 
-  - **(b)** In relation to an offshore installation, includes—
+    - **(ii)** the manager, lessee, licensee, or operator of the installation; and
 
-    - **(i)** The person having any right, privilege, or licence to explore for or exploit minerals in connection with which the installation is being, has been, or is to be used; and
+    - **(iii)** any agent or employee of the owner, manager, lessee, or licensee, or operator of the installation, or the person in charge of any operations connected with the installation:
 
-    - **(ii)** The manager, lessee, licensee, or operator of the installation; and
+  - **(c)** in relation to a pipeline, includes any manager, lessee, licensee, or operator of the pipeline, or the person in charge of the pipeline:
 
-    - **(iii)** Any agent or employee of the owner, manager, lessee, or licensee, or operator of the installation, or the person in charge of any operations connected with the installation:
+  - **(d)** in relation to an oil transfer site, includes any manager, lessee, licensee, or operator of the transfer site or the person in charge of the site.
 
-  - **(c)** In relation to a pipeline, includes any manager, lessee, licensee, or operator of the pipeline, or the person in charge of the pipeline:
-
-  - **(d)** In relation to an oil transfer site, includes any manager, lessee, licensee, or operator of the transfer site or the person in charge of the site.
-
-- **(3)** Unless the context otherwise requires, any term defined in this section or any of sections 225, 247, 257, 281, 329, 342, and 370 of this Act shall have that meaning throughout Parts 19 to 28 of this Act and any regulations or rules made under any of those Parts.
+- **(3)** Unless the context otherwise requires, any term defined in this section or any of sections 225, 247, 257, 281, 329, 342, and 370 shall have that meaning throughout Parts 19 to 28 and any regulations or rules made under any of those Parts.
 
 - **(4)** The Governor-General may from time to time, by Order in Council, declare—
 
-  - **(a)** That any specified international convention, protocol, or agreement relating to the protection of the marine environment from pollution, to which New Zealand is a party, shall be a marine protection convention for the purposes of this Part and Parts 19 to 27 of this Act, or such of them (or their provisions) as may be specified in the order:
+  - **(a)** that any specified international convention, protocol, or agreement relating to the protection of the marine environment from pollution, to which New Zealand is a party, shall be a marine protection convention for the purposes of this Part and Parts 19 to 27, or such of them (or their provisions) as may be specified in the order:
 
-  - **(b)** That any specified amendment to, or revision of, any such instrument shall form part of that instrument for any such purposes.
+  - **(b)** that any specified amendment to, or revision of, any such instrument shall form part of that instrument for any such purposes.
+
+## History
+
+- Section 222(1) *exclusive economic zone of New Zealand*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 222(1) *harbourmaster*: amended, on 9 June 1999, by section 24 of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 222(1) *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 222(1) *regional council* or *council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

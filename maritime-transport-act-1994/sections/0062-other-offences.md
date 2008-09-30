@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 61 to 63 were repealed, as from 5 May 2003, by section 35(1)(d) Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 62: repealed, on 5 May 2003, by section 35(1)(d) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

@@ -6,11 +6,11 @@
 
   - **(b)** a harmful substance, if that harmful substance poses a grave and imminent threat of being discharged or escaping from that marine operation or marine structure into the internal waters of New Zealand or into New Zealand continental waters or on to the beds below those internal or continental waters.
 
-- **(2)** The amounts payable under subsection (1) of this section shall—
+- **(2)** The amounts payable under subsection (1) shall—
 
-  - **(a)** Be payable as a debt due to the Crown or the marine agency, as the case may be; and
+  - **(a)** be payable as a debt due to the Crown or the marine agency, as the case may be; and
 
-  - **(b)** Be payable only to the extent that those amounts have not otherwise been paid by the owner of the marine structure or the person in charge of that marine operation.
+  - **(b)** be payable only to the extent that those amounts have not otherwise been paid by the owner of the marine structure or the person in charge of that marine operation.
 
 - **(3)** For the purposes of subsection (1), **dealing with** means any reasonable action taken in relation to the discharge or escape of a harmful substance, or the dumping of any waste or other matter, including (but not limited to)—
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 17 May 2005, by section 9(1) Maritime Transport Amendment Act 2005 (2005 No 59).
-- Subsection (3) was substituted, as from 17 May 2005, by section 9(2) Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 355(1): substituted, on 17 May 2005, by section 9(1) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 355(3): substituted, on 17 May 2005, by section 9(2) of the Maritime Transport Amendment Act 2005 (2005 No 59).

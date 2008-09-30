@@ -8,11 +8,11 @@
 
 - **(2)** Nothing in this section shall apply to the discharge or escape of oil from a CLC ship.
 
-- **(3)** The amounts payable under subsection (1) of this section shall—
+- **(3)** The amounts payable under subsection (1) shall—
 
-  - **(a)** Be payable as a debt due to the Crown or the marine agency, as the case may be; and
+  - **(a)** be payable as a debt due to the Crown or the marine agency, as the case may be; and
 
-  - **(b)** Be payable only to the extent that those amounts have not been otherwise paid by the owner of the ship.
+  - **(b)** be payable only to the extent that those amounts have not been otherwise paid by the owner of the ship.
 
 - **(4)** For the purposes of subsection (1), **dealing with** means any reasonable action taken in relation to the discharge or escape of a harmful substance, or the dumping of any waste or other matter, including (but not limited to)—
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 17 May 2005, by section 4(1) Maritime Transport Amendment Act 2005 (2005 No 59).
-- Subsection (4) was substituted, as from 17 May 2005, by section 4(2) Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 344(1): substituted, on 17 May 2005, by section 4(1) of the Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 344(4): substituted, on 17 May 2005, by section 4(2) of the Maritime Transport Amendment Act 2005 (2005 No 59).

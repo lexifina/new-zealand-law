@@ -1,3 +1,3 @@
 # Section 219: Apportionment between salvors
 
-A payment in respect of a salvage operation that is due to more than one person shall, in the absence of agreement between those persons, be apportioned among those persons in such manner as the Court thinks fit, having regard to the terms of the Convention.
+A payment in respect of a salvage operation that is due to more than 1 person shall, in the absence of agreement between those persons, be apportioned among those persons in such manner as the court thinks fit, having regard to the terms of the Convention.

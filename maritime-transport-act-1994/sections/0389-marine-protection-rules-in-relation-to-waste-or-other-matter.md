@@ -2,24 +2,24 @@
 
 - **(1)** The Minister may from time to time make marine protection rules for all or any of the following purposes:
 
-  - **(a)** To specify the types of waste or other matter that are toxic or hazardous wastes for the purposes of section 257 of this Act:
+  - **(a)** to specify the types of waste or other matter that are toxic or hazardous wastes for the purposes of section 257:
 
-  - **(b)** To specify the types of waste or other matter for which permits, or any class of permit, may not be granted under section 262 of this Act:
+  - **(b)** to specify the types of waste or other matter for which permits, or any class of permit, may not be granted under section 262:
 
-  - **(c)** To specify the types of waste or other matter for which permits, or any class of permit, may be granted under section 262 of this Act:
+  - **(c)** to specify the types of waste or other matter for which permits, or any class of permit, may be granted under section 262:
 
-  - **(d)** To specify the application procedure for permits, or any class of permit, under section 262 of this Act, including the persons (if any) who are to receive notice of the application:
+  - **(d)** to specify the application procedure for permits, or any class of permit, under section 262, including the persons (if any) who are to receive notice of the application:
 
-  - **(e)** To specify the procedure for the persons (if any) who are to receive notice of an application for a permit under section 262 of this Act to make submissions:
+  - **(e)** to specify the procedure for the persons (if any) who are to receive notice of an application for a permit under section 262 to make submissions:
 
-  - **(f)** To specify the requirements to be satisfied for a permit, or any class of permit, under section 262 of this Act to be issued:
+  - **(f)** to specify the requirements to be satisfied for a permit, or any class of permit, under section 262 to be issued:
 
-  - **(g)** To specify the terms and conditions, and maximum period of validity, of permits or any class of permit granted under section 262 of this Act:
+  - **(g)** to specify the terms and conditions, and maximum period of validity, of permits or any class of permit granted under section 262:
 
-  - **(h)** To specify the persons (if any) with whom the Director must consult before granting a permit or any class of permit under section 262 of this Act:
+  - **(h)** to specify the persons (if any) with whom the Director must consult before granting a permit or any class of permit under section 262:
 
-  - **(i)** To provide for the issue or renewal of permits or any class of permit granted under section 262 of this Act:
+  - **(i)** to provide for the issue or renewal of permits or any class of permit granted under section 262:
 
-  - **(j)** To provide for the operational requirements in respect of, and for the survey, testing, and monitoring of, marine incineration facilities.
+  - **(j)** to provide for the operational requirements in respect of, and for the survey, testing, and monitoring of, marine incineration facilities.
 
-- **(2)** The Minister shall, before making any marine protection rules under subsection (1) of this section, consult with such other Ministers as he or she considers appropriate having regard to the particular subject-matter of the proposed rules.
+- **(2)** The Minister shall, before making any marine protection rules under subsection (1), consult with such other Ministers as he or she considers appropriate having regard to the particular subject matter of the proposed rules.

@@ -2,7 +2,7 @@
 
 - **(1)** Any rules made under this Act may be made so that different rules shall apply with respect to different classes of persons, organisations, ships, offshore installations, pipelines, maritime products, maritime related services, marine protection products, or of any other real or personal property, or with respect to the same class of person, organisation, ship, offshore installation, pipeline, maritime product, maritime related service, marine protection product, or of any other property or item in different circumstances.
 
-- **(2)** Any rule made under this Act may apply generally throughout New Zealand, New Zealand waters, or New Zealand continental waters (as defined in section 222(1) of this Act) or within any specified part or parts of New Zealand, New Zealand waters, or New Zealand continental waters.
+- **(2)** Any rule made under this Act may apply generally throughout New Zealand, New Zealand waters, or New Zealand continental waters (as defined in section 222(1)) or within any specified part or parts of New Zealand, New Zealand waters, or New Zealand continental waters.
 
 - **(3)** The commencement of any rule may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
 
@@ -18,6 +18,6 @@
 
 ## History
 
-- Subsection (4) was amended, as from 9 June 1999, by section 36(1)(a) Maritime Transport Amendment Act 1999 (1999 No 68) by inserting the words a regional council,.
-- Subsection (4) was amended, as from 9 June 1999, by section 36(1)(b) Maritime Transport Amendment Act 1999 (1999 No 68) by inserting the words , a regional council,.
-- Subsection (5) was amended, as from 9 June 1999, by section 36(2) Maritime Transport Amendment Act 1999 (1999 No 68) by adding the words or is expressly specified by this Act to be an offence against this Act
+- Section 451(4): amended, on 9 June 1999, by section 36(1)(a) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 451(4): amended, on 9 June 1999, by section 36(1)(b) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 451(5): amended, on 9 June 1999, by section 36(2) of the Maritime Transport Amendment Act 1999 (1999 No 68).

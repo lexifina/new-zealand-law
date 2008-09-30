@@ -1,44 +1,43 @@
 # Schedule 7: Enactments repealed
 
-*Made under Section 481(1)*
+*Made under s 481(1)*
 
-1974, No 14—The Marine Pollution Act 1974.
-(RS Vol 24, p 499.)
+### Foreign Affairs Amendment Act 1993 (1993 No 48)
 
-1974, No 101—The Marine Pollution Amendment Act 1974.
-(RS Vol 24, p 584.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1975, No 89—The Marine Pollution Amendment Act 1975.
-(RS Vol 24, p 584.)
+### Health and Safety in Employment Act 1992 (1992 No 96)
 
-1977, No 12—The Marine Pollution Amendment Act 1977.
-(RS Vol 24, p 585.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1977, No 130—The Marine Pollution Amendment Act (No 2) 1977.
-(RS Vol 24, p 586.)
+### Marine Pollution Act 1974 (1974 No 14) (RS Vol 24, p 499)
 
-1980, No 53—The Marine Pollution Amendment Act 1980.
-(RS Vol 24, p 586.)
+### Marine Pollution Amendment Act 1974 (1974 No 101) (RS Vol 24, p 584)
 
-1987, No 86—The New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987:
-Sections 22 to 25.
+### Marine Pollution Amendment Act 1975 (1975 No 89) (RS Vol 24, p 584)
 
-1987, No 184—The Shipping and Seamen Amendment Act 1987:
-So much of Schedule 3 as relates to the Marine Pollution Act 1974.
+### Marine Pollution Amendment Act 1977 (1977 No 12) (RS Vol 24, p 585)
 
-1988, No 93—The Marine Pollution Amendment Act 1988.
-(RS Vol 24, p 590.)
+### Marine Pollution Amendment Act (No 2) 1977 (1977 No 130) (RS Vol 24, p 586)
 
-1989, No 44—The Public Finance Act 1989:
-So much of Schedule 1 as relates to the Marine Pollution Act 1974.
+### Marine Pollution Amendment Act 1980 (1980 No 53) (RS Vol 24, p 586)
 
-1990, No 34—The Marine Pollution Amendment Act 1990.
+### Marine Pollution Amendment Act 1988 (1988 No 93) (RS Vol 24, p 590)
 
-1991, No 69—The Resource Management Act 1991:
-So much of Schedule 8 as relates to the Marine Pollution Act 1974.
+### Marine Pollution Amendment Act 1990 (1990 No 34)
 
-1992, No 96—The Health and Safety in Employment Act 1992:
-So much of Schedule 2 as relates to the Marine Pollution Act 1974.
+### New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987 (1987 No 86)
 
-1993, No 48—The Foreign Affairs Amendment Act 1993:
-So much of Schedule 1 as relates to the Marine Pollution Act 1974.
+*Amendment(s) incorporated in the Act(s)*.
+
+### Public Finance Act 1989 (1989 No 44)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Resource Management Act 1991 (1991 No 69)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Shipping and Seamen Amendment Act 1987 (1987 No 184)
+
+> Schedule 7 *Shipping and Seamen Amendment Act 1987*: repealed, on 1 February 1995, by section 202(1).

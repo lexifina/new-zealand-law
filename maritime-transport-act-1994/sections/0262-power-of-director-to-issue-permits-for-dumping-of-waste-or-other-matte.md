@@ -4,4 +4,4 @@ The Director may, in accordance with section 270 and the marine protection rules
 
 ## History
 
-- Section 262 was substituted, as from 9 June 1999, by section 29 Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 262: substituted, on 9 June 1999, by section 29 of the Maritime Transport Amendment Act 1999 (1999 No 68).

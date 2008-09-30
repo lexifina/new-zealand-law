@@ -2,20 +2,18 @@
 
 An Act—
 
-- **(a)** To continue the Maritime Safety Authority of New Zealand; and
+- **(a)** to continue the Maritime Safety Authority of New Zealand; and
 
-- **(b)** To enable the implementation of New Zealand's obligations under international maritime agreements; and
+- **(b)** to enable the implementation of New Zealand’s obligations under international maritime agreements; and
 
-- **(c)** To ensure that participants in the maritime transport system are responsible for their actions; and
+- **(c)** to ensure that participants in the maritime transport system are responsible for their actions; and
 
-- **(d)** To consolidate and amend maritime transport law; and
+- **(d)** to consolidate and amend maritime transport law; and
 
 - **(e)**
 
-- **(f)** To protect the marine environment; and
+- **(f)** to protect the marine environment; and
 
-- **(g)** To continue, or enable, the implementation of obligations on New Zealand under various international conventions relating to pollution of the marine environment
+- **(g)** to continue, or enable, the implementation of obligations on New Zealand under various international conventions relating to pollution of the marine environment
 
-> Paragraph (e) was repealed, as from 5 May 2003, by section 33(1)(a) Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-
-BE IT ENACTED by the Parliament of New Zealand as follows:
+> Title paragraph (e): repealed, on 5 May 2003, by section 35(1)(a) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

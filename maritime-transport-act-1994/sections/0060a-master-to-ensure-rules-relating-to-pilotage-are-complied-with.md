@@ -10,4 +10,4 @@
 
 ## History
 
-- Sections 60A and 60B, and the previous heading were inserted, as from 9 June 1999, by section 8 Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 60A: inserted, on 9 June 1999, by section 8 of the Maritime Transport Amendment Act 1999 (1999 No 68).

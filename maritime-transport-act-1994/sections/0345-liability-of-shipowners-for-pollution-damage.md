@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 345 was substituted, as from 17 May 2005, by section 5 Maritime Transport Amendment Act 2005 (2005 No 59).
+- Section 345: substituted, on 17 May 2005, by section 5 of the Maritime Transport Amendment Act 2005 (2005 No 59).
