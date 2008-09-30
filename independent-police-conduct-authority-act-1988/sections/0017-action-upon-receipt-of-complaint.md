@@ -26,7 +26,7 @@
 
   the Authority is not required to inform the complainant in accordance with subsection (2) of this section of the procedure it proposes to follow.
 
-- **(3)** Where any complaint appears to the Authority to be capable of resolution by conciliation in accordance with any conciliation procedure established by or under the Police Act 1958, it may indicate that view to the Commissioner.
+- **(3)** Where any complaint appears to the Authority to be capable of resolution by conciliation, it may indicate that view to the Commissioner.
 
 ## History
 
@@ -35,3 +35,4 @@
 - Section 17(1)(ca): inserted, on 29 November 2007, by section 17(3) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Subsection (2) was substituted, and subsection (2A) was inserted, as from 1 July 1994, by section 2 Police Complaints Authority Amendment Act 1994 (1994 No 53).
 - Section 17(2A)(b): amended, on 29 November 2007, by section 17(4) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 17(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

@@ -6,4 +6,8 @@
 
   - **(a)** Shall indicate to the Commissioner whether or not it agrees with the Commissioner's decision or proposed decision in respect of the complaint:
 
-  - **(b)** May, where it disagrees with the Commissioner's decision or proposed decision, make such recommendations, supported by reasons, as it thinks fit, including a recommendation that disciplinary or criminal proceedings be considered or instituted against any member of the Police.
+  - **(b)** May, where it disagrees with the Commissioner's decision or proposed decision, make such recommendations, supported by reasons, as it thinks fit, including a recommendation that disciplinary or criminal proceedings be considered or instituted against any Police employee.
+
+## History
+
+- Section 28(2)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

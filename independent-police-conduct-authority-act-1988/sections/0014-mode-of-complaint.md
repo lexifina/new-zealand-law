@@ -4,7 +4,7 @@
 
 - **(2)** A complaint made orally shall be reduced to writing as soon as practicable.
 
-- **(3)** A complaint may be made to the Authority, to any member of the Police, to an Ombudsman, or, where the complaint is in writing, to the Registrar or Deputy Registrar of any District Court.
+- **(3)** A complaint may be made to the Authority, to any Police employee, to an Ombudsman, or, where the complaint is in writing, to the Registrar or Deputy Registrar of any District Court.
 
 - **(4)** Any Ombudsman or Registrar or Deputy Registrar to whom a complaint is made shall forward it to the Authority as soon as practicable.
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 14(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 14(5)(b): amended, on 29 November 2007, by section 15 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
