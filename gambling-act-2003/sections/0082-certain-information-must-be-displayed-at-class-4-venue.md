@@ -14,7 +14,7 @@
 
     - **(iii)** a statement that the law does not permit venue personnel to be involved in decisions about, or to manage or provide applications for, grants to the community:
 
-  - **(d)** that complaints about the conduct of gambling in the venue or the conduct of a holder of a class 4 operator's licence may be made to the Secretary.
+  - **(d)** that complaints about the conduct of gambling in the venue or the conduct of a holder of a class 4 operator’s licence may be made to the Secretary.
 
 - **(2)** If a class 4 venue agreement is not required in respect of the class 4 venue under section 65(3) or (4), the information must be displayed at all times on a sign in the immediate area where gaming machines are located.
 

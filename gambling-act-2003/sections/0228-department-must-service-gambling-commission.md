@@ -8,6 +8,6 @@
 
 - **(4)** After consultation with the Secretary, the Minister may agree to the Secretary providing the services required by the Gambling Commission.
 
-- **(5)** The Secretary must report annually on the Department's servicing of the Gambling Commission in the Department's annual report.
+- **(5)** The Secretary must report annually on the Department’s servicing of the Gambling Commission in the Department’s annual report.
 
 - **(6)** Information held by the Gambling Commission is to be treated as information of the Department.

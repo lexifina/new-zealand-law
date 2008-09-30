@@ -12,8 +12,8 @@
 
 - **(2)** Every statement proposed under subsection (1) must be audited by the Auditor-General, who, for that purpose, has and may exercise all his or her powers under the Public Audit Act 2001.
 
-- **(3)** For the purposes of this section, **financial year** means the period commencing with 1 July in each year and ending with 30 June in the following year.
+- **(3)** For the purposes of this section, **financial year** means the period commencing with 1 July in each year and ending with 30 June in the following year.
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words under section 17 of the Crown Entities Act 2004 for the words under section 269(1).
+- Section 270(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

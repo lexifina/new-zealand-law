@@ -1,8 +1,8 @@
 # Section 178: Gambling equipment must be kept in casino venue
 
-- **(1)** Gambling equipment relating to the operation of a casino must be kept by the holder of the casino operator's licence in the casino venue.
+- **(1)** Gambling equipment relating to the operation of a casino must be kept by the holder of the casino operator’s licence in the casino venue.
 
-- **(2)** The Secretary may, on application by the holder of a casino operator's licence,—
+- **(2)** The Secretary may, on application by the holder of a casino operator’s licence,—
 
   - **(a)** exempt the licence holder from compliance with subsection (1) in respect of specified gambling equipment; and
 

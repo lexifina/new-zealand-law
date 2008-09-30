@@ -1,6 +1,6 @@
 # Section 170: Restriction on holder of certificate of approval
 
-- **(1)** The holder of a certificate of approval must not, in relation to a casino in which he or she is employed or with which he or she is associated,
+- **(1)** The holder of a certificate of approval must not, in relation to a casino in which he or she is employed or with which he or she is associated,—
 
   - **(a)** gamble; or
 

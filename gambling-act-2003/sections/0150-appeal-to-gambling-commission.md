@@ -4,7 +4,7 @@
 
 - **(2)** An appeal must be made within—
 
-  - **(a)** 15 working days after the date of the notice of the Secretary's decision; or
+  - **(a)** 15 working days after the date of the notice of the Secretary’s decision; or
 
   - **(b)** any longer period that the Gambling Commission allows if an application for an extension is made within the time period specified in paragraph (a).
 

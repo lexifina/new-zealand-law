@@ -28,7 +28,7 @@
 
   - **(l)** evidence that the venue is suitable in all other respects to be a class 4 venue.
 
-- **(3)** The application must also be accompanied by a class 4 venue agreement unless the Secretary is satisfied that the applicant is a club that intends to operate gambling equipment at a non commercial class 4 venue that—
+- **(3)** The application must also be accompanied by a class 4 venue agreement unless the Secretary is satisfied that the applicant is a club that intends to operate gambling equipment at a non-commercial class 4 venue that—
 
   - **(a)** it owns or leases; and
 

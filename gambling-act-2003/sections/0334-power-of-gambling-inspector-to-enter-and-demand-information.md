@@ -4,7 +4,7 @@
 
   - **(a)** to which a venue licence applies, or at which a gambling inspector has reasonable grounds to believe that gambling has been, or is being, conducted; or
 
-  - **(b)** where the holder, or the former holder, of an operator's licence or a licensed promoter's licence has a registered office or keeps records that relate to the operation of gambling by the holder, or former holder, of the licence.
+  - **(b)** where the holder, or the former holder, of an operator’s licence or a licensed promoter’s licence has a registered office or keeps records that relate to the operation of gambling by the holder, or former holder, of the licence.
 
 - **(2)** A gambling inspector must not enter a place under subsection (1) at any time that the place is not open to the public unless—
 
@@ -22,7 +22,7 @@
 
   - **(d)** demand from the occupier of the place any other information that the gambling inspector may reasonably require for the purpose of the inspection; and
 
-  - **(e)** take copies of the information referred to in paragraphs (a) and (d), or require that the information be forwarded to the inspector's place of business.
+  - **(e)** take copies of the information referred to in paragraphs (a) and (d), or require that the information be forwarded to the inspector’s place of business.
 
 - **(4)** A gambling inspector who exercises powers under this section must show his or her warrant of appointment to any person at the place who may be interested in, or affected by, the exercise of those powers.
 

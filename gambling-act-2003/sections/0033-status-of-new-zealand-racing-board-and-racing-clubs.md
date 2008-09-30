@@ -2,7 +2,7 @@
 
 - **(1)** The New Zealand Racing Board and societies that are racing clubs under the Racing Act 2003 must be treated as corporate societies for the purposes of—
 
-  - **(a)** a class 4 operator's licence or class 4 venue licence; or
+  - **(a)** a class 4 operator’s licence or class 4 venue licence; or
 
   - **(b)** an application for, or the renewal or amendment of, either licence.
 

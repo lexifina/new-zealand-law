@@ -12,9 +12,9 @@
 
   - **(c)** can each demonstrate that they intend to merge into a single club operating at a single class 4 venue to which section 92 applies; and
 
-  - **(d)** can demonstrate to the Minister's satisfaction that the proposed class 4 venue is not a commercial premises; and
+  - **(d)** can demonstrate to the Minister’s satisfaction that the proposed class 4 venue is not a commercial premises; and
 
-  - **(e)** can demonstrate to the Minister's satisfaction that the merged club will have a substantial active membership; and
+  - **(e)** can demonstrate to the Minister’s satisfaction that the merged club will have a substantial active membership; and
 
   - **(f)** have obtained a territorial authority consent for the venue, either without a condition on numbers of gaming machines or with a condition on numbers that is consistent with the number of gaming machines that it is proposed to operate at the venue.
 
@@ -24,9 +24,9 @@
 
   - **(a)** when an electronic monitoring system approved by the Secretary is operating at the proposed venue:
 
-  - **(b)** 1 January 2005.
+  - **(b)** 1 January 2005.
 
-- **(4)** The Minister's approval must specify the number of gaming machines that may be operated, but the number—
+- **(4)** The Minister’s approval must specify the number of gaming machines that may be operated, but the number—
 
   - **(a)** must not exceed the number of gaming machines specified in a territorial authority consent; and
 
@@ -34,13 +34,13 @@
 
     - **(i)** 30; or
 
-    - **(ii)** the sum of the number of gaming machines specified in all of the corporate societies' class 4 venue licences at the time of the application.
+    - **(ii)** the sum of the number of gaming machines specified in all of the corporate societies’ class 4 venue licences at the time of the application.
 
 - **(5)** The corporate societies may then apply jointly to the Secretary for a class 4 venue licence for the proposed venue in accordance with section 65, but the Secretary must not issue a class 4 venue licence until the corporate societies have—
 
   - **(a)** merged; and
 
-  - **(b)** obtained a class 4 operator's licence.
+  - **(b)** obtained a class 4 operator’s licence.
 
 - **(6)** On issue of the class 4 venue licence,—
 

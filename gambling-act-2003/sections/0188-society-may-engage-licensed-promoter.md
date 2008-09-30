@@ -10,4 +10,4 @@
 
 - **(3)** A society must not engage a licensed promoter unless their relationship is covered by an agreement that satisfies any regulation made under section 219.
 
-- **(4)** In this section, conducted regularly has the same meaning as in section 28(4).
+- **(4)** In this section, **conducted regularly** has the same meaning as in section 28(4).

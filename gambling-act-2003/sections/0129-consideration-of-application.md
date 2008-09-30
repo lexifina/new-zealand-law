@@ -6,6 +6,6 @@
 
   - **(a)** the suitability of the applicant and persons with a significant influence; and
 
-  - **(b)** the expertise of the applicant that is relevant to the obligations of the holder of a casino operator's licence; and
+  - **(b)** the expertise of the applicant that is relevant to the obligations of the holder of a casino operator’s licence; and
 
   - **(c)** whether the applicant has the business management experience to operate a casino successfully.

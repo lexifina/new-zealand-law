@@ -56,7 +56,7 @@
 
 - [Section 27: Meaning of class 3 gambling](sections/0027-meaning-of-class-3-gambling.md)
 - [Section 28: Requirements for class 3 gambling](sections/0028-requirements-for-class-3-gambling.md)
-- [Section 29: Existing licences class 3 operators' licences](sections/0029-existing-licences-class-3-operators-licences.md)
+- [Section 29: Existing licences class 3 operators’ licences](sections/0029-existing-licences-class-3-operators-licences.md)
 
 *Class 4 gambling*
 
@@ -69,68 +69,68 @@
 #### Subpart 3: Licensing of class 3 gambling
 
 
-*Applications for class 3 operator's licence*
+*Applications for class 3 operator’s licence*
 
-- [Section 35: Application for class 3 operator's licence](sections/0035-application-for-class-3-operator-s-licence.md)
-- [Section 36: Secretary must investigate applicant for class 3 operator's licence](sections/0036-secretary-must-investigate-applicant-for-class-3-operator-s-licence.md)
+- [Section 35: Application for class 3 operator’s licence](sections/0035-application-for-class-3-operators-licence.md)
+- [Section 36: Secretary must investigate applicant for class 3 operator’s licence](sections/0036-secretary-must-investigate-applicant-for-class-3-operators-licence.md)
 
-*Grant of class 3 operator's licence*
+*Grant of class 3 operator’s licence*
 
-- [Section 37: Grounds for granting class 3 operator's licence](sections/0037-grounds-for-granting-class-3-operator-s-licence.md)
-- [Section 38: Content and conditions of class 3 operator's licence](sections/0038-content-and-conditions-of-class-3-operator-s-licence.md)
-- [Section 39: Significant changes in relation to class 3 operator's licence must be notified](sections/0039-significant-changes-in-relation-to-class-3-operator-s-licence-must-be.md)
-- [Section 40: Change of purpose and winding up provisions of holder of class 3 operator's licence ineffective without approval](sections/0040-change-of-purpose-and-winding-up-provisions-of-holder-of-class-3-opera.md)
+- [Section 37: Grounds for granting class 3 operator’s licence](sections/0037-grounds-for-granting-class-3-operators-licence.md)
+- [Section 38: Content and conditions of class 3 operator’s licence](sections/0038-content-and-conditions-of-class-3-operators-licence.md)
+- [Section 39: Significant changes in relation to class 3 operator’s licence must be notified](sections/0039-significant-changes-in-relation-to-class-3-operators-licence-must-be-n.md)
+- [Section 40: Change of purpose and winding up provisions of holder of class 3 operator’s licence ineffective without approval](sections/0040-change-of-purpose-and-winding-up-provisions-of-holder-of-class-3-opera.md)
 
-*Renewal or amendment of class 3 operator's licence*
+*Renewal or amendment of class 3 operator’s licence*
 
-- [Section 41: Renewal of class 3 operator's licence](sections/0041-renewal-of-class-3-operator-s-licence.md)
-- [Section 42: Amending class 3 operator's licence](sections/0042-amending-class-3-operator-s-licence.md)
+- [Section 41: Renewal of class 3 operator’s licence](sections/0041-renewal-of-class-3-operators-licence.md)
+- [Section 42: Amending class 3 operator’s licence](sections/0042-amending-class-3-operators-licence.md)
 
-*Suspension, cancellation, or refusal to amend or renew class 3 operator's licence*
+*Suspension, cancellation, or refusal to amend or renew class 3 operator’s licence*
 
-- [Section 43: Suspension or cancellation of class 3 operator's licence](sections/0043-suspension-or-cancellation-of-class-3-operator-s-licence.md)
-- [Section 44: Procedure for suspending, cancelling, or refusing to amend or renew class 3 operator's licence](sections/0044-procedure-for-suspending-cancelling-or-refusing-to-amend-or-renew-clas.md)
-- [Section 45: Consequences of suspension, cancellation, or refusal to amend or renew class 3 operator's licence](sections/0045-consequences-of-suspension-cancellation-or-refusal-to-amend-or-renew-c.md)
-- [Section 46: Appeal to Gambling Commission regarding class 3 operator's licence](sections/0046-appeal-to-gambling-commission-regarding-class-3-operator-s-licence.md)
-- [Section 47: Consequences of appeal regarding class 3 operator's licence](sections/0047-consequences-of-appeal-regarding-class-3-operator-s-licence.md)
+- [Section 43: Suspension or cancellation of class 3 operator’s licence](sections/0043-suspension-or-cancellation-of-class-3-operators-licence.md)
+- [Section 44: Procedure for suspending, cancelling, or refusing to amend or renew class 3 operator’s licence](sections/0044-procedure-for-suspending-cancelling-or-refusing-to-amend-or-renew-clas.md)
+- [Section 45: Consequences of suspension, cancellation, or refusal to amend or renew class 3 operator’s licence](sections/0045-consequences-of-suspension-cancellation-or-refusal-to-amend-or-renew-c.md)
+- [Section 46: Appeal to Gambling Commission regarding class 3 operator’s licence](sections/0046-appeal-to-gambling-commission-regarding-class-3-operators-licence.md)
+- [Section 47: Consequences of appeal regarding class 3 operator’s licence](sections/0047-consequences-of-appeal-regarding-class-3-operators-licence.md)
 
 *Other matters*
 
-- [Section 48: Surrender of class 3 operator's licence](sections/0048-surrender-of-class-3-operator-s-licence.md)
-- [Section 49: Class 3 operator's licence not transferable](sections/0049-class-3-operator-s-licence-not-transferable.md)
+- [Section 48: Surrender of class 3 operator’s licence](sections/0048-surrender-of-class-3-operators-licence.md)
+- [Section 49: Class 3 operator’s licence not transferable](sections/0049-class-3-operators-licence-not-transferable.md)
 
 #### Subpart 4: Licensing of class 4 gambling
 
 
-*Applications for class 4 operator's licence*
+*Applications for class 4 operator’s licence*
 
-- [Section 50: Application for class 4 operator's licence](sections/0050-application-for-class-4-operator-s-licence.md)
-- [Section 51: Secretary must investigate applicant for class 4 operator's licence](sections/0051-secretary-must-investigate-applicant-for-class-4-operator-s-licence.md)
+- [Section 50: Application for class 4 operator’s licence](sections/0050-application-for-class-4-operators-licence.md)
+- [Section 51: Secretary must investigate applicant for class 4 operator’s licence](sections/0051-secretary-must-investigate-applicant-for-class-4-operators-licence.md)
 
-*Grant of class 4 operator's licence*
+*Grant of class 4 operator’s licence*
 
-- [Section 52: Grounds for granting class 4 operator's licence](sections/0052-grounds-for-granting-class-4-operator-s-licence.md)
-- [Section 53: Content and conditions of class 4 operator's licence](sections/0053-content-and-conditions-of-class-4-operator-s-licence.md)
-- [Section 54: Significant changes in relation to class 4 operator's licence must be notified](sections/0054-significant-changes-in-relation-to-class-4-operator-s-licence-must-be.md)
-- [Section 55: Change of purpose and winding up provisions of holder of class 4 operator's licence ineffective without approval](sections/0055-change-of-purpose-and-winding-up-provisions-of-holder-of-class-4-opera.md)
+- [Section 52: Grounds for granting class 4 operator’s licence](sections/0052-grounds-for-granting-class-4-operators-licence.md)
+- [Section 53: Content and conditions of class 4 operator’s licence](sections/0053-content-and-conditions-of-class-4-operators-licence.md)
+- [Section 54: Significant changes in relation to class 4 operator’s licence must be notified](sections/0054-significant-changes-in-relation-to-class-4-operators-licence-must-be-n.md)
+- [Section 55: Change of purpose and winding up provisions of holder of class 4 operator’s licence ineffective without approval](sections/0055-change-of-purpose-and-winding-up-provisions-of-holder-of-class-4-opera.md)
 
-*Renewal or amendment of class 4 operator's licence*
+*Renewal or amendment of class 4 operator’s licence*
 
-- [Section 56: Renewal of class 4 operator's licence](sections/0056-renewal-of-class-4-operator-s-licence.md)
-- [Section 57: Amending class 4 operator's licence](sections/0057-amending-class-4-operator-s-licence.md)
+- [Section 56: Renewal of class 4 operator’s licence](sections/0056-renewal-of-class-4-operators-licence.md)
+- [Section 57: Amending class 4 operator’s licence](sections/0057-amending-class-4-operators-licence.md)
 
-*Suspension, cancellation, or refusal to amend or renew class 4 operator's licence*
+*Suspension, cancellation, or refusal to amend or renew class 4 operator’s licence*
 
-- [Section 58: Suspension or cancellation of class 4 operator's licence](sections/0058-suspension-or-cancellation-of-class-4-operator-s-licence.md)
-- [Section 59: Procedure for suspending, cancelling, or refusing to amend or renew class 4 operator's licence](sections/0059-procedure-for-suspending-cancelling-or-refusing-to-amend-or-renew-clas.md)
-- [Section 60: Consequences of suspension, cancellation, or refusal to amend or renew class 4 operator's licence](sections/0060-consequences-of-suspension-cancellation-or-refusal-to-amend-or-renew-c.md)
-- [Section 61: Appeal to Gambling Commission regarding class 4 operator's licence](sections/0061-appeal-to-gambling-commission-regarding-class-4-operator-s-licence.md)
-- [Section 62: Consequences of appeal regarding class 4 operator's licence](sections/0062-consequences-of-appeal-regarding-class-4-operator-s-licence.md)
+- [Section 58: Suspension or cancellation of class 4 operator’s licence](sections/0058-suspension-or-cancellation-of-class-4-operators-licence.md)
+- [Section 59: Procedure for suspending, cancelling, or refusing to amend or renew class 4 operator’s licence](sections/0059-procedure-for-suspending-cancelling-or-refusing-to-amend-or-renew-clas.md)
+- [Section 60: Consequences of suspension, cancellation, or refusal to amend or renew class 4 operator’s licence](sections/0060-consequences-of-suspension-cancellation-or-refusal-to-amend-or-renew-c.md)
+- [Section 61: Appeal to Gambling Commission regarding class 4 operator’s licence](sections/0061-appeal-to-gambling-commission-regarding-class-4-operators-licence.md)
+- [Section 62: Consequences of appeal regarding class 4 operator’s licence](sections/0062-consequences-of-appeal-regarding-class-4-operators-licence.md)
 
 *Other matters*
 
-- [Section 63: Surrender of class 4 operator's licence](sections/0063-surrender-of-class-4-operator-s-licence.md)
-- [Section 64: Class 4 operator's licence not transferable](sections/0064-class-4-operator-s-licence-not-transferable.md)
+- [Section 63: Surrender of class 4 operator’s licence](sections/0063-surrender-of-class-4-operators-licence.md)
+- [Section 64: Class 4 operator’s licence not transferable](sections/0064-class-4-operators-licence-not-transferable.md)
 
 *Applications for class 4 venue licence*
 
@@ -170,7 +170,7 @@
 *Disabling gambling equipment and electronic monitoring of gaming machines*
 
 - [Section 85: Disabling gambling equipment](sections/0085-disabling-gambling-equipment.md)
-- [Section 86: Holder of class 4 operator's licence must connect to electronic monitoring system](sections/0086-holder-of-class-4-operator-s-licence-must-connect-to-electronic-monito.md)
+- [Section 86: Holder of class 4 operator’s licence must connect to electronic monitoring system](sections/0086-holder-of-class-4-operators-licence-must-connect-to-electronic-monitor.md)
 - [Section 87: Functions of electronic monitoring system](sections/0087-functions-of-electronic-monitoring-system.md)
 - [Section 88: Secretary may select monitor](sections/0088-secretary-may-select-monitor.md)
 
@@ -179,8 +179,8 @@
 - [Section 89: Notification required](sections/0089-notification-required.md)
 - [Section 90: Register of class 4 venue licences must be maintained](sections/0090-register-of-class-4-venue-licences-must-be-maintained.md)
 - [Section 91: No compensation](sections/0091-no-compensation.md)
-- [Section 92: Limit on number of gaming machines for which class 4 venue licence held on 17 October 2001](sections/0092-limit-on-number-of-gaming-machines-for-which-class-4-venue-licence-hel.md)
-- [Section 93: Limit on number of gaming machines for which class 4 venue licence granted after 17 October 2001 but before commencement](sections/0093-limit-on-number-of-gaming-machines-for-which-class-4-venue-licence-gra.md)
+- [Section 92: Limit on number of gaming machines for which class 4 venue licence held on 17 October 2001](sections/0092-limit-on-number-of-gaming-machines-for-which-class-4-venue-licence-hel.md)
+- [Section 93: Limit on number of gaming machines for which class 4 venue licence granted after 17 October 2001 but before commencement](sections/0093-limit-on-number-of-gaming-machines-for-which-class-4-venue-licence-gra.md)
 - [Section 94: Limit on number of gaming machines for venue with venue licence granted after commencement](sections/0094-limit-on-number-of-gaming-machines-for-venue-with-venue-licence-grante.md)
 - [Section 95: Ministerial discretion to permit more gaming machines if clubs merge](sections/0095-ministerial-discretion-to-permit-more-gaming-machines-if-clubs-merge.md)
 - [Section 96: Ministerial discretion to permit more than 9 machines at certain class 4 venues](sections/0096-ministerial-discretion-to-permit-more-than-9-machines-at-certain-class.md)
@@ -228,12 +228,12 @@
 - [Section 126: Mortgage or assignment of casino licence](sections/0126-mortgage-or-assignment-of-casino-licence.md)
 - [Section 127: Casino licence not transferable](sections/0127-casino-licence-not-transferable.md)
 
-*Casino operator's licence*
+*Casino operator’s licence*
 
-- [Section 128: Application for casino operator's licence](sections/0128-application-for-casino-operator-s-licence.md)
+- [Section 128: Application for casino operator’s licence](sections/0128-application-for-casino-operators-licence.md)
 - [Section 129: Consideration of application](sections/0129-consideration-of-application.md)
-- [Section 130: Grant of casino operator's licence](sections/0130-grant-of-casino-operator-s-licence.md)
-- [Section 131: Expiry of casino operator's licence](sections/0131-expiry-of-casino-operator-s-licence.md)
+- [Section 130: Grant of casino operator’s licence](sections/0130-grant-of-casino-operators-licence.md)
+- [Section 131: Expiry of casino operator’s licence](sections/0131-expiry-of-casino-operators-licence.md)
 
 *Casino venue agreements*
 
@@ -251,7 +251,7 @@
 *Amendment of casino licence*
 
 - [Section 139: Conditions of casino licence](sections/0139-conditions-of-casino-licence.md)
-- [Section 140: Procedure for specifying, varying, or revolving casino licence conditions](sections/0140-procedure-for-specifying-varying-or-revolving-casino-licence-condition.md)
+- [Section 140: Procedure for specifying, varying, or revoking casino licence conditions](sections/0140-procedure-for-specifying-varying-or-revoking-casino-licence-conditions.md)
 - [Section 141: Minimum operating standards in casino licences](sections/0141-minimum-operating-standards-in-casino-licences.md)
 - [Section 142: Procedure for specifying, varying, or revoking minimum operating standards](sections/0142-procedure-for-specifying-varying-or-revoking-minimum-operating-standar.md)
 - [Section 143: Appeal to Gambling Commission](sections/0143-appeal-to-gambling-commission.md)
@@ -318,10 +318,10 @@
 - [Section 189: Licensed promoter may only promote licensed class 3 gambling activity](sections/0189-licensed-promoter-may-only-promote-licensed-class-3-gambling-activity.md)
 - [Section 190: Existing licensed promoter licences](sections/0190-existing-licensed-promoter-licences.md)
 
-*Applications for licensed promoter's licence*
+*Applications for licensed promoter’s licence*
 
-- [Section 191: Eligibility for licensed promoter's licence](sections/0191-eligibility-for-licensed-promoter-s-licence.md)
-- [Section 192: Application for licensed promoter's licence](sections/0192-application-for-licensed-promoter-s-licence.md)
+- [Section 191: Eligibility for licensed promoter’s licence](sections/0191-eligibility-for-licensed-promoters-licence.md)
+- [Section 192: Application for licensed promoter’s licence](sections/0192-application-for-licensed-promoters-licence.md)
 - [Section 193: Notice of licence application](sections/0193-notice-of-licence-application.md)
 - [Section 194: Objections](sections/0194-objections.md)
 
@@ -333,25 +333,25 @@
 - [Section 198: Compensation claims](sections/0198-compensation-claims.md)
 - [Section 199: Consideration and payment of claims](sections/0199-consideration-and-payment-of-claims.md)
 
-*Grant of licensed promoter's licence*
+*Grant of licensed promoter’s licence*
 
-- [Section 200: Secretary must investigate applicant for licensed promoter's licence](sections/0200-secretary-must-investigate-applicant-for-licensed-promoter-s-licence.md)
-- [Section 201: Grounds for granting licensed promoter's licence](sections/0201-grounds-for-granting-licensed-promoter-s-licence.md)
-- [Section 202: Secretary must notify police if licence granted](sections/0202-secretary-must-notify-police-if-licence-granted.md)
-- [Section 203: Content and conditions of licensed promoter's licence](sections/0203-content-and-conditions-of-licensed-promoter-s-licence.md)
+- [Section 200: Secretary must investigate applicant for licensed promoter’s licence](sections/0200-secretary-must-investigate-applicant-for-licensed-promoters-licence.md)
+- [Section 201: Grounds for granting licensed promoter’s licence](sections/0201-grounds-for-granting-licensed-promoters-licence.md)
+- [Section 202: Secretary must notify Police if licence granted](sections/0202-secretary-must-notify-police-if-licence-granted.md)
+- [Section 203: Content and conditions of licensed promoter’s licence](sections/0203-content-and-conditions-of-licensed-promoters-licence.md)
 - [Section 204: Secretary must keep register of licensed promoters](sections/0204-secretary-must-keep-register-of-licensed-promoters.md)
 
-*Renewal of licensed promoter's licence*
+*Renewal of licensed promoter’s licence*
 
-- [Section 205: Renewal of licensed promoter's licence](sections/0205-renewal-of-licensed-promoter-s-licence.md)
+- [Section 205: Renewal of licensed promoter’s licence](sections/0205-renewal-of-licensed-promoters-licence.md)
 
-*Suspension, cancellation, or refusal to renew licensed promoter's licence*
+*Suspension, cancellation, or refusal to renew licensed promoter’s licence*
 
-- [Section 206: Suspension or cancellation of licensed promoter's licence](sections/0206-suspension-or-cancellation-of-licensed-promoter-s-licence.md)
-- [Section 207: Procedure for suspending, cancelling, or refusing to renew licensed promoter's licence](sections/0207-procedure-for-suspending-cancelling-or-refusing-to-renew-licensed-prom.md)
-- [Section 208: Consequences of suspension, cancellation, or refusal to renew licensed promoter's licence](sections/0208-consequences-of-suspension-cancellation-or-refusal-to-renew-licensed-p.md)
-- [Section 209: Appeal to Gambling Commission regarding licensed promoter's licence](sections/0209-appeal-to-gambling-commission-regarding-licensed-promoter-s-licence.md)
-- [Section 210: Consequences of appeal regarding licensed promoter's licence](sections/0210-consequences-of-appeal-regarding-licensed-promoter-s-licence.md)
+- [Section 206: Suspension or cancellation of licensed promoter’s licence](sections/0206-suspension-or-cancellation-of-licensed-promoters-licence.md)
+- [Section 207: Procedure for suspending, cancelling, or refusing to renew licensed promoter’s licence](sections/0207-procedure-for-suspending-cancelling-or-refusing-to-renew-licensed-prom.md)
+- [Section 208: Consequences of suspension, cancellation, or refusal to renew licensed promoter’s licence](sections/0208-consequences-of-suspension-cancellation-or-refusal-to-renew-licensed-p.md)
+- [Section 209: Appeal to Gambling Commission regarding licensed promoter’s licence](sections/0209-appeal-to-gambling-commission-regarding-licensed-promoters-licence.md)
+- [Section 210: Consequences of appeal regarding licensed promoter’s licence](sections/0210-consequences-of-appeal-regarding-licensed-promoters-licence.md)
 
 *Trust account*
 
@@ -361,11 +361,11 @@
 
 *Other matters*
 
-- [Section 214: Surrender of licensed promoter's licence](sections/0214-surrender-of-licensed-promoter-s-licence.md)
+- [Section 214: Surrender of licensed promoter’s licence](sections/0214-surrender-of-licensed-promoters-licence.md)
 - [Section 215: Temporary licence](sections/0215-temporary-licence.md)
 - [Section 216: Revocation of temporary licence](sections/0216-revocation-of-temporary-licence.md)
 - [Section 217: Incomplete promotions](sections/0217-incomplete-promotions.md)
-- [Section 218: Licensed promoter's licence not transferable](sections/0218-licensed-promoter-s-licence-not-transferable.md)
+- [Section 218: Licensed promoter’s licence not transferable](sections/0218-licensed-promoters-licence-not-transferable.md)
 - [Section 219: Regulations relating to licensed promoters](sections/0219-regulations-relating-to-licensed-promoters.md)
 
 ### Part 3: Institutions
@@ -558,7 +558,7 @@
 - [Section 336: Power of gambling inspector to seize equipment in public place](sections/0336-power-of-gambling-inspector-to-seize-equipment-in-public-place.md)
 - [Section 337: Return of equipment seized under section 335 or section 336](sections/0337-return-of-equipment-seized-under-section-335-or-section-336.md)
 - [Section 338: Other powers of gambling inspectors](sections/0338-other-powers-of-gambling-inspectors.md)
-- [Section 339: Functions and powers of police](sections/0339-functions-and-powers-of-police.md)
+- [Section 339: Functions and powers of Police](sections/0339-functions-and-powers-of-police.md)
 
 *Search warrants*
 
@@ -574,7 +574,7 @@
 - [Section 346: Obstructing gambling inspector](sections/0346-obstructing-gambling-inspector.md)
 - [Section 347: Restriction on class 4 gambling by certain persons](sections/0347-restriction-on-class-4-gambling-by-certain-persons.md)
 - [Section 348: Restriction on gambling in casino by certain persons](sections/0348-restriction-on-gambling-in-casino-by-certain-persons.md)
-- [Section 349: Gambling inspectors and police not criminally liable](sections/0349-gambling-inspectors-and-police-not-criminally-liable.md)
+- [Section 349: Gambling inspectors and Police not criminally liable](sections/0349-gambling-inspectors-and-police-not-criminally-liable.md)
 
 *Transitional provision*
 
@@ -626,9 +626,9 @@
 
 - [Schedule 1: Conditions that may attach to casino licence](schedules/0001-conditions-that-may-attach-to-casino-licence.md)
 - [Schedule 2: Minimum operating standards](schedules/0002-minimum-operating-standards.md)
-- [Schedule 3: Gambling Commission](schedules/0003-gambling-commission.md)
-- [Schedule 4: New Zealand Lotteries Commission](schedules/0004-new-zealand-lotteries-commission.md)
-- [Schedule 5: New Zealand Lottery Grants Board and distribution committees](schedules/0005-new-zealand-lottery-grants-board-and-distribution-committees.md)
+- [Schedule 3: Gambling Commission](schedules/0003-gambling-commission/index.md)
+- [Schedule 4: New Zealand Lotteries Commission](schedules/0004-new-zealand-lotteries-commission/index.md)
+- [Schedule 5: New Zealand Lottery Grants Board and distribution committees](schedules/0005-new-zealand-lottery-grants-board-and-distribution-committees/index.md)
 - [Schedule 6: Infringement offences](schedules/0006-infringement-offences.md)
 - [Schedule 7: Amendments to Casino Control Act 1990 and Gaming and Lotteries Act 1977](schedules/0007-amendments-to-casino-control-act-1990-and-gaming-and-lotteries-act-197.md)
 - [Schedule 8: Amendments to Racing Act 2003](schedules/0008-amendments-to-racing-act-2003.md)

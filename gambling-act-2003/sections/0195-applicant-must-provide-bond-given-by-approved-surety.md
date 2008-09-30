@@ -1,6 +1,6 @@
 # Section 195: Applicant must provide bond given by approved surety
 
-- **(1)** An application for a licensed promoter's licence must be accompanied by a bond given by a person who is nominated to the Secretary as a surety.
+- **(1)** An application for a licensed promoter’s licence must be accompanied by a bond given by a person who is nominated to the Secretary as a surety.
 
 - **(2)** The bond must—
 
@@ -14,6 +14,6 @@
 
 - **(3)** As soon as practicable after receiving the application, the Secretary must approve the person nominated as the surety, or refuse to approve the person.
 
-- **(4)** In considering whether or not to approve a person as an approved surety, the Secretary must have regard to the person's ability to pay the bond on demand.
+- **(4)** In considering whether or not to approve a person as an approved surety, the Secretary must have regard to the person’s ability to pay the bond on demand.
 
-- **(5)** To avoid doubt, in the case of a licensed promoter's licence that was granted before the date specified in subsection (2)(a)(ii) and that is renewed after that date, the bond given by the approved surety must be increased to $200,000 at the time an application for a renewal of the licence is made.
+- **(5)** To avoid doubt, in the case of a licensed promoter’s licence that was granted before the date specified in subsection (2)(a)(ii) and that is renewed after that date, the bond given by the approved surety must be increased to $200,000 at the time an application for a renewal of the licence is made.

@@ -4,7 +4,7 @@
 
 - **(2)** Accordingly, the Commissions of Inquiry Act 1908 applies to the Gambling Commission.
 
-- **(3)** The Gambling Commission has no power to—-
+- **(3)** The Gambling Commission has no power to—
 
   - **(a)** acquire, hold, or alienate property; or
 

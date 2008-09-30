@@ -1,6 +1,6 @@
 # Section 342: Powers conferred by search warrant
 
-- **(1)** A search warrant may be executed by a gambling inspector or a member of the police.
+- **(1)** A search warrant may be executed by a gambling inspector or a constable.
 
 - **(2)** Subject to any special conditions specified in the warrant under section 341(1)(e), a search warrant may authorise the person executing the warrant—
 
@@ -17,3 +17,7 @@
 - **(3)** A person who is called to assist to execute a search warrant may exercise the powers described in subsection (2)(c) and (e).
 
 - **(4)** The power to enter and search a place or thing under a search warrant may be exercised once only.
+
+## History
+
+- Section 342(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -18,11 +18,11 @@
 
   - **(b)** the amount of net proceeds from class 4 gambling granted, if any, in each case; and
 
-  - **(c)** the results of the corporate society's annual review of the criteria, methods, systems, and policies it uses for considering the distribution of net proceeds from class 4 gambling.
+  - **(c)** the results of the corporate society’s annual review of the criteria, methods, systems, and policies it uses for considering the distribution of net proceeds from class 4 gambling.
 
 - **(5)** A corporate society that fails to comply with this section commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 
-- **(6)** For the purposes of this section, publish means—
+- **(6)** For the purposes of this section, **publish** means—
 
   - **(a)** publish in at least 1 newspaper; and
 

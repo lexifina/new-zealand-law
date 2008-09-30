@@ -22,7 +22,7 @@
 
 - **(10)** The standard, type, installation, and operation of electronic monitoring systems and other surveillance equipment, including closed-circuit television systems.
 
-- **(11)** The standard of facilities to be provided for gambling inspectors and the police.
+- **(11)** The standard of facilities to be provided for gambling inspectors and the Police.
 
 - **(12)** Procedures, forms, and, if appropriate, formulas for, or with respect to,—
 

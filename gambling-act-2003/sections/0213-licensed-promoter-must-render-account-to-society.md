@@ -14,7 +14,7 @@
 
   - **(b)** if no request has been made, within 28 days if the licensed promoter has ceased to act for the society.
 
-- **(3)** A licensed promoter who has rendered an account to a society that satisfies subsection (1) may appropriate money from the trust account to satisfy the account if the appropriation is permitted by the licensed promoter's agreement with the society and by this Act.
+- **(3)** A licensed promoter who has rendered an account to a society that satisfies subsection (1) may appropriate money from the trust account to satisfy the account if the appropriation is permitted by the licensed promoter’s agreement with the society and by this Act.
 
 - **(4)** A licensed promoter must pay all money held in the trust account on behalf of the society to the society—
 

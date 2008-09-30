@@ -10,7 +10,7 @@
 
   - **(d)** all proceedings by or against the Authority may be continued, completed, or enforced by or against the Crown.
 
-- **(2)** In this section, **property** —
+- **(2)** In this section, **property**—
 
   - **(a)** means every type of property; and
 

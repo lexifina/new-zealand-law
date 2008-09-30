@@ -1,6 +1,6 @@
 # Section 189: Licensed promoter may only promote licensed class 3 gambling activity
 
-- **(1)** A licensed promoter must not promote a class 3 gambling activity on behalf of a society unless the promoter believes on reasonable grounds that the society has obtained a class 3 operator's licence to conduct the gambling activity under section 37.
+- **(1)** A licensed promoter must not promote a class 3 gambling activity on behalf of a society unless the promoter believes on reasonable grounds that the society has obtained a class 3 operator’s licence to conduct the gambling activity under section 37.
 
 - **(2)** A person who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
 

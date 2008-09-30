@@ -12,9 +12,9 @@
 
   - **(a)** require the applicant and any key person to provide further information relating to the application and to undergo an independent investigation into its financial position and credit history by a person nominated by the Secretary:
 
-  - **(b)** require the police, a Government agency (except for the Inland Revenue Department), or a racing code to provide information about, or comment on, the applicant and any key person or other matters concerning the application:
+  - **(b)** require the Police, a government agency (except for the Inland Revenue Department), or a racing code to provide information about, or comment on, the applicant and any key person or other matters concerning the application:
 
-  - **(c)** refer to the police a copy of the application and any further information provided by the applicant and any key person.
+  - **(c)** refer to the Police a copy of the application and any further information provided by the applicant and any key person.
 
 - **(4)** If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 

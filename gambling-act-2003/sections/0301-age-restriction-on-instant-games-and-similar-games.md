@@ -1,6 +1,6 @@
 # Section 301: Age restriction on instant games and similar games
 
-- **(1)** Every person under 18 years commits an offence who purchases, or attempts to purchase, a ticket in the following games, either on the person's own behalf or on behalf of any other person:
+- **(1)** Every person under 18 years commits an offence who purchases, or attempts to purchase, a ticket in the following games, either on the person’s own behalf or on behalf of any other person:
 
   - **(a)** an instant game that is a New Zealand lottery:
 

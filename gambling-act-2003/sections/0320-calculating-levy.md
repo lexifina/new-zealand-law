@@ -4,6 +4,10 @@
 
 - **(2)** The following formula is to be used to assist in estimating the proposed levy rates payable by gambling operators:
 
+|  | levy rate = | *(((A × W1) + (B × W2)) × C)* |  |
+| --- | --- | --- | --- |
+|  | D |  |  |
+
   where—
 
   - **(A)** is the estimated current player expenditure in a sector divided by the total estimated current player expenditure in all sectors subject to the levy
@@ -20,11 +24,11 @@
 
   - **(a)** **player expenditure**, in amount A,—
 
-    - **(i)** for the New Zealand Racing Board, has the same meaning as **betting profits** in section 4(2) and (3) of the Gaming Duties Act 1971; and
+    - **(i)** for the New Zealand Racing Board, has the same meaning as betting profits in section 4(2) and (3) of the Gaming Duties Act 1971; and
 
-    - **(ii)** for a gaming machine operator (including the New Zealand Racing Board), has the same meaning as **gaming machine profits** in section 12B of the Gaming Duties Act 1971; and
+    - **(ii)** for a gaming machine operator (including the New Zealand Racing Board), has the same meaning as gaming machine profits in section 12B of the Gaming Duties Act 1971; and
 
-    - **(iii)** for a casino operator, has the same meaning as **casino win** in section 12M of the Gaming Duties Act 1971; and
+    - **(iii)** for a casino operator, has the same meaning as casino win in section 12M of the Gaming Duties Act 1971; and
 
     - **(iv)** for the Lotteries Commission, means turnover less prizes paid and payable:
 

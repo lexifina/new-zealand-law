@@ -1,10 +1,10 @@
-# Section 92: Limit on number of gaming machines for which class 4 venue licence held on 17 October 2001
+# Section 92: Limit on number of gaming machines for which class 4 venue licence held on 17 October 2001
 
 - **(1)** This section applies to a class 4 venue for which—
 
-  - **(a)** a class 4 venue licence was held on 17 October 2001; and
+  - **(a)** a class 4 venue licence was held on 17 October 2001; and
 
-  - **(b)** there has not been a period of 6 months or more since 17 October 2001 when no class 4 venue licence was held.
+  - **(b)** there has not been a period of 6 months or more since 17 October 2001 when no class 4 venue licence was held.
 
 - **(2)** A society must not operate more than 18 gaming machines at a class 4 venue.
 

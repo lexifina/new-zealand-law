@@ -10,13 +10,13 @@
 
 - **(5)** The Secretary must refuse to renew a class 4 venue licence if—
 
-  - **(a)** the applicant does not hold the associated operator's licence; or
+  - **(a)** the applicant does not hold the associated operator’s licence; or
 
-  - **(b)** any investigations earned out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in section 67; or
+  - **(b)** any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in section 67; or
 
   - **(c)** the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.
 
-- **(6)** Unless the associated operator's licence is cancelled, suspended, or not renewed, a class 4 venue licence continues in force after its expiry date if—
+- **(6)** Unless the associated operator’s licence is cancelled, suspended, or not renewed, a class 4 venue licence continues in force after its expiry date if—
 
   - **(a)** the corporate society has applied for renewal before the expiry date; and
 

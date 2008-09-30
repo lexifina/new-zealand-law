@@ -2,7 +2,7 @@
 
 - **(1)** The Gambling Commission may specify the conditions of a casino licence or vary or revoke the conditions of a casino licence in the following circumstances:
 
-  - **(a)** on granting a casino operator's licence:
+  - **(a)** on granting a casino operator’s licence:
 
   - **(b)** on renewing a casino venue licence:
 

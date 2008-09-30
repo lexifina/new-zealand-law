@@ -2,11 +2,11 @@
 
 - **(1)** The Governor-General may, by Order in Council, make regulations—
 
-  - **(a)** prescribing 1 or more procedures to enable the holder of a class 4 operator's licence or a casino operator's licence to identify problem gamblers (including the sources of information that may be considered or sought to assist in identifying problem gamblers):
+  - **(a)** prescribing 1 or more procedures to enable the holder of a class 4 operator’s licence or a casino operator’s licence to identify problem gamblers (including the sources of information that may be considered or sought to assist in identifying problem gamblers):
 
   - **(b)** prescribing procedures for prohibiting identified problem gamblers from entering the gambling area of a class 4 venue or casino venue:
 
-  - **(c)** prescribing procedures for removing a person who a venue manager or the holder of a casino operator's licence has reasonable grounds to believe is a problem gambler:
+  - **(c)** prescribing procedures for removing a person who a venue manager or the holder of a casino operator’s licence has reasonable grounds to believe is a problem gambler:
 
   - **(d)** ensuring that access to the gambling area of class 4 venues and casino venues by identified problem gamblers is restricted:
 

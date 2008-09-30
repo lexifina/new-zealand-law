@@ -4,7 +4,7 @@
 
   **allocation**, in relation to an instant game (including a New Zealand lottery that is an instant game), means the determination of the winning tickets or the money or other reward that tickets bear, conducted before or simultaneously with the sale of tickets, randomly or wholly by chance
 
-  **approved surety** —
+  **approved surety**—
 
   - **(a)** means a person or entity declared by the Secretary, by notice in the *Gazette*, to be an approved surety for the purpose of section 195; and
 
@@ -34,7 +34,7 @@
 
   **Board** means the New Zealand Lottery Grants Board established by section 116A of the Gaming and Lotteries Act 1977 and continued in existence under section 272 of this Act
 
-  **bookmaking** —
+  **bookmaking**—
 
   - **(a)** means running a business or making, or endeavouring to make, a living, totally or partly, from any of the following activities:
 
@@ -62,9 +62,9 @@
 
   **casino gambling** has the meaning given by section 34
 
-  **casino licence** means a casino operator's licence or a casino venue licence
+  **casino licence** means a casino operator’s licence or a casino venue licence
 
-  **casino operator's licence** means a licence granted under section 130; and includes an existing casino operator's licence
+  **casino operator’s licence** means a licence granted under section 130; and includes an existing casino operator’s licence
 
   **casino venue**, in relation to a licensed casino,—
 
@@ -72,7 +72,7 @@
 
   - **(b)** includes any building or room in which games are conducted and played and in which money counting, surveillance, storage, and other activities related to the conduct and playing of games are carried on
 
-  **casino venue agreement** means an arrangement or agreement made between the holder of a casino venue licence and the holder of a casino operator's licence to operate the casino to which the casino venue licence relates
+  **casino venue agreement** means an arrangement or agreement made between the holder of a casino venue licence and the holder of a casino operator’s licence to operate the casino to which the casino venue licence relates
 
   **casino venue licence** means an existing casino premises licence that continues in existence under section 122
 
@@ -80,11 +80,11 @@
 
   **class 3 gambling** has the meaning given by section 27
 
-  **class 3 operator's licence** means a licence granted under section 37
+  **class 3 operator’s licence** means a licence granted under section 37
 
   **class 4 gambling** has the meaning given by section 30
 
-  **class 4 operator's licence** means—
+  **class 4 operator’s licence** means—
 
   - **(a)** a licence granted under section 52; or
 
@@ -92,7 +92,7 @@
 
   **class 4 venue** means a place used to conduct class 4 gambling
 
-  **class 4 venue agreement** means an agreement or agreements between the holder of, or applicant for, a class 4 operator's licence or a class 4 venue licence and the venue operator that sets out their respective rights and responsibilities
+  **class 4 venue agreement** means an agreement or agreements between the holder of, or applicant for, a class 4 operator’s licence or a class 4 venue licence and the venue operator that sets out their respective rights and responsibilities
 
   **class 4 venue licence** means—
 
@@ -118,7 +118,7 @@
 
     - **(ii)** is incorporated and conducted solely for authorised purposes; or
 
-  - **(d)** a working men's club registered under the Friendly Societies and Credit Unions Act 1982
+  - **(d)** a working men’s club registered under the Friendly Societies and Credit Unions Act 1982
 
   **counterfeit chip** includes an authorised chip that has been altered in any manner so as to resemble another authorised chip
 
@@ -140,15 +140,15 @@
 
   **existing casino licence** has the same meaning as the term casino licence in section 2(1) of the Casino Control Act 1990
 
-  **existing casino operator's licence** means a casino operator's licence granted under section 37 of the Casino Control Act 1990
+  **existing casino operator’s licence** means a casino operator’s licence granted under section 37 of the Casino Control Act 1990
 
   **existing casino premises licence** means a casino premises licence granted under section 31 of the Casino Control Act 1990
 
   **existing gaming machine licence** means a licence authorising a society to conduct gambling by way of gaming machines granted under section 8 of the Gaming and Lotteries Act 1977
 
-  **existing licensed promoter's licence** means a licensed promoter's licence granted under section 47 of the Gaming and Lotteries Act 1977
+  **existing licensed promoter’s licence** means a licensed promoter’s licence granted under section 47 of the Gaming and Lotteries Act 1977
 
-  **gambling** —
+  **gambling**—
 
   - **(a)** means paying or staking consideration, directly or indirectly, on the outcome of something seeking to win money when the outcome depends wholly or partly on chance; and
 
@@ -170,7 +170,7 @@
 
   **Gambling Commissioner** means a person appointed under section 221 as a member of the Gambling Commission
 
-  **gambling equipment** —
+  **gambling equipment**—
 
   - **(a)** means a machine, device, or thing used remotely or directly to conduct or monitor gambling; and
 
@@ -188,9 +188,7 @@
 
   **game rules** means rules made by the Secretary for particular games, categories, classes, or forms of gambling under section 367
 
-> game rules: this definition was amended, as from 15 December 2005, by section 3(1) Gambling Amendment Act (No 2) 2005 (2005 No 104) by inserting the words games, categories, classes, or after the word particular.
-
-  **gaming machine** —
+  **gaming machine**—
 
   - **(a)** means a device, whether totally or partly mechanically or electronically operated, that is adapted or designed and constructed for use in gambling; and
 
@@ -214,23 +212,21 @@
 
   **government agency** means a government department or Crown entity
 
-  **harm** —
+  **harm**—
 
-  - **(a)** means harm or distress of any kind arising from, or caused or exacerbated by, a person's gambling; and
+  - **(a)** means harm or distress of any kind arising from, or caused or exacerbated by, a person’s gambling; and
 
   - **(b)** includes personal, social, or economic harm suffered—
 
     - **(i)** by the person; or
 
-    - **(ii)** the person's spouse, civil union partner, de facto partner, family, whanau, or wider community; or
+    - **(ii)** the person’s spouse, civil union partner, de facto partner, family, whanau, or wider community; or
 
     - **(iii)** in the workplace; or
 
     - **(iv)** by society at large
 
-> harm: paragraph (b)(ii) of this definition was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words civil union partner, de facto after the word spouse,.
-
-  **housie** —
+  **housie**—
 
   - **(a)** means gambling in which—
 
@@ -241,8 +237,6 @@
     - **(iii)** the winners are participants who mark or cover any given arrangement of the numbers on their card and announce that fact openly to the other participants and to the organisers; and
 
   - **(b)** includes any other game played in a similar manner to that specified in paragraph (a)
-
-> housie: paragraph (a) of this definition was amended, as from 15 December 2005, by section 3(2) Gambling Amendment Act (No 2) 2005 (2005 No 104) by substituting the words in which for the words that satisfies any applicable game rules, and where.
 
   **illegal gambling** means gambling described as illegal in section 9 or section 17(2)
 
@@ -264,13 +258,13 @@
 
   **key person** means,—
 
-  - **(a)** in relation to a class 4 operator's licence, a person who—
+  - **(a)** in relation to a class 4 operator’s licence, a person who—
 
-    - **(i)** is a trustee or other officer of a corporate society that is an applicant for, or holder of, a class 4 operator's licence:
+    - **(i)** is a trustee or other officer of a corporate society that is an applicant for, or holder of, a class 4 operator’s licence:
 
-    - **(ii)** is the chief executive (or performs that function) of a corporate society that is an applicant for, or holder of, a class 4 operator's licence:
+    - **(ii)** is the chief executive (or performs that function) of a corporate society that is an applicant for, or holder of, a class 4 operator’s licence:
 
-    - **(iii)** exercises significant influence in the management of a corporate society that is an applicant for, or holder of, a class 4 operator's licence; and
+    - **(iii)** exercises significant influence in the management of a corporate society that is an applicant for, or holder of, a class 4 operator’s licence; and
 
   - **(b)** in relation to a class 4 venue licence,—
 
@@ -286,33 +280,29 @@
 
       - **(A)** a member of a licensing trust elected in accordance with sections 191 to 194 of that Act or appointed under section 195 of that Act; or
 
-      - **(B)** a trustee of a community trust holding office under section 219Q of that Act or elected in accordance with section 219R of that Act or appointed under section 219U of that Act.
+      - **(B)** a trustee of a community trust holding office under section 219Q of that Act or elected in accordance with section 219R of that Act or appointed under section 219U of that Act:
 
     - **(v)** a person contracted to service gambling equipment at a class 4 venue; and
 
-  - **(c)** in relation to a licensed promoter's licence, a person who—
+  - **(c)** in relation to a licensed promoter’s licence, a person who—
 
-    - **(i)** is a director of, or holds office in, a company that is an applicant for, or holder of, a licensed promoter's licence:
+    - **(i)** is a director of, or holds office in, a company that is an applicant for, or holder of, a licensed promoter’s licence:
 
-    - **(ii)** is the chief executive (or performs that function) of a company that is the applicant for, or holder of, a licensed promoter's licence:
+    - **(ii)** is the chief executive (or performs that function) of a company that is the applicant for, or holder of, a licensed promoter’s licence:
 
-    - **(iii)** exercises significant influence in relation to a natural person who is the applicant for, or holder of, a licensed promoter's licence
-
-> key person: paragraph (b)(iv) of this definition was substituted, as from 21 April 2005, by section 3 Gambling Amendment Act 2005 (2005 No 35).
-
-> key person: paragraph (b)(iva) of this definition was inserted, as from 21 April 2005, by section 3 Gambling Amendment Act 2005 (2005 No 35).
+    - **(iii)** exercises significant influence in relation to a natural person who is the applicant for, or holder of, a licensed promoter’s licence
 
   **licensed promoter** means a person who is granted a licence under section 201 to promote a class 3 gambling activity on behalf of a society
 
-  **licensed promoter's agreement** means the agreement between a society and a licensed promoter referred to in section 188(3)
+  **licensed promoter’s agreement** means the agreement between a society and a licensed promoter referred to in section 188(3)
 
-  **licensed promoter's licence** means a licence granted under section 201
+  **licensed promoter’s licence** means a licence granted under section 201
 
   **local authority** has the same meaning as in the Local Government Act 2002
 
   **Lotteries Commission** means the New Zealand Lotteries Commission established under section 72 of the Gaming and Lotteries Act 1977 and continued in existence under section 236 of this Act
 
-  **lottery** —
+  **lottery**—
 
   - **(a)** means a scheme or device involving multiple participants for which—
 
@@ -330,7 +320,7 @@
 
   **money** includes—
 
-  - **(a)** money's worth, whether or not convertible into money; and
+  - **(a)** money’s worth, whether or not convertible into money; and
 
   - **(b)** the right to money; and
 
@@ -344,13 +334,13 @@
 
     - **(i)** this Act or any other relevant Act:
 
-    - **(ii)** an operator's licence:
+    - **(ii)** an operator’s licence:
 
     - **(iii)** a venue licence
 
-  **New Zealand lottery** —
+  **New Zealand lottery**—
 
-  - **(a)** means a form of gambling promoted by the Lotteries Commission under subpart 2 of Part 3 by means of
+  - **(a)** means a form of gambling promoted by the Lotteries Commission under subpart 2 of Part 3 by means of—
 
     - **(i)** a lottery; or
 
@@ -364,7 +354,7 @@
 
   - **(c)** does not include any other gambling activity excluded by regulations made under section 368 from being a New Zealand lottery
 
-  **occupier** —
+  **occupier**—
 
   - **(a)** means a person who is entitled to occupy a place; and
 
@@ -376,7 +366,7 @@
 
     - **(iii)** a person who is involved in the care, management, or control of the place, whether or not the person is the physical occupier
 
-  **operator's licence** means a class 3 operator's licence, a class 4 operator's licence, or a casino operator's licence
+  **operator’s licence** means a class 3 operator’s licence, a class 4 operator’s licence, or a casino operator’s licence
 
   **organiser**, in relation to a class 2 or class 3 gambling activity, means the natural person who conducts the activity
 
@@ -406,7 +396,7 @@
 
   **previous gaming Acts** means the Gaming and Lotteries Act 1977 and the Casino Control Act 1990
 
-  **private gambling** means gambling by persons at a private residence in the following circumstances
+  **private gambling** means gambling by persons at a private residence in the following circumstances:
 
   - **(a)** all the stakes placed are distributed as reward to the winners; and
 
@@ -424,7 +414,7 @@
 
   - **(h)** no one pays for admission, directly or indirectly; and
 
-  - **(i)** there are no deductions of any kind from a participant's stakes or winnings
+  - **(i)** there are no deductions of any kind from a participant’s stakes or winnings
 
   **prize competition** means a scheme or competition—
 
@@ -488,7 +478,7 @@
 
   - **(d)** an offence against a regulation made under the previous gaming Acts, the Racing Act 2003, or the Racing Act 1971
 
-  **remote interactive gambling** —
+  **remote interactive gambling**—
 
   - **(a)** includes gambling by a person at a distance by interaction through a communication device; but
 
@@ -538,7 +528,7 @@
 
   **standard form** means a form issued by the Secretary under section 366
 
-  **territorial authority** —
+  **territorial authority**—
 
   - **(a)** has the same meaning as in section 5(1) of the Local Government Act 2002; but
 
@@ -563,3 +553,11 @@
 - **(2)** For the purposes of this Act, an **evidence of age document** means a document as defined in section 2A of the Sale of Liquor Act 1989.
 
 - **(3)** References to this Act include regulations made or continued under this Act.
+
+## History
+
+- Section 4(1) *game rules*: amended, on 15 December 2005, by section 3(1) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 4(1) *harm* paragraph (b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 4(1) *housie* paragraph (a): amended, on 15 December 2005, by section 3(2) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 4(1) *key person* paragraph (b)(iv): substituted, on 21 April 2005, by section 3 of the Gambling Amendment Act 2005 (2005 No 35).
+- Section 4(1) *key person* paragraph (b)(iva): inserted, on 21 April 2005, by section 3 of the Gambling Amendment Act 2005 (2005 No 35).

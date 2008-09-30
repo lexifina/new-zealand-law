@@ -14,4 +14,4 @@
 
   - **(a)** in the case of an individual, to a fine not exceeding $2,000:
 
-  - **(b)** in the case of a holder of a class 3 operator's licence, class 4 operator's licence, or casino licence, to a fine not exceeding $5,000.
+  - **(b)** in the case of a holder of a class 3 operator’s licence, class 4 operator’s licence, or casino licence, to a fine not exceeding $5,000.

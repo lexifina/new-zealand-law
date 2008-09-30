@@ -1,6 +1,6 @@
 # Section 166: Application for suspension or cancellation of certificate of approval
 
-- **(1)** A member of the police or a gambling inspector may apply to the Secretary for an order—
+- **(1)** A constable or a gambling inspector may apply to the Secretary for an order—
 
   - **(a)** suspending a certificate of approval; or
 
@@ -12,13 +12,13 @@
 
   - **(b)** contain the relevant information.
 
-- **(3)** The applicant must send or give a copy of the application to the holder of the certificate of approval and to the holder of the relevant casino operator's licence if the holder of the certificate of approval is employed in a casino or engaged by a casino licence holder.
+- **(3)** The applicant must send or give a copy of the application to the holder of the certificate of approval and to the holder of the relevant casino operator’s licence if the holder of the certificate of approval is employed in a casino or engaged by a casino licence holder.
 
-- **(4)** The holder of the relevant casino operator's licence must provide to the Secretary, on request, the latest contact details of the holder of the certificate of approval if the holder of the certificate of approval is employed in a casino or engaged by a casino licence holder.
+- **(4)** The holder of the relevant casino operator’s licence must provide to the Secretary, on request, the latest contact details of the holder of the certificate of approval if the holder of the certificate of approval is employed in a casino or engaged by a casino licence holder.
 
 - **(5)** If the Secretary is satisfied that there are grounds to consider suspending or cancelling a certificate of approval, the Secretary must—
 
-  - **(a)** obtain from the holder of the relevant casino operator's licence (if any) the contact details of the certificate of approval holder; and
+  - **(a)** obtain from the holder of the relevant casino operator’s licence (if any) the contact details of the certificate of approval holder; and
 
   - **(b)** write to the holder of the certificate of approval, enclosing a copy of the application, advising the person that—
 
@@ -37,3 +37,7 @@
   - **(a)** is not bound to follow any formal procedure; and
 
   - **(b)** must consider any submission or information provided to him or her by the applicant and the holder of the certificate of approval.
+
+## History
+
+- Section 166(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -1,6 +1,6 @@
 # Section 328: Secretary must give notice of minimum standard
 
-- **(1)** The Secretary must publish a notice in the *Gazette* —
+- **(1)** The Secretary must publish a notice in the *Gazette*—
 
   - **(a)** stating that a minimum standard has been prescribed, amended, or revoked; and
 

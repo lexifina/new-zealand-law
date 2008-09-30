@@ -16,14 +16,14 @@
 
   - **(e)** the time by which a levy must be paid, and a penalty for late payment:
 
-  - **(f)** the value of items W 1 and W2 in the formula in section 320:
+  - **(f)** the value of items W1 and W2 in the formula in section 320:
 
   - **(g)** any other matters necessary or desirable to calculate, administer, collect, and enforce the levy.
 
 - **(4)** Regulations made under subsection (1),—
 
-  - **(a)** if made on or before 30 June in any year, expire on 30 June in the following year except in so far as they are expressly confirmed by Act of Parliament passed during that year; and
+  - **(a)** if made on or before 30 June in any year, expire on 30 June in the following year except in so far as they are expressly confirmed by Act of Parliament passed during that year; and
 
-  - **(b)** if made on or after 1 July in any year, expire on 31 December in the following year except in so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
+  - **(b)** if made on or after 1 July in any year, expire on 31 December in the following year except in so far as they are expressly confirmed by Act of Parliament passed before the end of that following year.
 
 - **(5)** The expiry of regulations under subsection (4) does not affect the validity of an act done pursuant to, or in accordance with, the regulations before the date on which the regulations expire.

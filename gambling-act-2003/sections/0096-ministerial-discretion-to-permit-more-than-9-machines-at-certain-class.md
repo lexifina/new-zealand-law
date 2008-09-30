@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a corporate society that the Minister is satisfied is a club that proposes to operate gaming machines at a class 4 venue and to which section 92 does not apply and that—
 
-  - **(a)** holds a class 4 operator's licence; and
+  - **(a)** holds a class 4 operator’s licence; and
 
   - **(b)** can demonstrate a significant history of—
 
@@ -10,9 +10,9 @@
 
     - **(ii)** operating the number of machines specified in any class 4 venue licence held immediately before making an application to the Minister under subsection (2); and
 
-  - **(c)** can demonstrate to the Minister's satisfaction that the proposed class 4 venue is not a commercial premises; and
+  - **(c)** can demonstrate to the Minister’s satisfaction that the proposed class 4 venue is not a commercial premises; and
 
-  - **(d)** can demonstrate to the Minister's satisfaction that it has a substantial active membership; and
+  - **(d)** can demonstrate to the Minister’s satisfaction that it has a substantial active membership; and
 
   - **(e)** has obtained a territorial authority consent for the venue, either without a condition on numbers of machines or with a condition on numbers that is consistent with the number of machines that it is proposed to operate at the venue.
 
@@ -22,9 +22,9 @@
 
   - **(a)** when an electronic monitoring system approved by the Secretary is operating at the proposed venue:
 
-  - **(b)** 1 January 2005.
+  - **(b)** 1 January 2005.
 
-- **(4)** The Minister's approval must specify the number of gaming machines that may be operated but the number—
+- **(4)** The Minister’s approval must specify the number of gaming machines that may be operated but the number—
 
   - **(a)** must not exceed the number of gaming machines specified in the territorial authority consent; and
 

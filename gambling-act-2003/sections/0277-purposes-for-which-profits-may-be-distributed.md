@@ -10,14 +10,14 @@
 
   - **(c)** community and environmental health; or
 
-  - **(d)** development and preservation of New Zealand's arts, culture, heritage, and national identity; or
+  - **(d)** development and preservation of New Zealand’s arts, culture, heritage, and national identity; or
 
   - **(e)** sports and recreation.
 
 - **(3)** A distribution for community purposes must be for a purpose that involves a community benefit of a public nature.
   A distribution will not be treated as being for community purposes if it involves private pecuniary profit or gain for an individual or body, except to the extent that the profit or gain arises as a mere incident of the principal purpose or purposes of the distribution.
 
-- **(4)** In considering the matters specified in subsection (2), a distribution committee or the Minister must have regard to the needs of Maori.
+- **(4)** In considering the matters specified in subsection (2), a distribution committee or the Minister must have regard to the needs of Māori.
 
 - **(5)** In considering those matters, a distribution committee or the Minister must, as appropriate, also have regard to the needs of older people, Pacific people and other ethnic communities, women, youth, and people with disabilities.
 
@@ -27,4 +27,4 @@
 
 ## History
 
-- Subsection (7) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words section 165 of the Crown Entities Act 2004 for the words section 16(1) of the Public Finance Act 1989.
+- Section 277(7): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

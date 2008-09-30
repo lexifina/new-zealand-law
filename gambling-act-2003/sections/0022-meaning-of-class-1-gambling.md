@@ -26,4 +26,4 @@ In this Act, **class 1 gambling** is gambling that satisfies the following crite
 
 ## History
 
-- Paragraph (a)(i) was amended, as from 15 December 2005, by section 4 Gambling Amendment Act (No 2) 2005 (2005 No 104) by substituting the words a person other than a society for the word individuals.
+- Section 22(a)(i): amended, on 15 December 2005, by section 4 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).

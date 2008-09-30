@@ -24,5 +24,6 @@
 
 ## History
 
-- Subsection (1)(b) and (c) were amended, as from 15 December 2005, by section 5(1) Gambling Amendment Act (No 2) 2005 (2005 No 104) by omitting the words exceeds $500 but.
-- Subsection (2) was inserted, as from 15 December 2005, by section 5(2) Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 24(1)(b): amended, on 15 December 2005, by section 5(1) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 24(1)(c): amended, on 15 December 2005, by section 5(1) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 24(2): added, on 15 December 2005, by section 5(2) of the Gambling Amendment Act (No 2) 2005 (2005 No 104).

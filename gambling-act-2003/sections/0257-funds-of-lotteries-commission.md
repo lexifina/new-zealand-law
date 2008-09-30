@@ -8,9 +8,9 @@ The funds of the Lotteries Commission consist of—
 
 - **(c)** all money received by the Commission by way of fees, rent, or otherwise in respect of—
 
-- **(i)** any real or personal properly vested in or controlled by the Commission; or
+  - **(i)** any real or personal property vested in or controlled by the Commission; or
 
-- **(ii)** the performance or exercise of any of the functions or powers of the Commission:
+  - **(ii)** the performance or exercise of any of the functions or powers of the Commission:
 
 - **(d)** all money received by the Commission from the sale or other disposal of any of its real or personal property:
 

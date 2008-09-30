@@ -1,10 +1,10 @@
-# Section 93: Limit on number of gaming machines for which class 4 venue licence granted after 17 October 2001 but before commencement
+# Section 93: Limit on number of gaming machines for which class 4 venue licence granted after 17 October 2001 but before commencement
 
 - **(1)** This section applies to a class 4 venue—
 
   - **(a)** to which section 92 does not apply; and
 
-  - **(b)** for which a class 4 venue licence is held that was granted after 17 October 2001 but before the commencement of this section.
+  - **(b)** for which a class 4 venue licence is held that was granted after 17 October 2001 but before the commencement of this section.
 
 - **(2)** A society must not operate more than 9 gaming machines at a class 4 venue.
 
@@ -12,7 +12,7 @@
 
 - **(4)** A society must also apply for a territorial authority consent for a class 4 venue within 6 months after the commencement of this section.
 
-- **(5)** A society must, within 15 working days after receiving notification of the territorial authority's determination of an application for a territorial authority consent,—
+- **(5)** A society must, within 15 working days after receiving notification of the territorial authority’s determination of an application for a territorial authority consent,—
 
   - **(a)** provide a copy of the determination to the Secretary; and
 

@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 358 was substituted, as from 9 October 2006, by section 34 Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 358: substituted, on 9 October 2006, by section 34 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

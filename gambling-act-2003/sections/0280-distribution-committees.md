@@ -4,7 +4,7 @@
 
 - **(2)** A distribution committee consists of the number of persons that the Minister thinks fit, being not less than 3 nor more than 5 persons.
 
-- **(3)** The members of each distribution committee are to be appointed by the Minister having regard to the appointees' knowledge, skills, and experience relating to the functions and powers of the distribution committee.
+- **(3)** The members of each distribution committee are to be appointed by the Minister having regard to the appointees’ knowledge, skills, and experience relating to the functions and powers of the distribution committee.
 
 - **(4)** The Minister must appoint a member of each committee to be the presiding member.
 

@@ -38,7 +38,7 @@
 
   - **(b)** for a refusal to amend or renew, the reason for the refusal.
 
-- **(6)** If subsection (4) or subsection (5) applies, the Secretary must also notify the corporate society or the patties to the venue agreement, and the venue manager of—
+- **(6)** If subsection (4) or subsection (5) applies, the Secretary must also notify the corporate society or the parties to the venue agreement, and the venue manager of—
 
   - **(a)** the right to appeal the decision; and
 

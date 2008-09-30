@@ -1,12 +1,12 @@
-# Section 44: Procedure for suspending, cancelling, or refusing to amend or renew class 3 operator's licence
+# Section 44: Procedure for suspending, cancelling, or refusing to amend or renew class 3 operator’s licence
 
-- **(1)** If the Secretary proposes to suspend, cancel, or refuse to amend or renew a class 3 operator's licence, the Secretary must notify the society of—
+- **(1)** If the Secretary proposes to suspend, cancel, or refuse to amend or renew a class 3 operator’s licence, the Secretary must notify the society of—
 
   - **(a)** the proposal to suspend, cancel, or refuse to amend or renew the licence; and
 
   - **(b)** the reason for the proposed suspension, cancellation, or refusal; and
 
-  - **(c)** the society's rights, and the procedure to be followed—
+  - **(c)** the society’s rights, and the procedure to be followed—
 
     - **(i)** before the suspension or cancellation takes effect; or
 

@@ -4,9 +4,9 @@
 
   - **(a)** given personally; or
 
-  - **(b)** sent by post addressed to the person for whom it is intended at the person's last known postal, business, or residential address; or
+  - **(b)** sent by post addressed to the person for whom it is intended at the person’s last known postal, business, or residential address; or
 
-  - **(c)** transmitted by fax addressed to the person for whom it is intended at the person's fax number; or
+  - **(c)** transmitted by fax addressed to the person for whom it is intended at the person’s fax number; or
 
   - **(d)** sent or transmitted by any other means (including electronic means) acceptable to the person for whom it is intended.
 
@@ -18,7 +18,7 @@
 
 - **(3)** Subsection (1) does not apply to—
 
-  - **(a)** notification of any matter in the *Gazette* ; or
+  - **(a)** notification of any matter in the *Gazette*; or
 
   - **(b)** public notification; or
 

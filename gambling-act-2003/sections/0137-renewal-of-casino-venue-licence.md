@@ -4,7 +4,7 @@
 
   - **(a)** the applicant and persons with a significant influence are suitable in terms of section 124; and
 
-  - **(b)** the applicant's compliance record, and that of persons with a significant influence, is satisfactory; and
+  - **(b)** the applicant’s compliance record, and that of persons with a significant influence, is satisfactory; and
 
   - **(c)** renewing the licence will result in a net benefit—
 

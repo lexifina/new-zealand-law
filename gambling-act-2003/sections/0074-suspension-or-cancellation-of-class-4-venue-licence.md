@@ -14,8 +14,8 @@
 
     - **(ii)** a renewal or an amendment of a class 4 venue licence; or
 
-    - **(iii)** a class 4 operator's licence; or
+    - **(iii)** a class 4 operator’s licence; or
 
-    - **(iv)** a renewal or an amendment of a class 4 operator's licence.
+    - **(iv)** a renewal or an amendment of a class 4 operator’s licence.
 
 - **(2)** In deciding whether to suspend or cancel a class 4 venue licence, the Secretary must take into account the matters in section 67.

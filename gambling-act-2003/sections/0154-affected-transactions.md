@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 15 December 2005, by section 8 Gambling Amendment Act (No 2) 2005 (2005 No 104) by inserting the words a person with a significant influence as after the word approve.
+- Section 154(3): amended, on 15 December 2005, by section 8 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).

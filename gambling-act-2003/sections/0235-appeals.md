@@ -10,6 +10,6 @@
 
   - **(b)** with the leave of the Court of Appeal.
 
-- **(4)** An appeal under subsection (1) or subsection (3) must be made within 15 working days of the date of the notice of the Gambling Commission's decision, or any longer period that the High Court or the Court of Appeal may allow.
+- **(4)** An appeal under subsection (1) or subsection (3) must be made within 15 working days of the date of the notice of the Gambling Commission’s decision, or any longer period that the High Court or the Court of Appeal may allow.
 
 - **(5)** There is no appeal to a court against a decision of the Gambling Commission in performing the functions in section 224(1)(g) to (q).

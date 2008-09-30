@@ -6,7 +6,7 @@
 
     - **(i)** been convicted of a relevant offence:
 
-    - **(ii)** held, or been a key person in relation to, a class 3 or class 4 operator's licence, a class 4 venue licence, a casino licence, or a licensed promoter's licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
+    - **(ii)** held, or been a key person in relation to, a class 3 or class 4 operator’s licence, a class 4 venue licence, a casino licence, or a licensed promoter’s licence under this Act or any licence under previous gaming Acts that has been cancelled, suspended, or for which an application for renewal has been refused:
 
     - **(iii)** been placed in receivership, gone into liquidation, or been adjudged bankrupt:
 

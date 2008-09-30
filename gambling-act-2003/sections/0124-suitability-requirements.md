@@ -1,6 +1,6 @@
 # Section 124: Suitability requirements
 
-- **(1)** A casino operator's licence must not be granted and a casino venue licence must not be renewed unless the Gambling Commission is satisfied that the applicant and persons with a significant influence are suitable.
+- **(1)** A casino operator’s licence must not be granted and a casino venue licence must not be renewed unless the Gambling Commission is satisfied that the applicant and persons with a significant influence are suitable.
 
 - **(2)** In considering whether an applicant or person with a significant influence is suitable, the Gambling Commission must take into account the following matters:
 
@@ -12,7 +12,7 @@
 
     - **(iii)** whether the applicant or person with a significant influence has been disciplined in any way during previous involvement with a casino; and
 
-    - **(iv)** any other matters raised in the police report, and the report of any Government agency to which the application is referred, provided under section 125; and
+    - **(iv)** any other matters raised in the Police report, and the report of any government agency to which the application is referred, provided under section 125; and
 
   - **(b)** the financial position of the applicant or person with a significant influence, including—
 
@@ -36,6 +36,6 @@
 
     - **(ii)** the nature of all relevant interests in the financial and management structure of the applicant; and
 
-    - **(iii)** whether all such interests encourage the applicant's effective compliance with the Act; and
+    - **(iii)** whether all such interests encourage the applicant’s effective compliance with the Act; and
 
   - **(e)** any other matter the Gambling Commission considers relevant.

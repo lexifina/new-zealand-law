@@ -6,7 +6,7 @@
 
   - **(a)** a report on the meetings and activities of the committee during that financial year or longer period; and
 
-  - **(b)** a copy of the committee's audited accounts for the committee's final year or, if the committee's final accounts span a longer period, that longer period.
+  - **(b)** a copy of the committee’s audited accounts for the committee’s final year or, if the committee’s final accounts span a longer period, that longer period.
 
 - **(3)** The Minister must present the report and audited accounts to the House of Representatives as soon as practicable after the Minister receives them.
 

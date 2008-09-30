@@ -26,4 +26,6 @@
 
 ## History
 
-- Section 100 was amended, as from 15 December 2005, by section 6 Gambling Amendment Act (No 2) 2005 (2005 No 104) by substituting the words class 4 for the word gambling wherever it appears.
+- Section 100(1)(a): amended, on 15 December 2005, by section 6 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 100(3)(b): amended, on 15 December 2005, by section 6 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 100(4): amended, on 15 December 2005, by section 6 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).

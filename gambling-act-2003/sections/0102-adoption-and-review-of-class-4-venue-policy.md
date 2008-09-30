@@ -4,7 +4,7 @@
 
   - **(a)** each society that holds a class 4 venue licence for a venue in the territorial authority district; and
 
-  - **(b)** organisations representing Maori in the territorial authority district.
+  - **(b)** organisations representing Māori in the territorial authority district.
 
 - **(2)** A policy may be amended or replaced only in accordance with the special consultative procedure, and this section applies to that amendment or replacement.
 

@@ -4,7 +4,7 @@
 
   - **(a)** by the Secretary, in the circumstances described in this section; or
 
-  - **(b)** by the Gambling Commission, on appeal from a decision of the Secretary, on application for a casino operator's licence, on application for renewal of a casino venue licence, and on application for approval of a proposed transferee or alienee of a licence.
+  - **(b)** by the Gambling Commission, on appeal from a decision of the Secretary, on application for a casino operator’s licence, on application for renewal of a casino venue licence, and on application for approval of a proposed transferee or alienee of a licence.
 
 - **(2)** In the circumstances described in subsection (3), the Secretary—
 
@@ -26,7 +26,7 @@
 
 - **(5)** In assessing suitability, the Secretary has the powers, and other persons have the obligations, in section 125 as if references to the Gambling Commission were references to the Secretary.
 
-- **(6)** The Secretary must notify the person investigated, and each casino licence holder to whom the decision directly relates, of the Secretary's decisions under subsection (2).
+- **(6)** The Secretary must notify the person investigated, and each casino licence holder to whom the decision directly relates, of the Secretary’s decisions under subsection (2).
 
 - **(7)** If the Secretary refuses to approve a person as an associated person under this section, the person must not acquire or continue to hold the position or interest that confers the significant influence in the casino.
 

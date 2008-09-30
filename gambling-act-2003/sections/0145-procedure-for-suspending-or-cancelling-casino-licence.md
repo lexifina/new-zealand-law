@@ -20,7 +20,7 @@
 
   - **(a)** fix the earliest practicable date for the hearing; and
 
-  - **(b)** give at least 20 working days' notice of the date, time, and place of the hearing to the persons referred to in subsection (2)(b).
+  - **(b)** give at least 20 working days’ notice of the date, time, and place of the hearing to the persons referred to in subsection (2)(b).
 
 - **(5)** The Secretary and the persons referred to in subsection (2)(b) are entitled to produce evidence and to appear and be heard at the hearing, personally or by counsel or agent, and to call, examine, and cross-examine witnesses.
 

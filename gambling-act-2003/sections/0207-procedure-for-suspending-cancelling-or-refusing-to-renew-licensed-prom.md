@@ -1,12 +1,12 @@
-# Section 207: Procedure for suspending, cancelling, or refusing to renew licensed promoter's licence
+# Section 207: Procedure for suspending, cancelling, or refusing to renew licensed promoter’s licence
 
-- **(1)** If the Secretary proposes to suspend, cancel, or refuse to renew a licensed promoter's licence, the Secretary must notify the licensed promoter of—
+- **(1)** If the Secretary proposes to suspend, cancel, or refuse to renew a licensed promoter’s licence, the Secretary must notify the licensed promoter of—
 
   - **(a)** the proposal to suspend, cancel, or refuse to renew the licence; and
 
   - **(b)** the reason for the proposed suspension, cancellation, or refusal; and
 
-  - **(c)** the licensed promoter's rights, and the procedure to be followed,—
+  - **(c)** the licensed promoter’s rights, and the procedure to be followed,—
 
     - **(i)** before the suspension or cancellation takes effect; or
 
@@ -20,7 +20,7 @@
 
 - **(3)** The Secretary must consider any submissions made by the licensed promoter.
 
-- **(4)** If the Secretary decides to suspend a licensed promoter's licence, the Secretary must notify the licensed promoter of—
+- **(4)** If the Secretary decides to suspend a licensed promoter’s licence, the Secretary must notify the licensed promoter of—
 
   - **(a)** the date that the suspension takes effect, being the date of the notice or a specified date after the date of the notice; and
 
@@ -32,7 +32,7 @@
 
   - **(e)** the consequences of not dealing with the matters identified.
 
-- **(5)** If the Secretary decides to cancel or refuse to renew a licensed promoter's licence, the Secretary must notify the licensed promoter of,—
+- **(5)** If the Secretary decides to cancel or refuse to renew a licensed promoter’s licence, the Secretary must notify the licensed promoter of,—
 
   - **(a)** for a cancellation, the date on which it takes effect and the reason for the cancellation:
 

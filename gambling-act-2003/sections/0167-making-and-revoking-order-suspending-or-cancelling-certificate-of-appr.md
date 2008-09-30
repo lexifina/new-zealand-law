@@ -24,4 +24,4 @@
 
 - **(5)** The Secretary may revoke the suspension of a certificate of approval if the Secretary is satisfied that the matters for which the suspension was imposed have been resolved (where possible) and that it would be just to revoke the suspension.
 
-- **(6)** A holder of a certificate of approval is not entitled to a refund of fees paid if the Secretary suspends or cancels the person's certificate of approval.
+- **(6)** A holder of a certificate of approval is not entitled to a refund of fees paid if the Secretary suspends or cancels the person’s certificate of approval.

@@ -18,6 +18,6 @@
 
   - **(c)** there is a vacancy in the membership of the Gambling Commission.
 
-- **(7)** Unless the Gambling Commissioner sooner vacates office under section 223, a Gambling Commissioner continues in office until a successor is appointed, despite the expiry of the Gambling Commissioner's term of office.
+- **(7)** Unless the Gambling Commissioner sooner vacates office under section 223, a Gambling Commissioner continues in office until a successor is appointed, despite the expiry of the Gambling Commissioner’s term of office.
 
 - **(8)** A Gambling Commissioner is not employed in the Government service for the purposes of the Government Superannuation Fund Act 1956 or the State services for the purposes of the State Sector Act 1988 only because the person is a Gambling Commissioner.

@@ -10,7 +10,7 @@
 
     - **(ii)** the employee is offered, and accepts, other employment in the Department.
 
-- **(2)** **Equivalent employment** to the employee's employment in the Authority is employment in the Department—
+- **(2)** **Equivalent employment** to the employee’s employment in the Authority is employment in the Department—
 
   - **(a)** in substantially the same position; and
 

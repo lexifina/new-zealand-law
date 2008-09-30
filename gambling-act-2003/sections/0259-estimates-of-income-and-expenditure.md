@@ -1,6 +1,6 @@
 # Section 259: Estimates of income and expenditure
 
-- **(1)** The Lotteries Commission must, before 1 June in each financial year, prepare and submit to the Minister an estimate of the Commission's income and expenditure for the next financial year.
+- **(1)** The Lotteries Commission must, before 1 June in each financial year, prepare and submit to the Minister an estimate of the Commission’s income and expenditure for the next financial year.
 
 - **(2)** The estimate must be approved by the Minister either—
 

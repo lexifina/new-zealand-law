@@ -1,8 +1,8 @@
 # Section 224: Functions of Gambling Commission
 
-- **(1)** The Gambling Commission's functions are to—
+- **(1)** The Gambling Commission’s functions are to—
 
-  - **(a)** consider and decide whether to grant applications for casino operator's licences:
+  - **(a)** consider and decide whether to grant applications for casino operator’s licences:
 
   - **(b)** consider and decide whether to grant applications for the renewal of casino venue licences:
 
@@ -26,19 +26,19 @@
 
   - **(h)** consider and decide appeals on—
 
-    - **(i)** unsuccessful applications for a licensed promoter's licence; and
+    - **(i)** unsuccessful applications for a licensed promoter’s licence; and
 
-    - **(ii)** a decision by the Secretary to cancel, suspend, or refuse to renew a licensed promoter's licence; and
+    - **(ii)** a decision by the Secretary to cancel, suspend, or refuse to renew a licensed promoter’s licence; and
 
-    - **(iii)** a decision by the Secretary to amend or revoke a condition of, or add a new condition to, a licensed promoter's licence:
+    - **(iii)** a decision by the Secretary to amend or revoke a condition of, or add a new condition to, a licensed promoter’s licence:
 
   - **(i)** consider and decide appeals on—
 
-    - **(i)** unsuccessful applications for a class 3 operator's licence, class 4 operator's licence, or class 4 venue licence; and
+    - **(i)** unsuccessful applications for a class 3 operator’s licence, class 4 operator’s licence, or class 4 venue licence; and
 
-    - **(ii)** a decision by the Secretary to cancel or suspend or refuse to renew or amend a class 3 operator's licence, class 4 operator's licence, or class 4 venue licence; and
+    - **(ii)** a decision by the Secretary to cancel or suspend or refuse to renew or amend a class 3 operator’s licence, class 4 operator’s licence, or class 4 venue licence; and
 
-    - **(iii)** a decision by the Secretary to amend or revoke a condition of, or add a new condition to, a class 3 operator's licence, class 4 operator's licence, or class 4 venue licence:
+    - **(iii)** a decision by the Secretary to amend or revoke a condition of, or add a new condition to, a class 3 operator’s licence, class 4 operator’s licence, or class 4 venue licence:
 
   - **(j)** consider and decide appeals on—
 
@@ -56,7 +56,7 @@
 
   - **(o)** facilitate a meeting and advise the responsible Ministers on the proposed problem gambling levy in accordance with the process established under sections 317 to 325:
 
-  - **(p)** advise the Minister on matters relating to the performance of its functions or the administration of this Act, either at the Minister's request or on its own initiative:
+  - **(p)** advise the Minister on matters relating to the performance of its functions or the administration of this Act, either at the Minister’s request or on its own initiative:
 
   - **(q)** exercise any other functions that are given to the Gambling Commission by this Act or by another enactment.
 

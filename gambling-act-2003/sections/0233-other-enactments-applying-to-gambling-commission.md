@@ -12,4 +12,4 @@ The following enactments apply to the Gambling Commission:
 
 ## History
 
-- Paragraph (d) was substituted, as from 21 April 2005, by section 67(1) Public Records Act 2005 (2005 No 40).
+- Section 233(d): substituted, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).

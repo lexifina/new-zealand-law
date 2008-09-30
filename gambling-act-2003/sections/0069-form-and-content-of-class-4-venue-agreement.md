@@ -16,4 +16,4 @@
 
 - **(3)** The expiry date of a class 4 venue agreement may be overridden by anything to the contrary in this Act, game rules, minimum standards, or licence conditions but, in any case, must not be later than 3 years after the date of the venue agreement.
 
-- **(4)** Approval of a class 4 venue agreement lapses if the corporate society ceases to hold a class 4 operator's licence or a class 4 venue licence for that venue.
+- **(4)** Approval of a class 4 venue agreement lapses if the corporate society ceases to hold a class 4 operator’s licence or a class 4 venue licence for that venue.

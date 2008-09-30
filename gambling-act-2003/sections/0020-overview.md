@@ -6,11 +6,11 @@
 
   - **(b)** class 2 gambling (no licence required):
 
-  - **(c)** class 3 gambling (class 3 operator's licence required):
+  - **(c)** class 3 gambling (class 3 operator’s licence required):
 
-  - **(d)** class 4 gambling (class 4 operator's and venue licences required):
+  - **(d)** class 4 gambling (class 4 operator’s and venue licences required):
 
-  - **(e)** casino gambling (casino operator's and venue licences required):
+  - **(e)** casino gambling (casino operator’s and venue licences required):
 
   - **(f)** gambling conducted by the Lotteries Commission.
 

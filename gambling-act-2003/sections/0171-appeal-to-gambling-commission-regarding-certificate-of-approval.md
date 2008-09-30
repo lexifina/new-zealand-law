@@ -6,7 +6,7 @@
 
   - **(b)** suspend or cancel a certificate of approval held by the person.
 
-- **(2)** An appeal must be in writing and must be made within 15 working days after the date of notice of the Secretary's decision, or any longer time that the Gambling Commission allows if an application for an extension is made within the 15-day period.
+- **(2)** An appeal must be in writing and must be made within 15 working days after the date of notice of the Secretary’s decision, or any longer time that the Gambling Commission allows if an application for an extension is made within the 15-day period.
 
 - **(3)** The Gambling Commission—
 

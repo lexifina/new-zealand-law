@@ -6,7 +6,7 @@
 
   - **(b)** is found in the gambling area of a casino.
 
-- **(2)** Every holder of a casino operator's licence commits an offence who allows a person under 20 years—
+- **(2)** Every holder of a casino operator’s licence commits an offence who allows a person under 20 years—
 
   - **(a)** to participate in casino gambling; or
 

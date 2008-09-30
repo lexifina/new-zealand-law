@@ -16,6 +16,6 @@
 
 - **(5)** The Secretary must refuse to amend a class 4 venue licence if—
 
-  - **(a)** any investigations earned out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in section 67; or
+  - **(a)** any investigations carried out by the Secretary cause the Secretary not to be satisfied about any of the matters specified in section 67; or
 
   - **(b)** the Secretary is not satisfied that the applicant will comply with all relevant requirements of this Act, licence conditions, game rules, and minimum standards.

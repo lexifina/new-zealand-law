@@ -1,6 +1,6 @@
 # Section 357: Issue of infringement notice
 
-- **(1)** If a gambling inspector or member of the police has reasonable grounds to believe that a person is committing, or has committed, an infringement offence, the gambling inspector or member of the police may issue an infringement notice to the person for the offence.
+- **(1)** If a gambling inspector or constable has reasonable grounds to believe that a person is committing, or has committed, an infringement offence, the gambling inspector or constable may issue an infringement notice to the person for the offence.
 
 - **(2)** An infringement notice may be served—
 
@@ -29,3 +29,7 @@
   - **(h)** any other particulars as may be prescribed.
 
 - **(5)** Different forms of infringement notices may be prescribed for different kinds of infringement offences.
+
+## History
+
+- Section 357(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

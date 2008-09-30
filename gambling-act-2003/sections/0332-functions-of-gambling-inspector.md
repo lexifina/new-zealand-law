@@ -16,4 +16,4 @@ A gambling inspector must ensure, to the extent that is reasonably practicable, 
 
 - **(g)** reporting to the Gambling Commission on any matter requested by the Gambling Commission:
 
-- **(h)** reporting to the Secretary on any matters relating to the gambling inspector's functions.
+- **(h)** reporting to the Secretary on any matters relating to the gambling inspector’s functions.

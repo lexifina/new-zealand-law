@@ -12,6 +12,6 @@
 
 - **(3)** Opportunities for casino gambling are not increased—
 
-  - **(a)** by increases, in the Auckland casino, that comply with the Order for the Variation of Conditions of Casino Premises Licence dated 6 December 2002:
+  - **(a)** by increases, in the Auckland casino, that comply with the Order for the Variation of Conditions of Casino Premises Licence dated 6 December 2002:
 
   - **(b)** by gambling conducted by the New Zealand Racing Board referred to in section 120.

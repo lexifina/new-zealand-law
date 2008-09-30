@@ -4,6 +4,10 @@
 
 - **(2)** In proceedings for an illegal gambling offence, it is not necessary for the prosecution to prove—
 
-  - **(a)** that the person actually used the gambling equipment in the presence of a gambling inspector or a member of the police; or
+  - **(a)** that the person actually used the gambling equipment in the presence of a gambling inspector or a constable; or
 
   - **(b)** that the person found using the gambling equipment had paid for the right to participate.
+
+## History
+
+- Section 361(2)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

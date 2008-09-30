@@ -1,15 +1,15 @@
 # Schedule 6: Infringement offences
 
-*Made under ss 4, 356-360*
+*Made under ss 4, 356–360*
 
-| Provision | Description of offence | Fees ($) |
+| *Provision* | *Description of offence* | *Fees**($)* |
 | --- | --- | --- |
 | s 16 | Advertising overseas gambling prohibited | $5,000 |
 | s 82 | Certain information that must be displayed at class 4 venue | $2,500 |
 | s 83 | Obligation to provide information on disposal of gaming machines | $2,500 |
 | s 84 | Prohibition on certain gaming machines in class 4 venue | $5,000 |
 | s 104 | Requirement to bank gaming machine profits | $2,500 |
-| s 105 | Requirement to bank interest, investment return, etc on gaming machine profits | $2,500 |
+| s 105 | Requirement to bank interest, investment return, etc, on gaming machine profits | $2,500 |
 | s 110 | Publication requirements for corporate societies | $2,500 |
 | s 117 | Failure to provide information Secretary requires for investigation and audit | $2,500 |
 | s 121 | Casino branding | $5,000 |

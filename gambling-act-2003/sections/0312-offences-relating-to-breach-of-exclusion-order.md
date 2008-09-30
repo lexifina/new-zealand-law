@@ -6,9 +6,9 @@
 
   - **(b)** in breach of a condition of re-entry imposed under section 309(4) or section 310(2).
 
-- **(2)** Every venue manager, or holder of a casino operator's licence, commits an offence who, after having received a request under section 310(1), knowingly fails to issue an exclusion order to a self-identified problem gambler.
+- **(2)** Every venue manager, or holder of a casino operator’s licence, commits an offence who, after having received a request under section 310(1), knowingly fails to issue an exclusion order to a self-identified problem gambler.
 
-- **(3)** Every venue manager, or holder of a casino operator's licence, or person acting on behalf of either of those persons, commits an offence who knowingly allows a person to enter the gambling area of a class 4 venue or casino venue, or knowingly fails to remove a person who has entered those areas,—
+- **(3)** Every venue manager, or holder of a casino operator’s licence, or person acting on behalf of either of those persons, commits an offence who knowingly allows a person to enter the gambling area of a class 4 venue or casino venue, or knowingly fails to remove a person who has entered those areas,—
 
   - **(a)** in breach of an exclusion order issued under section 310(1); or
 

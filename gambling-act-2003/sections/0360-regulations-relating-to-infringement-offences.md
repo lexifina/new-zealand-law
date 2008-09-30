@@ -14,4 +14,4 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 ## History
 
-- Paragraph (b) was amended, as from 15 December 2005, by section 10 Gambling Amendment Act (No 2) 2005 (2005 No 104) by omitting the word maximum.
+- Section 360(b): amended, on 15 December 2005, by section 10 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).

@@ -14,6 +14,6 @@
 
 - **(5)** The Secretary must notify the holder of the casino licence and other persons affected of—
 
-  - **(a)** the Secretary's decision concerning the proposal and the reasons for the decision; and
+  - **(a)** the Secretary’s decision concerning the proposal and the reasons for the decision; and
 
   - **(b)** the right to appeal the decision and the process for an appeal.

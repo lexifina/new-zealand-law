@@ -8,10 +8,10 @@
 
   - **(c)** the serial number and model of each gaming machine at each class 4 venue (on the day 3 days after the commencement of this section).
 
-- **(2)** If the Secretary decides to cancel a class 4 operator's licence because a society has not complied with subsection (1)—
+- **(2)** If the Secretary decides to cancel a class 4 operator’s licence because a society has not complied with subsection (1)—
 
   - **(a)** the Secretary is not required to follow the cancellation procedure under section 59; and
 
-  - **(b)** the Secretary must notify the society that the class 4 operator's licence is cancelled from the date of notification; and
+  - **(b)** the Secretary must notify the society that the class 4 operator’s licence is cancelled from the date of notification; and
 
   - **(c)** there is no right of appeal from the decision.

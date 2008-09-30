@@ -58,6 +58,6 @@
 
   - **(b)** the process to be followed for an appeal under section 77.
 
-- **(5)** Despite subsection (1)(b), a class 4 venue licence expires on the date that a class 4 operator's licence held by the corporate society that holds the class 4 venue licence is surrendered, expires, or is cancelled.
+- **(5)** Despite subsection (1)(b), a class 4 venue licence expires on the date that a class 4 operator’s licence held by the corporate society that holds the class 4 venue licence is surrendered, expires, or is cancelled.
 
 - **(6)** For the purposes of subsection (1)(i), if the class 4 venue is a racecourse, the primary activity of the venue must be treated as including the provision of sports, recreation, entertainment, and convention facilities.

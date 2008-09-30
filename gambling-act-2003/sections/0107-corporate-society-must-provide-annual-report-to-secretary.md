@@ -6,13 +6,13 @@
 
   - **(a)** the information described in section 108; and
 
-  - **(b)** an auditor's report on the information contained in the report.
+  - **(b)** an auditor’s report on the information contained in the report.
 
 - **(3)** The first financial year for which a corporate society must provide an annual report is the financial year that commences after the commencement of this section.
 
 - **(4)** The requirements of this section are in addition to any other reporting requirements imposed on the corporate society in or under this Act or any other enactment.
 
-- **(5)** This section does not limit the Secretary's power to require other financial information in accordance with this Act.
+- **(5)** This section does not limit the Secretary’s power to require other financial information in accordance with this Act.
 
 - **(6)** In this section, **auditor** means,—
 

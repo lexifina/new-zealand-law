@@ -16,7 +16,7 @@
 
 - **(3)** A rule, amendment, or revocation made under subsection (1) does not take effect before the notice in the *Gazette* about that rule, amendment, or revocation, required by subsection (2), takes effect.
 
-- **(4)** The Secretary may require the holder of a class 4 operator's licence or a casino operator's licence to display game rules prominently at a place used for gambling or on or near to gambling equipment.
+- **(4)** The Secretary may require the holder of a class 4 operator’s licence or a casino operator’s licence to display game rules prominently at a place used for gambling or on or near to gambling equipment.
 
 - **(5)** If no game rules exist in respect of a particular gambling activity, a person may apply to the Secretary for the approval of game rules in relation to the activity.
 
@@ -30,4 +30,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 15 December 2005, by section 11 Gambling Amendment Act (No 2) 2005 (2005 No 104) by inserting the words , categories, classes, or forms of gambling after the word games in both places where it appears.
+- Section 367(1)(a): amended, on 15 December 2005, by section 11 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 367(1)(b): amended, on 15 December 2005, by section 11 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).

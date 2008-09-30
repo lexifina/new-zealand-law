@@ -52,6 +52,6 @@ The requirements for class 2 gambling are that—
 
   - **(ii)** the name of each person who conducted the gambling, and any remuneration paid to, or received by, the person for doing so:
 
-- **(m)** if a prize or reward is unclaimed within 3 months of the declaration of a result, it may be disposed of according to the Secretary's directions:
+- **(m)** if a prize or reward is unclaimed within 3 months of the declaration of a result, it may be disposed of according to the Secretary’s directions:
 
 - **(n)** if a prize or reward is unclaimed within 3 months of the declaration of a result, the society must notify the Secretary within 10 working days.

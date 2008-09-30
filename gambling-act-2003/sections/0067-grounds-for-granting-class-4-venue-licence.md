@@ -1,8 +1,8 @@
 # Section 67: Grounds for granting class 4 venue licence
 
-- **(1)** The Secretary must refuse to grant a class 4 venue licence unless the Secretary is satisfied that
+- **(1)** The Secretary must refuse to grant a class 4 venue licence unless the Secretary is satisfied that—
 
-  - **(a)** the applicant holds a class 4 operator's licence; and
+  - **(a)** the applicant holds a class 4 operator’s licence; and
 
   - **(b)** the possibility of persons under 18 years old gaining access to class 4 gambling at the class 4 venue is minimal; and
 
@@ -12,7 +12,7 @@
 
     - **(ii)** venue personnel; and
 
-  - **(d)** any investigations earned out by the Secretary do not cause the Secretary not to be satisfied about the suitability of any other key person, in terms of section 68; and
+  - **(d)** any investigations carried out by the Secretary do not cause the Secretary not to be satisfied about the suitability of any other key person, in terms of section 68; and
 
   - **(e)** if the application relates to a class 4 venue that is licensed to another corporate society, the other corporate society has surrendered its class 4 venue licence for the venue; and
 
@@ -34,7 +34,7 @@
 
   - **(l)** for a class 4 venue that is not established before the commencement of this section, the class 4 venue is not to be part of a place at which another class 4 venue or a casino is located; and
 
-  - **(m)** for an application to which section 65(3) applies, no person will be both a key person in relation to the relevant class 4 operator's licence and a key person in relation to the class 4 venue licence; and
+  - **(m)** for an application to which section 65(3) applies, no person will be both a key person in relation to the relevant class 4 operator’s licence and a key person in relation to the class 4 venue licence; and
 
   - **(n)** if the New Zealand Racing Board is the applicant, the class 4 venue is either—
 

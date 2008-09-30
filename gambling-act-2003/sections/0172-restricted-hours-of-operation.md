@@ -1,6 +1,6 @@
 # Section 172: Restricted hours of operation
 
-- **(1)** A holder of a casino licence must not conduct casino gambling on Christmas Day, Good Friday, or on Anzac Day between the hours of 3 am and 1 pm.
+- **(1)** A holder of a casino licence must not conduct casino gambling on Christmas Day, Good Friday, or on Anzac Day between the hours of 3 am and 1 pm.
 
 - **(2)** A holder of a casino licence who contravenes subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
 

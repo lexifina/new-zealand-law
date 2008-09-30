@@ -1,10 +1,10 @@
 # Section 104: Gaming machine profits must be banked
 
-- **(1)** A venue manager must bank all gaming machine profits from class 4 gambling into a dedicated account at a registered bank in the name of the holder of the class 4 operator's licence.
+- **(1)** A venue manager must bank all gaming machine profits from class 4 gambling into a dedicated account at a registered bank in the name of the holder of the class 4 operator’s licence.
 
 - **(2)** The gaming machine profits must be banked within the time frame specified in regulations made under section 371 or, if no time frame is specified, as soon as reasonably practicable.
 
-- **(3)** If a venue manager contravenes this section, the holder of the class 4 operator's licence—
+- **(3)** If a venue manager contravenes this section, the holder of the class 4 operator’s licence—
 
   - **(a)** must take immediate steps to disconnect all gaming machines at the class 4 venue and advise the Secretary of the disconnection; and
 
@@ -16,4 +16,5 @@
 
 ## History
 
-- Subsection (5) was substituted, as from 15 December 2005, by section 7 Gambling Amendment Act (No 2) 2005 (2005 No 104).
+- Section 104(2): time frame specified as within 5 working days beginning on the day that the profits are, or ought to be, calculated, on 6 April 2006, by regulation 4 of the Gambling (Class 4 Banking) Regulations 2006 (SR 2006/40).
+- Section 104(5): substituted, on 15 December 2005, by section 7 of the Gambling Amendment Act (No 2) 2005 (2005 No 104).

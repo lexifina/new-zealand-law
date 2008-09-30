@@ -10,4 +10,4 @@
 
   - **(c)** the member of the House of Representatives who is for the time being the Leader of the Opposition:
 
-  - **(d)** 3 persons appointed by the Governor-General having regard to the appointees' knowledge, skills, and experience relating to the functions and powers of the Board.
+  - **(d)** 3 persons appointed by the Governor-General having regard to the appointees’ knowledge, skills, and experience relating to the functions and powers of the Board.

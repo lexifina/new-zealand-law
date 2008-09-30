@@ -10,7 +10,7 @@
 
 - **(5)** A casino venue agreement expires according to its terms or when—
 
-  - **(a)** a party to the casino venue agreement surrenders the party's casino licence; or
+  - **(a)** a party to the casino venue agreement surrenders the party’s casino licence; or
 
   - **(b)** the casino venue licence expires and is not renewed; or
 

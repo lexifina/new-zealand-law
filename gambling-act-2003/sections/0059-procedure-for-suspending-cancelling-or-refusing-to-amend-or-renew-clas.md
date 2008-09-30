@@ -1,12 +1,12 @@
-# Section 59: Procedure for suspending, cancelling, or refusing to amend or renew class 4 operator's licence
+# Section 59: Procedure for suspending, cancelling, or refusing to amend or renew class 4 operator’s licence
 
-- **(1)** If the Secretary proposes to suspend, cancel, or refuse to amend or renew a class 4 operator's licence, the Secretary must notify the corporate society of—
+- **(1)** If the Secretary proposes to suspend, cancel, or refuse to amend or renew a class 4 operator’s licence, the Secretary must notify the corporate society of—
 
   - **(a)** the proposal to suspend, cancel, or refuse to amend or renew the licence; and
 
   - **(b)** the reason for the proposed suspension, cancellation, or refusal; and
 
-  - **(c)** the corporate society's rights, and the procedure to be followed—
+  - **(c)** the corporate society’s rights, and the procedure to be followed—
 
     - **(i)** before the suspension or cancellation takes effect; or
 

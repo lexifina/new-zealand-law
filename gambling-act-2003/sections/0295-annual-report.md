@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words section 150(3) of the Crown Entities Act 2004 for the words section 44A of the Public Finance Act 1989.
+- Section 295(2): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

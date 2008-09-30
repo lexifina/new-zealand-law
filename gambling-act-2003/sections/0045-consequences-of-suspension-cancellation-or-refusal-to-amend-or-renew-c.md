@@ -1,6 +1,6 @@
-# Section 45: Consequences of suspension, cancellation, or refusal to amend or renew class 3 operator's licence
+# Section 45: Consequences of suspension, cancellation, or refusal to amend or renew class 3 operator’s licence
 
-- **(1)** The suspension or cancellation of, or refusal to amend or renew, a class 3 operator's licence does not affect—
+- **(1)** The suspension or cancellation of, or refusal to amend or renew, a class 3 operator’s licence does not affect—
 
   - **(a)** the obligation of the society to apply or distribute the net proceeds from the class 3 gambling in accordance with this Act and the licence; and
 
@@ -14,4 +14,4 @@
 
 - **(5)** Subject to section 47, a licence that is suspended or cancelled or refused to be renewed or amended remains in force or unchanged (as the case may be) until the period for making an appeal expires.
 
-- **(6)** A society is not entitled to a refund of fees, taxes, or levies paid in relation to class 3 gambling if the Secretary suspends, cancels, or refuses to amend or renew its class 3 operator's licence.
+- **(6)** A society is not entitled to a refund of fees, taxes, or levies paid in relation to class 3 gambling if the Secretary suspends, cancels, or refuses to amend or renew its class 3 operator’s licence.

@@ -12,4 +12,8 @@
 
   - **(e)** any special conditions set out in the warrant.
 
-- **(2)** A search warrant must be directed generally to every gambling inspector and every member of the police.
+- **(2)** A search warrant must be directed generally to every gambling inspector and every constable.
+
+## History
+
+- Section 341(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

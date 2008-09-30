@@ -14,4 +14,4 @@
 
 - **(2)** A key person in relation to a venue who contravenes this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
 
-- **(3)** A key person in relation to an operator's licence or the holder of a class 4 operator's licence who knowingly allows a key person in relation to a venue to contravene this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(3)** A key person in relation to an operator’s licence or the holder of a class 4 operator’s licence who knowingly allows a key person in relation to a venue to contravene this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.

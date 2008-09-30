@@ -10,13 +10,13 @@
 
     - **(iii)** whether the applicant has been disciplined in any way during previous involvement with a casino; and
 
-    - **(iv)** any other matters raised in a police or other report provided under section 160; and
+    - **(iv)** any other matters raised in a Police or other report provided under section 160; and
 
   - **(b)** the financial position of the applicant, including—
 
     - **(i)** whether the applicant has been adjudged bankrupt; and
 
-    - **(ii)** whether the applicant was directly involved in the management of a company that went into receivership or liquidation during the period of the applicant's involvement; and
+    - **(ii)** whether the applicant was directly involved in the management of a company that went into receivership or liquidation during the period of the applicant’s involvement; and
 
     - **(iii)** the credit history of the applicant.
 

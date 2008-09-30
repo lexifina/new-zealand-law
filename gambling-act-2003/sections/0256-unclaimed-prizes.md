@@ -9,7 +9,7 @@
 - **(2)** If rules made under section 243 or provisions specified by the Minister under section 244(1)(a) do not provide for the retention of an unclaimed prize in the lottery prize fund account, then, at the expiry of the 12-month period that applies under subsection (1), the Lotteries Commission must pay the amount of the prize from the lottery prize fund account into such account opened under section 286 as the Secretary directs.
   The amount of the prize must then be dealt with as if it were part of the undistributed profits of New Zealand lotteries.
 
-- **(3)** For the purposes of this section, the date of closure of a New Zealand lottery that is an instant game is—
+- **(3)** For the purposes of this section, the **date of closure** of a New Zealand lottery that is an instant game is—
 
   - **(a)** the date on which the last ticket is sold, or any tickets remaining unsold are cancelled by the Lotteries Commission; or
 

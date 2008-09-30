@@ -6,7 +6,7 @@ Before deciding whether to renew a casino venue licence, the Gambling Commission
 
 - **(b)** the casino impact report; and
 
-- **(c)** any additional information or evidence provided by the applicant or person with a significant influence at the Gambling Commission's request; and
+- **(c)** any additional information or evidence provided by the applicant or person with a significant influence at the Gambling Commission’s request; and
 
 - **(d)** any written submissions and other written and oral evidence; and
 
