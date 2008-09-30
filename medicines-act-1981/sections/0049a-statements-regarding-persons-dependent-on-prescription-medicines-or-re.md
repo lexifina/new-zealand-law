@@ -24,7 +24,7 @@
 
   - **(gb)** Designated prescribers:
 
-  - **(h)** Members of the Police:
+  - **(h)** Police employees:
 
   - **(i)** Persons who deal in prescription medicines or restricted medicines in the course of business.
 
@@ -42,3 +42,4 @@
 - Subsection (3)(c) was substituted, as from 1 October 2002, by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
 - Subsection (3)(d) was substituted, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Subsection (3)(ga) and (gb) were inserted, as from 15 October 1999, by section 11 Medicines Amendment Act 1999 (1999 No 117).
+- Section 49A(3)(h): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
