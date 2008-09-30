@@ -39,8 +39,8 @@
 
 ### Part 2: Police bail
 
-- [Section 21: Defendant admitted to bail by member of police](sections/0021-defendant-admitted-to-bail-by-member-of-police.md)
-- [Section 22: Mode of taking bail bond by member of police](sections/0022-mode-of-taking-bail-bond-by-member-of-police.md)
+- [Section 21: Defendant admitted to bail by Police employee](sections/0021-defendant-admitted-to-bail-by-police-employee.md)
+- [Section 22: Mode of taking bail bond by Police employee](sections/0022-mode-of-taking-bail-bond-by-police-employee.md)
 - [Section 23: Bail and breach of protection order](sections/0023-bail-and-breach-of-protection-order.md)
 - [Section 24: Failure to answer police bail](sections/0024-failure-to-answer-police-bail.md)
 - [Section 25: Effect on bond of attendance or non-attendance of person bailed by member of police](sections/0025-effect-on-bond-of-attendance-or-non-attendance-of-person-bailed-by-mem.md)
