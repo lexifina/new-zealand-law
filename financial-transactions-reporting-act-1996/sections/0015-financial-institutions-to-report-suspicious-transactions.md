@@ -28,12 +28,14 @@
 
     - **(ii)** By such other means (including, without limitation, electronic mail or other similar means of communication) as may be agreed from time to time between the Commissioner and the financial institution concerned.
 
-- **(3)** Notwithstanding paragraph (a) or paragraph (ca) or paragraph (d) of subsection (2) of this section, where the urgency of the situation requires, a suspicious transaction report may be made orally to any member of the Police authorised for the purpose by the Commissioner, but in any such case the financial institution shall, as soon as practicable, forward to the Commissioner a suspicious transaction report that complies with the requirements of subsection (2) of this section.
+- **(3)** Notwithstanding paragraph (a) or paragraph (ca) or paragraph (d) of subsection (2) of this section, where the urgency of the situation requires, a suspicious transaction report may be made orally to any Police employee authorised for the purpose by the Commissioner, but in any such case the financial institution shall, as soon as practicable, forward to the Commissioner a suspicious transaction report that complies with the requirements of subsection (2) of this section.
 
-- **(4)** The Commissioner may confer the authority to receive a suspicious transaction report under subsection (3) of this section on any specified member of the Police or on members of the Police of any specified rank or class, or on any member or members of the Police for the time being holding any specified office or specified class of offices.
+- **(4)** The Commissioner may confer the authority to receive a suspicious transaction report under subsection (3) on any specified Police employee or on Police employees of any level of position, or on any Police employees for the time being holding any specified office or specified class of offices.
 
 ## History
 
 - Subsection (1) was amended, as from 18 October 2002, by section 77 Terrorism Suppression Act 2002 (2002 No 34) by inserting the words and to section 44(4) of the Terrorism Suppression Act 2002 after the words section 19 of this Act.
 - Subsection (2)(ca) was inserted, as from 3 June 1998, by section 2(1) Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 15(3): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (3) was amended, as from 3 June 1998, by section 2(2) Financial Transactions Reporting Amendment Act 1998 (1998 No 46) by inserting the words or paragraph (ca).
+- Section 15(4): substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

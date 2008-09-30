@@ -6,4 +6,8 @@ Notwithstanding any other enactment or any rule of law, any person who, in the c
 
 - **(b)** That the transaction is or may be relevant to the enforcement of the Proceeds of Crime Act 1991,—
 
-may report that transaction to any member of the Police.
+may report that transaction to any Police employee.
+
+## History
+
+- Section 16: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

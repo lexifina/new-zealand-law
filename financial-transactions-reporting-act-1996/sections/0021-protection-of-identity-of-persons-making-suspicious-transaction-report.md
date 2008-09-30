@@ -14,7 +14,7 @@
 
   - **(c)** Any information that discloses or is reasonably likely to disclose the existence of a suspicious transaction report.
 
-- **(2)** No member of the Police shall disclose any information to which this section applies except for one or more of the following purposes:
+- **(2)** No Police employee shall disclose any information to which this section applies except for one or more of the following purposes:
 
   - **(a)** The detection, investigation, and prosecution of—
 
@@ -35,5 +35,6 @@
 ## History
 
 - Subsection (1)(c) was inserted, as from 3 June 1998, by section 4(1) Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
+- Section 21(2): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (2)(a)(ii) was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting the expression section 243 for the expression section 257A.
 - Subsection (3) was amended, as from 3 June 1998, by section 4(2) Financial Transactions Reporting Amendment Act 1998 (1998 No 46) by substituting the word may for the words shall be required to.
