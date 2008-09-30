@@ -1,6 +1,6 @@
 # Section 29: Commissioner of Police to give information to Parliament
 
-The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section 65 of the Police Act 1958 the following information in respect of the period under review:
+The Commissioner of Police must include in every annual report prepared by the Commissioner for the purposes of section 101 of the Policing Act 2008 the following information in respect of the period under review:
 
 - **(a)** The number of applications for warrants made under section 14; and
 
@@ -31,4 +31,5 @@ The Commissioner of Police must include in every annual report prepared by the C
 ## History
 
 - Section 29 was substituted, as from 1 February 1998, by section 16 Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
+- Section 29: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Paragraph (f) was amended, as from 1 October 2003, by section 35 Crimes Amendment Act 2003 (2003 No 39) by substituting the words an interception device for the words a listening device in both places where they appear.

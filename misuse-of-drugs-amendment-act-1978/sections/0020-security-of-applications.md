@@ -12,7 +12,7 @@
 
 - **(6)** Where a matter is referred to a Judge pursuant to subsection (4) of this section, both the person requesting production of the documents and the member of the Police opposing production shall be given an opportunity to be heard.
 
-- **(7)** If the Judge is satisfied that information in any document the production of which is in dispute identifies or is likely to lead to the identification of a person who gave information to the Police, or of any member of the Police whose identity was concealed for the purpose of any relevant investigation and has not been subsequently revealed, he may, if he believes it in the public interest to do so, order that the whole or any specified part of the document be not produced.
+- **(7)** If the Judge is satisfied that information in any document the production of which is in dispute identifies or is likely to lead to the identification of a person who gave information to the Police, or of any Police employee whose identity was concealed for the purpose of any relevant investigation and has not been subsequently revealed, he may, if he believes it in the public interest to do so, order that the whole or any specified part of the document be not produced.
 
 - **(8)** Subject to the provisions of subsection (7) of this section, the judge shall order the production of the documents to the party requesting it.
 
@@ -25,3 +25,4 @@
 ## History
 
 - The words District Court Judge were substituted, as from 1 April 1980, for the word Magistrate pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 20(7): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

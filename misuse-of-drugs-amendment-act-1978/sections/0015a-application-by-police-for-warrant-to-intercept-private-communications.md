@@ -1,6 +1,6 @@
 # Section 15A: Application by Police for warrant to intercept private communications in relation to prescribed cannabis offences
 
-- **(1)** An application may be made in accordance with this section to a Judge of the High Court for a warrant for any member of the Police to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
+- **(1)** An application may be made in accordance with this section to a Judge of the High Court for a warrant for any Police employee to intercept a private communication by means of an interception device in any case where there are reasonable grounds for believing that—
 
   - **(a)** Any member of an organised criminal enterprise is planning, participating in, or committing, or has planned, participated in, or committed, a prescribed cannabis offence; and
 
@@ -35,5 +35,6 @@
 ## History
 
 - Sections 15A and 15B, and the preceding heading Applications for interception warrants in relation to prescribed cannabis offences were inserted, as from 1 February 1998, by section 6 Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
+- Section 15A(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (1) was amended, as from 1 October 2003, by section 35 Crimes Amendment Act 2003 (2003 No 39) by substituting the words an interception device for the words a listening device.
 - Subsection (2)(c) was substituted, as from 1 October 2003, by section 35 Crimes Amendment Act 2003 (2003 No 39).

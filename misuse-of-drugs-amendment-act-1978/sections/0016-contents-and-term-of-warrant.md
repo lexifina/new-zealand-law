@@ -10,7 +10,7 @@
 
     - **(ii)** in the case of a warrant granted under section 15B, the name and address of the suspect, if known, whose private communications may be intercepted or, if the suspect's name and address are not known, the premises, place, thing, or type of facility in respect of which private communications may be intercepted, being premises or a place, thing, or type of facility believed to be used for any purpose by any member of the organised criminal enterprise; and.
 
-  - **(c)** Specify the commissioned officer of Police who (with any other member of the Police or officer of Customs for the time being assisting him) may intercept the private communications; and
+  - **(c)** Specify the commissioned officer of Police who (with any other Police employee or officer of Customs for the time being assisting him) may intercept the private communications; and
 
   - **(d)** Where the Judge considers it necessary, contain express authority to enter (with force, where necessary) any craft, carriage, vehicle, or premises, for the purpose of placing, servicing, or retrieving an interception device; and
 
@@ -24,6 +24,7 @@
 
 - Subsection (1) was amended by substituting the words prescribed form for the words form set out in the Schedule to this Act, and subsection (1)(b) was substituted, as from 1 February 1998, by section 8 Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
 - Subsection (1)(b) was substituted, as from 1 October 2003, by section 35 Crimes Amendment Act 2003 (2003 No 39).
+- Section 16(1)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (1)(c) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by omitting the word proper.
 - Subsection (1)(d) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the word craft, for the words aircraft, ship, hovercraft,.
 - Subsections (1)(d) and (2) were amended, as from 1 October 2003, by section 35 Crimes Amendment Act 2003 (2003 No 39) by substituting the words an interception device for the words a listening device.
