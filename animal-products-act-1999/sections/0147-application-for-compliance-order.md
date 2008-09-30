@@ -6,8 +6,8 @@
 
 - **(3)** Except as modified—
 
-  - **(a)** By sections 148 to 156; and
+  - **(a)** by sections 148 to 156; and
 
-  - **(b)** By any rules made under section 157,—
+  - **(b)** by any rules made under section 157,—
 
-  the rules relating to the practice and procedure of District Courts for the time being in force under the District Courts Act 1947 apply with respect to every application to the Court under this section.
+  the rules relating to the practice and procedure of District Courts for the time being in force under the District Courts Act 1947 apply with respect to every application to the court under this section.

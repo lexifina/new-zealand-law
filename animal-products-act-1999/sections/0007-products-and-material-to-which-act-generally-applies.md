@@ -2,9 +2,9 @@
 
 - **(1)** In general terms, this Act applies, or may be made to apply, to the production and processing, for reward or for purposes of trade or export, of—
 
-  - **(a)** All animal material, whether alive or dead, including the material of mammals, birds, fish, reptiles, amphibians, insects, and other creatures and entities:
+  - **(a)** all animal material, whether alive or dead, including the material of mammals, birds, fish, reptiles, amphibians, insects, and other creatures and entities:
 
-  - **(b)** All products, both edible and non-edible, derived in whole or in part from animal material, including products derived from mammals, birds, fish, reptiles, amphibians, insects, and other creatures and entities.
+  - **(b)** all products, both edible and non-edible, derived in whole or in part from animal material, including products derived from mammals, birds, fish, reptiles, amphibians, insects, and other creatures and entities.
 
 - **(2)** The specific requirements of this Act apply principally to animal material and animal products that are intended for human or animal consumption, but may also apply or be made to apply to animal material and products intended for other purposes.
 

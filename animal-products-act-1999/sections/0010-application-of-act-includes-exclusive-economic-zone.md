@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 26 September 2002, by section 7 Animal Products Amendment Act 2002 (2002 No 29) by inserting the words the Fisheries Act 1983 or after the words registered under.
+- Section 10(1): amended, on 26 September 2002, by section 7 of the Animal Products Amendment Act 2002 (2002 No 29).

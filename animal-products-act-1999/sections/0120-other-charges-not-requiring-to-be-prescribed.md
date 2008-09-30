@@ -4,16 +4,16 @@
 
 - **(2)** Without limiting subsection (1), and for the avoidance of doubt, the Director-General may—
 
-  - **(a)** Operate a telephone information service for which each caller pays according to their usage or on some averaged basis:
+  - **(a)** operate a telephone information service for which each caller pays according to their usage or on some averaged basis:
 
-  - **(b)** Charge persons for the cost of mailing, faxing, emailing, or couriering information to them:
+  - **(b)** charge persons for the cost of mailing, faxing, emailing, or couriering information to them:
 
-  - **(c)** Charge for the cost of written material, unless that material is required by an Act or by regulations made under this Act to be provided free of charge:
+  - **(c)** charge for the cost of written material, unless that material is required by an Act or by regulations made under this Act to be provided free of charge:
 
-  - **(d)** Charge for access to any website, or for information or services provided by any website, operated by the Ministry:
+  - **(d)** charge for access to any website, or for information or services provided by any website, operated by the Ministry:
 
-  - **(e)** Charge for access to any library or research services provided in relation to matters pertaining to animal material, animal products, or associated things:
+  - **(e)** charge for access to any library or research services provided in relation to matters pertaining to animal material, animal products, or associated things:
 
-  - **(f)** Charge any person for services provided in relation to an animal product business or otherwise under this Act.
+  - **(f)** charge any person for services provided in relation to an animal product business or otherwise under this Act.
 
 - **(3)** All money received as a result of such charges received by the Ministry must be paid into the Departmental Bank Account.

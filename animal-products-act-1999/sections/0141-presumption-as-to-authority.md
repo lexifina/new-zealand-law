@@ -4,8 +4,8 @@
 
 - **(2)** The production of—
 
-  - **(a)** Any document presented by an animal product officer purporting to be a notice or an extract from a notice issued by the Director-General in accordance with section 164 or section 167, or a copy of any such notice or extract; and
+  - **(a)** any document presented by an animal product officer purporting to be a notice or an extract from a notice issued by the Director-General in accordance with section 164 or section 167, or a copy of any such notice or extract; and
 
-  - **(b)** A copy of the *Gazette* in which the notice was notified—
+  - **(b)** a copy of the *Gazette* in which the notice was notified—
 
   is in all courts and in all proceedings sufficient evidence, until the contrary is proved, of the existence, notification, and contents of the notice.

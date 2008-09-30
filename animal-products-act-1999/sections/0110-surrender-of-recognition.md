@@ -8,5 +8,6 @@
 
 ## History
 
-- The heading to section 110 was amended, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26) by omitting the words or accreditation.
-- Subsections (1) and (3) were amended, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26) by omitting the word accredited and the words or accreditation.
+- Section 110 heading: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 110(1): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 110(3): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

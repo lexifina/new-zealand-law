@@ -4,9 +4,9 @@
 
 - **(2)** Where under any of the provisions of this Act any person is to be notified of any matter, written notice of that matter may be given or supplied to the person either personally or by post or facsimile addressed to that person, or by electronic means acceptable to the person, at—
 
-  - **(a)** The person's address or electronic address as notified under this Act, in the case of an operator of a registered risk management programme, or a registered exporter or a listed homekill or recreational catch service provider; or
+  - **(a)** the person's address or electronic address as notified under this Act, in the case of an operator of a registered risk management programme, or a registered exporter or a listed homekill or recreational catch service provider; or
 
-  - **(b)** The person's last known business or residential address, in any other case.
+  - **(b)** the person's last known business or residential address, in any other case.
 
 - **(3)** Where a solicitor represents that the solicitor is authorised to accept any notice or document on behalf of any person, it is sufficient notification to deliver the document to the solicitor if the solicitor signs a memorandum stating that he or she accepts the document on behalf of that person.
 

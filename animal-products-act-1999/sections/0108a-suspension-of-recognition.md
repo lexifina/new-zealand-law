@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 108A was inserted, as from 1 June 2005, by section 22 Animal Products Amendment Act 2005 (2005 No 26).
+- Section 108A: inserted, on 1 June 2005, by section 22 of the Animal Products Amendment Act 2005 (2005 No 26).

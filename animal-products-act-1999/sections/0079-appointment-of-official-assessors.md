@@ -13,4 +13,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 26 September 2002, by section 35 Animal Products Amendment Act 2002 (2002 No 29) by inserting the words or within a Crown entity as defined in the Public Finance Act 1989 after the words State-Owned Enterprises Act 1986.
+- Section 79(2): amended, on 26 September 2002, by section 35 of the Animal Products Amendment Act 2002 (2002 No 29).

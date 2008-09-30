@@ -4,4 +4,4 @@ Every operator of a listed game estate is liable to pay, either annually or at s
 
 ## History
 
-- Part 5A (comprising sections 65A to 65L) was inserted, as from 26 September 2002, by section 29 Animal Products Amendment Act 2002 (2002 No 29).
+- Section 65L: inserted, on 26 September 2002, by section 29 of the Animal Products Amendment Act 2002 (2002 No 29).

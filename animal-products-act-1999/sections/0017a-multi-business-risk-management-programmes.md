@@ -1,6 +1,6 @@
 # Section 17A: Multi-business risk management programmes
 
-- **(1)** A registered risk management programme may apply to more than one business, if the Director-General approves.
+- **(1)** A registered risk management programme may apply to more than 1 business, if the Director-General approves.
 
 - **(2)** The Director-General may approve one person's risk management programme applying to all or part of the business or businesses of 1 or more other persons if satisfied that—
 
@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 17A was inserted, as from 26 September 2002, by section 13 Animal Products Amendment Act 2002 (2002 No 29).
-- Subsection (2)(c) was amended, as from 1 June 2005, by section 10(1) Animal Products Amendment Act 2005 (2005 No 26) by inserting the expression ; and.
-- Subsection (2)(d) was inserted, as from 1 June 2005, by section 10(1) Animal Products Amendment Act 2005 (2005 No 26).
-- Subsection (5) was inserted, as from 1 June 2005, by section 10(2) Animal Products Amendment Act 2005 (2005 No 26).
+- Section 17A: inserted, on 26 September 2002, by section 13 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17A(2)(c): amended, on 1 June 2005, by section 10(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 17A(2)(d): added, on 1 June 2005, by section 10(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 17A(5): added, on 1 June 2005, by section 10(2) of the Animal Products Amendment Act 2005 (2005 No 26).

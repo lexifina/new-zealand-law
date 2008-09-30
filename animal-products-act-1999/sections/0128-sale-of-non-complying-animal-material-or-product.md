@@ -2,9 +2,9 @@
 
 - **(1)** A person commits an offence who sells or offers for sale, or has in the person's possession for sale,—
 
-  - **(a)** Any animal material to which any of Parts 2 to 5 apply that, to the person's knowledge, does not or no longer meets any relevant specification under Part 4 or requirement under Part 5, or the requirements of any relevant regulation; or
+  - **(a)** any animal material to which any of Parts 2 to 5 apply that, to the person's knowledge, does not or no longer meets any relevant specification under Part 4 or requirement under Part 5, or the requirements of any relevant regulation; or
 
-  - **(b)** Any animal product to which any of Parts 2 to 5 apply that, to the person's knowledge, has not been processed in accordance with the requirements of Parts 2 to 5 that apply to the product, or is not otherwise fit for intended purpose.
+  - **(b)** any animal product to which any of Parts 2 to 5 apply that, to the person's knowledge, has not been processed in accordance with the requirements of Parts 2 to 5 that apply to the product, or is not otherwise fit for intended purpose.
 
 - **(2)** A person commits an offence against this Act who sells or offers for sale, or has in possession for sale, any animal material or animal product for human or animal consumption that purports or is represented to have been produced or processed in accordance with Parts 2 to 4, but that, to the person's knowledge, has not been processed in accordance with those Parts.
 
@@ -14,6 +14,6 @@
 
 - **(5)** A person who commits an offence against this section is liable—
 
-  - **(a)** In the case of a body corporate, to a fine not exceeding $500,000:
+  - **(a)** in the case of a body corporate, to a fine not exceeding $500,000:
 
-  - **(b)** In the case of an individual, to imprisonment for a term not exceeding 2 years and a fine not exceeding $100,000.
+  - **(b)** in the case of an individual, to imprisonment for a term not exceeding 2 years and a fine not exceeding $100,000.

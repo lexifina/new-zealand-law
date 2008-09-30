@@ -2,15 +2,15 @@
 
 - **(1)** Nothing in this Act prevents a person who has hunted or harvested an animal as recreational catch from—
 
-  - **(a)** Killing or processing the animal himself or herself, on his or her own property or at or near the place where the animal was hunted or harvested; or
+  - **(a)** killing or processing the animal himself or herself, on his or her own property or at or near the place where the animal was hunted or harvested; or
 
-  - **(b)** Having the animal killed or processed, otherwise than in accordance with Parts 2 to 4, by a listed homekill or recreational catch service provider, on the service provider's premises or place or on the catcher's property or at or near the place where the animal was hunted or harvested,—
+  - **(b)** having the animal killed or processed, otherwise than in accordance with Parts 2 to 4, by a listed homekill or recreational catch service provider, on the service provider's premises or place or on the catcher's property or at or near the place where the animal was hunted or harvested,—
 
   so long as the recreational catch product is for the use or consumption of the catcher (including members of the catcher's party or family or household), and not for trade; and Parts 2 to 4 do not apply to any such recreational catch.
 
 - **(2)** For the purposes of subsection (1), recreational catch product will be treated as being for the use or consumption of the catcher, and not for trade, if—
 
-  - **(a)** The edible part of the product is for the use or consumption of the catcher (or members of the catcher's party or family or household); and
+  - **(a)** the edible part of the product is for the use or consumption of the catcher (or members of the catcher's party or family or household); and
 
   - **(b)** the only parts of the recreational catch product that are traded—
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (2)(b) was substituted, as from 26 September 2002, by section 31 Animal Products Amendment Act 2002 (2002 No 29).
+- Section 68(2)(b): substituted, on 26 September 2002, by section 31 of the Animal Products Amendment Act 2002 (2002 No 29).

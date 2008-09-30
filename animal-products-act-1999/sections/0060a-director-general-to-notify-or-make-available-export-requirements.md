@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 60A and 60B were inserted, as from 1 June 2005, by section 17 Animal Products Amendment Act 2005 (2005 No 26).
+- Section 60A: inserted, on 1 June 2005, by section 17 of the Animal Products Amendment Act 2005 (2005 No 26).

@@ -2,7 +2,7 @@
 
 - **(1)** The general object of this Part is to provide for the Director-General to—
 
-  - **(a)** Recognise agencies that manage and supply recognised persons to perform specialist functions and activities for the purposes of this Act, including verification functions and activities; and
+  - **(a)** recognise agencies that manage and supply recognised persons to perform specialist functions and activities for the purposes of this Act, including verification functions and activities; and
 
   - **(b)** recognise individuals to carry out such specialist functions and activities, including verification functions and activities.
 
@@ -10,6 +10,6 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26) by substituting the word recognised for the word accredited.
-- Subsection (1)(b) was amended, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26) by substituting the word recognise for the word Accredit.
-- Subsection (2) was amended, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26) by substituting the word recognised for the word accredited.
+- Section 99(1)(a): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 99(1)(b): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 99(2): amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

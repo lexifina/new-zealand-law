@@ -6,17 +6,17 @@
 
 - **(3)** Where the Director-General suspends all or any operations under a risk management programme, he or she must give written notice of that fact to the operator of the programme, specifying—
 
-  - **(a)** The reason for the suspension; and
+  - **(a)** the reason for the suspension; and
 
-  - **(b)** The period of the suspension; and
+  - **(b)** the period of the suspension; and
 
-  - **(c)** The date on which or time at which it commences (which may not be earlier than the date or time of notification); and
+  - **(c)** the date on which or time at which it commences (which may not be earlier than the date or time of notification); and
 
-  - **(d)** The operations to which the suspension applies; and
+  - **(d)** the operations to which the suspension applies; and
 
-  - **(e)** Any conditions or requirements in relation to the suspension.
+  - **(e)** any conditions or requirements in relation to the suspension.
 
-- **(4)** If the Director-General considers it necessary in the circumstances, and after having notified the operator of the proposed extension and the reasons for it and having given the operator a reasonable opportunity to be heard, the period of suspension may be extended for such further period not exceeding 3 months as the Director-General notifies to the operator in writing before the expiry of the original suspension.
+- **(4)** If the Director-General considers it necessary in the circumstances, and after having notified the operator of the proposed extension and the reasons for it and having given the operator a reasonable opportunity to be heard, the period of suspension may be extended for such further period not exceeding 3 months as the Director-General notifies to the operator in writing before the expiry of the original suspension.
 
 - **(5)** The Director-General must notify the appropriate recognised risk management programme verifying agency of any suspension under this section.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Subsection (5) was amended, as from 26 September 2002, by section 5(10) Animal Products Amendment Act 2002 (2002 No 29) by substituting the words recognised risk management programme verifying agency for the words recognised verifying agency.
+- Section 27(5): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

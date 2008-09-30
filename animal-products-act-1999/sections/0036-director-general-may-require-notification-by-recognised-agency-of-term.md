@@ -6,4 +6,4 @@
 
 ## History
 
-- The heading to section 36 was amended, as from 26 September 2002, by section 5(10) Animal Products Amendment Act 2002 (2002 No 29) by substituting the word recognised for the word verifying.
+- Section 36 heading: amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).

@@ -6,6 +6,6 @@
 
 - **(3)** A person who commits an offence against subsection (1) is liable—
 
-  - **(a)** In the case of a body corporate, to a fine not exceeding $300,000:
+  - **(a)** in the case of a body corporate, to a fine not exceeding $300,000:
 
-  - **(b)** In the case of an individual, to a fine not exceeding $50,000.
+  - **(b)** in the case of an individual, to a fine not exceeding $50,000.

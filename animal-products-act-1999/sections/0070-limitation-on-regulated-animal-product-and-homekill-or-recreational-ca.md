@@ -16,10 +16,10 @@
 
   - **(d)** listed game estate operators who are also listed homekill or recreational catch service providers, to the extent that they perform homekill or recreational catch services—
 
-  - **(i)** to client hunters in respect of animals taken by the client hunters; or
+    - **(i)** to client hunters in respect of animals taken by the client hunters; or
 
-  - **(ii)** in respect of animals owned by the game estate operator that are to be processed and consumed by the game estate operator (including the operator's family, household, or employees).
+    - **(ii)** in respect of animals owned by the game estate operator that are to be processed and consumed by the game estate operator (including the operator's family, household, or employees).
 
 ## History
 
-- Section 70 was substituted, as from 26 September 2002, by section 33 Animal Products Amendment Act 2002 (2002 No 29).
+- Section 70: substituted, on 26 September 2002, by section 33 of the Animal Products Amendment Act 2002 (2002 No 29).

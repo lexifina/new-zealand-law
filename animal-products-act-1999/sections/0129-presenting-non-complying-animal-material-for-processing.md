@@ -6,10 +6,10 @@
 
 - **(3)** A person who commits an offence under this section is liable on summary conviction—
 
-  - **(a)** In the case of a body corporate, to a fine not exceeding $100,000:
+  - **(a)** in the case of a body corporate, to a fine not exceeding $100,000:
 
-  - **(b)** In the case of an individual, to a fine not exceeding $20,000.
+  - **(b)** in the case of an individual, to a fine not exceeding $20,000.
 
 ## History
 
-- Subsection (1) was amended, as from 26 September 2002, by section 42 Animal Products Amendment Act 2002 (2002 No 29) by inserting the words or processing after the words for sale.
+- Section 129(1): amended, on 26 September 2002, by section 42 of the Animal Products Amendment Act 2002 (2002 No 29).

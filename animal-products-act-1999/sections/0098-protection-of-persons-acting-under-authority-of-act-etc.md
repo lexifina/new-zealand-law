@@ -4,4 +4,4 @@ No animal product officer, official assessor, recognised person employed under t
 
 ## History
 
-- Section 98 was amended, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26) by substituting the word recognised for the word accredited in both places it appeared.
+- Section 98: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).

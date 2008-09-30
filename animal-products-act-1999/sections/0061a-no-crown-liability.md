@@ -4,4 +4,4 @@ The Crown is not liable, and nor is the Director-General or any employee of the 
 
 ## History
 
-- Section 61A was inserted, as from 1 June 2005, by section 17 Animal Products Amendment Act 2005 (2005 No 26).
+- Section 61A: inserted, on 1 June 2005, by section 17 of the Animal Products Amendment Act 2005 (2005 No 26).

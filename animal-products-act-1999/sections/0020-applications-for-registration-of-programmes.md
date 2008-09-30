@@ -12,11 +12,11 @@
 
   - **(b)** subject to subsection (3), a copy of a report of an independent evaluation, carried out not more than 6 months before the date of the application for registration, of the validity of the risk management programme in terms of sections 12 and 17; and
 
-  - **(c)** The name of the recognised risk management programme verifying agency that has indicated it is prepared to undertake verification functions in respect of the programme; and
+  - **(c)** the name of the recognised risk management programme verifying agency that has indicated it is prepared to undertake verification functions in respect of the programme; and
 
-  - **(d)** Such further information and other material (including declarations, where appropriate) as may be required by regulations made under this Act; and
+  - **(d)** such further information and other material (including declarations, where appropriate) as may be required by regulations made under this Act; and
 
-  - **(e)** The prescribed fee (if any).
+  - **(e)** the prescribed fee (if any).
 
 - **(3)** The Director-General may waive or modify the requirement to provide a copy of an independent evaluation report if—
 
@@ -28,7 +28,8 @@
 
 ## History
 
-- Subsection (2)(a) and (b) were substituted, as from 26 September 2002, by section 17 Animal Products Amendment Act 2002 (2002 No 29).
-- Subsection (2)(b) was amended, as from 1 June 2005, by section 11(1) Animal Products Amendment Act 2005 (2005 No 26) by inserting the words subject to subsection (3), before the words a copy.
-- Subsection (2)(c) was amended, as from 26 September 2002, by section 5(10) Animal Products Amendment Act 2002 (2002 No 29) by substituting the words recognised risk management programme verifying agency for the words recognised verifying agency.
-- Subsection (3) was inserted, as from 1 June 2005, by section 11(2) Animal Products Amendment Act 2005 (2005 No 26).
+- Section 20(2)(a): substituted, on 26 September 2002, by section 17 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 20(2)(b): substituted, on 26 September 2002, by section 17 of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 20(2)(b): amended, on 1 June 2005, by section 11(1) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 20(2)(c): amended, on 26 September 2002, by section 5(10) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 20(3): added, on 1 June 2005, by section 11(2) of the Animal Products Amendment Act 2005 (2005 No 26).

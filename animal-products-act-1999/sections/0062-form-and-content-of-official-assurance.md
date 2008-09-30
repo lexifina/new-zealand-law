@@ -4,13 +4,13 @@
 
 - **(2)** An official assurance may relate to—
 
-  - **(a)** One or more consignments of animal material or product; or
+  - **(a)** 1 or more consignments of animal material or product; or
 
-  - **(b)** One or more producers or processors or exporters of animal material or product; or
+  - **(b)** 1 or more producers or processors or exporters of animal material or product; or
 
-  - **(c)** One or more export destinations; or
+  - **(c)** 1 or more export destinations; or
 
-  - **(d)** Any combination of the above.
+  - **(d)** any combination of the above.
 
 - **(3)** An official assurance may be communicated to its appropriate destination by writing, fax, electronic means, or any other form of communication that is accurate, clear, and verifiable.
 

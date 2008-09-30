@@ -4,10 +4,10 @@
 
 - **(2)** The applicant must, within 5 working days after making the application, serve notice of the application in the prescribed manner on the Director-General and on any other person (outside the Ministry) who was directly affected by the original order.
 
-- **(3)** Before deciding an application to change or cancel a compliance order, the Court must hear the applicant, the Director-General, and any person directly affected by the original compliance order who wishes to be heard.
+- **(3)** Before deciding an application to change or cancel a compliance order, the court must hear the applicant, the Director-General, and any person directly affected by the original compliance order who wishes to be heard.
 
-- **(4)** After considering the application, the Court may—
+- **(4)** After considering the application, the court may—
 
-  - **(a)** Change or cancel the compliance order; or
+  - **(a)** change or cancel the compliance order; or
 
-  - **(b)** Refuse the application.
+  - **(b)** refuse the application.

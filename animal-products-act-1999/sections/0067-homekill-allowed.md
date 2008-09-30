@@ -10,7 +10,7 @@
 
 - **(2)** For the purposes of subsection (1), homekill product will be treated as being for the use or consumption of the owner, and not for trade, if—
 
-  - **(a)** In the case of an animal belonging to a farmer, the farmer supplies the homekill product to an employee of the farmer who is employed in an ongoing manner in the farmer's daily farming operations, for the use or consumption of that employee (including his or her family or household); or
+  - **(a)** in the case of an animal belonging to a farmer, the farmer supplies the homekill product to an employee of the farmer who is employed in an ongoing manner in the farmer's daily farming operations, for the use or consumption of that employee (including his or her family or household); or
 
   - **(b)** the edible part of the homekill product is for the use or consumption of the owner (or the owner's family, household, or farm employee), and the only parts of the homekill product that are traded—
 
@@ -20,17 +20,17 @@
 
 - **(3)** Despite subsection (1), animal product from an animal that is killed at a location other than the animal owner's own property or a listed service provider's premises or place, or by a person other than the owner or a listed service provider, may nevertheless be treated as homekill product if—
 
-  - **(a)** Humane reasons necessitated the killing of the animal at that other location or by that other person; and
+  - **(a)** humane reasons necessitated the killing of the animal at that other location or by that other person; and
 
-  - **(b)** The other requirements of this section are otherwise met in relation to the animal and material derived from the animal (except to the extent that any immediately associated processing is required at the location of the killing).
+  - **(b)** the other requirements of this section are otherwise met in relation to the animal and material derived from the animal (except to the extent that any immediately associated processing is required at the location of the killing).
 
 - **(4)** In this section, **own property**, in relation to an animal owner, means land which the owner—
 
-  - **(a)** Owns or leases; or
+  - **(a)** owns or leases; or
 
-  - **(b)** Has a legal right to occupy or use, and does in fact occupy, or use to conduct farming or similar operations.
+  - **(b)** has a legal right to occupy or use, and does in fact occupy, or use to conduct farming or similar operations.
 
 ## History
 
-- Subsection (1) was substituted, as from 26 September 2002, by section 30(1) Animal Products Amendment Act 2002 (2002 No 29).
-- Subsection (2)(b) was substituted, as from 26 September 2002, by section 30(2) Animal Products Amendment Act 2002 (2002 No 29).
+- Section 67(1): substituted, on 26 September 2002, by section 30(1) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 67(2)(b): substituted, on 26 September 2002, by section 30(2) of the Animal Products Amendment Act 2002 (2002 No 29).

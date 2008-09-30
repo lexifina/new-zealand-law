@@ -52,4 +52,4 @@
 
 ## History
 
-- Sections 81A and 81B were inserted, as from 26 September 2002, by section 36 Animal Products Amendment Act 2002 (2002 No 29).
+- Section 81A: inserted, on 26 September 2002, by section 36 of the Animal Products Amendment Act 2002 (2002 No 29).

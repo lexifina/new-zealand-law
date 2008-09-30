@@ -6,21 +6,21 @@
 
 - **(3)** Without limiting the generality of subsection (1), regulations imposing levies may—
 
-  - **(a)** Specify when and how any levy is to be paid:
+  - **(a)** specify when and how any levy is to be paid:
 
-  - **(b)** Require that any levy, or estimated amount of levy, be paid in advance of performance of the services or functions to which it relates:
+  - **(b)** require that any levy, or estimated amount of levy, be paid in advance of performance of the services or functions to which it relates:
 
-  - **(c)** Specify persons, other than persons primarily responsible for paying the levy, who are to be responsible for collecting a levy, and provide for retention of any part of the levy money collected as a fee for that service:
+  - **(c)** specify persons, other than persons primarily responsible for paying the levy, who are to be responsible for collecting a levy, and provide for retention of any part of the levy money collected as a fee for that service:
 
-  - **(d)** Require, or empower the Director-General to require, the provision of information and returns in relation to levies:
+  - **(d)** require, or empower the Director-General to require, the provision of information and returns in relation to levies:
 
-  - **(e)** Require the keeping of separate trust accounts for levy money received or deducted by persons responsible for collecting levies, and prescribe matters in relation to such trust accounts:
+  - **(e)** require the keeping of separate trust accounts for levy money received or deducted by persons responsible for collecting levies, and prescribe matters in relation to such trust accounts:
 
-  - **(f)** Prescribe a method of arbitration or mediation in the case of disputes as to—
+  - **(f)** prescribe a method of arbitration or mediation in the case of disputes as to—
 
-    - **(i)** Whether or not any person is required to pay, or collect, the levy concerned; or
+    - **(i)** whether or not any person is required to pay, or collect, the levy concerned; or
 
-    - **(ii)** The amount of levy any person is required to pay or collect;—
+    - **(ii)** the amount of levy any person is required to pay or collect;—
 
     and provide for related matters, including procedures and remuneration for arbitrators or mediators.
 

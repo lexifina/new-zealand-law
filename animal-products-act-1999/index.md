@@ -11,7 +11,7 @@
 - [Section 2: Object of Act](sections/0002-object-of-act.md)
 - [Section 3: General scheme of Act](sections/0003-general-scheme-of-act.md)
 - [Section 4: Interpretation](sections/0004-interpretation.md)
-- [Section 5: Product processed *fit for intended purpose*](sections/0005-product-processed-fit-for-intended-purpose.md)
+- [Section 5: Product processed fit for intended purpose](sections/0005-product-processed-fit-for-intended-purpose.md)
 - [Section 6: References to this Act include references to Animal Products (Ancillary and Transitional Provisions) Act 1999, etc](sections/0006-references-to-this-act-include-references-to-animal-products-ancillary.md)
 
 *Application of Act generally*
@@ -23,7 +23,7 @@
 
 ### Part 2: Risk management programmes
 
-> This heading was substituted, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26). It previously read Recognised risk management programme verifying agencies and accredited verifiers.
+> Heading: substituted, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 
 - [Section 11: Object of this Part](sections/0011-object-of-this-part.md)
 - [Section 12: What is a risk management programme?](sections/0012-what-is-a-risk-management-programme.md)
@@ -81,9 +81,7 @@
 
 ### Part 5: Export of animal material and products
 
-> This heading was repealed, as from 1 June 2005, pursuant to section 17 Animal Products Amendment Act 2005 (2005 No 26).
-
-> This heading was inserted, as from 1 June 2005, by section 17 Animal Products Amendment Act 2005 (2005 No 26).
+> Heading: substituted, on 1 June 2005, by section 17 of the Animal Products Amendment Act 2005 (2005 No 26).
 
 - [Section 47: Object of this Part](sections/0047-object-of-this-part.md)
 - [Section 48: Exporters of animal products for human or animal consumption, and certain other animal material and products, must be registered](sections/0048-exporters-of-animal-products-for-human-or-animal-consumption-and-certa.md)
@@ -102,12 +100,9 @@
 - [Section 58: Deregistration of exporters](sections/0058-deregistration-of-exporters.md)
 - [Section 59: Refusal to register or decision to deregister may be reviewed in certain cases](sections/0059-refusal-to-register-or-decision-to-deregister-may-be-reviewed-in-certa.md)
 
-*Market access requirements and official assurances to foreign governments*
-
-- [Section 59A: Director-General to notify general requirements for animal product or material for export](sections/0059a-director-general-to-notify-general-requirements-for-animal-product-or.md) *(repealed)*
-
 *Export requirements and official assurances*
 
+- [Section 59A: Director-General to notify general requirements for animal product or material for export](sections/0059a-director-general-to-notify-general-requirements-for-animal-product-or.md) *(repealed)*
 - [Section 60: Export requirements](sections/0060-export-requirements.md)
 - [Section 60A: Director-General to notify or make available export requirements](sections/0060a-director-general-to-notify-or-make-available-export-requirements.md)
 - [Section 60B: Exemption from requirements of food standards where appropriate](sections/0060b-exemption-from-requirements-of-food-standards-where-appropriate.md)
@@ -120,7 +115,7 @@
 
 ### Part 5A: Game estates
 
-> Part 5A (comprising sections 65A to 65L) was inserted, as from 26 September 2002, by section 29 Animal Products Amendment Act 2002 (2002 No 29).
+> Part 5A: inserted, on 26 September 2002, by section 29 of the Animal Products Amendment Act 2002 (2002 No 29).
 
 - [Section 65A: Object of this Part](sections/0065a-object-of-this-part.md)
 - [Section 65B: What is a game estate?](sections/0065b-what-is-a-game-estate.md)
@@ -189,7 +184,7 @@
 *Search warrants*
 
 - [Section 94: Issue of search warrant](sections/0094-issue-of-search-warrant.md)
-- [Section 95: Powers of police and animal product officers under warrant](sections/0095-powers-of-police-and-animal-product-officers-under-warrant.md)
+- [Section 95: Powers of Police and animal product officers under warrant](sections/0095-powers-of-police-and-animal-product-officers-under-warrant.md)
 - [Section 96: Requirements when executing warrant](sections/0096-requirements-when-executing-warrant.md)
 - [Section 97: Disposal of property seized under search warrant](sections/0097-disposal-of-property-seized-under-search-warrant.md)
 
@@ -199,7 +194,7 @@
 
 ### Part 8: Recognised agencies and persons
 
-> This heading was amended, as from 1 June 2005, by section 5(8) Animal Products Amendment Act 2005 (2005 No 26) by omitting the word accredited.
+> Part 8 heading: amended, on 1 June 2005, by section 5(8) of the Animal Products Amendment Act 2005 (2005 No 26).
 
 - [Section 99: Object of this Part](sections/0099-object-of-this-part.md)
 - [Section 100: Director-General may recognise agencies that may be responsible for verification and other specialist functions](sections/0100-director-general-may-recognise-agencies-that-may-be-responsible-for-ve.md)

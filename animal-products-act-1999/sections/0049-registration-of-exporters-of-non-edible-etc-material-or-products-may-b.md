@@ -4,24 +4,24 @@
 
 - **(2)** Without limiting the generality of subsection (1), the animal material or products to which the order relates may be defined by reference to—
 
-  - **(a)** The class or description of animal material or product exported or to be exported; or
+  - **(a)** the class or description of animal material or product exported or to be exported; or
 
-  - **(b)** The intended purpose or destination of the animal material or product exported or to be exported; or
+  - **(b)** the intended purpose or destination of the animal material or product exported or to be exported; or
 
-  - **(c)** The class or description of operations or processes carried out in relation to the animal material or product exported or to be exported; or
+  - **(c)** the class or description of operations or processes carried out in relation to the animal material or product exported or to be exported; or
 
-  - **(d)** The class or description of premises or place, or the area, in which operations or processes were carried out in relation to the animal material or product exported or to be exported; or
+  - **(d)** the class or description of premises or place, or the area, in which operations or processes were carried out in relation to the animal material or product exported or to be exported; or
 
-  - **(e)** Any combination of the above.
+  - **(e)** any combination of the above.
 
 - **(3)** The Minister may not recommend the making of an order under this section unless—
 
-  - **(a)** The Minister is satisfied that the order is necessary or desirable—
+  - **(a)** the Minister is satisfied that the order is necessary or desirable—
 
-    - **(i)** In the interests of protecting the health of humans or animals, or otherwise to ensure the fitness for intended purpose of the animal product concerned; or
+    - **(i)** in the interests of protecting the health of humans or animals, or otherwise to ensure the fitness for intended purpose of the animal product concerned; or
 
-    - **(ii)** For the purpose of facilitating access to overseas markets; or
+    - **(ii)** for the purpose of facilitating access to overseas markets; or
 
-    - **(iii)** To protect the integrity or reputation of New Zealand exports of animal material and products; and
+    - **(iii)** to protect the integrity or reputation of New Zealand exports of animal material and products; and
 
-  - **(b)** In the case of an order recommended on a ground specified in paragraph (a)(i), there has been appropriate consultation on the subject-matter of the order in accordance with section 163.
+  - **(b)** in the case of an order recommended on a ground specified in paragraph (a)(i), there has been appropriate consultation on the subject matter of the order in accordance with section 163.

@@ -10,5 +10,4 @@ The object of this Part is to facilitate sustainable international trade in anim
 
 ## History
 
-- Paragraph (c) was substituted, as from 26 September 2002, by section 23 Animal Products Amendment Act 2002 (2002 No 29).
-- Section 47 was substituted, as from 1 June 2005, by section 13 Animal Products Amendment Act 2005 (2005 No 26).
+- Section 47: substituted, on 1 June 2005, by section 13 of the Animal Products Amendment Act 2005 (2005 No 26).

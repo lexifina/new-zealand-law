@@ -4,28 +4,28 @@
 
 - **(2)** The persons to whom the order applies may be defined by reference to—
 
-  - **(a)** The type of animal material or product that they produce or process; or
+  - **(a)** the type of animal material or product that they produce or process; or
 
-  - **(b)** The intended purpose or destination of the animal material or product in question; or
+  - **(b)** the intended purpose or destination of the animal material or product in question; or
 
-  - **(c)** The type of operations or processes carried out in relation to the animal material or product in question; or
+  - **(c)** the type of operations or processes carried out in relation to the animal material or product in question; or
 
-  - **(d)** The type of premises or place in which the operations or processes are carried out in relation to the animal material or product in question; or
+  - **(d)** the type of premises or place in which the operations or processes are carried out in relation to the animal material or product in question; or
 
-  - **(e)** Any combination of the above.
+  - **(e)** any combination of the above.
 
 - **(3)** The Minister may not recommend the making of an order under this section unless—
 
-  - **(a)** The Minister is satisfied that the order is necessary or desirable—
+  - **(a)** the Minister is satisfied that the order is necessary or desirable—
 
-    - **(i)** In the interests of achieving the fitness for intended purpose of the animal product concerned; or
+    - **(i)** in the interests of achieving the fitness for intended purpose of the animal product concerned; or
 
-    - **(ii)** For the purpose of facilitating access to overseas markets; and
+    - **(ii)** for the purpose of facilitating access to overseas markets; and
 
-  - **(b)** Except where the Minister considers the making of the order a matter of urgency in the public interest, there has been appropriate consultation on the subject-matter of the order in accordance with section 163.
+  - **(b)** except where the Minister considers the making of the order a matter of urgency in the public interest, there has been appropriate consultation on the subject matter of the order in accordance with section 163.
 
 ## History
 
-- Subsection (1) was amended, as from 26 September 2002, by section 11 Animal Products Amendment Act 2002 (2002 No 29) by omitting the words develop and.
-- Subsection (1) was amended, as from 1 June 2005, by section 9(a) Animal Products Amendment Act 2005 (2005 No 26) by inserting the words dairy processor, after the words primary producer,.
-- Subsection (1) was amended, as from 1 June 2005, by section 9(b) Animal Products Amendment Act 2005 (2005 No 26) by inserting the expression (e), after the expression (b), (c),.
+- Section 15(1): amended, on 1 June 2005, by section 9(a) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 15(1): amended, on 1 June 2005, by section 9(b) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 15(1): amended, on 26 September 2002, by section 11 of the Animal Products Amendment Act 2002 (2002 No 29).

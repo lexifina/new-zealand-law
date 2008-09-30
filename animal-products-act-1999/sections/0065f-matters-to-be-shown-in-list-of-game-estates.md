@@ -14,4 +14,4 @@ The list of game estates must contain the following particulars in relation to e
 
 ## History
 
-- Part 5A (comprising sections 65A to 65L) was inserted, as from 26 September 2002, by section 29 Animal Products Amendment Act 2002 (2002 No 29).
+- Section 65F: inserted, on 26 September 2002, by section 29 of the Animal Products Amendment Act 2002 (2002 No 29).

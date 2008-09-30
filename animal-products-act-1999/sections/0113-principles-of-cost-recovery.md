@@ -4,13 +4,13 @@
 
 - **(2)** In determining the most appropriate method of cost recovery under section 114, and its level, in any particular case or class of cases of animal material or product, animal product business, person, or other matter, the Minister and Director-General are to have regard, as far as is reasonably practicable, to the following criteria:
 
-  - **(a)** Equity, in that funding for a particular function, power, or service, or a particular class of functions, powers, or services, should generally, and to the extent practicable, be sourced from the users or beneficiaries of the relevant function, power, or service at a level commensurate with their use or benefit from the function, power, or service:
+  - **(a)** equity, in that funding for a particular function, power, or service, or a particular class of functions, powers, or services, should generally, and to the extent practicable, be sourced from the users or beneficiaries of the relevant function, power, or service at a level commensurate with their use or benefit from the function, power, or service:
 
-  - **(b)** Efficiency, in that costs should generally be allocated and recovered in order to ensure that maximum benefits are delivered at minimum cost:
+  - **(b)** efficiency, in that costs should generally be allocated and recovered in order to ensure that maximum benefits are delivered at minimum cost:
 
-  - **(c)** Justifiability, in that costs should be collected only to meet the reasonable costs (including indirect costs) for the provision or exercise of the relevant function, power, or service:
+  - **(c)** justifiability, in that costs should be collected only to meet the reasonable costs (including indirect costs) for the provision or exercise of the relevant function, power, or service:
 
-  - **(d)** Transparency, in that costs should be identified and allocated as closely as practicable in relation to tangible service provision for the recovery period in which the service is provided.
+  - **(d)** transparency, in that costs should be identified and allocated as closely as practicable in relation to tangible service provision for the recovery period in which the service is provided.
 
 - **(3)** Costs should not be recovered under this Part unless there has been appropriate consultation with affected parties in accordance with section 163, and the parties involved have been given sufficient time and information to make an informed contribution.
 
@@ -18,6 +18,6 @@
 
 - **(5)** Nothing in this section requires a strict apportionment of the costs to be recovered for a particular function or service based on usage, and, without limiting the way in which fees or charges may be set, a fee or charge may be set at a level or in a way that—
 
-  - **(a)** Is determined by calculations that involve an averaging of costs or potential costs:
+  - **(a)** is determined by calculations that involve an averaging of costs or potential costs:
 
-  - **(b)** Takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee or charge but which are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
+  - **(b)** takes into account costs or potential costs of services that are not directly to be provided to the person who pays the fee or charge but which are an indirect or potential cost arising from the delivery of the service in question to a class of persons or all persons who use the service.
