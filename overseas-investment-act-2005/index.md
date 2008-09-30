@@ -31,7 +31,7 @@
 - [Section 10: Consent required for overseas investments in sensitive New Zealand assets](sections/0010-consent-required-for-overseas-investments-in-sensitive-new-zealand-ass.md)
 - [Section 11: Consent must be obtained before overseas investment given effect](sections/0011-consent-must-be-obtained-before-overseas-investment-given-effect.md)
 
-*What are overseas investments in sensitive New Zealand assets*
+*What are overseas investments in sensitive New Zealand assets*
 
 - [Section 12: What are overseas investments in sensitive land](sections/0012-what-are-overseas-investments-in-sensitive-land.md)
 - [Section 13: What are overseas investments in significant business assets](sections/0013-what-are-overseas-investments-in-significant-business-assets.md)
@@ -87,7 +87,7 @@
 - [Section 45: Offence of failing to comply with notice, requirement, or condition](sections/0045-offence-of-failing-to-comply-with-notice-requirement-or-condition.md)
 - [Section 46: Offence of false or misleading statement or omission](sections/0046-offence-of-false-or-misleading-statement-or-omission.md)
 
-*Powers of Court*
+*Powers of court*
 
 - [Section 47: Court may order disposal of property](sections/0047-court-may-order-disposal-of-property.md)
 - [Section 48: Court may order person in breach to pay civil penalty](sections/0048-court-may-order-person-in-breach-to-pay-civil-penalty.md)
@@ -103,7 +103,7 @@
 *Address for service*
 
 - [Section 54: Address for service](sections/0054-address-for-service.md)
-- [Section 55: Non-appearance not ground for Court to refuse order under Act if consent holder served at address for service](sections/0055-non-appearance-not-ground-for-court-to-refuse-order-under-act-if-conse.md)
+- [Section 55: Non-appearance not ground for court to refuse order under Act if consent holder served at address for service](sections/0055-non-appearance-not-ground-for-court-to-refuse-order-under-act-if-conse.md)
 
 *Search and seizure*
 
@@ -155,5 +155,5 @@
 
 ### Schedules
 
-- [Schedule 1: Sensitive land](schedules/0001-sensitive-land/index.md)
-- [Schedule 2: Enactments amended](schedules/0002-enactments-amended/index.md)
+- [Schedule 1: Sensitive land](schedules/0001-sensitive-land.md)
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
