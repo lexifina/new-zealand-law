@@ -34,7 +34,7 @@
 
   **authorised officer of the Ministry** means an officer of the Ministry who is authorised by the chief executive of the Ministry to provide information under this section
 
-  **authorised officer of the police** means a member of the New Zealand Police who is authorised by the Commissioner of Police to provide information under this section
+  **authorised officer of the police** means a Police employee who is authorised by the Commissioner of Police to provide information under this section
 
   **Ministry** means the Ministry of Justice
 
@@ -45,3 +45,4 @@
 ## History
 
 - Sections 85K and 85L were inserted, as from 26 September 2006, by section 52 Child Support Amendment Act 2006 (2006 No 42).
+- Section 85K(5) *authorised officer of the police*: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

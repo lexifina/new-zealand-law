@@ -17,11 +17,11 @@
 
   - **(b)** ‘ML’ for primary employment earnings when the employee is entitled to a tax credit under section LC 4 of the Income Tax Act 2007:
 
-  - **(c)** ‘S’ for secondary employment earnings for an employee whose annual income is not more than $38,000:
+  - **(c)** S for secondary employment earnings for an employee whose annual income is not more than $40,000:
 
-  - **(d)** ‘SH’ for secondary employment earnings for an employee whose annual income is more than $38,000 but is not more than $60,000:
+  - **(d)** SH for secondary employment earnings for an employee whose annual income is more than $40,000 but is not more than $70,000:
 
-  - **(e)** ‘ST’ for secondary employment earnings for an employee whose annual income is more than $60,000:
+  - **(e)** ST for secondary employment earnings for an employee whose annual income is more than $70,000:
 
   - **(f)** ‘CAE’ for salary or wages for employment as a casual agricultural employee:
 
@@ -34,3 +34,6 @@
 ## History
 
 - Section 24B: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24B(3)(c): substituted, on 1 October 2008, by section 18(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 24B(3)(d): substituted, on 1 October 2008, by section 18(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 24B(3)(e): substituted, on 1 October 2008, by section 18(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
