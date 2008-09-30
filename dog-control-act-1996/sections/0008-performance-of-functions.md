@@ -1,3 +1,7 @@
 # Section 8: Performance of functions
 
-Except as otherwise expressly provided in this Act, section 247D of the Local Government Act 1974 shall apply to the performance by any territorial authority of any function under this Act.
+*[repealed]*
+
+## History
+
+- Section 8: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

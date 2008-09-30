@@ -2,10 +2,14 @@
 
 The owner of any dog that attacks any person or any protected wildlife and causes—
 
-- **((a))** Serious injury to any person; or
+- **(a)** serious injury to any person; or
 
-- **((b))** The death of any protected wildlife; or
+- **(b)** the death of any protected wildlife; or
 
-- **((c))** Such injury to any protected wildlife that it becomes necessary to destroy the animal to terminate its suffering,—
+- **(c)** such injury to any protected wildlife that it becomes necessary to destroy the animal to terminate its suffering,—
 
-commits an offence and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $5,000, or both, and the Court shall, on convicting the owner, make an order for the destruction of the dog unless satisfied that the circumstances of the attack were exceptional and do not justify destruction.
+commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 years or a fine not exceeding $20,000, or both, and the court shall, on convicting the owner, make an order for the destruction of the dog unless satisfied that the circumstances of the attack were exceptional and do not justify destruction.
+
+## History
+
+- Section 58: amended, on 1 December 2003, by section 37 of the Dog Control Amendment Act 2003 (2003 No 119).

@@ -1,3 +1,3 @@
 # Section 80: Repeals
 
-The enactments specified in the Third Schedule to this Act are hereby repealed.
+The enactments specified in Schedule 3 are hereby repealed.

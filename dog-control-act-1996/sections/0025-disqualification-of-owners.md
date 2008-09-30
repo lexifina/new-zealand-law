@@ -1,15 +1,31 @@
 # Section 25: Disqualification of owners
 
-- **((1))** Where any person is convicted of any offence (not being an infringement offence) against this Act or any offence against section 3 or section 4 of the Animals Protection Act 1960 in respect of a dog or any offence against section 26ZZP of the Conservation Act 1987 or section 56I of the National Parks Act 1980 and that person was, at the date on which that offence occurred, a probationary owner under this Act, the territorial authority may disqualify that person from being the owner of any dog.
+- **(1)** A territorial authority must disqualify a person from being an owner of a dog if—
 
-- **((2))** Where any person commits 2 infringement offences, and that person was, on the date or dates on which those offences occurred, a probationary owner under this Act, the territorial authority may disqualify that person from being the owner of any dog.
+  - **(a)** the person commits 3 or more infringement offences (not relating to a single incident or occasion) within a continuous period of 24 months; or
 
-- **((3))** For the purposes of subsection (2) of this section, a person shall be deemed to have committed an infringement offence
+  - **(b)** the person is convicted of an offence (not being an infringement offence) against this Act; or
 
-  - **((a))** That person has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under section 21(5) of that Act, in respect of that offence; or
+  - **(c)** the person is convicted of an offence against Part 1 or Part 2 of the Animal Welfare Act 1999, section 26ZZP of the Conservation Act 1987, or section 56I of the National Parks Act 1980.
 
-  - **((b))** The infringement fee specified on an infringement notice in respect of that offence and issued to that person under section 66 of this Act has been paid.
+- **(1A)** Subsection (1) does not apply if the territorial authority is satisfied that the circumstances of the offence or offences are such that—
 
-- **((4))** Disqualification under this section shall continue until a date specified by the territorial authority, which date shall not be later than 5 years after the date of the offence or, as the case may be, the second infringement offence in respect of which the person is disqualified.
+  - **(a)** disqualification is not warranted; or
 
-- **((5))** Where any person is disqualified under subsection (1) of this section, the territorial authority shall as soon as practicable give written notice in the prescribed form to that person of that decision.
+  - **(b)** the territorial authority will instead classify the person as a probationary owner under section 21.
+
+- **(2)** For the purposes of subsection (1)﻿(a), a person must be treated as having committed an infringement offence if—
+
+  - **(a)** the person has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been ordered to do so under section 21(5) of that Act, in respect of the offence; or
+
+  - **(b)** the infringement fee specified on the infringement notice in respect of the offence issued to the person under section 66 has been paid.
+
+- **(3)** A disqualification under subsection (1) continues in force for a period specified by the territorial authority not exceeding 5 years from the date of the third infringement offence or offences (as the case may be) in respect of which the person is disqualified.
+
+- **(4)** If a person is disqualified under subsection (1), the territorial authority must, as soon as practicable, give written notice in the prescribed form to the person of that decision.
+
+## History
+
+- Section 25: substituted, on 1 December 2003, by section 14 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 25(1): amended, on 7 July 2004, by section 7(1) of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 25(1A): inserted, on 7 July 2004, by section 7(2) of the Dog Control Amendment Act 2004 (2004 No 61).

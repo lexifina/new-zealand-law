@@ -1,5 +1,5 @@
 # Section 12: Dog rangers
 
-- **((1))** Any territorial authority may appoint one or more dog rangers.
+- **(1)** Any territorial authority may appoint 1 or more dog rangers.
 
-- **((2))** Any person may be appointed as a dog ranger in an honorary capacity.
+- **(2)** Any person may be appointed as a dog ranger in an honorary capacity.

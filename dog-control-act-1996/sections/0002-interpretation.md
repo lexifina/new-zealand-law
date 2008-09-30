@@ -2,90 +2,155 @@
 
 In this Act, unless the context otherwise requires,—
 
-“District” means a territorial authority district as defined in section 2(1) of the Local Government Act 1974:
+**disability assist dog** means a dog certified by one of the following organisations as being a dog trained to assist (or as being a dog in training to assist) a person with a disability:
 
-“Companion dog” means a dog certified by the Top Dog Companion Trust as being a companion dog or a dog under training as a companion dog:
+- **(a)** Hearing Dogs for Deaf People New Zealand:
 
-“Dog control fee” means any fee prescribed under section 37 of this Act:
+- **(b)** Mobility Assistance Dogs Trust:
 
-“Dog control officer” means a dog control officer appointed under section 11 of this Act; and includes a warranted officer exercising powers under section 17 of this Act:
+- **(c)** New Zealand Epilepsy Assist Dogs Trust:
 
-“Dog ranger” means a dog ranger appointed under section 12 of this Act; and includes an honorary dog ranger:
+- **(d)** Royal New Zealand Foundation of the Blind:
 
-“Domestic animal” includes—
+- **(e)** Top Dog Companion Trust:
 
-- **((a))** Any animal (including a bird or reptile) kept as a domestic pet:
+- **(f)** an organisation specified in an Order in Council made under section 78D
 
-- **((b))** Any working dog:
+**district** means the district of a territorial authority
 
-- **((c))** Any other animal kept by any person for recreational purposes or for the purposes of that person’s occupation or employment:
+**dog control fee** means any fee prescribed under section 37
 
-“Guide dog” means a dog certified by the Royal New Zealand Foundation for the Blind as being a guide dog or a dog under training as a guide dog:
+**dog control officer** means a dog control officer appointed under section 11; and includes a warranted officer exercising powers under section 17
 
-“Hearing ear dog” means a dog certified by the Hearing Association (Incorporated) as being a hearing ear dog or a dog under training as a hearing ear dog:
+**dog ranger** means a dog ranger appointed under section 12; and includes an honorary dog ranger
 
-“Infringement offence” has the meaning given to it in section 65(1) of this Act:
+**domestic animal** includes—
 
-“Neutered dog” means a dog that has been spayed or castrated; and does not include a dog that has been vasectomised:
+- **(a)** any animal (including a bird or reptile) kept as a domestic pet:
 
-“Owner”, in relation to any dog, means every person who—
+- **(b)** any working dog:
 
-- **((a))** Owns the dog; or
+- **(c)** any other animal kept by any person for recreational purposes or for the purposes of that person's occupation or employment
 
-- **((b))** Has the dog in his or her possession, whether the dog is at large or in confinement, otherwise than for a period not exceeding 72 hours for the purpose of preventing the dog causing injury, damage, or distress, or for the sole purpose of restoring a lost dog to its owner; or
+**infringement offence** has the meaning given to it in section 65(1)
 
-- **((c))** The parent or guardian of a person under the age of 16 years who—
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  - **((i))** Is the owner of the dog pursuant to paragraph (a) or paragraph (b) of this definition; and
+**neutered dog** means a dog that has been spayed or castrated; and does not include a dog that has been vasectomised
 
-  - **((ii))** Is a member of the parent or guardian’s household living with and dependent on the parent or guardian;—
+**owner**, in relation to any dog, means every person who—
 
-  but does not include any person who has seized or taken custody of the dog under this Act or the Animals Protection Act 1960 or the National Parks Act 1980 or the Conservation Act 1987 or any order made under this Act or the Animals Protection Act 1960:
+- **(a)** owns the dog; or
 
-“Poultry” means any live bird (including a domestic fowl, a duck, a goose, a turkey, a guinea-fowl, a pheasant, an emu, an ostrich, a quail, or a pigeon) that is kept or raised for the purpose of sale or of producing eggs, hatching eggs, or poultry products or for the purpose of rearing on behalf of another person:
+- **(b)** has the dog in his or her possession, whether the dog is at large or in confinement, otherwise than for a period not exceeding 72 hours for the purpose of preventing the dog causing injury, damage, or distress, or for the sole purpose of restoring a lost dog to its owner; or
 
-“Private way” has the meaning given to it by section 815(1) of the Local Government Act 1974:
+- **(c)** the parent or guardian of a person under the age of 16 years who—
 
-“Protected wildlife” means—
+  - **(i)** is the owner of the dog pursuant to paragraph (a) or paragraph (b); and
 
-- **((a))** Any animal for the time being absolutely protected pursuant to section 3 of the Wildlife Act 1958; and
+  - **(ii)** is a member of the parent or guardian's household living with and dependent on the parent or guardian;—
 
-- **((b))** Any animal for the time being partially protected pursuant to section 5 of the Wildlife Act 1953, other than an animal in such circumstances that it may be hunted or killed under the authority of subsection (2) of that section; and
+but does not include any person who has seized or taken custody of the dog under this Act or the Animal Welfare Act 1999 or the National Parks Act 1980 or the Conservation Act 1987 or any order made under this Act or the Animal Welfare Act 1999
 
-- **((c))** Any animal that is a marine mammal within the meaning of the Marine Mammals Protection Act 1978:
+**poultry** means any live bird (including a domestic fowl, a duck, a goose, a turkey, a guinea-fowl, a pheasant, an emu, an ostrich, a quail, or a pigeon) that is kept or raised for the purpose of sale or of producing eggs, hatching eggs, or poultry products or for the purpose of rearing on behalf of another person
 
-“Public place”—
+**private way** has the meaning given to it by section 315(1) of the Local Government Act 1974
 
-- **((a))** Means a place that, at any material time, is open to or is being used by the public, whether free or on payment of a charge, and whether any owner or occupier of the place is lawfully entitled to exclude or eject any person from that place; and
+**protected wildlife** means—
 
-- **((b))** Includes any aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle carrying or available to carry passengers for reward:
+- **(a)** any animal for the time being absolutely protected pursuant to section 3 of the Wildlife Act 1953; and
 
-“Registration year” has the same meaning as that given to the term financial year by section 2 of the Local Government Act 1974:
+- **(b)** any animal for the time being partially protected pursuant to section 5 of the Wildlife Act 1953, other than an animal in such circumstances that it may be hunted or killed under the authority of subsection (2) of that section; and
 
-“Stock” means—
+- **(c)** any animal that is a marine mammal within the meaning of the Marine Mammals Protection Act 1978
 
-- **((a))** Any live horse, cattle, sheep, swine, alpaca, llama, bison, donkey, hinny, mule, or water buffalo that is not in a wild state:
+**public place**—
 
-- **((b))** Any deer, goat, thar, rabbit, possum, or other animal that is kept within a fence or enclosure for domestic or farming purposes:
+- **(a)** means a place that, at any material time, is open to or is being used by the public, whether free or on payment of a charge, and whether any owner or occupier of the place is lawfully entitled to exclude or eject any person from that place; and
 
-“Territorial authority” has the same meaning as in the Local Government Act 1974; but, except for the purposes of section 7 of this Act, does not include any territorial authority that has united with any other territorial authority under section 114S of the Local Government Act 1974 for the purposes of this Act:
+- **(b)** includes any aircraft, hovercraft, ship or ferry or other vessel, train, or vehicle carrying or available to carry passengers for reward
 
-“Warranted officer” means any person who is for the time being a warranted officer within the meaning of the Conservation Act 1987:
+**register**, as a noun, means a dogs register kept by a territorial authority under section 34
 
-“Working dog” means—
+**registration year** has the same meaning as that given to the term financial year in section 5(1) of the Local Government Act 2002
 
-- **((a))** Any guide dog, hearing ear dog, or companion dog:
+**specified agency**—
 
-- **((b))** Any dog—
+- **(a)** means—
 
-  - **((i))** Kept by the Police or any constable, the Customs Department, the Ministry of Agriculture, the Ministry of Fisheries, or the Ministry of Defence, or any officer or employee of any such Department of State solely or principally for the purposes of carrying out the functions, powers, and duties of the Police or the Department of State or that constable, officer, or employee; or
+  - **(i)** the Aviation Security Service established under section 72B(2)﻿(ca) of the Civil Aviation Act 1990:
 
-  - **((ii))** Kept solely or principally for the purposes of herding or driving stock; or
+  - **(ii)** the Department of Conservation:
 
-  - **((iii))** Kept by the Department of Conservation or any officer or employee of that Department solely or principally for the purposes of carrying out the functions, duties, and powers of that Department; or
+  - **(iii)** the Department of Corrections:
 
-  - **((iv))** Kept solely or principally for the purposes of destroying pests or pest agents under any pest management strategy under the Biosecurity Act 1993; or
+  - **(iv)** the Ministry of Agriculture and Forestry:
 
-  - **((v))** Owned by a security guard as defined in section 4 of the Private Investigators and Security Guards Act 1974 and kept solely or principally for the purposes of carrying on the business of a security guard; or
+  - **(v)** the Ministry of Defence:
 
-  - **((vi))** Declared by resolution of the territorial authority to be a working dog for the purposes of this Act, or any dog of a class so declared by the authority, being a dog owned by any class of persons specified in the resolution and kept solely or principally for the purposes specified in the resolution.
+  - **(vi)** the Ministry of Fisheries:
+
+  - **(vii)** the New Zealand Customs Service:
+
+  - **(viii)** the New Zealand Defence Force:
+
+  - **(ix)** the New Zealand Police; and
+
+- **(b)** includes the Director of Civil Defence and Emergency Management
+
+**stock** means—
+
+- **(a)** any live horse, cattle, sheep, swine, alpaca, llama, bison, donkey, hinny, mule, or water buffalo that is not in a wild state:
+
+- **(b)** any deer, goat, thar, rabbit, possum, or other animal that is kept within a fence or enclosure for domestic or farming purposes
+
+**territorial authority** has the same meaning as in the Local Government Act 2002; but, except for the purposes of section 7 of this Act, does not include any territorial authority that has united with any other territorial authority under clause 30(1)﻿(b) of Schedule 7 of the Local Government Act 2002
+
+**veterinarian** has the meaning given to it in section 4 of the Veterinarians Act 2005
+
+**warranted officer** means any person who is for the time being a warranted officer within the meaning of the Conservation Act 1987
+
+**working dog** means—
+
+- **(a)** any disability assist dog:
+
+- **(b)** any dog—
+
+  - **(i)** kept by the Police or any constable, the New Zealand Customs Service, the Ministry of Agriculture and Forestry, the Ministry of Fisheries, or the Ministry of Defence, or any officer or employee of any such department of State solely or principally for the purposes of carrying out the functions, powers, and duties of the Police or the department of State or that constable, officer, or employee; or
+
+  - **(ii)** kept solely or principally for the purposes of herding or driving stock; or
+
+  - **(iii)** kept by the Department of Conservation or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
+
+  - **(iv)** kept solely or principally for the purposes of destroying pests or pest agents under any pest management strategy under the Biosecurity Act 1993; or
+
+  - **(iva)** kept by the Department of Corrections or any officer or employee of that department solely or principally for the purposes of carrying out the functions, duties, and powers of that department; or
+
+  - **(ivb)** kept by the Aviation Security Service established under section 72B(2)﻿(ca) of the Civil Aviation Act 1990, or any officer or employee of that service solely or principally for the purposes of carrying out the functions, duties, and powers of that service; or
+
+  - **(ivc)** certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the Civil Defence Emergency Management Act 2002; or
+
+  - **(v)** owned by a security guard as defined in section 4 of the Private Investigators and Security Guards Act 1974 and kept solely or principally for the purposes of carrying on the business of a security guard; or
+
+  - **(vi)** declared by resolution of the territorial authority to be a working dog for the purposes of this Act, or any dog of a class so declared by the authority, being a dog owned by any class of persons specified in the resolution and kept solely or principally for the purposes specified in the resolution.
+
+## History
+
+- Section 2 *companion dog*: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 *disability assist dog*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *guide dog*: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 *hearing ear dog*: repealed, on 28 June 2006, by section 4(1) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 *Minister*: inserted, on 1 December 2003, by section 3(1) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 2 *register*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 *registration year*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *specified agency*: inserted, on 1 December 2003, by section 3(2) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2 *veterinarian*: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 *working dog* paragraph (a): substituted, on 28 June 2006, by section 4(3) of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 2 *working dog* paragraph (b)﻿(i): amended, on 1 March 1998, pursuant to section 5(1)﻿(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 2 *working dog* paragraph (b)﻿(i): amended, on 1 October 1996, pursuant to section 294(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 *working dog* paragraph (b)﻿(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)﻿(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)﻿(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).

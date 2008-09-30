@@ -1,13 +1,21 @@
 # Section 21: Classification of probationary owners
 
-- **((1))** Where any person is convicted of any offence (not being an infringement offence) against this Act or any offence against section 3 or section 4 of the Animals Protection Act 1960 in respect of a dog or any offence against section 26ZZP of the Conservation Act 1987 or section 56I of the National Parks Act 1980, the territorial authority may classify that person as a probationary owner.
+- **(1)** Where any person is convicted of any offence (not being an infringement offence) against this Act or any offence against Part 1 or Part 2 of the Animal Welfare Act 1999 in respect of a dog or any offence against section 26ZZP of the Conservation Act 1987 or section 56I of the National Parks Act 1980, the territorial authority may classify that person as a probationary owner.
 
-- **((2))** Where any person commits 3 or more infringement offences within a continuous period of 24 months, the territorial authority may classify that person as a probationary owner.
+- **(2)** Where any person commits 3 or more infringement offences (not relating to a single incident or occasion) within a continuous period of 24 months, the territorial authority may classify that person as a probationary owner.
 
-- **((3))** For the purposes of subsection (2) of this section, a person shall be deemed to have committed an infringement offence if—
+- **(3)** For the purposes of subsection (2), a person shall be deemed to have committed an infringement offence if—
 
-  - **((a))** That person has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under section 21(5) of that Act, in respect of that offence; or
+  - **(a)** that person has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under section 21(5) of that Act, in respect of that offence; or
 
-  - **((b))** The infringement fee specified on an infringement notice in respect of that offence and issued to that person under section 66 of this Act has been paid.
+  - **(b)** the infringement fee specified on an infringement notice in respect of that offence and issued to that person under section 66 has been paid.
 
-- **((4))** Where any person is classified as a probationary owner under subsection (1) of this section, the territorial authority shall as soon as practicable give written notice in the prescribed form to that person of that decision.
+- **(4)** Where any person is classified as a probationary owner under subsection (1), the territorial authority shall as soon as practicable give written notice in the prescribed form to that person of that decision.
+
+- **(5)** This section applies only if section 25(1A) applies.
+
+## History
+
+- Section 21(1): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 21(2): amended, on 1 December 2003, by section 11 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 21(5): added, on 7 July 2004, by section 4 of the Dog Control Amendment Act 2004 (2004 No 61).

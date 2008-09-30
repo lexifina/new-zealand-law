@@ -1,15 +1,34 @@
 # Section 42: Offence of failing to register dog
 
-- **((1))** Except as provided in section 24 or section 43 of this Act, every person commits an offence and is liable on summary conviction to a fine not exceeding $1,500 who keeps any dog of a greater age than 3 months unless the dog is for the time being registered under the provisions of this Act for the current registration year.
+- **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $3,000 who is the owner of a dog of a greater age than 3 months unless the dog is registered under this Act for the current registration year.
 
-- **((2))** Subject to subsection (3) of this section, where a dog that is unregistered remains in the ownership of a person who, by reason of that dog having been unregistered,—
+- **(2)** If a territorial authority has reasonable grounds to believe that a person has failed to comply with subsection (1), a dog control officer or dog ranger may—
 
-  - **((a))** Has been convicted of an offence against subsection (1) of this section; or
+  - **(a)** seize and impound the dog; and
 
-  - **((b))** Has been ordered to pay a fine and costs under section 78A(1) of the Summary Proceedings Act 1957, or is deemed to have been so ordered under section 21(5) of that Act, in respect of an offence against subsection (1) of this section; or
+  - **(b)** for the purposes of paragraph (a), enter, at any reasonable time, any land or premises (except a dwellinghouse) occupied by the owner of the dog.
 
-  - **((c))** Has, under section 66 of this Act, been issued with an infringement notice in respect of an offence against subsection (1) of this section,—
+- **(3)** This section does not apply to any person operating a pound or facility, or having custody of an unregistered dog for the purposes of—
 
-  a dog control officer or dog ranger may seize and impound the dog, and for that purpose may at any reasonable time enter on to the land or premises, other than a dwellinghouse, of the owner of the dog.
+  - **(a)** impounding the dog under this Act; or
 
-- **((3))** The power conferred by subsection (2)﻿(c) of this section may be exercised only if the infringement fee specified in the infringement notice in respect of the offence has been paid.
+  - **(b)** confining the dog in a transitional facility or containment facility approved under section 39 of the Biosecurity Act 1993; or
+
+  - **(c)** keeping the dog in the custody of a society established to prevent cruelty to animals pending the dog's—
+
+    - **(i)** recovery by its owner; or
+
+    - **(ii)** disposal to a new owner.
+
+- **(4)** However,—
+
+  - **(a)** a person to whom subsection (3)﻿(a) applies must not dispose of a dog other than in accordance with section 69A; and
+
+  - **(b)** a person to whom subsection (3)﻿(b) or subsection (3)﻿(c) applies must not dispose of a dog (other than by destroying it), unless the dog is first registered under this Act.
+
+## History
+
+- Section 42: substituted, on 1 December 2003, by section 26 of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 42(1): amended, on 28 June 2006, by section 21 of the Dog Control Amendment Act 2006 (2006 No 23).
+- Section 42(3): substituted, on 7 July 2004, by section 18 of the Dog Control Amendment Act 2004 (2004 No 61).
+- Section 42(4): added, on 7 July 2004, by section 18 of the Dog Control Amendment Act 2004 (2004 No 61).
