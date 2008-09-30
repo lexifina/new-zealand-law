@@ -45,6 +45,9 @@
 | Porbeagle shark (Lamna nasus) | All New Zealand fisheries waters | A commercial fisher may return any porbeagle shark to the waters from which it was taken if— |  |
 |  |  |  | (a) that porbeagle shark is likely to survive on return; and |
 |  |  |  | (b) the return takes place as soon as practicable after the porbeagle shark is taken. |
+| Prawn killer (*Ibacus alticrenatus*) | All New Zealand fisheries waters | A commercial fisher may return any prawn killer to the waters from which it was taken if— |  |
+|  |  |  | (a) that prawn killer is likely to survive on return; and |
+|  |  |  | (b) the return takes place as soon as practicable after the prawn killer is taken. |
 | Queen scallop (*Zygochlamys delicatula*) | All New Zealand fisheries waters |  | A commercial fisher may return any queen scallop to the waters from which it is taken if— |
 |  |  |  | (a) the queen scallop is likely to survive the return: and |
 |  |  |  | (b) the return takes place as soon as practicable after the queen scallop is taken. |
@@ -120,6 +123,8 @@
 > The item relating to Pipi was amended, as from 5 January 2006, by clause 4(4) Fisheries (Schedules 2 and 6) Order 2005 (SR 2005/317) by substituting the words All New Zealand fisheries waters except fisheries management area 10 for the words in the second column.
 
 > The item relating to Porbeagle shark was inserted, as from 1 October 2004, by clause 5 Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
+
+> Schedule 6 Prawn killer: inserted, on 1 October 2008, by clause 3 of the Fisheries (Schedule 6) Order (No 2) 2008 (SR 2008/275).
 
 > The item relating to Queen scallop *(Chlamys delicatula)* was inserted, as from 1 October 2002, by clause 4 Fisheries (Schedules 5A and 6) Order 2002 (SR 2002/279).
 
