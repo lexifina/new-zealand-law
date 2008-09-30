@@ -4,4 +4,4 @@ For the purposes of this Act, the functions of the Minister include the provisio
 
 ## History
 
-- Section 5B was inserted, as from 15 November 2000, by section 6 Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 5B: inserted, on 15 November 2000, by section 6 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).

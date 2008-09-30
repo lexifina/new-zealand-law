@@ -1,113 +1,135 @@
 # Schedule 1: Class A controlled drugs
 
-*Made under Section 2(1)*
+*Made under s 2(1)*
 
-## 1
+## *1*: *The following substances, namely:*
 
-The following substances, namely:
+**Acetorphine** (*0*3-acetyl-7,8-dihydro-7 α-[1 (*R*)-hydroxy-1-methylbutyl]-*0*6-methyl-6,14-*endo*ethenomorphine)
 
-- **(•)** ACETORPHINE (*0*3-acetyl-7,8-dihydro-7 α -[1 (R)-hydroxy-1-methyl-butyl]-*0*6-methyl-6,14-*endo* ethenomorphine).
+**Bufotenine** (3-(2-dimethylaminoethyl)-5-hydroxyindole)
 
-- **(•)**
+**Cantharidin** (hexahydro-3a,7a-dimethyl-4,7-epoxyisobenzofuran-1,3-dione)
 
-- **(•)** BUFOTENINE (3-(2-dimethylaminoethyl)-5-hydroxyindole).
+**Cocaine** (methyl ester of benzoylecgonine), except when contained in a Class C controlled drug
 
-- **(•)** CANTHARIDIN (hexahydro-3a,7a-dimethyl-4,7-epoxyisobenzofuran-1,3-dione).
+**Desomorphine** (dihydrodeoxymorphine)
 
-- **(•)** COCAINE (methyl ester of benzoylecgonine), except when contained in a Class C controlled drug:**
+**DET** (*N*,*N*-diethyltryptamine)
 
-- **(•)** DESOMORPHINE (dihydrodeoxymorphine).
+**DMA** (2-amino-1-(2,5-dimethoxyphenyl)propane)
 
-- **(•)** DET (*N*, *N*-diethyltryptamine).
+**DMHP** (3-(1,2-dimethylheptyl)-1-hydroxy-7,8,9,10-tetrahydro-6,6,9-trimethyl-6*H*-dibenzo [*b*,*d*] pyran)
 
-- **(•)**
+**DMT** (*N*,*N*-dimethyltryptamine)
 
-- **(•)** DMA (2-amino-1-(2,5-dimethoxyphenyl) propane).
+**DOB** (2-amino-1-(4-bromo-2,5-dimethoxyphenyl)propane) (also known as bromo-DMA)
 
-- **(•)** DMHP (3-(1,2-dimethylheptyl)-1-hydroxy-7, 8, 9, 10-tetrahydro-6, 6, 9-trimethyl-6 *H*-dibenzo[*b*, *d*] pyran).
+**Etorphine** (7,8-dihydro-7 α-[1 (*R*)-hydroxy-1-methylbutyl]-*0*6-methyl-6,14-*endo*ethenomorphine)
 
-- **(•)** DMT (*N*, *N*-dimethyltryptamine).
+**Heroin** (diacetylmorphine)
 
-- **(•)** DOB (2-amino-1-(4-bromo-2, 5-dimethoxyphenyl) propane) (also known as bromo-DMA).
+**Ketobemidone** (4-*meta*-hydroxyphenyl-1-methyl-4-propionylpiperidine)
 
-- **(•)** ETORPHINE (7,8-dihydro-7 α -[1 (*R*)-hydroxy-1-methylbutyl]-*0*6-methyl-6,14-*endo* ethenomorphine).
+**Lysergic acid** (essential precursor for manufacture of LSD)
 
-- **(•)** HEROIN (diacetylmorphine).
+**Lysergide** (*N*,*N*-diethyllysergamide or lysergic acid diethylamide)
 
-- **(•)** KETOBEMIDONE (4-*meta*-hydroxyphenyl-1-methyl-4-propionylpiperidine).
+**MDA** (2-amino-1-(3,4-methylenedioxyphenyl) propane)
 
-- **(•)** LYSERGIC ACID (essential precursor for manufacture of LSD).
+**Mescaline** (3,4,5-trimethoxyphenethylamine)
 
-- **(•)** LYSERGIDE (*N*, *N*-diethyllysergamide or lysergic acid diethylamide).
+**Methamphetamine** (2-methylamino-1-phenylpropane)
 
-- **(•)** MDA (2-amino-1-(3,4-methylenedioxyphenyl) propane).
+**5-methoxydimethyltryptamine** (5-methoxy-*N*,*N*-dimethyltryptamine)
 
-- **(•)** MESCALINE (3,4,5-trimethoxyphenethylamine).
+**2-methoxy-4,5-methylenedioxyamphetamine** (2-amino-1-(2-methoxy-4,5-methylenedioxyphenyl) propane) (also known as MMDA or MMDA-2)
 
-- **(•)** METHAMPHETAMINE (2-methylamino-1-phenylpropane).
+**3-methoxy-4,5-methylenedioxyamphetamine** (2-amino-1-(3-methoxy-4,5-methylenedioxyphenyl) propane) (also known as MMDA)
 
-- **(•)**
+**MPTP** (1-methyl-4-phenyl-1,2,5,6-tetrahydropyridine)
 
-- **(•)** 5-METHOXYDIMETHYLTRYPTAMINE (5-methoxy-*N*, *N*-dimethyl-tryptamine).
+**Parahexyl** (3-hexyl-1-hydroxy-7,8,9,10-tetrahydro-6,6,9-trimethyl-6*H*-dibenzo [*b*,*d*] pyran)
 
-- **(•)** 2-METHOXY-4, 5-METHYLENEDIOXYAMPHETAMINE (2-amino-1-(2-methoxy-4, 5-methylenedioxyphenyl) propane) (also known as MMDA or MMDA-2).
+**PCE** (N-ethyl-1-phenylcyclohexylamine)
 
-- **(•)** 3-METHOXY-4, 5-METHYLENEDIOXYAMPHETAMINE (2-amino-1-(3-methoxy-4, 5-methylenedioxyphenyl) propane) (also known as MMDA).
+**PCPY** (1-(1-phenylcyclohexyl)pyrrolidine)
 
-- **(•)** MPTP (1-methyl-4-phenyl-1,2,5,6-tetrahydropyridine).**
+**PEPTP** (1-(2-phenylethyl)-4-phenyl-1,2,5,6-tetrahydropyridine)
 
-- **(•)** PARAHEXYL (3-hexyl-1-hydroxy-7,8,9,10-tetrahydro-6,6,9-trimethyl-6H-dibenzo [*b*, *d*] pyran).
+**Phencyclidine** (1-(1-phenylcyclohexyl) piperidine)
 
-- **(•)** PCE (N-ethyl-1-phenylcyclohexylamine).
+**PHP** (1-(1-phenylcyclohexyl)pyrrolidine)
 
-- **(•)** PCPY 1-(1-phenylcyclohexyl) pyrrolidine).***
+**Piperidyl benzilates** (*N*-methylpiperidyl benzilates and *N*-ethylpiperidyl benzilates but excluding the methobromide salts)
 
-- **(•)** PHP 1-(1-phenylcyclohexyl) pyrrolidine).***
+**PMA** (2-amino-1-(4-methoxyphenyl)propane)
 
-- **(•)** PEPTP (1-(2-phenylethyl)-4-phenyl-1,2,5,6-tetrahydropyridine).**
+**Psilocine** (3-(2-dimethylaminoethyl)-4-hydroxyindole)
 
-- **(•)** PHENCYCLIDINE (1-(1-phenylcyclohexyl) piperidine).
+**Psilotsin** (3-(2-dimethylaminoethyl)-4-hydroxyindole)
 
-- **(•)** PIPERIDYL BENZILATES (*N*-methylpiperidyl benzilates and *N*-ethylpiperidyl benzilates but excluding the methobromide salts).
+**Psilocybine** (3-(2-dimethylaminoethyl) indol-4-yl dihydrogen phosphate)
 
-- **(•)** PMA (2-amino-1-(4-methoxyphenyl) propane).
+**STP,DOM** (2-amino-1-(2,5-dimethoxy-4-methyl) phenylpropane)
 
-- **(•)** PSILOCINE (3-(2-dimethylaminoethyl)-4-hydroxyindole).
+**TCP** (1-[1-(2-thienyl)cyclohexyl]piperidine)
 
-- **(•)** PSILOTSIN (3-(2-dimethylaminoethyl)-4-hydroxyindole).
+**Thalidomide** (α-phthalimidoglutarimide)
 
-- **(•)** PSILOCYBINE (3-(2-dimethylaminoethyl) indol-4-yl dihydrogen phosphate).
+**TMA** (2-amino-1-(3,4,5-trimethoxyphenyl)propane).
 
-- **(•)** STP,DOM (2-amino-1-(2,5-dimethoxy-4-methyl) phenylpropane).
+> Schedule 1 clause 1 *4-bromo-2,5-dimethoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)(a) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-- **(•)** TCP (1-[1-(2-thienyl) cyclohexyl] piperidine).***
+> Schedule 1 clause 1 *Cocaine*: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
-- **(•)**
+> Schedule 1 clause 1 *2,5-dimethoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)(b) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-- **(•)** THALIDOMIDE (α -phthalimidoglutarimide).
+> Schedule 1 clause 1 *DMA*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-- **(•)** TMA (2-amino-1-(3, 4, 5-trimethoxyphenyl) propane).
+> Schedule 1 clause 1 *DOB*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-> Clause 1 was amended, as from 2 September 1996, by section 6(1) Misuse of Drugs Amendment Act 1996 (1996 No 133) by omitting items relating to 4-BROMO-2, 5-DIMETHOXYAMPHETAMINE (2-amino-1-(4-bromo-2, 5-dimethoxyphenyl) propane); 2, 5-DIMETHOXYAMPHETAMINE; 4-METHOXYAMPHETAMINE; TETRAHYDROCANNABINOLS; 3, 4, 5-TRIMETHOXYAMPHETAMINE.
+> Schedule 1 clause 1 *Lysergic acid*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-> Clause 1 was amended, as from 2 September 1996, by section 6(2) Misuse of Drugs Amendment Act 1996 (1996 No 133) by substituting the item relating to 3-METHOXY-4, 5-METHYLENEDIOXYAMPHETAMINE (2-amino-1-(3-methoxy-4, 5-methylenedioxyphenyl) propane) (also known as MMDA) for the item relating to 3-METHOXY-4, 5-METHYLENEDIOXYAMPHETAMINE.
+> Schedule 1 clause 1 *Methamphetamine*: inserted, on 30 May 2003, by clause 4 of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
-> Clause 1 was amended, as from 2 September 1996, by section 6(3) Misuse of Drugs Amendment Act 1996 (1996 No 133) by inserting the items relating to DMA (2-amino-1-(2, 5-dimethoxyphenyl) propane); DOB (2-amino-1-(4-bromo-2, 5-dimethoxyphenyl) propane) (also known as bromo-DMA); LYSERGIC ACID (essential precursor for manufacture of LSD), 2-METHOXY-4, 5-METHYLENEDIOXYAMPHETAMINE (2-amino-1-(2-methoxy-4, 5-methylenedioxyphenyl) propane) (also known as MMDA or MMDA-2); PMA (2-amino-1-(4-methoxyphenyl) propane); TMA (2-amino-1-(3, 4, 5-trimethoxyphenyl) propane).
+> Schedule 1 clause 1 *4-methoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)(c) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-> Clause 1 was amended, as from 30 May 2003, by clause 4 Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47) by inserting the item relating to METHAMPHETAMINE (2-methylamino-1-phenylpropane) after the item relating to MESCALINE. *See* clause 2 Misuse of Drugs (Changes to Controlled Drugs) Order Commencement Order 2003 (SR 2003/116).
+> Schedule 1 clause 1 *2-methoxy-4,5-methylenedioxyamphetamine*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-## 2
+> Schedule 1 clause 1 *3-methoxy-4,5-methylenedioxyamphetamine*: substituted, on 2 September 1996, by section 6(2) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-The isomers of the substances mentioned in this Schedule whenever the existence of such isomers is possible within the specific chemical designation.
+> Schedule 1 clause 1 *MPTP*: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
-## 3
+> Schedule 1 clause 1 *PCE*: inserted, on 21 May 1981, by clause 2 of the Misuse of Drugs Order 1981 (SR 1981/114).
 
-The esters and ethers of the substances mentioned in this Schedule and the esters and ethers of the isomers mentioned in clause 2 of this Schedule whenever the existence of such esters or ethers is possible.
+> Schedule 1 clause 1 *PCPY*: inserted, on 21 May 1981, by clause 2 of the Misuse of Drugs Order 1981 (SR 1981/114).
 
-## 4
+> Schedule 1 clause 1 *PEPTP*: inserted, on 13 January 1988, by section 8 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
-The salts of the substances mentioned in this Schedule and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3 of this Schedule.
+> Schedule 1 clause 1 *PHP*: inserted, on 21 May 1981, by clause 2 of the Misuse of Drugs Order 1981 (SR 1981/114).
 
-## 5
+> Schedule 1 clause 1 *PMA*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3, or clause 4 of this Schedule.
+> Schedule 1 clause 1 *TCP*: inserted, on 21 May 1981, by clause 2 of the Misuse of Drugs Order 1981 (SR 1981/114).
+
+> Schedule 1 clause 1 *Tetrahydrocannabinols*: repealed, on 2 September 1996, by section 6(1)(d) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 1 clause 1 *TMA*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 1 clause 1 *3,4,5-trimethoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)(e) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+## *2*
+
+The isomers of the substances mentioned in this schedule whenever the existence of such isomers is possible within the specific chemical designation.
+
+## *3*
+
+The esters and ethers of the substances mentioned in this schedule and the esters and ethers of the isomers mentioned in clause 2 whenever the existence of such esters or ethers is possible.
+
+## *4*
+
+The salts of the substances mentioned in this schedule and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3.
+
+## *5*
+
+Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3, or clause 4.

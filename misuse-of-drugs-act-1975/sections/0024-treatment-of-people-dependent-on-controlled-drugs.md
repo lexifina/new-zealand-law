@@ -20,7 +20,7 @@
 
   - **(c)** is—
 
-    - **(i)** acting in the medical practitioner's capacity as a medical officer employed by a hospital care operator within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001 for the time being specified under subsection (7)(b); and
+    - **(i)** acting in the medical practitioner’s capacity as a medical officer employed by a hospital care operator within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001 for the time being specified under subsection (7)(b); and
 
     - **(ii)** for the time being authorised in writing by the person in charge of that institution, acting under the general or specific directions of a Medical Officer of Health, to prescribe controlled drugs; or
 
@@ -70,15 +70,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 13 January 1983, by section 5 Misuse of Drugs Amendment Act 1982 (1982 No 151) by inserting the words on that or any other controlled drug.
-- Subsection (1A) was inserted, as from 15 October 1999, by section 16 Medicines Amendment Act 1999 (1999 No 117).
-- Subsection (1A) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Subsection (2)(b) (as amended by section 98 Area Health Boards Act 1983 (1983 No 134)) was amended, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23) by omitting the words the Area Health Boards Act 1983 or.
-- Subsection (2)(c) (as amended by section 98 Area Health Boards Act 1983 (1983 No 134)) was substituted, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Subsection (2) was substituted, as from 15 November 2000, by section 9(1) Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Subsection (3) was amended, as from 15 November 2000, by section 9(2) Misuse of Drugs Amendment Act 2000 (2000 No 47) by substituting the word approved for the word specified.
-- Subsection (5)(b) (as amended by section 98 Area Health Boards Act 1983 (1983 No 134)) was amended, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23) by substituting the words any person carrying on a hospital licensed pursuant to the Hospitals Act 1957 for the words an Area Health Board or a Hospital Board.
-- Subsection (5) was substituted, as from 15 November 2000, by section 9(3) Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Section 24 was substituted, as from 1 October 2002 by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
-- Subsection (1A) was amended, as from 22 October 2003, by section 4(1) Misuse of Drugs Amendment Act 2003 (2003 No 86) by substituting the word prescriber for the word practitioner in both places where it occurs.
-- Subsection (7)(a) was amended, as from 22 October 2003, by section 4(2) Misuse of Drugs Amendment Act 2003 (2003 No 86) by inserting the words , subject to any general or specific conditions imposed by the Minister on the recommendation of the Director-General of Health, after the words who may.
+- Section 24: substituted, on 1 October 2002, by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 24(1A): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 24(1A): amended, on 22 October 2003, by section 4(1) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).
+- Section 24(7)(a): amended, on 22 October 2003, by section 4(2) of the Misuse of Drugs Amendment Act 2003 (2003 No 86).

@@ -2,21 +2,21 @@
 
 - **(1)** Subject to subsection (2), every person commits an offence against this Act who, outside New Zealand, does or omits to do any act that would, if done or omitted in New Zealand, constitute an offence against—
 
-  - **(a)** Section 6 ; or
+  - **(a)** section 6; or
 
-  - **(b)** Section 9 ; or
+  - **(b)** section 9; or
 
-  - **(c)** Section 12A ; or
+  - **(c)** section 12A; or
 
   - **(ca)** section 12AB; or
 
-  - **(d)** Section 12B.
+  - **(d)** section 12B.
 
 - **(2)** No proceedings for an offence against subsection (1) may be brought unless—
 
-  - **(a)** The person to be charged is a New Zealand citizen; or
+  - **(a)** the person to be charged is a New Zealand citizen; or
 
-  - **(b)** The person to be charged is present in New Zealand.
+  - **(b)** the person to be charged is present in New Zealand.
 
 - **(3)** Every person who commits an offence against this section is liable on conviction on indictment to the same penalty to which the person would have been liable had that person committed the offence in New Zealand.
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- Sections 12A to 12C were inserted, as from 12 May 1998, by section 5 Misuse of Drugs Amendment Act 1998 (1998 No 14).
-- Subsection (1)(ca) was inserted, as from 22 June 2005, by section 12 Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12C: inserted, on 12 May 1998, by section 5 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 12C(1)(ca): inserted, on 22 June 2005, by section 12 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

@@ -1,60 +1,60 @@
 # Schedule 2: Class B controlled drugs
 
-*Made under Section 2(1)*
+*Made under s 2(1)*
 
-### 1
+### Part 1
 
-## 1
+## *1*: *The following substances, namely:*
 
-The following substances, namely:
+**Amphetamine** (2-amino-1-phenylpropane)
 
-AMPHETAMINE (2-amino-1-phenylpropane).
+**Cannabis** preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly known as hashish) and cannabis oil (commonly know as hash oil), produced by subjecting cannabis plant material to any kind of processing
 
-CANNABIS preparations: that is, any preparation containing any tetrahydrocannabinols, including cannabis resin (commonly know as hashish) and cannabis oil (commonly known as hash oil), produced by subjecting cannabis plant material to any kind of processing.
+**MDMA** (2-methylamino-1-(3,4-methylenedioxyphenyl) propane)
 
-METHCATHINONE.
+**Methcathinone**
 
-MDMA (2-methylamino-1-(3,4-methylenedioxyphenyl) propane).
+**Morphine**
 
-MORPHINE.
+**Opium**
 
-OPIUM.
+**Tetrahydrocannabinols**, except when contained in a Class C controlled drug.
 
-TETRAHYDROCANNABINOLS, except when contained in a Class C controlled drug.
+> Schedule 2 Part 1 clause 1 *Amphetamine*: inserted, on 9 September 2005, by clause 4(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
-> Part 1 was amended, as from 9 September 2005, by clause 4(1) Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175) by inserting the items AMPHETAMINE and MDMA. *See* clause 2 Misuse of Drugs (Changes to Controlled Drugs) Order Commencement Order 2005 (SR 2005/229).
+> Schedule 2 Part 1 clause 1 *Cannabis*: substituted, on 13 January 1983, by section 7 of the Misuse of Drugs Amendment Act 1982 (1982 No 151).
 
-> In Part 1 the item CANNABIS was substituted by section 7 Misuse of Drugs Amendment Act 1982 (1982 No 151).
+> Schedule 2 Part 1 clause 1 *Cocaine*: repealed, on 13 January 1988, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
-> Part 1 clause 1 was amended, as from 13 January 1988, by section 9(1) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193) by omitting the item relating to Cocaine.
+> Schedule 2 Part 1 clause 1 *MDMA*: inserted, on 9 September 2005, by clause 4(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
-> Part 1 clause 1 was amended, as from 2 September 1996, by section 7(1) Misuse of Drugs Amendment Act 1996 (1996 No 133) by inserting the item relating to TETRAHYDROCANNABINOLS.
+> Schedule 2 Part 1 clause 1 *Methcathinone*: inserted, on 30 May 2003, by clause 5(1) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
-> Part 1 clause 1 was amended, as from 30 May 2003, by clause 5(1) Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47) by inserting the item relating to METHCATHINONE.. *See* clause 2 Misuse of Drugs (Changes to Controlled Drugs) Order Commencement Order 2003 (SR 2003/116).
+> Schedule 2 Part 1 clause 1 *Tetrahydrocannabinols*: added, on 2 September 1996, by section 7(1) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-## 2
+## *2*
 
-The isomers of the substances mentioned in clause 1 of this Part of this Schedule whenever the existence of such isomers is possible within the specific chemical designation.
+The isomers of the substances mentioned in clause 1 whenever the existence of such isomers is possible within the specific chemical designation.
 
-> Part 1 clause 2 was amended, as from 31 May 2002, by clause 3(2)(a) Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383), by inserting the words clause 1 of after the words isomers of the substances mentioned in. *See* also Misuse of Drugs (Classification of Fantasy) Order Commencement Order 2002 (SR 2002/111).
+> Schedule 2 Part 1 clause 2: amended, on 31 May 2002, by clause 3(2)(a) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
-## 3
+## *3*
 
-The esters and ethers of the substances mentioned in clause 1 of this Part of this Schedule and the esters and ethers of the isomers mentioned in clause 2 of this Part of this Schedule whenever the existence of such esters or ethers is possible.
+The esters and ethers of the substances mentioned in clause 1 and the esters and ethers of the isomers mentioned in clause 2 whenever the existence of such esters or ethers is possible.
 
-> Part 1 clause 3 was amended, as from 31 May 2002, by clause 3(2)(b) Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383), by inserting the words clause 1 of after the words ethers of the substances mentioned in. *See* also Misuse of Drugs (Classification of Fantasy) Order Commencement Order 2002 (SR 2002/111).
+> Schedule 2 Part 1 clause 3: amended, on 31 May 2002, by clause 3(2)(b) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
-## 4
+## *4*
 
-The salts of the substances mentioned in clause 1 of this Part of this Schedule and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3 of this Part of this Schedule.
+The salts of the substances mentioned in clause 1 and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3.
 
-> Part 1 clause 4 was amended, as from 31 May 2002, by clause 3(2)(c) Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383), by inserting the words clause 1 of after the words salts of the substances mentioned in. *See* also Misuse of Drugs (Classification of Fantasy) Order Commencement Order 2002 (SR 2002/111).
+> Schedule 2 Part 1 clause 4: amended, on 31 May 2002, by clause 3(2)(c) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
-## 5
+## *5*
 
-Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3, or clause 4 of this Part of this Schedule.
+Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3, or clause 4.
 
-## 6
+## *6*
 
 The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
@@ -74,302 +74,340 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 - **(d)** any substance, preparation, or mixture containing any proportion of GHB or any substance referred to in any of paragraphs (a) to (c).
 
-> Part 1 clause 6 was inserted, as from 31 May 2002, by clause 3(1) Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383). *See* also Misuse of Drugs (Classification of Fantasy) Order Commencement Order 2002 (SR 2002/111).
+> Schedule 2 Part 1 clause 6: added, on 31 May 2002, by clause 3(1) of the Misuse of Drugs (Classification of Fantasy) Order 2001 (SR 2001/383).
 
-### 2
+### Part 2
 
-## 1
+## *1*: *The following substances, namely:*
 
-The following substances, namely:
+**Benzphetamine** (2-benzylmethylamino-1-phenylpropane)
 
-BENZPHETAMINE (2-benzylmethylamino-1-phenylpropane).
+**Cathinone** (2-amino-1-phenylpropan-1-one)
 
-CATHINONE (2-amino-1-phenylpropan-1-one).
+**DOET** (2-amino-1-(2,5-dimethoxy-4-ethylphenyl) propane)
 
-DOET (2-amino-1-(2,5-dimethoxy-4-ethylphenyl) propane).
+**N-ethyl MDA** (2-ethylamino-1-(3,4-methylenedioxyphenyl) propane)
 
-FENCAMFAMINE (N-ethyl-3-phenylbicyclo[2.2.1]heptan-2-amine).
+**N-ethylamphetamine** (2-ethylamino-1-phenylpropane)
 
-FENETHYLLINE (3,7-dihydro-1,3-dimethyl-7-[2-[(1-methyl-2- phenylethyl)-amino]ethyl]-1H-purine-2,6-dione).
+**Fencamfamine** (N-ethyl-3-phenylbicyclo[2.2.1]heptan-2-amine)
 
-FENPROPOREX (2-(2-cyanoethylamino)-1-phenylpropane).
+**Fenethylline** (3,7-dihydro-1,3-dimethyl-7-[2-[(1-methyl-2-phenylethyl)-amino]ethyl]-1H-purine-2,6-dione)
 
-MEFENOREX (2-(3-chloropropylamino)-1-phenylpropane).
+**Fenproporex** (2-(2-cyanoethylamino)-1-phenylpropane)
 
-METHAQUALONE (2-methyl-3-(2-methylphenyl)-4(3H)-quinazolinone).
+**N-hydroxy MDA** (2-hydroxyamino-1-(3,4-methylenedioxyphenyl) propane)
 
-4-METHYLAMINOREX (*cis* -2-amino-4-methyl-5-phenyl-2-oxazoline.
+**Mefenorex** (2-(3-chloropropylamino)-1-phenylpropane)
 
-METHYLPHENIDATE (α-phenyl-2-piperidineacetic acid methyl ester).
+**Methaqualone** (2-methyl-3-(2-methylphenyl)-4(3H)-quinazolinone)
 
-4-METHYLTHIOAMPHETAMINE.
+**4-methylaminorex** (*cis*-2-amino-4-methyl-5-phenyl-2-oxazoline)
 
-N-ETHYL MDA (2-ethylamino-1-(3, 4-methylenedioxyphenyl) propane).
+**Methylphenidate** (α-phenyl-2-piperidineacetic acid methyl ester)
 
-N-ETHYLAMPHETAMINE (2-ethylamino-1-phenylpropane).
+**4-methylthioamphetamine**
 
-N-HYDROXY MDA (2-hydroxyamino-1-(3, 4-methylenedioxyphenyl) propane).
+**Norpseudoephedrine** (*threo*-2-amino-1-hydroxy-1-phenylpropane), including cathine
 
-NORPSEUDOEPHEDRINE (*threo* -2-amino-1-hydroxy-1-phenylpropane), including cathine.
+**Propylhexedrine** (1-cyclohexyl-2-methylaminopropane)
 
-PROPYLHEXEDRINE (1-cyclohexyl-2-methylaminopropane).
+**Pyrovalerone** (1-(4-methylphenyl)-2-(1-pyrrolidinyl)-1-pentanone).
 
-PYROVALERONE (1-(4-methylphenyl)-2-(1-pyrrolidinyl)-1-pentanone).
+> Schedule 2 Part 2 clause 1: substituted, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
-> Part 2 was amended, as from 9 September 2005, by clause 4(2) Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175) by omitting the items AMPHETAMINE (2-amino-1-phenylpropane). and MDMA (2-methylamino-1-(3,4-methylenedioxyphenyl) propane).. *See* clause 2 Misuse of Drugs (Changes to Controlled Drugs) Order Commencement Order 2005 (SR 2005/229).
+> Schedule 2 Part 2 clause 1 *Amphetamine*: repealed, on 9 September 2005, by clause 4(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
-> Part 2 clause 1 was substituted, as from 13 January 1988, by section 9(2) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+> Schedule 2 Part 2 clause 1 *N-ethyl MDA*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
 
-> Part 2 clause 1 was amended, as from 13 January 1988, by section 9(2) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193) by substituting the item relating to NORPSEUDOEPHEDRINE.
+> Schedule 2 Part 2 clause 1 *N-hydroxy MDA*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
 
-> Part 2 clause 1 was amended, as from 13 January 1988, by section 9(3) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193) by inserting the items relating to 4-METHYLAMINOREX; N-ETHYL MDA; N-HYDROXY MDA.
+> Schedule 2 Part 2 clause 1 *MDMA*: repealed, on 9 September 2005, by clause 4(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
 
-> Part 2 clause 1 was amended, as from 30 May 2003, by clause 5(2) Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47) by omitting the item relating to METHAMPHETAMINE. *See* clause 2 Misuse of Drugs (Changes to Controlled Drugs) Order Commencement Order 2003 (SR 2003/116).
+> Schedule 2 Part 2 clause 1 *Methamphetamine*: repealed, on 30 May 2003, by clause 5(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
-> Part 2 clause 1 was amended, as from 30 May 2003, by clause 5(3) Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47) by inserting the item relating to 4-METHYLTHIOAMPHETAMINE. after the item relating to METHYLPHENIDATE. *See* clause 2 Misuse of Drugs (Changes to Controlled Drugs) Order Commencement Order 2003 (SR 2003/116).
+> Schedule 2 Part 2 clause 1 *4-methylaminorex*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
 
-## 2
+> Schedule 2 Part 2 clause 1 *4-methylthioamphetamine*: inserted, on 30 May 2003, by clause 5(3) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
-The isomers of the substances mentioned in this Part of this Schedule whenever the existence of such isomers is possible within the specific chemical designation.
+> Schedule 2 Part 2 clause 1 *Norpseudoephedrine*: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
 
-## 3
+## *2*
 
-The esters and ethers of the substances mentioned in this Part of this Schedule and the esters and ethers of the isomers mentioned in clause 2 of this Part of this Schedule whenever the existence of such esters or ethers is possible.
+The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation.
 
-## 4
+## *3*
 
-The salts of the substances mentioned in this Part of this Schedule and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3 of this Part of this Schedule.
+The esters and ethers of the substances mentioned in this Part and the esters and ethers of the isomers mentioned in clause 2 whenever the existence of such esters or ethers is possible.
 
-## 5
+## *4*
 
-Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3, or clause 4 of this Part of this Schedule.
+The salts of the substances mentioned in this Part and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3.
 
-### 3
+## *5*
 
-## 1
+Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3, or clause 4.
 
-The following substances, namely:
+### Part 3
 
-ACETYLMETHADOL (3-acetoxy-6-dimethylamino-4,4-diphenylheptane).
+## *1*: *The following substances, namely:*
 
-ACETYL-α-METHYLFENTANYL (N-[1-(α-methylphenethyl]-4-piperidyl] acetanilide).
+**Acetyl-α-methylfentanyl** (*N*-[1-(α-methylphenethyl]-4-piperidyl] acetanilide)
 
-ALFENTANIL (*N* -[1-[2-(4-ethyl-4,5-dihydro-5-oxo-1 *H*-(tetrazol- 1-yl)ethyl]-4-(methoxymethyl)-4-piperidinyl]-*N* -phenylpropanamide).*
+**Acetylmethadol** (3-acetoxy-6-dimethylamino-4,4-diphenylheptane)
 
-ALLYLPRODINE (3-allyl-1-methyl-4-phenyl-4-propionoxypiperidine).
+**Alfentanil** (*N*-[1-[2-(4-ethyl-4,5-dihydro-5-oxo-1*H*-(tetrazol-1-yl)ethyl]-4-(methoxymethyl)-4-piperidinyl]-*N*-phenylpropanamide)
 
-ALPHACETYLMETHADOL (α-3-acetoxy-6-dimethylamino-4,4-diphenylheptane).
+**Allylprodine** (3-allyl-1-methyl-4-phenyl-4-propionoxypiperidine)
 
-ALPHAMEPRODINE (α-3-ethyl-1-methyl-4-phenyl-4-propionoxypiperidine).
+**Alphacetylmethadol** (α-3-acetoxy-6-dimethylamino-4,4-diphenylheptane)
 
-ALPHAMETHADOL (α-6-dimethylamino-4,4-diphenyl-3-heptanol).
+**Alphameprodine** (α-3-ethyl-1-methyl-4-phenyl-4-propionoxypiperidine)
 
-ALPHAPRODINE (α-1,3-dimethyl-4-phenyl-4-propionoxy-piperidine).
+**Alphamethadol** (α-6-dimethylamino-4,4-diphenyl-3-heptanol)
 
-ANILERIDINE (1-*para* -aminophenethyl-4-phenylpiperidine-4-carboxylic acid ethyl ester).
+**Alphaprodine** (α-1,3-dimethyl-4-phenyl-4-propionoxypiperidine)
 
-BENZETHIDINE (1-(2-benzyloxyethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester).
+**Anileridine** (1-*para*-aminophenethyl-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-BENZYLMORPHINE (3-benzylmorphine).
+**Benzethidine** (1-(2-benzyloxyethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-BETACETYLMETHADOL (β-3-acetoxy-6-dimethylamino-4,4-diphenylheptane).
+**Benzylmorphine** (3-benzylmorphine)
 
-BETAMEPRODINE (β-3-ethyl-1-methyl-4-phenyl-4-propionoxypiperidine).
+**Betacetylmethadol** (β-3-acetoxy-6-dimethylamino-4,4-diphenylheptane)
 
-BETAMETHADOL (β-6-dimethylamino-4,4-diphenyl-3-heptanol).
+**Betameprodine** (β-3-ethyl-1-methyl-4-phenyl-4-propionoxypiperidine)
 
-BETAPRODINE (β-1,3-dimethyl-4-phenyl-4-propionoxypiperidine).
+**Betamethadol** (β-6-dimethylamino-4,4-diphenyl-3-heptanol)
 
-BEZITRAMIDE (1-(3-cyano-3,3-diphenylpropyl)-4-(2-oxo-3-propionyl-1-benzimidazolinyl) piperidine).
+**Betaprodine** (β-1,3-dimethyl-4-phenyl-4-propionoxypiperidine)
 
-CLONITAZENE (2-*para* -chlorbenzyl-1-diethylaminoethyl-5-nitrobenzimidazole).
+**Bezitramide** (1-(3-cyano-3,3-diphenylpropyl)-4-(2-oxo-3-propionyl-1-benzimidazolinyl)piperidine)
 
-CODOXIME (dihydrocodeinone-6-carboxymethyloxime).
+**Clonitazene** (2-*para*-chlorbenzyl-1-diethylaminoethyl-5-nitrobenzimidazole)
 
-CONCENTRATE OF POPPY STRAW—that is, the material arising when parts of any plant of the species *Papaver somniferum* have entered a process for the concentration of the alkaloids.
+**Codoxime** (dihydrocodeinone-6-carboxymethyloxime)
 
-DEXTROMORAMIDE ((+)-4-[2-methyl-4-oxo-3,3-diphenyl-4-(1-pyrrolidinyl) butyl] morpholine).
+**Concentrate of poppy straw**—that is, the material arising when parts of any plant of the species*Papaver somniferum* have entered a process for the concentration of the alkaloids
 
-DIAMPROMIDE (*N* -[2-(methylphenethylamino) propyl] propionanilide).
+**Dextromoramide** ((+)-4-[2-methyl-4-oxo-3,3-diphenyl-4-(1-pyrrolidinyl) butyl] morpholine)
 
-DIETHYLTHIAMBUTENE (3-diethylamino-1,1-di-(2'-thienyl)-1-butene).
+**Diampromide** (*N*-[2-(methylphenethylamino) propyl] propionanilide)
 
-DIFENOXIN (1-(3-cyano-3, 3 diphenylpropyl)-4-phenylisonipecotic acid).
+**Diethylthiambutene** (3-diethylamino-1,1-di-(2′-thienyl)-1-butene).
 
-DIHYDROMORPHINE.
+**Difenoxin** (1-(3-cyano-3, 3 diphenylpropyl)-4-phenylisonipecotic acid)
 
-DIMENOXADOL (2-dimethylaminoethyl 1-ethoxy-1, 1-diphenylacetate.)
+**Dihydromorphine**
 
-DIMEPHEPTANOL (6-dimethylamino-4,4-diphenyl-3-heptanol).
+**Dimenoxadol** (2-dimethylaminoethyl 1-ethoxy-1, 1-diphenylacetate)
 
-DIMETHYLTHIAMBUTENE (3-dimethylamino-1,1-di-(2'-thienyl)-1-butene).
+**Dimepheptanol** (6-dimethylamino-4,4-diphenyl-3-heptanol)
 
-DIOXAPHETYL BUTYRATE (ethyl 4-morpholino-2, 2-diphenylbutyrate).
+**Dimethylthiambutene** (3-dimethylamino-1,1-di-(2′-thienyl)-1-butene)
 
-DIPHENOXYLATE (1-(3-cyano-3,3-diphenylpropyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester).
+**Dioxaphetyl butyrate** (ethyl 4-morpholino-2, 2-diphenylbutyrate)
 
-DIPIPANONE (4,4-diphenyl-6-piperidine-3-heptanone).
+**Diphenoxylate** (1-(3-cyano-3,3-diphenylpropyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-DROTEBANOL (3,4-dimethoxy-17-methylmorphinan-6β, 14-diol).
+**Dipipanone** (4,4-diphenyl-6-piperidine-3-heptanone)
 
-EGGONINE, its esters and derivatives which are convertible to ecgonine and cocaine, except when contained in a Class C controlled drug.
+**Drotebanol** (3,4-dimethoxy-17-methylmorphinan-6β, 14-diol)
 
-ETHYLMETHYLTHIAMBUTENE (3-ethylmethylamino-1,1-di-(2'-thienyl)-1-butene).
+**Ecgonine**, its esters and derivatives which are convertible to ecgonine and cocaine, except when contained in a Class C controlled drug
 
-ETONITAZENE (1-diethylaminoethyl-2-*para* -ethoxybenzyl-5-nitrobenzimidazole).
+**Ethylmethylthiambutene** (3-ethylmethylamino-1,1-di-(2′-thienyl)-1-butene)
 
-ETOXERIDINE (1-[2-(2-hydroxyethoxy)ethyl]-4-phenylpiperidine-4-carboxylic acid ethyl ester).
+**Etonitazene** (1-diethylaminoethyl-2-*para*-ethoxybenzyl-5-nitrobenzimidazole)
 
-FENTANYL (1-phenethyl-4-(*N*-propionylanilino)piperidine).
+**Etoxeridine** (1-[2-(2-hydroxyethoxy)ethyl]-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-*p*-FLUOROFENTANYL (4'-fluoro-N-1-(phenethyl-4-piperidyl) propionanilide).
+**Fentanyl** (1-phenethyl-4-(*N*-propionylanilino)piperidine)
 
-FURETHIDINE (1-(2-tetrahydrofurfuryloxyethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester).
+*p***-fluorofentanyl** (4′-fluoro-*N*-1-(phenethyl-4-piperidyl) propionanilide)
 
-HYDROCODONE (dihydrocodeinone).
+**Furethidine** (1-(2-tetrahydrofurfuryloxyethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-HYDROMORPHINOL (14-hydroxydihydromorphine).
+**Hydrocodone** (dihydrocodeinone)
 
-HYDROMORPHONE (dihydromorphinone).
+**Hydromorphinol** (14-hydroxydihydromorphine)
 
-β-HYDROXYFENTANYL (N-[1-(β-hydroxyphenethyl)-4-piperidyl] propionanilide).
+**Hydromorphone** (dihydromorphinone)
 
-β-HYDROXY-3-METHYLFENTANYL (N-[1-(β-hydroxyphenethyl)-3-methyl-4-piperidyl] propionanilide).
+**β-hydroxyfentanyl** (*N*-[1-(β-hydroxyphenethyl)-4-piperidyl] propionanilide)
 
-HYDROXYPETHIDINE (4-*meta* -hydroxyphenyl-1-methylpiperidine-4-carboxylic acid ethyl ester).
+**β-hydroxy-3-methylfentanyl** (*N*-[1-(β-hydroxyphenethyl)-3-methyl-4-piperidyl]propionanilide)
 
-ISOMETHADONE (6-dimethylamino-5-methyl-4,4-diphenyl-3-hexanone).
+**Hydroxypethidine** (4-*meta*-hydroxyphenyl-1-methylpiperidine-4-carboxylic acid ethyl ester)
 
-LEVOMETHORPHAN ((−)-3-methoxy-*N*-methylmorphinan) but not including dextromethorphan ((+)-3-methoxy-N-methylmorphinan) and dextrorphan ((+)-3-hydroxy-N-methylmorphinan).
+**Isomethadone** (6-dimethylamino-5-methyl-4,4-diphenyl-3-hexanone)
 
-LEVOMORAMIDE ((−)-4-[2-methyl-4-oxo-3,3-diphenyl-4-(1-pyrrolidinyl)butyl] morpholine).
+**Levomethorphan** ((−)-3-methoxy-*N*-methylmorphinan) but not including dextromethorphan ((+)-3-methoxy-N-methylmorphinan) and dextrorphan ((+)-3-hydroxy-N-methylmorphinan)
 
-LEVOPHENACYLMORPHAN ((−)-3-hydroxy-*N* -phenacylmorphinan).
+**Levomoramide** ((−)-4-[2-methyl-4-oxo-3,3-diphenyl-4-(1-pyrrolidinyl) butyl] morpholine)
 
-LEVORPHANOL ((−)-3-hydroxy-*N*-methylmorphinan).
+**Levophenacylmorphan** ((−)-3-hydroxy-*N*-phenacylmorphinan)
 
-MECLOQUALONE (3-(2-chlorophenyl)-2-methyl-4-(3H)-quinazolinone).**
+**Levorphanol** ((−)-3-hydroxy-*N*-methylmorphinan)
 
-METAZOCINE (2'-hydroxy-2,5,9-trimethyl-6,7-benzomorphan).
+**Mecloqualone** (3-(2-chlorophenyl)-2-methyl-4-(3H)-quinazolinone)
 
-METHADONE (6-dimethylamino-4,4-diphenyl-3-heptanone).
+**Metazocine** (2′-hydroxy-2,5,9-trimethyl-6,7-benzomorphan)
 
-METHADONE-INTERMEDIATE (4-cyano-2-dimethylamino-4,4-diphenylbutane).
+**Methadone** (6-dimethylamino-4,4-diphenyl-3-heptanone)
 
-1-METHYL-4-PHENYL-4-PIPERIDINOL.
+**Methadone-intermediate** (4-cyano-2-dimethylamino-4,4-diphenylbutane)
 
-METHYLDESORPHINE (6-methyl-Δ6-deoxymorphine).
+**1-methyl-4-phenyl-4-piperidinol**
 
-METHYLDIHYDROMORPHINE (6-methyldihydromorphine).
+**Methyldesorphine** (6-methyl-Δ6-deoxymorphine)
 
-α-METHYLFENTANYL (N-[1-(α-methylphenethyl)-4-piperidyl] propionanilide).
+**Methyldihydromorphine** (6-methyldihydromorphine)
 
-α-METHYLTHIOFENTANYL (N-[1-[1-methyl-2-(2-thienyl)ethyl]-4-piperidyl] propionanilide).
+**α-methylfentanyl** (*N*-[1-(α-methylphenethyl)-4-piperidyl]propionanilide)
 
-3-METHYLFENTANYL (N-[3-methyl-1-phenethyl-4-piperidyl] propionanilide).
+**3-methylfentanyl** (*N*-[3-methyl-1-phenethyl-4-piperidyl] propionanilide)
 
-3-METHYLTHIOFENTANYL (N-[3-methyl-1-[2-(2-thienyl)ethyl]-4-piperidyl]propionanilide).
+**α-methylthiofentanyl** (*N*-[1-[1-methyl-2-(2-thienyl)ethyl]-4-piperidyl]propionanilide)
 
-METOPON (5-methyldihydromorphinone).
+**3-methylthiofentanyl** (*N*-[3-methyl-1-[2-(2-thienyl)ethyl]-4-piperidyl]propionanilide)
 
-MORAMIDE-INTERMEDIATE (2-methyl-3-morpholino-1,1-diphenyl-propanecarboxylic acid).
+**Metopon** (5-methyldihydromorphinone)
 
-MORPHERIDINE (1-(2-morpholinoethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester).
+**Moramide-intermediate** (2-methyl-3-morpholino-1,1-diphenylpropane carboxylic acid)
 
-MORPHINE METHOBROMIDE and other pentavalent nitrogen morphine derivatives.
+**Morpheridine** (1-(2-morpholinoethyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-MORPHINE-N-OXIDE.
+**Morphine methobromide** and other pentavalent nitrogen morphine derivatives
 
-MPPP (1-methyl-4-phenyl-4-piperidinol propionate (ester)).
+**Morphine-n-oxide**
 
-MYROPHINE (myristylbenzylmorphine).
+**MPPP** (1-methyl-4-phenyl-4-piperidinol propionate (ester))
 
-NABILONE (*trans* -3-(1-1-dimethylheptyl)-6,6a,7,8,10,10a-hexahydro-1-hydroxy-6, 6-dimethyl-9H-dibenzo[b,d] pyran-9-one).***
+**Myrophine** (myristylbenzylmorphine)
 
-NICOMORPHINE (3,6-dinicotinylmorphine).
+**Nabilone** (*trans*-3-(1-1-dimethylheptyl)-6,6a,7,8,10,10a-hexahydro-1-hydroxy-6, 6-dimethyl-9H-dibenzo[b,d] pyran-9-one)
 
-NORACYMETHADOL (α-3-acetoxy-6-methylamino-4,4-diphenyl-heptane).
+**Nicomorphine** (3,6-dinicotinylmorphine)
 
-NORLEVORPHANOL ((−)-3-hydroxymorphinan).
+**Noracymethadol** (α-3-acetoxy-6-methylamino-4,4-diphenylheptane)
 
-NORMETHADONE (6-dimethylamino-4,4-diphenyl-3-hexanone).
+**Norlevorphanol** ((−)-3-hydroxymorphinan)
 
-NORMORPHINE (demethylmorphine).
+**Normethadone** (6-dimethylamino-4,4-diphenyl-3-hexanone)
 
-NORPIPANONE (4,4-diphenyl-6-piperidino-3-hexanone).
+**Normorphine** (demethylmorphine)
 
-OXYCODONE (14-hydroxydihydrocodeinone).
+**Norpipanone** (4,4-diphenyl-6-piperidino-3-hexanone)
 
-OXYMORPHONE (14-hydroxydihydromorphinone).
+**Oxycodone** (14-hydroxydihydrocodeinone)
 
-PEPAP (1-phenethyl-4-phenyl-4-piperidinol acetate (ester)).
+**Oxymorphone** (14-hydroxydihydromorphinone)
 
-PETHIDINE (1-methyl-4-phenylpiperidine-4-carboxylic acid ethyl ester).
+**PEPAP** (1-phenethyl-4-phenyl-4-piperidinol acetate (ester))
 
-PETHIDINE-INTERMEDIATE-A (4-cyano-1-methyl-4-phenylpiperidine).
+**Pethidine** (1-methyl-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-PETHIDINE-INTERMEDIATE-B (4-phenylpiperidine-4-carboxylic acid ethyl ester).
+**Pethidine-intermediate-A** (4-cyano-1-methyl-4-phenylpiperidine)
 
-PETHIDINE-INTERMEDIATE-C (1-methyl-4-phenylpiperidine-4-carboxylic acid).
+**Pethidine-intermediate-B** (4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-PHENADOXONE (6-morpholino-4,4diphenyl-3-heptanone).
+**Pethidine-intermediate-C** (1-methyl-4-phenylpiperidine-4-carboxylic acid)
 
-PHENAMPROMIDE (*N*-(1-methyl-2-piperidinoethyl) propionanilide).
+**Phenadoxone** (6-morpholino-4,4diphenyl-3-heptanone)
 
-PHENAZOCINE (2'-hydroxy-5,9-dimethyl-2-phenethyl-6,7-benzomorphan).
+**Phenampromide** (*N*-(1-methyl-2-piperidinoethyl) propionanilide)
 
-PHENDIMETRAZINE (3,4-dimethyl-2-phenylmorpholine).
+**Phenazocine** (2′-hydroxy-5,9-dimethyl-2-phenethyl-6,7-benzomorphan)
 
-1-PHENETHYL-4-PHENYL-4-PIPERIDINOL.
+**Phendimetrazine** (3,4-dimethyl-2-phenylmorpholine)
 
-PHENMETRAZINE (3-methyl-2-phenylmorpholine).
+**1-phenethyl-4-phenyl-4-piperidinol**.
 
-PHENOMORPHAN (3-hydroxy-*N* -phenethylmorphinan).
+**Phenmetrazine** (3-methyl-2-phenylmorpholine)
 
-PHENOPERIDINE (1-(3-hydroxy-3-phenylpropyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester).
+**Phenomorphan** (3-hydroxy-*N*-phenethylmorphinan)
 
-PIMINODINE (4-phenyl-1-(3-phenylaminopropyl)piperidine-4-carboxylic acid ethyl ester).
+**Phenoperidine** (1-(3-hydroxy-3-phenylpropyl)-4-phenylpiperidine-4-carboxylic acid ethyl ester)
 
-PIRITRAMIDE (1-(3-cyano-3,3-diphenylpropyl)-4-(1-piperidino)piperidine-4-carboxylic acid amide).
+**Piminodine** (4-phenyl-1-(3-phenylaminopropyl)piperidine-4-carboxylic acid ethyl ester)
 
-PROHEPTAZINE (1,3-dimethyl-4-phenyl-4-propionoxyazacycloheptane).
+**Piritramide** (1-(3-cyano-3,3-diphenylpropyl)-4-(1-piperidino) piperidine-4-carboxylic acid amide)
 
-PROPERIDINE (1-methyl-4-phenylpiperidine-4-carboxylic acid isopropyl ester).
+**Proheptazine** (1,3-dimethyl-4-phenyl-4-propionoxyazacycloheptane)
 
-RACEMETHORPHAN ((±)-3-methoxy-*N* -methylmorphinan).
+**Properidine** (1-methyl-4-phenylpiperidine-4-carboxylic acid isopropyl ester)
 
-RACEMORAMIDE ((±)-4-[2-methyl-4-oxo-3, 3-diphenyl-4- (1-pyrrolidiny) butyl] morpholine).
+**Racemethorphan** ((±)-3-methoxy-*N*-methylmorphinan)
 
-RACEMORPHAN ((±)-3-hydroxy-*N* -methylmorphinan).
+**Racemoramide** ((±) -4- [2-methyl-4-oxo-3, 3-diphenyl-4-(1-pyrrolidinyl) butyl] morpholine)
 
-REMIFENTANIL (1-(2-methoxycarbornyl-ethyl)-4-(phenylpropionyl-amino)-piperidine-4-carboxylic acid methyl ester).
+**Racemorphan** ((±)-3-hydroxy-*N*-methylmorphinan)
 
-SUFENTANIL (N-[4-(methoxymethyl)-1-[2-(2-thienyl)ethyl]-4-pipe-ridyl] propionanilide).**
+**Remifentanil** (1-(2-methoxycarbornyl-ethyl)-4-(phenylpropionyl-amino)-piperidine-4-carboxylic acid methyl ester)
 
-THEBACON (acetyldihydrocodeinone).
+**Sufentanil** (N-[4-(methoxymethyl)-1-[2-(2-thienyl)ethyl]-4-piperidyl] propionanilide)
 
-THEBAINE.
+**Thebacon** (acetyldihydrocodeinone)
 
-THIOFENTANYL (*N* -[1-[2-(2-thienyl)ethyl]-4-piperidyl]propionanilide).
+**Thebaine**
 
-TILIDINE ((±-ethyl *trans* -2-(dimethylamino)-1-phenyl-3-cyclo-hexene-1-carboxylate).**
+**Thiofentanyl** (*N*-[1-[2-(2-thienyl)ethyl]-4-piperidyl]propionanilide)
 
-TRIMEPERIDINE (1,2,5-trimethyl-4-phenyl-4-propionoxypiperidine).
+**Tilidine** ((±)-ethyl *trans*-2-(dimethylamino)-1-phenyl-3-cyclohexene-1-carboxylate)
 
-> Part 3 clause 1 was amended, as from 13 January 1988, by section 9(4) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193) by inserting the items relating to ACETYL-α-METHYLFENTANYL; p-FLUOROFENTANYL; β-HYDROXYFENTANYL; β-HYDROXY-3-METHYLFENTANYL; 1-METHYL-4-PHENYL-4-PIPERIDINOL; α-METHYLFENTANYL; α-METHYLTHIOFENTANYL; 3-METHYLFENTANYL; METHYLTHIOFENTANYL; MPPP; PEPAP; 1-PHENETHYL-4-PHENYL-4-PIPERIDINOL; REMIFENTANIL; THIOFENTANYL.
+**Trimeperidine** (1,2,5-trimethyl-4-phenyl-4-propionoxypiperidine).
 
-## 2
+> Schedule 2 Part 3 clause 1 *Acetyl-α-methylfentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-The isomers of the substances mentioned in this Part of this Schedule whenever the existence of such isomers is possible within the specific chemical designation.
+> Schedule 2 Part 3 clause 1 *Alfentanil*: inserted, on 6 November 1986, by section 4 of the Misuse of Drugs Amendment Act 1986 (1986 No 102).
 
-## 3
+> Schedule 2 Part 3 clause 1 **p*-fluorofentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-The esters and ethers of the substances mentioned in this Part of this Schedule and the esters and ethers of the isomers mentioned in clause 2 of this Part of this Schedule whenever the existence of such esters or ethers is possible.
+> Schedule 2 Part 3 clause 1 *β-hydroxyfentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-## 4
+> Schedule 2 Part 3 clause 1 *β-hydroxy-3-methylfentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-The salts of the substances mentioned in this Part of this Schedule and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3 of this Part of this Schedule.
+> Schedule 2 Part 3 clause 1 *Mecloqualone*: inserted, on 21 May 1981, by clause 3(2) of the Misuse of Drugs Order 1981 (SR 1981/114).
 
-## 5
+> Schedule 2 Part 3 clause 1 *1-methyl-4-phenyl-4-piperidinol*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
-Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3 or clause 4 of this Part of this Schedule.
+> Schedule 2 Part 3 clause 1 *α-methylfentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *3-methylfentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *α-methylthiofentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *3-methylthiofentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *MPPP*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *Nabilone*: inserted, on 13 January 1988, by section 9(3) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+
+> Schedule 2 Part 3 clause 1 *PEPAP*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *1-phenethyl-4-phenyl-4-piperidinol*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *Remifentanil*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *Sufentanil*: inserted, on 21 May 1981, by clause 3(2) of the Misuse of Drugs Order 1981 (SR 1981/114).
+
+> Schedule 2 Part 3 clause 1 *Thiofentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 2 Part 3 clause 1 *Tilidine*: inserted, on 21 May 1981, by clause 3(2) of the Misuse of Drugs Order 1981 (SR 1981/114).
+
+## *2*
+
+The isomers of the substances mentioned in this Part whenever the existence of such isomers is possible within the specific chemical designation.
+
+## *3*
+
+The esters and ethers of the substances mentioned in this Part and the esters and ethers of the isomers mentioned in clause 2 whenever the existence of such esters or ethers is possible.
+
+## *4*
+
+The salts of the substances mentioned in this Part and the salts of the isomers, esters, and ethers mentioned in clause 2 or clause 3.
+
+## *5*
+
+Substances containing any proportion of a substance mentioned in clause 1, clause 2, clause 3, or clause 4.

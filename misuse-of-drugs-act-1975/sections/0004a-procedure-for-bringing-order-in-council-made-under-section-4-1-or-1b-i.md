@@ -8,17 +8,19 @@
 
   - **(a)** the date that is 28 days after the date on which notice that the Order in Council has been made is given in the *Gazette*; or
 
-  - **(b)** if the *Gazette* notice is given during the period commencing on 24 December in 1 year and ending on 15 January in the following year, 15 February of that following year.
+  - **(b)** if the *Gazette* notice is given during the period commencing on 24 December in one year and ending on 15 January in the following year, 15 February of that following year.
 
 - **(4)** An Order in Council made under section 4(1) or (1B) lapses if—
 
   - **(a)** a motion to approve the Order in Council is defeated; or
 
-  - **(b)** No motion to approve the Order in Council is agreed to within 1 year of its date of making.
+  - **(b)** no motion to approve the Order in Council is agreed to within 1 year of its date of making.
 
 ## History
 
-- Section 4A was inserted, as from 16 October 1978, by section 2 Misuse of Drugs Amendment Act 1978 (1978 No 65).
-- Section 4A was substituted, as from 15 November 2000, by section 4 Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- The heading to section 4A was amended, as from 22 June 2005, by section 5(1) Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the expression or (1B) after the expression section 4(1).
-- Subsections (1) to (4) were amended, as from 22 June 2005, by section 5(2) Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the expression or (1B) after the expression section 4(1).
+- Section 4A: substituted, on 15 November 2000, by section 4 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 4A heading: amended, on 22 June 2005, by section 5(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4A(1): amended, on 22 June 2005, by section 5(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4A(2): amended, on 22 June 2005, by section 5(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4A(3): amended, on 22 June 2005, by section 5(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4A(4): amended, on 22 June 2005, by section 5(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

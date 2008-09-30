@@ -10,8 +10,8 @@
 
 ## History
 
-- Sections 35A to 35D were inserted, as from 16 March 1999, by section 10 Misuse of Drugs Amendment Act 1998 (1998 No 14). *See* clause 2 Misuse of Drugs Amendment Act 1998 Commencement Order 1999 (SR 1999/13).
-- Subsection (1) was amended, as from 1 September 1999, by section 111 Extradition Act 1999 (1999 No 55) by substituting the words Extradition Act 1999 and any Order in Council in force under section 15 or section 104 of that Act, for the words Extradition Act 1965 and every Order in Council made under section 3 of that Act or referred to in section 21 of that Act,.
-- Subsection (1) was amended, as from 22 June 2005, by section 17 Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the expression 12AB, after the expression 12A,.
-- Subsection (2) was amended, as from 1 September 1999, by section 111 Extradition Act 1999 (1999 No 55) by substituting the words Extradition Act 1999 for the words Extradition Act 1965.
-- Subsection (3) was substituted, as from 1 September 1999, by section 111 Extradition Act 1999 (1999 No 55).
+- Section 35A: inserted, on 16 March 1999, by section 10 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 35A(1): amended, on 22 June 2005, by section 17 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 35A(1): amended, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
+- Section 35A(2): amended, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).
+- Section 35A(3): substituted, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).

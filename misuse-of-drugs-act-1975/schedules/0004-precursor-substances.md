@@ -1,91 +1,89 @@
-# Schedule 4: Precursor Substances
+# Schedule 4: Precursor substances
 
-*Made under Section 2(1)*
+*Made under s 2(1)*
 
-### 1
+### Part 1
 
-## 1
+## *1*: *The following substances:*
 
-The following substances:
+**Acetic anhydride**
 
-ACETIC ANHYDRIDE
+**N-acetylanthranilic acid**
 
-N-ACETYLANTHRANILIC ACID
+**Ephedrine**
 
-EPHEDRINE
+**Ergometrine**
 
-ERGOMETRINE
+**Ergotamine**
 
-ERGOTAMINE
+**Isosafrole**
 
-ISOSAFROLE
+**Lysergic acid**
 
-LYSERGIC ACID
+**3, 4,-methylenedioxyphenyl-2-propanone**
 
-3, 4,-METHYLENEDIOXYPHENYL-2 PROPANONE
+**1-phenyl-2 propanone**
 
-1-PHENYL-2-PROPANONE
+**Piperonal**
 
-PIPERONAL
+**Potassium permanganate**
 
-POTASSIUM PERMANGANATE
+**Pseudoephedrine**
 
-PSEUDOEPHEDRINE
+**Safrole**.
 
-SAFROLE
+> Schedule 4 Part 1 clause 1 *Acetic anhydride*: inserted, on 22 June 2005, by section 21(a) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
-> ACETIC ANHYDRIDE and POTASSIUM PERMANGANATE: these items were inserted, as from 22 June 2005, by section 21(a) Misuse of Drugs Amendment Act 2005 (2005 No 81).
+> Schedule 4 Part 1 clause 1 *Potassium permanganate*: inserted, on 22 June 2005, by section 21(a) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
-## 2
+## *2*
 
 The salts of the substances listed in clause 1 whenever the existence of such salts is possible.
 
-### 2
+### Part 2
 
-## 1
+## *1*: *The following substances:*
 
-The following substances:
+**Acetone**
 
-ACETONE
+**Anthranilic acid**
 
-ANTHRANILIC ACID
+**Ethyl ether**
 
-ETHYL ETHER
+**Hydrochloric acid**
 
-HYDROCHLORIC ACID
+**Methyl ethyl ketone**
 
-METHYL ETHYL KETONE
+**Phenylacetic acid**
 
-PHENYLACETIC ACID
+**Piperidine**
 
-PIPERIDINE
+**Sulphuric acid**
 
-SULPHURIC ACID
+**Toluene**.
 
-TOLUENE
+> Schedule 4 Part 2 clause 1 *Acetic anhydride*: repealed, on 22 June 2005, by section 21(b) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
-> ACETIC ANHYDRIDE and POTASSIUM PERMANGANATE: these items were omitted, as from 22 June 2005, by section 21(b) Misuse of Drugs Amendment Act 2005 (2005 No 81).
+> Schedule 4 Part 2 clause 1 *Potassium permanganate*: repealed, on 22 June 2005, by section 21(b) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
-## 2
+## *2*
 
 The salts of the substances listed in clause 1 (other than the salts of hydrochloric acid and of sulphuric acid) whenever the existence of such salts is possible.
 
-### 3
+### Part 3
 
-> Part 3 was inserted, as from 22 June 2005, by section 20 Misuse of Drugs Amendment Act 2005 (2005 No 81).
+> Schedule 4 Part 3: added, on 22 June 2005, by section 20 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
-## 1
+## *1*: *The following substances:*
 
-The following substances:
+**Ephedrine**
 
-EPHEDRINE
+**Pseudoephedrine**.
 
-PSEUDOEPHEDRINE
-
-## 2
+## *2*
 
 The salts of the substances listed in clause 1 whenever the existence of such salts is possible.
 
 ## History
 
-- Schedule 4 was inserted, as from 12 May 1998, by section 12 Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Schedule 4: added, on 12 May 1998, by section 12 of the Misuse of Drugs Amendment Act 1998 (1998 No 14).

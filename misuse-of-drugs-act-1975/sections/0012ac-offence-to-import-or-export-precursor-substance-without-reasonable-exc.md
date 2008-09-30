@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 12AB and 12AC were inserted, as from 22 June 2005, by section 10 Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12AC: inserted, on 22 June 2005, by section 10 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

@@ -10,4 +10,4 @@ The classification of a drug under this Act is based on the risk of harm the dru
 
 ## History
 
-- Section 3A was inserted, as from 15 November 2000, by section 3 Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 3A: inserted, on 15 November 2000, by section 3 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).

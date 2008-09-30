@@ -6,7 +6,7 @@
 
   - **(b)** removing the name or description of any substance, preparation, mixture, or article from a schedule; or
 
-  - **(c)** moving the name or description of any substance, preparation, mixture, or article from 1 schedule, or Part or clause of a schedule, and inserting that name or description in another schedule, or Part or clause of a schedule.
+  - **(c)** moving the name or description of any substance, preparation, mixture, or article from one schedule, or Part or clause of a schedule, and inserting that name or description in another schedule, or Part or clause of a schedule.
 
 - **(1A)** An Order in Council may not be made under subsection (1) in relation to a controlled drug if the effect of the Order in Council is—
 
@@ -18,7 +18,7 @@
 
     - **(ii)** from Schedule 2 to Schedule 3; or
 
-    - **(iii)** from Part 1 of Schedule 2 or of Schedule 3 to another part of the same schedule.
+    - **(iii)** from Part 1 of Schedule 2 or of Schedule 3 to another Part of the same schedule.
 
 - **(1B)** The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend Schedule 5 by doing any of the following:
 
@@ -26,7 +26,7 @@
 
   - **(b)** adding any substance, preparation, mixture, or article that is to be classified as a controlled drug to clause 1 of Schedule 5 and the amount, level, or quantity at and over which it is presumed to be for supply.
 
-- **(1C)** An Order in Council may not be made under subsection (1B)(a) in relation to a controlled drug unless the name or description of the controlled drug is, at the same time, being moved from Schedule 1, 2, or 3, or from a part or clause of Schedule 1, 2, or 3 to another of those schedules, parts, or clauses.
+- **(1C)** An Order in Council may not be made under subsection (1B)(a) in relation to a controlled drug unless the name or description of the controlled drug is, at the same time, being moved from Schedule 1, 2, or 3, or from a Part or clause of Schedule 1, 2, or 3 to another of those schedules, Parts, or clauses.
 
 - **(1D)** An Order in Council may not be made under subsection (1B)(b) in relation to a substance, preparation, mixture, or article unless its name or description is, at the same time, being added to Schedule 1, 2, or 3.
 
@@ -46,11 +46,13 @@
 
 ## History
 
-- Section 4 was substituted, as from 13 January 1983, by section 2 Misuse of Drugs Amendment Act 1982 (1982 No 151).
-- Subsection (4) was inserted, as from 12 May 1998, by section 2 Misuse of Drugs Amendment Act 1998 (1998 No 14).
-- Section 4 was substituted, as from 15 November 2000, by section 4 Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- The heading to section 4 was amended, as from 22 June 2005, by section 4(1) Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the words , and set amount, level, or quantity at and over which controlled drugs are presumed to be for supply.
-- Subsections (1A) to (1D) were inserted, as from 22 June 2005, by section 4(2) Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Subsection (2) was amended, as from 22 June 2005, by section 4(3) Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the words or subsection (1B) after the words subsection (1).
-- Subsection (3) was amended, as from 22 June 2005, by section 4(4) Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the words or subsection (1B).
-- Subsection (4)(a) and (b) was amended, as from 22 June 2005, by section 4(5) Misuse of Drugs Amendment Act 2005 (2005 No 81) by substituting the words Schedule 3, or Schedule 5 for the words or Schedule 3.
+- Section 4: substituted, on 15 November 2000, by section 4 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 4 heading: amended, on 22 June 2005, by section 4(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(1A): inserted, on 22 June 2005, by section 4(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(1B): inserted, on 22 June 2005, by section 4(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(1C): inserted, on 22 June 2005, by section 4(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(1D): inserted, on 22 June 2005, by section 4(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(2): amended, on 22 June 2005, by section 4(3) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(3): amended, on 22 June 2005, by section 4(4) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(4)(a): amended, on 22 June 2005, by section 4(5) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 4(4)(b): amended, on 22 June 2005, by section 4(5) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

@@ -1,38 +1,38 @@
 # Section 22: Powers of Minister to prohibit importation, etc, of controlled drugs
 
-- **(1)** The Minister may from time to time, by notice in the *Gazette*, prohibit the importation, manufacture, production, procuring, possession, supply, administration, or other use of any specified controlled drug, either absolutely or subject to such conditions as he thinks fit, for any specified period not exceeding one year:
+- **(1)** The Minister may from time to time, by notice in the *Gazette*, prohibit the import, manufacture, production, procuring, possession, supply, administration, or other use of any specified controlled drug, either absolutely or subject to such conditions as he thinks fit, for any specified period not exceeding 1 year:
 
-  Provided that this power shall not be exercised more than once in respect of any controlled drug so specified.
+  provided that this power shall not be exercised more than once in respect of any controlled drug so specified.
 
-- **(1A)** The Minister may from time to time, by notice in the *Gazette*, prohibit the importation or supply of any class of pipe or other utensil, not being a needle or syringe, that may be used for administering any controlled drug or in the preparation of any controlled drug to be administered, either absolutely or subject to such conditions as the Minister thinks fit.
+- **(1A)** The Minister may from time to time, by notice in the *Gazette*, prohibit the import or supply of any class of pipe or other utensil, not being a needle or syringe, that may be used for administering any controlled drug or in the preparation of any controlled drug to be administered, either absolutely or subject to such conditions as the Minister thinks fit.
 
 - **(2)** Every person commits an offence against this Act who,—
 
-  - **(a)** Being a person permitted by or under this Act to import, manufacture, produce, procure, possess, supply, administer, or otherwise use, as the case may require, a controlled drug specified in a notice under subsection (1) ; or
+  - **(a)** being a person permitted by or under this Act to import, manufacture, produce, procure, possess, supply, administer, or otherwise use, as the case may require, a controlled drug specified in a notice under subsection (1); or
 
-  - **(b)** Were it not for a notice issued under subsection (1), would be permitted by or under this Act to import, manufacture, produce, procure, possess, supply, administer, or otherwise use, as the case may require, a controlled drug specified in that notice,—
+  - **(b)** were it not for a notice issued under subsection (1), would be permitted by or under this Act to import, manufacture, produce, procure, possess, supply, administer, or otherwise use, as the case may require, a controlled drug specified in that notice,—
 
   contravenes or fails to comply with that notice.
 
 - **(3)** Every person commits an offence against this Act who—
 
-  - **(a)** Supplies a pipe or other utensil whose supply is absolutely prohibited by a notice issued under subsection (1A) ; or
+  - **(a)** supplies a pipe or other utensil whose supply is absolutely prohibited by a notice issued under subsection (1A); or
 
-  - **(b)** Supplies a pipe or other utensil otherwise than in accordance with any condition under which that pipe or utensil may, under a notice issued under subsection (1A), be supplied; or
+  - **(b)** supplies a pipe or other utensil otherwise than in accordance with any condition under which that pipe or utensil may, under a notice issued under subsection (1A), be supplied; or
 
-  - **(c)** Imports a pipe or other utensil otherwise than in accordance with any condition under which that pipe or utensil may, under a notice issued under subsection (1A), be imported.
+  - **(c)** imports a pipe or other utensil otherwise than in accordance with any condition under which that pipe or utensil may, under a notice issued under subsection (1A), be imported.
 
 - **(4)** Subject to subsection (5), every person who commits an offence against subsection (3) is liable,—
 
-  - **(a)** In the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, or to both; or
+  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000, or to both; or
 
-  - **(b)** In the case of a body corporate, to a fine not exceeding $5,000.
+  - **(b)** in the case of a body corporate, to a fine not exceeding $5,000.
 
 - **(5)** Where—
 
-  - **(a)** A body corporate is convicted of an offence against subsection (3) ; and
+  - **(a)** a body corporate is convicted of an offence against subsection (3); and
 
-  - **(b)** Under section 17(2), a person (being a director or person concerned in the management of that body corporate) is also guilty of that offence,—
+  - **(b)** under section 17(2), a person (being a director or person concerned in the management of that body corporate) is also guilty of that offence,—
 
   that person is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $5,000, or to both.
 
@@ -40,7 +40,10 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 13 January 1988, by section 4(1) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
-- Subsection (2) was amended, as from 13 January 1988, by section 4(2) Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193) by inserting the words , or any pipe or other utensil of a class specified in a notice under subsection (1A) of this section,.
-- Subsection (2) was substituted, as from 21 August 1997, by section 2 Misuse of Drugs Amendment Act 1997 (1997 No 57).
-- Subsections (3) to (6) were inserted, as from 21 August 1997, by section 2 Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22 heading: amended, on 21 August 1997, by section 2 of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(1A): inserted, on 13 January 1988, by section 4(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 22(2): substituted, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(3): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(4): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(5): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(6): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).

@@ -14,7 +14,7 @@
 
     - **(iii)** the level at and over which controlled drugs to which clause 2 of Schedule 5 applies are presumed to be for supply; and
 
-  - **(c)** to increase public awareness of the Committee's work, by (for instance) the timely release of papers, reports, and recommendations.
+  - **(c)** to increase public awareness of the Committee’s work, by (for instance) the timely release of papers, reports, and recommendations.
 
 - **(3)** The Committee must comprise—
 
@@ -38,7 +38,7 @@
 
     - **(iii)** border control; and
 
-  - **(c)** 1 member of the police; and
+  - **(c)** 1 Police employee; and
 
   - **(ca)** 1 employee of the Ministry of Justice who has appropriate expertise in matters relating to the justice system; and
 
@@ -50,7 +50,8 @@
 
 ## History
 
-- Section 5AA was inserted, as from 15 November 2000, by section 5 Misuse of Drugs Amendment Act 2000 (2000 No 47).
-- Subsection (2)(b)(ii) was substituted, as from 22 June 2005, by section 7(1) Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Subsection (2)(b)(iii) was inserted, as from 22 June 2005, by section 7(1) Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Subsection (3)(ca) was inserted, as from 22 June 2005, by section 7(2) Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA: inserted, on 15 November 2000, by section 5 of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
+- Section 5AA(2)(b)(ii): substituted, on 22 June 2005, by section 7(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(2)(b)(iii): added, on 22 June 2005, by section 7(1) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(3)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 5AA(3)(ca): inserted, on 22 June 2005, by section 7(2) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
