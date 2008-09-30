@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Tax Administration Act 1994 for the words Inland Revenue Department Act 1974.
+- Section 38(1): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).

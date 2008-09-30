@@ -22,7 +22,7 @@
 - [Section 10: Power to obtain search warrant](sections/0010-power-to-obtain-search-warrant.md)
 - [Section 11: Power to assume from Police the responsibility for investigating certain cases of fraud](sections/0011-power-to-assume-from-police-the-responsibility-for-investigating-certa.md)
 
-### Part 3: General provisions relating to warrants and exercise of powers under Parts 1 and 2
+### Part 3: General provisions relating to warrants and exercise of powers under Parts 1 and 2
 
 
 *General provisions relating to warrants*
@@ -64,7 +64,7 @@
 
 - [Section 29: Responsible Minister](sections/0029-responsible-minister.md)
 - [Section 30: Independence in matters relating to investigations](sections/0030-independence-in-matters-relating-to-investigations.md)
-- [Section 31: Chief Executive of Serious Fraud Office](sections/0031-chief-executive-of-serious-fraud-office.md)
+- [Section 31: Chief executive of Serious Fraud Office](sections/0031-chief-executive-of-serious-fraud-office.md)
 - [Section 32: Judicial notice of signature of Director](sections/0032-judicial-notice-of-signature-of-director.md)
 - [Section 33: Delegation of functions or powers](sections/0033-delegation-of-functions-or-powers.md)
 - [Section 34: Exercise of powers by outside investigators](sections/0034-exercise-of-powers-by-outside-investigators.md)

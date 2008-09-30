@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 56(2)*
+*Made under s 56(2)*
 
 ## History
 
-- This Schedule was repealed by section 129(2) Privacy Act 1993 (1993 No 28).
+- Schedule: repealed, on 1 July 1993, by section 129(2) of the Privacy Act 1993 (1993 No 28).

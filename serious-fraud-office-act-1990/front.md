@@ -2,8 +2,8 @@
 
 An Act—
 
-- **(a)** To facilitate the detection and investigation by the Serious Fraud Office of cases of serious or complex fraud; and
+- **(a)** to facilitate the detection and investigation by the Serious Fraud Office of cases of serious or complex fraud; and
 
-- **(b)** To enable proceedings relating to such fraud to be taken expeditiously; and
+- **(b)** to enable proceedings relating to such fraud to be taken expeditiously; and
 
-- **(c)** To provide for matters incidental upon the establishment of the Serious Fraud Office
+- **(c)** to provide for matters incidental upon the establishment of the Serious Fraud Office
