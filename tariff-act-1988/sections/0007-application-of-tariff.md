@@ -74,6 +74,14 @@
 
     at the rate so specified.
 
+  - **(j)** in the case of goods—
+
+    - **(i)** being the produce or manufacture of China; and
+
+    - **(ii)** being goods included in a Tariff item in respect of which a rate of duty is specified after the abbreviation CN in the column headed Preferential Tariff,—
+
+    at the rate so specified.
+
 - **(1A)** For the purposes of subsection (1)(e)(i) of this section, any certificate given by the Secretary of Foreign Affairs and Trade to the effect that any country is or is not one in relation to which, at the time of the importation or entry of the goods into New Zealand, the South Pacific Regional Trade and Economic Co-operation Agreement was in force shall be conclusive evidence of that fact.
 
 - **(1B)** Any Court or any person acting judicially to which or to whom, in any proceeding, any certificate under subsection (1A) of this section is produced shall take judicial notice of the signature on it of the Secretary of Foreign Affairs and Trade.
@@ -122,5 +130,6 @@
 - Subsection (1)(e)(i) was substituted, as from 23 February 1995, by section 3(2) Tariff Amendment Act 1994 (1994 No 163). *See* regulation 2 Tariff Trade Commencement Order 1995 (SR 1995/2).
 - Subsection (1)(h) was inserted, as from 1 July 2005, by section 4 Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Subsection (1)(i) was inserted, as from 1 May 2006, by section 6(1) Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
+- Section 7(1)(j): added, on 1 October 2008, by section 5 of the Tariff Amendment Act 2008 (2008 No 49).
 - Subsections (1A) to (1C) were inserted, as from 23 February 1995, by section 3(3) Tariff Amendment Act 1994 (1994 No 163). *See* regulation 2 Tariff Trade Commencement Order 1995 (SR 1995/2).
 - Subsections (5) to (7) were inserted, as from 1 May 2006, by section 6(2) Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).

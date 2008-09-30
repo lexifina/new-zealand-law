@@ -2,13 +2,17 @@
 
 - **(1)** Following the initiation of an investigation under section 15B, the Minister may make a determination that there are grounds for applying a provisional transitional safeguard measure if he or she is satisfied that—
 
-  - **(a)** goods that have been subject to tariff reduction or removal after the entry into force of the free trade agreement—
+  - **(a)** goods that have been subject to tariff reduction or removal after the entry into force of the relevant free trade agreement—
 
     - **(i)** are being imported in increased quantities (in absolute terms or relative to domestic production); and
 
     - **(ii)** are causing, or threatening to cause, serious injury to an industry producing a like or directly competitive good; and
 
-  - **(b)** there exist highly unusual and critical circumstances; and
+  - **(b)** there exist,—
+
+    - **(i)** in relation to a provisional transitional safeguard measure to be applied under the Thai FTA, highly unusual and critical circumstances; or
+
+    - **(ii)** in relation to a provisional transitional safeguard measure to be applied under the China FTA, critical circumstances; and
 
   - **(c)** the delay in applying a transitional safeguard measure under section 15F would cause serious injury to the industry which would be difficult to repair.
 
@@ -24,9 +28,9 @@
 
   - **(a)** any provisional transitional safeguard measure is applied only to the extent necessary to prevent or remedy serious injury and facilitate adjustment; and
 
-  - **(b)** the nature, rate, extent, and duration of the provisional transitional safeguard measure is consistent with New Zealand's international obligations as a party to the free trade agreement; and
+  - **(b)** the nature, rate, extent, and duration of the provisional transitional safeguard measure is consistent with New Zealand's international obligations as a party to the relevant free trade agreement; and
 
-  - **(c)** any provisional transitional safeguard measure is consistent with the provisions of the free trade agreement; and
+  - **(c)** any provisional transitional safeguard measure is consistent with the provisions of the relevant free trade agreement; and
 
   - **(d)** any provisional transitional safeguard measure is not inconsistent with New Zealand's other international obligations.
 
@@ -47,3 +51,7 @@
 ## History
 
 - Sections 15A to 15H were inserted, as from 1 July 2005, by section 7 Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15H(1)(a): amended, on 1 October 2008, by section 11(1) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(1)(b): substituted, on 1 October 2008, by section 11(2) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(4)(b): amended, on 1 October 2008, by section 11(3) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(4)(c): amended, on 1 October 2008, by section 11(4) of the Tariff Amendment Act 2008 (2008 No 49).
