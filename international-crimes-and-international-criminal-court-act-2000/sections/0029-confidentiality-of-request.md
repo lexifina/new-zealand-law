@@ -10,10 +10,14 @@
 
   - **(b)** the Minister:
 
-  - **(c)** every member of the police:
+  - **(c)** every Police employee:
 
   - **(d)** every prison officer:
 
   - **(e)** every employee of or contractor engaged by a New Zealand agency that is authorised to deal with the request.
 
 - **(4)** Subsection (2) does not limit subsection (1).
+
+## History
+
+- Section 29(3)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

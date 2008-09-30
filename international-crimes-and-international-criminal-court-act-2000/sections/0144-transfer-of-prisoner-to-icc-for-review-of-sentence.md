@@ -20,8 +20,12 @@
 
 - **(4)** On the giving of a direction under subsection (2), the prisoner may be transported to the ICC and, if necessary, from the ICC in the custody of—
 
-  - **(a)** a member of the police; or
+  - **(a)** a Police employee; or
 
   - **(b)** a prison officer; or
 
   - **(c)** a person authorised for the purpose by the ICC.
+
+## History
+
+- Section 144(4)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

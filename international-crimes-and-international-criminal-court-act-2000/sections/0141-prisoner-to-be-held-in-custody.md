@@ -2,7 +2,7 @@
 
 - **(1)** If the Minister accepts the designation of New Zealand as the State in which a sentence of imprisonment imposed by the ICC is to be served, the ICC prisoner may be transported to New Zealand in the custody of—
 
-  - **(a)** a member of the police; or
+  - **(a)** a Police employee; or
 
   - **(b)** a prison officer; or
 
@@ -26,5 +26,6 @@
 
 ## History
 
+- Section 141(1)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words Corrections Act 2004 for the words Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Subsection (3)(c) and (d) was substituted, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).

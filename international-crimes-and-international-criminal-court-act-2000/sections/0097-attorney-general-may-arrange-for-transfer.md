@@ -12,7 +12,7 @@
 
   - **(b)** make arrangements for the prisoner to travel to the ICC in the custody of—
 
-    - **(i)** a member of the police; or
+    - **(i)** a Police employee; or
 
     - **(ii)** a prison officer; or
 
@@ -26,5 +26,6 @@
 
 ## History
 
+- Section 97(2)(b)(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (4) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words in legal custody for the time being under the Corrections Act 2004 for the words in the legal custody of the superintendent of the penal institution from which he or she is so released. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
 - Subsection (5) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words Corrections Act 2004 for the words Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
