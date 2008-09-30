@@ -4,4 +4,4 @@ This Act shall bind the Crown.
 
 ## History
 
-- This section was inserted, as from 1 April 1989, by section 2(1) Telecommunications Amendment Act 1988 (1988 No 164).
+- Section 1A: inserted, on 1 April 1989, by section 2(1) of the Telecommunications Amendment Act 1988 (1988 No 164).

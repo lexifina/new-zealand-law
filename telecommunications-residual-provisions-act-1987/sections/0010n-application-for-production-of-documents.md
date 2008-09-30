@@ -4,15 +4,17 @@
 
 - **(2)** On receiving notification under subsection (1), the Registrar must, without delay, notify—
 
-  - **(a)** The senior Police officer in the district, in any case where the document is or relates to an application for a call data warrant sought by a member of the Police:
+  - **(a)** the senior constable in the district, in any case where the document is or relates to an application for a call data warrant sought by a Police employee:
 
-  - **(b)** The senior Customs officer in the district, in any case where the document is or relates to an application for a call data warrant sought by a Customs officer.
+  - **(b)** the senior Customs officer in the district, in any case where the document is or relates to an application for a call data warrant sought by a Customs officer.
 
-- **(3)** If, within 3 days after notice is given under subsection (2), the officer to whom the notice is given notifies the Registrar in writing that the officer intends to oppose the production of the document, the Registrar must refer the application for production to a Judge of that Court.
+- **(3)** If, within 3 days after notice is given under subsection (2), the officer to whom the notice is given notifies the Registrar in writing that the officer intends to oppose the production of the document, the Registrar must refer the application for production to a Judge of that court.
 
 - **(4)** Where the officer does not notify his or her opposition to the Registrar within the period specified in subsection (3), the Registrar must produce the document to the party applying for production.
 
 ## History
 
-- Sections 10A to 10S and the preceding heading were inserted, as from 1 February 1998, by section 4 Telecommunications Amendment Act 1997 (1997 No 98).
-- Subsection (3) was amended, as from 27 September 2001, by section 6 Telecommunications Amendment Act 2001 (2001 No 80) by substituting the words Judge of that Court for the words District Court Judge.
+- Section 10N: inserted, on 1 February 1998, by section 4 of the Telecommunications Amendment Act 1997 (1997 No 98).
+- Section 10N(2)(a): amended, on 1 October 2008, pursuant to section 116(a)(iv) of the Policing Act 2008 (2008 No 72).
+- Section 10N(2)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 10N(3): amended, on 27 September 2001, by section 6 of the Telecommunications Amendment Act 2001 (2001 No 80).
