@@ -1,14 +1,19 @@
 # Schedule 2: Enactments amended
 
-*Made under Section 85*
+*Made under s 85*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1956, No 18—The Co-operative Companies Act 1956 (RS Vol 1, p 545) | By repealing the definition of the term *fertiliser* in section 2(1). |
-| 1981, No 118—The Medicines Act 1981 | By repealing the definition of the term *Animal remedy* in section 2(1), and substituting the following definition:**Animal remedy** or **remedy** means any drug, remedy, or therapeutic preparation, or any biochemical substance, which is manufactured, imported, or advertised for sale or is sold for any of the following purposesaCuring, diagnosing, treating, controlling, or preventing any disease in animals; orbDestroying or preventing parasites on or in animals, orcMaintaining or improving the health, condition, productivity, or appearance of any animal; ordCapturing or immobilising any animal;—but does not include any preparation, substance, or product which is used primarily as a food for animals. |
-| 1994, No 164—The Income Tax Act 1994 |  |
-| 1996, No 30—The Hazardous Substances and New Organisms Act 1996 | By repealing section 55(5) and (6) and substituting the following subsections:4AWhere—aAny information is held by the Authority relating to any application made under section 28 or section 31 or section 47 in respect of a hazardous substance; andbThat substance is also the subject of an innovative agricultural compound application as defined in Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997; andcThat information includes trade secrets or information that has commercial value that would be, or would be likely to be, diminished by disclosure,—the provisions of Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997, with the necessary modifications, apply to that information as if the information were confidential supporting information as defined in that Part of that Act.4BThe provisions of Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997, with the necessary modifications, apply to the Authority in respect of the information referred to in subsection (4A) as if the Authority were the Director-General, and as if references in those sections to applications were references to applications in respect of hazardous substances; but—aThe protected period (as defined in Part 6 of the Agricultural Compounds and Veterinary Medicines Act 1997) is the same period for which the information is protected under the Agricultural Compounds and Veterinary Medicines Act 1997; andbThe Authority may disclose the information to any prescribed person or organisation or prescribed class of persons or organisations; andcThe Authority must provide a summary of the effects of any substance in respect of which subsection (4A) applies where an application for approval is required to be publicly notified in accordance with section 53 of this Act. By omitting from section 55(7) the expression 6(b), and substituting the expression (4A)(b). |
+### Co-operative Companies Act 1956 (1956 No 18) (RS Vol 1, p 545)
 
-> The item relating to the Hazardous Substances and New Organisms Act 1996 was amended, as from 3 June 1998, by section 2 Agricultural Compounds and Veterinary Medicines Amendment Act 1998 (1998 No 25) by substituting the expression Part 6 for the expression Part 4.
+*Amendment(s) incorporated in the Act(s)*.
 
-> The item relating to the Income Tax Act 1994 was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Income Tax Act 1994 (1994 No 164)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Medicines Act 1981 (1981 No 118)
+
+*Amendment(s) incorporated in the Act(s)*.

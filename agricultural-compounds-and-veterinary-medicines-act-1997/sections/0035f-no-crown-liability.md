@@ -4,4 +4,4 @@ The Crown, the Director-General, and employees of the Ministry are not liable, b
 
 ## History
 
-- Section 35F: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 35F: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

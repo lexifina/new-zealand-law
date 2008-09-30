@@ -4,6 +4,6 @@
 
 - **(2)** The submission—
 
-  - **(a)** Must state in full the reasons for making the submission; and
+  - **(a)** must state in full the reasons for making the submission; and
 
-  - **(b)** May state any decision sought.
+  - **(b)** may state any decision sought.

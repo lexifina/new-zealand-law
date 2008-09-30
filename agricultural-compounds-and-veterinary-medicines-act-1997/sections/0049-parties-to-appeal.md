@@ -4,6 +4,6 @@
 
 - **(2)** The Registrar of the High Court must ensure that the parties to an appeal before the High Court and the Director-General are served with—
 
-  - **(a)** A copy of every document which is filed or lodged with the Registrar of the High Court relating to the appeal; and
+  - **(a)** a copy of every document which is filed or lodged with the Registrar of the High Court relating to the appeal; and
 
-  - **(b)** Notice of the time and date set down for hearing the appeal.
+  - **(b)** notice of the time and date set down for hearing the appeal.

@@ -15,9 +15,9 @@
 
 ### Part 2: Importation, manufacture, and sale of agricultural compounds
 
-> Heading: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+> Heading: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
-> Heading: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+> Heading: inserted, on 18 October 2007, by section 25 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 
 *Importation*
@@ -57,7 +57,7 @@
 - [Section 30: Reassessment of provisional registration](sections/0030-reassessment-of-provisional-registration.md)
 - [Section 30A: Suspension of registration](sections/0030a-suspension-of-registration.md)
 - [Section 31: Director-General may prohibit or restrict product](sections/0031-director-general-may-prohibit-or-restrict-product.md)
-- [Section 32: Meaning of **new information**](sections/0032-meaning-of-new-information.md)
+- [Section 32: Meaning of new information](sections/0032-meaning-of-new-information.md)
 - [Section 33: No compensation or damages following reassessment of trade name product or revocation or amendment of approval](sections/0033-no-compensation-or-damages-following-reassessment-of-trade-name-produc.md)
 - [Section 34: Transfer and surrender of registration](sections/0034-transfer-and-surrender-of-registration.md)
 - [Section 35: Rights of registrant](sections/0035-rights-of-registrant.md)
@@ -80,8 +80,8 @@
 - [Section 36: Powers and functions of Director-General](sections/0036-powers-and-functions-of-director-general.md)
 - [Section 37: Delegation by Director-General](sections/0037-delegation-by-director-general.md) *(repealed)*
 - [Section 38: Policy directions](sections/0038-policy-directions.md)
-- [Section 39: Minister's power to call in applications with significant effects](sections/0039-minister-s-power-to-call-in-applications-with-significant-effects.md)
-- [Section 40: Notification of Minister's direction](sections/0040-notification-of-minister-s-direction.md)
+- [Section 39: Minister’s power to call in applications with significant effects](sections/0039-ministers-power-to-call-in-applications-with-significant-effects.md)
+- [Section 40: Notification of Minister’s direction](sections/0040-notification-of-ministers-direction.md)
 - [Section 41: Board of inquiry](sections/0041-board-of-inquiry.md)
 - [Section 42: Investigation by Board of Inquiry](sections/0042-investigation-by-board-of-inquiry.md)
 - [Section 43: Board of Inquiry to report to Minister](sections/0043-board-of-inquiry-to-report-to-minister.md)
@@ -129,9 +129,9 @@
 
 ### Part 7: Miscellaneous provisions
 
-> Heading: inserted, on 18 October 2007, by section 51 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+> Heading: inserted, on 18 October 2007, by section 51 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
-> Heading: inserted, on 18 October 2007, by section 52 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+> Heading: inserted, on 18 October 2007, by section 52 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 - [Section 75: Regulations](sections/0075-regulations.md)
 - [Section 76A: Director-General may set specifications and other detailed requirements](sections/0076a-director-general-may-set-specifications-and-other-detailed-requirement.md)
@@ -168,13 +168,13 @@
 
 ### Part 8: Transitional provisions
 
-> Part 8: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+> Part 8: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
-> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
-> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
-> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+> Heading: repealed, on 18 October 2007, by section 53 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
 
 *General*
@@ -224,7 +224,7 @@
 
 ### Schedules
 
-- [Schedule 1](schedules/0001.md)
+- [Schedule 1: Search warrant](schedules/0001-search-warrant.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Regulations and orders revoked](schedules/0004-regulations-and-orders-revoked.md)

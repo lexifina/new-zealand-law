@@ -2,11 +2,11 @@
 
 - **(1)** Any—
 
-  - **(a)** Party to an application for registration under sections 9 and 26; or
+  - **(a)** party to an application for registration under sections 9 and 26; or
 
   - **(ab)** party to an application for an approval under section 8C; or
 
-  - **(b)** Person who made a submission to the Director-General on any application for registration under section 16—
+  - **(b)** person who made a submission to the Director-General on any application for registration under section 16—
 
   may appeal against the decision of the Director-General to the High Court on a question of law.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 46(1)(ab): inserted, on 18 October 2007, by section 29 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 46(1)(ab): inserted, on 18 October 2007, by section 29 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

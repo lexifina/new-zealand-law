@@ -2,27 +2,27 @@
 
 - **(1)** The Director-General must consider any application made under section 9 and must—
 
-  - **(a)** Identify the risks and benefits likely to result from the manufacture and use of the trade name product, and any known practicable alternative methods of managing those risks; and
+  - **(a)** identify the risks and benefits likely to result from the manufacture and use of the trade name product, and any known practicable alternative methods of managing those risks; and
 
-  - **(b)** Evaluate the likely risks and benefits of each alternative method identified in accordance with paragraph (a); and
+  - **(b)** evaluate the likely risks and benefits of each alternative method identified in accordance with paragraph (a); and
 
-  - **(c)** Decline the application if, in the opinion of the Director-General,—
+  - **(c)** decline the application if, in the opinion of the Director-General,—
 
-    - **(i)** The risks likely to result from the use of that product cannot be sufficiently reduced by imposing conditions on the registration of the trade name product; or
+    - **(i)** the risks likely to result from the use of that product cannot be sufficiently reduced by imposing conditions on the registration of the trade name product; or
 
-    - **(ii)** Insufficient information is available to assess the risks likely to result from the use of the trade name product; or
+    - **(ii)** insufficient information is available to assess the risks likely to result from the use of the trade name product; or
 
-  - **(d)** In every other case, register the trade name product without conditions, or with the conditions imposed in accordance with section 23 that the Director-General, after taking into account the costs of those conditions, considers will—
+  - **(d)** in every other case, register the trade name product without conditions, or with the conditions imposed in accordance with section 23 that the Director-General, after taking into account the costs of those conditions, considers will—
 
-    - **(i)** Manage the risks from the use of the product; and
+    - **(i)** manage the risks from the use of the product; and
 
-    - **(ii)** Impose the least cost on the public.
+    - **(ii)** impose the least cost on the public.
 
 - **(2)** The decision to register a trade name product may provide—
 
-  - **(a)** That the registration expires upon a fixed date; or
+  - **(a)** that the registration expires upon a fixed date; or
 
-  - **(b)** That the registration expires when the purpose of the registration has been achieved.
+  - **(b)** that the registration expires when the purpose of the registration has been achieved.
 
 - **(3)** Subject to the provisions of Part 6, the Director-General must give the decision in writing, with reasons, to the applicant and to every person who made a submission.
 

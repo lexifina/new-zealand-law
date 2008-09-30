@@ -4,6 +4,6 @@
 
 - **(2)** After receiving a report from the Board of Inquiry, the Minister must ensure that—
 
-  - **(a)** A copy of the report is sent to the applicant; and
+  - **(a)** a copy of the report is sent to the applicant; and
 
-  - **(b)** A copy of the report is sent to every person who made a submission.
+  - **(b)** a copy of the report is sent to every person who made a submission.

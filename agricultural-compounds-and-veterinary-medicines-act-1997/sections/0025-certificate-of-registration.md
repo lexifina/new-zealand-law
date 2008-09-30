@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 25(1): amended, on 18 October 2007, by section 18(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 25(3): amended, on 18 October 2007, by section 18(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 25(1): amended, on 18 October 2007, by section 18(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 25(3): added, on 18 October 2007, by section 18(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

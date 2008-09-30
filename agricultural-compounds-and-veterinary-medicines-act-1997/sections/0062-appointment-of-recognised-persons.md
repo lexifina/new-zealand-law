@@ -14,11 +14,11 @@
 
 ## History
 
-- Section 62 heading: amended, on 18 October 2007, by section 36(1)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 62(1): amended, on 18 October 2007, by section 36(1)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 62(2): amended, on 18 October 2007, by section 36(1)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (2) was amended, as from 15 November 2000, by section 8 Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50) by substituting the words instrument of accreditation for the words certificate of appointment.
-- Section 62(3): amended, on 18 October 2007, by section 36(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 62(4): amended, on 18 October 2007, by section 36(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 62(5): amended, on 18 October 2007, by section 36(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 62(6): amended, on 18 October 2007, by section 36(1)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 62 heading: amended, on 18 October 2007, by section 36(1)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 62(1): amended, on 18 October 2007, by section 36(1)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 62(2): amended, on 18 October 2007, by section 36(1)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 62(2): amended, on 15 November 2000, by section 8 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 62(3): amended, on 18 October 2007, by section 36(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 62(4): amended, on 18 October 2007, by section 36(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 62(5): amended, on 18 October 2007, by section 36(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 62(6): amended, on 18 October 2007, by section 36(1)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

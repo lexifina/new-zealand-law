@@ -4,7 +4,7 @@
 
 - **(2)** Sections 9 to 12, with any necessary or appropriate modifications, apply to applications for approval under this section.
 
-- **(3)** Sections 19 to 23 and section 25, with any necessary or appropriate modifications, apply to the Director-General's consideration of an application for approval under this section, and the terms and conditions of any approval.
+- **(3)** Sections 19 to 23 and section 25, with any necessary or appropriate modifications, apply to the Director-General’s consideration of an application for approval under this section, and the terms and conditions of any approval.
 
 - **(4)** In addition,—
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 8C: inserted, on 18 October 2007, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 8C: inserted, on 18 October 2007, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

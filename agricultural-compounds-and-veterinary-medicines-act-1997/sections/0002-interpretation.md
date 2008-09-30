@@ -4,7 +4,7 @@
 
   **ACVM officer** means a person for the time being appointed as an ACVM officer under section 60
 
-  **Advertisement** means any publication to the community or to any section of the community of any words, whether written, printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote the sale of any agricultural compound; and **to advertise** has a corresponding meaning
+  **advertisement** means any publication to the community or to any section of the community of any words, whether written, printed, spoken, or in any electronic form, or of any pictorial representation or design or device, used to promote the sale of any agricultural compound; and **to advertise** has a corresponding meaning
 
   **agricultural compound** means—
 
@@ -34,71 +34,71 @@
 
     - **(iii)** any substance, mixture of substances, or biological compound declared to be an agricultural compound for the purposes of this Act by Order in Council made under subsection (2)
 
-  **Agricultural security** means the exclusion, eradication, and effective management of—
+  **agricultural security** means the exclusion, eradication, and effective management of—
 
-  - **(a)** Pests:
+  - **(a)** pests:
 
-  - **(b)** Unwanted organisms under the Biosecurity Act 1993:
+  - **(b)** unwanted organisms under the Biosecurity Act 1993
 
-  **Animal** means any living stage of any member of the animal kingdom except human beings
+  **animal** means any living stage of any member of the animal kingdom except human beings
 
-  **Authorised place** means any place where an ACVM officer has authorised an imported agricultural compound to be held; and includes any transitional facility under the Biosecurity Act 1993
+  **authorised place** means any place where an ACVM officer has authorised an imported agricultural compound to be held; and includes any transitional facility under the Biosecurity Act 1993
 
-  **Biological compound** means any agricultural compound that is—
+  **biological compound** means any agricultural compound that is—
 
-  - **(a)** A preparation of animal origin; or
+  - **(a)** a preparation of animal origin; or
 
-  - **(b)** A bacterial or viral vaccine, whether living or not; or
+  - **(b)** a bacterial or viral vaccine, whether living or not; or
 
-  - **(c)** A virus, mycoplasma, or other micro-organism, whether living or not; or
+  - **(c)** a virus, mycoplasma, or other micro-organism, whether living or not; or
 
-  - **(d)** A product of a virus, mycoplasma, or other micro-organism, or any substance manufactured for the purpose of having the same action as a product of a virus, mycoplasma, or other micro-organism:
+  - **(d)** a product of a virus, mycoplasma, or other micro-organism, or any substance manufactured for the purpose of having the same action as a product of a virus, mycoplasma, or other micro-organism
 
-  **Container** includes anything in or by which an agricultural compound may be cased, covered, enclosed, contained, or packed; and, in the case of any agricultural compound sold or carried or intended for sale in more than one container, includes every such container
+  **container** includes anything in or by which an agricultural compound may be cased, covered, enclosed, contained, or packed; and, in the case of any agricultural compound sold or carried or intended for sale in more than 1 container, includes every such container
 
-  **Craft** means any form of aircraft, ship, or other vehicle or vessel capable of being used to transport any agricultural compound to or from New Zealand or from or to any country outside New Zealand
+  **craft** means any form of aircraft, ship, or other vehicle or vessel capable of being used to transport any agricultural compound to or from New Zealand or from or to any country outside New Zealand
 
   **Director-General** means the chief executive of the Ministry
 
-  **Hazardous substance** has the same meaning as in the Hazardous Substances and New Organisms Act 1996
+  **hazardous substance** has the same meaning as in the Hazardous Substances and New Organisms Act 1996
 
-  **Import** means bring or cause to be brought into New Zealand territory from outside that territory; and **imported** has a corresponding meaning
+  **import** means bring or cause to be brought into New Zealand territory from outside that territory; and **imported** has a corresponding meaning
 
-  **Label**, in relation to any agricultural compound or any container used to contain an agricultural compound, means any written, pictorial, or other descriptive matter under which the compound is sold or to be sold and which purports to give some information about the compound
+  **label**, in relation to any agricultural compound or any container used to contain an agricultural compound, means any written, pictorial, or other descriptive matter under which the compound is sold or to be sold and which purports to give some information about the compound
 
-  **Manufacture**, in relation to any agricultural compound, means to make up, prepare, produce, or process the agricultural compound; and includes the packing of an agricultural compound in a container for the purposes of sale
+  **manufacture**, in relation to any agricultural compound, means to make up, prepare, produce, or process the agricultural compound; and includes the packing of an agricultural compound in a container for the purposes of sale
 
-  **Marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
+  **marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
 
   **Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **Ministry** means the Ministry that, with the authority of the Prime Minister, has for the time being assumed responsibility for the administration of this Act
 
-  **New organism** has the same meaning as in the Hazardous Substances and New Organisms Act 1996
+  **new organism** has the same meaning as in the Hazardous Substances and New Organisms Act 1996
 
   **operating plan** means a plan approved under section 28(2), and includes a code of practice deemed by section 21(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 to be an operating plan approved under section 28(2)
 
-  **Person** includes the Crown, a corporation, and a body of persons (whether corporate or unincorporated)
+  **person** includes the Crown, a corporation, and a body of persons (whether corporate or unincorporated)
 
-  **Pest**—
+  **pest**—
 
-  - **(a)** Includes any unwanted living organism including micro-organisms, pest agents, and any genetic structure that is capable of replicating itself (whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity) that may affect plants, animals, or raw primary produce; and
+  - **(a)** includes any unwanted living organism including micro-organisms, pest agents, and any genetic structure that is capable of replicating itself (whether that structure comprises all or only part of an entity, and whether it comprises all or only part of the total genetic structure of an entity) that may affect plants, animals, or raw primary produce; and
 
-  - **(b)** Includes any entity declared to be a pest for the purposes of this Act by Order in Council made under subsection (2):
+  - **(b)** includes any entity declared to be a pest for the purposes of this Act by Order in Council made under subsection (2):
 
-  - **(c)** Does not include—
+  - **(c)** does not include—
 
-    - **(i)** Any human being or living organism which affects only human beings; and
+    - **(i)** any human being or living organism which affects only human beings; and
 
-    - **(ii)** Any living organism declared not to be a pest for the purposes of this Act by Order in Council made under subsection (2):
+    - **(ii)** any living organism declared not to be a pest for the purposes of this Act by Order in Council made under subsection (2)
 
-  **Pest agent** has the same meaning as in section 2(1) of the Biosecurity Act 1993
+  **pest agent** has the same meaning as in section 2(1) of the Biosecurity Act 1993
 
-  **Place** includes any building, conveyance, craft, land, or structure
+  **place** includes any building, conveyance, craft, land, or structure
 
-  **Prescribed** means prescribed by regulations made under this Act
+  **prescribed** means prescribed by regulations made under this Act
 
-  **Primary produce** includes any plant or animal, or any derivative of any plant or animal, intended for sale
+  **primary produce** includes any plant or animal, or any derivative of any plant or animal, intended for sale
 
   **public health** means the health of all of—
 
@@ -108,43 +108,41 @@
 
   **recognised person** means a person for the time being appointed as a recognised person under section 62
 
-  **Registered** means registered under section 21 or section 27
+  **registered** means registered under section 21 or section 27
 
-  **Registrant** means, in relation to a registered trade name product, the person who applied to register that product or the person to whom a registration is transferred
+  **registrant** means, in relation to a registered trade name product, the person who applied to register that product or the person to whom a registration is transferred
 
-  **Regulations** means regulations in force under this Act
+  **regulations** means regulations in force under this Act
 
-  **Risk** includes any costs or potential costs
+  **risk** includes any costs or potential costs
 
-  **Sale** includes barter, and also includes offering, exposing, or attempting to sell, or having in possession for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and also includes—
+  **sale** includes barter, and also includes offering, exposing, or attempting to sell, or having in possession for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and also includes—
 
-  - **(a)** Delivering or disposing of by way of gift, loan, or otherwise; and
+  - **(a)** delivering or disposing of by way of gift, loan, or otherwise; and
 
-  - **(b)** Giving or distributing, in the course of business, as a sample or otherwise, without charge:
+  - **(b)** giving or distributing, in the course of business, as a sample or otherwise, without charge
 
-  **Trade name product** means an agricultural compound identified and packaged under a trade name for a specified use or uses
+  **trade name product** means an agricultural compound identified and packaged under a trade name for a specified use or uses
 
-  **Use**, in relation to any agricultural compound, includes its use in such a way that animals, plants, or raw primary produce are exposed to it
+  **use**, in relation to any agricultural compound, includes its use in such a way that animals, plants, or raw primary produce are exposed to it
 
-  **Veterinarian** means a person for the time being registered as a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005
+  **veterinarian** means a person for the time being registered as a veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005
 
-> Veterinarian: this definition was amended, as from 22 December 2005, by section 105 Veterinarians Act 2005 (2005 No 126) by substituting the words veterinarian or a specialist within the meaning of section 4 of the Veterinarians Act 2005 for the words veterinary surgeon under the Veterinarians Act 1994.
+  **veterinary medicine** means any substance, mixture of substances, or biological compound used or intended for use in the direct management of an animal
 
-  **Veterinary medicine** means any substance, mixture of substances, or biological compound used or intended for use in the direct management of an animal
+  **working day** means any day except—
 
-  **Working day** means any day except—
+  - **(a)** a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
 
-  - **(a)** A Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's Birthday, and Waitangi Day; and
-
-  - **(b)** A day in the period commencing on 20 December in any year and ending with 15 January in the following year.
+  - **(b)** a day in the period commencing on 20 December in any year and ending with 15 January in the following year.
 
 - **(2)** The Governor-General may from time to time, by Order in Council, declare—
 
-  - **(a)** Any substance to be an agricultural compound; or
+  - **(a)** any substance to be an agricultural compound; or
 
-  - **(b)** Any entity to be a pest; or
+  - **(b)** any entity to be a pest; or
 
-  - **(c)** Any entity not to be a pest—
+  - **(c)** any entity not to be a pest—
 
   for the purposes of this Act.
 
@@ -152,15 +150,16 @@
 
 ## History
 
-- Section 2(1) *accredited person*: repealed, on 18 October 2007, by section 4(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *ACVM officer*: inserted, on 18 October 2007, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *agricultural compound*: substituted, on 18 October 2007, by section 4(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *authorised person*: repealed, on 18 October 2007, by section 4(4)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *authorised place*: amended, on 18 October 2007, by section 4(4)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *code of practice*: repealed, on 18 October 2007, by section 4(4)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *Director-General*: amended, on 18 October 2007, by section 4(4)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *inspector*: repealed, on 18 October 2007, by section 4(4)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *Ministry*: inserted, on 18 October 2007, by section 4(5) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *operating plan*: inserted, on 18 October 2007, by section 4(6) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *public health*: inserted, on 18 October 2007, by section 4(7) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 2(1) *recognised person*: inserted, on 18 October 2007, by section 4(7) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *accredited person*: repealed, on 18 October 2007, by section 4(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *ACVM officer*: inserted, on 18 October 2007, by section 4(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *agricultural compound*: substituted, on 18 October 2007, by section 4(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *authorised person*: repealed, on 18 October 2007, by section 4(4)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *authorised place*: amended, on 18 October 2007, by section 4(4)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *code of practice*: repealed, on 18 October 2007, by section 4(4)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *Director-General*: amended, on 18 October 2007, by section 4(4)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *inspector*: repealed, on 18 October 2007, by section 4(4)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *Ministry*: inserted, on 18 October 2007, by section 4(5) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *operating plan*: inserted, on 18 October 2007, by section 4(6) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *public health*: inserted, on 18 October 2007, by section 4(7) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *recognised person*: inserted, on 18 October 2007, by section 4(7) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 2(1) *veterinarian*: amended, on 22 December 2005, by section 105 of the Veterinarians Act 2005 (2005 No 126).

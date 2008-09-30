@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 26(3): amended, on 18 October 2007, by section 19 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 26(3): amended, on 18 October 2007, by section 19 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

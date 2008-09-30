@@ -2,21 +2,21 @@
 
 - **(1)** The registration of a trade name product remains in force until—
 
-  - **(a)** The registration expires in accordance with section 21(2) or section 27(3); or
+  - **(a)** the registration expires in accordance with section 21(2) or section 27(3); or
 
-  - **(b)** The registration is cancelled in accordance with section 27(6); or
+  - **(b)** the registration is cancelled in accordance with section 27(6); or
 
-  - **(c)** The trade name product is reassessed in accordance with section 29 or section 30, and declined; or
+  - **(c)** the trade name product is reassessed in accordance with section 29 or section 30, and declined; or
 
-  - **(d)** The registration is surrendered by the registrant in accordance with section 34(1); or
+  - **(d)** the registration is surrendered by the registrant in accordance with section 34(1); or
 
-  - **(e)** The registration is revoked in accordance with section 57.
+  - **(e)** the registration is revoked in accordance with section 57.
 
 - **(2)** Where registration of a trade name product has ceased in accordance with a provision listed in subsection (1), no person may—
 
-  - **(a)** Import that trade name product; or
+  - **(a)** import that trade name product; or
 
-  - **(b)** Sell or manufacture within New Zealand or use that trade name product except in accordance with a notice under subsection (3).
+  - **(b)** sell or manufacture within New Zealand or use that trade name product except in accordance with a notice under subsection (3).
 
 - **(3)** Where registration of a trade name product, other than a provisional registration under section 27, has ceased in accordance with a provision in subsection (1) of this section, the Director-General—
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 22(2)(b): amended, on 18 October 2007, by section 15(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 22(3): substituted, on 18 October 2007, by section 15(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 22(2)(b): amended, on 18 October 2007, by section 15(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 22(3): substituted, on 18 October 2007, by section 15(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

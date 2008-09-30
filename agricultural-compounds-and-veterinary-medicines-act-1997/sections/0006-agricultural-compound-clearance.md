@@ -34,8 +34,8 @@
 
 ## History
 
-- Sections 6 and 7 were substituted, as from 15 November 2000, by section 3 Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
-- Section 6(1): amended, on 18 October 2007, by section 8(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 6(2): amended, on 18 October 2007, by section 8(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 6(3)(iii): substituted, on 18 October 2007, by section 8(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 6(3)(iv): repealed, on 18 October 2007, by section 8(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 6: substituted, on 15 November 2000, by section 3 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 6(1): amended, on 18 October 2007, by section 8(1) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 6(2): amended, on 18 October 2007, by section 8(2) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 6(3)(iii): substituted, on 18 October 2007, by section 8(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 6(3)(iv): repealed, on 18 October 2007, by section 8(3) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

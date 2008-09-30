@@ -21,4 +21,4 @@
 
 ## History
 
-- Section 8B: inserted, on 18 October 2007, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 8B: inserted, on 18 October 2007, by section 11 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).

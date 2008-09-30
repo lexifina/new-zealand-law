@@ -1,6 +1,6 @@
 # Section 60: Appointment of ACVM officers
 
-- **(1)** The Director-General may from time to time appoint persons as agricultural compounds and veterinary medicines officers (*ACVM officers*) for the purposes of administering and enforcing the provisions of this Act.
+- **(1)** The Director-General may from time to time appoint persons as agricultural compounds and veterinary medicines officers (**ACVM officers**) for the purposes of administering and enforcing the provisions of this Act.
 
 - **(2)** An ACVM officer may be authorised, on his or her appointment, to exercise all of the powers and functions conferred on ACVM officers under this Act, or only those powers and functions specified in his or her instrument of appointment, or subsequently by written notice to the ACVM officer.
 
@@ -12,9 +12,9 @@
 
 ## History
 
-- Section 60 heading: amended, on 18 October 2007, by section 34(1)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 60(1): amended, on 18 October 2007, by section 34(1)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 60(2): amended, on 18 October 2007, by section 34(1)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Subsection (2) was amended, as from 15 November 2000, by section 6 Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50) by substituting the word instrument for the word certificate.
-- Section 60(3): amended, on 18 October 2007, by section 34(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 60(4): amended, on 18 October 2007, by section 34(1)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60 heading: amended, on 18 October 2007, by section 34(1)(a) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60(1): amended, on 18 October 2007, by section 34(1)(b) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60(2): amended, on 18 October 2007, by section 34(1)(c) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60(2): amended, on 15 November 2000, by section 6 of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 60(3): amended, on 18 October 2007, by section 34(1)(d) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 60(4): amended, on 18 October 2007, by section 34(1)(e) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
