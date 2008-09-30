@@ -1,6 +1,6 @@
 # Section 3: Purpose
 
-The purpose of this Act is to-
+The purpose of this Act is to—
 
 - **(a)** continue the Government Communications Security Bureau and establish it as a department of State:
 

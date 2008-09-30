@@ -1,6 +1,6 @@
 # Section 15: Interceptions for which warrant or authorisation required
 
-- **(1)** Unless authorised by an interception warrant to do so, neither the Director, nor an employee of the Bureau, nor a person acting on behalf of the Bureau may-
+- **(1)** Unless authorised by an interception warrant to do so, neither the Director, nor an employee of the Bureau, nor a person acting on behalf of the Bureau may—
 
   - **(a)** physically connect an interception device to any part of a network; or
 

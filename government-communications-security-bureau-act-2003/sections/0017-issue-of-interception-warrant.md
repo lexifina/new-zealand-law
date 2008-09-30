@@ -8,7 +8,7 @@
 
   - **(b)** foreign communications that are sent from, or are being sent to, an overseas country.
 
-- **(3)** The conditions referred to in subsection (2) are that-
+- **(3)** The conditions referred to in subsection (2) are that—
 
   - **(a)** the interception to be authorised by the proposed warrant is essential for the protection or advancement of 1 or more of the interests specified in section 7(1)(a); and
 
@@ -16,7 +16,7 @@
 
   - **(c)** the information is not likely to be obtained by other means; and
 
-  - **(d)** if the communications to be intercepted are of the kind specified in subsection (2)(a), that there are reasonable grounds for believing-
+  - **(d)** if the communications to be intercepted are of the kind specified in subsection (2)(a), that there are reasonable grounds for believing—
 
     - **(i)** that any person specified in the proposed warrant as a person whose communications may be intercepted is a foreign person or a foreign organisation; and
 

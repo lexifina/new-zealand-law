@@ -2,7 +2,7 @@
 
 - **(1)** The Bureau has the following functions:
 
-  - **(a)** to gather foreign intelligence, in accordance with the foreign intelligence requirements of the Government of New Zealand,-
+  - **(a)** to gather foreign intelligence, in accordance with the foreign intelligence requirements of the Government of New Zealand,—
 
     - **(i)** by intercepting communications under the authority of this Act; or
 
@@ -16,11 +16,11 @@
 
   - **(d)** to provide reports on foreign intelligence to the Minister and any person or office holder, whether in New Zealand or abroad, authorised by the Minister:
 
-  - **(e)** to co-operate with, or to provide advice and assistance to, any public authority or other entity, in New Zealand or abroad,-
+  - **(e)** to co-operate with, or to provide advice and assistance to, any public authority or other entity, in New Zealand or abroad,—
 
     - **(i)** on the protection of information that the public authority or other entity produces, sends, receives, or holds in any medium; or
 
-    - **(ii)** on any matter that is relevant-
+    - **(ii)** on any matter that is relevant—
 
       - **(A)** to the functions of the public authority or other entity; and
 
@@ -34,4 +34,4 @@
 
   - **(c)** in support of the prevention or detection of serious crime.
 
-- **(3)** The performance of the Bureau's functions is subject to the control of the Minister.
+- **(3)** The performance of the Bureau’s functions is subject to the control of the Minister.

@@ -1,6 +1,6 @@
 # Section 13: Purpose of Part
 
-The purpose of this Part is,-
+The purpose of this Part is,—
 
 - **(a)** subject to the restrictions imposed by this Part, to enable the Bureau to obtain foreign intelligence; and
 

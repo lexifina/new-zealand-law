@@ -1,6 +1,6 @@
 # Section 4: Interpretation
 
-In this Act, unless the context otherwise requires, -
+In this Act, unless the context otherwise requires,—
 
 **access**, in relation to any computer system, means instruct, communicate with, store data in, retrieve data from, or otherwise make use of any of the resources of, the computer system
 
@@ -10,7 +10,7 @@ In this Act, unless the context otherwise requires, -
 
 **computer access authorisation** or **authorisation** means an authorisation issued under section 19
 
-**computer system** —
+**computer system**—
 
 - **(a)** means—
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires, -
 
 **permanent resident** means a person who is, or who is deemed to be, the holder of a residence permit under the Immigration Act 1987
 
-**private communication** —
+**private communication**—
 
 - **(a)** means a communication between 2 or more parties made under circumstances that may reasonably be taken to indicate that any party to the communication desires it to be confined to the parties to the communication; but
 
