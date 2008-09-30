@@ -8,7 +8,7 @@ A notice given under section 24E(a) must—
 
   - **(i)** a statement that it is believed that the suspect has or may have committed an indictable offence for which he or she may not be lawfully prosecuted and that the suspect is being requested to consent to the giving of a buccal sample in relation to that offence:
 
-  - **(ii)** a statement that there are reasonable grounds to believe that analysis of the buccal sample will tend to confirm or disprove the suspect's involvement in the commission of the offence:
+  - **(ii)** a statement that there are reasonable grounds to believe that analysis of the buccal sample will tend to confirm or disprove the suspect’s involvement in the commission of the offence:
 
   - **(iii)** a statement that the buccal sample may not be taken from the suspect unless both the suspect and a parent of the suspect consent to the taking of the buccal sample:
 
@@ -18,11 +18,11 @@ A notice given under section 24E(a) must—
 
   - **(vi)** a statement that the suspect and any parent of the suspect may wish to consult a lawyer before consenting to the taking of the buccal sample:
 
-  - **(vii)** a statement that the suspect or any parent of the suspect is able to consult with any person (not being a member of the police) that he or she wishes before consenting to the buccal sample being taken:
+  - **(vii)** a statement that the suspect or any parent of the suspect is able to consult with any person (not being a constable) that he or she wishes before consenting to the buccal sample being taken:
 
   - **(viii)** a statement that, if the suspect or a parent of the suspect consents to the taking of the sample, he or she may, at any time before the buccal sample is taken, withdraw his or her consent to it being taken:
 
-  - **(ix)** a statement that the sample will be analysed and may, if it tends to confirm the suspect's involvement in the offence, be used to make an application for a declaration that the suspect is in need of care or protection on the ground set out in section 14(1)(e) of the Children, Young Persons, and Their Families Act 1989, but may not be used to prosecute the suspect for any offence:
+  - **(ix)** a statement that the sample will be analysed and may, if it tends to confirm the suspect’s involvement in the offence, be used to make an application for a declaration that the suspect is in need of care or protection on the ground set out in section 14(1)﻿(e) of the Children, Young Persons, and Their Families Act 1989, but may not be used to prosecute the suspect for any offence:
 
   - **(x)** a summary of section 49A relating to who may take the buccal sample:
 
@@ -30,7 +30,7 @@ A notice given under section 24E(a) must—
 
   - **(xii)** a summary of section 52A relating to who must be present if the suspect takes a buccal sample himself or herself:
 
-  - **(xiii)** a statement that the suspect or a parent of the suspect may request that the buccal sample be taken in the presence of a lawyer, or another person, of the suspect's or parent's choice:
+  - **(xiii)** a statement that the suspect or a parent of the suspect may request that the buccal sample be taken in the presence of a lawyer, or another person, of the suspect’s or parent’s choice:
 
   - **(xiv)** a summary of sections 56A and 59 relating to the procedures for the analysis of the sample and disclosure of the results of the analysis:
 
@@ -40,4 +40,5 @@ A notice given under section 24E(a) must—
 
 ## History
 
-- Part 2A (comprising sections 24C to 24I) was inserted, as from 15 April 2004, by section 19 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 24F: inserted, on 15 April 2004, by section 19 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 24F(b)﻿(vii): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

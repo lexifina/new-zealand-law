@@ -1,12 +1,12 @@
 # Section 39: Issue and service of databank compulsion notice
 
-- **(1)** A commissioned officer of the police may issue a databank compulsion notice requiring a person to give a bodily sample if—
+- **(1)** A constable who is of or above the level of position of inspector may issue a databank compulsion notice requiring a person to give a bodily sample if—
 
   - **(a)** the person has been convicted of a relevant offence; and
 
   - **(b)** the conviction is one to which this Part applies under section 4.
 
-- **(2)** If a databank compulsion notice is issued, the police must—
+- **(2)** If a databank compulsion notice is issued, the Police must—
 
   - **(a)** serve the notice on the person to whom it relates by handing the notice to the person; and
 
@@ -16,7 +16,7 @@
 
 - **(3)** If a person in relation to whom a databank compulsion notice is issued is not detained under a sentence of imprisonment for the relevant offence in relation to which it is issued, the notice—
 
-  - **(a)** must be served on a date as soon as is reasonably practicable after the person's conviction for the relevant offence is entered; but
+  - **(a)** must be served on a date as soon as is reasonably practicable after the person’s conviction for the relevant offence is entered; but
 
   - **(b)** need not be served on a date before the person is sentenced for the relevant offence; and
 
@@ -26,4 +26,5 @@
 
 ## History
 
-- Section 39 was substituted, as from 15 April 2004, by section 23 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 39: substituted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 39(1): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).

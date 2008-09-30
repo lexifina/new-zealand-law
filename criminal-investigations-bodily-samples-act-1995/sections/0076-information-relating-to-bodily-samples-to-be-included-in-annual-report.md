@@ -1,14 +1,14 @@
 # Section 76: Information relating to bodily samples to be included in annual report of Police
 
-The Commissioner shall include, in every annual report prepared by him or her for the purposes of section 65 of the Police Act 1958, the following information for the period under review:
+The Commissioner shall include, in every annual report prepared by him or her for the purposes of section 101 of the Policing Act 2008, the following information for the period under review:
 
-- **(a)** The number of occasions on which a blood sample has been taken with the consent of a person given in response to a databank request:
+- **(a)** the number of occasions on which a blood sample has been taken with the consent of a person given in response to a databank request:
 
 - **(ab)** the number of occasions on which a buccal sample has been taken with the consent of a person given in response to a databank request:
 
-- **(b)** The number of applications for compulsion orders, with the number of each type of compulsion order stated separately:
+- **(b)** the number of applications for compulsion orders, with the number of each type of compulsion order stated separately:
 
-- **(c)** The number of applications referred to in paragraph (b) of this section that were granted, and the number that were refused:
+- **(c)** the number of applications referred to in paragraph (b) that were granted, and the number that were refused:
 
 - **(ca)** the number of occasions on which a blood sample has been taken pursuant to a compulsion order:
 
@@ -36,7 +36,7 @@ The Commissioner shall include, in every annual report prepared by him or her fo
 
   - **(ii)** suspect compulsion orders granted in respect of those applications:
 
-- **(e)** the number of occasions on which any member of the police has used or caused to be used force to assist a suitably qualified person to take a fingerprick or buccal sample pursuant to a compulsion order or databank compulsion notice:
+- **(e)** the number of occasions on which any constable has used or caused to be used force to assist a suitably qualified person to take a fingerprick or buccal sample pursuant to a compulsion order or databank compulsion notice:
 
 - **(ea)** the number of occasions on which a buccal sample has been taken as a result of a Part 2A request:
 
@@ -48,12 +48,19 @@ The Commissioner shall include, in every annual report prepared by him or her fo
 
 ## History
 
-- The heading to section 76 was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Paragraph (ab) was inserted, as from 15 April 2004, by section 45(1) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Paragraphs (ca) to (ce) were inserted, as from 15 April 2004, by section 45(2) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Paragraph (d) was substituted, as from 15 April 2004, by section 45(3) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Paragraph (da) was inserted, as from 15 April 2004, by section 45(3) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Paragraph (e) was substituted, as from 15 April 2004, by section 45(4) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Paragraph (ea) was inserted, as from 15 April 2004, by section 45(4) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Paragraph (f) was substituted, as from 15 April 2004, by section 45(5) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Paragraphs (g) and (h) were inserted, as from 15 April 2004, by section 45(5) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 76 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 76(ab): inserted, on 15 April 2004, by section 45(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(ca): inserted, on 15 April 2004, by section 45(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(cb): inserted, on 15 April 2004, by section 45(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(cc): inserted, on 15 April 2004, by section 45(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(cd): inserted, on 15 April 2004, by section 45(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(ce): inserted, on 15 April 2004, by section 45(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(d): substituted, on 15 April 2004, by section 45(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(da): inserted, on 15 April 2004, by section 45(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(e): substituted, on 15 April 2004, by section 45(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(e): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 76(ea): inserted, on 15 April 2004, by section 45(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(f): substituted, on 15 April 2004, by section 45(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(g): added, on 15 April 2004, by section 45(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 76(h): added, on 15 April 2004, by section 45(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

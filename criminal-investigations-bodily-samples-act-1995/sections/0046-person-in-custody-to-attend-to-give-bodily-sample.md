@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person in respect of whom a compulsion order has been made, or a databank compulsion notice has been issued, if that person is detained—
 
-  - **(a)** in the custody of the police; or
+  - **(a)** in the custody of the Police; or
 
   - **(b)** in the custody of the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989; or
 
@@ -18,9 +18,9 @@
 
   - **(a)** a place or date as varied by a Judge under section 42, section 43, section 43A, or section 47; or
 
-  - **(b)** a place or date as varied by agreement between the person to whom the order or notice relates and a member of the police under section 24A(2) or section 39A(2)(c).
+  - **(b)** a place or date as varied by agreement between the person to whom the order or notice relates and a constable under section 24A(2) or section 39A(2)﻿(c).
 
-- **(4)** An agreement reached, under section 24A(2) or section 39A(2)(c), between a person to whom this section applies and a member of the police, to vary the place where, the date on which, or the place where and the date on which, a bodily sample is to be taken under a compulsion order or databank compulsion notice is of no effect unless it has been approved by the person having custody of, or responsibility for, the person to whom this section applies.
+- **(4)** An agreement reached, under section 24A(2) or section 39A(2)﻿(c), between a person to whom this section applies and a constable, to vary the place where, the date on which, or the place where and the date on which, a bodily sample is to be taken under a compulsion order or databank compulsion notice is of no effect unless it has been approved by the person having custody of, or responsibility for, the person to whom this section applies.
 
 - **(5)** The Commissioner must meet any of the following expenses incurred by any person:
 
@@ -32,9 +32,9 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 1999, by section 13 Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting the words chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989 for the words Director-General of Social Welfare.
-- Section 46 was substituted, as from 15 April 2004, by section 24(1) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Subsection (1)(c) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word custody for the words the custody of a Superintendent in. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1)(c) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1)(d) was amended, as from 1 September 2004, by section 50(4) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by inserting the expression ; or. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (1)(e) was inserted, as from 1 September 2004, by section 50(4) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 46: substituted, on 15 April 2004, by section 24(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 46(1)﻿(c): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 46(1)﻿(d): amended, on 1 September 2004, by section 50(4) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 46(1)﻿(e): added, on 1 September 2004, by section 50(4) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 46(3)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 46(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

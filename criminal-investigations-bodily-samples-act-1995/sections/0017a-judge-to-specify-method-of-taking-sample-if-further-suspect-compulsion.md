@@ -4,10 +4,11 @@
 
 - **(2)** In determining the method by which a bodily sample is to be taken, the Judge must have regard to—
 
-  - **(a)** any view expressed by the commissioned officer of the police who is making the application regarding which of the 3 methods should be used; and
+  - **(a)** any view expressed by the constable who is of or above the level of position of inspector who is making the application regarding which of the 3 methods should be used; and
 
   - **(b)** any view expressed by the respondent regarding which of the 3 methods should be used.
 
 ## History
 
-- Section 17A was inserted, as from 15 April 2004, by section 14 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 17A: inserted, on 15 April 2004, by section 14 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 17A(2)﻿(a): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).

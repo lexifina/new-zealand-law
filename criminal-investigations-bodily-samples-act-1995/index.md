@@ -16,15 +16,15 @@
 
 ### Part 2: Obtaining bodily samples from suspects
 
-> The heading to Part 2 was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Part 2 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> The heading before section 6 was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> The heading before section 13 was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
 
 *Authority to obtain bodily sample from suspects*
@@ -41,7 +41,7 @@
 - [Section 11: Consent deemed to have been refused](sections/0011-consent-deemed-to-have-been-refused.md)
 - [Section 12: Right of suspect in custody to consult lawyer](sections/0012-right-of-suspect-in-custody-to-consult-lawyer.md)
 
-*Obtaining bodily sample by Court order from persons 17 and over*
+*Obtaining bodily sample by court order from persons 17 and over*
 
 - [Section 13: Application for order authorising taking of bodily sample](sections/0013-application-for-order-authorising-taking-of-bodily-sample.md)
 - [Section 14: Prohibition against publication of name of respondent](sections/0014-prohibition-against-publication-of-name-of-respondent.md)
@@ -50,7 +50,7 @@
 - [Section 17: Further applications for suspect compulsion order](sections/0017-further-applications-for-suspect-compulsion-order.md)
 - [Section 17A: Judge to specify method of taking sample if further suspect compulsion order made](sections/0017a-judge-to-specify-method-of-taking-sample-if-further-suspect-compulsion.md)
 
-*Obtaining bodily sample by Court order from persons under 17*
+*Obtaining bodily sample by court order from persons under 17*
 
 - [Section 18: Application for order authorising taking of bodily sample from person under 17](sections/0018-application-for-order-authorising-taking-of-bodily-sample-from-person.md)
 - [Section 19: Prohibition against publication of name of respondent under 17](sections/0019-prohibition-against-publication-of-name-of-respondent-under-17.md)
@@ -63,11 +63,15 @@
 
 - [Section 24: Form and content of compulsion order](sections/0024-form-and-content-of-compulsion-order.md)
 - [Section 24A: Conditions included in compulsion order](sections/0024a-conditions-included-in-compulsion-order.md)
-- [Section 24B: Parent or other person having care to be notified if police suggest variation of juvenile compulsion order](sections/0024b-parent-or-other-person-having-care-to-be-notified-if-police-suggest-va.md)
+- [Section 24B: Parent or other person having care to be notified if Police suggest variation of juvenile compulsion order](sections/0024b-parent-or-other-person-having-care-to-be-notified-if-police-suggest-va.md)
 
 ### Part 2A: Obtaining buccal sample from suspect who is child or was child when offence for which suspect may not be lawfully prosecuted committed
 
-> Part 2A (comprising sections 24C to 24I) was inserted, as from 15 April 2004, by section 19 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Part 2A: inserted, on 15 April 2004, by section 19 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+
+> Heading: inserted, on 15 April 2004, by section 19 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+
+> Heading: inserted, on 15 April 2004, by section 19 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
 
 *Authority to obtain buccal sample from suspect*
@@ -85,17 +89,17 @@
 
 ### Part 3: DNA profile databank
 
-> This heading was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was substituted for the heading Obtaining blood sample by Court order, as from 15 April 2004, by section 23 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: substituted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was inserted, as from 15 April 2004, by section 23 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: inserted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was substituted for the heading Form and content of databank compulsion order, as from 15 April 2004, by section 23 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: substituted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was substituted for the heading Special procedure for persons under 17, as from 15 April 2004, by section 23 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: substituted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
 
 *DNA profile databank*
@@ -127,7 +131,7 @@
 - [Section 39A: Form and content of databank compulsion notice](sections/0039a-form-and-content-of-databank-compulsion-notice.md)
 - [Section 39B: Form and content of databank compulsion notice issued in relation to person under age of 17 years](sections/0039b-form-and-content-of-databank-compulsion-notice-issued-in-relation-to-p.md)
 - [Section 39C: Date and place for taking of sample to be specified in databank compulsion notice](sections/0039c-date-and-place-for-taking-of-sample-to-be-specified-in-databank-compul.md)
-- [Section 39D: Parent or other person having care to be notified if police suggest variation of databank compulsion notice issued in relation to person under age of 17 years](sections/0039d-parent-or-other-person-having-care-to-be-notified-if-police-suggest-va.md)
+- [Section 39D: Parent or other person having care to be notified if Police suggest variation of databank compulsion notice issued in relation to person under age of 17 years](sections/0039d-parent-or-other-person-having-care-to-be-notified-if-police-suggest-va.md)
 - [Section 40: Databank compulsion notice of no effect if conviction for relevant offence quashed](sections/0040-databank-compulsion-notice-of-no-effect-if-conviction-for-relevant-off.md)
 
 *Databank compulsion notice hearing*
@@ -152,15 +156,15 @@
 
 ### Part 4: Procedures for taking bodily samples
 
-> The heading to Part 4 was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Part 4 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was substituted for the heading Attendance of respondent for purposes of taking blood sample, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: substituted, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
-> This heading was amended, as from 15 April 2004, by section 6 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113) by substituting the word bodily for the word blood. *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+> Heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
 
 *Attendance for purpose of taking bodily sample*
@@ -217,8 +221,8 @@
 
 *Miscellaneous provisions*
 
-- [Section 72: Other powers and abilities to take specimens from person's body not affected](sections/0072-other-powers-and-abilities-to-take-specimens-from-person-s-body-not-af.md)
-- [Section 73: Consent to taking of bodily sample may not be given on person's behalf](sections/0073-consent-to-taking-of-bodily-sample-may-not-be-given-on-person-s-behalf.md)
+- [Section 72: Other powers and abilities to take specimens from person’s body not affected](sections/0072-other-powers-and-abilities-to-take-specimens-from-persons-body-not-aff.md)
+- [Section 73: Consent to taking of bodily sample may not be given on person’s behalf](sections/0073-consent-to-taking-of-bodily-sample-may-not-be-given-on-persons-behalf.md)
 - [Section 74: Payment of lawyer appointed to represent suspect](sections/0074-payment-of-lawyer-appointed-to-represent-suspect.md)
 - [Section 75: Fees and expenses of lay advocate](sections/0075-fees-and-expenses-of-lay-advocate.md)
 - [Section 76: Information relating to bodily samples to be included in annual report of Police](sections/0076-information-relating-to-bodily-samples-to-be-included-in-annual-report.md)
@@ -233,4 +237,4 @@
 
 ### Schedules
 
-- [Schedule: Relevant offences](schedules/schedule-relevant-offences.md)
+- [Schedule : Relevant offences](schedules/9999-relevant-offences.md)

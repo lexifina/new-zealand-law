@@ -6,7 +6,7 @@
 
   - **(b)** any lawyer who represents the person to whom the databank compulsion notice relates:
 
-  - **(c)** the police.
+  - **(c)** the Police.
 
 - **(2)** If a person to whom a databank compulsion notice relates is under the age of 17 years, the following persons, as well as the persons listed in subsection (1), are entitled to appear and to adduce evidence at the databank compulsion notice hearing:
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 41A to 41C were inserted, as from 15 April 2004, by section 23 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 41C: inserted, on 15 April 2004, by section 23 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

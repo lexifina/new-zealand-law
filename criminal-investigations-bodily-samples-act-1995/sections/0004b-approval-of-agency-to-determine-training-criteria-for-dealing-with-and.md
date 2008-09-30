@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 4B was inserted, as from 31 October 2003, by section 9 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 4B: inserted, on 31 October 2003, by section 9 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

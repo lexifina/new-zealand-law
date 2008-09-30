@@ -24,5 +24,5 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 15 April 2004, by section 7 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Subsection (3) was inserted, as from 15 April 2004, by section 7 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 4(2): substituted, on 15 April 2004, by section 7 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 4(3): added, on 15 April 2004, by section 7 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

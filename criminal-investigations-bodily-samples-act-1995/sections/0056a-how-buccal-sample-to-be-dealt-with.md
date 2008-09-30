@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to the following persons:
 
-  - **(a)** any member of the police supervising the taking of a buccal sample; and
+  - **(a)** any constable supervising the taking of a buccal sample; and
 
   - **(b)** any suitably qualified person taking a buccal sample.
 
@@ -18,9 +18,9 @@
 
   - **(c)** if the person responds in the affirmative,—
 
-    - **(i)** in the case of a member of the police supervising the taking of the buccal sample, provide the person from whom the second buccal sample is to be taken with the means to take a second buccal sample himself or herself (or in the case of a buccal sample being taken from a child, if applicable, provide a parent with the means to take a second buccal sample from the child); or
+    - **(i)** in the case of a constable supervising the taking of the buccal sample, provide the person from whom the second buccal sample is to be taken with the means to take a second buccal sample himself or herself (or in the case of a buccal sample being taken from a child, if applicable, provide a parent with the means to take a second buccal sample from the child); or
 
-    - **(ii)** in the case of a suitably qualified person, with the person's consent take a second buccal sample or, if the person so requests, provide the person from whom the second buccal sample is to be taken with the means to take a second buccal sample himself or herself (or in the case of a buccal sample being taken from a child, if applicable, provide a parent with the means to take a second buccal sample from the child); and
+    - **(ii)** in the case of a suitably qualified person, with the person’s consent take a second buccal sample or, if the person so requests, provide the person from whom the second buccal sample is to be taken with the means to take a second buccal sample himself or herself (or in the case of a buccal sample being taken from a child, if applicable, provide a parent with the means to take a second buccal sample from the child); and
 
   - **(d)** deliver any second buccal sample—
 
@@ -34,4 +34,6 @@
 
 ## History
 
-- Section 56A was inserted, as from 15 April 2004, by section 35 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
+- Section 56A: inserted, on 15 April 2004, by section 35 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 56A(1)﻿(a): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 56A(2)﻿(c)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

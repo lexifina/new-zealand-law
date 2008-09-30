@@ -12,13 +12,13 @@
 
     - **(ii)** following an application under section 45(2) of the Mental Health (Compulsory Assessment and Treatment) Act 1993; or
 
-    - **(iii)** under an order under section 34(1)(a)(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
+    - **(iii)** under an order under section 34(1)﻿(a)﻿(i) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 
   - **(d)** in, or on leave from, a secure facility—
 
     - **(i)** following an application under section 29(1) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
 
-    - **(ii)** under an order under section 34(1)(a)(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
+    - **(ii)** under an order under section 34(1)﻿(a)﻿(ii) of the Criminal Procedure (Mentally Impaired Persons) Act 2003.
 
 - **(2)** To avoid doubt, a person is detained under a sentence of imprisonment under subsection (1) if he or she is detained in any manner described in that subsection,—
 
@@ -40,9 +40,9 @@
 
 ## History
 
-- Section 4A was inserted, as from 15 April 2004, by section 8 Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Subsection (1)(a) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (1)(c) was substituted, as from 1 September 2004, by section 50(3) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Subsection (1)(d) was inserted, as from 1 September 2004, by section 50(3) Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
-- Section 4A(3)(ab): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3)(b) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 4A: inserted, on 15 April 2004, by section 8 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 4A(1)﻿(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4A(1)﻿(c): substituted, on 1 September 2004, by section 50(3) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 4A(1)﻿(d): added, on 1 September 2004, by section 50(3) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 4A(3)﻿(ab): inserted, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4A(3)﻿(b): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

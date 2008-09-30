@@ -4,11 +4,11 @@
 
   - **(a)** includes, if applicable, a date varied by a Judge under section 42, section 43, section 43A, or section 47; but
 
-  - **(b)** does not include a date varied by agreement between the person to whom the order or notice relates and a member of the police under section 24A(2) or (4)(b) or section 39A(2)(c) or (3)(b)(ii).
+  - **(b)** does not include a date varied by agreement between the person to whom the order or notice relates and a constable under section 24A(2) or (4)﻿(b) or section 39A(2)﻿(c) or (3)﻿(b)﻿(ii).
 
-- **(2)** If a compulsion order is made or a databank compulsion notice is issued, a Judge of the appropriate court may, on an application made by the applicant for the order, or any other member of the police who is of or above the rank of sergeant, direct the issue of a warrant to arrest and detain the person to whom the order or notice relates, subject to section 45A(2)(b), until a bodily sample is taken.
+- **(2)** If a compulsion order is made or a databank compulsion notice is issued, a Judge of the appropriate court may, on an application made by the applicant for the order, or any other constable who is of or above the level of position of sergeant, direct the issue of a warrant to arrest and detain the person to whom the order or notice relates, subject to section 45A(2)﻿(b), until a bodily sample is taken.
 
-- **(3)** For the purposes of subsection (2), the appropriate court is,—
+- **(3)** For the purposes of subsection (2), the **appropriate court** is,—
 
   - **(a)** in relation to a compulsion order, the court in which the compulsion order was made; and
 
@@ -50,9 +50,12 @@
 
     - **(ii)** in the notice under section 42, section 43, or section 43A.
 
-- **(6)** Nothing in this section requires a Judge to direct the issue of an arrest warrant if the Judge is satisfied that the person to whom a compulsion order or databank compulsion notice relates was, or will be, unable to attend to give a bodily sample on the date specified in the compulsion order or databank compulsion notice due to reasons outside that person's control.
+- **(6)** Nothing in this section requires a Judge to direct the issue of an arrest warrant if the Judge is satisfied that the person to whom a compulsion order or databank compulsion notice relates was, or will be, unable to attend to give a bodily sample on the date specified in the compulsion order or databank compulsion notice due to reasons outside that person’s control.
 
 ## History
 
-- Section 45 was substituted, as from 15 April 2004, by section 24(1) Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113). *See* sections 83 and 84 of this Act as to the transitional and savings provisions. See clause 2 Criminal Investigations (Bodily Samples) Amendment Act 2003 Commencement Order 2004 (SR 2004/54).
-- Subsection (2) was amended, as from 15 December 2005, by section 5 Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98) by inserting the words of or after the words who is.
+- Section 45: substituted, on 15 April 2004, by section 24(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 45(1)﻿(b): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 45(2): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 45(2): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 45(2): amended, on 15 December 2005, by section 5 of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
