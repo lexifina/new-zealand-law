@@ -2,7 +2,7 @@
 
 - **(1)** In every financial year, the Board must,—
 
-  - **(a)** not later than 31 December in that financial year, fix the day (being a day not earlier than 3 months after the day on which it was fixed and not later than 31 March in that financial year) for a meeting of livestock farmers; and
+  - **(a)** not later than 31 December in that financial year, fix the day (being a day not earlier than 3 months after the day on which it was fixed and not later than 31 March in that financial year) for a meeting of livestock farmers; and
 
   - **(b)** on the day fixed, hold such a meeting.
 

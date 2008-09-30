@@ -2,8 +2,8 @@
 
 - **(1)** The Board may at any time review any allocation mechanism.
 
-- **(2)** The Board must review each unrevoked allocation mechanism at intervals not greater than 5 years.
-  The first review of each allocation mechanism after the commencement of this Act must occur within 5 years of that commencement.
+- **(2)** The Board must review each unrevoked allocation mechanism at intervals not greater than 5 years.
+  The first review of each allocation mechanism after the commencement of this Act must occur within 5 years of that commencement.
 
 - **(3)** At the Minister's request, the Board must provide to the Minister a report on a review of any allocation mechanism.
 

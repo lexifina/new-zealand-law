@@ -2,7 +2,7 @@
 
 - **(1)** The Board and the chief executive of the Ministry must attempt to agree upon a plan to give effect to those recommendations of a report on a quota compliance audit that the chief executive considers require implementation in such a manner.
 
-- **(2)** If agreement cannot be reached on an implementation plan within 30 working days after the report is given to the chief executive officer of the Board under section 44(1),—
+- **(2)** If agreement cannot be reached on an implementation plan within 30 working days after the report is given to the chief executive officer of the Board under section 44(1),—
 
   - **(a)** the Minister may provide the Board with an implementation plan; and
 

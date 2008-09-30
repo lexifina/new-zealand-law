@@ -122,7 +122,7 @@
 
 *No Crown liability*
 
-- [Section 80: No Crown liability for Board's debts](sections/0080-no-crown-liability-for-board-s-debts.md)
+- [Section 80: No Crown liability for Board’s debts](sections/0080-no-crown-liability-for-boards-debts.md)
 
 *Regulations and notices*
 
@@ -148,6 +148,6 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying to directors](schedules/0001-provisions-applying-to-directors.md)
-- [Schedule 2: Provisions applying to Board and board of directors](schedules/0002-provisions-applying-to-board-and-board-of-directors.md)
+- [Schedule 1: Provisions applying to directors](schedules/0001-provisions-applying-to-directors/index.md)
+- [Schedule 2: Provisions applying to Board and board of directors](schedules/0002-provisions-applying-to-board-and-board-of-directors/index.md)
 - [Schedule 3: Forms of warrant](schedules/0003-forms-of-warrant.md)

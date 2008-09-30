@@ -1,6 +1,6 @@
 # Section 85: Tax provisions relating to Meat and Wool New Zealand Limited
 
-- **(1)** The transfer of assets and liabilities from the Board to Meat and Wool New Zealand Limited pursuant to section 84
+- **(1)** The transfer of assets and liabilities from the Board to Meat and Wool New Zealand Limited pursuant to section 84—
 
   - **(a)** is not a dutiable gift for the purposes of the Estate and Gift Duties Act 1968; and
 

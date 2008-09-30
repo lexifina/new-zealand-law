@@ -18,16 +18,16 @@
 
   - **(d)** may consider the views of any other persons the Minister thinks appropriate.
 
-- **(4)** The first scheduled audit of each quota management system must be commenced during the period commencing with 1 January 2006 and ending with 30 June 2006.
+- **(4)** The first scheduled audit of each quota management system must be commenced during the period commencing with 1 January 2006 and ending with 30 June 2006.
 
 - **(5)** In this section and sections 40 and 41,—
 
-  **scheduled**, in relation to a quota compliance audit, means an audit commenced during the period 1 January to 30 June (both dates inclusive) in—
+  **scheduled**, in relation to a quota compliance audit, means an audit commenced during the period 1 January to 30 June (both dates inclusive) in—
 
   - **(a)** any of the years 2006, 2009, and 2012; and
 
   - **(b)** any later year determined by adding a multiple of 3 to the year 2012
 
-  **3-yearly scheduled audit period** means the period 1 January to 30 June (both dates included) in any of the years referred to in paragraphs (a) and (b) of the definition of scheduled
+  **3-yearly scheduled audit period** means the period 1 January to 30 June (both dates included) in any of the years referred to in paragraphs (a) and (b) of the definition of scheduled
 
   **unscheduled** in relation to a quota compliance audit, means any audit that is not a scheduled audit.

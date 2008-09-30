@@ -4,7 +4,7 @@ In sections 85 to 88,—
 
 - **(a)** the terms **accrual expenditure**, **available subscribed capital**, **consolidated group**, **consolidation rules**, **dividend**, **gross income**, **group of companies**, **market value interest**, **shares**, **voting interest**, and **wholly-owned group** have the same meanings as in the Income Tax Act 1994:
 
-- **(b)** in addition to their ordinary meanings, **disposal** and **disposition** have the same meanings as in section OB 1 of the Income Tax Act 1994:
+- **(b)** in addition to their ordinary meanings, **disposal** and **disposition** have the same meanings as in section OB 1 of the Income Tax Act 1994:
 
 - **(c)** the terms **goods**, **money**, **services** and **supply** have the same meanings as in the Goods and Services Tax Act 1985:
 

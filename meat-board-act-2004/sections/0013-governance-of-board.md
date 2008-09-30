@@ -4,17 +4,17 @@
 
 - **(2)** Subject to subsections (4) to (6), the board of directors comprises—
 
-  - **(a)** 6 directors nominated by the industry-good organisation who are elected by livestock farmers as directors of the organisation; and
+  - **(a)** 6 directors nominated by the industry-good organisation who are elected by livestock farmers as directors of the organisation; and
 
-  - **(b)** 2 directors nominated by the industry-good organisation who—
+  - **(b)** 2 directors nominated by the industry-good organisation who—
 
     - **(i)** are directors of the organisation; and
 
     - **(ii)** became directors of the organisation on the recommendation of another entity that represents meat processors and exporters; and
 
-  - **(c)** at the option of the industry-good organisation, 1 other director of the organisation nominated by the organisation; and
+  - **(c)** at the option of the industry-good organisation, 1 other director of the organisation nominated by the organisation; and
 
-  - **(d)** 2 directors appointed by the Minister, after consultation with the Board (or the former Board, in the case of the first appointments after the commencement of this Act) and taking into account the need for the Board to have expertise in relation to the international meat trade, quota management, and international trade relations.
+  - **(d)** 2 directors appointed by the Minister, after consultation with the Board (or the former Board, in the case of the first appointments after the commencement of this Act) and taking into account the need for the Board to have expertise in relation to the international meat trade, quota management, and international trade relations.
 
 - **(3)** The industry-good organisation must notify the Minister in writing of its nomination of directors under subsection (2)(a) to (c), and those directors are deemed to have been appointed as directors on the date of the notification.
 

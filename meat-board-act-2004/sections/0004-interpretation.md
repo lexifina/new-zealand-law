@@ -24,7 +24,7 @@
 
   - **(d)** a photograph, film, negative, tape, disk, or other device in which 1 or more visual images are embodied or stored so as to be capable (with or without the aid of equipment) of being reproduced
 
-  **financial year** means a period of 12 months ending with 30 September
+  **financial year** means a period of 12 months ending with 30 September
 
   **former Board** means the New Zealand Meat Board, established by section 4(1) of the Meat Board Act 1997, as it existed before the commencement of this Act
 
@@ -52,7 +52,7 @@
 
   - **(b)** the premises of any animal product business within the meaning of the Animal Products Act 1999 in which livestock are slaughtered under a risk management programme registered under Part 2 of that Act or a regulated control scheme made under Part 3 of that Act
 
-  **licensee**, in relation to premises of a kind referred to in paragraph (b) of the definition of *licensed premises*, means the operator of the animal product business concerned
+  **licensee**, in relation to premises of a kind referred to in paragraph (b) of the definition of **licensed premises**, means the operator of the animal product business concerned
 
   **livestock**—
 
@@ -62,7 +62,7 @@
 
   **livestock farmer** means person engaged in New Zealand in the business of farming livestock for the purpose of producing meat (whether in conjunction with any other business or not)
 
-  **market** includes any 2 or more markets, any country, and any group of countries
+  **market** includes any 2 or more markets, any country, and any group of countries
 
   **meat** means the whole or any part of the dressed carcass of any slaughtered livestock
 
@@ -102,7 +102,7 @@
 
   **quota market** has the meaning given in subsection (2)
 
-  **registered exporter** means an exporter registered under Part 3
+  **registered exporter** means an exporter registered under Part 3
 
   **reserves** means all the net assets of the Board other than—
 
@@ -114,7 +114,7 @@
 
     - **(ii)** were not themselves funded from quota fees set under section 36.
 
-- **(2)** A quota market exists when authorities responsible for that market have granted or undertaken to grant access to that market at zero or concessional tariff rates for a particular quantity of meat products of any kind imported from New Zealand during any period.
+- **(2)** A **quota market** exists when authorities responsible for that market have granted or undertaken to grant access to that market at zero or concessional tariff rates for a particular quantity of meat products of any kind imported from New Zealand during any period.
   The quota market is the market for that quantity of those meat products, and for no other quantity of meat products.
 
 - **(3)** For the purposes of the definition of industry-good organisation, the Minister may certify an organisation to be a successor organisation to the company described in that definition if he or she is satisfied that—

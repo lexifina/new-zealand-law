@@ -30,4 +30,4 @@
 
   - **(e)** invalidates or discharges any contract.
 
-- **(6)** Any transfer under this section must be made not later than 3 months after the date of commencement of this Act.
+- **(6)** Any transfer under this section must be made not later than 3 months after the date of commencement of this Act.

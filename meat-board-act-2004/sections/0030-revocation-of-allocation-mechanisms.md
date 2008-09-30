@@ -2,7 +2,7 @@
 
 - **(1)** If satisfied that a quota market has ceased to exist, the Board must, as soon as practicable, revoke every allocation mechanism relating to that market.
 
-- **(2)** The revocation of an allocation mechanism (whether under section 29(4) or under subsection (1))
+- **(2)** The revocation of an allocation mechanism (whether under section 29(4) or under subsection (1))—
 
   - **(a)** does not limit or affect—
 

@@ -26,4 +26,4 @@
 
 ## History
 
-- Subsection (5) was inserted, as from 1 July 2004, by section 4 Meat Board Amendment Act 2006 (2006 No 39).
+- Section 24(5): added (with effect on 1 July 2004), on 6 September 2006, by section 4 of the Meat Board Amendment Act 2006 (2006 No 39).

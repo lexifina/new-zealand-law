@@ -12,6 +12,6 @@
 
     - **(ii)** either—
 
-      - **(A)** if it can be readily ascertained and if the court is satisfied that the contravention occurred in the course of producing a commercial gain, a fine not greater than 3 times the value of the commercial gain resulting from the contravention; or
+      - **(A)** if it can be readily ascertained and if the court is satisfied that the contravention occurred in the course of producing a commercial gain, a fine not greater than 3 times the value of the commercial gain resulting from the contravention; or
 
       - **(B)** if the commercial gain cannot be readily ascertained, 10% of the turnover of the body corporate and all of its interconnected bodies corporate (within the meaning of section 2(7) and (7A) of the Commerce Act 1986), if any.

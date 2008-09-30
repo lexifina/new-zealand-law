@@ -1,6 +1,6 @@
 # Section 17: Board to prepare financial statements
 
-- **(1)** As soon as practicable after the last day of each financial year but before the following 1 March, the Board must prepare—
+- **(1)** As soon as practicable after the last day of each financial year but before the following 1 March, the Board must prepare—
 
   - **(a)** financial statements for the Board for that year; and
 

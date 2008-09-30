@@ -40,4 +40,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 2004, by section 5 Meat Board Amendment Act 2006 (2006 No 39) by inserting the word eligible after the words or processing of meat products.
+- Section 32(1): amended (with effect on 1 July 2004) on 6 September 2006, by section 5 of the Meat Board Amendment Act 2006 (2006 No 39).

@@ -14,11 +14,11 @@
 
 - **(2)** The actions are,—
 
-  - **(a)** by written notice to the person concerned, to suspend, until a day (not later than 1 year after the date of the notice) specified in the notice, the person's ability to export meat products, or meat products of a specified kind, to the market to which the allocation mechanism concerned relates:
+  - **(a)** by written notice to the person concerned, to suspend, until a day (not later than 1 year after the date of the notice) specified in the notice, the person's ability to export meat products, or meat products of a specified kind, to the market to which the allocation mechanism concerned relates:
 
   - **(b)** notwithstanding the elements of that allocation mechanism,—
 
-    - **(i)** by written notice to the person, to refuse, for a period (of no more than 12 months) from the date of the notice specified in the notice, to issue quota certificates to that person under that mechanism; or
+    - **(i)** by written notice to the person, to refuse, for a period (of no more than 12 months) from the date of the notice specified in the notice, to issue quota certificates to that person under that mechanism; or
 
     - **(ii)** to cancel any quota certificates issued to that person under that mechanism; or
 

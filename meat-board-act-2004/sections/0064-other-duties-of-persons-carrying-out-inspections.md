@@ -14,9 +14,9 @@
 
     - **(i)** a document, article, or thing has been taken; and
 
-    - **(ii)** within 7 days of the inspection the schedule will be delivered to, left for, or posted to an occupier; and
+    - **(ii)** within 7 days of the inspection the schedule will be delivered to, left for, or posted to an occupier; and
 
-  - **(b)** within 7 days of the inspection,—
+  - **(b)** within 7 days of the inspection,—
 
     - **(i)** deliver the schedule to an occupier; or
 
@@ -30,4 +30,4 @@
 
   - **(b)** the place or places where they are being held; or
 
-  - **(c)** if more than 1 place is specified, the documents, articles, and things held in each.
+  - **(c)** if more than 1 place is specified, the documents, articles, and things held in each.

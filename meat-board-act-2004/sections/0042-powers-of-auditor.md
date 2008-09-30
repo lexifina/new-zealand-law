@@ -1,12 +1,12 @@
 # Section 42: Powers of auditor
 
-- **(1)** The person appointed to conduct a quota compliance audit (the auditor) may, for the purposes of the audit,—
+- **(1)** The person appointed to conduct a quota compliance audit (the **auditor**) may, for the purposes of the audit,—
 
   - **(a)** examine the Board's systems, processes, and records:
 
   - **(b)** examine the systems, processes, and records of any meat processor or exporter.
 
-- **(2)** For the purposes of an audit, the auditor may at any reasonable time (within or outside business hours)
+- **(2)** For the purposes of an audit, the auditor may at any reasonable time (within or outside business hours)—
 
   - **(a)** enter any place where—
 
@@ -28,19 +28,19 @@
 
 - **(4)** An auditor must not under subsection (2) enter any place that is not a place of business without a warrant issued under subsection (5).
 
-- **(5)** A District Court Judge or a Court Registrar (not being a member of the police), who on an application in writing made on oath is satisfied that, as a consequence of the inspection under subsection (2) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business—
+- **(5)** A District Court Judge or a Court Registrar (not being a constable), who on an application in writing made on oath is satisfied that, as a consequence of the inspection under subsection (2) of a place of business, there are reasonable grounds to believe that there is or is likely to be in some other place that is not a place of business—
 
   - **(a)** any meat product; or
 
   - **(b)** any document relating to any meat product,—
 
-  may issue a warrant in form 1 in Schedule 3 authorising the person named in the warrant to enter and inspect the other place.
+  may issue a warrant in form 1 of Schedule 3 authorising the person named in the warrant to enter and inspect the other place.
 
-- **(6)** A warrant must be directed to the auditor by name, or to a member of the police by name or to every member of the police, but, in any of these cases, the warrant may be executed by any member of the police.
+- **(6)** A warrant must be directed to the auditor by name, or to a constable by name or to every constable, but, in any of these cases, the warrant may be executed by any constable.
 
 - **(7)** The warrant may be issued unconditionally or subject to conditions.
 
-- **(8)** An auditor or member of the police entering any place under this section—
+- **(8)** An auditor or constable entering any place under this section—
 
   - **(a)** must identify himself or herself to the occupier; and
 
@@ -49,3 +49,9 @@
   - **(c)** if entering under a warrant issued under subsection (5), must comply with section 63; and
 
   - **(d)** in any case, must comply with section 64.
+
+## History
+
+- Section 42(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 42(6): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 42(8): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
