@@ -1,6 +1,6 @@
 # Section 17: Power of entry
 
-- **(1)** Subject to subsection (2) of this section, a person authorised in writing by the Minister may enter any premises or vehicle of a retailer of petroleum products for the purpose of—
+- **(1)** Subject to subsection (2) of this section, a person authorised in writing by the Minister may enter any premises or vehicle of a retailer of petroleum products or engine fuel for the purpose of—
 
   - **(a)** Securing compliance with any petroleum demand restraint regulations or with any direction, requisition, or condition given or imposed under them; or
 
@@ -23,3 +23,7 @@
   - **(b)** His authorisation.
 
 - **(4)** Petroleum demand restraint regulations may provide for the application of sections 198 and 199 of the Summary Proceedings Act 1957 where an offence created by, or pursuant to, this Act or any regulations made under this Act has been or is suspected of having been committed, notwithstanding that the offence is not punishable by imprisonment.
+
+## History
+
+- Section 17(1): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).

@@ -4,11 +4,11 @@
 
 - **(2)** Regulations made under this section may—
 
-  - **(a)** Control, regulate, prohibit, or otherwise make provision as to the acquisition, distribution, supply, storage, sale, or use of petroleum products in New Zealand:
+  - **(a)** Control, regulate, prohibit, or otherwise make provision as to the acquisition, distribution, supply, storage, sale, or use of petroleum products or engine fuel in New Zealand:
 
   - **(b)** Restrict, regulate, or prohibit the use of motor vehicles or of any class of motor vehicles:
 
-  - **(c)** Prescribe a scheme for the rationing of petroleum products or of any class of petroleum products:
+  - **(c)** Prescribe a scheme for the rationing of petroleum products or engine fuel or of any class of petroleum products or engine fuel:
 
   - **(d)** Authorise the Governor-General, by Order in Council, to determine or alter the value of any coupons issued under any rationing scheme or to cancel any such coupons:
 
@@ -20,7 +20,7 @@
 
   - **(h)** Provide for exemptions from the regulations:
 
-  - **(i)** Provide for the setting aside of reserve supplies of crude petroleum, condensate, or petroleum products or of any class of crude petroleum, condensate, or petroleum products:
+  - **(i)** Provide for the setting aside of reserve supplies of crude petroleum, condensate, or petroleum products or engine fuel or of any class of crude petroleum, condensate, or petroleum products:
 
   - **(j)** Provide for the appointment of officers and committees and other bodies (including tribunals), and define their functions and powers:
 
@@ -40,9 +40,9 @@
 
 - **(4)** Any regulations made under this section—
 
-  - **(a)** May relate to petroleum products or classes of petroleum products generally; or
+  - **(a)** May relate to petroleum products or engine fuel or classes of petroleum products or engine fuel generally; or
 
-  - **(b)** May relate to particular petroleum products or particular classes of petroleum products; or
+  - **(b)** May relate to particular petroleum products or engine fuel or particular classes of petroleum products or engine fuel; or
 
   - **(c)** May make different provision in respect of different classes of persons.
 
@@ -50,7 +50,12 @@
 
 ## History
 
+- Section 4(2)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(2)(c): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (2)(f) was amended, as from 2 January 1990, by section 5 Ministry of Energy (Abolition) Act 1989 (1989 No 140) by omitting the words of Energy. The amending provision referred to subsection (1)(f), apparently in error, and an editorial amendment has been made to subsection (2)(f).
+- Section 4(2)(i): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (2)(ka) was inserted, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132). Note: United councils were abolished pursuant to section 2(17) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Subsection (2)(ka) was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 4(4)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 4(4)(b): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (5) was substituted, as from 1 January 1987, by section 27 Constitution Act 1986 (1986 No 114).

@@ -22,6 +22,8 @@ In this Act, unless the context otherwise requires,—
 
 > Administrative regulations: paragraph (c) of this definition was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
+**engine fuel** has the meaning given by section 1B of the Energy (Fuels, Levies, and References) Act 1989
+
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 > Minister: this definition was substituted, as from 2 January 1990, by section 5 Ministry of Energy (Abolition) Act 1989 (1989 No 140).
@@ -69,3 +71,7 @@ In this Act, unless the context otherwise requires,—
 > Secretary: this definition was inserted, as from 2 January 1990, by section 5 Ministry of Energy (Abolition) Act 1989 (1989 No 140).
 
 **Undertaking** includes a business, and also any activity carried on by a body of persons, whether corporate or unincorporate.
+
+## History
+
+- Section 2 *engine fuel*: inserted, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).

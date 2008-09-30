@@ -14,4 +14,8 @@
 
 - **(2)** No Order in Council shall be made under any provision to which subsection (1)(b) of this section applies unless the Governor-General in Council is satisfied, in respect of the regulations to which the order relates, as to the matters specified in subparagraph (i) or subparagraph (ii) of subsection (1)(a) of this section, and so recites in the Order in Council.
 
-- **(3)** Section 24 of the Acts Interpretation Act 1924 shall have effect subject to subsections (1) and (2) of this section.
+- **(3)** Section 24 of the Interpretation Act 1999 has effect subject to subsections (1) and (2) of this section.
+
+## History
+
+- Section 5(3): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
