@@ -1,6 +1,6 @@
 # Section 12: Nomination advisory panel
 
-- **(1)** The nomination advisory panel consists of the following 5 members:
+- **(1)** The nomination advisory panel consists of the following 5 members:
 
   - **(a)** the Minister, who will chair the panel; and
 
@@ -10,7 +10,7 @@
 
 - **(2)** The nomination advisory panel must recommend to the Minister the appointment of 3 persons to the governing body under section 11(1)(e).
 
-- **(3)** The nomination advisory panel must not recommend the appointment of any person unless-
+- **(3)** The nomination advisory panel must not recommend the appointment of any person unless—
 
   - **(a)** the Minister has identified the desired skills and qualifications of nominees and sought the nominations of persons for appointment to the Board:
 
@@ -22,7 +22,7 @@
 
   - **(e)** the nomination advisory panel has met to consider the nominations, taking into account the outcome of the consultation with the recognised industry organisations and the desired skills and qualifications of nominees.
 
-- **(4)** For the purposes of subsection (3)(a) and (e), the desired skills and qualifications of nominees include a person's-
+- **(4)** For the purposes of subsection (3)(a) and (e), the desired skills and qualifications of nominees include a person's—
 
   - **(a)** knowledge of, or experience in, the racing industry; and
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 12(5A): inserted, on 20 September 2007, by section 4 of the Racing Amendment Act 2007 (2007 No 74).
+- Section 12(5A): inserted, on 20 September 2007, by section 4 of the Racing Amendment Act 2007 (2007 No 74).

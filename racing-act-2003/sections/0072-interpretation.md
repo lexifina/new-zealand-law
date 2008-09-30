@@ -1,12 +1,12 @@
 # Section 72: Interpretation
 
-In this Part, unless the context otherwise requires,-
+In this Part, unless the context otherwise requires,—
 
 **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
 **NZRIB** means the New Zealand Racing Industry Board established by section 3 of the Racing Act 1971
 
-**Property** means property of any kind, whether tangible or intangible, real or personal, corporeal or incorporeal; and includes, without limitation,-
+**property** means property of any kind, whether tangible or intangible, real or personal, corporeal or incorporeal; and includes, without limitation,—
 
 - **(a)** choses in action and money:
 

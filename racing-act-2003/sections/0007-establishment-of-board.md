@@ -1,8 +1,8 @@
 # Section 7: Establishment of Board
 
-- **(1)** The New Zealand Racing Board (the Board) is established as a body corporate with perpetual succession.
+- **(1)** The New Zealand Racing Board (the *Board*) is established as a body corporate with perpetual succession.
 
-- **(2)** The Board has, both within and outside New Zealand,-
+- **(2)** The Board has, both within and outside New Zealand,—
 
   - **(a)** full capacity to carry on or undertake any business or activity, do any act, or enter into any transaction; and
 

@@ -6,7 +6,7 @@
 
 - **(3)** Despite subsection (2), the Board may withhold all or any part of the amount to be distributed to a code if it has not yet approved the code's statement of intent and business plan under section 23.
 
-- **(4)** If, for any racing year, the total of the amounts paid to a racing code under subsection (1) exceeds the amount due to the code under section 16(3), the amount of the difference is a debt due from the code to the Board, and the Board may-
+- **(4)** If, for any racing year, the total of the amounts paid to a racing code under subsection (1) exceeds the amount due to the code under section 16(3), the amount of the difference is a debt due from the code to the Board, and the Board may—
 
   - **(a)** require the code to repay the debt; or
 

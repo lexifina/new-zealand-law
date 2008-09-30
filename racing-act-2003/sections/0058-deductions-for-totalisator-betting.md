@@ -8,7 +8,7 @@
 
 - **(4)** Before the Board determines for the first time or increases any of the percentages required to be stated in the rules by subsection (2), the Board must give reasonable notice of the proposed percentages to every recognised industry organisation and the relevant New Zealand national sporting organisations.
 
-- **(5)** If the Board decides to decrease any of the percentages required to be stated in the rules by subsections (1) and (2), it is not necessary for the Board to amend any rule to reflect the decrease if the decrease is-
+- **(5)** If the Board decides to decrease any of the percentages required to be stated in the rules by subsections (1) and (2), it is not necessary for the Board to amend any rule to reflect the decrease if the decrease is—
 
   - **(a)** only temporary; and
 

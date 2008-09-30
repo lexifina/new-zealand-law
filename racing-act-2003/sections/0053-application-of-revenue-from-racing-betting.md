@@ -1,6 +1,6 @@
 # Section 53: Application of revenue from racing betting
 
-- **(1)** The Board must apply the amounts received by it for racing betting, including the net return from bets laid off under any rule in force under section 52(2)(b)(ii), for a racing year in payment of-
+- **(1)** The Board must apply the amounts received by it for racing betting, including the net return from bets laid off under any rule in force under section 52(2)(b)(ii), for a racing year in payment of—
 
   - **(a)** refunds of bets and winning dividends for that year, including payments to dividend prize pools that will be carried forward and paid out as winning dividends at a future date; and
 

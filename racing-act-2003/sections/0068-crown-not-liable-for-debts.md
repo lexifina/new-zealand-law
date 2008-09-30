@@ -2,7 +2,7 @@
 
 - **(1)** The Crown is not liable to contribute towards the payment of any debts or liabilities of the Board, the Authority, a judicial committee, or an appeals tribunal.
 
-- **(2)** Subsection (1) does not apply to-
+- **(2)** Subsection (1) does not apply to—
 
   - **(a)** any sum the Crown is liable to contribute under any Act; or
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (2)(b) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the expression section 65ZD for the expression section 59.
+- Section 68(2)(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

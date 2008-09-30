@@ -1,14 +1,14 @@
 # Section 24: Restriction on use of certain names
 
-- **(1)** No person or association of persons, whether a body corporate or not, may have or use any name calculated to suggest connection with, or endorsement by, the Board or a racing code, or any name containing the words-
+- **(1)** No person or association of persons, whether a body corporate or not, may have or use any name calculated to suggest connection with, or endorsement by, the Board or a racing code, or any name containing the words—
 
-  - **(a)** New Zealand Racing Board ; or
+  - **(a)** New Zealand Racing Board; or
 
-  - **(b)** Totalisator Agency Board or TAB ; or
+  - **(b)** Totalisator Agency Board or TAB; or
 
-  - **(c)** Racing Conference or New Zealand Thoroughbred Racing ; or
+  - **(c)** Racing Conference or New Zealand Thoroughbred Racing; or
 
-  - **(d)** Trotting Conference or Harness Racing New Zealand ; or
+  - **(d)** Trotting Conference or Harness Racing New Zealand; or
 
   - **(e)** New Zealand Greyhound Racing Association.
 

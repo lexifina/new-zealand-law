@@ -6,7 +6,7 @@
 
 - **(3)** Rules made under section 29 must be notified in the *Gazette*, and come into force on the date specified for the purpose in the rules (which must not be earlier than the date of their notification) or, if no date is specified, on the date of notification.
 
-- **(4)** Each racing code must make copies of its racing rules available-
+- **(4)** Each racing code must make copies of its racing rules available—
 
   - **(a)** for inspection free of charge at each of its offices; and
 

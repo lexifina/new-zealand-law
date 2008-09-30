@@ -1,6 +1,6 @@
 # Section 57: Application of revenue from sports betting
 
-- **(1)** The Board must apply the amounts received by it for sports betting, including the net return from bets laid off under section 54(2)(b)(ii), for a racing year in payment of-
+- **(1)** The Board must apply the amounts received by it for sports betting, including the net return from bets laid off under section 54(2)(b)(ii), for a racing year in payment of—
 
   - **(a)** refunds of bets and winning dividends for that year, including payments to dividend prize pools that will be carried forward and paid out as winning dividends at a future date; and
 
@@ -8,7 +8,7 @@
 
   - **(c)** totalisator duty as prescribed by the Gaming Duties Act 1971; and
 
-  - **(d)** the amounts agreed to be paid to New Zealand national sporting organisations under agreements entered into under section 55, being-
+  - **(d)** the amounts agreed to be paid to New Zealand national sporting organisations under agreements entered into under section 55, being—
 
     - **(i)** not less than 5% of totalisator sports betting turnover; and
 

@@ -6,7 +6,7 @@
 
 - **(3)** Rules made under section 52 or section 54 must be notified in the *Gazette*, and come into force on the date specified for the purpose in the rules (which must not be earlier than the date of their notification) or, if no date is specified, on the date of notification.
 
-- **(4)** The Board must make copies of any rules made under section 52 or section 54 available-
+- **(4)** The Board must make copies of any rules made under section 52 or section 54 available—
 
   - **(a)** for inspection free of charge at each of its offices; and
 

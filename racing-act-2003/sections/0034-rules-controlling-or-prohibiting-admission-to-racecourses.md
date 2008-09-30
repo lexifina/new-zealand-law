@@ -8,7 +8,7 @@
 
 - **(4)** The rules may exclude any specified class or classes of person from entering a racecourse, either absolutely or subject to any special conditions, that may be set out in the rules.
 
-- **(5)** However, subsection (4) applies only to the extent that it is reasonably necessary for the purpose of maintaining public confidence in-
+- **(5)** However, subsection (4) applies only to the extent that it is reasonably necessary for the purpose of maintaining public confidence in—
 
   - **(a)** the conduct of horse racing; and
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (5)(b) was amended, as from 17 May 2005, by section 4 Racing Amendment Act 2005 (2005 No 66) by substituting the word racing for the word race.
+- Section 34(5)(b): amended, on 17 May 2005, by section 4 of the Racing Amendment Act 2005 (2005 No 66).

@@ -1,6 +1,6 @@
 # Section 8: Objectives of Board
 
-The objectives of the Board are-
+The objectives of the Board are—
 
 - **(a)** to promote the racing industry; and
 

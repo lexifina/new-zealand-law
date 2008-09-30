@@ -2,7 +2,7 @@
 
 - **(1)** The Board must deliver to the Minister, before the commencement of each racing year, a statement of intent relating to that year and to each of the 2 subsequent racing years.
 
-- **(2)** The statement of intent must set out, for each racing year to which it relates,-
+- **(2)** The statement of intent must set out, for each racing year to which it relates,—
 
   - **(a)** the objectives of the Board:
 

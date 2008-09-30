@@ -124,7 +124,7 @@
 
 ### Part 6A: Territorial authority consent
 
-> Part 6A (comprising sections 65A to 65E) and Part 6B (comprising sections 65F to 65J) were inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
+> Part 6A: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
 
 - [Section 65A: When territorial authority consent is required](sections/0065a-when-territorial-authority-consent-is-required.md)
 - [Section 65B: Application for territorial authority consent](sections/0065b-application-for-territorial-authority-consent.md)
@@ -134,7 +134,7 @@
 
 ### Part 6B: Harm prevention and minimisation
 
-> Part 6A (comprising sections 65A to 65E) and Part 6B (comprising sections 65F to 65J) were inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
+> Part 6B: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
 
 - [Section 65F: Regulations relating to harm prevention and minimisation](sections/0065f-regulations-relating-to-harm-prevention-and-minimisation.md)
 - [Section 65G: Regulations relating to admission to and exclusion from Board venues](sections/0065g-regulations-relating-to-admission-to-and-exclusion-from-board-venues.md)
@@ -157,7 +157,7 @@
 - [Section 73: NZRIB and TAB abolished](sections/0073-nzrib-and-tab-abolished.md)
 - [Section 74: Vesting of property and liabilities](sections/0074-vesting-of-property-and-liabilities.md)
 - [Section 75: Records and registers](sections/0075-records-and-registers.md)
-- [Section 76: Taxes and duties The vesting in the Board under section 74 of all property and liabilities of the NZRIB and TAB-](sections/0076-taxes-and-duties-the-vesting-in-the-board-under-section-74-of-all-prop.md)
+- [Section 76: Taxes and duties](sections/0076-taxes-and-duties.md)
 - [Section 77: Certain matters not affected by restructuring](sections/0077-certain-matters-not-affected-by-restructuring.md)
 - [Section 78: Final reports and accounts](sections/0078-final-reports-and-accounts.md)
 - [Section 79: Transfer of employees](sections/0079-transfer-of-employees.md)

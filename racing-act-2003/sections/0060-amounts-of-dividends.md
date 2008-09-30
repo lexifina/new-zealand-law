@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 November 2006, by section 5(1) Racing Amendment Act 2006 (2006 No 52).
-- Subsection (3) was substituted, as from 1 November 2006, by section 5(2) Racing Amendment Act 2006 (2006 No 52).
+- Section 60(2): substituted, on 1 November 2006, by section 5(1) of the Racing Amendment Act 2006 (2006 No 52).
+- Section 60(3): substituted, on 1 November 2006, by section 5(2) of the Racing Amendment Act 2006 (2006 No 52).

@@ -8,7 +8,7 @@
 
 - **(4)** Every racing club, or member, officer, agent, or employee of a racing club commits an offence who knowingly makes, authorises, or permits any payment from money received by way of equalisator betting except in accordance with subsections (2) or (3).
 
-- **(5)** Every person who commits an offence against subsection (4) is liable on summary conviction,-
+- **(5)** Every person who commits an offence against subsection (4) is liable on summary conviction,—
 
   - **(a)** in the case of a racing club, to a fine not exceeding $3,000:
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 November 2006, by section 4 Racing Amendment Act 2006 (2006 No 52) by substituting the words rules made under section 52 stating the denomination to which dividends are to be rounded and paid out, for the words section 60(2) and (3),.
+- Section 51(3): amended, on 1 November 2006, by section 4 of the Racing Amendment Act 2006 (2006 No 52).

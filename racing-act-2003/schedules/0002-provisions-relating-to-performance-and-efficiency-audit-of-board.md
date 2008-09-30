@@ -14,7 +14,7 @@
 
 - **(2)** The Minister must provide written notice of his or her views on the proposed terms of reference within 1 month after having been consulted by the Board.
 
-- **(3)** The terms of reference must be determined by the Board, but before doing so, the Board must-
+- **(3)** The terms of reference must be determined by the Board, but before doing so, the Board must—
 
   - **(a)** consult with the recognised industry organisations and make any amendments to the terms that it considers appropriate as a result of the consultation; and
 
@@ -32,7 +32,7 @@
 
 ## 4: Conduct of audit
 
-In determining the Board's performance and efficiency, the person appointed to conduct the audit must take into account-
+In determining the Board's performance and efficiency, the person appointed to conduct the audit must take into account—
 
 - **(a)** the extent to which the Board has established objectives for the performance of its functions; and
 
@@ -48,7 +48,7 @@ In determining the Board's performance and efficiency, the person appointed to c
 
 ## 5: Report of audit
 
-A person who conducts an audit must, after conducting it,-
+A person who conducts an audit must, after conducting it,—
 
 - **(a)** prepare a written report on the conclusions reached as a result of the audit; and
 
@@ -58,7 +58,7 @@ A person who conducts an audit must, after conducting it,-
 
 - **(1)** The Board must pay the reasonable costs of an audit to the person who conducted it.
 
-- **(2)** The reasonable costs of an audit are,(
+- **(2)** The reasonable costs of an audit are,—
 
   - **(a)** if the Board appointed the person, the remuneration by way of fees and expenses agreed between the Board and the person:
 

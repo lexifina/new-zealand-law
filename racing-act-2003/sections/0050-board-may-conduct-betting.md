@@ -1,6 +1,6 @@
 # Section 50: Board may conduct betting
 
-The Board may conduct, either by itself or by means of racing clubs or other agents appointed by the Board for this purpose,-
+The Board may conduct, either by itself or by means of racing clubs or other agents appointed by the Board for this purpose,—
 
 - **(a)** racing betting in accordance with rules made under section 52; and
 

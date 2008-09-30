@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 61 was substituted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
+- Section 61: substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).

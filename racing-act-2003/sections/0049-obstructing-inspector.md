@@ -1,6 +1,6 @@
 # Section 49: Obstructing inspector
 
-- **(1)** Every person commits an offence who-
+- **(1)** Every person commits an offence who—
 
   - **(a)** wilfully hinders or attempts to hinder a government inspector entering, in the execution of his or her duty, any racecourse or premises of the Board; or
 

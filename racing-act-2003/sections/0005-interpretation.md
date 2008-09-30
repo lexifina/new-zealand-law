@@ -1,6 +1,6 @@
 # Section 5: Interpretation
 
-- **(1)** In this Act, unless the context otherwise requires,-
+- **(1)** In this Act, unless the context otherwise requires,—
 
   **betting** includes selections made by, or with the assistance of, computer equipment or by means of a telephone or other electronic facility, or by the use of a telephone betting account or other financial facility, or a combination of those things
 
@@ -14,17 +14,13 @@
 
   **Board operator** means the person supervising a Board venue
 
-> Board operator: this definition was inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
-
   **Board venue** means premises that are owned or leased by the Board and where the main business carried on at the premises is providing racing betting or sports betting services under this Act
 
-> Board venue: this definition was inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
+  **chairperson** in relation to a racing code, includes a president of the code and any other person acting in a similar capacity
 
-  **Chairperson** in relation to a racing code, includes a president of the code and any other person acting in a similar capacity
+  **chief executive**, except in clauses 29 and 30 of Schedule 1, means the chief executive of the department for the time being responsible for the administration of this Act
 
-  **chief executive** except in clauses 29 and 30 of Schedule 1, means the chief executive of the department for the time being responsible for the administration of this Act
-
-  **constitution** in relation to a racing code or racing club, means the rules or other constitutional document of the code or club
+  **constitution**, in relation to a racing code or racing club, means the rules or other constitutional document of the code or club
 
   **dates committee** means the committee established by the Board under section 42
 
@@ -40,19 +36,15 @@
 
   **harm** has the same meaning as in section 4(1) of the Gambling Act 2003
 
-> harm: this definition was inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
-
   **harness race** means a horse race in which each competing horse normally moves at a gait commonly known as pacing or trotting
 
   **hunt club** means a club, association, or other body of persons (whether incorporated or not) that is established for the purpose of promoting and conducting the sport of hunting, but that also conducts hunt race meetings, and that is registered with a racing code in accordance with the constitution of that code
 
-  **Judicial Control Authority** or Authority means the Judicial Control Authority continued by section 37
+  **Judicial Control Authority** or **Authority** means the Judicial Control Authority continued by section 37
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **problem gambler** has the same meaning as in section 4(1) of the Gambling Act 2003
-
-> problem gambler: this definition was inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
 
   **race** means a galloping race, harness race, or greyhound race
 
@@ -72,11 +64,11 @@
 
   **racing rules**, in relation to a racing code, means rules made by the code for the purposes of section 29 together with any amendments to those rules made under section 30
 
-  **racing year** means a period of 12 months ending on 31 July
+  **racing year** means a period of 12 months ending on 31 July
 
-  **recognised industry organisation** means,-
+  **recognised industry organisation** means,—
 
-  - **(a)** in relation to galloping races,-
+  - **(a)** in relation to galloping races,—
 
     - **(i)** New Zealand Thoroughbred Racing Incorporated; and
 
@@ -90,7 +82,7 @@
 
     - **(vi)** every racing club registered with New Zealand Thoroughbred Racing Incorporated:
 
-  - **(b)** in relation to harness races,-
+  - **(b)** in relation to harness races,—
 
     - **(i)** Harness Racing New Zealand Incorporated; and
 
@@ -102,7 +94,7 @@
 
     - **(v)** every racing club registered with Harness Racing New Zealand Incorporated:
 
-  - **(c)** in relation to greyhound races,-
+  - **(c)** in relation to greyhound races,—
 
     - **(i)** the New Zealand Greyhound Racing Association (Incorporated); and
 
@@ -110,9 +102,7 @@
 
   **Secretary** means the Secretary for Internal Affairs
 
-> secretary: this definition was inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
-
-  **sporting event** means any lawful organised game, competition, or other event involving human competitors held in or outside New Zealand under rules that are under the control of a national or international sports organisation; and-
+  **sporting event** means any lawful organised game, competition, or other event involving human competitors held in or outside New Zealand under rules that are under the control of a national or international sports organisation; and—
 
   - **(a)** if the event is held in New Zealand, there is a New Zealand national sporting organisation that administers the sport concerned or under whose auspices or control the event is conducted; or
 
@@ -120,24 +110,28 @@
 
   **sports betting** means betting (including totalisator betting and fixed-odds betting) conducted by, or on behalf of, the Board on any sporting event or events, whether held within or outside New Zealand, or on any contingency arising from a sequence of sporting events, whether held within or outside New Zealand or both, and whether the betting takes place at the event or events or not and within or outside New Zealand
 
-  **territorial authority** —
+  **territorial authority**—
 
   - **(a)** has the same meaning as in section 5(1) of the Local Government Act 2002; but
 
   - **(b)** does not include the Minister of the Crown who is, for the time being, responsible for that Act
 
-> territorial authority: this definition was inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
-
   **territorial authority consent** means consent granted by a territorial authority under section 65C
 
-> territorial authority consent: this definition was inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
-
-  **territorial authority district** means a district in respect of which a territorial authority is constituted.
-
-> territorial authority district: this definition was inserted, as from 19 September 2003, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions.
+  **territorial authority district** means a district in respect of which a territorial authority is constituted
 
   **totalisator racing betting** means a form of betting in which bets are made by means of a totalisator on horses or greyhounds competing in 1 or more races, and in which the dividends payable are determined in the manner prescribed by the relevant racing betting rules.
 
-> totalisator racing betting: this definition was amended, as from 17 May 2005, by section 3 Racing Amendment Act 2005 (2005 No 66) by substituting the words racing betting rules for the words racing rules.
-
 - **(2)** A reference in this Act to a named body is a reference to the body in existence with that name immediately before the commencement of this Act, whether or not the body subsequently changes its name, and nothing in this Act prevents the body changing its name.
+
+## History
+
+- Section 5(1) *Board operator*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(1) *Board venue*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(1) *harm*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(1) *problem gambler*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(1) *Secretary*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(1) *territorial authority*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(1) *territorial authority consent*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(1) *territorial authority district*: inserted, on 19 September 2003, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(1) *totalisator racing betting*: amended, on 17 May 2005, by section 3 of the Racing Amendment Act 2005 (2005 No 66).

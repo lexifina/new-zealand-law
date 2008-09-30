@@ -1,12 +1,12 @@
 # Section 77: Certain matters not affected by restructuring
 
-Nothing effected or authorised by this Act-
+Nothing effected or authorised by this Act—
 
 - **(a)** places NZRIB, TAB, or the Board (or a member of the governing body of those entities), or any other person, in breach of, or in default under, any contract, or in breach of trust, or in breach of confidence, or otherwise makes any of them guilty of a civil wrong; or
 
 - **(b)** gives rise to a cause of action against NZRIB, TAB, or the Board (or a member of the governing body of those entities); or
 
-- **(c)** gives rise to a right for any person to-
+- **(c)** gives rise to a right for any person to—
 
   - **(i)** terminate or cancel or modify a contract or an agreement; or
 

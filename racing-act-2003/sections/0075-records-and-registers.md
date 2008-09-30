@@ -2,7 +2,7 @@
 
 - **(1)** Neither the Registrar-General of Lands nor any other person charged with the keeping of any records or registers is obliged solely by reason of this Act to change the name of NZRIB or TAB to the New Zealand Racing Board in those records or registers or in any document.
 
-- **(2)** It is sufficient proof, in the absence of evidence to the contrary, that property or any liability is vested in the Board if a person presents to a registrar or any other person an instrument, whether or not comprising an instrument of transfer,-
+- **(2)** It is sufficient proof, in the absence of evidence to the contrary, that property or any liability is vested in the Board if a person presents to a registrar or any other person an instrument, whether or not comprising an instrument of transfer,—
 
   - **(a)** executed or purporting to be executed by the Board; and
 

@@ -6,4 +6,4 @@
 
 - **(3)** Unless a majority of the racing codes otherwise agrees in writing, the amount referred to in subsection (1) must be distributed among the racing codes in the same proportions that the Board considers are the proportions to which the codes contributed to the New Zealand turnover of the Board for that racing year.
 
-- **(4)** In subsection (3), New Zealand turnover of the Board means the total gross amount received by the Board from racing betting placed in New Zealand on races run in New Zealand.
+- **(4)** In subsection (3), **New Zealand turnover of the Board** means the total gross amount received by the Board from racing betting placed in New Zealand on races run in New Zealand.

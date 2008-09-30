@@ -1,66 +1,8 @@
 # Schedule 3: Provisions relating to racing judicial system
 
-*Made under s 4l*
+*Made under s 41*
 
 ### Contents
-
-### Judicial Control Authority
-
-- **(1)** Term of office
-
-- **(2)** Extraordinary vacancies
-
-- **(3)** Meetings
-
-- **(4)** Voting at meetings
-
-- **(5)** Remuneration and allowances
-
-- **(6)** Employees of Authority
-
-- **(7)** Superannuation or retiring allowances
-
-- **(8)** Application of certain Acts to members and employees
-
-- **(9)** Funds of Authority
-
-- **(10)** Bank accounts
-
-- **(11)** Investment of money
-
-- **(12)** Borrowing powers
-
-- **(13)** Accounts and audit
-
-- **(14)** Annual report
-
-### Judicial committees
-
-- **(15)** Selection and appointment of panel for judicial committees
-
-- **(16)** Appointment of members of judicial committees
-
-- **(17)** Representation for hearings held on race days
-
-### Appeals tribunals
-
-- **(18)** Selection and appointment of panel for appeals tribunals
-
-- **(19)** Appointment of members of appeals tribunals
-
-- **(20)** Right of appeal
-
-- **(21)** Appeals against placings and stakes
-
-- **(22)** Costs
-
-- **(23)** Power to secure attendance
-
-- **(24)** Power to dismiss frivolous or vexatious appeals
-
-### Miscellaneous
-
-- **(25)** Privileges and immunities
 
 ### Judicial Control Authority
 
@@ -68,7 +10,7 @@
 
 - **(1)** Except as provided in clause 2, every member of the Authority, including the chairperson, must hold office for a period not exceeding 3 years, and is eligible for reappointment.
 
-- **(2)** Unless a member sooner vacates office under clause 2, every member of the Authority whose term of office has expired must continue to hold office until-
+- **(2)** Unless a member sooner vacates office under clause 2, every member of the Authority whose term of office has expired must continue to hold office until—
 
   - **(a)** he or she is reappointed; or
 
@@ -92,7 +34,7 @@
 
 - **(2)** At any meeting of the Authority, the quorum necessary for the transaction of business is 3 members.
 
-- **(3)** The chairperson must preside at all meetings of the Authority at which the chairperson is present but, if the chairperson is absent, the members present must appoint 1 of their number to be chairperson of the meeting.
+- **(3)** The chairperson must preside at all meetings of the Authority at which the chairperson is present but, if the chairperson is absent, the members present must appoint one of their number to be chairperson of the meeting.
 
 - **(4)** The person appointed under subclause (3) has and may exercise all the powers and functions of the chairperson for the purposes of that meeting.
 
@@ -124,7 +66,7 @@ There may be paid, out of the funds of the Authority, to the members of the Auth
 
 - **(3)** Nothing in subclause (2) entitles any person to become a contributor to the Government Superannuation Fund after that person has ceased to be a contributor.
 
-- **(4)** For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to an employee of the Authority who is a contributor to the Government Superannuation Fund, the term controlling authority, in relation to that employee, means the Authority.
+- **(4)** For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to an employee of the Authority who is a contributor to the Government Superannuation Fund, the term *controlling authority*, in relation to that employee, means the Authority.
 
 ## 8: Application of certain Acts to members and employees
 
@@ -136,7 +78,7 @@ There may be paid, out of the funds of the Authority, to the members of the Auth
 
 - **(1)** The Board must ensure that the Authority receives those sums of money that are required for the effective carrying out and exercise of the functions, powers, and duties of the Authority, the judicial committees, and the appeals tribunals.
 
-- **(2)** The funds of the Authority consist of-
+- **(2)** The funds of the Authority consist of—
 
   - **(a)** all money paid to the Authority by the Board under subclause (1):
 
@@ -162,7 +104,7 @@ There may be paid, out of the funds of the Authority, to the members of the Auth
 
 ## 11: Investment of money
 
-Without limiting the terms of any trust or endowment, any money held by, or on behalf of, the Authority and that is not immediately required for expenditure may be invested-
+Without limiting the terms of any trust or endowment, any money held by, or on behalf of, the Authority and that is not immediately required for expenditure may be invested—
 
 - **(a)** in accordance with the provisions of the Trustee Act 1956 that relate to the investment of trust funds; or
 
@@ -184,7 +126,7 @@ The Authority may, with the prior written approval of the Board, borrow money by
 
 ## 14: Annual report
 
-As soon as practicable after 31 July in each year, the Authority must deliver to the Minister, to each of the racing codes, and to the Board a report of its proceedings and operations for the previous racing year, and must attach to the report a copy of its audited accounts.
+As soon as practicable after 31 July in each year, the Authority must deliver to the Minister, to each of the racing codes, and to the Board a report of its proceedings and operations for the previous racing year, and must attach to the report a copy of its audited accounts.
 
 ### Judicial committees
 
@@ -230,7 +172,7 @@ As soon as practicable after 31 July in each year, the Authority must deliver to
 
 - **(3)** In the appointment to a panel of a person under subclause (1), the Authority must have regard to the person's knowledge, experience, and expertise relevant to the functions and powers of appeals tribunals.
 
-- **(4)** Any member of a panel may,-
+- **(4)** Any member of a panel may,—
 
   - **(a)** at any time, be removed from office by the chairperson of the Authority for inability to perform the duties of office, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the chairperson; or
 
@@ -256,7 +198,7 @@ As soon as practicable after 31 July in each year, the Authority must deliver to
 
 - **(1)** No person is entitled to appeal to any appeals tribunal against any decision made by a judicial committee on the day of a race in respect of placings in that race or stakes payable for those placings.
 
-- **(2)** Nothing in subclause (1) prevents a judicial committee, at any time after the day of any race, from disqualifying a horse for a race, and making any order the committee considers appropriate as to the alteration of the placings in the race and the stakes payable for those placings,-
+- **(2)** Nothing in subclause (1) prevents a judicial committee, at any time after the day of any race, from disqualifying a horse for a race, and making any order the committee considers appropriate as to the alteration of the placings in the race and the stakes payable for those placings,—
 
   - **(a)** on a ground relating to a drug, stimulant, or depressant having been administered to the horse; or
 
@@ -278,7 +220,7 @@ As soon as practicable after 31 July in each year, the Authority must deliver to
 
 - **(1)** Every appeals tribunal, of its own motion or on the application of any party to any proceedings before it, has the power to require (by way of summons signed by the chairperson or other member of the appeals tribunal) any person subject to the relevant racing rules to appear before it to answer any question put to that person, and to produce to it any papers, documents, records, or things referred to in the summons.
 
-- **(2)** Every person who is subject to the relevant racing rules may be punished by the appeals tribunal in accordance with the racing rules if he or she, after being summoned to attend to give evidence before an appeals tribunal or to produce to the appeals tribunal any papers, documents, records, or things, without sufficient cause-
+- **(2)** Every person who is subject to the relevant racing rules may be punished by the appeals tribunal in accordance with the racing rules if he or she, after being summoned to attend to give evidence before an appeals tribunal or to produce to the appeals tribunal any papers, documents, records, or things, without sufficient cause—
 
   - **(a)** fails to attend in accordance with the summons; or
 
@@ -298,7 +240,7 @@ If an appeal is considered by the appeals tribunal to be frivolous or vexatious,
 
 - **(1)** Witnesses and counsel appearing before a judicial committee or an appeals tribunal have the same privileges and immunities that they would have in proceedings in a District Court.
 
-- **(2)** No member of the Authority or person who is a member of any judicial committee or appeals tribunal is personally liable-
+- **(2)** No member of the Authority or person who is a member of any judicial committee or appeals tribunal is personally liable—
 
   - **(a)** for any liability of the Authority, judicial committee, or appeals tribunal; or
 

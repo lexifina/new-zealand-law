@@ -1,6 +1,6 @@
 # Section 3: Purpose
 
-The purpose of this Act is-
+The purpose of this Act is—
 
 - **(a)** to provide effective governance arrangements for the racing industry; and
 

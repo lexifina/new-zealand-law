@@ -2,7 +2,7 @@
 
 - **(1)** Every government inspector has the right to enter, at all reasonable times and without charge, any racecourse or premises of the Board.
 
-- **(2)** A government inspector may,-
+- **(2)** A government inspector may,—
 
   - **(a)** demand from any officer or employee of a racing club or the Board, any information that he or she considers necessary for the purposes of an inspection:
 

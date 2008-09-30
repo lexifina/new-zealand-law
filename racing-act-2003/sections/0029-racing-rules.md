@@ -2,7 +2,7 @@
 
 - **(1)** Every racing code must make, and maintain in force, rules regulating the conduct of racing by that code.
 
-- **(2)** Without limiting subsection (1), any racing rules of a racing code may provide for-
+- **(2)** Without limiting subsection (1), any racing rules of a racing code may provide for—
 
   - **(a)** the appointment, functions, and duties of stipendiary stewards and racecourse inspectors; and
 

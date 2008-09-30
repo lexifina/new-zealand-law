@@ -2,7 +2,7 @@
 
 - **(1)** The Board must, as soon as practicable after the end of each racing year, deliver to the Minister and each racing code a report of its proceedings and operations during that year.
 
-- **(2)** The annual report must include-
+- **(2)** The annual report must include—
 
   - **(a)** the financial statements of the Board and the audit report on those statements; and
 

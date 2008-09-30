@@ -1,6 +1,6 @@
 # Section 18: Board must operate in financially responsible manner
 
-The Board must operate in a financially responsible manner and, for this purpose, must-
+The Board must operate in a financially responsible manner and, for this purpose, must—
 
 - **(a)** endeavour to maintain its long-term financial viability; and
 

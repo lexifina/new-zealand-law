@@ -2,91 +2,13 @@
 
 *Made under s 22*
 
-### *Contents*
-
-### Board members
-
-- **(1)** Duties of Board members
-
-- **(2)** Appointment of deputy chairperson
-
-- **(3)** Resignation and removal from office
-
-- **(4)** Effect of vacancy in membership
-
-- **(5)** Remuneration
-
-- **(6)** Liability of members and committee members
-
-- **(7)** Acts may not be called into question
-
-### Disclosure of interest
-
-- **(8)** Obligation to disclose interest
-
-- **(9)** Meaning of interests
-
-- **(10)** Disclosure of interest
-
-- **(11)** Consequences of disclosure
-
-- **(12)** Effect of non-compliance
-
-### Confidentiality of information
-
-- **(13)** Confidentiality of information
-
-- **(14)** When member may rely on certain information and advice
-
-### Procedure of governing body
-
-- **(15)** Procedure generally
-
-- **(16)** Dates, times, and places of meetings
-
-- **(17)** Methods of holding meetings
-
-- **(18)** Quorum
-
-- **(19)** Who presides at meetings
-
-- **(20)** Voting at meetings
-
-- **(21)** Resolutions
-
-### Method of contracting
-
-- **(22)** Method of contracting
-
-- **(23)** Attorneys
-
-### Delegations
-
-- **(24)** Ability to delegate
-
-- **(25)** Effect of delegation
-
-- **(26)** Delegate presumed to act in accordance with delegation
-
-- **(27)** Other matters relating to delegation
-
-### Committees
-
-- **(28)** Board committees
-
-### Employees
-
-- **(29)** Appointment of chief executive
-
-- **(30)** Appointment of other employees
-
-- **(31)** Superannuation or retiring allowances
+### Contents
 
 ### Board members
 
 ## 1: Duties of Board members
 
-A Board member, when exercising powers or performing duties as a Board member, must act-
+A Board member, when exercising powers or performing duties as a Board member, must act—
 
 - **(a)** in good faith; and
 
@@ -98,7 +20,7 @@ A Board member, when exercising powers or performing duties as a Board member, m
 
 - **(1)** The Minister may appoint a Board member as the deputy chairperson.
 
-- **(2)** Every person appointed as deputy chairperson holds that office until that person-
+- **(2)** Every person appointed as deputy chairperson holds that office until that person—
 
   - **(a)** dies, or resigns from that office; or
 
@@ -124,13 +46,13 @@ The Board members must be paid, out of the funds of the Board, remuneration by w
 
 ## 6: Liability of members and committee members
 
-- **(1)** No Board member or person who is a member of any committee of the governing body is personally liable-
+- **(1)** No Board member or person who is a member of any committee of the governing body is personally liable—
 
   - **(a)** for any liability of the Board or the governing body; or
 
   - **(b)** for any act done or omitted to be done by the Board or the governing body in good faith in the performance or intended performance of the functions or powers of the Board or governing body.
 
-- **(2)** Every Board member and every member of any committee of the governing body is indemnified by the Board-
+- **(2)** Every Board member and every member of any committee of the governing body is indemnified by the Board—
 
   - **(a)** for costs and damages for any civil liability arising from any action brought by a third party, provided the member was acting in good faith and in performance or intended performance of the functions or powers of the Board; and
 
@@ -152,7 +74,7 @@ No person may question the following in any proceedings on the grounds that the 
 
 - **(1)** A Board member who (except as a member) has a direct or indirect interest in any of the matters listed in subclause (2) (except a betting transaction) must, as soon as practicable after the Board member knows about the relevant facts, disclose the nature of the interest in accordance with clause 10.
 
-- **(2)** The matters are-
+- **(2)** The matters are—
 
   - **(a)** the Board's performance of its functions or exercise of its powers:
 
@@ -160,7 +82,7 @@ No person may question the following in any proceedings on the grounds that the 
 
 ## 9: Meaning of interested
 
-A Board member is interested in a transaction to which the governing body is a party if, and only if, the Board member-
+A Board member is *interested* in a transaction to which the governing body is a party if, and only if, the Board member—
 
 - **(a)** is a party to, or will or may derive a material financial benefit from, the transaction; or
 
@@ -172,11 +94,11 @@ A Board member is interested in a transaction to which the governing body is a p
 
 - **(e)** is otherwise directly or indirectly materially interested in the transaction.
 
-> Paragraph (d) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words spouse, civil union partner, or de facto partner for the words or spouse.
+> Schedule 1 clause 9(d): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 ## 10: Disclosure of interest
 
-- **(1)** A Board member must, immediately after becoming aware of the fact that he or she is interested in a transaction or proposed transaction with the Board, cause to be entered in the interests register, and disclosed to the governing body,-
+- **(1)** A Board member must, immediately after becoming aware of the fact that he or she is interested in a transaction or proposed transaction with the Board, cause to be entered in the interests register, and disclosed to the governing body,—
 
   - **(a)** the nature and monetary value of the Board member's interest if the monetary value is able to be quantified; or
 
@@ -186,7 +108,7 @@ A Board member is interested in a transaction to which the governing body is a p
 
 ## 11: Consequences of disclosure
 
-A Board member who discloses his or her interest under clause 10-
+A Board member who discloses his or her interest under clause 10—
 
 - **(a)** must not vote or take part in any deliberation or decision of the governing body relating to the matter; and
 
@@ -202,7 +124,7 @@ If a Board member fails to comply with the disclosure requirements in clauses 8 
 
 - **(1)** A Board member must not disclose to any person, or make use of or act on, any information that is available to the Boardmember only in that capacity.
 
-- **(2)** Subclause (1) does not apply if a Board member-
+- **(2)** Subclause (1) does not apply if a Board member—
 
   - **(a)** is required or authorised by this Act or any other Act to disclose, use, or act on the information; or
 
@@ -216,13 +138,13 @@ If a Board member fails to comply with the disclosure requirements in clauses 8 
 
   - **(b)** any other Board member or committee on which that member did not serve in relation to matters within that member's or committee's designated authority.
 
-- **(2)** Subclause (1) applies to a Board member only if the Board member-
+- **(2)** Subclause (1) applies to a Board member only if the Board member—
 
   - **(a)** acts in good faith; and
 
   - **(b)** makes proper inquiry if the need for inquiry is indicated by the circumstances; and
 
-  - **(c)** has no knowledge that the reliance is unwarranted
+  - **(c)** has no knowledge that the reliance is unwarranted.
 
 ### Procedure of governing body
 
@@ -234,9 +156,9 @@ Except as otherwise provided in this Act, the governing body may regulate its ow
 
 - **(1)** The governing body or the chairperson must appoint the dates, times, and places for meetings of the governing body and give notice of those meetings to each Board member who is not present when the appointment is made.
 
-- **(2)** The chairperson, or any 2 Board members, may at any time call a special meeting of the governing body by giving at least 7 days' notice (or lesser notice if all Board members agree) of the special meeting, and of the business to be transacted at the meeting, to each board member for the time being in New Zealand.
+- **(2)** The chairperson, or any 2 Board members, may at any time call a special meeting of the governing body by giving at least 7 days' notice (or lesser notice if all Board members agree) of the special meeting, and of the business to be transacted at the meeting, to each Board member for the time being in New Zealand.
 
-- **(3)** Notice of a meeting-
+- **(3)** Notice of a meeting—
 
   - **(a)** must be written, and state the date, time, and place of the meeting; and
 
@@ -248,7 +170,7 @@ Except as otherwise provided in this Act, the governing body may regulate its ow
 
 ## 17: Methods of holding meetings
 
-A meeting of the governing body may be held either-
+A meeting of the governing body may be held either—
 
 - **(a)** by a number of the Board members who constitute a quorum being assembled together at the place, date, and time appointed for the meeting; or
 
@@ -266,7 +188,7 @@ A meeting of the governing body may be held either-
 
 - **(2)** If the chairperson is not present, or if there is no chairperson, the deputy chairperson, if present, must preside.
 
-- **(3)** The Board members present must appoint 1 of their number to be the chairperson for the meeting if-
+- **(3)** The Board members present must appoint one of their number to be the chairperson for the meeting if—
 
   - **(a)** the chairperson or the deputy chairperson is not present; or
 
@@ -290,7 +212,7 @@ All resolutions of the governing body must be decided by a majority of the votes
 
 - **(1)** A contract or other enforceable obligation may be entered into by the Board as stated in subclauses (2) to (5).
 
-- **(2)** An obligation that, if entered into by an individual, would be required to be by deed may be entered into on behalf of the Board in writing, signed under the name of the Board by-
+- **(2)** An obligation that, if entered into by an individual, would be required to be by deed may be entered into on behalf of the Board in writing, signed under the name of the Board by—
 
   - **(a)** 2 or more Board members; or
 
@@ -300,7 +222,7 @@ All resolutions of the governing body must be decided by a majority of the votes
 
 - **(4)** An obligation that, if entered into by an individual, is not required to be in writing may be entered into on behalf of the Board in writing or orally by a person acting under the Board's express or implied authority.
 
-- **(5)** This clause applies to a contract or other obligation-
+- **(5)** This clause applies to a contract or other obligation—
 
   - **(a)** whether or not that contract or obligation was entered into in New Zealand; and
 
@@ -332,11 +254,11 @@ All resolutions of the governing body must be decided by a majority of the votes
 
 ## 26: Delegate presumed to act in accordance with delegation
 
-A person who appears to act under a delegation under clause 24(l) is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
+A person who appears to act under a delegation under clause 24(1) is, in the absence of proof to the contrary, presumed to be acting in accordance with the terms of the delegation.
 
 ## 27: Other matters relating to delegation
 
-A delegation under clause 24(1)-
+A delegation under clause 24(1)—
 
 - **(a)** is revocable at will, but the revocation does not take effect until it is communicated to the delegate; and
 
@@ -346,7 +268,7 @@ A delegation under clause 24(1)-
 
 ## 28: Board committees
 
-- **(1)** The governing body may, by writing, appoint a committee to-
+- **(1)** The governing body may, by writing, appoint a committee to—
 
   - **(a)** advise the governing body on any matters relating to the Board's functions or powers that are referred to the committee by the governing body; or
 

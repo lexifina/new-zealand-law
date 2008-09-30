@@ -2,7 +2,7 @@
 
 - **(1)** As soon as practicable after the dates committee has determined the dates, allocation, and conditions for a racing year under section 42, the Board must issue betting licences to the racing clubs to whom dates have been allocated.
 
-- **(2)** Each betting licence must state-
+- **(2)** Each betting licence must state—
 
   - **(a)** the name of the racing club; and
 

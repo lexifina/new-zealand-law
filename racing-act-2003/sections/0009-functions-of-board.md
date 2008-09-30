@@ -1,6 +1,6 @@
 # Section 9: Functions of Board
 
-- **(1)** The functions of the Board are-
+- **(1)** The functions of the Board are—
 
   - **(a)** to develop policies that are conducive to the overall economic development of the racing industry, and the economic well-being of people who, and organisations which, derive their livelihoods from racing:
 
@@ -22,7 +22,7 @@
 
   - **(j)** any other functions that it is given by or under this Act or any other Act.
 
-- **(2)** In carrying out its functions, the Board must-
+- **(2)** In carrying out its functions, the Board must—
 
   - **(a)** comply with the principles of natural justice; and
 
