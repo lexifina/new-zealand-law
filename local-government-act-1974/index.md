@@ -812,15 +812,17 @@
 
 - [Section 180: Security for loans](sections/0180-security-for-loans.md) *(repealed)*
 
-### Part 11: Local authorities petroleum tax
+### Part 11: Local authorities fuel tax
 
 > Part 11 (comprising sections 181 to 200) was inserted, as from 1 April 1978, by section 2 Local Government Amendment Act (No 3) 1977 (1977 No 122).
+
+> Part 11 heading: amended, on 1 October 2008, by section 4 of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
 - [Section 181: Interpretation](sections/0181-interpretation.md)
 - [Section 182: Application of this Part](sections/0182-application-of-this-part.md)
 - [Section 183: Tax areas for purposes of tax](sections/0183-tax-areas-for-purposes-of-tax.md)
 - [Section 184: Notice of change of distribution authority](sections/0184-notice-of-change-of-distribution-authority.md)
-- [Section 185: Powers of component authorities to levy petroleum tax](sections/0185-powers-of-component-authorities-to-levy-petroleum-tax.md)
+- [Section 185: Powers of component authorities to levy fuel tax](sections/0185-powers-of-component-authorities-to-levy-fuel-tax.md)
 - [Section 186: Alteration of scale of tax](sections/0186-alteration-of-scale-of-tax.md)
 - [Section 187: Notice of alteration of tax](sections/0187-notice-of-alteration-of-tax.md)
 - [Section 188: Functions of distribution authority](sections/0188-functions-of-distribution-authority.md)
@@ -841,7 +843,8 @@
 - [Section 197: Transfer by distribution authority of authorised cost of services](sections/0197-transfer-by-distribution-authority-of-authorised-cost-of-services.md)
 - [Section 198: Distribution of proceeds](sections/0198-distribution-of-proceeds.md)
 - [Section 199: Effect on agreements of imposition or alteration of tax](sections/0199-effect-on-agreements-of-imposition-or-alteration-of-tax.md)
-- [Section 200: Regulations in respect of local authorities petroleum tax](sections/0200-regulations-in-respect-of-local-authorities-petroleum-tax.md)
+- [Section 199A: Order in Council prescribing local authorities fuel tax](sections/0199a-order-in-council-prescribing-local-authorities-fuel-tax.md)
+- [Section 200: Regulations in respect of local authorities fuel tax](sections/0200-regulations-in-respect-of-local-authorities-fuel-tax.md)
 
 ### Part 11A: Regional petrol tax
 
@@ -1173,13 +1176,13 @@
 - [Section 335: Vehicle crossings](sections/0335-vehicle-crossings.md)
 - [Section 336: Pedestrian malls](sections/0336-pedestrian-malls.md)
 - [Section 337: Alteration of pipes and drains](sections/0337-alteration-of-pipes-and-drains.md)
-- [Section 338: Council may grant right to lay petroleum conduit pipes along or under road](sections/0338-council-may-grant-right-to-lay-petroleum-conduit-pipes-along-or-under.md)
+- [Section 338: Council may grant right to lay conduit pipes along or under road](sections/0338-council-may-grant-right-to-lay-conduit-pipes-along-or-under-road.md)
 - [Section 339: Transport shelters](sections/0339-transport-shelters.md)
 - [Section 340: Motor garages](sections/0340-motor-garages.md)
 - [Section 341: Leases of airspace or subsoil of roads](sections/0341-leases-of-airspace-or-subsoil-of-roads.md)
 - [Section 341A: Contribution to cost of railway, subway, or bridge](sections/0341a-contribution-to-cost-of-railway-subway-or-bridge.md)
 - [Section 342: Stopping and closing of roads](sections/0342-stopping-and-closing-of-roads.md)
-- [Section 342A: Temporary closing of roads by Police](sections/0342a-temporary-closing-of-roads-by-police.md)
+- [Section 342A: Temporary closing of roads by Police](sections/0342a-temporary-closing-of-roads-by-police.md) *(repealed)*
 - [Section 343: Consumption or possession of intoxicating liquor in roads closed for public function or gathering](sections/0343-consumption-or-possession-of-intoxicating-liquor-in-roads-closed-for-p.md) *(repealed)*
 - [Section 344: Gates and cattle stops across roads](sections/0344-gates-and-cattle-stops-across-roads.md)
 - [Section 345: Disposal of land not required for road](sections/0345-disposal-of-land-not-required-for-road.md)
@@ -2451,9 +2454,9 @@
 - [Schedule 4A: Classes of local authorities for the purposes of Part 4C](schedules/0004a-classes-of-local-authorities-for-the-purposes-of-part-4c.md) *(repealed)*
 - [Schedule 5](schedules/0005.md) *(repealed)*
 - [Schedule 5A](schedules/0005a.md) *(repealed)*
-- [Schedule 6: Scales of local authorities petroleum tax](schedules/0006-scales-of-local-authorities-petroleum-tax.md)
+- [Schedule 6: Scales of local authorities fuel tax](schedules/0006-scales-of-local-authorities-fuel-tax.md)
 - [Schedule 7](schedules/0007.md)
-- [Schedule 8: Notice of imposition or alteration of local authorities petroleum tax](schedules/0008-notice-of-imposition-or-alteration-of-local-authorities-petroleum-tax.md)
+- [Schedule 8: Notice of imposition or alteration of local authorities fuel tax](schedules/0008-notice-of-imposition-or-alteration-of-local-authorities-fuel-tax.md)
 - [Schedule 9: Tenders and contracts](schedules/0009-tenders-and-contracts.md) *(repealed)*
 - [Schedule 10: Conditions as to stopping of roads and the temporary prohibition of traffic on roads](schedules/0010-conditions-as-to-stopping-of-roads-and-the-temporary-prohibition-of-tr.md)
 - [Schedule 11](schedules/0011.md) *(repealed)*

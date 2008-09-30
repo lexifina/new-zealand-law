@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Local Government Act 1974.
-It incorporates all the amendments to the Local Government Act 1974 as at 26 September 2008.
+It incorporates all the amendments to the Local Government Act 1974 as at 1 October 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,6 +25,10 @@ For more information about officialisation, please see Making online legislation
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Waste Minimisation Act 2008 (2008 No 89): section 61
+
+Policing Act 2008 (2008 No 72): section 130(1)
+
+Local Government Act 1974 Amendment Act 2008
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
