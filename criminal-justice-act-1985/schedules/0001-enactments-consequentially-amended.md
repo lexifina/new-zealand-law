@@ -6,8 +6,8 @@
 
 ## History
 
-- Section 42(1)(c) of the Electoral Act 1956: this item was omitted, as from 26 August 1993, by section 8(4) Electoral Amendment Act 1993 (1993 No 98).
-- Electoral Act 1956: this item was omitted, as from 1 July 1994, by section 284 Electoral Act 1993 (1993 No 87).
+- Item Electoral Act 1956: repealed, on 26 August 1993, by section 8(4) of the Electoral Amendment Act 1993 (1993 No 98).
+- Item Electoral Act 1956: repealed, on 1 July 1994, by section 284 of the Electoral Act 1993 (1993 No 87).
 - Sections 46, 100, 102, 104, and 105 of the Summary Proceedings Act 1957: omitted, as from 1 November 1987, by section 18 Summary Proceedings Amendment Act 1987 (1987 No 165) and section 8(3)(g) Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172).
 - Sections 125 and 127 Summary Proceedings Act 1957: omitted, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
 - Sections 137 to 137C of the Summary Proceedings Act 1957: omitted, as from 1 September 1993, by section 23(2)(d) Summary Proceedings Amendment Act 1993 (1993 No 47).

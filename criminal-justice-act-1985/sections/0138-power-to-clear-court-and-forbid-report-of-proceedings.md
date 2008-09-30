@@ -12,7 +12,7 @@
 
   - **(b)** An order forbidding the publication of the name of any witness or witnesses, or any name or particulars likely to lead to the identification of the witness or witnesses:
 
-  - **(c)** Subject to subsection (3) of this section, an order excluding all or any persons other than the informant, any member of the Police, the defendant, any counsel engaged in the proceedings, and any officer of the court from the whole or any part of the proceedings.
+  - **(c)** Subject to subsection (3) of this section, an order excluding all or any persons other than the informant, any Police employee, the defendant, any counsel engaged in the proceedings, and any officer of the court from the whole or any part of the proceedings.
 
 - **(3)** The power conferred by paragraph (c) of subsection (2) of this section shall not, except where the interests of security or defence so require, be exercised so as to exclude any accredited news media reporter.
 
@@ -33,3 +33,7 @@
 - **(8)** The breach of any order made under subsection (2)(c) of this section, or any evasion or attempted evasion of it, may be dealt with as contempt of court.
 
 - **(9)** Nothing in this section shall limit the powers of the court under sections 139 and 140 of this Act to prohibit the publication of any name.
+
+## History
+
+- Section 138(2)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
