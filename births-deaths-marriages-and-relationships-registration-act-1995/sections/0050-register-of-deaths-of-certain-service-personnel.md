@@ -8,7 +8,7 @@
 
     - **(ii)** Any state for whose international relations New Zealand or another state that was a Commonwealth country when the force was raised was then responsible; or
 
-  - **(b)** A unit of the Police of New Zealand forming part of a United Nations force,—
+  - **(b)** A United Nations activity within the meaning of sections 91 to 95 of the Policing Act 2008,—
 
   all the information (so far as it is known) described in subsection (2) of this section.
 
@@ -16,7 +16,7 @@
 
   - **(a)** Name and sex:
 
-  - **(b)** Force or unit served in, and rank, at the time of death, and official number:
+  - **(b)** Force or unit served in, and rank or level of position, at the time of death, and official number:
 
   - **(c)** Last occupation and usual place of abode before departure from New Zealand:
 
@@ -52,4 +52,6 @@
 
 ## History
 
+- Section 50(1)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 50(2)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (2)(f) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).

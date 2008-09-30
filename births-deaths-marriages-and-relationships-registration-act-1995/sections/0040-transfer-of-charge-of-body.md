@@ -16,7 +16,7 @@
 
   - **(b)** Any person having charge of a body may transfer charge of it to—
 
-    - **(i)** A member of the Police; or
+    - **(i)** A Police employee; or
 
     - **(ii)** A doctor who has been directed by a coroner to perform a post-mortem examination of the body; or
 
@@ -30,5 +30,6 @@
 
 ## History
 
+- Section 40(2)(b)(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 40(2)(b)(ii): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b)(iii) was substituted, as from 28 July 1997, by section 3 Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
