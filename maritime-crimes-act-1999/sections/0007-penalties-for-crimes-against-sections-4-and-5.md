@@ -4,6 +4,6 @@
 
 - **(2)** A person who commits a crime against section 4(2)(a) or section 5(2)(a),—
 
-  - **(a)** In circumstances where the conduct concerned is the same as conduct described as murder, must on conviction on indictment be sentenced to imprisonment for life; and
+  - **(a)** in circumstances where the conduct concerned is the same as conduct described as murder, must on conviction on indictment be sentenced to imprisonment for life; and
 
-  - **(b)** In circumstances where the conduct concerned is the same as conduct described as manslaughter, is liable on conviction on indictment to imprisonment for life.
+  - **(b)** in circumstances where the conduct concerned is the same as conduct described as manslaughter, is liable on conviction on indictment to imprisonment for life.

@@ -4,15 +4,15 @@
 
 - **(2)** A master who intends to deliver a person under subsection (1) must notify the appropriate authorities of the country of—
 
-  - **(a)** His or her intention to deliver the person to those authorities; and
+  - **(a)** his or her intention to deliver the person to those authorities; and
 
-  - **(b)** His or her reasons for intending to do so.
+  - **(b)** his or her reasons for intending to do so.
 
 - **(3)** A notification under subsection (2) must be given,—
 
-  - **(a)** If it is reasonably practicable to do so, before the ship enters the territorial sea of the country; or
+  - **(a)** if it is reasonably practicable to do so, before the ship enters the territorial sea of the country; or
 
-  - **(b)** In any other case, as soon as is reasonably practicable.
+  - **(b)** in any other case, as soon as is reasonably practicable.
 
 - **(4)** If a master delivers a person under subsection (1), the master must give to the authorities of the country any evidence relating to the alleged crime that is in the master's possession.
 
