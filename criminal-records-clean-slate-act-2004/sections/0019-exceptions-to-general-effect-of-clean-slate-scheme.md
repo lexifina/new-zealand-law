@@ -16,7 +16,7 @@
 
   - **(b)** the eligible individual's criminal record or information about the eligible individual's criminal record is relevant to any criminal or civil proceedings before a court or tribunal (including sentencing) or proceedings before the New Zealand Parole Board; or
 
-  - **(c)** the eligible individual has made an application of any kind under the Arms Act 1983 and a member of the police is considering whether the individual is a fit and proper person for the purposes of that application; or
+  - **(c)** the eligible individual has made an application of any kind under the Arms Act 1983 and a Police employee is considering whether the individual is a fit and proper person for the purposes of that application; or
 
   - **(d)** the eligible individual has made an application for employment—
 
@@ -24,10 +24,15 @@
 
     - **(ii)** as a Judge, Justice of the Peace, or Community Magistrate; or
 
-    - **(iii)** as a member of the police, prison officer, probation officer, or security officer; or
+    - **(iii)** as a Police employee, prison officer, probation officer, or security officer; or
 
   - **(e)** the eligible individual has made an application to act in a role predominantly involving the care and protection of, but not predominantly involving the delivery of education to, a child or young person (for example, a foster parent or a caregiver of children or young persons); or
 
   - **(f)** the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to an investigation under section 17 of the Children, Young Persons, and Their Families Act 1989 of a report of ill-treatment or neglect of a child or young person or in relation to any procedure under Part 2 of that Act arising from an investigation of that kind (including, without limitation, holding a family group conference or a Family Court's consideration of an application for a declaration that a child or young person is in need of care or protection); or
 
   - **(g)** the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to the undertaking of research that requires access to criminal history information to be given to any employee or person contracted to a government department or law enforcement agency or to any person undertaking research approved by a government department or law enforcement agency.
+
+## History
+
+- Section 19(3)(c): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 19(3)(d)(iii): amended, on 1 October 2008, by section 123(2) of the Policing Act 2008 (2008 No 72).
