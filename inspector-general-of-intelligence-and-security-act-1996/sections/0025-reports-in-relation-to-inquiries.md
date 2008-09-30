@@ -10,6 +10,6 @@
 
 - **(5)** The Inspector-General may report to the Minister—
 
-  - **(a)** On the compliance by an intelligence and security agency with the Inspector-General's recommendations as the result of an inquiry by the Inspector-General; and
+  - **(a)** on the compliance by an intelligence and security agency with the Inspector-General's recommendations as the result of an inquiry by the Inspector-General; and
 
-  - **(b)** On the adequacy of any remedial or preventative measures taken by an intelligence and security agency following such inquiry.
+  - **(b)** on the adequacy of any remedial or preventative measures taken by an intelligence and security agency following such inquiry.
