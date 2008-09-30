@@ -2,9 +2,9 @@
 
 - **(1)** Where an application is made under section 68 of this Act to a Judge of the High Court for a production order against a person, the Judge may, subject to subsection (4) of this section and to sections 73 and 74 of this Act, make an order that the person—
 
-  - **(a)** Produce to a member of the Police any specified document or class of documents of the kind referred to in section 68(1)(b) of this Act that are in the person's possession or control; or
+  - **(a)** Produce to a Police employee any specified document or class of documents of the kind referred to in section 68(1)(b) of this Act that are in the person's possession or control; or
 
-  - **(b)** Make available to a member of the Police, for inspection, any specified document or class of documents of that kind that are in the person's possession or control—
+  - **(b)** Make available to a Police employee, for inspection, any specified document or class of documents of that kind that are in the person's possession or control—
 
   if the Judge is satisfied that there are reasonable grounds for making the order.
 
@@ -22,4 +22,6 @@
 
 ## History
 
+- Section 69(1)(a): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 69(1)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Subsection (1)(a) was amended, as from 26 September 1992, by section 10 Proceeds of Crime Amendment Act 1992 (1992 No 87) by substituting the expression section 68(1)(b) for the expression section 69(1)(b).

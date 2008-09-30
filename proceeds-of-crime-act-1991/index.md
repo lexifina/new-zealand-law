@@ -159,7 +159,7 @@
 - [Section 68: Application for production order](sections/0068-application-for-production-order.md)
 - [Section 69: Court may make production order](sections/0069-court-may-make-production-order.md)
 - [Section 70: Time and place of production](sections/0070-time-and-place-of-production.md)
-- [Section 71: Powers and duties of police officers under production order](sections/0071-powers-and-duties-of-police-officers-under-production-order.md)
+- [Section 71: Powers and duties of Police employees under production order](sections/0071-powers-and-duties-of-police-employees-under-production-order.md)
 - [Section 72: Production order to operate notwithstanding any other enactment or rule of law](sections/0072-production-order-to-operate-notwithstanding-any-other-enactment-or-rul.md)
 - [Section 73: Production order not to override certain enactments](sections/0073-production-order-not-to-override-certain-enactments.md)
 - [Section 74: Legal professional privilege](sections/0074-legal-professional-privilege.md)
