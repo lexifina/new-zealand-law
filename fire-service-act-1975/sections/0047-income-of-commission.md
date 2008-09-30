@@ -14,9 +14,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 20 October 1978, by section 17(1) Fire Service Amendment Act 1978 (1978 No 49) by inserting the word approved.
-- Subsection (2) was substituted, and subsection (3) was repealed, as from 20 October 1978, by section 17(2) Fire Service Amendment Act 1978 (1978 No 49).
-- Section 47 was substituted, as from 31 March 1986, by section 5(1) Fire Service Amendment Act 1986 (1986 No 18).
-- Section 47 was substituted, as from 1 July 1991, by section 32(1) Fire Service Amendment Act 1990 (1990 No 136).
-- Subsection (9) of the previous section 47 was substituted, as from 1 July 1994, by section 3(2) Fire Service Amendment Act 1994 (1994 No 71).
-- Section 47 was substituted, and section 47A was repealed, as from 1 July 1998, by section 3(1) Fire Service Amendment Act 1998 (1998 No 13). *See* section 6 of that Act as to the Crown's contribution to the Commission's income for the financial year ending with 30 June 1998.
+- Section 47: substituted, on 1 July 1998, by section 3(1) of the Fire Service Amendment Act 1998 (1998 No 13).

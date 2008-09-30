@@ -4,7 +4,7 @@ The Commission may from time to time enter into an agreement with the owner or o
 
 ## History
 
-- The heading to section 39 was amended, as from 19 December 2002, by section 7(1) Fire Service Amendment Act 2002 (2002 No 65) by omitting the words to Harbour Board or.
-- The reference to the Forest and Rural Fires Act 1977 was substituted for the reference to the repealed Forest and Rural Fires Act 1955 by section 70(a) Forest and Rural Fires Act 1977 (1977 No 52), as from 1 April 1979.
-- Section 39 was amended, as from 19 December 2002, by section 7(2)(a) Fire Service Amendment Act 2002 (2002 No 65) by omitting the words with a Harbour Board or.
-- Section 39 was amended, as from 19 December 2002, by section 7(2)(b) Fire Service Amendment Act 2002 (2002 No 65) by omitting the words Harbour Board or of that.
+- Section 39 heading: amended, on 19 December 2002, by section 7(1) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 39: amended, on 19 December 2002, by section 7(2)(a) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 39: amended, on 19 December 2002, by section 7(2)(b) of the Fire Service Amendment Act 2002 (2002 No 65).
+- Section 39: amended, on 1 April 1979, pursuant to section 70(a) of the Forest and Rural Fires Act 1977 (1977 No 52).

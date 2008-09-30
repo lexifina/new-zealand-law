@@ -14,7 +14,7 @@
 - [Section 4: New Zealand Fire Service Commission](sections/0004-new-zealand-fire-service-commission.md)
 - [Section 5: Vesting of property in Commission](sections/0005-vesting-of-property-in-commission.md) *(repealed)*
 - [Section 6: Members of Commission](sections/0006-members-of-commission.md)
-- [Section 7: Term of office of appointed members of Commission](sections/0007-term-of-office-of-appointed-members-of-commission.md) *(repealed)*
+- [Section 7: Term of office of members of Commission](sections/0007-term-of-office-of-members-of-commission.md) *(repealed)*
 - [Section 8: Extraordinary vacancies](sections/0008-extraordinary-vacancies.md) *(repealed)*
 - [Section 9: Deputies of members](sections/0009-deputies-of-members.md)
 - [Section 10: Deputy Chairperson](sections/0010-deputy-chairperson.md) *(repealed)*
@@ -30,19 +30,19 @@
 - [Section 15B: Restriction on power of Commission to direct staff](sections/0015b-restriction-on-power-of-commission-to-direct-staff.md)
 - [Section 16: Co-ordination schemes](sections/0016-co-ordination-schemes.md) *(repealed)*
 - [Section 17: Commission to make special provision for protection of Crown property, etc](sections/0017-commission-to-make-special-provision-for-protection-of-crown-property.md)
-- [Section 17A: Chief Executive](sections/0017a-chief-executive.md)
-- [Section 17B: Responsibilities of Chief Executive in respect of management](sections/0017b-responsibilities-of-chief-executive-in-respect-of-management.md)
-- [Section 17C: Responsibility of Chief Executive in relation to employment of staff](sections/0017c-responsibility-of-chief-executive-in-relation-to-employment-of-staff.md)
+- [Section 17A: Chief executive](sections/0017a-chief-executive.md)
+- [Section 17B: Responsibilities of chief executive in respect of management](sections/0017b-responsibilities-of-chief-executive-in-respect-of-management.md)
+- [Section 17C: Responsibility of chief executive in relation to employment of staff](sections/0017c-responsibility-of-chief-executive-in-relation-to-employment-of-staff.md)
 - [Section 17CA: Responsibility in regard to conduct](sections/0017ca-responsibility-in-regard-to-conduct.md)
-- [Section 17D: Obligation of Chief Executive to conduct certain consultations](sections/0017d-obligation-of-chief-executive-to-conduct-certain-consultations.md)
-- [Section 17E: Obligation of Chief Executive to conduct review of efficiency and economy of Fire Service](sections/0017e-obligation-of-chief-executive-to-conduct-review-of-efficiency-and-econ.md)
-- [Section 17F: Obligation of Chief Executive to consult with insurance industry on estimated expenditure of Fire Service](sections/0017f-obligation-of-chief-executive-to-consult-with-insurance-industry-on-es.md)
-- [Section 17G: Delegation of functions or powers of Chief Executive](sections/0017g-delegation-of-functions-or-powers-of-chief-executive.md)
-- [Section 17H: Revocation of delegations by Chief Executive](sections/0017h-revocation-of-delegations-by-chief-executive.md)
-- [Section 17I: Conditions of employment of Chief Executive](sections/0017i-conditions-of-employment-of-chief-executive.md)
-- [Section 17J: Removal from office of Chief Executive](sections/0017j-removal-from-office-of-chief-executive.md) *(repealed)*
-- [Section 17K: Acting Chief Executive](sections/0017k-acting-chief-executive.md)
-- [Section 17L: Application of Labour Relations Act 1987 in respect of Chief Executive](sections/0017l-application-of-labour-relations-act-1987-in-respect-of-chief-executive.md) *(repealed)*
+- [Section 17D: Obligation of chief executive to conduct certain consultations](sections/0017d-obligation-of-chief-executive-to-conduct-certain-consultations.md)
+- [Section 17E: Obligation of chief executive to conduct review of efficiency and economy of Fire Service](sections/0017e-obligation-of-chief-executive-to-conduct-review-of-efficiency-and-econ.md)
+- [Section 17F: Obligation of chief executive to consult with insurance industry on estimated expenditure of Fire Service](sections/0017f-obligation-of-chief-executive-to-consult-with-insurance-industry-on-es.md)
+- [Section 17G: Delegation of functions or powers of chief executive](sections/0017g-delegation-of-functions-or-powers-of-chief-executive.md)
+- [Section 17H: Revocation of delegations by chief executive](sections/0017h-revocation-of-delegations-by-chief-executive.md)
+- [Section 17I: Conditions of employment of chief executive](sections/0017i-conditions-of-employment-of-chief-executive.md)
+- [Section 17J: Removal from office of chief executive](sections/0017j-removal-from-office-of-chief-executive.md) *(repealed)*
+- [Section 17K: Acting chief executive](sections/0017k-acting-chief-executive.md)
+- [Section 17L: Application of Labour Relations Act 1987 in respect of chief executive](sections/0017l-application-of-labour-relations-act-1987-in-respect-of-chief-executive.md) *(repealed)*
 - [Section 17M: National Commander](sections/0017m-national-commander.md)
 - [Section 17N: Responsibilities of National Commander](sections/0017n-responsibilities-of-national-commander.md)
 - [Section 17O: Specific responsibilities of National Commander](sections/0017o-specific-responsibilities-of-national-commander.md)
@@ -93,7 +93,7 @@
 - [Section 28: Functions, duties, and powers of Chief Fire Officer](sections/0028-functions-duties-and-powers-of-chief-fire-officer.md)
 - [Section 28A: Functions, duties, and powers of Chief Fire Officer outside of Fire District](sections/0028a-functions-duties-and-powers-of-chief-fire-officer-outside-of-fire-dist.md)
 - [Section 29: Access to land and buildings (other than household units) for pre-incident planning and post-incident investigation](sections/0029-access-to-land-and-buildings-other-than-household-units-for-pre-incide.md)
-- [Section 30: Fire brigade to have use of water in mains, etc](sections/0030-fire-brigade-to-have-use-of-water-in-mains-etc.md)
+- [Section 30: Use of water in mains for fire protection, fire fighting, and hazardous substance emergency purposes](sections/0030-use-of-water-in-mains-for-fire-protection-fire-fighting-and-hazardous.md)
 - [Section 31: Power to erect fire alarms, etc](sections/0031-power-to-erect-fire-alarms-etc.md)
 - [Section 32: Police to assist person in charge of fire brigade](sections/0032-police-to-assist-person-in-charge-of-fire-brigade.md)
 - [Section 33: Volunteer fire police](sections/0033-volunteer-fire-police.md)
@@ -128,7 +128,7 @@
 - [Section 46L: Report in relation to Rural Fire Fighting Fund](sections/0046l-report-in-relation-to-rural-fire-fighting-fund.md)
 - [Section 47: Income of Commission](sections/0047-income-of-commission.md)
 - [Section 47A: Appropriation by Parliament](sections/0047a-appropriation-by-parliament.md) *(repealed)*
-- [Section 47B: Definition of terms *property* and *owner of property*](sections/0047b-definition-of-terms-property-and-owner-of-property.md)
+- [Section 47B: Definition of terms property and owner of property](sections/0047b-definition-of-terms-property-and-owner-of-property.md)
 - [Section 47C: Power to charge for services other than attendance at fire calls](sections/0047c-power-to-charge-for-services-other-than-attendance-at-fire-calls.md)
 - [Section 48: Levy](sections/0048-levy.md)
 - [Section 49: Liability for levy where agents of owners of property negotiate contracts of fire insurance with insurance company not carrying on business in New Zealand](sections/0049-liability-for-levy-where-agents-of-owners-of-property-negotiate-contra.md)
@@ -158,9 +158,11 @@
 - [Section 62C: Operation of Restructuring Fund in 1994/95](sections/0062c-operation-of-restructuring-fund-in-1994-95.md) *(repealed)*
 - [Section 62D: Operation of Restructuring Fund in 1995/96](sections/0062d-operation-of-restructuring-fund-in-1995-96.md) *(repealed)*
 - [Section 62E: Commission to report on expenditure proposals](sections/0062e-commission-to-report-on-expenditure-proposals.md) *(repealed)*
-- [Section 62F: Unexpended money to revert to Levy in Advance Account](sections/0062f-unexpended-money-to-revert-to-levy-in-advance-account.md) *(repealed)*
+- [Section 62F: Unexpended money to revert to levy in Advance Account](sections/0062f-unexpended-money-to-revert-to-levy-in-advance-account.md) *(repealed)*
 
 ### Part 5: Personnel administration
+
+> Heading: repealed, on 1 January 1991, by section 58(1) of the Fire Service Amendment Act 1990 (1990 No 136).
 
 - [Section 63: Obligation to constitute brigades or to attach executive officers and firefighters to operational brigades](sections/0063-obligation-to-constitute-brigades-or-to-attach-executive-officers-and.md)
 - [Section 64: General instructions](sections/0064-general-instructions.md) *(repealed)*
@@ -187,6 +189,9 @@
 - [Section 77: Action to be taken by Commission when alleged breach of good conduct referred to it](sections/0077-action-to-be-taken-by-commission-when-alleged-breach-of-good-conduct-r.md) *(repealed)*
 - [Section 78: Appeal following inquiry into breach of good conduct](sections/0078-appeal-following-inquiry-into-breach-of-good-conduct.md) *(repealed)*
 - [Section 79: Suspension pending hearing of criminal charge](sections/0079-suspension-pending-hearing-of-criminal-charge.md) *(repealed)*
+
+*Appeal Board*
+
 - [Section 80: Appeal Board](sections/0080-appeal-board.md) *(repealed)*
 - [Section 81: Nominated members of Appeal Board](sections/0081-nominated-members-of-appeal-board.md) *(repealed)*
 - [Section 82: Procedure of Appeal Board](sections/0082-procedure-of-appeal-board.md) *(repealed)*
@@ -206,14 +211,14 @@
 - [Section 83J: Restriction on issue of certificates](sections/0083j-restriction-on-issue-of-certificates.md) *(repealed)*
 - [Section 83K: Offences in relation to ballots](sections/0083k-offences-in-relation-to-ballots.md) *(repealed)*
 - [Section 83L: Applications for inquiries](sections/0083l-applications-for-inquiries.md) *(repealed)*
-- [Section 83M: Action by Registrar of Industrial Unions](sections/0083m-action-by-registrar-of-industrial-unions.md) *(repealed)*
+- [Section 83M: Inquiries into ballots](sections/0083m-inquiries-into-ballots.md) *(repealed)*
 - [Section 83N: Ballot papers, etc, to be preserved](sections/0083n-ballot-papers-etc-to-be-preserved.md) *(repealed)*
 - [Section 83O: Enforcement of service organisation membership clauses](sections/0083o-enforcement-of-service-organisation-membership-clauses.md) *(repealed)*
 - [Section 83P: Application for exemption from membership of service organisation](sections/0083p-application-for-exemption-from-membership-of-service-organisation.md) *(repealed)*
 - [Section 83Q: Intervention by other service organisations or unions or central organisation of workers](sections/0083q-intervention-by-other-service-organisations-or-unions-or-central-organ.md) *(repealed)*
 - [Section 83R: Discrimination](sections/0083r-discrimination.md) *(repealed)*
 - [Section 83S: Right to become member of service organisation](sections/0083s-right-to-become-member-of-service-organisation.md) *(repealed)*
-- [Section 84: New Section inserted in Industrial Relations Act 1973](sections/0084-new-section-inserted-in-industrial-relations-act-1973.md) *(repealed)*
+- [Section 84: New section inserted in Industrial Relations Act 1973](sections/0084-new-section-inserted-in-industrial-relations-act-1973.md) *(repealed)*
 - [Section 85: Application of this Part](sections/0085-application-of-this-part.md) *(repealed)*
 
 ### Part 7: Miscellaneous provisions
@@ -230,5 +235,5 @@
 ### Schedules
 
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
-- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md) *(repealed)*
+- [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Categories of property exempted from Fire Service levy](schedules/0003-categories-of-property-exempted-from-fire-service-levy.md)

@@ -14,19 +14,18 @@
 
 - **(6)**
 
-- **(7)** The New Zealand Fire Service Commission shall be deemed to be a local authority for the purposes of Part 2 of the Public Works Act 1981, and the Reserves Act 1977,.
+- **(7)** The New Zealand Fire Service Commission shall be deemed to be a local authority for the purposes of Part 2 of the Public Works Act 1981 and the Reserves Act 1977.
 
 - **(8)**
 
 ## History
 
-- Subsection (2) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (6) was repealed, as from 1 January 1991, by section 4 Fire Service Amendment Act 1990 (1990 No 136).
-- Subsection (7) was substituted, as from 20 October 1978, by section 3 Fire Service Amendment Act 1978 (1978 No 49).
-- Subsection (7) was amended, as from 1 February 1982, by section 247(4) Public Works Act 1981 (1981 No 35) by inserting the words Part 2 of the Public Works Act 1981.
-- Subsection (7) was amended, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69) by omitting the words and the Town and Country Planning Act 1977.
-- Subsection (7) was amended, as from 1 July 1998, by section 2(1) Fire Service Amendment Act 1998 (1998 No 13) by omitting the words the Local Authorities Loans Act 1956,.
-- Subsection (7) was amended, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10) by omitting the words the Public Finance Act 1977,.
-- Subsection (8) was inserted, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).
-- Subsection (8) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 4(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 4(6): repealed, on 1 January 1991, by section 4 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 4(7): substituted, on 20 October 1978, by section 3 of the Fire Service Amendment Act 1978 (1978 No 49).
+- Section 4(7): amended, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
+- Section 4(7): amended, on 1 July 1998, by section 2(1) of the Fire Service Amendment Act 1998 (1998 No 13).
+- Section 4(7): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 4(7): amended, on 1 February 1982, by section 247(4) of the Public Works Act 1981 (1981 No 35).
+- Section 4(8): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -8,4 +8,4 @@ An evacuation scheme is to be treated as having been approved under section 21C 
 
 ## History
 
-- Sections 21B to 21I were inserted, as from 1 October 2006, by section 8 Fire Service Amendment Act 2005 (2005 No 52). *See* clause 2 Fire Service Amendment Act Commencement Order 2006 (SR 2006/122).
+- Section 21I: inserted, on 1 October 2006, by section 8 of the Fire Service Amendment Act 2005 (2005 No 52).

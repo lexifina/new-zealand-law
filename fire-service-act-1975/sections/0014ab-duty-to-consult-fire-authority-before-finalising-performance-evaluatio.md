@@ -12,4 +12,4 @@ In performing its function under section 14A(2)(m), the National Rural Fire Auth
 
 ## History
 
-- Section 14AB was inserted, as from 17 May 2005, by section 5 Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14AB: inserted, on 17 May 2005, by section 5 of the Fire Service Amendment Act 2005 (2005 No 52).

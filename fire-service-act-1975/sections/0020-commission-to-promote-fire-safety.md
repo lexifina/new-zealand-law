@@ -4,6 +4,6 @@
 
 - **(2)** In so promoting fire safety, the Commission shall be concerned to—
 
-  - **(a)** Reduce continually the incidence of fire and the attendant risk to life and property:
+  - **(a)** reduce continually the incidence of fire and the attendant risk to life and property:
 
-  - **(b)** Achieve unity and completeness of fire safety law and practice.
+  - **(b)** achieve unity and completeness of fire safety law and practice.

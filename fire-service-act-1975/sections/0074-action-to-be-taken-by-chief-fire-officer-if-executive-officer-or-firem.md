@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 74 to 78 were repealed, as from 1 January 1991, by section 56(1) Fire Service Amendment Act 1990 (1990 No 136).
+- Section 74: repealed, on 1 January 1991, by section 56(1) of the Fire Service Amendment Act 1990 (1990 No 136).

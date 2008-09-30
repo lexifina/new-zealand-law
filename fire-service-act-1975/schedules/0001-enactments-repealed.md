@@ -1,17 +1,19 @@
 # Schedule 1: Enactments repealed
 
-*Made under Section 93(1)*
+*Made under s 93(1)*
 
-1968, No 35—The Estate and Gift Duties Act 1968:
-Section 73(2)(g).
+### Estate and Gift Duties Act 1968 (1968 No 35)
 
-1971, No 26—The Estate and Gift Duties Amendment Act 1971:
-Section 6.
+*Amendment(s) incorporated in the Act(s).*
 
-1972, No 119—The Fire Services Act 1972.
+### Estate and Gift Duties Amendment Act 1971 (1971 No 26)
 
-1974, No 25—The Fire Services Amendment Act 1974.
+*Amendment(s) incorporated in the Act(s).*
 
-1974, No 85—The Fire Services Amendment Act (No 2) 1974
+### Fire Services Act 1972 (1972 No 119)
 
-1975, No 6—The Fire Services Amendment Act 1975.
+### Fire Services Amendment Act 1974 (1974 No 25)
+
+### Fire Services Amendment Act (No 2) 1974 (1974 No 85)
+
+### Fire Services Amendment Act 1975 (1975 No 6)

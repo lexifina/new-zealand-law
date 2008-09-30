@@ -1,16 +1,16 @@
 # Section 15: Restrictions on delegation
 
-- **(1)** The Commission may delegate its functions and powers under this Act or the Forest and Rural Fires Act 1977 only to the Chief Executive.
+- **(1)** The Commission may delegate its functions and powers under this Act or the Forest and Rural Fires Act 1977 only to the chief executive.
 
 - **(2)** Subsection (1) applies despite section 73(1) of the Crown Entities Act 2004.
 
 - **(3)** The Commission may not delegate—
 
-  - **(a)** The power to enter into an agreement under section 34 or section 36 or section 36A of this Act:
+  - **(a)** the power to enter into an agreement under section 34 or section 36 or section 36A:
 
   - **(b)**
 
-  - **(c)** The power to borrow money that it may have under sections 160 and 162 of the Crown Entities Act 2004:
+  - **(c)** the power to borrow money that it may have under sections 160 and 162 of the Crown Entities Act 2004:
 
   - **(d)**
 
@@ -30,13 +30,18 @@
 
 ## History
 
-- Subsection (1) was amended, as from 20 October 1978, by section 5 Fire Service Amendment Act 1978 (1978 No 49) by inserting the words or of any defence fire brigade.
-- Section 15 was substituted, as from 1 January 1991, by section 13 Fire Service Amendment Act 1990 (1990 No 136).
-- The heading to section 15 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (1) and (2) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words The Commission may not delegate for the words Subject to subsection (4) of this section, no delegation under this section shall include.
-- Subsection (3)(b) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3)(c) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words that it may have under sections 160 and 162 of the Crown Entities Act 2004.
-- Subsection (3)(d) to (f) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (5) to (8) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 15: substituted, on 1 January 1991, by section 13 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 15 heading: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(3)(b): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(3)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(3)(d): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(3)(e): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(3)(f): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(7): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(8): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

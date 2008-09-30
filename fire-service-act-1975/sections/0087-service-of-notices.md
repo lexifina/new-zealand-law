@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 87 was substituted, as from 19 December 2002, by section 16 Fire Service Amendment Act 2002 (2002 No 65).
+- Section 87: substituted, on 19 December 2002, by section 16 of the Fire Service Amendment Act 2002 (2002 No 65).

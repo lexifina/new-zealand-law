@@ -2,19 +2,19 @@
 
 - **(1)**
 
-- **(2)** Any person who, immediately before the 1st day of April 1976, was an employee, employed solely on fire service duties, of—
+- **(2)** Any person who, immediately before 1 April 1976, was an employee, employed solely on fire service duties, of—
 
-  - **(a)** The Fire Service Commission; or
+  - **(a)** the Fire Service Commission; or
 
-  - **(b)** The Public Service employed in the service of the Fire Service Commission; or
+  - **(b)** the Public Service employed in the service of the Fire Service Commission; or
 
-  - **(c)** Any Fire Board; or
+  - **(c)** any Fire Board; or
 
-  - **(d)** Any territorial authority acting in its capacity as an Urban Fire Authority—
+  - **(d)** any territorial authority acting in its capacity as an Urban Fire Authority—
 
-  shall be deemed to be appointed and employed by the New Zealand Fire Service Commission in accordance with subsection (1) of this section at that date:
+  shall be deemed to be appointed and employed by the New Zealand Fire Service Commission in accordance with subsection (1) at that date:
 
-  Provided that, in the case of a person to whom paragraph (b) of this subsection applies, he may apply, on or before the 30th day of September 1976, to remain as an officer of the Public Service, in which case the State Services Commission shall endeavour to find him suitable employment in the Public Service.
+  provided that, in the case of a person to whom paragraph (b) applies, he may apply, on or before 30 September 1976, to remain as an officer of the Public Service, in which case the State Services Commission shall endeavour to find him suitable employment in the Public Service.
 
 - **(3)**
 
@@ -30,6 +30,9 @@
 
 ## History
 
-- Subsections (1) and (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words its employees for the words any staff so employed.
-- Subsections (6) to (8) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 18(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 18(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 18(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 18(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 18(7): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 18(8): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

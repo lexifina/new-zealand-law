@@ -8,9 +8,9 @@
 
 - **(4)** The power of the National Rural Fire Officer to delegate under this section—
 
-  - **(a)** Is subject to any prohibitions, restrictions, or conditions contained in any other Act (except the Crown Entities Act 2004) in relation to the delegation of the National Rural Fire Officer's functions or powers; but
+  - **(a)** is subject to any prohibitions, restrictions, or conditions contained in any other Act (except the Crown Entities Act 2004) in relation to the delegation of the National Rural Fire Officer's functions or powers; but
 
-  - **(b)** Shall not limit any power of delegation conferred on the National Rural Fire Officer by any other Act.
+  - **(b)** shall not limit any power of delegation conferred on the National Rural Fire Officer by any other Act.
 
 - **(5)** Every person purporting to act pursuant to any delegation under this section shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
@@ -24,6 +24,7 @@
 
 ## History
 
-- Sections 17A to 17ZE were inserted, as from 1 January 1991, by section 15 Fire Service Amendment Act 1990 (1990 No 136).
-- Subsection (4)(a) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words (except the Crown Entities Act 2004) after the words other Act.
-- Subsections (8) and (9) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 17Z: inserted, on 1 January 1991, by section 15 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 17Z(4)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17Z(8): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17Z(9): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

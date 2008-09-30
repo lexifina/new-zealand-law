@@ -1,15 +1,15 @@
 # Section 2A: Act to bind Crown
 
-- **(1)** Subject to subsection (2) of this section, and except as expressly provided in this Act, this Act binds the Crown.
+- **(1)** Subject to subsection (2), and except as expressly provided in this Act, this Act binds the Crown.
 
 - **(2)** Except as expressly provided in any agreement made under this Act, nothing in this Act applies to—
 
-  - **(a)** Any defence area; or
+  - **(a)** any defence area; or
 
-  - **(b)** Any defence fire brigade; or
+  - **(b)** any defence fire brigade; or
 
-  - **(c)** Any member of the New Zealand Defence Force within any defence area.
+  - **(c)** any member of the New Zealand Defence Force within any defence area.
 
 ## History
 
-- Section 2A was inserted, as from 1 January 1991, by section 3(1) Fire Service Amendment Act 1990 (1990 No 136).
+- Section 2A: inserted, on 1 January 1991, by section 3(1) of the Fire Service Amendment Act 1990 (1990 No 136).

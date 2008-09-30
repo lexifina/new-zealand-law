@@ -4,31 +4,31 @@
 
 - **(2)** The principal functions of the Commission, in its capacity as the National Rural Fire Authority, shall be—
 
-  - **(a)** To advise the Minister of rural fire matters relating to—
+  - **(a)** to advise the Minister of rural fire matters relating to—
 
-    - **(i)** This Act; or
+    - **(i)** this Act; or
 
-    - **(ii)** The Forest and Rural Fires Act 1977; or
+    - **(ii)** the Forest and Rural Fires Act 1977; or
 
-    - **(iii)** Any other Act:
+    - **(iii)** any other Act:
 
-  - **(b)** To perform the functions conferred on the National Rural Fire Authority by this Act or the Forest and Rural Fires Act 1977 or any other Act:
+  - **(b)** to perform the functions conferred on the National Rural Fire Authority by this Act or the Forest and Rural Fires Act 1977 or any other Act:
 
-  - **(c)** To consult with all national organisations (including Government Departments and Crown agencies) which function as Fire Authorities, and with those organisations which represent the interests of different classes of Fire Authorities:
+  - **(c)** to consult with all national organisations (including government departments and Crown agencies) which function as Fire Authorities, and with those organisations which represent the interests of different classes of Fire Authorities:
 
-  - **(d)** To co-ordinate all matters relating to national rural fire control:
+  - **(d)** to co-ordinate all matters relating to national rural fire control:
 
   - **(e)**
 
-  - **(f)** To co-ordinate the operation of a national rural fire weather index, and to co-ordinate a national and regional system of rural fire hazard prediction and warnings:
+  - **(f)** to co-ordinate the operation of a national rural fire weather index, and to co-ordinate a national and regional system of rural fire hazard prediction and warnings:
 
-  - **(g)** To promote and encourage research in matters relating to rural fire control:
+  - **(g)** to promote and encourage research in matters relating to rural fire control:
 
-  - **(h)** To promote and encourage the training and education of persons engaged in rural fire control (including those so engaged as principal rural fire officers or rural fire officers under the Forest and Rural Fires Act 1977):
+  - **(h)** to promote and encourage the training and education of persons engaged in rural fire control (including those so engaged as principal rural fire officers or rural fire officers under the Forest and Rural Fires Act 1977):
 
-  - **(i)** To make such grants or other assistance available, as the Commission thinks fit, to any Fire Authority:
+  - **(i)** to make such grants or other assistance available, as the Commission thinks fit, to any Fire Authority:
 
-  - **(j)** To facilitate effective regional rural fire co-ordination.
+  - **(j)** to facilitate effective regional rural fire co-ordination:
 
   - **(k)** to set, in consultation with Fire Authorities, minimum standards for Fire Authorities in relation to the following matters:
 
@@ -46,7 +46,9 @@
 
 ## History
 
-- Sections 14A and 14B were inserted, as from 1 January 1991, by section 12 Fire Service Amendment Act 1990 (1990 No 136).
-- Subsection (2)(e) was repealed, as from 17 May 2005, by section 4(1) Fire Service Amendment Act 2005 (2005 No 52).
-- Subsection (2)(j) was amended, as from 17 May 2005, by section 4(2) Fire Service Amendment Act 2005 (2005 No 52) by omitting the words for the purpose of approval of rural fire plans prepared by Fire Authorities.
-- Subsection (2)(k) to (2)(m) were inserted, as from 17 May 2005, by section 4(3) Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A: inserted, on 1 January 1991, by section 12 of the Fire Service Amendment Act 1990 (1990 No 136).
+- Section 14A(2)(e): repealed, on 17 May 2005, by section 4(1) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)(j): amended, on 17 May 2005, by section 4(2) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)(k): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)(l): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 14A(2)(m): added, on 17 May 2005, by section 4(3) of the Fire Service Amendment Act 2005 (2005 No 52).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 24 and 25 were substituted, and sections 24A and 25A were inserted, as from 1 January 1991, by section 18 Fire Service Amendment Act 1990 (1990 No 136).
+- Section 24: substituted, on 1 January 1991, by section 18 of the Fire Service Amendment Act 1990 (1990 No 136).
