@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **biofuel** has the meaning given by section 1B of the Energy (Fuels, Levies, and References) Act 1989
+
   **Chief executive** means the chief executive of the Ministry of Transport; and, in relation to any particular function, duty, or power of the chief executive under this Act, includes any person for the time being authorised to exercise or perform that function, duty, or power
 
 > Chief executive: this definition was inserted, as from 1 April 1988, by section 2(1) Road User Charges Amendment Act 1988 (1988 No 46).
@@ -82,13 +84,11 @@
 
   **Petrol** means—
 
-  - **(a)** Any motor spirits on which motor spirits duty is imposed; and
+  - **(a)** Any motor spirits on which motor spirits duty is imposed, including motor spirits that are blended with a biofuel; and
 
   - **(b)** Compressed natural gas and liquefied petroleum gas on which sales tax is imposed;—
 
   but does not include diesel or electricity
-
-> Petrol: this definition was inserted, as from 23 November 1979, by section 4(2) Road User Charges Amendment Act 1979 (1979 No 65). It was substituted, as from 1 April 1982, by section 2(1) Road User Charges Amendment Act 1981 (1981 No 29) and further substituted, as from 1 October 1982, by section 4(1) Transport Amendment Act (No 2) 1982 (1982 No 10).
 
   **Prescribed** means prescribed by regulations made under this Act
 
@@ -168,5 +168,8 @@
 
 ## History
 
+- Section 2(1) *biofuel*: inserted, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Petrol: this definition was inserted, as from 23 November 1979, by section 4(2) Road User Charges Amendment Act 1979 (1979 No 65). It was substituted, as from 1 April 1982, by section 2(1) Road User Charges Amendment Act 1981 (1981 No 29) and further substituted, as from 1 October 1982, by section 4(1) Transport Amendment Act (No 2) 1982 (1982 No 10).
+- Section 2(1) *petrol* paragraph (a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Subsection (3) was amended, as from 22 December 1980, by section 5 Road User Charges Amendment Act 1980 (1980 No 71).
 - Subsection (3) was repealed, as from 1 October 1989, by section 3(1) Road User Charges Amendment Act 1989 (1989 No 79).
