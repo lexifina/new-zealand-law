@@ -4,4 +4,4 @@ Every person commits an offence and is liable on summary conviction to imprisonm
 
 ## History
 
-- Section 47 was amended, as from 1 November 1992, by section 24 Arms Amendment Act 1992 (1992 No 95) by substituting the expression $3,000 for the expression $1,000.
+- Section 47: amended, on 1 November 1992, by section 24 of the Arms Amendment Act 1992 (1992 No 95).

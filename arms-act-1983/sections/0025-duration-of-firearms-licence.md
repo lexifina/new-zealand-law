@@ -8,5 +8,6 @@
 
 ## History
 
-- Section 25 was substituted, as from 1 November 1992, by section 9 Arms Amendment Act 1992 (1992 No 95).
-- Subsections (2) and (3) were inserted, as from 15 November 2000, by section 4 Arms Amendment Act 2000 (2000 No 53).
+- Section 25(1): substituted, on 1 November 1992, by section 9 of the Arms Amendment Act 1992 (1992 No 95).
+- Section 25(2): added, on 15 November 2000, by section 4 of the Arms Amendment Act 2000 (2000 No 53).
+- Section 25(3): added, on 15 November 2000, by section 4 of the Arms Amendment Act 2000 (2000 No 53).

@@ -2,132 +2,123 @@
 
 In this Act, unless the context otherwise requires,—
 
-**Airgun** includes—
+**airgun** includes—
 
-- **(a)** Any air rifle; and
+- **(a)** any air rifle; and
 
-- **(b)** Any air pistol; and
+- **(b)** any air pistol; and
 
-- **(c)** Any weapon from which, by the use of gas or compressed air (and not by force of explosive), any shot, bullet, missile, or other projectile can be discharged:
+- **(c)** any weapon from which, by the use of gas or compressed air (and not by force of explosive), any shot, bullet, missile, or other projectile can be discharged
 
-**Anti-personnel mine** has the meaning given to it by section 3 of the Anti-Personnel Mines Prohibition Act 1998
+**anti-personnel mine** has the meaning given to it by section 3 of the Anti-Personnel Mines Prohibition Act 1998
 
-> Anti-personnel mine: this definition was inserted, as from 9 December 1998, by section 28 Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+**antique firearm** means—
 
-**Antique firearm** means—
+- **(a)** any firearm that—
 
-- **(a)** Any firearm that—
+  - **(i)** is held in the possession of any person solely as an antique (but not as a copy or replica of an antique); and
 
-  - **(i)** Is held in the possession of any person solely as an antique (but not as a copy or replica of an antique); and
+  - **(ii)** is not designed for firing, and is not capable of firing, rimfire or centrefire cartridge ammunition; or
 
-  - **(ii)** Is not designed for firing, and is not capable of firing, rimfire or centrefire cartridge ammunition; or
+- **(b)** any firearm declared by regulations made under this Act to be an antique firearm for the purposes of this Act
 
-- **(b)** Any firearm declared by regulations made under this Act to be an antique firearm for the purposes of this Act:
-
-> Antique firearm: this definition was substituted, as from 1 November 1992, by section 2(1) Arms Amendment Act 1992 (1992 No 95).
-
-**Arms Office** means any police station or police office appointed as such by the Commissioner
+**arms office** means any Police station or Police office appointed as such by the Commissioner
 
 **Commissioner** means the Commissioner of Police
 
-**Explosive**—
+**explosive**—
 
-- **(a)** Means any substance or mixture or combination of substances which in its normal state is capable either of decomposition at such rapid rate as to result in an explosion or of producing a pyrotechnic effect; and
+- **(a)** means any substance or mixture or combination of substances which in its normal state is capable either of decomposition at such rapid rate as to result in an explosion or of producing a pyrotechnic effect; and
 
-- **(b)** Without limiting paragraph (a) of this definition, includes gunpowder, nitroglycerine, dynamite, gun-cotton, blasting powder, fulminate of mercury or of other metals, coloured flares, fog signals, fuses, rockets, percussion caps, detonators, cartridges, and ammunition of all descriptions; and
+- **(b)** without limiting paragraph (a), includes gunpowder, nitroglycerine, dynamite, gun-cotton, blasting powder, fulminate of mercury or of other metals, coloured flares, fog signals, fuses, rockets, percussion caps, detonators, cartridges, and ammunition of all descriptions; and
 
-- **(c)** Without limiting paragraph (a) or paragraph (b) of this definition, includes any device, contrivance, or article, which uses any substance or mixture or combination of substances to which paragraph (a) or paragraph (b) of this definition applies as an integral part of it for the purposes of producing an explosion or a ballistic or pyrotechnic effect; but does not include a firearm; and
+- **(c)** without limiting paragraph (a) or paragraph (b), includes any device, contrivance, or article, which uses any substance or mixture or combination of substances to which paragraph (a) or paragraph (b) applies as an integral part of it for the purposes of producing an explosion or a ballistic or pyrotechnic effect; but does not include a firearm; and
 
-- **(d)** Does not include any firework as defined in section 2 of the Hazardous Substances and New Organisms Act 1996:
+- **(d)** does not include any firework as defined in section 2 of the Hazardous Substances and New Organisms Act 1996
 
-> Explosive: paragraph (d) of this definition was substituted, as from 2 July 2001, by section 149 Hazardous Substances and New Organisms Act 1996 (1996 No 30). *See* Parts 11 to 16 of that Act (comprising sections 151 to 259) as to the transitional provisions. *See* clause 2 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
+**firearm**—
 
-**Firearm**—
+- **(a)** means anything from which any shot, bullet, missile, or other projectile can be discharged by force of explosive; and
 
-- **(a)** Means anything from which any shot, bullet, missile, or other projectile can be discharged by force of explosive; and
+- **(b)** includes—
 
-- **(b)** Includes—
+  - **(i)** anything that has been adapted so that it can be used to discharge a shot, bullet, missile, or other projectile by force of explosive; and
 
-  - **(i)** Anything that has been adapted so that it can be used to discharge a shot, bullet, missile, or other projectile by force of explosive; and
+  - **(ii)** anything which is not for the time being capable of discharging any shot, bullet, missile, or other projectile but which, by its completion or the replacement of any component part or parts or the correction or repair of any defect or defects, would be a firearm within the meaning of paragraph (a) or subparagraph (i); and
 
-  - **(ii)** Anything which is not for the time being capable of discharging any shot, bullet, missile, or other projectile but which, by its completion or the replacement of any component part or parts or the correction or repair of any defect or defects, would be a firearm within the meaning of paragraph (a) of this definition or subparagraph (i) of this paragraph; and
+  - **(iii)** anything (being a firearm within the meaning of paragraph (a) or subparagraph (i)) which is for the time being dismantled or partially dismantled; and
 
-  - **(iii)** Anything (being a firearm within the meaning of paragraph (a) of this definition or subparagraph (i) of this paragraph) which is for the time being dismantled or partially dismantled; and
+  - **(iv)** any specially dangerous airgun
 
-  - **(iv)** Any specially dangerous airgun:
+**firearms licence** means a firearms licence issued under section 24
 
-**Firearms licence** means a firearms licence issued under section 24 of this Act
+**imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
 
-**Imitation firearm** means anything that has the appearance of being a firearm capable of discharging any shot, bullet, missile, or other projectile, whether or not it is capable of discharging any shot, bullet, missile, or other projectile
+**kea gun** means a single shot pistol that is chambered for a .410 inch shot cartridge
 
-**Kea gun** means a single shot pistol that is chambered for a .410 inch shot cartridge
+**licensed dealer** means a holder of a dealer's licence issued under this Act
 
-**Licensed dealer** means a holder of a dealer's licence issued under this Act
+**member of the Police** means a Police employee within the meaning of section 4 of the Policing Act 2008
 
-**Member of the Police** means—
+**military style semi-automatic firearm** means—
 
-- **(a)** A sworn member of the Police of New Zealand of any rank; and
+- **(a)** a firearm which, after being loaded, fires, ejects, and chambers a cartridge with each pull of the trigger; but
 
-- **(b)** Every non-sworn member of the Police of New Zealand issued, under section 6(2) of the Police Act 1958, with a warrant to exercise any particular power, function, or duty of a member of the Police under this Act (except a power to arrest or search any person):
+- **(b)** does not include—
 
-> Member of the Police: This definition was substituted, as from 1 November 1992, by section 2(2) Arms Amendment Act 1992 (1992 No 95).
+  - **(i)** a pistol; or
 
-**Military style semi-automatic firearm** means—
+  - **(ii)** a semi-automatic firearm that, with its magazine (if any), is maintained at all times in a sporting configuration
 
-- **(a)** A firearm which, after being loaded, fires, ejects, and chambers a cartridge with each pull of the trigger; but
+**part**—
 
-- **(b)** Does not include—
+- **(a)** in relation to a pistol, restricted weapon, or military style semi-automatic firearm, includes any thing, such as a butt, stock, magazine, silencer, or sight, which, while not essential for the discharge by a pistol, restricted weapon, or military style semi-automatic firearm of any shot, bullet, missile, or other projectile, is designed or intended to be an integral part of a pistol, restricted weapon, or military style semi-automatic firearm; and
 
-  - **(i)** A pistol; or
+- **(b)** in relation to any other firearm, means the action for that firearm
 
-  - **(ii)** A semi-automatic firearm that, with its magazine (if any), is maintained at all times in a sporting configuration:
+**pistol** means any firearm that is designed or adapted to be held and fired with 1 hand; and includes any firearm that is less than 762 millimetres in length
 
-> Military style semi-automatic firearm: this definition was inserted, as from 1 November 1992, by section 2(2) Arms Amendment Act 1992 (1992 No 95).
+**public place** has the meaning given to it by section 2 of the Summary Offences Act 1981
 
-**Part**—
+**restricted weapon** means any weapon, whether a firearm or not, declared by the Governor-General, by Order in Council made under section 4, to be a restricted weapon
 
-- **(a)** In relation to a pistol, restricted weapon, or military style semi-automatic firearm, includes any thing, such as a butt, stock, magazine, silencer, or sight, which, while not essential for the discharge by a pistol, restricted weapon, or military style semi-automatic firearm of any shot, bullet, missile, or other projectile, is designed or intended to be an integral part of a pistol, restricted weapon, or military style semi-automatic firearm; and
+**sale** includes—
 
-- **(b)** In relation to any other firearm, means the action for that firearm:
+- **(a)** barter; and
 
-> Part: this definition was inserted, as from 1 November 1992, by section 2(2) Arms Amendment Act 1992 (1992 No 95).
+- **(b)** offering or attempting to sell, or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and **to sell** has a corresponding meaning
 
-**Pistol** means any firearm that is designed or adapted to be held and fired with one hand; and includes any firearm that is less than 762 millimetres in length
+**specially dangerous airgun** means any airgun declared by the Governor-General, by Order in Council made under section 4, to be a specially dangerous airgun
 
-**Public place** has the meaning given to it by section 2 of the Summary Offences Act 1981
+**sporting configuration**, in relation to a semi-automatic firearm, means being without any of the following features:
 
-**Restricted weapon** means any weapon, whether a firearm or not, declared by the Governor-General, by Order in Council made under section 4 of this Act, to be a restricted weapon
+- **(a)** a folding or telescopic butt:
 
-**Sale** includes—
+- **(b)** a magazine that is capable of holding, or that, by its appearance, indicates that it is capable of holding,—
 
-- **(a)** Barter; and
+  - **(i)** in the case of a magazine designed to hold .22 inch rimfire cartridges, more than 15 cartridges; or
 
-- **(b)** Offering or attempting to sell, or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or allowing to be sold, offered, or exposed for sale; and **to sell** has a corresponding meaning:
+  - **(ii)** in any other case, more than 7 cartridges:
 
-**Specially dangerous airgun** means any airgun declared by the Governor-General, by Order in Council made under section 4 of this Act, to be a specially dangerous airgun.
+- **(c)** bayonet lugs:
 
-**Sporting configuration**, in relation to a semi-automatic firearm, means being without any of the following features
+- **(d)** a military pattern free-standing pistol grip:
 
-- **(a)** A folding or telescopic butt:
+- **(e)** a flash suppressor
 
-- **(b)** A magazine that is capable of holding, or that, by its appearance, indicates that it is capable of holding,—
-
-  - **(i)** In the case of a magazine designed to hold .22 inch rimfire cartridges, more than 15 cartridges; or
-
-  - **(ii)** In any other case, more than 7 cartridges:
-
-- **(c)** Bayonet lugs:
-
-- **(d)** A military pattern free-standing pistol grip:
-
-- **(e)** A flash suppressor:
-
-> Sporting configuration: this definition was inserted, as from 1 November 1992, by section 2(2) Arms Amendment Act 1992 (1992 No 95).
-
-**Working day** means any day of the week other than—
+**working day** means any day of the week other than—
 
 - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-- **(b)** A day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
+- **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
-> Working day: this definition was inserted, as from 1 November 1992, by section 2(2) Arms Amendment Act 1992 (1992 No 95).
+## History
+
+- Section 2 *anti-personnel mine*: inserted, on 9 December 1998, by section 28 of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 2 *antique firearm*: substituted, on 1 November 1992, by section 2(1) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2 *explosive* paragraph (d): substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 2 *member of the Police*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 2 *military style semi-automatic firearm*: inserted, on 1 November 1992, by section 2(2) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2 *part*: inserted, on 1 November 1992, by section 2(2) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2 *sporting configuration*: added, on 1 November 1992, by section 2(3) of the Arms Amendment Act 1992 (1992 No 95).
+- Section 2 *working day*: added, on 1 November 1992, by section 2(3) of the Arms Amendment Act 1992 (1992 No 95).

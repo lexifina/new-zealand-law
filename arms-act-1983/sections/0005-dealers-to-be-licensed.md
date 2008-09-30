@@ -2,9 +2,9 @@
 
 - **(1)** No person shall—
 
-  - **(a)** In the way of his business, sell any firearm, airgun, pistol, or restricted weapon; or
+  - **(a)** in the way of his business, sell any firearm, airgun, pistol, or restricted weapon; or
 
-  - **(b)** Manufacture for sale any firearm, airgun, pistol, or restricted weapon,—
+  - **(b)** manufacture for sale any firearm, airgun, pistol, or restricted weapon,—
 
   unless he is the holder of a dealer's licence issued to him under this Act by a commissioned officer of Police.
 
@@ -14,8 +14,8 @@
 
 - **(3A)** Despite subsections (1) to (3), no dealer's licence is to be issued for the carrying on of business as a dealer in, or manufacturer for sale of, anti-personnel mines.
 
-- **(4)** Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection (1) of this section.
+- **(4)** Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $1,000 who contravenes subsection (1).
 
 ## History
 
-- Subsection (3A) was inserted, as from 9 December 1998, by section 30(1) Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
+- Section 5(3A): inserted, on 9 December 1998, by section 30(1) of the Anti-Personnel Mines Prohibition Act 1998 (1998 No 111).
