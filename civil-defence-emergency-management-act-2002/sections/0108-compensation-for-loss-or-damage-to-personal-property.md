@@ -10,7 +10,7 @@
 
 - **(3)** Subsection (1) does not apply to any loss of or damage to property to the extent to which that loss or damage is covered by a contract of insurance.
 
-- **(4)** A person is not entitled to receive any compensation under subsection (1) to the extent to which the person has recovered, or, having regard to the circumstances of the case, may reasonably be expected to recover, any damages, compensation, or ex gratia payment for the loss or damage.
+- **(4)** A person is not entitled to receive any compensation under subsection (1) to the extent to which the person has recovered, or, having regard to the circumstances of the case, may reasonably be expected to recover, any damages, compensation, or *ex gratia* payment for the loss or damage.
 
 - **(5)** Any compensation payable under subsection (1) must be paid by—
 

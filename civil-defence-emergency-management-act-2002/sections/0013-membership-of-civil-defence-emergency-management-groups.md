@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (4) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by inserting the words mayor or before the word chairperson in both places that it occurs. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 13(4): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

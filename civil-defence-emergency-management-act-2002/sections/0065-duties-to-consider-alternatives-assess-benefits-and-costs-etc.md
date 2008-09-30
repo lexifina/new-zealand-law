@@ -6,9 +6,7 @@
 
     - **(i)** the extent, if any, to which the provisions or regulations are necessary to achieve the purpose of this Act; and
 
-    - **(ii)** other means in addition to or in place of the provisions or
-
-    regulations that, under this Act or any other enactment, may be used in achieving the purpose of this Act, including the provision of information, services, or incentives; and
+    - **(ii)** other means in addition to or in place of the provisions or regulations that, under this Act or any other enactment, may be used in achieving the purpose of this Act, including the provision of information, services, or incentives; and
 
     - **(iii)** the reasons for and against proposing, recommending, or adopting the proposed provisions or regulations and the principal alternative means available, or of taking no action if this Act does not require otherwise; and
 

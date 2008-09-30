@@ -4,7 +4,7 @@
 
   - **(a)** has publicly notified the proposed plan by—
 
-    - **(i)** publishing a notice in the *Gazette* ; and
+    - **(i)** publishing a notice in the *Gazette*; and
 
     - **(ii)** publishing a notice in 1 or more daily newspapers circulating in the major metropolitan areas; and
 

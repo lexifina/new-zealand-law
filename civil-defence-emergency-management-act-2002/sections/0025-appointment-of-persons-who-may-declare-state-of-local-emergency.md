@@ -12,4 +12,4 @@
 
 - **(4)** If no appointed person is or is likely to be able to exercise his or her functions, duties, and powers under this Act, a representative of any member of the Group may exercise the power to declare a state of local emergency.
 
-- **(5)** Despite subsections (1) to (4), the Mayor of a territorial authority, or an elected member of the territorial authority designated to act on behalf of the Mayor if the Mayor is absent, may declare a state of local emergency that covers the district of that territorial authority.
+- **(5)** Despite subsections (1) to (4), the mayor of a territorial authority, or an elected member of the territorial authority designated to act on behalf of the mayor if the mayor is absent, may declare a state of local emergency that covers the district of that territorial authority.

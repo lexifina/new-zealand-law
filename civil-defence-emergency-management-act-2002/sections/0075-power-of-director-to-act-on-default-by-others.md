@@ -10,6 +10,10 @@
 
 - **(5)** Public money so paid, together with reasonable costs for administration, is recoverable as a debt due to the Crown from the Civil Defence Emergency Management Group or person responsible for performing the function or duty, or may be deducted from any money payable by the Crown to that debtor.
 
-- **(6)** All money recovered from a debtor under this section, or deducted under subsection (5), must be paid into the Crown Bank Account or a departmental bank account.
+- **(6)** All money recovered from a debtor under this section, or deducted under subsection (5), must be paid into a Crown Bank Account or a departmental bank account.
 
 - **(7)** Nothing in this section limits the powers of the Minister under section 29.
+
+## History
+
+- Section 75(6): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

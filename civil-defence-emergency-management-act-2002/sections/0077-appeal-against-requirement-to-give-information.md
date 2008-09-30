@@ -4,6 +4,6 @@
 
 - **(2)** The appeal must be brought within 10 working days after the date on which the requirement to give information was imposed, or within any further time that a District Court may allow.
 
-- **(3)** The Court must inquire into the circumstances of the requirement and may vary, rescind, or confirm it.
+- **(3)** The court must inquire into the circumstances of the requirement and may vary, rescind, or confirm it.
 
 - **(4)** An appeal against a requirement to give information operates as a stay of the requirement.

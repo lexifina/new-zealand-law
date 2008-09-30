@@ -4,7 +4,7 @@
 
   - **(a)** the chief executive officer of each member local authority or a person acting on the chief executive officer's behalf; and
 
-  - **(b)** a senior member of the police who is assigned for the purpose by the Commissioner of Police; and
+  - **(b)** a senior Police employee who is assigned for the purpose by the Commissioner of Police; and
 
   - **(c)** a senior member of the Fire Service who is assigned for the purpose by the National Commander; and
 
@@ -19,3 +19,7 @@
   - **(b)** implementing, as appropriate, the decisions of the Civil Defence Emergency Management Group:
 
   - **(c)** overseeing the implementation, development, maintenance, monitoring, and evaluation of the civil defence emergency management group plan.
+
+## History
+
+- Section 20(1)(b): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

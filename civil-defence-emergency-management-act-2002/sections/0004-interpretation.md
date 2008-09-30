@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **area**, in relation to a Civil Defence Emergency Management Group, means the area that encompasses all the districts of the local authorities that are members of the Group
 
-**civil defence emergency management** —
+**civil defence emergency management**—
 
 - **(a)** means the application of knowledge, measures, and practices that—
 
@@ -26,13 +26,11 @@ In this Act, unless the context otherwise requires,—
 
 **Controller** means the person who is the National Controller in accordance with section 10, or a Group Controller appointed under section 26
 
-**department** means a department of the public service listed in the First Schedule of the State Sector Act 1988
+**department** means a department of the public service listed in Schedule 1 of the State Sector Act 1988
 
 **Director** means the Director of Civil Defence Emergency Management appointed under section 8
 
 **district** means the district of a local authority; and includes a region
-
-> district: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **emergency** means a situation that—
 
@@ -53,8 +51,6 @@ In this Act, unless the context otherwise requires,—
 **lifeline utility** means an entity named or described in Part A of Schedule 1, or that carries on a business described in Part B of Schedule 1
 
 **local authority** means a local authority within the meaning of the Local Government Act 2002
-
-> local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **member** means a local authority that is a member of a Civil Defence Emergency Management Group
 
@@ -100,11 +96,7 @@ In this Act, unless the context otherwise requires,—
 
 **region** means a region within the meaning of the Local Government Act 2002
 
-> region: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
 **regional council** means a regional council within the meaning of the Local Government Act 2002
-
-> regional council: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **representative** means an elected member of a local authority, including an elected member of a community board
 
@@ -124,14 +116,19 @@ In this Act, unless the context otherwise requires,—
 
 **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
 
-> territorial authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
 **unitary authority** means a unitary authority within the meaning of the Local Government Act 2002
-
-> unitary authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 
 **working day** means any day of the week other than—
 
 - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-- **(b)** a day in the period beginning on 25 December in any year and ending with 15 January in the following year.
+- **(b)** a day in the period beginning on 25 December in any year and ending with 15 January in the following year.
+
+## History
+
+- Section 4 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *region*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *unitary authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

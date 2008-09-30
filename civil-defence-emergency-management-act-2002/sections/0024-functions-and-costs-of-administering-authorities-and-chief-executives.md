@@ -10,5 +10,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words Local Government Act 2002 for the words Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Subsection (2) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words clause 30(1)(b) of Schedule 7 of the Local Government Act 2002 for the words section 114S of the Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 24(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -2,7 +2,7 @@
 
 - **(1)** This section does not apply if section 107 or section 108 applies.
 
-- **(2)** A person who has suffered loss or damage, as a result of any action or measure duly taken under instructions issued under any of sections 86 to 92 by the National Controller or a member of the police, or a person authorised by the National Controller or member of the police, may recover compensation from the Crown if the action or measure was such that the good done, or likely to be done, by the action or measure for that person was disproportionately less than the loss or damage suffered by that person as a result of that action or that measure.
+- **(2)** A person who has suffered loss or damage, as a result of any action or measure duly taken under instructions issued under any of sections 86 to 92 by the National Controller or a constable, or a person authorised by the National Controller or constable, may recover compensation from the Crown if the action or measure was such that the good done, or likely to be done, by the action or measure for that person was disproportionately less than the loss or damage suffered by that person as a result of that action or that measure.
 
 - **(3)** A person who has suffered loss or damage, as a result of any action or measure duly taken under instructions issued under any of sections 86 to 92 by a Group Controller, or a person authorised by him or her, may recover compensation from the Civil Defence Emergency Management Group that appointed the Group Controller if the action or measure was such that the good done, or likely to be done, by the action or measure for that person was disproportionately less than the loss or damage suffered by that person as a result of that action or that measure.
 
@@ -30,9 +30,9 @@
 
     - **(ii)** with respect to any loss or damage exceeding the cover of that contract of insurance,—
 
-    - **(A)** by the local authorities that are members of the Civil Defence Emergency Management Group or Groups if the action or measure that caused the damage was undertaken by or on behalf of the Group or Groups; or
+      - **(A)** by the local authorities that are members of the Civil Defence Emergency Management Group or Groups if the action or measure that caused the damage was undertaken by or on behalf of the Group or Groups; or
 
-    - **(B)** by the Crown if the action or measure that caused the damage was undertaken by or on behalf of the Crown; and
+      - **(B)** by the Crown if the action or measure that caused the damage was undertaken by or on behalf of the Crown; and
 
   - **(b)** in the case of uninsured property,—
 
@@ -42,7 +42,7 @@
 
 - **(8)** Despite anything in subsection (7), if any emergency or anticipated emergency is a natural disaster within the meaning of the Earthquake Commission Act 1993 or within the meaning of any policy or contract of insurance, the loss or damage is to be treated as natural disaster damage for the purposes of that Act, policy, or contract.
 
-- **(9)** Nothing in this section prevents the Crown or a Civil Defence Emergency Management Group from making any ex gratia payments it considers justifiable on the basis of hardship or fairness.
+- **(9)** Nothing in this section prevents the Crown or a Civil Defence Emergency Management Group from making any *ex gratia* payments it considers justifiable on the basis of hardship or fairness.
 
 - **(10)** For the purposes of this section,—
 
@@ -55,3 +55,5 @@
   - **(b)** livestock; and
 
   - **(c)** personal property, excluding livestock, not exceeding $20,000 less any insurance cover for that personal property (if any).
+
+> Section 109(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -1,6 +1,6 @@
 # Section 15: Appointment of chairperson
 
-- **(1)** Each Civil Defence Emergency Management Group may appoint 1 of the representatives of its members to act as chairperson.
+- **(1)** Each Civil Defence Emergency Management Group may appoint one of the representatives of its members to act as chairperson.
 
 - **(2)** The appointed chairperson may hold office for the period agreed by the Group at the time of the appointment.
 

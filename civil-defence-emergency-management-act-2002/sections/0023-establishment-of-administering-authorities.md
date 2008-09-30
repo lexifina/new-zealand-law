@@ -4,11 +4,11 @@
 
 - **(2)** If a unitary authority joins a Group that has a regional council as a member, the regional council must be the administering authority for that Group.
 
-- **(3)** If a Group has 2 or more unitary authorities as members, the respective unitary authorities must reach an agreement within 2 months of the date on which the Group is established appointing 1 of the unitary authorities as the administering authority for that Group.
+- **(3)** If a Group has 2 or more unitary authorities as members, the respective unitary authorities must reach an agreement within 2 months of the date on which the Group is established appointing one of the unitary authorities as the administering authority for that Group.
 
 - **(4)** If the unitary authorities fail to reach an agreement, the Minister must—
 
-  - **(a)** appoint 1 of the unitary authorities as the administering authority; or
+  - **(a)** appoint one of the unitary authorities as the administering authority; or
 
   - **(b)** direct 1, some, or all of the unitary authorities to establish their own Groups.
 

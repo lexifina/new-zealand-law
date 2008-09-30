@@ -60,5 +60,5 @@
 
 ## History
 
-- Subsection (3)(b) was amended, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72) by substituting the words Building Act 2004 for the words Building Act 1991. *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
-- Subsection (3)(ha) was inserted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 17(3)(b): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 17(3)(ha): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
