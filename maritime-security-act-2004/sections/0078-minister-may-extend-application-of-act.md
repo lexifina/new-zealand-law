@@ -16,13 +16,13 @@
 
 - **(4)** Following a recommendation by the Designated Authority under subsection (3),—
 
-  - **(a)** in an emergency, the Minister may extend the application of this Act to a ship or port facility by notice in the *Gazette* ; and
+  - **(a)** in an emergency, the Minister may extend the application of this Act to a ship or port facility by notice in the *Gazette*; and
 
   - **(b)** in any other case, the Governor-General, on the recommendation of the Minister, may extend the application of this Act to a ship or port facility by Order in Council.
 
 - **(5)** For the purposes of subsection (4)(b), the Minister must consult with the affected ship (if any) and the affected port facility (if any).
 
-- **(6)** A *Gazette* notice or Order in Council under subsection (4)
+- **(6)** A *Gazette* notice or Order in Council under subsection (4)—
 
   - **(a)** must—
 
@@ -46,11 +46,11 @@
 
 - **(8)** An Order in Council made under subsection (4)(b),—
 
-  - **(a)** if made on or before 30 June in any year, expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; and
+  - **(a)** if made on or before 30 June in any year, expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; and
 
-  - **(b)** if made on or after 1 July in any year, expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+  - **(b)** if made on or after 1 July in any year, expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
 
-- **(9)** A *Gazette* notice issued under subsection (4)(a) may be replaced by an Order in Council made under subsection 4(b).
+- **(9)** A *Gazette* notice issued under subsection (4)(a) may be replaced by an Order in Council made under subsection (4)(b).
 
 - **(10)** For the purposes of subsections (1) to (6),—
 

@@ -10,6 +10,10 @@
 
   - **(b)** a Recovery Co-ordinator appointed under section 29 of the Civil Defence Emergency Management Act 2002 and acting under that Act; or
 
-  - **(c)** any member of the police under section 10 of the Inter-national Terrorism (Emergency Powers) Act 1987; or
+  - **(c)** any constable under section 10 of the International Terrorism (Emergency Powers) Act 1987; or
 
   - **(d)** a person under Part 4 of the Health Act 1956.
+
+## History
+
+- Section 80(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

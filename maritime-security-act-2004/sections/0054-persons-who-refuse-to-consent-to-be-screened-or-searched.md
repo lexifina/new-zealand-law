@@ -8,8 +8,12 @@
 
   - **(a)** may be forcibly detained by an authorised person; and
 
-  - **(b)** if detained, must be delivered to a member of the police as soon as practicable.
+  - **(b)** if detained, must be delivered to a constable as soon as practicable.
 
 - **(4)** If the person who refuses to consent is a passenger or a crew member, a company or master may refuse to allow that passenger or crew member to board that company's ship.
 
 - **(5)** A company or master who refuses to carry a passenger who refuses to consent is not liable to any civil proceedings, other than a proceeding in respect of any right that the passenger may have for the recovery of the fare or part of the fare.
+
+## History
+
+- Section 54(3)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

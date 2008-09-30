@@ -56,7 +56,7 @@
 
   - **(c)** a ship specified in subsection (1)(b)(v).
 
-- **(5)** If a search is conducted under a search warrant by an authorised person who is not a member of the police, that authorised person must be accompanied by a member of the police.
+- **(5)** If a search is conducted under a search warrant by an authorised person who is not a constable, that authorised person must be accompanied by a constable.
 
 - **(6)** If a person allows his or her person to be searched or is subject to a search warrant,—
 
@@ -64,15 +64,13 @@
 
   - **(b)** if the search is not made by means of a mechanical or electronic device or similar mechanism, that person must be searched by an authorised person of the same gender.
 
-- **(7)** Screening and searching may only be undertaken—
+- **(7)** Screening and searching may only be undertaken in a port security area in areas that are designated for that purpose by signage that—
 
-  - **(a)** in a port security area in areas that are designated for that purpose by signage that—
+  - **(a)** is posted in the appropriate places; and
 
-    - **(i)** is posted in the appropriate places; and
+  - **(b)** states the statutory authority for the screening and searching; and
 
-    - **(ii)** states the statutory authority for the screening and searching; and
-
-    - **(iii)** has lettering of a size sufficient to indicate clearly to all persons on first entry to a port security area that screening and searching is being undertaken; and
+  - **(c)** has lettering of a size sufficient to indicate clearly to all persons on first entry to a port security area that screening and searching is being undertaken.
 
 - **(8)** Screening and searching may only be undertaken by an authorised person—
 
@@ -86,4 +84,9 @@
 
 - **(11)** Subsection (10) does not apply if the chief executive has specified that security level 3 applies to the port facility or ship where the screening or searching is to be done.
 
-- **(12)** For the purposes of subsection (4), judicial officer means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a Court Registrar (other than a member of the police).
+- **(12)** For the purposes of subsection (4), **judicial officer** means a District Court Judge, a Justice of the Peace, a Community Magistrate, or a court Registrar (other than a constable).
+
+## History
+
+- Section 51(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 51(12): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -12,7 +12,7 @@
 
 - **(2)** A person may, in good faith, assist an authorised person in arresting any person if called upon to do so by that authorised person.
 
-- **(3)** An authorised person who is not a member of the police must, as soon as practicable, deliver any person that he or she arrests to a member of the police.
+- **(3)** An authorised person who is not a constable must, as soon as practicable, deliver any person that he or she arrests to a constable.
 
 - **(4)** An authorised person exercising the power of arrest under subsection (1) must—
 
@@ -22,4 +22,9 @@
 
   - **(c)** if not in uniform, provide, if asked, evidence that he or she is an authorised person to the person to be arrested.
 
-- **(5)** An authorised person who arrests a person and delivers him or her to a member of the police, and any person who at the request of the authorised person and in good faith assists an authorised person in doing so, is justified in so arresting and delivering that person and in using any force that may be reasonably necessary.
+- **(5)** An authorised person who arrests a person and delivers him or her to a constable, and any person who at the request of the authorised person and in good faith assists an authorised person in doing so, is justified in so arresting and delivering that person and in using any force that may be reasonably necessary.
+
+## History
+
+- Section 56(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 56(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -24,6 +24,6 @@
 
     - **(ii)** any other ship affected intending to operate, or operating, within the territorial limits of New Zealand; and
 
-    - **(iii)** every affected port facility within the territorial limits or continental waters of New Zealand; and
+    - **(iii)** every affected port facility within the territorial limits or continental waters of New Zealand.
 
 - **(2)** For the purpose of this section, the chief executive must provide the master of the ship with any information or instructions required under subsection (1), as the chief executive considers necessary, by any means of communication, whether or not of a permanent nature, that the chief executive considers appropriate in the circumstances.

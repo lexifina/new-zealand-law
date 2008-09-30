@@ -18,7 +18,7 @@
 
 - **(2)** A person who has obtained the written permission of a ship security officer or a port facility security officer must, upon the request of an authorised person, present the written permission to that authorised person.
 
-- **(3)** For the purposes of this section, firearm means any gun, rifle, or pistol, whether acting by force of explosives or not; and includes any gun, rifle, or pistol that—
+- **(3)** For the purposes of this section, **firearm** means any gun, rifle, or pistol, whether acting by force of explosives or not; and includes any gun, rifle, or pistol that—
 
   - **(a)** is not capable of discharging any shot, bullet, or other missile, but that by its completion or by the replacement of any component part or parts or by the correction or repair of any defect or defects, would be so capable; or
 

@@ -6,17 +6,17 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** a maritime security officer; or
 
-- **(b)** a member of the police; or
+- **(b)** a constable; or
 
 - **(c)** a Customs officer
 
-**certificate** means a valid International Ship Security Certificate issued under section 9(1)(i) or a valid Interim International Ship Security Certificate issued under section 9(1)(i)
+**certificate** means a valid International Ship Security Certificate issued under section 9(1)(l) or a valid Interim International Ship Security Certificate issued under section 9(1)(l)
 
 **chief executive** means the person who for the time being is the chief executive officer of the Designated Authority
 
-**Code** means the International Code for the Security of Ships and of Port Facilities, consisting of Part A (the provisions of which are mandatory) and Part B (the provisions of which are recommendatory), as adopted, on 12 December 2002, by resolution 2 of the Conference of Contracting Governments to the Convention, and as may be amended by the International Maritime Organization, provided that—
+**Code** means the International Code for the Security of Ships and of Port Facilities, consisting of Part A (the provisions of which are mandatory) and Part B (the provisions of which are recommendatory), as adopted, on 12 December 2002, by resolution 2 of the Conference of Contracting Governments to the Convention, and as may be amended by the International Maritime Organization, provided that—
 
-- **(a)** amendments to Part A of the Code are adopted, are brought into force, and take effect in accordance with article 8 of the Convention concerning the amendment procedures applicable under the Annex of the Convention other than Chapter I of that Annex; and
+- **(a)** amendments to Part A of the Code are adopted, are brought into force, and take effect in accordance with article VIII of the Convention concerning the amendment procedures applicable under the Annex of the Convention other than Chapter I of that Annex; and
 
 - **(b)** amendments to Part B of the Code are adopted by the Maritime Safety Committee of the International Maritime Organization in accordance with its Rules of Procedure
 
@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** liaise with port facility security officers and the ship security officer
 
-**Convention** means the International Convention for the Safety of Life at Sea, done at London on 1 November 1974; and includes—
+**Convention** means the International Convention for the Safety of Life at Sea, done at London on 1 November 1974; and includes—
 
 - **(a)** the Annex and Appendix to that Convention; and
 
@@ -48,13 +48,13 @@ In this Act, unless the context otherwise requires,—
 
 **high-speed craft** means a craft capable of a maximum speed in metres per second equal to or exceeding—
 
-> 3.7∇ 0.1667
+> 3.70.1667
 
-where ∇ is the displacement corresponding to the design waterline (m3)
+where is the displacement corresponding to the design waterline (m3)
 
 **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax or email or other electronic means
 
-**International Safety Management Code** means the International Management Code for the Safe Operation of Ships and for Pollution Prevention adopted on 4 November 1993 by the International Maritime Organization by Resolution A.741(18), as amended from time to time by the International Maritime Organization
+**International Safety Management Code** means the International Management Code for the Safe Operation of Ships and for Pollution Prevention adopted on 4 November 1993 by the International Maritime Organization by Resolution A.741(18), as amended from time to time by the International Maritime Organization
 
 **maritime security document** means a document issued or approved by a party to the Convention for the purposes of the Code
 
@@ -139,3 +139,7 @@ where ∇ is the displacement corresponding to the design waterline (m3)
 **ship's administration** means the government of the State in which the ship is registered
 
 **suspicious act** does not include the lawful exercise of any right to demonstrate, protest, or strike.
+
+## History
+
+- Section 5 *authorised person* paragraph (b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

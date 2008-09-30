@@ -34,4 +34,4 @@
 
   - **(b)** in the case of a body corporate, a fine of $30,000.
 
-- **(3)** For the purposes of this section, Crown entity includes the Aviation Security Service established under the Civil Aviation Act 1990.
+- **(3)** For the purposes of this section, **Crown entity** includes the Aviation Security Service established under the Civil Aviation Act 1990.

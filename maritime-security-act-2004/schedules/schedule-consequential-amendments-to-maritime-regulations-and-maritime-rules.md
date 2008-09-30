@@ -1,25 +1,16 @@
 # Schedule: Consequential amendments to Maritime Regulations and Maritime Rules
 
-*Made under s 81(9) and (10)*
+*Made under s 81(9), (10)*
 
-### 1: Maritime Regulations
+### Part 1: Maritime Regulations
 
 ### Maritime (Offences) Regulations 1998
 
-Add, after Rule 24C.18(5) in Schedule 1, the following offences and penalties:
+*Amendment(s) incorporated in the regulations.*
 
-| *Provision* | *Brief Description* | *Maximum Penalty on Summary Conviction for Individual* | *Maximum Penalty on Summary Conviction for Body Corporate* | *Infringement Fee for Individual* | *Infringement Fee for Body Corporate* |
-| --- | --- | --- | --- | --- | --- |
-|  |  | $ | $ | $ | $ |
-| Part 40B | Design, Construction and Equipment – SOLAS Ships |  |  |  |  |
-| Rule 40B.33 | Responsibilities of owner and master re automatic identification system | 5,000 | 30,000 |  |  |
-| Rule 40B.34 | Responsibility of owner re ship identification number | 5,000 | 30,000 |  |  |
-| Rule 40B.35 | Responsibilities of owner and master re continuous synopsis record | 5,000 | 30,000 |  |  |
-| Rule 40B.36 | Responsibility of owner re ship security alert system | 5,000 | 30,000 |  |  |
+### Part 2: Maritime Rules
 
-### 2: Maritime Rules
-
-### Rule 40B.32
+*Rule 40B.32*
 
 Add, after rule 40B.32, the following rules:
 

@@ -81,7 +81,7 @@
 - [Section 54: Persons who refuse to consent to be screened or searched](sections/0054-persons-who-refuse-to-consent-to-be-screened-or-searched.md)
 - [Section 55: Search of persons refusing consent to be searched](sections/0055-search-of-persons-refusing-consent-to-be-searched.md)
 - [Section 56: Powers of arrest](sections/0056-powers-of-arrest.md)
-- [Section 57: Arrest of persons delivered to police](sections/0057-arrest-of-persons-delivered-to-police.md)
+- [Section 57: Arrest of persons delivered to Police](sections/0057-arrest-of-persons-delivered-to-police.md)
 - [Section 58: Right of access to port security areas and ships](sections/0058-right-of-access-to-port-security-areas-and-ships.md)
 - [Section 59: Chief executive may declare exclusion zones for ships](sections/0059-chief-executive-may-declare-exclusion-zones-for-ships.md)
 - [Section 60: Duration of declarations](sections/0060-duration-of-declarations.md)

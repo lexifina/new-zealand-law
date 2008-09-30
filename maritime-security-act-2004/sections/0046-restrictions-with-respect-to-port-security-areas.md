@@ -12,7 +12,7 @@
 
   - **(a)** may be detained, with reasonable force (if necessary), by an authorised person or a port facility security officer; and
 
-  - **(b)** in that case he or she must be delivered to a member of the police as soon as practicable.
+  - **(b)** in that case he or she must be delivered to a constable as soon as practicable.
 
 - **(6)** A passenger or crew member embarking or disembarking directly through gateways or thoroughfares in a port facility approved for that purpose by the port facility operator is deemed to be authorised by the chief executive to pass through any port security area forming part of those gateways or thoroughfares.
 
@@ -21,3 +21,7 @@
   - **(a)** may enter a port security area; and
 
   - **(b)** if requested by an authorised person or a port facility security officer, must present his or her warrant or certificate of employment to the authorised person or port facility security officer.
+
+## History
+
+- Section 46(5)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -44,7 +44,7 @@
 
     - **(iii)** any amendment to an approved port facility security plan in accordance with section 41; and
 
-  - **(h)** exercises the control measures specified in section 31(1) or takes 1 or more steps under section 34(1)(b); and—
+  - **(h)** exercises the control measures specified in section 31(1) or takes 1 or more steps under section 34(1)(b); and
 
   - **(i)** for the purpose of providing further information, publishes standards and codes of practice; and
 

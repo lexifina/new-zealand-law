@@ -6,4 +6,4 @@
 
   - **(b)** the act or omission constituting the failure was the best option to resolve those safety concerns.
 
-- **(2)** In this section, best option means the option that maximises safety.
+- **(2)** In this section, **best option** means the option that maximises safety.

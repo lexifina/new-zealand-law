@@ -24,6 +24,6 @@
 
     - **(i)** destroy or otherwise dispose of the item; or
 
-    - **(ii)** deliver the item to the police; or
+    - **(ii)** deliver the item to the Police; or
 
-  - **(b)** if the authorised person has reasonable grounds to believe that the seized item may not be lawfully possessed, the authorised person may deliver the item to the police.
+  - **(b)** if the authorised person has reasonable grounds to believe that the seized item may not be lawfully possessed, the authorised person may deliver the item to the Police.

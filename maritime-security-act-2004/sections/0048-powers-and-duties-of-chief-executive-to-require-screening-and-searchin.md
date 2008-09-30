@@ -22,7 +22,7 @@
 
     - **(iv)** any person (including that person's personal effects) or vehicle entering, or within, a port security area; and
 
-    - **(v)** any (as specified in the *Gazette* notice)
+    - **(v)** any (as specified in the *Gazette* notice)—
 
       - **(A)** ship or class of ship; or
 
