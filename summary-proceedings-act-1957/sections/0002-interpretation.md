@@ -42,9 +42,7 @@
 
 > Committal for trial: this definition was inserted, as from 1 May 1981, by section 3(1) and (2) Summary Proceedings Amendment Act 1980 (1980 No 84).
 
-  **Constable** includes any member of the Police
-
-> Constable: this definition was amended, as from 1 December 1958, pursuant to section 66(4) Police Act 1958 (1958 No 109) by substituting a reference to the the Police for a reference to the the Police Force.
+  **constable** has the meaning given in section 4 of the Policing Act 2008
 
   **Conviction** includes an order; and **convicted** has a corresponding meaning
 
@@ -193,3 +191,8 @@
 > Trial Judge: this definition was inserted, as from 1 May 1981, by section 3(3) Summary Proceedings Amendment Act 1980 (1980 No 84).
 
 - **(2)** A representative of a corporation need not be appointed under the seal of the corporation, and a statement in writing purporting to be signed by a managing director of the corporation, or by any person (by whatever name called) having, or being one of the persons having, the management of the affairs of the corporation to the effect that the person named in the statement has been appointed as the representative of the corporation for the purposes of this Act shall be admissible without further proof as *prima facie* evidence that that person has been so appointed.
+
+## History
+
+- Section 2(1) *constable*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Constable: this definition was amended, as from 1 December 1958, pursuant to section 66(4) Police Act 1958 (1958 No 109) by substituting a reference to the the Police for a reference to the the Police Force.

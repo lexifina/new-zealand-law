@@ -381,7 +381,7 @@
 
 *Special constables*
 
-- [Section 192: Appointment and powers of special constables](sections/0192-appointment-and-powers-of-special-constables.md)
+- [Section 192: Appointment and powers of special constables](sections/0192-appointment-and-powers-of-special-constables.md) *(repealed)*
 
 ### Part 7: Protection of Justices and Community Magistrates
 
