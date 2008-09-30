@@ -1,6 +1,6 @@
 # Section 17: Updating licence information
 
-- **(1)** If any of the details that were included on the licence application change (for example. new places of business are added or a person concerned in the management of the company leaves), the licence holder must immediately advise the Licensing Authority of the change.
+- **(1)** If any of the details that were included on the licence application change (for example, new places of business are added or a person concerned in the management of the company leaves), the licence holder must immediately advise the Licensing Authority of the change.
 
 - **(2)** On receiving advice under subsection (1), the Licensing Authority must, if those details are reflected on the licence that has been issued, issue an amended licence (and certified copies, if applicable).
   An amended licence is not a new or renewed licence.

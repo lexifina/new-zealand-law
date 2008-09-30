@@ -2,7 +2,7 @@
 
 - **(1)** The Licensing Authority may, in writing, delegate to any person any function, duty, or power under this Act, except the following:
 
-  - **(a)** the power to conduct hearings into police objections and police complaints:
+  - **(a)** the power to conduct hearings into Police objections and Police complaints:
 
   - **(b)** the power to waive a disqualification from holding a certificate:
 

@@ -4,7 +4,7 @@ The licence holders register must contain the following information in relation 
 
 - **(a)** the full name of the licence holder:
 
-- **(b)** the licence holder's principal place of business:
+- **(b)** the licence holder’s principal place of business:
 
 - **(c)** the number of the licence:
 
@@ -16,4 +16,4 @@ The licence holders register must contain the following information in relation 
 
 - **(g)** the street address of every place of business used by the licence holder:
 
-- **(h)** the licence holder's email address, but only if the licence holder supplies that information and agrees to the Licensing Authority including it in the register.
+- **(h)** the licence holder’s email address, but only if the licence holder supplies that information and agrees to the Licensing Authority including it in the register.

@@ -1,12 +1,12 @@
 # Section 85: Existing licence deemed to be transitional licence
 
-- **(1)** On the date on which this section comes into force, every person who, immediately before that date, held a licence issued under the Secondhand Dealers Act 1963, the Pawnbrokers Act 1908, or the Auctioneers Act 1928 is deemed to hold a licence issued under this Act, and such a licence is referred to in this section as a *transitional licence*.
+- **(1)** On the date on which this section comes into force, every person who, immediately before that date, held a licence issued under the Secondhand Dealers Act 1963, the Pawnbrokers Act 1908, or the Auctioneers Act 1928 is deemed to hold a licence issued under this Act, and such a licence is referred to in this section as a **transitional licence**.
 
 - **(2)** A transitional licence expires on the earlier of the following:
 
   - **(a)** the date on which the licence holder is granted a licence under Part 2; or
 
-  - **(b)** the date that is 1 year later than the date on which this section comes into force.
+  - **(b)** the date that is 1 year later than the date on which this section comes into force.
 
 - **(3)** Despite anything in this Act, none of the following are obliged to hold a certificate:
 

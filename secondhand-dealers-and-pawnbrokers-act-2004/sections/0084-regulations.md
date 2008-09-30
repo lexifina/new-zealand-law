@@ -20,9 +20,9 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(g)** prescribing the size or form of photographs that are required to accompany applications, and prescribing the manner in which they are to be authenticated:
 
-- **(h)** prescribing alternative places in which, or arrangements under which, employee records, dealers records, pawnbrokers records, promoters records, and internet auction providers records may be kept:
+- **(h)** prescribing alternative places in which, or arrangements under which, employee records, dealers records, pawnbrokers records, promoters records, and Internet auction providers records may be kept:
 
-- **(i)** prescribing, with respect to dealers records, pawnbrokers records, promoters records, and internet auction providers records (or any of those records), any or all of the following:
+- **(i)** prescribing, with respect to dealers records, pawnbrokers records, promoters records, and Internet auction providers records (or any of those records), any or all of the following:
 
   - **(i)** the form in which the records must be kept:
 
@@ -30,7 +30,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
   - **(iii)** additional information that must be recorded in any record:
 
-- **(j)** prescribing matters that must be noted on a dealers record where articles are not retained for 14 days:
+- **(j)** prescribing matters that must be noted on a dealers record where articles are not retained for 14 days:
 
 - **(k)** prescribing the form of labels to be affixed to articles and pawned goods; and the regulations may provide—
 
@@ -44,14 +44,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(n)** prescribing the form of pledge ticket:
 
-- **(o)** prescribing the requirements that must be satisfied by an internet auction website if—
+- **(o)** prescribing the requirements that must be satisfied by an Internet auction website if—
 
-  - **(a)** under section 43(3)(b), the requirement to verify the identity of sellers is not to apply when goods are purchased through that internet auction website; and
+  - **(a)** under section 43(3)(b), the requirement to verify the identity of sellers is not to apply when goods are purchased through that Internet auction website; and
 
-  - **(b)** pawnbrokers are to be permitted under section 63(2)(b) to dispose of goods through that internet auction website:
+  - **(b)** pawnbrokers are to be permitted under section 63(2)(b) to dispose of goods through that Internet auction website:
 
 - **(p)** prescribing the matters to be included in the annual report of the Licensing Authority:
 
-- **(q)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it
-
-full effect.
+- **(q)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.

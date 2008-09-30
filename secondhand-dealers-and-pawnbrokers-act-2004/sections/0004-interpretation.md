@@ -12,7 +12,7 @@ In this Act, unless the context otherwise requires,—
 
 **certified copy** means a copy, certified by the Licensing Authority, of a licence
 
-**contact address** means, in relation to a person, the person's postal address and also, if the person's residential address is different from the postal address, the person's residential address
+**contact address** means, in relation to a person, the person’s postal address and also, if the person’s residential address is different from the postal address, the person’s residential address
 
 **dispose of**, in relation to goods, includes—
 
@@ -26,9 +26,9 @@ In this Act, unless the context otherwise requires,—
 
 **licensed secondhand dealer and pawnbroker** means the holder of a current licence; and—
 
-- **(a)** licensed secondhand dealer means a secondhand dealer who holds a current licence; and
+- **(a)** **licensed secondhand dealer** means a secondhand dealer who holds a current licence; and
 
-- **(b)** licensed pawnbroker means a pawnbroker who holds a current licence
+- **(b)** **licensed pawnbroker** means a pawnbroker who holds a current licence
 
 **Licensing Authority** means the Licensing Authority of secondhand dealers and pawnbrokers appointed under section 70; and includes a Deputy Licensing Authority
 
@@ -68,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** who is not a pawnbroker or the employee of a secondhand dealer and pawnbroker
 
-**secondhand dealer and pawnbroker** means any 1 or more of the following
+**secondhand dealer and pawnbroker** means any 1 or more of the following:
 
 - **(a)** a secondhand dealer:
 
@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** a person who, not being an employee of a secondhand dealer or a pawnbroker, acts as both a secondhand dealer and as a pawnbroker
 
-**specified offence** means an offence under any of the following
+**specified offence** means an offence under any of the following:
 
 - **(a)** sections 217 to 265 of the Crimes Act 1961 (which relate to crimes against rights of property):
 

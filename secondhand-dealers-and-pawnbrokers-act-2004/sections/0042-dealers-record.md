@@ -6,13 +6,13 @@
 
   - **(a)** the identity of the person from whom the article is acquired, which must include—
 
-    - **(i)** the person's full name, contact address, and contact telephone number (if any):
+    - **(i)** the person’s full name, contact address, and contact telephone number (if any):
 
-    - **(ii)** the manner in which the person's identity was verified or, if the identity was not verified, the reason for that (as set out in section 43(3)):
+    - **(ii)** the manner in which the person’s identity was verified or, if the identity was not verified, the reason for that (as set out in section 43(3)):
 
-    - **(iii)** the person's date of birth (unless the person's identity was not verified):
+    - **(iii)** the person’s date of birth (unless the person’s identity was not verified):
 
-    - **(iv)** the person's signature (unless the person's identity was not verified):
+    - **(iv)** the person’s signature (unless the person’s identity was not verified):
 
   - **(b)** a description of the article and its serial number or other unique identifier (if any):
 

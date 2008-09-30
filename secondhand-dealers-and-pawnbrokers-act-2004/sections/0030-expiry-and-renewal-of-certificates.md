@@ -1,6 +1,6 @@
 # Section 30: Expiry and renewal of certificates
 
-- **(1)** Unless cancelled earlier, a certificate expires 5 years from its date of issue.
+- **(1)** Unless cancelled earlier, a certificate expires 5 years from its date of issue.
 
 - **(2)** A certificate may be renewed.
 

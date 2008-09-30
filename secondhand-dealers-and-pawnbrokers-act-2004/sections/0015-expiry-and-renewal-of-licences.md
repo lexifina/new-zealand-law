@@ -2,9 +2,9 @@
 
 - **(1)** Unless cancelled earlier, a licence expires—
 
-  - **(a)** in the case of a licence issued to a certificate holder, or to a company in which only one person is concerned in the management and that person holds a certificate, 5 years from the date on which the certificate was issued; and
+  - **(a)** in the case of a licence issued to a certificate holder, or to a company in which only one person is concerned in the management and that person holds a certificate, 5 years from the date on which the certificate was issued; and
 
-  - **(b)** in any other case, 5 years from the date on which the licence was issued.
+  - **(b)** in any other case, 5 years from the date on which the licence was issued.
 
 - **(2)** A licence may be renewed.
 

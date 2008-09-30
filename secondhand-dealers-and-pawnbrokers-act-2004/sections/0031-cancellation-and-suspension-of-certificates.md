@@ -1,8 +1,8 @@
 # Section 31: Cancellation and suspension of certificates
 
-- **(1)** The Licensing Authority may cancel or suspend a person's certificate if—
+- **(1)** The Licensing Authority may cancel or suspend a person’s certificate if—
 
-  - **(a)** the Licensing Authority upholds a police complaint made under section 29; or
+  - **(a)** the Licensing Authority upholds a Police complaint made under section 29; or
 
   - **(b)** the Licensing Authority is satisfied that the person is disqualified from holding a certificate and—
 

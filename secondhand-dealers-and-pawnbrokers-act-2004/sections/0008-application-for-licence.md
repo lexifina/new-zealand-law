@@ -10,9 +10,9 @@
 
   - **(c)** accompanied by the prescribed fee.
 
-- **(3)** An application by an individual must be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner, and must include the following information:
+- **(3)** An application by an individual must be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner, and must include the following information:
 
-  - **(a)** the applicant's full name, residential address, and date of birth:
+  - **(a)** the applicant’s full name, residential address, and date of birth:
 
   - **(b)** the name under which the applicant engages in business:
 
@@ -26,7 +26,7 @@
 
 - **(4)** An application by a company must include the following information:
 
-  - **(a)** the applicant's name:
+  - **(a)** the applicant’s name:
 
   - **(b)** the registered address of the company:
 

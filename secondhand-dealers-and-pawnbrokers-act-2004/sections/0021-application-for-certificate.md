@@ -4,7 +4,7 @@
 
   - **(a)** be made to the Licensing Authority on a form approved by the Licensing Authority; and
 
-  - **(b)** be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner; and
+  - **(b)** be accompanied by 2 photographs of the applicant, authenticated in the prescribed manner; and
 
   - **(c)** be accompanied by a statutory declaration by the applicant as to the truth of the information supplied in the application; and
 
@@ -12,9 +12,9 @@
 
 - **(2)** The form approved by the Licensing Authority must, without limitation, require the following information to be supplied:
 
-  - **(a)** the applicant's full name and date of birth:
+  - **(a)** the applicant’s full name and date of birth:
 
-  - **(b)** the applicant's contact address and prescribed contact details:
+  - **(b)** the applicant’s contact address and prescribed contact details:
 
   - **(c)** any other prescribed information.
 

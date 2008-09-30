@@ -47,10 +47,10 @@
 - [Section 23: Waiver of disqualification](sections/0023-waiver-of-disqualification.md)
 - [Section 24: Checks on applicants](sections/0024-checks-on-applicants.md)
 - [Section 25: Police objection](sections/0025-police-objection.md)
-- [Section 26: What happens if police object to applicant](sections/0026-what-happens-if-police-object-to-applicant.md)
-- [Section 27: Hearing into police objection](sections/0027-hearing-into-police-objection.md)
+- [Section 26: What happens if Police object to applicant](sections/0026-what-happens-if-police-object-to-applicant.md)
+- [Section 27: Hearing into Police objection](sections/0027-hearing-into-police-objection.md)
 - [Section 28: Eligibility for, and issue of, certificate](sections/0028-eligibility-for-and-issue-of-certificate.md)
-- [Section 29: Complaints by police about certificate holders, licence holders, and persons concerned in management of company](sections/0029-complaints-by-police-about-certificate-holders-licence-holders-and-per.md)
+- [Section 29: Complaints by Police about certificate holders, licence holders, and persons concerned in management of company](sections/0029-complaints-by-police-about-certificate-holders-licence-holders-and-per.md)
 - [Section 30: Expiry and renewal of certificates](sections/0030-expiry-and-renewal-of-certificates.md)
 - [Section 31: Cancellation and suspension of certificates](sections/0031-cancellation-and-suspension-of-certificates.md)
 
@@ -64,7 +64,7 @@
 - [Section 34: Appeals against decision of Licensing Authority](sections/0034-appeals-against-decision-of-licensing-authority.md)
 - [Section 35: Determination of appeal](sections/0035-determination-of-appeal.md)
 
-### Part 3: Obligations of licence holders, promoters, and internet auction providers
+### Part 3: Obligations of licence holders, promoters, and Internet auction providers
 
 
 #### Subpart 1: Obligations of all licence holders
@@ -80,7 +80,7 @@
 
 - [Section 39: Obligation to report and hold stolen goods](sections/0039-obligation-to-report-and-hold-stolen-goods.md)
 - [Section 40: Police may issue hold notice](sections/0040-police-may-issue-hold-notice.md)
-- [Section 41: Obligation to give police access to goods](sections/0041-obligation-to-give-police-access-to-goods.md)
+- [Section 41: Obligation to give Police access to goods](sections/0041-obligation-to-give-police-access-to-goods.md)
 
 #### Subpart 2: Obligations of licensed secondhand dealers
 
@@ -126,7 +126,7 @@
 - [Section 66: Sale of goods by pledger to pawnbroker](sections/0066-sale-of-goods-by-pledger-to-pawnbroker.md)
 - [Section 67: Offences relating to pawnbroking](sections/0067-offences-relating-to-pawnbroking.md)
 
-#### Subpart 4: Obligations of promoters and internet auction providers
+#### Subpart 4: Obligations of promoters and Internet auction providers
 
 
 *Records*

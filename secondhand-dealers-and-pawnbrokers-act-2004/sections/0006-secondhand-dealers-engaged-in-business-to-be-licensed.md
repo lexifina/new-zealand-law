@@ -8,7 +8,7 @@
 
   - **(a)** buys secondhand articles or scrap metal, for the purpose of trade, on 6 or more different days; or
 
-  - **(b)** sells, exchanges, or otherwise deals in secondhand articles or scrap metal (being articles or scrap metal acquired for the purpose of trade)
+  - **(b)** sells, exchanges, or otherwise deals in secondhand articles or scrap metal (being articles or scrap metal acquired for the purpose of trade)—
 
     - **(i)** on 6 or more different days; or
 
@@ -24,7 +24,7 @@
 
     - **(ii)** any proceeds of sale are used solely for the purposes of the organisation:
 
-  - **(c)** an internet auction provider:
+  - **(c)** an Internet auction provider:
 
   - **(d)** an agent of the Crown:
 

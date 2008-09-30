@@ -6,9 +6,9 @@
 
   - **(a)** the identity of the pledger, which must include—
 
-    - **(i)** the pledger's name, contact address, and contact telephone number (if any); and
+    - **(i)** the pledger’s name, contact address, and contact telephone number (if any); and
 
-    - **(ii)** the form of authorised identification used to verify the pledger's identity, date of birth, and fact that the pledger is aged 18 years or over; and
+    - **(ii)** the form of authorised identification used to verify the pledger’s identity, date of birth, and fact that the pledger is aged 18 years or over; and
 
     - **(iii)** the signature of the pledger:
 

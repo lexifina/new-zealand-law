@@ -1,6 +1,6 @@
 # Section 78: Public registers of licence holders and of certificate holders
 
-- **(1)** The Licensing Authority must establish, and must maintain with up-to-date information, the following 2 registers as public registers:
+- **(1)** The Licensing Authority must establish, and must maintain with up-to-date information, the following 2 registers as public registers:
 
   - **(a)** a licence holders register:
 

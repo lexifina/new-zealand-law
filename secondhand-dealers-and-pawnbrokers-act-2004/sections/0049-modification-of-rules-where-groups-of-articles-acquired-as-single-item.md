@@ -14,4 +14,4 @@
 
   - **(b)** the disposal of the group and the individual articles in it need not be recorded in the dealers record under section 42(2)(g).
 
-- **(4)** The fact that an article is. offered for sale at a price of more than $40 (or other prescribed amount) is conclusive proof that the item has or had an apparent resale value of more than that amount.
+- **(4)** The fact that an article is offered for sale at a price of more than $40 (or other prescribed amount) is conclusive proof that the item has or had an apparent resale value of more than that amount.

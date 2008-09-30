@@ -4,7 +4,7 @@
 
   - **(a)** the person is not disqualified under section 22 from holding a certificate or, if disqualified, the disqualification has been waived under section 23; and
 
-  - **(b)** either no police objection has been raised under section 25 in relation to the person, or, if an objection has been raised, the Licensing Authority has dismissed the objection under section 26(3) or section 27(3).
+  - **(b)** either no Police objection has been raised under section 25 in relation to the person, or, if an objection has been raised, the Licensing Authority has dismissed the objection under section 26(3) or section 27(3).
 
 - **(2)** The Licensing Authority must issue a certificate to an applicant if—
 

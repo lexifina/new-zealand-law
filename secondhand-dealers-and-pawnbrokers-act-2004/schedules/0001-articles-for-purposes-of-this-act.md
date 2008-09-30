@@ -1,6 +1,6 @@
 # Schedule 1: Articles for purposes of this Act
 
-*Made under s 4*
+*Made under s 4*
 
 The following are articles for the purposes of this Act:
 

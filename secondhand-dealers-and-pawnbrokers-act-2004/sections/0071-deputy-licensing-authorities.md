@@ -4,9 +4,9 @@
 
   - **(a)** the Licensing Authority is unable, because of absence (whether by reason of leave, ill-health, or any other reason), to exercise his or her functions of office; or
 
-  - **(b)** the amount of work to be done by the Licensing Authority is more than can reasonably be done by 1 person at that time.
+  - **(b)** the amount of work to be done by the Licensing Authority is more than can reasonably be done by 1 person at that time.
 
-- **(2)** A Deputy Licensing Authority's term of office expires on the date specified in the appointment notice in the *Gazette* or, if no such date is specified, on the date specified by the Minister of Justice in a subsequent notice in the Gazette.
+- **(2)** A Deputy Licensing Authority’s term of office expires on the date specified in the appointment notice in the *Gazette* or, if no such date is specified, on the date specified by the Minister of Justice in a subsequent notice in the *Gazette*.
 
 - **(3)** A Deputy Licensing Authority has and may exercise the powers (including the powers listed in section 76(1)), duties, and functions of the Licensing Authority, subject to the control of the Licensing Authority.
 

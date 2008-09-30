@@ -1,6 +1,6 @@
 # Section 33: Updating certificate information
 
-- **(1)** If any of the details that were included on the certificate application change (for example, the certificate holder's contact address), the certificate holder must advise the Licensing Authority of the change.
+- **(1)** If any of the details that were included on the certificate application change (for example, the certificate holder’s contact address), the certificate holder must advise the Licensing Authority of the change.
 
 - **(2)** On receiving advice under subsection (1), the Licensing Authority must, if those details are reflected on the certificate that has been issued, issue an amended certificate.
   An amended certificate is not a new or renewed certificate.
