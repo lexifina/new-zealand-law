@@ -20,7 +20,7 @@
 
   - **(c)** The State Services Commissioner shall be the chief executive in respect of the State Services Commission:
 
-  - **(d)** The Commissioner of Police shall be the chief executive in respect of the Police Department (civilian staff):
+  - **(d)** The Commissioner of Police is the chief executive of the New Zealand Police.
 
   - **(e)** the director of the Government Communications Security Bureau is the chief executive of the Government Communications Security Bureau.
 
@@ -32,4 +32,5 @@
 - Subsection (2)(b) was repealed, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).
 - Subsection (2)(c) was amended, as from 19 December 1989, pursuant to section 33(2) State Sector Amendment Act (No 2) 1989 (1989 No 136) by substituting the words State Services Commission for the words Office of the State Services Commission.
 - Subsection (2)(c) was amended, as from 19 December 1989, pursuant to section 33(3) State Sector Amendment Act (No 2) 1989 (1989 No 136) by substituting the words State Services Commissioner for the words Chief Commissioner.
+- Section 44(2)(d): substituted, on 1 October 2008, by section 125(2) of the Policing Act 2008 (2008 No 72).
 - Subsection (2)(e) was inserted, as from 2 April 2003, by section 33(2) Government Communications Security Bureau Act 2003 (2003 No 9).
