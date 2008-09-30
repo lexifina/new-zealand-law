@@ -1,6 +1,6 @@
 # Section 43: Prostitution Law Review Committee
 
-- **(1)** The Prostitution Law Review Committee must consist of 11 members appointed by the Minister of Justice.
+- **(1)** The Prostitution Law Review Committee must consist of 11 members appointed by the Minister of Justice.
 
 - **(2)** The Minister of Justice must appoint—
 

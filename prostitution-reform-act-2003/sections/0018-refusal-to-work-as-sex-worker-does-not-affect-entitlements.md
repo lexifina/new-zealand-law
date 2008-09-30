@@ -4,4 +4,4 @@
 
 - **(2)** A person's entitlements under the Injury Prevention, Rehabilitation, and Compensation Act 2001 may not be lost or affected in any other way by his or her being capable of working as a sex worker if he or she refuses to do, or to continue to do, that kind of work.
 
-- **(3)** In this section, refusal means a refusal to do this kind of work in general, rather than a refusal of a particular job or at a particular time.
+- **(3)** In this section, refusal means a *refusal* to do this kind of work in general, rather than a refusal of a particular job or at a particular time.

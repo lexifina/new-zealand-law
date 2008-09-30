@@ -2,7 +2,7 @@
 
 - **(1)** An applicant for a certificate must apply to the Registrar.
 
-- **(2)** In this Part, Registrar means the Registrar of the District Court at Auckland, or the Registrar of any other District Court identified in regulations made under this Act as the, or a, Registrar who may accept applications under this section.
+- **(2)** In this Part, *Registrar* means the Registrar of the District Court at Auckland, or the Registrar of any other District Court identified in regulations made under this Act as the, or a, Registrar who may accept applications under this section.
 
 - **(3)** The application must be in the prescribed form and be accompanied by the prescribed fee.
 

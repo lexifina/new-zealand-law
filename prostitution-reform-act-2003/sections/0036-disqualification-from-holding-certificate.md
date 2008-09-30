@@ -16,7 +16,7 @@
 
     - **(iv)** sections 234 to 244 (robbery, extortion, and burglary):
 
-    - **(v)** section 257A (money laundering).
+    - **(v)** section 257A (money laundering):
 
   - **(c)** an offence under the Arms Act 1983 that is punishable by imprisonment:
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Subsection (2)(d)(ii) was amended, as from 22 June 2005, by section 23 Misuse of Drugs Amendment Act 2005 (2005 No 81) by inserting the expression section 12AB, after the expression 12A,.
+- Section 36(2)(d)(ii): amended, on 22 June 2005, by section 23 of the Misuse of Drugs Amendment Act 2005 (2005 No 81).

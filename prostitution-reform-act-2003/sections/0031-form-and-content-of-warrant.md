@@ -10,4 +10,8 @@
 
   - **(d)** any conditions that apply to the warrant under section 30(3).
 
-- **(2)** The warrant must be directed generally to every member of the police.
+- **(2)** The warrant must be directed generally to every constable.
+
+## History
+
+- Section 31(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

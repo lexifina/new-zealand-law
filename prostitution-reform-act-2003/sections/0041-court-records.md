@@ -6,7 +6,7 @@
 
   - **(b)** the Registrar; and
 
-  - **(c)** the police, but only for the purpose of investigating an offence.
+  - **(c)** the Police, but only for the purpose of investigating an offence.
 
 - **(2)** Nothing in this section limits the power of the Registrar to prepare and supply (whether for use by the Department for Courts or any other purpose) statistical information about applicants for certificates, applicants for waiver of disqualification, and certificate holders, as long as the information is supplied in a form that does not identify individual applicants or certificate holders.
 

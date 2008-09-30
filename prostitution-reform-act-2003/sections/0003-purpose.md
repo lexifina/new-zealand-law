@@ -8,6 +8,6 @@ The purpose of this Act is to decriminalise prostitution (while not endorsing or
 
 - **(c)** is conducive to public health:
 
-- **(d)** prohibits the use in prostitution of persons under 18 years of age:
+- **(d)** prohibits the use in prostitution of persons under 18 years of age:
 
 - **(e)** implements certain other related reforms.

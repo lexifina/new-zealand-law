@@ -1,12 +1,12 @@
 # Section 16: Inducing or compelling persons to provide commercial sexual services or earnings from prostitution
 
-- **(1)** No person may do anything described in subsection (2) with the intent of inducing or compelling another person (person A) to—
+- **(1)** No person may do anything described in subsection (2) with the intent of inducing or compelling another person (*person A*) to—
 
   - **(a)** provide, or to continue to provide, commercial sexual services to any person; or
 
   - **(b)** provide, or to continue to provide, to any person any payment or other reward derived from commercial sexual services provided by person A.
 
-- **(2)** The acts referred to in subsection (1) are any explicit or implied threat or promise that any person (person B) will—
+- **(2)** The acts referred to in subsection (1) are any explicit or implied threat or promise that any person (*person B*) will—
 
   - **(a)** improperly use, to the detriment of any person, any power or authority arising out of—
 

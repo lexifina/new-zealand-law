@@ -20,7 +20,7 @@
 
   - **(a)** may not make the order until at least 2 weeks after receipt of the report provided under subsection (3); and
 
-  - **(b)** must determine the application on the basis of the material contained in the application, the police report, and any further written material provided by the applicant, whether in response to the police report or otherwise.
+  - **(b)** must determine the application on the basis of the material contained in the application, the Police report, and any further written material provided by the applicant, whether in response to the Police report or otherwise.
 
 - **(6)** An order waiving disqualification remains in force until it is cancelled under subsection (7) or subsection (8).
 
@@ -28,10 +28,10 @@
 
 - **(8)** A District Court Judge may cancel an order waiving a person's disqualification if—
 
-  - **(a)** the police make an application to the Registrar for an order cancelling the waiver; and
+  - **(a)** the Police make an application to the Registrar for an order cancelling the waiver; and
 
-  - **(b)** a copy of the police application is sent to the person at the address supplied in his or her application for a certificate; and
+  - **(b)** a copy of the Police application is sent to the person at the address supplied in his or her application for a certificate; and
 
   - **(c)** at least 2 weeks after sending that application, either the Registrar has not received any response from the certificate holder or, if the holder has made submissions in writing, the District Court Judge has considered those submissions; and
 
-  - **(d)** the District Court Judge is satisfied, on the basis of the police application and any submissions received from the person concerned, that the waiver ought to be cancelled on the grounds that the person is associated or involved with persons who would themselves be disqualified under section 36 and who might reasonably be expected to be exerting an influence over the person.
+  - **(d)** the District Court Judge is satisfied, on the basis of the Police application and any submissions received from the person concerned, that the waiver ought to be cancelled on the grounds that the person is associated or involved with persons who would themselves be disqualified under section 36 and who might reasonably be expected to be exerting an influence over the person.
