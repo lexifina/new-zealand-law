@@ -30,7 +30,7 @@
 
     - **(v)** working practices and procedures are fit for their purpose:
 
-  - **(h)** the arrangements for procuring and maintaining evidence to ensure that the measures and processes necessary for safety are working as intended, including (but not limited to)
+  - **(h)** the arrangements for procuring and maintaining evidence to ensure that the measures and processes necessary for safety are working as intended, including (but not limited to)—
 
     - **(i)** the identification of the key safety performance factors and measures, including (but not limited to) accidents and incidents; and
 

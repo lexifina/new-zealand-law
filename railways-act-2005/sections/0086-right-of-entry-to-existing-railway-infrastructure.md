@@ -1,6 +1,6 @@
 # Section 86: Right of entry to existing railway infrastructure
 
-- **(1)** In the case of existing railway infrastructure that was constructed under the authority of an Act before 1 April 1993, a licensed access provider for that railway infrastructure—
+- **(1)** In the case of existing railway infrastructure that was constructed under the authority of an Act before 1 April 1993, a licensed access provider for that railway infrastructure—
 
   - **(a)** may enter any land or premises (excluding any dwellinghouse or marae) at,—
 
@@ -12,7 +12,7 @@
 
     - **(i)** inspecting, maintaining, or operating the railway line:
 
-    - **(ii)** in the case of a railway line the construction of which had not been completed before 1 April 1993, completing that railway line.
+    - **(ii)** in the case of a railway line the construction of which had not been completed before 1 April 1993, completing that railway line.
 
 - **(2)** A person who exercises, or purports to exercise, the right of entry must carry and be able to produce, if required to do so, evidence of—
 
@@ -20,4 +20,4 @@
 
   - **(b)** his or her authorisation to act on behalf of the licensed access provider.
 
-- **(3)** In this section, **ordinary hours** of business means the hours of 8 am to 6 pm from Monday to Friday.
+- **(3)** In this section, **ordinary hours of business**means the hours of 8 am to 6 pm from Monday to Friday.

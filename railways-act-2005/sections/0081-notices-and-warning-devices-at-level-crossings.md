@@ -12,7 +12,7 @@
 
   - **(c)** the amount of each party's contribution.
 
-- **(4)** For the purposes of subsection (1), a warning device must be located within 5 m of the centre of the railway line unless the access provider and other persons directly involved with the operation or management of the level crossing agree otherwise.
+- **(4)** For the purposes of subsection (1), a warning device must be located within 5 m of the centre of the railway line unless the access provider and other persons directly involved with the operation or management of the level crossing agree otherwise.
 
 - **(5)** Despite any rule of law to the contrary, no access provider may be deemed negligent if that access provider fails to provide a warning device or notice at a level crossing for the purposes of—
 

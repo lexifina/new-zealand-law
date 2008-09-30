@@ -26,13 +26,13 @@
 
   - **(b)** in relation to any other body corporate, means a person occupying a position in, or in relation to, the body corporate that is comparable with that of a person who is a director of a company within the meaning of paragraph (a)
 
-  **enforcement officer** —
+  **enforcement officer**—
 
   - **(a)** means any of the following:
 
-    - **(i)** a sworn member of the police:
+    - **(i)** a constable:
 
-    - **(ii)** a non-sworn member of the police who is authorised by the Commissioner to be an enforcement officer for the purposes of the Land Transport Act 1998:
+    - **(ii)** a Police employee who is not a constable who is authorised by the Commissioner to be an enforcement officer for the purposes of the Land Transport Act 1998:
 
     - **(iii)** a person who is appointed as an enforcement officer or a dangerous goods enforcement officer for the purposes of the Land Transport Act 1998 by warrant under section 208 of that Act or who holds that office by virtue of that Act:
 
@@ -50,7 +50,7 @@
 
   **infrastructure owner** means a person who owns, or leases for a period of 7 years or more, any railway infrastructure, whether or not that person engages rail personnel to exercise or assist in exercising the rights and duties of ownership on its behalf; but does not include those rail personnel
 
-  **level crossing** —
+  **level crossing**—
 
   - **(a)** means any place where—
 
@@ -70,7 +70,7 @@
 
   - **(b)** was granted a licence under section 17
 
-  **light rail vehicle** —
+  **light rail vehicle**—
 
   - **(a)** means a rail vehicle that is designed to run on or along a road with other road vehicles and users; and
 
@@ -100,7 +100,7 @@
 
   **rail operator** means a person who provides or operates a rail vehicle, whether or not that person engages rail personnel to do so or to assist in doing so on its behalf; but does not include those rail personnel
 
-  **rail participant** means any of the following
+  **rail participant** means any of the following:
 
   - **(a)** an infrastructure owner:
 
@@ -124,7 +124,7 @@
 
   **rail traffic control equipment** means train control and signal equipment and systems
 
-  **rail vehicle** —
+  **rail vehicle**—
 
   - **(a)** means any vehicle that runs on, or uses, a railway line; and
 
@@ -140,7 +140,7 @@
 
   - **(a)** a railway used as an amusement device as defined in section 21A(1) of the Machinery Act 1950:
 
-  - **(b)** a railway that operates on a set of rails with a gauge of less than 550 mm between them, unless that set of rails is designated as a railway line under section 59(l):
+  - **(b)** a railway that operates on a set of rails with a gauge of less than 550 mm between them, unless that set of rails is designated as a railway line under section 59(l):
 
   - **(c)** a railway that operates on a railway line excluded by regulations made under section 59(m):
 
@@ -158,9 +158,9 @@
 
   - **(e)** any other property specified as railway infrastructure in regulations
 
-  **railway line** —
+  **railway line**—
 
-  - **(a)** means a single rail or set of rails, having a gauge of 550 mm or greater between them, laid for the purposes of transporting people or goods by rail; and
+  - **(a)** means a single rail or set of rails, having a gauge of 550 mm or greater between them, laid for the purposes of transporting people or goods by rail; and
 
   - **(b)** includes—
 
@@ -170,11 +170,11 @@
 
       - **(A)** any area between the rails; and
 
-      - **(B)** the area that extends 500 mm outside the extremity of any light rail vehicle being used on that single rail or set of rails; and
+      - **(B)** the area that extends 500 mm outside the extremity of any light rail vehicle being used on that single rail or set of rails; and
 
-    - **(iii)** a set of rails, having a gauge of less than 550 mm between them, that is designated as a railway line in regulations made under section 59(l); and
+    - **(iii)** a set of rails, having a gauge of less than 550 mm between them, that is designated as a railway line in regulations made under section 59(l); and
 
-    - **(iv)** except as provided in subparagraph (ii), any area within 5 m of a single rail or within 5 m of a line drawn midway between a set of rails; but
+    - **(iv)** except as provided in subparagraph (ii), any area within 5 m of a single rail or within 5 m of a line drawn midway between a set of rails; but
 
   - **(c)** excludes—
 
@@ -264,12 +264,14 @@
 
 ## History
 
-- Section 4(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *approved safety case*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *ordinary safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *road* paragraph (a)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *road* paragraph (b)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *special safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) *special safety assessment* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *approved safety case*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *enforcement officer* paragraph (a)(i): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 4(1) *enforcement officer* paragraph (a)(ii): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 4(1) *ordinary safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *road* paragraph (a)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *road* paragraph (b)(ii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *special safety assessment*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) *special safety assessment* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

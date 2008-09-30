@@ -30,7 +30,7 @@
 
 #### Subpart 2: Licensing of rail participants
 
-> Heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 - [Section 15: Certain rail participants must be licensed](sections/0015-certain-rail-participants-must-be-licensed.md)
 - [Section 16: Application for licence](sections/0016-application-for-licence.md)
@@ -191,7 +191,7 @@
 - [Section 108: Decisions of Agency under Transport Services Licensing Act 1989](sections/0108-decisions-of-agency-under-transport-services-licensing-act-1989.md)
 - [Section 109: Applications under Transport Services Licensing Act 1989](sections/0109-applications-under-transport-services-licensing-act-1989.md)
 - [Section 110: Court proceedings under Transport Services Licensing Act 1989](sections/0110-court-proceedings-under-transport-services-licensing-act-1989.md)
-- [Section 111: Application of Transport Services Licensing Regulations 1989 to licences issued under this Act](sections/0111-application-of-transport-services-licensing-regulations-1989-to-licenc.md)
+- [Section 111: Application of Transport Services Licensing Act 1989 to licences issued under this Act](sections/0111-application-of-transport-services-licensing-act-1989-to-licences-issue.md)
 
 ### Schedules
 

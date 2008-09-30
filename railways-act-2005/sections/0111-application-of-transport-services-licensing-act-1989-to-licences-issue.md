@@ -1,4 +1,4 @@
-# Section 111: Application of Transport Services Licensing Regulations 1989 to licences issued under this Act
+# Section 111: Application of Transport Services Licensing Act 1989 to licences issued under this Act
 
 - **(1)** The Transport Services Licensing Regulations 1989 apply, with all necessary modifications, to licences issued under this Act, except that—
 

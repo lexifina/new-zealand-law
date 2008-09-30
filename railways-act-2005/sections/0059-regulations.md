@@ -28,7 +28,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 - **(k)** prescribing vehicles as rail vehicles:
 
-- **(l)** designating a set of rails with a gauge of less than 550 mm between them as a railway line:
+- **(l)** designating a set of rails with a gauge of less than 550 mm between them as a railway line:
 
 - **(m)** specifying excluded railway lines:
 

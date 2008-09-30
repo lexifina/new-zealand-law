@@ -20,7 +20,7 @@
 
   - **(g)** interfere with or damage a rail vehicle or container or other property carried on a railway; or
 
-  - **(h)** interfere with, change, or move a building, structure, or property in a manner that causes damage to railway infrastructure or railway premises; or—
+  - **(h)** interfere with, change, or move a building, structure, or property in a manner that causes damage to railway infrastructure or railway premises; or
 
   - **(i)** cause or procure to be done any of the acts specified in paragraphs (a) to (h).
 
@@ -32,7 +32,7 @@
 
 - **(3)** The owner of stock, or a person in charge of stock, must prevent the stock from trespassing on a railway or on any part of a railway.
 
-- **(4)** If stock is found trespassing on a railway.—
+- **(4)** If stock is found trespassing on a railway,—
 
   - **(a)** rail personnel may impound that stock:
 

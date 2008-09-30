@@ -2,7 +2,7 @@
 
 - **(1)** The infringement fee payable in respect of an infringement offence is the appropriate infringement fee prescribed in respect of that infringement offence under this Act.
 
-- **(2)** If an infringement fee is paid to an enforcement authority other than the police, the enforcement authority must give the Commissioner of Police the particulars of the payment and the relevant infringement offence as the Commissioner of Police requires.
+- **(2)** If an infringement fee is paid to an enforcement authority other than the Police, the enforcement authority must give the Commissioner of Police the particulars of the payment and the relevant infringement offence as the Commissioner of Police requires.
 
 - **(3)** All infringement fees received under this Act by an enforcement authority, or recovered under the Summary Proceedings Act 1957 in respect of an infringement offence under this Act, must be paid into the Crown Bank Account.
 
