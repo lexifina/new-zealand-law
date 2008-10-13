@@ -1,5 +1,7 @@
 # Section 28: Exemption for existing involvements until separation
 
-- **(1)** A person is exempt from the ownership separation rules in respect of that person's existing cross-involvements.
+*[repealed]*
 
-- **(2)** This exemption applies until whichever is the earlier of the close of 31 December 2003 or the date on which the person first complies with the ownership separation rules.
+## History
+
+- Section 28: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

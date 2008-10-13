@@ -1,11 +1,7 @@
 # Section 84: Application of Energy Companies Act 1992
 
-- **(1)** This section applies to an electricity company formed after 21 May 1998 whose shareholders are—
+*[repealed]*
 
-  - **(a)** A mirror trust:
+## History
 
-  - **(b)** A settling trust:
-
-  - **(c)** The same shareholders as an energy company which is an associate of the new electricity company.
-
-- **(2)** Sections 36, 37, 39, 40, 41, 42, 43, 44, 45, 46, and 46A of the Energy Companies Act 1992 apply with necessary modifications to the new electricity company as if that company were an energy company for the purposes of that Act.
+- Section 84: repealed, on 14 October 2008, by section 23 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

@@ -8,7 +8,7 @@
 
   **Agreement** includes a deed, a contract, an agreement, an arrangement, and an understanding, whether oral or written, express or implied, and whether or not enforceable at law
 
-  **Arms length rules** means the objective and rules set out in Schedule 1
+  **arm’s-length rules** means the objective and rules set out in Schedule 1
 
   **Assets** includes property of any kind, whether tangible or intangible, and includes rights, interests, and claims of every kind however they arise
 
@@ -22,33 +22,29 @@
 
 > Commission: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words section 8 of after the words established by.
 
+  **connected customer**, in respect of a person, means a consumer (within the meaning of section 2(1) of the Electricity Act 1992) to whom that person sells electricity, if—
+
+  - **(a)** the electricity is conveyed to that consumer on a line in which the person is involved; and
+
+  - **(b)** the consumer and the line are within the same local network area
+
+  **connected customers selling cap** means the rule in section 17C
+
+  **connected electricity business** has the same meaning as in section 17D
+
+  **connected generation**, in respect of a person, means generation in which the person is involved that is connected to a line in which the person is involved, if the generation and the line are within the same local network area
+
+  **connected generation cap** means the rule in section 17A
+
   **Control right** has the same meaning as in section 9
 
-  **Core assets**, in relation to an electricity supply business, includes the assets referred to in section 5(1)(c)
-
   **Court** means the High Court; and includes a Judge of that Court
-
-  **Cross-involvement** means an involvement or interest in an electricity lines business and an involvement or interest in an electricity supply business (whether in separate or unseparated electricity businesses) that is prohibited by the ownership separation rules, or would be so prohibited if those rules applied
-
-  **Customer co-operative** has the meaning set out in section 42
-
-> Customer Co-operative: this definition was inserted, as from 8 August 2001, by section 3(2) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
 
   **Director**, in relation to a body corporate, means a person occupying the position of director of the body corporate by whatever name called
 
   **Disregarded involvement** means a business or involvement or interest to which section 19 applies
 
-  **Distributed generation** means a generator or generators that are connected to a local distribution network, or to an end-user load that is connected to a local distribution network, and not directly connected to the national grid
-
-> Distributed generation: this definition was inserted, as from 8 August 2001, by section 3(2) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
-
-  **Electricity business** means an electricity lines business or an electricity supply business or an unseparated electricity business
-
-  **Electricity company** means a body corporate that carries on an electricity business (whether or not that business is its principal or only business)
-
-  **Electricity lines business** has the same meaning as in section 4
-
-  **Electricity supply business** has the same meaning as in section 5
+  **electricity business** means a business that does any of the things referred to in section 7(1)(a) to (c)
 
   **Electricity trust**, in relation to an electricity business, means a trust that is constituted for purposes which include owning or controlling, directly or indirectly, all or part of an electricity company that carries on that business
 
@@ -68,49 +64,37 @@
 
   and **overlap threshold being exceeded** has a corresponding meaning
 
-  **Exempt person** means a person—
-
-  - **(a)** That is involved in an electricity business; and
-
-  - **(b)** That is exempt from complying with the ownership separation rules by reason of any of sections 28 to 35 (interim exemptions) or sections 37 to 45 (mirror trusts) or section 46A (exemption for new distributed generation from new renewable energy source) or section 46C (exemptions for generation commissioned after 20 May 2003 and for reserve energy).
-
-> Exempt person: paragraph (b) of this definition was amended, as from 8 August 2001, by section 3(3) Electricity Industry Reform Amendment Act 2001 (2001 No 42) by inserting or section 46A (exemption for new renewable energy source).
-
-> Exempt person: paragraph (b) of this definition was amended, as from 20 May 2003, by section 4(1) Electricity Industry Reform Amendment Act 2004 (2004 No 81) by adding the words or section 46C (exemptions for generation commissioned after 20 May 2003 and for reserve energy).
-
-  **Existing cross-involvement** means a cross-involvement that exists as at the close of 23 June 1998
-
-  **Existing involvement** means an involvement that exists as at the close of 23 June 1998
-
   **Expectancy** means, in relation to a business or any other person,—
 
   - **(a)** An expectancy or a contingent or unvested right to equity returns of the business or person; or
 
   - **(b)** A right to equity returns of the business or person which does not confer on the holder a certain or defined share of the equity returns available to all or to any class of persons having equity return rights in the business or person:
 
+  **financial year** means a period of 12 months ending on 31 March
+
   **Interest**, in relation to an electricity business, means a direct or indirect control right or equity return right in, or a material influence over, the business
 
   **Involved** has the same meaning as in section 7
 
-  **Line** includes a wire or cable
+  **line** means works that are used or intended to be used for the conveyance of electricity, and includes a wire or cable
 
-> Line: this definition was inserted, as from 8 August 2001, by section 3(2) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+  **local network** means the lines, and associated equipment, owned or operated by an electricity distributor (within the meaning of section 2(1) of the Electricity Act 1992) in a contiguous geographic area or areas but does not include the national grid, and **local network area** has a corresponding meaning
 
-  **Manager**, in relation to a person,—
+  **manager**, in relation to a person,—
 
-  - **(a)** Means a person who, whether alone or jointly with any other person, manages, or directs or supervises the management of, the whole or a substantial part of the business and affairs of the person; and
+  - **(a)** means a person who, whether alone or jointly with any other person, manages, or directs or supervises the management of, the whole or a substantial part of the business and affairs of the person; and
 
-  - **(b)** Includes, for the avoidance of doubt,—
+  - **(b)** includes, for the avoidance of doubt,—
 
-    - **(i)** In relation to a body corporate, a director or officer of that body corporate:
+    - **(i)** in relation to a trust, a trustee:
 
-    - **(ii)** In relation to a trust, a trustee:
+    - **(ii)** in relation to a local authority, a member; but
 
-    - **(iii)** In relation to a local authority, a councillor;
+  - **(c)** does not include,—
 
-    but
+    - **(i)** in relation to a body corporate, a director of that body corporate:
 
-  - **(c)** Does not include, in relation to an electricity business in which a local authority or any other person has an interest, a councillor of that local authority or manager of that person only as a result of having that position:
+    - **(ii)** in relation to an electricity business in which a local authority or any other person has an interest, a member of that local authority or manager of that person only as a result of having that position
 
   **Material influence** has the same meaning as in section 11
 
@@ -124,13 +108,7 @@
 
 > Minister: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-  **Mirror co-operative** has the same meaning as in section 42
-
-  **Mirror trust** has the same meaning as in section 37; and includes (except for the purposes of sections 60 and 62) a mirror co-operative
-
-  **Nameplate** means the value derived by taking the full load output in volt amperes, as stated on the name (rating) plate of the generator (determined in accordance with *International Electro-Technical Commission Standard 60034 Part 1* or successors or any recognised equivalent), assuming a power factor of 1, and expressing the result in megawatts.
-
-> Nameplate: this definition was inserted, as from 8 August 2001, by section 3(2) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+  **nameplate** means the full-load continuous rating of a generator under specific conditions as designated by its manufacturer and measured in megawatts in accordance with International Electrotechnical Commission Standard 60034-1 or any successor to that standard or any recognised equivalent standard
 
   **National grid** means the assets used or owned by Transpower New Zealand Limited or any subsidiary of, or successor to, that company; and includes any replacement assets for those assets
 
@@ -138,31 +116,23 @@
 
   **Operating** does not include the provision only of maintenance and related services
 
-  **Ownership separation rules** means section 17 (cross-ownership prohibition) and section 18 (20% aggregate cross-ownership prohibition) and section 20 (non-specific interests rule)
+  **ownership separation rules** means the rules in sections 17 to 17C and section 20 (non-specific interests rule)
 
   **Person** includes the trustees of a trust acting in that capacity
 
+  **qualifying generation** has the same meaning as in section 17C(2)
+
+  **renewable energy source** means solar, wind, hydro, geothermal, biomass, tidal, wave, ocean current sources, or any other energy source that occurs naturally and the use of which will not permanently deplete New Zealand’s energy sources of that kind, because those sources are generally expected to be replenished by natural processes within 50 years or less of being used
+
   **Rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
-  **Settling trust** means an electricity trust that establishes a new mirror trust under the mirror trust option in sections 37 to 45.
-
-> Settling trust: this definition was substituted, as from 8 August 2001, by section 3(4) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+  **sell** means any arrangement under which electricity is bought and sold, except financial hedge contracts, and **sell electricity** has a corresponding meaning
 
   **Subsidiary** has the same meaning as in sections 5 and 6 of the Companies Act 1993
 
-  **Transfer** includes, in the case of an involvement or interest, any divestment or termination of that involvement or interest by whatever means; and also includes—
-
-  - **(a)** Assign and convey; and
-
-  - **(b)** Grant leases, rights, and interests in any real or personal property; and
-
-  - **(c)** In the case of liabilities, the assumption thereof by the transferee:
-
-  **Unseparated electricity business** means an electricity lines business and an electricity supply business that are related companies (within the meaning of section 2(3) of the Companies Act 1993).
-
 - **(2)** Where a section has a statement of purpose, the statement is an indication of the matters that may be considered in ascertaining the meaning of the section, but does not limit the section or any other section.
 
-- **(3)** In relation to sections 4(2), 5(2), and 19,—
+- **(3)** In relation to sections 17 and 19,—
 
   - **(a)** limitations, exclusions, or exemptions under those sections may be applied cumulatively; and
 
@@ -170,4 +140,37 @@
 
 ## History
 
+- Section 3(1) *arm’s-length rules*: inserted, on 14 October 2008, by section 5(3) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *arms length rules*: repealed, on 14 October 2008, by section 5(3) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *connected customer*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *connected customers selling cap*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *connected electricity business*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *connected generation*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *connected generation cap*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *core assets*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *cross-involvement*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *customer co-operative*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *distributed generation*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *electricity business*: substituted, on 14 October 2008, by section 5 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *electricity company*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *electricity lines business*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *electricity supply business*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *exempt person*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *existing cross-involvement*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *existing involvement*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *financial year*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *line*: substituted, on 14 October 2008, by section 5 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *local network*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *manager*: substituted, on 14 October 2008, by section 5 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *mirror co-operative*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *mirror trust*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *nameplate*: substituted, on 14 October 2008, by section 5 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *ownership separation rules*: substituted, on 14 October 2008, by section 5 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *qualifying generation*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *renewable energy source*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *sell*: inserted, on 14 October 2008, by section 5(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *settling trust*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *transfer*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 3(1) *unseparated electricity business*: repealed, on 14 October 2008, by section 5(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 - Subsection 3 was inserted, as from 8 August 2001, by section 3(5) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+- Section 3(3): amended, on 14 October 2008, by section 5(4) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

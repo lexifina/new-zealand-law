@@ -1,3 +1,7 @@
 # Section 26: 12 months' lead in time to full arms length
 
-It is a defence to any proceedings based on a contravention of the arms length rules during the period beginning on 1 April 1999 and ending with 31 March 2000 that the person is taking all reasonable steps to comply with the requirements of the arms length rules.
+*[repealed]*
+
+## History
+
+- Section 26: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

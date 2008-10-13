@@ -1,15 +1,23 @@
-# Section 7: Meaning of *involved*
+# Section 7: Meaning of involved
 
-- **(1)** For the purposes of this Act, a person is involved in an electricity business if the person—
+- **(1)** For the purposes of this Act, a person is **involved**—
 
-  - **(a)** Carries on that business, either alone or together with its associates and either on its own or another's behalf; or
+  - **(a)** in a line if the person conveys electricity by the line, or owns or operates, directly or indirectly, the line or any other assets used in connection with the line, either alone or together with its associates and either on its own or another’s behalf:
 
-  - **(b)** Exceeds the 10% threshold in section 8 in respect of that business; or
+  - **(b)** in any generation if the person generates electricity from the generator, or owns or operates, directly or indirectly, the generator or any other assets used in connection with the generator, either alone or together with its associates and either on its own or another’s behalf:
 
-  - **(c)** Has material influence over the business;—
+  - **(c)** in selling electricity to a customer if the person sells to the customer either on its own or another’s behalf:
 
-  and **involvement** has a corresponding meaning.
+  - **(d)** in any of the things referred to in paragraphs (a) to (c) if the person—
 
-- **(2)** Where a person is involved in an unseparated electricity business, the person is involved in both an electricity lines business and an electricity supply business.
+    - **(i)** carries on a business that does any of those things, either alone or together with its associates and either on its own or another’s behalf; or
 
-- **(3)** Without limiting the generality of subsection (1)(a), a person carries on a business if the person owns or operates any of the core assets comprising the business.
+    - **(ii)** exceeds the 10% threshold in section 8 in respect of a business that does any of those things; or
+
+    - **(iii)** has material influence over a business that does any of those things.
+
+- **(2)** **Involvement** has a corresponding meaning.
+
+## History
+
+- Section 7: substituted, on 14 October 2008, by section 7 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

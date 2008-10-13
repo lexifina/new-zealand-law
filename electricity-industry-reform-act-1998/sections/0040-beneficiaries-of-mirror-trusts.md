@@ -1,5 +1,7 @@
 # Section 40: Beneficiaries of mirror trusts
 
-- **(1)** The mirror trust must have the same beneficiaries or the same class of beneficiaries as the settling trust, and no others.
+*[repealed]*
 
-- **(2)** This section is subject to sections 72 and 73.
+## History
+
+- Section 40: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

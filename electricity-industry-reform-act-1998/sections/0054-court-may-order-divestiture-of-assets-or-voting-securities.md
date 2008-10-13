@@ -25,3 +25,9 @@
     - **(i)** Applied towards the costs of the application:
 
     - **(ii)** Paid in such amounts and to such persons as the Court specifies.
+
+- **(4)** This section does not apply to a contravention of section 17D or 17E (corporate separation and arm’s-length rules) or 17F (use-of-systems agreements).
+
+## History
+
+- Section 54(4): added, on 14 October 2008, by section 16 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

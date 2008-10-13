@@ -1,7 +1,7 @@
 # Section 96: Offences
 
-- **(1)** Section 172(1) of the Electricity Act 1992 is amended by omitting from paragraph (a), and also from paragraph (b), the words , without reasonable excuse.
+*[repealed]*
 
-- **(2)** Section 172(1) of the Electricity Act 1992 is amended by adding the following paragraph:
+## History
 
-  - **(c)** Fails to comply with any requirement prescribed in regulations made under section 170A.
+- Section 96: repealed, on 14 October 2008, by section 25 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

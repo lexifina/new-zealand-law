@@ -1,7 +1,7 @@
 # Section 23: Agreements and negotiations leading to separation
 
-For the purpose of this Act, any negotiations or arrangements reasonably necessary or incidental to entry into, or performance of, a contract referred to in section 22 do not, in themselves,—
+*[repealed]*
 
-- **(a)** Make any person engaged in the negotiations or arrangements an associate of another; or
+## History
 
-- **(b)** Give rise to an involvement under this Act.
+- Section 23: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

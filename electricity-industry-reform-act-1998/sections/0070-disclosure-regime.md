@@ -6,7 +6,7 @@
 
   - **(b)** A non-specific interest in a person involved in an electricity business:
 
-  - **(c)** Interests in or of an agency.
+  - **(c)**
 
 - **(2)** Any such regulations may provide for any or all of the following:
 
@@ -30,5 +30,6 @@
 
 ## History
 
+- Section 70(1)(c): repealed, on 14 October 2008, by section 19 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 - Section 70(2)(h): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Subsection (2)(h) was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the word Markets for the word Amendment.

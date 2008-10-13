@@ -13,10 +13,11 @@
 *Interpretation*
 
 - [Section 3: Interpretation](sections/0003-interpretation.md)
-- [Section 4: Meaning of *electricity lines business*](sections/0004-meaning-of-electricity-lines-business.md)
-- [Section 5: Meaning of *electricity supply business*](sections/0005-meaning-of-electricity-supply-business.md)
-- [Section 6: Meaning of *business A* / *business B*](sections/0006-meaning-of-business-a-business-b.md)
-- [Section 7: Meaning of *involved*](sections/0007-meaning-of-involved.md)
+- [Section 4: Meaning of electricity lines business](sections/0004-meaning-of-electricity-lines-business.md) *(repealed)*
+- [Section 5: Meaning of electricity supply business](sections/0005-meaning-of-electricity-supply-business.md) *(repealed)*
+- [Section 6: Meaning of business A and business B](sections/0006-meaning-of-business-a-and-business-b.md)
+- [Section 7: Meaning of involved](sections/0007-meaning-of-involved.md)
+- [Section 7A: How to measure involvement](sections/0007a-how-to-measure-involvement.md)
 - [Section 8: Meaning of **10% threshold**](sections/0008-meaning-of-10-threshold.md)
 - [Section 9: Meaning of *control rights*](sections/0009-meaning-of-control-rights.md)
 - [Section 10: Meaning of **equity return rights**](sections/0010-meaning-of-equity-return-rights.md)
@@ -32,21 +33,64 @@
 
 ### Part 2: Separation of lines and supply—rules and exemptions
 
-> Section 46 and the preceding heading were repealed, as from 8 August 2001, by section 17(1) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+> Heading: substituted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 
-> This heading was inserted, as from 8 August 2001, by section 17(2) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+> Heading: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 
-> This heading was substituted, as from 20 May 2003, by section 9 Electricity Industry Reform Amendment Act 2004 (2004 No 81). It previously read Exemption and rules for distributed generation
+> Heading: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 
-> This heading was inserted, as from 20 May 2003, by section 12 Electricity Industry Reform Amendment Act 2004 (2004 No 81).
+> Heading: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: substituted, on 14 October 2008, by section 12 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Section 37: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+> Heading: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 
 
 *Ownership separation*
 
-- [Section 17: Cross-ownership prohibition](sections/0017-cross-ownership-prohibition.md)
-- [Section 18: 20% aggregate cross-ownership prohibition](sections/0018-20-aggregate-cross-ownership-prohibition.md)
+- [Section 17: Ownership restrictions](sections/0017-ownership-restrictions.md)
 
-*Scope of application of ownership rules*
+*Connected generation and connected customers selling caps*
+
+- [Section 17A: Connected generation cap rule](sections/0017a-connected-generation-cap-rule.md)
+- [Section 17B: Small or encouraged connected generation](sections/0017b-small-or-encouraged-connected-generation.md)
+- [Section 17C: Connected customers selling cap rule](sections/0017c-connected-customers-selling-cap-rule.md)
+
+*Corporate separation and arm’s-length rules*
+
+- [Section 17D: Threshold for corporate separation and arm's-length rules](sections/0017d-threshold-for-corporate-separation-and-arm-s-length-rules.md)
+- [Section 17E: Corporate separation and arm’s-length rules imposed](sections/0017e-corporate-separation-and-arms-length-rules-imposed.md)
+
+*Use-of-systems agreements rules for businesses with 5 MW or more of connected generation*
+
+- [Section 17F: Use-of-systems agreements rules for businesses with 5 MW or more of connected generation](sections/0017f-use-of-systems-agreements-rules-for-businesses-with-5-mw-or-more-of-co.md)
+
+*Exemption for Transpower*
+
+- [Section 17G: Exemption for Transpower New Zealand Limited for purpose of deferring investment in national grid](sections/0017g-exemption-for-transpower-new-zealand-limited-for-purpose-of-deferring.md)
+- [Section 18: 20% aggregate cross-ownership prohibition](sections/0018-20-aggregate-cross-ownership-prohibition.md) *(repealed)*
+
+*Scope of application of rules in this Part*
 
 - [Section 19: Certain businesses and involvements to be disregarded](sections/0019-certain-businesses-and-involvements-to-be-disregarded.md)
 
@@ -57,48 +101,48 @@
 
 *Process for compliance*
 
-- [Section 22: Compliance with ownership separation rules](sections/0022-compliance-with-ownership-separation-rules.md)
-- [Section 23: Agreements and negotiations leading to separation](sections/0023-agreements-and-negotiations-leading-to-separation.md)
-- [Section 24: Corporate separation](sections/0024-corporate-separation.md)
-- [Section 25: Arms length rules](sections/0025-arms-length-rules.md)
-- [Section 26: 12 months' lead in time to full arms length](sections/0026-12-months-lead-in-time-to-full-arms-length.md)
+- [Section 22: Compliance with ownership separation rules](sections/0022-compliance-with-ownership-separation-rules.md) *(repealed)*
+- [Section 23: Agreements and negotiations leading to separation](sections/0023-agreements-and-negotiations-leading-to-separation.md) *(repealed)*
+- [Section 24: Corporate separation](sections/0024-corporate-separation.md) *(repealed)*
+- [Section 25: Arm’s-length rules](sections/0025-arms-length-rules.md) *(repealed)*
+- [Section 26: 12 months' lead in time to full arms length](sections/0026-12-months-lead-in-time-to-full-arms-length.md) *(repealed)*
 
 *Interim exemptions, rules, and compliance options*
 
-- [Section 27: Purpose of sections](sections/0027-purpose-of-sections.md)
+- [Section 27: Purpose of sections](sections/0027-purpose-of-sections.md) *(repealed)*
 
 *Exemptions for certain involvements*
 
-- [Section 28: Exemption for existing involvements until separation](sections/0028-exemption-for-existing-involvements-until-separation.md)
-- [Section 29: Exemption for acquisitions of one person's cross-involvements](sections/0029-exemption-for-acquisitions-of-one-person-s-cross-involvements.md)
+- [Section 28: Exemption for existing involvements until separation](sections/0028-exemption-for-existing-involvements-until-separation.md) *(repealed)*
+- [Section 29: Exemption for acquisitions of one person's cross-involvements](sections/0029-exemption-for-acquisitions-of-one-person-s-cross-involvements.md) *(repealed)*
 
 *Ban on expanding cross-involvements*
 
-- [Section 30: Ban on expansion in cross-involvements](sections/0030-ban-on-expansion-in-cross-involvements.md)
+- [Section 30: Ban on expansion in cross-involvements](sections/0030-ban-on-expansion-in-cross-involvements.md) *(repealed)*
 
 *Options for persons wishing to expand*
 
-- [Section 31: Exemption for any involvement in single unseparated business](sections/0031-exemption-for-any-involvement-in-single-unseparated-business.md)
-- [Section 32: Exemption for certain Treaty-related transactions](sections/0032-exemption-for-certain-treaty-related-transactions.md)
-- [Section 33: Exemption for Highbank right of first refusal in Ngai Tahu Treaty settlement](sections/0033-exemption-for-highbank-right-of-first-refusal-in-ngai-tahu-treaty-sett.md)
-- [Section 34: Exemption for companies with direct ownership](sections/0034-exemption-for-companies-with-direct-ownership.md)
-- [Section 35: Other expansion option](sections/0035-other-expansion-option.md)
+- [Section 31: Exemption for any involvement in single unseparated business](sections/0031-exemption-for-any-involvement-in-single-unseparated-business.md) *(repealed)*
+- [Section 32: Exemption for certain Treaty-related transactions](sections/0032-exemption-for-certain-treaty-related-transactions.md) *(repealed)*
+- [Section 33: Exemption for Highbank right of first refusal in Ngai Tahu Treaty settlement](sections/0033-exemption-for-highbank-right-of-first-refusal-in-ngai-tahu-treaty-sett.md) *(repealed)*
+- [Section 34: Exemption for companies with direct ownership](sections/0034-exemption-for-companies-with-direct-ownership.md) *(repealed)*
+- [Section 35: Other expansion option](sections/0035-other-expansion-option.md) *(repealed)*
 
 *Compliance process for existing 20% aggregates*
 
-- [Section 36: Compliance process for existing 20% aggregates](sections/0036-compliance-process-for-existing-20-aggregates.md)
+- [Section 36: Compliance process for existing 20% aggregates](sections/0036-compliance-process-for-existing-20-aggregates.md) *(repealed)*
 
 *Mirror trust and mirror co-operative option*
 
-- [Section 37: Mirror trust option](sections/0037-mirror-trust-option.md)
-- [Section 38: Qualifying conditions on mirror trust option](sections/0038-qualifying-conditions-on-mirror-trust-option.md)
+- [Section 37: Mirror trust option](sections/0037-mirror-trust-option.md) *(repealed)*
+- [Section 38: Qualifying conditions on mirror trust option](sections/0038-qualifying-conditions-on-mirror-trust-option.md) *(repealed)*
 - [Section 39: Transfer of business to mirror trust](sections/0039-transfer-of-business-to-mirror-trust.md) *(repealed)*
-- [Section 40: Beneficiaries of mirror trusts](sections/0040-beneficiaries-of-mirror-trusts.md)
-- [Section 41: Terms of trust deeds for mirror trusts](sections/0041-terms-of-trust-deeds-for-mirror-trusts.md)
-- [Section 42: Mirror co-operatives](sections/0042-mirror-co-operatives.md)
-- [Section 43: Exemption of mirror trusts from ownership separation rules](sections/0043-exemption-of-mirror-trusts-from-ownership-separation-rules.md)
+- [Section 40: Beneficiaries of mirror trusts](sections/0040-beneficiaries-of-mirror-trusts.md) *(repealed)*
+- [Section 41: Terms of trust deeds for mirror trusts](sections/0041-terms-of-trust-deeds-for-mirror-trusts.md) *(repealed)*
+- [Section 42: Mirror co-operatives](sections/0042-mirror-co-operatives.md) *(repealed)*
+- [Section 43: Exemption of mirror trusts from ownership separation rules](sections/0043-exemption-of-mirror-trusts-from-ownership-separation-rules.md) *(repealed)*
 - [Section 44: Exemption of mirror trusts from rule limiting expansion of control by trust-like agencies](sections/0044-exemption-of-mirror-trusts-from-rule-limiting-expansion-of-control-by.md) *(repealed)*
-- [Section 45: Trusts that cease to be mirror trusts](sections/0045-trusts-that-cease-to-be-mirror-trusts.md)
+- [Section 45: Trusts that cease to be mirror trusts](sections/0045-trusts-that-cease-to-be-mirror-trusts.md) *(repealed)*
 
 *No expansion of control by trust-like agencies in electricity supply*
 
@@ -106,12 +150,12 @@
 
 *Exemptions for generation*
 
-- [Section 46A: Exemption for new generation from new renewable energy source](sections/0046a-exemption-for-new-generation-from-new-renewable-energy-source.md)
+- [Section 46A: Exemption for new generation from new renewable energy source](sections/0046a-exemption-for-new-generation-from-new-renewable-energy-source.md) *(repealed)*
 - [Section 46B: Electricity lines business to publicly notify acquisition or increase of distributed generation](sections/0046b-electricity-lines-business-to-publicly-notify-acquisition-or-increase.md) *(repealed)*
 
 *Exemptions for generation commissioned after 20 May 2003 and for reserve energy*
 
-- [Section 46C: Exemptions for generation commissioned after 20 May 2003 and for reserve energy](sections/0046c-exemptions-for-generation-commissioned-after-20-may-2003-and-for-reser.md)
+- [Section 46C: Exemptions for generation commissioned after 20 May 2003 and for reserve energy](sections/0046c-exemptions-for-generation-commissioned-after-20-may-2003-and-for-reser.md) *(repealed)*
 
 ### Part 3: Separation of lines and supply—enforcement and penalties
 
@@ -141,16 +185,20 @@
 
 ### Part 4: Separation of lines and supply—taxation
 
-- [Section 60: Purpose](sections/0060-purpose.md)
-- [Section 61: Mirror co-operatives](sections/0061-mirror-co-operatives.md)
-- [Section 62: Mirror trusts](sections/0062-mirror-trusts.md)
-- [Section 63: Consolidation rules modified generally for purposes of corporate ownership split and ownership split](sections/0063-consolidation-rules-modified-generally-for-purposes-of-corporate-owner.md)
-- [Section 64: Gifts not to form part of capital gain amounts](sections/0064-gifts-not-to-form-part-of-capital-gain-amounts.md)
+> Part 4: repealed, on 14 October 2008, by section 18 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+- [Section 60: Purpose](sections/0060-purpose.md) *(repealed)*
+- [Section 61: Mirror co-operatives](sections/0061-mirror-co-operatives.md) *(repealed)*
+- [Section 62: Mirror trusts](sections/0062-mirror-trusts.md) *(repealed)*
+- [Section 63: Consolidation rules modified generally for purposes of corporate ownership split and ownership split](sections/0063-consolidation-rules-modified-generally-for-purposes-of-corporate-owner.md) *(repealed)*
+- [Section 64: Gifts not to form part of capital gain amounts](sections/0064-gifts-not-to-form-part-of-capital-gain-amounts.md) *(repealed)*
 - [Section 65: No stamp duty payable](sections/0065-no-stamp-duty-payable.md) *(repealed)*
-- [Section 66: Shares not acquired for resale](sections/0066-shares-not-acquired-for-resale.md)
-- [Section 67: Definitions for tax sections](sections/0067-definitions-for-tax-sections.md)
+- [Section 66: Shares not acquired for resale](sections/0066-shares-not-acquired-for-resale.md) *(repealed)*
+- [Section 67: Definitions for tax sections](sections/0067-definitions-for-tax-sections.md) *(repealed)*
 
 ### Part 5: Separation of lines and supply—miscellaneous provisions
+
+> Heading: repealed, on 14 October 2008, by section 21 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
 
 
 *Anti-Avoidance*
@@ -164,18 +212,20 @@
 *Disclosure*
 
 - [Section 70: Disclosure regime](sections/0070-disclosure-regime.md)
+- [Section 70A: Disclosure as to electricity sold to connected customers within local network area](sections/0070a-disclosure-as-to-electricity-sold-to-connected-customers-within-local.md)
+- [Section 70B: Directors must report compliance with arm’s-length rules](sections/0070b-directors-must-report-compliance-with-arms-length-rules.md)
 
 *Matters relevant to implementation of Part 2*
 
-- [Section 71: Trust deeds](sections/0071-trust-deeds.md)
-- [Section 72: Beneficiaries of customer lines trusts](sections/0072-beneficiaries-of-customer-lines-trusts.md)
-- [Section 73: Shareholders of lines co-operatives](sections/0073-shareholders-of-lines-co-operatives.md)
-- [Section 74: Power to make gifts](sections/0074-power-to-make-gifts.md)
-- [Section 75: Application of Securities Act 1978](sections/0075-application-of-securities-act-1978.md)
-- [Section 76: Protection from other Acts](sections/0076-protection-from-other-acts.md)
-- [Section 77: Member approvals, etc](sections/0077-member-approvals-etc.md)
-- [Section 78: Consultation requirements](sections/0078-consultation-requirements.md)
-- [Section 79: Technical redundancy](sections/0079-technical-redundancy.md)
+- [Section 71: Trust deeds](sections/0071-trust-deeds.md) *(repealed)*
+- [Section 72: Beneficiaries of customer lines trusts](sections/0072-beneficiaries-of-customer-lines-trusts.md) *(repealed)*
+- [Section 73: Shareholders of lines co-operatives](sections/0073-shareholders-of-lines-co-operatives.md) *(repealed)*
+- [Section 74: Power to make gifts](sections/0074-power-to-make-gifts.md) *(repealed)*
+- [Section 75: Application of Securities Act 1978](sections/0075-application-of-securities-act-1978.md) *(repealed)*
+- [Section 76: Protection from other Acts](sections/0076-protection-from-other-acts.md) *(repealed)*
+- [Section 77: Member approvals, etc](sections/0077-member-approvals-etc.md) *(repealed)*
+- [Section 78: Consultation requirements](sections/0078-consultation-requirements.md) *(repealed)*
+- [Section 79: Technical redundancy](sections/0079-technical-redundancy.md) *(repealed)*
 
 *Extensions and exemptions*
 
@@ -186,8 +236,8 @@
 
 - [Section 82: Application of Commerce Act 1986](sections/0082-application-of-commerce-act-1986.md)
 - [Section 83: Not interconnected under Commerce Act 1986](sections/0083-not-interconnected-under-commerce-act-1986.md)
-- [Section 84: Application of Energy Companies Act 1992](sections/0084-application-of-energy-companies-act-1992.md)
-- [Section 85: Dealing with land held for public works](sections/0085-dealing-with-land-held-for-public-works.md)
+- [Section 84: Application of Energy Companies Act 1992](sections/0084-application-of-energy-companies-act-1992.md) *(repealed)*
+- [Section 85: Dealing with land held for public works](sections/0085-dealing-with-land-held-for-public-works.md) *(repealed)*
 - [Section 86: Illegal Contracts Act 1970](sections/0086-illegal-contracts-act-1970.md)
 
 *Regulation-making powers*
@@ -205,19 +255,23 @@
 
 ### Part 7: Amendments to Electricity Act 1992
 
-- [Section 94: Regulations relating to information disclosure](sections/0094-regulations-relating-to-information-disclosure.md)
-- [Section 95: Regulations](sections/0095-regulations.md)
-- [Section 96: Offences](sections/0096-offences.md)
+> Part 7: repealed, on 14 October 2008, by section 25 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+- [Section 94: Regulations relating to information disclosure](sections/0094-regulations-relating-to-information-disclosure.md) *(repealed)*
+- [Section 95: Regulations](sections/0095-regulations.md) *(repealed)*
+- [Section 96: Offences](sections/0096-offences.md) *(repealed)*
 
 ### Part 8: Split of Electricity Corporation of New Zealand
 
-- [Section 97: Interpretation](sections/0097-interpretation.md)
-- [Section 98: Directions by shareholding Ministers](sections/0098-directions-by-shareholding-ministers.md)
-- [Section 99: Principal objective of ECNZ](sections/0099-principal-objective-of-ecnz.md)
-- [Section 100: Enactments amended](sections/0100-enactments-amended.md)
-- [Section 101: Amendment to Electricity Act 1992](sections/0101-amendment-to-electricity-act-1992.md)
+> Part 8: repealed, on 14 October 2008, by section 26 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+
+- [Section 97: Interpretation](sections/0097-interpretation.md) *(repealed)*
+- [Section 98: Directions by shareholding Ministers](sections/0098-directions-by-shareholding-ministers.md) *(repealed)*
+- [Section 99: Principal objective of ECNZ](sections/0099-principal-objective-of-ecnz.md) *(repealed)*
+- [Section 100: Enactments amended](sections/0100-enactments-amended.md) *(repealed)*
+- [Section 101: Amendment to Electricity Act 1992](sections/0101-amendment-to-electricity-act-1992.md) *(repealed)*
 
 ### Schedules
 
-- [Schedule 1: Arms length rules](schedules/0001-arms-length-rules.md)
+- [Schedule 1: Arm's-length rules](schedules/0001-arm-s-length-rules.md)
 - [Schedule 2: Amendments consequential upon split of ECNZ](schedules/0002-amendments-consequential-upon-split-of-ecnz.md)

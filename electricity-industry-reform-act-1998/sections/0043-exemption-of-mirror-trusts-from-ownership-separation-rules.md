@@ -1,5 +1,7 @@
 # Section 43: Exemption of mirror trusts from ownership separation rules
 
-- **(1)** Section 20 (non-specific interests rule) does not apply to a mirror trust in relation to its settling trust, and vice versa.
+*[repealed]*
 
-- **(2)** Subsection (1) is subject to section 45 (trusts that cease to be mirror trusts).
+## History
+
+- Section 43: repealed, on 14 October 2008, by section 14 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
