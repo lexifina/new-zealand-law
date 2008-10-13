@@ -22,7 +22,7 @@
 
   - **(c)** no later than 10 working days after making a recommendation, the Commission must publicise the recommendation and the assessment completed under section 172F; and
 
-  - **(d)** section 57MA(l) of the Commerce Act 1986 (which requires the Commission to advise the Commerce Commission of any recommendation that is likely to affect certain of the powers of the Commerce Commission under that Act) applies.
+  - **(d)** section 54V of the Commerce Act 1986 (which requires the Commission to advise the Commerce Commission of any recommendation that is likely to affect certain of the powers of the Commerce Commission under that Act) applies.
 
 - **(3)** Subsection (2)(b) and section 172F (which relate to consultation and assessments) do not apply if the Commission considers that it is necessary or desirable in the public interest that the proposed regulations be made urgently, and, in this case, the recommendation must state that it is made in reliance on this subsection and then, within 6 months of those regulations being made,—
 
@@ -46,3 +46,4 @@
 
 - Subpart 2 (comprising sections 172A to 172K) was inserted, as from 8 August 2001, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* section 19 of that Act (for the transitional provision for Transpower's pricing methodology on and after 26 July 2001); section 20 (for the savings provision for Transpower's pricing methodology before 26 July 2001); and section 21 (for validations of actions by persons without electricity operator status).
 - Sections 172D to 172F were substituted, as from 18 October 2004, by section 9 Electricity Amendment Act 2004 (2004 No 80).
+- Section 172E(2)(d): amended, on 14 October 2008, by section 29(3) of the Commerce Amendment Act 2008 (2008 No 70).

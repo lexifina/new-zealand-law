@@ -18,7 +18,7 @@
 *Electricity operators*
 
 - [Section 4: Declaration of electricity distributors as electricity operators](sections/0004-declaration-of-electricity-distributors-as-electricity-operators.md)
-- [Section 4A: Declaration of electricity supply businesses as electricity operators](sections/0004a-declaration-of-electricity-supply-businesses-as-electricity-operators.md)
+- [Section 4A: Declaration of electricity generators as electricity operators](sections/0004a-declaration-of-electricity-generators-as-electricity-operators.md)
 
 *Functions and powers of Secretary*
 

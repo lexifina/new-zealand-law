@@ -50,7 +50,7 @@
 
   - **(a)** Means any person who is supplied, or who applies to be supplied, with electricity; but
 
-  - **(b)** Does not include the Corporation or any electricity distributor or electricity retailer, except where the Corporation or, as the case may be, the electricity distributor or electricity retailer is supplied, or applies to be supplied, with electricity for its own consumption and not for the purposes of resupply to any other person:
+  - **(b)** Does not include any electricity generator or any electricity distributor or electricity retailer, except where the electricity generator or, as the case may be, the electricity distributor or electricity retailer is supplied, or applies to be supplied, with electricity for its own consumption and not for the purposes of resupply to any other person:
 
   **Corporation** means a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity and includes any subsidiary of any such State enterprise
 
@@ -514,6 +514,8 @@
 
 ## History
 
+- Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 29(2)(a) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 29(2)(b) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Road: this definition was amended, as from 28 July 1997, by section 2(2) Electricity Amendment Act 1997 (1997 No 42) by inserting the words and also includes a public footpath;.
 - Road: paragraph (a) of this definition was substituted, as from 28 July 1997, by section 2(3) Electricity Amendment Act 1997 (1997 No 42).
