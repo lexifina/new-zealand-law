@@ -26,7 +26,7 @@
 
   - **(a)** Means any person who is supplied, or who applies to be supplied, with gas; but
 
-  - **(b)** Does not include the Corporation or any gas distributor or gas retailer, except where the Corporation or, as the case may be, the gas distributor or gas retailer is supplied, or applies to be supplied, with gas for its own consumption and not for the purposes of resupply to any other person:
+  - **(b)** Does not include any gas producer or any gas distributor or gas retailer, except where the gas producer or, as the case may be, the gas distributor or gas retailer is supplied, or applies to be supplied, with gas for its own consumption and not for the purposes of resupply to any other person:
 
   **Container** does not include a pipe
 
@@ -201,6 +201,8 @@
 
 ## History
 
+- Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)(a) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)(b) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Road: this definition was amended, as from 28 July 1997, by section 2(1) Gas Amendment Act 1997 (1997 No 46) by inserting the words and also includes a public footpath;.
 - Road: paragraph (a) was substituted, as from 28 July 1997, by section 2(2) Gas Amendment Act 1997 (1997 No 46).
