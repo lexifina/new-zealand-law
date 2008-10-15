@@ -2,7 +2,7 @@
 
 *Made under Section 2*
 
-### 1: Notifiable infectious diseases
+### Part 1: Notifiable infectious diseases
 
 ### Section A—Infectious diseases notifiable to Medical Officer of Health and local authority
 
@@ -60,6 +60,8 @@ Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
 
 Hydatid disease.
 
+Invasive pneumococcal disease
+
 Leprosy.
 
 Leptospirosis.
@@ -98,19 +100,21 @@ Yellow fever.
 
 > Section A of Part 1 was amended, as from 6 June 1996, by clause 2 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Section B of Part 1 was amended, as from 1 September 1983, by the Infectious Diseases Order 1983 (SR 1983/146) by inserting the words Acquired Immune Deficiency Syndrome.
-
-> Section B of Part 1 was amended, as from 4 September 1986, by clause 2 Infectious Diseases Order 1986 (SR 1986/195) by inserting the words Rheumatic fever.
-
 > Section B of Part 1 was amended, as from 6 June 1996, by clause 3 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Section B of Part 1 was amended, as from 1 April 2003, by clause 3 Infections and Notifiable Disease (SARS) Order 2003 (SR 2003/70) by inserting the words Severe Acute Respiratory Syndrome.
-
-> Section B of Part 1 was amended, as from 12 February 2004, by clause 3 Infections and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8) by inserting the words Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
+> Section B of Part 1 was amended, as from 1 September 1983, by the Infectious Diseases Order 1983 (SR 1983/146) by inserting the words Acquired Immune Deficiency Syndrome.
 
 > Section B of Part 1 was amended, as from 21 July 2005, by clause 3 Infectious and Notifiable Disease (Enterobacter sakazakii Invasive Disease) Order 2005 (SR 2005/168), by inserting the words Enterobacter sakazakii invasive disease.
 
-### 2: Other infectious diseases
+> Section B of Part 1 was amended, as from 12 February 2004, by clause 3 Infections and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8) by inserting the words Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
+
+> Schedule 1 Part 1 section B Invasive pneumococcal disease: inserted, on 16 October 2008, by clause 3 of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
+
+> Section B of Part 1 was amended, as from 4 September 1986, by clause 2 Infectious Diseases Order 1986 (SR 1986/195) by inserting the words Rheumatic fever.
+
+> Section B of Part 1 was amended, as from 1 April 2003, by clause 3 Infections and Notifiable Disease (SARS) Order 2003 (SR 2003/70) by inserting the words Severe Acute Respiratory Syndrome.
+
+### Part 2: Other infectious diseases
 
 Chancroid.
 
@@ -140,7 +144,7 @@ Venereal granuloma.
 
 > Part 2 was amended, as from 6 June 1996, by clause 4 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-### 3: Quarantinable infectious diseases
+### Part 3: Quarantinable infectious diseases
 
 - **(1)** avian influenza (capable of being transmitted between human beings)
 
