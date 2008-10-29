@@ -11,4 +11,4 @@
 ## History
 
 - Subsection (1)(a) was substituted, as from 28 July 1997, by section 7 Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
-- Subsection (2) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by omitting inquest or.
+- Section 45(2): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
