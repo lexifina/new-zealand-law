@@ -104,7 +104,7 @@ In sections 226A to 226E, unless the context otherwise requires,—
 
   - **(a)** apply to the copyright owner or the exclusive licensee for assistance enabling the user to exercise the permitted act:
 
-  - **(b)** engage a qualified person (*see* section 226D(3)) to exercise the permitted act on the user’s behalf using a TPM circumvention device, but only if the copyright owner or the exclusive licensee has refused the user's request for assistance or has failed to respond to it within a reasonable time.
+  - **(b)** engage a qualified person (*see* section 226D(3)) to exercise the permitted act on the user’s behalf using a TPM circumvention device, but only if the copyright owner or the exclusive licensee has refused the user’s request for assistance or has failed to respond to it within a reasonable time.
 
 - **(3)** Nothing in this Act prevents any person from using a TPM circumvention device to undertake encryption research if that person—
 

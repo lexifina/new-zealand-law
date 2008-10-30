@@ -10,7 +10,7 @@ Section 48 is repealed and the following section substituted:
 
   - **(b)** made and supplied by an educational resource supplier to an educational establishment.
 
-- **(2)** In any case to which subsection (1)(a) applies, the making or communication of a copy of the communication work by or on behalf of an educational establishment, and the subsequent communication of the copy within the educational establishment, does not infringe copyright in the communication work or in any work included in it if the copy is made or communicated for the educational establishment's educational purposes.
+- **(2)** In any case to which subsection (1)(a) applies, the making or communication of a copy of the communication work by or on behalf of an educational establishment, and the subsequent communication of the copy within the educational establishment, does not infringe copyright in the communication work or in any work included in it if the copy is made or communicated for the educational establishment’s educational purposes.
 
 - **(3)** In any case to which subsection (1)(b) applies, the making and supply of a copy of the communication work by an educational resource supplier does not infringe copyright in the communication work or in any work included in it if the copy is made and supplied for the educational purposes of the educational establishment to which it is supplied.
 

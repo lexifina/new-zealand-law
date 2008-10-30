@@ -12,8 +12,8 @@
 
     - **(c)** is not the licensee of the copyright in New Zealand; and
 
-    - **(d)** imports the film into New Zealand other than for that person's private and domestic use.
+    - **(d)** imports the film into New Zealand other than for that person’s private and domestic use.
 
   - **(4)** For the purposes of subsection (3), a film is first made available to the public (as set out in section 23(2)) by any authorised act whether in New Zealand or elsewhere.
 
-  - **(5)** Subsections (3) and (4) are repealed on 31 October 2013.
+  - **(5)** Subsections (3) and (4) are repealed on 31 October 2013.
