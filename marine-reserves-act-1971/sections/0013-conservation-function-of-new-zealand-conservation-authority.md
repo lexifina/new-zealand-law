@@ -4,4 +4,4 @@ The New Zealand Conservation Authority shall bring to the attention of the Direc
 
 ## History
 
-- Sections 6 to 13 were substituted, as from 10 April 1990, by section 53 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 13: replaced, on 10 April 1990, by section 53 of the Conservation Law Reform Act 1990 (1990 No 31).
