@@ -18,7 +18,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
   - **(vi)** the Health and Disability Services (Safety) Act 2001; or
 
-  - **(vii)** the Human Tissue Act 1964; or
+  - **(vii)** the Human Tissue Act 2008; or
 
   - **(viii)** the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
 
@@ -32,4 +32,5 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 ## History
 
-- Subsection (b)(iv) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting Coroners Act 2006 for Coroners Act 1988.
+- Section 67(b)(iv): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 67(b)(vii): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

@@ -130,8 +130,6 @@ Repeal section 46(4) and substitute:
 
 ### Coroners Act 1988 (1988 No 111)
 
-> Coroners Act 1988: this item was repealed, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
-
 ### Courts Martial Appeals Act 1953 (1953 No 100)
 
 Insert in section 2(1), after the definition of *court martial*:
@@ -386,12 +384,6 @@ Repeal section 135(9) and substitute:
 Omit from section 139(1) and (2) the word registered.
 
 ### Human Tissue Act 1964 (1964 No 19)
-
-Repeal the definition of *medical practitioner* in section 2(1) and substitute:
-
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003.
-
-Repeal section 4A.
 
 ### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
@@ -983,3 +975,7 @@ Insert in section 2(1), in its appropriate alphabetical order:
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
 Omit from sections 5A(3)(c), 5E(3), 8(3), and 10(2) the word registered wherever it occurs.
+
+> Schedule 4 *Coroners Act 1988*: item repealed, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+
+> Schedule 4 *Human Tissue Act 1964*: items repealed, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

@@ -32,7 +32,7 @@
 
     - **(vi)** the Health and Disability Services (Safety) Act 2001; or
 
-    - **(vii)** the Human Tissue Act 1964; or
+    - **(vii)** the Human Tissue Act 2008; or
 
     - **(viii)** the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
 
@@ -54,4 +54,5 @@
 
 ## History
 
-- Subsection (2)(a)(iv) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting Coroners Act 2006 for Coroners Act 1988.
+- Section 100(2)(a)(iv): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 100(2)(a)(vii): amended, on 1 November 2008, pursuant to section 92 of the Human Tissue Act 2008 (2008 No 28).
