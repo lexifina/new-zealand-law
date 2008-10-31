@@ -108,6 +108,8 @@
 
   Provided that the Minister shall not change the name of a reserve that is controlled and managed by an administering body without consulting that administering body.
 
+- **(10A)** Before the Minister gives notice in the *Gazette* under subsection (10), the Minister must refer the proposed name to the New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa under section 27(2) or 30 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008, as the case may be.
+
 - **(11)** Notwithstanding anything in subsections (1) to (10) of this section,—
 
   - **(a)** All reserves which immediately before the commencement of this Act were set apart as racecourse reserves or for racecourse purposes under the Reserves and Domains Act 1953 shall, after the commencement of this Act, and without further notice or gazetting, be held and administered as recreation reserves under section 17 of this Act, subject to sections 65 to 70 of this Act:
@@ -141,4 +143,5 @@
 - Subsection (8) was amended, as from 27 December 1983, by section 3(2) Reserves Amendment Act 1983 (1983 No 43) by omitting the words subsection (1) or subsection (2) of.
 - Subsection (10) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words or regional council in the case of a reserve vested in a territorial authority or regional council for the words in the case of a reserve vested in that authority. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
 - Subsection (10) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by inserting the words or the regional council after the words or the territorial authority in the second place where they occur. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 16(10A): inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 - Subsection (11)(b) was amended, as from 27 December 1983, by section 3(3) Reserves Amendment Act 1983 (1983 No 43) by inserting the words Part 28 of the Municipal Corporations Act 1933,.

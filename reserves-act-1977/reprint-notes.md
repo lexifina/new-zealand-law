@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Reserves Act 1977.
-It incorporates all the amendments to the Reserves Act 1977 as at 1 October 2008.
+It incorporates all the amendments to the Act as at 1 November 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,5 +25,7 @@ For more information about officialisation, please see Making online legislation
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): section 17
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 
 Reserves Amendment Act 2008
