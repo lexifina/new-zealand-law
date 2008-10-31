@@ -28,5 +28,5 @@
 
 ## History
 
-- Subsection (1)(k) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by adding the words in accordance with section 118 of the Crown Entities Act 2004.
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 33 of this Act or section 103 of the Crown Entities Act 2004, or under section 107 of the Crown Entities Act 2004 for the words section 32 or section 33.
+- Section 22(1)(k): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -44,5 +44,5 @@
 
 ## History
 
-- Subsection (1)(j) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by substituting the words health practitioners for the words health professionals. *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Subsection (1)(l) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Crown Entities Act 2004 for the words Public Finance Act 1989.
+- Section 23(1)(j): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 23(1)(l): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

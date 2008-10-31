@@ -4,7 +4,7 @@ In this Part, unless the context otherwise requires,—
 
 **assets** has the same meaning as in section 2(1) of the Health Sector (Transfers) Act 1993
 
-**dissolved entity** means any of the following
+**dissolved entity** means any of the following:
 
 - **(a)** the Health Funding Authority:
 

@@ -4,15 +4,13 @@
 
   **annual plan** means an annual plan of a DHB under section 39
 
-> annual plan: this definition was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-
   **board**, in relation to a publicly-owned health and disability organisation, means the members of the board of the organisation
-
-> board: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words acting together as a board.
 
   **board committee**, in relation to the board of a DHB, means the community and public health advisory committee, disability support advisory committee, or hospital advisory committee, and any other committee of the board appointed under clause 38(1) of Schedule 3
 
-  **board member**, in relation to a DHB, means a member of the board of that organisation
+  **board member**, in relation to a publicly-owned health and disability organisation, means a member of the board of that organisation
+
+  **CHFA** means the Crown Health Financing Agency continued by section 57
 
   **community and public health advisory committee** means a committee established under section 34
 
@@ -24,21 +22,11 @@
 
   - **(c)** to avoid any doubt, the employment or engagement of the person, or of the person's spouse or partner, as an employee or contractor of the DHB
 
-> conflict of interest: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the expression DHB for the words publicly-owned health and disability organisation in every case where they appear.
-
-> conflict of interest: paragraph (c) of this definition was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words or partner after the word spouse.
-
   **Crown** means Her Majesty the Queen in right of New Zealand
 
-  **Crown entity subsidiary** has the meaning set out in section 8(2) of the Crown Entities Act 2004.
-
-> Crown entity subsidiary: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+  **Crown entity subsidiary** has the meaning set out in section 8(2) of the Crown Entities Act 2004
 
   **Crown funding agreement** has the meaning given to it by section 10
-
-  **CHFA** means the Crown Health Financing Agency continued by section 57
-
-> CHFA: this definition was inserted, as from 17 May 2005, by section 5(1) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
   **DHB** means an organisation established as a DHB by or under section 19
 
@@ -56,11 +44,7 @@
 
   **eligible people** means people who are eligible to receive services funded under this Act, as specified by the Minister in a direction issued under section 103 of the Crown Entities Act 2004
 
-> eligible people: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 103 of the Crown Entities Act 2004 for the expression section 32.
-
-  **good employer** has the same meaning as in section 118 of the Crown Entities Act 2004.
-
-> good employer: this definition was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+  **good employer** has the same meaning as in section 118 of the Crown Entities Act 2004
 
   **health practitioner**—
 
@@ -70,13 +54,9 @@
 
     - **(i)** a former health practitioner within the meaning of that section; and
 
-    - **(ii)** a person who is receiving training or gaining experience under the supervision of a health practitioner.
-
-> health practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+    - **(ii)** a person who is receiving training or gaining experience under the supervision of a health practitioner
 
   **health professional body** has the same meaning as that given to the term authority by section 5(1) of the Health Practitioners Competence Assurance Act 2003
-
-> health professional body: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
   **health services** means personal health services and public health services
 
@@ -96,15 +76,13 @@
 
   - **(b)** includes assessing the timeliness of provision of information required to be provided under any agreement
 
-  **NZBS** means the New Zealand Blood Service established by section 54
-
   **New Zealand disability strategy** means a strategy referred to in section 8(2)
 
   **New Zealand health strategy** means a strategy referred to in section 8(1)
 
-  **partner**, in the phrase spouse or partner and in related contexts, means a civil union partner or a de facto partner
+  **NZBS** means the New Zealand Blood Service established by section 54
 
-> partner: this definition was inserted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+  **partner**, in the phrase spouse or partner and in related contexts, means a civil union partner or de facto partner
 
   **personal health** means the health of an individual
 
@@ -124,10 +102,6 @@
 
   - **(b)** a community or section of such people
 
-  **publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, and CHFA
-
-> publicly-owned health and disability organisation: this definition was amended, as from 17 May 2005, by section 5(1) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63) by substituting the expression CHFA for the expression RHMU.
-
   **public health services** means goods, services, and facilities provided for the purpose of improving, promoting, or protecting public health or preventing population-wide disease, disability, or injury; and includes—
 
   - **(a)** regulatory functions relating to health or disability matters; and
@@ -138,31 +112,15 @@
 
   **publicly available**, in relation to a document, means that the document is promptly provided on request by any person on payment of a charge, if any, that is reasonable
 
+  **publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, and CHFA
+
   **resident population**, in relation to a DHB, means the eligible people residing in the geographical area of the DHB (as specified in Schedule 1)
-
-  **RHMU**
-
-> RHMU: this definition was repealed, as from 17 May 2005, by section 5(1) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
   **service agreement** has the meaning given to it by section 25
 
   **services** means health services and disability support services
 
-  **sitting day**
-
-> sitting day: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-
-  **spouse**
-
-> spouse: this definition was repealed, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
-
   **statement of intent** means a statement of intent prepared in accordance with the Crown Entities Act 2004 and section 42 or section 67
-
-> statement of intent: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words the Crown Entities Act 2004 for the words the Public Finance Act 1989.
-
-  **subsidiary**
-
-> subsidiary: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
   **transaction**, in relation to a DHB, means—
 
@@ -172,9 +130,7 @@
 
   - **(c)** a proposal that the DHB enter into an arrangement, agreement, or contract.
 
-> transaction: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the expression DHB for the words publicly-owned health and disability organisation in every case where they appear.
-
-- **(2)** For the purposes of this Act, a person who is a member of a board of a DHB or a member of a committee of such board or a delegate of such board is **interested in a transaction** of a DHB if, and only if, the board member or member of the committee or the delegate—
+- **(2)** For the purposes of this Act, a person who is a member of a board of a DHB or a member of a committee of such board or a delegate of such board is *interested in a transaction* of a DHB if, and only if, the board member or member of the committee or the delegate—
 
   - **(a)** is a party to, or will derive a financial benefit from, the transaction; or
 
@@ -200,6 +156,30 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2)(d) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words spouse or partner for the words de facto partner (whether of the same or different sex), or spouse.
-- Subsection (3) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *annual plan*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *board*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *CHFA*: inserted, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 6(1) *conflict of interest*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *conflict of interest* paragraph (a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *conflict of interest* paragraph (b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *conflict of interest* paragraph (c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(1) *conflict of interest* paragraph (c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *eligible people*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *good employer*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *health practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) *health professional body*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(1) *publicly-owned health and disability organisation*: amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 6(1) *RHMU*: repealed, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 6(1) *sitting day*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *spouse*: repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(1) *statement of intent*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *subsidiary*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *transaction*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *transaction* paragraph (a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *transaction* paragraph (b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *transaction* paragraph (c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(2)(d): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

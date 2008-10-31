@@ -22,6 +22,8 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words under section 28(1)(a) of the Crown Entities Act 2004 for the words by notice in the *Gazette*.
-- Subsections (2) and (3) were amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words in accordance with the procedure in section 28 of the Crown Entities Act 2004 for the words by notice in the *Gazette*.
-- Subsections (5) and (6) were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 29(1)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 29(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 29(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 29(5): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 29(6): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

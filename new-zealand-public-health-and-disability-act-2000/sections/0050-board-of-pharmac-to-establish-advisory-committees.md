@@ -14,6 +14,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words under clause 14(1)(a) of Schedule 5 of the Crown Entities Act 2004 after the words following advisory committees.
-- Subsections (2) and (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Despite clause 14(1)(a) of Schedule 5 of the Crown Entities Act 2004, the for the words Despite subsection (3), the.
+- Section 50(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 50(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 50(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 50(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

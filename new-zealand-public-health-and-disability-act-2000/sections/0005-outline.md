@@ -18,7 +18,7 @@
 
     - **(iv)** mortality review committees (section 18 and Schedule 5).
 
-- **(3)** District Health Boards (DHBs) are established (Part 3 and Schedules 1 to 3), and take over functions like those of Hospital and Health Services (HHSs), which are dissolved (Part 7).
+- **(3)** District Health Boards (*DHBs*) are established (Part 3 and Schedules 1 to 3), and take over functions like those of Hospital and Health Services (*HHSs*), which are dissolved (Part 7).
   DHBs—
 
   - **(a)** have boards that include members elected by the community and representation of Maori:
@@ -33,22 +33,24 @@
 
 - **(4)** The board of each DHB must have 3 permanent advisory committees (the community and public health advisory committee, disability support advisory committee, and hospital advisory committee (sections 34 to 36 and Schedule 4)), but may also establish other committees (Schedule 3—clause 38(1)).
 
-- **(5)** A statutory entity called the Pharmaceutical Management Agency (Pharmac) is established (Part 4—sections 46 to 53, and sections 61 to 69, and Schedule 6), and takes over functions relating to the pharmaceutical schedule from the company called Pharmaceutical Management Agency Limited, which is dissolved (Part 7).
+- **(5)** A statutory entity called the Pharmaceutical Management Agency (*Pharmac*) is established (Part 4—sections 46 to 53, and sections 61 to 69, and Schedule 6), and takes over functions relating to the pharmaceutical schedule from the company called Pharmaceutical Management Agency Limited, which is dissolved (Part 7).
 
-- **(6)** A statutory entity called the New Zealand Blood Service (NZBS) is established (Part 4—sections 54 to 56, and sections 61 to 69, and Schedule 6), and takes over functions relating to blood and controlled human substances from the company called New Zealand Blood Service Limited, which is dissolved (Part 7).
+- **(6)** A statutory entity called the New Zealand Blood Service (*NZBS*) is established (Part 4—sections 54 to 56, and sections 61 to 69, and Schedule 6), and takes over functions relating to blood and controlled human substances from the company called New Zealand Blood Service Limited, which is dissolved (Part 7).
 
-- **(7)** A statutory entity called the Crown Health Financing Agency *(CHFA)* is continued (Part 4—sections 57 to 59, and sections 61 to 69, and Schedule 6), and continues to have functions (including the management of certain public health and disability sector assets and liabilities) given to it under any enactment or by the Minister of Health.
+- **(7)** A statutory entity called the Crown Health Financing Agency (*CHFA*) is continued (Part 4—sections 57 to 59, and sections 61 to 69, and Schedule 6), and continues to have functions (including the management of certain public health and disability sector assets and liabilities) given to it under any enactment or by the Minister of Health.
 
 - **(8)** Inquiry boards may be appointed by the Minister of Health to conduct an inquiry into, and report to the Minister on, matters like the funding or provision of health services or disability support services, or the management of any publicly-owned health and disability organisation (Part 5—sections 72 to 86).
 
-- **(9)** The Health Funding Authority (HFA) is dissolved, and its functions, employees, and assets and liabilities transferred to the Crown, acting through the Ministry of Health (Part 7).
+- **(9)** The Health Funding Authority (*HFA*) is dissolved, and its functions, employees, and assets and liabilities transferred to the Crown, acting through the Ministry of Health (Part 7).
   However, funding of the provision of health services or disability support services may be further devolved under this Act.
 
 - **(10)** Subsections (1) to (9) are only a guide to the general scheme and effect of this Act.
 
 ## History
 
-- Subsection (3)(d) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words statutory entities for the words statutory corporations.
-- Subsection (3)(e) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words under the Crown Entities Act 2004 and sections 38 to 42 for the words sections 37 to 43.
-- Subsections (5), (6), and (7) were amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words statutory entity for the words statutory corporation.
-- Subsection (7) was amended, as from 17 May 2005, by section 5(1) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63) by substituting the words Crown Health Financing Agency (CHFA) for the words Residual Health Management Unit (RHMU).
+- Section 5(3)(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(3)(e): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(6): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(7): amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 5(7): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

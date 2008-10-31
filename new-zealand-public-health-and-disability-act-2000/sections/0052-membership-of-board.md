@@ -8,5 +8,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words appointed under section 28 of the Crown Entities Act 2004 for the words appointed by the Minister by notice in the *Gazette*.
-- Subsections (2) and (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 52(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 52(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 52(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

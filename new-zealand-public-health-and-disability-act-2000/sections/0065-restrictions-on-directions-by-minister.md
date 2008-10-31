@@ -14,7 +14,7 @@
 
   - **(a)**
 
-  - **(b)** protecting the gift status, donation, collection, processing, and supply of blood or controlled human substances (within the meaning of Part 3A of the Health Act 1956); or
+  - **(b)** protecting the gift status, donation, collection, processing, and supply of blood or controlled human substances (as defined in section 55 of the Human Tissue Act 2008); or
 
   - **(c)** withdrawal of contaminated blood or contaminated controlled human substances from supply.
 
@@ -26,15 +26,18 @@
 
 - **(5)**
 
-- **(6)** Directions given under section 20 of the Health Reforms (Transitional Provisions) Act 1993 to RHMU are deemed to be directions given under section 103 of the Crown Entities Act 2004.
+- **(6)** Directions given under section 20 of the Health Sector (Transfers) Act 1993 to RHMU are deemed to be directions given under section 103 of the Crown Entities Act 2004.
 
 ## History
 
-- The heading to section 65 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115). The heading previously read Minister may give directions
-- Subsections (1) and (2) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words under section 103 of the Crown Entities Act 2004 after the words to Pharmac.
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 103 of the Crown Entities Act 2004 for the words this section.
-- Subsection (4)(a) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (5) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (6) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 103 of the Crown Entities Act 2004 for the words this section.
+- Section 65 heading: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(4)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(4)(b): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
+- Section 65(4A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(6): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(6): amended, on 1 January 2001, pursuant to section 4(3) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).

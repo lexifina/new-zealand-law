@@ -18,7 +18,7 @@ The instructions referred to in section 75(3)(b) are—
 
   - **(i)** a person's interests may be adversely affected by evidence or a statement of a witness or, and in exceptional circumstances only, a refusal to allow questioning would otherwise contravene natural justice; and
 
-  - **(ii)** No other procedure would protect adequately the person's interests or avoid the other contravention of natural justice:
+  - **(ii)** no other procedure would protect adequately the person's interests or avoid the other contravention of natural justice:
 
 - **(h)** that the inquiry board hold public hearings in places specified by the Minister, subject to the inquiry board's powers under section 79 to hold hearings in private and prohibit publication or disclosure of proceedings:
 

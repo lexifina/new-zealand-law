@@ -29,7 +29,7 @@
 - [Section 17: National health epidemiology and quality assurance advisory committee](sections/0017-national-health-epidemiology-and-quality-assurance-advisory-committee.md)
 - [Section 18: Mortality review committees](sections/0018-mortality-review-committees.md)
 
-### Part 3: District health boards
+### Part 3: District Health Boards
 
 - [Section 19: Establishment of DHBs](sections/0019-establishment-of-dhbs.md)
 - [Section 20: Process for restructuring geographical areas of DHBs](sections/0020-process-for-restructuring-geographical-areas-of-dhbs.md)
@@ -76,7 +76,7 @@
 
 ### Part 4: Other publicly-owned health and disability organisations
 
-> This heading was substituted, as from 17 May 2005, by section 3 New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63). It previously read Residual Health Management Unit.
+> Heading: substituted, on 17 May 2005, by section 3 of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
 
 *Pharmaceutical Management Agency*
@@ -105,7 +105,7 @@
 *Other provisions*
 
 - [Section 60: Interpretation](sections/0060-interpretation.md)
-- [Section 61: Role of Board](sections/0061-role-of-board.md)
+- [Section 61: Role of board](sections/0061-role-of-board.md)
 - [Section 62: Duties of board members](sections/0062-duties-of-board-members.md) *(repealed)*
 - [Section 63: Shares in bodies corporate or interests in associations](sections/0063-shares-in-bodies-corporate-or-interests-in-associations.md) *(repealed)*
 - [Section 64: Annual plans](sections/0064-annual-plans.md) *(repealed)*
@@ -199,11 +199,11 @@
 ### Schedules
 
 - [Schedule 1: DHBs and their geographical areas](schedules/0001-dhbs-and-their-geographical-areas.md)
-- [Schedule 2: Membership of boards: election and appointment of members, and effect of boundary changes on membership](schedules/0002-membership-of-boards-election-and-appointment-of-members-and-effect-of.md)
-- [Schedule 3: Provisions applying to DHBs and their boards](schedules/0003-provisions-applying-to-dhbs-and-their-boards.md)
-- [Schedule 4: Provisions applying to community and public health advisory committees, disability support advisory committees, and hospital advisory committees](schedules/0004-provisions-applying-to-community-and-public-health-advisory-committees.md)
-- [Schedule 5: Provisions applying to mortality review committees](schedules/0005-provisions-applying-to-mortality-review-committees.md)
-- [Schedule 6: Further provisions applying to Pharmac, NZBS, and CHFA](schedules/0006-further-provisions-applying-to-pharmac-nzbs-and-chfa.md)
+- [Schedule 2: Membership of boards: Election and appointment of members, and effect of boundary changes on membership](schedules/0002-membership-of-boards-election-and-appointment-of-members-and-effect-of/index.md)
+- [Schedule 3: Provisions applying to DHBs and their boards](schedules/0003-provisions-applying-to-dhbs-and-their-boards/index.md)
+- [Schedule 4: Provisions applying to community and public health advisory committees, disability support advisory committees, and hospital advisory committees](schedules/0004-provisions-applying-to-community-and-public-health-advisory-committees/index.md)
+- [Schedule 5: Provisions applying to mortality review committees](schedules/0005-provisions-applying-to-mortality-review-committees/index.md)
+- [Schedule 6: Further provisions applying to Pharmac, NZBS, and CHFA](schedules/0006-further-provisions-applying-to-pharmac-nzbs-and-chfa/index.md)
 - [Schedule 7: Vesting of assets and liabilities of hospital and health services in DHBs](schedules/0007-vesting-of-assets-and-liabilities-of-hospital-and-health-services-in-d.md)
 - [Schedule 8: Consequential revocations of instruments](schedules/0008-consequential-revocations-of-instruments.md)
 - [Schedule 9: Consequential amendments to Acts](schedules/0009-consequential-amendments-to-acts.md)

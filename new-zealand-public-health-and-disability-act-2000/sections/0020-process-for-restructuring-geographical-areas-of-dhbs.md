@@ -1,6 +1,6 @@
 # Section 20: Process for restructuring geographical areas of DHBs
 
-- **(1)** Whenever, at any time after 31 December 2001, the Minister or 1 or more DHBs or any other person proposes to alter the geographical area of any DHB, the Minister, or DHBs, or other person must consult with the public in the area affected.
+- **(1)** Whenever, at any time after 31 December 2001, the Minister or 1 or more DHBs or any other person proposes to alter the geographical area of any DHB, the Minister, or DHBs, or other person must consult with the public in the area affected.
 
 - **(2)** The consultation under subsection (1) must include—
 

@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (1)(c)(i) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by substituting the words health practitioner for the words registered health professional. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 73(1)(c)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

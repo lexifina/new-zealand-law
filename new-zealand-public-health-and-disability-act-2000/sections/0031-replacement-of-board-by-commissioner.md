@@ -20,5 +20,5 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (5) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words and the Crown Entities Act 2004 after the words this Act.
+- Section 31(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 31(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

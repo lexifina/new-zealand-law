@@ -8,11 +8,11 @@
 
   - **(b)** such a member need not complete the statement under section 29(6) before his or her appointment, but must complete that statement before the 29th day after his or her appointment; and
 
-  - **(c)** if such members hold a meeting of a board of a DHB before 1 February 2001, clauses 16 to 24, 28 and 31 to 35 of Schedule 3 do not apply to that meeting.
+  - **(c)** if such members hold a meeting of a board of a DHB before 1 February 2001, clauses 16 to 24, 28 and 31 to 35 of Schedule 3 do not apply to that meeting.
 
-- **(3)** As soon as practicable after the commencement of this section, the Minister must make appointments under subsection (1) to enable each DHB to operate on and from 1 January 2001.
+- **(3)** As soon as practicable after the commencement of this section, the Minister must make appointments under subsection (1) to enable each DHB to operate on and from 1 January 2001.
 
-- **(4)** For the purpose of enabling a DHB to operate on and from 1 January 2001, the members appointed under subsection (1) in respect of a DHB may, before that date, exercise or perform any duty, power, or function of the board of the DHB.
+- **(4)** For the purpose of enabling a DHB to operate on and from 1 January 2001, the members appointed under subsection (1) in respect of a DHB may, before that date, exercise or perform any duty, power, or function of the board of the DHB.
 
 - **(5)** A record of every meeting of the board of a DHB held in accordance with subsection (2)(c) and of every decision taken in respect of the board of a DHB under subsection (4) must be tabled at the first meeting of the board that is publicly notified under clause 16 of Schedule 3.
 

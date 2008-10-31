@@ -1,6 +1,6 @@
 # Section 39: District annual plans
 
-- **(1)** The Minister and DHB must agree on an annual plan of the DHB for each financial year beginning on or after 1 July 2001.
+- **(1)** The Minister and DHB must agree on an annual plan of the DHB for each financial year beginning on or after 1 July 2001.
 
 - **(2)** The annual plan of a DHB for a financial year must,—
 
@@ -38,5 +38,5 @@
 
 ## History
 
-- Subsection (2)(d) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (5) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words the Crown Entities Act 2004 for the words the Public Finance Act 1989.
+- Section 39(2)(d): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 39(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

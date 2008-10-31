@@ -10,6 +10,7 @@
 
 ## History
 
-- The heading was amended, as from 17 May 2005, by section 5(1) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63) by substituting the expression CHFA for the expression RHMU.
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words statement of intent (including the statement of forecast service performance) and any directions given under the Crown Entities Act 2004 for the words annual plan and any directions given under section 65.
-- Section 58 was amended, as from 17 May 2005, by section 5(1) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63) by substituting the expression CHFA for the expression RHMU in both places where it occurs.
+- Section 58 heading: amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 58(1): amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 58(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 58(1)(b): amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
