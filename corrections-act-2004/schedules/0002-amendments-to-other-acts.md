@@ -246,10 +246,6 @@ Omit paragraph (a) of section 8(1) and substitute:
 
 ### Human Tissue Act 1964 (1964 No 19)
 
-Repeal section 2(2)(c) and substitute:
-
-- **(c)** the prison manager of any prison, in respect of any body lying in the prison that is the body of a prisoner.
-
 ### Immigration Act 1987 (1987 No 74)
 
 Omit from sections 61(a), 62(2)(a), 80(2), 83(1)(b), 85(2), 86, 106(1)(b), 108(2), 109, 128(7), 128AA(8)(a), 128AC(3)(a), 128B(7)(b)(iii) and (9), 129H(3), and 129P(7) the words penal institution in each place where they appear and substitute in each case the word prison.
@@ -599,3 +595,5 @@ Omit from section 35(3)(a) the words section 13 or section 26 of the Penal Insti
 Omit from section 87(1) the words penal institution and substitute the word prison.
 
 > Schedule 2 *Coroners Act 1988*: repealed, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38) .
+
+> Schedule 2 *Human Tissue Act 1964*: repealed, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
