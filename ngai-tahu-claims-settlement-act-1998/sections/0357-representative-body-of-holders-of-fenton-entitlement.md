@@ -8,17 +8,17 @@
 
 - **(4)** If the holders of a Fenton entitlement do not make a decision in accordance with subsection (3), they are deemed to have chosen—
 
-  - **(a)** The option which received the most votes in accordance with the procedures set out in the Maori Assembled Owners Regulations 1995; or
+  - **(a)** the option which received the most votes in accordance with the procedures set out in the Maori Assembled Owners Regulations 1995; or
 
-  - **(b)** If no votes are cast, an ahu whenua trust constituted pursuant to subsection (3).
+  - **(b)** if no votes are cast, an ahu whenua trust constituted pursuant to subsection (3).
 
 - **(5)** If subsection (4)﻿(b) applies,—
 
-  - **(a)** The holders of the Fenton entitlement must nominate up to 10 holders of that Fenton entitlement to be the trustees of an ahu whenua trust; and
+  - **(a)** the holders of the Fenton entitlement must nominate up to 10 holders of that Fenton entitlement to be the trustees of an ahu whenua trust; and
 
-  - **(b)** The trust property of the ahu whenua trust is the Fenton entitlement to be granted to the holders; and
+  - **(b)** the trust property of the ahu whenua trust is the Fenton entitlement to be granted to the holders; and
 
-  - **(c)** The ahu whenua trust is constituted on the day following the nomination of holders pursuant to paragraph (a) as if it was constituted pursuant to section 215 of Te Ture Whenua Maori Act 1993, notwithstanding anything to the contrary in that section.
+  - **(c)** the ahu whenua trust is constituted on the day following the nomination of holders pursuant to paragraph (a) as if it were constituted pursuant to section 215 of Te Ture Whenua Maori Act 1993, notwithstanding anything to the contrary in that section.
 
 - **(6)** For the purposes of sections 355 to 370, the representative body is the representative of the holders of a Fenton entitlement.
 

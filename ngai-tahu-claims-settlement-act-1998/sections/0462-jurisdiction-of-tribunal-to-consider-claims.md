@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 462: repealed, on 23 May 2008, by section 7 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Section 462: repealed, on 23 May 2008, by section 7 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).

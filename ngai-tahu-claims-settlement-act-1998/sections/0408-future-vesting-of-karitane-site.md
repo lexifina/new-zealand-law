@@ -4,14 +4,14 @@
 
 - **(2)** Without limiting subsection (1), the Minister of Conservation may, by notice in the *Gazette*,—
 
-  - **(a)** Revoke the reservation of the Karitane site as a reserve; and
+  - **(a)** revoke the reservation of the Karitane site as a reserve; and
 
-  - **(b)** Provide for the Karitane site to have a status or classification; and
+  - **(b)** provide for the Karitane site to have a status or classification; and
 
-  - **(c)** Provide for the Karitane site to be held, administered, or managed by any body; and
+  - **(c)** provide for the Karitane site to be held, administered, or managed by any body; and
 
-  - **(d)** Vest the Karitane site as Maori freehold land or in fee simple estate; and
+  - **(d)** vest the Karitane site as Māori freehold land or in fee simple estate; and
 
-  - **(e)** Provide for the transfer of the Karitane site; and
+  - **(e)** provide for the transfer of the Karitane site; and
 
-  - **(f)** Specify the date on which any of the matters set out in paragraphs (a) to (e) take effect.
+  - **(f)** specify the date on which any of the matters set out in paragraphs (a) to (e) take effect.

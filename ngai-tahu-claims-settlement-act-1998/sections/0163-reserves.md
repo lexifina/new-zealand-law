@@ -8,7 +8,7 @@ In sections 164 to 166,—
 
 - **(c)** **Maungaatua Scenic Reserve**:
 
-- **(d)** **Omihi/Goose Bay Scenic Reserve**:
+- **(d)** **Ōmihi/Goose Bay Scenic Reserve**:
 
 - **(e)** **Shag Point Recreation Reserve**:
 

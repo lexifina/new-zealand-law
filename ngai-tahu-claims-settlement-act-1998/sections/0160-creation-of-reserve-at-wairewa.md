@@ -6,10 +6,10 @@
 
 - **(3)** Wairewa is deemed to be—
 
-  - **(a)** Declared a reserve, and classified as an historic reserve, pursuant to the Reserves Act 1977; and
+  - **(a)** declared a reserve, and classified as an historic reserve, pursuant to the Reserves Act 1977; and
 
-  - **(b)** Named the Oruaka Historic Reserve pursuant to section 16(10) of the Reserves Act 1977; and
+  - **(b)** named the Ōruaka Historic Reserve pursuant to section 16(10) of the Reserves Act 1977; and
 
-  - **(c)** Vested in Te Runanga o Ngai Tahu pursuant to section 26 of the Reserves Act 1977, as an historic reserve.
+  - **(c)** vested in Te Rūnanga o Ngāi Tahu pursuant to section 26 of the Reserves Act 1977, as an historic reserve.
 
 - **(4)** The vesting by subsection (3) is subject to the conditions and restrictions set out in Part B of Schedule 7.

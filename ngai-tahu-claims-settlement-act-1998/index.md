@@ -1,4 +1,4 @@
-# Ngai Tahu Claims Settlement Act 1998
+# Ngāi Tahu Claims Settlement Act 1998
 
 - Act 1998 No 97
 
@@ -8,18 +8,18 @@
 - [Section 2: Expiry](sections/0002-expiry.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part 1: Apology by the Crown to Ngai Tahu
+### Part 1: Apology by the Crown to Ngāi Tahu
 
 - [Section 4: Apology](sections/0004-apology.md)
-- [Section 5: Text in Maori](sections/0005-text-in-maori.md)
+- [Section 5: Text in Māori](sections/0005-text-in-maori.md)
 - [Section 6: Text in English](sections/0006-text-in-english.md)
 
 ### Part 2: Interpretation
 
 - [Section 7: Interpretation of Act generally](sections/0007-interpretation-of-act-generally.md)
 - [Section 8: Interpretation of terms](sections/0008-interpretation-of-terms.md)
-- [Section 9: Meaning of Ngai Tahu and Ngai Tahu Whanui](sections/0009-meaning-of-ngai-tahu-and-ngai-tahu-whanui.md)
-- [Section 10: Meaning of Ngai Tahu claims](sections/0010-meaning-of-ngai-tahu-claims.md)
+- [Section 9: Meaning of Ngāi Tahu and Ngāi Tahu Whānui](sections/0009-meaning-of-ngai-tahu-and-ngai-tahu-whanui.md)
+- [Section 10: Meaning of Ngāi Tahu claims](sections/0010-meaning-of-ngai-tahu-claims.md)
 - [Section 11: Maori Reserved Land Act 1955](sections/0011-maori-reserved-land-act-1955.md)
 - [Section 12: Parts of speech and grammatical forms](sections/0012-parts-of-speech-and-grammatical-forms.md)
 
@@ -27,8 +27,8 @@
 
 - [Section 13: Purpose of this Part](sections/0013-purpose-of-this-part.md)
 - [Section 14: Interpretation](sections/0014-interpretation.md)
-- [Section 15: Vesting of Aoraki/Mount Cook in Te Runanga o Ngai Tahu](sections/0015-vesting-of-aoraki-mount-cook-in-te-runanga-o-ngai-tahu.md)
-- [Section 16: Gift of Aoraki/Mount Cook by Te Runanga o Ngai Tahu](sections/0016-gift-of-aoraki-mount-cook-by-te-runanga-o-ngai-tahu.md)
+- [Section 15: Vesting of Aoraki/Mount Cook in Te Rūnanga o Ngāi Tahu](sections/0015-vesting-of-aoraki-mount-cook-in-te-runanga-o-ngai-tahu.md)
+- [Section 16: Gift of Aoraki/Mount Cook by Te Rūnanga o Ngāi Tahu](sections/0016-gift-of-aoraki-mount-cook-by-te-runanga-o-ngai-tahu.md)
 - [Section 17: Certain laws not affected](sections/0017-certain-laws-not-affected.md)
 - [Section 18: No gift duty](sections/0018-no-gift-duty.md)
 
@@ -38,7 +38,7 @@
 - [Section 20: Transfer and vesting of settlement properties](sections/0020-transfer-and-vesting-of-settlement-properties.md)
 - [Section 21: Power of the Crown to acquire property compulsorily for purpose of settlement](sections/0021-power-of-the-crown-to-acquire-property-compulsorily-for-purpose-of-set.md)
 
-### Part 5: Transfer of commercial properties—subject to deferred selection
+### Part 5: Transfer of commercial properties—Subject to deferred selection
 
 - [Section 22: Purpose of this Part](sections/0022-purpose-of-this-part.md)
 - [Section 23: Hagley Nurses Home](sections/0023-hagley-nurses-home.md)
@@ -58,8 +58,8 @@
 - [Section 31: Purpose of this Part](sections/0031-purpose-of-this-part.md)
 - [Section 32: Interpretation](sections/0032-interpretation.md)
 - [Section 33: Certain transfers and grants not subdivisions](sections/0033-certain-transfers-and-grants-not-subdivisions.md)
-- [Section 34: Transfer of Crown forest land to Ngai Tahu recipient](sections/0034-transfer-of-crown-forest-land-to-ngai-tahu-recipient.md)
-- [Section 35: Crown forest land not transferred to Te Runanga o Ngai Tahu](sections/0035-crown-forest-land-not-transferred-to-te-runanga-o-ngai-tahu.md)
+- [Section 34: Transfer of Crown forest land to Ngāi Tahu recipient](sections/0034-transfer-of-crown-forest-land-to-ngai-tahu-recipient.md)
+- [Section 35: Crown forest land not transferred to Te Rūnanga o Ngāi Tahu](sections/0035-crown-forest-land-not-transferred-to-te-runanga-o-ngai-tahu.md)
 - [Section 36: Transfer of Aoraki forest land](sections/0036-transfer-of-aoraki-forest-land.md)
 - [Section 37: Transfer of Aoraki forest trees and improvements](sections/0037-transfer-of-aoraki-forest-trees-and-improvements.md)
 - [Section 38: Disposition of Crown forest land](sections/0038-disposition-of-crown-forest-land.md)
@@ -68,7 +68,7 @@
 - [Section 41: Easements](sections/0041-easements.md)
 - [Section 42: Delegation](sections/0042-delegation.md)
 
-### Part 8: Transfer of assets—general
+### Part 8: Transfer of assets—General
 
 - [Section 43: Purpose of this Part](sections/0043-purpose-of-this-part.md)
 - [Section 44: Interpretation](sections/0044-interpretation.md)
@@ -85,7 +85,7 @@
 - [Section 52: Preliminary notice](sections/0052-preliminary-notice.md)
 - [Section 53: Contents of preliminary notice](sections/0053-contents-of-preliminary-notice.md)
 - [Section 54: Preliminary notice not to imply obligation pursuant to other Acts](sections/0054-preliminary-notice-not-to-imply-obligation-pursuant-to-other-acts.md)
-- [Section 55: Te Runanga o Ngai Tahu may waive its rights pursuant to this Part](sections/0055-te-runanga-o-ngai-tahu-may-waive-its-rights-pursuant-to-this-part.md)
+- [Section 55: Te Rūnanga o Ngāi Tahu may waive its rights pursuant to this Part](sections/0055-te-runanga-o-ngai-tahu-may-waive-its-rights-pursuant-to-this-part.md)
 - [Section 56: Notice to be given before attempted disposal of relevant land](sections/0056-notice-to-be-given-before-attempted-disposal-of-relevant-land.md)
 - [Section 57: Procedure for determination of special land](sections/0057-procedure-for-determination-of-special-land.md)
 - [Section 58: Relevant land becomes special land by agreement](sections/0058-relevant-land-becomes-special-land-by-agreement.md)
@@ -95,15 +95,15 @@
 - [Section 62: Determination by public valuer](sections/0062-determination-by-public-valuer.md)
 - [Section 63: Relevant land becomes special land by determination of public valuer](sections/0063-relevant-land-becomes-special-land-by-determination-of-public-valuer.md)
 - [Section 64: Attempted disposal of special land permitted](sections/0064-attempted-disposal-of-special-land-permitted.md)
-- [Section 65: Notice to Te Runanga o Ngai Tahu before disposal](sections/0065-notice-to-te-runanga-o-ngai-tahu-before-disposal.md)
-- [Section 66: Acceptance by Te Runanga o Ngai Tahu](sections/0066-acceptance-by-te-runanga-o-ngai-tahu.md)
+- [Section 65: Notice to Te Rūnanga o Ngāi Tahu before disposal](sections/0065-notice-to-te-runanga-o-ngai-tahu-before-disposal.md)
+- [Section 66: Acceptance by Te Rūnanga o Ngāi Tahu](sections/0066-acceptance-by-te-runanga-o-ngai-tahu.md)
 - [Section 67: Negotiation in good faith](sections/0067-negotiation-in-good-faith.md)
 - [Section 68: Certain obligations not implied](sections/0068-certain-obligations-not-implied.md)
-- [Section 69: Non-acceptance by Te Runanga o Ngai Tahu](sections/0069-non-acceptance-by-te-runanga-o-ngai-tahu.md)
-- [Section 70: Notice to Te Runanga o Ngai Tahu of agreement subject to section 64(b)](sections/0070-notice-to-te-runanga-o-ngai-tahu-of-agreement-subject-to-section-64-b.md)
-- [Section 71: Notice to Te Runanga o Ngai Tahu of agreement subject to section 69(a)﻿(ii)](sections/0071-notice-to-te-runanga-o-ngai-tahu-of-agreement-subject-to-section-69-a.md)
-- [Section 72: Disposal if no notice from Te Runanga o Nga Tahu in respect of notice pursuant to section 70](sections/0072-disposal-if-no-notice-from-te-runanga-o-nga-tahu-in-respect-of-notice.md)
-- [Section 73: Disposal if no notice from Te Runanga o Ngai Tahu in respect of notice pursuant to section 71](sections/0073-disposal-if-no-notice-from-te-runanga-o-ngai-tahu-in-respect-of-notice.md)
+- [Section 69: Non-acceptance by Te Rūnanga o Ngāi Tahu](sections/0069-non-acceptance-by-te-runanga-o-ngai-tahu.md)
+- [Section 70: Notice to Te Rūnanga o Ngāi Tahu of agreement subject to section 64(b)](sections/0070-notice-to-te-runanga-o-ngai-tahu-of-agreement-subject-to-section-64-b.md)
+- [Section 71: Notice to Te Rūnanga o Ngāi Tahu of agreement subject to section 69(a)﻿(ii)](sections/0071-notice-to-te-runanga-o-ngai-tahu-of-agreement-subject-to-section-69-a.md)
+- [Section 72: Disposal if no notice from Te Rūnanga o Ngāi Tahu in respect of notice pursuant to section 70](sections/0072-disposal-if-no-notice-from-te-runanga-o-ngai-tahu-in-respect-of-notice.md)
+- [Section 73: Disposal if no notice from Te Rūnanga o Ngāi Tahu in respect of notice pursuant to section 71](sections/0073-disposal-if-no-notice-from-te-runanga-o-ngai-tahu-in-respect-of-notice.md)
 - [Section 74: Application of sections 75 to 83](sections/0074-application-of-sections-75-to-83.md)
 - [Section 75: Appointment of independent person](sections/0075-appointment-of-independent-person.md)
 - [Section 76: Failure to agree on appointment](sections/0076-failure-to-agree-on-appointment.md)
@@ -112,7 +112,7 @@
 - [Section 79: Early appointment of independent person](sections/0079-early-appointment-of-independent-person.md)
 - [Section 80: Disposal permitted if terms not more favourable](sections/0080-disposal-permitted-if-terms-not-more-favourable.md)
 - [Section 81: Application of sections 82 and 83 if terms more favourable](sections/0081-application-of-sections-82-and-83-if-terms-more-favourable.md)
-- [Section 82: Te Runanga o Ngai Tahu may give notice to purchase](sections/0082-te-runanga-o-ngai-tahu-may-give-notice-to-purchase.md)
+- [Section 82: Te Rūnanga o Ngāi Tahu may give notice to purchase](sections/0082-te-runanga-o-ngai-tahu-may-give-notice-to-purchase.md)
 - [Section 83: Disposal permitted if no notice received](sections/0083-disposal-permitted-if-no-notice-received.md)
 - [Section 84: Re-offer required](sections/0084-re-offer-required.md)
 - [Section 85: This Part not to affect or derogate from certain rights and restrictions](sections/0085-this-part-not-to-affect-or-derogate-from-certain-rights-and-restrictio.md)
@@ -130,7 +130,7 @@
 - [Section 97: Part ceasing to apply](sections/0097-part-ceasing-to-apply.md)
 - [Section 98: Noting on certificates of title](sections/0098-noting-on-certificates-of-title.md)
 - [Section 99: Removal of notation](sections/0099-removal-of-notation.md)
-- [Section 100: Copy of certificate to be sent to Te Runanga o Ngai Tahu](sections/0100-copy-of-certificate-to-be-sent-to-te-runanga-o-ngai-tahu.md)
+- [Section 100: Copy of certificate to be sent to Te Rūnanga o Ngāi Tahu](sections/0100-copy-of-certificate-to-be-sent-to-te-runanga-o-ngai-tahu.md)
 
 ### Part 10: High country stations
 
@@ -160,59 +160,59 @@
 - [Section 118: Effective date of matters set out in this Part](sections/0118-effective-date-of-matters-set-out-in-this-part.md)
 - [Section 119: Interpretation](sections/0119-interpretation.md)
 
-*Land vested in Te Runanga o Ngai Tahu in fee simple*
+*Land vested in Te Rūnanga o Ngāi Tahu in fee simple*
 
-- [Section 120: Tuku Tuku Iwi vested in Te Runanga o Ngai Tahu](sections/0120-tuku-tuku-iwi-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 121: Te Parinui o Whiti vested in Te Runanga o Ngai Tahu](sections/0121-te-parinui-o-whiti-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 120: Tuku Tuku Iwi vested in Te Rūnanga o Ngāi Tahu](sections/0120-tuku-tuku-iwi-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 121: Te Parinui o Whiti vested in Te Rūnanga o Ngāi Tahu](sections/0121-te-parinui-o-whiti-vested-in-te-runanga-o-ngai-tahu.md)
 - [Section 122: Access to Te Parinui o Whiti](sections/0122-access-to-te-parinui-o-whiti.md)
-- [Section 123: Sinclair Wetlands vested in Te Runanga o Ngai Tahu](sections/0123-sinclair-wetlands-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 124: Te Waiomakua vested in Te Runanga o Ngai Tahu](sections/0124-te-waiomakua-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 125: Greenpark Huts vested in Te Runanga o Ngai Tahu](sections/0125-greenpark-huts-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 126: Motutapu vested in Te Runanga o Ngai Tahu](sections/0126-motutapu-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 127: Okeina (Okains Bay) vested in Te Runanga o Ngai Tahu](sections/0127-okeina-okains-bay-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 128: Structures and improvements on Okeina (Okains Bay)](sections/0128-structures-and-improvements-on-okeina-okains-bay.md)
-- [Section 129: Management of Okeina (Okains Bay) by Banks Peninsula District Council](sections/0129-management-of-okeina-okains-bay-by-banks-peninsula-district-council.md)
-- [Section 130: Certificate of title for Okeina (Okains Bay)](sections/0130-certificate-of-title-for-okeina-okains-bay.md)
-- [Section 131: South Bay-Kaikoura vested in Te Runanga o Ngai Tahu](sections/0131-south-bay-kaikoura-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 132: The Point-Kaikoura vested in Te Runanga o Ngai Tahu](sections/0132-the-point-kaikoura-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 133: Whakamatakiuru (Ellesmere Landing) vested in Te Runanga o Ngai Tahu](sections/0133-whakamatakiuru-ellesmere-landing-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 134: Certain leases of Whakamatakiuru (Ellesmere Landing) not subdivisions](sections/0134-certain-leases-of-whakamatakiuru-ellesmere-landing-not-subdivisions.md)
-- [Section 135: Road through Whakamatakiuru (Ellesmere Landing) vested in Selwyn District Council](sections/0135-road-through-whakamatakiuru-ellesmere-landing-vested-in-selwyn-distric.md)
-- [Section 136: Matariki vested in Te Runanga o Ngai Tahu](sections/0136-matariki-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 137: Taramea (Howells Point) vested in Te Runanga o Ngai Tahu](sections/0137-taramea-howells-point-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 123: Sinclair Wetlands vested in Te Rūnanga o Ngāi Tahu](sections/0123-sinclair-wetlands-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 124: Te Waiomākua vested in Te Rūnanga o Ngāi Tahu](sections/0124-te-waiomakua-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 125: Greenpark Huts vested in Te Rūnanga o Ngāi Tahu](sections/0125-greenpark-huts-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 126: Motutapu vested in Te Rūnanga o Ngāi Tahu](sections/0126-motutapu-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 127: Ōkeina (Okains Bay) vested in Te Rūnanga o Ngāi Tahu](sections/0127-okeina-okains-bay-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 128: Structures and improvements on Ōkeina (Okains Bay)](sections/0128-structures-and-improvements-on-okeina-okains-bay.md)
+- [Section 129: Management of Ōkeina (Okains Bay) by Banks Peninsula District Council](sections/0129-management-of-okeina-okains-bay-by-banks-peninsula-district-council.md)
+- [Section 130: Certificate of title for Ōkeina (Okains Bay)](sections/0130-certificate-of-title-for-okeina-okains-bay.md)
+- [Section 131: South Bay-Kaikōura vested in Te Rūnanga o Ngāi Tahu](sections/0131-south-bay-kaikoura-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 132: The Point-Kaikōura vested in Te Rūnanga o Ngāi Tahu](sections/0132-the-point-kaikoura-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 133: Whakamātakiuru (Ellesmere Landing) vested in Te Rūnanga o Ngāi Tahu](sections/0133-whakamatakiuru-ellesmere-landing-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 134: Certain leases of Whakamātakiuru (Ellesmere Landing) not subdivisions](sections/0134-certain-leases-of-whakamatakiuru-ellesmere-landing-not-subdivisions.md)
+- [Section 135: Road through Whakamātakiuru (Ellesmere Landing) vested in Selwyn District Council](sections/0135-road-through-whakamatakiuru-ellesmere-landing-vested-in-selwyn-distric.md)
+- [Section 136: Matariki vested in Te Rūnanga o Ngāi Tahu](sections/0136-matariki-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 137: Taramea (Howells Point) vested in Te Rūnanga o Ngāi Tahu](sections/0137-taramea-howells-point-vested-in-te-runanga-o-ngai-tahu.md)
 
 *Tribal properties*
 
-- [Section 138: Value to be paid by Te Runanga o Ngai Tahu](sections/0138-value-to-be-paid-by-te-runanga-o-ngai-tahu.md)
-- [Section 139: Vesting of tribal properties in Te Runanga o Ngai Tahu](sections/0139-vesting-of-tribal-properties-in-te-runanga-o-ngai-tahu.md)
+- [Section 138: Value to be paid by Te Rūnanga o Ngāi Tahu](sections/0138-value-to-be-paid-by-te-runanga-o-ngai-tahu.md)
+- [Section 139: Vesting of tribal properties in Te Rūnanga o Ngāi Tahu](sections/0139-vesting-of-tribal-properties-in-te-runanga-o-ngai-tahu.md)
 
-*Land vested in Te Runanga o Ngai Tahu subject to protected private land agreements*
+*Land vested in Te Rūnanga o Ngāi Tahu subject to protected private land agreements*
 
-- [Section 140: South Bay/Kaikoura Peninsula vested in Te Runanga o Ngai Tahu](sections/0140-south-bay-kaikoura-peninsula-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 141: Moturata vested in Te Runanga o Ngai Tahu](sections/0141-moturata-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 142: Huriawa vested in Te Runanga o Ngai Tahu](sections/0142-huriawa-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 143: Mapoutahi vested in Te Runanga o Ngai Tahu](sections/0143-mapoutahi-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 140: South Bay/Kaikōura Peninsula vested in Te Rūnanga o Ngāi Tahu](sections/0140-south-bay-kaikoura-peninsula-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 141: Moturata vested in Te Rūnanga o Ngāi Tahu](sections/0141-moturata-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 142: Huriawa vested in Te Rūnanga o Ngāi Tahu](sections/0142-huriawa-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 143: Māpoutahi vested in Te Rūnanga o Ngāi Tahu](sections/0143-mapoutahi-vested-in-te-runanga-o-ngai-tahu.md)
 - [Section 144: Noting on titles](sections/0144-noting-on-titles.md)
 - [Section 145: Revocation of declaration under section 76 of Reserves Act 1977](sections/0145-revocation-of-declaration-under-section-76-of-reserves-act-1977.md)
 
-*Vesting of land in Te Runanga o Ngai Tahu subject to Reserves Act 1977*
+*Vesting of land in Te Rūnanga o Ngāi Tahu subject to Reserves Act 1977*
 
-- [Section 146: Te Runanga o Ngai Tahu to be administering body](sections/0146-te-runanga-o-ngai-tahu-to-be-administering-body.md)
-- [Section 147: Te Runanga o Ngai Tahu to hold and administer Kahutara](sections/0147-te-runanga-o-ngai-tahu-to-hold-and-administer-kahutara.md)
-- [Section 148: Te Runanga o Ngai Tahu to hold and administer Omihi/Goose Bay](sections/0148-te-runanga-o-ngai-tahu-to-hold-and-administer-omihi-goose-bay.md)
-- [Section 149: Te Runanga o Ngai Tahu to hold and administer Oaro](sections/0149-te-runanga-o-ngai-tahu-to-hold-and-administer-oaro.md)
-- [Section 150: Creation of historic reserve at Otukoro](sections/0150-creation-of-historic-reserve-at-otukoro.md)
-- [Section 151: Te Runanga o Ngai Tahu to hold and administer Maerewhenua](sections/0151-te-runanga-o-ngai-tahu-to-hold-and-administer-maerewhenua.md)
-- [Section 152: Te Runanga o Ngai Tahu to hold and administer Takiroa](sections/0152-te-runanga-o-ngai-tahu-to-hold-and-administer-takiroa.md)
-- [Section 153: Te Runanga o Ngai Tahu to hold and administer Katiki](sections/0153-te-runanga-o-ngai-tahu-to-hold-and-administer-katiki.md)
-- [Section 154: Te Runanga to hold and administer Onawe Pa](sections/0154-te-runanga-to-hold-and-administer-onawe-pa.md)
+- [Section 146: Te Rūnanga o Ngāi Tahu to be administering body](sections/0146-te-runanga-o-ngai-tahu-to-be-administering-body.md)
+- [Section 147: Te Rūnanga o Ngāi Tahu to hold and administer Kahutara](sections/0147-te-runanga-o-ngai-tahu-to-hold-and-administer-kahutara.md)
+- [Section 148: Te Rūnanga o Ngāi Tahu to hold and administer Ōmihi/Goose Bay](sections/0148-te-runanga-o-ngai-tahu-to-hold-and-administer-omihi-goose-bay.md)
+- [Section 149: Te Rūnanga o Ngāi Tahu to hold and administer Ōaro](sections/0149-te-runanga-o-ngai-tahu-to-hold-and-administer-oaro.md)
+- [Section 150: Creation of historic reserve at Ōtūkoro](sections/0150-creation-of-historic-reserve-at-otukoro.md)
+- [Section 151: Te Rūnanga o Ngāi Tahu to hold and administer Maerewhenua](sections/0151-te-runanga-o-ngai-tahu-to-hold-and-administer-maerewhenua.md)
+- [Section 152: Te Rūnanga o Ngāi Tahu to hold and administer Takiroa](sections/0152-te-runanga-o-ngai-tahu-to-hold-and-administer-takiroa.md)
+- [Section 153: Te Rūnanga o Ngāi Tahu to hold and administer Kātiki](sections/0153-te-runanga-o-ngai-tahu-to-hold-and-administer-katiki.md)
+- [Section 154: Te Rūnanga o Ngāi Tahu to hold and administer Ōnawe Pā](sections/0154-te-runanga-o-ngai-tahu-to-hold-and-administer-onawe-pa.md)
 - [Section 155: Creation of reserve around Kopuwai](sections/0155-creation-of-reserve-around-kopuwai.md)
 - [Section 156: Creation of historic reserve at Kawarau Gorge](sections/0156-creation-of-historic-reserve-at-kawarau-gorge.md)
-- [Section 157: Te Runanga o Ngai Tahu to hold and administer Waipapa Point](sections/0157-te-runanga-o-ngai-tahu-to-hold-and-administer-waipapa-point.md)
-- [Section 158: Te Runanga o Ngai Tahu to hold and administer Maranuku](sections/0158-te-runanga-o-ngai-tahu-to-hold-and-administer-maranuku.md)
+- [Section 157: Te Rūnanga o Ngāi Tahu to hold and administer Waipapa Point](sections/0157-te-runanga-o-ngai-tahu-to-hold-and-administer-waipapa-point.md)
+- [Section 158: Te Rūnanga o Ngāi Tahu to hold and administer Maranuku](sections/0158-te-runanga-o-ngai-tahu-to-hold-and-administer-maranuku.md)
 - [Section 159: Creation of historic reserve at Moeraki Lake site](sections/0159-creation-of-historic-reserve-at-moeraki-lake-site.md)
 - [Section 160: Creation of reserve at Wairewa](sections/0160-creation-of-reserve-at-wairewa.md)
-- [Section 161: Addition of roads to Oruaka Historic Reserve](sections/0161-addition-of-roads-to-oruaka-historic-reserve.md)
+- [Section 161: Addition of roads to Ōruaka Historic Reserve](sections/0161-addition-of-roads-to-oruaka-historic-reserve.md)
 
 *Changes of name and classifications*
 
@@ -225,11 +225,11 @@
 *Vesting of bed of Te Waihora*
 
 - [Section 167: Interpretation](sections/0167-interpretation.md)
-- [Section 168: Vesting of bed of Te Waihora in Te Runanga o Ngai Tahu](sections/0168-vesting-of-bed-of-te-waihora-in-te-runanga-o-ngai-tahu.md)
+- [Section 168: Vesting of bed of Te Waihora in Te Rūnanga o Ngāi Tahu](sections/0168-vesting-of-bed-of-te-waihora-in-te-runanga-o-ngai-tahu.md)
 - [Section 169: Road vested in Selwyn District Council](sections/0169-road-vested-in-selwyn-district-council.md)
 - [Section 170: Vesting of river protection reserve](sections/0170-vesting-of-river-protection-reserve.md)
 - [Section 171: Title extends to bed only](sections/0171-title-extends-to-bed-only.md)
-- [Section 172: District Land Registrar to issue certificates of title for bed of Te Waihora](sections/0172-district-land-registrar-to-issue-certificates-of-title-for-bed-of-te-w.md)
+- [Section 172: Registrar to issue certificates of title for bed of Te Waihora](sections/0172-registrar-to-issue-certificates-of-title-for-bed-of-te-waihora.md)
 - [Section 173: Existing public access and use](sections/0173-existing-public-access-and-use.md)
 - [Section 174: Existing lawful commercial use and structures](sections/0174-existing-lawful-commercial-use-and-structures.md)
 - [Section 175: Maimais](sections/0175-maimais.md)
@@ -244,32 +244,35 @@
 *Vesting of bed of Muriwai (Coopers Lagoon)*
 
 - [Section 183: Interpretation](sections/0183-interpretation.md)
-- [Section 184: Vesting of bed of Muriwai (Coopers Lagoon) in Te Runanga o Ngai Tahu](sections/0184-vesting-of-bed-of-muriwai-coopers-lagoon-in-te-runanga-o-ngai-tahu.md)
+- [Section 184: Vesting of bed of Muriwai (Coopers Lagoon) in Te Rūnanga o Ngāi Tahu](sections/0184-vesting-of-bed-of-muriwai-coopers-lagoon-in-te-runanga-o-ngai-tahu.md)
 - [Section 185: Title extends to bed only](sections/0185-title-extends-to-bed-only.md)
-- [Section 186: District Land Registrar to issue certificate of title for bed of Muriwai (Coopers Lagoon)](sections/0186-district-land-registrar-to-issue-certificate-of-title-for-bed-of-muriw.md)
+- [Section 186: Registrar to issue certificate of title for bed of Muriwai (Coopers Lagoon)](sections/0186-registrar-to-issue-certificate-of-title-for-bed-of-muriwai-coopers-lag.md)
 - [Section 187: Existing public access and use](sections/0187-existing-public-access-and-use.md)
 - [Section 188: Power to make bylaws](sections/0188-power-to-make-bylaws.md)
 - [Section 189: Existing lawful commercial use and structures](sections/0189-existing-lawful-commercial-use-and-structures.md)
 - [Section 190: Maimais](sections/0190-maimais.md)
 
-*Vesting of bed of Lake Mahinapua*
+*Vesting of bed of Lake Mahināpua*
 
 - [Section 191: Interpretation](sections/0191-interpretation.md)
-- [Section 192: Vesting of bed of lake Mahinapua in Te Runanga o Ngai Tahu](sections/0192-vesting-of-bed-of-lake-mahinapua-in-te-runanga-o-ngai-tahu.md)
+- [Section 192: Vesting of bed of Lake Mahināpua in Te Rūnanga o Ngāi Tahu](sections/0192-vesting-of-bed-of-lake-mahinapua-in-te-runanga-o-ngai-tahu.md)
 - [Section 193: Title extends to bed only](sections/0193-title-extends-to-bed-only.md)
-- [Section 194: District Land Registrar to issue certificates of title for bed of Lake Mahinapua](sections/0194-district-land-registrar-to-issue-certificates-of-title-for-bed-of-lake.md)
+- [Section 194: Registrar to issue certificates of title for bed of Lake Mahināpua](sections/0194-registrar-to-issue-certificates-of-title-for-bed-of-lake-mahinapua.md)
 - [Section 195: Existing public access and use](sections/0195-existing-public-access-and-use.md)
 - [Section 196: Power to make bylaws](sections/0196-power-to-make-bylaws.md)
 - [Section 197: Existing lawful commercial use and structures](sections/0197-existing-lawful-commercial-use-and-structures.md)
 - [Section 198: Maimais](sections/0198-maimais.md)
 - [Section 199: Statutory adviser](sections/0199-statutory-adviser.md)
-- [Section 200: Legal access to bed of Lake Mahinapua](sections/0200-legal-access-to-bed-of-lake-mahinapua.md)
+- [Section 200: Legal access to bed of Lake Mahināpua](sections/0200-legal-access-to-bed-of-lake-mahinapua.md)
 
 *Lease of Te Waihora sites*
 
 - [Section 201: Grant of leases](sections/0201-grant-of-leases.md)
 
-### Part 12: Mahinga kai general
+### Part 12: Mahinga kai
+
+
+*General*
 
 - [Section 202: Purpose of this Part](sections/0202-purpose-of-this-part.md)
 - [Section 203: Interpretation](sections/0203-interpretation.md)
@@ -279,8 +282,8 @@
 
 - [Section 205: Interpretation](sections/0205-interpretation.md)
 - [Section 206: Statutory acknowledgements by the Crown](sections/0206-statutory-acknowledgements-by-the-crown.md)
-- [Section 207: Distribution of applications to Te Runanga o Ngai Tahu](sections/0207-distribution-of-applications-to-te-runanga-o-ngai-tahu.md)
-- [Section 208: Local authorities must have regard to statutory acknowledgments](sections/0208-local-authorities-must-have-regard-to-statutory-acknowledgments.md)
+- [Section 207: Distribution of applications to Te Rūnanga o Ngāi Tahu](sections/0207-distribution-of-applications-to-te-runanga-o-ngai-tahu.md)
+- [Section 208: Local authorities must have regard to statutory acknowledgements](sections/0208-local-authorities-must-have-regard-to-statutory-acknowledgements.md)
 - [Section 209: Environment Court to have regard to statutory acknowledgements](sections/0209-environment-court-to-have-regard-to-statutory-acknowledgements.md)
 - [Section 210: Historic Places Trust and Environment Court to have regard to statutory acknowledgements](sections/0210-historic-places-trust-and-environment-court-to-have-regard-to-statutor.md)
 - [Section 211: Use of statutory acknowledgement with submissions](sections/0211-use-of-statutory-acknowledgement-with-submissions.md)
@@ -294,7 +297,7 @@
 - [Section 219: Limitation of rights](sections/0219-limitation-of-rights.md)
 - [Section 220: Recording of statutory acknowledgements on statutory plans](sections/0220-recording-of-statutory-acknowledgements-on-statutory-plans.md)
 - [Section 221: Pikirakatahi (Mount Earnslaw)](sections/0221-pikirakatahi-mount-earnslaw.md)
-- [Section 222: Tokata (The Nuggets)](sections/0222-tokata-the-nuggets.md)
+- [Section 222: Tokatā (The Nuggets)](sections/0222-tokata-the-nuggets.md)
 
 *Amendments to Resource Management Act 1991*
 
@@ -309,7 +312,7 @@
 - [Section 228: Powers of Trust in relation to authority application](sections/0228-powers-of-trust-in-relation-to-authority-application.md)
 - [Section 229: Rights of appeal](sections/0229-rights-of-appeal.md)
 
-*Te Runanga o Ngai Tahu to be statutory adviser*
+*Te Rūnanga o Ngāi Tahu to be statutory adviser*
 
 - [Section 230: Interpretation](sections/0230-interpretation.md)
 - [Section 231: Appointment of statutory adviser](sections/0231-appointment-of-statutory-adviser.md)
@@ -317,29 +320,29 @@
 - [Section 233: Duty to have particular regard to advice](sections/0233-duty-to-have-particular-regard-to-advice.md)
 - [Section 234: Exception with regard to Te Waihora joint management plan](sections/0234-exception-with-regard-to-te-waihora-joint-management-plan.md)
 - [Section 235: Pikirakatahi (Mount Earnslaw)](sections/0235-pikirakatahi-mount-earnslaw.md)
-- [Section 236: Tokata (The Nuggets)](sections/0236-tokata-the-nuggets.md)
+- [Section 236: Tokatā (The Nuggets)](sections/0236-tokata-the-nuggets.md)
 
-*Topuni*
+*Tōpuni*
 
 - [Section 237: Interpretation](sections/0237-interpretation.md)
-- [Section 238: Declaration as Topuni](sections/0238-declaration-as-topuni.md)
-- [Section 239: Description of Ngai Tahu values](sections/0239-description-of-ngai-tahu-values.md)
-- [Section 240: Actions by Minister of Conservation in Topuni](sections/0240-actions-by-minister-of-conservation-in-topuni.md)
-- [Section 241: New Zealand Conservation Authority and conservation boards to have particular regard to Ngai Tahu values](sections/0241-new-zealand-conservation-authority-and-conservation-boards-to-have-par.md)
-- [Section 242: New Zealand Conservation Authority and relevant conservation boards to consult with Te Runanga o Ngai Tahu](sections/0242-new-zealand-conservation-authority-and-relevant-conservation-boards-to.md)
-- [Section 243: Notification of Topuni](sections/0243-notification-of-topuni.md)
-- [Section 244: Actions by Director-General of Conservation](sections/0244-actions-by-director-general-of-conservation.md)
+- [Section 238: Declaration as Tōpuni](sections/0238-declaration-as-topuni.md)
+- [Section 239: Description of Ngāi Tahu values](sections/0239-description-of-ngai-tahu-values.md)
+- [Section 240: Actions by Minister of Conservation in Tōpuni](sections/0240-actions-by-minister-of-conservation-in-topuni.md)
+- [Section 241: New Zealand Conservation Authority and conservation boards to have particular regard to Ngāi Tahu values](sections/0241-new-zealand-conservation-authority-and-conservation-boards-to-have-par.md)
+- [Section 242: New Zealand Conservation Authority and relevant conservation boards to consult with Te Rūnanga o Ngāi Tahu](sections/0242-new-zealand-conservation-authority-and-relevant-conservation-boards-to.md)
+- [Section 243: Notification of Tōpuni](sections/0243-notification-of-topuni.md)
+- [Section 244: Actions by Director-General](sections/0244-actions-by-director-general.md)
 - [Section 245: Regulations](sections/0245-regulations.md)
 - [Section 246: Bylaws](sections/0246-bylaws.md)
-- [Section 247: Existing classification of Topuni](sections/0247-existing-classification-of-topuni.md)
+- [Section 247: Existing classification of Tōpuni](sections/0247-existing-classification-of-topuni.md)
 - [Section 248: Revocation of status](sections/0248-revocation-of-status.md)
-- [Section 249: Purpose of declaration as Topuni](sections/0249-purpose-of-declaration-as-topuni.md)
+- [Section 249: Purpose of declaration as Tōpuni](sections/0249-purpose-of-declaration-as-topuni.md)
 - [Section 250: Exercise of powers, duties, and functions](sections/0250-exercise-of-powers-duties-and-functions.md)
 - [Section 251: Rights not affected](sections/0251-rights-not-affected.md)
 - [Section 252: Limitation of rights](sections/0252-limitation-of-rights.md)
 - [Section 253: Pikirakatahi (Mount Earnslaw)](sections/0253-pikirakatahi-mount-earnslaw.md)
 
-*Provision for kahurangi pouwhenua*
+*Provision for Kahurangi pouwhenua*
 
 - [Section 254: Pouwhenua](sections/0254-pouwhenua.md)
 
@@ -363,18 +366,18 @@
 *Place names*
 
 - [Section 269: Amendment of place names on official maps](sections/0269-amendment-of-place-names-on-official-maps.md)
-- [Section 270: Encouragement of use of original Maori place names](sections/0270-encouragement-of-use-of-original-maori-place-names.md)
-- [Section 271: Reinstatement of name of Kaiapoi Pa](sections/0271-reinstatement-of-name-of-kaiapoi-pa.md)
+- [Section 270: Encouragement of use of original Māori place names](sections/0270-encouragement-of-use-of-original-maori-place-names.md) *(repealed)*
+- [Section 271: Reinstatement of name of Kaiapoi Pā](sections/0271-reinstatement-of-name-of-kaiapoi-pa.md)
 
 *Appointments to statutory boards*
 
 - [Section 272: New Zealand Conservation Authority](sections/0272-new-zealand-conservation-authority.md)
 - [Section 273: Membership of Conservation Boards](sections/0273-membership-of-conservation-boards.md)
-- [Section 274: Guardians of Lakes Manapouri, Monowai, and Te Anau](sections/0274-guardians-of-lakes-manapouri-monowai-and-te-anau.md)
+- [Section 274: Guardians of Lakes Manapōuri, Monowai, and Te Anau](sections/0274-guardians-of-lakes-manapouri-monowai-and-te-anau.md)
 - [Section 275: Guardians of Lake Wanaka](sections/0275-guardians-of-lake-wanaka.md)
 - [Section 276: New Zealand Geographic Board](sections/0276-new-zealand-geographic-board.md)
 
-*Te Runanga o Ngai Tahu to be adviser to Fish and Game Councils*
+*Te Rūnanga o Ngāi Tahu to be adviser to Fish and Game Councils*
 
 - [Section 277: Interpretation](sections/0277-interpretation.md)
 - [Section 278: Appointment as statutory adviser](sections/0278-appointment-as-statutory-adviser.md)
@@ -413,7 +416,7 @@
 - [Section 302: Limitation of rights](sections/0302-limitation-of-rights.md)
 - [Section 303: Management of taonga fish species under Fisheries Act 1983 and Fisheries Act 1996](sections/0303-management-of-taonga-fish-species-under-fisheries-act-1983-and-fisheri.md)
 - [Section 304: Management of taonga fish species under Conservation Act 1987](sections/0304-management-of-taonga-fish-species-under-conservation-act-1987.md)
-- [Section 305: Amendments to Conservation Act 1987 regarding Maori fishing rights](sections/0305-amendments-to-conservation-act-1987-regarding-maori-fishing-rights.md)
+- [Section 305: Amendments to Conservation Act 1987 regarding Māori fishing rights](sections/0305-amendments-to-conservation-act-1987-regarding-maori-fishing-rights.md)
 - [Section 306: Non-commercially harvested species](sections/0306-non-commercially-harvested-species.md)
 - [Section 307: Right of first refusal to purchase quota](sections/0307-right-of-first-refusal-to-purchase-quota.md)
 - [Section 308: Exceptions to right of first refusal](sections/0308-exceptions-to-right-of-first-refusal.md)
@@ -430,9 +433,9 @@
 *Coastal tendering*
 
 - [Section 315: Interpretation](sections/0315-interpretation.md)
-- [Section 316: Te Runanga o Ngai Tahu's right to purchase authorisations](sections/0316-te-runanga-o-ngai-tahu-s-right-to-purchase-authorisations.md)
+- [Section 316: Te Rūnanga o Ngāi Tahu's right to purchase authorisations](sections/0316-te-runanga-o-ngai-tahu-s-right-to-purchase-authorisations.md)
 - [Section 317: Exercise of right to purchase authorisations](sections/0317-exercise-of-right-to-purchase-authorisations.md)
-- [Section 318: Te Runanga o Ngai Tahu deemed to have made tender](sections/0318-te-runanga-o-ngai-tahu-deemed-to-have-made-tender.md)
+- [Section 318: Te Rūnanga o Ngāi Tahu deemed to have made tender](sections/0318-te-runanga-o-ngai-tahu-deemed-to-have-made-tender.md)
 - [Section 319: Resource Management Act 1991 not affected](sections/0319-resource-management-act-1991-not-affected.md)
 - [Section 320: Sections 315 to 318 not to affect or create rights on coastal marine areas](sections/0320-sections-315-to-318-not-to-affect-or-create-rights-on-coastal-marine-a.md)
 
@@ -450,7 +453,7 @@
 
 *Rarotoka*
 
-- [Section 327: Rarotoka to be vested in Te Runanga o Ngai Tahu as Maori freehold Land](sections/0327-rarotoka-to-be-vested-in-te-runanga-o-ngai-tahu-as-maori-freehold-land.md)
+- [Section 327: Rarotoka to be vested in Te Rūnanga o Ngāi Tahu as Māori freehold land](sections/0327-rarotoka-to-be-vested-in-te-runanga-o-ngai-tahu-as-maori-freehold-land.md)
 
 *Whenua Hou*
 
@@ -460,12 +463,12 @@
 - [Section 331: Southland Conservation Board to appoint committee in respect of Whenua Hou](sections/0331-southland-conservation-board-to-appoint-committee-in-respect-of-whenua.md)
 - [Section 332: Statutory acknowledgement for Whenua Hou](sections/0332-statutory-acknowledgement-for-whenua-hou.md)
 
-*Crown Titi Islands*
+*Crown Tītī Islands*
 
 - [Section 333: Interpretation](sections/0333-interpretation.md)
-- [Section 334: Crown Titi Islands vested in Te Runanga o Ngai Tahu](sections/0334-crown-titi-islands-vested-in-te-runanga-o-ngai-tahu.md)
-- [Section 335: Interim management of Crown Titi Islands as if conservation area](sections/0335-interim-management-of-crown-titi-islands-as-if-conservation-area.md)
-- [Section 336: Control and management of Crown Titi Islands](sections/0336-control-and-management-of-crown-titi-islands.md)
+- [Section 334: Crown Tītī Islands vested in Te Rūnanga o Ngāi Tahu](sections/0334-crown-titi-islands-vested-in-te-runanga-o-ngai-tahu.md)
+- [Section 335: Interim management of Crown Tītī Islands as if conservation area](sections/0335-interim-management-of-crown-titi-islands-as-if-conservation-area.md)
+- [Section 336: Control and management of Crown Tītī Islands](sections/0336-control-and-management-of-crown-titi-islands.md)
 - [Section 337: Amendments to Titi (Muttonbird) Islands Regulations 1978](sections/0337-amendments-to-titi-muttonbird-islands-regulations-1978.md)
 
 ### Part 14: Ancillary claims
@@ -478,28 +481,28 @@
 - [Section 340: Effective date of matters set out in this Part](sections/0340-effective-date-of-matters-set-out-in-this-part.md)
 - [Section 341: Delayed vesting of certain properties](sections/0341-delayed-vesting-of-certain-properties.md)
 
-*Ngai Tahu ancillary claims trust*
+*Ngāi Tahu Ancillary Claims Trust*
 
-- [Section 342: Ngai Tahu ancillary claims trust to be established](sections/0342-ngai-tahu-ancillary-claims-trust-to-be-established.md)
-- [Section 343: Funding of Ngai Tahu ancillary claims trust](sections/0343-funding-of-ngai-tahu-ancillary-claims-trust.md)
+- [Section 342: Ngāi Tahu ancillary claims trust to be established](sections/0342-ngai-tahu-ancillary-claims-trust-to-be-established.md)
+- [Section 343: Funding of Ngāi Tahu ancillary claims trust](sections/0343-funding-of-ngai-tahu-ancillary-claims-trust.md)
 - [Section 344: Identification of beneficiaries by ancillary claims trustees](sections/0344-identification-of-beneficiaries-by-ancillary-claims-trustees.md)
 - [Section 345: Jurisdiction of Maori Land Court extended](sections/0345-jurisdiction-of-maori-land-court-extended.md)
-- [Section 346: Vesting of claim property that is subject to Ngai Tahu ancillary claims trust](sections/0346-vesting-of-claim-property-that-is-subject-to-ngai-tahu-ancillary-claim.md)
+- [Section 346: Vesting of claim property that is subject to Ngāi Tahu ancillary claims trust](sections/0346-vesting-of-claim-property-that-is-subject-to-ngai-tahu-ancillary-claim.md)
 - [Section 347: Subsequent inclusion in vesting order](sections/0347-subsequent-inclusion-in-vesting-order.md)
-- [Section 348: Ngai Tahu Ancillary Claims Trust an organisation named or described in Schedule 4 of Public Finance Act 1989](sections/0348-ngai-tahu-ancillary-claims-trust-an-organisation-named-or-described-in.md)
+- [Section 348: Ngāi Tahu Ancillary Claims Trust an organisation named or described in Schedule 4 of Public Finance Act 1989](sections/0348-ngai-tahu-ancillary-claims-trust-an-organisation-named-or-described-in.md)
 - [Section 349: Auditor-General to be auditor of Trust](sections/0349-auditor-general-to-be-auditor-of-trust.md)
-- [Section 350: Ngai Tahu Ancillary Claims Trust to be Crown entity](sections/0350-ngai-tahu-ancillary-claims-trust-to-be-crown-entity.md) *(repealed)*
+- [Section 350: Ngāi Tahu Ancillary Claims Trust to be Crown entity](sections/0350-ngai-tahu-ancillary-claims-trust-to-be-crown-entity.md) *(repealed)*
 
-*Claim 1 (Waiharakeke J and Omihi: K); claim 2 (Mangamaunu A)*
+*Claim 1 (Waiharakeke J and Ōmihi K); claim 2 (Mangamaunu A)*
 
-- [Section 351: Vesting of Kaikoura town section and Kaikoura suburban site](sections/0351-vesting-of-kaikoura-town-section-and-kaikoura-suburban-site.md)
+- [Section 351: Vesting of Kaikōura town section and Kaikōura suburban site](sections/0351-vesting-of-kaikoura-town-section-and-kaikoura-suburban-site.md)
 
-*Claim 101 (Kaikoura E)*
+*Claim 101 (Kaikōura E)*
 
 - [Section 352: Interpretation](sections/0352-interpretation.md)
-- [Section 353: Vesting of Takahanga Pa site (No 2)](sections/0353-vesting-of-takahanga-pa-site-no-2.md)
+- [Section 353: Vesting of Takahanga Pā site (No 2)](sections/0353-vesting-of-takahanga-pa-site-no-2.md)
 
-*Claim 3 (Taerutu); claim 4 (Waimaiaia); claim 5 (torotoroa); claim 6 (Te Aka Aka); and claim 10 (Pukatahi and Te Houriri) Fenton entitlements*
+*Claim 3 (Taerutu); claim 4 (Waimaiaia); claim 5 (Torotoroa); claim 6 (Te Aka Aka); and claim 10 (Pukatahi and Te Houriri)Fenton entitlements*
 
 - [Section 354: Interpretation](sections/0354-interpretation.md)
 - [Section 355: Creation and granting of Fenton entitlements](sections/0355-creation-and-granting-of-fenton-entitlements.md)
@@ -519,7 +522,7 @@
 - [Section 369: Limitation of rights](sections/0369-limitation-of-rights.md)
 - [Section 370: Succession to Fenton entitlements](sections/0370-succession-to-fenton-entitlements.md)
 
-*Claim 3 (Taerutu); claim 4 (Waimaiaia); claim (torotoroa); claim 6 (Te Aka Aka); and claim 10 (Pukatahi and Te Houriri) customary fishing entitlements*
+*Claim 3 (Taerutu); claim 4 (Waimaiaia); claim 5 (Torotoroa); claim 6 (Te Aka Aka); and claim 10 (Pukatahi and Te Houriri)Customary fishing entitlements*
 
 - [Section 371: Interpretation](sections/0371-interpretation.md)
 - [Section 372: Creation and granting of customary fishing entitlements](sections/0372-creation-and-granting-of-customary-fishing-entitlements.md)
@@ -553,7 +556,7 @@
 *Claim 14 (Hawea/Wanaka)*
 
 - [Section 390: Vesting of Bushy Point site](sections/0390-vesting-of-bushy-point-site.md)
-- [Section 391: Vesting of Lakeside sites](sections/0391-vesting-of-lakeside-sites.md)
+- [Section 391: Vesting of lakeside sites](sections/0391-vesting-of-lakeside-sites.md)
 - [Section 392: Future transfer of remaining lakeside sites](sections/0392-future-transfer-of-remaining-lakeside-sites.md)
 
 *Claim 53 (Lake Tatawai)*
@@ -564,23 +567,23 @@
 
 - [Section 394: Beneficial owners of reserve authorised to catch fish](sections/0394-beneficial-owners-of-reserve-authorised-to-catch-fish.md)
 
-*Claim 17 (Arawhata MR 1)*
+*Claim 17 (Arawhata MR 1)*
 
-- [Section 395: Vesting of Arawhata site (No 1) and Arawhata site (No 2)](sections/0395-vesting-of-arawhata-site-no-1-and-arawhata-site-no-2.md)
+- [Section 395: Vesting of Arawhata site (No 1) and Arawhata site (No 2)](sections/0395-vesting-of-arawhata-site-no-1-and-arawhata-site-no-2.md)
 
-*Claim 18 (Bruce Bay MR 6)*
+*Claim 18 (Bruce Bay MR 6)*
 
-- [Section 396: Vesting of Bruce Bay site (No 1), Bruce Bay site (No 3), and Bruce Bay site (No 4)](sections/0396-vesting-of-bruce-bay-site-no-1-bruce-bay-site-no-3-and-bruce-bay-site.md)
-- [Section 397: Vesting of Bruce Bay site (No 2)](sections/0397-vesting-of-bruce-bay-site-no-2.md)
-- [Section 398: Vesting of Bruce Bay site (No 5)](sections/0398-vesting-of-bruce-bay-site-no-5.md)
+- [Section 396: Vesting of Bruce Bay site (No 1), Bruce Bay site (No 3), and Bruce Bay site (No 4)](sections/0396-vesting-of-bruce-bay-site-no-1-bruce-bay-site-no-3-and-bruce-bay-site.md)
+- [Section 397: Vesting of Bruce Bay site (No 2)](sections/0397-vesting-of-bruce-bay-site-no-2.md)
+- [Section 398: Vesting of Bruce Bay site (No 5)](sections/0398-vesting-of-bruce-bay-site-no-5.md)
 - [Section 399: Property description](sections/0399-property-description.md)
-- [Section 400: Vesting of Bruce Bay site (No 6)](sections/0400-vesting-of-bruce-bay-site-no-6.md)
-- [Section 401: Identification of beneficiaries to Bruce Bay site (No 6)](sections/0401-identification-of-beneficiaries-to-bruce-bay-site-no-6.md)
+- [Section 400: Vesting of Bruce Bay site (No 6)](sections/0400-vesting-of-bruce-bay-site-no-6.md)
+- [Section 401: Identification of beneficiaries to Bruce Bay site (No 6)](sections/0401-identification-of-beneficiaries-to-bruce-bay-site-no-6.md)
 
-*Claim 27 (Watarakau MR 45); claim 41 (Mawheranui); claim 42 (Whakapoai); claim 43 (Westport sections 721 and 732); claim 44 (Kotukuwhakaoho MR 34); and claim 46 (Arahura MR 30)*
+*Claim 27 (Watarākau MR 45); claim 41 (Māwheranui); claim 42 (Whakapoai); claim 43 (Westport Sections 721 and 732); claim 44 (Kōtukuwhakaoho MR 34); and claim 46 (Arahura MR 30)*
 
-- [Section 402: Vesting of Mawhera Chambers](sections/0402-vesting-of-mawhera-chambers.md)
-- [Section 403: Vesting of Greymouth railway kind](sections/0403-vesting-of-greymouth-railway-kind.md)
+- [Section 402: Vesting of Māwhera Chambers](sections/0402-vesting-of-mawhera-chambers.md)
+- [Section 403: Vesting of Greymouth railway land](sections/0403-vesting-of-greymouth-railway-land.md)
 - [Section 404: Vesting of Lake Kaniere site](sections/0404-vesting-of-lake-kaniere-site.md)
 - [Section 405: Vesting of Rapahoe site](sections/0405-vesting-of-rapahoe-site.md)
 - [Section 406: Discontinuance of Maori Land Court proceedings](sections/0406-discontinuance-of-maori-land-court-proceedings.md)
@@ -589,9 +592,9 @@
 
 - [Section 407: Property description](sections/0407-property-description.md)
 - [Section 408: Future vesting of Karitane site](sections/0408-future-vesting-of-karitane-site.md)
-- [Section 409: Application by Waikouaiti Maori Foreshore Trust Board](sections/0409-application-by-waikouaiti-maori-foreshore-trust-board.md)
+- [Section 409: Application by Waikouaiti Māori Foreshore Trust Board](sections/0409-application-by-waikouaiti-maori-foreshore-trust-board.md)
 
-*Claim 112 (Tautaku)*
+*Claim 112 (Tautuku)*
 
 - [Section 410: Application of Conservation Act 1987 to access granted by the Crown](sections/0410-application-of-conservation-act-1987-to-access-granted-by-the-crown.md)
 - [Section 411: Application of Property Law Act 2007 to access granted by the Crown](sections/0411-application-of-property-law-act-2007-to-access-granted-by-the-crown.md)
@@ -600,7 +603,7 @@
 
 - [Section 412: Vesting of substitute Maranuku site](sections/0412-vesting-of-substitute-maranuku-site.md)
 
-*Claim 57 (Maranaku)*
+*Claim 57 (Maranuku)*
 
 - [Section 413: Property description](sections/0413-property-description.md)
 - [Section 414: Vesting of Maranuku site](sections/0414-vesting-of-maranuku-site.md)
@@ -609,9 +612,9 @@
 *Claim 61 (Waimumu)*
 
 - [Section 416: Interpretation](sections/0416-interpretation.md)
-- [Section 417: Vesting of Waimumu site (No 1)](sections/0417-vesting-of-waimumu-site-no-1.md)
-- [Section 418: Vesting of Waimumu site (No 2)](sections/0418-vesting-of-waimumu-site-no-2.md)
-- [Section 419: Vesting of Waimumu site (No 3)](sections/0419-vesting-of-waimumu-site-no-3.md)
+- [Section 417: Vesting of Waimumu site (No 1)](sections/0417-vesting-of-waimumu-site-no-1.md)
+- [Section 418: Vesting of Waimumu site (No 2)](sections/0418-vesting-of-waimumu-site-no-2.md)
+- [Section 419: Vesting of Waimumu site (No 3)](sections/0419-vesting-of-waimumu-site-no-3.md)
 - [Section 420: Identification of beneficiaries to Waimumu sites](sections/0420-identification-of-beneficiaries-to-waimumu-sites.md)
 
 *Claim 66 (Invercargill)*
@@ -620,38 +623,38 @@
 
 *Claim 67 (Aparima)*
 
-- [Section 422: Vesting of Aparima site (No 1)](sections/0422-vesting-of-aparima-site-no-1.md)
+- [Section 422: Vesting of Aparima site (No 1)](sections/0422-vesting-of-aparima-site-no-1.md)
 
 *Claim 73 (Aparima)*
 
-- [Section 423: Vesting of Aparima site (No 2)](sections/0423-vesting-of-aparima-site-no-2.md)
+- [Section 423: Vesting of Aparima site (No 2)](sections/0423-vesting-of-aparima-site-no-2.md)
 
-*Wai 348 (Purakaunui)*
+*Wai 348 (Pūrākaunui)*
 
 - [Section 424: Interpretation](sections/0424-interpretation.md)
-- [Section 425: Vesting of Purakaunui site](sections/0425-vesting-of-purakaunui-site.md)
+- [Section 425: Vesting of Pūrākaunui site](sections/0425-vesting-of-purakaunui-site.md)
 - [Section 426: Vesting of road site](sections/0426-vesting-of-road-site.md)
 - [Section 427: Application of Fencing Act 1978](sections/0427-application-of-fencing-act-1978.md)
 
 *Wai 324 and Wai 27, claim 51 (Taiaroa Head)*
 
 - [Section 428: Interpretation](sections/0428-interpretation.md)
-- [Section 429: Vesting of Taiaroa Head site (No 1) in ancillary claims trustees](sections/0429-vesting-of-taiaroa-head-site-no-1-in-ancillary-claims-trustees.md)
-- [Section 430: Administration of Taiaroa Head site (No 1)](sections/0430-administration-of-taiaroa-head-site-no-1.md)
-- [Section 431: Identification of beneficiaries of Taiaroa Head site (No 1)](sections/0431-identification-of-beneficiaries-of-taiaroa-head-site-no-1.md)
+- [Section 429: Vesting of Taiaroa Head site (No 1) in ancillary claims trustees](sections/0429-vesting-of-taiaroa-head-site-no-1-in-ancillary-claims-trustees.md)
+- [Section 430: Administration of Taiaroa Head site (No 1)](sections/0430-administration-of-taiaroa-head-site-no-1.md)
+- [Section 431: Identification of beneficiaries of Taiaroa Head site (No 1)](sections/0431-identification-of-beneficiaries-of-taiaroa-head-site-no-1.md)
 - [Section 432: Successors to Korako Karetai to be owners](sections/0432-successors-to-korako-karetai-to-be-owners.md)
 - [Section 433: Decisions of successors to Korako Karetai](sections/0433-decisions-of-successors-to-korako-karetai.md)
 - [Section 434: Establishment of joint management body](sections/0434-establishment-of-joint-management-body.md)
-- [Section 435: Transfer of Taiaroa Head site (No 1) to successors to Korako Karetai](sections/0435-transfer-of-taiaroa-head-site-no-1-to-successors-to-korako-karetai.md)
-- [Section 436: Vesting of Taiaroa Head site (No 2)](sections/0436-vesting-of-taiaroa-head-site-no-2.md)
-- [Section 437: Administration of Taiaroa Head site (No 1) by joint management body](sections/0437-administration-of-taiaroa-head-site-no-1-by-joint-management-body.md)
-- [Section 438: Administration of Taiaroa Head site (No 2) by joint management body](sections/0438-administration-of-taiaroa-head-site-no-2-by-joint-management-body.md)
+- [Section 435: Transfer of Taiaroa Head site (No 1) to successors to Korako Karetai](sections/0435-transfer-of-taiaroa-head-site-no-1-to-successors-to-korako-karetai.md)
+- [Section 436: Vesting of Taiaroa Head site (No 2)](sections/0436-vesting-of-taiaroa-head-site-no-2.md)
+- [Section 437: Administration of Taiaroa Head site (No 1) by joint management body](sections/0437-administration-of-taiaroa-head-site-no-1-by-joint-management-body.md)
+- [Section 438: Administration of Taiaroa Head site (No 2) by joint management body](sections/0438-administration-of-taiaroa-head-site-no-2-by-joint-management-body.md)
 - [Section 439: Administration by joint management body](sections/0439-administration-by-joint-management-body.md)
 - [Section 440: Commencement of administration by joint management body](sections/0440-commencement-of-administration-by-joint-management-body.md)
 - [Section 441: Management of wildlife sanctuary](sections/0441-management-of-wildlife-sanctuary.md)
 - [Section 442: Preparation of management plan for Taiaroa Head sites](sections/0442-preparation-of-management-plan-for-taiaroa-head-sites.md)
-- [Section 443: Inclusion of Taiaroa Head site (No 3)](sections/0443-inclusion-of-taiaroa-head-site-no-3.md)
-- [Section 444: Inclusion of Taiaroa Head site (No 4)](sections/0444-inclusion-of-taiaroa-head-site-no-4.md)
+- [Section 443: Inclusion of Taiaroa Head site (No 3)](sections/0443-inclusion-of-taiaroa-head-site-no-3.md)
+- [Section 444: Inclusion of Taiaroa Head site (No 4)](sections/0444-inclusion-of-taiaroa-head-site-no-4.md)
 
 ### Part 15: South Island Landless Natives Act
 
@@ -685,20 +688,20 @@
 *Claim 16 (South Westland)*
 
 - [Section 456: South Westland land to vest in ancillary claims trustees](sections/0456-south-westland-land-to-vest-in-ancillary-claims-trustees.md)
-- [Section 457: Paringa River site to vest in ancillary claims trustees](sections/0457-paringa-river-site-to-vest-in-ancillary-claims-trustees.md)
+- [Section 457: Pāringa River site to vest in ancillary claims trustees](sections/0457-paringa-river-site-to-vest-in-ancillary-claims-trustees.md)
 - [Section 458: Okahu replacement site to vest in ancillary claims trustees](sections/0458-okahu-replacement-site-to-vest-in-ancillary-claims-trustees.md)
 
 ### Part 16: Conditions and legislation
 
 - [Section 459: Purpose of this Part](sections/0459-purpose-of-this-part.md)
 - [Section 460: Effective date of matters in this Part](sections/0460-effective-date-of-matters-in-this-part.md)
-- [Section 461: Settlement of Ngai Tahu claims to be final](sections/0461-settlement-of-ngai-tahu-claims-to-be-final.md)
+- [Section 461: Settlement of Ngāi Tahu claims to be final](sections/0461-settlement-of-ngai-tahu-claims-to-be-final.md)
 - [Section 462: Jurisdiction of Tribunal to consider claims](sections/0462-jurisdiction-of-tribunal-to-consider-claims.md) *(repealed)*
-- [Section 463: Enactments relating to resumptive memorials on land within Ngai Tahu claim area no longer to apply](sections/0463-enactments-relating-to-resumptive-memorials-on-land-within-ngai-tahu-c.md)
+- [Section 463: Enactments relating to resumptive memorials on land within Ngāi Tahu claim area no longer to apply](sections/0463-enactments-relating-to-resumptive-memorials-on-land-within-ngai-tahu-c.md)
 - [Section 464: Removal of resumptive memorials](sections/0464-removal-of-resumptive-memorials.md)
 - [Section 465: Maori Trust Boards Act 1955](sections/0465-maori-trust-boards-act-1955.md)
 - [Section 466: Rule against perpetuities not to apply](sections/0466-rule-against-perpetuities-not-to-apply.md)
-- [Section 467: Settlement for benefit of Ngai Tahu Whanui collectively](sections/0467-settlement-for-benefit-of-ngai-tahu-whanui-collectively.md)
+- [Section 467: Settlement for benefit of Ngāi Tahu Whānui collectively](sections/0467-settlement-for-benefit-of-ngai-tahu-whanui-collectively.md)
 
 ### Part 17: Miscellaneous
 
@@ -718,18 +721,18 @@
 ### Schedules
 
 - [Schedule 1: The Treaty of Waitangi](schedules/0001-the-treaty-of-waitangi.md)
-- [Schedule 2: Ngai Tahu signatories to ten purchase deeds](schedules/0002-ngai-tahu-signatories-to-ten-purchase-deeds.md)
+- [Schedule 2: Ngāi Tahu signatories to ten purchase deeds](schedules/0002-ngai-tahu-signatories-to-ten-purchase-deeds.md)
 - [Schedule 3: Modifications of provisions of Public Works Act 1981 applicable to acquisition of settlement property](schedules/0003-modifications-of-provisions-of-public-works-act-1981-applicable-to-acq.md)
 - [Schedule 4: Commercial properties subject to deferred selection](schedules/0004-commercial-properties-subject-to-deferred-selection.md)
-- [Schedule 5: Land of the Power Company Limited subject to right of first refusal](schedules/0005-land-of-the-power-company-limited-subject-to-right-of-first-refusal.md)
-- [Schedule 6](schedules/0006.md)
+- [Schedule 5: Land of The Power Company Limited subject to right of first refusal](schedules/0005-land-of-the-power-company-limited-subject-to-right-of-first-refusal.md)
+- [Schedule 6: Leases granted under section 67 of Land Act 1948 on or before 21 November 1997 and administered by Commissioner of Crown Lands](schedules/0006-leases-granted-under-section-67-of-land-act-1948-on-or-before-21-novem.md)
 - [Schedule 7](schedules/0007.md)
-- [Schedule 8: Attachment 11.7 of deed of settlement](schedules/0008-attachment-11-7-of-deed-of-settlement.md)
-- [Schedule 9](schedules/0009.md)
-- [Schedule 10](schedules/0010.md)
-- [Schedule 11](schedules/0011.md)
-- [Schedule 12: Clauses 11.6.19 to 11.6.23 of deed of settlement](schedules/0012-clauses-11-6-19-to-11-6-23-of-deed-of-settlement.md)
-- [Schedule 13: Lake Mahinapua](schedules/0013-lake-mahinapua.md)
+- [Schedule 8: Attachment 11.7 of deed of settlementRestrictions, terms, and conditions on which Banks Peninsula District Council is to manage and control Ōkeina (Okains Bay)](schedules/0008-attachment-11-7-of-deed-of-settlementrestrictions-terms-and-conditions.md)
+- [Schedule 9: Description of reserves in respect of which name or purpose changed](schedules/0009-description-of-reserves-in-respect-of-which-name-or-purpose-changed.md)
+- [Schedule 10: Legal description of lake beds](schedules/0010-legal-description-of-lake-beds.md)
+- [Schedule 11: Conservation administered areas subject to joint management plan for Te Waihora (Lake Ellesmere)](schedules/0011-conservation-administered-areas-subject-to-joint-management-plan-for-t.md)
+- [Schedule 12: Clauses 11.6.19 to 11.6.23 of deed of settlementJoint Management Plan for Te Waihora (Lake Ellesmere)](schedules/0012-clauses-11-6-19-to-11-6-23-of-deed-of-settlementjoint-management-plan.md)
+- [Schedule 13: Lake Mahināpua](schedules/0013-lake-mahinapua.md)
 - [Schedule 14: Statutory acknowledgement for Aoraki/Mount Cook](schedules/0014-statutory-acknowledgement-for-aoraki-mount-cook.md)
 - [Schedule 15: Statutory acknowledgement for Aparima River](schedules/0015-statutory-acknowledgement-for-aparima-river.md)
 - [Schedule 16: Statutory acknowledgement for Hakataramea River](schedules/0016-statutory-acknowledgement-for-hakataramea-river.md)
@@ -738,35 +741,35 @@
 - [Schedule 19: Statutory acknowledgement for Hekeao (Hinds River)](schedules/0019-statutory-acknowledgement-for-hekeao-hinds-river.md)
 - [Schedule 20: Statutory acknowledgement for Hoka Kura (Lake Sumner)](schedules/0020-statutory-acknowledgement-for-hoka-kura-lake-sumner.md)
 - [Schedule 21: Statutory acknowledgement for Hurunui River](schedules/0021-statutory-acknowledgement-for-hurunui-river.md)
-- [Schedule 22: Statutory acknowledgement for Ka Moana Haehae (Lake Roxburgh)](schedules/0022-statutory-acknowledgement-for-ka-moana-haehae-lake-roxburgh.md)
+- [Schedule 22: Statutory acknowledgement for Kā Moana Haehae (Lake Roxburgh)](schedules/0022-statutory-acknowledgement-for-ka-moana-haehae-lake-roxburgh.md)
 - [Schedule 23: Statutory acknowledgement for Kakaunui River](schedules/0023-statutory-acknowledgement-for-kakaunui-river.md)
 - [Schedule 24: Statutory acknowledgement for Karangarua Lagoon](schedules/0024-statutory-acknowledgement-for-karangarua-lagoon.md)
-- [Schedule 25: Statutory acknowledgement for Kotuku-Whakaoho (Lake Brunner Moana)](schedules/0025-statutory-acknowledgement-for-kotuku-whakaoho-lake-brunner-moana.md)
-- [Schedule 26: Statutory acknowledgement for Kowai River](schedules/0026-statutory-acknowledgement-for-kowai-river.md)
-- [Schedule 27: Statutory acknowledgement for Kura Tawhiti (Castle Hill)](schedules/0027-statutory-acknowledgement-for-kura-tawhiti-castle-hill.md)
+- [Schedule 25: Statutory acknowledgement for Kōtuku-Whakaoho (Lake Brunner Moana)](schedules/0025-statutory-acknowledgement-for-kotuku-whakaoho-lake-brunner-moana.md)
+- [Schedule 26: Statutory acknowledgement for Kōwai River](schedules/0026-statutory-acknowledgement-for-kowai-river.md)
+- [Schedule 27: Statutory acknowledgement for Kura Tāwhiti (Castle Hill)](schedules/0027-statutory-acknowledgement-for-kura-tawhiti-castle-hill.md)
 - [Schedule 28: Statutory acknowledgement for Kuramea (Lake Catlins)](schedules/0028-statutory-acknowledgement-for-kuramea-lake-catlins.md)
 - [Schedule 29: Statutory acknowledgement for Lake Hauroko](schedules/0029-statutory-acknowledgement-for-lake-hauroko.md)
 - [Schedule 30: Statutory acknowledgement for Lake Hawea](schedules/0030-statutory-acknowledgement-for-lake-hawea.md)
 - [Schedule 31: Statutory acknowledgement for Lake Kaniere](schedules/0031-statutory-acknowledgement-for-lake-kaniere.md)
-- [Schedule 32: Statutory acknowledgement for Lake Ohau](schedules/0032-statutory-acknowledgement-for-lake-ohau.md)
-- [Schedule 33: Statutory acknowledgement for Lake Paringa](schedules/0033-statutory-acknowledgement-for-lake-paringa.md)
-- [Schedule 34: Statutory acknowledgement for Lake Pukaki](schedules/0034-statutory-acknowledgement-for-lake-pukaki.md)
+- [Schedule 32: Statutory acknowledgement for Lake Ōhau](schedules/0032-statutory-acknowledgement-for-lake-ohau.md)
+- [Schedule 33: Statutory acknowledgement for Lake Pāringa](schedules/0033-statutory-acknowledgement-for-lake-paringa.md)
+- [Schedule 34: Statutory acknowledgement for Lake Pūkaki](schedules/0034-statutory-acknowledgement-for-lake-pukaki.md)
 - [Schedule 35: Statutory acknowledgement for Lake Rotorua](schedules/0035-statutory-acknowledgement-for-lake-rotorua.md)
 - [Schedule 36: Statutory acknowledgement for Lake Wanaka](schedules/0036-statutory-acknowledgement-for-lake-wanaka.md)
-- [Schedule 37: Statutory acknowledgement for Mahi Tikumu (Lake Aviemore)](schedules/0037-statutory-acknowledgement-for-mahi-tikumu-lake-aviemore.md)
+- [Schedule 37: Statutory acknowledgement for Mahi Tīkumu (Lake Aviemore)](schedules/0037-statutory-acknowledgement-for-mahi-tikumu-lake-aviemore.md)
 - [Schedule 38: Statutory acknowledgement for Makaawhio (Jacobs River)](schedules/0038-statutory-acknowledgement-for-makaawhio-jacobs-river.md)
-- [Schedule 39: Statutory acknowledgement for Manawapopore/Hikuraki (Mavora Lakes)](schedules/0039-statutory-acknowledgement-for-manawapopore-hikuraki-mavora-lakes.md)
+- [Schedule 39: Statutory acknowledgement for Manawapōpōre/Hikuraki (Mavora Lakes)](schedules/0039-statutory-acknowledgement-for-manawapopore-hikuraki-mavora-lakes.md)
 - [Schedule 40: Statutory acknowledgement for Mata-au (Clutha River)](schedules/0040-statutory-acknowledgement-for-mata-au-clutha-river.md)
 - [Schedule 41: Statutory acknowledgement for Matakaea (Shag Point)](schedules/0041-statutory-acknowledgement-for-matakaea-shag-point.md)
 - [Schedule 42: Statutory acknowledgement for Mataura River](schedules/0042-statutory-acknowledgement-for-mataura-river.md)
 - [Schedule 43: Statutory acknowledgement for Moana Rua (Lake Pearson)](schedules/0043-statutory-acknowledgement-for-moana-rua-lake-pearson.md)
-- [Schedule 44: Statutory acknowledgement for Motupohue (Bluff Hill)](schedules/0044-statutory-acknowledgement-for-motupohue-bluff-hill.md)
-- [Schedule 45: Statutory acknowledgement for Moturau (Lake Manapouri)](schedules/0045-statutory-acknowledgement-for-moturau-lake-manapouri.md)
-- [Schedule 46: Statutory acknowledgement for O Tu Wharekai (Ashburton Lakes)](schedules/0046-statutory-acknowledgement-for-o-tu-wharekai-ashburton-lakes.md)
-- [Schedule 47: Statutory acknowledgement for Okari Lagoon](schedules/0047-statutory-acknowledgement-for-okari-lagoon.md)
-- [Schedule 48: Statutory acknowledgement for Okarito Lagoon](schedules/0048-statutory-acknowledgement-for-okarito-lagoon.md)
-- [Schedule 49: Statutory acknowledgement for Orakipaoa Wetland](schedules/0049-statutory-acknowledgement-for-orakipaoa-wetland.md)
-- [Schedule 50: Statutory acknowledgement for Oreti River](schedules/0050-statutory-acknowledgement-for-oreti-river.md)
+- [Schedule 44: Statutory acknowledgement for Motupōhue (Bluff Hill)](schedules/0044-statutory-acknowledgement-for-motupohue-bluff-hill.md)
+- [Schedule 45: Statutory acknowledgement for Moturau (Lake Manapōuri)](schedules/0045-statutory-acknowledgement-for-moturau-lake-manapouri.md)
+- [Schedule 46: Statutory acknowledgement for Ō Tū Wharekai (Ashburton Lakes)](schedules/0046-statutory-acknowledgement-for-o-tu-wharekai-ashburton-lakes.md)
+- [Schedule 47: Statutory acknowledgement for Ōkari Lagoon](schedules/0047-statutory-acknowledgement-for-okari-lagoon.md)
+- [Schedule 48: Statutory acknowledgement for Ōkārito Lagoon](schedules/0048-statutory-acknowledgement-for-okarito-lagoon.md)
+- [Schedule 49: Statutory acknowledgement for Ōrakipaoa Wetland](schedules/0049-statutory-acknowledgement-for-orakipaoa-wetland.md)
+- [Schedule 50: Statutory acknowledgement for Ōreti River](schedules/0050-statutory-acknowledgement-for-oreti-river.md)
 - [Schedule 51: Statutory acknowledgement for Pikirakatahi (Mount Earnslaw)](schedules/0051-statutory-acknowledgement-for-pikirakatahi-mount-earnslaw.md)
 - [Schedule 52: Statutory acknowledgement for Pomahaka River](schedules/0052-statutory-acknowledgement-for-pomahaka-river.md)
 - [Schedule 53: Statutory acknowledgement for Pouerua (Saltwater Lagoon)](schedules/0053-statutory-acknowledgement-for-pouerua-saltwater-lagoon.md)
@@ -775,14 +778,14 @@
 - [Schedule 56: Statutory acknowledgement for Taramakau River](schedules/0056-statutory-acknowledgement-for-taramakau-river.md)
 - [Schedule 57: Statutory acknowledgement for Takapo (Lake Tekapo)](schedules/0057-statutory-acknowledgement-for-takapo-lake-tekapo.md)
 - [Schedule 58: Statutory acknowledgement for Te Ana-au (Lake Te Anau)](schedules/0058-statutory-acknowledgement-for-te-ana-au-lake-te-anau.md)
-- [Schedule 59: Statutory acknowledgement for Te Ao Marama (Lake Benmore)](schedules/0059-statutory-acknowledgement-for-te-ao-marama-lake-benmore.md)
+- [Schedule 59: Statutory acknowledgement for Te Ao Mārama (Lake Benmore)](schedules/0059-statutory-acknowledgement-for-te-ao-marama-lake-benmore.md)
 - [Schedule 60: Statutory acknowledgement for Te Tauraka Poti (Merton Tidal Arm)](schedules/0060-statutory-acknowledgement-for-te-tauraka-poti-merton-tidal-arm.md)
 - [Schedule 61: Statutory acknowledgement for Te Wairere (Lake Dunstan)](schedules/0061-statutory-acknowledgement-for-te-wairere-lake-dunstan.md)
 - [Schedule 62: Statutory acknowledgement for Tititea (Mount Aspiring)](schedules/0062-statutory-acknowledgement-for-tititea-mount-aspiring.md)
 - [Schedule 63: Statutory acknowledgement for Toi Toi Wetland, Rakiura](schedules/0063-statutory-acknowledgement-for-toi-toi-wetland-rakiura.md)
-- [Schedule 64: Statutory acknowledgement for Tokata (The Nuggets)](schedules/0064-statutory-acknowledgement-for-tokata-the-nuggets.md)
-- [Schedule 65: Statutory acknowledgement for Tutae Putaputa (Conway River)](schedules/0065-statutory-acknowledgement-for-tutae-putaputa-conway-river.md)
-- [Schedule 66: Statutory acknowledgement for Tutoko](schedules/0066-statutory-acknowledgement-for-tutoko.md)
+- [Schedule 64: Statutory acknowledgement for Tokatā (The Nuggets)](schedules/0064-statutory-acknowledgement-for-tokata-the-nuggets.md)
+- [Schedule 65: Statutory acknowledgement for Tūtae Putaputa (Conway River)](schedules/0065-statutory-acknowledgement-for-tutae-putaputa-conway-river.md)
+- [Schedule 66: Statutory acknowledgement for Tūtoko](schedules/0066-statutory-acknowledgement-for-tutoko.md)
 - [Schedule 67: Statutory acknowledgement for Uerau (Mount Uwerau)](schedules/0067-statutory-acknowledgement-for-uerau-mount-uwerau.md)
 - [Schedule 68: Statutory acknowledgement for Uruwera (Lake George)](schedules/0068-statutory-acknowledgement-for-uruwera-lake-george.md)
 - [Schedule 69: Statutory acknowledgement for Waiau River](schedules/0069-statutory-acknowledgement-for-waiau-river.md)
@@ -791,46 +794,46 @@
 - [Schedule 72: Statutory acknowledgement for Waitaki River](schedules/0072-statutory-acknowledgement-for-waitaki-river.md)
 - [Schedule 73: Statutory acknowledgement for Waituna Wetland](schedules/0073-statutory-acknowledgement-for-waituna-wetland.md)
 - [Schedule 74: Statutory acknowledgement for Waipara River](schedules/0074-statutory-acknowledgement-for-waipara-river.md)
-- [Schedule 75: Statutory acknowledgement for Whakatipu Wai Maori (Lake Wakatipu)](schedules/0075-statutory-acknowledgement-for-whakatipu-wai-maori-lake-wakatipu.md)
+- [Schedule 75: Statutory acknowledgement for Whakatipu-wai-māori (Lake Wakatipu)](schedules/0075-statutory-acknowledgement-for-whakatipu-wai-maori-lake-wakatipu.md)
 - [Schedule 76: Statutory acknowledgement for Whakamatau (Lake Coleridge)](schedules/0076-statutory-acknowledgement-for-whakamatau-lake-coleridge.md)
 - [Schedule 77: Statutory acknowledgement for Whakarukumoana (Lake McGregor)](schedules/0077-statutory-acknowledgement-for-whakarukumoana-lake-mcgregor.md)
 - [Schedule 78: Schedule added to Resource Management Act 1991](schedules/0078-schedule-added-to-resource-management-act-1991.md)
-- [Schedule 79: Sites in respect of which Te Runanga o Ngai Tahu appointed as statutory adviser](schedules/0079-sites-in-respect-of-which-te-runanga-o-ngai-tahu-appointed-as-statutor.md)
-- [Schedule 80: Topuni for Aoraki/Mount Cook](schedules/0080-topuni-for-aoraki-mount-cook.md)
-- [Schedule 81: Topuni for Kahurangi](schedules/0081-topuni-for-kahurangi.md)
-- [Schedule 82: Topuni for Kura Tawhiti (Castle Hill)](schedules/0082-topuni-for-kura-tawhiti-castle-hill.md)
-- [Schedule 83: Topuni for Matakaea (Shag Point)](schedules/0083-topuni-for-matakaea-shag-point.md)
-- [Schedule 84: Topuni for Maukaatua scenic reserve](schedules/0084-topuni-for-maukaatua-scenic-reserve.md)
-- [Schedule 85: Topuni for Motupohue (Bluff Hill)](schedules/0085-topuni-for-motupohue-bluff-hill.md)
-- [Schedule 86: Topuni for Otukoro Iti](schedules/0086-topuni-for-otukoro-iti.md)
-- [Schedule 87: Topuni for Pikirakatahi (Mount Earnslaw)](schedules/0087-topuni-for-pikirakatahi-mount-earnslaw.md)
-- [Schedule 88: Topuni for Ripapa Island, Lyttelton Harbour](schedules/0088-topuni-for-ripapa-island-lyttelton-harbour.md)
-- [Schedule 89: Topuni for Takitimu Range, Southland](schedules/0089-topuni-for-takitimu-range-southland.md)
-- [Schedule 90: Topuni for Tapuae o Uenuku](schedules/0090-topuni-for-tapuae-o-uenuku.md)
-- [Schedule 91: Topuni for Te Koroka (Dart/Slipstream)](schedules/0091-topuni-for-te-koroka-dart-slipstream.md)
-- [Schedule 92: Topuni for Tititea (Mount Aspiring)](schedules/0092-topuni-for-tititea-mount-aspiring.md)
-- [Schedule 93: Topuni for Tutoko](schedules/0093-topuni-for-tutoko.md)
-- [Schedule 94: Form of Nohoanga entitlement](schedules/0094-form-of-nohoanga-entitlement.md)
-- [Schedule 95: Sites over which Nohoanga entitlements to be granted](schedules/0095-sites-over-which-nohoanga-entitlements-to-be-granted.md)
+- [Schedule 79: Sites in respect of which Te Rūnanga o Ngāi Tahu appointed as statutory adviser](schedules/0079-sites-in-respect-of-which-te-runanga-o-ngai-tahu-appointed-as-statutor.md)
+- [Schedule 80: Tōpuni for Aoraki/Mount Cook](schedules/0080-topuni-for-aoraki-mount-cook.md)
+- [Schedule 81: Tōpuni for Kahurangi](schedules/0081-topuni-for-kahurangi.md)
+- [Schedule 82: Tōpuni for Kura Tāwhiti (Castle Hill)](schedules/0082-topuni-for-kura-tawhiti-castle-hill.md)
+- [Schedule 83: Tōpuni for Matakaea (Shag Point)](schedules/0083-topuni-for-matakaea-shag-point.md)
+- [Schedule 84: Tōpuni for Maukaatua Scenic Reserve](schedules/0084-topuni-for-maukaatua-scenic-reserve.md)
+- [Schedule 85: Tōpuni for Motupōhue (Bluff Hill)](schedules/0085-topuni-for-motupohue-bluff-hill.md)
+- [Schedule 86: Tōpuni for Ōtūkoro Iti](schedules/0086-topuni-for-otukoro-iti.md)
+- [Schedule 87: Tōpuni for Pikirakatahi (Mount Earnslaw)](schedules/0087-topuni-for-pikirakatahi-mount-earnslaw.md)
+- [Schedule 88: Tōpuni for Ripapa Island, Lyttelton Harbour](schedules/0088-topuni-for-ripapa-island-lyttelton-harbour.md)
+- [Schedule 89: Tōpuni for Takitimu Range, Southland](schedules/0089-topuni-for-takitimu-range-southland.md)
+- [Schedule 90: Tōpuni for Tapuae o Uenuku](schedules/0090-topuni-for-tapuae-o-uenuku.md)
+- [Schedule 91: Tōpuni for Te Koroka (Dart/Slipstream)](schedules/0091-topuni-for-te-koroka-dart-slipstream.md)
+- [Schedule 92: Tōpuni for Tititea (Mount Aspiring)](schedules/0092-topuni-for-tititea-mount-aspiring.md)
+- [Schedule 93: Tōpuni for Tūtoko](schedules/0093-topuni-for-tutoko.md)
+- [Schedule 94: Form of Nohoanga Entitlement](schedules/0094-form-of-nohoanga-entitlement.md)
+- [Schedule 95: Sites over which Nohoanga Entitlements to be granted](schedules/0095-sites-over-which-nohoanga-entitlements-to-be-granted.md)
 - [Schedule 96: Alteration of place names](schedules/0096-alteration-of-place-names.md)
 - [Schedule 97: Taonga species](schedules/0097-taonga-species.md)
 - [Schedule 98: Customary fisheries](schedules/0098-customary-fisheries.md)
-- [Schedule 99: Clauses 12.14.18 and 12.14.19 of deed of settlement right of first refusal to purchase shellfish quota](schedules/0099-clauses-12-14-18-and-12-14-19-of-deed-of-settlement-right-of-first-ref.md)
-- [Schedule 100: Statutory acknowledgement for Te Tai o Marokura (Kaikoura Coastal Marine Area)](schedules/0100-statutory-acknowledgement-for-te-tai-o-marokura-kaikoura-coastal-marin.md)
-- [Schedule 101: Statutory acknowledgement for Te Tai o Mahaanui (Selwyn — Banks Penisula Coastal Marine Area)](schedules/0101-statutory-acknowledgement-for-te-tai-o-mahaanui-selwyn-banks-penisula.md)
-- [Schedule 102: Statutory acknowledgement for Te Mimi o Tu Te Rakiwhanoa (Fiordland Coastal Marine Area)](schedules/0102-statutory-acknowledgement-for-te-mimi-o-tu-te-rakiwhanoa-fiordland-coa.md)
+- [Schedule 99: Clauses 12.14.18 and 12.14.19 of deed of settlementRight of first refusal to purchase shellfish quota](schedules/0099-clauses-12-14-18-and-12-14-19-of-deed-of-settlementright-of-first-refu.md)
+- [Schedule 100: Statutory acknowledgement for Te Tai o Marokura (Kaikōura Coastal Marine Area)](schedules/0100-statutory-acknowledgement-for-te-tai-o-marokura-kaikoura-coastal-marin.md)
+- [Schedule 101: Statutory acknowledgement for Te Tai o Mahaanui (Selwyn – Banks Peninsula Coastal Marine Area)](schedules/0101-statutory-acknowledgement-for-te-tai-o-mahaanui-selwyn-banks-peninsula.md)
+- [Schedule 102: Statutory acknowledgement for Te Mimi o Tū Te Rakiwhānoa (Fiordland Coastal Marine Area)](schedules/0102-statutory-acknowledgement-for-te-mimi-o-tu-te-rakiwhanoa-fiordland-coa.md)
 - [Schedule 103: Statutory acknowledgement for Te Tai o Arai Te Uru (Otago Coastal Marine Area)](schedules/0103-statutory-acknowledgement-for-te-tai-o-arai-te-uru-otago-coastal-marin.md)
 - [Schedule 104: Statutory acknowledgement for Rakiura/Te Ara a Kiwa (Rakiura/Foveaux Strait Coastal Marine Area)](schedules/0104-statutory-acknowledgement-for-rakiura-te-ara-a-kiwa-rakiura-foveaux-st.md)
-- [Schedule 105: Clauses 12.17.3 and 12.17.4 of deed of settlement](schedules/0105-clauses-12-17-3-and-12-17-4-of-deed-of-settlement.md)
+- [Schedule 105: Clauses 12.17.3 and 12.17.4 of deed of settlementRight to purchase authorisations in respect of coastal tendering](schedules/0105-clauses-12-17-3-and-12-17-4-of-deed-of-settlementright-to-purchase-aut.md)
 - [Schedule 106: Specific sites](schedules/0106-specific-sites.md)
-- [Schedule 107: Attachment 13.1 of deed of settlement](schedules/0107-attachment-13-1-of-deed-of-settlement.md)
+- [Schedule 107: Attachment 13.1 of deed of settlementSpecial conditions and restrictions subject to which Waitaiki Historic Reserve is vested](schedules/0107-attachment-13-1-of-deed-of-settlementspecial-conditions-and-restrictio.md)
 - [Schedule 108: Statutory acknowledgement for Whenua Hou](schedules/0108-statutory-acknowledgement-for-whenua-hou.md)
-- [Schedule 109: Attachment 13.8 of deed of settlement](schedules/0109-attachment-13-8-of-deed-of-settlement.md)
-- [Schedule 110: Attachment 13.9 of deed of settlement](schedules/0110-attachment-13-9-of-deed-of-settlement.md)
+- [Schedule 109: Attachment 13.8 of deed of settlementTerms and conditions of administering body controlling and managing Crown Tītī Islands](schedules/0109-attachment-13-8-of-deed-of-settlementterms-and-conditions-of-administe.md)
+- [Schedule 110: Attachment 13.9 of deed of settlementProcess for developing management plans for Crown Tītī Islands](schedules/0110-attachment-13-9-of-deed-of-settlementprocess-for-developing-management.md)
 - [Schedule 111: Ancillary claims](schedules/0111-ancillary-claims.md)
-- [Schedule 112: Form of Fenton entitlement](schedules/0112-form-of-fenton-entitlement.md)
-- [Schedule 113: Land over which Fenton entitlements to be granted](schedules/0113-land-over-which-fenton-entitlements-to-be-granted.md)
-- [Schedule 114: Form of customary fishing entitlement](schedules/0114-form-of-customary-fishing-entitlement.md)
-- [Schedule 115: Customary fishing entitlement areas](schedules/0115-customary-fishing-entitlement-areas.md)
-- [Schedule 116: Attachment 14.15 of deed of settlement](schedules/0116-attachment-14-15-of-deed-of-settlement.md)
+- [Schedule 112: Form of Fenton Entitlement](schedules/0112-form-of-fenton-entitlement.md)
+- [Schedule 113: Land over which Fenton Entitlements to be granted](schedules/0113-land-over-which-fenton-entitlements-to-be-granted.md)
+- [Schedule 114: Form of Customary Fishing Entitlement](schedules/0114-form-of-customary-fishing-entitlement.md)
+- [Schedule 115: Customary Fishing Entitlement areas](schedules/0115-customary-fishing-entitlement-areas.md)
+- [Schedule 116: Attachment 14.15 of deed of settlementManagement procedures and aims for Taiaroa Head Sites](schedules/0116-attachment-14-15-of-deed-of-settlementmanagement-procedures-and-aims-f.md)
 - [Schedule 117: South Island Landless Natives Act](schedules/0117-south-island-landless-natives-act.md)

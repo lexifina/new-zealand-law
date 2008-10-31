@@ -4,8 +4,8 @@
 
 - **(2)** For the purposes of this Part, the terms of an agreement with another person to dispose of land that—
 
-  - **(a)** Comprises 1 or more but not all of the parcels of land which were the subject of a disposal notice or a notice pursuant to section 65; and
+  - **(a)** comprises 1 or more but not all of the parcels of land which were the subject of a disposal notice or a notice pursuant to section 65; and
 
-  - **(b)** Was not itself the subject of a separate disposal notice or notice pursuant to section 65,—
+  - **(b)** was not itself the subject of a separate disposal notice or notice pursuant to section 65,—
 
   are deemed to be more favourable than the benchmark terms arising out of the disposal notice or the notice given pursuant to section 65.

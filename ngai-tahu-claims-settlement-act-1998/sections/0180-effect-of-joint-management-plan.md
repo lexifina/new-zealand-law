@@ -2,7 +2,7 @@
 
 - **(1)** A joint management plan has effect on and from the commencement date, which will be specified in that joint management plan.
 
-- **(2)** The Minister of Conservation and the Director-General of Conservation each have the same obligations in respect of a joint management plan as they have in respect of a conservation management plan under the Conservation Act 1987.
+- **(2)** The Minister of Conservation and the Director-General of Conservation each has the same obligations in respect of a joint management plan as they have in respect of a conservation management plan under the Conservation Act 1987.
 
 - **(3)** A joint management plan does not of itself restrict or affect the exercise of any legal right or power by any person other than the Minister of Conservation, the Director-General of Conservation, and the owner of any land covered by the joint management plan.
 

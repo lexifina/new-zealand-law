@@ -8,4 +8,8 @@
 
 - **(4)** Site B is included with the land comprised and described in certificate of title 10A/448 (Southland Land Registry).
 
-- **(5)** The District Land Registrar must make entries in the register and do all the things necessary to give effect to this section.
+- **(5)** The Registrar must make entries in the register and do all the things necessary to give effect to this section.
+
+## History
+
+- Section 30(5): amended, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).

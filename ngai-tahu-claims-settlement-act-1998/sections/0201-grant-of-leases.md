@@ -2,7 +2,7 @@
 
 - **(1)** In this section, **Pakoau** and **Waikirikiri** mean the land described respectively by those names in Part C of Schedule 7.
 
-- **(2)** On the settlement date, the Crown, acting through the Minister of Conservation, must grant leases to Te Runanga o Ngai Tahu of—
+- **(2)** On the settlement date, the Crown, acting through the Minister of Conservation, must grant leases to Te Rūnanga o Ngāi Tahu of—
 
   - **(a)** Pakoau; and
 

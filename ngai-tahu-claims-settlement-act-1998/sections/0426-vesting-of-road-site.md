@@ -4,6 +4,6 @@
 
 - **(2)** On the settlement date—
 
-  - **(a)** The legal but unformed road on the road site is stopped; and
+  - **(a)** the legal but unformed road on the road site is stopped; and
 
-  - **(b)** The fee simple estate in the road site is vested in the Purakaunui Block Incorporation.
+  - **(b)** the fee simple estate in the road site is vested in the Pūrākaunui Block Incorporation.

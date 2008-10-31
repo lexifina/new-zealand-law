@@ -4,4 +4,4 @@
 
 - **(2)** The fee simple estate in the Tatawai replacement site is vested in the ancillary claims trustees.
 
-- **(3)** For the purposes of section 77A of the Reserves Act 1977 only, the Tatawai replacement site is deemed to be Maori land.
+- **(3)** For the purposes of section 77A of the Reserves Act 1977 only, the Tatawai replacement site is deemed to be Māori land.

@@ -4,5 +4,5 @@ Subpart 3 of Part 6 of the Property Law Act 2007 does not apply to the provision
 
 ## History
 
-- Section 411 heading: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 411: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 411 heading: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 411: amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

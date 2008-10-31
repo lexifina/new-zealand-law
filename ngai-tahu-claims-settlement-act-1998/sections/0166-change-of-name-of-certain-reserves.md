@@ -1,10 +1,10 @@
 # Section 166: Change of name of certain reserves
 
-- **(1)** The name of the reserve referred to in section 164 is changed to O Tamakura Historic Reserve.
+- **(1)** The name of the reserve referred to in section 164 is changed to Ō Tamakura Historic Reserve.
 
-- **(2)** The name of the Bluff Hill Scenic Reserve is changed to Motupohue Scenic Reserve.
+- **(2)** The name of the Bluff Hill Scenic Reserve is changed to Motupōhue Scenic Reserve.
 
-- **(3)** The name of the Shag Point Recreation Reserve is changed to Matakaea Recreation Reserve
+- **(3)** The name of the Shag Point Recreation Reserve is changed to Matakaea Recreation Reserve.
 
 - **(4)** The name of the Maungaatua Scenic Reserve is changed to Maukaatua Scenic Reserve.
 

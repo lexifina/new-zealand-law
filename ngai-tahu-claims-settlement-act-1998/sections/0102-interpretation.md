@@ -2,14 +2,14 @@
 
 In this Part,—
 
-**Area plan** means the plan attached to the deed of settlement as allocation plan HC 514 (SO 24746 (Otago Land District) and SO 12269 (Southland Land District))
+**area plan** means the plan attached to the deed of settlement as allocation plan HC 514 (SO 24746 (Otago Land District) and SO 12269 (Southland Land District))
 
-**Effective date** means the date on which the station areas, gift areas, and leaseback conservation areas are transferred to Te Runanga o Ngai Tahu pursuant to section 10 of the deed of settlement
+**effective date** means the date on which the station areas, gift areas, and leaseback conservation areas are transferred to Te Rūnanga o Ngāi Tahu pursuant to section 10 of the deed of settlement
 
-**Gift areas** means the areas hatched with horizontal lines and coloured pink on the area plan
+**gift areas** means the areas hatched with horizontal lines and coloured pink on the area plan
 
-**Leaseback conservation areas** means the areas hatched with diagonal lines and coloured yellow on the area plan
+**leaseback conservation areas** means the areas hatched with diagonal lines and coloured yellow on the area plan
 
-**Mararoa Valley area** means the area identified as the Mararoa Grazing Area on allocation plan HC 523 (SO 24746 (Otago Land District) and SO 12269 (Southland Land District))
+**Mararoa Valley area** means the area identified as the Mararoa Grazing Area on allocation plan HC 523 (SO 24746 (Otago Land District) and SO 12269 (Southland Land District))
 
-**Station areas** means the areas hatched with crossed lines and coloured blue on the area plan.
+**station areas** means the areas hatched with crossed lines and coloured blue on the area plan.

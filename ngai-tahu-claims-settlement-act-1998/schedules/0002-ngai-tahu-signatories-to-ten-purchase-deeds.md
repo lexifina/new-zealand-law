@@ -1,12 +1,13 @@
-# Schedule 2: Ngai Tahu signatories to ten purchase deeds
+# Schedule 2: Ngāi Tahu signatories to ten purchase deeds
 
 *Made under Preamble, recital B*
 
-| (As recorded in Appendix 2 of the Waitangi Tribunal's Ngai Tahu Report 1991) |  |
-| --- | --- |
-|  |  |
-| OTAKOU (OTAGO), 31 JULY 1844 |  |
+### (As recorded in Appendix 2 of the Waitangi Tribunal's Ngāi Tahu Report 1991)
+
+### Ōtākou (Otago), 31 July 1844
+
 | Hoani Tuhawaiki | Te Haki |
+| --- | --- |
 | Pokene | Taiaroa |
 | Topi | Karetai |
 | Te Kai Koarere | Korako |
@@ -19,9 +20,11 @@
 | Tutewaiao | Pokihi |
 | Korako Karetai | Pohata |
 | Raki Wakana |  |
-|  |  |
-| KEMP (CANTERBURY), 12 JUNE 1848 |  |
+
+### Kemp (Canterbury), 12 June 1848
+
 | Taiaroa | Rangi Whakana |
+| --- | --- |
 | John Tikao | Te Poriohua |
 | Maopo | Potiki |
 | John Pere | Wiremu |
@@ -40,9 +43,11 @@
 | Rirawa | Pukari |
 | Te Whaikai Pokeno | Topi Kihau |
 | Korehe | Te Korako |
-|  |  |
-| WHAKARAUPO (PORT COOPER), 10 AUGUST 1849 |  |
+
+### Whakaraupō (Port Cooper), 10 August 1849
+
 | Nohomutu | Te One Teuki |
+| --- | --- |
 | Tami Tukutuku | Te Pukenui |
 | Tiemi Kokorau | Topi |
 | Rana Wete | Kairakau |
@@ -51,9 +56,11 @@
 | Te Rua | Apetara Kautuanui |
 | Poharama Ru | Tiakikai |
 | Maru | Tahea |
-|  |  |
-| KOUKOURARATA (PORT LEVY), 25 SEPTEMBER 1849 |  |
+
+### Koukourarata (Port Levy), 25 September 1849
+
 | Apera Pukenui | Timaru Tiakikai |
+| --- | --- |
 | Kairakau | Waipuhuru |
 | Himiona | Hokokai |
 | Puehu | Te Ao |
@@ -66,9 +73,11 @@
 | Poharama Ruru | Te Kapiti |
 | Taoraki | Wi Karaweko |
 | Peneahi Te Pai | Pirimona |
-|  |  |
-| MURIHIKU (SOUTHLAND), 17 AUGUST 1853 |  |
+
+### Murihiku (Southland), 17 August 1853
+
 | Teoti Rauparaha | Moihi Hamero |
+| --- | --- |
 | Taiaroa | Reihana |
 | Tipene Pepe | James Rikiriki |
 | Koau | Huriwai |
@@ -97,9 +106,11 @@
 | Timoti White | Pitoko |
 | Inia Te Meihana | Wiremu Rehua |
 | Horomona Pohio | Rota Pikaroro |
-|  |  |
-| AKAROA, 10 DECEMBER 1856 |  |
+
+### Akaroa, 10 December 1856
+
 | Wiremu Karaweko | Raihania |
+| --- | --- |
 | Hone Taupoki | Hona |
 | Matini Pawiti | Hori Waitutu |
 | Tuauau | Heneri Watene |
@@ -117,9 +128,11 @@
 | Hakiaha | Hoani Akaroa |
 | John Patterson | Teoti William |
 | Solomon Pohio |  |
-|  |  |
-| NORTH CANTERBURY, 5 FEBRUARY 1857 |  |
+
+### North Canterbury, 5 February 1857
+
 | Paora Tau | Pita Te Hori |
+| --- | --- |
 | Paora Take | Hoani Timaru |
 | Henere Pereita Tawiri | John Pere |
 | Horomona Haukeke | Hopa Kaukau |
@@ -129,9 +142,11 @@
 | John Patterson | Ihaia Taihoa |
 | Ihaia Tainui | Tukaha |
 | Matiu Hutoi | T Tikao |
-|  |  |
-| KAIKOURA, 29 MARCH 1859 |  |
+
+### Kaikōura, 29 March 1859
+
 | Eruiti | Hoani Timaru |
+| --- | --- |
 | Kaikoura Whakatau | Mu Korapa |
 | Raiania | Renata Te Whiringa |
 | Raihania | Parateni Whiti |
@@ -144,18 +159,22 @@
 | Arama Karaka | Hakaraia Te Utu |
 | Ihaia Taiawa | Ohaia |
 | Hakopa | Whera |
-|  |  |
-| ARAHURA (WEST COAST), 21 MAY 1860 |  |
+
+### Arahura (West Coast), 21 May 1860
+
 | Kinihi | Hakiaha Taona |
+| --- | --- |
 | Tarapuhi Te Kaukihi | Wiremu Parata |
 | Kerei | Purua |
 | Mere Te Aowangai | Puaha Te Rangi |
 | Rawiri Mokohuruhuru | Makarini Tohi |
 | Werita Tainui | Arapata Horau |
 | Pako | Riwai Kaihi |
-|  |  |
-| RAKIURA (STEWART ISLAND), 29 JUNE 1864 |  |
+
+### Rakiura (Stewart Island), 29 June 1864
+
 | John Topi | Wiremu Te Rehu |
+| --- | --- |
 | Hoani Timarere | Teoti Tekorihi |
 | Hone Wetere Korako | Hoani Korako |
 | Ihaia Waitiri | Kahupatiti |

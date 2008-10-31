@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 17 May 2005, by section 3 Ngai Tahu Claims Settlement Amendment Act 2005 (2005 No 64).
+- Section 414(1A): inserted, on 17 May 2005, by section 3 of the Ngāi Tahu Claims Settlement Amendment Act 2005 (2005 No 64).

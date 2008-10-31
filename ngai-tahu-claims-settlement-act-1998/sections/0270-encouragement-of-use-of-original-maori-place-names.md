@@ -1,5 +1,7 @@
-# Section 270: Encouragement of use of original Maori place names
+# Section 270: Encouragement of use of original Māori place names
 
-Section 8(1) of the New Zealand Geographic Board Act 1946 is amended by inserting, after paragraph (d), the following paragraph:
+*[repealed]*
 
-- **(da)** To encourage the use of original Maori place names on official maps, including maps published by or under the direction or control of the Surveyor-General.
+## History
+
+- Section 270: repealed, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).

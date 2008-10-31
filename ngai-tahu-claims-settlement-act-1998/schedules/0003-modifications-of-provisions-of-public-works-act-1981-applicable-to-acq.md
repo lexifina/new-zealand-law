@@ -1,85 +1,82 @@
 # Schedule 3: Modifications of provisions of Public Works Act 1981 applicable to acquisition of settlement property
 
-*Made under Section 21*
+*Made under s 21*
 
-## 1
+- **(1)** For the purposes of section 21, the following provisions of Part 2 of the Public Works Act 1981 and of Schedule 3 of that Act do not apply:
 
-For the purposes of section 21, the following provisions of Part 2 of the Public Works Act 1981 and of Schedule 3 of that Act do not apply:
+  - **(a)** section 23(1)﻿(b)﻿(iv):
 
-- **(a)** Section 23(1)﻿(b)﻿(iv):
+  - **(b)** section 23(3):
 
-- **(b)** Section 23(3):
+  - **(c)** sections 24 and 25:
 
-- **(c)** Sections 24 and 25:
+  - **(d)** form B of Schedule 3.
 
-- **(d)** Form B in Schedule 3.
+- **(2)** For the purposes of section 21, section 23(1)﻿(b) of the Public Works Act 1981 has effect as if, for subparagraphs (ii) and (iii), the following subparagraph were substituted:
 
-## 2
+  - **(ii)** a statement that the land is to be acquired under section 21 of the Ngāi Tahu Claims Settlement Act 1998; and
 
-For the purposes of section 21, section 23(1)﻿(b) of the Public Works Act 1981 has effect as if, for subparagraphs (ii) and (iii), the following subparagraph were substituted:
+  .
 
-- **(ii)** A statement that the land is to be acquired under section 21 of the Ngai Tahu Claims Settlement Act 1998; and.
+- **(3)** For the purposes of section 21, section 26 of the Public Works Act 1981 has effect as if, for subsection (1), the following subsection were substituted:
 
-## 3
+  - **(1)** After the expiration of the period of 20 working days specified in the notice served under section 23(1)﻿(c) of this Act, the land intended to be taken must be taken in the following manner:
 
-For the purposes of section 21, section 26 of the Public Works Act 1981 has effect as if, for subsection (1), the following subsection were substituted:
+    - **(a)** a survey plan must be prepared, in duplicate, showing accurately the position and extent of the land proposed to be taken; and
 
-## (1)
+    - **(b)** such plan must be signed by the Surveyor-General as evidence of its accuracy; and
 
-After the expiration of the period of 20 working days specified in the notice served under section 23(1)﻿(c) of this Act, the land intended to be taken must be taken in the following manner:
+    - **(c)** a duplicate print of the title plan must be prepared; and
 
-- **(a)** A survey plan must be prepared, in duplicate, showing accurately the position and extent of the land proposed to be taken; and
+    - **(d)** section 32 of this Act applies to paragraphs (a) to (c); and
 
-- **(b)** Such plan must be signed by the Chief Surveyor as evidence of its accuracy; and
+    - **(e)** the Minister must recommend the Governor-General to issue a Proclamation taking the land.
 
-- **(c)** A duplicate print of the title plan must be prepared; and
+> Schedule 3 clause 3: amended, on 1 June 2002, pursuant to section 69(1) of the Cadastral Survey Act 2002 (2002 No 12).
 
-- **(d)** Section 32 of this Act applies to paragraphs (a) to (c); and
+- **(4)** For the purposes of section 21, Schedule 1 of the Public Works Act 1981 has effect as if, for the form set out in that schedule, the following form were substituted:
 
-- **(e)** The Minister must recommend the Governor-General to issue a Proclamation taking the land.
+## Notice of intention to take land in [*insert name of city or district*] for the purpose of giving effect to the Ngāi Tahu settlement
 
-## 4
+  To [*full name*] of [*address*]
 
-For the purposes of section 21, Schedule 1 of the Public Works Act 1981 has effect as if, for the form set out in that schedule, the following form were substituted:
+  - **(1)** Take notice that the Minister of Lands proposes to take under the Public Works Act 1981 your interest in the land described in the Schedule of this notice.
 
-## NOTICE OF INTENTION TO TAKE LAND IN [*Insert name of city or district*] FOR THE PURPOSE OF GIVING EFFECT TO THE NGAI TAHU SETTLEMENT
+  - **(2)** The land is to be acquired under section 21 of the Ngāi Tahu Claims Settlement Act 1998.
 
-To [*Full Name*] of [*Address*]
+  - **(3)** A plan of the land intended to be taken is attached.
 
-- **(1.)** Take notice that the Minister of Lands proposes to take under the Public Works Act 1981 your interest in the land described in the Schedule of this notice.
+  [*May be deleted if all the land is in a surveyed lot.*]
 
-- **(2.)** The land is to be acquired under section 21 of the Ngai Tahu Claims Settlement Act 1998.
+  - **(4)** Your interest in the land will not be acquired until at least 20 working days after the service of this notice on you.
 
-- **(3.)** A plan of the land intended to be taken is attached.
+### Your right to compensation
 
-[*May be deleted if all the land is in a surveyed lot.*]
+  - **(5)** This notice relates to the taking of your interest in the land and not to your right to compensation.
+    Under the Public Works Act 1981 you are entitled to full compensation for your interest in the land.
+    If this compensation cannot be agreed between you and the Minister of Lands, it can be determined in separate proceedings before the Land Valuation Tribunal.
 
-- **(4.)** Your interest in the land will not be acquired until at least 20 working days after the service of this notice on you.
+### Warning
 
-| YOUR RIGHT TO COMPENSATION |
-| --- |
+  “This notice concerns your rights over the land referred to.
+  If you are in any doubt about its effect, you should obtain legal advice immediately.
 
-- **(5.)** This notice relates to the taking of your interest in the land and not to your right to compensation.
-  Under the Public Works Act 1981 you are entitled to full compensation for your interest in the land.
-  If this compensation cannot be agreed between you and the Minister of Lands, it can be determined in separate proceedings before the Land Valuation Tribunal.
+  Do not delay.
 
-| *WARNING* |
-| --- |
-| THIS NOTICE CONCERNS YOUR RIGHTS OVER THE LAND REFERRED TO. IF YOU ARE IN ANY DOUBT ABOUT ITS EFFECT, YOU SHOULD OBTAIN LEGAL ADVICE IMMEDIATELY. |
-| Do not delay. |
-| [*Insert name*] Land District |
-| [*Give general description of the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated.*] |
-| [*Add legal description of land*] |
-| Dated at______ this______ day of______ 19______ |
-| [*Signature*] |
-| Minister of Lands |
+  [*Insert name*] Land District
 
-## 5
+  [*Give general description of the land required to be taken, including the postal address or some other readily identifiable description of the place where the land is situated.*]
 
-For the purposes of section 21, Form A in Schedule 3 of the Public Works Act 1981 has effect as if,—
+  [*Add legal description of land*]
 
-- **(a)** For the words *or* [*Name of local authority*] for the purpose of [*Insert name of public work mentioned in Proclamation or declaration*], the words so that it can be transferred to a Ngai Tahu recipient pursuant to the Ngai Tahu settlement were substituted; and
+  Dated at [*place, day, month, year*]
 
-- **(b)** For the words said work, the words taking of the land described in Table A below were substituted; and
+  [*“Signature*]Minister of Lands”
 
-- **(c)** For the words said land and the construction of the said public work, the words land described in Table A below were substituted.
+- **(5)** For the purposes of section 21, Form A of Schedule 3 of the Public Works Act 1981 has effect as if,—
+
+  - **(a)** for the words *or* [*name of local authority*] for the purpose of [*insert name of public work mentioned in Proclamation or declaration*], the words so that it can be transferred to a Ngāi Tahu recipient pursuant to the Ngāi Tahu settlement were substituted; and
+
+  - **(b)** for the words said work, the words taking of the land described in Table A below were substituted; and
+
+  - **(c)** for the words said land and the construction of the said public work, the words land described in Table A below were substituted.

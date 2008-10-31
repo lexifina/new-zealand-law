@@ -4,20 +4,20 @@ In this Part, the following terms have the meaning given to them in section 7 of
 
 - **(a)** **Aoraki forest**:
 
-- **(b)** **Available Crown forestry assets**:
+- **(b)** **available Crown forestry assets**:
 
 - **(c)** **Crown forest land**:
 
-- **(d)** **Forestry asset**:
+- **(d)** **forestry asset**:
 
-- **(e)** **Forestry right**:
+- **(e)** **forestry right**:
 
-- **(f)** **Improvements**:
+- **(f)** **improvements**:
 
-- **(g)** **Land**:
+- **(g)** **land**:
 
-- **(h)** **Licensed land**:
+- **(h)** **licensed land**:
 
-- **(i)** **Ngai Tahu Crown forestry licence**:
+- **(i)** **Ngāi Tahu Crown forestry licence**:
 
-- **(j)** **Trees**.
+- **(j)** **trees**.

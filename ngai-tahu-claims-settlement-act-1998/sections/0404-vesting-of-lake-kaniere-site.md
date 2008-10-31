@@ -2,6 +2,6 @@
 
 - **(1)** In this section, **Lake Kaniere site** means the land described by that name in Schedule 111.
 
-- **(2)** The fee simple estate in the Lake Kaniere site is vested in the Mawhera Incorporation on the settlement date.
+- **(2)** The fee simple estate in the Lake Kaniere site is vested in the Māwhera Incorporation on the settlement date.
 
 - **(3)** The vesting by subsection (2) is subject to the encumbrance relating to the Lake Kaniere site described in Schedule 111.
