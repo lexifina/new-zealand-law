@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the National Parks Act 1980.
-It incorporates all the amendments to the National Parks Act 1980 as at 1 October 2008.
+It incorporates all the amendments to the Act as at 1 November 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,5 +25,7 @@ For more information about officialisation, please see Making online legislation
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Policing Act 2008 (2008 No 72): section 130(1)
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 
 National Parks Amendment Act 2008
