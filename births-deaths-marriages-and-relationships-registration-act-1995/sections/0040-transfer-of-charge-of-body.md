@@ -4,7 +4,7 @@
 
   - **(a)** Giving the other person a doctor's certificate or coroner's order; and
 
-  - **(b)** Getting from the other person a notice in the prescribed form, signed by the other person, taking responsibility for notifying a Registrar under section 42 of this Act of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the Human Tissue Act 1964)—
+  - **(b)** Getting from the other person a notice in the prescribed form, signed by the other person, taking responsibility for notifying a Registrar under section 42 of this Act of the death of the person whose body it is, and (except where the body is being removed by the other person for anatomical examination under the Human Tissue Act 2008)—
 
     - **(i)** Taking responsibility for disposing of the body; and
 
@@ -26,10 +26,12 @@
 
 - **(3)** A person who, at the time the person transfers charge of a body to another person, has a doctor's certificate or coroner's order shall then give the other person the certificate or order.
 
-- **(4)** No person shall take charge of a body for anatomical examination under the Human Tissue Act 1964, or removal from New Zealand for disposal outside New Zealand, without first obtaining a doctor's certificate or coroner's order.
+- **(4)** No person shall take charge of a body for anatomical examination under the Human Tissue Act 2008, or removal from New Zealand for disposal outside New Zealand, without first obtaining a doctor's certificate or coroner's order.
 
 ## History
 
+- Section 40(1)(b): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
 - Section 40(2)(b)(i): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Section 40(2)(b)(ii): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Subsection (2)(b)(iii) was substituted, as from 28 July 1997, by section 3 Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 40(4): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

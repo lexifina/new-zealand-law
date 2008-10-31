@@ -10,6 +10,10 @@ Subject to any enactment to the contrary, a person having charge of a body shall
 
   - **(i)** Disposal; or
 
-  - **(ii)** Removal for anatomical examination under the Human Tissue Act 1964; or
+  - **(ii)** Removal for anatomical examination under the Human Tissue Act 2008; or
 
   - **(iii)** Removal from New Zealand for disposal outside New Zealand.
+
+## History
+
+- Section 39(c)(ii): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

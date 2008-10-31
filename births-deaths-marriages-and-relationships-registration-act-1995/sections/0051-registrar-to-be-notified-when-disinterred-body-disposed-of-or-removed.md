@@ -6,7 +6,7 @@
 
   - **(a)** From New Zealand for disposal outside New Zealand; or
 
-  - **(b)** For anatomical examination under the Human Tissue Act 1964,—
+  - **(b)** For anatomical examination under the Human Tissue Act 2008,—
 
   a body that has been disinterred shall notify a Registrar of the removal.
 
@@ -16,4 +16,9 @@
 
   - **(b)** That the body has been removed from New Zealand for disposal outside New Zealand; or
 
-  - **(c)** That the body has been removed for anatomical examination under the Human Tissue Act 1964.
+  - **(c)** That the body has been removed for anatomical examination under the Human Tissue Act 2008.
+
+## History
+
+- Section 51(2)(b): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
+- Section 51(3)(c): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

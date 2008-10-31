@@ -6,6 +6,10 @@
 
   - **(a)** From New Zealand for disposal outside New Zealand; or
 
-  - **(b)** For anatomical examination under the Human Tissue Act 1964,—
+  - **(b)** For anatomical examination under the Human Tissue Act 2008,—
 
   the person proposing to remove it shall notify a Registrar of the death of the person concerned.
+
+## History
+
+- Section 42(2)(b): amended, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
