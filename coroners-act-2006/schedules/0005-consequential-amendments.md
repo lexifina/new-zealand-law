@@ -94,17 +94,7 @@ Schedule 4: repeal so much as relates to the Coroners Act 1988.
 
 ### Human Tissue Act 1964 (1964 No 19)
 
-Section 3(5): repeal and substitute:
-
-- **(5)** A person who believes on reasonable grounds that a coroner may require a post-mortem examination of a body or may, in relation to a body, open an inquiry into the death concerned, must not, except with the coroner's consent,—
-
-  - **(a)** give an authority under this section in respect of the body; or
-
-  - **(b)** act on such an authority given by any other person.
-
-Section 4: add:
-
-- **(3)** A reference in this section to a post-mortem examination directed to be made, or requested, by a coroner includes any receipt or removal of body parts, taking of bodily samples, or retention, return, or disposal of body parts or bodily samples under sections 47 to 56 of the Coroners Act 2006.
+*[Item(s) repealed]*
 
 ### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
@@ -155,3 +145,5 @@ Section 19(6)(a): repeal and substitute:
 Section 19(6)(b): omit inquest in both places where it occurs and substitute in each case inquiry.
 
 Schedule 2: repeal so much as relates to the Coroners Act 1988.
+
+> Schedule 5 *Human Tissue Act 1964*: item(s) repealed, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).

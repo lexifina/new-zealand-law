@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Coroners Act 2006.
-The reprint incorporates all the amendments to the Coroners Act 2006 as at 1 October 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 November 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -82,6 +82,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 Policing Act 2008 (2008 No 72): section 130(1)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
+
+Human Tissue Act 2008 (2008 No 28): section 92
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): section 26
 
