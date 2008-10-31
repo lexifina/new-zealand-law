@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
+- Section 4(3): inserted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

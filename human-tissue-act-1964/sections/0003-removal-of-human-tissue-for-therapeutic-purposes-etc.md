@@ -29,4 +29,4 @@
 - Subsection (1A) was inserted by section 3 Human Tissue Amendment Act 1989 (1989 No 121).
 - Subsection (2)(b) was amended, as from 1 January 2002, by section 53 Human Rights Amendment Act 2001 (2001 No 96), by inserting the words , surviving de facto partner of the same or different sex, after the words surviving spouse.
 - Subsection (2)(b) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words civil union partner, de facto partner for the words surviving de facto partner of the same or different sex.
-- Subsection (5) was substituted, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
+- Section 3(5): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
