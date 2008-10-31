@@ -426,6 +426,8 @@ The New Zealand Fish and Game Council
 
 The New Zealand Game Bird Habitat Trust Board
 
+New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa
+
 The New Zealand Historic Places Trust (Pouhere Taonga)
 
 New Zealand Horticulture Export Authority
@@ -517,6 +519,8 @@ Timberlands West Coast Limited
 The Transitional New Zealand Fish and Game Council
 
 The Transport Accident Investigation Commission
+
+Transpower New Zealand Limited
 
 Veterans' Affairs New Zealand
 
@@ -867,6 +871,8 @@ Te Waka Toi
 > New Zealand Forestry Council: this item was inserted, as from 16 December 1983, by section 34(1) New Zealand Forestry Council Act 1983 (1983 No 137) and repealed, as from 1 April 1987, by section 33 State-Owned Enterprises Act 1986 (1986 No 114).
 
 > New Zealand Game Bird Habitat Trust Board: this item was inserted, as from 17 May 1993, by section 6 Wildlife Amendment Act 1993 (1993 No 39).
+
+> Schedule 1 Part 2 New Zealand Geographic Board Ngā Pou Taunaha o Aotearoa: inserted, on 1 November 2008, by section 38 of the New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30).
 
 > New Zealand Historic Places Trust (Pouhere Taonga): this item was inserted, as from 25 January 2005, by section 131(1) Crown Entities Act 2004 (2004 No 115). This replaced the existing item New Zealand Historic Places Trust.
 

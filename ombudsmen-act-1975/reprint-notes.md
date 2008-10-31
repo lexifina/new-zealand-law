@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Ombudsmen Act 1975.
-It incorporates all the amendments to the Ombudsmen Act 1975 as at 30 September 2008.
+It incorporates all the amendments to the Act as at 1 November 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -29,6 +29,8 @@ Walking Access Act 2008 (2008 No 101): section 82
 Ombudsmen Act (Schedule 1) Order 2008
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
+
+New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30): section 38
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): section 19
 
