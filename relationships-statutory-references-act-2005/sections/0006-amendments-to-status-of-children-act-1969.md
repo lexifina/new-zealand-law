@@ -20,4 +20,4 @@
 
   .
 
-- **(2)** This section comes into force on 1 July 2005.
+- **(2)** This section comes into force on 1 July 2005.

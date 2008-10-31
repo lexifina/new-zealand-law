@@ -9,7 +9,7 @@
 
 ### Part 1: Amendments to Acts
 
-> This heading was amended, as from 1 July 2006, by section 5(2)(f) Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
+> Heading: amended, on 1 July 2006, by section 5(2)﻿(f) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34) by inserting the words and Tenancy Matters after the word Restructuring.
 
 
 *Housing Restructuring and Tenancy Matters Act 1992*
@@ -35,7 +35,7 @@
 ### Part 2: Amendments to regulations
 
 
-*Family Courts Rules 2002*
+*Family Court Rules 2002*
 
 - [Section 8: Rules amended in Schedule 2](sections/0008-rules-amended-in-schedule-2.md)
 
@@ -52,6 +52,6 @@
 ### Schedules
 
 - [Schedule 1: Other Acts amended](schedules/0001-other-acts-amended.md)
-- [Schedule 2: Amendments to Family Courts Rules 2002](schedules/0002-amendments-to-family-courts-rules-2002.md)
+- [Schedule 2: Amendments to Family Court Rules 2002](schedules/0002-amendments-to-family-court-rules-2002.md)
 - [Schedule 3: New Schedules 1 and 2 in Property (Relationships) Forms Regulations 2001](schedules/0003-new-schedules-1-and-2-in-property-relationships-forms-regulations-2001.md)
 - [Schedule 4: Regulations amended](schedules/0004-regulations-amended.md)

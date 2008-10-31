@@ -74,7 +74,7 @@ Omit from the heading to rule 35 the word child and substitute the words minor u
 
 Omit from rule 35(1) the word child where it first appears and substitute the words minor under the age of 17 years.
 
-Omit from rule 35(1)(a)(ii) and (1)(b) the word child and substitute the word minor.
+Omit from rule 35(1)﻿(a)﻿(ii) and (1)﻿(b) the word child and substitute the word minor.
 
 Omit from rule 35(2) the word child where it is used for the first and third times and substitute in each case the word minor.
 
@@ -90,13 +90,13 @@ Omit from rule 41(1) the words or sooner marries.
 
 Omit from rule 41(1) the word child’s and substitute the word minor’s.
 
-Omit from the last note in form DV2 in Schedule 1 the word child and substitute the words minor under the age of 17 years.
+Omit from the last note in form DV 2 in Schedule 1 the word child and substitute the words minor under the age of 17 years.
 
-Insert in points 3 and 8 of form DV3 in Schedule 1, immediately before the word partner in both cases, the words spouse or.
+Insert in points 3 and 8 of form DV 3 in Schedule 1, immediately before the word partner in both cases, the words spouse or.
 
-Omit from form DV6 in Schedule 1 the word child wherever it appears (except in paragraph (c)(iii) in the part of the form relating to an application to be appointed representative of a person lacking capacity) and substitute in each case the word minor.
+Omit from form DV 6 in Schedule 1 the word child wherever it appears (except in paragraph (c)﻿(iii) in the part of the form relating to an application to be appointed representative of a person lacking capacity) and substitute in each case the word minor.
 
-Omit from paragraph (c)(iii) of the part of form DV6 in Schedule 1 that relates to an application to be appointed representative of a person lacking capacity the words not a child and substitute the words under the age of 16 years.
+Omit from paragraph (c)﻿(iii) of the part of form DV 6 in Schedule 1 that relates to an application to be appointed representative of a person lacking capacity the words not a child and substitute the words under the age of 16 years.
 
 ### Employment Court Regulations 2000 (SR 2000/250)
 
@@ -196,13 +196,13 @@ Insert, after the word married in regulation 8(5), the words or partnered.
 
 Insert, after the word spouse wherever it appears in regulation 14(2), (3), and (4), the words or partner.
 
-Omit from paragraph (c)(iii) of the definition of *general medical services* in regulation 17 the word partner in both places where it appears and substitute in each case the words spouse or partner.
+Omit from paragraph (c)﻿(iii) of the definition of *general medical services* in regulation 17 the word partner in both places where it appears and substitute in each case the words spouse or partner.
 
 Revoke regulation 22(2) and substitute:
 
 - **(2)** For the purposes of this Part, the Director-General may regard as being married any man and woman who, although not legally married or in a civil union, have entered into a relationship in the nature of marriage, and may determine a date on which that relationship is to be taken as having commenced.
 
-Insert, after the word married wherever it appears in regulation 22(1)(a) and (b), the words or partnered.
+Insert, after the word married wherever it appears in regulation 22(1)﻿(a) and (b), the words or partnered.
 
 ### Health (Immunisation) Regulations 1995 (SR 1995/304)
 
@@ -230,9 +230,9 @@ Add to regulation 14:
 
 Omit from regulation 20(1) the words An unmarried person and substitute the words A child who is not married or in a civil union and.
 
-Omit from regulation 20(2), (3), and (4)(a) the word partner wherever it appears and substitute in each case the words spouse or partner.
+Omit from regulation 20(2), (3), and (4)﻿(a) the word partner wherever it appears and substitute in each case the words spouse or partner.
 
-Revoke regulation 20(4)(b) and substitute:
+Revoke regulation 20(4)﻿(b) and substitute:
 
 - **(b)** partner, in relation to an applicant, means the civil union partner or de facto partner of the applicant.
 
@@ -269,13 +269,13 @@ Insert, after the definition of *optometrist* in rule 2(1):
 
 Revoke the definition of *spouse* in rule 2(1).
 
-Revoke clause 10(3)(a) and (b) and substitute:
+Revoke clause 10(3)﻿(a) and (b) and substitute:
 
 - **(a)** a marriage certificate or a civil union certificate; or
 
 - **(b)** a dissolution of marriage order or a dissolution of civil union order; or.
 
-Insert in rule 18(1)(a)(i), after the word spouse, the words or partner.
+Insert in rule 18(1)﻿(a)﻿(i), after the word spouse, the words or partner.
 
 ### Maori Community Development Regulations 1963 (SR 1963/87)
 
@@ -345,9 +345,9 @@ Revoke regulation 12(1) and (2) and substitute:
 
     - **(ii)** the average weekly earnings of the spouse or partner during—
 
-      - **(A)** the year ending with the expected date of delivery (or, in the case of adoption, the date on which the employee assumes the care of the child with a view to adoption), for an employee to whom section 17(c)(i) or 18(1)(b)(i) of the Act applies; or
+      - **(A)** the year ending with the expected date of delivery (or, in the case of adoption, the date on which the employee assumes the care of the child with a view to adoption), for an employee to whom section 17(c)﻿(i) or 18(1)﻿(b)﻿(i) of the Act applies; or
 
-      - **(B)** the 6 months ending with the expected date of delivery (or, in the case of adoption, the date on which the employee assumes the care of the child with a view to adoption), for an employee to whom section 17(c)(ii) or 18(1)(b)(ii) of the Act applies; and
+      - **(B)** the 6 months ending with the expected date of delivery (or, in the case of adoption, the date on which the employee assumes the care of the child with a view to adoption), for an employee to whom section 17(c)﻿(ii) or 18(1)﻿(b)﻿(ii) of the Act applies; and
 
   - **(e)** the current tax code for the spouse or partner.
 
@@ -396,17 +396,17 @@ Insert in form 15 in Schedule 1, after the word spouse, wherever it appears, the
 
 ### Sale of Liquor Regulations 1990 (SR 1990/61)
 
-Omit from regulation 21D(b)(iii) the words or partner and substitute the words civil union partner, or de facto partner.
+Omit from regulation 21D(b)﻿(iii) the words or partner and substitute the words civil union partner, or de facto partner.
 
 ### Securities Act (Contributory Mortgage) Regulations 1988 (SR 1988/143)
 
-Insert in regulation 5(2)(a) after the word spouse in both places where it appears, the words , civil union partner, or de facto partner.
+Insert in regulation 5(2)﻿(a) after the word spouse in both places where it appears, the words , civil union partner, or de facto partner.
 
 ### Securities Act (Real Property Proportionate Ownership Schemes) Exemption Notice 2002 (SR 2002/315)
 
-Insert in clause 4(2)(a), after the word spouse in both places where it appears, the words , civil union partner, or de facto partner.
+Insert in clause 4(2)﻿(a), after the word spouse in both places where it appears, the words , civil union partner, or de facto partner.
 
-Insert in clause 13(2)(d) of Schedule 1, after the word spouse, the words , civil union partner, or de facto partner.
+Insert in clause 13(2)﻿(d) of Schedule 1, after the word spouse, the words , civil union partner, or de facto partner.
 
 ### Social Security (Monetary Benefits) Regulations 1971 (SR 1971/167)
 
@@ -420,7 +420,7 @@ Omit from regulation 16 the words widow, widower, and substitute the words survi
 
 ### Sports Drug (Urine Testing) Regulations 1994 (SR 1994/286)
 
-Omit from regulation 12(1)(b) the word spouse and substitute the words spouse, civil union partner, or de facto partner.
+Omit from regulation 12(1)﻿(b) the word spouse and substitute the words spouse, civil union partner, or de facto partner.
 
 ### Student Allowances Regulations 1998 (SR 1998/277)
 
@@ -428,7 +428,7 @@ Insert in paragraph (b) of the definition of *combined income* in regulation 2(1
 
 Insert in regulation 2(1), after the definition of *parental income*, the following definitions:
 
-**partner**, in relation to an applicant for or the recipient of an allowance, in respect of an allowance applied for to undertake a portion of a recognised course of study commencing on or after 1 January 2005, means a person who is the civil union partner of that applicant or recipient, if—
+**partner**, in relation to an applicant for or the recipient of an allowance, in respect of an allowance applied for to undertake a portion of a recognised course of study commencing on or after 1 January 2005, means a person who is the civil union partner of that applicant or recipient, if—
 
 - **(a)** both of them are of or over 25; or
 
@@ -472,17 +472,17 @@ Insert in regulation 6(2), after the word spousal, the words or partner’s.
 
 Insert in regulation 6(3), after the word spouse, the words or partner.
 
-Insert in regulation 7(1)(a), after the word married, the words or partnered.
+Insert in regulation 7(1)﻿(a), after the word married, the words or partnered.
 
-Insert in regulation 9(2)(b), after the word married, the words or partnered.
+Insert in regulation 9(2)﻿(b), after the word married, the words or partnered.
 
-Insert in regulation 9(2)(b), after the word spouse, the words or partner.
+Insert in regulation 9(2)﻿(b), after the word spouse, the words or partner.
 
 Insert in regulation 9(3), after the word married, the words or partnered.
 
 Insert in regulation 9(3), after the word spouse, the words or partner.
 
-Insert in regulation 12(3)(a)(ii), after the word spouse, the words or partner.
+Insert in regulation 12(3)﻿(a)﻿(ii), after the word spouse, the words or partner.
 
 Insert in regulation 13 and the heading to that regulation, after the word spouse, the words or partner.
 

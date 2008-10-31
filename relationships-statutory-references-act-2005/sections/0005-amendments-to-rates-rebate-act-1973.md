@@ -16,4 +16,4 @@
 
   **spouse**, in relation to any ratepayer, means the wife or husband of the ratepayer, being a wife or husband who, at the commencement of the rating year in respect of which an application for a rebate under this Act is made, ordinarily resides on the property in respect of which the rates are payable.
 
-- **(6)** This section comes into force on 1 July 2006.
+- **(6)** This section comes into force on 1 July 2006.

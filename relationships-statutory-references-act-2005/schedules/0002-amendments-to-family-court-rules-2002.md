@@ -1,4 +1,4 @@
-# Schedule 2: Amendments to Family Courts Rules 2002
+# Schedule 2: Amendments to Family Court Rules 2002
 
 *Made under s 8*
 
@@ -6,7 +6,7 @@
 
 The definition of *Registrar’s list of section 37 applications* in rule 8.
 
-Rules 21(g), 22(e), 32(4)(c), 206(6), 245(1)(b).
+Rules 21(g), 22(e), 32(4)﻿(c), 206(6), 245(1)﻿(b).
 
 Rule 337, the heading to section 337, rules 338 and 339, the heading to rule 339, and rule 340(1).
 
@@ -26,7 +26,7 @@ Forms FP8, FP9, FP10, FP11, FP12, FP13, FP14, FP16, FP17, FP19, FP20, FP34, FP35
 
 Forms P(R)1 and P(R)2, including headings and notes in those forms, in Schedule 8.
 
-### 2: Other amendments to Family Courts Rules 2002
+### 2: Other amendments to Family Court Rules 2002
 
 ### Rule 72
 
@@ -34,7 +34,7 @@ Insert in subclause 4(e), after the word marriage, the words , civil union, or d
 
 ### Rule 98
 
-Insert in subclause (1)(b), after the word marries, the words or enters into a civil union.
+Insert in subclause (1)﻿(b), after the word marries, the words or enters into a civil union.
 
 ### Rule 108
 
@@ -54,7 +54,7 @@ Omit from subclause (2) the words the husband and wife do not wish to resume or 
 
 ### Rule 343
 
-Omit from subclause (1)(b) the words husband and wife wish to resume or continue the marriage and substitute the words spouses, civil union partners, or de facto partners wish to resume or continue the marriage, civil union, or de facto relationship.
+Omit from subclause (1)﻿(b) the words husband and wife wish to resume or continue the marriage and substitute the words spouses, civil union partners, or de facto partners wish to resume or continue the marriage, civil union, or de facto relationship.
 
 ### Rule 385
 
@@ -70,15 +70,15 @@ Omit the words de facto in both places where they appear.
 
 ### Rule 392
 
-Revoke subclause (1)(a) and substitute:
+Revoke subclause (1)﻿(a) and substitute:
 
 - **(a)** the date of the marriage or civil union, or the date by which the de facto relationship had begun, and the duration of the marriage, civil union, or de facto relationship:
 
 .
 
-Insert in subclause (1)(c), after the word marriage, the words , civil union,.
+Insert in subclause (1)﻿(c), after the word marriage, the words , civil union,.
 
-Omit from subclause (1)(e) the words de facto in both places where they appear.
+Omit from subclause (1)﻿(e) the words de facto in both places where they appear.
 
 ### Schedule 1, form G7
 
@@ -176,10 +176,10 @@ Omit the words de facto wherever they appear.
 
 ### Schedule 9
 
-Insert, after the word married wherever it appears in forms PPPR3, PPPR4, PPPR5, PPPR6, PPPR7, PPPR8, PPPR12, and PPPR13, the words or in a civil union.
+Insert, after the word married wherever it appears in forms PPPR 3, PPPR 4, PPPR 5, PPPR 6, PPPR 7, PPPR 8, PPPR 12, and PPPR 13, the words or in a civil union.
 
-Omit paragraph (a) of the definition of *relative* in forms PPPR4, PPPR6, PPPR8, PPPR11, PPPR12, and PPPR13, and substitute:
+Omit paragraph (a) of the definition of *relative* in forms PPPR 4, PPPR 6, PPPR 8, PPPR 11, PPPR 12, and PPPR 13, and substitute:
 
 - **(a)** the spouse, civil union partner, or de facto partner of that person; and.
 
-Omit from form PPPR14, under the heading Particulars of other persons or organisations affected, the words person with whom that person has a relationship in the nature of marriage and substitute the words civil union partner or de facto partner.
+Omit from form PPPR 14, under the heading Particulars of other persons or organisations affected, the words person with whom that person has a relationship in the nature of marriage and substitute the words civil union partner or de facto partner.
