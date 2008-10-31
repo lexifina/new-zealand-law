@@ -334,22 +334,18 @@
 
 ### Part 3A: Trading in human blood and controlled human substance
 
-> The original Part 3A (comprising sections 92A to 92F) was inserted, as from 30 November 1979, by section 5 Health Amendment Act 1979 (1979 No 64).
+> Part 3A: repealed, on 1 November 2008, by section 93(2) of the Human Tissue Act 2008 (2008 No 28).
 
-> Part 3A (comprising sections 92A to 92K) was substituted, as from 1 July 1993, by section 27(1) Health Amendment Act 1993 (1993 No 24).
-
-> A new Part 3A (comprising sections 92A to 92J) was substituted for the previous Part 3A (comprising sections 92A to 92L), as from 4 July 1998, by section 3 Health Amendment Act 1998 (1998 No 86).
-
-- [Section 92A: Interpretation](sections/0092a-interpretation.md)
-- [Section 92B: Trading in own blood or controlled human substance prohibited](sections/0092b-trading-in-own-blood-or-controlled-human-substance-prohibited.md)
-- [Section 92C: Collection of blood or controlled human substance](sections/0092c-collection-of-blood-or-controlled-human-substance.md)
-- [Section 92D: Charging for administered blood or controlled human substance](sections/0092d-charging-for-administered-blood-or-controlled-human-substance.md)
-- [Section 92E: Exemptions](sections/0092e-exemptions.md)
-- [Section 92F: Unauthorised advertising prohibited](sections/0092f-unauthorised-advertising-prohibited.md)
-- [Section 92G: Liability of employers, principals, and directors](sections/0092g-liability-of-employers-principals-and-directors.md)
-- [Section 92H: Appointed entities to collect and distribute blood and controlled human substances](sections/0092h-appointed-entities-to-collect-and-distribute-blood-and-controlled-huma.md)
-- [Section 92I: Exemption from Part 2 of Commerce Act 1986](sections/0092i-exemption-from-part-2-of-commerce-act-1986.md)
-- [Section 92J: Protection of appointed entities](sections/0092j-protection-of-appointed-entities.md)
+- [Section 92A: Interpretation](sections/0092a-interpretation.md) *(repealed)*
+- [Section 92B: Trading in own blood or controlled human substance prohibited](sections/0092b-trading-in-own-blood-or-controlled-human-substance-prohibited.md) *(repealed)*
+- [Section 92C: Collection of blood or controlled human substance](sections/0092c-collection-of-blood-or-controlled-human-substance.md) *(repealed)*
+- [Section 92D: Charging for administered blood or controlled human substance](sections/0092d-charging-for-administered-blood-or-controlled-human-substance.md) *(repealed)*
+- [Section 92E: Exemptions](sections/0092e-exemptions.md) *(repealed)*
+- [Section 92F: Unauthorised advertising prohibited](sections/0092f-unauthorised-advertising-prohibited.md) *(repealed)*
+- [Section 92G: Liability of employers, principals, and directors](sections/0092g-liability-of-employers-principals-and-directors.md) *(repealed)*
+- [Section 92H: Appointed entities to collect and distribute blood and controlled human substances](sections/0092h-appointed-entities-to-collect-and-distribute-blood-and-controlled-huma.md) *(repealed)*
+- [Section 92I: Exemption from Part 2 of Commerce Act 1986](sections/0092i-exemption-from-part-2-of-commerce-act-1986.md) *(repealed)*
+- [Section 92J: Protection of appointed entities](sections/0092j-protection-of-appointed-entities.md) *(repealed)*
 - [Section 92K: Exemption from Part 2 of Commerce Act 1986](sections/0092k-exemption-from-part-2-of-commerce-act-1986.md) *(repealed)*
 - [Section 92L: Protection of trustees of blood transfusion trust](sections/0092l-protection-of-trustees-of-blood-transfusion-trust.md) *(repealed)*
 
