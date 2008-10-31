@@ -77,6 +77,8 @@
 
 > This heading was repealed, as from 1 April 2004, by section 91(1) Holidays Act 2003 (2003 No 129).
 
+> Heading: repealed, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
+
 
 *Amendment to Alcoholism and Drug Addiction Act 1966*
 
@@ -103,8 +105,8 @@
 
 *Amendments to Human Tissue Act 1964*
 
-- [Section 53: Removal of human tissue for therapeutic purposes, etc](sections/0053-removal-of-human-tissue-for-therapeutic-purposes-etc.md)
-- [Section 54: Anatomical examinations](sections/0054-anatomical-examinations.md)
+- [Section 53: Removal of human tissue for therapeutic purposes, etc](sections/0053-removal-of-human-tissue-for-therapeutic-purposes-etc.md) *(repealed)*
+- [Section 54: Anatomical examinations](sections/0054-anatomical-examinations.md) *(repealed)*
 
 *Amendment to Immigration Act 1987*
 

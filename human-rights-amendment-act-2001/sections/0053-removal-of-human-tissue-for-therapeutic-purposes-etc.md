@@ -1,3 +1,7 @@
 # Section 53: Removal of human tissue for therapeutic purposes, etc
 
-Section 3(2)(b) of the Human Tissue Act 1964 (1964 No 19) is amended by inserting, after the words surviving spouse, the words , surviving de facto partner of the same or different sex,.
+*[repealed]*
+
+## History
+
+- Section 53: repealed, on 1 November 2008, by section 92 of the Human Tissue Act 2008 (2008 No 28).
