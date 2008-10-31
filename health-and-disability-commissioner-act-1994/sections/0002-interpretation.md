@@ -138,6 +138,12 @@
 
     - **(iv)** Sterilisation services:
 
+  **health treatment**, to avoid doubt, includes treatment of a person (**A**) that is, or is related to, the taking of human tissue from A for all or any of the following purposes:
+
+  - **(a)** transplantation, or another therapeutic purpose, for the benefit of 1 or more persons other than A:
+
+  - **(b)** educational purposes or research purposes
+
   **Human Rights Commission** means the Human Rights Commission continued by section 4 of the Human Rights Act 1993
 
   **Human Rights Review Tribunal or Tribunal** means the Human Rights Review Tribunal continued by section 93 of the Human Rights Act 1993.
@@ -174,4 +180,5 @@
 
 ## History
 
+- Section 2(1) *health treatment*: inserted, on 1 November 2008, by section 90(2) of the Human Tissue Act 2008 (2008 No 28).
 - Subsection (2) was inserted, as from 1 October 2002, by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93). *See* section 11 of that Act for transitional provisions.
