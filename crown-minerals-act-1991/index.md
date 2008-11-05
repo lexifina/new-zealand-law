@@ -210,4 +210,4 @@
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md) *(repealed)*
 - [Schedule 2: Regulations revoked](schedules/0002-regulations-revoked.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
-- [Schedule 4: Description of Crown land to which section 61(1a) applies](schedules/0004-description-of-crown-land-to-which-section-61-1a-applies.md)
+- [Schedule 4: Description of Crown land to which section 61(1a) applies](schedules/0004-description-of-crown-land-to-which-section-61-1a-applies/index.md)

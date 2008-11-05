@@ -10,17 +10,17 @@
 
 - **(5)** When requested by the Secretary to do so, every permit holder shall provide to the Secretary—
 
-  - **(a)** A certified copy of any report made by or for the permit holder in respect of any activities under the permit; and
+  - **(a)** a certified copy of any report made by or for the permit holder in respect of any activities under the permit; and
 
-  - **(b)** A report on any aspect of the permit holder's activities under the permit that the Secretary may from time to time specify.
+  - **(b)** a report on any aspect of the permit holder's activities under the permit that the Secretary may from time to time specify.
 
 - **(6)** When all or part of a permit is revoked under section 39 or surrendered under section 40, the permit holder shall provide to the Secretary separate certified copies of all geological, geophysical, and other reports previously provided to, or requested by, the Secretary under subsections (1) and (4) showing, separately, details in respect of the area of land in respect of which the revocation or surrender occurred.
 
 - **(7)** All information supplied by a permit holder under subsections (1) and (4) (other than information supplied in respect of a non-exclusive prospecting permit) shall, on the payment of a reasonable charge for the cost of labour and materials incurred in making the information available, be made available to any person who requests it—
 
-  - **(a)** After the expiry of 5 years after the date on which the information was obtained by the permit holder; or
+  - **(a)** after the expiry of 5 years after the date on which the information was obtained by the permit holder; or
 
-  - **(b)** After the permit in respect of which the information was obtained and every subsequent permit in respect of that permit (in so far as the information relates to land covered by both the subsequent permit and the original permit) ceases to be in force—
+  - **(b)** after the permit in respect of which the information was obtained and every subsequent permit in respect of that permit (in so far as the information relates to land covered by both the subsequent permit and the original permit) ceases to be in force—
 
   whichever first occurs.
 
@@ -34,8 +34,9 @@
 
 ## History
 
-- The heading to section 90 was amended, as from 7 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28) by omitting the words of Commerce.
-- Subsection (4) was amended, as from 1 July 1992, by section 46(1) Crown Research Institutes Act 1992 (1992 No 47) by inserting the words such person as is from time to time designated by the Minister for the purposes of this subsection
-- Subsection (7) was substituted, as from 28 September 1993, by section 14 Crown Minerals Amendment Act 1993 (1993 No 139).
-- Subsection (7A) was inserted, as from 21 August 2003, by section 18 Crown Minerals Amendment Act 2003 (2003 No 45).
-- Subsection (8) was substituted, as from 28 September 1993, and subsection (8A) inserted, as from 28 September 1993, by section 14 Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 90 heading: amended, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
+- Section 90(4): amended, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 90(7): substituted, on 28 September 1993, by section 14 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 90(7A): inserted, on 21 August 2003, by section 18 of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 90(8): substituted, on 28 September 1993, by section 14 of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 90(8A): inserted, on 28 September 1993, by section 14 of the Crown Minerals Amendment Act 1993 (1993 No 139).

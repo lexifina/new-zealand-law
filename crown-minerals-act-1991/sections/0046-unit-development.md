@@ -2,9 +2,9 @@
 
 - **(1)** If the Minister is satisfied that—
 
-  - **(a)** The land to which any 2 or more permits or existing privileges relate or any part thereof forms part of a single deposit of a mineral (in this section referred to as a mineral deposit); and
+  - **(a)** the land to which any 2 or more permits or existing privileges relate or any part thereof forms part of a single deposit of a mineral (in this section referred to as a mineral deposit); and
 
-  - **(b)** In order to prevent waste, avoid unnecessary competitive extraction, and secure the maximum ultimate recovery of the mineral, the mineral deposit should be worked as a unit in co-operation by all relevant permit or existing privilege holders whose permits or existing privileges comprise any part thereof—
+  - **(b)** in order to prevent waste, avoid unnecessary competitive extraction, and secure the maximum ultimate recovery of the mineral, the mineral deposit should be worked as a unit in co-operation by all relevant permit or existing privilege holders whose permits or existing privileges comprise any part thereof—
 
   the Minister may, on the request of one or more of the permit or existing privilege holders or of his or her own accord, by notice in writing require all the permit or existing privilege holders to co-operate in the preparation of a scheme (in this section referred to as a development scheme) for the working and development of the mineral deposit as a unit by the permit or existing privilege holders in co-operation and to submit the scheme jointly for the approval of the Minister.
 
@@ -18,13 +18,13 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 28 September 1993, by section 9(1) Crown Minerals Amendment Act 1993 (1993 No 139).
-- Subsection (1) was amended, as from 21 August 2003, by section 9(1)(a) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or existing privileges after the words 2 or more permits.
-- Subsection (1) was amended, as from 21 August 2003, by section 9(1)(b) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or existing privilege after the words all relevant permit.
-- Subsection (1) was amended, as from 21 August 2003, by section 9(1)(c) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or existing privileges after the words whose permits.
-- Subsection (1) was amended, as from 21 August 2003, by section 9(1)(d) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or existing privilege after the words one or more of the permit.
-- Subsection (1) was amended, as from 21 August 2003, by section 9(1)(e) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or existing privilege after the words all the permit.
-- Subsection (1) was amended, as from 21 August 2003, by section 9(1)(f) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or existing privilege after the words as a unit by the permit.
-- Subsection (3) was amended, as from 21 August 2003, by section 9(2) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or existing privilege after the words the permit in both places where they appear.
-- Subsection (4) was amended, as from 21 August 2003, by section 9(3) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or existing privilege after the words the permit in both places where they appear.
-- Subsection (5) was repealed, as from 28 September 1993, by section 9(2) Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 46(1): substituted, on 28 September 1993, by section 9(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)(a) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)(b) Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)(d) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)(e) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(1): amended, on 21 August 2003, by section 9(1)(f) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(3): amended, on 21 August 2003, by section 9(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(4): amended, on 21 August 2003, by section 9(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 46(5): repealed, on 28 September 1993, by section 9(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).

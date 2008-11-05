@@ -2,11 +2,11 @@
 
 - **(1)** Subject to sections 37 and 38, at any time or times during the currency of a permit, the Minister may, on such conditions as he or she thinks fit and—
 
-  - **(a)** With the prior written consent of the permit holder; or
+  - **(a)** with the prior written consent of the permit holder; or
 
-  - **(b)** On the written application of the permit holder; or
+  - **(b)** on the written application of the permit holder; or
 
-  - **(c)** In the manner, if any, provided in the permit,—
+  - **(c)** in the manner, if any, provided in the permit,—
 
   amend the conditions of a permit, or extend the minerals or land to which a permit relates, or decrease the minerals to which the permit relates, or extend the duration of a permit, by granting a certificate of change to the permit.
 
@@ -20,9 +20,9 @@
 
 - **(5)** The duration of a mining permit may not be extended under this section unless the permit holder—
 
-  - **(a)** Satisfies the Minister that the discovery to which the permit relates cannot be economically depleted before the date of expiration of the permit (and in this respect the Minister may consider the extent to which the inability to deplete the discovery during the term of the permit is due to causes or reasons beyond the permit holder's control); and
+  - **(a)** satisfies the Minister that the discovery to which the permit relates cannot be economically depleted before the date of expiration of the permit (and in this respect the Minister may consider the extent to which the inability to deplete the discovery during the term of the permit is due to causes or reasons beyond the permit holder's control); and
 
-  - **(b)** Where required to do so by the Minister, submits a work programme which is approved by the Minister in the same manner, with any necessary modifications, as a work programme is approved under section 43—
+  - **(b)** where required to do so by the Minister, submits a work programme which is approved by the Minister in the same manner, with any necessary modifications, as a work programme is approved under section 43—
 
   and any such extension shall be only for such period as the Minister considers reasonable to enable the permit holder to economically deplete the discovery.
 
@@ -38,9 +38,12 @@
 
 ## History
 
-- Subsection (1) was amended, as from 21 August 2003, by section 5(1)(a) Crown Minerals Amendment Act 2003 (2003 No 45) by substituting the words sections 37 and 38 for the expression section 38.
-- Subsection (1) was amended, as from 21 August 2003, by section 5(1)(b) Crown Minerals Amendment Act 2003 (2003 No 45) by inserting the words or decrease the minerals to which the permit relates, after the words permit relates,.
-- Subsection (1) was amended, as from 21 August 2003, by section 5(1)(c) Crown Minerals Amendment Act 2003 (2003 No 45) by substituting the words a certificate of change to the permit for the words a certificate of change of conditions or a certificate of extension, as the case may be.
-- Subsection (4) was substituted, as from 21 August 2003, by section 5(2) Crown Minerals Amendment Act 2003 (2003 No 45).
-- Subsection (4A) was inserted, as from 21 August 2003, by section 5(2) Crown Minerals Amendment Act 2003 (2003 No 45).
-- Subsections (5A) to (5D) were inserted, as from 21 August 2003, by section 5(3) Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(1): amended, on 21 August 2003, by section 5(1)(a) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(1): amended, on 21 August 2003, by section 5(1)(b) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(1): amended, on 21 August 2003, by section 5(1)(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(4): substituted, on 21 August 2003, by section 5(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(4A): inserted, on 21 August 2003, by section 5(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5A): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5B): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5C): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 36(5D): inserted, on 21 August 2003, by section 5(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).

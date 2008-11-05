@@ -6,13 +6,13 @@
 
 - **(3)** On the lodging with the District Land Registrar of—
 
-  - **(a)** An application under subsection (1); or
+  - **(a)** an application under subsection (1); or
 
   - **(b)**
 
-  - **(c)** An instrument evidencing a transfer of or dealing with the ownership of a mineral; or
+  - **(c)** an instrument evidencing a transfer of or dealing with the ownership of a mineral; or
 
-  - **(d)** An instrument having the effect of alienating land from the Crown,—
+  - **(d)** an instrument having the effect of alienating land from the Crown,—
 
   the District Land Registrar shall ensure, to the extent he or she is able, that the particulars of the ownership of the minerals in the land concerned are entered on every certificate of title, provisional register, or other instrument of title registered or lodged in his or her office for an estate in fee simple in that land.
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Subsection (3)(b) was repealed, as from 21 August 2003, by section 14(1) Crown Minerals Amendment Act 2003 (2003 No 45).
-- Subsection (5) was amended, as from 21 August 2003, by section 14(2) Crown Minerals Amendment Act 2003 (2003 No 45) by substituting the words or instrument for the words , copies of a permit or certificate of extension, or instrument, as the case may be.
+- Section 86(3)(b): repealed, on 21 August 2003, by section 14(1) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 86(5): amended, on 21 August 2003, by section 14(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).

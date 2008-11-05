@@ -4,4 +4,4 @@ The Secretary may correct any clerical error or omission in a permit document th
 
 ## History
 
-- Section 91A was inserted, as from 21 August 2003, by section 19 Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 91A: inserted, on 21 August 2003, by section 19 of the Crown Minerals Amendment Act 2003 (2003 No 45).

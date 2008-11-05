@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 August 1996, by section 2 Crown Minerals Amendment Act 1996 (1996 No 77) by inserting the words and to section 5A(3) of the Continental Shelf Act 1964.
-- Subsection (1A) was inserted, as from 28 September 1993, by section 4 Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 25(1): amended, on 1 August 1996, by section 2 of the Crown Minerals Amendment Act 1996 (1996 No 77).
+- Section 25(1A): inserted, on 28 September 1993, by section 4 of the Crown Minerals Amendment Act 1993 (1993 No 139).

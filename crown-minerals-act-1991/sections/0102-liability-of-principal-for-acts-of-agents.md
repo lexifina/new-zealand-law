@@ -4,22 +4,22 @@
 
 - **(2)** Notwithstanding anything in subsection (1), where any proceedings are brought by virtue of that subsection, it shall be a good defence if the defendant proves—
 
-  - **(a)** In the case of a natural person (including a partner in a firm) that—
+  - **(a)** in the case of a natural person (including a partner in a firm) that—
 
-    - **(i)** He or she did not know nor could reasonably be expected to have known that the offence was to be or was being committed; or
+    - **(i)** he or she did not know nor could reasonably be expected to have known that the offence was to be or was being committed; or
 
-    - **(ii)** He or she took all reasonable steps to prevent the commission of the offence:
+    - **(ii)** he or she took all reasonable steps to prevent the commission of the offence:
 
-  - **(b)** In the case of a body corporate that—
+  - **(b)** in the case of a body corporate that—
 
-    - **(i)** Neither the directors nor any person involved in the management of the body corporate knew or could reasonably be expected to have known that the offence was to be or was being committed; or
+    - **(i)** neither the directors nor any person involved in the management of the body corporate knew or could reasonably be expected to have known that the offence was to be or was being committed; or
 
-    - **(ii)** The body corporate took all reasonable steps to prevent the commission of the offence; and
+    - **(ii)** the body corporate took all reasonable steps to prevent the commission of the offence; and
 
-  - **(c)** In all cases, that the defendant took all reasonable steps to remedy any effects of the act or omission giving rise to the offence.
+  - **(c)** in all cases, that the defendant took all reasonable steps to remedy any effects of the act or omission giving rise to the offence.
 
 - **(3)** Where any body corporate is convicted of an offence against this Act, every director and every person concerned in the management of the body corporate shall be guilty of the like offence if it is proved—
 
-  - **(a)** That the act that constituted the offence took place with his or her authority, permission, or consent; and
+  - **(a)** that the act that constituted the offence took place with his or her authority, permission, or consent; and
 
-  - **(b)** That he or she knew or could reasonably be expected to have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.
+  - **(b)** that he or she knew or could reasonably be expected to have known that the offence was to be or was being committed and failed to take all reasonable steps to prevent or stop it.

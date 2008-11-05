@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 90A was inserted, as from 18 October 2004, by section 4 Crown Minerals Amendment Act 2004 (2004 No 84).
+- Section 90A: inserted, on 18 October 2004, by section 4 of the Crown Minerals Amendment Act 2004 (2004 No 84).

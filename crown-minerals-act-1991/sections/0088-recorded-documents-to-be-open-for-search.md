@@ -4,4 +4,4 @@ Any person may, for the purpose of inspection, have access to any document recor
 
 ## History
 
-- Section 88 was amended, as from 21 August 2003, by section 16 Crown Minerals Amendment Act 2003 (2003 No 45) by omitting the words permit or other.
+- Section 88: amended, on 21 August 2003, by section 16 of the Crown Minerals Amendment Act 2003 (2003 No 45).

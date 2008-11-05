@@ -4,4 +4,4 @@ Notwithstanding section 107, on and after the 1st day of October 1993, every hol
 
 ## History
 
-- Sections 110A and 110B were inserted, as from 28 September 1993, by section 20 Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 110A: inserted, on 28 September 1993, by section 20 of the Crown Minerals Amendment Act 1993 (1993 No 139).

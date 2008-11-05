@@ -8,6 +8,6 @@
 
 - **(4)** An Order in Council made under subsection (1) shall not affect—
 
-  - **(a)** Any access arrangement entered into before the date of the Order in Council or any rights granted under such an arrangement; or
+  - **(a)** any access arrangement entered into before the date of the Order in Council or any rights granted under such an arrangement; or
 
-  - **(b)** The rights of the holder of an existing privilege under Part 2.
+  - **(b)** the rights of the holder of an existing privilege under Part 2.

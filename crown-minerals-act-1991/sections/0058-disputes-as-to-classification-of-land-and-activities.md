@@ -2,11 +2,11 @@
 
 - **(1)** If any dispute arises as to whether or not—
 
-  - **(a)** Any land is included in a class of land referred to in section 55; or
+  - **(a)** any land is included in a class of land referred to in section 55; or
 
-  - **(b)** Any activity is a minimum impact activity; or
+  - **(b)** any activity is a minimum impact activity; or
 
-  - **(c)** Prospecting, exploration, or mining carried out below the surface of any land constitutes prospecting, exploration, or mining on or in land for the purposes of section 53 or section 54—
+  - **(c)** prospecting, exploration, or mining carried out below the surface of any land constitutes prospecting, exploration, or mining on or in land for the purposes of section 53 or section 54—
 
   a party to the dispute may apply to a District Court for that Court to determine the matter.
 

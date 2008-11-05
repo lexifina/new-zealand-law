@@ -10,4 +10,4 @@ No person is entitled to compensation from the Crown in respect of any losses ar
 
 ## History
 
-- Section 119A was inserted, as from 21 August 2003, by section 24 Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 119A: inserted, on 21 August 2003, by section 24 of the Crown Minerals Amendment Act 2003 (2003 No 45).

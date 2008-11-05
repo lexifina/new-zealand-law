@@ -2,17 +2,17 @@
 
 - **(1)** Where a permit holder or, any person authorised under section 49, as the case may be, seeks to enter any Maori land for the purpose of carrying out any minimum impact activity, the permit holder or that person, shall, in addition to complying with section 49 and before any such entry is made—
 
-  - **(a)** Ensure that reasonable efforts have been made to consult with those owners of the land able to be identified by the Registrar of the Maori Land Court; and
+  - **(a)** ensure that reasonable efforts have been made to consult with those owners of the land able to be identified by the Registrar of the Maori Land Court; and
 
-  - **(b)** Give not less than 10 working days' notice to the local iwi authority of the land to be entered and the matters referred to in section 49(3).
+  - **(b)** give not less than 10 working days' notice to the local iwi authority of the land to be entered and the matters referred to in section 49(3).
 
 - **(2)** No person may, without the consent of the owners of the land, enter Maori land for the purpose of carrying out a minimum impact activity where the land is regarded as waahi tapu by the tangata whenua.
 
 - **(3)** No person may, without the consent of the land holding trustee (as defined in section 7 of the Waikato Raupatu Claims Settlement Act 1995), enter on any land that is both—
 
-  - **(a)** Registered in the name of Pootatau Te Wherowhero under section 19 of that Act; and
+  - **(a)** registered in the name of Pootatau Te Wherowhero under section 19 of that Act; and
 
-  - **(b)** Regarded as waahi tapu by the land holding trustee within the meaning of that Act—
+  - **(b)** regarded as waahi tapu by the land holding trustee within the meaning of that Act—
 
   for the purpose of carrying out a minimum impact activity.
 
@@ -32,5 +32,7 @@
 
 ## History
 
-- Subsections (3) and (4) were inserted, as from 15 November 1995, by section 35 Waikato Raupatu Claims Settlement Act 1995 (1995 No 58). *See* clause 2 Waikato Raupatu Claims Settlement Act Commencement Order 1995 (SR 1995/247).
-- Subsections (5) and (6) were inserted, as from 25 March 2005, by section 160 Ngati Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 51(3): inserted, on 15 November 1995, by section 35 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 51(4): inserted, on 15 November 1995, by section 35 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+- Section 51(5): inserted, on 25 March 2005, by section 160 of the Ngati Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 51(6): inserted, on 25 March 2005, by section 160 of the Ngati Awa Claims Settlement Act 2005 (2005 No 28).

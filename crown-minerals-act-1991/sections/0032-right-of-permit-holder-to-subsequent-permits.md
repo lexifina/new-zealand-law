@@ -10,21 +10,23 @@
 
 - **(5)** If a mining permit is to be granted in accordance with subsection (3) and—
 
-  - **(a)** The initial permit or any subsequent permit; or
+  - **(a)** the initial permit or any subsequent permit; or
 
-  - **(b)** In any case to which section 111 applies, the existing privilege—
+  - **(b)** in any case to which section 111 applies, the existing privilege—
 
   specified any condition to be included in such mining permit or in any subsequent privilege, right, or licence conferring a right to mine, as the case may be, that condition, unless the Minister and the grantee otherwise agree, shall be included in the mining permit; and no other or additional condition which modifies or conflicts with any condition so included shall be included in the mining permit without the consent of the holder of the mining permit.
 
 - **(6)** For the purposes of this section—
 
-  - **(a)** An exploration permit shall be deemed to be an exploration permit and a prospecting permit; and
+  - **(a)** an exploration permit shall be deemed to be an exploration permit and a prospecting permit; and
 
-  - **(b)** A mining permit shall be deemed to be a mining permit and an exploration permit and a prospecting permit.
+  - **(b)** a mining permit shall be deemed to be a mining permit and an exploration permit and a prospecting permit.
 
 - **(7)** The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned.
 
 ## History
 
-- Subsections (1) and (3) were amended, as from 28 September 1993, by sections 6(1) and (2) Crown Minerals Amendment Act 1993 (1993 No 139) by inserting the words and subsection (7),.
-- Subsection (5) was substituted, as from 28 September 1993, and subsection (7) inserted, as from 28 September 1993, by section 6(3) and (4) Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(1): amended, on 28 September 1993, by section 6(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(3): amended, on 28 September 1993, by section 6(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(5): substituted, on 28 September 1993, by section 6(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).

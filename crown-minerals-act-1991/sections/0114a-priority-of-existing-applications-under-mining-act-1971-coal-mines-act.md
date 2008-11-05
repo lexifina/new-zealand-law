@@ -2,11 +2,11 @@
 
 - **(1)** For the avoidance of doubt, where an application for—
 
-  - **(a)** A mining privilege under the Mining Act 1971; or
+  - **(a)** a mining privilege under the Mining Act 1971; or
 
-  - **(b)** A coal mining right under the Coal Mines Act 1971; or
+  - **(b)** a coal mining right under the Coal Mines Act 1971; or
 
-  - **(c)** A prospecting or mining licence under the Petroleum Act 1937—
+  - **(c)** a prospecting or mining licence under the Petroleum Act 1937—
 
   has been made, but not determined or withdrawn, before the date of commencement of this Act, that application shall have a right in priority over every applicant for a permit in respect of all or part of the same land, and in respect of a common mineral.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- This section was inserted, as from 28 September 1993, by section 21 Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 114: inserted, on 28 September 1993, by section 21 of the Crown Minerals Amendment Act 1993 (1993 No 139).

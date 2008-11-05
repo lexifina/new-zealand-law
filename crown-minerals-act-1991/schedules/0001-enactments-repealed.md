@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1 was repealed, as from 1 April 1993, by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
+- Schedule 1: repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).

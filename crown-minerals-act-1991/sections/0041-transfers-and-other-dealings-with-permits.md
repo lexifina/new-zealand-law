@@ -2,19 +2,19 @@
 
 - **(1)** In this section—
 
-  **Agreement** includes a contract or deed and an arrangement; but does not include an access arrangement
+  **agreement** includes a contract or deed and an arrangement; but does not include an access arrangement
 
-  **Transfer** includes assign.
+  **transfer** includes assign.
 
 - **(2)** No permit holder or any other person shall enter into an agreement (except by way of mortgage or other charge only) which—
 
-  - **(a)** Transfers a permit; or
+  - **(a)** transfers a permit; or
 
-  - **(b)** Creates any interest in or affecting any existing or future permit; or
+  - **(b)** creates any interest in or affecting any existing or future permit; or
 
-  - **(c)** Transfers or otherwise deals, either directly or indirectly, with any interest in or affecting any existing or future permit; or
+  - **(c)** transfers or otherwise deals, either directly or indirectly, with any interest in or affecting any existing or future permit; or
 
-  - **(d)** Imposes any obligation on the permit holder which relates to or affects the production of minerals from the land to which the permit relates or the proceeds of such production—
+  - **(d)** imposes any obligation on the permit holder which relates to or affects the production of minerals from the land to which the permit relates or the proceeds of such production—
 
   unless the agreement is entered into subject to the consent of the Minister and an application for such consent is made within 3 months after the date of the agreement.
 
@@ -43,8 +43,10 @@
 
 ## History
 
-- Subsection (7) was repealed, as from 21 August 2003, by section 8(a) Crown Minerals Amendment Act 2003 (2003 No 45).
-- Subsection (8) was amended, as from 21 August 2003, by section 8(b) Crown Minerals Amendment Act 2003 (2003 No 45) by omitting the words in respect of petroleum.
-- Subsection (9) was repealed, as from 21 August 2003, by section 8(c) Crown Minerals Amendment Act 2003 (2003 No 45).
-- Subsection (10)(b) was repealed, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61).
-- Subsections (10) to (13) were repealed, as from 21 August 2003, by section 8(c) Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 41(7): repealed, on 21 August 2003, by section 8(a) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 41(8): amended, on 21 August 2003, by section 8(b) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 41(9): repealed, on 21 August 2003, by section 8(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 41(10): repealed, on 21 August 2003, by section 8(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 41(11): repealed, on 21 August 2003, by section 8(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 41(12): repealed, on 21 August 2003, by section 8(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 41(13): repealed, on 21 August 2003, by section 8(c) of the Crown Minerals Amendment Act 2003 (2003 No 45).

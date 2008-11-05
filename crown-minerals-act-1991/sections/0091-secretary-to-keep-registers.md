@@ -4,11 +4,11 @@
 
 - **(2)** There shall be open to public inspection at the office of the Secretary, during ordinary office hours, on the payment of such fee as may be prescribed by regulations—
 
-  - **(a)** A copy of every permit granted under this Act and all changes thereto; and
+  - **(a)** a copy of every permit granted under this Act and all changes thereto; and
 
-  - **(b)** The register kept under subsection (1); and
+  - **(b)** the register kept under subsection (1); and
 
-  - **(c)** Such other documents as may from time to time be prescribed by regulations.
+  - **(c)** such other documents as may from time to time be prescribed by regulations.
 
 - **(3)** The Secretary shall keep such other registers as may be prescribed by regulations or as he or she considers necessary.
 

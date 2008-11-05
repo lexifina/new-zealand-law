@@ -6,11 +6,11 @@
 
 - **(3)** Notwithstanding subsections (1) and (2), no person may enter on land under either of those subsections without the written consent of the owner and occupier unless at least 10 working days' notice has been given to every owner and every occupier of the land of—
 
-  - **(a)** The date of intended entry; and
+  - **(a)** the date of intended entry; and
 
-  - **(b)** The type and duration of work to be carried out; and
+  - **(b)** the type and duration of work to be carried out; and
 
-  - **(c)** A telephone number in New Zealand of the person who intends to enter the land.
+  - **(c)** a telephone number in New Zealand of the person who intends to enter the land.
 
 - **(4)** Every person who enters land under this section shall, if required by any owner or occupier to do so, produce a copy of the authorisation or permit which gives the right of entry under this section.
 

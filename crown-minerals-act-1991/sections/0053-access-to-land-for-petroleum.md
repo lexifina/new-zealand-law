@@ -4,6 +4,6 @@
 
 - **(2)** The holder of a permit in respect of petroleum shall not prospect, explore, or mine on or in land to which his or her permit relates otherwise than in accordance with an access arrangement—
 
-  - **(a)** Agreed in writing between the permit holder and each owner and occupier of the land; or
+  - **(a)** agreed in writing between the permit holder and each owner and occupier of the land; or
 
-  - **(b)** Determined by an arbitrator in accordance with this Act.
+  - **(b)** determined by an arbitrator in accordance with this Act.

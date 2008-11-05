@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 111A was inserted, as from 21 August 2003, by section 23 Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 111A: inserted, on 21 August 2003, by section 23 of the Crown Minerals Amendment Act 2003 (2003 No 45).

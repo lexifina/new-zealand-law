@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 25A was inserted, as from 21 August 2003, by section 4 Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 25A: inserted, on 21 August 2003, by section 4 of the Crown Minerals Amendment Act 2003 (2003 No 45).

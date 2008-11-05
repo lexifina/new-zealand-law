@@ -10,15 +10,15 @@
 
 - **(5)** Where a permit is surrendered in whole or in part and payments have been made to the Crown under the permit or under this Part, the permit holder shall be entitled to a refund of so much of the payments as have been made in respect of—
 
-  - **(a)** The remaining part of the period subsequent to the date of the surrender; and
+  - **(a)** the remaining part of the period subsequent to the date of the surrender; and
 
-  - **(b)** The land surrendered.
+  - **(b)** the land surrendered.
 
 - **(6)** The surrender of a permit shall not release the permit holder from any liability in respect of—
 
-  - **(a)** The permit up to the date of the surrender; and
+  - **(a)** the permit up to the date of the surrender; and
 
-  - **(b)** Any act under the permit up to the date of surrender giving rise to a cause of action.
+  - **(b)** any act under the permit up to the date of surrender giving rise to a cause of action.
 
 - **(7)** If a permit is being surrendered in part only, the form of surrender shall be accompanied by a plan that has the land in respect of which part of the permit is being surrendered clearly delineated and identified on it.
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Subsection (9A) was inserted, as from 21 August 2003, by section 7 Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 40(9A): inserted, on 21 August 2003, by section 7 of the Crown Minerals Amendment Act 2003 (2003 No 45).

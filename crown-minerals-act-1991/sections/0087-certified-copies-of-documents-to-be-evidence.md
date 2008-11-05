@@ -6,6 +6,6 @@
 
 ## History
 
-- The heading to section 87 was amended, as from 21 August 2003, by section 15(1) Crown Minerals Amendment Act 2003 (2003 No 45) by omitting the words *permits, certificates, and other*.
-- Subsection (1) was amended, as from 21 August 2003, by section 15(2) Crown Minerals Amendment Act 2003 (2003 No 45) by omitting the words permit or other.
-- Subsection (2) was amended, as from 21 August 2003, by section 15(3) Crown Minerals Amendment Act 2003 (2003 No 45) by omitting the words original permit or other.
+- Section 87 heading: amended, on 21 August 2003, by section 15(1) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 87(1): amended, on 21 August 2003, by section 15(2) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 87(2): amended, on 21 August 2003, by section 15(3) of the Crown Minerals Amendment Act 2003 (2003 No 45).

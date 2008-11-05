@@ -4,13 +4,13 @@
 
 - **(2)** Every person commits an offence against this Act who contravenes, or permits a contravention of, any of the following:
 
-  - **(a)** Section 33, which relates to compliance with permit conditions and with this Act:
+  - **(a)** section 33, which relates to compliance with permit conditions and with this Act:
 
-  - **(b)** Section 49(5), which relates to entering land and carrying out an activity other than minimum impact activity:
+  - **(b)** section 49(5), which relates to entering land and carrying out an activity other than minimum impact activity:
 
-  - **(c)** Section 77, which relates to contravening the conditions of a right of access:
+  - **(c)** section 77, which relates to contravening the conditions of a right of access:
 
-  - **(d)** Section 94, which relates to persons administering this Act holding a pecuniary interest in a mining permit.
+  - **(d)** section 94, which relates to persons administering this Act holding a pecuniary interest in a mining permit.
 
 - **(3)** Every person commits an offence against this Act who wilfully obstructs, hinders, resists, or deceives any person in the execution of any powers conferred on that person by or under this Act.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (4) was amended, as from 28 September 1993, by section 15 Crown Minerals Amendment Act 1993 (1993 No 139) by substituting the word Secretary for the words local authority or consent authority.
+- Section 100(4): amended, on 28 September 1993, by section 15 of the Crown Minerals Amendment Act 1993 (1993 No 139).

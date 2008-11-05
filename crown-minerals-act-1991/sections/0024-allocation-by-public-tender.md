@@ -4,13 +4,13 @@
 
 - **(2)** Every notice for the purposes of subsection (1) shall specify—
 
-  - **(a)** The type of permit offered; and
+  - **(a)** the type of permit offered; and
 
-  - **(b)** The land and minerals to which the permit relates; and
+  - **(b)** the land and minerals to which the permit relates; and
 
-  - **(c)** The manner in which tenders must be submitted, and the time by which tenders must be received by the Minister, in order for such tenders to be valid; and
+  - **(c)** the manner in which tenders must be submitted, and the time by which tenders must be received by the Minister, in order for such tenders to be valid; and
 
-  - **(d)** The conditions to which any permit granted pursuant to the tender will be subject.
+  - **(d)** the conditions to which any permit granted pursuant to the tender will be subject.
 
 - **(3)** The Minister shall not accept any tender which does not comply in a material way with the requirements of the notice.
 

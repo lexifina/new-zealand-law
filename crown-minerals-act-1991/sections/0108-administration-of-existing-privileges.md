@@ -2,9 +2,9 @@
 
 - **(1)** Notwithstanding section 107(1)(c) but subject to section 109, the functions, powers, and duties—
 
-  - **(a)** That, before the commencement of this Act, would have been exercisable by the Minister of Energy in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
+  - **(a)** that, before the commencement of this Act, would have been exercisable by the Minister of Energy in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
 
-  - **(b)** That concern matters that are within the functions of a local authority under section 30 or section 31 of the Resource Management Act 1991—
+  - **(b)** that concern matters that are within the functions of a local authority under section 30 or section 31 of the Resource Management Act 1991—
 
   shall be exercisable by the appropriate consent authority within the meaning of that Act; and the provisions of the Act relating to the existing privilege, with all necessary modifications, shall apply accordingly.
 
@@ -22,9 +22,9 @@
 
 - **(8)** Notwithstanding section 107(1)(c) of this Act or section 4 of the Health and Safety in Employment Act 1992, the functions, powers, and duties that—
 
-  - **(a)** Before the commencement of the Health and Safety in Employment Act 1992, would have been exercisable by any person in respect of an existing privilege; and
+  - **(a)** before the commencement of the Health and Safety in Employment Act 1992, would have been exercisable by any person in respect of an existing privilege; and
 
-  - **(b)** Concern matters that are within the functions, powers, and duties of an Inspector holding office under section 29(1) of that Act—
+  - **(b)** concern matters that are within the functions, powers, and duties of an Inspector holding office under section 29(1) of that Act—
 
   shall be exercisable by such an Inspector; and the provisions of that Act relating to the existing privilege, with all the necessary modifications, shall apply accordingly.
 
@@ -38,8 +38,7 @@
 
 ## History
 
-- Section 108 was substituted by section 2(1) Crown Minerals Amendment Act 1991 (1991 No 102).
-- The words Environment Court in subsection (2) were substituted, as from 2 September 1996, for the words Planning Tribunal pursuant to section 6(2)(a) Resource Management Amendment Act 1996 (1996 No 160).
-- The words Environment Court in subsection (2) were substituted, as from 2 September 1996, for the words Tribunal pursuant to section 6(2)(a) Resource Management Amendment Act 1996 (1996 No 160).
-- Subsection (8) was inserted by section 17(1) Crown Minerals Amendment Act 1993 (1993 No 139). This amendment came into effect on 1 April 1993 pursuant to section 17(2) of that Act.
-- Subsection (9) was inserted, as from 21 August 2003, by section 21 Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 108: substituted by section 2(1) of the Crown Minerals Amendment Act 1991 (1991 No 102).
+- Section 108(2): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 108(8): inserted, on 1 April 1993, by section 17(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 108(9): inserted, on 21 August 2003, by section 21 of the Crown Minerals Amendment Act 2003 (2003 No 45).
