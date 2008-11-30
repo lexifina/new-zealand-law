@@ -232,7 +232,7 @@ The service provider for every licensed early childhood service must keep, and m
 
   - **(b)** in the case of an offence under subsection (2)(b) or (c), by a fine not exceeding $200.
 
-- **(4)** This section is subject to section 3190.
+- **(4)** This section is subject to section 319O.
 
 ## 316: Certain service providers may be licensed
 

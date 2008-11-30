@@ -2,7 +2,7 @@
 
 *Made under s 60*
 
-### 1: Amendments to other Acts
+### Part 1: Amendments to other Acts
 
 ### Copyright Act 1994 (1994 No 143)
 
@@ -36,7 +36,7 @@ Heading to section 7A: omit *early childhood centres* and substitute *early chil
 
 Section 7A: omit early childhood centre wherever it appears and substitute in each case early childhood education and care centre.
 
-### 2: Amendments to regulations
+### Part 2: Amendments to regulations
 
 ### Building Regulations 1992 (SR 1992/150)
 
