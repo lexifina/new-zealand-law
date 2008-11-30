@@ -92,9 +92,7 @@
 
 > Distributor: this definition was substituted, as from 11 December 2003, by section 3(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
-  **early childhood centre** has the meaning given to it by section 308(1) of the Education Act 1989
-
-> early childhood centre: this definition was inserted, as from 11 December 2003, by section 3(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
+  **early childhood education and care centre** has the meaning given to it by section 309 of the Education Act 1989.
 
   **Employee** means any person of any age employed under a contract of service by an employer to do any work for hire or reward
 
@@ -490,6 +488,8 @@
 
 ## History
 
+- Section 2(1) *early childhood centre*: repealed, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 2(1) *early childhood education and care centre*: inserted, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 2(1) *manufacturer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Manufacturer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OD 7 of the Income Tax Act 1994 for the words section 8 of the Income Tax Act 1976.
 - Manufacturer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.

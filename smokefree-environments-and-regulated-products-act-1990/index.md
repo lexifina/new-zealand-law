@@ -18,7 +18,7 @@
 - [Section 6: Dedicated smoking rooms in hospital care institutions, residential disability care institutions, and rest homes](sections/0006-dedicated-smoking-rooms-in-hospital-care-institutions-residential-disa.md)
 - [Section 6A: Smoking in prison cells](sections/0006a-smoking-in-prison-cells.md)
 - [Section 7: Duties of employer](sections/0007-duties-of-employer.md) *(repealed)*
-- [Section 7A: Smoking prohibited at schools and early childhood centres](sections/0007a-smoking-prohibited-at-schools-and-early-childhood-centres.md)
+- [Section 7A: Smoking prohibited at schools and early childhood education and care centres](sections/0007a-smoking-prohibited-at-schools-and-early-childhood-education-and-care-c.md)
 - [Section 8: Smoking prohibition on aircraft](sections/0008-smoking-prohibition-on-aircraft.md)
 - [Section 9: Smoking restricted in passenger service vehicles](sections/0009-smoking-restricted-in-passenger-service-vehicles.md)
 - [Section 10: Application of Act to ships](sections/0010-application-of-act-to-ships.md)

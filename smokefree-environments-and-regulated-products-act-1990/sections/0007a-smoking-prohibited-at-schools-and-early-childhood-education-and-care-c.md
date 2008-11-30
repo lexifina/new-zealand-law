@@ -1,4 +1,4 @@
-# Section 7A: Smoking prohibited at schools and early childhood centres
+# Section 7A: Smoking prohibited at schools and early childhood education and care centres
 
 - **(1)** The managers of school premises or premises to which subsection (4) applies must take all reasonably practicable steps to ensure that—
 
@@ -18,15 +18,15 @@
 
 - **(3)** The occupier of premises that are neither school premises nor premises to which subsection (4) applies must take all reasonably practicable steps to ensure that no person smokes within any area of the premises (whether an internal area or an open area) that—
 
-  - **(a)** is being used as an early childhood centre; or
+  - **(a)** is being used as an early childhood education and care centre; or
 
-  - **(b)** is so situated and ventilated that smoke from people smoking in it is likely to enter another area of the premises that is being used as an early childhood centre.
+  - **(b)** is so situated and ventilated that smoke from people smoking in it is likely to enter another area of the premises that is being used as an early childhood education and care centre.
 
 - **(4)** This subsection applies to premises—
 
-  - **(a)** that are used exclusively or primarily as an early childhood centre; or
+  - **(a)** that are used exclusively or primarily as an early childhood education and care centre; or
 
-  - **(b)** that are facilities, grounds, structures, or other premises, controlled and managed by the managers of premises that are used exclusively or primarily as an early childhood centre, and used exclusively or primarily for—
+  - **(b)** that are facilities, grounds, structures, or other premises, controlled and managed by the managers of premises that are used exclusively or primarily as an early childhood education and care centre, and used exclusively or primarily for—
 
     - **(i)** the enjoyment, recreation, or relaxation of the children attending the centre; or
 
@@ -35,3 +35,8 @@
 ## History
 
 - Section 7A was inserted, as from 1 January 2004, by section 6(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 7A heading: amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(3)(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)(a): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 7A(4)(b): amended, on 1 December 2008, by section 60(1) of the Education Amendment Act 2006 (2006 No 19).
