@@ -435,7 +435,7 @@
 
 ### Part 11: Miscellaneous
 
-- [Section 139A: No corporal punishment in early childhood centres or registered schools](sections/0139a-no-corporal-punishment-in-early-childhood-centres-or-registered-school.md)
+- [Section 139A: No corporal punishment in early childhood services or registered schools](sections/0139a-no-corporal-punishment-in-early-childhood-services-or-registered-schoo.md)
 - [Section 139B: Building Act 2004](sections/0139b-building-act-2004.md)
 - [Section 139C: Offence of insulting, abusing, or intimidating staff](sections/0139c-offence-of-insulting-abusing-or-intimidating-staff.md)
 - [Section 139D: School transport](sections/0139d-school-transport.md)
@@ -991,63 +991,99 @@
 - [Section 307C: Ministry may carry out information matching of student loan information](sections/0307c-ministry-may-carry-out-information-matching-of-student-loan-informatio.md) *(repealed)*
 - [Section 307D: Details of academic performance](sections/0307d-details-of-academic-performance.md)
 
-### Part 26: Early childhood education, and home-based care
+### Part 26: Early childhood education and care
+
+> Part 26: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 
 > Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).
 
-- [Section 308: Interpretation](sections/0308-interpretation.md)
+> Heading: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: repealed, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: repealed, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: repealed, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+> Heading: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+
+
+*Interpretation*
+
+- [Section 308: Overview](sections/0308-overview.md)
 
 *Funding*
 
-- [Section 309: Bulk funding of chartered services](sections/0309-bulk-funding-of-chartered-services.md)
-- [Section 310: Loans to chartered services](sections/0310-loans-to-chartered-services.md)
-- [Section 311: Administrative requirements](sections/0311-administrative-requirements.md)
-- [Section 311A: Grants to licence-exempt centres](sections/0311a-grants-to-licence-exempt-centres.md)
-- [Section 311B: Reporting requirements if grant paid to licence-exempt centre](sections/0311b-reporting-requirements-if-grant-paid-to-licence-exempt-centre.md)
+- [Section 309: Interpretation](sections/0309-interpretation.md)
+- [Section 310: Meaning of early childhood education and care centre](sections/0310-meaning-of-early-childhood-education-and-care-centre.md)
+
+*Funding*
+
+- [Section 311: Funding of certain early childhood services and certificated playgroups](sections/0311-funding-of-certain-early-childhood-services-and-certificated-playgroup.md)
+- [Section 311A: Grants to licence-exempt centres](sections/0311a-grants-to-licence-exempt-centres.md) *(repealed)*
+- [Section 311B: Reporting requirements if grant paid to licence-exempt centre](sections/0311b-reporting-requirements-if-grant-paid-to-licence-exempt-centre.md) *(repealed)*
 
 *Charters*
 
-- [Section 312: Approval of charters](sections/0312-approval-of-charters.md)
-- [Section 313: Effect of charter](sections/0313-effect-of-charter.md)
+- [Section 312: Loans to licensed early childhood services](sections/0312-loans-to-licensed-early-childhood-services.md)
+
+*Administration and curriculum*
+
+- [Section 313: Administrative requirements](sections/0313-administrative-requirements.md)
 - [Section 314: Curriculum framework](sections/0314-curriculum-framework.md)
-- [Section 315: Police vetting of non-teaching and unregistered employees at early childhood services](sections/0315-police-vetting-of-non-teaching-and-unregistered-employees-at-early-chi.md)
-- [Section 315AA: Police vetting of contractors and their employees who work at early childhood services](sections/0315aa-police-vetting-of-contractors-and-their-employees-who-work-at-early-ch.md)
-- [Section 315AB: Internal procedures relating to police vets](sections/0315ab-internal-procedures-relating-to-police-vets.md)
-- [Section 315A: Payment of fees for attendance of children at kindergartens](sections/0315a-payment-of-fees-for-attendance-of-children-at-kindergartens.md)
+
+*Licensing and certification provisions*
+
+- [Section 315: Service providers operating early childhood education and care centres to be licensed](sections/0315-service-providers-operating-early-childhood-education-and-care-centres.md)
+- [Section 315AA: Police vetting of contractors and their employees who work at early childhood services](sections/0315aa-police-vetting-of-contractors-and-their-employees-who-work-at-early-ch.md) *(repealed)*
+- [Section 315AB: Internal procedures relating to police vets](sections/0315ab-internal-procedures-relating-to-police-vets.md) *(repealed)*
+- [Section 315A: Payment of fees for attendance of children at kindergartens](sections/0315a-payment-of-fees-for-attendance-of-children-at-kindergartens.md) *(repealed)*
 
 *Licensing of early childhood centres, etc*
 
-- [Section 316: Early childhood centres to be licensed](sections/0316-early-childhood-centres-to-be-licensed.md)
+- [Section 316: Certain service providers may be licensed](sections/0316-certain-service-providers-may-be-licensed.md)
 - [Section 317: Regulations relating to licensing](sections/0317-regulations-relating-to-licensing.md)
-- [Section 318: Powers of entry and inspection of early childhood centres](sections/0318-powers-of-entry-and-inspection-of-early-childhood-centres.md)
+- [Section 318: Playgroups may be certificated](sections/0318-playgroups-may-be-certificated.md)
 - [Section 319: Regulations relating to certification of playgroups](sections/0319-regulations-relating-to-certification-of-playgroups.md)
 
 *Powers of entry and inspection*
 
-- [Section 319A: Parent's right of entry](sections/0319a-parent-s-right-of-entry.md) *(repealed)*
-- [Section 319B: Powers of entry and inspection without warrant](sections/0319b-powers-of-entry-and-inspection-without-warrant.md) *(repealed)*
-- [Section 319C: Powers of entry and inspection with warrant](sections/0319c-powers-of-entry-and-inspection-with-warrant.md) *(repealed)*
+- [Section 319A: Parent's right of entry](sections/0319a-parent-s-right-of-entry.md)
+- [Section 319B: Powers of entry and inspection without warrant](sections/0319b-powers-of-entry-and-inspection-without-warrant.md)
+- [Section 319C: Powers of entry and inspection with warrant](sections/0319c-powers-of-entry-and-inspection-with-warrant.md)
 
 *Police vetting of employees*
 
-- [Section 319D: Police vetting of non-teaching and unregistered employees at licensed early childhood services](sections/0319d-police-vetting-of-non-teaching-and-unregistered-employees-at-licensed.md) *(repealed)*
-- [Section 319E: Police vetting of contractors and their employees who work at licensed early childhood services](sections/0319e-police-vetting-of-contractors-and-their-employees-who-work-at-licensed.md) *(repealed)*
-- [Section 319F: Internal procedures relating to police vets](sections/0319f-internal-procedures-relating-to-police-vets.md) *(repealed)*
+- [Section 319D: Police vetting of non-teaching and unregistered employees at licensed early childhood services](sections/0319d-police-vetting-of-non-teaching-and-unregistered-employees-at-licensed.md)
+- [Section 319E: Police vetting of contractors and their employees who work at licensed early childhood services](sections/0319e-police-vetting-of-contractors-and-their-employees-who-work-at-licensed.md)
+- [Section 319F: Internal procedures relating to police vets](sections/0319f-internal-procedures-relating-to-police-vets.md)
 
 *Miscellaneous*
 
-- [Section 319G: Offence of insulting, abusing, or intimidating staff](sections/0319g-offence-of-insulting-abusing-or-intimidating-staff.md) *(repealed)*
-- [Section 319H: Offence of obstructing power of entry](sections/0319h-offence-of-obstructing-power-of-entry.md) *(repealed)*
-- [Section 319I: Payment of fees for attendance of children at kindergartens](sections/0319i-payment-of-fees-for-attendance-of-children-at-kindergartens.md) *(repealed)*
-- [Section 319J: Centres situated on property owned by the Crown](sections/0319j-centres-situated-on-property-owned-by-the-crown.md) *(repealed)*
+- [Section 319G: Offence of insulting, abusing, or intimidating staff](sections/0319g-offence-of-insulting-abusing-or-intimidating-staff.md)
+- [Section 319H: Offence of obstructing power of entry](sections/0319h-offence-of-obstructing-power-of-entry.md)
+- [Section 319I: Payment of fees for attendance of children at kindergartens](sections/0319i-payment-of-fees-for-attendance-of-children-at-kindergartens.md)
+- [Section 319J: Centres situated on property owned by the Crown](sections/0319j-centres-situated-on-property-owned-by-the-crown.md)
 
 *Transitional provisions*
 
-- [Section 319K: Existing early childhood centres deemed to be licensed](sections/0319k-existing-early-childhood-centres-deemed-to-be-licensed.md) *(repealed)*
-- [Section 319L: Existing chartered care arrangers deemed to be licensed](sections/0319l-existing-chartered-care-arrangers-deemed-to-be-licensed.md) *(repealed)*
-- [Section 319M: Funding conditions during transitional period](sections/0319m-funding-conditions-during-transitional-period.md) *(repealed)*
-- [Section 319N: Existing regulations preserved](sections/0319n-existing-regulations-preserved.md) *(repealed)*
-- [Section 319O: Licence-exempt centres may continue](sections/0319o-licence-exempt-centres-may-continue.md) *(repealed)*
+- [Section 319K: Existing early childhood centres deemed to be licensed](sections/0319k-existing-early-childhood-centres-deemed-to-be-licensed.md)
+- [Section 319L: Existing chartered care arrangers deemed to be licensed](sections/0319l-existing-chartered-care-arrangers-deemed-to-be-licensed.md)
+- [Section 319M: Funding conditions during transitional period](sections/0319m-funding-conditions-during-transitional-period.md)
+- [Section 319N: Existing regulations preserved](sections/0319n-existing-regulations-preserved.md)
+- [Section 319O: Licence-exempt centres may continue](sections/0319o-licence-exempt-centres-may-continue.md)
 
 ### Part 27: Recognition and funding of other services
 

@@ -12,7 +12,7 @@
 
   - **(b)** authorise the Minister, after consultation with those organisations that appear to the Minister to be representative of persons likely to be substantially affected by these regulations, to prescribe criteria to be used by the Secretary to assess compliance with the minimum standards imposed by these regulations:
 
-  - **(c)** require the Secretary to publish a notice in the *Gazette* —
+  - **(c)** require the Secretary to publish a notice in the *Gazette*—
 
     - **(i)** stating that criteria referred to in paragraph (b) have been prescribed; and
 
@@ -54,4 +54,5 @@
 
 ## History
 
+- Section 317: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).

@@ -16,13 +16,7 @@ In this Part of this Act and Schedule 7 to this Act, unless the context otherwis
 
 > Early childhood education and care service: paragraphs (a) and (b) of this definition were substituted, as from 17 May 2006, by section 17(1) Education Amendment Act 2006 (2006 No 19).
 
-**Early childhood service** means—
-
-- **(a)** a chartered service, as defined in section 308; and
-
-- **(b)** an early childhood centre licensed under section 317
-
-> Early childhood service: this definition was inserted, as from 1 February 2002, by section 25(1) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(a) Education Standards Act Commencement Order 2001 (SR 2001/384).
+**early childhood service** means a licensed early childhood service (as defined in section 309)
 
 **Employer** means any 1 of the following who employs, or intends to employ, 1 or more teachers or authorised persons in a teaching position
 
@@ -30,15 +24,11 @@ In this Part of this Act and Schedule 7 to this Act, unless the context otherwis
 
 - **(b)** the managers of a school registered under section 35A:
 
-- **(c)** the management of an early childhood education and care service
+- **(c)** the person or body who appoints staff at an early childhood education and care service:
 
 - **(d)** the Secretary, in his or her capacity as an employer under section 91N
 
-> Employer: this definition was inserted, as from 1 February 2002, by section 25(1) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(a) Education Standards Act Commencement Order 2001 (SR 2001/384).
-
-**Free kindergarten** means an early childhood centre (as defined in section 308) controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens.
-
-> Free kindergarten: this definition was inserted, as from 1 February 2002, by section 25(1) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(a) Education Standards Act Commencement Order 2001 (SR 2001/384).
+**Free kindergarten** means an early childhood education and care centre (as defined in section 309) controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens.
 
 **General education system** means the system of education provided in—
 
@@ -133,3 +123,12 @@ satisfactorily completed by the person during the 5 years before that time
 **Teachers Council** means the New Zealand Teachers Council established under Part 10A.
 
 > Teachers Council: this definition was inserted, as from 1 February 2002, by section 25(5) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(a) Education Standards Act Commencement Order 2001 (SR 2001/384).
+
+## History
+
+- Section 120 *early childhood service*: substituted, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Early childhood service: this definition was inserted, as from 1 February 2002, by section 25(1) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(a) Education Standards Act Commencement Order 2001 (SR 2001/384).
+- Employer: this definition was inserted, as from 1 February 2002, by section 25(1) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(a) Education Standards Act Commencement Order 2001 (SR 2001/384).
+- Section 120 *employer* paragraph (c): substituted, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Free kindergarten: this definition was inserted, as from 1 February 2002, by section 25(1) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(a) Education Standards Act Commencement Order 2001 (SR 2001/384).
+- Section 120 *free kindergarten*: amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).

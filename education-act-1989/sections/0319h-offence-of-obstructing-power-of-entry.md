@@ -1,3 +1,7 @@
 # Section 319H: Offence of obstructing power of entry
 
-*[not-in-force]*
+Every person commits an offence, and is liable on summary conviction to a fine not exceeding $2,000, who obstructs, hinders, resists, or deceives any person exercising or attempting to exercise a power of entry conferred by section 319A, 319B, or 319C.
+
+## History
+
+- Section 319H: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

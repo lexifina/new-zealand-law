@@ -38,6 +38,7 @@
 
 ## History
 
+- Section 319: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
 - Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).
 - Subsection (1)(d) and (e) was repealed, as from 19 December 1998, by section 55(1) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.
-- Subsections (2) and (3) were inserted, as from 19 December 1998, by section 55(2) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes. Part 26 (comprising sections 308 to 319) is to be substituted by a new Part 26 (comprising sections 308 to 319O), as from a date to be appointed by Order in Council, by section 53 Education Amendment Act 2006 (2006 No 19). See section 2(3) of that Act as to the new sections 314(1) to (4), 317, and 319 of this Act coming into force as from 17 May 2006.
+- Subsections (2) and (3) were inserted, as from 19 December 1998, by section 55(2) Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.
