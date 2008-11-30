@@ -2,7 +2,7 @@
 
 - **(1)** A local authority must keep and maintain a rates record for each rating unit in its district that clearly shows—
 
-  - **(a)** the amount of the ratepayer's liability for rates in respect of that unit; and
+  - **(a)** the amount of the ratepayer’s liability for rates in respect of that unit; and
 
   - **(b)** any information required under section 117K(2) that relates to the unit.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 28 June 2006, by section 7 Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+- Section 37(1): substituted, on 28 June 2006, by section 7 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

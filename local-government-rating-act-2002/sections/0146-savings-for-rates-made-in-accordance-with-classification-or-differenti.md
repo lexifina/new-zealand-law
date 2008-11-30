@@ -1,6 +1,6 @@
 # Section 146: Savings for rates made in accordance with classification or differential systems
 
-- **(1)** This section applies if, in the year commencing on 1 July 2002, a local authority makes and levies a rate—
+- **(1)** This section applies if, in the year commencing on 1 July 2002, a local authority makes and levies a rate—
 
   - **(a)** in accordance with a classification list, under section 92(1) of the Rating Powers Act 1988; or
 

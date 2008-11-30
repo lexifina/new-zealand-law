@@ -1,6 +1,6 @@
 # Section 96: Person actually using land liable for rates
 
-- **(1)** A person actually using Maori freehold land in multiple ownership that is not vested in a trustee is liable for the rates on that land.
+- **(1)** A person actually using Māori freehold land in multiple ownership that is not vested in a trustee is liable for the rates on that land.
 
 - **(2)** For the purposes of this Part, **person actually using land** means a person who, alone or with others,—
 

@@ -4,4 +4,4 @@ If the District Court is satisfied that section 77 has been complied with, it ma
 
 - **(a)** declare the land to be abandoned; and
 
-- **(b)** authorise the local authority to sell or lease the land under sections 79 to 83, subject to any advertising requirements that the Court thinks appropriate.
+- **(b)** authorise the local authority to sell or lease the land under sections 79 to 83, subject to any advertising requirements that the court thinks appropriate.

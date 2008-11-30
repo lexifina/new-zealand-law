@@ -8,4 +8,4 @@
 
 - **(4)** This section applies to a charging order made under this Act or under the Rating Powers Act 1988.
 
-- **(5)** This section and sections 67 to 83 do not apply to Maori freehold land or to the rates payable in respect of Maori freehold land.
+- **(5)** This section and sections 67 to 83 do not apply to Māori freehold land or to the rates payable in respect of Māori freehold land.

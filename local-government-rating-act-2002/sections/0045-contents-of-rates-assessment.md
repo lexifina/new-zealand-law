@@ -28,7 +28,7 @@
 
   - **(k)** the total amount of rates payable on the rating unit for the financial year:
 
-  - **(l)** whether or not the local authority has a remission policy, a postponement policy, or a rates relief policy for Maori freehold land and, if so, a brief description of the criteria for rates relief under each policy:
+  - **(l)** whether or not the local authority has a remission policy, a postponement policy, or a rates relief policy for Māori freehold land and, if so, a brief description of the criteria for rates relief under each policy:
 
   - **(m)** the methods by which rates may be paid and the date or, if the rates are payable by instalments, the dates by which specified amounts must be paid:
 
@@ -52,7 +52,7 @@
 
     - **(ii)** object to any of the information included in the rating information database and rates records.
 
-- **(1A)** If the ratepayer has elected to make a lump sum contribution to a local authority's capital project, the rates assessment must also identify the targeted rates for the financial year for which, as a result of the election, no liability attaches to the rating unit.
+- **(1A)** If the ratepayer has elected to make a lump sum contribution to a local authority’s capital project, the rates assessment must also identify the targeted rates for the financial year for which, as a result of the election, no liability attaches to the rating unit.
 
 - **(2)** A rates assessment may include any other information that the local authority thinks fit.
 
@@ -66,5 +66,5 @@
 
 ## History
 
-- Subsection (1)(g) was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Subsection (1A) was inserted, as from 28 June 2006, by section 9 Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+- Section 45(1)(g): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 45(1A): inserted, on 28 June 2006, by section 9 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

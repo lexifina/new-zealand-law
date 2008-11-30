@@ -2,7 +2,7 @@
 
 - **(1)** An order made under section 116 may—
 
-  - **(a)** apply to specified Maori freehold land or to any specified class of that land; and
+  - **(a)** apply to specified Māori freehold land or to any specified class of that land; and
 
   - **(b)** release the persons liable from liability for rates that were unpaid before the order was made.
 

@@ -1,6 +1,6 @@
 # Section 113: Notation and registration of discharge
 
-- **(1)** If a discharge of a charging order is granted under section 112, the Registrar of the Maori Land Court must endorse the charging order,—
+- **(1)** If a discharge of a charging order is granted under section 112, the Registrar of the Māori Land Court must endorse the charging order,—
 
   - **(a)** if the discharge relates to the full amount of the unpaid rates, as being discharged in full; and
 

@@ -1,6 +1,6 @@
 # Section 99: Application for charging order
 
-- **(1)** If the rates payable on rateable Maori freehold land are unpaid 6 months after the due date, the local authority may apply to the Maori Land Court for an order charging the unpaid rates against the land.
+- **(1)** If the rates payable on rateable Māori freehold land are unpaid 6 months after the due date, the local authority may apply to the Māori Land Court for an order charging the unpaid rates against the land.
 
 - **(2)** No application under subsection (1) may be made for an order charging a sum of less than $50.
 

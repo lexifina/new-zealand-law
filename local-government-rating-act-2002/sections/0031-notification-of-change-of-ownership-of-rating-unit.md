@@ -8,7 +8,7 @@
 
   - **(b)** in the case of a sale, the sale price.
 
-- **(3)** If a person becomes the owner of a rating unit by the operation of law (including the creation of a joint family home), the person must, within 1 month after the registration of the instrument under which the person became the owner, or 1 of the owners of the unit, notify the relevant local authority of the following matters:
+- **(3)** If a person becomes the owner of a rating unit by the operation of law (including the creation of a joint family home), the person must, within 1 month after the registration of the instrument under which the person became the owner, or one of the owners of the unit, notify the relevant local authority of the following matters:
 
   - **(a)** that he or she is the owner of the rating unit:
 

@@ -1,8 +1,8 @@
-# Section 100: Matters that must be taken into account by Maori Land Court
+# Section 100: Matters that must be taken into account by Māori Land Court
 
-- **(1)** In a hearing by the Maori Land Court of an application made under section 99, the Maori Land Court must have regard to—
+- **(1)** In a hearing by the Māori Land Court of an application made under section 99, the Māori Land Court must have regard to—
 
-  - **(a)** the area and location of Maori freehold land in respect of which rates are unpaid; and
+  - **(a)** the area and location of Māori freehold land in respect of which rates are unpaid; and
 
   - **(b)** the name of any person actually using all or part of the rating unit during the period that the rates were unpaid; and
 

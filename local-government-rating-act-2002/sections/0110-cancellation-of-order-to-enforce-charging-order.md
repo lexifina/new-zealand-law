@@ -1,6 +1,6 @@
 # Section 110: Cancellation of order to enforce charging order
 
-The Maori Land Court must cancel an order made under section 108(2) if, within 2 months after the making of that order, an owner of the land satisfies the Court that—
+The Māori Land Court must cancel an order made under section 108(2) if, within 2 months after the making of that order, an owner of the land satisfies the court that—
 
 - **(a)** all outstanding rates have been paid; and
 

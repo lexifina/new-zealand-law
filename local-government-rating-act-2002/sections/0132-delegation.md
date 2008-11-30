@@ -10,8 +10,8 @@
 
   - **(a)** the power to delegate; or
 
-  - **(b)** a function, power, or duty conferred by subpart 2 of Part 1 or subpart 1 of Part 5.
+  - **(b)** a function, power, or duty conferred by subpart 2 of Part 1 or subpart 1 of Part 5.
 
 ## History
 
-- Subsection (1)(a) was amended, as from 7 July 2004, by section 9 Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words chief executive officer for the words principal administrative officer.
+- Section 132(1)(a): amended, on 7 July 2004, by section 9 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

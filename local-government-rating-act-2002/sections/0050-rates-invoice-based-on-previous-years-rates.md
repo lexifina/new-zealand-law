@@ -1,4 +1,4 @@
-# Section 50: Rates invoice based on previous year's rates
+# Section 50: Rates invoice based on previous year’s rates
 
 - **(1)** A local authority may deliver a rates invoice for not more than 25% of the rates that are payable in the previous year if it is not able to deliver a rates assessment at least 14 days before—
 

@@ -14,4 +14,4 @@
 
     - **(iii)** all rates due on the unit up to the date of payment; and
 
-    - **(iv)** the Registrar's charges.
+    - **(iv)** the Registrar’s charges.

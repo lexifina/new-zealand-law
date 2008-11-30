@@ -2,7 +2,7 @@
 
 *Made under ss 117E(1), 117G(2)*
 
-### 1: Matters to be included in capital project funding plan
+### Part 1: Matters to be included in capital project funding plan
 
 A capital project funding plan must—
 
@@ -64,11 +64,11 @@ A capital project funding plan must—
 
     - **(B)** how the recalculation would be made; and
 
-    - **(C)** how any refunds or further contributions (as the case may he) would be dealt with; and
+    - **(C)** how any refunds or further contributions (as the case may be) would be dealt with; and
 
 - **(h)** state the proposed date that the funding plan will expire (which must not be a date that is earlier than the date on which the total costs of the project have been paid).
 
-### 2: Matters to be included in invitation to make lump sum contribution
+### Part 2: Matters to be included in invitation to make lump sum contribution
 
 An invitation must—
 
@@ -112,4 +112,4 @@ An invitation must—
 
 ## History
 
-- Schedule 3A was inserted, as from 28 June 2006, by section 11 Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+- Schedule 3A: inserted, on 28 June 2006, by section 11 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

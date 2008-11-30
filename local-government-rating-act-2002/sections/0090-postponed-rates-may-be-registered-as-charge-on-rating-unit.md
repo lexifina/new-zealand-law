@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 90 was substituted, as from 7 July 2004, by section 8 Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 90: substituted, on 7 July 2004, by section 8 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

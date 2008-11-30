@@ -2,7 +2,7 @@
 
 - **(1)** A local authority may postpone rates after the commencement of this Act as if the Rating Powers Act 1988 were in force.
 
-- **(2)** Subsection (1) applies until the close of 30 June 2004.
+- **(2)** Subsection (1) applies until the close of 30 June 2004.
 
 - **(3)** The following rates must be treated as if they were postponed rates under this Act:
 

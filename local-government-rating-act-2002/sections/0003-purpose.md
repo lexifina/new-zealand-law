@@ -10,4 +10,4 @@ The purpose of this Act is to promote the purpose of local government set out in
 
 ## History
 
-- Section 3 was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words purpose of local government set out in the Local Government Act 2002 for the words purposes of local government set out in the Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 3: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

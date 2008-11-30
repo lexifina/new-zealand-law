@@ -8,8 +8,8 @@
 
 - **(2)** If subsection (1) applies, either—
 
-  - **(a)** the Maori Land Court must, by order of the Court, discharge the charging order; or
+  - **(a)** the Māori Land Court must, by order of the court, discharge the charging order; or
 
   - **(b)** the local authority must discharge the charging order in writing.
 
-- **(3)** If the rates are paid in part or are remitted in part, the Maori Land Court or the local authority, as the case may be, must discharge the charging order in proportion to the amount of the rates paid or the amount for which the rates are remitted.
+- **(3)** If the rates are paid in part or are remitted in part, the Māori Land Court or the local authority, as the case may be, must discharge the charging order in proportion to the amount of the rates paid or the amount for which the rates are remitted.

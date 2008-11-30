@@ -28,4 +28,4 @@
 
 ## History
 
-- Subsection (2)(a) was amended, as from 7 July 2004, by section 6 Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the words chief executive officer for the words principal administrative officer.
+- Section 67(2)(a): amended, on 7 July 2004, by section 6 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

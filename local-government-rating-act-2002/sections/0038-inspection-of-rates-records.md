@@ -30,5 +30,5 @@
 
 ## History
 
-- Subsection (1)(d) was substituted, as from 7 July 2004, by section 5(1) Local Government (Rating) Amendment Act 2004 (2004 No 66).
-- Subsection (3) was inserted, as from 7 July 2004, by section 5(2) Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 38(1)(d): substituted, on 7 July 2004, by section 5(1) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 38(3): added, on 7 July 2004, by section 5(2) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

@@ -18,13 +18,13 @@
 
 - **(5)** Part 4 contains—
 
-  - **(a)** provisions that govern the liability for rates on Maori freehold land (including multiply-owned freehold land); and
+  - **(a)** provisions that govern the liability for rates on Māori freehold land (including multiply-owned freehold land); and
 
-  - **(b)** provisions that govern the power to recover unpaid rates through the Maori Land Court; and
+  - **(b)** provisions that govern the power to recover unpaid rates through the Māori Land Court; and
 
-  - **(c)** provisions that govern the remission and postponement of the requirement to pay rates assessed for Maori freehold land; and
+  - **(c)** provisions that govern the remission and postponement of the requirement to pay rates assessed for Māori freehold land; and
 
-  - **(d)** provisions that allow Maori freehold land to be exempted from the payment of rates.
+  - **(d)** provisions that allow Māori freehold land to be exempted from the payment of rates.
 
 - **(6)** Part 5 contains—
 

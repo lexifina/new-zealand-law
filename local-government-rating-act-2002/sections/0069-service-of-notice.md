@@ -1,6 +1,6 @@
 # Section 69: Service of notice
 
-The notice required under section 68 must be served in 1 of the following ways:
+The notice required under section 68 must be served in one of the following ways:
 
 - **(a)** by personal service:
 

@@ -4,7 +4,7 @@
 
   - **(a)** an eligible ratepayer has elected to make a lump sum contribution to a capital project in respect of a rating unit; and
 
-  - **(b)** the eligible ratepayer (or any other person who is for the time being the ratepayer) in respect of the rating unit does not pay the contribution, or a contribution instalment, by its due date (including any amount due under section 117M(4)(b).
+  - **(b)** the eligible ratepayer (or any other person who is for the time being the ratepayer) in respect of the rating unit does not pay the contribution, or a contribution instalment, by its due date (including any amount due under section 117M(4)(b)).
 
 - **(2)** The local authority concerned may either—
 
@@ -58,4 +58,4 @@
 
 ## History
 
-- Part 4A (comprising sections 117A to 117N) was inserted, as from 28 June 2006, by section 10 Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+- Section 117N: inserted, on 28 June 2006, by section 10 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

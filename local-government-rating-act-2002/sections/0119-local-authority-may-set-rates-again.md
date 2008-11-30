@@ -16,13 +16,13 @@
 
 - **(3)** A local authority may set a rate again only if—
 
-  - **(a)** it has given 14 days' public notice of its intention to set the rate again; and
+  - **(a)** it has given 14 days’ public notice of its intention to set the rate again; and
 
-  - **(b)** it complies with the local authority's standing orders for the revocation and alteration of resolutions.
+  - **(b)** it complies with the local authority’s standing orders for the revocation and alteration of resolutions.
 
 - **(4)** Notice under subsection (3) must include—
 
-  - **(a)** the information in relation to the rate that was, or would otherwise have been, required to be included in the local authority's long-term council community plan or annual plan; and
+  - **(a)** the information in relation to the rate that was, or would otherwise have been, required to be included in the local authority’s long-term council community plan or annual plan; and
 
   - **(b)** a statement of the reason why the local authority has determined that it is desirable to set the rate again.
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Subsection (4)(a) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by inserting the words long-term council community plan or before the words annual plan. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 119(4)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

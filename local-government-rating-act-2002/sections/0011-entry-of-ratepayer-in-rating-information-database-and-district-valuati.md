@@ -18,7 +18,7 @@
 
   - **(b)** the person is a party to a lease or licence with the owner—
 
-    - **(i)** that was entered into by the owner and the person before 8 August 2001; and
+    - **(i)** that was entered into by the owner and the person before 8 August 2001; and
 
     - **(ii)** remains in force; and
 
@@ -38,4 +38,4 @@
 
 - **(5)** For the purposes of subsection (2)(b)(ii), a lease must be treated as remaining in force if the lessee has exercised a right to renew the lease on the same terms and conditions.
 
-- **(6)** In this section, **lessee** includes a person to whom the lessee transfers or assigns the lessee's interest in the lease.
+- **(6)** In this section, **lessee** includes a person to whom the lessee transfers or assigns the lessee’s interest in the lease.

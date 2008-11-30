@@ -22,5 +22,5 @@ A report complies with this section if—
 
 ## History
 
-- Paragraph (b) was amended, as from 22 October 2003, by section 4(1) Local Government (Rating ) Amendment Act 2003 (2003 No 83) by substituting the words not fewer than 2 consecutive financial years for the words the financial years commencing on 1 July 2003 and 1 July 2004.
-- Paragraph (c)(i) was amended, as from 22 October 2003, by section 4(2) Local Government (Rating ) Amendment Act 2003 (2003 No 83) by inserting the words Part 8 of after the words administration of.
+- Section 26(b): amended, on 22 October 2003, by section 4(1) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).
+- Section 26(c)(i): amended, on 22 October 2003, by section 4(2) of the Local Government (Rating) Amendment Act 2003 (2003 No 83).

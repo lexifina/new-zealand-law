@@ -4,4 +4,4 @@ If a charging order is made under section 101, no owner may deal with the land e
 
 - **(a)** with the consent of the local authority; or
 
-- **(b)** with the leave of the Maori Land Court.
+- **(b)** with the leave of the Māori Land Court.

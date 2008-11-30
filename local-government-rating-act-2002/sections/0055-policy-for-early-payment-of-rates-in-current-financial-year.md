@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (2)(b) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words long-term council community plan for the words annual plan. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 55(2)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

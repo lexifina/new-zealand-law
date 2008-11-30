@@ -19,4 +19,4 @@
 
 ## History
 
-- Sections 28A to 28D were inserted, as from 7 July 2004, by section 4 Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 28C: inserted, on 7 July 2004, by section 4 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

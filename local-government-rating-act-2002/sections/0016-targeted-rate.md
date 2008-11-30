@@ -6,7 +6,7 @@
 
 - **(3)** A targeted rate may be set in relation to—
 
-  - **(a)** all rateable land within the local authority's district; or
+  - **(a)** all rateable land within the local authority’s district; or
 
   - **(b)** 1 or more categories of rateable land under section 17.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Subsection (2) was repealed, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 16(1): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 16(2): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -4,7 +4,7 @@
 
 - **(2)** Regulations—
 
-  - **(a)** may not be made before 1 July 2005; and
+  - **(a)** may not be made before 1 July 2005; and
 
   - **(b)** may be made only on the recommendation of the Minister; and
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 22 October 2003, by section 3 Local Government (Rating ) Amendment Act 2003 (2003 No 83).
+- Section 25(2): substituted, on 22 October 2003, by section 3 of the Local Government (Rating) Amendment Act 2003 (2003 No 83).

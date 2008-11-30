@@ -2,7 +2,7 @@
 
 The proceeds of a sale or lease under section 71 or section 72 must be applied in the following order:
 
-- **(a)** the Registrar's fee:
+- **(a)** the Registrar’s fee:
 
 - **(b)** the judgment, and any interest, costs, and disbursements:
 
@@ -18,5 +18,5 @@ The proceeds of a sale or lease under section 71 or section 72 must be applied i
 
 ## History
 
-- Paragraph (d) was amended, as from 7 July 2004, by section 7(1) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the expression section 65 for the expression section 66.
-- Paragraph (g) was amended, as from 7 July 2004, by section 7(2) Local Government (Rating) Amendment Act 2004 (2004 No 66) by substituting the expression section 65 for the expression section 66.
+- Section 75(d): amended, on 7 July 2004, by section 7(1) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 75(g): amended, on 7 July 2004, by section 7(2) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

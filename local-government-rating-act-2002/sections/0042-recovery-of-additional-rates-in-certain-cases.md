@@ -10,7 +10,7 @@
 
 - **(2)** The amount of the additional rates recovered under subsection (1) must be calculated in accordance with the following formula:
 
-> a - b
+> a − b
 
   where—
 

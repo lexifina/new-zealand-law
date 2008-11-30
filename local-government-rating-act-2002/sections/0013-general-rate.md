@@ -18,8 +18,8 @@
 
     - **(iii)** the land value of the land; and
 
-  - **(b)** must be identified in the local authority's funding impact statement as the value for setting a general rate.
+  - **(b)** must be identified in the local authority’s funding impact statement as the value for setting a general rate.
 
 ## History
 
-- Subsection (3)(b) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words funding impact statement for the words annual plan. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 13(3)(b): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

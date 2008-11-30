@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 41A was inserted, as from 28 June 2006, by section 8 Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 12 of that Act for the transitional provision relating to amended rates assessments for errors in rating information database or rates record. *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+- Section 41A: inserted, on 28 June 2006, by section 8 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

@@ -6,7 +6,7 @@
 
   - **(a)** the ratepayer of the rating unit is not liable to pay the rates; and
 
-  - **(b)** No penalties may be added to the unpaid rates.
+  - **(b)** no penalties may be added to the unpaid rates.
 
 - **(3)** If subsection (1) applies, the local authority—
 

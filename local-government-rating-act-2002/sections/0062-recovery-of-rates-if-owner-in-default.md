@@ -14,7 +14,7 @@
 
     - **(i)** not less than 3 months after notice has been given to that person under paragraph (a); and
 
-    - **(ii)** not earlier than 1 November in the financial year following the year in which the rates were first assessed.
+    - **(ii)** not earlier than 1 November in the financial year following the year in which the rates were first assessed.
 
 - **(2)** A person (other than a mortgagee) who pays the unpaid rates under subsection (1) may—
 

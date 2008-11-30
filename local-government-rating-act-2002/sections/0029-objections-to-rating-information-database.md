@@ -24,4 +24,5 @@
 
 ## History
 
-- Subsections (4) and (5) were inserted, as from 28 June 2006, by section 6 Local Government (Rating) Amendment Act 2006 (2006 No 28). *See* section 12 of that Act for the transitional provision relating to amended rates assessments for errors in rating information database or rates record. *See* section 13 of that Act as to the transitional provision relating to long-term council community plans for the period beginning on 1 July 2006.
+- Section 29(4): added, on 28 June 2006, by section 6 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 29(5): added, on 28 June 2006, by section 6 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

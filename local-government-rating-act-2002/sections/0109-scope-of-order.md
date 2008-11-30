@@ -8,4 +8,4 @@ An order made under section 108(2)—
 
   - **(i)** money from any other person for the past use of the land by that person; or
 
-  - **(ii)** the amount of rates payable for that land during that person's use of the land.
+  - **(ii)** the amount of rates payable for that land during that person’s use of the land.

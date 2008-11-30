@@ -1,12 +1,12 @@
-# Section 28A: inspection of complete rating information database
+# Section 28A: Inspection of complete rating information database
 
-- **(1)** In this section, and sections 28B to 28D, database means the database—
+- **(1)** In this section, and sections 28B to 28D, **database** means the database—
 
   - **(a)** that the local authority must make available under subsection (2); and
 
   - **(b)** that contains the information required under subsection (3).
 
-- **(2)** For the purpose of inspecting any information in relation to a particular rating unit, a copy of the local authority's complete rating information database must be—
+- **(2)** For the purpose of inspecting any information in relation to a particular rating unit, a copy of the local authority’s complete rating information database must be—
 
   - **(a)** available to any person—
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Sections 28A to 28D were inserted, as from 7 July 2004, by section 4 Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 28A: inserted, on 7 July 2004, by section 4 of the Local Government (Rating) Amendment Act 2004 (2004 No 66).

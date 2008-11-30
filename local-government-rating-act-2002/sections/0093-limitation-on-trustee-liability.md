@@ -1,6 +1,6 @@
 # Section 93: Limitation on trustee liability
 
-If trustees are liable to pay the rates on rateable Maori freehold land,—
+If trustees are liable to pay the rates on rateable Māori freehold land,—
 
 - **(a)** the rates must be paid out of income derived from the land and received by the trustees for the beneficial owners of the land; and
 
