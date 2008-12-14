@@ -28,11 +28,7 @@
 
   .
 
-- **(5)** In section 3(1), in paragraph (e) of the definition of *response period*, as inserted by subsection (4),—
-
-  - **(a)** in subparagraph (i), 2-year period is replaced by 1-year period:
-
-  - **(b)** in subparagraph (ii), 2 years is replaced by 1 year.
+- **(5)**
 
 - **(6)** In section 3(1), the definition of *tax agent* is replaced by the following:
 
@@ -50,6 +46,12 @@
 
   .
 
-- **(7)** Subsection (4) applies for the 2008–09 and 2009–10 income years.
+- **(7)**
 
-- **(8)** Subsection (5) applies for the 2010–11 and later income years.
+- **(8)**
+
+## History
+
+- Section 188(5): repealed (with effect from 19 December 2007), on 15 December 2008, by section 28 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 188(7): repealed (with effect from 19 December 2007), on 15 December 2008, by section 28 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 188(8): repealed (with effect from 19 December 2007), on 15 December 2008, by section 28 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

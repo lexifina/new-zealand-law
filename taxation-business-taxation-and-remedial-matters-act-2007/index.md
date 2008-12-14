@@ -238,7 +238,7 @@
 - [Section 226: Where Commissioner accepts adjustment proposed by disputant](sections/0226-where-commissioner-accepts-adjustment-proposed-by-disputant.md)
 - [Section 227: Determinations relating to financial arrangements](sections/0227-determinations-relating-to-financial-arrangements.md)
 - [Section 228: Determination on type of interest in FIF and use of fair dividend rate method](sections/0228-determination-on-type-of-interest-in-fif-and-use-of-fair-dividend-rate.md)
-- [Section 229: New heading and section 91AAP inserted](sections/0229-new-heading-and-section-91aap-inserted.md)
+- [Section 229: New heading and section 91AAP inserted](sections/0229-new-heading-and-section-91aap-inserted.md) *(repealed)*
 - [Section 230: Taxation laws in respect of which binding rulings may be made](sections/0230-taxation-laws-in-respect-of-which-binding-rulings-may-be-made.md)
 - [Section 231: New section 98B inserted](sections/0231-new-section-98b-inserted.md)
 - [Section 232: Time bar for amendment of income tax assessment](sections/0232-time-bar-for-amendment-of-income-tax-assessment.md)

@@ -10,8 +10,14 @@
 
     - **(c)** the taxpayer has not issued a notice of proposed adjustment to the Commissioner for an amount of research and development tax credit for the relevant tax year within the relevant response period.
 
-- **(2)** In section 108(1B)(b), as inserted by subsection (1), 2 years have is replaced by 1 year has.
+- **(2)**
 
-- **(3)** Subsection (1) applies for the 2008–09 and 2009–10 income years.
+- **(3)**
 
-- **(4)** Subsection (2) applies for the 2010–11 and later income years.
+- **(4)**
+
+## History
+
+- Section 232(2): repealed (with effect from 19 December 2007), on 15 December 2008, by section 28 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 232(3): repealed (with effect from 19 December 2007), on 15 December 2008, by section 28 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 232(4): repealed (with effect from 19 December 2007), on 15 December 2008, by section 28 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
