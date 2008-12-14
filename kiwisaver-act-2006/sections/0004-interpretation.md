@@ -306,7 +306,7 @@
 - Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *pay period*: amended, on 1 April 2008, bysection ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *remittance certificate*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

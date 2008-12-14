@@ -8,6 +8,8 @@
 
 - **(2)** For the purposes of this subpart, the amount of employer contribution (gross of any ESCT) that the Commissioner is treated as receiving for any 1 employee is given by the following formula:
 
+  a multiplied by b divided by c
+
   where—
 
   - **(a)** is the total employer contributions received by the Commissioner under this subpart for all of the employer's employees for the month to which the employer monthly schedule relates

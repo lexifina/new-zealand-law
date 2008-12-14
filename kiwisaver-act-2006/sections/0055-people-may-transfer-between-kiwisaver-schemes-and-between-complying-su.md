@@ -7,4 +7,4 @@
 ## History
 
 - Section 55 heading: amended, on 1 July 2007, by section 224(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(1) : amended, on 1 July 2007, by section 224(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(1): amended, on 1 July 2007, by section 224(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

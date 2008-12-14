@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the KiwiSaver Act 2006.
-The reprint incorporates all the amendments to the KiwiSaver Act 2006 as at 10 September 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 15 December 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -79,11 +79,13 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–50
+
 Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58): section 10
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): section 58(2)
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27 to 103
+Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27–103
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
@@ -91,4 +93,4 @@ Taxation (KiwiSaver and Company Tax Rate) Amendment Act 2007 (2007 No 19): secti
 
 Taxation (Savings Investments and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 220–227
 
-KiwiSaver Act Commencement Order 2006 (SR 2006/357)
+KiwiSaver Act Commencement Order 2006
