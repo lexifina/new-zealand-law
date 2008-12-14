@@ -13,32 +13,14 @@
 | 7 | $70,001 upwards | 0.3900 |
 | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
 
-- **(2)** Schedule 1, part A, table 1 is replaced by the following:
+- **(2)**
 
-| Row | Range of dollar in taxable income | Tax rate |
-| --- | --- | --- |
-| 1 | $0 – $14,000 | 0.125 |
-| 2 | $14,001 – $40,000 | 0.210 |
-| 3 | $40,001 – $70,000 | 0.330 |
-| 4 | $70,001 upwards | 0.390 |
-| How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+- **(3)**
 
-- **(3)** Schedule 1, part A, table 1 is replaced by the following:
+- **(4)**
 
-| Row | Range of dollar in taxable income | Tax rate |
-| --- | --- | --- |
-| 1 | $0 – $17,500 | 0.125 |
-| 2 | $17,501 – $40,000 | 0.210 |
-| 3 | $40,001 – $75,000 | 0.330 |
-| 4 | $75,001 upwards | 0.390 |
-| How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+## History
 
-- **(4)** Schedule 1, part A, table 1 is replaced by the following:
-
-| Row | Range of dollar in taxable income | Tax rate |
-| --- | --- | --- |
-| 1 | $0 – $20,000 | 0.125 |
-| 2 | $20,001 – $42,500 | 0.210 |
-| 3 | $42,501 – $80,000 | 0.330 |
-| 4 | $80,001 upwards | 0.390 |
-| How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+- Section 7(2): repealed (with effect from 29 May 2008), on 15 December 2008, by section 41 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 7(3): repealed (with effect from 29 May 2008), on 15 December 2008, by section 41 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 7(4): repealed (with effect from 29 May 2008), on 15 December 2008, by section 41 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

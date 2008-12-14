@@ -10,20 +10,11 @@
 
   .
 
-- **(2)** Section 24B(3)(d) and (e) is replaced by the following:
+- **(2)**
 
-  - **(d)** SH for secondary employment earnings for an employee whose annual income is more than $40,000 but is not more than $75,000:
+- **(3)**
 
-  - **(e)** ST for secondary employment earnings for an employee whose annual income is more than $75,000:
+## History
 
-  .
-
-- **(3)** Section 24B(3)(c) to (e) is replaced by the following:
-
-  - **(c)** S for secondary employment earnings for an employee whose annual income is not more than $42,500:
-
-  - **(d)** SH for secondary employment earnings for an employee whose annual income is more than $42,500 but is not more than $80,000:
-
-  - **(e)** ST for secondary employment earnings for an employee whose annual income is more than $80,000:
-
-  .
+- Section 18(2): repealed (with effect from 29 May 2008), on 15 December 2008, by section 41 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 18(3): repealed (with effect from 29 May 2008), on 15 December 2008, by section 41 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

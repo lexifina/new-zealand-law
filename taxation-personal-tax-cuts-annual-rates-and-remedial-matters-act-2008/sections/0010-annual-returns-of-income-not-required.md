@@ -54,56 +54,14 @@
 
   - **(n)** in subparagraph (vib), more than $38,000 is replaced by more than $40,000.
 
-- **(2)** In section 33A(1)(b),––
+- **(2)**
 
-  - **(a)** subparagraph (iv)(AA) is repealed:
+- **(3)**
 
-  - **(b)** in subparagraph (iv)(A), more than $40,000 but not more than $60,000 is replaced by more than $40,000 but not more than $70,000:
+- **(4)**
 
-  - **(c)** subparagraph (iv)(BA) is repealed:
+## History
 
-  - **(d)** subparagraph (v)(AA) is repealed:
-
-  - **(e)** in subparagraph (v)(A), more than $40,000 but not more than $60,000 is replaced by more than $40,000 but not more than $70,000:
-
-  - **(f)** subparagraph (v)(BA) is repealed:
-
-  - **(g)** subparagraph (vi)(AA) is repealed:
-
-  - **(h)** in subparagraph (vi)(A), more than $40,000 but not more than $60,000 is replaced by more than $40,000 but not more than $70,000:
-
-  - **(i)** subparagraph (vi)(BA) is repealed.
-
-- **(3)** In section 33A(1)(b),––
-
-  - **(a)** in subparagraph (iv)(A), more than $40,000 but not more than $70,000 is replaced by more than $40,000 but not more than $75,000:
-
-  - **(b)** in subparagraph (iv)(B), more than $70,000 is replaced by more than $75,000:
-
-  - **(c)** in subparagraph (v)(A), more than $40,000 but not more than $70,000 is replaced by more than $40,000 but not more than $75,000:
-
-  - **(d)** in subparagraph (v)(B), more than $70,000 is replaced by more than $75,000:
-
-  - **(e)** in subparagraph (vi)(A), more than $40,000 but not more than $70,000 is replaced by more than $40,000 but not more than $75,000:
-
-  - **(f)** in subparagraph (vi)(B), more than $70,000 is replaced by more than $75,000:
-
-  - **(g)** in subparagraph (via), more than $70,000 is replaced by more than $75,000.
-
-- **(4)** In section 33A(1)(b),––
-
-  - **(a)** in subparagraph (iv)(A), more than $40,000 but not more than $75,000 is replaced by more than $42,500 but not more than $80,000:
-
-  - **(b)** in subparagraph (iv)(B), more than $75,000 is replaced by more than $80,000:
-
-  - **(c)** in subparagraph (v)(A), more than $40,000 but not more than $75,000 is replaced by more than $42,500 but not more than $80,000:
-
-  - **(d)** in subparagraph (v)(B), more than $75,000 is replaced by more than $80,000:
-
-  - **(e)** in subparagraph (vi)(A), more than $40,000 but not more than $75,000 is replaced by more than $42,500 but not more than $80,000:
-
-  - **(f)** in subparagraph (vi)(B), more than $75,000 is replaced by more than $80,000:
-
-  - **(g)** in subparagraph (via), more than $75,000 is replaced by more than $80,000:
-
-  - **(h)** in subparagraph (vib), more than $40,000 is replaced by more than $42,500.
+- Section 10(2): repealed (with effect from 29 May 2008), on 15 December 2008, by section 41 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 10(3): repealed (with effect from 29 May 2008), on 15 December 2008, by section 41 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 10(4): repealed (with effect from 29 May 2008), on 15 December 2008, by section 41 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
