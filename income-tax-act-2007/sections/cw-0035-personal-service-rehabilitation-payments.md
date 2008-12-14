@@ -8,7 +8,7 @@ An amount paid to a person for an income year as a personal service rehabilitati
 
 - **(c)** the amount paid is equal to or more than the amount of personal service rehabilitation payment for the income year after taking into account any amount of tax withheld.
 
-*Defined in this Act: amount, , amount of tax, exempt income, income year, pay, personal service rehabilitation payment*
+*Defined in this Act: amount, amount of tax, exempt income, income year, pay, personal service rehabilitation payment*
 
 ## History
 

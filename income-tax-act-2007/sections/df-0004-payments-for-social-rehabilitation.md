@@ -25,7 +25,7 @@
 - **(4)** This section supplements the general permission and overrides the capital limitation and private limitation for the amount described in subsection (2).
   The other general limitations still apply.
 
-*Defined in this Act: amount, amount of tax, , assessable income, capital limitation, general limitation, general permission, income year, pay, personal service rehabilitation payment, private limitation, tax*
+*Defined in this Act: amount, amount of tax, assessable income, capital limitation, general limitation, general permission, income year, pay, personal service rehabilitation payment, private limitation, tax*
 
 ## History
 

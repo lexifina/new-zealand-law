@@ -14,7 +14,7 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **tax rate** is the basic rate set out in schedule 1, part D, clause 4 or 5 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+  - **(a)** **tax rate** is the basic rate set out in schedule 1, part D, clause 3 or 4 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 
   - **(b)** **interest paid** is the interest paid before the amount of tax is determined:
 
@@ -24,4 +24,5 @@
 
 ## History
 
+- Section RE 12(3)(a) *tax rate*: amended (with effect from 1 April 2008), on 15 December 2008, by section 33(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RE 12(3)(a) *tax rate*: amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

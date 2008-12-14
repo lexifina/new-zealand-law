@@ -30,7 +30,7 @@
 
 - **(6)** This section does not apply to an amount of income derived after the end of the income year that follows the income year in which the deceased died if, at the time that the amount of income is derived, the trustee or trustees of the trust, the society, or the institution is not, or are not, a tax charity.
 
-*Defined in this Act: amount, business, distribution, exempt income, income, New Zealand, *
+*Defined in this Act: amount, business, distribution, exempt income, income, New Zealand*
 
 ## History
 

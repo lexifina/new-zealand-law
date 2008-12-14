@@ -8,7 +8,7 @@
 
 - **(2)** An amount equal to the credit is income of the person in the corresponding income year.
 
-*Defined in this Act: amount, corresponding income year, , income, income year, personal service rehabilitation payment, , tax credit, tax year*
+*Defined in this Act: amount, corresponding income year, income, income year, personal service rehabilitation payment, tax credit, tax year*
 
 ## History
 

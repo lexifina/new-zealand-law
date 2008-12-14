@@ -6,7 +6,7 @@
 
   - **(a)** a person to whom section LH 1(1) applies meets the requirements of section LH 3 for an income year or for a period in an income year; and
 
-  - **(b)** the income year is the 2008–09 income year or a later income year; and
+  - **(b)** the income year is the 2008–09 income year; and
 
   - **(c)** the person incurs in the income year or period an amount of expenditure or depreciation loss on research and development activities that—
 
@@ -44,9 +44,9 @@
 
   - **(b)** an unexpired amount of expenditure in the income year under section DB 50 (Adjustment for prepayments):
 
-  - **(c)** an unpaid amount of expenditure on employment income in the income year under section DB 51 (Adjustment for deferred payment of employment income) in relation to research and development activities performed in the 2008–09 income year or a later income year:
+  - **(c)**
 
-  - **(d)** an amount of overseas eligible expenditure under section LH 6(5).
+  - **(d)**
 
 ### Dealing with remaining tax credits: relationship with sections LA 5 and LA 6
 
@@ -60,3 +60,6 @@
 ## History
 
 - Section LH 2: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LH 2(1)(b): amended (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LH 2(5)(c): repealed (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(ii) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section LH 2(5)(d): repealed (with effect from 1 April 2008), on 15 December 2008, by section 19(1)(a)(ii) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

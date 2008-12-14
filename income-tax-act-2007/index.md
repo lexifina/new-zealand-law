@@ -4675,8 +4675,8 @@
 - [Section RZ 3: Standard method: 2008–09 and 2009–10 income years](sections/rz-0003-standard-method-200809-and-200910-income-years.md)
 - [Section RZ 4: GST ratio method: 2008–09 and 2009–10 income years](sections/rz-0004-gst-ratio-method-200809-and-200910-income-years.md)
 - [Section RZ 5: Calculating amounts under standard method: 2008–09 and 2009–10 income years](sections/rz-0005-calculating-amounts-under-standard-method-200809-and-200910-income-yea.md)
-- [Section RZ 5B: Standard method: new personal tax rate persons from 1 October 2008 to end 2012–13 income year](sections/rz-0005b-standard-method-new-personal-tax-rate-persons-from-1-october-2008-to-e.md)
-- [Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2013–14 income year](sections/rz-0005c-gst-ratio-method-new-personal-tax-rate-persons-from-1-october-2008-to.md)
+- [Section RZ 5B: Standard method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005b-standard-method-new-personal-tax-rate-persons-from-1-october-2008-to-e.md)
+- [Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005c-gst-ratio-method-new-personal-tax-rate-persons-from-1-october-2008-to.md)
 
 *Refunds*
 

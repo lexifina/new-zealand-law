@@ -40,7 +40,7 @@
 
   - **(c)** a trustee or trustee of a trust, a society, or an institution, that is or are non-resident and carrying out its or their charitable purposes outside New Zealand, and which is approved as a tax charity by the Commissioner in circumstances where registration as a charitable entity under the Charities Act 2005 is unavailable.
 
-*Defined in this Act: amount, business, charitable purpose, council-controlled organisation, exempt income, income, local authority, , trustee*
+*Defined in this Act: amount, business, charitable purpose, council-controlled organisation, exempt income, income, local authority, trustee*
 
 ## History
 
