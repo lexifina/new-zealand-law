@@ -1,6 +1,6 @@
 # Section 225: Fee subsidies
 
-- **(1)** The chief executive of the Department must pay any fee subsidy that is required to be paid under prescribed requirements in respect of a member of a KiwiSaver scheme in accordance with those prescribed requirements.
+- **(1)** The chief executive of the department must pay any fee subsidy that is required to be paid under prescribed requirements in respect of a member of a KiwiSaver scheme in accordance with those prescribed requirements.
 
 - **(2)** The chief executive may delegate the administration of all or any part of the administration of this section to 1 or more persons.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 225(2): amended, on 19 December 2007, by section 97 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 225(2): amended, on 19 December 2007, by section 97 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

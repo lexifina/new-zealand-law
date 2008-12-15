@@ -6,9 +6,9 @@
 
 - **(3)** Despite subsection (2),—
 
-  - **(a)** a provider of a KiwiSaver scheme must make reasonable efforts to verify A's identity at the time that A becomes a member of a KiwiSaver scheme; and
+  - **(a)** a provider of a KiwiSaver scheme must make reasonable efforts to verify A’s identity at the time that A becomes a member of a KiwiSaver scheme; and
 
-  - **(b)** if A makes a voluntary payment into the KiwiSaver scheme, the payment must, for the purposes of section 6 of the Financial Transactions Reporting Act 1996, unless the provider has already verified A's identity, be treated as a request to a financial institution for the person to become a facility holder within the meaning of that Act.
+  - **(b)** if A makes a voluntary payment into the KiwiSaver scheme, the payment must, for the purposes of section 6 of the Financial Transactions Reporting Act 1996, unless the provider has already verified A’s identity, be treated as a request to a financial institution for the person to become a facility holder within the meaning of that Act.
 
 - **(4)** In this section, **voluntary payment** means,—
 

@@ -16,12 +16,12 @@
 
   - **(a)** direct the trustees to supply all members of the scheme with information specified by the Government Actuary:
 
-  - **(b)** upon giving 28 days' notice to the trustees, direct the trustees or the administration manager or the investment manager, as the case may be, to operate the scheme in a specified manner:
+  - **(b)** upon giving 28 days’ notice to the trustees, direct the trustees or the administration manager or the investment manager, as the case may be, to operate the scheme in a specified manner:
 
-  - **(c)** upon giving 28 days' notice to the trustees, cancel the registration of the KiwiSaver scheme and order that it be wound up.
+  - **(c)** upon giving 28 days’ notice to the trustees, cancel the registration of the KiwiSaver scheme and order that it be wound up.
 
 - **(5)** The Government Actuary must not give a direction under subsection (4)(b) if the operation of the scheme in accordance with the direction would be contrary to the provisions of the trust deed.
 
 ## History
 
-- Section 169(3): repealed, on 1 April 2008, by section 84 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 169(3): repealed, on 1 April 2008, by section 84 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

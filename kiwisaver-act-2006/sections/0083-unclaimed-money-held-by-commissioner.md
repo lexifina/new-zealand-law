@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to any money—
 
-  - **(a)** that has been in the Commissioner's possession under this Act for a period of no less than 6 years; and
+  - **(a)** that has been in the Commissioner’s possession under this Act for a period of no less than 6 years; and
 
   - **(b)** about which the Commissioner has insufficient information in order to process that money in accordance with this Act.
 

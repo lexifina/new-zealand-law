@@ -6,7 +6,7 @@
 
   - **(b)** a person is allocated to a KiwiSaver scheme in circumstances in which this Act does not require the person to be allocated to a KiwiSaver scheme and the person does not opt into any KiwiSaver scheme or choose to remain in the KiwiSaver scheme to which the person is allocated.
 
-- **(2)** For the purposes of subsection (1)(a), the relevant date is,—
+- **(2)** For the purposes of subsection (1)(a), the **relevant date** is,—
 
   - **(a)** in a case in which the opt-out notice is given to the Commissioner and it does not result in a requirement under this Act for contributions that are in the possession of the Commissioner to be repaid, the date the opt-out notice is accepted by the Commissioner; or
 

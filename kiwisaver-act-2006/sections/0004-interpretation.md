@@ -4,15 +4,15 @@
 
   **address**, in relation to a person, means all or any of the following:
 
-  - **(a)** the person's last known street address or post office box number:
+  - **(a)** the person’s last known street address or post office box number:
 
-  - **(b)** the person's last known electronic address, if the person consents to notices under this Act being given to the person's electronic address
+  - **(b)** the person’s last known electronic address, if the person consents to notices under this Act being given to the person’s electronic address
 
   **automatic enrolment rules** means sections 10 to 21
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in section 3(1) of the Tax Administration Act 1994
 
-  **complying superannuation fund** has the same meaning as in section OB 1 of the Income Tax Act 2004
+  **complying superannuation fund** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **contribution** means any contribution to a KiwiSaver scheme, including an employer contribution and a Crown contribution
 
@@ -22,7 +22,7 @@
 
   **court** means, in relation to any matter, the court, tribunal, or arbitral tribunal by or before which the matter falls to be determined
 
-  **Crown**, for the avoidance of doubt, includes a Minister of the Crown, a Government department, and the Commissioner
+  **Crown**, for the avoidance of doubt, includes a Minister of the Crown, a government department, and the Commissioner
 
   **Crown contribution** means—
 
@@ -40,17 +40,17 @@
 
   **defined benefit scheme member** means an employee in relation to whom the employer pays, credits, or provides for amounts (**defined benefit contributions**), and—
 
-  - **(a)** the defined benefit contributions are employer's superannuation contributions made to, or amounts credited from within, a registered superannuation scheme (the **contributions scheme**) to fund the agreed benefits for the employee, and—
+  - **(a)** the defined benefit contributions are employer’s superannuation contributions made to, or amounts credited from within, a registered superannuation scheme (the **contributions scheme**) to fund the agreed benefits for the employee, and—
 
-    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
+    - **(i)** the contributions scheme was registered before 17 May 2007, or the contributions scheme is one (a **succeeding scheme**) for which there is, due to all relevant members transferring to the succeeding scheme by virtue of section 9BAA of the Superannuation Schemes Act 1989, a prior registered superannuation scheme (a **prior scheme**) and that prior scheme or another prior scheme for the contributions scheme were registered before 17 May 2007; and
 
-    - **(ii)** the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
+    - **(ii)** the employer provided access to eligible employees to the contributions scheme or a prior scheme for the contributions scheme before 17 May 2007; and
 
     - **(iii)** the employee—
 
-      - **(A)** is employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+      - **(A)** is employed by the employer before 1 April 2008, and the employer makes or has agreed with the employee before 1 April 2008 to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
 
-      - **(B)** is covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
+      - **(B)** is covered by a collective agreement that is in force before 17 May 2007 and expires after 1 April 2008 under which the employer is required to make defined benefit contributions to the contributions scheme or a prior scheme for the contributions scheme; or
 
       - **(C)** has had defined benefit contributions paid or credited to the contributions scheme or a prior scheme for the contributions scheme by a previous employer, and those contributions met the requirements of this definition; and
 
@@ -60,7 +60,7 @@
 
   **defined contribution scheme** means a scheme in which contributions are allocated to members on an individual basis
 
-  **Department** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of Part 4 and Schedules 1 and 2
+  **department** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of Part 4 and Schedules 1 and 2
 
   **employee** means a natural person who receives, or is entitled to receive, salary or wages
 
@@ -68,13 +68,13 @@
 
   - **(a)** in relation to a person (*person A*) who is not a private domestic worker, the person (*person B*) who pays, or is liable to pay, salary or wages to person A:
 
-  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B:
+  - **(b)** for the purposes of subparts 1 and 3 of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B:
 
-  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
+  - **(c)** for the purposes of subpart 3A of Part 3, in relation to a private domestic worker who is liable to pay tax to the Commissioner under section RA 8, RA 10, or RD 4(2) of the Income Tax Act 2007, the private domestic worker, not person B, if the worker chooses to be the employer by applying subpart 3A of Part 3
 
   **employer contribution**—
 
-  - **(a)** means an employer's superannuation contribution made by an employer for an employee's KiwiSaver scheme or complying superannuation fund; and
+  - **(a)** means an employer’s superannuation contribution made by an employer for an employee’s KiwiSaver scheme or complying superannuation fund; and
 
   - **(b)** includes a compulsory employer contribution under subpart 3A of Part 3; and
 
@@ -92,9 +92,9 @@
 
   **employer monthly schedule** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **employer's chosen KiwiSaver scheme** means a KiwiSaver scheme chosen by an employer under section 47 to be the scheme of which the employer's employees will become members if the employees do not choose their own KiwiSaver schemes
+  **employer’s chosen KiwiSaver scheme** means a KiwiSaver scheme chosen by an employer under section 47 to be the scheme of which the employer’s employees will become members if the employees do not choose their own KiwiSaver schemes
 
-  **employer's superannuation contribution** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **employer’s superannuation contribution** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **employment** means employment (including the activities referred to in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007) for which salary or wages is payable
 
@@ -104,15 +104,15 @@
 
   **fee**—
 
-  - **(a)** means a fee charged directly or indirectly in respect of a member's membership of a KiwiSaver scheme; and
+  - **(a)** means a fee charged directly or indirectly in respect of a member’s membership of a KiwiSaver scheme; and
 
-  - **(b)** includes a fee charged to a member's account for—
+  - **(b)** includes a fee charged to a member’s account for—
 
-    - **(i)** administration of the member's account:
+    - **(i)** administration of the member’s account:
 
-    - **(ii)** management of the member's funds in the KiwiSaver scheme:
+    - **(ii)** management of the member’s funds in the KiwiSaver scheme:
 
-    - **(ii)** the transfer of the member's account or the member's funds in the KiwiSaver scheme to different sections of the KiwiSaver scheme or to a different KiwiSaver scheme; and
+    - **(ii)** the transfer of the member’s account or the member’s funds in the KiwiSaver scheme to different sections of the KiwiSaver scheme or to a different KiwiSaver scheme; and
 
   - **(c)** includes any other fee or charge prescribed to be a fee for the purposes of this Act; but
 
@@ -126,7 +126,7 @@
 
   **holding account** means the Inland Revenue KiwiSaver Holding Account established by the Commissioner under section 72
 
-  **inactive account**, in relation to a member of a KiwiSaver scheme, means a member's account in respect of which no contribution has been received for at least 2 years
+  **inactive account**, in relation to a member of a KiwiSaver scheme, means a member’s account in respect of which no contribution has been received for at least 2 years
 
   **independent trustee**, in relation to a KiwiSaver scheme, means—
 
@@ -164,11 +164,11 @@
 
   **member**, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme
 
-  **member's account**, in relation to a member of a KiwiSaver scheme, includes any account held by that member in the KiwiSaver scheme
+  **member’s account**, in relation to a member of a KiwiSaver scheme, includes any account held by that member in the KiwiSaver scheme
 
-  **member's accumulation**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
+  **member’s accumulation**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
 
-  - **(a)** the member's contributions; and
+  - **(a)** the member’s contributions; and
 
   - **(b)** any vested employer contributions in respect of the member; and
 
@@ -176,9 +176,9 @@
 
   - **(d)** the Crown contribution paid in respect of the member
 
-  **member's interest**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
+  **member’s interest**, in relation to a member of a KiwiSaver scheme or a member of a registered superannuation scheme, means the net value of the total of—
 
-  - **(a)** the member's accumulation; and
+  - **(a)** the member’s accumulation; and
 
   - **(b)** any unvested employer contributions
 
@@ -192,7 +192,7 @@
 
   - **(a)** in relation to contributions, the values of the contributions once appropriate debits and credits have been made for positive and negative returns; and
 
-  - **(b)** in relation to a member's accumulation, or a member's interest, means the value of the member's accumulation or member's interest (as applicable) once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals, and positive and negative returns
+  - **(b)** in relation to a member’s accumulation, or a member’s interest, means the value of the member’s accumulation or member’s interest (as applicable) once any other appropriate debits and credits have been made to account for things like fees, permitted withdrawals, and positive and negative returns
 
   **new employment** has the meaning given to it by sections 11 to 14
 
@@ -204,7 +204,7 @@
 
   **opt-out notice** means a notice given under section 17
 
-  **participation agreement** means an agreement or any instrument in writing related to an arrangement between an employer and a provider of a scheme that determines some of the conditions on which the employer's employees may be members of the scheme as amended from time to time
+  **participation agreement** means an agreement or any instrument in writing related to an arrangement between an employer and a provider of a scheme that determines some of the conditions on which the employer’s employees may be members of the scheme as amended from time to time
 
   **pay period** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -244,7 +244,7 @@
 
     - **(iii)** expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
 
-    - **(iv)** for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee's gross base salary or wages by the relevant complying superannuation fund; and
+    - **(iv)** for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee’s gross base salary or wages by the relevant complying superannuation fund; and
 
     - **(v)** for the purposes of subpart 3A of Part 3 of this Act,—
 
@@ -256,13 +256,13 @@
 
     - **(i)** otherwise excluded under paragraph (a) of this definition; or
 
-    - **(ii)** the amount is a *redundancy payment* (as defined in section YA 1of the Income Tax Act 2007)
+    - **(ii)** the amount is a *redundancy payment* (as defined in section YA 1 of the Income Tax Act 2007)
 
-  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
   **trust deed** includes—
 
-  - **(a)** a participation agreement and any other document that, under the terns of the relevant trust deed, forms part of or determines any of the terms of the trust deed; and
+  - **(a)** a participation agreement and any other document that, under the terms of the relevant trust deed, forms part of or determines any of the terms of the trust deed; and
 
   - **(b)** in relation to a registered superannuation scheme or KiwiSaver scheme constituted under an Act of the Parliament of New Zealand, the documents governing the scheme
 
@@ -289,32 +289,33 @@
 ## History
 
 - Section 4(1) *complying superannuation fund*: inserted, on 1 July 2007, by section 221 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 4(1) *complying superannuation fund*: amended, on 1 April 2008, pursuant to section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer contribution*: inserted, on 1 April 2008, by section 27(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employer monthly schedule*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *employer's superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *employment*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *ESCT rules*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *independent trustee* paragraph (a)(i): amended, on 19 December 2007, by section 27(8)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (a)(ii): substituted, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (a)(iii): repealed, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *independent trustee* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *remittance certificate*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *salary or wages* paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *salary or wages* paragraph (a)(ib): inserted (with effect from 1 April 2008), on 29 May 2008, by section 58(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4(2): substituted, on 1 April 2008, by section 27(14) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer*: substituted (with effect from 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer* paragraph (c): amended, on 1 April 2008, by section 27(5)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer contribution*: inserted, on 1 April 2008, by section 27(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employer monthly schedule*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *employer’s superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *employment*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *ESCT rules*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *independent trustee* paragraph (a)(i): amended, on 19 December 2007, by section 27(8)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (a)(ii): substituted, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (a)(iii): repealed, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *independent trustee* paragraph (b): amended (with effect from 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *PAYE period*: substituted, on 1 April 2008, by section 27(10) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *remittance certificate*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *salary or wages* paragraph (a)(ib): inserted (with effect from 1 April 2008), on 29 May 2008, by section 58(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(2): substituted, on 1 April 2008, by section 27(14) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

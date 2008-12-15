@@ -6,15 +6,15 @@
 
     - **(i)** that the person has transferred to the new scheme; and
 
-    - **(ii)** of the person's name, address, date of birth, and tax file number; and
+    - **(ii)** of the person’s name, address, date of birth, and tax file number; and
 
-    - **(iii)** of the new scheme's name and tax file number; and
+    - **(iii)** of the new scheme’s name and tax file number; and
 
   - **(b)** to the provider of the old scheme—
 
     - **(i)** that the person has ceased to be a member of the old scheme and the effective date of the transfer; and
 
-    - **(ii)** of the new scheme's name and address; and
+    - **(ii)** of the new scheme’s name and address; and
 
     - **(iii)** that the provider of the old scheme must transfer the funds and information required to be transferred in accordance with subsection (3).
 
@@ -22,7 +22,7 @@
 
 - **(3)** The provider of the old scheme that is given notice under subsection (1) must—
 
-  - **(a)** transfer the member's accumulation to the new scheme; and
+  - **(a)** transfer the member’s accumulation to the new scheme; and
 
   - **(b)** give notice to the member of the amount so transferred; and
 
@@ -34,7 +34,7 @@
 
     - **(iii)** of any contribution holidays in force; and
 
-    - **(iv)** as to whether the Crown contribution under section 226 is included in the member's accumulation transferred to the new scheme.
+    - **(iv)** as to whether the Crown contribution under section 226 is included in the member’s accumulation transferred to the new scheme.
 
     - **(v)**
 
@@ -46,7 +46,6 @@
 
 - Section 56(3)(c)(i): amended, on 1 July 2007, by section 225 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 56(3)(c)(iii): amended, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 56(3)(c)(iv): substituted, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 56(3)(c)(iv): added, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 56(3)(c)(v): repealed, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 56(3)(c)(vi): added, on 1 July 2007, by section 63 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 56(3)(c)(iv): substituted, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 56(3)(c)(v): repealed, on 19 December 2007, by section 45 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 56(3)(c)(vi): added, on 1 July 2007, by section 63 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

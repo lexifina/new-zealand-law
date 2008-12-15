@@ -12,13 +12,13 @@
 
 - **(2)** If this section applies,—
 
-  - **(a)** any resulting duty of the trustees (as issuer) or any other person to repay subscriptions or any other amount under section 37(5), 37(6), 37A(7), 38F(9)(b), 38F(13), 44(6)(b), or 44(7) of the Securities Act 1978 does not apply; but
+  - **(a)** any resulting duty of the trustees (as issuer) or any other person to repay subscriptions or any other amount under section 37(5), 37(6), 37A(6), 37A(7), 38F(9)(b), 38F(13), 44(6)(b), or 44(7) of the Securities Act 1978 does not apply; but
 
   - **(b)** the trustees must instead provide the Commissioner with a notice of—
 
     - **(i)** the application of the relevant section or sections of the Securities Act 1978 in respect of the allotment of securities to that member; and
 
-    - **(ii)** if all or part of the consideration for the allotment of securities to that member was the transfer of the member's accumulation from another KiwiSaver scheme, the name of that scheme from which the member's accumulation was transferred; and
+    - **(ii)** if all or part of the consideration for the allotment of securities to that member was the transfer of the member’s accumulation from another KiwiSaver scheme, the name of that scheme from which the member’s accumulation was transferred; and
 
     - **(iii)** the name, address, and tax file number of the member.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 210(2)(b)(ii): amended, on 19 December 2007, by section 89 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 210(2)(b)(ii): amended, on 19 December 2007, by section 89 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

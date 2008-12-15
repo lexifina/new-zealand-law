@@ -1,6 +1,6 @@
 # Section 229: Regulations relating to mortgage diversion facility
 
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister of Finance, make regulations providing for mortgage diversion facilities that allow contributions in respect of a person to be withdrawn from the person's KiwiSaver scheme and complying superannuation funds to pay amounts secured by certain mortgages relating to that person.
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister of Finance, make regulations providing for mortgage diversion facilities that allow contributions in respect of a person to be withdrawn from the person’s KiwiSaver scheme and complying superannuation funds to pay amounts secured by certain mortgages relating to that person.
 
 - **(2)** The Minister of Finance may make a recommendation under subsection (1) only if the Minister is satisfied that any mortgage diversion facility provided for in regulations will be consistent with the following principles:
 
@@ -12,23 +12,23 @@
 
     - **(i)** the date that the Commissioner received the first contribution in respect of the person; or
 
-    - **(ii)** the date that the relevant KiwiSaver scheme provider or complying superannuation fund provider received the first contribution in respect of that person's membership to the relevant scheme or fund:
+    - **(ii)** the date that the relevant KiwiSaver scheme provider or complying superannuation fund provider received the first contribution in respect of that person’s membership to the relevant scheme or fund:
 
-  - **(d)** the mortgage diversion is available only in relation to a mortgage over the person's principal residence (for example, the family home):
+  - **(d)** the mortgage diversion is available only in relation to a mortgage over the person’s principal residence (for example, the family home):
 
-  - **(e)** the mortgage diversion may apply for the remainder of the term of the mortgage after the diversion is made available, but only to the extent to which the mortgage continues to be over the person's principal residence:
+  - **(e)** the mortgage diversion may apply for the remainder of the term of the mortgage after the diversion is made available, but only to the extent to which the mortgage continues to be over the person’s principal residence:
 
-  - **(f)** after the total amount secured by the mortgage is paid, ongoing contributions are not diverted from the person's KiwiSaver scheme and complying superannuation funds:
+  - **(f)** after the total amount secured by the mortgage is paid, ongoing contributions are not diverted from the person’s KiwiSaver scheme and complying superannuation funds:
 
   - **(g)** if the person chooses to cease the mortgage diversion facility before the amounts secured by the mortgage are fully paid, the contributions are redirected towards retirement savings:
 
   - **(h)** the provider, and not the Commissioner, is responsible for paying the amount diverted under the mortgage diversion facility:
 
-  - **(i)** the amount diverted from a person's KiwiSaver scheme and complying superannuation funds is a fixed dollar amount, and is capped at not more than the total of—
+  - **(i)** the amount diverted from a person’s KiwiSaver scheme and complying superannuation funds is a fixed dollar amount, and is capped at not more than the total of—
 
     - **(i)** half of the total contributions deducted for or contributed by the person, received by their KiwiSaver scheme provider; and
 
-    - **(ii)** half of the person's contributions to their complying superannuation funds, but limited to 4% of their annual gross base salary or wages for each complying superannuation fund:
+    - **(ii)** half of the person’s contributions to their complying superannuation funds, but limited to 4% of their annual gross base salary or wages for each complying superannuation fund:
 
   - **(j)** employer contributions may not be diverted:
 
@@ -52,10 +52,10 @@
 
 ## History
 
-- Section 229(1): amended, on 19 December 2007, by section 99(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2): amended, on 19 December 2007, by section 99(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(b): amended, on 19 December 2007, by section 99(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(c)(ii): substituted, on 19 December 2007, by section 99(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(e): amended, on 19 December 2007, by section 99(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(f): amended, on 19 December 2007, by section 99(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 229(2)(i): substituted, on 19 December 2007, by section 99(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(1): amended, on 19 December 2007, by section 99(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2): amended, on 19 December 2007, by section 99(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)(b): amended, on 19 December 2007, by section 99(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)(c)(ii): substituted, on 19 December 2007, by section 99(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)(e): amended, on 19 December 2007, by section 99(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)(f): amended, on 19 December 2007, by section 99(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 229(2)(i): substituted, on 19 December 2007, by section 99(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

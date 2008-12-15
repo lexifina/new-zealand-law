@@ -18,7 +18,7 @@
 
 - **(3)** For the purposes of section 138, the trustees must provide evidence to the satisfaction of the Government Actuary in the form required by the Government Actuary that the necessary consents have been obtained in accordance with subsections (1) and (2).
 
-- **(4)** If the trustees do not provide evidence to the Government Actuary in accordance with subsection (3), subject to any exception from those requirements, under section 139, the Government Actuary may—
+- **(4)** If the trustees do not provide evidence to the Government Actuary in accordance with subsection (3), subject to any exception from those requirements under section 139, the Government Actuary may—
 
   - **(a)** cancel the provisional registration of the scheme as a KiwiSaver scheme; and
 

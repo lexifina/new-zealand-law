@@ -1,4 +1,4 @@
-# Section 176: Member's right to information
+# Section 176: Member’s right to information
 
 - **(1)** Each person who was a member of a KiwiSaver scheme immediately before its winding up continues to have the right, upon request,—
 

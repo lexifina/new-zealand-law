@@ -10,7 +10,7 @@
 
     - **(ii)** the Commissioner did not send an investment statement under section 50(3)(c); or
 
-    - **(iii)** the employer did not supply an investment statement under section 43 (if an employer's choice of KiwiSaver scheme is effective); or
+    - **(iii)** the employer did not supply an investment statement under section 43 (if an employer’s choice of KiwiSaver scheme is effective); or
 
     - **(iv)** events outside the control of the employee meant that the opt-out notice could not be given within the time limit and, in the opinion of the Commissioner, it is reasonable that a late opt-out notice be accepted; or
 
@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 18(1)(b)(iv): amended (with effect from 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 18(1)(b)(v): added (with effect from 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 18(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 35(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(1)(b)(iv): amended (with effect from 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(1)(b)(v): added (with effect from 1 July 2007), on 19 December 2007, by section 35(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 35(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

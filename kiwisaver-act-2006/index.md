@@ -74,7 +74,7 @@
 - [Section 40: Commissioner must supply information pack](sections/0040-commissioner-must-supply-information-pack.md)
 - [Section 41: What information pack must contain](sections/0041-what-information-pack-must-contain.md)
 - [Section 42: Employer must supply information pack to certain employees](sections/0042-employer-must-supply-information-pack-to-certain-employees.md)
-- [Section 43: Employer must also supply investment statement for employer's chosen KiwiSaver scheme (if any)](sections/0043-employer-must-also-supply-investment-statement-for-employer-s-chosen-k.md)
+- [Section 43: Employer must also supply investment statement for employer’s chosen KiwiSaver scheme (if any)](sections/0043-employer-must-also-supply-investment-statement-for-employers-chosen-ki.md)
 
 #### Subpart 2: Allocation of people to KiwiSaver schemes
 
@@ -103,7 +103,7 @@
 
 #### Subpart 3: Transfers between KiwiSaver schemes and between complying superannuation fund and KiwiSaver scheme
 
-> Heading: amended, on 1 July 2007, by section 222 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Subpart 3 heading: amended, on 1 July 2007, by section 222 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 - [Section 54: Application](sections/0054-application.md)
 
@@ -115,12 +115,12 @@
 *Involuntary transfers*
 
 - [Section 57: Involuntary transfers](sections/0057-involuntary-transfers.md)
-- [Section 58: Information if employee ceases to be eligible to be member of employer's chosen KiwiSaver scheme](sections/0058-information-if-employee-ceases-to-be-eligible-to-be-member-of-employer.md)
+- [Section 58: Information if employee ceases to be eligible to be member of employer’s chosen KiwiSaver scheme](sections/0058-information-if-employee-ceases-to-be-eligible-to-be-member-of-employer.md)
 - [Section 59: Commissioner must send information to involuntary transferees](sections/0059-commissioner-must-send-information-to-involuntary-transferees.md)
 
 #### Subpart 4: Initial and confirmed back-dated validation of invalid membership
 
-> Subpart 4: added (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Subpart 4: added (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 - [Section 59A: When this subpart applies](sections/0059a-when-this-subpart-applies.md)
 - [Section 59B: Initial back-dated validation](sections/0059b-initial-back-dated-validation.md)
@@ -179,7 +179,7 @@
 - [Section 87: Amount of interest payable](sections/0087-amount-of-interest-payable.md)
 - [Section 88: How and when interest is paid on on-payments](sections/0088-how-and-when-interest-is-paid-on-on-payments.md)
 - [Section 89: How and when interest is paid on refunds](sections/0089-how-and-when-interest-is-paid-on-refunds.md)
-- [Section 90: Position if Commissioner's paying rate changes](sections/0090-position-if-commissioner-s-paying-rate-changes.md)
+- [Section 90: Position if Commissioner’s paying rate changes](sections/0090-position-if-commissioners-paying-rate-changes.md)
 - [Section 91: Overpaid interest](sections/0091-overpaid-interest.md)
 
 #### Subpart 3: Contributions other than deductions from salary or wages
@@ -191,7 +191,7 @@
 - [Section 95: Contributions from persons other than employers may be paid via Commissioner](sections/0095-contributions-from-persons-other-than-employers-may-be-paid-via-commis.md)
 - [Section 96: What Commissioner must do with contributions received under this subpart](sections/0096-what-commissioner-must-do-with-contributions-received-under-this-subpa.md)
 - [Section 97: Commissioner must give notice if employer contributions not remitted](sections/0097-commissioner-must-give-notice-if-employer-contributions-not-remitted.md)
-- [Section 98: Short payments by employers if not enough money remitted to Commissioner to cover all of employees' deductions and employer contributions](sections/0098-short-payments-by-employers-if-not-enough-money-remitted-to-commission.md)
+- [Section 98: Short payments by employers if not enough money remitted to Commissioner to cover all of employees’ deductions and employer contributions](sections/0098-short-payments-by-employers-if-not-enough-money-remitted-to-commission.md)
 - [Section 98A: Quantifying short payments for the purposes of Income Tax Act 2007 and Tax Administration Act 1994](sections/0098a-quantifying-short-payments-for-the-purposes-of-income-tax-act-2007-and.md)
 - [Section 99: Short payments if not enough employer contribution remitted to cover all employees](sections/0099-short-payments-if-not-enough-employer-contribution-remitted-to-cover-a.md)
 - [Section 100: Refunds of employer contribution by Commissioner if employee opts out](sections/0100-refunds-of-employer-contribution-by-commissioner-if-employee-opts-out.md)
@@ -199,13 +199,13 @@
 
 #### Subpart 3A: Compulsory employer contributions to KiwiSaver schemes and complying superannuation funds
 
-> Subpart 3A: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Subpart 3A: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Heading: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Heading: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 - [Section 101A: General](sections/0101a-general.md)
 - [Section 101B: Compulsory contributions must be paid on top of gross salary or wages except to extent that parties otherwise agree after 13 December 2007](sections/0101b-compulsory-contributions-must-be-paid-on-top-of-gross-salary-or-wages.md)
-- [Section 101C: Employee's requirements](sections/0101c-employee-s-requirements.md)
+- [Section 101C: Employee’s requirements](sections/0101c-employees-requirements.md)
 - [Section 101D: Compulsory employer contribution amount: general rule](sections/0101d-compulsory-employer-contribution-amount-general-rule.md)
 - [Section 101E: Payment: allocation between schemes and funds](sections/0101e-payment-allocation-between-schemes-and-funds.md)
 - [Section 101F: Payment rules: employers](sections/0101f-payment-rules-employers.md)
@@ -270,7 +270,7 @@
 - [Section 126: KiwiSaver scheme rules are implied in trust deeds establishing KiwiSaver scheme](sections/0126-kiwisaver-scheme-rules-are-implied-in-trust-deeds-establishing-kiwisav.md)
 - [Section 127: Exercise of functions by Government Actuary relating to clause 2 of KiwiSaver scheme rules](sections/0127-exercise-of-functions-by-government-actuary-relating-to-clause-2-of-ki.md)
 - [Section 128: Participation agreements executed before registration](sections/0128-participation-agreements-executed-before-registration.md)
-- [Section 128A: Terms relating to members' tax credits implied into trust deed](sections/0128a-terms-relating-to-members-tax-credits-implied-into-trust-deed.md)
+- [Section 128A: Terms relating to members’ tax credits implied into trust deed](sections/0128a-terms-relating-to-members-tax-credits-implied-into-trust-deed.md)
 - [Section 128B: Terms relating to back-dated validation implied into trust deed](sections/0128b-terms-relating-to-back-dated-validation-implied-into-trust-deed.md)
 - [Section 128C: Terms relating to lump sum payments by complying superannuation funds](sections/0128c-terms-relating-to-lump-sum-payments-by-complying-superannuation-funds.md)
 - [Section 128D: Terms relating to compulsory employer contributions implied into trust deed](sections/0128d-terms-relating-to-compulsory-employer-contributions-implied-into-trust.md)
@@ -348,7 +348,7 @@
 - [Section 173: Initial steps in winding up of KiwiSaver scheme](sections/0173-initial-steps-in-winding-up-of-kiwisaver-scheme.md)
 - [Section 174: Winding up report](sections/0174-winding-up-report.md)
 - [Section 175: Time for doing certain things may be extended](sections/0175-time-for-doing-certain-things-may-be-extended.md)
-- [Section 176: Member's right to information](sections/0176-member-s-right-to-information.md)
+- [Section 176: Member’s right to information](sections/0176-members-right-to-information.md)
 
 #### Subpart 6: Default KiwiSaver schemes
 
@@ -376,7 +376,7 @@
 - [Section 193: Personal liability](sections/0193-personal-liability.md)
 - [Section 194: Annual report by Government Actuary](sections/0194-annual-report-by-government-actuary.md)
 - [Section 195: Unclaimed money held by trustees of KiwiSaver scheme](sections/0195-unclaimed-money-held-by-trustees-of-kiwisaver-scheme.md)
-- [Section 196: Member's interest in KiwiSaver scheme not assignable](sections/0196-member-s-interest-in-kiwisaver-scheme-not-assignable.md)
+- [Section 196: Member’s interest in KiwiSaver scheme not assignable](sections/0196-members-interest-in-kiwisaver-scheme-not-assignable.md)
 - [Section 197: Offence to fail to provide information under this Part](sections/0197-offence-to-fail-to-provide-information-under-this-part.md)
 - [Section 198: Other offences under this Part](sections/0198-other-offences-under-this-part.md)
 - [Section 199: Criminal penalties for offences under this Part](sections/0199-criminal-penalties-for-offences-under-this-part.md)

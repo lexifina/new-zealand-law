@@ -16,7 +16,7 @@
 
   - **(b)** the KiwiSaver end payment date referred to in clause 4 of the KiwiSaver scheme rules (which relates to lock-in of funds); or
 
-  - **(c)** the provider terminating the employee's membership of a KiwiSaver scheme under clause 4(5) of the KiwiSaver scheme rules (which relates to zero account balances); or
+  - **(c)** the provider terminating the employee’s membership of a KiwiSaver scheme under clause 4(5) of the KiwiSaver scheme rules (which relates to zero account balances); or
 
   - **(d)** the date of withdrawal or transfer to a foreign scheme in the case of permanent emigration under clause 14 of the KiwiSaver scheme rules.
 

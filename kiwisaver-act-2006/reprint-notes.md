@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the KiwiSaver Act 2006.
-The reprint incorporates all the amendments to the Act as at 15 December 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 16 December 2008, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -39,9 +39,9 @@ For a detailed list of the editorial conventions, *see* http://www.pco.parliamen
 Section 17C of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in sections 17D and 17E of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice.
 Changes that would alter the effect of the legislation are not permitted.
 
-A new format of legislation was introduced on 1 January 2000.
+A new format of legislation was introduced on 1 January 2000.
 Changes to legislative drafting style have also been made since 1997, and are ongoing.
-To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
+To the extent permitted by section 17C of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
 
 In outline, the editorial changes made in reprints under the authority of section 17C of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
 
@@ -57,7 +57,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 - **(•)** format of definitions (eg, the defined term now appears in bold type, without quotation marks)
 
-- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
+- **(•)** format of dates (eg, a date formerly expressed as the 1st day of January 1999 is now expressed as 1 January 1999)
 
 - **(•)** position of the date of assent (it now appears on the front page of each Act)
 
@@ -79,18 +79,22 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–50
+Employment Relations Amendment Act 2008 (2008 No 106): section 10
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 47, 49
+
+Policing Act 2008 (2008 No 72): section 116(a)(vii)
 
 Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58): section 10
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): section 58(2)
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27–103
+Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27–55, 56(1), 57–62, 63(2), (3), 64, 65, 67–90, 92(1), (2), 93, 95–103
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
 
-Taxation (KiwiSaver and Company Tax Rate) Amendment Act 2007 (2007 No 19): sections 57–59
+Taxation (KiwiSaver and Company Tax Rate) Amendment Act 2007 (2007 No 19): sections 58–63, 65–68, 69(2), (3)
 
-Taxation (Savings Investments and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 220–227
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 221–227
 
 KiwiSaver Act Commencement Order 2006

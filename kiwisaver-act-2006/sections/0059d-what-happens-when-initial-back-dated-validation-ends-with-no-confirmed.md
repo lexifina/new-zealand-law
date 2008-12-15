@@ -12,7 +12,7 @@
 
     - **(iii)** the amounts paid out by the provider to the person as permitted withdrawals, when they were paid out, the types of permitted withdrawals, and the amount of Crown contributions included in the permitted withdrawals; and
 
-  - **(b)** pay the member's accumulation for the person to the Commissioner, if the provider has not already done so.
+  - **(b)** pay the member’s accumulation for the person to the Commissioner, if the provider has not already done so.
 
 - **(3)** The Commissioner must pay, in accordance with subsection (4), as soon as practicable and without further authority than this section, an amount (the *refund amount*) equal to the total of—
 
@@ -33,9 +33,9 @@
 
     - **(ii)** ending with the day that the Commissioner pays the refund amount under this section.
 
-- **(4)** The refund amount must be paid to the person, their employer, the Crown, and any other person making a contribution in respect of the person, in proportion to the Commissioner's best estimate of what they contributed, taking into account amounts described in paragraph (a)(i) and (ii).
+- **(4)** The refund amount must be paid to the person, their employer, the Crown, and any other person making a contribution in respect of the person, in proportion to the Commissioner’s best estimate of what they contributed, taking into account amounts described in paragraph (a)(i) and (ii).
 
-- **(5)** When the Commissioner has paid the refund amount, the amount of member's accumulation for the person previously paid to the Commissioner (the **accumulation money**), and the contributions held by the Commissioner in respect of the person in the holding account described in section 72 including interest under section 84 (the **holding account money**) are treated in the following ways:
+- **(5)** When the Commissioner has paid the refund amount, the amount of member’s accumulation for the person previously paid to the Commissioner (the **accumulation money**), and the contributions held by the Commissioner in respect of the person in the holding account described in section 72 including interest under section 84 (the **holding account money**) are treated in the following ways:
 
   - **(a)** the accumulation money and the holding account money are public money, and are not trust money for the purposes of sections 66 to 68 of the Public Finance Act 1989:
 
@@ -43,4 +43,4 @@
 
 ## History
 
-- Section 59D: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59D: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

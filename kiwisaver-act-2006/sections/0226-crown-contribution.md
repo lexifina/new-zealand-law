@@ -22,9 +22,9 @@
 
 ## History
 
-- Section 226(1): substituted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1A): inserted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1B): inserted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(1C): inserted, on 19 December 2007, by section 98(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 98(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 226(2B): inserted, on 19 December 2007, by section 98(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1): substituted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1A): inserted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1B): inserted (with effect from 1 July 2007), on 19 December 2007, by section 98(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(1C): inserted, on 19 December 2007, by section 98(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 98(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 226(2B): inserted, on 19 December 2007, by section 98(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

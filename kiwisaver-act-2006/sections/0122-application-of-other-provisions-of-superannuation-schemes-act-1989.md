@@ -10,7 +10,7 @@
 
 - **(5)** Section 17 of the Superannuation Schemes Act 1989 applies subject to the following:
 
-  - **(a)** the requirement in section 17(1)(a) (which relates to a requirement to give members a copy of the annual report) does not apply in relation to a member's account that is an inactive account unless the member requests a copy of the annual report; and
+  - **(a)** the requirement in section 17(1)(a) (which relates to a requirement to give members a copy of the annual report) does not apply in relation to a member’s account that is an inactive account unless the member requests a copy of the annual report; and
 
   - **(b)** the requirements in section 17(1)(b)(ii) and (iii) must be treated as if the references to a trust deed exclude participation agreements that do not relate to the relevant member.
 

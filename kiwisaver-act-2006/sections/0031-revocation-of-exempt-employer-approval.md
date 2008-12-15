@@ -2,11 +2,11 @@
 
 - **(1)** The Government Actuary may revoke an approval given under section 30 if—
 
-  - **(a)** the Government Actuary has given not less than 28 days' notice to the employer that the Government Actuary is considering whether to revoke the approval; and
+  - **(a)** the Government Actuary has given not less than 28 days’ notice to the employer that the Government Actuary is considering whether to revoke the approval; and
 
   - **(b)** the Government Actuary is satisfied on reasonable grounds that the employer no longer provides access to a scheme for its employees that complies with the rules in section 25.
 
-- **(2)** The revocation may be on application by the employer or on the Government Actuary's initiative.
+- **(2)** The revocation may be on application by the employer or on the Government Actuary’s initiative.
 
 - **(3)** The Government Actuary must—
 

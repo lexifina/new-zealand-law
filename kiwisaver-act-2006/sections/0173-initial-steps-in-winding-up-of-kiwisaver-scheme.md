@@ -6,4 +6,4 @@
 
   - **(b)** give notice to the Commissioner of the name and address of each member of the KiwiSaver scheme.
 
-- **(2)** Sections 50 to 52 set out the effect of notice to the Commissioner in relation to members of the KiwiSaver scheme and subpart 3 of Part 2 relates to the transfer of members' interests to another KiwiSaver scheme.
+- **(2)** Sections 50 to 52 set out the effect of notice to the Commissioner in relation to members of the KiwiSaver scheme and subpart 3 of Part 2 relates to the transfer of members’ interests to another KiwiSaver scheme.

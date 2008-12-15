@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if a person has to transfer KiwiSaver schemes or from a complying superannuation fund to a KiwiSaver scheme, including if—
 
-  - **(a)** the Commissioner has received a notice under section 58 that an employee has ceased to be eligible to be a member of an employer's chosen scheme; or
+  - **(a)** the Commissioner has received a notice under section 58 that an employee has ceased to be eligible to be a member of an employer’s chosen scheme; or
 
   - **(b)** the Commissioner has received a notice under section 173(1)(b) that a person is a member of a KiwiSaver scheme that is being wound up; or
 
@@ -12,7 +12,7 @@
 
 - **(2)** However, this section does not apply if section 9BAA of the Superannuation Schemes Act 1989 applies.
 
-- **(3)** The person must be allocated to a new scheme in accordance with the principles in section 44, but excluding section 44(b) (which relates to allocation to an employer's chosen KiwiSaver scheme).
+- **(3)** The person must be allocated to a new scheme in accordance with the principles in section 44, but excluding section 44(b) (which relates to allocation to an employer’s chosen KiwiSaver scheme).
 
 - **(4)** The Commissioner must take whatever steps the Commissioner thinks appropriate to ensure that, so far as practicable, the process for an involuntary transfer follows the process for a voluntary transfer under section 56.
 
@@ -27,4 +27,4 @@
 - Section 57(1): amended, on 1 July 2007, by section 226(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(c): amended, on 1 July 2007, by section 226(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(d): added, on 1 July 2007, by section 226(c) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 57(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 46 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 57(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 46 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

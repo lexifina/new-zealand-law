@@ -20,10 +20,10 @@ The purpose of the register is—
 
 - **(b)** to assist any person—
 
-  - **(i)** in the exercise of the person's powers under this Act or any other enactment; or
+  - **(i)** in the exercise of the person’s powers under this Act or any other enactment; or
 
-  - **(ii)** in the performance of the person's functions under this Act or any other enactment.
+  - **(ii)** in the performance of the person’s functions under this Act or any other enactment.
 
 ## History
 
-- Section 158(ab): inserted, on 1 April 2008, by section 79 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 158(ab): inserted, on 1 April 2008, by section 79 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

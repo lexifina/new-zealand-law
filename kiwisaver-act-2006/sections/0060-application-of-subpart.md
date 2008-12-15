@@ -6,7 +6,7 @@
 
   - **(b)** the employee has given the employer a KiwiSaver deduction notice:
 
-  - **(c)** the Commissioner has given the employer a notice requiring the deduction of contributions from the employee's salary or wages.
+  - **(c)** the Commissioner has given the employer a notice requiring the deduction of contributions from the employee’s salary or wages.
 
 - **(2)** This subpart applies to all payments of salary or wages—
 

@@ -32,7 +32,7 @@
 
   - **(f)** the total amount of each type of contribution received by the provider for the year, and the number of members credited with each type:
 
-  - **(g)** the total amount of members' accumulations at the end of the year, and the number of members with accumulations:
+  - **(g)** the total amount of members’ accumulations at the end of the year, and the number of members with accumulations:
 
   - **(h)** the total amounts of fee subsidies credited to members for the year, and the number of members credited.
 
@@ -40,11 +40,11 @@
 
 ## History
 
-- Section 123(4)(b): amended, on 1 April 2008, by section 71(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(4)(c): added, on 1 April 2008, by section 71(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(a): amended, on 19 December 2007, by section 71(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(e): amended, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(f): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(g): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(5)(h): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 123(6): added, on 19 December 2007, by section 71(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(4)(b): amended, on 1 April 2008, by section 71(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(4)(c): added, on 1 April 2008, by section 71(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(a): amended, on 19 December 2007, by section 71(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(e): amended, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(f): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(g): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(5)(h): added, on 19 December 2007, by section 71(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 123(6): added, on 19 December 2007, by section 71(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

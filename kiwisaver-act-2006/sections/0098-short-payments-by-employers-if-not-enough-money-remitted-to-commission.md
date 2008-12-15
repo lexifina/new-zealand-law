@@ -1,10 +1,10 @@
-# Section 98: Short payments by employers if not enough money remitted to Commissioner to cover all of employees' deductions and employer contributions
+# Section 98: Short payments by employers if not enough money remitted to Commissioner to cover all of employees’ deductions and employer contributions
 
 - **(1)** This section applies if—
 
   - **(a)** an employer, for a PAYE period, shows payments of employer contribution under this subpart on either or both of a remittance certificate or an employer monthly schedule; and
 
-  - **(b)** the total amount received by the Commissioner for that PAYE period by way of total deductions and employer contribution in respect of all of the employer's employees is less than the amounts shown on either or both of the remittance certificate or employer monthly schedule in respect of those matters.
+  - **(b)** the total amount received by the Commissioner for that PAYE period by way of total deductions and employer contribution in respect of all of the employer’s employees is less than the amounts shown on either or both of the remittance certificate or employer monthly schedule in respect of those matters.
 
 - **(2)** The amount of employer contribution (gross of any ESCT payable under the ESCT rules) that is treated as received by the Commissioner for the purpose of this subpart is so much of the payment that is actually received by the Commissioner that exceeds the amounts shown on the remittance certificate and employer monthly schedule in respect of total deductions.
 
@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 98(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 98(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 98(3)(d): amended, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 98(3)(e): added, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 98(3)(d): amended, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98(3)(e): added, on 1 April 2008, by section 61 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

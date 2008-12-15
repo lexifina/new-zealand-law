@@ -12,15 +12,15 @@
 
   - **(a)** a member (*A*) of the KiwiSaver scheme who gives consent to a proposed transfer under section 9B of the Superannuation Schemes Act 1989 (as applied by section 120 and this section) must give to the trustees the following information:
 
-    - **(i)** A's name, address, and date of birth; and
+    - **(i)** A’s name, address, and date of birth; and
 
-    - **(ii)** A's tax file number; and
+    - **(ii)** A’s tax file number; and
 
     - **(iii)** the date on which A first became a member of a KiwiSaver scheme; and
 
     - **(iv)** if A is an employee,—
 
-      - **(A)** the name and address of each of A's employers; and
+      - **(A)** the name and address of each of A’s employers; and
 
       - **(B)** the rate at which A intends each of those employers to make deductions of contributions from his or her salary or wages; and
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 121(3)(a): amended, on 19 December 2007, by section 70 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 121(3)(a): amended, on 19 December 2007, by section 70 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

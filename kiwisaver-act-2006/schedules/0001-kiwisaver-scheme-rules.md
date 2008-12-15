@@ -28,17 +28,17 @@ The KiwiSaver scheme rules are enforceable by the trustees or any member of the 
 
 - **(5)**
 
-> Schedule 1 clause 2(2): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(2): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 2(3): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(3): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 2(4): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(4): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 2(5): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 2(5): repealed, on 19 December 2007, by section 102(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 3: Minimum contribution for employee member
 
-- **(1)** For each pay period, an employee member must contribute to the KiwiSaver scheme at least the minimum contribution rate of that employee's salary or wages in accordance with sections 64 to 68.
+- **(1)** For each pay period, an employee member must contribute to the KiwiSaver scheme at least the minimum contribution rate of that employee’s salary or wages in accordance with sections 64 to 68.
 
 - **(2)** Subclause (1) does not apply if the employee is taking a contributions holiday.
 
@@ -60,31 +60,31 @@ The KiwiSaver scheme rules are enforceable by the trustees or any member of the 
 
   - **(c)** the date on which the member has been a member of a complying superannuation fund (or of a complying superannuation fund and a KiwiSaver scheme) for 5 years.
 
-- **(3)** A member is entitled to withdraw an amount not more than the member's accumulation on the later date referred to in subclause (2).
+- **(3)** A member is entitled to withdraw an amount not more than the member’s accumulation on the later date referred to in subclause (2).
 
 - **(4)** Nothing in this clause requires a member to withdraw from the KiwiSaver scheme on the date specified in subclause (2).
 
 - **(5)** A person ceases, at the option of the provider of the KiwiSaver scheme, to be a member of the KiwiSaver scheme if—
 
-  - **(a)** the balance in all of the member's accounts reaches zero; and
+  - **(a)** the balance in all of the member’s accounts reaches zero; and
 
-  - **(b)** the provider gives notice to the member that the person's membership is terminated.
+  - **(b)** the provider gives notice to the member that the person’s membership is terminated.
 
 > Schedule 1 clause 4(2)(b): amended, on 1 July 2007, by section 227(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 > Schedule 1 clause 4(2)(c): added, on 1 July 2007, by section 227(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
-> Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 4(3): amended, on 19 December 2007, by section 102(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 5: Trustees must pay permitted withdrawal as lump sum
 
-- **(1)** The trustees must, at the member's request, pay a permitted withdrawal as a lump sum.
+- **(1)** The trustees must, at the member’s request, pay a permitted withdrawal as a lump sum.
 
-- **(2)** Nothing in subclause (1) prevents a member purchasing annuities or a pension from all or part of the member's accumulation or member's interest that is withdrawn by that member.
+- **(2)** Nothing in subclause (1) prevents a member purchasing annuities or a pension from all or part of the member’s accumulation or member’s interest that is withdrawn by that member.
 
 ## 6: Trustees may reasonably require evidence to establish right to make permitted withdrawal
 
-A trustee may reasonably require a member who applies to make a permitted withdrawal to provide evidence of the facts necessary to establish the member's right to make the withdrawal.
+A trustee may reasonably require a member who applies to make a permitted withdrawal to provide evidence of the facts necessary to establish the member’s right to make the withdrawal.
 
 ## 7: Release of funds required under other enactments
 
@@ -100,7 +100,7 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
   - **(b)** in the case of any other member, the person has been a member of 1 or more KiwiSaver schemes for a period of 3 years or more; and
 
-  - **(c)** in the case of any member, the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged).
+  - **(c)** in the case of any member, the member has not made a withdrawal under this clause before (whether or not from the member’s current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged).
 
 - **(2)** Every amount of contribution that is deducted from salary or wages under this Act is treated, for the purpose of subclause (1)(a), as received by the Commissioner on the 15th day of the month in which the deduction is made.
 
@@ -110,17 +110,17 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
   - **(b)** both of the following apply:
 
-    - **(i)** the land is, or is intended to be, the principal place of residence for the member or for the member and members of the member's family; and
+    - **(i)** the land is, or is intended to be, the principal place of residence for the member or for the member and members of the member’s family; and
 
     - **(ii)** the member has not, at any time before applying to make a withdrawal under this clause (whether before or after becoming a member of the KiwiSaver scheme) held an estate in land (whether alone or as a joint tenant or tenant in common); or
 
   - **(c)** both of the following apply:
 
-    - **(i)** the land is, or is intended to be, the principal place of residence for the member or for the member and members of the member's family; and
+    - **(i)** the land is, or is intended to be, the principal place of residence for the member or for the member and members of the member’s family; and
 
     - **(ii)** the member is a qualifying person under the regulations.
 
-- **(4)** A member may not make a withdrawal under this clause of more than an amount equal to the member's accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) at the time of the withdrawal.
+- **(4)** A member may not make a withdrawal under this clause of more than an amount equal to the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) at the time of the withdrawal.
 
 - **(5)** If a person holds an estate in land in either of the following circumstances, that estate must be disregarded for the purposes of subclause (3)(b)(ii):
 
@@ -130,15 +130,15 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
     - **(i)** is a discretionary, contingent, or vested beneficiary under the relevant trust; but
 
-    - **(ii)** has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person's family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier's survivor.
+    - **(ii)** has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
 - **(6)** In this clause, **estate** means a fee simple estate, a leasehold estate, or a stratum estate.
 
 - **(7)** It is a condition of subclause (3) that—
 
-  - **(a)** any withdrawal made under that provision must be paid to the member's solicitor; and
+  - **(a)** any withdrawal made under that provision must be paid to the member’s solicitor; and
 
-  - **(b)** the trustees may require from the member's solicitor, before payment of the withdrawal,—
+  - **(b)** the trustees may require from the member’s solicitor, before payment of the withdrawal,—
 
     - **(i)** a copy of an agreement for the sale and purchase of the estate in land showing the member as purchaser; and
 
@@ -148,39 +148,39 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 - **(8)** This clause is subject to the terms of any participation agreement that restricts or prevents the withdrawal of employer vested contributions that are not compulsory employer contributions in relation to the member.
 
-> Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-## 9: Withdrawal by member's personal representative
+## 9: Withdrawal by member’s personal representative
 
-If a member dies, the trustees must, on application by the member's personal representative, pay to that person an amount that is equal to the value of the member's accumulation at the date on which the application is accepted as part of the member's estate.
+If a member dies, the trustees must, on application by the member’s personal representative, pay to that person an amount that is equal to the value of the member’s accumulation at the date on which the application is accepted as part of the member’s estate.
 
 ## 10: Withdrawal in cases of significant financial hardship
 
 - **(1)** If the trustees are reasonably satisfied that a member is suffering or is likely to suffer from significant financial hardship, the member may, on application to the trustees in accordance with clause 13, make a significant financial hardship withdrawal in accordance with this clause.
 
-- **(2)** The amount of that significant financial hardship withdrawal may, subject to the trustees' approval under subclause (3), be up to the value of the member's accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) on the date of withdrawal.
+- **(2)** The amount of that significant financial hardship withdrawal may, subject to the trustees’ approval under subclause (3), be up to the value of the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) on the date of withdrawal.
 
 - **(3)** The trustees—
 
   - **(a)** must be reasonably satisfied that reasonable alternative sources of funding have been explored and have been exhausted; and
 
-  - **(b)** may direct that the amount withdrawn be limited to a specified amount that, in the trustees' opinion, is required to alleviate the particular hardship.
+  - **(b)** may direct that the amount withdrawn be limited to a specified amount that, in the trustees’ opinion, is required to alleviate the particular hardship.
 
 ## 11: Meaning of significant financial hardship
 
 - **(1)** For the purposes of these rules, **significant financial hardship** includes significant financial difficulties that arise because of—
 
-  - **(a)** a member's inability to meet minimum living expenses; or
+  - **(a)** a member’s inability to meet minimum living expenses; or
 
-  - **(b)** a member's inability to meet mortgage repayments on his or her principal family residence resulting in the mortgagee seeking to enforce the mortgage on the residence; or
+  - **(b)** a member’s inability to meet mortgage repayments on his or her principal family residence resulting in the mortgagee seeking to enforce the mortgage on the residence; or
 
-  - **(c)** the cost of modifying a residence to meet special needs arising from a disability of a member or a member's dependant; or
+  - **(c)** the cost of modifying a residence to meet special needs arising from a disability of a member or a member’s dependant; or
 
-  - **(d)** the cost of medical treatment for an illness or injury of a member or a member's dependant; or
+  - **(d)** the cost of medical treatment for an illness or injury of a member or a member’s dependant; or
 
-  - **(e)** the cost of palliative care for a member or a member's dependant; or
+  - **(e)** the cost of palliative care for a member or a member’s dependant; or
 
-  - **(f)** the cost of a funeral for a member's dependant; or
+  - **(f)** the cost of a funeral for a member’s dependant; or
 
   - **(g)** the member suffering from a serious illness.
 
@@ -190,7 +190,7 @@ If a member dies, the trustees must, on application by the member's personal rep
 
 - **(1)** In addition to a withdrawal on the grounds of serious illness under clause 11(1)(g), if the trustees are reasonably satisfied that a member is suffering from serious illness, the member may, on application to the trustees in accordance with clause 13, make a serious illness withdrawal in accordance with this clause.
 
-- **(2)** The amount of that serious illness withdrawal may be up to the value of the member's accumulation.
+- **(2)** The amount of that serious illness withdrawal may be up to the value of the member’s accumulation.
 
 - **(3)** In this clause, **serious illness** means an injury, illness, or disability—
 
@@ -198,15 +198,15 @@ If a member dies, the trustees must, on application by the member's personal rep
 
   - **(b)** that poses a serious and imminent risk of death.
 
-> Schedule 1 clause 12(2): amended, on 19 December 2007, by section 102(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 12(2): amended, on 19 December 2007, by section 102(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 12(3)(a): amended, on 19 December 2007, by section 102(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 13: Application for withdrawal for significant financial hardship or serious illness
 
 - **(1)** The application for a withdrawal under clause 10 or 12 must be in the form required by the trustees.
 
-- **(1B)** The application for a withdrawal under clause 10 must include a completed statutory declaration in respect of the member's assets and liabilities.
+- **(1B)** The application for a withdrawal under clause 10 must include a completed statutory declaration in respect of the member’s assets and liabilities.
 
 - **(2)** The trustees—
 
@@ -214,15 +214,15 @@ If a member dies, the trustees must, on application by the member's personal rep
 
   - **(b)** may require that any other documents, things, or information produced in support of the application be verified by oath, statutory declaration, or otherwise.
 
-> Schedule 1 clause 13(1): amended, on 19 December 2007, by section 102(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 13(1): amended, on 19 December 2007, by section 102(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 13(1B): inserted, on 19 December 2007, by section 102(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 13(1B): inserted, on 19 December 2007, by section 102(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 14: Withdrawal or transfer to foreign scheme in cases of permanent emigration
 
-- **(1)** A member may, on application to the trustees, and no earlier than 1 year after the member's permanent emigration from New Zealand, withdraw an amount equal to the value of the member's accumulation less the amount of the Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) on the date of withdrawal.
+- **(1)** A member may, on application to the trustees, and no earlier than 1 year after the member’s permanent emigration from New Zealand, withdraw an amount equal to the value of the member’s accumulation less the amount of the Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) on the date of withdrawal.
 
-- **(2)** A member may, on application to the trustees, at any time after the member's permanent emigration from New Zealand, have the trustees transfer the member's accumulation less the amount of Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) to a foreign superannuation scheme authorised for that purpose under regulations made under section 228.
+- **(2)** A member may, on application to the trustees, at any time after the member’s permanent emigration from New Zealand, have the trustees transfer the member’s accumulation less the amount of Crown contribution arising from a tax credit under section MK 1 of the Income Tax Act 2007 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) to a foreign superannuation scheme authorised for that purpose under regulations made under section 228.
 
 - **(3)** An application under subclause (1) or (2) must be in the form required by the trustees and must include—
 
@@ -230,17 +230,17 @@ If a member dies, the trustees must, on application by the member's personal rep
 
   - **(b)** proof to the satisfaction of the trustees—
 
-    - **(i)** of the member's departure from New Zealand (for example, evidence of confirmed travel arrangements, passport evidence, and evidence of any necessary visas); and
+    - **(i)** of the member’s departure from New Zealand (for example, evidence of confirmed travel arrangements, passport evidence, and evidence of any necessary visas); and
 
-    - **(ii)** that the member has resided at an overseas address at some time during the year following the member's departure from New Zealand.
+    - **(ii)** that the member has resided at an overseas address at some time during the year following the member’s departure from New Zealand.
 
 - **(4)** The trustees may require that any other documents, things, or information produced in an application under subclause (1) or (2) be verified by oath, statutory declaration, or otherwise.
 
 > Schedule 1 clause 14(1): amended, on 1 July 2007, by section 69(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 
-> Schedule 1 clause 14(2): amended, on 1 April 2008, by section 102(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 14(2): amended, on 1 April 2008, by section 102(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Schedule 1 clause 14(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 102(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Schedule 1 clause 14(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 102(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 ## 15: Contributions holiday
 
@@ -248,18 +248,18 @@ A employee member may, at any time, take a contributions holiday in accordance w
 
 ## 16: Transfer of members
 
-- **(1)** A member may, at any time during that person's membership of a KiwiSaver scheme, on application to the trustees, apply to have the trustees transfer the member's accumulation to another KiwiSaver scheme.
+- **(1)** A member may, at any time during that person’s membership of a KiwiSaver scheme, on application to the trustees, apply to have the trustees transfer the member’s accumulation to another KiwiSaver scheme.
 
-- **(2)** On application by a member, the trustees must, if the other KiwiSaver scheme indicates it will accept that person as a member, transfer the member's accumulation to the other KiwiSaver scheme in accordance with subpart 3 of Part 2.
+- **(2)** On application by a member, the trustees must, if the other KiwiSaver scheme indicates it will accept that person as a member, transfer the member’s accumulation to the other KiwiSaver scheme in accordance with subpart 3 of Part 2.
 
-- **(3)** A member may, at any time during that person's membership of a KiwiSaver scheme, be transferred to another KiwiSaver scheme in the circumstances provided for in, and in accordance with, this Act.
+- **(3)** A member may, at any time during that person’s membership of a KiwiSaver scheme, be transferred to another KiwiSaver scheme in the circumstances provided for in, and in accordance with, this Act.
 
 ## 17: Crown contributions: tax credits
 
 Despite rules 4 to 14, the amount of the Crown contribution arising from a tax credit under section KJ 1 of the Income Tax Act 2004 (disregarding any positive or negative returns for the purposes of calculating that amount of Crown contribution) may not be withdrawn—
 
-- **(a)** before the member gives the *fund provider* (as that term is defined in the Income Tax Act 2004) a statutory declaration stating the periods for which the person has their principal place of residence in New Zealand; and
+- **(a)** before the member gives the fund provider (as that term is defined in the Income Tax Act 2004) a statutory declaration stating the periods for which the person has their principal place of residence in New Zealand; and
 
-- **(b)** to the extent to which the *fund provider* has notice that their claim for a tax credit is wrong, because the number of *included days* under section KJ 3 of the Income Tax Act 2004 is wrong.
+- **(b)** to the extent to which the fund provider has notice that their claim for a tax credit is wrong, because the number of included days under section KJ 3 of the Income Tax Act 2004 is wrong.
 
 > Schedule 1 clause 17: added, on 1 July 2007, by section 69(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

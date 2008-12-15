@@ -1,8 +1,8 @@
-# Section 101C: Employee's requirements
+# Section 101C: Employee’s requirements
 
 For the purposes of section 101A(1), the requirements are that the employee—
 
-- **(a)** is paid salary or wages from which the employer deducts or is required to deduct an amount for the employee's KiwiSaver scheme or complying superannuation fund; and
+- **(a)** is paid salary or wages from which the employer deducts or is required to deduct an amount for the employee’s KiwiSaver scheme or complying superannuation fund; and
 
 - **(b)** is aged 18 or over; and
 
@@ -12,4 +12,4 @@ For the purposes of section 101A(1), the requirements are that the employee—
 
 ## History
 
-- Section 101C: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101C: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

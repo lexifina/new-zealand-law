@@ -2,7 +2,7 @@
 
 - **(1)** In this section,—
 
-  **reporting obligations**, in relation to a provider and the provider's scheme,—
+  **reporting obligations**, in relation to a provider and the provider’s scheme,—
 
   - **(a)** means any requirement for the provider to report to persons specified in an instrument of appointment; and
 
@@ -18,6 +18,6 @@
 
 - **(2)** Despite any terminating event,—
 
-  - **(a)** any terms and conditions of the instrument of appointment that relate to a provider's reporting obligations in respect of the provider's scheme continue to apply until the date when the term of appointment would have expired but for the terminating event; and
+  - **(a)** any terms and conditions of the instrument of appointment that relate to a provider’s reporting obligations in respect of the provider’s scheme continue to apply until the date when the term of appointment would have expired but for the terminating event; and
 
   - **(b)** regulations made under section 230 continue to apply in relation to the provider until the provider has completed every act or thing that the regulations require the provider to do following any terminating event.

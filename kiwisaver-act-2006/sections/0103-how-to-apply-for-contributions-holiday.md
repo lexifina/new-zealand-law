@@ -4,11 +4,11 @@
 
 - **(2)** The application must tell the Commissioner—
 
-  - **(a)** the person's name and address; and
+  - **(a)** the person’s name and address; and
 
-  - **(b)** the person's tax file number; and
+  - **(b)** the person’s tax file number; and
 
-  - **(c)** the name and address of each of the person's employers to whom the person intends that the holiday will apply; and
+  - **(c)** the name and address of each of the person’s employers to whom the person intends that the holiday will apply; and
 
   - **(d)** the period of time for which the holiday is required; and
 

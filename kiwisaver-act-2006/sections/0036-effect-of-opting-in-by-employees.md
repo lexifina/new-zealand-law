@@ -4,7 +4,7 @@
 
   - **(a)** is liable in accordance with subpart 1 of Part 3 to deduction of contributions—
 
-    - **(i)** from the salary or wages paid by the employee's employer; and
+    - **(i)** from the salary or wages paid by the employee’s employer; and
 
     - **(ii)** from the salary or wages paid in respect of any other new employment that the employee starts after opting in; and
 
@@ -16,7 +16,7 @@
 
   - **(a)** the KiwiSaver end payment date referred to in clause 4 of the KiwiSaver scheme rules (which relates to lock-in of funds); or
 
-  - **(b)** the provider terminating the employee's membership of a KiwiSaver scheme under clause 4(5) of the KiwiSaver scheme rules (which relates to zero account balances); or
+  - **(b)** the provider terminating the employee’s membership of a KiwiSaver scheme under clause 4(5) of the KiwiSaver scheme rules (which relates to zero account balances); or
 
   - **(c)** the date of withdrawal or transfer to a foreign scheme in the case of permanent emigration under clause 14 of the KiwiSaver scheme rules.
 
@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 36(1): amended, on 19 December 2007, by section 39(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(i) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(ii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 36(1)(a)(i): amended, on 19 December 2007, by section 39(b)(iii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 36(1B): inserted, on 19 December 2007, by section 39(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1): amended, on 19 December 2007, by section 39(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(i) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a): amended, on 19 December 2007, by section 39(b)(ii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1)(a)(i): amended, on 19 December 2007, by section 39(b)(iii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 36(1B): inserted, on 19 December 2007, by section 39(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

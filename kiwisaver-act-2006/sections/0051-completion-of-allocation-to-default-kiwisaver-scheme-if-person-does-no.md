@@ -4,7 +4,7 @@
 
 - **(2)** The Commissioner must give notice to A that the allocation of A is now completed as per the provisional allocation.
 
-- **(3)** The Commissioner must give notice to the provider of the default KiwiSaver scheme that A has been allocated to the scheme, and A's name, address, date of birth (if known to the Commissioner), tax file number, and any other personal information that the Commissioner considers relevant.
+- **(3)** The Commissioner must give notice to the provider of the default KiwiSaver scheme that A has been allocated to the scheme, and A’s name, address, date of birth (if known to the Commissioner), tax file number, and any other personal information that the Commissioner considers relevant.
 
 - **(4)** The final allocation date is—
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 51(4)(a): amended (with effect from 1 July 2007), on 19 December 2007, by section 44(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 51(5): amended (with effect from 1 July 2007), on 19 December 2007, by section 44(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 51(4)(a): amended (with effect from 1 July 2007), on 19 December 2007, by section 44(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 51(5): amended (with effect from 1 July 2007), on 19 December 2007, by section 44(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

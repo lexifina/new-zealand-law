@@ -16,13 +16,13 @@
 
 - **(4)** For the purposes of subsection (1)(b) and subsection (2), the information that must be provided in respect of a member (**A**) is—
 
-  - **(a)** A's name, address, and date of birth; and
+  - **(a)** A’s name, address, and date of birth; and
 
-  - **(b)** A's tax file number; and
+  - **(b)** A’s tax file number; and
 
   - **(c)** if A is an employee,—
 
-    - **(i)** the name and address of each of A's employers; and
+    - **(i)** the name and address of each of A’s employers; and
 
     - **(ii)** the rate at which A intends each of those employers to make deductions of contributions from his or her salary or wages; and
 

@@ -1,4 +1,4 @@
-# Section 128A: Terms relating to members' tax credits implied into trust deed
+# Section 128A: Terms relating to members’ tax credits implied into trust deed
 
 - **(1)** Terms necessary for giving effect to the law relating to the tax credits described in section KJ 1 of the Income Tax Act 2004 are implied into a trust deed that establishes—
 
@@ -15,7 +15,7 @@
 ## History
 
 - Section 128A: inserted, on 1 July 2007, by section 66 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 128A(1): amended (with effect from 1 July 2007), on 19 December 2007, by section 73(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 73(b)(i) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2)(a): amended (with effect from 1 July 2007), on 19 December 2007, by section 73(b)(ii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 128A(2)(b): amended (with effect from 1 July 2007), on 19 December 2007, by section 73(b)(iii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(1): amended (with effect from 1 July 2007), on 19 December 2007, by section 73(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(2): amended (with effect from 1 July 2007), on 19 December 2007, by section 73(b)(i) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(2)(a): amended (with effect from 1 July 2007), on 19 December 2007, by section 73(b)(ii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(2)(b): amended (with effect from 1 July 2007), on 19 December 2007, by section 73(b)(iii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

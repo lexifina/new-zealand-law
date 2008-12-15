@@ -2,7 +2,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** an employer's choice of KiwiSaver scheme is effective under section 47; and
+  - **(a)** an employer’s choice of KiwiSaver scheme is effective under section 47; and
 
   - **(b)** an employee of the employer has not directly contracted to be a member of a KiwiSaver scheme with the provider of a scheme; and
 
@@ -18,11 +18,11 @@
 
 - **(2)** On the first day that this section applies, the employee is treated as having—
 
-  - **(a)** offered to be a member of the employer's chosen KiwiSaver scheme; and
+  - **(a)** offered to be a member of the employer’s chosen KiwiSaver scheme; and
 
   - **(b)** subscribed for securities in that scheme.
 
-- **(3)** The provider of the employer's chosen KiwiSaver scheme must accept that offer and allot those securities.
+- **(3)** The provider of the employer’s chosen KiwiSaver scheme must accept that offer and allot those securities.
 
 - **(4)** The membership contract of the KiwiSaver scheme is binding on the employee and the provider, and enforceable as if it were a contract that was freely and voluntarily entered into.
 
@@ -30,9 +30,9 @@
 
 - **(6)** Subsection (5) is subject to section 220(3).
 
-- **(7)** The Commissioner must, as soon as practicable, give notice to the provider of the scheme of the employee's name, address, date of birth (if known to the Commissioner), tax file number, and any other personal information that the Commissioner considers relevant.
+- **(7)** The Commissioner must, as soon as practicable, give notice to the provider of the scheme of the employee’s name, address, date of birth (if known to the Commissioner), tax file number, and any other personal information that the Commissioner considers relevant.
 
 ## History
 
-- Section 48(1): substituted (with effect from 1 July 2007), on 19 December 2007, by section 42 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 48(2): substituted (with effect from 1 July 2007), on 19 December 2007, by section 42 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 48(1): substituted (with effect from 1 July 2007), on 19 December 2007, by section 42 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 48(2): substituted (with effect from 1 July 2007), on 19 December 2007, by section 42 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

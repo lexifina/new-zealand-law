@@ -1,6 +1,6 @@
 # Section 187: Power of Government Actuary to delegate
 
-- **(1)** The Government Actuary may delegate to any person (whether an employee of the State services or not), either generally or particularly, any of the Government Actuary's functions, duties, and powers except the power of delegation.
+- **(1)** The Government Actuary may delegate to any person (whether an employee of the State services or not), either generally or particularly, any of the Government Actuary’s functions, duties, and powers except the power of delegation.
 
 - **(2)** A delegation—
 

@@ -18,7 +18,7 @@
 
 - **(3)** However, an employer is not liable for more than 1 penalty per month.
 
-- **(4)** In this section and section 216, a person is a *small employer*—
+- **(4)** In this section and section 216, a person is a **small employer**—
 
   - **(a)** if the person was an employer in the preceding tax year in respect of whom gross tax deductions or withholdings payable and ESCT payable in that preceding tax year were, in total, less than $100,000; or
 
@@ -28,7 +28,7 @@
 
 ## History
 
-- Section 215(2)(a): substituted (with effect from 1 July 2007), on 19 December 2007, by section 92(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 215(3): amended, on 19 December 2007, by section section 92(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 215(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 215(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 215(2)(a): substituted (with effect from 1 July 2007), on 19 December 2007, by section 92(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 215(3): amended, on 19 December 2007, by section 92(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 215(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 215(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

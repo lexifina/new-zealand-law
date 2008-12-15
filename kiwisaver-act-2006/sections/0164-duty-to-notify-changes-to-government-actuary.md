@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 164(2): substituted, on 19 December 2007, by section 83 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 164(2): substituted, on 19 December 2007, by section 83 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

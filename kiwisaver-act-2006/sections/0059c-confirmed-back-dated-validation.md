@@ -16,8 +16,8 @@
 
 - **(3)** The Commissioner must notify the provider that this section applies.
 
-- **(4)** The relevant provider does not pay the member's accumulation for the person to the Commissioner.
+- **(4)** The relevant provider does not pay the member’s accumulation for the person to the Commissioner.
 
 ## History
 
-- Section 59C: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59C: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

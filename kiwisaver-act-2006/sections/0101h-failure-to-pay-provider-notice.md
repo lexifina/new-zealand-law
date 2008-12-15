@@ -13,7 +13,7 @@
 
   - **(b)** the amounts of compulsory employer contributions unpaid; and
 
-  - **(c)** the employer's name, address, and tax file number (if known); and
+  - **(c)** the employer’s name, address, and tax file number (if known); and
 
   - **(d)** specify the relevant employees to whom the failure to pay relates, their tax file numbers, and addresses; and
 
@@ -21,8 +21,8 @@
 
   - **(f)** other information required by the Government Actuary.
 
-- **(5)** If the employer pays an amount of compulsory employer contribution remedying a failure to pay that was notified to the Government Actuary under subsection (3), the provider must immediately give a notice to the Government Actuary showing relevant details of the employer's payment.
+- **(5)** If the employer pays an amount of compulsory employer contribution remedying a failure to pay that was notified to the Government Actuary under subsection (3), the provider must immediately give a notice to the Government Actuary showing relevant details of the employer’s payment.
 
 ## History
 
-- Section 101H: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101H: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

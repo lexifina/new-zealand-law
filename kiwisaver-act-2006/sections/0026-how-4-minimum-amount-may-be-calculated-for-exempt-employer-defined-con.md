@@ -30,7 +30,7 @@
 >
 > Company A provides access to a superannuation scheme for its employees.
 > The trust deed provides that employees, if they decide to become members, must contribute at either 1% or 3% of annual gross base salary.
-> The employer is obliged to match the employee's contributions (eg, if employee contributes 1%, company must contribute 1%).
+> The employer is obliged to match the employee’s contributions (eg, if employee contributes 1%, company must contribute 1%).
 >
 > The scheme complies with the rule as to the 4% minimum contribution as follows:
 >
@@ -41,4 +41,4 @@
 
 ## History
 
-- Section 26(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 26(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

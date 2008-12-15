@@ -22,6 +22,6 @@
 
     - **(iv)** requiring the provider to report to any specified person or persons, or to produce to any specified person or persons, any papers, documents, records, or things in respect of the scheme, at specified times or contingent on any specified events:
 
-  - **(d)** requiring the provider of any new scheme to which members are or are to be transferred from a scheme that is subject to a terminating event under section 185 to do any act or thing or to carry out any prescribed procedures to facilitate or enable the transfer of members to the provider's KiwiSaver scheme.
+  - **(d)** requiring the provider of any new scheme to which members are or are to be transferred from a scheme that is subject to a terminating event under section 185 to do any act or thing or to carry out any prescribed procedures to facilitate or enable the transfer of members to the provider’s KiwiSaver scheme.
 
-- **(2)** However, regulations made under subsection (1)(c)(iii) may not require a provider to report to any person or produce any papers, documents, or records, after the provider's scheme no longer has any members who became members of the scheme under section 52.
+- **(2)** However, regulations made under subsection (1)(c)(iii) may not require a provider to report to any person or produce any papers, documents, or records, after the provider’s scheme no longer has any members who became members of the scheme under section 52.

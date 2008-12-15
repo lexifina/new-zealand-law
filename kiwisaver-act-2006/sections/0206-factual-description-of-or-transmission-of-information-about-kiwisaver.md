@@ -14,4 +14,4 @@ For the avoidance of doubt, the Crown or any other person does not give investme
 
 ## History
 
-- Section 206: amended, on 19 December 2007, by section 88 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 206: amended, on 19 December 2007, by section 88 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -32,7 +32,7 @@
 
 - **(10)** A certificate signed by the Commissioner that the provider has entered into a scheme provider agreement with the Commissioner that deals with any matters specified in regulations made under section 228(k) to the satisfaction of the Commissioner.
 
-- **(11)** A certificate by the trustees or the trustees' solicitor stating that the trust deed—
+- **(11)** A certificate by the trustees or the trustees’ solicitor stating that the trust deed—
 
   - **(a)** complies with section 7 of the Superannuation Schemes Act 1989 (as applied by section 119); and
 
@@ -66,7 +66,7 @@
 
 - **(5)** A certificate signed by the Commissioner that the provider has entered into a scheme provider agreement with the Commissioner that deals with any matters specified in regulations made under section 228(k) to the satisfaction of the Commissioner.
 
-- **(6)** A certificate by the trustees or the trustees' solicitor stating that the trust deed in its proposed amended form complies with the matters in clause 7.
+- **(6)** A certificate by the trustees or the trustees’ solicitor stating that the trust deed in its proposed amended form complies with the matters in clause 7.
 
 - **(7)** The matters to be certified under clause 6 are that the trust deed in its proposed amended form—
 

@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 216 heading: amended, on 1 April 2008, by section 93(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(1)(b): amended, on 1 April 2008, by section 93(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(1)(c): added, on 1 April 2008, by section 93(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(2)(a): amended, on 1 April 2008, by section 93(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(3): amended, on 19 December 2007, by section 93(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 216(4): amended, on 1 April 2008, by section 93(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 216 heading: amended, on 1 April 2008, by section 93(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 216(1)(b): amended, on 1 April 2008, by section 93(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 216(1)(c): added, on 1 April 2008, by section 93(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 216(2)(a): amended, on 1 April 2008, by section 93(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 216(3): amended, on 19 December 2007, by section 93(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 216(4): amended, on 1 April 2008, by section 93(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

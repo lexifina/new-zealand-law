@@ -8,15 +8,15 @@
 
 - **(4)** The person may give the notice by personal delivery to an addressee who is not a corporate body.
 
-- **(5)** The person may give the notice by personal delivery to an addressee that is a corporate body, if the personal delivery is made to the addressee's office during working hours.
+- **(5)** The person may give the notice by personal delivery to an addressee that is a corporate body, if the personal delivery is made to the addressee’s office during working hours.
 
 - **(6)** The person may give the notice by an electronic means of communication to the addressee, if the person complies with the Electronic Transactions Act 2002.
 
 - **(7)** The person may give the notice by posting it—
 
-  - **(a)** to the street address of the addressee's usual or last known place of residence; or
+  - **(a)** to the street address of the addressee’s usual or last known place of residence; or
 
-  - **(b)** to the street address of any of the addressee's usual or last known places of business; or
+  - **(b)** to the street address of any of the addressee’s usual or last known places of business; or
 
   - **(c)** to any other address, if the addressee has notified the person that he or she accepts notices at the address.
 

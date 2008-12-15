@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 34(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 34(5): substituted, on 1 April 2008, by section 38(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 34(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 34(5): substituted, on 1 April 2008, by section 38(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

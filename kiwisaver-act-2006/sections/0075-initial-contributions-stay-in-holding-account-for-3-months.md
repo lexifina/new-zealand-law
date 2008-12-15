@@ -8,9 +8,9 @@
 
 - **(2)** The Commissioner must hold those contributions in the holding account.
 
-- **(3)** The Commissioner must pay those contributions to the provider of the person's KiwiSaver scheme as soon as practicable after the expiry of that 3 months (without further authority than this section where those contributions meet the requirements of section 73(1)).
+- **(3)** The Commissioner must pay those contributions to the provider of the person’s KiwiSaver scheme as soon as practicable after the expiry of that 3 months (without further authority than this section where those contributions meet the requirements of section 73(1)).
 
-- **(4)** The Commissioner must give notice to the person as soon as practicable after paying those contributions to the provider of the person's KiwiSaver scheme.
+- **(4)** The Commissioner must give notice to the person as soon as practicable after paying those contributions to the provider of the person’s KiwiSaver scheme.
 
 - **(5)** The provider must give notice to the person as soon as practicable after receiving those contributions.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 75(1): substituted (with effect from 1 July 2007), on 19 December 2007, by section 52(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 75(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 52(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 75(1): substituted (with effect from 1 July 2007), on 19 December 2007, by section 52(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 75(3): amended (with effect from 1 July 2007), on 19 December 2007, by section 52(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

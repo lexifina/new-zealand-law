@@ -14,7 +14,7 @@
 
     - **(ii)** that the employer must stop making deductions of contributions from the salary or wages of the person; and
 
-  - **(c)** to the provider of the person's KiwiSaver scheme—
+  - **(c)** to the provider of the person’s KiwiSaver scheme—
 
     - **(i)** that a contributions holiday has been granted in respect of the person; and
 

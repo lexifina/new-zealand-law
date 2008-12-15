@@ -4,4 +4,4 @@ For the purposes of sections 22 and 23, a PAYE intermediary (within the meaning 
 
 ## History
 
-- Section 23A: substituted, on 1 April 2008, by section 36(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 23A: substituted, on 1 April 2008, by section 36(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -2,11 +2,11 @@
 
 - **(1)** The Minister must—
 
-  - **(a)** make the instrument of appointment referred to in section 177 available for inspection, during working hours, free of charge at the head office of the Department; and
+  - **(a)** make the instrument of appointment referred to in section 177 available for inspection, during working hours, free of charge at the head office of the department; and
 
-  - **(b)** make copies of the instrument of appointment available for purchase at a reasonable price at the head office of the Department; and
+  - **(b)** make copies of the instrument of appointment available for purchase at a reasonable price at the head office of the department; and
 
-  - **(c)** make copies of the instrument of appointment available free of charge, at all reasonable times, on an Internet website maintained by, or on behalf of, the Department; and
+  - **(c)** make copies of the instrument of appointment available free of charge, at all reasonable times, on an Internet website maintained by, or on behalf of, the department; and
 
   - **(d)** give notice in the *Gazette* that—
 

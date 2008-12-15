@@ -8,4 +8,4 @@ For the purposes of the Income Tax Act 2007 and the Tax Administration Act 1994,
 
 ## History
 
-- Section 98A: inserted, on 1 April 2008, by section 62 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 98A: inserted, on 1 April 2008, by section 62 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -8,12 +8,12 @@
 
   - **(b)** ending on the earlier of—
 
-    - **(i)** 3 months after the mistake is discovered by the person's KiwiSaver scheme provider:
+    - **(i)** 3 months after the mistake is discovered by the person’s KiwiSaver scheme provider:
 
     - **(ii)** 3 months after the mistake is notified to the provider by the Commissioner or another person:
 
-    - **(iii)** the day the provider pays the member's accumulation for the person to the Commissioner.
+    - **(iii)** the day the provider pays the member’s accumulation for the person to the Commissioner.
 
 ## History
 
-- Section 59B: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59B: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

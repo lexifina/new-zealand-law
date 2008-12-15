@@ -1,6 +1,6 @@
 # Section 111: When deductions start at end of contributions holiday
 
-- **(1)** If an employer is notified under section 110 about the end of a person's contributions holiday, or under section 112 about the revocation of a person's contributions holiday, subpart 1 applies—
+- **(1)** If an employer is notified under section 110 about the end of a person’s contributions holiday, or under section 112 about the revocation of a person’s contributions holiday, subpart 1 applies—
 
   - **(a)** to the employer in respect of that person; and
 

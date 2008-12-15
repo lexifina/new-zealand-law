@@ -12,9 +12,9 @@
 
     - **(iii)** the scheme must, subject to the provisions of this Act, be treated as the same scheme:
 
-  - **(c)** the persons who were trustees immediately before the scheme's registration as a KiwiSaver scheme continue in their capacity as trustees of the scheme:
+  - **(c)** the persons who were trustees immediately before the scheme’s registration as a KiwiSaver scheme continue in their capacity as trustees of the scheme:
 
-  - **(d)** all persons who were members of the scheme immediately before the scheme's registration as a KiwiSaver scheme continue to be members of the scheme subject to section 145(3):
+  - **(d)** all persons who were members of the scheme immediately before the scheme’s registration as a KiwiSaver scheme continue to be members of the scheme subject to section 145(3):
 
   - **(e)** the nature of any contractual obligations between employer contributors and the provider of the scheme is governed by section 145.
 
@@ -22,10 +22,10 @@
 
 - **(3)** Amendments to, and terms implied into, a trust deed that relate to registration of a KiwiSaver scheme under section 141 do not give rise to—
 
-  - **(a)** a settlement under the definition of *settlement* in section YA 1 of the Income Tax Act 2007:
+  - **(a)** a settlement under the definition of settlement in section YA 1 of the Income Tax Act 2007:
 
-  - **(b)** a disposition of property under the definition of *disposition of property* in section 2 of the Estate and Gift Duties Act 1968.
+  - **(b)** a disposition of property under the definition of disposition of property in section 2 of the Estate and Gift Duties Act 1968.
 
 ## History
 
-- Section 144(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 144(3)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

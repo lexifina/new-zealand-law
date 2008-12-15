@@ -1,6 +1,6 @@
 # Section 186: Objections and appeals against decisions of Government Actuary
 
-- **(1)** Any person who is dissatisfied with an order or decision made by the Government Actuary in the exercise of the Government Actuary's powers, functions, and discretions under this Act may object to that order or decision by notice to the Government Actuary.
+- **(1)** Any person who is dissatisfied with an order or decision made by the Government Actuary in the exercise of the Government Actuary’s powers, functions, and discretions under this Act may object to that order or decision by notice to the Government Actuary.
 
 - **(2)** Every objection under subsection (1) must be made within 28 days after notice of the order or decision is given, or within any extended time as the Government Actuary may allow on application made either before or after the 28-day period has elapsed.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 186(5): amended, on 1 April 2008, by section 85 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 186(5): amended, on 1 April 2008, by section 85 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

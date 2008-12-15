@@ -12,5 +12,5 @@ The Government Actuary may, at any time, make any amendments to the register tha
 
 ## History
 
-- Section 163(a): substituted, on 1 April 2008, by section 82 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 163(b): repealed, on 1 April 2008, by section 82 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 163(a): substituted, on 1 April 2008, by section 82 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 163(b): repealed, on 1 April 2008, by section 82 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

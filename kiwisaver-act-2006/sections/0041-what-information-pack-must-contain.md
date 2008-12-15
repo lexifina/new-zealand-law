@@ -4,7 +4,7 @@ Every information pack supplied by the Commissioner under this subpart must cont
 
 - **(a)** a description of the overall KiwiSaver scheme; and
 
-- **(b)** a statement that membership of the overall KiwiSaver scheme, and of any individual KiwiSaver scheme, is at the member's own risk; and
+- **(b)** a statement that membership of the overall KiwiSaver scheme, and of any individual KiwiSaver scheme, is at the member’s own risk; and
 
 - **(c)** a summary of what could happen under the default allocation rules or if an employer has a chosen KiwiSaver scheme; and
 

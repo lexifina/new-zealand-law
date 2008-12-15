@@ -10,4 +10,4 @@ This subpart applies when, because of a mistake,—
 
 ## History
 
-- Section 59A: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59A: inserted (with effect from 1 July 2007), on 19 December 2007, by section 47 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -8,4 +8,4 @@ The automatic enrolment rules apply to every employee who is not a secondee andâ
 
 ## History
 
-- Section 10: amended, on 19 December 2007, by section 31 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 10: amended, on 19 December 2007, by section 31 of the Taxation (KiwiSaver) Act 2007 (2007 NoÂ 110).
