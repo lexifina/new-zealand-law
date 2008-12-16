@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Bail Act 2000.
-It incorporates all the amendments to the Act as at 1 October 2008.
+It incorporates all the amendments to the Act as at 17 December 2008.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -24,6 +24,8 @@ For more information about officialisation, please see Making online legislation
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Bail Amendment Act 2008
+
 Policing Act 2008 (2008 No 72): section 130(1)
 
-Bail Amendment Act 2007 (2007 No 26)
+Bail Amendment Act 2007

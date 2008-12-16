@@ -2,7 +2,7 @@
 
 - **(1)** In considering whether there is just cause for continued detention, the court must take into account—
 
-  - **(a)** whether there is a real and significant risk that—
+  - **(a)** whether there is a risk that—
 
     - **(i)** the defendant may fail to appear in court on the date to which the defendant has been remanded; or
 
@@ -30,7 +30,7 @@
 
   - **(h)** any other special matter that is relevant in the particular circumstances.
 
-- **(3)** For the avoidance of doubt, in considering whether there is just cause for continued detention under this section, a breach of bail conditions may only be taken into account under subsection (2)(e) in so far as it is relevant to whether there is a real and significant risk that the defendant may do any of the things set out in subsection (1)(a).
+- **(3)**
 
 - **(4)** When considering an application for bail, the court must take into account any views of a victim of an offence of a kind referred to in section 29 of the Victims' Rights Act 2002, or of a parent or legal guardian of a victim of that kind, conveyed in accordance with section 30 of that Act.
 
@@ -39,4 +39,6 @@
 ## History
 
 - Section 8: substituted, on 1 October 2007, by section 4 of the Bail Amendment Act 2007 (2007 No 26).
+- Section 8(1)(a): amended, on 17 December 2008, by section 4(1) of the Bail Amendment Act 2008 (2008 No 107).
+- Section 8(3): repealed, on 17 December 2008, by section 4(2) of the Bail Amendment Act 2008 (2008 No 107).
 - Subsection (3) was substituted, as from 17 December 2002, by section 53 Victims' Rights Act 2002 (2002 No 39).
