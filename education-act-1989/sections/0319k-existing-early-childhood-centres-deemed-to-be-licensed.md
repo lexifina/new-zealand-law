@@ -42,8 +42,8 @@
 
     - **(ii)** if a full licence is obtained under the regulations referred to in section 319N(1)(a) and (b) before the expiry of that probationary licence, the date that is 6 years after the commencement of this section:
 
-  - **(b)** in relation to an early childhood centre for which a provisional or full licence was in force immediately before the commencement of this section, the date that is 6 years after the commencement of this section.
+  - **(b)** in relation to an early childhood centre for which a provisional or full licence was in force immediately before the commencement of this section, the date that is 6 years after the commencement of this section.
 
 ## History
 
-- Section 319K: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 319K: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

@@ -20,9 +20,8 @@
 
   - **(e)** is a regulation for the purposes of the Regulations (Disallowance) Act 1989 but not a regulation for the purposes of the Acts and Regulations Publications Act 1989.
 
-- **(4)** For the purposes of this section and section 236(1), a course of study or training is of less than 3 months' duration if the period starting on the day on which the course starts, and ending on the day on which it ends (or is likely to end) is less than 3 calendar months, irrespective of the number of days during that period on which study or training is, or is proposed to be, provided.
+- **(4)** For the purposes of this section and section 236(1), a course of study or training is *of less than 3 months' duration* if the period starting on the day on which the course starts, and ending on the day on which it ends (or is likely to end) is less than 3 calendar months, irrespective of the number of days during that period on which study or training is, or is proposed to be, provided.
 
 ## History
 
-- Part 18, comprising sections 232 to 238, was inserted, as from 23 July 1990, by section 40 Education Amendment Act 1990 (1990 No 60).
-- Section 232 was substituted, as from 1 July 2003, by section 21 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 232: substituted, on 1 July 2003, by section 21 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

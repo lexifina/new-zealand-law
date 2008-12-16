@@ -4,9 +4,9 @@
 
 - **(2)** The Board comprises—
 
-  - **(a)** A chairperson ; and
+  - **(a)** a chairperson ; and
 
-  - **(b)** Six members; and
+  - **(b)** 6 members; and
 
   - **(c)**
 
@@ -18,8 +18,10 @@
 
 ## History
 
-- Part 22 (comprising sections 278 to 286) was inserted, as from 23 July 1990, by section 44 Education Amendment Act 1990 (1990 No 60).
-- Section 281 was substituted, as from 19 December 1998, by section 50 Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.
-- Subsection (2)(a) and (b) were amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words appointed by the Minister.
-- Subsection (2)(c) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (3) to (5) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 281: substituted, on 19 December 1998, by section 50 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 281(2)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 281(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 281(2)(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 281(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 281(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 281(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

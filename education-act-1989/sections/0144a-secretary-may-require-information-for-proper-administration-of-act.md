@@ -2,13 +2,13 @@
 
 - **(1)** The Secretary may, by written notice to—
 
-  - **(a)** The Board of any state school (within the meaning of section 2(1) of this Act); or
+  - **(a)** the board of any State school (within the meaning of section 2(1)); or
 
   - **(b)** the service provider who operates any licensed early childhood service (within the meaning of section 309) or any certificated playgroup; or
 
-  - **(c)** The managers (within the meaning of section 35A(1) of this Act) of any private school registered under that section,—
+  - **(c)** the managers (within the meaning of section 35A(1)) of any private school registered under that section,—
 
-  require the Board, service provider, or managers to give the Secretary, within a time specified in the notice, any information specified in the notice; and the Board, service provider, or managers shall within that time give the Secretary in writing all information so required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
+  require the board, service provider, or managers to give the Secretary, within a time specified in the notice, any information specified in the notice; and the board, service provider, or managers shall within that time give the Secretary in writing all information so required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
 
 - **(1A)** Information required by the Secretary under this section that identifies individuals may be used only for the following purposes:
 
@@ -18,22 +18,23 @@
 
   - **(c)** monitoring, and ensuring students' rights in respect of, enrolment and attendance.
 
-- **(2)** For the purposes of section 35A(1) of this Act, information—
+- **(2)** For the purposes of section 35A(1), information—
 
-  - **(a)** Required under subsection (1) of this section to be given to the Secretary; and
+  - **(a)** required under subsection (1) to be given to the Secretary; and
 
   - **(b)**
 
-  - **(c)** Reasonably necessary or desirable for the Secretary to have for the proper administration of this Act,—
+  - **(c)** reasonably necessary or desirable for the Secretary to have for the proper administration of this Act,—
 
   is relevant to the question of whether or not a registered school is efficient.
 
 ## History
 
-- Section 144A was inserted, as from 23 July 1990, by section 30 Education Amendment Act 1990 (1990 No 60).
-- The heading to section 144A was amended, as from 25 October 2001, by section 38(1) Education Standards Act 2001 (2001 No 88) by substituting the words proper administration of the Act for the words statistical purposes. *See* sections 65 to 68 of that Act for transitional provisions.
+- Section 144A: inserted, on 23 July 1990, by section 30 of the Education Amendment Act 1990 (1990 No 60).
+- Section 144A heading: amended, on 25 October 2001, by section 38(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 144A(1): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
-- Subsection (1) was amended, as from 25 October 2001, by section 38(2) Education Standards Act 2001 (2001 No 88) by substituting the word information for the words statistical information (not being information that identifies, or discloses information about, any individual person). *See* sections 65 to 68 of that Act for transitional provisions.
+- Section 144A(1): amended, on 25 October 2001, by section 38(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 144A(1)(b): substituted, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
-- Subsection (1A) was inserted, as from 25 October 2001, by section 38(3) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
-- Subsection (2) was amended, as from 25 October 2001, by section 38(3) Education Standards Act 2001 (2001 No 88) by omitting the word statistical, and by repealing paragraph (b). *See* sections 65 to 68 of that Act for transitional provisions.
+- Section 144A(1A): inserted, on 25 October 2001, by section 38(3) of the Education Standards Act 2001 (2001 No 88).
+- Section 144A(2): amended, on 25 October 2001, by section 38(4) of the Education Standards Act 2001 (2001 No 88).
+- Section 144A(2)(b): repealed, on 25 October 2001, by section 38(5) of the Education Standards Act 2001 (2001 No 88).

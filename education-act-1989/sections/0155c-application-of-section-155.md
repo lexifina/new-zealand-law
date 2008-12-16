@@ -4,4 +4,4 @@ After the commencement of the Education (Te Aho Matua) Amendment Act 1999, the M
 
 ## History
 
-- Sections 155A to 155F were inserted, as from 17 July 1999, by section 3 Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
+- Section 155C: inserted, on 17 July 1999, by section 3 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).

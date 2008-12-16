@@ -8,14 +8,15 @@
 
 - **(4)** Before a grant is paid, the Minister may give the body written notice that the grant, or a part or parts of the grants (specified as a particular sum or as a proportion of the total grant), is not to be used except for purposes specified in the notice.
 
-- **(5)** A body that has been given notice under subsection (4) of this section shall ensure that no part of the grant to which the notice relates is used for purposes other than those specified for it in the notice.
+- **(5)** A body that has been given notice under subsection (4) shall ensure that no part of the grant to which the notice relates is used for purposes other than those specified for it in the notice.
 
-- **(6)** Subject to subsection (5) of this section, a body to which a grant is paid may apply the grant as it sees fit.
+- **(6)** Subject to subsection (5), a body to which a grant is paid may apply the grant as it sees fit.
 
 - **(7)** During the financial year during which a grant was paid to a body under this section, and during the next financial year, the Secretary may by written notice to the body require it to give to the Secretary in writing any financial report, or statistical or other information, relating to the body specified in the notice, within a time specified in the notice; and the body shall take all reasonable steps to comply with the notice.
 
 ## History
 
-- Part 27 (comprising sections 320 to 322) was inserted, as from 1 January 1992, by section 33 Education Amendment Act (No 4) 1991 (1991 No 136).
-- The heading to section 321 was amended, as from 1 January 2003, by section 43(1) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50) by substituting the words educational bodies for the words other education services.
-- Subsections (1) and (2) were substituted, as from 1 January 2003, by section 43(2) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321: added, on 1 January 1992, by section 33 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 321 heading: amended, on 1 January 2003, by section 43(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321(1): substituted, on 1 January 2003, by section 43(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 321(2): substituted, on 1 January 2003, by section 43(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

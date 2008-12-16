@@ -6,6 +6,6 @@
 
 ## History
 
-- Sections 307AB and 307AC were inserted, as from 17 May 2006, by section 50 Education Amendment Act 2006 (2006 No 19).
+- Section 307AC: inserted, on 17 May 2006, by section 50 of the Education Amendment Act 2006 (2006 No 19).
 - Section 307AC(1): substituted, on 20 September 2007, by section 7(1) of the Education Amendment Act 2007 (2007 No 52).
 - Section 307AC(2): amended, on 20 September 2007, by section 7(2) of the Education Amendment Act 2007 (2007 No 52).

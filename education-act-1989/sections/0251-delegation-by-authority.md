@@ -16,7 +16,7 @@
 
   - **(a)**
 
-  - **(b)** If there is no chief executive for the time being, or if the chief executive is absent from duty, continue to have effect as if made to the person for the time being acting in place of the chief executive.
+  - **(b)** if there is no chief executive for the time being, or if the chief executive is absent from duty, continue to have effect as if made to the person for the time being acting in place of the chief executive.
 
 - **(7)**
 
@@ -28,10 +28,16 @@
 
 ## History
 
-- Part 20, comprising sections 246 to 268, was inserted, as from 23 July 1990, by section 42 Education Amendment Act 1990 (1990 No 60).
-- Subsection (1) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (1A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (2) to (5) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (6) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words under section 73 of the Crown Entities Act 2004 for the words under subsection (1) of this section.
-- Subsection (6)(a) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (7) to (10) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 251: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
+- Section 251(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(6): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(6)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(7): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(8): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(9): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 251(10): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

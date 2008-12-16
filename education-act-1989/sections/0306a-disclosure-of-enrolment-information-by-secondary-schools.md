@@ -4,4 +4,4 @@ The provisions of section 226A apply to any secondary school as if such a school
 
 ## History
 
-- Section 306A was inserted, as from 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 306A: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

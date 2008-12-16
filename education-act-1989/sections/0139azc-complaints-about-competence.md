@@ -1,6 +1,6 @@
 # Section 139AZC: Complaints about competence
 
-- **(1)** A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless 1 of the circumstances in subsection (2)(a) to (d) applies.
+- **(1)** A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
 
 - **(2)** Any person (including a parent, employer, or member of the Teachers Council) may, at any time, make a written complaint to the Teachers Council about the competence of a teacher—
 
@@ -32,5 +32,5 @@
 
 ## History
 
-- Sections 139AK to 139AZC were inserted by section 37(1) Education Standards Act 2001 (2001 No 88). *See* clause 2(2) Education Standards Act Commencement Order 2001 (SR 2001/384) as to those sections coming into force on a date to be appointed by Order in Council. Sections 139AK to 139AZC came into force, as from 1 September 2004, pursuant to clause 3 Education Standards Act Commencement Order 2004 (SR 2004/235).
-- Subsection (8)(c) was substituted, as from 17 May 2006, by section 35 Education Amendment Act 2006 (2006 No 19).
+- Section 139AZC: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AZC(8)(c): substituted, on 17 May 2006, by section 35 of the Education Amendment Act 2006 (2006 No 19).

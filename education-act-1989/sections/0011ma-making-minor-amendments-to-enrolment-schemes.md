@@ -1,6 +1,6 @@
 # Section 11MA: Making minor amendments to enrolment schemes
 
-- **(1)** A state school that wishes to make a minor amendment to its enrolment scheme may make it using the procedure set out in subsection (2) instead of going through the process set out in sections 11H to 11J.
+- **(1)** A State school that wishes to make a minor amendment to its enrolment scheme may make it using the procedure set out in subsection (2) instead of going through the process set out in sections 11H to 11J.
 
 - **(2)** In order to make a minor amendment to its enrolment scheme under this section, a school must—
 
@@ -10,7 +10,7 @@
 
   - **(c)** forward to the Secretary any written comments or queries received by the school regarding the proposed amendment; and
 
-  - **(d)** adopt the amendment by resolution of the school's Board.
+  - **(d)** adopt the amendment by resolution of the school's board.
 
 - **(3)** A school may not adopt an amendment under subsection (2)(d) unless—
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 11MA was inserted, as from 25 October 2001, by section 7 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+- Section 11MA: inserted, on 25 October 2001, by section 7 of the Education Standards Act 2001 (2001 No 88).

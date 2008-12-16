@@ -6,9 +6,9 @@ Felix Donnelly College, Tuakau
 
 Glenburn Centre School, Auckland
 
-Homai Vision Education Centre, Auckland
-
 Hogben School, Christchurch
+
+Homai Vision Education Centre, Auckland
 
 Kelston School for the Deaf, Auckland
 
@@ -26,6 +26,12 @@ Van Asch College, Christchurch
 
 Waimokoia School, Auckland
 
-## History
+> Schedule 5 Central Regional Health School, Wellington: inserted, on 1 July 2000, by clause 3 of the Education (Specified Institutions) Order 2000 (SR 2000/44).
 
-- Schedule 5 was amended, as from 1 July 2000, by clause 3 Education (Specified Institutions) Order 2000 (SR 2000/44).
+> Schedule 5 Felix Donnelly College, Tuakau: inserted, on 1 July 2000, by clause 3 of the Education (Specified Institutions) Order 2000 (SR 2000/44).
+
+> Schedule 5 Homai Vision Education Centre, Auckland: inserted, on 1 July 2000, by clause 3 of the Education (Specified Institutions) Order 2000 (SR 2000/44).
+
+> Schedule 5 Northern Hospitals School, Auckland: inserted, on 1 July 2000, by clause 3 of the Education (Specified Institutions) Order 2000 (SR 2000/44).
+
+> Schedule 5 Southern Regional Health School, Christchurch: inserted, on 1 July 2000, by clause 3 of the Education (Specified Institutions) Order 2000 (SR 2000/44).

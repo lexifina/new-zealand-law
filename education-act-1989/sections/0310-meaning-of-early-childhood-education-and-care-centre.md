@@ -8,9 +8,9 @@
 
 - **(2)** Subject to subsections (3) and (4), premises of the following kind are not early childhood education and care centres:
 
-  - **(a)** registered schools (within the meaning of section 2(1) of this Act):
+  - **(a)** registered schools (within the meaning of section 2(1)):
 
-  - **(b)** hostels (within the meaning of section 2(1) of this Act):
+  - **(b)** hostels (within the meaning of section 2(1)):
 
   - **(c)** residences (within the meaning of section 2(1) of the Children, Young Persons, and Their Families Act 1989):
 
@@ -45,4 +45,3 @@
 ## History
 
 - Section 310: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
-- Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).

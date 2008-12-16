@@ -4,4 +4,4 @@ Every review officer who exercises any power under section 328C must, before exe
 
 ## History
 
-- Sections 328A to 328D were inserted, as from 19 December 1998, by section 58 Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.
+- Sections 328D: inserted, on 19 December 1998, by section 58 of the Education Amendment Act (No 2) 1998 (1998 No 118).

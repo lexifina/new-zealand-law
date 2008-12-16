@@ -24,7 +24,7 @@ In this Part, unless the context otherwise requires,—
 
 **licensed home-based education and care service** means a home-based education and care service in respect of which the service provider holds a current licence issued under regulations made under section 317
 
-**licensed hospital-based education and care service** means a. hospital-based education and care service in respect of which the service provider holds a current licence issued under regulations made under section 317
+**licensed hospital-based education and care service** means a hospital-based education and care service in respect of which the service provider holds a current licence issued under regulations made under section 317
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
@@ -38,7 +38,7 @@ In this Part, unless the context otherwise requires,—
 
 **Secretary** means the chief executive of the Ministry
 
-**service provider** means each of the following
+**service provider** means each of the following:
 
 - **(a)** in relation to an early childhood education and care centre, the body, agency, or person who or that operates the centre:
 
@@ -51,4 +51,3 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 309: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
-- Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).

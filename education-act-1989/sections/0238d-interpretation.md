@@ -8,7 +8,7 @@ In this Part, unless the context otherwise requires,—
 
 **IEAA** means the International Education Appeal Authority established by the code
 
-**international student** means a person who
+**international student** means a person who—
 
 - **(a)**
 
@@ -16,7 +16,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(c)** in relation to the provider, is a foreign student as defined in section 2 or section 159 (whichever is applicable)
 
-> international student: paragraph (a) of this definition was repealed, as from 12 December 2002, by section 28 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+> 
 
 **provider** means—
 
@@ -32,7 +32,8 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Part 18A (comprising sections 238D to 238H) was inserted, as from 25 October 2001, by section 48 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
-- provider: paragraph (c) of this definition was amended, as from 17 May 2006, by section 46(a) Education Amendment Act 2006 (2006 No 19) by adding the expression ; or.
-- provider: paragraph (d) of this definition was inserted, as from 17 May 2006, by section 46(b) Education Amendment Act 2006 (2006 No 19).
+- Section 238D: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
+- Section 238D *international student* paragraph (a): repealed, on 12 December 2002, by section 28 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238D *provider* paragraph (c): amended, on 17 May 2006, by section 46(a) of the Education Amendment Act 2006 (2006 No 19).
+- Section 238D *provider* paragraph (d): added, on 17 May 2006, by section 46(b) of the Education Amendment Act 2006 (2006 No 19).
 - Section 238D *provider* paragraph (d): amended, on 1 January 2008, by section 34 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

@@ -50,11 +50,11 @@
 
 - **(2)** The funds of the levy must be kept in a separate bank account that is used only for the purposes of the levy.
 
-- **(3)** As soon as practicable after 1 July in each year, the agency responsible for the administration of the levy must present to the Minister an annual report on the administration of the levy, which must include audited financial statements prepared in accordance with generally accepted accounting practice; and the Minister must present a copy of the report to the House of Representatives.
+- **(3)** As soon as practicable after 1 July in each year, the agency responsible for the administration of the levy must present to the Minister an annual report on the administration of the levy, which must include audited financial statements prepared in accordance with generally accepted accounting practice; and the Minister must present a copy of the report to the House of Representatives.
 
 - **(4)** The amount of levy payable by a provider under regulations made under this section is a debt due to the Crown and may be recovered in any court of competent jurisdiction.
 
-- **(5)** No later than 1 March 2006, the Minister must—
+- **(5)** No later than 1 March 2006, the Minister must—
 
   - **(a)** undertake, in consultation with providers, a review of the operation, administration, and effectiveness of the export education levy; and
 
@@ -64,6 +64,7 @@
 
 ## History
 
-- Section 238I was inserted, as from 12 December 2002, by section 30 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50). *See* section 31 of that Act as to the transfer of fees to the export education levy account.
-- Subsection (1)(ab) was inserted, as from 31 August 2004, by section 4(1) Education (Export Education Levy) Amendment Act 200 (2004 No 75). *See* section 6 of that Act as to the use of the export education levy.
-- Subsections (1A) and (1B) were inserted, as from 31 August 2004, by section 4(2) Education (Export Education Levy) Amendment Act 200 (2004 No 75). *See* section 6 of that Act as to the use of the export education levy.
+- Section 238I: inserted, on 12 December 2002, by section 30 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238I(1)(ab): inserted, on 31 August 2004, by section 4(1) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+- Section 238I(1A): inserted, on 31 August 2004, by section 4(2) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+- Section 238I(1B): inserted, on 31 August 2004, by section 4(2) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).

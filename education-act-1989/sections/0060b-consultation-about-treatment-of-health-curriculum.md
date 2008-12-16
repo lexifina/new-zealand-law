@@ -1,6 +1,6 @@
 # Section 60B: Consultation about treatment of health curriculum
 
-- **(1)** The Board of every state school must, at least once in every 2 years, and after consultation with the school community, adopt a statement on the delivery of the health curriculum.
+- **(1)** The board of every State school must, at least once in every 2 years, and after consultation with the school community, adopt a statement on the delivery of the health curriculum.
 
 - **(2)** In this section,—
 
@@ -8,9 +8,9 @@
 
   - **(a)** in the case of an integrated school, the parents of students enrolled at the school, and the school's proprietors:
 
-  - **(b)** in the case of any other state school, the parents of students enrolled at the school:
+  - **(b)** in the case of any other State school, the parents of students enrolled at the school:
 
-  - **(c)** in every case, any other person whom the Board considers is part of the school community for the purpose of this section
+  - **(c)** in every case, any other person whom the board considers is part of the school community for the purpose of this section
 
   **statement on the delivery of the health curriculum** means a written statement of how the school will implement the health education components of the relevant national curriculum statements.
 
@@ -22,7 +22,7 @@
 
   - **(c)** determine, in broad terms, the health education needs of the students at the school.
 
-- **(4)** A Board may adopt any method of consultation that it considers will best achieve the purpose set out in subsection (3), but it may not adopt a statement on the delivery of the health curriculum until it has—
+- **(4)** A board may adopt any method of consultation that it considers will best achieve the purpose set out in subsection (3), but it may not adopt a statement on the delivery of the health curriculum until it has—
 
   - **(a)** prepared the statement in draft; and
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 60B was inserted, as from 25 October 2001, by section 13 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+- Section 60B: inserted, on 25 October 2001, by section 13(1) of the Education Standards Act 2001 (2001 No 88).

@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 159AAA was inserted, as from 1 January 2003, by section 6 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159AAA: inserted, on 1 January 2003, by section 6 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159AAA(2): amended, on 1 January 2008, by section 5 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

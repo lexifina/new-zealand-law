@@ -21,7 +21,3 @@
 ## History
 
 - Section 315: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
-- Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).
-- Section 315 was repealed, as from 8 August 1991, by section 3(2)(b) Education Amendment Act (No 2) 1991 (1991 No 90).
-- A new section 315 was inserted, as from 1 January 1997, by section 15 Education Amendment Act 1996 (1996 No 98).
-- Section 315 was substituted, as from 22 April 2002, by section 60 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(3)(b) Education Standards Act Commencement Order 2001 (SR 2001/384).

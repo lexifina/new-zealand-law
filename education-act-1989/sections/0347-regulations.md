@@ -6,4 +6,4 @@
 
 ## History
 
-- Part 30 (comprising sections 341 to 347) was inserted, as from 17 May 2006, by section 54 Education Amendment Act 2006 (2006 No 19).
+- Section 347: added, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).

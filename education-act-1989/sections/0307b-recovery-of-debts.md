@@ -4,28 +4,30 @@
 
 - **(2)** The Secretary is entitled to recover the amount of the debt—
 
-  - **(a)** In the case of an allowance debt, by deduction from—
+  - **(a)** in the case of an allowance debt, by deduction from—
 
-    - **(i)** Any allowance; or
+    - **(i)** any allowance; or
 
-    - **(ii)** Any benefit under the Social Security Act 1964 to which that person may become subsequently entitled; or
+    - **(ii)** any benefit under the Social Security Act 1964 to which that person may become subsequently entitled; or
 
-  - **(aa)** In the case of a student loan debt, by deduction from—
+  - **(aa)** in the case of a student loan debt, by deduction from—
 
-    - **(i)** Any allowance (including any case where the living costs have already been paid under the loan for the period to which the debt relates); or
+    - **(i)** any allowance (including any case where the living costs have already been paid under the loan for the period to which the debt relates); or
 
-    - **(ii)** Any benefit under the Social Security Act 1964 to which that person may become subsequently entitled; or
+    - **(ii)** any benefit under the Social Security Act 1964 to which that person may become subsequently entitled; or
 
-  - **(ab)** In the case of a benefit debt, by deduction from any allowance; or.
+  - **(ab)** in the case of a benefit debt, by deduction from any allowance; or
 
-  - **(b)** At the suit of the Secretary; or
+  - **(b)** at the suit of the Secretary; or
 
-  - **(c)** By deduction notice under section 86A of the Social Security Act 1964.
+  - **(c)** by deduction notice under section 86A of the Social Security Act 1964.
 
 - **(3)** For the purposes of subsection (2)(c), sections 86A and 86B to 86J of the Social Security Act 1964 apply with any necessary modifications.
 
 ## History
 
-- Section 307B was inserted, as from 1 October 1998, by section 11 Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
-- Subsection (1) was substituted, as from 1 November 1999, by section 9(1) Education Amendment Act 1999 (1999 No 107).
-- Subsection (2)(a) was substituted, and subsection (2)(aa) and (ab) were inserted, as from 1 November 1999, by section 9(2) Education Amendment Act 1999 (1999 No 107).
+- Section 307B: inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 307B(1): substituted, on 1 November 1999, by section 9(1) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)(a): substituted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)(aa): inserted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307B(2)(ab): inserted, on 1 November 1999, by section 9(2) of the Education Amendment Act 1999 (1999 No 107).

@@ -14,4 +14,4 @@ The parent or guardian of a child has a right of entry to a licensed early child
 
 ## History
 
-- Section 319A: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 319A: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

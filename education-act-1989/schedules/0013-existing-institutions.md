@@ -1,8 +1,8 @@
 # Schedule 13: Existing institutions
 
-*Made under Section 162(1)*
+*Made under s 162(1)*
 
-### 1: Universities
+### Part 1: Universities
 
 University of Auckland
 
@@ -18,7 +18,7 @@ University of Waikato
 
 Victoria University of Wellington
 
-### 2: Colleges of Education
+### Part 2: Colleges of Education
 
 Auckland College of Education
 
@@ -34,4 +34,4 @@ Wellington College of Education
 
 ## History
 
-- Schedule 13 was inserted, as from 23 July 1990, by section 47 Education Amendment Act 1990 (1990 No 60).
+- Schedule 13: added, on 23 July 1990, by section 47 of the Education Amendment Act 1990 (1990 No 60).

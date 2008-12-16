@@ -2,11 +2,11 @@
 
 - **(1)** Te Aho Matua is a statement that sets out an approach to teaching and learning that applies to schools designated under section 155.
 
-- **(2)** The official version of Te Aho Matua is the statement (including any Gazetted amendments) in te reo Maori that is—
+- **(2)** The official version of Te Aho Matua is the statement (including any gazetted amendments) in te reo Maori that is—
 
-  - **(a)** Prepared by te kaitiaki o Te Aho Matua (as defined in section 155B); and
+  - **(a)** prepared by te kaitiaki o Te Aho Matua (as defined in section 155B); and
 
-  - **(b)** Published in the *Gazette* under the authority of the Minister.
+  - **(b)** published in the *Gazette* under the authority of the Minister.
 
 - **(3)** The Minister may from time to time authorise the reprinting of all, or the amendment of any part, of Te Aho Matua in the *Gazette*, but only if asked to do so by te kaitiaki o Te Aho Matua.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 155A to 155F were inserted, as from 17 July 1999, by section 3 Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).
+- Section 155A: inserted, on 17 July 1999, by section 3 of the Education (Te Aho Matua) Amendment Act 1999 (1999 No 79).

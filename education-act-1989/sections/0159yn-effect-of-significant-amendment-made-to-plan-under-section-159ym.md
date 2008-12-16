@@ -8,4 +8,4 @@ A significant amendment made to a plan under section 159YM—
 
 ## History
 
-- Section 159N: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YN: inserted, on 1 January 2008, by section 20 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

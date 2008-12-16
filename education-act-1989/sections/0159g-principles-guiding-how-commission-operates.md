@@ -10,5 +10,5 @@ In performing its functions, the Commission must, in addition to complying with 
 
 ## History
 
-- Part 13A (comprising sections 159A to 159ZF) was inserted, as from 1 January 2003, by section 9 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Paragraph (a) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words direction of the Minister given under section 103 of the Crown Entities Act 2004 for the words written direction of the Minister given under section 159J.
+- Section 159G: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159G(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

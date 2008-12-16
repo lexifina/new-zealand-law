@@ -16,10 +16,9 @@
 
 - **(3)** The Minister must consult with providers before recommending that regulations be made under subsection (1) that prescribe or amend an export education levy.
 
-- **(4)** No regulations may be made under this section that impose a levy in respect of tuition fees received in respect of any period before 1 January 2003.
+- **(4)** No regulations may be made under this section that impose a levy in respect of tuition fees received in respect of any period before 1 January 2003.
 
 ## History
 
-- Part 18A (comprising sections 238D to 238H) was inserted, as from 25 October 2001, by section 48 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
-- Section 238H was substituted, as from 12 December 2002, by section 30 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50). *See* section 31 of that Act as to the transfer of fees to the export education levy account.
-- Subsection (2)(e) was repealed, as from 31 August 2004, by section 3 Education (Export Education Levy) Amendment Act 200 (2004 No 75).
+- Section 238H: substituted, on 12 December 2002, by section 30 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 238H(2)(e): repealed, on 31 August 2004, by section 3 of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).

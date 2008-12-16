@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 144B to 144E were inserted, as from 25 October 2001, by section 39 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+- Section 144E: inserted, on 25 October 2001, by section 39 of the Education Standards Act 2001 (2001 No 88).

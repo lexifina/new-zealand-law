@@ -16,9 +16,9 @@
 
   - **(e)** the procedures of the Teachers Council for dealing with reports received under the mandatory reporting provisions in sections 139AK, 139AL, 139AM, 139AN, and 139AP; and
 
-  - **(f)** the procedures relating to police vets, and in particular the rights of persons who are vetted; and
+  - **(f)** the procedures relating to Police vets, and in particular the rights of persons who are vetted; and
 
-  - **(g)** the amendment and replacement of rules made under this subsection, including any consultation require-ments.
+  - **(g)** the amendment and replacement of rules made under this subsection, including any consultation requirements.
 
 - **(2)** The Teachers Council may make rules for any other purpose relating to the performance of its functions.
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Sections 139AA to 139AJ were inserted, as from 1 February 2002, by section 37(1) Education Standards Act 2001 (2001 No 88). *See* sections 70 to 77 of that Act for transitional provisions. *See* clause 2(1)(d) Education Standards Act Commencement Order 2001 (SR 2001/384).
+- Section 139AJ: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).

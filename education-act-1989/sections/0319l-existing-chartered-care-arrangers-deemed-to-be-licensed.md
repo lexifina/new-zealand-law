@@ -22,7 +22,7 @@
 
   - **(b)** is subject to any conditions specified on it.
 
-- **(6)** If the Secretary is not satisfied that the conditions specified in a licence issued in circumstances described in subsection (5), are being complied with, the Secretary may, by written notice to the service provider providing the service, cancel the licence.
+- **(6)** If the Secretary is not satisfied that the conditions specified in a licence issued in circumstances described in subsection (5) are being complied with, the Secretary may, by written notice to the service provider providing the service, cancel the licence.
 
 - **(7)** Every notice under subsection (3) or subsection (6) must give reasons for the action taken.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 319L: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 319L: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

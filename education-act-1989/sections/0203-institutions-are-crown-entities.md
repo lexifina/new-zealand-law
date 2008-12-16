@@ -12,13 +12,8 @@
 
 - **(6)** The financial year of an institution is an academic year.
 
-- **(7)** The members of the Council of an institution are the board for the purposes of the Crown Entities Act 2004.
+- **(7)** The members of the council of an institution are the board for the purposes of the Crown Entities Act 2004.
 
 ## History
 
-- Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section 37 Education Amendment Act 1990 (1990 No 60).
-- Subsection (1) was substituted, and subsection (2)(b) was repealed, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).
-- Section 203 was substituted, as from 25 June 1993, by section 14(1) Education Amendment Act 1993 (1993 No 51).
-- Subsection (2) was substituted, as from 1 January 2003, by section 19(1) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Subsection (3) was inserted, as from 1 January 2003, by section 19(1) Education (Tertiary Reform) Amendment Act 2002 (2002 No 50). *See* section 19(2) of that Act as to subsection (2), as it read immediately before 1 January 2003, continuing to apply to every institution that does not have a profile.
-- Section 203 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 203: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

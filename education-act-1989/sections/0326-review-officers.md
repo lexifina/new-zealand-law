@@ -4,4 +4,4 @@ The Chief Review Officer may designate any suitably qualified person (whether or
 
 ## History
 
-- Part 28 (comprising sections 323 to 328) was inserted, as from 25 June 1993, by section 25 Education Amendment Act 1993 (1993 No 51).
+- Section 326: added, on 25 June 1993, by section 25 of the Education Amendment Act 1993 (1993 No 51).

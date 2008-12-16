@@ -1,4 +1,4 @@
-# Schedule 5A: Application of Crown Entities Act 2004 to School Boards of Trustees
+# Schedule 5A: Application of Crown Entities Act 2004 to school boards of trustees
 
 *Made under s 5*
 
@@ -12,7 +12,7 @@
 | Section 113 | Safeguarding independence of Crown entities |
 | Section 114 | Crown entity must comply with directions given under statutory power of direction |
 | Section 115 | Procedure for all Ministerial directions |
-| Section 119 | Cross reference to State Sector Act 1988, ss 84-84B |
+| Section 119 | Cross reference to State Sector Act 1988, ss 84–84B |
 | Section 131(2) | Application of Ombudsmen Act 1975 and Official Information Act 1982 |
 | Section 133 | Minister's power to request information |
 | Section 134 | Reasons for refusing to supply information |
@@ -33,4 +33,6 @@
 | Section 180 | Local Authorities (Members' Interests) Act 1968 does not apply |
 | Sections 181, 188, 191, 193, 194, 195, 196, 197, 198, 199, 200 | Transitional and savings provisions and associated consequential amendments |
 
-> Schedule 5A was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+## History
+
+- Schedule 5A: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

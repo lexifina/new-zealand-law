@@ -4,4 +4,4 @@ A person shall not provide an approved course of study or training at a private 
 
 ## History
 
-- Part 18, comprising sections 232 to 238, was inserted, as from 23 July 1990, by section 40 Education Amendment Act 1990 (1990 No 60).
+- Section 233: added, on 23 July 1990, by section 40 of the Education Amendment Act 1990 (1990 No 60).

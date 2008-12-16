@@ -1,4 +1,4 @@
-# Section 315AB: Internal procedures relating to police vets
+# Section 315AB: Internal procedures relating to Police vets
 
 *[repealed]*
 

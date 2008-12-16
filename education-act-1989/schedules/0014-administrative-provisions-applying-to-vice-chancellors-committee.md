@@ -1,6 +1,6 @@
 # Schedule 14: Administrative provisions applying to Vice-Chancellors Committee
 
-*Made under Section 240(7)*
+*Made under s 240(7)*
 
 ## 1: Meetings of Committee
 
@@ -14,9 +14,9 @@
 
 - **(5)** The Chairperson ceases to hold office as Chairperson if he or she—
 
-  - **(a)** Ceases to be a member; or
+  - **(a)** ceases to be a member; or
 
-  - **(b)** Tells the members at a meeting of the Committee or otherwise that he or she resigns from office as Chairperson.
+  - **(b)** tells the members at a meeting of the Committee or otherwise that he or she resigns from office as Chairperson.
 
 - **(6)** The Chairperson shall preside at all meetings at which he or she is present.
 
@@ -32,19 +32,19 @@ The Councils of the universities are responsible for providing a secretary and o
 
 - **(1)** The Committee may, in writing under its common seal, authorise any member or members, or any member or members of the staff of the Committee, to execute documents, or documents of a specified class or description, or specified documents, on the Committee's behalf.
 
-- **(2)** Subject to subclause (6) of this clause, an authority under subclause (1) of this clause may be given unconditionally, or subject to any conditions the Committee thinks fit.
+- **(2)** Subject to subclause (6), an authority under subclause (1) may be given unconditionally, or subject to any conditions the Committee thinks fit.
 
 - **(3)** The Committee's common seal shall not be affixed to any document except—
 
-  - **(a)** Pursuant to a resolution of the Committee; or
+  - **(a)** pursuant to a resolution of the Committee; or
 
-  - **(b)** By virtue of, and in accordance with, an authority under subclause (1) of this clause.
+  - **(b)** by virtue of, and in accordance with, an authority under subclause (1).
 
 - **(4)** The affixing of the Committee's common seal pursuant to a resolution of the Committee shall be countersigned by at least 2 members.
 
-- **(5)** The affixing of the Committee's common seal by virtue of an authority under subclause (1) of this clause shall be countersigned in accordance with the authority.
+- **(5)** The affixing of the Committee's common seal by virtue of an authority under subclause (1) shall be countersigned in accordance with the authority.
 
-- **(6)** An authority under subclause (1) of this clause shall provide for the affixing of the Committee's common seal to be countersigned by at least 2 people.
+- **(6)** An authority under subclause (1) shall provide for the affixing of the Committee's common seal to be countersigned by at least 2 people.
 
 - **(7)** The affixing of the Committee's common seal on a document is conclusive proof of the authority of the people who affixed it to do so.
 
@@ -52,9 +52,9 @@ The Councils of the universities are responsible for providing a secretary and o
 
 No member, or member of the staff, of the Committee is personally liable for any act done or omitted by the member, or members of the staff, or by the Committee—
 
-- **(a)** In good faith; and
+- **(a)** in good faith; and
 
-- **(b)** In pursuance or intended pursuance of the Committee's functions.
+- **(b)** in pursuance or intended pursuance of the Committee's functions.
 
 ## 5: Committee may establish sub-committees
 
@@ -104,7 +104,7 @@ The Committee may borrow money for the purposes only of any trust of which the C
 
 Subject to any other enactment, the Committee may invest any of its money in any manner in which the Treasury may invest public money under section 65I(1) and (2) of the Public Finance Act 1989.
 
-> Clause 9 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 65I(1) and (2) for the expression section 23.
+> Schedule 14 clause 9: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 10: Annual report
 
@@ -114,12 +114,10 @@ Subject to any other enactment, the Committee may invest any of its money in any
 
 - **(3)** The Minister must present a copy of the report to the House of Representatives in accordance with section 150 of the Crown Entities Act 2004.
 
-> Subclause (2) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 14 clause 10(2): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
-> Subclause (3) was substituted, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).
-
-> Subclause (3) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 14 clause 10(3): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## History
 
-- Schedule 14 was inserted, as from 23 July 1990, by section 47 Education Amendment Act 1990 (1990 No 60).
+- Schedule 14: added, on 23 July 1990, by section 47 of the Education Amendment Act 1990 (1990 No 60).

@@ -1,6 +1,6 @@
 # Section 159YE: Expiry of funding approval
 
-- **(1)** Every plan that has funding approval must specify the date on which funding approval expires (the **expiry date**), which must be a date determined by the Commission that is no later than 3 years after the date on which the funding approval takes effect.
+- **(1)** Every plan that has funding approval must specify the date on which funding approval expires (the **expiry date**), which must be a date determined by the Commission that is no later than 3 years after the date on which the funding approval takes effect.
 
 - **(2)** Funding approval expires on the expiry date, unless funding approval is earlier revoked under this Part.
 

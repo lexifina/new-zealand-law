@@ -1,4 +1,4 @@
-# Section 11PB: Enrolment schemes of certain state schools
+# Section 11PB: Enrolment schemes of certain State schools
 
 - **(1)** Sections 11A to 11PA apply to Kura Kaupapa Maori, designated character schools, integrated schools, and special schools, and to their enrolment schemes, subject to the following modifications:
 
@@ -20,8 +20,8 @@
 
   - **(f)** in the case of an integrated school, the application of the sections must not result in inconsistency with the school's integration agreement or the Private Schools Conditional Integration Act 1975.
 
-- **(2)** Sections 11A to 11PA do not apply to any state school of a type specified by the Secretary by notice in the *Gazette*.
+- **(2)** Sections 11A to 11PA do not apply to any State school of a type specified by the Secretary by notice in the *Gazette*.
 
 ## History
 
-- Sections 11PA and 11PB were inserted, as from 8 July 2000, by section 4 Education Amendment Act 2000 (2000 No 21). *See* section 28 of that Act as to enrolment schemes applying to the 2001 school year.
+- Section 11PB: inserted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).

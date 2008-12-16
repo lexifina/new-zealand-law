@@ -4,4 +4,4 @@ The Registrar or other appropriate officer of an institution shall, if so requir
 
 ## History
 
-- Part 16, comprising sections 223 to 229, was inserted, as from 1 January 1991, by section 38 Education Amendment Act 1990 (1990 No 60).
+- Section 226: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).

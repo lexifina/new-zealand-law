@@ -14,5 +14,5 @@
 
 ## History
 
-- Sections 139C to 139E were inserted, as from 17 May 2006, by section 36 Education Amendment Act 2006 (2006 No 19).
+- Section 139E: inserted, on 17 May 2006, by section 36 of the Education Amendment Act 2006 (2006 No 19).
 - Section 139E(4): repealed, on 20 September 2007, by section 4 of the Education Amendment Act 2007 (2007 No 52).

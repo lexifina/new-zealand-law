@@ -4,5 +4,4 @@
 
 ## History
 
-- Section 57 was substituted, as from 23 July 1990, by section 14 Education Amendment Act 1990 (1990 No 60).
-- Part 6 (comprising sections 48 to 59) was repealed, as from 1 October 1991, by section 2(3)(a) Education Amendment Act 1991 (No 2) (1991 No 90).
+- Section 57: repealed, on 1 October 1991, by section 2(3)(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).

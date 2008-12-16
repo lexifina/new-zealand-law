@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 307D was inserted, as from 17 May 2006, by section 52(1) Education Amendment Act 2006 (2006 No 19).
+- Section 307D: inserted, on 17 May 2006, by section 52(1) of the Education Amendment Act 2006 (2006 No 19).

@@ -12,5 +12,5 @@
 
 ## History
 
-- Part 19, comprising sections 239 to 245, was inserted, as from 23 July 1990, by section 41 Education Amendment Act 1990 (1990 No 60).
-- Subsection (5) was amended, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61) by substituting the words tax is payable in respect of for the words stamp duty or other tax is payable in respect of the instrument of transfer or.
+- Section 243: added, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
+- Section 243(5): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

@@ -4,6 +4,6 @@
 
 - **(2)** Different provision may be made for schools of different classes or descriptions.
 
-- **(3)** Regulations made under this section may give powers to, or impose duties on, Boards, principals, or both.
+- **(3)** Regulations made under this section may give powers to, or impose duties on, boards, principals, or both.
 
 - **(4)** Regulations made under this section prescribing a course of study shall not restrict the method by or manner in which any subject forming part of the course is to be taught, except to the extent necessary to ensure that the teaching of the subject is consistent with the general aims of the course.

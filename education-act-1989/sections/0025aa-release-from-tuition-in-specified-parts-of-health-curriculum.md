@@ -1,6 +1,6 @@
 # Section 25AA: Release from tuition in specified parts of health curriculum
 
-- **(1)** The parent of a student enrolled at any state school may ask the principal in writing to ensure that the student is excluded from tuition in specified parts of the health curriculum related to sexuality education and, on receipt of such a request, the principal must ensure that—
+- **(1)** The parent of a student enrolled at any State school may ask the principal in writing to ensure that the student is excluded from tuition in specified parts of the health curriculum related to sexuality education and, on receipt of such a request, the principal must ensure that—
 
   - **(a)** the student is excluded from the relevant tuition; and
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 25AA was inserted, as from 25 October 2001, by section 11 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
+- Section 25AA: inserted, on 25 October 2001, by section 11(1) of the Education Standards Act 2001 (2001 No 88).

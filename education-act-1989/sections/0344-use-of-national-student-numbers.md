@@ -2,7 +2,7 @@
 
 - **(1)** The Secretary may authorise or require an authorised user to use national student numbers.
 
-- **(2)** The Secretary may authorise or require an authorised user to use national student numbers only for the purpose of, or for a specific purpose falling within, any one or more of the following:
+- **(2)** The Secretary may authorise or require an authorised user to use national student numbers only for the purpose of, or for a specific purpose falling within, any 1 or more of the following:
 
   - **(a)** monitoring and ensuring student enrolment and attendance:
 
@@ -22,10 +22,10 @@
 
 - **(4)** An authorisation or requirement may be made generally (by reference to a class of authorised user) or specifically (by reference to a named authorised user).
 
-- **(5)** An authorised user to whom any one or more authorisations relates is authorised to use national student numbers in accordance with the terms of the authorisations.
+- **(5)** An authorised user to whom any 1 or more authorisations relates is authorised to use national student numbers in accordance with the terms of the authorisations.
 
 - **(6)** An authorised user that is required to use national student numbers for a specific purpose must use national student numbers for that purpose.
 
 ## History
 
-- Part 30 (comprising sections 341 to 347) was inserted, as from 17 May 2006, by section 54 Education Amendment Act 2006 (2006 No 19).
+- Section 344: added, on 17 May 2006, by section 54 of the Education Amendment Act 2006 (2006 No 19).

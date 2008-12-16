@@ -32,10 +32,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 25 June 1993, by section 11(1) Education Amendment Act 1993 (1993 No 51) by substituting the words subsections (2A) and (3) of this section, the Registration Board may for the words subsection (3) of this section, the Registration Board may, on the application of the principal or chief executive (or, in the case of an application made in respect of a principal, on the application of the School Board) of a school or educational institution at which a teacher is or has been employed.
-- Subsection (2A) was inserted, as from 25 June 1993, by section 11(2) Education Amendment Act 1993 (1993 No 51).
-- The heading to section 129 was substituted for the heading Deregistration, as from 1 February 2002, by section 82(2) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(f) Education Standards Act Commencement Order 2001 (SR 2001/384).
-- Section 129 was amended, as from 1 February 2002, by section 82(2) Education Standards Act 2001 (2001 No 88) by substituting the words Teachers Council for the words Registration Board wherever they appear. *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(f) Education Standards Act Commencement Order 2001 (SR 2001/384).
-- Subsection (2A)(a) was substituted, as from 1 February 2002, by section 82(2) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions. *See* clause 2(1)(f) Education Standards Act Commencement Order 2001 (SR 2001/384).
-- Section 129 was substituted, as from 1 September 2004, by section 29 Education Standards Act 2001 (2001 No 88). *See* clause 2(a) Education Standards Act Commencement Order 2004 (SR 2004/235).
-- Section 129 was substituted, as from 17 May 2006, by section 23 Education Amendment Act 2006 (2006 No 19).
+- Section 129: substituted, on 17 May 2006, by section 23 of the Education Amendment Act 2006 (2006 No 19).

@@ -1,6 +1,6 @@
 # Section 317: Regulations relating to licensing
 
-- **(1)** The Governor-General may, by Order in Council, make regulations providing for either or both of the following—
+- **(1)** The Governor-General may, by Order in Council, make regulations providing for either or both of the following:
 
   - **(a)** the licensing of service providers to provide early childhood services of any kind, and the transfer of licences:
 
@@ -24,7 +24,7 @@
 
   - **(f)** prescribe conditions governing, or that may be imposed in respect of, licensed early childhood services and the duties of their service providers:
 
-  - **(g)** prescribe the records to be kept by service providers in respect of children attending licensed early childhood education and care centres, licensed home-based education and care services,, and licensed hospital-based education and care services:
+  - **(g)** prescribe the records to be kept by service providers in respect of children attending licensed early childhood education and care centres, licensed home-based education and care services, and licensed hospital-based education and care services:
 
   - **(h)** regulate the qualifications to be held by any specified number or proportion of those persons carrying out the following:
 
@@ -55,4 +55,3 @@
 ## History
 
 - Section 317: substituted, on 17 May 2006, by section 53 of the Education Amendment Act 2006 (2006 No 19).
-- Part 26 (comprising sections 308 to 319) was inserted, as from 23 July 1990, by section 49 Education Amendment Act 1990 (1990 No 60).

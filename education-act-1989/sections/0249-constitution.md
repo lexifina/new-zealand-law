@@ -16,10 +16,9 @@
 
 ## History
 
-- Part 20, comprising sections 246 to 268, was inserted, as from 23 July 1990, by section 42 Education Amendment Act 1990 (1990 No 60).
-- Subsection (2) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (5)(a) was repealed, as from 25 October 2001, by section 49 Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
-- Subsection (5)(b) was amended, as from 1 November 1992, pursuant to section 137 Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46) by substituting the words Mental Health (Compulsory Assessment and Treatment) Act 1992 for the words Mental Health Act 1969.
-- Subsections (5) and (6) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 249: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
+- Section 249(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 249(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 249(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 249(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 249(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

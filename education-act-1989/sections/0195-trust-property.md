@@ -4,4 +4,4 @@ Notwithstanding anything contained in this Act or any other enactment relating t
 
 ## History
 
-- Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section 37 Education Amendment Act 1990 (1990 No 60).
+- Section 195: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).

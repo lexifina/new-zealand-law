@@ -32,8 +32,8 @@
 
 ## History
 
-- Sections 139AK to 139AZC were inserted by section 37(1) Education Standards Act 2001 (2001 No 88). *See* clause 2(2) Education Standards Act Commencement Order 2001 (SR 2001/384) as to those sections coming into force on a date to be appointed by Order in Council. Sections 139AK to 139AZC came into force, as from 1 September 2004, pursuant to clause 3 Education Standards Act Commencement Order 2004 (SR 2004/235).
-- Subsection (2) was amended, as from 17 May 2006, by section 29(1) Education Amendment Act 2006 (2006 No 19) by substituting the words any matter other than a conviction to which section 139AV relates, do any of the following: for the words a complaint or report referred to it under section 139AS,—.
-- Subsection (2)(d) was substituted, as from 17 May 2006, by section 29(2) Education Amendment Act 2006 (2006 No 19).
-- Subsection (4) was substituted, as from 17 May 2006, by section 29(3) Education Amendment Act 2006 (2006 No 19).
-- Subsection (5) was inserted, as from 17 May 2006, by section 29(3) Education Amendment Act 2006 (2006 No 19).
+- Section 139AT: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AT(2): amended, on 17 May 2006, by section 29(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AT(2)(d): substituted, on 17 May 2006, by section 29(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AT(4): substituted, on 17 May 2006, by section 29(3) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139(5): added, on 17 May 2006, by section 29(3) of the Education Amendment Act 2006 (2006 No 19).

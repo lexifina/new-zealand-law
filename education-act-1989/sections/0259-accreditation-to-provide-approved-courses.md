@@ -1,6 +1,6 @@
 # Section 259: Accreditation to provide approved courses
 
-- **(1)** This section has effect subject to section 260 of this Act.
+- **(1)** This section has effect subject to section 260.
 
 - **(1A)** In this section, **institution** means an institution, government training establishment, registered establishment, or secondary school.
 
@@ -24,11 +24,12 @@
 
 ## History
 
-- Part 20, comprising sections 246 to 268, was inserted, as from 23 July 1990, by section 42 Education Amendment Act 1990 (1990 No 60).
-- The heading to section 259 was amended, as from 25 October 2001, by section 54(1) Education Standards Act 2001 (2001 No 88) by substituting the words to provide for the words of institutions or private training establishments as providers of. *See* sections 65 to 68 of that Act for transitional provisions.
-- Subsection (1A) was inserted, as from 25 October 2001, by section 54(2) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
-- Subsections (2), (3) and (5) were amended, as from 1 January 1992, by section 29(2) Education Amendment Act (No 4) 1991 (1991 No 136) by inserting the words , government training establishment,.
-- Subsections (2) and (3) were amended, as from 25 October 2001, by section 54 Education Standards Act 2001 (2001 No 88) by omitting the words , government training establishment, or a registered establishment. *See* sections 65 to 68 of that Act for transitional provisions.
-- Subsection (5) was substituted, as from 25 October 2001, by section 54(5) Education Standards Act 2001 (2001 No 88). *See* sections 65 to 68 of that Act for transitional provisions.
-- Subsection (6) was amended, as from 25 October 2001, by section 54(6) Education Standards Act 2001 (2001 No 88) by omitting the words Council or. *See* sections 65 to 68 of that Act for transitional provisions.
-- Subsections (7) and (8) were inserted, as from 1 January 2003, by section 37 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 259: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
+- Section 259 heading: amended, on 25 October 2001, by section 54(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 259(1A): inserted, on 25 October 2001, by section 54(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 259(2): amended, on 25 October 2001, by section 54(3) of the Education Standards Act 2001 (2001 No 88).
+- Section 259(3): amended, on 25 October 2001, by section 54(4) of the Education Standards Act 2001 (2001 No 88).
+- Section 259(5): substituted, on 25 October 2001, by section 54(5) of the Education Standards Act 2001 (2001 No 88).
+- Section 259(6): amended, on 25 October 2001, by section 54(6) of the Education Standards Act 2001 (2001 No 88).
+- Section 259(7): added, on 1 January 2003, by section 37 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 259(8): added, on 1 January 2003, by section 37 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

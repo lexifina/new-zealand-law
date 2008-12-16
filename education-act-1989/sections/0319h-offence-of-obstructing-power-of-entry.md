@@ -4,4 +4,4 @@ Every person commits an offence, and is liable on summary conviction to a fine n
 
 ## History
 
-- Section 319H: added, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 319H: inserted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).

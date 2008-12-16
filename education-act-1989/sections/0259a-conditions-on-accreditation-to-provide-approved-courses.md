@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 259A was inserted, as from 1 January 2003, by section 38 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 259A: inserted, on 1 January 2003, by section 38 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

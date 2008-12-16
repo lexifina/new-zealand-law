@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 70A to 70C were inserted, as from 17 May 2006, by section 8(1) Education Amendment Act 2006 (2006 No 19). *See* section 8(2) and (3) of that Act as to: a lease or licence to occupy entered into under Part 1 of the Education Lands Act 1949; and an agreement to which section 70C of this Act applies that is in force immediately before 17 May 2006.
+- Section 70A: inserted, on 17 May 2006, by section 8(1) of the Education Amendment Act 2006 (2006 No 19).

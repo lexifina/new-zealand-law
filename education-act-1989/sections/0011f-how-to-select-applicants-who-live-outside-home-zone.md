@@ -8,13 +8,13 @@
 
   - **(c)** third priority must be given to any student who is the sibling of a former student of the school:
 
-  - **(d)** fourth priority must be given to any applicant who is a child of an employee of the Board of the school:
+  - **(d)** fourth priority must be given to any applicant who is a child of an employee of the board of the school:
 
   - **(e)** fifth priority must be given to all other applicants.
 
 - **(2)** If there are more applicants in the second, third, fourth, or fifth priority groups than there are places available, selection within the priority group must be by ballot conducted in accordance with instructions issued by the Secretary under section 11G.
 
-- **(3)** For the purposes of this section, child A is the sibling of child B if—
+- **(3)** For the purposes of this section, child A is the *sibling* of child B if—
 
   - **(a)** both children share a common parent; or
 
@@ -34,8 +34,7 @@
 
 ## History
 
-- Sections 11A to 11K were inserted, as from 20 June 1991, by section 3(1) Education Amendment Act 1991 (1991 No 43).
-- Sections 11A to 11Q and the preceding heading were substituted for the previous sections 11A to 11K, as from 19 December 1998, by section 5 Education Amendment Act (No 2) 1998 (1998 No 118). *See* section 62 of that Act as to the transitional provisions relating to enrolment schemes.
-- Sections 11A to 11P were substituted, as from 8 July 2000, by section 4 Education Amendment Act 2000 (2000 No 21). *See* section 28 of that Act as to enrolment schemes applying to the 2001 school year.
-- Subsection (3)(b) and (c) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words , or in a civil union with, after the words married to.
-- Subsection (3)(d) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 11F: substituted, on 8 July 2000, by section 4 of the Education Amendment Act 2000 (2000 No 21).
+- Section 11F(3)(b): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 11F(3)(c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 11F(3)(d): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

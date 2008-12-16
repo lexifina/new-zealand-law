@@ -1,11 +1,11 @@
 # Section 183: Personal liability
 
-No member of the Council of an institution is personally liable for any act done or omitted by the member or by the Council—
+No member of the council of an institution is personally liable for any act done or omitted by the member or by the council—
 
-- **(a)** In good faith; and
+- **(a)** in good faith; and
 
-- **(b)** In pursuance or intended pursuance of the functions of the institution or of the Council.
+- **(b)** in pursuance or intended pursuance of the functions of the institution or of the council.
 
 ## History
 
-- Part 15, (comprising sections 165 to 222), was inserted, as from 1 January 1991, by section 37 Education Amendment Act 1990 (1990 No 60).
+- Section 183: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).

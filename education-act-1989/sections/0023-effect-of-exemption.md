@@ -1,7 +1,7 @@
 # Section 23: Effect of exemption
 
-For so long as a certificate under section 21 or section 22 of this Act continues in force—
+For so long as a certificate under section 21 or section 22 continues in force—
 
-- **(a)** The exempted person does not have to be enrolled at any school; and
+- **(a)** the exempted person does not have to be enrolled at any school; and
 
-- **(b)** No person has to have the exempted person enrolled at any school.
+- **(b)** no person has to have the exempted person enrolled at any school.

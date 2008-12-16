@@ -30,7 +30,7 @@
 
   - **(ba)** to develop details of how to implement funding mechanisms; and
 
-  - **(bb)** to implement funding mechanisms; and.
+  - **(bb)** to implement funding mechanisms; and
 
   - **(c)** to conduct applied policy and programme research, monitoring, and evaluation; and
 
@@ -40,7 +40,7 @@
 
   - **(e)** to undertake any functions delegated to the Commission, including (without limitation) functions relating to the funding of organisations other than under section 159YA or 159ZC; and
 
-  - **(f)** to undertake any other function given by this Act, the Industry Training Act 1992, the Modern Apprenticeship Training Act 2000, or any other enactment; and
+  - **(f)** to undertake any other function given by this Act, the Industry Training Act 1992, the Modern Apprenticeship Training Act 2000, or any other enactment.
 
   - **(g)**
 
@@ -48,7 +48,7 @@
 
 ## History
 
-- Part 13A (comprising sections 159A to 159ZF) was inserted, as from 1 January 2003, by section 9 Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159F: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159F(1)(a): substituted, on 1 January 2008, by section 14(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(b)(i): substituted, on 1 January 2008, by section 14(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(b)(ii): substituted, on 1 January 2008, by section 14(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
@@ -57,4 +57,4 @@
 - Section 159F(1)(d): substituted, on 1 January 2008, by section 14(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(da): inserted, on 1 January 2008, by section 14(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(e): amended, on 1 January 2008, by section 14(5) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Subsection (1)(g) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 159F(1)(g): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
