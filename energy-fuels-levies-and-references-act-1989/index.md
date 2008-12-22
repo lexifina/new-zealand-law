@@ -56,11 +56,11 @@
 
 ### Part 3A: Biofuel obligation
 
-> Part 3A: inserted, on 1 October 2008, by section 9 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+> Part 3A: repealed, on 23 December 2008, by section 4 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
-> Heading: inserted, on 1 October 2008, by section 9 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+> Heading: repealed, on 23 December 2008, by section 4 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
-> Heading: inserted, on 1 October 2008, by section 9 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+> Heading: repealed, on 23 December 2008, by section 4 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
 - [Section 34A: Purpose of this Part](sections/0034a-purpose-of-this-part.md)
 - [Section 34B: Outline of this Part](sections/0034b-outline-of-this-part.md)
@@ -122,7 +122,7 @@
 - [Section 37H: Duty to assist](sections/0037h-duty-to-assist.md)
 - [Section 37I: Power to inspect and take copies of documents, etc, obtained under warrant](sections/0037i-power-to-inspect-and-take-copies-of-documents-etc-obtained-under-warra.md)
 - [Section 37J: Disposal of things seized](sections/0037j-disposal-of-things-seized.md)
-- [Section 37K: Court order to be suspended on conviction or on order of civil penalty](sections/0037k-court-order-to-be-suspended-on-conviction-or-on-order-of-civil-penalty.md)
+- [Section 37K: Court order to be suspended on conviction](sections/0037k-court-order-to-be-suspended-on-conviction.md)
 
 *Savings and transitional provisions*
 
@@ -135,4 +135,4 @@
 - [Schedule 2: Repeals](schedules/0002-repeals.md)
 - [Schedule 3: Consequential amendments to regulations](schedules/0003-consequential-amendments-to-regulations.md)
 - [Schedule 4: Orders revoked](schedules/0004-orders-revoked.md)
-- [Schedule 5: Biofuel percentage](schedules/0005-biofuel-percentage.md)
+- [Schedule 5: Biofuel percentage](schedules/0005-biofuel-percentage.md) *(repealed)*

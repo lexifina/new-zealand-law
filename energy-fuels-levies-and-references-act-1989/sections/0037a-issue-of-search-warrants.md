@@ -4,7 +4,7 @@
 
   - **(a)** the commission of an offence under this Act by any person:
 
-  - **(b)** the breach of section 34L or 34N(2) by any person.
+  - **(b)**
 
 - **(2)** The Judge, Community Magistrate, Justice, or Registrar may impose any reasonable conditions on the exercise of the warrant that he or she thinks fit.
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 37A: inserted, on 1 October 2008, by section 14 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37A(1)(b): repealed, on 23 December 2008, by section 10 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).

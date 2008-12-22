@@ -4,9 +4,9 @@
 
   **compliance check** means a check that seeks to ascertain any or all of the following:
 
-  - **(a)** the extent to which an obliged person is filing annual returns that comply with this Act and with any regulations:
+  - **(a)**
 
-  - **(b)** the extent to which a notice of entitlement complies with this Act and with any regulations:
+  - **(b)**
 
   - **(c)** the extent to which records are being kept as required by section 35B:
 
@@ -14,15 +14,15 @@
 
   - **(e)** compliance with regulations made under this Act:
 
-  - **(f)** the extent to which information supplied or published under section 34V or 36 is correct and complete
+  - **(f)** the extent to which information supplied or published under section 36 is correct and complete
 
   **person liable to be checked** means—
 
-  - **(a)** an obliged person who has filed an annual return:
+  - **(a)**
 
-  - **(b)** a person who is or may be an obliged person (whether or not they have filed an annual return):
+  - **(b)**
 
-  - **(c)** any person who is or may be entitled to enter into an entitlement agreement as a biofuel owner under section 34T (whether or not they have entered into an agreement):
+  - **(c)**
 
   - **(d)** any persons engaged in the importation, distribution, production, refining, blending, exportation, or selling of petroleum, refined petroleum products, or engine fuel or goods capable of being used to make engine fuel.
 
@@ -63,3 +63,9 @@
 ## History
 
 - Section 35C: inserted, on 1 October 2008, by section 11 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 35C(1) *compliance check* paragraph (a): repealed, on 23 December 2008, by section 7(1)(a) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) *compliance check* paragraph (b): repealed, on 23 December 2008, by section 7(1)(a) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) *compliance check* paragraph (f): amended, on 23 December 2008, by section 7(1)(b) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) *person liable to be checked* paragraph (a): repealed, on 23 December 2008, by section 7(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) *person liable to be checked* paragraph (b): repealed, on 23 December 2008, by section 7(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35C(1) *person liable to be checked* paragraph (c): repealed, on 23 December 2008, by section 7(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).

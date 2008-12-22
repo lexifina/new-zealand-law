@@ -16,7 +16,7 @@ A search warrant must—
 
   - **(i)** the land, building, or place that may be searched in accordance with the warrant; and
 
-  - **(ii)** the breach of section 34L or 34N(2) or the offence in respect of which the warrant is issued; and
+  - **(ii)** the offence in respect of which the warrant is issued; and
 
   - **(iii)** the provision of this Act authorising the issue of the warrant; and
 
@@ -29,3 +29,4 @@ A search warrant must—
 ## History
 
 - Section 37C: inserted, on 1 October 2008, by section 14 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37C(c)(ii): amended, on 23 December 2008, by section 11 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
