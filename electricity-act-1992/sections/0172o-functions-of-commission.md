@@ -22,13 +22,13 @@
 
   - **(j)** give effect to GPS objectives and outcomes:
 
-  - **(ja)** make recommendations to the Minister of Energy under Part 6A and modify terms and conditions of exemptions under that Part in the prescribed manner:
+  - **(ja)**
 
-  - **(jb)** monitor compliance with Part 6A and investigate breaches of that Part:
+  - **(jb)**
 
-  - **(jc)** take enforcement action in relation to breaches of Part 6A:
+  - **(jc)**
 
-  - **(jd)** grant temporary emergency exemptions under section 62L:
+  - **(jd)**
 
   - **(k)** provide advice to the Minister on matters concerning the electricity industry.
 
@@ -38,7 +38,11 @@
 
 - Part 15 Subpart 1 (comprising sections 172M to 177ZH) was inserted, as from 15 September 2003, by section 16 Electricity Amendment Act 2001 (2001 No 40). *See* clause 2 Electricity (Commencement of Electricity Governance Board) Order 2003 (SR 2003/200).
 - Section 172O was substituted, as from 18 October 2004, by section 16 Electricity Amendment Act 2004 (2004 No 80).
+- Section 172O(1)(ja): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 - Section 172O(1)(ja): inserted, on 26 September 2008, by section 7 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+- Section 172O(1)(jb): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 - Section 172O(1)(jb): inserted, on 26 September 2008, by section 7 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+- Section 172O(1)(jc): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 - Section 172O(1)(jc): inserted, on 26 September 2008, by section 7 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
+- Section 172O(1)(jd): repealed, on 23 December 2008, by section 7 of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
 - Section 172O(1)(jd): inserted, on 26 September 2008, by section 7 of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
