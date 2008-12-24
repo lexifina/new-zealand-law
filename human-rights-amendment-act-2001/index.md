@@ -90,7 +90,7 @@
 
 *Amendment to Crimes Act 1961*
 
-- [Section 47: Discharge of jury](sections/0047-discharge-of-jury.md)
+- [Section 47: Discharge of jury](sections/0047-discharge-of-jury.md) *(repealed)*
 
 *Amendments to Electoral Act 1993*
 
@@ -114,7 +114,7 @@
 
 *Amendment to Judicature Act 1908*
 
-- [Section 56: Discharge of jury](sections/0056-discharge-of-jury.md)
+- [Section 56: Discharge of jury](sections/0056-discharge-of-jury.md) *(repealed)*
 
 *Amendment to Land Transfer Act 1952*
 
