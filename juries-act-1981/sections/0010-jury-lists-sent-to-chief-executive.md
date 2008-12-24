@@ -4,4 +4,4 @@ The Chief Registrar of Electors must, within the time specified by the chief exe
 
 ## History
 
-- Sections 9 to 12 were substituted, as from 30 July 2000, by section 7 Juries Amendment Act 2000 (2000 No 2). *See* section 17 of that Act for transitional provisions relating to jury lists and panels in existence before the commencement of that Act.
+- Section 10: substituted, on 30 July 2000, by section 7 of the Juries Amendment Act 2000 (2000 No 2).

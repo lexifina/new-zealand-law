@@ -1,6 +1,6 @@
 # Section 35: Jury rules
 
-- **(1)** Subject to subsection (2) of this section, the Governor-General may from time to time, by Order in Council, make rules for all or any of the following purposes:
+- **(1)** Subject to subsection (2), the Governor-General may from time to time, by Order in Council, make rules for all or any of the following purposes:
 
   - **(a)** in relation to jury lists, prescribing—
 
@@ -8,15 +8,15 @@
 
     - **(ii)** the form or forms in which lists must be provided:
 
-    - **(iii)** the powers and duties of the Chief Registrar of Electors, the chief executive, Registrars, and other persons:
+    - **(iii)** the powers and duties of the Chief Registrar of Electors, the chief executive, registrars, and other persons:
 
-    - **(iv)** that, where more than one form is prescribed under subparagraph (ii), the chief executive may from time to time determine in which one or more of those forms the list relating to each jury district must be provided:
+    - **(iv)** that, where more than 1 form is prescribed under subparagraph (ii), the chief executive may from time to time determine in which 1 or more of those forms the list relating to each jury district must be provided:
 
   - **(b)** in relation to jury panels, prescribing—
 
     - **(i)** the method, methods, or the specifications of the method, by which panels must be compiled from jury lists:
 
-    - **(ii)** the powers and duties of Registrars and other persons:
+    - **(ii)** the powers and duties of registrars and other persons:
 
   - **(c)** in relation to the summoning of jurors, prescribing—
 
@@ -28,37 +28,45 @@
 
   - **(d)** prescribing the method or methods by which a person who has been summoned can apply to be excused from attendance:
 
-  - **(e)** requiring a record to be kept of all jurors who are summoned to attend the Court; and prescribing the form and manner in which that record is to be compiled:
+  - **(e)** requiring a record to be kept of all jurors who are summoned to attend the court; and prescribing the form and manner in which that record is to be compiled:
 
   - **(f)** prescribing the method, methods, or the specifications of the method, for selecting a jury:
 
-  - **(fa)** prescribing the manner in which challenges are to be made and dealt with:.
+  - **(fa)** prescribing the manner in which challenges are to be made and dealt with:
 
-  - **(g)** Requiring the names of members of a jury to be kept apart from the others on the panel until the jury's verdict has been given and recorded, or the jury has been discharged:
+  - **(g)** requiring the names of members of a jury to be kept apart from the others on the panel until the jury’s verdict has been given and recorded, or the jury has been discharged:
 
-  - **(h)** Prescribing the form and manner in which applications for a view are to be made and prescribing the manner in which the expenses of a view are to be calculated and charged to the applicant in civil cases:
+  - **(h)** prescribing the form and manner in which applications for a view are to be made and prescribing the manner in which the expenses of a view are to be calculated and charged to the applicant in civil cases:
 
-  - **(i)** Providing for the accommodation, feeding, and refreshment of jurors:
+  - **(i)** providing for the accommodation, feeding, and refreshment of jurors:
 
-  - **(j)** Prescribing the fees to be paid by any party in a civil case who requires a jury:
+  - **(j)** prescribing the fees to be paid by any party in a civil case who requires a jury:
 
-  - **(k)** Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration of it.
+  - **(k)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration of it.
 
-- **(1A)** Where rules made under paragraphs (b), (c), or (f) of subsection (1) prescribe more than one form or method, the rules must also require the chief executive to determine from time to time which one of those forms or methods is to be used by each particular Court.
+- **(1A)** Where rules made under paragraphs (b), (c), or (f) of subsection (1) prescribe more than 1 form or method, the rules must also require the chief executive to determine from time to time which one of those forms or methods is to be used by each particular court.
 
-- **(1B)** For the purposes of subsection (1A), the term method includes the specifications of a method.
+- **(1B)** For the purposes of subsection (1A), the term *method* includes the specifications of a method.
 
-- **(2)** No rules may be made under this section otherwise than on the advice of the Minister of the Crown who is responsible for the Department for Courts tendered after consultation with—
+- **(2)** No rules may be made under this section otherwise than on the advice of the Minister of the Crown who is responsible for the Ministry of Justice tendered after consultation with—
 
-  - **(a)** The Chief Justice or another Judge of the High Court nominated for the purpose by the Chief Justice; and
+  - **(a)** the Chief Justice or another Judge of the High Court nominated for the purpose by the Chief Justice; and
 
-  - **(b)** The Chief District Court Judge or another District Court Judge nominated for the purpose by the Chief District Court Judge; and
+  - **(b)** the Chief District Court Judge or another District Court Judge nominated for the purpose by the Chief District Court Judge; and
 
-  - **(c)** The President of the New Zealand Law Society or a member of that Society nominated for the purpose by the President.
+  - **(c)** the President of the New Zealand Law Society or a member of that society nominated for the purpose by the President.
 
 ## History
 
-- Subsection (1)(a) to (f) were substituted, and subsection (1)(fa) was inserted, as from 30 July 2000, by section 15(1) Juries Amendment Act 2000 (2000 No 2).
-- Subsections (1A) and (1B) were inserted, as from 30 July 2000, by section 15(2) Juries Amendment Act 2000 (2000 No 2).
-- Subsection (2) was amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting Minister of the Crown who is responsible for the Department for Courts for Minister of Justice.
-- Subsection (2) was amended, as from 30 July 2000, by omitting subsection (1) of pursuant to section 15(3) Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(a): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(b): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(c): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(d): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(e): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(f): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(fa): inserted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1A): inserted, on 30 July 2000, by section 15(2) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1B): inserted, on 30 July 2000, by section 15(2) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(2): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 35(2): amended, on 30 July 2000, by section 15(3) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(2): amended, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
