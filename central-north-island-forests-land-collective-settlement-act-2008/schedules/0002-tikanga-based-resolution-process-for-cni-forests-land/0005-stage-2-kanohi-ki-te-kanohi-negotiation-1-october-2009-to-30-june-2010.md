@@ -1,4 +1,4 @@
-# Clause 5: Stage 2: Kanohi ki te kanohi negotiation: 1 October 2009 to 30 June 2010
+# Clause 5: Stage 2: Kanohi ki te kanohi negotiation: 1 October 2009 to 30 June 2010
 
 - **(1)** Following Stage 1, iwi must embark on kanohi ki te kanohi negotiations with iwi with whom they have overlapping claims, to reach agreement on allocation of the CNI forests land in question.
 

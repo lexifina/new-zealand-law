@@ -26,6 +26,8 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** Ngāti Manawa; and
 
+  - **(iia)** Ngāti Rangitihi; and
+
   - **(iii)** Ngāti Tūwharetoa; and
 
   - **(iv)** Ngāti Whakaue; and
@@ -48,7 +50,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown agreed proportion**—
 
-- **(a)** means the Crown's entitlement as a beneficiary of the Trust to an undivided 13.3% share by value of the CNI forests land and the rental proceeds; and
+- **(a)** means the Crown's entitlement as a beneficiary of the Trust to an undivided 10% share by value of the CNI forests land and the rental proceeds; and
 
 - **(b)** includes the Crown's entitlement to a proportion of the company's shares
 
@@ -137,3 +139,8 @@ In this Act, unless the context otherwise requires,—
 **Trust** means the CNI Iwi Holdings Trust
 
 **Waitangi Tribunal** means the Waitangi Tribunal established under the Treaty of Waitangi Act 1975.
+
+## History
+
+- Section 4 *CNI Iwi Collective* paragraph (a)(iia): inserted, on 31 December 2008, by section 37(1).
+- Section 4 *Crown agreed proportion* paragraph (a): amended, on 31 December 2008, by section 37(2).
