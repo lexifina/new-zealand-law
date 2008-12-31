@@ -23,6 +23,8 @@
 
 > Schedule 3: amended, on 1 January 2008, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007 (SR 2007/345).
 
+> Schedule 3 Part A: amended, on 1 January 2009, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441).
+
 > Schedule 3 Part A: amended, on 1 October 2008, by section 7(2) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 
 > Schedule 3 Part A: amended, on 1 October 2008, by section 7(3) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
@@ -30,6 +32,8 @@
 > Schedule 3 Part A: amended, on 1 October 2008, by section 7(4) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 
 > Schedule 3 Part A: amended, on 1 October 2008, by clause 3 of the Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008 (SR 2008/260).
+
+> Schedule 3 Part B: amended, on 1 January 2009, by clause 3 of the Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008 (SR 2008/441).
 
 > Schedule 3 Part B: amended, on 1 October 2008, by section 7(5) of the Customs and Excise Amendment Act (No 2) 2008 (2008 No 61).
 
