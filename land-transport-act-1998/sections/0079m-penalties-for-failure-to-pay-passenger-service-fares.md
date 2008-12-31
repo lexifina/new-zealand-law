@@ -1,9 +1,13 @@
 # Section 79M: Penalties for failure to pay passenger service fares
 
-- **(1)** A person who fails to pay a passenger service fare that he or she is liable to pay commits an infringement offence.
+- **(1)** A person who fails to pay a passenger service or public transport service fare that he or she is liable to pay commits an infringement offence.
 
 - **(2)** The maximum penalty, on summary conviction for an offence against subsection (1), is a fine not exceeding $500.
+
+- **(3)** For the purposes of this section, **public transport service** has the same meaning as in section 4 of the Public Transport Management Act 2008.
 
 ## History
 
 - Section 79M: inserted, on 1 October 2007, by section 38 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 79M(1): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 79M(3): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

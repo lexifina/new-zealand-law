@@ -6,6 +6,8 @@
 
   - **(b)** To meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport.
 
+  - **(c)** to meet, or assist in meeting, the costs incurred by a regional council in processing notifications of the commencement, variation, or withdrawal of commercial public transport services under the Public Transport Management Act 2008.
+
 - **(2)** Different rates of fees or charges, or both, may be so prescribed or fixed in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or different distances, or on any other differential basis.
 
 - **(3)** Regulations under section 167(1)(j) may authorise persons carrying out statutory functions concerning land transport (such as persons issuing evidence of vehicle inspection) to charge a reasonable fee for the service or work performed.
@@ -37,5 +39,6 @@
 - Subsection (1)(a) was amended, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118) by inserting the words the Land Transport Management Act 2003, after the words the Transit New Zealand Act 1989,. *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
 - Subsection (1)(a) was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the expression the Railways Act 2005, after the expression Transport Services Licensing Act 1989,. *See* sections 105 to 111 of that Act as to the transitional provisions.
 - Section 168(1)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 168(1)(c): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 168(2): amended, on 1 October 2007, by section 79(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Subsection (5) was repealed, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37). *See* sections 105 to 111 of that Act as to the transitional provisions.

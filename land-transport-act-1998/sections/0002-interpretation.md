@@ -66,6 +66,8 @@
 
   **Certificate of loading** means a certificate of loading issued under the regulations or the rules
 
+  **commercial public transport service** has the same meaning as in section 4 of the Public Transport Management Act 2008
+
   **Commissioner** means the Commissioner of Police
 
   **Conclusive evidential breath-testing device**
@@ -220,7 +222,7 @@
 
   **Land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
-  **Land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Government Roading Powers Act 1989, the Transport Services Licensing Act 1989, or this Act
+  **Land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the Transport Act 1962, the Road User Charges Act 1977, the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the Government Roading Powers Act 1989, or this Act
 
   **Land Transport Register** includes—
 
@@ -580,11 +582,9 @@
 
   - **(a)** is propelled by steam power; and
 
-  - **(b)** is not a rail service vehicle within the meaning of section 2(1) of the Transport Services Licensing Act 1989; and
+  - **(b)** is not a rail vehicle within the meaning of section 4(1) of the Railways Act 2005; and
 
   - **(c)** is not designed for the carriage of goods or persons other than the driver and, if appropriate, other persons involved in its operation
-
-> traction engine: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 
   **Traffic control device** includes any—
 
@@ -774,6 +774,7 @@
 - Section 2(1) *approved taxi organisation*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *approved taxi organisation*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *commercial public transport service*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *control*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work day*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *cumulative work period*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -787,6 +788,7 @@
 - Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *infringement offence* paragraph (ba): inserted, on 1 October 2007, by section 4(6) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Infringement offence: paragraph (ca) of this definition was inserted, as from 13 November 2003, by section 90 Land Transport Management Act 2003 (2003 No 118). *See* sections 108 and 109 of that Act as to the savings provisions relating to regional land transport strategies.
+- Section 2(1) *land transport documents*: amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *land transport documents*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *Land Transport Register* paragraph (a): amended, on 1 October 2007, by section 4(7) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Land Transport Register: paragraph (a) of this definition was amended, as from 20 July 2005, by section 103(3) Railways Act 2005 (2005 No 37) by inserting the words , the Railways Act 2005, after the words this Act. *See* sections 105 to 111 of that Act as to the transitional provisions.
@@ -819,6 +821,8 @@
 - Speed limit: this definition was amended, as from 19 December 2001, by section 4(3) Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104) by substituting the words this Act, the Transport Act 1962, the Local Government Act 1974, the Transit New Zealand Act 1989, or the rules for the words the Transport Act 1962 or the rules.
 - Section 2(1) *taxi*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *taxi service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- traction engine: this definition was inserted, as from 22 June 2005, by section 4(4) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
+- Section 2(1) *traction engine* paragraph (b): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *Transit* and *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
