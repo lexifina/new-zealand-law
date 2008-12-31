@@ -22,8 +22,6 @@ Transport Act 1962
 
 Road User Charges Act 1977
 
-Transport Services Licensing Act 1989
-
 Land Transport Act 1998
 
 ### Laws relating to therapeutic goods
@@ -36,4 +34,5 @@ Dietary Supplements Regulations 1985
 
 ## History
 
+- Schedule 3: amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Schedule 3 was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the words Land Transport Act 1998 for the words Land Transport Act 1993.
