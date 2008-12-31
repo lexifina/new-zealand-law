@@ -31,5 +31,3 @@ When preparing a regional land transport programme, a regional transport committ
 ## History
 
 - Section 18: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (5) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words The Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (6) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.

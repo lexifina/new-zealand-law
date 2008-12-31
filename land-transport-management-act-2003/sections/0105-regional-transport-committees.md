@@ -60,9 +60,9 @@
 
 - **(9)** Despite subsection (1), 2 or more adjoining regional councils may establish a single regional transport committee under this section, in which case, subsections (2) to (8) apply with all necessary modifications.
 
-- **(10)** If a regional transport committee is established under subsection (9), any reference in Part 2 of this Act to a regional council is to be read as a reference to each of the regional councils that have established the committee.
+- **(10)** If a regional transport committee is established under subsection (9), any reference in Part 2 to a regional council is to be read as a reference to each of the regional councils that have established the committee.
 
-- **(11)** If the area of a territorial authority (other than a territorial authority in the Auckland region) falls into the regions of more than 1 regional council, the territorial authority must decide (after consulting the relevant regional councils) which regional transport committee to join.
+- **(11)** If the area of a territorial authority (other than a territorial authority in the Auckland Region) falls into the regions of more than 1 regional council, the territorial authority must decide (after consulting the relevant regional councils) which regional transport committee to join.
 
 - **(12)** If subsection (11) applies, and a territorial authority fails to decide to join a regional transport committee, the Minister must direct the territorial authority to be represented by a particular regional transport committee.
 
@@ -72,11 +72,10 @@
 
   - **(a)** has the same meaning as in the Local Government Act 2002; but
 
-  - **(b)** means, in relation to Auckland, the Auckland region as defined in the Local Government (Auckland) Amendment Act 2004.
+  - **(b)** means, in relation to Auckland, the Auckland Region as defined in the Local Government (Auckland) Amendment Act 2004.
 
 - **(15)** Nothing in this section or in sections 106 and 107 applies to the Auckland Regional Council or to Auckland's regional transport committee.
 
 ## History
 
 - Section 105: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 105 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words as if they were directions given under section 69(1)(p) or section 78(h), as the case may be for the words as if they were directions given under clause 8 of Schedule 4.

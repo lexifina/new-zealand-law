@@ -1,10 +1,10 @@
 # Section 61: Delegation of roading functions and powers to concessionaires
 
-- **(1)** A road controlling authority may, with the prior approval of the Minister, delegate in writing to a concessionaire all or any of its functions and powers under
+- **(1)** A road controlling authority may, with the prior approval of the Minister, delegate in writing to a concessionaire all or any of its functions and powers under—
 
   - **(a)** Part 21 of the Local Government Act 1974; or
 
-  - **(b)** Part 4 of the Government Roading Powers Act, other than the power under section 61(3) to make bylaws or the power under section 62 to delegate.
+  - **(b)** Part 4 of the Government Roading Powers Act 1989, other than the power under section 61(3) to make bylaws or the power under section 62 to delegate.
 
 - **(2)** While functions or powers of a road controlling authority are delegated to a concessionaire under subsection (1),—
 

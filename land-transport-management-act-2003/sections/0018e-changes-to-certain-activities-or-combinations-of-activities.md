@@ -12,7 +12,7 @@
 
 - **(6)** If the Agency approves a variation under subsection (4), the relevant regional land transport programme is to be read as if the approved variation had been included in the approved programme.
 
-- **(7)** This section does not apply to approved organisations in the Auckland region.
+- **(7)** This section does not apply to approved organisations in the Auckland Region.
 
 ## History
 

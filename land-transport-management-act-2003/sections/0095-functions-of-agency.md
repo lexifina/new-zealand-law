@@ -24,6 +24,8 @@
 
   - **(i)** to provide the Minister with any advice relating to the Agency’s functions that the Minister may request:
 
+  - **(ia)** to issue guidelines for, and monitor the development of, regional public transport plans:
+
   - **(j)** to carry out any other functions relating to land transport that the Minister directs in accordance with section 112 of the Crown Entities Act 2004:
 
   - **(k)** to carry out those functions conferred on the Agency by other provisions in this Act or under any other Act.
@@ -51,3 +53,4 @@
 ## History
 
 - Section 95: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 95(1)(ia): inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

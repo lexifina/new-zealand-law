@@ -1,6 +1,6 @@
 # Section 83: Progress reports on regional land transport strategy
 
-- **(1)** Every 3 financial years a regional transport committee must prepare a progress report on the implementation of any regional land transport strategy in place during the previous 3 financial years.
+- **(1)** Every 3 financial years a regional transport committee must prepare a progress report on the implementation of any regional land transport strategy in place during the previous 3 financial years.
 
 - **(2)** The Secretary, the Agency, the Commissioner, and the approved organisations in the relevant region must supply to the regional transport committee such information within its or his or her possession or control as may be reasonably requested by the regional transport committee for the purposes of preparing its progress report.
 

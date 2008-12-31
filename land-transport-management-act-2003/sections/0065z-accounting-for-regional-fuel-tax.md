@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 65Z: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65Z: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).

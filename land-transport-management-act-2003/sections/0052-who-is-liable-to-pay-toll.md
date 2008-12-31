@@ -14,7 +14,7 @@
 
 - **(5)** Tolls are not payable in respect of any motor vehicle that—
 
-  - **(a)** is a police vehicle; or
+  - **(a)** is a Police vehicle; or
 
   - **(b)** is a fire engine; or
 

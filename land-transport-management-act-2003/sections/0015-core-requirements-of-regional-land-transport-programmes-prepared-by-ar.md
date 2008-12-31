@@ -30,11 +30,12 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 
   - **(iii)** relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the Resource Management Act 1991; and
 
-  - **(iv)** likely funding from any source.
+  - **(iv)** relevant regional public transport plan; and
+
+  - **(v)** likely funding from any source.
 
 ## History
 
 - Section 15: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsections (1)(a), (2)(a), (3)(a), and (4)(a) were repealed, as from 1 December 2004, by section 9(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsections (4A) and (4B) were inserted, as from 1 December 2004, by section 9(2) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (6) was inserted, as from 1 December 2004, by section 45 Local Government (Auckland) Amendment Act 2004 (2004 No 57). *See* clause 2 Local Government (Auckland) Amendment Act Commencement Order 2004 (SR 2004/399).
+- Section 15(c)(iv): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 15(c)(v): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

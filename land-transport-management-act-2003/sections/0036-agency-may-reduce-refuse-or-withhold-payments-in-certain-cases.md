@@ -27,11 +27,11 @@
 ## History
 
 - Section 36 heading: amended, on 1 August 2008, by section 29(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- The heading to section 36 was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the word Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 - Section 36(1): amended, on 1 August 2008, by section 29(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 36(2): amended, on 1 August 2008, by section 29(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsections (1) and (2) were amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 36(2): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 36(3): amended, on 1 August 2008, by section 29(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (3) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words The Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 36(3): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 36(4): amended, on 1 August 2008, by section 29(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (4) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 36(4): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).

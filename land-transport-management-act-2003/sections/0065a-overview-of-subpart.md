@@ -1,6 +1,6 @@
 # Section 65A: Overview of subpart
 
-- **(1)** This subpart enables a region to obtain, by the imposition of a fuel tax for the region (known as a regional fuel tax), the funding that it needs to contribute to capital projects that—
+- **(1)** This subpart enables a region to obtain, by the imposition of a fuel tax for the region (known as a *regional fuel tax*), the funding that it needs to contribute to capital projects that—
 
   - **(a)** will result in a net benefit to the region; and
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 65A: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65A: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).

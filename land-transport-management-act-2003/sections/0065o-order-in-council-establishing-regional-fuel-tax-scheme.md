@@ -6,7 +6,7 @@
 
   - **(b)** prescribe the rate or rates of regional fuel tax that apply under that scheme; and
 
-  - **(c)** provide the date that the rate applies (if there is only 1 rate) or the dates that each of the rates applies (if there is more than 1 rate), provided that—
+  - **(c)** provide the date that the rate applies (if there is only 1 rate) or the dates that each of the rates applies (if there is more than 1 rate), provided that—
 
     - **(i)** the rate or rates may only apply from the first day of January, April, July, or October; and
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 65O: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65O: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).

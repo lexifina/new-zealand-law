@@ -16,7 +16,7 @@
 
     - **(v)** ensures environmental sustainability; and
 
-  - **(c)** take into account any current national land transport strategy, relevant regional land transport strategy, any relevant GPS, and National Energy Efficiency and Conservation Strategy; and
+  - **(c)** take into account any current national land transport strategy, relevant regional land transport strategy, relevant regional public transport plan, any relevant GPS, and National Energy Efficiency and Conservation Strategy; and
 
   - **(d)** take into account the availability of alternative land transport options and the impact of the activity on those options; and
 
@@ -44,6 +44,7 @@
 
 ## History
 
+- Section 58(1)(c): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 58(1)(c): amended, on 1 August 2008, by section 38(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 58(4): amended, on 1 August 2008, by section 38(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (4) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 58(4): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).

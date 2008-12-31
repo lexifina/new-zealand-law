@@ -9,6 +9,3 @@
 ## History
 
 - Section 72: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Sections 66 to 74 were substituted, as from 1 December 2004, by section 12 Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words appointed in accordance with section 28(1)(a) of the Crown Entities Act 2004.
-- Subsection (2) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

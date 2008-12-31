@@ -11,6 +11,5 @@
 ## History
 
 - Section 38(1): amended, on 1 August 2008, by section 31(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words The Authority for the word Transfund in the first place where it occurs. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (1) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund in the second place where it occurs. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 38(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 38(4): added, on 1 August 2008, by section 31(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).

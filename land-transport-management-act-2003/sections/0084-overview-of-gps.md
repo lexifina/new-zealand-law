@@ -15,6 +15,3 @@
 ## History
 
 - Section 84: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- The heading to section 84 was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the word Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (1)(a) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Section 84 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).

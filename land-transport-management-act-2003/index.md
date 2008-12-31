@@ -33,9 +33,9 @@
 
 > Heading: inserted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> This heading was repealed, as from 1 December 2004, by section 17(a) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+> Heading: repealed, on 1 December 2004, by section 17(a) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
-> This heading was repealed, as from 1 December 2004, by section 45 Local Government (Auckland) Amendment Act 2004 (2004 No 57). *See* clause 2 Local Government (Auckland) Amendment Act Commencement Order 2004 (SR 2004/399).
+> Heading: repealed, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
 
 *National land transport fund*
@@ -55,7 +55,7 @@
 - [Section 13: Responsibility for preparing and approving regional land transport programmes](sections/0013-responsibility-for-preparing-and-approving-regional-land-transport-pro.md)
 - [Section 14: Core requirements of regional land transport programmes prepared by regional transport committees](sections/0014-core-requirements-of-regional-land-transport-programmes-prepared-by-re.md)
 - [Section 15: Core requirements of regional land transport programmes prepared by ARTA](sections/0015-core-requirements-of-regional-land-transport-programmes-prepared-by-ar.md)
-- [Section 16: Form and content of regional land transport programmes (for regions other than Auckland region)](sections/0016-form-and-content-of-regional-land-transport-programmes-for-regions-oth.md)
+- [Section 16: Form and content of regional land transport programmes (for regions other than Auckland Region)](sections/0016-form-and-content-of-regional-land-transport-programmes-for-regions-oth.md)
 - [Section 17: Form and content of ARTA's regional land transport programmes](sections/0017-form-and-content-of-arta-s-regional-land-transport-programmes.md)
 - [Section 18: Consultation requirements](sections/0018-consultation-requirements.md)
 - [Section 18A: Consultation principles](sections/0018a-consultation-principles.md)
@@ -67,10 +67,10 @@
 - [Section 18G: Separate consultation with Māori on particular activities](sections/0018g-separate-consultation-with-maori-on-particular-activities.md)
 - [Section 18H: Māori contribution to decision making](sections/0018h-maori-contribution-to-decision-making.md)
 
-*Police activities or combinations of police activities*
+*Police activities or combinations of Police activities*
 
-- [Section 18I: Recommendations for police activities or combinations of police activities](sections/0018i-recommendations-for-police-activities-or-combinations-of-police-activi.md)
-- [Section 18J: Requirements before recommending police activities or combinations of police activities](sections/0018j-requirements-before-recommending-police-activities-or-combinations-of.md)
+- [Section 18I: Recommendations for Police activities or combinations of Police activities](sections/0018i-recommendations-for-police-activities-or-combinations-of-police-activi.md)
+- [Section 18J: Requirements before recommending Police activities or combinations of Police activities](sections/0018j-requirements-before-recommending-police-activities-or-combinations-of.md)
 - [Section 18K: Content of recommendations under section 18I](sections/0018k-content-of-recommendations-under-section-18i.md)
 - [Section 18L: Approval of recommendations](sections/0018l-approval-of-recommendations.md)
 - [Section 18M: Variation of approval](sections/0018m-variation-of-approval.md)
@@ -93,7 +93,7 @@
 - [Section 20C: Agency must set rate of funding assistance](sections/0020c-agency-must-set-rate-of-funding-assistance.md)
 - [Section 20D: Funding decisions to be made available](sections/0020d-funding-decisions-to-be-made-available.md)
 - [Section 21: Funding for land transport research, education, or training](sections/0021-funding-for-land-transport-research-education-or-training.md) *(repealed)*
-- [Section 22: Funding for Maori roadways](sections/0022-funding-for-maori-roadways.md)
+- [Section 22: Funding for Māori roadways](sections/0022-funding-for-maori-roadways.md)
 
 *Public organisations*
 
@@ -178,21 +178,21 @@
 
 #### Subpart 3: Regional fuel tax
 
-> Subpart 3: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 3: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 *Preliminary provisions*
@@ -212,7 +212,7 @@
 - [Section 65J: Proposed regional fuel tax scheme to be lodged with relevant regional council](sections/0065j-proposed-regional-fuel-tax-scheme-to-be-lodged-with-relevant-regional.md)
 - [Section 65K: Relevant regional council’s decision concerning proposed regional fuel tax scheme](sections/0065k-relevant-regional-councils-decision-concerning-proposed-regional-fuel.md)
 - [Section 65L: Functions of Agency under this subpart](sections/0065l-functions-of-agency-under-this-subpart.md)
-- [Section 65M: Additional capital projects may be included in proposed regional fuel tax scheme for Auckland region](sections/0065m-additional-capital-projects-may-be-included-in-proposed-regional-fuel.md)
+- [Section 65M: Additional capital projects may be included in proposed regional fuel tax scheme for Auckland Region](sections/0065m-additional-capital-projects-may-be-included-in-proposed-regional-fuel.md)
 - [Section 65N: Decisions of Ministers concerning proposed regional fuel tax scheme](sections/0065n-decisions-of-ministers-concerning-proposed-regional-fuel-tax-scheme.md)
 - [Section 65O: Order in Council establishing regional fuel tax scheme](sections/0065o-order-in-council-establishing-regional-fuel-tax-scheme.md)
 - [Section 65P: Procedure for recommending making of Order in Council under section 65O(1)](sections/0065p-procedure-for-recommending-making-of-order-in-council-under-section-65.md)
@@ -251,19 +251,13 @@
 
 > Part 3: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> This heading was substituted, as from 1 December 2004, by section 12 Land Transport Management Amendment Act 2004 (2004 No 97). It previously read Administrative provisions relating to Transfund and Transit, and miscellaneous provisions. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-
-> Heading: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-> This heading was substituted, as from 1 December 2004, by section 12 Land Transport Management Amendment Act 2004 (2004 No 97). It previously read Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+> Heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Heading: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-
-> This heading was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the word Authority for the words both Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
 
 > Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -277,9 +271,7 @@
 - [Section 68: Core requirements of national land transport strategy](sections/0068-core-requirements-of-national-land-transport-strategy.md)
 - [Section 69: Form and content of national land transport strategy](sections/0069-form-and-content-of-national-land-transport-strategy.md)
 - [Section 70: Procedure for completing national land transport strategy](sections/0070-procedure-for-completing-national-land-transport-strategy.md)
-- [Section 70: Separate legal personality](sections/0070-separate-legal-personality.md) *(repealed)*
 - [Section 71: Availability of national land transport strategy](sections/0071-availability-of-national-land-transport-strategy.md)
-- [Section 71: Capacity and powers](sections/0071-capacity-and-powers.md) *(repealed)*
 - [Section 72: Effect of national land transport strategy](sections/0072-effect-of-national-land-transport-strategy.md)
 
 *Regional land transport strategies*
@@ -294,9 +286,7 @@
 - [Section 77: Contents of regional land transport strategies](sections/0077-contents-of-regional-land-transport-strategies.md)
 - [Section 78: Consultation requirements](sections/0078-consultation-requirements.md)
 - [Section 79: Process for approving regional land transport strategies](sections/0079-process-for-approving-regional-land-transport-strategies.md)
-- [Section 79: Separate legal personality](sections/0079-separate-legal-personality.md) *(repealed)*
 - [Section 80: Availability of regional land transport strategy](sections/0080-availability-of-regional-land-transport-strategy.md)
-- [Section 80: Capacity and powers](sections/0080-capacity-and-powers.md) *(repealed)*
 - [Section 81: Variation of regional land transport strategy](sections/0081-variation-of-regional-land-transport-strategy.md)
 - [Section 82: Effect of regional land transport strategies](sections/0082-effect-of-regional-land-transport-strategies.md)
 - [Section 83: Progress reports on regional land transport strategy](sections/0083-progress-reports-on-regional-land-transport-strategy.md)
@@ -305,9 +295,7 @@
 
 - [Section 84: Overview of GPS](sections/0084-overview-of-gps.md)
 - [Section 85: Status of GPS](sections/0085-status-of-gps.md)
-- [Section 85: Failure to prepare performance agreement or comply with directions](sections/0085-failure-to-prepare-performance-agreement-or-comply-with-directions.md) *(repealed)*
 - [Section 86: Minister must issue GPS before national land transport programme](sections/0086-minister-must-issue-gps-before-national-land-transport-programme.md)
-- [Section 86: Amendment of performance agreement after approval](sections/0086-amendment-of-performance-agreement-after-approval.md) *(repealed)*
 - [Section 87: Preparation of GPS](sections/0087-preparation-of-gps.md)
 
 *Miscellaneous provisions*
@@ -322,12 +310,12 @@
 
 ### Part 4: New Zealand Transport Agency, regional transport committees, and miscellaneous provisions
 
-> Part 4: added, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Part 4 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 #### Subpart 1: New Zealand Transport Agency
 
-> Subpart 1: added, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 1 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 > Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -344,14 +332,13 @@
 - [Section 99: Use of certain words](sections/0099-use-of-certain-words.md)
 - [Section 100: Statement of intent](sections/0100-statement-of-intent.md)
 - [Section 101: Secretary must monitor and review specified activities and procedures](sections/0101-secretary-must-monitor-and-review-specified-activities-and-procedures.md)
-- [Section 102: Monitoring and reporting on delivery of approved police activities or combinations of police activities](sections/0102-monitoring-and-reporting-on-delivery-of-approved-police-activities-or.md)
+- [Section 102: Monitoring and reporting on delivery of approved Police activities or combinations of Police activities](sections/0102-monitoring-and-reporting-on-delivery-of-approved-police-activities-or.md)
 - [Section 103: Secretary may declare State highways](sections/0103-secretary-may-declare-state-highways.md)
 - [Section 104: Government Superannuation Fund](sections/0104-government-superannuation-fund.md)
-- [Section 104: Applications for grants from Infrastructure Auckland](sections/0104-applications-for-grants-from-infrastructure-auckland.md) *(repealed)*
 
 #### Subpart 2: Regional transport committees
 
-> Subpart 2: added, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 2 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 - [Section 105: Regional transport committees](sections/0105-regional-transport-committees.md)
 - [Section 106: Functions of regional transport committee](sections/0106-functions-of-regional-transport-committee.md)
@@ -359,7 +346,7 @@
 
 #### Subpart 3: Miscellaneous
 
-> Subpart 3: added, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 3 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 - [Section 108: Public availability of documents](sections/0108-public-availability-of-documents.md)
 - [Section 109: Regulations](sections/0109-regulations.md)

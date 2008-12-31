@@ -2,7 +2,7 @@
 
 When preparing a proposed regional fuel tax scheme, a regional transport committee must consult—
 
-- **(a)** every affected approved organisation (which, for the avoidance of doubt, in the Auckland region includes ARTA); and
+- **(a)** every affected approved organisation (which, for the avoidance of doubt, in the Auckland Region includes ARTA); and
 
 - **(b)** the Agency; and
 
@@ -28,4 +28,4 @@ When preparing a proposed regional fuel tax scheme, a regional transport committ
 
 ## History
 
-- Section 65H: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65H: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -2,7 +2,7 @@
 
 - **(1)** At least once in every 6 financial years, the Auckland Regional Council must—
 
-  - **(a)** ensure that the Auckland regional transport committee, which is established under clause 11, prepares, on the regional council’s behalf, a regional land transport strategy for the Auckland region that covers a period of at least 30 financial years; and
+  - **(a)** ensure that the Auckland regional transport committee, which is established under clause 11, prepares, on the regional council’s behalf, a regional land transport strategy for the Auckland Region that covers a period of at least 30 financial years; and
 
   - **(b)** after considering the strategy prepared by the regional transport committee, approve Auckland’s regional land transport strategy.
 

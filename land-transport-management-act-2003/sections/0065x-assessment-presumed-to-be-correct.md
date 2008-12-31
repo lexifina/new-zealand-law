@@ -4,4 +4,4 @@ Every assessment made by the Agency under this subpart is taken to be correct, a
 
 ## History
 
-- Section 65X: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65X: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).

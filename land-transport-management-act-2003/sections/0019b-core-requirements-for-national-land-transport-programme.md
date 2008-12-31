@@ -30,8 +30,12 @@ The Agency must, in preparing a national land transport programme,—
 
   - **(iv)** national energy efficiency and conservation strategy; and
 
-  - **(v)** relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the Resource Management Act 1991.
+  - **(v)** relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the Resource Management Act 1991; and
+
+  - **(vi)** regional public transport plans.
 
 ## History
 
 - Section 19B: inserted, on 1 August 2008, by section 17 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19B(b)(v): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 19B(b)(vi): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

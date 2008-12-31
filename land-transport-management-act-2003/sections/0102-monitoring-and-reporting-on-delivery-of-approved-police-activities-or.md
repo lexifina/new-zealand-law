@@ -1,6 +1,6 @@
-# Section 102: Monitoring and reporting on delivery of approved police activities or combinations of police activities
+# Section 102: Monitoring and reporting on delivery of approved Police activities or combinations of Police activities
 
-- **(1)** The Secretary, or the Agency if designated for the purpose by the Secretary, must monitor the delivery of police activities or combinations of police activities that the responsible Minister has approved under section 18L.
+- **(1)** The Secretary, or the Agency if designated for the purpose by the Secretary, must monitor the delivery of Police activities or combinations of Police activities that the responsible Minister has approved under section 18L.
 
 - **(2)** With respect to the matters approved under section 18L, the Commissioner must, as agreed in writing by the responsible Minister and the Minister of Police, provide information relevant to those matters to any or all of the following:
 
@@ -12,7 +12,7 @@
 
   - **(d)** the Agency.
 
-- **(3)** The Secretary must provide the Minister and the Agency with a report on the performance of the police in relation to the matters that the responsible Minister has approved under section 18L.
+- **(3)** The Secretary must provide the Minister and the Agency with a report on the performance of the Police in relation to the matters that the responsible Minister has approved under section 18L.
 
 - **(4)** If the Agency carries out the monitoring required under subsection (1), the Agency must assist the Secretary with the production of the report required under subsection (3).
 

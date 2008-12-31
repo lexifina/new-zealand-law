@@ -1,6 +1,6 @@
-# Section 18I: Recommendations for police activities or combinations of police activities
+# Section 18I: Recommendations for Police activities or combinations of Police activities
 
-Every 3 financial years the Agency must, by a date appointed by the Minister, prepare its recommendations for any police activities or combinations of police activities that are to be funded under section 10(3)(a) for the following 3 financial years.
+Every 3 financial years the Agency must, by a date appointed by the Minister, prepare its recommendations for any Police activities or combinations of Police activities that are to be funded under section 10(3)(a) for the following 3 financial years.
 
 ## History
 

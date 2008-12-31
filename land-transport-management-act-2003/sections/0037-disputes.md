@@ -21,7 +21,10 @@
 ## History
 
 - Section 37(1): amended, on 1 August 2008, by section 30(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 37(1)(b): amended, on 1 August 2008, by section 30(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(1)(b): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 37(3): amended, on 1 August 2008, by section 30(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 37(3): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 37(4): amended, on 1 August 2008, by section 30(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsections (1), (3), and (4) were amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund wherever it occurs. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 37(4): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).

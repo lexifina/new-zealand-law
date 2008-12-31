@@ -10,7 +10,7 @@ A national land transport programme must include the following matters:
 
 - **(d)** approved activities and combinations of activities; and
 
-- **(e)** any police activities or combinations of police activities approved under section 18L to be delivered by the Commissioner; and
+- **(e)** any Police activities or combinations of Police activities approved under section 18L to be delivered by the Commissioner; and
 
 - **(f)** activities and combinations of activities that the Agency anticipates being funded from the national land transport fund if they are—
 

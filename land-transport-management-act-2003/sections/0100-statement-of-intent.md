@@ -21,4 +21,3 @@
 ## History
 
 - Section 100: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsections (3) and (4) were repealed, as from 1 December 2004, by section 17(c) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.

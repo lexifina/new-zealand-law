@@ -10,7 +10,7 @@
 
     - **(i)** contribute to an affordable, integrated, safe, responsive, and sustainable land transport system; and
 
-    - **(ii)** result in a net benefit to the Auckland region.
+    - **(ii)** result in a net benefit to the Auckland Region.
 
 - **(2)** The responsible Ministers may, at their discretion,—
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 65P: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65P: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).

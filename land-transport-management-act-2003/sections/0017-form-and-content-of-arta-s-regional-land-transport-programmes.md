@@ -28,7 +28,7 @@
 
   - **(a)** how the programme complies with section 15; and
 
-  - **(b)** the relationship of police activities or combinations of police activities to ARTA's regional land transport programme.
+  - **(b)** the relationship of Police activities or combinations of Police activities to ARTA's regional land transport programme.
 
 - **(3)** ARTA's regional land transport programme must also include—
 

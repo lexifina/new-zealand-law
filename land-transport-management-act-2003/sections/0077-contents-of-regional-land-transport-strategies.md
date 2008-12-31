@@ -16,7 +16,7 @@ A regional land transport strategy must contain the following matters:
 
 - **(g)** an assessment of the role of education and enforcement in contributing to the land transport outcomes; and
 
-- **(h)** any regional passenger transport plan (within the meaning of section 47 of the Transport Services Licensing Act 1989); and
+- **(h)**
 
 - **(i)** a statement that identifies any strategic option for which co-operation is required with other regions; and
 
@@ -31,3 +31,4 @@ A regional land transport strategy must contain the following matters:
 ## History
 
 - Section 77: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 77(h): repealed, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

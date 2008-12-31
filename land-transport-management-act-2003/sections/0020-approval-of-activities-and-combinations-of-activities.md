@@ -36,7 +36,9 @@
 
   - **(d)** any national energy efficiency and conservation strategy; and
 
-  - **(e)** any relevant national policy statement and any relevant regional policy statements that are for the time being in force under the Resource Management Act 1991.
+  - **(e)** any relevant national policy statement and any relevant regional policy statements that are for the time being in force under the Resource Management Act 1991; and
+
+  - **(f)** any relevant regional public transport plan.
 
 - **(4)** Despite subsections (2) and (3), the Agency may approve for payment under subsection (1) any activity or combination of activities that, in the opinion of the Agency,—
 
@@ -59,5 +61,5 @@
 ## History
 
 - Section 20: substituted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsections (1), (5), and (6) were amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words The Authority for the word Transfund in the first place where it occurs in each case. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Section 20 was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund wherever else it occurs. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 20(3)(e): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 20(3)(f): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

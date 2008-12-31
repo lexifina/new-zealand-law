@@ -18,7 +18,7 @@
 
   - **(c)** he or she has taken into account—
 
-    - **(i)** any current national land transport strategy, relevant regional land transport strategies, any relevant GPS, and National Energy Efficiency and Conservation Strategy; and
+    - **(i)** any current national land transport strategy, relevant regional land transport strategies, relevant regional public transport plans, any relevant GPS, and National Energy Efficiency and Conservation Strategy; and
 
     - **(ii)** the availability of alternative land transport options and the impact of the activity on those options; and
 
@@ -54,6 +54,7 @@
 
 ## History
 
+- Section 48(1)(c)(i): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 48(1)(c)(i): amended, on 1 August 2008, by section 36(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 48(3): amended, on 1 August 2008, by section 36(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (3) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 48(3): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).

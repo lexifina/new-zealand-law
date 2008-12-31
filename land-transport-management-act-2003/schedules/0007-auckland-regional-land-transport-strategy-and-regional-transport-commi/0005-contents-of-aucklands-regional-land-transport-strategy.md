@@ -24,7 +24,7 @@
 
   - **(k)** a statement provided by an independent auditor of how the process followed by the regional transport committee complied with the requirements of this Act; and
 
-  - **(l)** a summary of the policy relating to significance adopted by the regional transport committee in the Auckland region under clause 11(6).
+  - **(l)** a summary of the policy relating to significance adopted by the regional transport committee in the Auckland Region under clause 11(6).
 
 - **(2)** Despite subclause (1), Auckland’s regional land transport strategy must not—
 
@@ -32,4 +32,8 @@
 
   - **(b)** include any matters other than those specified in subclause (1); and
 
-  - **(c)** include any regional passenger transport plan.
+  - **(c)** include any regional public transport plan.
+
+## History
+
+- Schedule 7 clause 5(2)(c): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

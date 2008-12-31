@@ -16,7 +16,7 @@ Section 25 does not apply in relation to any payment—
 
 - **(da)** made from ARTA's land transport disbursement account if the payment is made to the land transport disbursement account of another approved organisation; or
 
-- **(e)** made in respect of any registered service of any public transport operator in relation to any 6-month period that follows—
+- **(e)** made in respect of any registered service of any public transport operator in relation to any 12-month period that follows—
 
   - **(i)** the withdrawal or proposed withdrawal of that operator from the provision of the service; or
 
@@ -30,8 +30,11 @@ Section 25 does not apply in relation to any payment—
 
 - Section 26(a): amended, on 1 August 2008, by section 24(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 26(a): amended, on 1 August 2008, by section 24(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 26(b): amended, on 1 August 2008, by section 24(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(b): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 26(c)(i): amended, on 1 August 2008, by section 24(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Paragraphs (a), (b), and (c)(i) were amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 26(c)(i): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 26(c)(ii): substituted, on 1 August 2008, by section 24(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Paragraph (da) was inserted, as from 1 December 2004, by section 45 Local Government (Auckland) Amendment Act 2004 (2004 No 57). *See* clause 2 Local Government (Auckland) Amendment Act Commencement Order 2004 (SR 2004/399).
+- Section 26(da): inserted, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 26(e): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

@@ -8,7 +8,7 @@
 
     - **(i)** the Agency, in accordance with section 162 of the Crown Entities Act 2004; or
 
-    - **(ii)** the Crown, in accordance with subpart 1 of Part 6 of the Public Finance Act 1989.
+    - **(ii)** the Crown, in accordance with subpart 1 of Part 6 of the Public Finance Act 1989.
 
 - **(2)** The inflows of the national land transport fund are—
 
@@ -24,7 +24,7 @@
 
 - **(3)** The national land transport fund must be used to pay for—
 
-  - **(a)** police activities or combinations of police activities approved under section 18L:
+  - **(a)** Police activities or combinations of Police activities approved under section 18L:
 
   - **(b)** activities or combinations of activities (including those relating to State highways) approved under section 20 for which the Agency is responsible for delivery or managing delivery:
 
@@ -42,19 +42,8 @@
 
 - **(5)** ARTA must, as soon as practicable and at no cost to the local authority, pay to an Auckland local authority the funds received by ARTA from the Agency for approved activities or combinations of activities to be carried out by the local authority.
 
-- **(6)** Despite subsection (4), the Auckland Regional Council may receive funds directly from the Agency in respect of activities or combinations of activities approved under section 20 in respect of the preparation (including consultation) and approval of a regional land transport strategy for the Auckland region.
+- **(6)** Despite subsection (4), the Auckland Regional Council may receive funds directly from the Agency in respect of activities or combinations of activities approved under section 20 in respect of the preparation (including consultation) and approval of a regional land transport strategy for the Auckland Region.
 
 ## History
 
 - Section 10: substituted, on 1 August 2008, by section 14 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Subsection (1) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words The Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words through 1 or more accounts with any bank or banks selected by it under clause 51 of Schedule 4.
-- Subsection (2)(ab) was inserted, as from 1 December 2004, by section 5(1) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (2A) was inserted, as from 1 December 2004, by section 5(2) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (3)(a) and (b) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (4)(b) was substituted, as from 1 December 2004, by section 5(3) Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (4)(b) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (4)(c) and (5) were amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund in all places they appear. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (6) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words The Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (6)(d) was amended, as from 1 December 2004, by section 16 Land Transport Management Amendment Act 2004 (2004 No 97) by substituting the words the Authority for the word Transfund. *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
-- Subsection (6)(d)(vi) was repealed, as from 1 December 2004, by section 45 Local Government (Auckland) Amendment Act 2004 (2004 No 57). *See* clause 2 Local Government (Auckland) Amendment Act Commencement Order 2004 (SR 2004/399).

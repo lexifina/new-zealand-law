@@ -32,9 +32,12 @@ When a regional transport committee prepares a regional land transport programme
 
   - **(iii)** relevant national policy statement and any relevant regional policy statements or plans that are for the time being in force under the Resource Management Act 1991; and
 
-  - **(iv)** likely funding from any source.
+  - **(iv)** relevant regional public transport plan; and
+
+  - **(v)** likely funding from any source.
 
 ## History
 
 - Section 14: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 14 was substituted, as from 1 December 2004, by section 8 Land Transport Management Amendment Act 2004 (2004 No 97). *See* sections 20 to 22 of that Act as to the savings and transitional provisions.
+- Section 14(b)(iv): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 14(b)(v): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

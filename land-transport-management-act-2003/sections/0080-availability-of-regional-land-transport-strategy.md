@@ -16,4 +16,4 @@ As soon as practicable after it has approved a regional land transport strategy,
 
 ## History
 
-- First section 80: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 80: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).

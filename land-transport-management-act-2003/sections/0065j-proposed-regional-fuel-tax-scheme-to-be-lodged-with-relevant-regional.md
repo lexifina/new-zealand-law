@@ -12,7 +12,9 @@ The relevant regional transport committee may lodge its proposed regional fuel t
 
   - **(iii)** any relevant regional land transport strategies:
 
-  - **(iv)** the consultation undertaken under section 65H; and
+  - **(iv)** any relevant regional public transport plans:
+
+  - **(v)** the consultation undertaken under section 65H; and
 
 - **(c)** the capital projects included in the proposed scheme are consistent with the region’s priorities for land transport expenditure; and
 
@@ -26,4 +28,6 @@ The relevant regional transport committee may lodge its proposed regional fuel t
 
 ## History
 
-- Section 65J: added, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65J: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65J(b)(iv): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 65J(b)(v): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

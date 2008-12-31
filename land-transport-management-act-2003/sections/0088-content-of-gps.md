@@ -12,11 +12,11 @@
 
   - **(d)** an expenditure target for the national land transport programme for each of the first 3 years and any subsequent years that the Minister considers relevant:
 
-  - **(e)** a maximum and minimum level of expenditure for the national land transport programme for each of the first 3 years and any subsequent years that the Minister considers relevant (subject to the ability to carry forward funds from the closing balance of the national land transport fund for a financial year to a future financial year):
+  - **(e)** a maximum and minimum level of expenditure for the national land transport programme for each of the first 3 years and any subsequent years that the Minister considers relevant (subject to the ability to carry forward funds from the closing balance of the national land transport fund for a financial year to a future financial year):
 
   - **(f)** an allowable variation between expenses and capital expenditure incurred under the national land transport programme and the inflows received in the national land transport fund:
 
-  - **(g)** funding ranges for each activity class for a period of 6 financial years:
+  - **(g)** funding ranges for each activity class for a period of 6 financial years:
 
   - **(h)** forecast funding ranges for each activity class for the period of 4 financial years following the first 6 financial years:
 

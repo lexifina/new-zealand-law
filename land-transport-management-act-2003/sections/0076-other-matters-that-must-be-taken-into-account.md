@@ -19,4 +19,3 @@ When preparing a regional land transport strategy on behalf of a regional counci
 ## History
 
 - Section 76: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 76 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
