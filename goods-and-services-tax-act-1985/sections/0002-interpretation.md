@@ -118,6 +118,14 @@
 
   **Dwelling** means any building, premises, structure, or other place, or any part thereof, used predominantly as a place of residence or abode of any individual, together with any appurtenances belonging thereto and enjoyed with it; but does not include a commercial dwelling
 
+  **emissions unit** means—
+
+  - **(a)** a New Zealand unit:
+
+  - **(b)** a Kyoto unit as defined in section 4(1) of the Climate Change Response Act 2002:
+
+  - **(c)** an approved overseas unit as defined in section 4(1) of the Climate Change Response Act 2002
+
   **Exempt supply** means a supply that is exempt from tax pursuant to section 14 of this Act
 
   **Fine metal** means—
@@ -253,6 +261,8 @@
 > New fine metal: this definition was inserted, as from 3 December 1985, by section 2(9) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 
   **New Zealand** means New Zealand as defined in section YA 1 of the Income Tax Act 2007
+
+  **New Zealand unit** means a New Zealand unit as defined in section 4(1) of the Climate Change Response Act 2002
 
   **Non-profit body** means any society, association, or organisation, whether incorporated or not,—
 
@@ -452,6 +462,7 @@
 
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *company*: amended, on 1 April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 2(1) *emissions unit*: inserted, on 1 January 2009, by section 78 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - hire purchase agreement: this definition was inserted, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections 141 to 143 of that Act as to the transitional provisions.
 - Section 2(1) *hire purchase agreement*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - hire purchase agreement: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
@@ -461,6 +472,7 @@
 - Section 2(1) *New Zealand*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - New Zealand: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - New Zealand: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OB 1 of the Income Tax Act 1994 for the words section 2 of the Income Tax Act 1976.
+- Section 2(1) *New Zealand unit*: inserted, on 1 January 2009, by section 78 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *provisional tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *resident*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
