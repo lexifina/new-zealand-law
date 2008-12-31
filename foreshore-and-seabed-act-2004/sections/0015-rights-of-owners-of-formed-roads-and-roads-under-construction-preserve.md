@@ -22,4 +22,4 @@
 
 - **(5)** Nothing in this section affects section 7 or section 8.
 
-- **(6)** In this section, **formed** has the meaning corresponding to *formation* in section 2(1) of the Local Government Act 1974.
+- **(6)** In this section, **formed** has the meaning corresponding to formation in section 2(1) of the Local Government Act 1974.

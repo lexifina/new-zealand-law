@@ -1,6 +1,6 @@
 # Section 26: Access over areas of public foreshore and seabed may be prohibited or restricted
 
-- **(1)** If, under section 54(2), the Maori Land Court refers a finding to the Minister of Conservation and to the Minister of Maori Affairs, those Ministers may, to the extent that they consider necessary to protect the relevant wahi tapu, by notice in the *Gazette*, prohibit or restrict access over any area of the public foreshore and seabed.
+- **(1)** If, under section 54(2), the Māori Land Court refers a finding to the Minister of Conservation and to the Minister of Māori Affairs, those Ministers may, to the extent that they consider necessary to protect the relevant wāhi tapu, by notice in the *Gazette*, prohibit or restrict access over any area of the public foreshore and seabed.
 
 - **(2)** If, under section 78(2), the High Court refers a finding to the Minister of Conservation, that Minister may, to the extent that the Minister considers necessary to protect the relevant site of significance, by notice in the *Gazette*, prohibit or restrict access over any area of the public foreshore and seabed.
 

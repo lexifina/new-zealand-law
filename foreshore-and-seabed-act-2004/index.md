@@ -33,7 +33,7 @@
 
 - [Section 10: Jurisdiction of High Court](sections/0010-jurisdiction-of-high-court.md)
 - [Section 11: Action that must be taken on customary rights claim](sections/0011-action-that-must-be-taken-on-customary-rights-claim.md)
-- [Section 12: No jurisdiction of Maori Land Court to consider existing applications relating to foreshore and seabed](sections/0012-no-jurisdiction-of-maori-land-court-to-consider-existing-applications.md)
+- [Section 12: No jurisdiction of Māori Land Court to consider existing applications relating to foreshore and seabed](sections/0012-no-jurisdiction-of-maori-land-court-to-consider-existing-applications.md)
 
 *Ownership and management of public foreshore and seabed*
 
@@ -92,38 +92,38 @@
 
 - [Section 45: Service and notification of orders](sections/0045-service-and-notification-of-orders.md)
 
-### Part 3: Provisions relating to Maori Land Court and orders it may make
+### Part 3: Provisions relating to Māori Land Court and orders it may make
 
 
-#### Subpart 1: Jurisdiction of Maori Land Court and application of Te Ture Whenua Maori Act 1993
+#### Subpart 1: Jurisdiction of Māori Land Court and application of Te Ture Whenua Maori Act 1993
 
 
-*Jurisdiction of Maori Land Court*
+*Jurisdiction of Māori Land Court*
 
-- [Section 46: Jurisdiction of Maori Land Court](sections/0046-jurisdiction-of-maori-land-court.md)
+- [Section 46: Jurisdiction of Māori Land Court](sections/0046-jurisdiction-of-maori-land-court.md)
 
 *Application of Te Ture Whenua Maori Act 1993*
 
-- [Section 47: Powers and procedures of Maori Land Court](sections/0047-powers-and-procedures-of-maori-land-court.md)
+- [Section 47: Powers and procedures of Māori Land Court](sections/0047-powers-and-procedures-of-maori-land-court.md)
 
 #### Subpart 2: Customary rights orders
 
 
-*Applications to Maori Land Court*
+*Applications to Māori Land Court*
 
 - [Section 48: Applications for orders](sections/0048-applications-for-orders.md)
-- [Section 49: Limits to jurisdiction of Maori Land Court under this Part](sections/0049-limits-to-jurisdiction-of-maori-land-court-under-this-part.md)
+- [Section 49: Limits to jurisdiction of Māori Land Court under this Part](sections/0049-limits-to-jurisdiction-of-maori-land-court-under-this-part.md)
 - [Section 50: Determination of applications for customary rights orders](sections/0050-determination-of-applications-for-customary-rights-orders.md)
-- [Section 51: Basis on which customary rights orders determined by Maori Land Court](sections/0051-basis-on-which-customary-rights-orders-determined-by-maori-land-court.md)
+- [Section 51: Basis on which customary rights orders determined by Māori Land Court](sections/0051-basis-on-which-customary-rights-orders-determined-by-maori-land-court.md)
 
 *Effects*
 
 - [Section 52: Effects of customary rights order](sections/0052-effects-of-customary-rights-order.md)
 - [Section 53: Powers of holder](sections/0053-powers-of-holder.md)
 
-*Wahi tapu*
+*Wāhi tapu*
 
-- [Section 54: Protection of wahi tapu](sections/0054-protection-of-wahi-tapu.md)
+- [Section 54: Protection of wāhi tapu](sections/0054-protection-of-wahi-tapu.md)
 
 *Limitations*
 
@@ -147,8 +147,8 @@
 
 *Appeal rights*
 
-- [Section 63: Rights of appeal against decisions of Maori Land Court](sections/0063-rights-of-appeal-against-decisions-of-maori-land-court.md)
-- [Section 64: When case must be stated to Maori Appellate Court](sections/0064-when-case-must-be-stated-to-maori-appellate-court.md)
+- [Section 63: Rights of appeal against decisions of Māori Land Court](sections/0063-rights-of-appeal-against-decisions-of-maori-land-court.md)
+- [Section 64: When case must be stated to Māori Appellate Court](sections/0064-when-case-must-be-stated-to-maori-appellate-court.md)
 - [Section 65: Further rights of appeal](sections/0065-further-rights-of-appeal.md)
 
 ### Part 4: High Court jurisdiction in relation to customary rights orders
@@ -232,12 +232,12 @@
 
 - [Section 98: Regulations](sections/0098-regulations.md)
 - [Section 99: Rules governing applications to High Court](sections/0099-rules-governing-applications-to-high-court.md)
-- [Section 100: Provision saving Maori reservations](sections/0100-provision-saving-maori-reservations.md)
+- [Section 100: Provision saving Māori reservations](sections/0100-provision-saving-maori-reservations.md)
 - [Section 101: Status of existing and future agreements between Crown and claimant groups](sections/0101-status-of-existing-and-future-agreements-between-crown-and-claimant-gr.md)
 - [Section 102: Relationship between local Acts and this Act](sections/0102-relationship-between-local-acts-and-this-act.md)
 - [Section 103: Consequential and related amendments](sections/0103-consequential-and-related-amendments.md)
 
 ### Schedules
 
-- [Schedule 1: Procedures of Maori Land Court in exercising jurisdiction in relation to public foreshore and seabed](schedules/0001-procedures-of-maori-land-court-in-exercising-jurisdiction-in-relation.md)
+- [Schedule 1: Procedures of Māori Land Court in exercising jurisdiction in relation to public foreshore and seabed](schedules/0001-procedures-of-maori-land-court-in-exercising-jurisdiction-in-relation/index.md)
 - [Schedule 2: Consequential and related amendments](schedules/0002-consequential-and-related-amendments.md)

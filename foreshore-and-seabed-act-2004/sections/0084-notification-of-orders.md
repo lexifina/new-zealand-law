@@ -10,7 +10,7 @@
 
     - **(ii)** the Minister of Conservation, through the Director-General of Conservation; and
 
-    - **(iii)** the Minister of Maori Affairs, through the chief executive of Te Puni Kokiri; and
+    - **(iii)** the Minister of Māori Affairs, through the chief executive of Te Puni Kōkiri; and
 
     - **(iv)** the Chief Executive; and
 

@@ -6,4 +6,4 @@ If a customary rights claim is lodged in the High Court, whether before or after
 
 - **(b)** if appropriate, treat the claim as an application under section 33 or Part 4; or
 
-- **(c)** if appropriate, refer the claim to the Maori Land Court for decision under Part 3.
+- **(c)** if appropriate, refer the claim to the Māori Land Court for decision under Part 3.

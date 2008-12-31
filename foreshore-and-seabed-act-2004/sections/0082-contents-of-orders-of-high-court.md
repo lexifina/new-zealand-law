@@ -8,7 +8,7 @@
 
   - **(b)** the group to which the order applies; and
 
-  - **(c)** the person declared by the Court to hold the order on behalf of the group to whom the order applies.
+  - **(c)** the person declared by the court to hold the order on behalf of the group to whom the order applies.
 
 - **(3)** The order must also include a diagram or map that is sufficient to identify the specified area relevant to the customary rights order.
 

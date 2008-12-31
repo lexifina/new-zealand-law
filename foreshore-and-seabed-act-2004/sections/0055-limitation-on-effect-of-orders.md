@@ -1,6 +1,6 @@
 # Section 55: Limitation on effect of orders
 
-- **(1)** The Maori Land Court must not make a customary rights order that restricts, or has the effect of restricting—
+- **(1)** The Māori Land Court must not make a customary rights order that restricts, or has the effect of restricting—
 
   - **(a)** access rights provided for by section 7:
 

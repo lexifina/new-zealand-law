@@ -20,7 +20,7 @@
 
   - **(a)** were expressly or impliedly permitted by members of the group to occupy or use the area; and
 
-  - **(b)** recognised the group's authority to exclude from the area any person who did not belong to the group.
+  - **(b)** recognised the group’s authority to exclude from the area any person who did not belong to the group.
 
 - **(6)** In this section,—
 
@@ -34,14 +34,18 @@
 
     - **(ii)** an esplanade reserve within the meaning of section 2(1) of the Resource Management Act 1991:
 
-    - **(iii)** a Maori reservation set apart under section 303 of Te Ture Whenua Maori Act 1993:
+    - **(iii)** a Māori reservation set apart under section 303 of Te Ture Whenua Maori Act 1993:
 
     - **(iv)** a road of any description or a road reserve:
 
-    - **(v)** any railway line within the meaning of section 2(1) of the Transport Services Licensing Act 1989:
+    - **(v)** any railway line within the meaning of section 4(1) of the Railways Act 2005:
 
     - **(vi)** any reserve similar in nature to any land of a kind described in any of subparagraphs (i) to (v)
 
   **continuous title** means a title to any contiguous land that has at all times, since 1840, been held by the applicant group or by any of its members (whether or not the nature or form of that title was, at any time, changed or affected by any Crown grant, certificate of title, lease, or other instrument of title).
 
 - **(7)** To avoid any doubt, in this section, a reference to a member, in relation to a group, includes a past member and a deceased member of the group.
+
+## History
+
+- Section 32(6) *contiguous land* paragraph (b)(v): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

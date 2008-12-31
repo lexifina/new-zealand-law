@@ -18,4 +18,4 @@
 
   - **(d)** a description of the scale, extent, and frequency of the activity, use, or practice that is being carried on, exercised, or followed; and
 
-  - **(e)** other matters relevant to the Court's consideration under section 74.
+  - **(e)** other matters relevant to the court’s consideration under section 74.

@@ -14,4 +14,4 @@
 
   - **(f)** providing for any other matters contemplated by this Act or necessary for giving it full effect.
 
-- **(2)** Regulations made under subsection (1) must be made on the advice of the Minister of Justice, after consultation with the Minister of Conservation and the Minister of Maori Affairs.
+- **(2)** Regulations made under subsection (1) must be made on the advice of the Minister of Justice, after consultation with the Minister of Conservation and the Minister of Māori Affairs.

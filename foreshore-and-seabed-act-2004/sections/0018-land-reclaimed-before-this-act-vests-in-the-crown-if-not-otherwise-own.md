@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 25 November 2004, by section 60(1) Maori Commercial Aquaculture Claims Settlement Act 2004 (2004 No 107) by inserting the words or an estate in fee simple held by a local authority.
+- Section 18(1)(b): amended (with effect from 25 November 2004), on 1 January 2005, by section 60(1) of the Maori Commercial Aquaculture Claims Settlement Act 2004 (2004 No 107).

@@ -8,7 +8,7 @@
 
   - **(b)** must be treated as a party to the appeal.
 
-- **(3)** An appeal made under this section must be commenced by notice of appeal, given in accordance with the rules of the Court,—
+- **(3)** An appeal made under this section must be commenced by notice of appeal, given in accordance with the rules of the court,—
 
   - **(a)** not later than 2 months after the date of the making of the order appealed from; or
 

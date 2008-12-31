@@ -12,6 +12,6 @@
 
   - **(a)** the applicant group on whose behalf the finding is made under section 33; and
 
-  - **(b)** the regional council with responsibility under the Resource Management Act 1991 for the area to which the High Court's finding relates; and
+  - **(b)** the regional council with responsibility under the Resource Management Act 1991 for the area to which the High Court’s finding relates; and
 
-  - **(c)** the Attorney-General and the Minister of Maori Affairs.
+  - **(c)** the Attorney-General and the Minister of Māori Affairs.

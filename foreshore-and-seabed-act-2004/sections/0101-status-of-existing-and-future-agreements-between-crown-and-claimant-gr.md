@@ -6,4 +6,4 @@
 
   - **(b)** fetters the ability of the Crown to enter into any agreement with a claimant group in the future to settle an historical Treaty of Waitangi claim.
 
-- **(2)** In this section, **claimant group** means a group of Maori that has entered into a binding settlement of its historical claims against the Crown under the Treaty of Waitangi.
+- **(2)** In this section, **claimant group** means a group of Māori that has entered into a binding settlement of its historical claims against the Crown under the Treaty of Waitangi.

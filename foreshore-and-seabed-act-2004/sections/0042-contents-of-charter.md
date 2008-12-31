@@ -14,7 +14,7 @@
 
     - **(iv)** the terms for which the members of the board may be appointed or reappointed; and
 
-    - **(v)** a policy for the remuneration of members and the payment of members' out of pocket expenses; and
+    - **(v)** a policy for the remuneration of members and the payment of members’ out of pocket expenses; and
 
     - **(vi)** the circumstances in which a member of a board—
 

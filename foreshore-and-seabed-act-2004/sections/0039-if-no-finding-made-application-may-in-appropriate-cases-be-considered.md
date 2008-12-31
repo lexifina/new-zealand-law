@@ -4,4 +4,4 @@ If the High Court does not make a finding under section 33 but considers that an
 
 - **(a)** treat the application as an application under Part 4:
 
-- **(b)** refer the application to the Maori Land Court for consideration under Part 3.
+- **(b)** refer the application to the Māori Land Court for consideration under Part 3.

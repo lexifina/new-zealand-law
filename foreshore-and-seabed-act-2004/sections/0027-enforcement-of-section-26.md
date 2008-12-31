@@ -14,8 +14,12 @@
 
   - **(c)** to advise members of the public of prohibitions or restrictions imposed under section 26:
 
-  - **(d)** to warn a person to leave an area of the public foreshore and seabed in any case where the warden has reason to believe that the person's presence in the area contravenes a prohibition or restriction imposed under section 26:
+  - **(d)** to warn a person to leave an area of the public foreshore and seabed in any case where the warden has reason to believe that the person’s presence in the area contravenes a prohibition or restriction imposed under section 26:
 
   - **(e)** to record any failure to comply with a prohibition or restriction imposed under section 26 in any case where the warden has reason to believe that the failure is intentional:
 
-  - **(f)** to report to any member of the police any failure to comply with a prohibition or restriction imposed under section 26 in any case where the warden has reason to believe that the failure is intentional.
+  - **(f)** to report to any constable any failure to comply with a prohibition or restriction imposed under section 26 in any case where the warden has reason to believe that the failure is intentional.
+
+## History
+
+- Section 27(4)(f): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

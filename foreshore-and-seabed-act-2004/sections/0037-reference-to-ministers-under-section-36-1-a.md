@@ -1,6 +1,6 @@
 # Section 37: Reference to Ministers under section 36(1)(a)
 
-- **(1)** If a finding is referred to the Attorney-General and Minister of Maori Affairs under section 36(1)(a), the Ministers must enter into discussions with the applicant group for the purpose of negotiating an agreement as to the nature and extent of the redress to be given by the Crown in recognition of the finding of the High Court under section 33.
+- **(1)** If a finding is referred to the Attorney-General and Minister of Māori Affairs under section 36(1)(a), the Ministers must enter into discussions with the applicant group for the purpose of negotiating an agreement as to the nature and extent of the redress to be given by the Crown in recognition of the finding of the High Court under section 33.
 
 - **(2)** An agreement entered into under subsection (1) is of no effect unless, on the joint application of the parties to that agreement the High Court confirms the agreement by order made with the consent of the parties.
 

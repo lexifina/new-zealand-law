@@ -16,11 +16,11 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Judge** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
 
-**Chief Registrar** means the Chief Registrar of the Maori Land Court appointed under section 14 of Te Ture Whenua Maori Act 1993
+**Chief Registrar** means the Chief Registrar of the Māori Land Court appointed under section 14 of Te Ture Whenua Maori Act 1993
 
 **customary rights order** means a public foreshore and seabed customary rights order made by—
 
-- **(a)** the Maori Land Court under section 50; or
+- **(a)** the Māori Land Court under section 50; or
 
 - **(b)** the High Court under section 74
 
@@ -74,21 +74,21 @@ In this Act, unless the context otherwise requires,—
 
 **legal entity** means—
 
-- **(a)** the legal entity declared by the Maori Land Court to hold a customary rights order made under section 50; and
+- **(a)** the legal entity declared by the Māori Land Court to hold a customary rights order made under section 50; and
 
 - **(b)** the person declared by the High Court to hold a customary rights order made under section 74; and
 
-- **(c)** in relation to an iwi, hapu, or whanau, a legal entity constituted under another enactment; and
+- **(c)** in relation to an iwi, hapū, or whānau, a legal entity constituted under another enactment; and
 
-- **(d)** in relation to a whanau, a natural person
+- **(d)** in relation to a whānau, a natural person
 
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
 **management plan** means a plan prepared by the guardians of a foreshore and seabed reserve in accordance with section 44
 
-**Maori Appellate Court** means the Court continued by section 50 of Te Ture Whenua Maori Act 1993
+**Māori Appellate Court** means the court continued by section 50 of Te Ture Whenua Maori Act 1993
 
-**Maori Land Court** means the Court continued by section 6 of Te Ture Whenua Maori Act 1993
+**Māori Land Court** means the court continued by section 6 of Te Ture Whenua Maori Act 1993
 
 **natural and physical resources** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
@@ -130,7 +130,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** is, at that commencement, to be issued on the basis of an instrument lodged with the Registrar before that commencement; or
 
-- **(b)** Maori freehold land within the meaning of section 4 of Te Ture Whenua Maori Act 1993; or
+- **(b)** Māori freehold land within the meaning of section 4 of Te Ture Whenua Maori Act 1993; or
 
 - **(c)** land subject to the Deeds Registration Act 1908
 
@@ -138,10 +138,10 @@ In this Act, unless the context otherwise requires,—
 
 **territorial sea** has the same meaning as in section 3 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-**tikanga Maori** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
+**tikanga Māori** has the same meaning as in section 4 of Te Ture Whenua Maori Act 1993
 
-**wahi tapu** has the same meaning as in section 2 of the Historic Places Act 1993
+**wāhi tapu** has the same meaning as in section 2 of the Historic Places Act 1993
 
 ## History
 
-- Section 5 *road* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5 *road* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

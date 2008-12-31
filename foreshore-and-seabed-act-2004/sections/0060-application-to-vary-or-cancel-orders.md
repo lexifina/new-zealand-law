@@ -4,7 +4,7 @@
 
   - **(a)** the holder of the order; or
 
-  - **(b)** a representative of the whanau, hapu, or iwi to whom the order applies, if the holder—
+  - **(b)** a representative of the whānau, hapū, or iwi to whom the order applies, if the holder—
 
     - **(i)** has ceased to exist; or
 

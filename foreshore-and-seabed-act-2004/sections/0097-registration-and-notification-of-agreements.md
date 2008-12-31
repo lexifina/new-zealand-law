@@ -4,7 +4,7 @@
 
 - **(2)** As soon as is reasonably practicable after an agreement has been recorded in the public foreshore and seabed register, the Chief Executive must—
 
-  - **(a)** notify the agreement in the *Gazette* ; and
+  - **(a)** notify the agreement in the *Gazette*; and
 
   - **(b)** serve a copy of the agreement on—
 

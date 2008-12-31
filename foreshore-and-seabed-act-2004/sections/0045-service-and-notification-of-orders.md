@@ -10,9 +10,9 @@
 
     - **(ii)** the Chief Executive; and
 
-    - **(iii)** the Attorney-General, and the Ministers of Conservation and Maori Affairs; and
+    - **(iii)** the Attorney-General, and the Ministers of Conservation and Māori Affairs; and
 
-    - **(iv)** every person directed by the Court to be served; and
+    - **(iv)** every person directed by the court to be served; and
 
   - **(c)** in the case of an order made under section 43, serve a copy of the order on the members of the board whose appointments are confirmed by the High Court under that section.
 

@@ -20,4 +20,4 @@
 
 - **(3)** The High Court may grant customary rights orders to more than 1 group in respect of the whole or part of the same area of the public foreshore and seabed.
 
-- **(4)** For the purposes of this section, the High Court may receive as evidence any oral or written statement, document, matter, or information that the Court considers to be reliable, whether or not that evidence would otherwise be admissible.
+- **(4)** For the purposes of this section, the High Court may receive as evidence any oral or written statement, document, matter, or information that the court considers to be reliable, whether or not that evidence would otherwise be admissible.

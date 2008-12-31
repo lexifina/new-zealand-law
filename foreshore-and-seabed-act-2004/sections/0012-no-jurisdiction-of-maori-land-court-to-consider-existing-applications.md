@@ -1,6 +1,6 @@
-# Section 12: No jurisdiction of Maori Land Court to consider existing applications relating to foreshore and seabed
+# Section 12: No jurisdiction of Māori Land Court to consider existing applications relating to foreshore and seabed
 
-The Maori Land Court has no jurisdiction to consider an application, and the application is of no effect, if—
+The Māori Land Court has no jurisdiction to consider an application, and the application is of no effect, if—
 
 - **(a)** the application relates to an area of the public foreshore and seabed; and
 

@@ -8,4 +8,4 @@
 
 - **(2)** If an applicant group applies under section 36(1)(b) or section 37(4), the group is not entitled to seek any other form of redress under this Act or any other enactment for the finding of the High Court under section 33.
 
-- **(3)** No Court has jurisdiction to consider the nature or the extent of any matter that the Crown proposes, offers, or gives for the purposes of any redress of the kind described in subsection (1).
+- **(3)** No court has jurisdiction to consider the nature or the extent of any matter that the Crown proposes, offers, or gives for the purposes of any redress of the kind described in subsection (1).

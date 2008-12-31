@@ -1,10 +1,10 @@
-# Section 51: Basis on which customary rights orders determined by Maori Land Court
+# Section 51: Basis on which customary rights orders determined by Māori Land Court
 
 - **(1)** For the purpose of section 50(1)(b)(ii), an activity, use, or practice has not been carried on, exercised, or followed in a substantially uninterrupted manner if it has been or is prevented from being carried on, exercised, or followed by another activity authorised by or under an enactment or rule of law.
 
 - **(2)** For the purpose of section 50(1)(c), a right to carry on, exercise, or follow an activity, use, or practice has been extinguished if, in relation to the area of the public foreshore and seabed specified in the application,—
 
-  - **(a)** legal title has been vested by any means in a person or group other than the whanau, hapu, or iwi on whose behalf the order is sought, including—
+  - **(a)** legal title has been vested by any means in a person or group other than the whānau, hapū, or iwi on whose behalf the order is sought, including—
 
     - **(i)** Crown grants made by or under any lawful authority, including ordinances, statutes, or the prerogative; or
 

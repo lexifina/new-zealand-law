@@ -6,7 +6,7 @@ The applicant for a customary rights order under section 68 must serve the appli
 
 - **(b)** the Minister of Conservation, through the Director-General of Conservation; and
 
-- **(c)** the Minister of Maori Affairs through the chief executive of Te Puni Kokiri; and
+- **(c)** the Minister of Māori Affairs through the chief executive of Te Puni Kōkiri; and
 
 - **(d)** the Chief Executive; and
 

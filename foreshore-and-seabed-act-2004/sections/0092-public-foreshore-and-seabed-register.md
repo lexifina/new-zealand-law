@@ -2,7 +2,7 @@
 
 - **(1)** The Chief Executive must keep a public foreshore and seabed register as a permanent record of—
 
-  - **(a)** the orders made, varied, or cancelled by the Maori Land Court under Part 3; and
+  - **(a)** the orders made, varied, or cancelled by the Māori Land Court under Part 3; and
 
   - **(b)** the orders made by the High Court under section 43; and
 
@@ -16,4 +16,4 @@
 
   - **(g)** any controls imposed by the Minister of Conservation under Schedule 12 of the Resource Management Act 1991.
 
-- **(2)** The public foreshore and seabed register is in addition to the records of the Maori Land Court.
+- **(2)** The public foreshore and seabed register is in addition to the records of the Māori Land Court.
