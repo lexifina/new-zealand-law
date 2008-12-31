@@ -66,6 +66,8 @@
 
   - **(d)** interests of any kind in any of the liabilities specified in paragraphs (a) to (c)
 
+  **regional public transport plan** has the same meaning as in section 4 of the Public Transport Management Act 2008
+
   **rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
 
   **stormwater grant** means a legally enforceable agreement to give money to be used for stormwater purposes
@@ -76,4 +78,5 @@
 
 ## History
 
+- Section 4(1) *regional public transport plan*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 4(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

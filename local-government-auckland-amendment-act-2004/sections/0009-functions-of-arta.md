@@ -8,7 +8,7 @@
 
     - **(ii)** assume responsibility for the public transport service assets and liabilities of ARC vested in it by section 31; and
 
-    - **(iii)** perform the functions of the regional council for the Auckland Region under the Transport Services Licensing Act 1989, as if it were a regional council for the purposes of that Act; and
+    - **(iii)** perform the functions of the regional council for the Auckland Region under the Public Transport Management Act 2008, as if it were a regional council for the purposes of that Act; and
 
     - **(iv)** assume responsibility for the approved activities of ARC under the national land transport programme at that date other than activities relating to the exercise of ARC's powers under sections 175 to 182 of the Land Transport Act 1998; and
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section 9(1)(a)(iii): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 9(1)(c): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(1)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
