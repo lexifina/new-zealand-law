@@ -338,6 +338,8 @@
 
   **Smoking accessory** means any article or substance that is used in conjunction with smoking, including cigarette papers, pipe cleaners, cigarette lighters, lighter fuel, and ashtrays; and includes the packaging, carton, wrapping, or other container in which smoking accessories are customarily sold at retail
 
+  **taxi** has the same meaning as in section 2(1) of the Land Transport Act 1998
+
   **to smoke** —
 
   - **(a)** means to smoke, hold, or otherwise have control over an ignited tobacco product, weed, or plant; and
@@ -347,10 +349,6 @@
   - **(c)** does not include to hold or have control over an ignited product or thing customarily used as incense
 
 > to smoke: this definition was substituted, as from 11 December 2003, by section 3(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
-
-  **taxi** means a small passenger service vehicle for which a passenger service licence (within the meaning of section 2(1) of the Transport Services Licensing Act 1989) is held
-
-> taxi: this definition was inserted, as from 11 December 2003, by section 3(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 
   **tobacco carton** means a box, carton, pack, packet, pouch, tin, wrapping, or other package containing 2 or more tobacco packages
 
@@ -494,4 +492,6 @@
 - Manufacturer: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section OD 7 of the Income Tax Act 1994 for the words section 8 of the Income Tax Act 1976.
 - Manufacturer: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
 - Section 2(1) *passenger service vehicle* and *small passenger service vehicle*: amended, on 1 October 2007, by section 95(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *taxi*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- taxi: this definition was inserted, as from 11 December 2003, by section 3(1) Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Subsections (2) and (3) were inserted, as from 11 December 2003, by section 3(3) Smoke-free Environments Amendment Act 2003 (2003 No 127).
