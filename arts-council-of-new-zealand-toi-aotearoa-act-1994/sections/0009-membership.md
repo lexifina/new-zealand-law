@@ -6,9 +6,9 @@
 
 - **(3)** In making appointments, the Minister shall have regard to—
 
-  - **(a)** The recognition of Maori as tangata whenua; and
+  - **(a)** the recognition of Maori as tangata whenua; and
 
-  - **(b)** The need for members of the Council to have between them a blend of knowledge of professional and community arts, management, financial and special skills, and knowledge appropriate to the functions of the Council, culturally diverse backgrounds, and rural and urban backgrounds.
+  - **(b)** the need for members of the Council to have between them a blend of knowledge of professional and community arts, management, financial and special skills, and knowledge appropriate to the functions of the Council, culturally diverse backgrounds, and rural and urban backgrounds.
 
 - **(3A)** Subsection (3) does not limit section 29 of the Crown Entities Act 2004.
 
@@ -18,6 +18,6 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 9(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

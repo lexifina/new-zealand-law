@@ -2,6 +2,6 @@
 
 In performing their functions, the arts boards shall—
 
-- **(a)** Have regard to the principles of this Act; and
+- **(a)** have regard to the principles of this Act; and
 
-- **(b)** Comply with any directions of the Arts Council made under section 18 of this Act.
+- **(b)** comply with any directions of the Arts Council made under section 18.

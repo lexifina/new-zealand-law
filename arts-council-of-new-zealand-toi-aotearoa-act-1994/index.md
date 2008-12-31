@@ -46,7 +46,7 @@
 - [Section 28: Vesting of assets](sections/0028-vesting-of-assets.md) *(repealed)*
 - [Section 29: Final accounts](sections/0029-final-accounts.md) *(repealed)*
 - [Section 30: Transitional provisions relating to employees](sections/0030-transitional-provisions-relating-to-employees.md) *(repealed)*
-- [Section 31: New Zealand Authors' Fund](sections/0031-new-zealand-authors-fund.md)
+- [Section 31: New Zealand Authors' Fund](sections/0031-new-zealand-authors-fund.md) *(repealed)*
 - [Section 32: Protection of names](sections/0032-protection-of-names.md)
 - [Section 33: References to Queen Elizabeth the Second Arts Council of New Zealand in enactments and documents](sections/0033-references-to-queen-elizabeth-the-second-arts-council-of-new-zealand-i.md)
 - [Section 34: Consequential amendments](sections/0034-consequential-amendments.md) *(repealed)*
@@ -54,6 +54,6 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying in respect of arts boards](schedules/0001-provisions-applying-in-respect-of-arts-boards.md)
+- [Schedule 1: Provisions applying in respect of arts boards](schedules/0001-provisions-applying-in-respect-of-arts-boards/index.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)

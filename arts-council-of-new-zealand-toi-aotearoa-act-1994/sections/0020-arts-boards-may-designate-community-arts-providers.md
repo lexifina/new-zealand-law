@@ -4,9 +4,9 @@
 
 - **(2)** An arts board may designate any such body as a community arts provider if satisfied—
 
-  - **(a)** That the body complies with such guidelines as may be set by the arts board in relation to designated community arts providers; and
+  - **(a)** that the body complies with such guidelines as may be set by the arts board in relation to designated community arts providers; and
 
-  - **(b)** That the body represents, in relation to the arts, either a specific geographical area or a defined community of interest.
+  - **(b)** that the body represents, in relation to the arts, either a specific geographical area or a defined community of interest.
 
 - **(3)** Each arts board shall maintain a formal register of designated community arts providers.
 

@@ -4,12 +4,12 @@
 
 - **(2)** The strategic plan shall outline—
 
-  - **(a)** The significant policies and objectives of the Council:
+  - **(a)** the significant policies and objectives of the Council:
 
-  - **(b)** The policies formulated for the direction of the arts boards:
+  - **(b)** the policies formulated for the direction of the arts boards:
 
-  - **(c)** The nature and scope of the significant activities, accountability mechanisms, and consultation procedures to be undertaken or implemented:
+  - **(c)** the nature and scope of the significant activities, accountability mechanisms, and consultation procedures to be undertaken or implemented:
 
-  - **(d)** An explanation of any significant differences between the policies, objectives, and activities specified in the strategic plan and those specified in the previous strategic plan.
+  - **(d)** an explanation of any significant differences between the policies, objectives, and activities specified in the strategic plan and those specified in the previous strategic plan.
 
 - **(3)** The strategic plan shall be prepared as soon as practicable after the beginning of every third financial year.

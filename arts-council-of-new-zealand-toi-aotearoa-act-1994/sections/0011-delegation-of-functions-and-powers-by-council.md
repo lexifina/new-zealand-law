@@ -4,7 +4,7 @@
 
 - **(2)** In other respects, section 73 of the Crown Entities Act 2004 applies.
 
-- **(3)** Sections 74 to 76 of that Act apply to a delegation under subclause (1).
+- **(3)** Sections 74 to 76 of that Act apply to a delegation under subsection (1).
 
 - **(4)** The Council may not delegate—
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 11 and 12 were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 11: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

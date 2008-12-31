@@ -2,7 +2,7 @@
 
 - **(1)** Each board shall consist of 7 members appointed by the Minister.
 
-- **(2)** Each board shall include no more than one member of the Council, who may not be a member of both boards.
+- **(2)** Each board shall include no more than 1 member of the Council, who may not be a member of both boards.
   The Chairperson of the Council may not be a member of either board.
 
 - **(3)** One member of each board shall be appointed as Chairperson by the Minister.
