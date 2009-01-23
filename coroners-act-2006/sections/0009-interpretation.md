@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** discovered in such circumstances or such a state that it is probable that the person is dead; and
 
-- **(b)** does not include a dead foetus or a still-born child (as those terms are defined in section 2 of the Births, Deaths, and Marriages Registration Act 1995); and
+- **(b)** does not include a dead foetus or a still-born child (as those terms are defined in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995); and
 
 - **(c)** for the purposes of an authorisation for release under section 42, does not include any body part or bodily sample retained in accordance with section 48(2)
 
@@ -146,5 +146,6 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 9 *body* paragraph (b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 9 *other investigating authority* paragraph (i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 *other investigating authority* paragraph (l): amended, on 29 November 2007, by section 26 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).

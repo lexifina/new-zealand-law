@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Coroners Act 2006.
-The reprint incorporates all the amendments to the Act as at 1 November 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 24 January 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
 Policing Act 2008 (2008 No 72): section 130(1)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
