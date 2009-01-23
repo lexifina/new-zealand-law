@@ -10,7 +10,7 @@
 
 - **(5)** The Secretary may disclose citizenship information to the chief executive only in accordance with Schedule 4 and an agreement entered into under subsection (2).
 
-- **(5A)** Despite anything in this section, the Secretary may disclose information about a person's citizenship status or the citizenship status of a person's parent or parents to the Registrar-General appointed under section 79(1) of the Births, Deaths, and Marriages Registration Act 1995 for the purpose of recording that person's citizenship status on his or her birth record.
+- **(5A)** Despite anything in this section, the Secretary may disclose information about a person's citizenship status or the citizenship status of a person's parent or parents to the Registrar-General appointed under section 79(1) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 for the purpose of recording that person's citizenship status on his or her birth record.
 
 - **(6)** In this section,—
 
@@ -24,3 +24,4 @@
 
 - Section 26A was inserted, as from 27 September 2001, by section 3 Citizenship Amendment Act 2001 (2001 No 58).
 - Subsection (5A) was inserted, as from 21 April 2005, by section 12(2) Citizenship Amendment Act 2005 (2005 No 43).
+- Section 26A(5A): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
