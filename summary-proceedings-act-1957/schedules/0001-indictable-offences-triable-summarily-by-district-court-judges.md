@@ -171,259 +171,259 @@
 
 ### Part 2: Indictable offences under other enactments
 
-|  | Title of Act | Section of Act | Offence |
-| --- | --- | --- | --- |
-|  | The Accident Compensation Act 1972 |  |  |
-|  | Accident Rehabilitation and Compensation Insurance Act 1992 |  |  |
-|  | The Animal Welfare Act 1999 | 28 | Wilful ill-treatment of animals |
-|  | The Animals Act 1967 |  |  |
-|  | The Antarctica (Environmental Protection) Act 1994 | Part 2 | Mineral resource activities in Antarctica |
-|  | The Area Health Board Act 1983 |  |  |
-|  | The Arms Act 1983 | 44(1) | Selling or supplying pistol or restricted weapon to person who does not hold permit to import or to procure |
-|  |  | 45(1) | Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose: |
-|  |  | 46(1) | Carrying of imitation firearm, except for lawful, proper, and sufficient purpose. |
-|  |  | 50(1) | Unlawful possession of pistol or restricted weapon |
-|  |  | 51(1) | Unlawful carriage or possession in public place of firearm, airgun, pistol, ammunition, explosive, or restricted weapon |
-|  |  | 53(1) | Causing bodily injury or death by careless use of a firearm, airgun, pistol, or restricted weapon |
-|  |  | 53(2) | Leaving loaded firearm, airgun, pistol, or restricted weapon in any place in such circumstances as to endanger life |
-|  |  | 53(3) | Without reasonable cause, discharging or otherwise dealing with firearm, airgun, pistol, or restricted weapon in a manner likely to injure or endanger the safety of any person or with reckless disregard for the safety of others |
-|  |  | 54 | Use or attempted use of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive to resist or prevent an arrest or commit offence |
-|  |  | 55 | Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent. |
-|  | The Auctioneers Act 1928 | 38 | Misappropriation, or falsifying accounts |
-|  | The Aviation Crimes Act 1972 | 11 | Taking firearms, explosives, etc, on to aircraft |
-|  | The Bankruptcy Act 1908 |  |  |
-|  | Biosecurity Act 1993 | 154(f), (g), (h), (i), (j), (k), (l), (m) | Offences relating to dealings with goods in contravention of the Biosecurity Act 1993 and failure to comply with specified provisions of that Act |
-|  | The Births and Deaths Registration Act 1951 | 48 | Making false statement |
-|  | The Building Societies Act 1965 | 29 | Contravention of provisions as to minimum subscription by founding members |
-|  |  |  |  |
-|  |  | 132 | Offences in relation to property of building societies |
-|  |  | 133 | False statements in documents |
-|  | The Burial and Cremation Act 1964 | 56(3) | Offences as to unlawful cremation |
-|  | The Casino Control Act 1990 |  |  |
-|  | The Chateau Companies Act 1977 | 19 | Destroying or altering records |
-|  |  |  |  |
-|  | The Citizenship Act 1977 | 27(1), (2) | Offences as to citizenship matters and documents |
-|  | The Civil Union Act 2004 | 30 | Offence to issue licence or solemnise civil union contrary to Act |
-|  |  | 31 | Offence to purport to solemnise civil union |
-|  |  | 32 | Offences in connection with false statements relating to civil union |
-|  | The Citizens Initiated Referenda Act 1993 | 43(4)(a) | Making false returns |
-|  |  | 43(4)(b) | Illegal practice regarding returns |
-|  | The Commerce Act 1975 | 81F | Offences in relation to monopolies, mergers, and takeovers |
-|  |  | 81H(4) | Contravention of order restraining proposed transaction or sale of assets |
-|  | The Companies Act 1955 | 188A | Certain persons prohibited from managing companies |
-|  |  | 189A | Certain persons may be prohibited from managing companies by Registrar |
-|  |  | 199K(4) | Certain persons prohibited from managing companies |
-|  |  | 199L(7) | Power to restrain certain persons from managing companies |
-|  |  | 199N(9) | Registrar may prohibit persons from managing companies |
-|  |  | 278 | Claims by unsecured creditors |
-|  |  | 279 | Rights and duties of secured creditors |
-|  |  | 461 | Making false statements |
-|  |  | 461A | Fraudulent application or destruction of property |
-|  |  | 461C | Falsification of records |
-|  |  | 461D | Fraudulently carrying on business, obtaining credit, or transferring property. |
-|  | The Companies Act 1993 | 304(6) | Claims by unsecured creditors |
-|  |  | 305(11) | Rights and duties of secured creditors |
-|  |  | 377 | False statements |
-|  |  | 378 | Fraudulent use or destruction of property |
-|  |  | 379 | Falsification of records |
-|  |  | 380 | Carrying on business fraudulently |
-|  |  | 382(4) | Persons prohibited from managing companies |
-|  |  | 383(6) | Court may disqualify directors |
-|  |  | 385(9) | Registrar may prohibit persons from managing companies. |
-|  | The Companies Special Investigations Act 1958 | 28 | Destroying or altering records |
-|  | The Compulsory Retirement Savings Scheme Referendum Act 1997 | 54 | Voting papers |
-|  | Copyright Act 1964 |  |  |
-|  | Copyright Act 1994 | 131 | Offences relating to making or dealing with infringing objects |
-|  | Corporations (Investigation and Management) Act 1989 | 9 | Information offences |
-|  |  | 17 | Hindering inspection |
-|  |  | 20(1) | Hindering investigation |
-|  |  | 20(2) | Information offences |
-|  |  | 23 | Information offences |
-|  |  | 35(1) | Contravening Registrar |
-|  |  | 35(2) | Obstruction |
-|  |  | 36 | Unauthorised disclosure |
-|  |  | 43 | Unauthorised removal of assets |
-|  |  | 68 | Destroying, altering, or concealing records |
-|  | The Cornish Companies Management Act 1974 |  |  |
-|  | The Coroners Act 1988 | 43(4) | False statement |
-|  | Credit Contracts and Consumer Finance Act 2003 | 103(2) | Dealing with land without leave of the High Court |
-|  | Criminal Investigations (Bodily Samples) Act 1995 | 77(2) | Offences in respect of DNA profile databank |
-|  | Customs and Excise Act 1996 | 182 | Unauthorised access to or improper use of Customs computerised entry processing system |
-|  |  | 183 | Interference with Customs computerised entry processing system |
-|  |  | 205(5) | Offences in relation to records |
-|  |  | 209(1A) | Offences relating to importation or exportation of objectionable publications. |
-|  | The Dangerous Drugs Act 1927 |  |  |
-|  | The Designs Act 1953 | 42 | Offences in respect of designs required to be kept secret |
-|  |  | 43 | Falsification of register of designs, etc |
-|  | The Distillation Act 1971 | 86 | Stealing spirits from distillery, etc |
-|  | The District Courts Act 1947 | 116A | False statement of service of documents |
-|  |  |  |  |
-|  | The Domestic Violence Act 1995 | 49(3) | Contravening protection order. |
-|  | The Electoral Act 1993 | 215 | Personation |
-|  |  | 216 | Bribery |
-|  |  | 217 | Treating |
-|  |  | 218 | Undue influence |
-|  |  |  |  |
-|  |  | 220 | Providing money for illegal purposes |
-|  |  |  |  |
-|  |  | 221A | Electoral advertisements |
-|  |  | 222 | Procurement of voting by unqualified voters |
-|  | Electoral Finance Act 2007 | 65 | Requirements for election advertisements that promote parties or candidates |
-|  |  | 68 | Payment for exhibition of election advertisement |
-|  |  | 138 | Providing money for illegal purposes |
-|  | The Estate and Gift Duties Act 1968 |  |  |
-|  | The Films, Videos, and Publications Classification Act 1993 | 124(1) | Offences involving knowledge in relation to objectionable publications |
-|  |  | 127(4) | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
-|  |  | 131A(1) | Offences relating to possession of objectionable publications and involving knowledge. |
-|  | The Finance Act 1915 | 65 | Bribing officer of Customs, Officer accepting bribe or conniving at offence |
-|  | The Financial Reporting Act 1993 | 41 | False statements. |
-|  | The Fire Services Act 1949 |  |  |
-|  |  |  |  |
-|  | The Fisheries Act 1996 | 231(1) and (2) | Knowingly making a false or misleading statement or using a false document to obtain a benefit |
-|  |  | 233(1) | Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
-|  |  | 296B(5) | Approved service delivery organisation knowingly falsifying information |
-|  |  | 296ZC(3)(b) or (c) | Approved service delivery organisation knowingly supplying false or misleading information, or knowingly omitting material particular in information supplied to Minister |
-|  | The Food Act 1981 | 11AA | Contravention of Act, etc, knowing that will create risk to human health |
-|  | The Friendly Societies Act 1909 | 75 | Wrongful supply of rules of society or branch |
-|  | The Gambling Act 2003 | 353 | Offences involving counterfeit chips |
-|  | The Harbours Act 1950 |  |  |
-|  | Health Act 1956 | 69ZZR(1) | Offences against sections in Part 2A |
-|  |  | 69ZZT | Offences involving deception |
-|  | Human Assisted Reproductive Technology Act 2004 | 8(1) | Taking an action described in Schedule 1 |
-|  |  | 8(2) | Importing or exporting an in vitro gamete, any kind of in vitro embryo or in vitro foetus, or in vitro being formed by an action described in Schedule 1 |
-|  |  | 8(3) | Possessing a gamete, any kind of embryo or foetus, or being formed by an action described in Schedule 1 |
-|  | The Hauraki Plains Act 1926 |  |  |
-|  | The Hospitals Act 1957 |  |  |
-|  | The Immigration Act 1987 | 39A(1) | Exploitation of people not legally entitled to work |
-|  |  | 142(1)(c) | Using false or misleading document or information |
-|  |  | 142(1)(d) | Using travel document that relates to another person, or is forged or fraudulently obtained |
-|  |  | 142(1)(e) | Disposing of travel document |
-|  |  | 142(1)(ea) | Assisting person to remain in New Zealand unlawfully, or breach permit conditions |
-|  |  | 142(1)(eb) | Assisting person to enter New Zealand unlawfully |
-|  |  | 142(1)(ec) | Assisting completion of arrival card in false or misleading manner |
-|  |  | 142(2) | Modifying form after completion and signing |
-|  | The Industrial and Provident Societies Act 1908 | 15(c)(iii) | False declaration |
-|  | Immigration Advisers Licensing Act 2007 | 63(1)(a) | Provision of immigration advice unless licensed or exempt |
-|  | 64(1) | Holding out as immigration adviser unless licensed or exempt |  |
-|  | 65(1) | Holding out as licensed immigration adviser |  |
-|  | 67(1)(a) | Asking for or receiving fee or reward for immigration advice when neither licensed nor exempt |  |
-|  | 68(1)(a) | Employing or contracting unlicensed or non-exempt person as immigration adviser. |  |
-|  | Insolvency Act 1967 | 128A | Offence by undischarged bankrupt |
-|  | Insolvency Act 2006 | 419 to 428, 430 | Offences by bankrupt |
-|  | The Inspector-General of Intelligence and Security Act 1996 | 28 | Unauthorised making or disclosure of records. |
-|  | The Intelligence and Security Committee Act 1996 | 20 | Unauthorised making or disclosure of records |
-|  | The Land Agents Act 1953 |  |  |
-|  | The Land Drainage Act 1908 | 82 | Wilful damage to works |
-|  | The Land Transfer Act 1952 | 225 | Fraudulently procuring certificate of title, etc |
-|  |  | 226 | Forging seal of Registrar, etc |
-|  |  | 228A | Fraudulent removal of records |
-|  | The Land Transport Act 1998 | 32(4) | Driving while disqualified or contrary to limited licence or while licence suspended or revoked |
-|  |  | 36(1) | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed |
-|  |  | 36A(1) (a) and (2) | Operating a motor vehicle in a race or unnecessary exhibition of speed or acceleration in contravention of section 22A(1), and by that act or omission causing an injury to or the death of another person |
-|  |  | 36A(1)(c) and (2) | Without reasonable excuse, operating a motor vehicle in a manner that causes it to undergo sustained loss of traction in contravention of section 22A(3), and by that act or omission causing an injury to or the death of another person |
-|  |  | 39(1) | Causing injury or death while carelessly using vehicle |
-|  |  | 56(4) | Contravening specified breath or blood-alcohol limit |
-|  |  | 58(3) | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle |
-|  |  | 60(3) | Failing or refusing to allow blood specimen to be taken |
-|  |  | 61(1), (2) | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle |
-|  |  | 62(1) | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section 61) |
-|  | The Licensing Act 1908 |  |  |
-|  | The Local Elections and Polls Act 1976 |  |  |
-|  | The Life Insurance Act 1908 | 29 | Falsifying statements, etc |
-|  | The Local Electoral Act 2001 | 123 and 124 | Offences in respect of official documents and voting offences |
-|  | The Local Government Act 1974 |  |  |
-|  | The Local Government Act 2002 | 232(2) | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
-|  | The Marriage Act 1955 | 58 | Unlawful solemnisation of marriage |
-|  |  | 59 | Falsely pretending to be marriage celebrant |
-|  |  | 60 | False statements, etc |
-|  | The Medical Practitioners Act 1950 |  |  |
-|  | The Mental Health (Compulsory Assessment and Treatment) Act 1992 | 114 | Neglect or ill-treatment of proposed patients and patients |
-|  | The Merchandise Marks Act 1954 | 18 | Contravention of Act |
-|  | The Misuse of Drugs Act 1975 | 6 | Dealing with controlled drugs, but only where the charge relates to a Class C controlled drug |
-|  |  | 9 | Cultivation of prohibited plants |
-|  |  | 10 | Aiding offences against corresponding law of another country, but only in a case to which subsection (2)(b) applies |
-|  |  | 11 | Theft, etc, of controlled drugs |
-|  |  | 12 | Use of premises or vehicle |
-|  |  | 12A | Equipment, material, and substances used in production or cultivation of controlled drugs. |
-|  |  | 12AB | Offence to knowingly import or export precursor substances for unlawful use |
-|  |  | 12B | Laundering proceeds of drug offences. |
-|  | The Moneylenders Act 1908 |  |  |
-|  | The Motor-Vehicle Dealers Act 1958 |  |  |
-|  | The Municipal Corporations Act 1954 |  |  |
-|  | The Narcotics Act 1965 |  |  |
-|  | The Naval and Victualling Stores Act 1908 | 4 | Destroying marks with intent to steal stores |
-|  |  | 5(1) | Knowingly receiving or selling marked stores |
-|  | The New Zealand Security Intelligence Service Act 1969 | 12A | Unauthorised disclosure of Information |
-|  |  |  |  |
-|  | The Passports Act 1992 | 29A | Forged and false New Zealand travel documents |
-|  |  | 30 | Offences relating to passport information and material |
-|  |  | 30A | Improper issue of New Zealand travel document |
-|  |  | 31(1) | Other offences |
-|  |  | 31(2) | Defacing or destroying document |
-|  |  | 32 | False representations |
-|  | The Patents Act 1953 | 25(6) | Breach of secrecy as to certain inventions |
-|  |  | 26(8) | Unlawful publication of information as to inventions relating to atomic energy |
-|  |  | 105 | Falsification of register of patents |
-|  | The Plant Varieties Act 1973 |  |  |
-|  | The Police Offences Act 1927 |  |  |
-|  | The Post Office Act 1959 |  |  |
-|  | The Proceeds of Crime Act 1991 | 58 | Contravention of restraining orders |
-|  |  | 84 | Dealings with forfeited property. |
-|  | The Prostitution Reform Act 2003 | 23 | Offence to breach prohibitions on use in prostitution of persons under 18 years |
-|  | The Protection of Personal and Property Rights Act 1988 | 45(3) | False statement |
-|  | The Public Service Investment Society Management Act (No 2) 1979 | 22 | Destroying or altering records |
-|  | The Real Estate Agents Act 1976 | 59 | Rendering false account |
-|  | The Referenda (Postal Voting) Act 2000 | 68(2) | Voting papers |
-|  | The Reserve Bank of New Zealand Act 1989 | 29 | Making or issuing of other bank notes or coins |
-|  |  | 176 | Offence against Act |
-|  | Residential Tenancies Act 1986 | 106 | Giving false evidence |
-|  | The Sales Tax Act 1974 |  |  |
-|  | Securities Act 1978 | 60C | offence of contravening management banning order |
-|  |  | 60E | persons automatically banned from management |
-|  |  | 60K | offence of contravening order to preserve assets |
-|  | Securities Markets Act 1988 | 8F | criminal liability for insider conduct |
-|  |  | 11A | criminal liability for false or misleading statement or information |
-|  |  | 11D | criminal liability for false or misleading appearance of trading, etc |
-|  |  | 39 | dealers in futures contracts must be authorised |
-|  |  | 43H | offence of contravening management banning order |
-|  |  | 43I | persons automatically banned from management |
-|  |  | 43M | offence of contravening investment adviser or broker banning order |
-|  |  | 43N | persons automatically banned from investment adviser or broker activities |
-|  |  | 43T | offence of contravening order to preserve assets |
-|  | The Secret Commissions Act 1910 | 3 | Gifts to agent without consent of principal an offence |
-|  |  | 4 | Acceptance of such gifts by agent an offence |
-|  |  | 5 | Duty of agent to disclose pecuniary interest in contract |
-|  |  | 6 | Giving false receipt, invoice, etc, to agent an offence |
-|  |  | 7 | Delivery of false receipt, etc, to principal an offence |
-|  |  | 8 | Receiving secret reward for procuring contracts an offence |
-|  |  | 9 | Aiding and abetting offences |
-|  |  | 10 | Offences by person acting on behalf of agents |
-|  | The Serious Fraud Office Act 1990 | 45 | Offences as to obstructing investigation, etc |
-|  |  | 46 | Offence to destroy, alter, or conceal records, etc |
-|  | The Shipping and Seamen Act 1952 |  |  |
-|  | The Soil Conservation and Rivers Control Act 1941 | 154 | Wilful damage to watercourse or works |
-|  | The Stock Act 1908 |  |  |
-|  | The Stock Amendment Act 1956 |  |  |
-|  | The Summary Proceedings Act 1957 | 29(2) | False statement of service |
-|  |  | 181(5) | False statement of service |
-|  | The Syndicates Act 1973 |  |  |
-|  | Takeovers Act 1993 | 44C | criminal liability for false or misleading statement or information |
-|  |  | 44H | offence of contravening management banning order |
-|  |  | 44J | persons automatically banned from management |
-|  |  | 44P | offence of contravening order to preserve assets |
-|  | The Tax Administration Act 1994 | 143A(1)(d) | Knowledge Offences |
-|  |  | 143B(1) and (2) | Evasion or similar offence. |
-|  | The Trade in Endangered Species Act 1989 | 44(1)(a) | Trading in specimen of endangered species without appropriate permit or certificate |
-|  |  | 44(1)(b) | Trading in specimen of threatened species without appropriate permit or certificate |
-|  |  | 45(1) | Unlawful possession of specimen of endangered or threatened species |
-|  | The Trade Marks Act 1953 |  |  |
-|  | Trade Marks Act 2002 | 120 to 124 | Offences relating to counterfeiting or falsely using registered trade marks |
-|  | The Trade Unions Act 1908 | 29 | Circulating false copies of rules, etc |
-|  | The Transport Act 1962 |  |  |
-|  | The Trustee Companies Management Act 1975 | 20 | Destroying or altering records |
-|  | The Veterinary Surgeons Act 1956 | 22 | Offences as to registration |
-|  | The Wanganui Computer Centre Act 1976 |  |  |
-|  | The Water Supply Act |  |  |
+| Title of Act | Section of Act | Offence |
+| --- | --- | --- |
+| The Accident Compensation Act 1972 |  |  |
+| Accident Rehabilitation and Compensation Insurance Act 1992 |  |  |
+| The Animal Welfare Act 1999 | 28 | Wilful ill-treatment of animals |
+| The Animals Act 1967 |  |  |
+| The Antarctica (Environmental Protection) Act 1994 | Part 2 | Mineral resource activities in Antarctica |
+| The Area Health Board Act 1983 |  |  |
+| The Arms Act 1983 | 44(1) | Selling or supplying pistol or restricted weapon to person who does not hold permit to import or to procure |
+|  | 45(1) | Carrying or possession of firearms, airguns, pistols, restricted weapons, or explosives, except for lawful, proper, and sufficient purpose: |
+|  | 46(1) | Carrying of imitation firearm, except for lawful, proper, and sufficient purpose. |
+|  | 50(1) | Unlawful possession of pistol or restricted weapon |
+|  | 51(1) | Unlawful carriage or possession in public place of firearm, airgun, pistol, ammunition, explosive, or restricted weapon |
+|  | 53(1) | Causing bodily injury or death by careless use of a firearm, airgun, pistol, or restricted weapon |
+|  | 53(2) | Leaving loaded firearm, airgun, pistol, or restricted weapon in any place in such circumstances as to endanger life |
+|  | 53(3) | Without reasonable cause, discharging or otherwise dealing with firearm, airgun, pistol, or restricted weapon in a manner likely to injure or endanger the safety of any person or with reckless disregard for the safety of others |
+|  | 54 | Use or attempted use of firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive to resist or prevent an arrest or commit offence |
+|  | 55 | Carrying firearm, airgun, pistol, imitation firearm, restricted weapon, ammunition, or explosive with criminal intent. |
+| The Auctioneers Act 1928 | 38 | Misappropriation, or falsifying accounts |
+| The Aviation Crimes Act 1972 | 11 | Taking firearms, explosives, etc, on to aircraft |
+| The Bankruptcy Act 1908 |  |  |
+| Biosecurity Act 1993 | 154(f), (g), (h), (i), (j), (k), (l), (m) | Offences relating to dealings with goods in contravention of the Biosecurity Act 1993 and failure to comply with specified provisions of that Act |
+| Births, Deaths, Marriages, and Relationships Registration Act 1995 | 89(1)(a), (b), (c) | Offences relating to making a false statement or tampering with information under the Births, Deaths, Marriages, and Relationships Registration Act 1995 |
+| The Building Societies Act 1965 | 29 | Contravention of provisions as to minimum subscription by founding members |
+|  |  |  |
+|  | 132 | Offences in relation to property of building societies |
+|  | 133 | False statements in documents |
+| The Burial and Cremation Act 1964 | 56(3) | Offences as to unlawful cremation |
+| The Casino Control Act 1990 |  |  |
+| The Chateau Companies Act 1977 | 19 | Destroying or altering records |
+|  |  |  |
+| The Citizenship Act 1977 | 27(1), (2) | Offences as to citizenship matters and documents |
+| The Civil Union Act 2004 | 30 | Offence to issue licence or solemnise civil union contrary to Act |
+|  | 31 | Offence to purport to solemnise civil union |
+|  | 32 | Offences in connection with false statements relating to civil union |
+| The Citizens Initiated Referenda Act 1993 | 43(4)(a) | Making false returns |
+|  | 43(4)(b) | Illegal practice regarding returns |
+| The Commerce Act 1975 | 81F | Offences in relation to monopolies, mergers, and takeovers |
+|  | 81H(4) | Contravention of order restraining proposed transaction or sale of assets |
+| The Companies Act 1955 | 188A | Certain persons prohibited from managing companies |
+|  | 189A | Certain persons may be prohibited from managing companies by Registrar |
+|  | 199K(4) | Certain persons prohibited from managing companies |
+|  | 199L(7) | Power to restrain certain persons from managing companies |
+|  | 199N(9) | Registrar may prohibit persons from managing companies |
+|  | 278 | Claims by unsecured creditors |
+|  | 279 | Rights and duties of secured creditors |
+|  | 461 | Making false statements |
+|  | 461A | Fraudulent application or destruction of property |
+|  | 461C | Falsification of records |
+|  | 461D | Fraudulently carrying on business, obtaining credit, or transferring property. |
+| The Companies Act 1993 | 304(6) | Claims by unsecured creditors |
+|  | 305(11) | Rights and duties of secured creditors |
+|  | 377 | False statements |
+|  | 378 | Fraudulent use or destruction of property |
+|  | 379 | Falsification of records |
+|  | 380 | Carrying on business fraudulently |
+|  | 382(4) | Persons prohibited from managing companies |
+|  | 383(6) | Court may disqualify directors |
+|  | 385(9) | Registrar may prohibit persons from managing companies. |
+| The Companies Special Investigations Act 1958 | 28 | Destroying or altering records |
+| The Compulsory Retirement Savings Scheme Referendum Act 1997 | 54 | Voting papers |
+| Copyright Act 1964 |  |  |
+| Copyright Act 1994 | 131 | Offences relating to making or dealing with infringing objects |
+| Corporations (Investigation and Management) Act 1989 | 9 | Information offences |
+|  | 17 | Hindering inspection |
+|  | 20(1) | Hindering investigation |
+|  | 20(2) | Information offences |
+|  | 23 | Information offences |
+|  | 35(1) | Contravening Registrar |
+|  | 35(2) | Obstruction |
+|  | 36 | Unauthorised disclosure |
+|  | 43 | Unauthorised removal of assets |
+|  | 68 | Destroying, altering, or concealing records |
+| The Cornish Companies Management Act 1974 |  |  |
+| The Coroners Act 1988 | 43(4) | False statement |
+| Credit Contracts and Consumer Finance Act 2003 | 103(2) | Dealing with land without leave of the High Court |
+| Criminal Investigations (Bodily Samples) Act 1995 | 77(2) | Offences in respect of DNA profile databank |
+| Customs and Excise Act 1996 | 182 | Unauthorised access to or improper use of Customs computerised entry processing system |
+|  | 183 | Interference with Customs computerised entry processing system |
+|  | 205(5) | Offences in relation to records |
+|  | 209(1A) | Offences relating to importation or exportation of objectionable publications. |
+| The Dangerous Drugs Act 1927 |  |  |
+| The Designs Act 1953 | 42 | Offences in respect of designs required to be kept secret |
+|  | 43 | Falsification of register of designs, etc |
+| The Distillation Act 1971 | 86 | Stealing spirits from distillery, etc |
+| The District Courts Act 1947 | 116A | False statement of service of documents |
+|  |  |  |
+| The Domestic Violence Act 1995 | 49(3) | Contravening protection order. |
+| The Electoral Act 1993 | 215 | Personation |
+|  | 216 | Bribery |
+|  | 217 | Treating |
+|  | 218 | Undue influence |
+|  |  |  |
+|  | 220 | Providing money for illegal purposes |
+|  |  |  |
+|  | 221A | Electoral advertisements |
+|  | 222 | Procurement of voting by unqualified voters |
+| Electoral Finance Act 2007 | 65 | Requirements for election advertisements that promote parties or candidates |
+|  | 68 | Payment for exhibition of election advertisement |
+|  | 138 | Providing money for illegal purposes |
+| The Estate and Gift Duties Act 1968 |  |  |
+| The Films, Videos, and Publications Classification Act 1993 | 124(1) | Offences involving knowledge in relation to objectionable publications |
+|  | 127(4) | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
+|  | 131A(1) | Offences relating to possession of objectionable publications and involving knowledge. |
+| The Finance Act 1915 | 65 | Bribing officer of Customs, Officer accepting bribe or conniving at offence |
+| The Financial Reporting Act 1993 | 41 | False statements. |
+| The Fire Services Act 1949 |  |  |
+|  |  |  |
+| The Fisheries Act 1996 | 231(1) and (2) | Knowingly making a false or misleading statement or using a false document to obtain a benefit |
+|  | 233(1) | Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
+|  | 296B(5) | Approved service delivery organisation knowingly falsifying information |
+|  | 296ZC(3)(b) or (c) | Approved service delivery organisation knowingly supplying false or misleading information, or knowingly omitting material particular in information supplied to Minister |
+| The Food Act 1981 | 11AA | Contravention of Act, etc, knowing that will create risk to human health |
+| The Friendly Societies Act 1909 | 75 | Wrongful supply of rules of society or branch |
+| The Gambling Act 2003 | 353 | Offences involving counterfeit chips |
+| The Harbours Act 1950 |  |  |
+| Health Act 1956 | 69ZZR(1) | Offences against sections in Part 2A |
+|  | 69ZZT | Offences involving deception |
+| Human Assisted Reproductive Technology Act 2004 | 8(1) | Taking an action described in Schedule 1 |
+|  | 8(2) | Importing or exporting an in vitro gamete, any kind of in vitro embryo or in vitro foetus, or in vitro being formed by an action described in Schedule 1 |
+|  | 8(3) | Possessing a gamete, any kind of embryo or foetus, or being formed by an action described in Schedule 1 |
+| The Hauraki Plains Act 1926 |  |  |
+| The Hospitals Act 1957 |  |  |
+| The Immigration Act 1987 | 39A(1) | Exploitation of people not legally entitled to work |
+|  | 142(1)(c) | Using false or misleading document or information |
+|  | 142(1)(d) | Using travel document that relates to another person, or is forged or fraudulently obtained |
+|  | 142(1)(e) | Disposing of travel document |
+|  | 142(1)(ea) | Assisting person to remain in New Zealand unlawfully, or breach permit conditions |
+|  | 142(1)(eb) | Assisting person to enter New Zealand unlawfully |
+|  | 142(1)(ec) | Assisting completion of arrival card in false or misleading manner |
+|  | 142(2) | Modifying form after completion and signing |
+| The Industrial and Provident Societies Act 1908 | 15(c)(iii) | False declaration |
+| Immigration Advisers Licensing Act 2007 | 63(1)(a) | Provision of immigration advice unless licensed or exempt |
+| 64(1) | Holding out as immigration adviser unless licensed or exempt |  |
+| 65(1) | Holding out as licensed immigration adviser |  |
+| 67(1)(a) | Asking for or receiving fee or reward for immigration advice when neither licensed nor exempt |  |
+| 68(1)(a) | Employing or contracting unlicensed or non-exempt person as immigration adviser. |  |
+| Insolvency Act 1967 | 128A | Offence by undischarged bankrupt |
+| Insolvency Act 2006 | 419 to 428, 430 | Offences by bankrupt |
+| The Inspector-General of Intelligence and Security Act 1996 | 28 | Unauthorised making or disclosure of records. |
+| The Intelligence and Security Committee Act 1996 | 20 | Unauthorised making or disclosure of records |
+| The Land Agents Act 1953 |  |  |
+| The Land Drainage Act 1908 | 82 | Wilful damage to works |
+| The Land Transfer Act 1952 | 225 | Fraudulently procuring certificate of title, etc |
+|  | 226 | Forging seal of Registrar, etc |
+|  | 228A | Fraudulent removal of records |
+| The Land Transport Act 1998 | 32(4) | Driving while disqualified or contrary to limited licence or while licence suspended or revoked |
+|  | 36(1) | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed |
+|  | 36A(1) (a) and (2) | Operating a motor vehicle in a race or unnecessary exhibition of speed or acceleration in contravention of section 22A(1), and by that act or omission causing an injury to or the death of another person |
+|  | 36A(1)(c) and (2) | Without reasonable excuse, operating a motor vehicle in a manner that causes it to undergo sustained loss of traction in contravention of section 22A(3), and by that act or omission causing an injury to or the death of another person |
+|  | 39(1) | Causing injury or death while carelessly using vehicle |
+|  | 56(4) | Contravening specified breath or blood-alcohol limit |
+|  | 58(3) | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle |
+|  | 60(3) | Failing or refusing to allow blood specimen to be taken |
+|  | 61(1), (2) | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle |
+|  | 62(1) | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section 61) |
+| The Licensing Act 1908 |  |  |
+| The Local Elections and Polls Act 1976 |  |  |
+| The Life Insurance Act 1908 | 29 | Falsifying statements, etc |
+| The Local Electoral Act 2001 | 123 and 124 | Offences in respect of official documents and voting offences |
+| The Local Government Act 1974 |  |  |
+| The Local Government Act 2002 | 232(2) | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
+| The Marriage Act 1955 | 58 | Unlawful solemnisation of marriage |
+|  | 59 | Falsely pretending to be marriage celebrant |
+|  | 60 | False statements, etc |
+| The Medical Practitioners Act 1950 |  |  |
+| The Mental Health (Compulsory Assessment and Treatment) Act 1992 | 114 | Neglect or ill-treatment of proposed patients and patients |
+| The Merchandise Marks Act 1954 | 18 | Contravention of Act |
+| The Misuse of Drugs Act 1975 | 6 | Dealing with controlled drugs, but only where the charge relates to a Class C controlled drug |
+|  | 9 | Cultivation of prohibited plants |
+|  | 10 | Aiding offences against corresponding law of another country, but only in a case to which subsection (2)(b) applies |
+|  | 11 | Theft, etc, of controlled drugs |
+|  | 12 | Use of premises or vehicle |
+|  | 12A | Equipment, material, and substances used in production or cultivation of controlled drugs. |
+|  | 12AB | Offence to knowingly import or export precursor substances for unlawful use |
+|  | 12B | Laundering proceeds of drug offences. |
+| The Moneylenders Act 1908 |  |  |
+| The Motor-Vehicle Dealers Act 1958 |  |  |
+| The Municipal Corporations Act 1954 |  |  |
+| The Narcotics Act 1965 |  |  |
+| The Naval and Victualling Stores Act 1908 | 4 | Destroying marks with intent to steal stores |
+|  | 5(1) | Knowingly receiving or selling marked stores |
+| The New Zealand Security Intelligence Service Act 1969 | 12A | Unauthorised disclosure of Information |
+|  |  |  |
+| The Passports Act 1992 | 29A | Forged and false New Zealand travel documents |
+|  | 30 | Offences relating to passport information and material |
+|  | 30A | Improper issue of New Zealand travel document |
+|  | 31(1) | Other offences |
+|  | 31(2) | Defacing or destroying document |
+|  | 32 | False representations |
+| The Patents Act 1953 | 25(6) | Breach of secrecy as to certain inventions |
+|  | 26(8) | Unlawful publication of information as to inventions relating to atomic energy |
+|  | 105 | Falsification of register of patents |
+| The Plant Varieties Act 1973 |  |  |
+| The Police Offences Act 1927 |  |  |
+| The Post Office Act 1959 |  |  |
+| The Proceeds of Crime Act 1991 | 58 | Contravention of restraining orders |
+|  | 84 | Dealings with forfeited property. |
+| The Prostitution Reform Act 2003 | 23 | Offence to breach prohibitions on use in prostitution of persons under 18 years |
+| The Protection of Personal and Property Rights Act 1988 | 45(3) | False statement |
+| The Public Service Investment Society Management Act (No 2) 1979 | 22 | Destroying or altering records |
+| The Real Estate Agents Act 1976 | 59 | Rendering false account |
+| The Referenda (Postal Voting) Act 2000 | 68(2) | Voting papers |
+| The Reserve Bank of New Zealand Act 1989 | 29 | Making or issuing of other bank notes or coins |
+|  | 176 | Offence against Act |
+| Residential Tenancies Act 1986 | 106 | Giving false evidence |
+| The Sales Tax Act 1974 |  |  |
+| Securities Act 1978 | 60C | offence of contravening management banning order |
+|  | 60E | persons automatically banned from management |
+|  | 60K | offence of contravening order to preserve assets |
+| Securities Markets Act 1988 | 8F | criminal liability for insider conduct |
+|  | 11A | criminal liability for false or misleading statement or information |
+|  | 11D | criminal liability for false or misleading appearance of trading, etc |
+|  | 39 | dealers in futures contracts must be authorised |
+|  | 43H | offence of contravening management banning order |
+|  | 43I | persons automatically banned from management |
+|  | 43M | offence of contravening investment adviser or broker banning order |
+|  | 43N | persons automatically banned from investment adviser or broker activities |
+|  | 43T | offence of contravening order to preserve assets |
+| The Secret Commissions Act 1910 | 3 | Gifts to agent without consent of principal an offence |
+|  | 4 | Acceptance of such gifts by agent an offence |
+|  | 5 | Duty of agent to disclose pecuniary interest in contract |
+|  | 6 | Giving false receipt, invoice, etc, to agent an offence |
+|  | 7 | Delivery of false receipt, etc, to principal an offence |
+|  | 8 | Receiving secret reward for procuring contracts an offence |
+|  | 9 | Aiding and abetting offences |
+|  | 10 | Offences by person acting on behalf of agents |
+| The Serious Fraud Office Act 1990 | 45 | Offences as to obstructing investigation, etc |
+|  | 46 | Offence to destroy, alter, or conceal records, etc |
+| The Shipping and Seamen Act 1952 |  |  |
+| The Soil Conservation and Rivers Control Act 1941 | 154 | Wilful damage to watercourse or works |
+| The Stock Act 1908 |  |  |
+| The Stock Amendment Act 1956 |  |  |
+| The Summary Proceedings Act 1957 | 29(2) | False statement of service |
+|  | 181(5) | False statement of service |
+| The Syndicates Act 1973 |  |  |
+| Takeovers Act 1993 | 44C | criminal liability for false or misleading statement or information |
+|  | 44H | offence of contravening management banning order |
+|  | 44J | persons automatically banned from management |
+|  | 44P | offence of contravening order to preserve assets |
+| The Tax Administration Act 1994 | 143A(1)(d) | Knowledge Offences |
+|  | 143B(1) and (2) | Evasion or similar offence. |
+| The Trade in Endangered Species Act 1989 | 44(1)(a) | Trading in specimen of endangered species without appropriate permit or certificate |
+|  | 44(1)(b) | Trading in specimen of threatened species without appropriate permit or certificate |
+|  | 45(1) | Unlawful possession of specimen of endangered or threatened species |
+| The Trade Marks Act 1953 |  |  |
+| Trade Marks Act 2002 | 120 to 124 | Offences relating to counterfeiting or falsely using registered trade marks |
+| The Trade Unions Act 1908 | 29 | Circulating false copies of rules, etc |
+| The Transport Act 1962 |  |  |
+| The Trustee Companies Management Act 1975 | 20 | Destroying or altering records |
+| The Veterinary Surgeons Act 1956 | 22 | Offences as to registration |
+| The Wanganui Computer Centre Act 1976 |  |  |
+| The Water Supply Act |  |  |
 
 > A reference to the Accident Compensation Act 1972 was inserted, as from 1 April 1974, by section 62 Accident Compensation Amendment Act (No 2) 1973.
 
@@ -448,6 +448,10 @@
 > The reference to the Bankruptcy Act 1908 was inserted by section 3(2)(a) Summary Proceedings Amendment Act 1961 (1961 No 44). This reference was repealed by section 170(1) Insolvency Act 1967 (1967 No 54).
 
 > The reference to the Biosecurity Act 1993 was inserted, as from 26 November 1997, by section 127(2) Biosecurity Amendment Act 1997 (1997 No 89).
+
+> Schedule 1 Part 2 Births and Deaths Registration Act 1951: repealed, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+> Schedule 1 Part 2 Births, Deaths, Marriages, and Relationships Registration Act 1995: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 > The reference to the Building Societies Act 1965 (1965 No 22) was inserted by section 134 of that Act, and amended section 41(3) Building Societies Amendment Act 1987 (1987 No 175) by omitting as much as relates to sections 30, 64 and 70.
 
