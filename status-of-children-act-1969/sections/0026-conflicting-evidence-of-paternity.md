@@ -10,4 +10,4 @@ Sections 18, 21, and 22 have effect despite—
 
 ## History
 
-- Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section 14 Status of Children Amendment Act 2004 (2004 No 91).
+- Section 26: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).

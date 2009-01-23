@@ -4,6 +4,6 @@
 
 - **(2)** The rule of construction whereby in any instrument words of relationship signify only legitimate relationship in the absence of a contrary expression of intention is abolished.
 
-- **(3)** For the purpose of construing any instrument, the use, with reference to a relationship, of the words legitimate or lawful shall not of itself prevent the relationship from being determined in accordance with subsection (1) of this section.
+- **(3)** For the purpose of construing any instrument, the use, with reference to a relationship, of the words legitimate or lawful shall not of itself prevent the relationship from being determined in accordance with subsection (1).
 
 - **(4)** This section shall apply in respect of every person, whether born before or after the commencement of this Act, and whether born in New Zealand or not, and whether or not his father or mother has ever been domiciled in New Zealand.

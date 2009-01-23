@@ -9,19 +9,19 @@
 
 ### Part 1: Status of children generally
 
-> This heading was inserted, as from 1 July 2005, by section 4 Status of Children Amendment Act 2004 (2004 No 91).
+> Part 1 heading: inserted, on 1 July 2005, by section 4 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> This heading was inserted, as from 1 July 2005, by section 4 Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 4 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> This heading was inserted, as from 1 July 2005, by section 5 Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 5 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> This heading was inserted, as from 1 July 2005, by section 6 Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 6 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> This heading was inserted, as from 1 July 2005, by section 7 Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 7 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> This heading was inserted, as from 1 July 2005, by section 9 Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 9 of the Status of Children Amendment Act 2004 (2004 No 91).
 
-> This heading was inserted, as from 1 July 2005, by section 13 Status of Children Amendment Act 2004 (2004 No 91).
+> Heading: inserted, on 1 July 2005, by section 13 of the Status of Children Amendment Act 2004 (2004 No 91).
 
 
 *Children of equal status whether or not parents are or have been married to each other*
@@ -60,7 +60,19 @@
 
 ### Part 2: Status of children conceived as result of AHR procedures
 
-> Part 2 (comprising sections 13 to 27) was inserted, as from 1 July 2005, by section 14 Status of Children Amendment Act 2004 (2004 No 91).
+> Part 2: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
+
+> Heading: inserted, on 1 July 2005, by section 14 of the Status of Children Amendment Act 2004 (2004 No 91).
 
 
 *Preliminary provisions*
@@ -85,7 +97,7 @@
 - [Section 21: Partnered woman: non-partner semen donor not parent](sections/0021-partnered-woman-non-partner-semen-donor-not-parent.md)
 - [Section 22: Woman acting alone: non-partner semen donor not parent unless later becomes mother's partner](sections/0022-woman-acting-alone-non-partner-semen-donor-not-parent-unless-later-bec.md)
 
-*Rights and liabilities if non partner donor later becomes mother's partner*
+*Rights and liabilities if non-partner donor later becomes mother's partner*
 
 - [Section 23: Non-partner ovum donor](sections/0023-non-partner-ovum-donor.md)
 - [Section 24: Non-partner semen donor](sections/0024-non-partner-semen-donor.md)
