@@ -8,7 +8,7 @@
 | --- | --- |
 | Animal Products Act 1999 | Sections 18, 52, 73, and 112 |
 | Births and Deaths Registration Act 1951 |  |
-| Births, Deaths, and Marriages Registration Act 1995 | Sections 5, 7(2), 8, 24, 25, 34, 36, 48(3), 50, 53, 56, 58, 62D |
+| Births, Deaths, Marriages, and Relationships Registration Act 1995 | Sections 5, 7(2), 8, 21B, 24, 25, 34, 36, 48(3), 50, 53, 56, 58, 62A, and 62C |
 | Building Act 1991 |  |
 | Building Act 2004 | Sections 216, 273, and 298 |
 | Building Societies Act 1965 | section 121A |
@@ -77,9 +77,15 @@
 
 > The item relating to the Births and Deaths Registration Act 1951 was repealed, as from 1 September 1995, by section 95 Births, Deaths and Marriages Registration Act 1995 (1995 No 16).
 
+> Schedule 2 Part 1 Births, Deaths, and Marriages Registration Act 1995: repealed, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
 > The item relating to the Births, Deaths, and Marriages Registration Act 1995 was inserted, as from 1 September 1995, by section 95 Births, Deaths and Marriages Registration Act 1995 (1995 No 16).
 
 > The item relating to the Births, Deaths, and Marriages Registration Act 1995 was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by inserting the expression 62D in the list of provisions in the second column.
+
+> Schedule 2 Part 1 Births, Deaths, Marriages, and Relationships Registration Act 1995: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+> Schedule 2 Part 1 Births, Deaths, Marriages, and Relationships Registration Act 1995: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 > The item relating to the Building Act 1991 was omitted, as from 31 March 2005, by section 414 Building Act 2004 (2004 No 72). *See* subpart 4 of Part 5 of that Act (comprising sections 416 to 451) as to the transitional provisions.
 

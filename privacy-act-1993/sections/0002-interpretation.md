@@ -158,9 +158,7 @@
 
     - **(iii)** Deemed for the purposes of that Act to be in New Zealand unlawfully:
 
-  **Personal information** means information about an identifiable individual; and includes information relating to a death that is maintained by the Registrar-General pursuant to the Births, Deaths, and Marriages Registration Act 1995, or any former Act
-
-> Personal information: this definition was substituted, as from 3 September 1996, by section 2(3) Privacy Amendment Act 1996 (1996 No 142).
+  **Personal information** means information about an identifiable individual; and includes information relating to a death that is maintained by the Registrar-General pursuant to the Births, Deaths, Marriages, and Relationships Registration Act 1995, or any former Act
 
   **Proceedings Commissioner**
 
@@ -209,3 +207,8 @@
   - **(b)** A day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
 
 - **(2)** For the avoidance of doubt, it is hereby declared that the fact that any body (being a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, by any provision of an Act, to inquire into a specified matter) is not excluded from the definition of the term *agency* in subsection (1) of this section by virtue of subparagraph (xii) of paragraph (b) of that definition does not mean that such a body is not excluded from that definition by virtue of subparagraph (vii) or subparagraph (viii) of that paragraph.
+
+## History
+
+- Personal information: this definition was substituted, as from 3 September 1996, by section 2(3) Privacy Amendment Act 1996 (1996 No 142).
+- Section 2 *personal information*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

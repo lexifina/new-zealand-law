@@ -5,7 +5,7 @@
 | Enactment | Information Matching Provision |
 | --- | --- |
 | Accident Insurance Act 1998 | Sections 370 and 371 (as saved by section 343 of the Injury Prevention, Rehabilitation, and Compensation Act 2001) |
-| Births, Deaths, and Marriages Registration Act 1995 | Section 78A |
+| Births, Deaths, Marriages, and Relationships Registration Act 1995 | Section 78A and 78B |
 | Citizenship Act 1977 | Section 26A |
 | Corrections Act 2004 | Sections 180 to 180D, 181, 182, and 204 |
 | Customs and Excise Act 1996 | Sections 280 to 280D, 280K, 280L and 280H |
@@ -16,7 +16,7 @@
 | Injury Prevention, Rehabilitation, and Compensation Act 2001 | Sections 246, 280, and 281 |
 | Motor Vehicle Sales Act 2003 | Sections 120 to 123 |
 | Penal Institutions Act 1954 |  |
-| Social Security Act 1964 | Section 126A |
+| Social Security Act 1964 | sections 126A and 126AB |
 | Social Welfare (Transitional Provisions) Act 1990 | section 19D(3)(b) |
 | Student Loan Scheme Act 1992 | Section 62A |
 | Tax Administration Act 1994 | Sections 46A, 82, 83, 84, 85, 85A, and 85B, 85E and, 85G, and 85H |
@@ -29,7 +29,13 @@
 
 > The item relating to the Births and Deaths Registration Act 1951 was omitted, as from 3 September 1996, by section 8(2) Privacy Amendment Act 1996 (1996 No 142).
 
+> Schedule 3 Births, Deaths, and Marriages Registration Act 1995: repealed, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
 > The item relating to the Births, Deaths, and Marriages Registration Act 1995 was inserted, as from 19 December 2002, by section 4 Births, Deaths, and Marriages Registration Amendment Act 2002 (2002 No 59).
+
+> Schedule 3 Births, Deaths, Marriages, and Relationships Registration Act 1995: inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+> Schedule 3 Births, Deaths, Marriages, and Relationships Registration Act 1995: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 > The item relating to the Citizenship Act 1977 was inserted, as from 19 December 2002, by section 4 Citizenship Amendment Act 2002 (2002 No 62).
 
@@ -72,6 +78,8 @@
 > The item relating to the Motor Vehicle Sales Act 2003 was inserted, as from 15 December 2003, by section 145 Motor Vehicle Sales Act 2003 (2003 No 12). *See* sections 148 to 162 of that Act as to the transitional provisions. See clause 2 Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
 
 > The item relating to the Penal Institutions Act 1954 was repealed, as from 1 June 2005, by section 205(2)(a) Corrections Act 2004 (2004 No 50). *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+
+> Schedule 3 Social Security Act 1964: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 > The item relating to section 126A Social Security Act 1964 was inserted, as from 3 September 1996, by section 3 Social Security Amendment Act (No 4) 1996 (1996 No 145).
 
