@@ -12,7 +12,7 @@
 
   - **(a)** on production to the Agency of—
 
-    - **(i)** a death certificate (within the meaning of section 2 of the Births, Deaths, and Marriages Registration Act 1995) relating to the death of the individual; or
+    - **(i)** a death certificate (within the meaning of section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995) relating to the death of the individual; or
 
     - **(ii)** the grant of probate of the will of the individual or of letters of administration to the individual's estate; and
 
@@ -29,5 +29,6 @@
 - Section 200(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (2A) was inserted, as from 16 January 2006, by section 84(2) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
 - Section 200(2A)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 200(2A)(a)(i): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 200(2A)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Subsection (4) was inserted, as from 16 January 2006, by section 84(3) Land Transport Amendment Act 2005 (2005 No 77). *See* sections 96 to 100 of that Act as to the transitional and savings provisions.
