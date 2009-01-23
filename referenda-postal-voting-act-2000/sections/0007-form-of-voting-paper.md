@@ -34,11 +34,11 @@
 
     - **(iv)** set out the following numbers:
 
-    - **(A)** the elector's roll identifier number, which must be unique to that elector:
+      - **(A)** the elector's roll identifier number, which must be unique to that elector:
 
-    - **(B)** the elector's electorate code:
+      - **(B)** the elector's electorate code:
 
-    - **(C)** the voting paper's number, which must be a number in a consecutive sequence that starts at 1; and
+      - **(C)** the voting paper's number, which must be a number in a consecutive sequence that starts at 1; and
 
     - **(v)** be in the prescribed form.
 

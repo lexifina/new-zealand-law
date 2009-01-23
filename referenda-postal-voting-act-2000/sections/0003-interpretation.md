@@ -22,7 +22,7 @@
 
   **Clerk of the House** means the Clerk of the House of Representatives
 
-  **Court**, in Part 6, means the High Court
+  **court**, in section 6, means the High Court
 
   **district** means a General electoral district or a Maori electoral district constituted under the Electoral Act 1993
 
@@ -32,13 +32,11 @@
 
   - **(a)** means the forms that the Registrar keeps of applications for registration of persons registered under the Electoral Act 1993 as electors of that district; and
 
-  - **(b)** includes the forms deemed by 83A and 83D of the Electoral Act 1993 to be applications for registration as an elector
-
-> electoral roll: this definition was amended, as from 18 March 2002, by section 101(3) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression 83A and 83D for the expression 83(6).
+  - **(b)** includes the forms deemed by section 83A and 83D of the Electoral Act 1993 to be applications for registration as an elector
 
   **electorate code** means a number indicating the district for which any elector is qualified to be enrolled
 
-  **give public notice** means to do both of the following
+  **give public notice** means to do both of the following:
 
   - **(a)** publish a notice in the *Gazette*; and
 
@@ -88,9 +86,9 @@
 
   - **(b)** includes the Registrar of Elector's deputy
 
-  **Registrar of Births and Deaths** means a registrar within the meaning of the Births, Deaths, and Marriages Registration Act 1995
+  **Registrar of Births and Deaths** means a registrar within the meaning of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-  **Registrar of the Court** means the Registrar of the High Court in Wellington
+  **Registrar of the court** means the Registrar of the High Court in Wellington
 
   **respondent** means a respondent to an application
 
@@ -106,7 +104,7 @@
 
   - **(c)** includes any person acting under a delegation under section 11(1)
 
-  **returning officer's copy of the roll** means the copy of the referendum roll and the supplementary referendum roll supplied under section 24
+  **Returning Officer's copy of the roll** means the copy of the referendum roll and the supplementary referendum roll supplied under section 24
 
   **roll identifier number** means the randomly generated number assigned to each elector by the Chief Registrar
 
@@ -114,7 +112,7 @@
 
   **voting paper**,—
 
-  - **(a)** when used in the definition of *returned*, and in sections 7(3)(b) and 39 to 50, means the detachable part of a voting paper in the prescribed form:
+  - **(a)** when used in the definition of returned, and in sections 7(3)(b) and 39 to 50, means the detachable part of a voting paper in the prescribed form:
 
   - **(b)** when used in sections 66, 68, 74, 77, and 80(1)(c), means—
 
@@ -130,6 +128,11 @@
 
   - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 
-  - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
+  - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 - **(2)** A reference to a numbered form is a reference to the form so numbered in Schedule 1.
+
+## History
+
+- Section 3(1) *electoral roll* paragraph (b): amended, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 3(1) *Registrar of Births and Deaths*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

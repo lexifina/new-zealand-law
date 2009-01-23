@@ -121,7 +121,7 @@
 
 *Court's decision*
 
-- [Section 61: Decision of Court as to result of referendum](sections/0061-decision-of-court-as-to-result-of-referendum.md)
+- [Section 61: Decision of court as to result of referendum](sections/0061-decision-of-court-as-to-result-of-referendum.md)
 - [Section 62: Fresh referendum](sections/0062-fresh-referendum.md)
 
 ### Part 7: Offences

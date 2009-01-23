@@ -10,4 +10,4 @@ Nothing in this Act prevents the making of a request for electoral information u
 
 ## History
 
-- Paragraph (c) was substituted, as from 18 March 2002, by section 101(3) Electoral Amendment Act 2002 (2002 No 1).
+- Section 19(c): substituted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).

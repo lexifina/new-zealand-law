@@ -12,7 +12,7 @@
 
     - **(iii)** the Chief Registrar; and
 
-  - **(c)** containing a statement or symbol indicating that the advertisement has been authorised by 1 of those persons.
+  - **(c)** containing a statement or symbol indicating that the advertisement has been authorised by one of those persons.
 
 - **(2)** This section does not apply to the publication or broadcast of any news or comments relating to any aspect of a referendum.
 

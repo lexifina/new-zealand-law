@@ -1,6 +1,6 @@
 # Section 40: Times for return of voting papers
 
-- **(1)** A voting paper returned by post, or by hand, or by fax must be returned before 7 pm on the last day of the voting period.
+- **(1)** A voting paper returned by post, or by hand, or by fax must be returned before 7 pm on the last day of the voting period.
 
 - **(2)** However, a voting paper may be returned by post after the last day of the voting period as long as—
 
@@ -12,4 +12,4 @@
 
     - **(ii)** before or on the second to last day of the voting period, in any country outside of New Zealand.
 
-- **(3)** A voting paper returned under section 39(4) must be returned before 7 pm on the last day of the voting period.
+- **(3)** A voting paper returned under section 39(4) must be returned before 7 pm on the last day of the voting period.

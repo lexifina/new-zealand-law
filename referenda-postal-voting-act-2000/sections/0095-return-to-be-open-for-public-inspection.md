@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 94 and 95 were repealed, as from 28 February 2002, by section 102(5) Electoral Amendment Act 2002 (2002 No 1).
+- Section 95: repealed, on 28 February 2002, by section 101(5) of the Electoral Amendment Act 2002 (2002 No 1).

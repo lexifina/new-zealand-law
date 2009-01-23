@@ -1,6 +1,6 @@
 # Section 42: Processing of voting papers
 
-- **(1)** As soon as practicable after any voting paper is returned in accordance with section 40, the Returning Officer must deal with it under subsection (2) of this section.
+- **(1)** As soon as practicable after any voting paper is returned in accordance with section 40, the Returning Officer must deal with it under subsection (2).
 
 - **(2)** The Returning Officer must, in a manner that preserves the secrecy of the vote,—
 

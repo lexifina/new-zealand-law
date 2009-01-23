@@ -20,6 +20,6 @@
 
 - **(3)** If a person applies for a copy of a roll and completes the form, the Chief Registrar must supply that copy to that person without charge.
 
-- **(4)** Every person holding a copy of a printed preliminary referendum roll as a result of an application under subsection (2) must return it to the office of the Chief Registrar before 4 pm on the day before the first day of the voting period.
+- **(4)** Every person holding a copy of a printed preliminary referendum roll as a result of an application under subsection (2) must return it to the office of the Chief Registrar before 4 pm on the day before the first day of the voting period.
 
 - **(5)** The right to use a printed preliminary referendum roll conferred by subsection (1) does not include the right to copy the whole or any part of it.

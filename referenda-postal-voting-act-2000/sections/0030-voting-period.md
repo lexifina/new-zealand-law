@@ -2,7 +2,7 @@
 
 - **(1)** The voting period commences at the start of the 21st day before the day appointed under this section for the close of the voting period.
 
-- **(2)** The voting period closes at 7 pm on a Friday to be appointed by the Governor-General by Order in Council.
+- **(2)** The voting period closes at 7 pm on a Friday to be appointed by the Governor-General by Order in Council.
 
 - **(3)** The Governor-General may, from time to time, before the commencement of the voting period, by Order in Council,—
 

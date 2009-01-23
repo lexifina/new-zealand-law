@@ -32,5 +32,4 @@
 
 ## History
 
-- Subsection (2)(b)(ii) was amended, as from 1 January 2002, by section 66 Human Rights Amendment Act 2001 (2001 No 96), by substituting the words spouse, or de facto partner (whether of the same or different sex) for the words or spouse.
-- Subsection (2)(b)(ii) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 26(2)(b)(ii): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
