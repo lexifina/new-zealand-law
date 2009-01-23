@@ -8,10 +8,10 @@
 
   - **(c)** specifies the particulars of the charge; and
 
-  - **(d)** specifies a date (being not less than 20 working days, and not more than 60 working days, after the date on which the notice is received by the practitioner) on which the Tribunal intends to hear the matter.
+  - **(d)** specifies a date (being not less than 20 working days, and not more than 60 working days, after the date on which the notice is received by the practitioner) on which the Tribunal intends to hear the matter.
 
 - **(2)** The appropriate executive officer of the Tribunal must also ensure that the responsible authority and any complainant are promptly given a copy of the notice.
 
-- **(3)** Every notice given to a health practitioner must require the practitioner to notify the Tribunal in writing, not later than on a specified date (being not less than 10 working days after the date on which the notice is received by the practitioner), whether or not he or she wishes to be heard by the Tribunal, either personally or by his or her representative.
+- **(3)** Every notice given to a health practitioner must require the practitioner to notify the Tribunal in writing, not later than on a specified date (being not less than 10 working days after the date on which the notice is received by the practitioner), whether or not he or she wishes to be heard by the Tribunal, either personally or by his or her representative.
 
 - **(4)** If a practitioner fails to notify the Tribunal as required by the notice, the practitioner is entitled to appear and be heard at the hearing only on any conditions as to payment of costs and expenses or otherwise that the Tribunal thinks fit to order.

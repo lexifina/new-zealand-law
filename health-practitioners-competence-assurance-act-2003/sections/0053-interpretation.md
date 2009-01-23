@@ -4,11 +4,11 @@
 
   **health practitioner** means,—
 
-  - **(a)** in the period commencing with the commencement of this section and ending on the day that is 1 year after the date on which this Act receives the Royal assent, a registered health professional within the meaning of section 4 of the Health and Disability Commissioner Act 1994; and
+  - **(a)** in the period commencing with the commencement of this section and ending on the day that is 1 year after the date on which this Act receives the Royal assent, a registered health professional within the meaning of section 4 of the Health and Disability Commissioner Act 1994; and
 
   - **(b)** after that period, a health practitioner as defined in section 5(1)
 
-  **investigation** means any of the following
+  **investigation** means any of the following:
 
   - **(a)** the proceedings of a Royal Commission or a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908:
 
@@ -20,7 +20,7 @@
 
   - **(e)** an inquiry or investigation conducted by the Health and Disability Commissioner:
 
-  - **(f)** an inquiry conducted by the police
+  - **(f)** an inquiry conducted by the Police
 
   **judicial proceeding** means any proceeding that is a judicial proceeding within the meaning of section 108 of the Crimes Act 1961
 
@@ -44,7 +44,7 @@
 
     - **(v)** monitoring the implementation of those recommendations
 
-  **serious offence** means an offence punishable by imprisonment for a term of 2 years or more
+  **serious offence** means an offence punishable by imprisonment for a term of 2 years or more
 
   **sponsor**, in relation to a quality assurance activity, means the person or association of persons on whose initiative and under whose guidance the activity is undertaken, continued, or resumed.
 

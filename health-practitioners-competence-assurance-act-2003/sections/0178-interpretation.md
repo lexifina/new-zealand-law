@@ -6,7 +6,7 @@
 
   **Dental Technicians Board** means the board continued by section 72(1) of the Dental Act 1988
 
-  **former registration Act** means each of the following Acts
+  **former registration Act** means each of the following Acts:
 
   - **(a)** Chiropractors Act 1982:
 

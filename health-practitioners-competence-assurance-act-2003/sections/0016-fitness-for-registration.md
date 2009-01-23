@@ -6,7 +6,7 @@ No applicant for registration may be registered as a health practitioner of a he
 
 - **(b)** he or she does not satisfy the responsible authority that his or her ability to communicate in and comprehend English is sufficient to protect the health and safety of the public; or
 
-- **(c)** he or she has been convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer, and he or she does not satisfy the responsible authority that, having regard to all the circumstances, including the time that has elapsed since the conviction, the offence does not reflect adversely on his or her fitness to practise as a health practitioner of that profession; or
+- **(c)** he or she has been convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer, and he or she does not satisfy the responsible authority that, having regard to all the circumstances, including the time that has elapsed since the conviction, the offence does not reflect adversely on his or her fitness to practise as a health practitioner of that profession; or
 
 - **(d)** the responsible authority is satisfied that the applicant is unable to perform the functions required for the practice of that profession because of some mental or physical condition; or
 

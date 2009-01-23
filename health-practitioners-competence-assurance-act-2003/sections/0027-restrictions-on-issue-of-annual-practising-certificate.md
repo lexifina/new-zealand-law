@@ -8,11 +8,11 @@
 
   - **(c)** the applicant has not satisfactorily completed the requirements of any competence programme that he or she has been ordered by the authority to complete; or
 
-  - **(d)** the applicant has not held an annual practising certificate of a kind sought by the application within the 3 years immediately preceding the date of the application; or
+  - **(d)** the applicant has not held an annual practising certificate of a kind sought by the application within the 3 years immediately preceding the date of the application; or
 
   - **(e)** the applicant is unable to perform the functions required for the applicant's profession because of some mental or physical condition; or
 
-  - **(f)** the applicant has not, within the 3 years immediately preceding the date of application, lawfully practised the profession to which the application relates.
+  - **(f)** the applicant has not, within the 3 years immediately preceding the date of application, lawfully practised the profession to which the application relates.
 
 - **(2)** If this subsection applies to an application, the Registrar must promptly—
 

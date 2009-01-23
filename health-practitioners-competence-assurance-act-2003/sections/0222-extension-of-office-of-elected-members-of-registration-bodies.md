@@ -2,7 +2,7 @@
 
 - **(1)** In this section,—
 
-  **period of transition** means the period that commences on the commencement of this section and ends on the day that is 1 year after the date on which this Act receives the Royal assent
+  **period of transition** means the period that commences on the commencement of this section and ends on the day that is 1 year after the date on which this Act receives the Royal assent
 
   **relevant enactment** means—
 

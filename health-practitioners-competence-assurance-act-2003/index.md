@@ -372,9 +372,9 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying to Health Practitioners Disciplinary Tribunal](schedules/0001-provisions-applying-to-health-practitioners-disciplinary-tribunal.md)
+- [Schedule 1: Provisions applying to Health Practitioners Disciplinary Tribunal](schedules/0001-provisions-applying-to-health-practitioners-disciplinary-tribunal/index.md)
 - [Schedule 2: Bodies continued in existence and appointed as authorities in respect of health professions](schedules/0002-bodies-continued-in-existence-and-appointed-as-authorities-in-respect.md)
-- [Schedule 3: Provisions applying to authorities](schedules/0003-provisions-applying-to-authorities.md)
+- [Schedule 3: Provisions applying to authorities](schedules/0003-provisions-applying-to-authorities/index.md)
 - [Schedule 4: Acts amended](schedules/0004-acts-amended.md)
 - [Schedule 5: Amendments to Accident Insurance Act 1998 for transitional purposes](schedules/0005-amendments-to-accident-insurance-act-1998-for-transitional-purposes.md)
 - [Schedule 6: Regulations amended](schedules/0006-regulations-amended.md)

@@ -6,7 +6,7 @@
 
   - **(b)** is subject to any conditions that the authority specifies.
 
-- **(2)** The authority may at any time authorise the extension of an issued interim certificate by a further period stated in the certificate that may not be longer than 12 months after the date on which the interim certificate was originally issued.
+- **(2)** The authority may at any time authorise the extension of an issued interim certificate by a further period stated in the certificate that may not be longer than 12 months after the date on which the interim certificate was originally issued.
 
 - **(3)** The interim practising certificate is cancelled if, at any time during the currency of an interim practising certificate,—
 

@@ -8,7 +8,7 @@
 
 - **(2)** No person may in any report or account of a hearing of the Tribunal publish the name of the complainant or any particulars likely to lead to the identification of the complainant unless—
 
-  - **(a)** the complainant is 16 years or older; and
+  - **(a)** the complainant is 16 years or older; and
 
   - **(b)** the Tribunal makes an order permitting the publication.
 

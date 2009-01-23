@@ -24,9 +24,9 @@
 
   - **(c)** a summary of the proceedings in which the order was made.
 
-- **(4)** Subsections (2) and (3) apply subject to and
+- **(4)** Subsections (2) and (3) apply subject to—
 
-  - **(a)** any order of the Tribunal under section 95;
+  - **(a)** any order of the Tribunal under section 95; and
 
   - **(b)** any order of the court.
 

@@ -4,51 +4,47 @@
 
 ### Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35)
 
-So much of the Schedule as relates to the Dental Act 1988 and the Pharmacy Act 1970.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Chiropractors Act 1982 (1982 No 32)
 
 ### Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)
 
-So much of Schedule 1 as relates to the Optometrists and Dispensing Opticians Act 1976 and the Pharmacy Act 1970.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Dental Act 1988 (1988 No 150)
 
 ### District Courts Amendment Act 1998 (1998 No 76)
 
-So much of the Schedule as relates to the Physiotherapy Amendment Act 1953.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Dietitians Act 1950 (1950 No 44)
 
 ### Education Amendment Act 1990 (1990 No 60)
 
-So much of Schedule 2 as relates to the Psychologists Act 1981.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Fees and Travelling Allowances Act 1951 (1951 No 79)
 
-So much of Schedule 1 as relates to the Dental Council of New Zealand, the Occupational Therapy Board, and the Physiotherapy Board.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Health and Disability Services (Safety) Act 2001 (2001 No 93)
 
-Section 58(2)(a).
-So much of Schedule 2 as relates to the Chiropractors Act 1982, the Dental Act 1988, the Dietitians Act 1950, the Medical Practitioners Act 1995, paragraph (b) of the definition of *pharmacist* in section 2(1) of the Misuse of Drugs Act 1975, the Nurses Act 1977, the Occupational Therapy Act 1949, the Physiotherapy Act 1949, and the Psychologists Act 1981.
-So much of Schedule 3 as relates to the Dietitians Regulations 1987, the Medical Laboratory Technologists Regulations 1989, the Medical Radiation Technologists Regulations 1995, and the Pharmacy Regulations 1975.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Health Sector (Transfers) Act 1993 (1993 No 23)
 
-Section 31 and the heading above that section.
-So much of Schedule 4 as relates to the Chiropractors Act 1982, the Dental Act 1988, the Dietitians Act 1950, the Nurses Act 1977, the Optometrists and Dispensing Opticians Act 1976, the Pharmacy Act 1970, the Physiotherapy Act 1949, the Psychologists Act 1981, and the Physiotherapy Amendment Act 1953.
-So much of Schedule 4 as relates to section 30(2)(h) of the Tuberculosis Act 1948.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Human Rights Amendment Act 2001 (2001 No 96)
 
-So much of Schedule 2 as relates to the Dental Act 1988.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
-So much of Schedule 6 as relates to the Medical Practitioners Act 1995.
+*Amendment(s) incorporated in the Act(s).*
 
-### Medical Auxiliaries Act 1966
+### Medical Auxiliaries Act 1966 (1966 No 42)
 
 ### Medical Practitioners Act 1995 (1995 No 95 )
 
@@ -68,16 +64,16 @@ So much of Schedule 6 as relates to the Medical Practitioners Act 1995.
 
 ### Public Audit Act 2001 (2001 No 10)
 
-So much of Schedule 4 as relates to the Nurses Act 1977.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Public Bodies Contracts Act 1959 (1959 No 98)
 
-So much of Part 2 of Schedule 1 as relates to the Dental Technicians Board, the Dental Council of New Zealand, the Medical Council of New Zealand, and the Nursing Council of New Zealand.
+*Amendment(s) incorporated in the Act(s).*
 
 ### Public Finance Act 1989 (1989 No 44)
 
-So much of Schedule 1 as relates to the Pharmacy Act 1970.
+*Amendment(s) incorporated in the Act(s).*
 
 ### State Sector Act 1988 (1988 No 20)
 
-So much of Schedule 5 as relates to the Psychologists Act 1981.
+*Amendment(s) incorporated in the Act(s).*

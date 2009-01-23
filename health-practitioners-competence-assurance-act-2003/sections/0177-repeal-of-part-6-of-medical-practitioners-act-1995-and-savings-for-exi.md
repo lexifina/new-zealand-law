@@ -1,6 +1,6 @@
 # Section 177: Repeal of Part 6 of Medical Practitioners Act 1995 and savings for existing quality assurance notices
 
-- **(1)** Section 3(2)(f), Part 6, and section 142(1)(b) of the Medical Practitioners Act 1995 are repealed.
+- **(1)** *Amendment(s) incorporated in the Act(s).*
 
 - **(2)** Despite subsection (1), every notice under section 68 of the Medical Practitioners Act 1995 that is in force immediately before the commencement of this section continues in force, and may be revoked, as if this Act had not been enacted.
 

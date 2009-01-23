@@ -24,4 +24,4 @@
 
   - **(b)** all administrative steps are taken to give effect to the order.
 
-- **(4)** An order made under subsection (1) takes effect on a date stated in the order, which, if the order is sent to the health practitioner by post, may not be earlier than 4 days after it is posted.
+- **(4)** An order made under subsection (1) takes effect on a date stated in the order, which, if the order is sent to the health practitioner by post, may not be earlier than 4 days after it is posted.

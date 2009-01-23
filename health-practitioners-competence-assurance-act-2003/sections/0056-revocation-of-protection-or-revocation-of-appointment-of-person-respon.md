@@ -10,7 +10,7 @@
 
   - **(a)** the person has failed to comply with section 58; or
 
-  - **(b)** each of the reports provided by the person under section 58 in the previous 2 years has, in the Minister's opinion, been unsatisfactory, taking into account the subject matter of the quality assurance activity; or
+  - **(b)** each of the reports provided by the person under section 58 in the previous 2 years has, in the Minister's opinion, been unsatisfactory, taking into account the subject matter of the quality assurance activity; or
 
   - **(c)** the progress of the quality assurance activity has, in the Minister's opinion, been unsatisfactory, taking into account the subject matter of the activity.
 

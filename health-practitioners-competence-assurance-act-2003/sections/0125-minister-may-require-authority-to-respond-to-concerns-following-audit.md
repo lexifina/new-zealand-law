@@ -1,6 +1,6 @@
 # Section 125: Minister may require authority to respond to concerns following audit
 
-- **(1)** If, after consideration of an auditor's report completed under section 124 about an authority, the Minister has concerns about any of the authority's policies or practices, the Minister may, by written notice to the authority,
+- **(1)** If, after consideration of an auditor's report completed under section 124 about an authority, the Minister has concerns about any of the authority's policies or practices, the Minister may, by written notice to the authority,—
 
   - **(a)** set out the concerns and the reasons for them; and
 

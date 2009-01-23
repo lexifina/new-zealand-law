@@ -10,7 +10,7 @@
 
     - **(ii)** the name and address of the medical practitioner who is to conduct the examination or test; and
 
-    - **(iii)** a date by which the examination or test is to be conducted, being a date that is not less than 5 working days after the date on which the notice is given to the health practitioner, to submit himself or herself for examination or testing; and
+    - **(iii)** a date by which the examination or test is to be conducted, being a date that is not less than 5 working days after the date on which the notice is given to the health practitioner, to submit himself or herself for examination or testing; and
 
   - **(b)** be signed by the Registrar.
 

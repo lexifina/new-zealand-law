@@ -1,10 +1,10 @@
 # Section 80: Recommendations and determinations of professional conduct committee
 
-- **(1)** Within 14 working days after completing its investigation into a matter concerning a health practitioner, the committee must make—
+- **(1)** Within 14 working days after completing its investigation into a matter concerning a health practitioner, the committee must make—
 
   - **(a)** 1 or more of the recommendations specified in subsection (2); or
 
-  - **(b)** 1 of the determinations specified in subsection (3); or
+  - **(b)** one of the determinations specified in subsection (3); or
 
   - **(c)** both.
 
@@ -16,7 +16,7 @@
 
   - **(c)** that the authority review the practitioner's scope of practice:
 
-  - **(d)** that the authority refer the subject matter of the investigation to the police:
+  - **(d)** that the authority refer the subject matter of the investigation to the Police:
 
   - **(e)** that the authority counsel the practitioner.
 

@@ -1,6 +1,6 @@
 # Section 12: Qualifications must be prescribed
 
-- **(1)** Each authority must, by notice published in the *Gazette*, prescribe the qualification or qualifications for every scope of practice that the authority describes under section 11.
+- **(1)** Each authority must, by notice published in the *Gazette*, prescribe the qualification or qualifications for every scope of practice that the authority describes under section 11.
 
 - **(2)** In prescribing qualifications under subsection (1), an authority may designate 1 or more of the following as qualifications for any scope of practice that the authority describes under section 11:
 

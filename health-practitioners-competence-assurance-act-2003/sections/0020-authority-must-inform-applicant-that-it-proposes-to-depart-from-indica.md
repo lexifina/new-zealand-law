@@ -6,7 +6,7 @@
 
 - **(3)** If, in assessing an application under section 17, the authority proposes to decline the application, the authority must inform the applicant in writing why the authority proposes to decline the application.
 
-- **(4)** When the authority informs an applicant under subsection 2(2) or subsection (3), the authority must also give the applicant—
+- **(4)** When the authority informs an applicant under subsection (2) or subsection (3), the authority must also give the applicant—
 
   - **(a)** a copy of any information on which the authority relies in proposing to authorise a different scope of practice or to decline the application; and
 

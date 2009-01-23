@@ -4,9 +4,9 @@
 
   - **(a)** order that the registration of the health practitioner be cancelled:
 
-  - **(b)** order that the registration of the health practitioner be suspended for a period not exceeding 3 years:
+  - **(b)** order that the registration of the health practitioner be suspended for a period not exceeding 3 years:
 
-  - **(c)** order that the health practitioner may, after commencing practice following the date of the order, for a period not exceeding 3 years, practise his or her profession only in accordance with any conditions as to employment, supervision, or otherwise that are specified in the order:
+  - **(c)** order that the health practitioner may, after commencing practice following the date of the order, for a period not exceeding 3 years, practise his or her profession only in accordance with any conditions as to employment, supervision, or otherwise that are specified in the order:
 
   - **(d)** order that the health practitioner be censured:
 

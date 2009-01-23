@@ -8,10 +8,10 @@
 
   - **(a)** the person is a natural person who, in the opinion of the Minister, is sufficiently independent of the health practitioners whose services are to be assessed or evaluated through the quality assurance activity; and
 
-  - **(b)** the person has not been convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; and
+  - **(b)** the person has not been convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; and
 
   - **(c)** the person has not been adjudged bankrupt under the Insolvency Act 2006.
 
 ## History
 
-- Section 55(3)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 55(3)(c): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

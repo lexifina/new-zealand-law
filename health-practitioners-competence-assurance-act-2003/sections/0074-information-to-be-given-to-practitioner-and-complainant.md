@@ -1,6 +1,6 @@
 # Section 74: Information to be given to practitioner and complainant
 
-- **(1)** Within 14 working days after a matter concerning a health practitioner is referred to a professional conduct committee, the authority must ensure—
+- **(1)** Within 14 working days after a matter concerning a health practitioner is referred to a professional conduct committee, the authority must ensure—
 
   - **(a)** that the health practitioner is given written notice of—
 

@@ -2,7 +2,7 @@
 
 - **(1)** The members of the Tribunal are—
 
-  - **(a)** a chairperson and 1 or more deputy chairpersons, each of whom must be a barrister or solicitor of the High Court of not less than 7 years' practice, whether or not he or she holds or has held judicial office; and
+  - **(a)** a chairperson and 1 or more deputy chairpersons, each of whom must be a barrister or solicitor of the High Court of not less than 7 years' practice, whether or not he or she holds or has held judicial office; and
 
   - **(b)** the members of the panel maintained by the Minister under section 87.
 

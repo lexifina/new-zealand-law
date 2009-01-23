@@ -1,6 +1,6 @@
 # Section 152: Registrar must carry out authority's decisions and comply with directions of authority and Tribunal
 
-- **(1)** Every Registrar must make the appropriate entry in the register if
+- **(1)** Every Registrar must make the appropriate entry in the register if—
 
   - **(a)** the authority—
 

@@ -41,7 +41,7 @@
 
   - **(d)** enable the Minister to confer protection on quality assurance activities conducted to improve the practices or competence of health practitioners and so protect the confidentiality of information that becomes known solely as a result of those activities and give those engaged in those activities immunity from civil liability.
 
-- **(4)** Part 4 provides for the establishment by each authority of professional conduct committees to investigate. complaints referred to the authority by the Health and Disability Commissioner.
+- **(4)** Part 4 provides for the establishment by each authority of professional conduct committees to investigate complaints referred to the authority by the Health and Disability Commissioner.
   Professional conduct committees are also required to investigate the circumstances of certain offences committed by health practitioners.
   The Part also establishes a single tribunal, called the Health Practitioners Disciplinary Tribunal, to hear and determine charges brought against practitioners by the Director of Proceedings or by a professional conduct committee.
 
@@ -72,6 +72,6 @@
 
   - **(e)** require authorities to maintain public registers of health practitioners.
 
-- **(7)** Part 7 contains (in subpart 1) miscellaneous provisions, including provisions of general application (such as, for example, a provision on the way notice is to be given under the Act), consequential amendments, repeals, savings, and (in subpart 2) transitional provisions, including provisions for the continued recognition of the registration of health practitioners who were, immediately before the expiry of 1 year beginning on the date on which this Act received the Royal assent, registered under a health-registration statute.
+- **(7)** Part 7 contains (in subpart 1) miscellaneous provisions, including provisions of general application (such as, for example, a provision on the way notice is to be given under the Act), consequential amendments, repeals, savings, and (in subpart 2) transitional provisions, including provisions for the continued recognition of the registration of health practitioners who were, immediately before the expiry of 1 year beginning on the date on which this Act received the Royal assent, registered under a health-registration statute.
 
 - **(8)** This section is only a guide to the general scheme of this Act.

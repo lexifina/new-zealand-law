@@ -12,7 +12,7 @@
 
 - **(4)** The name of a person must be removed from the panel if—
 
-  - **(a)** the person is convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; or
+  - **(a)** the person is convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; or
 
   - **(b)** the person dies or is, under the Insolvency Act 2006, adjudged bankrupt; or
 
@@ -20,7 +20,7 @@
 
   - **(d)** the person becomes a member of an authority; or
 
-  - **(e)** a period of 5 years has elapsed since the date on which the Minister last approved the entry of the person's name; or
+  - **(e)** a period of 5 years has elapsed since the date on which the Minister last approved the entry of the person's name; or
 
   - **(f)** the person requests by writing addressed to the Minister that his or her name be removed.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 87(4)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 87(4)(b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
