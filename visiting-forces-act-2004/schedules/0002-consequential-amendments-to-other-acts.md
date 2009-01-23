@@ -212,8 +212,6 @@ Repeal section 34 and substitute:
 
 ### Coroners Act 1988 (1988 No 111)
 
-> Coroners Act 1988: this item was repealed, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
-
 ### Crown Proceedings Act 1950 (1950 No 54)
 
 Repeal section 10.
@@ -303,3 +301,5 @@ Repeal section 11(1)(b) and substitute:
 Add to section 11:
 
 - **(4)** Terms used in subsection (1)(b) and defined in section 4 of the Visiting Forces Act 2004 have the same meanings as in that section.
+
+> Schedule 2 *Coroners Act 1988*: repealed, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

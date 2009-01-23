@@ -44,7 +44,7 @@
 
     - **(ii)** New Zealand and the sending State have mutually determined, under an agreement between them, that the person is not to be regarded as a member of a visiting force
 
-  **Registrar** has the same meaning as in section 2 of the Births, Deaths, and Marriages Registration Act 1995
+  **Registrar** has the same meaning as in section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
   **sending State**, in relation to a visiting force, means the State to which the visiting force belongs
 
@@ -69,3 +69,7 @@
   **visiting force** means any part of the armed forces of another State that has been granted a right of entry into or passage through or over New Zealand.
 
 - **(2)** For the purpose of subsection (1), regulations made under section 23 may set out the text of any status of forces agreement entered into between New Zealand and a sending State, but the fact that a status of forces agreement is not set out in regulations made under that section does not affect its validity as an applicable agreement under this Act.
+
+## History
+
+- Section 4(1) *Registrar*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

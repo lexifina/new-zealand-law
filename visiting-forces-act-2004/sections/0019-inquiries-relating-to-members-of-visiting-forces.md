@@ -17,11 +17,11 @@
 
 - **(4)** When a direction referred to in subsection (3) takes effect, the following apply:
 
-  - **(a)** the provisions of the Births, Deaths, and Marriages Registration Act 1995, other than section 42(2)(a) (which requires the notification of a Registrar before a body is removed from New Zealand):
+  - **(a)** the provisions of the Births, Deaths, Marriages, and Relationships Registration Act 1995, other than section 42(2)(a) (which requires the notification of a Registrar before a body is removed from New Zealand):
 
   - **(b)** the provisions of the Coroners Act 2006, except section 25 (which relates to viewing, touching, or remaining with or near the body).
 
-- **(5)** The Births, Deaths, and Marriages Registration Act 1995 applies in relation to a death to which subsection (1) applies only to the extent provided in subsection (4)(a).
+- **(5)** The Births, Deaths, Marriages, and Relationships Registration Act 1995 applies in relation to a death to which subsection (1) applies only to the extent provided in subsection (4)(a).
 
 - **(6)** If a death has been reported to a coroner under section 15(2)(a) or section 16(2)(b) of the Coroners Act 2006 and the coroner is informed that a member of a visiting force, a member of its civilian component, or a dependant has been or may be charged with an offence against the service law of the sending State relating to the death or its circumstances, then, unless the Attorney-General otherwise directs, the following provisions apply:
 
@@ -39,10 +39,13 @@
 
 ## History
 
-- The heading to section 19 was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting Inquiries for Inquests.
-- Subsection (1) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting section 15(2)(a) or section 16(2)(b) of the Coroners Act 2006 for section 5 of the Coroners Act 1988.
-- Subsection (1)(a) and (b) was substituted, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
-- Subsection (4)(b) was substituted, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
-- Subsection (6) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting section 15(2)(a) or section 16(2)(b) of the Coroners Act 2006 for section 5 of the Coroners Act 1988.
-- Subsection (6)(a) was substituted, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38).
-- Subsection (6)(b) was amended, as from 1 July 2007, by section 146 Coroners Act 2006 (2006 No 38) by substituting inquiry for inquest in both places it occurs.
+- Section 19 heading: amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(1): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(1)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(1)(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(4)(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(4)(b): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(5): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 19(6): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(6)(a): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 19(6)(b): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
