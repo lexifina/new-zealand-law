@@ -1,3 +1,7 @@
 # Section 41: Medical certificate or coroner's order to be obtained before body disposed of
 
-No person shall dispose of a body, or cause or permit a body to be disposed of, unless the person in charge of the disposal has obtained a doctor's certificate or coroner's order.
+*[repealed]*
+
+## History
+
+- Section 41: repealed, on 24 January 2009, by section 18 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

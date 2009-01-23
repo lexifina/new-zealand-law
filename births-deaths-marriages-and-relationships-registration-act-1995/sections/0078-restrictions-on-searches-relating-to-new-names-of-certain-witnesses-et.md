@@ -20,13 +20,42 @@
 
   - **(c)** On any other special ground.
 
-- **(4)** Notwithstanding anything in this section, the Registrar-General may, with the written approval of the Commissioner of Police, notify any Government agency that has an interest in ensuring that people do not have more than one identity of—
+- **(4)** The Registrar-General may notify a government agency that has an interest in ensuring that people do not have more than 1 identity of the fact that section 65 applies to a person and provide details about the person, such as the person's date of birth, former name, and new name, to the agency.
 
-  - **(a)** The fact that section 65 applies, or has at any time applied, to any person; and
+- **(5)** However, the Registrar-General may do so only if he or she has the written approval of—
 
-  - **(b)** The person's former and new name.
+  - **(a)** the Commissioner of Police, in the case of a new identity created as the result of a request made under section 65(1)(a); or
+
+  - **(b)** the Director of Security, in the case of a new identity created as the result of a request made under section 65(1)(b).
+
+- **(6)** Subsections (7) and (8) apply if a person requests, under this Act, birth information, death information, marriage information, civil union information, or name change information of a person for whom a new identity has been created.
+
+- **(7)** The Registrar-General must, as soon as practicable,—
+
+  - **(a)** cause the person who has the new identity to be notified that the information has been requested, if the Registrar-General has the person's latest contact details; and
+
+  - **(b)** also notify—
+
+    - **(i)** the Commissioner of Police, if the new identity was created as a result of a request under section 65(1)(a); or
+
+    - **(ii)** the Director of Security, if the new identity was created as a result of a request under section 65(1)(b).
+
+- **(8)** The Registrar-General may also inform the person who has the new identity and the Commissioner of Police or the Director of Security (whichever is notified under subsection (7)) of the following information:
+
+  - **(a)** the date and time of the request:
+
+  - **(b)** the name, address, and contact details (if known) of the person who made the request:
+
+  - **(c)** the information requested:
+
+  - **(d)** the information (if any) provided to the person as a result of the request.
 
 ## History
 
 - Subsection (3)(b) was amended, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102) by inserting the words or civil union after the word marriage.
+- Section 78(4): substituted, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (4)(a) was substituted, as from 28 July 1997, by section 6 Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 78(5): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(6): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(7): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78(8): added, on 24 January 2009, by section 28 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

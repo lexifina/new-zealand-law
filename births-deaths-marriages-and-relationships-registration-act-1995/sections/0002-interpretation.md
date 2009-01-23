@@ -58,7 +58,7 @@ and, in relation to any person, means a birth certificate containing registered 
 
   - **(ii)** A person (other than the Registrar-General or a Registrar) who has the function of managing, on behalf of the Registrar-General, information recorded under this Act or a former Act:
 
-**Coroner's order**, in relation to a body, means an authorisation by a coroner for the release of the body
+**coroner's authorisation**, in relation to a body, means an authorisation by a coroner under section 42 of the Coroners Act 2006 for the release of the body
 
 **Dead foetus** means a foetus that, whether or not the umbilical cord had been severed or the placenta had detached, at no time after issuing completely from its mother breathed or showed any other sign of life (such as beating of the heart, pulsation of the umbilical cord, or definite movement of the voluntary muscles)
 
@@ -78,6 +78,8 @@ and, in relation to any person, means a death certificate containing registered 
 
 **Deputy Registrar-General** means a Deputy Registrar-General appointed under section 80(1) of this Act
 
+**Director of Security** means the Director of Security holding office under the New Zealand Security Intelligence Service Act 1969
+
 **Disposal**, includes burial and cremation; and **to dispose of** has a corresponding meaning
 
 **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
@@ -86,21 +88,17 @@ and, in relation to any person, means a death certificate containing registered 
 
 > doctor: this definition was substituted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-**Doctor's certificate**, in relation to a death or a body, means a medical certificate referred to in section 37(1) of this Act relating to the cause of death or, as the case may require, the cause of death of the person whose body it is
+**doctor's certificate**, in relation to a death or a body, means a doctor's certificate referred to in sections 46B and 46C of the Burial and Cremation Act 1964 relating to the cause of death or, as the case may be, the cause of death of the person whose body it is
 
 **Document** means a document in any form; and includes any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced; and **documentary** has a corresponding meaning
 
 **Family Court** means the division of a District Court known, in accordance with section 4 of the Family Courts Act 1980, as a Family Court
 
+**foreign registration authority** means an authority constituted in a State outside New Zealand that has the function of recording information relating to name changes or deaths within that State
+
 **Former Act** means the Births and Deaths Registration Act 1951 or the Marriage Act 1955 or any Act relating to the registration of births and deaths or marriages that was repealed before the 1st day of September 1995
 
-**give a doctor's certificate**, in relation to a person's death, means complete and sign a doctor's certificate, and give it to the person having charge of the person's body
-
-> give a doctor's certificate: this definition was inserted, as from 15 November 2000, by section 3(1) Births, Deaths, and Marriages Registration Amendment Act 2000 (2000 No 54).
-
 **Former Adoption Act** means the Infants Act 1908 or the Maori Land Act 1931 or the Maori Affairs Act 1953 or any Act relating to the adoption of children that was repealed before the 1st day of September 1995
-
-**Funeral director** means a person whose business is or includes disposing of bodies
 
 **Hospital** means a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001
 
@@ -132,29 +130,51 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 **Miscarriage** means the issue from its mother, before the 21st week of pregnancy, of a dead foetus weighing less than 400g
 
+**name change certificate** means—
+
+- **(a)** a document—
+
+  - **(i)** issued by, and signed or sealed by, or stamped with the seal of, a Registrar; and
+
+  - **(ii)** containing registered name change information; and
+
+- **(b)** in relation to a person, a document within the meaning of paragraph (a) that contains registered name change information relating to each of the person's name changes
+
+**name change information** means information relating to a name change; and, in relation to any name change, means information relating to that name change
+
 **New Zealand** includes the Ross Dependency
 
 **Occupier**, in relation to any premises, means the person for the time being in charge of them
 
 **Prescribed fee** includes a fee calculated or ascertained in accordance with regulations made under this Act
 
-**To record** includes to cause to be recorded
+**Privacy Commissioner** means the Privacy Commissioner holding that office under section 12 of the Privacy Act 1993
 
-**Register**,—
+**record** includes to cause to be recorded
 
-- **(a)** In relation to an adoption, or a birth, death, marriage, or civil union, means recording by a Registrar (in a manner authorised by the Registrar-General) of information relating to it under this Act, or a former Act or former Adoption Act; and
-
-- **(b)** In relation to any information, means recording that information (in a manner authorised by the Registrar-General) under this Act, or a former Act or former Adoption Act;—
-
-and **to register** and **registered** have corresponding meanings
-
-> Register: paragraph (a) of this definition was amended, as from 26 April 2005, by section 38(3) Civil Union Act 2004 (2004 No 102) by substituting marriage, or civil union for or marriage.
+**register** means that a Registrar records (in a manner authorised by the Registrar-General) information under this Act, a former Act, or a former Adoption Act
 
 **Registrar** means a person for the time being holding office under section 81(1) of this Act; and includes the Registrar-General and every Deputy Registrar-General
 
 **Registrar-General** means the Registrar-General appointed under section 79(1) of this Act and includes every Deputy Registrar-General
 
 **Service marriage** has the meaning given to it by section 2 of the Marriage Act 1955
+
+**source document** means a document (other than a register) that—
+
+- **(a)** contains information recorded under this Act or a former Act; and
+
+- **(b)** is accessible by the Registrar-General or a Registrar; and
+
+- **(c)** is under the control of—
+
+  - **(i)** the Registrar-General or a Registrar; or
+
+  - **(ii)** a person (other than the Registrar-General or a Registrar) who has the function of managing, on behalf of the Registrar-General, information recorded under this Act or a former Act; or
+
+  - **(iii)** the Chief Archivist
+
+**standard form** means the relevant form issued by the Registrar-General under section 87B
 
 **Still-birth** means the issue from its mother of a still-born child
 
@@ -168,6 +188,22 @@ and **to register** and **registered** have corresponding meanings
 
 **Working day**, in relation to the office of the Registrar-General or a Registrar, means any day of the week on which the office is open for business; but does not include a Saturday.
 
-> Section 2 *Coroner's order*: amended , on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+## History
 
-> Section 2 *Coroner's order*: amended , on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 2 *coroner's authorisation*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *coroner’s order*: repealed, on 24 January 2009, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *Coroner's order*: amended , on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 2 *Coroner's order*: amended , on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 2 *Director of Security*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *doctor's certificate*: substituted, on 24 January 2009, by section 7(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *foreign registration authority*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *funeral director*: repealed, on 24 January 2009, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *give a doctor’s certificate*: repealed, on 24 January 2009, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *name change certificate*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *name change information*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *Privacy Commissioner*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *record*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *register*: substituted, on 24 January 2009, by section 7(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *source document*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *standard form*: inserted, on 24 January 2009, by section 7(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 *to record*: repealed, on 24 January 2009, by section 7(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

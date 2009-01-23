@@ -22,4 +22,10 @@
 
   - **(b)** If so, ensure that there is recorded, with but not as part of that information, the fact that a death certificate issued outside New Zealand has been deposited but the recording of that fact shall note that the death certificate has not been authenticated.
 
+- **(6A)** Sections 74 and 75 apply to information provided by the Registrar under subsection (5).
+
 - **(7)** Nothing in this section limits or affects the provisions of sections 48(3)(b) and 50 of this Act.
+
+## History
+
+- Section 52(6A): inserted, on 24 January 2009, by section 19 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

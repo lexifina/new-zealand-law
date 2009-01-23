@@ -1,0 +1,23 @@
+# Section 21: Definitions for sections 21A and 21B
+
+In sections 21A and 21B,—
+
+**eligible person** means a person—
+
+- **(a)** whose birth is registered; or
+
+- **(b)** who is a New Zealand citizen or is entitled, under the Immigration Act 1987, to be in New Zealand indefinitely
+
+**guardian** means—
+
+- **(a)** the guardians of a person; or
+
+- **(b)** if any guardians are unavailable, the other guardian or guardians; or
+
+- **(c)** if, on the application of 1 guardian, the Family Court has consented to a change in the person’s names, that guardian; or
+
+- **(d)** if all guardians are unavailable, the chief executive of the department for the time being responsible for the administration of the Children, Young Persons, and Their Families Act 1989.
+
+## History
+
+- Section 21: substituted, on 24 January 2009, by section 13 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

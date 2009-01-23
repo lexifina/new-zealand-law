@@ -40,18 +40,32 @@
 
     - **(iii)** Negligently does any act referred to in paragraph (c) of this subsection.
 
-- **(2)** Every person who commits an offence against subsection (1)(a) or subsection (1)(b) or subsection (1)(c) of this section shall be liable on conviction to imprisonment for a term not exceeding 2 years.
+  - **(g)** makes a written or oral statement, knowing that it is false or being reckless as to whether it is false, for the purpose of obtaining a source document, or a copy of a source document, or information recorded under this Act:
 
-- **(3)** Every person who commits an offence against this Act (other than an offence against subsection (1)(a) or subsection (1)(b) of this section) shall be liable, on summary conviction, to a fine not exceeding—
+  - **(h)** for a purpose contemplated by this Act, provides any means of identification knowing that it is false or having reason to suspect that it has been forged or falsified.
 
-  - **(a)** $2,000, in the case of a contravention of or failure to comply with section 42 of this Act:
+- **(2)** Every person who commits an offence against subsection (1)(a) or subsection (1)(b) or subsection (1)(c) of this section shall be liable on conviction on indictment to imprisonment for a term not exceeding 5 years.
 
-  - **(b)** $1,000, in the case of a contravention of or failure to comply with section 41 of this Act:
+- **(2A)** A person who commits an offence against subsection (1)(g) or (h) is liable, on summary conviction, to a term of imprisonment not exceeding 3 months or a fine not exceeding $10,000, or both.
 
-  - **(c)** $500, in the case of—
+- **(3)** A person who commits any other offence against this Act is liable, on summary conviction, to a fine not exceeding—
 
-    - **(i)** A contravention of or failure to comply with any provision of this Act other than section 41 or section 42; or
+  - **(a)** $50,000 for a contravention of or failure to comply with section 78F(7) or 78I:
 
-    - **(ii)** An offence against any of paragraphs (d) to (f) of subsection (1) of this section.
+  - **(b)** $10,000 for a contravention of or failure to comply with section 42:
+
+  - **(c)** $1,000 for—
+
+    - **(i)** a contravention of or failure to comply with a provision of this Act other than section 42, 78F(7), or 78I; or
+
+    - **(ii)** an offence against any of subsection (1)(d) to (f).
 
 - **(4)** Nothing in this section derogates from section 150 of the Crimes Act 1961.
+
+## History
+
+- Section 89(1)(g): added, on 24 January 2009, by section 39(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(1)(h): added, on 24 January 2009, by section 39(1) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(2): amended, on 24 January 2009, by section 39(2) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(2A): inserted, on 24 January 2009, by section 39(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 89(3): substituted, on 24 January 2009, by section 39(3) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

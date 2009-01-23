@@ -14,6 +14,10 @@ Forthwith after the making of an adoption order under the Adoption Act 1955, the
 
 - **(f)** The name of the Court:
 
-- **(g)** Those matters required by the form prescribed for the purposes of section 11 of this Act (which relates to the notification of births) that would have been appropriate if the adopted person had been born to the adoptive parent or parents:
+- **(g)** Those matters required by the standard form for the purposes of section 11 of this Act (which relates to the notification of births) that would have been appropriate if the adopted person had been born to the adoptive parent or parents:
 
 - **(h)** Any other matters prescribed.
+
+## History
+
+- Section 23(g): amended, on 24 January 2009, by section 46 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

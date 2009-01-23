@@ -1,13 +1,13 @@
 # Section 62: Recording new names in relation to marriages
 
-- **(1)** Any party to a marriage who, during the subsistence of the marriage,—
+- **(1)** Subsection (2) applies if, during the course of a marriage, a party to the marriage changes his or her name and the change is recorded in the person's birth information or name change information.
 
-  - **(a)** Has under section 21(5) of this Act had new names included in the information relating to the person's birth recorded under this Act or a former Act; or
+- **(2)** The person who has changed his or her name (or if the person has died, the other party to the marriage) may request the Registrar-General to include the new name or change of name in his or her marriage information.
 
-  - **(b)** Has under section 17A of the Births and Deaths Registration Act 1951 or an equivalent provision of a former Act had a change of name registered,—
+- **(3)** A request under subsection (2) may be made when the statutory declaration, deed poll, or copy of the deed poll concerned is deposited under section 21A.
 
-  (or, if any such person has died, the other party to the marriage) may request the Registrar-General to include the new names or change of name as part of the information recorded under this Act or a former Act relating to the marriage.
+- **(4)** The Registrar-General must include the new name or change of name as requested, if the request is accompanied by the prescribed fee (if any).
 
-- **(2)** A request under subsection (1) of this section made in respect of the recording of new names under section 21 of this Act may be made when the statutory declaration, deed poll, or copy deed poll concerned is deposited under subsection (3) of that section.
+## History
 
-- **(3)** Where a request under subsection (1) of this section is accompanied by the prescribed fee, the Registrar-General shall include the new names or change of name accordingly.
+- Section 62: substituted, on 24 January 2009, by section 20 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

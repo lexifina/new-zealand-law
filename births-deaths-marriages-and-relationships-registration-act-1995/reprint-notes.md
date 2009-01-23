@@ -1,4 +1,4 @@
-# Births, Deaths, and Marriages Registration Act 1995: reprint notes
+# Births, Deaths, Marriages, and Relationships Registration Act 1995: reprint notes
 
 ### Contents
 
@@ -12,8 +12,8 @@
 
 ### 1: General
 
-This is an eprint of the Births, Deaths, and Marriages Registration Act 1995.
-It incorporates all the amendments to the Act as at 1 November 2008.
+This is an eprint of the Births, Deaths, Marriages, and Relationships Registration Act 1995.
+It incorporates all the amendments to the Act as at 24 January 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,6 +25,8 @@ For more information about officialisation, please see Making online legislation
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Policing Act 2008 (2008 No 72): section 130(1)
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
