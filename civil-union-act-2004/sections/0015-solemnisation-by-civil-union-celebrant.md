@@ -14,4 +14,8 @@
 
   - **(b)** acknowledges that they are freely joining in a civil union with each other.
 
-- **(3)** The celebrant must, under section 62B of the Births, Deaths, and Marriages Registration Act 1995, take all reasonable steps to ensure that the civil union is registered under that Act.
+- **(3)** The celebrant must, under section 62B of the Births, Deaths, Marriages, and Relationships Registration Act 1995, take all reasonable steps to ensure that the civil union is registered under that Act.
+
+## History
+
+- Section 15(3): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
