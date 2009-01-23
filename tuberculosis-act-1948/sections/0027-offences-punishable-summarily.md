@@ -4,4 +4,4 @@ All proceedings in respect of offences against this Act or against any regulatio
 
 ## History
 
-- The Summary Proceedings Act 1957, being the corresponding enactment in force, was substituted for the repealed Justices of the Peace Act 1927.
+- Section 27: amended, on 1 April 1958, pursuant to section 214(1) of the Summary Proceedings Act 1957 (1957 No 87).

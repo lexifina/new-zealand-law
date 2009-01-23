@@ -4,45 +4,44 @@
 
 - **(2)** Without limiting the general power hereinbefore conferred, it is hereby declared that regulations may be made under this section for all or any of the following purposes:
 
-  - **(a)** Regulating the establishment, management, equipment, maintenance, and inspection of institutions and tuberculosis clinics for the purposes of this Act:
+  - **(a)** regulating the establishment, management, equipment, maintenance, and inspection of institutions and tuberculosis clinics for the purposes of this Act:
 
-  - **(b)** Regulating and prescribing the appointment, qualifications, and duties of tuberculosis officers:
+  - **(b)** regulating and prescribing the appointment, qualifications, and duties of tuberculosis officers:
 
-  - **(c)** Regulating the classification of persons suffering from tuberculosis:
+  - **(c)** regulating the classification of persons suffering from tuberculosis:
 
-  - **(d)** Regulating the treatment, control, and supervision of persons suffering from tuberculosis in any institution or attending any institution or tuberculosis clinic:
+  - **(d)** regulating the treatment, control, and supervision of persons suffering from tuberculosis in any institution or attending any institution or tuberculosis clinic:
 
-  - **(e)** Prescribing standards to be complied with in clinical, bacteriological, and other examinations and investigations necessary to determine whether any person is suffering from tuberculosis, and whether any person who has been suffering from tuberculosis is no longer a tuberculous person:
+  - **(e)** prescribing standards to be complied with in clinical, bacteriological, and other examinations and investigations necessary to determine whether any person is suffering from tuberculosis, and whether any person who has been suffering from tuberculosis is no longer a tuberculous person:
 
-  - **(f)** Regulating the immunisation, by vaccine, of persons against tuberculosis, and prescribing methods to be used and standards to be complied with therein:
+  - **(f)** regulating the immunisation, by vaccine, of persons against tuberculosis, and prescribing methods to be used and standards to be complied with therein:
 
-  - **(g)** Prescribing procedure on appeals against orders or decisions of District Court Judges under section 17 of this Act:
+  - **(g)** prescribing procedure on appeals against orders or decisions of District Court Judges under section 17:
 
-  - **(h)** Prescribing the information and particulars to be furnished to Medical Officers of Health by medical practitioners for the purposes of this Act:
+  - **(h)** prescribing the information and particulars to be furnished to medical officers of health by medical practitioners for the purposes of this Act:
 
-  - **(i)** Prescribing precautions necessary to prevent the spread of the infection of tuberculosis to be taken by persons suffering from tuberculosis, and by persons attending or having the care or charge of any such person:
+  - **(i)** prescribing precautions necessary to prevent the spread of the infection of tuberculosis to be taken by persons suffering from tuberculosis, and by persons attending or having the care or charge of any such person:
 
-  - **(j)** Prescribing the duties and powers of Medical Officers of Health for the purposes of this Act; and prescribing the medical, X-ray, and bacteriological examinations that may be required under section 9 of this Act:
+  - **(j)** prescribing the duties and powers of medical officers of health for the purposes of this Act; and prescribing the medical, X-ray, and bacteriological examinations that may be required under section 9:
 
-  - **(k)** Regulating the notification with respect to tuberculosis pursuant to this Act by medical practitioners and other persons, prescribing the forms of notices to be used therefor, and prescribing the fees payable to medical practitioners in respect of such notification:
+  - **(k)** regulating the notification with respect to tuberculosis pursuant to this Act by medical practitioners and other persons, prescribing the forms of notices to be used therefor, and prescribing the fees payable to medical practitioners in respect of such notification:
 
-  - **(l)** Prescribing forms of any other notices, orders, and other instruments that may be required for the purposes of this Act or enabling such forms to be prescribed:
+  - **(l)** prescribing forms of any other notices, orders, and other instruments that may be required for the purposes of this Act or enabling such forms to be prescribed:
 
-  - **(m)** Prescribing conditions subject to which vocational training or industrial rehabilitation courses may be made available to persons under this Act, and generally regulating the provision of those courses:
+  - **(m)** prescribing conditions subject to which vocational training or industrial rehabilitation courses may be made available to persons under this Act, and generally regulating the provision of those courses:
 
-  - **(n)** Providing for the payment, in whole or in part, of reasonable travelling expenses incurred by persons required to travel within New Zealand for the purpose of undergoing medical or X-ray examinations or treatment in respect of tuberculosis, or for the purpose of attending vocational training or industrial rehabilitation courses under this Act; and prescribing the cases and the manner in which and the extent to which such payment may be made:
+  - **(n)** providing for the payment, in whole or in part, of reasonable travelling expenses incurred by persons required to travel within New Zealand for the purpose of undergoing medical or X-ray examinations or treatment in respect of tuberculosis, or for the purpose of attending vocational training or industrial rehabilitation courses under this Act; and prescribing the cases and the manner in which and the extent to which such payment may be made:
 
-  - **(o)** Prescribing duties or classes of duties in respect of which the provisions of section 23 of this Act shall apply:
+  - **(o)** prescribing duties or classes of duties in respect of which the provisions of section 23 shall apply:
 
-  - **(p)** Prescribing fines for the breach of any regulation made under this Act, not exceeding $40 in any case and, where the breach is a continuing one, not exceeding $4 for every day or part of a day during which the breach continues.
+  - **(p)** prescribing fines for the breach of any regulation made under this Act, not exceeding $40 in any case and, where the breach is a continuing one, not exceeding $4 for every day or part of a day during which the breach continues.
 
 - **(3)**
 
 ## History
 
-- Subsection (2)(h) was amended, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) by inserting the words area health boards and.
-- Subsection (2)(h) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Subsection (2)(h) was further amended, as from 1 July 1993, by section 32 Health Reforms (Transitional Reforms) Act 1993 (1993 No 23) by substituting the words registered medical practitioners for the words area health boards and Hospital Boards.
-- Subsection (2)(l) was amended by section 3(2) Tuberculosis Amendment Act 1973 by inserting the words or enabling such forms to be prescribed.
-- In subsection (2)(p) the sums of $40 and $4 were substituted for £20 and £2 respectively by section 7 Decimal Currency Act 1964.
-- Subsection (3) was repealed, as from 19 December 1989, by section 11 Regulations (Disallowance) Act 1989 (1989 No 143).
+- Section 30(2)(g): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 30(2)(h): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 30(2)(h): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 30(2)(l): amended, on 21 November 1973, by section 3(2) of the Tuberculosis Amendment Act 1973 (1973 No 97).
+- Section 30(3): repealed, on 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989 (1989 No 143).

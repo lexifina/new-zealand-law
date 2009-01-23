@@ -9,17 +9,19 @@
 
 ### Part 1: Prevention and treatment of tuberculosis
 
+> Heading: repealed, on 1 July 1993, pursuant to section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+
 
 *Provisions as to notification*
 
 - [Section 3: Duty of medical practitioners to give notice of tuberculosis](sections/0003-duty-of-medical-practitioners-to-give-notice-of-tuberculosis.md)
 - [Section 4: Notification of intended discharge of tuberculous person from institution](sections/0004-notification-of-intended-discharge-of-tuberculous-person-from-institut.md)
 - [Section 5: Duty of master of ship in harbour as to tuberculosis](sections/0005-duty-of-master-of-ship-in-harbour-as-to-tuberculosis.md)
-- [Section 6: Registrar to notify Medical Officer of Health of death of person affected with tuberculosis](sections/0006-registrar-to-notify-medical-officer-of-health-of-death-of-person-affec.md)
+- [Section 6: Registrar to notify medical officer of health of death of person affected with tuberculosis](sections/0006-registrar-to-notify-medical-officer-of-health-of-death-of-person-affec.md) *(repealed)*
 
-*Duties and powers of Medical Officers of Health*
+*Duties and powers of medical officers of health*
 
-- [Section 7: Duties and powers of Medical Officers of Health](sections/0007-duties-and-powers-of-medical-officers-of-health.md)
+- [Section 7: Duties and powers of medical officers of health](sections/0007-duties-and-powers-of-medical-officers-of-health.md)
 - [Section 8: Power of entry in certain cases](sections/0008-power-of-entry-in-certain-cases.md)
 - [Section 9: Power, in certain cases, to require medical examinations](sections/0009-power-in-certain-cases-to-require-medical-examinations.md)
 - [Section 10: Power, in certain cases, to give directions as to precautions necessary to prevent spread of infection](sections/0010-power-in-certain-cases-to-give-directions-as-to-precautions-necessary.md)
@@ -53,5 +55,5 @@
 - [Section 26: General penalty for offences](sections/0026-general-penalty-for-offences.md)
 - [Section 27: Offences punishable summarily](sections/0027-offences-punishable-summarily.md)
 - [Section 28: Service of notices](sections/0028-service-of-notices.md)
-- [Section 29: Money to be appropriated by Parliament for purposes of this Act](sections/0029-money-to-be-appropriated-by-parliament-for-purposes-of-this-act.md)
+- [Section 29: Moneys to be appropriated by Parliament for purposes of this Act](sections/0029-moneys-to-be-appropriated-by-parliament-for-purposes-of-this-act.md)
 - [Section 30: Regulations](sections/0030-regulations.md)

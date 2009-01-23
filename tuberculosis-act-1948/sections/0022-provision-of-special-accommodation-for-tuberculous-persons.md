@@ -2,10 +2,10 @@
 
 - **(1)** The Minister may make such provision as he thinks fit—
 
-  - **(a)** For the supply or loan, for the use of tuberculous persons, of specially constructed shelters or portable huts, and for the repair of such shelters or huts:
+  - **(a)** for the supply or loan, for the use of tuberculous persons, of specially constructed shelters or portable huts, and for the repair of such shelters or huts:
 
-  - **(b)** For the making of repairs or structural alterations or additions to dwellinghouses in which tuberculous persons reside:
+  - **(b)** for the making of repairs or structural alterations or additions to dwellinghouses in which tuberculous persons reside:
 
-  - **(c)** For the supply of articles of furniture for the use of tuberculous persons.
+  - **(c)** for the supply of articles of furniture for the use of tuberculous persons.
 
-- **(2)** The Minister may make arrangements with any Government Department or any body of persons for the making of such provision as aforesaid.
+- **(2)** The Minister may make arrangements with any government department or any body of persons for the making of such provision as aforesaid.
