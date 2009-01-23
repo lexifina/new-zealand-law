@@ -2,7 +2,7 @@
 
 - **(1)** Instead of determining an appeal under this Part, the District Court may direct the Council to reconsider, either generally or in respect of any specified aspect, the whole or any part of the decision or action.
 
-- **(2)** In giving a direction under subsection (1), the Court—
+- **(2)** In giving a direction under subsection (1), the court—
 
   - **(a)** must state its reasons for the direction; and
 
@@ -10,6 +10,6 @@
 
 - **(3)** Upon being directed to reconsider a matter, the Council must reconsider the matter and, in doing so, must—
 
-  - **(a)** take the Court's reasons into account; and
+  - **(a)** take the court's reasons into account; and
 
-  - **(b)** give effect to the Court's directions.
+  - **(b)** give effect to the court's directions.

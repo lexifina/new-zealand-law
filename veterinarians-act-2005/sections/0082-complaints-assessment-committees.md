@@ -2,7 +2,7 @@
 
 - **(1)** The Council may appoint 1 or more complaints assessment committees.
 
-- **(2)** Each committee must consist of 2 veterinarians and 1 layperson, 1 of whom must be appointed as the chairperson of the committee.
+- **(2)** Each committee must consist of 2 veterinarians and 1 layperson, one of whom must be appointed as the chairperson of the committee.
 
 - **(3)** The Council may at any time—
 

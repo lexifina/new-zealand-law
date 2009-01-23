@@ -2,7 +2,7 @@
 
 In this Act, unless the context otherwise requires,—
 
-**certificate of registration** —
+**certificate of registration**—
 
 - **(a)** means a certificate of registration issued by the Council under section 12(2); and
 

@@ -20,4 +20,4 @@
 
   - **(d)** notify the applicant in writing of its further decision (including, if relevant, with reasons, and a statement of the applicant's right of appeal against the decision).
 
-- **(4)** In this section, **practising year** means the 12-month period ending on 31 March in any year.
+- **(4)** In this section, **practising year** means the 12-month period ending on 31 March in any year.

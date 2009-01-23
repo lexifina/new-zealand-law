@@ -47,7 +47,7 @@ The Council's functions are—
 ## History
 
 - Section 75(e)(ii): amended, on 27 March 2008, by section 12(1) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 75(e)(iii): inserted, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
-- Section 75(e)(iv): inserted, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)(iii): added, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
+- Section 75(e)(iv): added, on 27 March 2008, by section 12(2) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 75(j)(ii): repealed, on 27 March 2008, by section 12(3) of the Veterinarians Amendment Act 2008 (2008 No 19).
 - Section 75(j)(iv): repealed, on 27 March 2008, by section 12(4) of the Veterinarians Amendment Act 2008 (2008 No 19).

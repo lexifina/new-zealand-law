@@ -8,4 +8,4 @@
 
   - **(c)** may be applied by the Council (as it considers appropriate) in the performance of its functions and duties and the exercise of its powers under this Act.
 
-- **(2)** For the purposes of this section, fine does not include a fine imposed for the commission of an offence against a provision of this Act.
+- **(2)** For the purposes of this section, *fine* does not include a fine imposed for the commission of an offence against a provision of this Act.

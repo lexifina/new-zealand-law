@@ -18,6 +18,6 @@
 
 - **(4)** An appeal—
 
-  - **(a)** must be brought to the Court by way of originating application in accordance with the rules of Court; and
+  - **(a)** must be brought to the court by way of originating application in accordance with the rules of court; and
 
   - **(b)** must be lodged within 20 working days after notice of the decision or action is communicated to the appellant, or within any further time a District Court Judge allows on application made before or after that period expires.

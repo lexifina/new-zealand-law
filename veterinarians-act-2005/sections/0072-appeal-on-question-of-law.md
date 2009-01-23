@@ -2,7 +2,7 @@
 
 - **(1)** A party to an appeal under section 64 may appeal to the High Court against any determination of law arising in the appeal.
 
-- **(2)** The appeal must be heard and determined in accordance with the appropriate rules of Court.
+- **(2)** The appeal must be heard and determined in accordance with the appropriate rules of court.
 
 - **(3)** Part 4 of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part) applies to the appeal—
 

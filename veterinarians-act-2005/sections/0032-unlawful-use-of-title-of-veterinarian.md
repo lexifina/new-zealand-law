@@ -2,7 +2,7 @@
 
 - **(1)** No person, other than a veterinarian, may use in connection with his or her business, trade, employment, calling, or profession—
 
-  - **(a)** the title *veterinarian* ; or
+  - **(a)** the title veterinarian; or
 
   - **(b)** any words, initials, or abbreviations that are intended to cause, or that may reasonably cause, any person to believe that the person using those words, initials, or abbreviations is a veterinarian; or
 

@@ -12,7 +12,7 @@
 
   - **(c)** refer the matter or an aspect of the matter back to the Council for reconsideration under section 69.
 
-- **(4)** The Court must not review—
+- **(4)** The court must not review—
 
   - **(a)** any decision or action not appealed against; or
 

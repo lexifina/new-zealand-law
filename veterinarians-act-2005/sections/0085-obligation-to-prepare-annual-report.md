@@ -4,4 +4,4 @@
 
 - **(2)** An annual report must include the audited financial statements of the Council for the relevant financial year.
 
-- **(3)** The financial year of the Council ends on 31 December in each year.
+- **(3)** The financial year of the Council ends on 31 December in each year.

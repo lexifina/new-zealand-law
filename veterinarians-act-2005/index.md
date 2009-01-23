@@ -251,5 +251,5 @@
 
 ### Schedules
 
-- [Schedule 1: Further provisions applying to Council and its members](schedules/0001-further-provisions-applying-to-council-and-its-members.md)
+- [Schedule 1: Further provisions applying to Council and its members](schedules/0001-further-provisions-applying-to-council-and-its-members/index.md)
 - [Schedule 2: Consequential amendments to other enactments](schedules/0002-consequential-amendments-to-other-enactments.md)
