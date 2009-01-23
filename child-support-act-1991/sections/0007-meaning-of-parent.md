@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this Act, a person is a parent of a child if—
 
-  - **(a)** The person's name is entered in the Register of Births pursuant to the Births, Deaths, and Marriages Registration Act 1995, or is entered in a register of births or parentage information kept under the law of any overseas jurisdiction, as a parent of the child; or
+  - **(a)** The person's name is entered in the Register of Births pursuant to the Births, Deaths, Marriages, and Relationships Registration Act 1995, or is entered in a register of births or parentage information kept under the law of any overseas jurisdiction, as a parent of the child; or
 
   - **(b)** The person is or was a party to a legal marriage and the child was conceived by or born to the person, or the other party to the marriage, during the legal marriage; or
 
@@ -42,6 +42,7 @@
 
 ## History
 
+- Section 7(1)(a): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (1)(a), (d), and (i) was amended, as from 26 September 2006, by section 5(1) Child Support Amendment Act 2006 (2006 No 42) by omitting the word specified in each place where it appears. *See* sections 46 to 49 of that Act as to the transitional provisions.
 - Subsection (1)(e) was amended, as from 26 September 2006, by section 5(2) Child Support Amendment Act 2006 (2006 No 42) by substituting the words court or public authority in an for the words specified court or public authority in a specified. *See* sections 46 to 49 of that Act as to the transitional provisions.
 - Subsection (4)(a) was amended, as from 1 July 2005, by section 16(a) Status of Children Amendment Act 2004 (2004 No 91) by substituting the words AHR procedure to which Part 2 of the Status of Children Act 1969 applies for the words medical procedure to which the Status of Children Amendment Act 1987 applies.
