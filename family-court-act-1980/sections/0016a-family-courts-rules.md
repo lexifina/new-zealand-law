@@ -28,7 +28,7 @@
 
   - **(a)** the Adoption Act 1955:
 
-  - **(b)** the Births, Deaths, and Marriages Registration Act 1995:
+  - **(b)** the Births, Deaths, Marriages, and Relationships Registration Act 1995:
 
   - **(c)** the Child Support Act 1991:
 
@@ -57,6 +57,7 @@
 ## History
 
 - Section 16A was inserted, as from 13 September 2002, by section 5 Family Courts Amendment Act 2000 (2000 No 65). *See* clause 2 Family Courts Amendment Act Commencement Order 2002 (SR 2002/254).
+- Section 16A(4)(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Subsection (4)(da) was inserted, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102).
 - Subsection (4)(i) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the expression Care of Children Act 2004 for the expression Guardianship Act 1968.
 - Subsection (4)(l) was amended, as from 13 September 2002, by section 64(2) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression Property (Relationships) Act 1976 for the expression Matrimonial Property Act 1976. *See* section 64(7) of that Act as to this amendment coming into force on the date that the Family Courts Amendment Act 2000 (2000 No 65) comes into force.
