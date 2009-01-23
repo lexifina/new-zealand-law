@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Social Security Act 1964.
-It incorporates all the amendments to the Social Security Act 1964 as at 10 September 2008.
+It incorporates all the amendments to the Act as at 24 January 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -29,6 +29,8 @@ Disability (United Nations Convention on the Rights of Persons with Disabilities
 Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2008 (SR 2008/121): regulation 3
 
 Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53): clauses 3 and 4
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): section 300
 
