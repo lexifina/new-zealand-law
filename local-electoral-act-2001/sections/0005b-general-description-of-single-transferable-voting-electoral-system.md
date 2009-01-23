@@ -2,7 +2,7 @@
 
 For local electoral purposes, the Single Transferable Voting electoral system,—
 
-- **(a)** in the case of an election for multi-member vacancies, has the following features:—
+- **(a)** in the case of an election for multi-member vacancies, has the following features:
 
   - **(i)** voters express a first preference for 1 candidate and may express second and further preferences for other candidates:
 
@@ -20,7 +20,7 @@ For local electoral purposes, the Single Transferable Voting electoral system,�
 
   - **(vi)** if insufficient candidates are elected under subparagraphs (iv) and (v), the steps described in subparagraphs (iv) and (v) are repeated until all positions are filled:
 
-- **(b)** in the case of an election for a mayoral or single member vacancy, has the following features:—
+- **(b)** in the case of an election for a mayoral or single member vacancy, has the following features:
 
   - **(i)** voters express a first preference for 1 candidate and may express second and further preferences for other candidates:
 
@@ -36,4 +36,4 @@ For local electoral purposes, the Single Transferable Voting electoral system,�
 
 ## History
 
-- Sections 5A and 5B were inserted, as from 7 July 2004, by section 4 Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5B: inserted, on 7 July 2004, by section 4 of the Local Electoral Amendment Act 2004 (2004 No 62).

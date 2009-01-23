@@ -1,6 +1,6 @@
 # Section 34: Effect of poll
 
-- **(1)** If a poll is held under section 33 in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held, the electoral system adopted or confirmed must be used—
+- **(1)** If a poll is held under section 33 in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held, the electoral system adopted or confirmed must be used—
 
   - **(a)** for the next 2 triennial general elections:
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 34 was substituted, as from 25 December 2002, by section 16 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 34: substituted, on 25 December 2002, by section 16 of the Local Electoral Amendment Act 2002 (2002 No 85).

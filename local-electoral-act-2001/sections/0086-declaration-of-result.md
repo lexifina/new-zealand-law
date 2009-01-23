@@ -10,4 +10,4 @@ The electoral officer conducting an election or poll must give public notice dec
 
 ## History
 
-- Paragraph (a) was repealed, as from 7 July 2004, by section 13 Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 86(a): repealed, on 7 July 2004, by section 13 of the Local Electoral Amendment Act 2004 (2004 No 62).

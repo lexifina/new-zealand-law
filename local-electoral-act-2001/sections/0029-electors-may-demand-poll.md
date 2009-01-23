@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 December 2002, by section 11 Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words , at any time, demand that a poll be held on a proposal by those electors that a specified electoral system be used at the elections of the local authority and its community boards (if any) for the words demand that a poll be held on a proposal by those electors that a specified electoral system be used at the next 2 triennial elections of the local authority and its community boards (if any). *See* section 54 of that Act as to the transitional provision relating to polls on electoral systems.
+- Section 29(1): amended, on 25 December 2002, by section 11 of the Local Electoral Amendment Act 2002 (2002 No 85).

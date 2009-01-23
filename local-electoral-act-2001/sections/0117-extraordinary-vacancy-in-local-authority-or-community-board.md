@@ -12,9 +12,9 @@
 
 - **(4)** If for any reason the person specified in the resolution is unavailable, or otherwise unable to be notified of the appointment, a further vacancy occurs in that office.
 
-- **(5)** Despite subsection (3), if the vacancy is for the office of Mayor, the vacancy must not be left unfilled but must be filled by appointment of 1 of the other members of the local authority as Mayor.
+- **(5)** Despite subsection (3), if the vacancy is for the office of mayor, the vacancy must not be left unfilled but must be filled by appointment of one of the other members of the local authority as mayor.
 
-- **(6)** If any member is appointed or elected to fill a vacancy in the office of Mayor,—
+- **(6)** If any member is appointed or elected to fill a vacancy in the office of mayor,—
 
   - **(a)** the person is to be treated as having vacated the office of a member; and
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 25 December 2002, by section 38 Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words chief executive for the words principal administrative officer.
-- Subsection (3) was amended, as from 7 July 2004, by section 15 Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words meeting (other than an extraordinary meeting) for the words ordinary meeting in both places where they occur.
+- Section 117(2): amended, on 25 December 2002, by section 38 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 117(3): amended, on 7 July 2004, by section 15 of the Local Electoral Amendment Act 2004 (2004 No 62).

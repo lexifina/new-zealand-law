@@ -4,7 +4,7 @@
 
   - **(a)** prescribing the powers and duties of electoral officers or other electoral officials, either generally or in relation to any specified class of election or poll or in relation to any specified election or specified poll:
 
-  - **(b)** authorising the use of 1 or both electoral systems in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised electoral system, and prescribing conditions, standards, performance measures, and forms for the operation of that system:
+  - **(b)** authorising the use of one or both electoral systems in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised electoral system, and prescribing conditions, standards, performance measures, and forms for the operation of that system:
 
   - **(c)** authorising the use of 1 or more voting methods in elections and polls, or any specified class of election or poll, or any specified election or poll, describing each authorised voting method, and prescribing conditions, standards, performance measures, and forms for the operation of that method:
 
@@ -22,7 +22,7 @@
 
   - **(j)** prescribing forms required for the purposes of this Act or in connection with the enrolment of electors or in connection with any election or poll:
 
-  - **(k)** prescribing offences in respect of the contravention of, or non compliance with, any regulations made under this Act:
+  - **(k)** prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this Act:
 
   - **(l)** prescribing penalties for offences against regulations made under this Act, not exceeding a fine of $2,000:
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Subsection (1)(la) was inserted, as from 25 December 2002, by section 45 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 139(1)(la): inserted, on 25 December 2002, by section 45 of the Local Electoral Amendment Act 2002 (2002 No 85).

@@ -6,7 +6,7 @@
 
   - **(b)** delivered to the principal office of the territorial authority or regional council.
 
-- **(2)** An elector may sign a demand and be treated as 1 of the specified number of electors only if,—
+- **(2)** An elector may sign a demand and be treated as one of the specified number of electors only if,—
 
   - **(a)** in the case of a territorial authority, the name of the elector appears on the electoral roll of the territorial authority; or
 
@@ -34,9 +34,9 @@
 
   - **(b)** the address for which the person is qualified as an elector of the territorial authority or regional council.
 
-- **(4)** If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
+- **(4)** If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
 
-  - **(a)** must be held after 21 May in that year; and
+  - **(a)** must be held after 21 May in that year; and
 
   - **(b)** has effect in accordance with section 19ZG(4) (which provides that the poll has effect for the purposes of the next but one triennial general election and the subsequent triennial general election).
 
@@ -46,4 +46,4 @@
 
 ## History
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section 6 Local Electoral Amendment Act 2002 (2002 No 85). *See* section 55 of that Act as to certain determinations remaining in effect.
+- Section 19ZC: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).

@@ -4,9 +4,9 @@
 
 - **(2)** The new election or poll must be held or taken,—
 
-  - **(a)** in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 8 November in the following year, as soon as is practicable, but not later than 82 days after the date on which the electoral officer is notified of the declaration:
+  - **(a)** in a case where the election or poll is declared void in the period beginning on 25 December in any year and ending on 8 November in the following year, as soon as is practicable, but not later than 82 days after the date on which the electoral officer is notified of the declaration:
 
-  - **(b)** in a case where the election or poll is declared void in the period after 8 November and before 25 December in any year, on a day not more than 82 days after 27 December.
+  - **(b)** in a case where the election or poll is declared void in the period after 8 November and before 25 December in any year, on a day not more than 82 days after 27 December.
 
 - **(3)** The only persons eligible to vote at the new election or poll are the persons who were eligible to vote at the void election or poll.
 

@@ -6,9 +6,9 @@
 
 - **(3)** For the purposes of subsection (2), a declaration is current until,—
 
-  - **(a)** in the case of a declaration made on or after 1 February in the year in which a triennial general election is to be held, the close of 31 January in the third year after the year in which the declaration is made:
+  - **(a)** in the case of a declaration made on or after 1 February in the year in which a triennial general election is to be held, the close of 31 January in the third year after the year in which the declaration is made:
 
-  - **(b)** in the case of a declaration made at any other time, the close of 31 January in the year in which the next triennial general election is to be held.
+  - **(b)** in the case of a declaration made at any other time, the close of 31 January in the year in which the next triennial general election is to be held.
 
 - **(4)** A person must not be appointed or act as electoral officer, deputy electoral officer, or other electoral official if that person is—
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (5) was amended, as from 25 December 2002, by section 5 Local Electoral Amendment Act 2002 (2002 No 85) by omitting the words principal administrative officer or.
+- Section 14(5): amended, on 25 December 2002, by section 5 of the Local Electoral Amendment Act 2002 (2002 No 85).

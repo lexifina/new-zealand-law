@@ -2,7 +2,7 @@
 
 This Act applies to—
 
-- **(a)** every election of the Mayor of a territorial authority; and
+- **(a)** every election of the mayor of a territorial authority; and
 
 - **(b)** every election of 1 or more members of a territorial authority; and
 

@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 79 was substituted, as from 25 December 2002, by section 28 Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (1) was amended, as from 7 July 2004, by section 11(1) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the word local for the word territorial.
-- Subsection (4) was inserted, as from 7 July 2004, by section 11(2) Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 79: substituted, on 25 December 2002, by section 28 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 79(1): amended, on 7 July 2004, by section 11(1) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 79(4): added, on 7 July 2004, by section 11(2) of the Local Electoral Amendment Act 2004 (2004 No 62).

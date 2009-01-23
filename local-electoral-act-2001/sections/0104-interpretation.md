@@ -54,4 +54,6 @@ In this Part,—
 
 **population** means the population, as at the day that is 3 months before the close of polling day, of a local government area as specified in a certificate issued in respect of that area by the Government Statistician.
 
-> population: this definition was amended, as from 25 December 2002, by section 34 Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words by the Government Statistician for the words under section 2(5) of the Local Government Act 1974.
+## History
+
+- Section 104 *population*: amended, on 25 December 2002, by section 34 of the Local Electoral Amendment Act 2002 (2002 No 85).

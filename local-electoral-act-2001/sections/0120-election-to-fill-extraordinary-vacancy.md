@@ -24,4 +24,4 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 25 December 2002, by section 41 Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words chief executive for the words principal administrative officer.
+- Section 120(1)(a): amended, on 25 December 2002, by section 41 of the Local Electoral Amendment Act 2002 (2002 No 85).

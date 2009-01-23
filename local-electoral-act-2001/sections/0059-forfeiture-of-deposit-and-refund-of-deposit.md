@@ -20,5 +20,5 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 25 December 2002, by section 23 Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (3) was inserted, as from 25 December 2002, by section 23 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 59(2): substituted, on 25 December 2002, by section 23 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 59(3): added, on 25 December 2002, by section 23 of the Local Electoral Amendment Act 2002 (2002 No 85).

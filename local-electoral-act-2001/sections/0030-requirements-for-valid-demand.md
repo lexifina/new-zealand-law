@@ -6,7 +6,7 @@
 
   - **(b)** delivered to the principal office of the local authority.
 
-- **(2)** An elector may sign a demand and be treated as 1 of the specified number of electors only if—
+- **(2)** An elector may sign a demand and be treated as one of the specified number of electors only if—
 
   - **(a)** the name of that elector appears,—
 
@@ -34,9 +34,9 @@
 
   - **(b)** the address for which the person is qualified as an elector of the local authority.
 
-- **(3A)** If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
+- **(3A)** If a valid demand is received after 28 February in the year before the next triennial general election, the poll required by the demand—
 
-  - **(a)** must be held after 21 May in that year; and
+  - **(a)** must be held after 21 May in that year; and
 
   - **(b)** has effect in accordance with section 34(2) (which provides that the poll has effect for the purposes of the next but one triennial general election of the local authority and the subsequent triennial general election).
 
@@ -46,6 +46,6 @@
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 25 December 2002, by section 12(1) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (3A) was inserted, as from 25 December 2002, by section 12(2) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (4) was amended, as from 25 December 2002, by section 12(3) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words chief executive for the words principal administrative officer.
+- Section 30(1)(b): substituted, on 25 December 2002, by section 12(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(3A): inserted, on 25 December 2002, by section 12(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 30(4): amended, on 25 December 2002, by section 12(3) of the Local Electoral Amendment Act 2002 (2002 No 85).

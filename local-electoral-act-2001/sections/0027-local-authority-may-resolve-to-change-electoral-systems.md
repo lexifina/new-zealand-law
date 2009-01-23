@@ -1,6 +1,6 @@
 # Section 27: Local authority may resolve to change electoral systems
 
-- **(1)** Any local authority may, not later than 12 September in the year that is 2 years before the year in which the next triennial general election is to be held, resolve that the next 2 triennial general elections of the local authority and its community boards (if any), and any associated election, will be held using a specified electoral system other than that used for the previous triennial general election.
+- **(1)** Any local authority may, not later than 12 September in the year that is 2 years before the year in which the next triennial general election is to be held, resolve that the next 2 triennial general elections of the local authority and its community boards (if any), and any associated election, will be held using a specified electoral system other than that used for the previous triennial general election.
 
 - **(2)** A resolution under this section—
 
@@ -30,7 +30,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 December 2002, by section 9(1) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words the next 2 triennial general elections of the local authority and its community boards (if any), and any associated election, for the words that triennial general election.
-- Subsection (2)(a) was substituted, as from 25 December 2002, by section 9(2) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (2)(b)(ii) was amended, as from 25 December 2002, by section 9(3) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words held under section 33 takes effect for the words is held under section 33.
-- Subsection (4) was inserted, as from 25 December 2002, by section 9(4) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(1): amended, on 25 December 2002, by section 9(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(2)(a): substituted, on 25 December 2002, by section 9(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(2)(b)(ii): amended, on 25 December 2002, by section 9(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 27(4): added, on 25 December 2002, by section 9(4) of the Local Electoral Amendment Act 2002 (2002 No 85).

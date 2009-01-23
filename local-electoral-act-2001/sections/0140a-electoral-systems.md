@@ -16,5 +16,5 @@ Regulations made under section 139(1)(b) may include (without limitation) provis
 
 ## History
 
-- Section 140A was inserted, as from 25 December 2002, by section 46 Local Electoral Amendment Act 2002 (2002 No 85).
-- Paragraph (ab) was inserted, as from 7 July 2004, by section 16 Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 140A: inserted, on 25 December 2002, by section 46 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 140A(ab): inserted, on 7 July 2004, by section 16 of the Local Electoral Amendment Act 2004 (2004 No 62).

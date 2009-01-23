@@ -1,6 +1,6 @@
 # Section 68: General rules affecting scrutineers
 
-- **(1)** An appointment under section 66 or section 67 is not valid unless a copy of the notice of appointment is delivered by the candidate, or the 10 electors, as the case may be, to the electoral officer not less than 24 hours before the close of voting at the election or poll.
+- **(1)** An appointment under section 66 or section 67 is not valid unless a copy of the notice of appointment is delivered by the candidate, or the 10 electors, as the case may be, to the electoral officer not less than 24 hours before the close of voting at the election or poll.
 
 - **(2)** A person appointed as a scrutineer must not act in that capacity until he or she has made a declaration containing the prescribed details.
 
@@ -12,7 +12,7 @@
 
   - **(c)** under the age of 18 years.
 
-- **(4)** Not more than 1 scrutineer for any candidate or for or against any 1 proposal may be present at the same place, for the purposes of performing his or her duties as a scrutineer, at the same time.
+- **(4)** Not more than 1 scrutineer for any candidate or for or against any one proposal may be present at the same place, for the purposes of performing his or her duties as a scrutineer, at the same time.
 
 - **(5)** Subject to subsection (4), any scrutineer—
 
@@ -30,6 +30,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 December 2002, by section 26(1) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words 24 hours before the close of voting at the election or poll for the words 7 days before the commencement of the voting period at the election or poll.
-- Subsection (5) was substituted, as from 25 December 2002, by section 26(2) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (6) was inserted, as from 25 December 2002, by section 26(2) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 68(1): amended, on 25 December 2002, by section 26(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 68(5): substituted, on 25 December 2002, by section 26(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 68(6): added, on 25 December 2002, by section 26(2) of the Local Electoral Amendment Act 2002 (2002 No 85).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 58A was inserted, as from 25 December 2002, by section 22 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 58A: inserted, on 25 December 2002, by section 22 of the Local Electoral Amendment Act 2002 (2002 No 85).

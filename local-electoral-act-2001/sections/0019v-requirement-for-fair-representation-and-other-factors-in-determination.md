@@ -22,5 +22,5 @@
 
 ## History
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section 6 Local Electoral Amendment Act 2002 (2002 No 85). *See* section 55 of that Act as to certain determinations remaining in effect.
-- Subsection (2) was amended, as from 7 July 2004, by section 7 Local Electoral Amendment Act 2004 (2004 No 62) by inserting the words members elected by the electors of a territorial authority as a whole, if any, and after the words other than.
+- Section 19V: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19V(2): amended, on 7 July 2004, by section 7 of the Local Electoral Amendment Act 2004 (2004 No 62).

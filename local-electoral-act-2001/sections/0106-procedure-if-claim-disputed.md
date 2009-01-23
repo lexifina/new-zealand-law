@@ -6,4 +6,4 @@
 
   - **(b)** the claimant may, if he or she thinks fit, within a further 30 days, bring an action for the disputed claim in any court of competent jurisdiction.
 
-- **(2)** Any sum paid by the candidate to satisfy the judgment or order of the Court in any action referred to in subsection (1) is to be treated as paid within the time allowed by this Act.
+- **(2)** Any sum paid by the candidate to satisfy the judgment or order of the court in any action referred to in subsection (1) is to be treated as paid within the time allowed by this Act.

@@ -8,4 +8,4 @@ The electoral officer must keep every return under section 109 in the electoral 
 
 ## History
 
-- Section 110 was amended, as from 25 December 2002, by section 35 Local Electoral Amendment Act 2002 (2002 No 85) by substituting the words chief executive of the local authority, for a period of 7 years after the date of the election to which it relates for the words principal administrative officer of the local authority, for a period of 6 months after it has been received by the electoral officer.
+- Section 110: amended, on 25 December 2002, by section 35 of the Local Electoral Amendment Act 2002 (2002 No 85).

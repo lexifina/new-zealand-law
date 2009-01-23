@@ -4,7 +4,7 @@
 
   - **(a)** in the prescribed manner; and
 
-  - **(b)** before 12 noon on nomination day (the close of nominations).
+  - **(b)** before 12 noon on nomination day (the close of nominations).
 
 - **(2)** An electoral officer must not accept the nomination of a candidate unless—
 
@@ -22,7 +22,7 @@
 
     - **(i)** receives the deposit prescribed for the applicable class of elections; and
 
-    - **(ii)** receives that deposit before 12 noon on nomination day.
+    - **(ii)** receives that deposit before 12 noon on nomination day.
 
 - **(3)** The consent and certification required by subsection (2)(a)—
 
@@ -42,5 +42,5 @@
 
 ## History
 
-- Subsection (2)(ba) was inserted, as from 25 December 2002, by section 19(1) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (2)(e) was substituted, as from 25 December 2002, by section 19(2) Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 55(2)(ba): inserted, on 25 December 2002, by section 19(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 55(2)(e): substituted, on 25 December 2002, by section 19(2) of the Local Electoral Amendment Act 2002 (2002 No 85).

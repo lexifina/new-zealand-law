@@ -4,7 +4,7 @@
 
 - **(2)** Every application for a recount must be accompanied by the prescribed deposit.
 
-- **(3)** If the District Court Judge is satisfied that the applicant has reasonable grounds to believe that the declaration is incorrect and that on a recount the applicant might be elected, the District Court Judge must, as soon as practicable after receiving the application, and the deposit required by sub-section (2),—
+- **(3)** If the District Court Judge is satisfied that the applicant has reasonable grounds to believe that the declaration is incorrect and that on a recount the applicant might be elected, the District Court Judge must, as soon as practicable after receiving the application, and the deposit required by subsection (2),—
 
   - **(a)** cause a recount of the votes to be made; and
 

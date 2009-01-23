@@ -26,5 +26,5 @@
 
 ## History
 
-- Subsection (5) was substituted, as from 25 December 2002, by section 27 Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (6) was inserted, as from 25 December 2002, by section 27 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 71(5): substituted, on 25 December 2002, by section 27 of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 71(6): added, on 25 December 2002, by section 27 of the Local Electoral Amendment Act 2002 (2002 No 85).

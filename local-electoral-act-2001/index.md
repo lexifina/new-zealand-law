@@ -11,7 +11,7 @@
 
 ### Part 1: Preliminary provisions
 
-> This heading was inserted, as from 7 July 2004, by section 6 Local Electoral Amendment Act 2004 (2004 No 62).
+> Heading: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).
 
 - [Section 5: Interpretation](sections/0005-interpretation.md)
 - [Section 5A: General description of First Past the Post electoral system](sections/0005a-general-description-of-first-past-the-post-electoral-system.md)
@@ -44,7 +44,11 @@
 
 ### Part 1A: Representation arrangements for elections of territorial authorities, regional councils, and community boards
 
-> Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section 6 Local Electoral Amendment Act 2002 (2002 No 85). *See* section 55 of that Act as to certain determinations remaining in effect.
+> Part 1A: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+
+> Heading: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
+
+> Heading: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
 
 - [Section 19A: Membership of territorial authorities](sections/0019a-membership-of-territorial-authorities.md)
 - [Section 19B: Basis of election of mayor of territorial authority](sections/0019b-basis-of-election-of-mayor-of-territorial-authority.md)
@@ -72,14 +76,14 @@
 - [Section 19X: Certificate of Government Statistician](sections/0019x-certificate-of-government-statistician.md)
 - [Section 19Y: When determinations take effect](sections/0019y-when-determinations-take-effect.md)
 
-*Maori wards and Maori constituencies*
+*Māori wards and Māori constituencies*
 
-- [Section 19Z: Territorial authority or regional council may resolve to establish Maori wards or Maori constituencies](sections/0019z-territorial-authority-or-regional-council-may-resolve-to-establish-mao.md)
+- [Section 19Z: Territorial authority or regional council may resolve to establish Māori wards or Māori constituencies](sections/0019z-territorial-authority-or-regional-council-may-resolve-to-establish-mao.md)
 - [Section 19ZA: Public notice of right to demand poll](sections/0019za-public-notice-of-right-to-demand-poll.md)
 - [Section 19ZB: Electors may demand poll](sections/0019zb-electors-may-demand-poll.md)
 - [Section 19ZC: Requirements for valid demand](sections/0019zc-requirements-for-valid-demand.md)
 - [Section 19ZD: Territorial authority or regional council may resolve to hold poll](sections/0019zd-territorial-authority-or-regional-council-may-resolve-to-hold-poll.md)
-- [Section 19ZE: Limitation on division into Maori wards or Maori constituencies](sections/0019ze-limitation-on-division-into-maori-wards-or-maori-constituencies.md)
+- [Section 19ZE: Limitation on division into Māori wards or Māori constituencies](sections/0019ze-limitation-on-division-into-maori-wards-or-maori-constituencies.md)
 - [Section 19ZF: Poll of electors](sections/0019zf-poll-of-electors.md)
 - [Section 19ZG: Effect of poll](sections/0019zg-effect-of-poll.md)
 - [Section 19ZH: Basis of election of territorial authority and regional council](sections/0019zh-basis-of-election-of-territorial-authority-and-regional-council.md)
@@ -98,12 +102,12 @@
 - [Section 22: Voting by special voters](sections/0022-voting-by-special-voters.md)
 - [Section 23: Residential electors](sections/0023-residential-electors.md)
 - [Section 24: Ratepayer electors](sections/0024-ratepayer-electors.md)
-- [Section 24A: Electors of Maori wards](sections/0024a-electors-of-maori-wards.md)
+- [Section 24A: Electors of Māori wards](sections/0024a-electors-of-maori-wards.md)
 - [Section 24B: Voting rights at triennial general election of territorial authority](sections/0024b-voting-rights-at-triennial-general-election-of-territorial-authority.md)
-- [Section 24C: Voting rights at election to fill extraordinary vacancy in respect of Maori ward](sections/0024c-voting-rights-at-election-to-fill-extraordinary-vacancy-in-respect-of.md)
-- [Section 24D: Electors of Maori constituencies](sections/0024d-electors-of-maori-constituencies.md)
+- [Section 24C: Voting rights at election to fill extraordinary vacancy in respect of Māori ward](sections/0024c-voting-rights-at-election-to-fill-extraordinary-vacancy-in-respect-of.md)
+- [Section 24D: Electors of Māori constituencies](sections/0024d-electors-of-maori-constituencies.md)
 - [Section 24E: Voting rights at triennial general election of regional council](sections/0024e-voting-rights-at-triennial-general-election-of-regional-council.md)
-- [Section 24F: Voting rights at election to fill extraordinary vacancy in respect of Maori constituency](sections/0024f-voting-rights-at-election-to-fill-extraordinary-vacancy-in-respect-of.md)
+- [Section 24F: Voting rights at election to fill extraordinary vacancy in respect of Māori constituency](sections/0024f-voting-rights-at-election-to-fill-extraordinary-vacancy-in-respect-of.md)
 - [Section 25: Candidate qualifications](sections/0025-candidate-qualifications.md)
 - [Section 26: Right to nominate candidate](sections/0026-right-to-nominate-candidate.md)
 
@@ -122,7 +126,7 @@
 
 - [Section 35: Electoral systems for polls](sections/0035-electoral-systems-for-polls.md)
 
-*Voting method*
+*Voting methods*
 
 - [Section 36: Voting method for elections and polls](sections/0036-voting-method-for-elections-and-polls.md)
 - [Section 37: Consultation](sections/0037-consultation.md)
@@ -212,7 +216,7 @@
 - [Section 85: Preliminary results](sections/0085-preliminary-results.md)
 - [Section 86: Declaration of result](sections/0086-declaration-of-result.md)
 - [Section 87: Death or incapacity of elected candidate before declaration of result of election](sections/0087-death-or-incapacity-of-elected-candidate-before-declaration-of-result.md)
-- [Section 88: What happens if same person elected as Mayor and another member](sections/0088-what-happens-if-same-person-elected-as-mayor-and-another-member.md)
+- [Section 88: What happens if same person elected as mayor and another member](sections/0088-what-happens-if-same-person-elected-as-mayor-and-another-member.md)
 - [Section 88A: What happens if same person elected to both territorial authority and community board](sections/0088a-what-happens-if-same-person-elected-to-both-territorial-authority-and.md)
 - [Section 88B: Amended declaration if election under First Past the Post electoral system](sections/0088b-amended-declaration-if-election-under-first-past-the-post-electoral-sy.md)
 - [Section 88C: Amended declaration if election under Single Transferable Voting electoral system](sections/0088c-amended-declaration-if-election-under-single-transferable-voting-elect.md)
@@ -293,7 +297,7 @@
 - [Section 132: Payments in breach of section 105](sections/0132-payments-in-breach-of-section-105.md)
 - [Section 133: Failure to transmit return](sections/0133-failure-to-transmit-return.md)
 - [Section 134: False return](sections/0134-false-return.md)
-- [Section 135: Unauthorised expenditure](sections/0135-unauthorised-expenditure.md)
+- [Section 135: Unauthorised advertisements](sections/0135-unauthorised-advertisements.md)
 - [Section 136: Excessive expenditure](sections/0136-excessive-expenditure.md)
 
 *General provisions*
@@ -310,7 +314,7 @@
 - [Section 141: Voting methods](sections/0141-voting-methods.md)
 - [Section 142: Electoral rolls](sections/0142-electoral-rolls.md)
 - [Section 143: Conduct of elections and polls](sections/0143-conduct-of-elections-and-polls.md)
-- [Section 144: Transitional regulations](sections/0144-transitional-regulations.md)
+- [Section 144: Transitional regulations](sections/0144-transitional-regulations.md) *(repealed)*
 - [Section 145: Expiry of section 144](sections/0145-expiry-of-section-144.md)
 - [Section 146: Regulations having effect under this Act](sections/0146-regulations-having-effect-under-this-act.md)
 - [Section 147: Cost of elections and polls](sections/0147-cost-of-elections-and-polls.md)
@@ -328,7 +332,7 @@
 ### Schedules
 
 - [Schedule 1: New Zealand method of counting single transferable votes](schedules/0001-new-zealand-method-of-counting-single-transferable-votes.md) *(repealed)*
-- [Schedule 1A: Provisions relating to Maori wards and Maori constituencies](schedules/0001a-provisions-relating-to-maori-wards-and-maori-constituencies.md)
+- [Schedule 1A: Provisions relating to Māori wards and Māori constituencies](schedules/0001a-provisions-relating-to-maori-wards-and-maori-constituencies.md)
 - [Schedule 2: Return of electoral expenses and electoral donations](schedules/0002-return-of-electoral-expenses-and-electoral-donations.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Repeals and revocations](schedules/0004-repeals-and-revocations.md)

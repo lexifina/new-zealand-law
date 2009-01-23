@@ -1,6 +1,6 @@
 # Section 157: Transitional provisions relating to voting documents
 
-For the purposes of the triennial general election and any poll to be held on 13 October 2001,—
+For the purposes of the triennial general election and any poll to be held on 13 October 2001,—
 
 - **(a)** sections 75 to 77 do not apply to voting documents:
 

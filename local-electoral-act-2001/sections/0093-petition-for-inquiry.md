@@ -18,4 +18,4 @@
 
   - **(e)** be heard and determined by a District Court Judge.
 
-- **(3)** If a petition under subsection (1) is filed at a District Court, the Registrar of that Court must immediately send a copy of the petition to the electoral officer.
+- **(3)** If a petition under subsection (1) is filed at a District Court, the Registrar of that court must immediately send a copy of the petition to the electoral officer.

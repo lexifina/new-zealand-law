@@ -24,4 +24,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 7 July 2004, by section 14 Local Electoral Amendment Act 2004 (2004 No 62) by omitting the word official.
+- Section 89(1): amended, on 7 July 2004, by section 14 of the Local Electoral Amendment Act 2004 (2004 No 62).

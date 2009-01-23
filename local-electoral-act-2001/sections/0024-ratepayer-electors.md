@@ -10,6 +10,6 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 7 July 2004, by section 8(a) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words rating unit for the words rateable property.
-- Subsection (1)(b) was amended, as from 7 July 2004, by section 8(b)(i) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words a rating unit for the word property.
-- Subsection (1)(b) was amended, as from 7 July 2004, by section 8(b)(ii) Local Electoral Amendment Act 2004 (2004 No 62) by substituting the word owned for the word occupied.
+- Section 24(1)(a): amended, on 7 July 2004, by section 8(a) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)(b): amended, on 7 July 2004, by section 8(b)(i) of the Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 24(1)(b): amended, on 7 July 2004, by section 8(b)(ii) of the Local Electoral Amendment Act 2004 (2004 No 62).

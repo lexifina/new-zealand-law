@@ -14,8 +14,8 @@ If section 17 applies, and the election of 1 or more members of a local authorit
 
   - **(iii)** carrying out any power or duty that the officer or officers have been appointed or engaged to carry out under section 12(2)(b); and
 
-- **(d)** if any electors at the election or poll are in a local government area that is not within the district of a territorial authority, the duties referred to in paragraph (c) must, in respect of those electors, be carried out by 1 of the electoral officers referred to in that paragraph appointed by the local authority for whom the election is held or poll is taken.
+- **(d)** if any electors at the election or poll are in a local government area that is not within the district of a territorial authority, the duties referred to in paragraph (c) must, in respect of those electors, be carried out by one of the electoral officers referred to in that paragraph appointed by the local authority for whom the election is held or poll is taken.
 
 ## History
 
-- Paragraph (c) was substituted, as from 7 July 2004, by section 5 Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 18(c): substituted, on 7 July 2004, by section 5 of the Local Electoral Amendment Act 2004 (2004 No 62).

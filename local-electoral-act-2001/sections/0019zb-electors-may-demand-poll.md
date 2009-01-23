@@ -2,9 +2,9 @@
 
 - **(1)** A specified number of electors of a territorial authority or regional council may, at any time, demand that a poll be held on the question whether,—
 
-  - **(a)** in the case of a territorial authority, the district should be divided into 1 or more Maori wards; or
+  - **(a)** in the case of a territorial authority, the district should be divided into 1 or more Māori wards; or
 
-  - **(b)** in the case of a regional council, the region should be divided into 1 or more Maori constituencies.
+  - **(b)** in the case of a regional council, the region should be divided into 1 or more Māori constituencies.
 
 - **(2)** This section is subject to section 19ZE.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section 6 Local Electoral Amendment Act 2002 (2002 No 85). *See* section 55 of that Act as to certain determinations remaining in effect.
+- Section 19ZB: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).

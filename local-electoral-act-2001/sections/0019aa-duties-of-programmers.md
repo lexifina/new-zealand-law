@@ -4,4 +4,4 @@ Every person responsible for the design of a counting program intended to implem
 
 ## History
 
-- Sections 19AA and 19AB were inserted, as from 7 July 2004, by section 6 Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 19AA: inserted, on 7 July 2004, by section 6 of the Local Electoral Amendment Act 2004 (2004 No 62).

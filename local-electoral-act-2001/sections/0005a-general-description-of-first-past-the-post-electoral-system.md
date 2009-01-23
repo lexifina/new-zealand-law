@@ -2,7 +2,7 @@
 
 For local electoral purposes, the First Past the Post electoral system,—
 
-- **(a)** in the case of an election, has the following features:—
+- **(a)** in the case of an election, has the following features:
 
   - **(i)** voters may cast as many votes as there are positions to be filled:
 
@@ -14,4 +14,4 @@ For local electoral purposes, the First Past the Post electoral system,—
 
 ## History
 
-- Sections 5A and 5B were inserted, as from 7 July 2004, by section 4 Local Electoral Amendment Act 2004 (2004 No 62).
+- Section 5A: inserted, on 7 July 2004, by section 4 of the Local Electoral Amendment Act 2004 (2004 No 62).

@@ -22,7 +22,7 @@
 
   - **(g)** receiving returns of electoral expenses:
 
-  - **(h)** investigating possible offences and reporting alleged offences to the police.
+  - **(h)** investigating possible offences and reporting alleged offences to the Police.
 
 - **(3)** The electoral officer has all the powers and duties conferred on the electoral officer by this Act or any other enactment.
 

@@ -8,7 +8,7 @@
 
   - **(b)** a community board for a community that is wholly or partly within the region
 
-  **member**, in relation to a constituent authority, includes a Mayor.
+  **member**, in relation to a constituent authority, includes a mayor.
 
 - **(2)** No person may, at the same time, be both a candidate for election to a regional council for a region and a candidate for election to a constituent authority of that region.
 

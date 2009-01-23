@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 7 July 2004, by section 9 Local Electoral Amendment Act 2004 (2004 No 62) by substituting the words the rates assessment or at least 1 rates invoice delivered by the territorial for the words at least 1 rates assessment delivered by the local.
+- Section 39(1)(b): amended, on 7 July 2004, by section 9 of the Local Electoral Amendment Act 2004 (2004 No 62).

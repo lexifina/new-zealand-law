@@ -1,6 +1,6 @@
 # Section 118: Notice of intention to fill vacancy by appointment
 
-- **(1)** If, under section 117(3)(a) or section 117A, a local authority or community board resolves that a vacancy will be filled by the appointment of a person by the local authority or community board, it must immediately, unless the vacancy is for the office of Mayor, give public notice of—
+- **(1)** If, under section 117(3)(a) or section 117A, a local authority or community board resolves that a vacancy will be filled by the appointment of a person by the local authority or community board, it must immediately, unless the vacancy is for the office of mayor, give public notice of—
 
   - **(a)** the resolution; and
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 December 2002, by section 40 Local Electoral Amendment Act 2002 (2002 No 85) by inserting the expression or section 117A after the expression section 117(3)(a).
+- Section 118(1): amended, on 25 December 2002, by section 40 of the Local Electoral Amendment Act 2002 (2002 No 85).

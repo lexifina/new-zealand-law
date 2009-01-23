@@ -1,6 +1,6 @@
 # Section 73: Adjournment of election or poll
 
-- **(1)** This section applies if the electoral officer believes on reasonable grounds that electors are, or are likely to be, denied a reasonable opportunity to cast a valid vote at an election or poll because of
+- **(1)** This section applies if the electoral officer believes on reasonable grounds that electors are, or are likely to be, denied a reasonable opportunity to cast a valid vote at an election or poll because of—
 
   - **(a)** natural disaster; or
 

@@ -6,9 +6,9 @@
 
   - **(a)** if—
 
-    - **(i)** in English or Maori or both, must not exceed 150 words in each of the languages used in the statement:
+    - **(i)** in English or Māori or both, must not exceed 150 words in each of the languages used in the statement:
 
-    - **(ii)** in a language other than English or Maori, must not exceed 150 words, or the equivalent, if the language uses symbols rather than words (including any translation of those words into another language provided by the candidate); and
+    - **(ii)** in a language other than English or Māori, must not exceed 150 words, or the equivalent, if the language uses symbols rather than words (including any translation of those words into another language provided by the candidate); and
 
   - **(b)** must be provided to the electoral officer before 12 noon on nomination day; and
 
@@ -18,7 +18,7 @@
 
   - **(e)** may include a recent photograph of the candidate alone.
 
-- **(3)** If a candidate profile statement is submitted in Maori and English, the information contained in each language must be substantially consistent with the information contained in the other language.
+- **(3)** If a candidate profile statement is submitted in Māori and English, the information contained in each language must be substantially consistent with the information contained in the other language.
 
 - **(4)** If the electoral officer is not satisfied that a candidate profile statement complies with subsection (2) or, if applicable, subsection (3), the electoral officer must, as soon as practicable, return the statement to the candidate and must—
 
@@ -46,7 +46,7 @@
 
 ## History
 
-- Subsection (2)(b) was substituted, as from 25 December 2002, by section 24(1) Local Electoral Amendment Act 2002 (2002 No 85).
-- Subsection (2)(c) was amended, as from 25 December 2002, by section 24(2) Local Electoral Amendment Act 2002 (2002 No 85) by inserting the words , and the candidate's contact details after the words independent candidate.
-- Subsection (4)(b) was amended, as from 25 December 2002, by section 24(3) Local Electoral Amendment Act 2002 (2002 No 85) by inserting the words unless the candidate profile statement does not comply with subsection (2)(b), before the words specify a period.
-- Subsection (5) was amended, as from 25 December 2002, by section 24(4) Local Electoral Amendment Act 2002 (2002 No 85) by substituting the expression subsection (4)(b) for the expression subsection (4).
+- Section 61(2)(b): substituted, on 25 December 2002, by section 24(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(2)(c): amended, on 25 December 2002, by section 24(2) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(4)(b): amended, on 25 December 2002, by section 24(3) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 61(5): amended, on 25 December 2002, by section 24(4) of the Local Electoral Amendment Act 2002 (2002 No 85).

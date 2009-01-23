@@ -14,8 +14,8 @@ If section 88A applies and the elections were conducted using the Single Transfe
 
   - **(ii)** give an amended declaration under section 86 declaring that unelected candidate to be elected:
 
-- **(c)** the electoral officer must, in determining for the purposes of paragraph (a) or paragraph (b) the unelected candidate who is to be declared b the amended declaration to be elected, treat all persons who were elected as members of the territorial authority as if they had never stood for election as members of the community board.
+- **(c)** the electoral officer must, in determining for the purposes of paragraph (a) or paragraph (b) the unelected candidate who is to be declared by the amended declaration to be elected, treat all persons who were elected as members of the territorial authority as if they had never stood for election as members of the community board.
 
 ## History
 
-- Sections 88A to 88F were inserted, as from 25 December 2002, by section 33 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 88C: inserted, on 25 December 2002, by section 33 of the Local Electoral Amendment Act 2002 (2002 No 85).

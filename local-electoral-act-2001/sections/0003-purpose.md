@@ -36,4 +36,4 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 ## History
 
-- Paragraph (c)(ia) was inserted, as from 25 December 2002, by section 3 Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 3(c)(ia): inserted, on 25 December 2002, by section 3 of the Local Electoral Amendment Act 2002 (2002 No 85).

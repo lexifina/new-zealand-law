@@ -6,7 +6,7 @@
 
   - **(a)** must not be earlier than 1 month after the date of the first or only publication of the public notice; and
 
-  - **(b)** must not, in a year immediately before the year of a triennial general election, be later than 20 December.
+  - **(b)** must not, in a year immediately before the year of a triennial general election, be later than 20 December.
 
 - **(3)** An appeal lodged under this section—
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section 6 Local Electoral Amendment Act 2002 (2002 No 85). *See* section 55 of that Act as to certain determinations remaining in effect.
+- Section 19O: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).

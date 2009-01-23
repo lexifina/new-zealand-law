@@ -1,6 +1,6 @@
 # Section 19M: Public notice of proposals and responsibilities in relation to submissions
 
-- **(1)** A territorial authority or regional council that makes a resolution under section 19H or section 19I or section 19J must, within 14 days after making the resolution (but, in the year immediately before the year of a triennial general election, not later than 8 September), give public notice of the proposals contained in the resolution.
+- **(1)** A territorial authority or regional council that makes a resolution under section 19H or section 19I or section 19J must, within 14 days after making the resolution (but, in the year immediately before the year of a triennial general election, not later than 8 September), give public notice of the proposals contained in the resolution.
 
 - **(2)** The public notice must—
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Part 1A (comprising sections 19A to 19ZI) was inserted, as from 25 December 2002, by section 6 Local Electoral Amendment Act 2002 (2002 No 85). *See* section 55 of that Act as to certain determinations remaining in effect.
+- Section 19M: inserted, on 25 December 2002, by section 6 of the Local Electoral Amendment Act 2002 (2002 No 85).
