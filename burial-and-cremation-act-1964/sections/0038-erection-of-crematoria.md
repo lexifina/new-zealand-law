@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
+- Section 38(2): substituted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).

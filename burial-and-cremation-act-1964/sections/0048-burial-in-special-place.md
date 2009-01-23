@@ -4,5 +4,4 @@ Notwithstanding anything in this Act, a body may be buried in any place, even th
 
 ## History
 
-- Section 48 was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59) by substituting the words a borough or part of the district of a district council which was formerly a borough or part of a borough, the sanction of the Mayor or Chairman, as the case may be, for the words a borough, the sanction of the Mayor.
-- Section 48 was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words a city or part of the district of a territorial authority which was formerly a city or borough or part of a city or borough, the sanction of the mayor, or 2 members of the governing body of the territorial authority for the words a borough or part of the district of a district council which was formerly a borough or part of a borough, the sanction of the Mayor or Chairman, as the case may be, or 2 councillors. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 48: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

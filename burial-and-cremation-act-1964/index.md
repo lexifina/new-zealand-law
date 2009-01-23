@@ -1,4 +1,4 @@
-# Burial And Cremation Act 1964
+# Burial and Cremation Act 1964
 
 - Act 1964 No 75
 
@@ -16,7 +16,7 @@
 - [Section 7: Name of cemetery](sections/0007-name-of-cemetery.md)
 - [Section 8: Management of cemetery](sections/0008-management-of-cemetery.md)
 - [Section 9: Powers as to vaults, monuments, etc](sections/0009-powers-as-to-vaults-monuments-etc.md)
-- [Section 10: Exclusive right of burial, etc.](sections/0010-exclusive-right-of-burial-etc.md)
+- [Section 10: Exclusive right of burial, etc](sections/0010-exclusive-right-of-burial-etc.md)
 - [Section 11: Portions for different denominations](sections/0011-portions-for-different-denominations.md)
 - [Section 12: Sections may be marked off and consecrated](sections/0012-sections-may-be-marked-off-and-consecrated.md)
 - [Section 13: Rights of minister of religion, etc](sections/0013-rights-of-minister-of-religion-etc.md)
@@ -75,7 +75,13 @@
 ### Part 7: General provisions
 
 - [Section 46: Unlawful burials](sections/0046-unlawful-burials.md)
-- [Section 46A: Still-born children](sections/0046a-still-born-children.md)
+- [Section 46AA: Doctor's certificate or coroner's authorisation required before body disposed of](sections/0046aa-doctor-s-certificate-or-coroner-s-authorisation-required-before-body-d.md)
+- [Section 46A: Stillborn children](sections/0046a-stillborn-children.md)
+- [Section 46B: Doctor's certificate in relation to illness](sections/0046b-doctor-s-certificate-in-relation-to-illness.md)
+- [Section 46C: Doctor's certificate in relation to accidents to elderly persons](sections/0046c-doctor-s-certificate-in-relation-to-accidents-to-elderly-persons.md)
+- [Section 46D: No liability for costs incurred in supplying information](sections/0046d-no-liability-for-costs-incurred-in-supplying-information.md)
+- [Section 46E: Bodies to be disposed of within reasonable time](sections/0046e-bodies-to-be-disposed-of-within-reasonable-time.md)
+- [Section 46F: Transfer of charge of body](sections/0046f-transfer-of-charge-of-body.md)
 - [Section 47: Burial in private burial place](sections/0047-burial-in-private-burial-place.md)
 - [Section 48: Burial in special place](sections/0048-burial-in-special-place.md)
 - [Section 49: Burial and cremation of poor persons](sections/0049-burial-and-cremation-of-poor-persons.md)
@@ -86,6 +92,7 @@
 
 ### Part 8: Offences and penalties
 
+- [Section 54AA: Offences concerning doctor's certificate or certificate relating to stillbirth](sections/0054aa-offences-concerning-doctor-s-certificate-or-certificate-relating-to-st.md)
 - [Section 54: Offences concerning burials](sections/0054-offences-concerning-burials.md)
 - [Section 55: Unlawful exhumation](sections/0055-unlawful-exhumation.md)
 - [Section 56: Offences concerning cremation](sections/0056-offences-concerning-cremation.md)

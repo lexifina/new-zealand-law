@@ -1,6 +1,6 @@
 # Section 17: Copies of bylaws
 
-- **(1)** A copy of all bylaws proposed to be made under this Act shall be sent to the Minister not less than twenty-one days before the bylaws are confirmed.
+- **(1)** A copy of all bylaws proposed to be made under this Act shall be sent to the Minister not less than 21 days before the bylaws are confirmed.
 
 - **(2)** The local authority shall cause printed copies of all its bylaws under this Act to be kept at its office, and to be sold at a reasonable charge to any person who applies for them.
 

@@ -1,37 +1,33 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 61(1)*
+*Made under s 61(1)*
 
-1908, No 19-The Cemeteries Act 1908.
-(1957 Reprint, Vol 1, p 761.)
+### Cemeteries Act 1908 (1908 No 19) (1957 Reprint, Vol 1, p 761)
 
-1912, No 25-The Cemeteries Amendment Act 1912.
-(1957 Reprint, Vol 1, p 793.)
+### Cemeteries Amendment Act 1912 (1912 No 25) (1957 Reprint, Vol 1, p 793)
 
-1922, No 36-The Cemeteries Amendment Act 1922. 1957 Reprint, Vol 1, p 796.)
+### Cemeteries Amendment Act 1922 (1922 No 36) (1957 Reprint, Vol 1, p 796)
 
-1926, No 23-The Cemeteries Amendment Act 1926.
-(1957 Reprint, Vol 1, p 796.)
+### Cemeteries Amendment Act 1926 (1926 No 23) (1957 Reprint, Vol 1, p 796)
 
-1930, No 40-The Finance Act 1930 (No 2):
-Section 26.
-(1957 Reprint, Vol 1, pp 786, 797.)
+### Cemeteries Amendment Act 1950 (1950 No 42) (1957 Reprint, Vol 1, p 798)
 
-1936, No 58-The Statutes Amendment Act 1936:
-Section 15.
-(1957 Reprint, Vol 1, pp 770, 797.)
+### Cemeteries Amendment Act 1953 (1953 No 49) (1957 Reprint, Vol 1, p 798)
 
-1950, No 42-The Cemeteries Amendment Act 1950.
-(1957 Reprint, Vol 1, p 798.)
+### Cemeteries Amendment Act 1959 (1959 No 54)
 
-1953, No 49-The Cemeteries Amendment Act 1953.
-(1957 Reprint, Vol 1, p 798.)
+### Finance Act 1930 (No 2) (1930 No 40) (1957 Reprint, Vol 1, pp 786, 797)
 
-1956, No 65-The Health Act 1956:
-So much of Schedule 7 as relates to the Cemeteries Act 1908 and the Cemeteries Amendment Act 1950.
-(1957 Reprint, Vol 6, pp 87 and 88.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1958, No 88-The Public Revenues Amendment Act 1958:
-So much of Schedule 2 as relates to the Cemeteries Act 1908.
+### Health Act 1956 (1956 No 65) (1957 Reprint, Vol 6, pp 87, 88)
 
-1959, No 54-The Cemeteries Amendment Act 1959.
+*Amendment(s) incorporated in the Act(s)*.
+
+### Public Revenues Amendment Act 1958 (1958 No 88)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1936 (1936 No 58) (1957 Reprint, Vol 1, pp 770, 797)
+
+*Amendment(s) incorporated in the Act(s)*.

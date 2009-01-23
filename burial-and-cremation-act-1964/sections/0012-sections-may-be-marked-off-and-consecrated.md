@@ -1,6 +1,6 @@
 # Section 12: Sections may be marked off and consecrated
 
-- **(1)** The local authority shall define by suitable marks, not being a dividing fence, any portion of the cemetery set apart under section 11 of this Act, and any such portion may, at the expense of the particular religious denomination, be enclosed with any suitable open fence of a character that will not mar the general appearance of the cemetery.
+- **(1)** The local authority shall define by suitable marks, not being a dividing fence, any portion of the cemetery set apart under section 11, and any such portion may, at the expense of the particular religious denomination, be enclosed with any suitable open fence of a character that will not mar the general appearance of the cemetery.
 
 - **(2)** The local authority shall permit the portion so set apart to be consecrated according to the rites of the religious denomination, and the portion so consecrated shall be used only for burials according to the rites of that denomination.
 
