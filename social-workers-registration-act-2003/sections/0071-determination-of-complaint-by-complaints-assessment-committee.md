@@ -8,7 +8,7 @@
 
   - **(c)** the committee should submit the complaint or conviction to the Tribunal; or
 
-  - **(d)** No further steps should be taken under this Act in relation to the complaint or conviction.
+  - **(d)** no further steps should be taken under this Act in relation to the complaint or conviction.
 
 - **(2)** In making its determination, the committee—
 
@@ -26,9 +26,7 @@
 
     - **(i)** must give the social worker a reasonable opportunity to make a written explanation or statement in relation to the complaint or conviction; and
 
-    - **(ii)** may, on the social worker's application or of its own motion,
-
-    give him or her a reasonable opportunity to appear before it to make an explanation or statement in relation to the complaint or conviction; and
+    - **(ii)** may, on the social worker's application or of its own motion, give him or her a reasonable opportunity to appear before it to make an explanation or statement in relation to the complaint or conviction; and
 
   - **(b)** in the case of a complaint, the committee—
 
@@ -44,7 +42,7 @@
 
 - **(7)** If the committee makes a determination that no further steps should be taken under this Act in relation to a complaint or conviction,—
 
-  - **(a)** No further steps may be taken under this Act in relation to the complaint or conviction; and
+  - **(a)** no further steps may be taken under this Act in relation to the complaint or conviction; and
 
   - **(b)** the committee must give the social worker (and, in the case of a complaint, the complainant) written notice of—
 

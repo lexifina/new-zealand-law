@@ -1,6 +1,6 @@
 # Section 148: Offences
 
-- **(1)** Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000 or both, who, for the purpose of obtaining registration or a practising certificate (for himself or herself or for any other person),—
+- **(1)** Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000 or both, who, for the purpose of obtaining registration or a practising certificate (for himself or herself or for any other person),—
 
   - **(a)** makes an oral or written declaration or representation that, to his or her knowledge, is false or misleading in a material particular; or
 
@@ -14,7 +14,7 @@
 
   - **(b)** he or she is a registered social worker, but his or her registration is suspended.
 
-- **(3)** Every registered social worker commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who is engaged or employed as a social worker contrary to section 25.
+- **(3)** Every registered social worker commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who is engaged or employed as a social worker contrary to section 25.
 
 - **(4)** Every person commits an offence, and is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $10,000 or both, who holds an employee or professional associate out as a registered social worker, knowing that the employee or associate—
 

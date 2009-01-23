@@ -12,7 +12,7 @@
 
   - **(a)** the desirability of the committee's including members with knowledge and expertise relevant to the complaint or conviction concerned; and
 
-  - **(b)** whether it is desirable for Maori, or a particular ethnic or cultural group in New Zealand, to be represented on the committee.
+  - **(b)** whether it is desirable for Māori, or a particular ethnic or cultural group in New Zealand, to be represented on the committee.
 
 - **(4)** No member of the Board or the Tribunal may be a member of a complaints assessment committee.
 

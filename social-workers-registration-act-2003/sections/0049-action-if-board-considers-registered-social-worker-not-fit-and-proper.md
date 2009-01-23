@@ -2,9 +2,7 @@
 
 - **(1)** This section applies to a registered social worker if, after being notified of a determination under section 71(1)(a) that the Board should review his or her fitness, the Board—
 
-  - **(a)** has considered whether he or she is a fit and proper person to
-
-  practise social work; and
+  - **(a)** has considered whether he or she is a fit and proper person to practise social work; and
 
   - **(b)** determines that he or she may not be a fit and proper person to practise social work.
 

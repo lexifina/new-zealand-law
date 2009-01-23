@@ -4,8 +4,8 @@
 
 - **(2)** The period must be stated in the certificate, and must be—
 
-  - **(a)** No longer than 4 months from the day the certificate is issued, in the case of an interim practising certificate; and
+  - **(a)** no longer than 4 months from the day the certificate is issued, in the case of an interim practising certificate; and
 
-  - **(b)** No longer than 1 year from the day the certificate is issued, in any other case.
+  - **(b)** no longer than 1 year from the day the certificate is issued, in any other case.
 
 - **(3)** If the holder of a practising certificate ceases to be a registered social worker, the certificate is cancelled.

@@ -12,6 +12,6 @@ In considering the suitability of any person to be appointed to the Tribunal und
 
 - **(c)** have regard to the need to ensure that the Tribunal has—
 
-  - **(i)** enough people who represent Maori; and
+  - **(i)** enough people who represent Māori; and
 
   - **(ii)** enough people who represent different ethnic and cultural groups in New Zealand.

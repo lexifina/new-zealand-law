@@ -89,7 +89,7 @@
 - [Section 47: Fitness to practise social work](sections/0047-fitness-to-practise-social-work.md)
 - [Section 48: Consideration of fitness to practise social work](sections/0048-consideration-of-fitness-to-practise-social-work.md)
 - [Section 49: Action if Board considers registered social worker not fit and proper](sections/0049-action-if-board-considers-registered-social-worker-not-fit-and-proper.md)
-- [Section 50: Board to ask police for information, and consider convictions](sections/0050-board-to-ask-police-for-information-and-consider-convictions.md)
+- [Section 50: Board to ask Police for information, and consider convictions](sections/0050-board-to-ask-police-for-information-and-consider-convictions.md)
 
 *Conditions affecting ability to practise social work*
 
@@ -163,7 +163,7 @@
 - [Section 97: Social Workers Registration Board established](sections/0097-social-workers-registration-board-established.md)
 - [Section 98: Powers of Board](sections/0098-powers-of-board.md) *(repealed)*
 - [Section 99: Functions of Board](sections/0099-functions-of-board.md)
-- [Section 100: Obligations of Board in relation to Maori](sections/0100-obligations-of-board-in-relation-to-maori.md)
+- [Section 100: Obligations of Board in relation to Māori](sections/0100-obligations-of-board-in-relation-to-maori.md)
 - [Section 101: Obtaining views of ethnic and cultural groups](sections/0101-obtaining-views-of-ethnic-and-cultural-groups.md)
 - [Section 102: Restriction on Ministerial direction](sections/0102-restriction-on-ministerial-direction.md)
 - [Section 103: Other provisions relating to requirements](sections/0103-other-provisions-relating-to-requirements.md) *(repealed)*
@@ -237,6 +237,6 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying to Social Workers Registration Board](schedules/0001-provisions-applying-to-social-workers-registration-board.md)
-- [Schedule 2: Provisions applying to Social Workers Complaints and Disciplinary Tribunal](schedules/0002-provisions-applying-to-social-workers-complaints-and-disciplinary-trib.md)
+- [Schedule 1: Provisions applying to Social Workers Registration Board](schedules/0001-provisions-applying-to-social-workers-registration-board/index.md)
+- [Schedule 2: Provisions applying to Social Workers Complaints and Disciplinary Tribunal](schedules/0002-provisions-applying-to-social-workers-complaints-and-disciplinary-trib/index.md)
 - [Schedule 3: Consequential amendments](schedules/0003-consequential-amendments.md)

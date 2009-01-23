@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (1)(a)(iii) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by substituting the expression section 45(2)(f) for the expression section 45(f). *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 64(1)(a)(iii): amended, on 1 October 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

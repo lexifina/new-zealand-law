@@ -12,9 +12,7 @@
 
   - **(c)** in the case of an applicant who has previously held a provisional certificate of registration, that he or she—
 
-    - **(i)** has already made satisfactory progress in working towards
-
-    meeting all the criteria in section 6 or section 7; or
+    - **(i)** has already made satisfactory progress in working towards meeting all the criteria in section 6 or section 7; or
 
     - **(ii)** has good reasons for not having made satisfactory progress in doing so.
 

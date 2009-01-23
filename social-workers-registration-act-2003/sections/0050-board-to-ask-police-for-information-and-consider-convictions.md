@@ -1,4 +1,4 @@
-# Section 50: Board to ask police for information, and consider convictions
+# Section 50: Board to ask Police for information, and consider convictions
 
 In order to help determine whether a person is a fit and proper person to practise social work for the purposes of this Act, the Board must—
 

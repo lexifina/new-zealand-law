@@ -7,3 +7,7 @@
   - **(b)** the date appointed for any of sections 97 to 113 or for Schedule 1 must be no later than the day 12 months after the date on which this Act receives the Royal assent.
 
 - **(2)** The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+> Section 2(1): sections 97 to 113, 137, 141 to 149, Schedule 1, and Schedule 3 (except for the provision relating to the Health and Disability Commissioner Act 1994) brought into force, on 1 November 2003, by the Social Workers Registration Act Commencement Order 2003 (SR 2003/250).
+
+> Section 2(1): so much of the Act as not in force immediately before the close of 30 September 2004 brought into force, on 1 October 2004, by the Social Workers Registration Act Commencement Order 2003 (SR 2003/250).

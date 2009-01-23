@@ -4,4 +4,4 @@ The Health and Disability Commissioner may notify the chairperson of the Tribuna
 
 ## History
 
-- Section 62 was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting under section 38 of the Health and Disability Commissioner Act 1994. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 62: amended, on 1 October 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

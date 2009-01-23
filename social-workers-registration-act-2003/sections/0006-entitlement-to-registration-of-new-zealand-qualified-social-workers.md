@@ -8,7 +8,7 @@ A person who has a recognised New Zealand qualification is entitled to be regist
 
 - **(c)** that (whether because of the inclusion of an appropriate component in that qualification, or as a result of his or her satisfactory completion of a separate course or courses of training) he or she—
 
-  - **(i)** is competent to practise social work with Maori; and
+  - **(i)** is competent to practise social work with Māori; and
 
   - **(ii)** is competent to practise social work with different ethnic and cultural groups in New Zealand; and
 

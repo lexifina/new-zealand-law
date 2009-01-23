@@ -1,6 +1,6 @@
 # Section 104: Review of operation of Act
 
-- **(1)** As soon as is practicable after the expiry of the period of 3 years beginning on the commencement of section 99, and then at intervals of not more than 5 years, the Board must—
+- **(1)** As soon as is practicable after the expiry of the period of 3 years beginning on the commencement of section 99, and then at intervals of not more than 5 years, the Board must—
 
   - **(a)** review the operation of this Act, and its own operations, since—
 

@@ -8,7 +8,7 @@
 
   - **(a)** the committee should submit the complaint to the Tribunal; or
 
-  - **(b)** No further steps should be taken under this Act in relation to the complaint.
+  - **(b)** no further steps should be taken under this Act in relation to the complaint.
 
 - **(4)** If it makes a determination to submit the complaint to the Tribunal, the committee must—
 
@@ -24,7 +24,7 @@
 
 - **(5)** If the committee makes a determination that no further steps should be taken under this Act in relation to the complaint,—
 
-  - **(a)** No further steps may be taken under this Act in relation to the complaint; and
+  - **(a)** no further steps may be taken under this Act in relation to the complaint; and
 
   - **(b)** the committee must give the social worker and complainant written notice of—
 

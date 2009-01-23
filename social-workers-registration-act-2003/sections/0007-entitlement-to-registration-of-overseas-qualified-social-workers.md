@@ -4,7 +4,7 @@ A person who does not have a recognised New Zealand qualification is entitled to
 
 - **(a)** he or she has an overseas qualification equivalent to a recognised New Zealand qualification (except to the extent that it may not include a component whose satisfactory completion ensures that its holder—
 
-  - **(i)** is competent to practise social work with Maori; and
+  - **(i)** is competent to practise social work with Māori; and
 
   - **(ii)** is competent to practise social work with different ethnic and cultural groups in New Zealand); and
 
@@ -16,7 +16,7 @@ A person who does not have a recognised New Zealand qualification is entitled to
 
 - **(c)** he or she has satisfactorily completed a course or courses of training ensuring that he or she—
 
-  - **(i)** is competent to practise social work with Maori; and
+  - **(i)** is competent to practise social work with Māori; and
 
   - **(ii)** is competent to practise social work with different ethnic and cultural groups in New Zealand; and
 
