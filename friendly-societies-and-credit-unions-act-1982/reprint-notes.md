@@ -1,4 +1,4 @@
-# Friendly Societies And Credit Unions Act 1982: reprint notes
+# Friendly Societies and Credit Unions Act 1982: reprint notes
 
 ### Contents
 
@@ -12,8 +12,8 @@
 
 ### 1: General
 
-This is an eprint of the Friendly Societies And Credit Unions Act 1982.
-It incorporates all the amendments to the Act as at 30 October 2008.
+This is an eprint of the Friendly Societies and Credit Unions Act 1982.
+It incorporates all the amendments to the Act as at 24 January 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -25,5 +25,7 @@ For more information about officialisation, please see Making online legislation
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353): clause 3
+
+Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): section 47
 
 Friendly Societies and Credit Unions Amendment Act 2007

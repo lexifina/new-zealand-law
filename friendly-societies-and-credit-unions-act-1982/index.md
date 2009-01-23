@@ -1,4 +1,4 @@
-# Friendly Societies And Credit Unions Act 1982
+# Friendly Societies and Credit Unions Act 1982
 
 - Act 1982 No 118
 
