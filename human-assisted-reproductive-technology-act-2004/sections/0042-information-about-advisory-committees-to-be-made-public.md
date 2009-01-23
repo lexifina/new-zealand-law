@@ -12,7 +12,7 @@
 
   - **(d)** a notice giving directions as to the procedure of the advisory committee under section 33(1)(b).
 
-- **(3)** The advisory committee must, as soon as practicable after each 12-month period ending on 30 June, give the Minister a report—
+- **(3)** The advisory committee must, as soon as practicable after each 12-month period ending on 30 June, give the Minister a report—
 
   - **(a)** on its progress in carrying out its functions; and
 

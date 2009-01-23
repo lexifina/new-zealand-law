@@ -14,7 +14,7 @@
 
   - **(c)** 1 or more members with expertise in ethics; and
 
-  - **(d)** 1 or more Maori members with expertise in Maori customary values and practice and the ability to articulate issues from a Maori perspective; and
+  - **(d)** 1 or more Māori members with expertise in Māori customary values and practice and the ability to articulate issues from a Māori perspective; and
 
   - **(e)** 1 or more members with the ability to articulate issues from a consumer perspective; and
 

@@ -2,7 +2,7 @@
 
 - **(1)** A surrogacy arrangement is not of itself illegal, but is not enforceable by or against any person.
 
-- **(2)** Subsection (1) does not affect the Human Assisted Reproductive Technology Amendment Act 2007 Part 2 of the Status of Children Act 1969.
+- **(2)** Subsection (1) does not affect the Part 2 of the Status of Children Act 1969.
 
 - **(3)** Every person commits an offence who gives or receives, or agrees to give or receive, valuable consideration for his or her participation, or for any other person's participation, or for arranging any other person's participation, in a surrogacy arrangement.
 

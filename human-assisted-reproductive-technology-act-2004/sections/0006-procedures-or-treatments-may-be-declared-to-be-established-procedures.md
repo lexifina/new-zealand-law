@@ -1,6 +1,6 @@
 # Section 6: Procedures or treatments may be declared to be established procedures
 
-- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister given after advice tendered by the advisory committee, declare any of the following to be an established procedure for the purposes of the definition of *assisted reproductive procedure* in section 5:
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister given after advice tendered by the advisory committee, declare any of the following to be an established procedure for the purposes of the definition of assisted reproductive procedure in section 5:
 
   - **(a)** a medical, scientific, or technical procedure:
 

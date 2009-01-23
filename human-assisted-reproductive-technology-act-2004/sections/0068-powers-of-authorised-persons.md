@@ -42,8 +42,12 @@
 
   - **(b)** whenever subsequently reasonably required to do so by a person appearing to be in charge of the place or any part of the place.
 
-- **(3)** An authorised person who enters a place under this section may be accompanied by any number of persons (including any member of the police) reasonably necessary to assist him or her with the exercise of his or her powers under this section.
+- **(3)** An authorised person who enters a place under this section may be accompanied by any number of persons (including any constable) reasonably necessary to assist him or her with the exercise of his or her powers under this section.
 
 - **(4)** A person who accompanies an authorised person under subsection (3) may, under the direction of the authorised person, exercise each of the powers described in subsection (1)(a) to (g).
 
 - **(5)** This section does not limit the privilege against self-incrimination.
+
+## History
+
+- Section 68(3): amended, on 1 October 2008, by section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

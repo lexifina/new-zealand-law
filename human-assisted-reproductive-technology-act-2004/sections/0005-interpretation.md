@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **approval**, in relation to the ethics committee, means an approval given by the ethics committee under section 19
 
-**assisted reproductive procedure** or procedure—
+**assisted reproductive procedure** or *procedure*—
 
 - **(a)** means a procedure performed for the purpose of assisting human reproduction that involves—
 
@@ -20,7 +20,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** does not include an established procedure
 
-**authorised person** —
+**authorised person**—
 
 - **(a)** means a person authorised in writing by the Director-General of Health to enter and inspect premises for the purposes of this Act; and
 
@@ -96,12 +96,17 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes a successor provider
 
-**Registrar-General** means the person for the time being appointed to that office under section 79(1) of the Births, Deaths, and Marriages Registration Act 1995
+**Registrar-General** means the person for the time being appointed to that office under section 79(1) of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-**still-born child** has the meaning given to it by section 2 of the Births, Deaths, and Marriages Registration Act 1995
+**still-born child** has the meaning given to it by section 2 of the Births, Deaths, Marriages, and Relationships Registration Act 1995
 
 **successor provider** means the successor, receiver, or liquidator of any provider or successor provider
 
 **surrogacy arrangement** means an arrangement under which a woman agrees to become pregnant for the purpose of surrendering custody of a child born as a result of the pregnancy
 
 **valuable consideration** includes an inducement, discount, or priority in the provision of a service.
+
+## History
+
+- Section 5 *Registrar-General*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 5 *still-born child*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

@@ -12,4 +12,4 @@ Section 199 of the Summary Proceedings Act 1957 applies to any property seized b
 
   - **(ii)** if proceedings are completed in respect of the offence and no order of forfeiture is made in respect of the item; and
 
-- **(d)** if any person is convicted of an offence to which the item relates, the Court may, if it thinks fit, order that the item be forfeited to the Crown or disposed of as the Court directs at the expense of the convicted person, and may order that the person pay any reasonable costs incurred by the authorised person or the Commissioner of Police in retaining the item.
+- **(d)** if any person is convicted of an offence to which the item relates, the court may, if it thinks fit, order that the item be forfeited to the Crown or disposed of as the court directs at the expense of the convicted person, and may order that the person pay any reasonable costs incurred by the authorised person or the Commissioner of Police in retaining the item.

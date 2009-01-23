@@ -12,6 +12,6 @@ All persons exercising powers or performing functions under this Act must be gui
 
 - **(e)** donor offspring should be made aware of their genetic origins and be able to access information about those origins:
 
-- **(f)** the needs, values, and beliefs of Maori should be considered and treated with respect:
+- **(f)** the needs, values, and beliefs of Māori should be considered and treated with respect:
 
 - **(g)** the different ethical, spiritual, and cultural perspectives in society should be considered and treated with respect.

@@ -4,7 +4,7 @@
 
   - **(a)** the donor's name:
 
-  - **(b)** the donor's gender
+  - **(b)** the donor's gender:
 
   - **(c)** the donor's address:
 
@@ -16,7 +16,7 @@
 
   - **(g)** the donor's ethnicity and any relevant cultural affiliation:
 
-  - **(h)** in the case of a Maori donor, the donor's whanau, hapu, and iwi, to the extent that the donor is aware of those affiliations:
+  - **(h)** in the case of a Māori donor, the donor's whanau, hapu, and iwi, to the extent that the donor is aware of those affiliations:
 
   - **(i)** any aspects, considered significant by the provider, of the medical history of—
 

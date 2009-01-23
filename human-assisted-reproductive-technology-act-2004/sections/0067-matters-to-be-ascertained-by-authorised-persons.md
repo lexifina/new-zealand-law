@@ -1,6 +1,6 @@
 # Section 67: Matters to be ascertained by authorised persons
 
-- **(1)** Subsection (2) applies if an authorised person believes on reasonable grounds that there is a place (the place) in which—
+- **(1)** Subsection (2) applies if an authorised person believes on reasonable grounds that there is a place (*the place*) in which—
 
   - **(a)** a gamete, an embryo or a foetus, or being that has been formed by an action described in Schedule 1 is located; or
 

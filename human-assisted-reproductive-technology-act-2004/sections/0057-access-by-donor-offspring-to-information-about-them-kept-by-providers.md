@@ -20,4 +20,4 @@
 
 - **(4)** The relevant agency that gives a person access to information under this section must advise the person of the desirability of counselling.
 
-- **(5)** In this section, relevant agency means a provider or the Registrar-General.
+- **(5)** In this section, *relevant agency* means a provider or the Registrar-General.

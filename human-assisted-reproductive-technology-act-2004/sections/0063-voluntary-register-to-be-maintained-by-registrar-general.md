@@ -44,7 +44,7 @@
 
   - **(a)** a donor offspring who is 18 years or older and to whom this section applies:
 
-  - **(b)** the guardian of a donor offspring, being a donor off-spring who is under 18 years and to whom this section applies.
+  - **(b)** the guardian of a donor offspring, being a donor offspring who is under 18 years and to whom this section applies.
 
 - **(4)** The following information is the information referred to in subsection (3):
 
@@ -60,7 +60,7 @@
 
   - **(f)** the donor offspring's ethnicity and any cultural affiliation:
 
-  - **(g)** in the case of a Maori donor offspring, the donor off-spring's whanau, hapu, and iwi, to the extent that those affiliations are known:
+  - **(g)** in the case of a Maori donor offspring, the donor offspring's whanau, hapu, and iwi, to the extent that those affiliations are known:
 
   - **(h)** any aspects, considered significant, of the medical history of the donor offspring:
 
@@ -100,11 +100,11 @@
 
     - **(ii)** under 18 years.
 
-- **(9)** The Registrar-General may, subject to any request made under subsection (6) or subsection (7)(a), give each of the following persons access to information about a donor off-spring provided under subsection (3) and subsection (5):
+- **(9)** The Registrar-General may, subject to any request made under subsection (6) or subsection (7)(a), give each of the following persons access to information about a donor offspring provided under subsection (3) and subsection (5):
 
   - **(a)** the donor offspring, if he or she is 18 years or older:
 
-  - **(b)** the guardian of the donor offspring, if the donor off-spring is under 18 years:
+  - **(b)** the guardian of the donor offspring, if the donor offspring is under 18 years:
 
   - **(c)** a person whom the Registrar-General believes on reasonable grounds to be the donor of the donor offspring:
 

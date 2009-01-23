@@ -175,5 +175,5 @@
 
 ### Schedules
 
-- [Schedule 1: Prohibited actions](schedules/0001-prohibited-actions.md)
+- [Schedule 1: Prohibited actions](schedules/0001-prohibited-actions/index.md)
 - [Schedule 2: Form of search warrant](schedules/0002-form-of-search-warrant.md)

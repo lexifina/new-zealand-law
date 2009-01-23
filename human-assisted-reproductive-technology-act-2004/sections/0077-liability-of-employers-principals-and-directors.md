@@ -1,6 +1,6 @@
 # Section 77: Liability of employers, principals, and directors
 
-- **(1)** An act done by a person as the employee (the **employee)** of another person (the **employer**) is, for the purposes of an offence against this Act, to be treated as done by the employer as well as by the employee if—
+- **(1)** An act done by a person as the employee (the **employee**) of another person (the **employer**) is, for the purposes of an offence against this Act, to be treated as done by the employer as well as by the employee if—
 
   - **(a)** the employer approved of the act; or
 
