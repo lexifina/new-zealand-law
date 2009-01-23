@@ -18,7 +18,7 @@ In this Act, unless the context otherwise requires,—
 
 **conceal** means to protect the criminal record or information about the criminal record of an eligible individual from disclosure to a person, body, or agency (including, without limitation, a government department or law enforcement agency) for which there is no lawful authority under this Act to disclose the criminal record or any information about the criminal record
 
-**conviction** —
+**conviction**—
 
 - **(a)** means a conviction entered by a court in New Zealand for an offence, including a conviction for a traffic offence; and
 
@@ -48,11 +48,7 @@ In this Act, unless the context otherwise requires,—
 
     - **(D)** orders imposed on an offender as a result of a conviction; but
 
-  - **(ii)** does not include details in a marriage certificate or civil union certificate of a conviction for bigamy recorded under section 60 of the Births, Deaths, and Marriages Registration Act 1995 (or any corresponding provision of an earlier enactment) or section 62F of that Act and included in the certificate under regulations made under section 88(1)(b) of that Act
-
-> criminal record: paragraph (b)(ii) of this definition was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting or civil union certificate after marriage certificate.
-
-> criminal record: paragraph (b)(ii) of this definition was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by inserting or section 62F of that Act after earlier enactment).
+  - **(ii)** does not include details in a marriage certificate or civil union certificate of a conviction for bigamy recorded under section 60 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (or any corresponding provision of an earlier enactment) or section 62F of that Act and included in the certificate under regulations made under section 88(1)(b) of that Act
 
 **custodial sentence** means a sentence of imprisonment imposed under the Sentencing Act 2002 or under any earlier corresponding enactment; and includes—
 
@@ -84,21 +80,17 @@ In this Act, unless the context otherwise requires,—
 
 **prison officer** means a person who is an officer as defined in section 3(1) of the Corrections Act 2004
 
-> prison officer: this definition was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting section 3(1) of the Corrections Act 2004 for section 2(1) of the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-
 **probation officer** has the same meaning as in section 4(1) of the Sentencing Act 2002
-
-**rehabilitation period**, in relation to an individual, means any period of not less than 7 consecutive years after the date on which the individual was last sentenced, or a specified order was last made, in which the individual has not been convicted of an offence
 
 **registrar** means a registrar of a District Court; and includes a deputy registrar of a District Court
 
-**security officer** has the same meaning as in section 3(1) of the Corrections Act 2004
+**rehabilitation period**, in relation to an individual, means any period of not less than 7 consecutive years after the date on which the individual was last sentenced, or a specified order was last made, in which the individual has not been convicted of an offence
 
-> security officer: this definition was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting section 3(1) of the Corrections Act 2004 for section 2(1) of the Penal Institutions Act 1954. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+**security officer** has the same meaning as in section 3(1) of the Corrections Act 2004
 
 **sentence** means a sentence imposed by a court in New Zealand for a conviction for an offence
 
-**specified offence** means any of the following offences
+**specified offence** means any of the following offences:
 
 - **(a)** an offence committed (whether before or after the commencement of the Crimes Amendment Act 2005) against any of the following provisions of the Crimes Act 1961:
 
@@ -178,9 +170,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(f)** a conspiracy to commit an offence against a provision listed in any of paragraphs (a) to (d):
 
-- **(g)** being an accessory after the fact in relation to an offence against a provision listed in any of paragraphs (a) to (d).
-
-> specified offence: this definition was substituted, as from 20 May 2005, by section 10 Crimes Amendment Act 2005 (2005 No 41).
+- **(g)** being an accessory after the fact in relation to an offence against a provision listed in any of paragraphs (a) to (d)
 
 **specified order** means—
 
@@ -194,7 +184,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** section 42(3) of the Criminal Justice Act 1954; or
 
-  - **(v)** section 18(l)(b) of the Offenders Probation Act 1920; or
+  - **(v)** section 18(1)(b) of the Offenders Probation Act 1920; or
 
   - **(vi)** a corresponding provision in any other enactment; or
 
@@ -228,4 +218,9 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 4 *criminal record* paragraph (b)(ii): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 4 *criminal record* paragraph (b)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 *non-custodial sentence*: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 4 *prison officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4 *security officer*: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 4 *specified offence*: substituted, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).

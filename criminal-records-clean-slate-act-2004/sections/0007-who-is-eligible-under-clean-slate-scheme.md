@@ -16,4 +16,4 @@
 
   - **(g)** no order has ever been made disqualifying him or her from holding or obtaining a driver licence under section 65 of the Land Transport Act 1998 or a driver's licence under section 30A of the Transport Act 1962.
 
-- **(2)** An individual in relation to whom a disqualification order has been made under either of the sections referred to in subsection (l)(g) does not become eligible to have the clean slate scheme apply to him or her as a consequence of the Director removing, or having removed, the disqualification under section 100 of the Land Transport Act 1998 or section 30C of the Transport Act 1962.
+- **(2)** An individual in relation to whom a disqualification order has been made under either of the sections referred to in subsection (1)(g) does not become eligible to have the clean slate scheme apply to him or her as a consequence of the Director removing, or having removed, the disqualification under section 100 of the Land Transport Act 1998 or section 30C of the Transport Act 1962.

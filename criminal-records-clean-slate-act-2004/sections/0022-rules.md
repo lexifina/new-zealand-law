@@ -12,4 +12,4 @@
 
   - **(b)** without limiting paragraph (a), make rules regulating the manner in which appeals may be brought to the High Court and Court of Appeal under section 12(1) or (2).
 
-- **(3)** In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the District Courts Act 1947 or the Judicature Act 1908 (which-ever is applicable) apply, with all necessary modifications, to the practice and procedure of courts under this Act.
+- **(3)** In the absence of any rules under this section, or in any situation not covered by any of those rules, the rules in relation to civil proceedings for the time being in force under the District Courts Act 1947 or the Judicature Act 1908 (whichever is applicable) apply, with all necessary modifications, to the practice and procedure of courts under this Act.
