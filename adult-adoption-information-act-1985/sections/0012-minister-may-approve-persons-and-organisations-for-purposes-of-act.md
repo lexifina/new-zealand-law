@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 October 1999, by section 13 Department of Child, Youth and Family Services Act 1999 (1999 No 82) by substituting the words chief executive for the words Director-General.
+- Section 12(2): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
