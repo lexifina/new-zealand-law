@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 1998, by section 7 Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression $200 for the expression $100.
+- Section 32(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).

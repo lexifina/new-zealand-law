@@ -4,5 +4,5 @@ Every person is liable to a fine not exceeding $2,000 who, being a parent or gua
 
 ## History
 
-- Sections 10A and 10B were inserted, as from 1 November 1989, by section 453 Children, Young Persons, and Their Families Act 1989 (1989 No 24).
-- Section 10B was amended, as from 1 January 1998, by section 7 Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression $2,000 for the expression $1,000.
+- Section 10B: inserted, on 1 November 1989, by section 453 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 10B: amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).

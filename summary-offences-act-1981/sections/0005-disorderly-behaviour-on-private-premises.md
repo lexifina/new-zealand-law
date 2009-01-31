@@ -4,16 +4,16 @@
 
 - **(2)** In this section **relevant offence** means—
 
-  - **(a)** Any offence of, or of which an ingredient is,—
+  - **(a)** any offence of, or of which an ingredient is,—
 
-    - **(i)** Assault; or
+    - **(i)** assault; or
 
-    - **(ii)** Threatening or offensive or disorderly behaviour; or
+    - **(ii)** threatening or offensive or disorderly behaviour; or
 
-    - **(iii)** Possession of offensive weapons:
+    - **(iii)** possession of offensive weapons:
 
-  - **(b)** An offence against section 86 (unlawful assembly) or section 87 (riot) of the Crimes Act 1961.
+  - **(b)** an offence against section 86 (unlawful assembly) or section 87 (riot) of the Crimes Act 1961.
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 1998, by section 7 Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression $2,000 for the expression $1,000.
+- Section 5(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).

@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 14A: inserted, on 26 June 2008, by section 5(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).
+- Section 14A: inserted, on 26 June 2008, by section 5(1) of the Summary Offences (Tagging and Graffiti Vandalism) Amendment Act 2008 (2008 No 43).

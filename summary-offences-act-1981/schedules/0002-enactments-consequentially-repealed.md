@@ -1,54 +1,39 @@
-# Schedule 2: Enactments Consequentially Repealed
+# Schedule 2: Enactments consequentially repealed
 
-*Made under Section 51(2)*
+*Made under s 51(2)*
 
-1927, No 35—The Police Offences Act 1927.
-(Reprinted 1973, Vol 2, p 1577.)
+### Police Offences Act 1927 (1927 No 35) (Reprinted 1973, Vol 2, p 1577)
 
-1935, No 29—The Police Offences Amendment Act 1935.
-(Reprinted 1973, Vol 2, p 1634.)
+### Police Offences Amendment Act 1935 (1935 No 29) (Reprinted 1973, Vol 2, p 1634)
 
-1950, No 95—The Police Offences Amendment Act 1950.
-(Reprinted 1973, Vol 2, p 1636.)
+### Police Offences Amendment Act 1950 (1950 No 95) (Reprinted 1973, Vol 2, p 1636)
 
-1952, No 40—The Police Offences Amendment Act 1952.
-(Reprinted 1973, Vol 2, p 1637.)
+### Police Offences Amendment Act 1952 (1952 No 40) (Reprinted 1973, Vol 2, p 1637)
 
-1952, No 43—The Police Offences Amendment Act (No 2) 1952.
-(Reprinted 1973, Vol 2, p 1637.)
+### Police Offences Amendment Act (No 2) 1952 (1952 No 43) (Reprinted 1973, Vol 2, p 1637)
 
-1954, No 79—The Police Offences Amendment Act 1954.
-(Reprinted 1978, Vol 2, p 1638.)
+### Police Offences Amendment Act 1954 (1954 No 79) (Reprinted 1978, Vol 2, p 1638)
 
-1955, No 85—The Police Offences Amendment Act 1955.
-(Reprinted 1973, Vol 2, p 1638.)
+### Police Offences Amendment Act 1955 (1955 No 85) (Reprinted 1973, Vol 2, p 1638)
 
-1956, No 57—The Police Offences Amendment Act 1956.
-(Reprinted 1973, Vol 2, p 1639.)
+### Police Offences Amendment Act 1956 (1956 No 57) (Reprinted 1973, Vol 2, p 1639)
 
-1958, No 87—The Police Offences Amendment Act 1958.
-(Reprinted 1973, Vol 2, p 1639.)
+### Police Offences Amendment Act 1958 (1958 No 87) (Reprinted 1973, Vol 2, p 1639)
 
-1960, No 7—The Police Offences Amendment Act 1960.
-(Reprinted 1973, Vol 2, p 1640.)
+### Police Offences Amendment Act 1960 (1960 No 7) (Reprinted 1973, Vol 2, p 1640)
 
-1960, No 119—The Police Offences Amendment Act (No 2) 1960.
-(Reprinted 1973, Vol 2, p 1641.)
+### Police Offences Amendment Act (No 2) 1960 (1960 No 119) (Reprinted 1973, Vol 2, p 1641)
 
-1965, No 7—The Police Offences Amendment Act 1965.
-(Reprinted 1973, Vol 2, p 1641.)
+### Police Offences Amendment Act 1965 (1965 No 7) (Reprinted 1973, Vol 2, p 1641)
 
-1967, No 154—The Police Offences Amendment Act 1967.
-(Reprinted 1973, Vol 2, p 1642.)
+### Police Offences Amendment Act 1967 (1967 No 154) (Reprinted 1973, Vol 2, p 1642)
 
-1969, No 42—The Police Offences Amendment Act 1969.
-(Reprinted 1973, Vol 2, p 1644.)
+### Police Offences Amendment Act 1969 (1969 No 42) (Reprinted 1973, Vol 2, p 1644)
 
-1970, No 138—The Police Offences Amendment Act 1970.
-(Reprinted 1973, Vol 2, p 1644.)
+### Police Offences Amendment Act 1970 (1970 No 138) (Reprinted 1973, Vol 2, p 1644)
 
-1974, No 134—The Police Offences Amendment Act 1974.
+### Police Offences Amendment Act 1974 (1974 No 134)
 
-1976, No 157—The Police Offences Amendment Act 1976.
+### Police Offences Amendment Act 1976 (1976 No 157)
 
-1979, No 133—The Police Offences Amendment Act 1979.
+### Police Offences Amendment Act 1979 (1979 No 133)

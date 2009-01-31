@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 1998, by section 7 Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression $2,000 for the expression $1,000.
-- Subsection (1) was amended, a from 7 May 1999, by section 2(1) Summary Offences Amendment Act 1999 (1999 No 48) by substituting the words restricted weapon (within the meaning of section 2 of the Arms Act 1983) for the words unlawful weapon.
+- Section 8(1): amended, on 7 May 1999, by section 2(1) of the Summary Offences Amendment Act 1999 (1999 No 48).
+- Section 8(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).

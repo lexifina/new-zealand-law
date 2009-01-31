@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 27 was amended, as from 1 January 1998, by section 7 Summary Offences Amendment Act 1997 (1997 No 97) by substituting the expression $2,000 for the expression $1,000.
+- Section 27(1): amended, on 1 January 1998, by section 7 of the Summary Offences Amendment Act 1997 (1997 No 97).

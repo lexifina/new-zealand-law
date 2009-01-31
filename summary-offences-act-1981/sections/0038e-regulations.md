@@ -4,4 +4,4 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
-- Sections 38A to 38E were inserted, as from 1 September 1999, by section 126 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 38E: inserted, on 1 September 1999, by section 126 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
