@@ -6,7 +6,7 @@
 
   - **(a)** In the case of an annuity payable to the spouse or partner of a person who was a contributor under Part 2A, Part 3A, Part 4, Part 5A, Part 6A, or Part 6B of this Act, 12 times the amount by which the annuity is reduced by the surrender:
 
-  - **(b)** In the case of an annuity payable to the spouse or partner of a person who was a contributor under any other Part of this Act (other than Part 6), Part 2 of the Government Superannuation Fund Amendment Act 1962, or Part 2 of the Government Superannuation Fund Amendment Act 1970, 9 times the amount by which the annuity is reduced by the surrender.
+  - **(b)** In the case of an annuity payable to the spouse or partner of a person who was a contributor under any other Part of this Act (other than Part 6), Part 2 of the Government Superannuation Fund Amendment Act 1962, or Part 2 of the Government Superannuation Fund Amendment Act 1970, 10.8 times the amount by which the annuity is reduced by the surrender.
 
 - **(2A)**
 
@@ -27,6 +27,7 @@
 - Subsection (2) was substituted, as from 25 December 1986, by section 27(1) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Subsection (2)(a) was amended, as from 1 April 1988, by section 5(1) Government Superannuation Fund Amendment Act 1989 (1989 No 23) by substituting the expression Part 5A for the expression Part 5.
 - Subsection (2)(a) was amended, as from 1 April 1990, by section 30(1) Government Superannuation Fund Amendment Act 1990 (1990 No 30) by substituting the expression 12 for the expression 10.
+- Section 91A(2)(b): amended (with effect from 1 April 1990), on 24 February 2009, by section 5(2) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (2)(b) was amended, as from 1 April 1987, by section 4(1) Government Superannuation Fund Amendment Act 1987 (1987 No 187) by inserting the words (other than Part 6).
 - Subsection (2A) was inserted, as from 21 July 1987, by clause 5 Parliamentary Superannuation Determination 1987 (SR 1987/209). It was repealed before coming into effect, as from 1 April 1987, by section 4(2) Government Superannuation Fund Amendment Act 1987 (1987 No 187).
 - Subsection (3) was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.

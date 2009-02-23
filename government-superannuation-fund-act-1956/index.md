@@ -16,8 +16,6 @@
 
 > The heading Investment of Fund was inserted, as from 2 October 2001, by section 7(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
-> The heading Investment of Fund was inserted, as from 2 October 2001, by section 7(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
-
 > The heading Further provisions relating to Fund was inserted, as from 2 October 2001, by section 7(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 Government Superannuation Fund Amendment Act 2001, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
 > The heading Administration managers, investment managers, other service providers, and custodians was substituted for the heading Provisions Relating to Schemes and Fund, as from 2 October 2001, by section 7(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
@@ -77,10 +75,6 @@
 *Investment of fund*
 
 - [Section 15J: Investment of Fund](sections/0015j-investment-of-fund.md)
-
-*Investment of fund*
-
-- [Section 15J: Investment of Fund](sections/0015j-investment-of-fund-part-0001.md)
 - [Section 15K: No controlling interests](sections/0015k-no-controlling-interests.md)
 - [Section 15L: Establishment of investment policies, standards, and procedures](sections/0015l-establishment-of-investment-policies-standards-and-procedures.md)
 - [Section 15M: Contents of statements of investment policies, standards, and procedures](sections/0015m-contents-of-statements-of-investment-policies-standards-and-procedures.md)
