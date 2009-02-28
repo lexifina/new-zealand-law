@@ -263,14 +263,11 @@
 |  | 216 | Bribery |
 |  | 217 | Treating |
 |  | 218 | Undue influence |
-|  |  |  |
+|  | 219 | Payments for exhibition of election notices |
 |  | 220 | Providing money for illegal purposes |
-|  |  |  |
+|  | 221 | Advertisements for candidates and political parties |
 |  | 221A | Electoral advertisements |
 |  | 222 | Procurement of voting by unqualified voters |
-| Electoral Finance Act 2007 | 65 | Requirements for election advertisements that promote parties or candidates |
-|  | 68 | Payment for exhibition of election advertisement |
-|  | 138 | Providing money for illegal purposes |
 | The Estate and Gift Duties Act 1968 |  |  |
 | The Films, Videos, and Publications Classification Act 1993 | 124(1) | Offences involving knowledge in relation to objectionable publications |
 |  | 127(4) | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
@@ -519,9 +516,11 @@
 
 > The reference to the Electoral Act 1956 was substituted, as from 15 November 2000, by section 81 Referenda (Postal Voting) Act 2000 (2000 No 48) for the reference to the Electoral Act 1993.
 
-> Schedule 1 Part 2 Electoral Act 1993 section 219: repealed, on 20 December 2007, by section 150 of the Electoral Finance Act 2007 (2007 No 111).
+> Schedule 1 Part 2 Electoral Act 1993: items inserted, on 1 March 2009, by section 16 of the Electoral Amendment Act 2009 (2009 No 1).
 
-> Schedule 1 Part 2 Electoral Act 1993 section 221: repealed, on 20 December 2007, by section 150 of the Electoral Finance Act 2007 (2007 No 111).
+> Schedule 1 Part 2 Electoral Act 1993: items repealed, on 20 December 2007, by section 150 of the Electoral Finance Act 2007 (2007 No 111).
+
+> Schedule 1 Part 2 Electoral Finance Act 2007: repealed, on 1 March 2009, by section 16 of the Electoral Amendment Act 2009 (2009 No 1).
 
 > Schedule 1 Part 2 Electoral Finance Act 2007: inserted, on 20 December 2007, by section 150 of the Electoral Finance Act 2007 (2007 No 111).
 
@@ -543,7 +542,7 @@
 
 > The reference to the Gambling Act 2003 (2003 No 51) was inserted, as from 1 July 2004, by section 374 Gambling Act 2003 (2003 No 51). *See* sections 376 and 377 of that Act for the savings and transitional provisions. See clause 2(3) Gambling Act Commencement Order 2003 (SR 2003/384).
 
-> Schedule 1 Part 2 Gambling Act 2003 section 351: item repealed, on 27 March 2008, by section 4(2) of the Summary Proceedings Amendment Act 2008 (2008 No 18).
+> Schedule 1 Part 2 Gambling Act 2003: item repealed, on 27 March 2008, by section 4(2) of the Summary Proceedings Amendment Act 2008 (2008 No 18).
 
 > The reference to the Harbours Act 1950 was impliedly repealed by section 10 Local Government Amendment Act (No 2) 1999 (1999 No 24).
 
