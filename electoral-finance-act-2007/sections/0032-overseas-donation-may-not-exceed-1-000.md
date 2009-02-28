@@ -12,7 +12,7 @@
 
   - **(c)** an unincorporated body that has its head office or principal place of business outside New Zealand.
 
-- **(2)** If a donation exceeding $1,000 is received from an overseas person by a financial agent, the financial agent must, within 20 working days of receipt of the donation,—
+- **(2)** If a donation exceeding $1,000 is received from an overseas person by a financial agent, the financial agent must, within 20 working days of receipt of the donation,—
 
   - **(a)** return to the overseas person the amount of the donation, or its value, less $1,000; or
 

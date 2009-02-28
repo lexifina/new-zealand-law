@@ -16,7 +16,7 @@
 
   - **(c)** any other person to whom the identifying details must be supplied to enable the donation to be made (eg, an employee of a bank who processes a cheque by which the donation is made):
 
-  - **(d)** any person to whom the identifying details must be supplied to comply with one or more of the Inland Revenue Acts (within the meaning of section 3(1) of the Tax Administration Act 1994):
+  - **(d)** any person to whom the identifying details must be supplied to comply with 1 or more of the Inland Revenue Acts (within the meaning of section 3(1) of the Tax Administration Act 1994):
 
   - **(e)** the Auditor-General:
 

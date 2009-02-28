@@ -60,4 +60,4 @@
 
   - **(a)** the return correctly sets out all the details required by subsections (2) to (6); and
 
-  - **(b)** a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of *third party donation* in section 21(2).
+  - **(b)** a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of third party donation in section 21(2).

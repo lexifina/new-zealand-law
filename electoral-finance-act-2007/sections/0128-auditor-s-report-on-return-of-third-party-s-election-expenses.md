@@ -4,7 +4,7 @@
 
 - **(2)** The auditor must state in the report—
 
-  - **(a)** the position shown by the return in respect of the requirement that the third party's total election expenses not exceed either of the amounts prescribed by section 118; and
+  - **(a)** the position shown by the return in respect of the requirement that the third party's total election expenses not exceed either of the amounts prescribed by section 118; and
 
   - **(b)** either—
 

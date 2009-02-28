@@ -46,7 +46,7 @@
 
   - **(b)** provides any services that make up the contribution or are included in the contribution or pays for those services out of money that the person beneficially holds
 
-  **donation funded from contributions** means a donation that is made up of, includes, or is wholly or partly funded from, 1 or more contributions
+  **donation funded from contributions** means a donation that is made up of, includes, or is wholly or partly funded from, 1 or more contributions
 
   **donor** means a person who makes a donation
 

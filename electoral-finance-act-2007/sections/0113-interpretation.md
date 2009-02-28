@@ -2,7 +2,7 @@
 
 In this subpart, unless the context otherwise requires,—
 
-**election advertisement** has the meaning given to it by section 5
+**election advertisement** has the meaning given to it by section 5
 
 **election expense** has the meaning given to it by section 114
 

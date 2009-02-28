@@ -36,7 +36,7 @@
 
     - **(iv)** any land or building owned and occupied by the Crown:
 
-    - **(v)** any land or building owned and occupied by a local authority within the meaning of section 5(1) of the Local Government Act 2002:
+    - **(v)** any land or building owned and occupied by a local authority within the meaning of section 5(1) of the Local Government Act 2002:
 
     - **(vi)** any road or road reserve:
 

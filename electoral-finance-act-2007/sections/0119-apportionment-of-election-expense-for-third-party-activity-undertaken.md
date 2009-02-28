@@ -1,6 +1,6 @@
 # Section 119: Apportionment of election expense for third party activity undertaken both before and within regulated period
 
-- **(1)** This section applies where a third party activity as described in paragraphs (a) and (b) of the definition of that term in section 113 is—
+- **(1)** This section applies where a third party activity as described in paragraphs (a) and (b) of the definition of that term in section 113 is—
 
   - **(a)** undertaken both before and within the regulated period; or
 

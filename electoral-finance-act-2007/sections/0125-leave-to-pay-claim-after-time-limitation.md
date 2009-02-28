@@ -4,7 +4,7 @@
 
   - **(a)** a claim for election expenses sent after the period specified in section 123(1); or
 
-  - **(b)** a claim not paid in the period specified in section 123(2); or
+  - **(b)** a claim not paid in the period specified in section 123(2); or
 
   - **(c)** a disputed claim in respect of which an action was not brought within the period specified in section 124(1)(b).
 

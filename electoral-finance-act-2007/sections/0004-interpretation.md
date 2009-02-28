@@ -18,7 +18,7 @@
 
   **corrupt practice** means any act declared by this Act to be a corrupt practice
 
-  **election advertisement** has the meaning given to it by section 5
+  **election advertisement** has the meaning given to it by section 5
 
   **financial agent**,—
 
@@ -110,7 +110,7 @@
 
   - **(b)** includes a promoter who at any time during the regulated period has been listed as a third party under section 18.
 
-- **(2)** Where a general election is held in a year other than a year in which Parliament is due to expire, **regulated period**, in sections 19, 58, and 63 (which affect third parties), and subpart 9 of Part 2 (which relates to third parties' election expenses), means the period that—
+- **(2)** Where a general election is held in a year other than a year in which Parliament is due to expire, **regulated period**, in sections 19, 58, and 63 (which affect third parties), and subpart 9 of Part 2 (which relates to third parties' election expenses), means the period that—
 
   - **(a)** commences,—
 

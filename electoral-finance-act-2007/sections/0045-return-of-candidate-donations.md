@@ -44,10 +44,10 @@
 
   - **(b)** the amount of the donation or contribution; and
 
-  - **(c)** the amount paid to the overseas person or to the Chief Electoral Officer under section 32(2) or (3) , and the date that payment was made.
+  - **(c)** the amount paid to the overseas person or to the Chief Electoral Officer under section 32(2) or (3), and the date that payment was made.
 
 - **(6)** Every return filed under subsection (1) must be in the form required by the Chief Electoral Officer and include a statutory declaration made by the financial agent and the candidate, each declaring that, to the best of his or her knowledge and belief,—
 
   - **(a)** the return correctly sets out all the details required by subsections (2) to (5); and
 
-  - **(b)** a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of *candidate donation* in section 21(2).
+  - **(b)** a fair assessment has been made of the reasonable market value of donations, if any, of the kind described in paragraph (a)(i) or (ii) of the definition of candidate donation in section 21(2).

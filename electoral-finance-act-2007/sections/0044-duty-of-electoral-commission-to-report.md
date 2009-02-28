@@ -6,9 +6,9 @@
 
   - **(b)** the amounts paid to the financial agent of any political party or third party under section 41(1) during the period being reported on:
 
-  - **(c)** the amount of money returned to donors under section 41(2)(a) or (3)(a) during the period being reported on:
+  - **(c)** the amount of money returned to donors under section 41(2)(a) or (3)(a) during the period being reported on:
 
-  - **(d)** the amount of money paid into a Crown Bank Account under section 41(2)(b) or (3)(b) during the period being reported on.
+  - **(d)** the amount of money paid into a Crown Bank Account under section 41(2)(b) or (3)(b) during the period being reported on.
 
 - **(2)** The Electoral Commission must report on the matters set out in subsection (1)—
 

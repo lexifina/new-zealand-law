@@ -34,4 +34,4 @@
 
   - **(f)** the dates all previous donations were received.
 
-- **(6)** A return must be filed under subsection (1) or (2) within 10 working days of the donation being received by the financial agent.
+- **(6)** A return must be filed under subsection (1) or (2) within 10 working days of the donation being received by the financial agent.

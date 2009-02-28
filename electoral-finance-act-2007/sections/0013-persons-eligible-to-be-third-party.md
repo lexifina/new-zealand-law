@@ -26,7 +26,7 @@
 
     - **(iii)** a Crown entity:
 
-    - **(iv)** a State enterprise (within the meaning of section 2 of the State-Owned Enterprises Act 1986) or a Crown-owned company:
+    - **(iv)** a State enterprise (within the meaning of section 2 of the State-Owned Enterprises Act 1986) or a Crown-owned company:
 
     - **(v)** any other instrument of the Crown:
 
@@ -40,4 +40,4 @@
 
   - **(a)** is listed as a third party under section 18 (being a party that has submitted a non-contest declaration under section 15(4)); or
 
-  - **(b)** has submitted a non-contest declaration under section 15(4) and is awaiting a decision on whether it is to be listed as a third party under section 18.
+  - **(b)** has submitted a non-contest declaration under section 15(4) and is awaiting a decision on whether it is to be listed as a third party under section 18.

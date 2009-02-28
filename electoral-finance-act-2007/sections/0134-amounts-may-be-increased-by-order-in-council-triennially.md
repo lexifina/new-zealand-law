@@ -14,13 +14,13 @@
 
   - **(a)** in the case of the first Order in Council, must come into force on 1 October 2010, and must reflect any percentage increase between the CPI for the quarter ending with 31 December 2007 and the CPI for the quarter ending with 30 June 2010, but—
 
-    - **(i)** in the case of the amounts specified in section 63(3)(d), rounded up to the next whole hundred dollars; and
+    - **(i)** in the case of the amounts specified in section 63(3)(d), rounded up to the next whole hundred dollars; and
 
     - **(ii)** in the case of the other amounts, rounded up to the next whole thousand dollars:
 
   - **(b)** in the case of each subsequent Order in Council, must come into force on 1 October in the year before Parliament is due to expire, and must reflect any percentage increase between the CPI for the quarter ending with 30 June in the year in which the previous Order in Council was made under this section and the CPI for the quarter ending with 30 June in the year in which the new Order in Council is made, but—
 
-    - **(i)** in the case of the amounts specified in section 63(3)(d), rounded up to the next whole hundred dollars; and
+    - **(i)** in the case of the amounts specified in section 63(3)(d), rounded up to the next whole hundred dollars; and
 
     - **(ii)** in the case of the other amounts, rounded up to the next whole thousand dollars.
 

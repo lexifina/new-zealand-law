@@ -20,7 +20,7 @@
 
     - **(ii)** the signed consent to the appointment of the person referred to in subparagraph (i); and
 
-    - **(iii)** a statutory declaration made by the applicant declaring that to the best of the applicant's knowledge the applicant is eligible under section 13 to be listed as a third party.
+    - **(iii)** a statutory declaration made by the applicant declaring that to the best of the applicant's knowledge the applicant is eligible under section 13 to be listed as a third party.
 
 - **(4)** An application by or on behalf of a political party to be listed as a third party must, in addition to satisfying the requirements in subsection (3), be accompanied by a statutory declaration (a **non-contest declaration**) that—
 

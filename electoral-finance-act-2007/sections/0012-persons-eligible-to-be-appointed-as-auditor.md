@@ -1,6 +1,6 @@
 # Section 12: Persons eligible to be appointed as auditor
 
-A person is eligible to be appointed as an auditor under section 10 or 11 if that person is not—
+A person is eligible to be appointed as an auditor under section 10 or 11 if that person is not—
 
 - **(a)** a candidate; or
 
