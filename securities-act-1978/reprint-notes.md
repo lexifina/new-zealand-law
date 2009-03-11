@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Securities Act 1978.
-It incorporates all the amendments to the Act as at 5 December 2008.
+It incorporates all the amendments to the Act as at 12 March 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -39,3 +39,5 @@ Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
 Securities Markets Amendment Act 2006 (2006 No 47): section 14
 
 Securities Amendment Act 2006
+
+Securities Amendment Act 2002
