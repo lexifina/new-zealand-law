@@ -18,14 +18,6 @@
 
 > Appointed member: this definition was repealed, as from 20 August 2000, by section 6(3)(c) Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
 
-  **Basic unit of liquor** means—
-
-  - **(a)** In relation to beer, fortified wine, and unfortified wine, a litre:
-
-  - **(b)** In relation to spirits, a litre of alcohol:
-
-> Basic unit of liquor: paragraph (b) substituted, as from 25 October 1989, by section 2(1) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
-
   **Beer** means the product of the alcoholic fermentation by yeast of liquid derived from a mash of drinking water and malt grains with hops or their extracts that on analysis is found to contain more than 1.15 percent volume of alcohol
 
 > Beer: this definition was substituted, as from 25 October 1989, by section 2(2) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
@@ -39,6 +31,8 @@
 > Chairperson: this definition was substituted for a definition of the term Chairman, as from 20 August 2000, pursuant to section 6(1) Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
 
 > Chairperson: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+
+  **class of liquor** means a class of liquor as identified in the table in the Schedule
 
   **Collector of Customs** or **Collector**
 
@@ -57,20 +51,6 @@
 > Financial year: this definition was amended, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142) by substituting the word July for the word April.
 
 > Financial year: this definition was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-
-  **Fortified wine** means any product that, if imported, would be admissible for the time being under any of the headings 22.04, 22.05, and 22.06 of the Tariff of New Zealand and that exceeds in strength 14 percent alcohol by volume
-
-> Fortified wine: this definition was inserted, as from 25 October 1989, by section 2(3) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
-
-> Fortified wine: this definition was amended, as from 20 August 2000, by section 6(3)(d) Alcohol Advisory Council Amendment Act 2000 (2000 No 25) by omitting the word Customs.
-
-  **Fruit wine** means wine manufactured in New Zealand from any product other than grapes
-
-> Fruit wine: this definition was substituted, as from 25 October 1989, by section 2(3) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
-
-  **Grape wine** means wine manufactured in New Zealand from grapes
-
-> Grape wine: this definition was substituted, as from 25 October 1989, by section 2(3) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
 
   **Hotel Investment Account**
 
@@ -96,21 +76,29 @@
 
 > Official member: this definition was repealed, as from 20 August 2000, by section 6(3)(e) Alcohol Advisory Council Amendment Act 2000 (2000 No 25).
 
-  **Preceding statistical year** means the latest complete period of 12 consecutive months in respect of which, at any material time, the following information is available to the Minister, that is the total number of litres of beer, spirits, and wine imported into, and manufactured in, New Zealand during that period
-
-> Preceding statistical year: this definition was amended, as from 13 July 1978, by section 2(3) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7) by omitting the word proof.
+  **preceding statistical year** means the latest complete period of 12 consecutive months in respect of which, at any material time, the following information is available to the Minister, that is the total number of litres of each class of liquor imported into, and manufactured in, New Zealand during that period
 
   **Primary objective**, in relation to the Council, means the primary objective of the Council as set out in section 7 of this Act
+
+  **rate**, when referring to a rate for a class of liquor, means the percentage figure, set out in the fourth column of the table in the Schedule, that is used to calculate the levy for that class of liquor
 
   **Spirits** means ethyl alcohol, whether denatured or not, and any spirituous beverages, including brandy, gin, rum, vodka, whisky, and every other description of spirituous liquor derived from ethyl alcohol
 
 > Spirits: this definition was substituted, as from 25 October 1989, by section 2(4) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
 
-  **Wine** means all products that, if imported, would be admissible for the time being under any of the headings 22.04, 22.05, and 22.06 of the Tariff of New Zealand
+  **wine** means the product of the complete or partial fermentation of any fruit (including grapes), vegetable, or honey, and—
 
-> Wine: this definition was substituted, as from 25 October 1989, by section 2(5) Alcoholic Liquor Advisory Council Amendment Act 1989 (1989 No 96).
+  - **(a)** includes—
 
-> Wine: this definition was amended, as from 20 August 2000, by section 6(3)(f) Alcohol Advisory Council Amendment Act 2000 (2000 No 25) by omitting the word Customs.
+    - **(i)** cider, perry, and mead; and
+
+    - **(ii)** fortified wines such as sherry, port, and fruit or vegetable-based liquors; but
+
+  - **(b)** does not include—
+
+    - **(i)** beer or spirits; or
+
+    - **(ii)** any liquor containing no more than 1.15% volume of alcohol
 
   **Wine Institute's trustee**
 
@@ -122,36 +110,39 @@
 
 > winemaker: this definition was inserted, as from the close of 30 June 2004, by section 124(2) Wine Act 2003 (2003 No 114).
 
-- **(2)** For the purposes of section 26(2) of this Act, the number of alcohol units of beer or spirits, or fortified wine, or unfortified wine, imported into or manufactured in New Zealand during any statistical year shall be calculated by multiplying the total number of litres of that class of liquor so imported or manufactured during that year—
-
-  - **(a)** By 3, in the case of beer:
-
-  - **(b)** By 42, in the case of spirits:
-
-  - **(c)** By 18, in the case of fortified wine:
-
-  - **(d)** By 11, in the case of unfortified wine.
+- **(2)**
 
 - **(2A)**
 
 - **(2B)**
 
-- **(2C)** For the purposes of the said section 26(2), and of subsection (2) of this section, the total number of litres of spirits manufactured in or imported into New Zealand during any statistical year shall be calculated in accordance with the following formula:
+- **(2C)**
 
-  Total number of litres =PL x 4/3,
+- **(2D)** For the purposes of sections 26(2) and 28, where any wine manufactured in New Zealand is sold to another winemaker for blending with other wine, the wine so sold is deemed to be manufactured by the person who blends it, and not by its original maker.
 
-  where PL is the total number of proof litres of spirits manufactured in or imported into New Zealand during that statistical year.
-
-- **(2D)** For the purposes of sections 26(2) and 28, and of subsection (2) of this section, where any wine manufactured in New Zealand is sold to another winemaker for blending with other wine, the wine so sold is deemed to be manufactured by the person who blends it, and not by its original maker.
-
-- **(3)** For the purposes of section 26(2), and of subsection (2) of this section, the total number of litres of wine manufactured in New Zealand during any statistical year is deemed to be the same as the total number of litres of wine sold by winemakers during that year.
+- **(3)** For the purposes of section 26(2), the total number of litres of wine manufactured in New Zealand during any statistical year is deemed to be the same as the total number of litres of wine sold by winemakers during that year.
 
 - **(4)** For the purposes of sections 28 and 29A, the total number of litres of wine sold in New Zealand during any financial year is deemed to be the same as the total number of litres of wine sold in New Zealand during the preceding statistical year.
 
+- **(5)** For the purposes of section 26(2) and the Schedule, liquor that is exported from New Zealand during the preceding statistical year is not to be treated as liquor that is imported into or manufactured in New Zealand.
+
 ## History
 
-- Subsections (2A) and (2B) were inserted, as from 13 July 1978, by section 2(6) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7), and repealed, as from 1 April 1990, by section 230(1) Sale of Liquor Act 1989 (1989 No 63).
-- Subsections (2C) and (2D) were inserted, as from 13 July 1978, by section 2(6) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7).
+- Section 2(1): *basic unit of liquor*: repealed, on 17 March 2009, by section 4(1) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): *class of liquor*: inserted, on 17 March 2009, by section 4(2) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): *fortified wine*: repealed, on 17 March 2009, by section 4(1) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): *fruit wine*: repealed, on 17 March 2009, by section 4(1) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): *grape wine*: repealed, on 17 March 2009, by section 4(1) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): *preceding statistical year*: amended, on 17 March 2009, by section 4(3) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Preceding statistical year: this definition was amended, as from 13 July 1978, by section 2(3) Alcoholic Liquor Advisory Council Amendment Act 1978 (1978 No 7) by omitting the word proof.
+- Section 2(1): *rate*: inserted, on 17 March 2009, by section 4(2)of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(1): *wine*: substituted, on 17 March 2009, by section 4(4) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(2): repealed, on 17 March 2009, by section 4(5) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Subsections (2A) and (2B) were repealed, as from 1 April 1990, by section 230(1) Sale of Liquor Act 1989 (1989 No 63).
+- Section 2(2C): repealed, on 17 March 2009, by section 4(5) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
 - Subsections (2D) and (3) were substituted, as from 1 January 2004, by section 124(1) Wine Act 2003 (2003 No 114).
+- Section 2(2D): amended, on 17 March 2009, by section 4(6) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
+- Section 2(3): amended, on 17 March 2009, by section 4(7) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).
 - Subsection (4) was inserted, as from 9 December 1977, by section 2 Alcoholic Liquor Advisory Council Amendment Act 1977 (1977 No 78). The proviso was inserted, as from 13 July 1978, by section 2(7) Alcoholic Advisory Council Amendment Act 1978 (1978 No 7).
 - Subsection (4) was substituted, as from 1 January 2004, by section 124(1) Wine Act 2003 (2003 No 114).
+- Section 2(5): added, on 17 March 2009, by section 4(8) of the Alcohol Advisory Council Amendment Act 2009 (2009 No 4).

@@ -52,8 +52,8 @@
 
 - [Section 24: Council to prepare and submit annual budget](sections/0024-council-to-prepare-and-submit-annual-budget.md) *(repealed)*
 - [Section 25: Minister to assess aggregate expenditure figure and determine aggregate levy figure](sections/0025-minister-to-assess-aggregate-expenditure-figure-and-determine-aggregat.md)
-- [Section 26: Minister to fix proportion of aggregate levy figure to be borne by various classes of liquor](sections/0026-minister-to-fix-proportion-of-aggregate-levy-figure-to-be-borne-by-var.md)
-- [Section 27: Minister to fix rate of levy payable in respect of various classes of liquor](sections/0027-minister-to-fix-rate-of-levy-payable-in-respect-of-various-classes-of.md)
+- [Section 26: Minister to determine amounts of levy for each class of liquor](sections/0026-minister-to-determine-amounts-of-levy-for-each-class-of-liquor.md)
+- [Section 27: Rate of levy fixed by Order in Council](sections/0027-rate-of-levy-fixed-by-order-in-council.md)
 - [Section 28: Levies payable by importers and manufacturers of liquor](sections/0028-levies-payable-by-importers-and-manufacturers-of-liquor.md)
 - [Section 29: Payment and collection of levies in respect of beer](sections/0029-payment-and-collection-of-levies-in-respect-of-beer.md) *(repealed)*
 - [Section 29A: Payment and collection of levies in respect of beer, wine, and spirits](sections/0029a-payment-and-collection-of-levies-in-respect-of-beer-wine-and-spirits.md)
@@ -72,3 +72,7 @@
 - [Section 38: Annual report](sections/0038-annual-report.md) *(repealed)*
 - [Section 39: Regulations](sections/0039-regulations.md)
 - [Section 40: Repeal](sections/0040-repeal.md) *(repealed)*
+
+### Schedules
+
+- [Schedule : Classes of liquor and rates for each class](schedules/9999-classes-of-liquor-and-rates-for-each-class.md)
