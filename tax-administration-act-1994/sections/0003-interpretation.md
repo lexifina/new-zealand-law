@@ -940,7 +940,7 @@
 
     - **(i)** the 2-year period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department, if the taxpayer is not a member of an internal software development group and not a partner in a partnership to which section 68E applies; or
 
-    - **(ii)** the period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department and ending on the day that is 1 year after the latest day for any member of the taxpayer's internal software development group or for the taxpayer's partnership to furnish a return of income or joint return of income for the relevant tax year under section 37
+    - **(ii)** the period starting on the date on which the taxpayer's notice of assessment is received at an office of the Department and ending on the day that is 2 years after the latest day for any member of the taxpayer's internal software development group or for the taxpayer's partnership to furnish a return of income or joint return of income for the relevant tax year under section 37
 
   **responsible department**, in sections 81(4)(f) and (o), 82 and 85, means—
 
@@ -1445,6 +1445,7 @@
 - Section 3(1) *response period* paragraph (e): inserted, on 19 December 2007, by section 188(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *response period* paragraph (e)(i): amended (with effect from 19 December 2007), on 15 December 2008, by section 24(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 3(1) *response period* paragraph (e)(i): amended, on 19 December 2007, by section 188(5)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 3(1) *response period* paragraph (e)(ii): amended (with effect from 19 December 2007), on 30 March 2009, by section 32 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section 3(1) *response period* paragraph (e)(ii): amended, on 19 December 2007, by section 188(5)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Response period: this definition was inserted by section 3(52) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
 - Response period: paragraph (ba) of this definition was inserted, by section 189(6) Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
