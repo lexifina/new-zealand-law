@@ -25,10 +25,8 @@
 ## History
 
 - Section 23(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 1 April 1993, by section 89 Income Tax Amendment Act (No 2) 1993 (1993 No 17), by inserting the words or under section 204Q of the Income Tax Act 1976.
-- Subsection (1) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words section GD 8 of the Income Tax Act 2004 for the words section 204Q of the Income Tax Act 1976.
-- Subsection (4) was repealed, as from 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60).
-- A new subsection (4) was inserted, as from 15 December 1994, by section 2(1) Superannuation Schemes Amendment Act 1994 (1994 No 162).
-- Subsection (6) was repealed, as from 15 December 1994, by section 2(2) Superannuation Schemes Amendment Act 1994 (1994 No 162).
-- Subsection (11) was inserted, as from 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60).
-- Subsection (11) was repealed, as from 15 December 1994, by section 2(2) Superannuation Schemes Amendment Act 1994 (1994 No 162).
+- Section 23(1): amended, on 1 April 1993, by section 89 of the Income Tax Amendment Act (No 2) 1993 (1993 No 17),.
+- Section 23(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 23(4): substituted, on 15 December 1994, by section 2(1) of the Superannuation Schemes Amendment Act 1994 (1994 No 162).
+- Section 23(6): repealed, on 15 December 1994, by section 2(2) of the Superannuation Schemes Amendment Act 1994 (1994 No 162).
+- Section 23(11): repealed, on 15 December 1994, by section 2(2) of the Superannuation Schemes Amendment Act 1994 (1994 No 162).

@@ -30,7 +30,7 @@
 
 ## History
 
-- Sections 9BAA and 9BAB were inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 9BAA: inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 9BAA(1): amended, on 19 December 2007, by section 106(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 9BAA(1B): inserted, on 19 December 2007, by section 106(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 9BAA(4B): inserted, on 19 December 2007, by section 106(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

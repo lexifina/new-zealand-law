@@ -40,18 +40,19 @@
 
 - **(4)** For the purposes of section 20 of this Act, and without limiting the provisions of that section, it shall be a ground for the Government Actuary to have reasonable cause to believe that a particular registered scheme to which members are transferred fails to meet the requirements of this section if—
 
-  - **(a)** Over any 12 month period, either—
+  - **(a)** over any 12 month period, either—
 
-    - **(i)** Twenty percent or more of the members or beneficiaries of any other superannuation scheme are transferred to the particular registered scheme; or
+    - **(i)** twenty percent or more of the members or beneficiaries of any other superannuation scheme are transferred to the particular registered scheme; or
 
-    - **(ii)** The number of members or beneficiaries of the particular registered scheme is increased by 20 percent or more by reason of any transfer of members and beneficiaries from any other scheme; and
+    - **(ii)** the number of members or beneficiaries of the particular registered scheme is increased by 20 percent or more by reason of any transfer of members and beneficiaries from any other scheme; and
 
-  - **(b)** The members and beneficiaries of the particular registered scheme have not been notified of the transfer, or any notification given has not adequately set out the implications of the transfer.
+  - **(b)** the members and beneficiaries of the particular registered scheme have not been notified of the transfer, or any notification given has not adequately set out the implications of the transfer.
 
 - **(5)** For the purpose of this section, references to the transfer of members or beneficiaries from one scheme to another include references to transfers of members or beneficiaries from one section of a registered scheme to another section of the same scheme.
 
 ## History
 
-- Sections 9A and 9B were inserted, as from 1 August 1990, by section 2 Superannuation Schemes Amendment Act (No 2) Act 1990 (1990 No 80).
-- Subsection (1A) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-- Subsection (2) was substituted, and subsections (2A) and (2B) were inserted, as from 3 May 2001, by section 3 Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9B: inserted, on 1 August 1990, by section 2 of the Superannuation Schemes Amendment Act (No 2) 1990 (1990 No 80).
+- Section 9B(1A): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 9B(2): substituted, on 3 May 2001, by section 3 of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9B(2A) and (2B): inserted, on 3 May 2001, by section 3 of the Superannuation Schemes Amendment Act 2001 (2001 No 26).

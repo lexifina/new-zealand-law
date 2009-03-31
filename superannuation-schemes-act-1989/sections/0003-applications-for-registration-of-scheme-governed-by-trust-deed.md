@@ -2,9 +2,9 @@
 
 - **(1)** The trustees of any superannuation scheme—
 
-  - **(a)** That is governed by a trust deed that is interpreted and administered in accordance with New Zealand law; and
+  - **(a)** that is governed by a trust deed that is interpreted and administered in accordance with New Zealand law; and
 
-  - **(b)** That has at least one trustee who is a New Zealand resident,—
+  - **(b)** that has at least one trustee who is a New Zealand resident,—
 
   may apply to the Government Actuary for registration of the scheme.
 

@@ -10,6 +10,10 @@
 
 ### Part 1: Registration of superannuation schemes
 
+> This heading: inserted, on 2 September 1996, by section 3 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+
+> This heading: inserted, on 2 September 1996, by section 4 of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+
 - [Section 3: Applications for registration of scheme governed by trust deed](sections/0003-applications-for-registration-of-scheme-governed-by-trust-deed.md)
 - [Section 4: Applications for registration of scheme constituted under Act of Parliament](sections/0004-applications-for-registration-of-scheme-constituted-under-act-of-parli.md)
 - [Section 5: Matters required to be specified in application](sections/0005-matters-required-to-be-specified-in-application.md)
@@ -96,11 +100,6 @@
 
 ### Part 3: Transitional provisions relating to reduction of benefits as result of changes in taxation
 
-- [Section 37: Time limits for making applications under this Part](sections/0037-time-limits-for-making-applications-under-this-part.md) *(repealed)*
-- [Section 38: Effect of amendment under this Part](sections/0038-effect-of-amendment-under-this-part.md) *(repealed)*
-- [Section 39: Effective date of reductions](sections/0039-effective-date-of-reductions.md) *(repealed)*
-- [Section 40: Principles governing amendments to reduce benefits](sections/0040-principles-governing-amendments-to-reduce-benefits.md) *(repealed)*
-- [Section 41: Grounds on which approval may be given](sections/0041-grounds-on-which-approval-may-be-given.md) *(repealed)*
 - [Section 42: Uniform reduction in existing pensions may be regarded as equitable](sections/0042-uniform-reduction-in-existing-pensions-may-be-regarded-as-equitable.md) *(repealed)*
 - [Section 43: Uniform reduction in existing and future pensions may be regarded as equitable](sections/0043-uniform-reduction-in-existing-and-future-pensions-may-be-regarded-as-e.md) *(repealed)*
 - [Section 44: Notification of amendments made in accordance with this Part](sections/0044-notification-of-amendments-made-in-accordance-with-this-part.md) *(repealed)*
@@ -145,6 +144,6 @@
 ### Schedules
 
 - [Schedule 1: Matters to be specified in application for registration](schedules/0001-matters-to-be-specified-in-application-for-registration.md)
-- [Schedule 2: Matters to be specified in annual report](schedules/0002-matters-to-be-specified-in-annual-report.md)
+- [Schedule 2: Matters to be specified in annual report](schedules/0002-matters-to-be-specified-in-annual-report/index.md)
 - [Schedule 3: Enactments consequentially amended](schedules/0003-enactments-consequentially-amended.md)
-- [Schedule 4: Consequential amendments with effect on and after 1 April 1990](schedules/0004-consequential-amendments-with-effect-on-and-after-1-april-1990.md)
+- [Schedule 4: Consequential amendments with effect on and after 1 April 1990](schedules/0004-consequential-amendments-with-effect-on-and-after-1-april-1990.md)

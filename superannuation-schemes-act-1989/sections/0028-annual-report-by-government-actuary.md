@@ -8,4 +8,4 @@
 
 ## History
 
-- This section was substituted, as from 3 June 1998, by section 2 Superannuation Schemes Amendment Act 1998 (1998 No 62).
+- Section 28: substituted, on 3 June 1998, by section 2 of the Superannuation Schemes Amendment Act 1998 (1998 No 62).

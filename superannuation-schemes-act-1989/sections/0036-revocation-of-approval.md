@@ -18,5 +18,4 @@
 
 ## History
 
-- Sections 34 to 45 were repealed, as from 1 October 1992, by section 3(1) Superannuation Schemes Amendment Act 1992 (1992 No 131).
-- Sections 34 to 36 were inserted, as from 18 December 2006, by section 237 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 36: substituted, on 18 December 2006, by section 237 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 9C was inserted, as from 1 April 1992, by section 21 Human Rights Commission Amendment Act 1992 (1992 No 16).
-- Subsection (2) has been amended by substituting a reference to the Human Rights Act (1993 No 82), being the corresponding enactment in force, for a reference to the repealed Human Rights Commission Act 1977 (1977 No 49)
+- Section 9C: inserted, on 1 April 1992, by section 21 of the Human Rights Commission Amendment Act 1992 (1992 No 16).
+- Section 9C(2): amended by substituting a reference to the Human Rights Act (1993 No 82), being the corresponding enactment in force, for a reference to the repealed Human Rights Commission Act 1977 (1977 No 49)

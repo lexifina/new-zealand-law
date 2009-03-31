@@ -2,11 +2,11 @@
 
 - **(1)** Every person commits an offence against this Act, and is liable on summary conviction to a fine not exceeding $500, who refuses or fails—
 
-  - **(a)** To deliver any document or statement or report or copy or certificate; or
+  - **(a)** to deliver any document or statement or report or copy or certificate; or
 
   - **(ab)** to allow a person to look at a document or report or copy; or
 
-  - **(b)** To supply any return or to give any certificate or information,—
+  - **(b)** to supply any return or to give any certificate or information,—
 
   as and when required by this Act or any regulations made under this Act.
 
@@ -22,18 +22,18 @@
 
 - **(2)** Every person commits an offence, and is liable on summary conviction to a fine not exceeding $1,000, who—
 
-  - **(a)** Refuses or fails to carry out any direction or order of the Government Actuary made under section 20 of this Act; or
+  - **(a)** refuses or fails to carry out any direction or order of the Government Actuary made under section 20 of this Act; or
 
   - **(ab)** fails to designate or appoint an independent trustee, if required to do so under section 20A(1A), within 28 days of failing to be satisfied of the matters set out in that subsection; or
 
-  - **(b)** Makes any statement or supplies any report or certificate required by this Act knowing that it is false or misleading; or
+  - **(b)** makes any statement or supplies any report or certificate required by this Act knowing that it is false or misleading; or
 
-  - **(c)** Advertises or otherwise promotes, or describes in a written form, a registered superannuation scheme as a unit trust.
+  - **(c)** advertises or otherwise promotes, or describes in a written form, a registered superannuation scheme as a unit trust.
 
 - **(3)** Where any company commits an offence against this Act, every officer of the company who knowingly authorises or permits the offence also commits an offence against this Act.
 
 ## History
 
-- Subsection (1)(ab) was inserted, as from 15 April 2004, by section 8(1) Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Subsection (1A) was inserted, as from 15 April 2004, by section 8(2) Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Subsection (2)(ab) was inserted, as from 15 April 2004, by section 8(3) Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 25(1)(ab): inserted, on 15 April 2004, by section 8(1) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 25(1A): inserted, on 15 April 2004, by section 8(2) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 25(2)(ab): inserted, on 15 April 2004, by section 8(3) of the Superannuation Schemes Amendment Act 2004 (2004 No 33).

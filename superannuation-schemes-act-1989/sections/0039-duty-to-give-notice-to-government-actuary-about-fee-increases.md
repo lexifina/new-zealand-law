@@ -4,4 +4,4 @@ Any person referred to in clause 2 of the KiwiSaver scheme rules who increases a
 
 ## History
 
-- First section 39: inserted, on 1 April 2008, by section 110(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 39: substituted, on 1 April 2008, by section 110(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

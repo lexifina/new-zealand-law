@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 15A and its preceeding heading were inserted, as from 15 April 2004, by section 4 Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 15A and its preceeding heading: inserted, on 15 April 2004, by section 4 of the Superannuation Schemes Amendment Act 2004 (2004 No 33).

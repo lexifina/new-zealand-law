@@ -4,8 +4,8 @@
 
 - **(2)** The registration shall be deemed to take effect on whichever date is the latest of—
 
-  - **(a)** The commencement date of the scheme:
+  - **(a)** the commencement date of the scheme:
 
-  - **(b)** The date on which the Government Actuary received the application and the documents required to accompany the application:
+  - **(b)** the date on which the Government Actuary received the application and the documents required to accompany the application:
 
-  - **(c)** Such date as may be determined by agreement between the trustees and the Government Actuary.
+  - **(c)** such date as may be determined by agreement between the trustees and the Government Actuary.

@@ -10,4 +10,4 @@
 
 ## History
 
-- First section 37: inserted, on 1 April 2008, by section 110(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 37: substituted, on 1 April 2008, by section 110(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

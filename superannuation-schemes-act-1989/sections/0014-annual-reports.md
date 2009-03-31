@@ -10,7 +10,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 3 May 2001, by section 6(1) Superannuation Schemes Amendment Act 2001 (2001 No 26) by substituting the expression 5 months for the expression 6 months.
-- Subsection (3) was substituted, as from as from 3 May 2001, by section 6(2) Superannuation Schemes Amendment Act 2001 (2001 No 26).
-- Subsection (3) was substituted, as from 15 April 2004, by section 3 Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Subsection (4) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 14(1): amended, on 3 May 2001, by section 6(1) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 14(3): substituted, on on 3 May 2001, by section 6(2) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 14(3): substituted, on 15 April 2004, by section 3 of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 14(4): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

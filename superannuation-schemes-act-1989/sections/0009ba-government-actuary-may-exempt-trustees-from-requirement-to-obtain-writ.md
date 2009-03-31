@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 9BA was inserted, as from 3 May 2001, by section 4 Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9BA: inserted, on 3 May 2001, by section 4 of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
