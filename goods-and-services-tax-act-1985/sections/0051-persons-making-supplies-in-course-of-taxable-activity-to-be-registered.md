@@ -2,7 +2,7 @@
 
 - **(1)** Subject to this Act, every person who, on or after the 1st day of October 1986, carries on any taxable activity and is not registered, becomes liable to be registered—
 
-  - **(a)** At the end of any month where the total value of supplies made in New Zealand in that month and the 11 months immediately preceding that month in the course of carrying on all taxable activities has exceeded $40,000 (or such larger amount as the Governor-General may, from time to time, by Order in Council declare):
+  - **(a)** At the end of any month where the total value of supplies made in New Zealand in that month and the 11 months immediately preceding that month in the course of carrying on all taxable activities has exceeded $60,000 (or such larger amount as the Governor-General may, from time to time, by Order in Council declare):
 
     Provided that a person does not become liable to be registered by virtue of this paragraph where the Commissioner is satisfied that the value of those supplies in the period of 12 months beginning on the day after the last day of the period referred to in the said paragraph will not exceed that amount:
 
@@ -42,6 +42,7 @@
 
 ## History
 
+- Section 51(1)(a): amended, on 1 April 2009, by section 27 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Subsection (1)(a) and (b) were amended, as from 3 December 1985, by section 26(a) and (b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words in New Zealand.
 - Subsection (1)(a) was amended, as from 8 August 1990, by section 9(1) Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93) by substituting the expression $30,000 for the expression $24,000.
 - Subsection (1)(a) was amended by section 109(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression $40,000 for the expression $30,000, with application as from 1 October 2000.

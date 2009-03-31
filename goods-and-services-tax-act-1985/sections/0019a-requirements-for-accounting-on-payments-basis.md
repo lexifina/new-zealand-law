@@ -12,7 +12,7 @@
 
   - **(b)** In respect of the registered person—
 
-    - **(i)** At the end of any month, the total value of the person's taxable supplies in the period of 12 months then ending has not exceeded $1,300,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare); or
+    - **(i)** At the end of any month, the total value of the person's taxable supplies in the period of 12 months then ending has not exceeded $2,000,000 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare); or
 
     - **(ii)** In the period of 12 months beginning on the first day of any month, the total value of the person's taxable supplies is not likely to exceed the amount specified in or under subparagraph (i) of this paragraph; or
 
@@ -35,6 +35,7 @@
 - Sections 19A, 19B, and 19C were inserted, as from 31 March 1991, by section 3(1) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Subsection (1)(a)(i) was repealed, as from 10 April 1995, by section 7 Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Subsection (1)(a)(ii) was substituted by section 96(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 1 July 2001.
+- Section 19A(1)(b)(i): amended, on 1 April 2009, by section 26 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Subsection (1)(b)(i) was amended by section 96(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the expression $1,300,000 for the expression $1,000,000, with application as from 1 October 2000.
 - Subsection (2) was amended, as from 23 September 1997, by section 111 Taxation (Remedial Provisions) Act 1997 (1997 No 74) by substituting the portion before para (a).
 - Subsection (3)(a) was amended by section 96(3) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words any ending of, including a premature ending of for the words Any cessation of, with application as from 10 October 2000.

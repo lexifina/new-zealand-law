@@ -10,7 +10,7 @@
 
 - **(2)** A person's taxable period may be a 6-month period if
 
-  - **(a)** the person's taxable supplies in a 12-month period are no more, and are not likely to be more, than $250,000; and
+  - **(a)** the person's taxable supplies in a 12-month period are no more, and are not likely to be more, than $500,000; and
 
   - **(b)** the person applies to the Commissioner to pay on this basis.
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 15: substituted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15(2)(a): amended, on 1 April 2009, by section 25 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
