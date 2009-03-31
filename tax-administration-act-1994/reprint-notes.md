@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Tax Administration Act 1994.
-It incorporates all the amendments to the Act as at 30 March 2009.
+It incorporates all the amendments to the Act as at 1 April 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 11 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -24,13 +24,13 @@ For more information about officialisation, please see Making online legislation
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): section 32
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 23 and 32
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 24, 27 and 40
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 16(1), 17(1), 24, 26, 27, 39 and 40
 
 Policing Act 2008 (2008 No 72): section 130(1)
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 10(1), 11(1), 18(1), 54, 55, 56
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 10, 11, 18(1), 54, 55, 56
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 28 and 29
 

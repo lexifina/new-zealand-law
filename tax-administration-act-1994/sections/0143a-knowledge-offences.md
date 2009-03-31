@@ -46,6 +46,8 @@
 
   - **(g)** an amount of RSCT withheld.
 
+  - **(h)** amounts of compulsory employer contributions that must be paid under Part 3, subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act.
+
 - **(6)** No company is to be treated as having committed an offence under subsection (1)(e) for knowingly not withholding FDP for a foreign dividend derived, if—
 
   - **(a)** The company withheld or paid an estimate of the FDP payable; and
@@ -96,6 +98,7 @@
 - Subsection (5)(f) was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
 - Section 143A(5)(g): substituted, on 1 April 2008, by section 262(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 143A(5)(g): added (with effect from 1 April 2007), on 19 December 2007, by section 262(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 143A(5)(h): added, on 1 April 2009, by section 21 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 143A(6): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(6)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(6)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

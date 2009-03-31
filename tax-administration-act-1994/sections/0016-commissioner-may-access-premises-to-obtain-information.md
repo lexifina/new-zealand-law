@@ -16,15 +16,15 @@
 
 - **(5)** Every warrant issued under subsection (4)—
 
-  - **(a)** Shall be in a form prescribed by regulations made under this Act; and
+  - **(a)** shall be in a form prescribed by regulations made under this Act; and
 
-  - **(b)** Shall be directed to a named officer of the Department; and
+  - **(b)** shall specify an authorised officer of the Department, whether by name or in general, who may act under the warrant; and
 
-  - **(ba)**
+  - **(ba)** shall specify whether other persons may accompany the officer acting under the warrant; and
 
-  - **(c)** Shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and
+  - **(c)** shall be valid for a period of 1 month from the date of its issue or such lesser period as the judicial officer considers appropriate; and
 
-  - **(d)** Shall state its period of validity, or the date on which it expires.
+  - **(d)** shall state its period of validity, or the date on which it expires.
 
 - **(6)** Every person exercising the power of entry conferred by a warrant issued under subsection (4) shall produce the warrant of authority and evidence of identity—
 
@@ -47,3 +47,5 @@
 - Subsection (2A) was inserted, as from 26 March 2003, by section 83(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Subsection (3) was amended, as from 26 March 2003, by section 83(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words , an authorised officer, or a person accompanying the Commissioner or the authorised officer, for the words or an authorised officer
 - Subsection (4) was amended, as from 26 March 2003, by section 83(4) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting the words an authorised officer for the words authorised officer named in the application
+- Section 16(5)(b): substituted, on 26 March 2003, by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(5)(ba): inserted, on 26 March 2003, by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

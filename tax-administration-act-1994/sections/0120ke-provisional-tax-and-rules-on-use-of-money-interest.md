@@ -4,7 +4,7 @@
 
   - **(a)** they are a natural person, other than in their capacity as trustee; and
 
-  - **(b)** their residual income tax is less than $35,000 for the tax year; and
+  - **(b)** their residual income tax is less than $50,000 for the tax year; and
 
   - **(c)** they have not estimated their residual income tax under section RC 7 of the Income Tax Act 2007 for the tax year; and
 
@@ -53,6 +53,7 @@
 ## History
 
 - Section 120KE: inserted, on 1 October 2007, by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KE(1)(b): amended, on 1 April 2009, by section 23(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section 120KE(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

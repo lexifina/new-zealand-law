@@ -28,37 +28,37 @@
 
     - **(iv)** interest or a dividend that is resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under section 25(7)), from which RWT has been withheld at a rate other than that specified in—
 
-      - **(AA)** schedule 1, part D, table 2, row 1, 2 or 3 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
+      - **(AA)**
 
-      - **(A)** schedule 1, part D, table 2, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $40,000 but not more than $60,000; or
+      - **(A)** schedule 1, part D, table 2, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $48,000 but not more than $70,000; or
 
-      - **(BA)** schedule 1, part D, table 2, row 3, 4, or 5 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+      - **(BA)**
 
       - **(B)** schedule 1, part D, table 2, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
 
     - **(v)** Income from employment being extra emoluments from which tax has been withheld at a rate other than that specified in—
 
-      - **(AA)** schedule 2, part B, table 1, row 1 or 2 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
+      - **(AA)**
 
-      - **(A)** schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $40,000 but not more than $60,000; or
+      - **(A)** schedule 2, part B, table 1, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
 
-      - **(BA)** schedule 2, part B, table 1, row 2 or 3 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+      - **(BA)**
 
       - **(B)** schedule 2, part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
 
     - **(vi)** Income from employment being secondary employment earnings from which tax has been withheld at a rate other than that specified in—
 
-      - **(AA)** schedule 2, part A, clause 4 or 5 of the Income Tax Act 2007 if that person's annual gross income is more than $38,000 but not more than $40,000; or
+      - **(AA)**
 
-      - **(A)** schedule 2, part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $40,000 but not more than $60,000; or
+      - **(A)** schedule 2, part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
 
-      - **(BA)** schedule 2, part A, clause 5 or 6 of the Income Tax Act 2007 if that person's annual gross income is more than $60,000 but not more than $70,000; or
+      - **(BA)**
 
       - **(B)** schedule 2, part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
 
     - **(via)** Dividends if that person's annual gross income is more than $70,000; and
 
-    - **(vib)** taxable Maori authority distributions if the person's annual gross income is more than $40,000; and
+    - **(vib)** taxable Maori authority distributions if the person's annual gross income is more than $48,000; and
 
     - **(vii)** interest, dividends, or taxable Maori authority distributions, if the person is required to pay financial support in the tax year under the Child Support Act 1991; and
 
@@ -185,28 +185,37 @@
 - Section 33A(1)(b)(iv): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsections (1)(b)(iv) was substituted by section 16(1) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
 - Subsection (1)(b)(iv) was amended by section 126(1) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting Interest or a dividend that is resident withholding income under section NF 2(1A)(b) of the Income Tax Act 2004 for Interest.
+- Section 33A(1)(b)(iv)(AA): repealed, on 1 April 2009, by section 17(1)(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(A): amended, on 1 April 2009, by section 17(1)(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(A): amended (with effect from 1 April 2008), on 29 May 2008, by section 56(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(iv)(A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting schedule 14, clause 1(b) of the Income Tax Act 2004 for Schedule 14, clause 1(b).
+- Section 33A(1)(b)(iv)(BA): repealed, on 1 April 2009, by section 17(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended (with effect from 1 April 2008), on 29 May 2008, by section 56(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(iv)(B) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting schedule 14, clause 1(a) or (e) of the Income Tax Act 2004 for Schedule 14, clause 1(a) or clause 1(e).
 - Subsection (1)(b)(v) was substituted by section 16(1) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
+- Section 33A(1)(b)(v)(AA): repealed, on 1 April 2009, by section 17(1)(d) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(e) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(A): amended, on 1 April 2009, by section 17(1)(e) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(A): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(f) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(v)(A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting schedule 19, clause 8(b) of the Income Tax Act 2004 for Schedule 19, clause 8(b).
+- Section 33A(1)(b)(v)(BA): repealed, on 1 April 2009, by section 17(1)(f) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(g) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(h) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(v)(B) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting schedule 19, clause 8(c) of the Income Tax Act 2004 for Schedule 19, clause 8(c).
 - Subsection (1)(b)(vi) was substituted by section 16(1) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
+- Section 33A(1)(b)(vi)(AA): repealed, on 1 April 2009, by section 17(1)(g) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(AA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(i) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vi)(A): amended, on 1 April 2009, by section 17(1)(h) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(A): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(j) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (1)(b)(vi)(A) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting schedule 19, clause 5A of the Income Tax Act 2004 for Schedule 19, clause 5A.
+- Section 33A(1)(b)(vi)(BA): repealed, on 1 April 2009, by section 17(1)(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(BA): inserted (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(k) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(B): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(l) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -214,6 +223,7 @@
 - Subsection (1)(b)(via) was inserted by section 16(1) Taxation (Tax Rate Increase) Act 1999 (1999 No 143) with application as from the 2000-2001 income year.
 - Section 33A(1)(b)(via): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(m) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(vib) was inserted by section 90(2) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2004–05 income year.
+- Section 33A(1)(b)(vib): amended, on 1 April 2009, by section 17(1)(j) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vib): amended (with effect from 1 April 2008), on 29 May 2008, by section 10(1)(n) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended by section 90(3) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) by substituting interest, dividends, or taxable Maori authority distributions for interest or dividends with application as from the 2004–05 income year.
 - Subsection (1)(b)(vii) and (1)(b)(viii) were amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting tax year for income year wherever they appear.

@@ -10,7 +10,7 @@
 
   - **(b)** the taxpayer applied for the remission as soon as practicable.
 
-- **(3A)** If this section applies and a civil penalty has been imposed under section 215 or 216 of the KiwiSaver Act 2006, the affected person may request the Commissioner to remit the penalty imposed.
+- **(3A)** If this section applies and a civil penalty has been imposed under section 215 of the KiwiSaver Act 2006, the affected person may request the Commissioner to remit the penalty imposed.
 
 - **(3B)** The Commissioner may remit the penalty referred to in subsection (3A) if the Commissioner is satisfied that—
 
@@ -31,5 +31,6 @@
 - Subsection (3) (before paragraph (a)) was amended, as from 3 April 2006, by section 261(2)(a) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words penalty and with application as from the income year corresponding to the 2005-06 tax year.
 - Subsection (3)(a) was amended, as from 3 April 2006, by section 261(2)(b) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words penalty or with application as from the income year corresponding to the 2005-06 tax year.
 - Subsections (3A) and (3B) were inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 183ABA(3A): amended, on 1 April 2009, by section 24 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Subsection (4) was amended, as from 1 April 2005, by section 153(2) Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994 with application as from the 2005–06 income year.
 - Subsection (4) was amended, as from 3 April 2006, by section 261(3) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by omitting the words and section MB 3B of the Income Tax Act 2004 with application as from the income year corresponding to the 2005-06 tax year.

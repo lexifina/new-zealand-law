@@ -26,7 +26,7 @@
 
     - **(ii)** Give rise to fringe benefits to any employee or to any former employee; or
 
-    - **(iib)** give rise to an amount of tax credit under section LH 2 of the Income Tax Act 2007; or
+    - **(iib)**
 
     - **(iii)** Give rise to a debit in the company's imputation credit account or FDP account.
 
@@ -69,6 +69,7 @@
 - Subsection (2)(b) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross wherever it appears.
 - Subsection (2)(c) was substituted, and subsection (2)(d) was inserted by section 441(1) Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
 - Subsection (2)(d)(i) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the word gross.
+- Section 43A(2)(d)(iib): repealed, on 1 April 2009, by section 26(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 43A(2)(d)(iib): inserted, on 1 April 2008, by section 204(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 43A(2)(d)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Subsection (3)(b) and (c) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words tax year for the words income year.

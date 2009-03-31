@@ -172,19 +172,7 @@
 
   - **(d)** a non-electronic filing penalty; or
 
-  - **(e)** a civil penalty under section 215 or 216 of the KiwiSaver Act 2006:
-
-> Civil penalty: this definition was inserted by section 3(6) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
-
-> Civil penalty: this definition was substituted by section 68(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
-
-> Civil penalty: paragraph (c) of this definition was amended by section 3(1)(b) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words penalty; or for the word penalty., and by inserting paragraph (d) with application as from the 1999-2000 income year.
-
-> Civil penalty: paragraph (cb) of this definition was inserted, as from 26 March 2003, by section 82(6) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-
-> Civil penalty: paragraph (d) of this definition was substituted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
-
-> Civil penalty: paragraph (e) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+  - **(e)** a civil penalty under section 215 of the KiwiSaver Act 2006:
 
   **Collective agreement** is defined in section 130(6) for the purposes of that section
 
@@ -1353,6 +1341,13 @@
 - Section 3(1) *business group amnesty*: inserted, on 19 December 2007, by section 188(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) *certificate of exemption*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Certificate of exemption: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
+- Civil penalty: this definition was inserted by section 3(6) Tax Administration Amendment Act (No 2) 1996 (1996 No 56) with application as from 1 October 1996 for the purposes of Parts 4A, 8, and 8A. *See* also section 2(3) of that Act as to the application of the amendment in relation to other provisions of this Act.
+- Civil penalty: this definition was substituted by section 68(1) Taxation (Remedial Provisions) Act 1997 (1997 No 74). *See* section 66(1) of that Act as to the application of this amendment as from 1 April 1997.
+- Civil penalty: paragraph (c) of this definition was amended by section 3(1)(b) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) by substituting the words penalty; or for the word penalty., and by inserting paragraph (d) with application as from the 1999-2000 income year.
+- Civil penalty: paragraph (cb) of this definition was inserted, as from 26 March 2003, by section 82(6) Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Civil penalty: paragraph (d) of this definition was substituted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Civil penalty: paragraph (e) of this definition was inserted, as from 1 December 2006, by section 231 KiwiSaver Act 2006 (2006 No 40). *See* section 232 of that Act as to the transitional provision requiring all KiwiSaver contributions to be paid to the Commissioner in the first 3 months. *See* clause 2(2) KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 3(1) *civil penalty* paragraph (e): amended, on 1 April 2009, by section 15 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) *combined tax and earner premium deduction* or *combined tax and earner levy deduction*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *combined tax and earner-related payment*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *commercial production*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
