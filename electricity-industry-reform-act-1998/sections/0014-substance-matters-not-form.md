@@ -4,21 +4,21 @@
 
 - **(2)** Without limiting subsection (1), a person may be involved in an electricity business, or be an associate or agency, regardless of whether a right, influence, power, obligation, or agreement—
 
-  - **(a)** Is expressed or implied:
+  - **(a)** is expressed or implied:
 
-  - **(b)** Is direct or indirect:
+  - **(b)** is direct or indirect:
 
-  - **(c)** Is legally enforceable or not:
+  - **(c)** is legally enforceable or not:
 
-  - **(d)** Is related to a particular control right or not:
+  - **(d)** is related to a particular control right or not:
 
-  - **(e)** Is subject to restraint or restriction or is capable of being made subject to restraint or restriction:
+  - **(e)** is subject to restraint or restriction or is capable of being made subject to restraint or restriction:
 
-  - **(f)** Is exercisable presently or in the future:
+  - **(f)** is exercisable presently or in the future:
 
-  - **(g)** Is exercisable only on the fulfilment of a condition:
+  - **(g)** is exercisable only on the fulfilment of a condition:
 
-  - **(h)** Is exercisable alone or jointly with another person or persons.
+  - **(h)** is exercisable alone or jointly with another person or persons.
 
 - **(3)** A power, influence, or ability exercisable jointly with another person or persons is deemed to be exercisable by either or any of those persons.
 

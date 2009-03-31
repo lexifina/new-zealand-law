@@ -1,13 +1,23 @@
 # Schedule 2: Amendments consequential upon split of ECNZ
 
-*Made under Section 100*
+*Made under s 100*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1959, No 90—The Maori Purposes Act 1959 (RS Vol 36, p 441) | By repealing paragraph (l) of section 4(7), and substituting the following paragraph:lAny officer, employee, or agent of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity. |
-| 1963, No 23—The Manapouri-Te Anau Development Act 1963 (RS Vol 16, p 389) | By inserting in section 2, in its appropriate alphabetical order, the following definition:**Corporation** means a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is for the time being the owner of the assets known as Manapouri Power Station. By omitting from sections 4(1), 4(3), 4A(1), and 5 the words Electricity Corporation of New Zealand Limited, and substituting in each case the word corporation. |
-| 1987, No 65—The Conservation Act 1987 (RS Vol 36, p 1) | By omitting from section 24(1)(c) the words (not being a canal under the control of the Electricity Corporation of New Zealand Limited used by the Corporation for, or as part of any scheme for, the generation of electricity), and substituting the words (not being a canal under the control of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 and used by the State enterprise for, or as part of any scheme for, the generation of electricity). By omitting from section 24B(4)(a) the words the Electricity Corporation of New Zealand Limited, and substituting the words a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity. By omitting from section 24B(5) the word Corporation, and substituting the words State enterprise. By omitting from section 24B(6)(a) the words used by the Electricity Corporation of New Zealand Limited for or in connection with the generation, transmission, or supply of electricity, and substituting the words used by a State enterprise within the meaning of the State-Owned Enterprises Act 1986 for or in connection with the generation, transmission, or supply of electricity. |
-|  |  |
-| 1992, No 122—The Electricity Act 1992 | By repealing the definition of the term *Corporation* in section 2(1), and substituting the following definition:**Corporation** means a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity and includes any subsidiary of any such State enterprise:. By repealing the definition of the term *electricity operator* in section 2(1), and substituting the following definition:**Electricity operator** means—aAny body or person that, immediately before 1 April 1993, was the holder of a licence issued under section 20 of the Electricity Act 1968 and in force immediately before that date; andbAny person declared by the Governor-General by Order in Council under section 4 or 4A of this Act to be an electricity operator for the purposes of this Act or any provision or provisions of this Act: By repealing section 176. |
+### Conservation Act 1987 (1987 No 65) (RS Vol 36, p 1)
 
-> An item relating to the Employment Contracts Act 1991 was repealed, as from 2 October 2000, by section 241 Employment Relations Act 2000 (2000 No 24).
+*Amendment(s) incorporated in the Act(s).*
+
+### Electricity Act 1992 (1992 No 122)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Employment Contracts Act 1991 (1991 No 22)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Manapouri - Te Anau Development Act 1963 (1963 No 23) (RS Vol 16, p 389)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Maori Purposes Act 1959 (1959 No 90) (RS Vol 36, p 441)
+
+*Amendment(s) incorporated in the Act(s).*

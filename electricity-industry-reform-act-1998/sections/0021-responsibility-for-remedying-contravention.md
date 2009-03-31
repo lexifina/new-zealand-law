@@ -4,11 +4,11 @@
 
 - **(2)** The contraventions must be remedied as follows:
 
-  - **(a)** First, by any person whose activities have resulted in the contravention where the person knew or ought to have known that the contravention was likely; and
+  - **(a)** first, by any person whose activities have resulted in the contravention where the person knew or ought to have known that the contravention was likely; and
 
-  - **(b)** Second, by any person in which interests that constitute the overlap are held; and
+  - **(b)** second, by any person in which interests that constitute the overlap are held; and
 
-  - **(c)** Third, by the members whose interests cause the contravention, other than any referred to in paragraph (a).
+  - **(c)** third, by the members whose interests cause the contravention, other than any referred to in paragraph (a).
 
 - **(3)** In taking steps to comply with subsection (2)(b), unless the parties responsible otherwise agree, the interests of the persons whose interests most recently became part of the overlap must be first divested.
 

@@ -20,4 +20,5 @@
 
 ## History
 
-- Subsection (1) was substituted, and subsection (2) was repealed, as from 8 August 2001, by section 22 Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+- Section 81(1): substituted, on 8 August 2001, by section 22 of the Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+- Section 81(2): repealed, on 8 August 2001, by section 22 of the Electricity Industry Reform Amendment Act 2001 (2001 No 42).

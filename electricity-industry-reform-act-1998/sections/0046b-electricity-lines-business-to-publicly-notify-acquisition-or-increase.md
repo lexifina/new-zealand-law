@@ -4,5 +4,4 @@
 
 ## History
 
-- Sections 46A and 46B were inserted, as from 8 August 2001, by section 17(2) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
-- Section 46B was repealed, as from 20 May 2003, by section 11 Electricity Industry Reform Amendment Act 2004 (2004 No 81).
+- Section 46B: repealed (with effect on 20 May 2003), on 17 October 2004, by section 11 of the Electricity Industry Reform Amendment Act 2004 (2004 No 81).

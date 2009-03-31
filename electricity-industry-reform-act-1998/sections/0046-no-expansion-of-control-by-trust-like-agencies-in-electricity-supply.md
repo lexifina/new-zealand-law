@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 46 and the preceding heading were repealed, as from 8 August 2001, by section 17(1) Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+- Section 46: repealed, on 8 August 2001, by section 17(1) of the Electricity Industry Reform Amendment Act 2001 (2001 No 42).

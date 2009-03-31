@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 17: substituted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 17: substituted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 70A: inserted, on 14 October 2008, by section 20 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 70A: inserted, on 14 October 2008, by section 20 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

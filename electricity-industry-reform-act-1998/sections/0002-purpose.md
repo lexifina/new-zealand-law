@@ -36,8 +36,8 @@
 
 ## History
 
-- Section 2(1): substituted, on 14 October 2008, by section 4(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
-- Section 2(1A): inserted, on 14 October 2008, by section 4(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
-- Section 2(2): substituted, on 14 October 2008, by section 4(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
-- Section 2(4): repealed, on 14 October 2008, by section 4(3) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
-- Section 2(5): repealed, on 14 October 2008, by section 4(4) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 2(1): substituted, on 14 October 2008, by section 4(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 2(1A): inserted, on 14 October 2008, by section 4(1) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 2(2): substituted, on 14 October 2008, by section 4(2) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 2(4): repealed, on 14 October 2008, by section 4(3) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 2(5): repealed, on 14 October 2008, by section 4(4) of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

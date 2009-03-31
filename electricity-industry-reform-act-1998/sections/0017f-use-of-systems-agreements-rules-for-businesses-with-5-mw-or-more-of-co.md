@@ -6,9 +6,9 @@
 
     - **(i)** is required to comply with the arm's-length rules; or
 
-    - **(ii)** would be required to comply with the arm's-length rules if the threshold for those rules were set at 5 MW of connected generation (instead of 10 MW); and
+    - **(ii)** would be required to comply with the arm's-length rules if the threshold for those rules were set at 5 MW of connected generation (instead of 10 MW); and
 
-  - **(b)** that sells more than 5 GWh of electricity to connected customers in a financial year.
+  - **(b)** that sells more than 5 GWh of electricity to connected customers in a financial year.
 
 - **(2)** Every director of that electricity business must ensure that—
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 17F: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 17F: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

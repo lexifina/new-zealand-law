@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 65 was repealed, as from 20 May 1999, by section 7 Stamp Duty Abolition Act 1999 (1999 No 61).
+- Section 65: repealed, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

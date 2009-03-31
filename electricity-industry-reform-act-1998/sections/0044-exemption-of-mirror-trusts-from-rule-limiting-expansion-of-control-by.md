@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 44 was repealed, as from 8 August 2001, by section 15 Electricity Industry Reform Amendment Act 2001 (2001 No 42).
+- Section 44: repealed, on 8 August 2001, by section 15 of the Electricity Industry Reform Amendment Act 2001 (2001 No 42).

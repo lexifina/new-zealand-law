@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 83(1): amended, on 14 October 2008, by section 22 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 83(1): amended, on 14 October 2008, by section 22 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

@@ -16,10 +16,10 @@
 
     - **(a)** on application by or on behalf of the person, the Commission has determined, by notice in the *Gazette*, that the generation should be treated as being within the local network area of the lines in which the person is involved; and
 
-    - **(b)** the total capacity (determined according to nameplate or nameplates) of all generation in which the person has an involvement does not exceed 100 MW.
+    - **(b)** the total capacity (determined according to nameplate or nameplates) of all generation in which the person has an involvement does not exceed 100 MW.
 
 - **(3)** The Commission may not determine that any generation should be treated as being within more than 1 local network area.
 
 ## History
 
-- Section 17C: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 17C: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).

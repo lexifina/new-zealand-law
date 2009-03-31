@@ -4,4 +4,4 @@ A business is a **connected electricity business** if the business, or a person 
 
 ## History
 
-- Section 17D: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
+- Section 17D: inserted, on 14 October 2008, by section 10 of the Electricity Industry Reform Amendment Act 2008 (2008 No 71).
