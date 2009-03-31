@@ -2,15 +2,18 @@
 
 *Made under Section 60G*
 
-| 1. To a single beneficiary | $153.46 a week, subject to Income Test 3. |
+| 1. To a single beneficiary | $158.65 a week, subject to Income Test 3. |
 | --- | --- |
-| 2. To a beneficiary who is married or in a civil union or in a de facto relationship and whose spouse or partner is granted, in his or her own right, an independent youth benefit | $153.46 a week, subject to Income Test 4. |
-| 3. To any other beneficiary who is married or in a civil union or in a de facto relationship and | $153.46 a week, subject to Income Test 3. |
+| 2. To a beneficiary who is married or in a civil union or in a de facto relationship and whose spouse or partner is granted, in his or her own right, an independent youth benefit | $158.65 a week, subject to Income Test 4. |
+| 3. To any other beneficiary who is married or in a civil union or in a de facto relationship and | $158.65 a week, subject to Income Test 3. |
 
 ## History
 
+- Schedule 26 clause 1: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 26 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 26 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 26 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 26 clause 3: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 26 clause 3: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 26 was inserted, as from 1 December 1990, by section 23(1) Social Security Amendment Act (No 2) 1990 (1990 No 74)
 - Schedule 26 was amended, as from 1 April 1991, by section 37(1) Social Security Amendment Act 1991 (1991 No 1).

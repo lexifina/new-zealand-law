@@ -2,33 +2,42 @@
 
 *Made under Sections 60JA, 99*
 
-| 1. | (aa) | To a single beneficiary under the age of 20 who is—iLiving with a parent (as that term is defined in section 3(1)); andiiWhose benefit commenced on or after 1 July 1998. | $122.77 a week, subject to Income Test 3. |
+| 1. | (aa) | To a single beneficiary under the age of 20 who is—iLiving with a parent (as that term is defined in section 3(1)); andiiWhose benefit commenced on or after 1 July 1998. | $126.92 a week, subject to Income Test 3. |
 | --- | --- | --- | --- |
-|  | (a) | To any other single beneficiary under the age of 25 years without dependent children | $153.46 a week, subject to Income Test 3. |
-|  | (b) | To any other single beneficiary without dependent children | $184.17 a week, subject to Income Test 3. |
-|  | (c) | To a single beneficiary with 1 or more dependent children | $263.78 a week, subject to Income Test 3 |
-|  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $153.46 a week, subject to Income Test 4 |
-|  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right | $153.46 a week, increased by $153.46 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |
-|  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension | $153.46 a week, subject to Income Test 3 |
+|  | (a) | To any other single beneficiary under the age of 25 years without dependent children | $158.65 a week, subject to Income Test 3. |
+|  | (b) | To any other single beneficiary without dependent children | $190.39 a week, subject to Income Test 3. |
+|  | (c) | To a single beneficiary with 1 or more dependent children | $272.70 a week, subject to Income Test 3 |
+|  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $158.65 a week, subject to Income Test 4 |
+|  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right | $158.65 a week, increased by $158.65 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |
+|  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension | $158.65 a week, subject to Income Test 3 |
 |  | (g) |  |  |
 |  | (h) |  |  |
 |  | (i) |  |  |
 |  | (j) |  |  |
-| 2. | Maximum increase in respect of a housekeeper | $153.46 a week. |  |
+| 2. | Maximum increase in respect of a housekeeper | $158.65 a week. |  |
 | 3. |  |  |  |
 | 4. |  |  |  |
-| 5. | Special rate of benefit for persons to whom section 99(4) applies | $153.46 a week, subject to Income Test 4 |  |
+| 5. | Special rate of benefit for persons to whom section 99(4) applies | $158.65 a week, subject to Income Test 4 |  |
 
 ## History
 
+- Schedule 9 clause 1(aa): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(aa): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(a): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(a): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(b): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(b): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(c): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(c): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(d): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(d): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(e): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(e): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 1(f): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 1(f): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 9 clause 5: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 9 clause 5: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 9 was substituted, as from 1 April 1989, by section 36(1) Finance Act 1989 (1989 No 13).
 - Clause 1(e) and (f) was amended, as from 1 April 1990, by section 14(17)(a) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26) by substituting a benefit (other than guaranteed retirement income or a veteran's pension) for a benefit (other than national superannuation) under Part I of this Act, or an economic pension, war veteran's allowance, or war service pension under the War Pensions Act 1954.

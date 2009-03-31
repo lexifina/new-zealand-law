@@ -8,7 +8,7 @@ If a person, other than a child, dies and the deceased person is survived by—
 
 - **(c)** Any other dependent child or dependent children (whether dependent on the deceased or any other person) aged 16 years or 17 years of whom the deceased person was the parent—
 
-the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,760.57 to meet the deceased person's reasonable funeral expenses if—
+the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,820.08 to meet the deceased person's reasonable funeral expenses if—
 
 - **(d)** Those funeral expenses cannot be paid from the aggregate of—
 
@@ -24,6 +24,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 - The words Director-General in the previous section 61DB were substituted for Commission, as from 23 June 1987, pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
 - Sections 61D to 61DE were substituted, as from 1 August 1991, by section 16(1) Social Security Amendment Act (No 2) 1991 (1991 No 78)
 - The heading to section 61DB was amended, as from 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+- Section 61DB: amended, on 1 April 2009, by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Section 61DB was amended, as from 1 April 1993, by regulation 2(a) Social Security (Rates of Benefits and Allowances Order 1993 (SR 1993/67) by substituting $1,016 for $1,000.
 - Section 61DB was amended, as from 1 April 1994, by regulation 2(a) Social Security (Rates of Benefits and Allowances Order 1994 (SR 1994/38) by substituting $1,030 for $1,016.
 - Section 61DB was amended, as from 1 April 1995, by regulation 2(a) Social Security (Rates of Benefits and Allowances) Order 1995 (SR 1995/51) by substituting $1,058.84 for $1,030

@@ -2,25 +2,32 @@
 
 *Made under Sections 42, 43*
 
-| 1. (a) To a single beneficiary under the age of 18 years without dependent children | $186.28 a week, subject to Income Test 1. |
+| 1. (a) To a single beneficiary under the age of 18 years without dependent children | $192.58 a week, subject to Income Test 1. |
 | --- | --- |
-| (b) To any other single beneficiary without dependent children | $230.19 a week, subject to Income Test 1. |
-| (c) To a single beneficiary with 1 or more dependent children | $302.40 a week subject to Income Test 1 |
+| (b) To any other single beneficiary without dependent children | $237.97 a week, subject to Income Test 1. |
+| (c) To a single beneficiary with 1 or more dependent children | $312.62 a week subject to Income Test 1 |
 | (d) |  |
-| (e) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $191.83 a week, subject to Income Test 2. |
-| (f) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is not granted a benefit in his or her own right | $191.83 a week, increased by $191.83 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1. |
-| (g) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a veteran's pension | $191.83 a week, subject to Income Test 1. |
+| (e) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) | $198.31 a week, subject to Income Test 2. |
+| (f) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is not granted a benefit in his or her own right | $198.31 a week, increased by $198.31 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 1. |
+| (g) To a beneficiary (with or without dependent children) who is married or in a civil union, or in a de facto relationship whose spouse or partner is granted, in his or her own right, a veteran's pension | $198.31 a week, subject to Income Test 1. |
 | Provided that, in computing the income of any beneficiary for the purpose of this Schedule, the chief executive shall—aDisregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; andbDisregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
-| 2. Maximum amount from all sources where subsidy paid on earnings of blind invalid, in every case | $301.83 a week, increased by $38.36 a week if the beneficiary is a single person. |
+| 2. Maximum amount from all sources where subsidy paid on earnings of blind invalid, in every case | $308.31 a week, increased by $39.66 a week if the beneficiary is a single person. |
 
 ## History
 
+- Schedule 6 clause 1(a): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(a): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(b): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(b): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(c): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(c): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(e): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(e): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(f): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(f): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 1(g): amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 1(g): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 6 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 6 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 6 was substituted, as from 1 October 1986, by section 18(1) Social Security Amendment Act 1986 (1986 No 39).
 - Schedule 6 was substituted, as from 1 April 1989, by section 36(1) Finance Act 1989 (1989 No 13).

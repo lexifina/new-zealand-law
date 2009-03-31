@@ -2,15 +2,18 @@
 
 *Made under Section 39B, 69C*
 
-| 1. Rate of child disability allowance | $40.73 a week. |
+| 1. Rate of child disability allowance | $42.11 a week. |
 | --- | --- |
-| 2. Maximum rate of disability allowance under section 69C(1) | $54.05 a week. |
-| 3. Rate of special disability allowance under section 69C(5) | $33.73 a week. |
+| 2. Maximum rate of disability allowance under section 69C(1) | $55.88 a week. |
+| 3. Rate of special disability allowance under section 69C(5) | $34.87 a week. |
 
 ## History
 
+- Schedule 19 clause 1: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 19 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 19 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 19 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 19 clause 3: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 19 clause 3: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 19 was substituted, as from 7 November 1984, by section 4(1) Social Security Amendment Act (No 2) 1984 (1984 No 19).
 - Schedule 19 was substituted, as from 6 November 1985, by section 25(1) Social Security Amendment Act (No 2) 1985 (1985 No 159).

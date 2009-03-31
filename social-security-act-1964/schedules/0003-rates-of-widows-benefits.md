@@ -2,14 +2,16 @@
 
 *Made under ss 21, 24*
 
-| 1 |  | To a beneficiary with 1 or more dependent children | $263.78 a week, subject to Income Test 1 |
+| 1 |  | To a beneficiary with 1 or more dependent children | $272.70 a week, subject to Income Test 1 |
 | --- | --- | --- | --- |
-| 2 |  | To a beneficiary without any dependent children | $191.83 a week, subject to Income Test 1 |
+| 2 |  | To a beneficiary without any dependent children | $198.31 a week, subject to Income Test 1 |
 | 3 |  | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
 
 ## History
 
+- Schedule 3 clause 1: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 3 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+- Schedule 3 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Schedule 3 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Schedule 3 was substituted, as from 1 April 1989, by section 36(1) Finance Act 1989 (1989 No 13).
 - Schedule 3 was amended, as from 1 April 1990, by section 37(1) Social Security Amendment Act 1991 (1991 No 1) by substituting in the second column.

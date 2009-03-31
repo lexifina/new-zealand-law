@@ -1,6 +1,6 @@
 # Section 61DD: Children's funeral grants
 
-If a child dies the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,760.57 to meet the deceased child's reasonable funeral expenses if—
+If a child dies the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,820.08 to meet the deceased child's reasonable funeral expenses if—
 
 - **(a)** Those funeral expenses cannot be paid from the aggregate of—
 
@@ -16,6 +16,7 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 - The words Director-General were substituted, as from 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
 - The words in the Director-General's discretion were substituted, as from 23 June 1987, for in its discretion pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
 - Sections 61D to 61DE were substituted, as from 1 August 1991, by section 16(1) Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 61DD: amended, on 1 April 2009, by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Section 61DD: amended, on 1 April 2008, by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Section 61DD was amended, as from 1 April 1993, by regulation 2(c) Social Security (Rates of Benefits and Allowances Order 1993 (SR 1993/67) by substituting $1,016 for $1,000.
 - Section 61DD was amended, as from 1 April 1994, by regulation 2(c) Social Security (Rates of Benefits and Allowances Order 1994 (SR 1994/38) by substituting $1,030 for $1,016.
