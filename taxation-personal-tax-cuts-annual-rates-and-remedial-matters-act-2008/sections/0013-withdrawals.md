@@ -1,6 +1,6 @@
 # Section 13: Withdrawals
 
-- **(1)** In section CS 1(7)(b), $60,000 is replaced by $70,000.
+- **(1)** In section CS 1(7)﻿(b), $60,000 is replaced by $70,000.
 
 - **(2)**
 

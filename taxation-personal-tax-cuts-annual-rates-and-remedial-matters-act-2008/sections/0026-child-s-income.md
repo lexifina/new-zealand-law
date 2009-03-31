@@ -2,13 +2,13 @@
 
 - **(1)** In section LC 3,—
 
-  - **(a)** in subsection (3)(a), $351 is replaced by $321.75:
+  - **(a)** in subsection (3)﻿(a), $351 is replaced by $321.75:
 
   - **(b)** in subsection (4), in the formula, 15 is replaced by 13.75.
 
 - **(2)** In section LC 3,—
 
-  - **(a)** in subsection (3)(a), $321.75 is replaced by $292.50:
+  - **(a)** in subsection (3)﻿(a), $321.75 is replaced by $292.50:
 
   - **(b)** in subsection (4), in the formula, 13.75 is replaced by 12.5.
 

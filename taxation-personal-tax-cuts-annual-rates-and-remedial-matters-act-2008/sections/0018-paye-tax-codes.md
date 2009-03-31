@@ -1,6 +1,6 @@
 # Section 18: PAYE tax codes
 
-- **(1)** Section 24B(3)(c) to (e) is replaced by the following:
+- **(1)** Section 24B(3)﻿(c) to (e) is replaced by the following:
 
   - **(c)** S for secondary employment earnings for an employee whose annual income is not more than $40,000:
 

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008.
-The reprint incorporates all the amendments to the Act as at 15 December 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -79,4 +79,4 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): section 41
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 29(2), 41

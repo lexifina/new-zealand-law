@@ -12,7 +12,7 @@
 
   - **(d)** the subsections (4) of the sections come into force on 1 April 2011.
 
-- **(3)** In Part 1, 11,—
+- **(3)** In Part 1, section 11,—
 
   - **(a)** subsection (1) comes into force on 1 July 2008:
 
@@ -34,7 +34,7 @@
 
   - **(a)** Sections 59 and 60 are treated as coming into force on 19 December 2007:
 
-  - **(b)** Sections 24, 25, 26(1), 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 43, 44, 45, 46, 48(2) and (3)(a), 49, 50, 56, and 58 are treated as coming into force on 1 April 2008:
+  - **(b)** Sections 24, 25, 26(1), 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 43, 44, 45, 46, 48(2) and (3)﻿(a), 49, 50, 56, and 58 are treated as coming into force on 1 April 2008:
 
   - **(c)** Sections 20, 21, 22, 23, 31, 48(4) and (5), 55, and 57 come into force on 1 July 2008:
 

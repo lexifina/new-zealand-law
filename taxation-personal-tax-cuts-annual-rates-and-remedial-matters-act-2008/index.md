@@ -43,6 +43,8 @@
 
 ### Part 3: Annual rates, consequential personal tax cuts amendments, and remedial matters
 
+> Heading: repealed, on 1 April 2009, pursuant to section 29(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
 
 *Amendments to Income Tax Act 2007*
 
@@ -106,4 +108,4 @@
 
 *Annual rates of income tax for 2008–09 tax year*
 
-- [Section 61: Rates of income tax for 2008–09 tax year](sections/0061-rates-of-income-tax-for-200809-tax-year.md)
+- [Section 61: Rates of income tax for 2008–09 tax year](sections/0061-rates-of-income-tax-for-200809-tax-year.md) *(repealed)*

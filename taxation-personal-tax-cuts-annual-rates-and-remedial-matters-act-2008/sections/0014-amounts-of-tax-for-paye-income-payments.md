@@ -1,6 +1,6 @@
 # Section 14: Amounts of tax for PAYE income payments
 
-- **(1)** In section RD 10(2)(a), $60,000 is replaced by $70,000.
+- **(1)** In section RD 10(2)﻿(a), $60,000 is replaced by $70,000.
 
 - **(2)**
 

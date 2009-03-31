@@ -1,6 +1,6 @@
 # Section 44: Resident passive income
 
-- **(1)** After section RE 2(5)(b), the following is inserted:
+- **(1)** After section RE 2(5)﻿(b), the following is inserted:
 
   - **(bb)** a dividend from a portfolio investment entity:
 
