@@ -12,9 +12,9 @@
 
 - **(2)** A person who starts to use the straight-line method for a financial arrangement must use it over the arrangement’s remaining term until section EW 29 requires them to calculate a base price adjustment for the arrangement, unless section EW 26(1) applies.
 
-### Total value may be over $1,500,000
+### Total value may be over $1,850,000
 
-- **(3)** Subsection (2) applies even if the total value of all the financial arrangements to which the person is a party is over $1,500,000 at any time in the arrangement’s remaining term.
+- **(3)** Subsection (2) applies even if the total value of all the financial arrangements to which the person is a party is over $1,850,000 at any time in the arrangement’s remaining term.
 
 ### Market valuation method
 
@@ -25,3 +25,8 @@
 - **(5)** The Governor-General may make an Order in Council under section EW 17(3) increasing the sum specified in subsection (3).
 
 *Defined in this Act: financial arrangement, income year*
+
+## History
+
+- Section EW 25(3) heading: amended, on 1 April 2009, by section 8(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section EW 25(3): amended, on 1 April 2009, by section 8(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-It incorporates all the amendments to the Act as at 15 December 2008.
+It incorporates all the amendments to the Act as at 1 April 2009.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
@@ -24,7 +24,11 @@ For more information about officialisation, please see Making online legislation
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 19(1)(a), (b), 33(1), 34, 35
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 4–22, 29– 31
+
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 5–14, 19 21, 29(1), 31 33, 34, 35, 36, 37, 52–57
+
+Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384): clause 3
 
 Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
 

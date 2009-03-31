@@ -4,7 +4,7 @@
 
 - **(1)** A person who is a party to a financial arrangement may use the straight-line method if—
 
-  - **(a)** the total value of all the financial arrangements to which the person is a party in an income year has been $1,500,000 or less on every day in the income year; and
+  - **(a)** the total value of all the financial arrangements to which the person is a party in an income year has been $1,850,000 or less on every day in the income year; and
 
   - **(b)** the person complies with section EW 25(1); and
 
@@ -32,6 +32,7 @@
 
 ## History
 
+- Section EW 17(1)(a): amended, on 1 April 2009, by section 7(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section EW 17(1)(b): amended, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 17(1)(c): added, on 1 April 2008, by section 368(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 17 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 368(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

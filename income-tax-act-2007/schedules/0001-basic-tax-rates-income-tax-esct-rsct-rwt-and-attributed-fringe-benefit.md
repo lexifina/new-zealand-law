@@ -12,14 +12,13 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 > | Row | Range of dollar in taxable income | Tax rate |
 > | --- | --- | --- |
-> | 1 | $0 – $9,500 | 0.1375 |
-> | 2 | $9,501 – $14,000 | 0.1675 |
-> | 3 | $14,001 – $38,000 | 0.2100 |
-> | 4 | $38,001 – $40,000 | 0.2700 |
-> | 5 | $40,001 – $60,000 | 0.3300 |
-> | 6 | $60,001 – $70,000 | 0.3600 |
-> | 7 | $70,001 upwards | 0.3900 |
+> | 1 | $0 – $14,000 | 0.125 |
+> | 2 | $14,001 – $48,000 | 0.210 |
+> | 3 | $48,001 – $70,000 | 0.330 |
+> | 4 | $70,001 upwards | 0.380 |
 > | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+
+> Schedule 1 Part A table 1: substituted, on 1 April 2009, by section 10(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 > Schedule 1 Part A table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 7(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -67,14 +66,13 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 | Row | Range of dollar in all-inclusive pay | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $8,194 | 0.1594 |
-| 2 | $8,195 – $11,940 | 0.2012 |
-| 3 | $11,941 – $30,900 | 0.2658 |
-| 4 | $30,901 – $32,360 | 0.3699 |
-| 5 | $32,361 – $45,760 | 0.4925 |
-| 6 | $45,761 – $52,160 | 0.5625 |
-| 7 | $52,161 upwards | 0.6393 |
+| 1 | $0 – $12,250 | 0.1429 |
+| 2 | $12,251 – $39,110 | 0.2658 |
+| 3 | $39,111 – $53,850 | 0.4925 |
+| 4 | $53,851 upwards | 0.6129 |
 | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
+
+> Schedule 1 Part C table 1: substituted, on 1 April 2009, by section 11(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 > Schedule 1 Part C table 1: substituted (with effect from 1 April 2008), on 29 May 2008, by section 8(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -89,9 +87,11 @@ If section RD 67(a) applies, the amount of tax is determined by applying the rel
 | Row | ESCT rate threshold amount | Tax rate |
 | --- | --- | --- |
 | 1 | $0 – $16,800 | 0.125 |
-| 2 | $16,801 – $48,000 | 0.210 |
-| 3 | $48,001 upwards | 0.330 |
+| 2 | $16,801 – $57,600 | 0.210 |
+| 3 | $57,601 upwards | 0.330 |
 | How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
+
+> Schedule 1 Part D table 1: substituted, on 1 April 2009, by section 12(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 > Schedule 1 Part D table 1: substituted, on 1 October 2008, by section 16(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 

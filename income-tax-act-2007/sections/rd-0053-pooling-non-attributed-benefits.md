@@ -30,8 +30,12 @@
 
 - **(4)** The employer must calculate FBT for the final quarter of the tax year on the annual taxable value of the pooled fringe benefits—
 
-  - **(a)** at the rate of 64% for the first pool; and
+  - **(a)** at the rate of 61% for the first pool; and
 
   - **(b)** at the rate of 49% for the second pool.
 
 *Defined in this Act: associated person, employee, employer, employment-related loan, FBT, fringe benefit, group of persons, life insurer, major shareholder, quarter, subsidised transport, tax year*
+
+## History
+
+- Section RD 53(4)(a): amended, on 1 April 2009, by section 31(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

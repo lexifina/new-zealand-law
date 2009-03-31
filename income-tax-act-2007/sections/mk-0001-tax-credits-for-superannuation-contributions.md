@@ -7,8 +7,7 @@
 
 ### Tax credits for employers
 
-- **(2)** An employer who makes an employer contribution on behalf of an employee to a KiwiSaver scheme or a complying superannuation fund for a payment period has a tax credit for the period equal to an amount calculated under section MK 10 for the amount of their contribution.
-  The employer must meet the requirements of section MK 9.
+- **(2)**
 
 ### Calculations: fund providers
 
@@ -16,10 +15,14 @@
 
 ### Calculations: employers
 
-- **(4)** A tax credit referred to in subsection (2) is calculated for a payment period.
+- **(4)**
 
 *Defined in this Act: amount, complying superannuation fund, employee, employer, employer contribution, fund provider, KiwiSaver scheme, member credit contribution, pay, tax credit, tax year*
 
 ## History
 
 - Section MK 1: substituted, on 1 April 2008, by section 125 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 1(2) heading: repealed, on 1 April 2009, pursuant to section 53 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section MK 1(2): repealed, on 1 April 2009, by section 53 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section MK 1(4) heading: repealed, on 1 April 2009, pursuant to section 53 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section MK 1(4): repealed, on 1 April 2009, by section 53 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

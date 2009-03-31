@@ -6,7 +6,7 @@
 
 ### Exclusion
 
-- **(1B)** The employer is denied a deduction for a contribution, to the extent of the amount of a tax credit under section MK 9 (Eligibility requirements) for the payment period to which the contribution relates.
+- **(1B)**
 
 ### Timing of deduction
 
@@ -25,6 +25,6 @@
 
 ## History
 
-- Section DC 7(1B) heading: inserted, on 1 April 2008, by section 124(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section DC 7(1B): inserted, on 1 April 2008, by section 124(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section DC 7(1B) heading: repealed, on 1 April 2009, pursuant to section 52 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section DC 7(1B): repealed, on 1 April 2009, by section 52 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section DC 7 list of defined terms *tax credit*: inserted, on 1 April 2008, by section 124(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

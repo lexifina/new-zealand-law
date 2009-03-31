@@ -14,9 +14,9 @@
 
   - **(a)** **full-year abatement** is,—
 
-    - **(i)** if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $35,914, 20 cents for each complete dollar of the excess; or
+    - **(i)** if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $36,827, 20 cents for each complete dollar of the excess; or
 
-    - **(ii)** if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $35,914, 20 cents for each complete dollar of the excess:
+    - **(ii)** if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $36,827, 20 cents for each complete dollar of the excess:
 
   - **(b)** **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in section MD 14.
 
@@ -36,7 +36,9 @@
 
 ## History
 
+- Section MD 13(3)(a)(i): amended, on 1 April 2009, by section 6(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 6(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 13(3)(a)(ii): amended, on 1 April 2009, by section 6(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by section 6(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(b): amended, on 1 April 2008, by section 476(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 13 list of defined terms *protected family support*: repealed, on 1 April 2008, by section 476(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -4,9 +4,15 @@
 
 - **(1)** This section applies in an income year when an employer that is a close company provides a fringe benefit to a shareholder-employee if, in the preceding income year,—
 
-  - **(a)** the gross amounts of tax for both PAYE income payments and employer’s superannuation contributions for the tax year were no more than $100,000; or
+  - **(a)** the gross amounts of tax for both PAYE income payments and employer's superannuation contributions for the corresponding tax year were no more than $500,000; or
 
-  - **(b)** the employer did not employ any employees.
+  - **(b)** the only benefit provided by the employer was a fringe benefit—
+
+    - **(i)** arising under section CX 6(1) (Private use of motor vehicle); and
+
+    - **(ii)** limited to making available to shareholder-employees 1 vehicle or 2 vehicles for their private use; or
+
+  - **(c)** the employer did not employ any employees.
 
 ### Income year basis
 
@@ -14,13 +20,13 @@
 
   - **(a)** the last day of the first quarter of the relevant income year; or
 
-  - **(b)** the last day of the quarter in which the employer first starts employing employees, if subsection (1)(b) applies.
+  - **(b)** the last day of the quarter in which the employer first starts employing employees, if subsection (1)(c) applies.
 
 ### Rate or calculation
 
 - **(3)** The employer must pay FBT on the taxable value of fringe benefits in the income year in which they make their election and in later income years either—
 
-  - **(a)** at the rate of 64% of the taxable value of a fringe benefit; or
+  - **(a)** at the rate of 61% of the taxable value of a fringe benefit; or
 
   - **(b)** by calculating for the relevant income year the total pay of each employee under sections RD 50 and RD 53.
 
@@ -38,3 +44,9 @@
 - **(6)** If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax referred to in subsection (1) must be aggregated.
 
 *Defined in this Act: amount of tax, business, close company, Commissioner, employee, employer, employer’s superannuation contribution, FBT, fringe benefit, gross, income year, pay, PAYE income payment, quarter, shareholder-employee, tax year*
+
+## History
+
+- Section RD 60(1): substituted, on 1 April 2009, by section 18(1) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 60(2)(b): amended, on 1 April 2009, by section 18(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 60(3)(a): amended, on 1 April 2009, by section 8(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

@@ -2,24 +2,33 @@
 
 ### When this section applies
 
-- **(1)** This section applies to the calculation of a persons provisional tax liability for the 2008–09 and 2009–10 income years when—
-
-  - **(a)** the person is a new tax rate person; and
-
-  - **(b)** section RC 5 (Methods for calculating provisional tax liability) applies.
+- **(1)** This section applies to the calculation of a person's provisional tax liability for any instalments payable on or after 1 April 2009 for the 2008–09 income year, and for all instalments for the 2009–10 income year, when section RC 5 (Methods for calculating provisional tax liability) applies.
 
 ### Standard method modified: for 5% uplift
 
-- **(2)** In the application of the standard method under section RC 5(2), the amount of provisional tax payable for the 2008–09 income year is equal to 95% of the residual income tax for the preceding tax year.
+- **(2)** The standard method under section RC 5(2) is modified so that,––
+
+  - **(a)** for the 2008–09 income year, instead of using 105%, the amount of provisional tax payable is calculated using––
+
+    - **(i)** 100%, if the person is not a new tax rate person; or
+
+    - **(ii)** 90%, if the person is a new tax rate person:
+
+  - **(b)** for the 2009–10 income year, instead of using 105%, the amount of provisional tax payable is calculated using 100%.
 
 ### Standard method modified: for 10% uplift
 
-- **(3)** In the application of the standard method under section RC 5(3), the amount of provisional tax payable for the 2008–09 income year and the 2009–10 income year is equal to 100% of the residual income tax for the preceding tax year.
+- **(3)** The standard method under section RC 5(3) is modified so that, for the 2008–09 income year and the 2009–10 income year, instead of using 110%, the amount of provisional tax payable is calculated using––
 
-*Defined in this Act: amount, basic tax rate, income year, new tax rate person, pay, portfolio tax rate entity, provisional tax, residual income tax*
+  - **(a)** 105%, if the person is not a new tax rate person; or
+
+  - **(b)** 95%, if the person is a new tax rate person.
+
+*Defined in this Act: amount, income year, new tax rate person, pay, provisional tax, residual income tax*
 
 ## History
 
+- Section RZ 3: substituted, on 1 April 2009, by section 20 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RZ 3(1): amended, on 1 April 2008, by section 547(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 3(1)(a): amended, on 1 April 2008, by section 547(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RZ 3 list of defined terms *new tax rate person*: inserted, on 1 April 2008, by section 547(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

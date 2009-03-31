@@ -18,19 +18,19 @@
 
   - **(a)** for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
 
-    - **(i)** $4,376, if the child is younger than 16:
+    - **(i)** $4,487, if the child is younger than 16:
 
-    - **(ii)** $5,069, if the child is 16 or older:
+    - **(ii)** $5,198, if the child is 16 or older:
 
     - **(iii)** a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
 
   - **(b)** for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
 
-    - **(i)** $3,042, if the child is younger than 13:
+    - **(i)** $3,119, if the child is younger than 13:
 
-    - **(ii)** $3,469, if the child is 13, 14, or 15:
+    - **(ii)** $3,557, if the child is 13, 14, or 15:
 
-    - **(iii)** $4,536, if the child is 16 or older:
+    - **(iii)** $4,651, if the child is 16 or older:
 
     - **(iv)** a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
 
@@ -54,10 +54,15 @@
 
 - Section MD 3 heading: amended, on 1 April 2008, by section 468(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(1): amended, on 1 April 2008, by section 468(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 3(4)(a)(i): amended, on 1 April 2009, by section 5(2)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(a)(ii): amended, on 1 April 2009, by section 5(2)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(i): amended, on 1 April 2009, by section 5(2)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(i): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(c) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(ii): amended, on 1 April 2009, by section 5(2)(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4)(b)(iii): amended, on 1 April 2009, by section 5(2)(e) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(4)(b)(iii): amended (with effect from 1 April 2008), on 29 May 2008, by section 5(1)(e) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 3(7): amended, on 1 April 2008, by section 468(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 3 list of defined terms *family support*: repealed, on 1 April 2008, by section 468(5)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

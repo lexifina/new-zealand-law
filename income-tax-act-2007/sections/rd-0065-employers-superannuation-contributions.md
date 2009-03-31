@@ -22,91 +22,37 @@
 
 - **(4)** Subsection (3) and, as applicable, sections RD 67 to RD 69, do not apply to an employer’s superannuation contribution (the **current contribution**) to the extent to which it is—
 
-  - **(a)** for the employee’s KiwiSaver scheme; and
+  - **(a)** for the employee's KiwiSaver scheme, or for their complying superannuation scheme and subject to the complying fund rules; and
 
-  - **(b)** no more than the lesser of—
-
-    - **(i)** an amount calculated under subsection (5):
-
-    - **(ii)** an amount calculated under subsection (6).
+  - **(b)** no more than the amount of compulsory employer contributions that would be required, for the payment of salary or wages to which the current contribution relates, by subpart 3A of the KiwiSaver Act 2006 in the absence of section 101D(5)(a) of that Act.
 
 ### Formula: subsection (4)(b)(i)
 
-- **(5)** The amount referred to in subsection (4)(b)(i) is calculated using the formula—
-
-> 0.04 × total salary or wages – previous exempt contributions.
+- **(5)**
 
 ### Formula: subsection (4)(b)(ii)
 
-- **(6)** The amount referred to in subsection (4)(b)(ii) is calculated using the formula—
-
-> total KiwiSaver contributions – previous exempt KiwiSaver contributions.
+- **(6)**
 
 ### Definition of items in formulas
 
-- **(7)** In the formulas in subsections (5) and (6),—
-
-  - **(a)** **total salary or wages** is the total amount of salary or wages paid to the employee in the KiwiSaver calculation period, excluding salary or wages for which there are no KiwiSaver contributions:
-
-  - **(b)** **previous exempt contributions** is the total amount of employer’s superannuation contributions for the employee to the extent to which the contributions, excluding the current contribution,—
-
-    - **(i)** are made in the KiwiSaver calculation period; and
-
-    - **(ii)** are contributions to which subsection (4) applies:
-
-  - **(c)** **total KiwiSaver contributions** is the total amount of KiwiSaver contributions withheld from the salary or wages paid to the employee in the KiwiSaver calculation period:
-
-  - **(d)** **previous exempt KiwiSaver contributions** is the total amount of employer’s superannuation contributions for the employee’s KiwiSaver scheme to the extent to which the contributions, excluding the current contribution,—
-
-    - **(i)** are made in the KiwiSaver calculation period; and
-
-    - **(ii)** are contributions to which subsection (4) applies.
+- **(7)**
 
 ### Contributions to complying superannuation funds
 
-- **(8)** Subsection (3) and, as applicable, sections RD 67 to RD 69, do not apply to a current contribution to the extent to which it is—
-
-  - **(a)** for the employee’s complying superannuation fund; and
-
-  - **(b)** is subject to the complying fund rules; and
-
-  - **(c)** no more than the lesser of—
-
-    - **(i)** an amount calculated under subsection (9):
-
-    - **(ii)** an amount calculated under subsection (10).
+- **(8)**
 
 ### Formula: subsection (8)(c)(i)
 
-- **(9)** The amount referred to in subsection (8)(c)(i) is calculated using the formula—
-
-> 0.04 × total salary or wages – previous exempt contributions.
+- **(9)**
 
 ### Formula: subsection (8)(c)(ii)
 
-- **(10)** The amount referred to in subsection (8)(c)(ii) is calculated using the formula—
-
-> total complying fund contributions – previous exempt complying fund contributions.
+- **(10)**
 
 ### Definition of items in formulas
 
-- **(11)** In the formulas in subsections (9) and (10),—
-
-  - **(a)** **total salary or wages** is the total amount of salary or wages paid to the employee in the complying fund calculation period, excluding salary or wages for which there are no superannuation contributions for the employee’s complying superannuation fund to which the complying fund rules apply:
-
-  - **(b)** **previous exempt contributions** is the total amount of employer’s superannuation contributions for the employee to the extent to which the contributions, excluding the current contribution,—
-
-    - **(i)** are made in the complying fund calculation period; and
-
-    - **(ii)** are contributions to which subsection (4) or (8) applies:
-
-  - **(c)** **total complying fund contributions** is the total amount of superannuation contributions withheld from the salary or wages paid to the employee in the complying fund calculation period to which the complying fund rules apply:
-
-  - **(d)** **previous exempt complying fund contributions** is the total amount of employer’s superannuation contributions for the employee’s complying superannuation fund to the extent to which the contributions, excluding the current contribution,—
-
-    - **(i)** are made in the complying fund calculation period; and
-
-    - **(ii)** are contributions to which subsection (8) applies.
+- **(11)**
 
 ### When contribution paid
 
@@ -116,26 +62,28 @@
 
 - **(13)** In this section,—
 
-  **complying fund calculation period**, for a current contribution, means a period—
-
-  - **(a)** beginning with the later of—
-
-    - **(i)** 1 year before the date on which the employer makes the current contribution:
-
-    - **(ii)** the date on which the employer is first required to withhold a superannuation contribution to which the complying fund rules apply from the employee’s salary or wages; and
-
-  - **(b)** ending with the date on which the employer makes the current contribution
-
-  **KiwiSaver calculation period**, for a current contribution, means a period—
-
-  - **(a)** beginning with the later of—
-
-    - **(i)** 1 year before the date on which the employer makes the current contribution:
-
-    - **(ii)** the date on which the employer is first required to withhold a KiwiSaver contribution from the employee’s salary or wages; and
-
-  - **(b)** ending with the date on which the employer makes the current contribution
-
   **salary or wages** has the meaning given in section 4 of the KiwiSaver Act 2006.
 
-*Defined in this Act: amount, amount of tax, Commissioner, complying fund calculation period, complying fund rules, complying superannuation fund, employee, employer, employer’s superannuation contribution, ESCT, KiwiSaver calculation period, KiwiSaver contribution, KiwiSaver scheme, pay, salary or wages, superannuation fund*
+*Defined in this Act: amount, amount of tax, Commissioner, complying fund calculation period, complying fund rules, complying superannuation fund, compulsory employer contribution, employee, employer, employer’s superannuation contribution, ESCT, KiwiSaver calculation period, KiwiSaver contribution, KiwiSaver scheme, pay, salary or wages, superannuation fund*
+
+## History
+
+- Section RD 65(4)(a): substituted, on 1 April 2009, by section 55(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(4)(b): substituted, on 1 April 2009, by section 55(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(5) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(5): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(6) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(6): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(7) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(7): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(8) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(8): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(9) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(9): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(10) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(10): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(11) heading: repealed, on 1 April 2009, pursuant to section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(11): repealed, on 1 April 2009, by section 55(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(13) *complying fund calculation period*: repealed, on 1 April 2009, by section 55(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65(13) *KiwiSaver calculation period*: repealed, on 1 April 2009, by section 55(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section RD 65 list of defined terms *compulsory employer contribution*: inserted, on 1 April 2009, by section 55(d) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).

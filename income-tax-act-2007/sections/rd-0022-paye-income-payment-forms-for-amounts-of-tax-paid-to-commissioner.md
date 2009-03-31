@@ -12,13 +12,13 @@
 
   - **(b)** the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment in a second payment period described in section RA 15(3), or if the month is December, by the 15th day of January.
 
-### When gross amounts of tax less than $100,000
+### When gross amounts of tax less than $500,000
 
-- **(3)** Despite subsection (2), an employer who is not a new employer whose gross amounts of tax for PAYE income payments and employer’s superannuation contributions payable for the preceding tax year are less than $100,000, must provide the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld.
+- **(3)** Despite subsection (2), an employer who is not a new employer whose gross amounts of tax for PAYE income payments and employer’s superannuation contributions payable for the preceding tax year are less than $500,000, must provide the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld.
 
 ### New employers
 
-- **(4)** Despite subsection (2), an employer who is a new employer, must provide the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld until their gross amounts of tax for PAYE income payments and employer’s superannuation contributions payable for the tax year are more than $100,000.
+- **(4)** Despite subsection (2), an employer who is a new employer, must provide the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld until their gross amounts of tax for PAYE income payments and employer’s superannuation contributions payable for the tax year are more than $500,000.
 
 ### Thresholds
 
@@ -49,3 +49,9 @@
     - **(v)** another fiduciary relationship.
 
 *Defined in this Act: amount of tax, business, Commissioner, company, employer, employer’s superannuation contribution, first payment period, gross, group of companies, liquidation, notify, pay, PAYE income payment, PAYE income payment form, PAYE intermediary, second payment period, tax withheld, tax year*
+
+## History
+
+- Section RD 22(3) heading: amended, on 1 April 2009, by section 15(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 22(3): amended, on 1 April 2009, by section 15(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 22(4): amended, on 1 April 2009, by section 15(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

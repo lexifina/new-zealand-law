@@ -44,7 +44,7 @@
 
   - **(o)** sections HL 6 (Investor membership requirement) and HL 9 (Investor interest size requirement):
 
-  - **(ob)** subpart LH (Tax credits for expenditure on research and development):
+  - **(ob)**
 
   - **(p)** sections LJ 1 to LJ 3, LJ 6, and LJ 7 (which relate to tax credits for tax paid outside New Zealand):
 
@@ -74,5 +74,5 @@
 
 ## History
 
-- Section YB 20(2)(ob): inserted, on 1 April 2008, by section 553(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YB 20(2)(ob): repealed, on 1 April 2009, by section 21(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YB 20(2)(sb): inserted, on 1 April 2008, by section 553(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

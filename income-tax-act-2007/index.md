@@ -770,6 +770,8 @@
 
 > Heading: added, on 26 September 2008, by section 71 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
+> Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+
 
 *Taxes*
 
@@ -895,6 +897,10 @@
 
 - [Section DB 60: Acquisition of ETS units](sections/db-0060-acquisition-of-ets-units.md)
 - [Section DB 61: Surrender of pre-1990 forest land units for post-1989 forest land emissions](sections/db-0061-surrender-of-pre-1990-forest-land-units-for-post-1989-forest-land-emis.md)
+
+*Legal expenses*
+
+- [Section DB 62: Deduction for legal expenses](sections/db-0062-deduction-for-legal-expenses.md)
 
 #### Subpart DC: Employee or contractor expenditure
 
@@ -1200,7 +1206,7 @@
 
 *Low value trading stock*
 
-- [Section EB 23: Valuing closing stock under $5,000](sections/eb-0023-valuing-closing-stock-under-5-000.md)
+- [Section EB 23: Valuing closing stock under $10,000](sections/eb-0023-valuing-closing-stock-under-10-000.md)
 
 *Disposal of business assets*
 
@@ -1800,7 +1806,7 @@
 
 - [Section EW 54: Meaning of cash basis person](sections/ew-0054-meaning-of-cash-basis-person.md)
 - [Section EW 55: Effect of being cash basis person](sections/ew-0055-effect-of-being-cash-basis-person.md)
-- [Section EW 56: Natural person](sections/ew-0056-natural-person.md)
+- [Section EW 56: Natural person](sections/ew-0056-natural-person.md) *(repealed)*
 - [Section EW 57: Thresholds](sections/ew-0057-thresholds.md)
 - [Section EW 58: Financial arrangements, income, and expenditure relevant to criteria](sections/ew-0058-financial-arrangements-income-and-expenditure-relevant-to-criteria.md)
 - [Section EW 59: Exclusion by Commissioner](sections/ew-0059-exclusion-by-commissioner.md)
@@ -3116,6 +3122,8 @@
 
 > Heading: repealed (with effect from 1 April 2008), on 29 May 2008, by section 24(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
+> Heading: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+
 
 *Tax credits for persons on low incomes*
 
@@ -3146,6 +3154,10 @@
 - [Section LC 10: Adjustment for change in return date](sections/lc-0010-adjustment-for-change-in-return-date.md)
 - [Section LC 11: Adjustment when person is non-resident for part of tax year](sections/lc-0011-adjustment-when-person-is-non-resident-for-part-of-tax-year.md)
 - [Section LC 12: Assessment when person is non-resident](sections/lc-0012-assessment-when-person-is-non-resident.md)
+
+*Tax credits for independent earners*
+
+- [Section LC 13: Tax credits for independent earners](sections/lc-0013-tax-credits-for-independent-earners.md)
 
 #### Subpart LD: Tax credits for charitable or other public benefit gifts
 
@@ -3185,22 +3197,22 @@
 
 > Subpart LH: inserted, on 1 April 2008, by section 448 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-- [Section LH 1: Who this subpart applies to](sections/lh-0001-who-this-subpart-applies-to.md)
-- [Section LH 2: Tax credits relating to expenditure on research and development](sections/lh-0002-tax-credits-relating-to-expenditure-on-research-and-development.md)
-- [Section LH 3: Requirements](sections/lh-0003-requirements.md)
-- [Section LH 4: Calculation of amount of credit](sections/lh-0004-calculation-of-amount-of-credit.md)
-- [Section LH 5: Adjustments to eligible expenditure](sections/lh-0005-adjustments-to-eligible-expenditure.md)
-- [Section LH 6: Research and development activities outside New Zealand](sections/lh-0006-research-and-development-activities-outside-new-zealand.md)
+- [Section LH 1: Who this subpart applies to](sections/lh-0001-who-this-subpart-applies-to.md) *(repealed)*
+- [Section LH 2: Tax credits relating to expenditure on research and development](sections/lh-0002-tax-credits-relating-to-expenditure-on-research-and-development.md) *(repealed)*
+- [Section LH 3: Requirements](sections/lh-0003-requirements.md) *(repealed)*
+- [Section LH 4: Calculation of amount of credit](sections/lh-0004-calculation-of-amount-of-credit.md) *(repealed)*
+- [Section LH 5: Adjustments to eligible expenditure](sections/lh-0005-adjustments-to-eligible-expenditure.md) *(repealed)*
+- [Section LH 6: Research and development activities outside New Zealand](sections/lh-0006-research-and-development-activities-outside-new-zealand.md) *(repealed)*
 - [Section LH 7: Research and development activities and related terms](sections/lh-0007-research-and-development-activities-and-related-terms.md)
-- [Section LH 8: Orders in Council](sections/lh-0008-orders-in-council.md)
-- [Section LH 9: Internal software development: general](sections/lh-0009-internal-software-development-general.md)
-- [Section LH 10: Internal software development: no associated internal software developer](sections/lh-0010-internal-software-development-no-associated-internal-software-develope.md)
-- [Section LH 11: Internal software development: associated internal software developer with same income year](sections/lh-0011-internal-software-development-associated-internal-software-developer-w.md)
-- [Section LH 12: Internal software development: associated internal software developer with different income year](sections/lh-0012-internal-software-development-associated-internal-software-developer-w.md)
-- [Section LH 13: Internal software development: limit](sections/lh-0013-internal-software-development-limit.md)
-- [Section LH 14: Treatment of depreciation loss for certain depreciable property](sections/lh-0014-treatment-of-depreciation-loss-for-certain-depreciable-property.md)
+- [Section LH 8: Orders in Council](sections/lh-0008-orders-in-council.md) *(repealed)*
+- [Section LH 9: Internal software development: general](sections/lh-0009-internal-software-development-general.md) *(repealed)*
+- [Section LH 10: Internal software development: no associated internal software developer](sections/lh-0010-internal-software-development-no-associated-internal-software-develope.md) *(repealed)*
+- [Section LH 11: Internal software development: associated internal software developer with same income year](sections/lh-0011-internal-software-development-associated-internal-software-developer-w.md) *(repealed)*
+- [Section LH 12: Internal software development: associated internal software developer with different income year](sections/lh-0012-internal-software-development-associated-internal-software-developer-w.md) *(repealed)*
+- [Section LH 13: Internal software development: limit](sections/lh-0013-internal-software-development-limit.md) *(repealed)*
+- [Section LH 14: Treatment of depreciation loss for certain depreciable property](sections/lh-0014-treatment-of-depreciation-loss-for-certain-depreciable-property.md) *(repealed)*
 - [Section LH 15: Listed research providers](sections/lh-0015-listed-research-providers.md)
-- [Section LH 16: Industry research co-operatives](sections/lh-0016-industry-research-co-operatives.md)
+- [Section LH 16: Industry research co-operatives](sections/lh-0016-industry-research-co-operatives.md) *(repealed)*
 - [Section LH 17: Some definitions](sections/lh-0017-some-definitions.md)
 
 #### Subpart LJ: Tax credits for foreign income tax
@@ -3438,7 +3450,7 @@
 
 > Heading: inserted, on 1 April 2008, by section 126 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
-> Heading: added, on 1 April 2008, by section 132 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+> Heading: repealed, on 1 April 2009, by section 54 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 - [Section MK 1: Tax credits for superannuation contributions](sections/mk-0001-tax-credits-for-superannuation-contributions.md)
 
@@ -3454,12 +3466,12 @@
 
 *Tax credits for employers*
 
-- [Section MK 9: Eligibility requirements](sections/mk-0009-eligibility-requirements.md)
-- [Section MK 10: Amount of credit](sections/mk-0010-amount-of-credit.md)
-- [Section MK 11: When tax credits arise](sections/mk-0011-when-tax-credits-arise.md)
-- [Section MK 12: Using tax credits](sections/mk-0012-using-tax-credits.md)
-- [Section MK 13: When short payment and unpaid compulsory employer contributions found after tax credit used](sections/mk-0013-when-short-payment-and-unpaid-compulsory-employer-contributions-found.md)
-- [Section MK 14: Employees opting out](sections/mk-0014-employees-opting-out.md)
+- [Section MK 9: Eligibility requirements](sections/mk-0009-eligibility-requirements.md) *(repealed)*
+- [Section MK 10: Amount of credit](sections/mk-0010-amount-of-credit.md) *(repealed)*
+- [Section MK 11: When tax credits arise](sections/mk-0011-when-tax-credits-arise.md) *(repealed)*
+- [Section MK 12: Using tax credits](sections/mk-0012-using-tax-credits.md) *(repealed)*
+- [Section MK 13: When short payment and unpaid compulsory employer contributions found after tax credit used](sections/mk-0013-when-short-payment-and-unpaid-compulsory-employer-contributions-found.md) *(repealed)*
+- [Section MK 14: Employees opting out](sections/mk-0014-employees-opting-out.md) *(repealed)*
 - [Section MK 15: Groups of persons](sections/mk-0015-groups-of-persons.md)
 - [Section MK 16: Private domestic workers](sections/mk-0016-private-domestic-workers.md)
 
