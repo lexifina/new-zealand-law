@@ -12,4 +12,4 @@ The purpose of this Act is—
 
 - **(e)** to establish a process for signalling political agreement on the parameters for New Zealand superannuation entitlements and funding:
 
-- **(f)** to bring together in 1 Act all of the provisions for each of those matters.
+- **(f)** to bring together in one Act all of the provisions for each of those matters.

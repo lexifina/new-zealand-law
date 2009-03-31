@@ -20,8 +20,8 @@
 
   - **(a)** who—
 
-    - **(i)** was being paid New Zealand superannuation while resident in a specified Pacific country immediately before 1 October 1999 under section 17 of the Social Welfare (Transitional Provisions) Act 1990; or
+    - **(i)** was being paid New Zealand superannuation while resident in a specified Pacific country immediately before 1 October 1999 under section 17 of the Social Welfare (Transitional Provisions) Act 1990; or
 
-    - **(ii)** was being paid New Zealand superannuation while resident in the Cook Islands, Niue, or Tokelau immediately before 1 October 1999 under section 17B of the Social Welfare (Transitional Provisions) Act 1990 as it was immediately before that date; and
+    - **(ii)** was being paid New Zealand superannuation while resident in the Cook Islands, Niue, or Tokelau immediately before 1 October 1999 under section 17B of the Social Welfare (Transitional Provisions) Act 1990 as it was immediately before that date; and
 
   - **(b)** who is resident in a specified Pacific country when each payment of New Zealand superannuation is due to be made to him or her.

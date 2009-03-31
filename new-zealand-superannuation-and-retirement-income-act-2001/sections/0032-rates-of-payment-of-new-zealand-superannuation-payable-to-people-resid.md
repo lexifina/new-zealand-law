@@ -6,13 +6,16 @@
 
   - **(b)** in the case of a person who has resided in New Zealand for 10 or more years but fewer than 20 years since turning 20 years, an amount calculated using the following formula:
 
-    where—
+| *a × b*20 |
+| --- |
+
+    - **(where—)**
 
     - **(a)** is the base rate
 
     - **(b)** is the whole number of years the person has resided in New Zealand since turning 20 years:
 
-  - **(c)** in the case of a person who is resident in a specified Pacific country and was being paid New Zealand superannuation immediately before 1 October 1999 under section 17 or section 17B of the Social Welfare (Transitional Provisions) Act 1990 as it was immediately before that date, the higher of—
+  - **(c)** in the case of a person who is resident in a specified Pacific country and was being paid New Zealand superannuation immediately before 1 October 1999 under section 17 or section 17B of the Social Welfare (Transitional Provisions) Act 1990 as it was immediately before that date, the higher of—
 
     - **(i)** the amount he or she was being paid immediately before that date; and
 
@@ -28,5 +31,5 @@
 
 ## History
 
-- Subsection (2)(b) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting person who is married or in a civil union for married person.
-- Subsection (2)(b) was amended, as from 1 April 2007, by section 4 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting or in a de facto relationship after union.
+- Section 32(2)(b): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 32(2)(b): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).

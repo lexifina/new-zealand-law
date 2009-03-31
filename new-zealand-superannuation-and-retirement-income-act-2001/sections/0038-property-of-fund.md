@@ -12,4 +12,8 @@ The Fund consists of—
 
 - **(e)** any other money that may be lawfully payable into the Fund:
 
-- **(f)** money in the Crown Bank Account opened under section 39.
+- **(f)** money in a Crown Bank Account opened under section 39.
+
+## History
+
+- Section 38(f): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).

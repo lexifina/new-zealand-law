@@ -12,6 +12,9 @@
 
   - **(b)** the date on which the application is received if it is received 28 days or more after the date of entitlement.
 
+- **(3)** This section is subject to section 80AA of the Social Security Act 1964.
+
 ## History
 
-- Subsection (2) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words or partner after the word spouse.
+- Section 14(2): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 14(3): added, on 2 July 2007, by section 12(2) of the Social Security Amendment Act 2007 (2007 No 20).

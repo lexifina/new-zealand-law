@@ -12,5 +12,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words section 26O of the Public Finance Act 1989 for the words section 8(1) of the Fiscal Responsibility Act 1994.
-- Subsection (3) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words Part 2 of the Public Finance Act 1989 (including, without limitation, section 26W) for the words The Fiscal Responsibility Act 1994 (including, without limitation, section 12).
+- Section 42(2): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 42(3): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

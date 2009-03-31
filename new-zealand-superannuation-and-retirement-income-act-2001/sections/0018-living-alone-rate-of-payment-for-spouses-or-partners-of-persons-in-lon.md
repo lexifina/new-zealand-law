@@ -4,5 +4,5 @@ However, every person to whom section 17(2)(a) or (b) applies is entitled to rec
 
 ## History
 
-- The heading to section 18 was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words or partners after the word spouses.
-- The heading to section 18 was amended, as from 1 July 2006, by section 6 New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by substituting the words in long-term residential care in hospital or rest home for the words receiving means-tested residential disability services.
+- Section 18 heading: amended, on 1 July 2006, by section 6 of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
+- Section 18 heading: amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).

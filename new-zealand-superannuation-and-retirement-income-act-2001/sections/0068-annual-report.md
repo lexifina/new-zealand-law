@@ -1,6 +1,6 @@
 # Section 68: Annual report
 
-The annual report of the Guardians prepared each financial year under Part 4 of the Crown Entities Act 2004 must include (in addition to any other requirements, such as the entity's own financial statements)—
+The annual report of the Guardians prepared each financial year under Part 4 of the Crown Entities Act 2004 must include (in addition to any other requirements, such as the entity’s own financial statements)—
 
 - **(a)** the financial statements of the Fund for that financial year prepared under section 66; and
 
@@ -8,7 +8,7 @@ The annual report of the Guardians prepared each financial year under Part 4 of 
 
 - **(c)** the audit report on the financial statements; and
 
-- **(d)** an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Guardians' expectations about the performance of the Fund that were set out in the statement of intent relating to that financial year; and
+- **(d)** an analysis and explanation of the performance of the Fund over that financial year, including a comparison with the Guardians’ expectations about the performance of the Fund that were set out in the statement of intent relating to that financial year; and
 
 - **(e)** a statement of the investment policies, standards, and procedures for the Fund established by the Guardians under section 60; and
 
@@ -18,5 +18,5 @@ The annual report of the Guardians prepared each financial year under Part 4 of 
 
 ## History
 
-- Section 68 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Part 4 of the Crown Entities Act 2004 for the words Part 5 of the Public Finance Act 1989.
-- Paragraph (b) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 155 of the Crown Entities Act 2004 for the words section 42(2) of the Public Finance Act 1989.
+- Section 68: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 68(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

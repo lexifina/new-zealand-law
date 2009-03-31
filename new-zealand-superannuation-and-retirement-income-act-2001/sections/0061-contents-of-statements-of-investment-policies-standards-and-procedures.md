@@ -8,7 +8,7 @@ A statement of investment policies, standards, and procedures must cover (but is
 
 - **(c)** standards for reporting the investment performance of the Fund; and
 
-- **(d)** ethical investment, including policies, standards, or procedures for avoiding prejudice to New Zealand's reputation as a responsible member of the world community; and
+- **(d)** ethical investment, including policies, standards, or procedures for avoiding prejudice to New Zealand’s reputation as a responsible member of the world community; and
 
 - **(e)** the balance between risk and return in the overall Fund portfolio; and
 

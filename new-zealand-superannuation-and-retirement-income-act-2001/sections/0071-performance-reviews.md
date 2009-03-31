@@ -2,7 +2,7 @@
 
 - **(1)** From time to time, there must be conducted a review of how effectively and efficiently the Guardians are performing their functions.
 
-- **(2)** The first performance review must be conducted as soon as practicable after 1 July 2003.
+- **(2)** The first performance review must be conducted as soon as practicable after 1 July 2003.
 
 - **(3)** Subsequent performance reviews must be conducted at intervals that are no more than 5 years apart (to be set by the Minister) after that.
 

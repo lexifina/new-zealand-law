@@ -6,9 +6,9 @@
 
   - **(b)** a statement of the amount of annual capital contribution actually to be paid into the Fund in that year; and
 
-  - **(c)** a statement of the reasons for the Government's departure from the required annual capital contribution; and
+  - **(c)** a statement of the reasons for the Government’s departure from the required annual capital contribution; and
 
-  - **(d)** a statement of the Government's intentions regarding future contributions to the Fund; and
+  - **(d)** a statement of the Government’s intentions regarding future contributions to the Fund; and
 
   - **(e)** a statement of the approach the Government intends to take to ensure that the Fund will be sufficient to meet the payments of New Zealand superannuation entitlements expected to be made over the next 40-year period.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words Part 2 of the Public Finance Act 1989 for the words section 7 of the Fiscal Responsibility Act 1994.
+- Section 44(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

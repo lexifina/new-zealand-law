@@ -4,8 +4,6 @@
 
   **board** means the Guardians of New Zealand Superannuation board
 
-> board: this definition was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words referred to in section 53.
-
   **board member** means a member of the Guardians of New Zealand Superannuation board
 
   **capital contribution** means any money referred to in section 43 or section 44 or section 46
@@ -42,10 +40,10 @@
 
   - **(b)** includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard (within the meaning of section 2(1) of the Financial Reporting Act 1993).
 
-- **(2)** In this Act, unless the context otherwise requires, the terms, **Crown**, **Crown Bank Account**, **expenses**, **financial year**, **Government**, **public money**, and **Treasury** have the meanings given to them by section 2(1) of the Public Finance Act 1989.
+- **(2)** In this Act, unless the context otherwise requires, the terms **Crown**, **Crown Bank Account**, **expenses**, **financial year**, **Government**, **public money**, and **Treasury** have the meanings given to them by section 2(1) of the Public Finance Act 1989.
 
 ## History
 
-- Section 5(1) *net cost*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- net cost: this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (2) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by omitting the words contingent liability,.
+- Section 5(1) *board*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *net cost*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 5(2): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

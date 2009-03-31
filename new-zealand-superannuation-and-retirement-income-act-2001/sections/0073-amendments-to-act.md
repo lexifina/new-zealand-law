@@ -10,4 +10,4 @@
 
   - **(c)** the results of the consultation.
 
-- **(3)** If the House of Representatives resolves that the balance in the Fund should be allocated to individual retirement accounts for all eligible contributors, the Guardians must report to the Minister and the Minister of Social Services and Employment, within 12 months of the date of the resolution, on the best means of allocating that balance to residents aged 18 or more having regard to the income tax paid by those individuals since 1 July 2001.
+- **(3)** If the House of Representatives resolves that the balance in the Fund should be allocated to individual retirement accounts for all eligible contributors, the Guardians must report to the Minister and the Minister of Social Services and Employment, within 12 months of the date of the resolution, on the best means of allocating that balance to residents aged 18 or more having regard to the income tax paid by those individuals since 1 July 2001.

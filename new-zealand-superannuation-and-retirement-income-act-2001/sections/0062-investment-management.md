@@ -4,10 +4,10 @@
 
 - **(2)** Different persons may be appointed for different parts of the Fund.
 
-- **(3)** The Guardians must state, in each instrument of appointment, the powers and rights of the person appointed (including, without limitation, the extent of that person's power to delegate any of those powers and rights).
+- **(3)** The Guardians must state, in each instrument of appointment, the powers and rights of the person appointed (including, without limitation, the extent of that person’s power to delegate any of those powers and rights).
 
 - **(4)** This section does not limit section 49 of this Act or section 17 of the Crown Entities Act 2004.
 
 ## History
 
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words of this Act or section 17 of the Crown Entities Act 2004.
+- Section 62(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

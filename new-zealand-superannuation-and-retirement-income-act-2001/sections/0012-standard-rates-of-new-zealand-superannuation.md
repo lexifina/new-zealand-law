@@ -6,7 +6,7 @@
 
 - **(3)** However, an election to receive New Zealand superannuation under clause 2 of Schedule 1 does not take effect until the employment has ceased in a case where—
 
-  - **(a)** that person's spouse or partner is or was in employment under a contract of service; and
+  - **(a)** that person’s spouse or partner is or was in employment under a contract of service; and
 
   - **(b)** the combined income of the person and his or her spouse or partner, during that employment, is or was enough to prevent receipt of New Zealand superannuation under clause 2 of that schedule.
 
@@ -14,8 +14,7 @@
 
 ## History
 
-- Subsection (2) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting person who is married or in a civil union and for married person.
-- Subsection (2) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting or partner after spouse.
-- Subsection (2) was amended, as from 1 April 2007, by section 4 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting or in a de facto relationship after union.
-- Subsection (3)(a) and (b) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by omitting married.
-- Subsection (3)(a) and (b) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting or partner after spouse.
+- Section 12(2): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 12(2): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 12(3)(a): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 12(3)(b): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).

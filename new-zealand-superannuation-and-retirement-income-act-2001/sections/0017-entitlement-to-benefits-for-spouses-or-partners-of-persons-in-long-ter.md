@@ -10,21 +10,19 @@
 
     - **(i)** that person is not entitled to New Zealand superannuation in his or her own right; but
 
-    - **(ii)** his or her spouse or partner is entitled to New Zealand superannuation and was entitled to make and had made an election under section 6(2) or section 11(2) of the Social Welfare (Transitional Provisions) Act 1990 before 1 October 1991; or
+    - **(ii)** his or her spouse or partner is entitled to New Zealand superannuation and was entitled to make and had made an election under section 6(2) or section 11(2) of the Social Welfare (Transitional Provisions) Act 1990 before 1 October 1991; or
 
-  - **(c)** an emergency benefit under section 61 of the Social Security Act 1964 at the appropriate rate of an invalid's benefit payable to a person who is single or is single with 1 or more dependent children, as the case may be, in any other case.
+  - **(c)** an emergency benefit under section 61 of the Social Security Act 1964 at the appropriate rate of an invalid’s benefit payable to a person who is single or is single with 1 or more dependent children, as the case may be, in any other case.
 
-- **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person's spouse or partner under Part 4 of that Act.
+- **(3)** Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse under Part 4 of that Act.
 
 ## History
 
-- The heading to section 17 was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words or partners after the word spouses.
-- The heading to section 17 was amended, as from 1 July 2006, by section 5(1) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by substituting the words in long-term residential care in hospital or rest home for the words receiving means-tested residential disability services.
-- Subsection (1)(a) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words or partner after the word spouse.
-- Subsection (1)(b) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting the words financial means of the spouse or partner for the words spouse's financial means.
-- Subsection (1)(c) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words or partner after the word spouse.
-- Subsection (1) was substituted, as from 1 July 2005, by section 12(1) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Subsection (1) was substituted, as from 1 July 2006, by section 5(2) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
-- Subsection (2) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting the word single for the word unmarried wherever it appears.
-- Subsections (2)(b)(ii) and (3) were amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words or partner after the word spouse.
-- Subsection (3) was substituted, as from 1 July 2005, by section 12(2) Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 17 heading: amended, on 1 July 2006, by section 5(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
+- Section 17 heading: amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(1): substituted, on 1 July 2006, by section 5(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
+- Section 17(2)(a): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)(b): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)(b)(ii): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2)(c): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(3): substituted, on 1 July 2005, by section 12(2) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

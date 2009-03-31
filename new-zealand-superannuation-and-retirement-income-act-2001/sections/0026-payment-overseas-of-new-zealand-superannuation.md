@@ -12,7 +12,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting person who is married or in a civil union and for married person in the first place it appears.
-- Subsection (2) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting or partner after spouse.
-- Subsection (2) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting person who is married or in a civil union for married person in the second place it appears.
-- Subsection (9) was amended, as from 1 April 2007, by section 4 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting or in a de facto relationship after union in both places it appears.
+- Section 26(2): amended, on 1 April 2007, by section 4 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 26(2): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).

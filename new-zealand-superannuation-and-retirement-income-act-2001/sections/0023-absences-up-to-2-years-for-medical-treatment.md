@@ -4,4 +4,4 @@ The chief executive may pay New Zealand superannuation to any person who would o
 
 ## History
 
-- Section 23 was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by inserting the words or partner after the word spouse.
+- Section 23: amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).

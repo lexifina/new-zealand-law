@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 7 of the Crown Entities Act 2004 for the expression Public Finance Act 1989.
-- Subsection (3) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 48(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 48(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

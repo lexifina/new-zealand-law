@@ -16,5 +16,5 @@
 
 ## History
 
-- The heading to section 24 was amended, as from 1 July 2006, by section 7(1) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by substituting the expression 156 for the expression 52.
-- Subsection (1)(b) was amended, as from 1 July 2006, by section 7(2) New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by substituting the expression 156 for the expression 52.
+- Section 24 heading: amended, on 1 July 2006, by section 7(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
+- Section 24(1)(b): amended, on 1 July 2006, by section 7(2) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).

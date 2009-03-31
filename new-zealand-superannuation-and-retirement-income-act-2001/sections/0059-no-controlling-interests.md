@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words Crown entity subsidiary of the Guardians (within the meaning of section 8 of the Crown Entities Act 2004) for the words subsidiary of the Guardians.
+- Section 59(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

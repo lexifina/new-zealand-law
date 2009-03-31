@@ -4,4 +4,4 @@ Unless the context otherwise requires, any reference to the New Zealand Superann
 
 ## History
 
-- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section 7 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 89: added, on 21 April 2005, by section 7 of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).

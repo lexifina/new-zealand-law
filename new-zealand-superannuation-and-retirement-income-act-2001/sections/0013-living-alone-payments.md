@@ -8,7 +8,7 @@
 
   - **(a)** occupies a principal place of residence that is referred to in subsection (4); and
 
-  - **(b)** does not share that residence with any person of or over the age of 18 years other than—
+  - **(b)** does not share that residence with any person of or over the age of 18 years other than—
 
     - **(i)** a dependent child of or over that age; or
 
@@ -28,9 +28,9 @@
 
   - **(c)** a hotel room, motel unit, a room in a licensed boardinghouse, or a unit of accommodation in a caravan park.
 
-- **(5)** In this section, *territorial sea of New Zealand* and *internal waters* have the same meanings as in the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
+- **(5)** In this section, **territorial sea of New Zealand** and **internal waters** have the same meanings as in the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
 
 ## History
 
-- Subsection (1) was amended, as from 26 April 2005, by section 3 New Zealand Superannuation Amendment Act 2005 (2005 No 17) by substituting the word single for the word unmarried.
-- Subsection (3)(b) was amended, as from 1 July 2006, by section 4 New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31) by omitting the words or household expenses (including accommodation expenses).
+- Section 13(1): amended, on 26 April 2005, by section 3 of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 13(3)(b): amended, on 1 July 2006, by section 4 of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).

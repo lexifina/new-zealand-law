@@ -8,4 +8,4 @@
 
   - **(b)** maximising return without undue risk to the Fund as a whole; and
 
-  - **(c)** avoiding prejudice to New Zealand's reputation as a responsible member of the world community.
+  - **(c)** avoiding prejudice to New Zealand’s reputation as a responsible member of the world community.

@@ -6,7 +6,7 @@ The functions of the Commissioner are as follows:
 
 - **(b)** to monitor the effects of retirement income policies that are being implemented in New Zealand:
 
-- **(c)** to review the retirement income policies being implemented by the Government and to report to the Minister by 31 December 2007 and at 3-yearly intervals thereafter, in accordance with section 84:
+- **(c)** to review the retirement income policies being implemented by the Government and to report to the Minister by 31 December 2007 and at 3-yearly intervals thereafter, in accordance with section 84:
 
 - **(d)** to advise on retirement income issues, when requested to do so by the Minister:
 
@@ -18,4 +18,4 @@ The functions of the Commissioner are as follows:
 
 ## History
 
-- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section 7 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 83: added, on 21 April 2005, by section 7 of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).

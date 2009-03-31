@@ -4,7 +4,7 @@
 
   - **(a)** the aspects of retirement income policies being implemented by the Government of New Zealand that the review is required to address; and
 
-  - **(b)** the topics to be discussed in the Commissioner's report.
+  - **(b)** the topics to be discussed in the Commissioner’s report.
 
 - **(2)** Before giving a notice under subsection (1) the Minister must consult with the Commissioner about the matters to be included in it.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section 7 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 84: added, on 21 April 2005, by section 7 of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).

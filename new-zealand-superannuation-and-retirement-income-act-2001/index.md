@@ -99,7 +99,7 @@
 - [Section 53: Role of board](sections/0053-role-of-board.md) *(repealed)*
 - [Section 54: Membership of board](sections/0054-membership-of-board.md)
 
-*Members' appointments*
+*Members’ appointments*
 
 - [Section 55: Criteria for appointments](sections/0055-criteria-for-appointments.md)
 - [Section 56: Nominating committee](sections/0056-nominating-committee.md)
@@ -133,6 +133,8 @@
 
 ### Part 3: Miscellaneous provisions
 
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 
 *Political commitment to New Zealand superannuation*
 
@@ -159,7 +161,13 @@
 
 ### Part 4: Retirement Commissioner
 
-> Part 4 (comprising sections 80 to 89) was inserted, as from 21 April 2005, by section 7 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+> Part 4: added, on 21 April 2005, by section 7 of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+> Heading: added, on 21 April 2005, by section 7 of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+> Heading: added, on 21 April 2005, by section 7 of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+
+> Heading: added, on 21 April 2005, by section 7 of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
 - [Section 80: Purpose of this Part](sections/0080-purpose-of-this-part.md)
 - [Section 81: Interpretation of this Part and Schedule 6](sections/0081-interpretation-of-this-part-and-schedule-6.md)
@@ -185,7 +193,7 @@
 
 - [Schedule 1: New Zealand superannuation entitlements](schedules/0001-new-zealand-superannuation-entitlements.md)
 - [Schedule 2: Specified Pacific countries](schedules/0002-specified-pacific-countries.md)
-- [Schedule 3: Further provisions relating to Board of Guardians of New Zealand Superannuation](schedules/0003-further-provisions-relating-to-board-of-guardians-of-new-zealand-super.md)
+- [Schedule 3: Further provisions relating to board of Guardians of New Zealand Superannuation](schedules/0003-further-provisions-relating-to-board-of-guardians-of-new-zealand-super/index.md)
 - [Schedule 4: Political parties in agreement with Act](schedules/0004-political-parties-in-agreement-with-act.md)
 - [Schedule 5: Consequential amendments to other Acts](schedules/0005-consequential-amendments-to-other-acts.md)
-- [Schedule 6: Provisions applying to Retirement Commissioner](schedules/0006-provisions-applying-to-retirement-commissioner.md)
+- [Schedule 6: Provisions applying to Retirement Commissioner](schedules/0006-provisions-applying-to-retirement-commissioner/index.md)

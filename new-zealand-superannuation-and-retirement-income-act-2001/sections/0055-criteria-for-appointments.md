@@ -2,7 +2,7 @@
 
 - **(1)** The Minister must only recommend a person for appointment as a board member who,—
 
-  - **(a)** in the Minister's opinion, has substantial experience, training, and expertise in the management of financial investments; and
+  - **(a)** in the Minister’s opinion, has substantial experience, training, and expertise in the management of financial investments; and
 
   - **(b)** has been nominated by the nominating committee.
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 55(2): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

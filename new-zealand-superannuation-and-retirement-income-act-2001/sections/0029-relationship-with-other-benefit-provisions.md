@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 2006, by section 21 Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by inserting the words temporary additional support, after the words special benefit,. *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Section 29(2): amended, on 1 April 2006, by section 21 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

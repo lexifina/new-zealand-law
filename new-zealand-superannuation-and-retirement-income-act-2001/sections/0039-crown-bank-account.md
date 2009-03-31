@@ -15,6 +15,5 @@
 
 ## History
 
-- Subsection (2A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the expression 24, 25,.
-- Subsection (4) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words sections 65I, 65J, 79, and 80 for the words sections 23, 24, 25, 79, and 80. The expression 24, 25, had already been omitted, see above.
+- Section 39(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 39(4): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
