@@ -146,7 +146,7 @@
 - [Section 64: Contribution rate](sections/0064-contribution-rate.md)
 - [Section 65: Contribution rates may be changed by Order in Council](sections/0065-contribution-rates-may-be-changed-by-order-in-council.md)
 - [Section 66: Obligation to make deductions: general rule](sections/0066-obligation-to-make-deductions-general-rule.md)
-- [Section 66A: Obligation to make deductions: transitional rule](sections/0066a-obligation-to-make-deductions-transitional-rule.md)
+- [Section 66A: Obligation to make deductions: transitional rule](sections/0066a-obligation-to-make-deductions-transitional-rule.md) *(repealed)*
 - [Section 67: PAYE rules apply to deductions](sections/0067-paye-rules-apply-to-deductions.md)
 - [Section 68: Money paid for things other than retirement benefits does not count as contribution under this Act](sections/0068-money-paid-for-things-other-than-retirement-benefits-does-not-count-as.md)
 - [Section 69: Unremitted deductions made by employers](sections/0069-unremitted-deductions-made-by-employers.md)
@@ -214,6 +214,9 @@
 *Complying superannuation funds*
 
 - [Section 101H: Failure to pay: provider notice](sections/0101h-failure-to-pay-provider-notice.md)
+- [Section 101I: Failure to pay: Government Actuary's duties](sections/0101i-failure-to-pay-government-actuary-s-duties.md)
+- [Section 101J: Failure to pay: Commissioner](sections/0101j-failure-to-pay-commissioner.md)
+- [Section 101K: Recovered amounts](sections/0101k-recovered-amounts.md)
 
 #### Subpart 4: Contributions holiday
 
@@ -407,9 +410,9 @@
 
 *Penalties*
 
-- [Section 214: Application of sections 215 and 216](sections/0214-application-of-sections-215-and-216.md)
+- [Section 214: Application of section 215](sections/0214-application-of-section-215.md)
 - [Section 215: Penalty for employer to fail to provide information](sections/0215-penalty-for-employer-to-fail-to-provide-information.md)
-- [Section 216: Penalty for employer to fail or incorrectly make deductions, or to short pay compulsory employer contributions](sections/0216-penalty-for-employer-to-fail-or-incorrectly-make-deductions-or-to-shor.md)
+- [Section 216: Penalty for employer to fail or incorrectly make deductions, or to short pay compulsory employer contributions](sections/0216-penalty-for-employer-to-fail-or-incorrectly-make-deductions-or-to-shor.md) *(repealed)*
 
 *Giving of notices*
 
@@ -442,4 +445,4 @@
 - [Schedule 1: KiwiSaver scheme rules](schedules/0001-kiwisaver-scheme-rules.md)
 - [Schedule 2: Matters to be specified in application for registration or registration proposal](schedules/0002-matters-to-be-specified-in-application-for-registration-or-registratio.md)
 - [Schedule 3: Amendments to other Acts](schedules/0003-amendments-to-other-acts.md)
-- [Schedule 4: Transitional rates for employers and employees](schedules/0004-transitional-rates-for-employers-and-employees.md)
+- [Schedule 4: Transitional rates for employers and employees](schedules/0004-transitional-rates-for-employers-and-employees.md) *(repealed)*

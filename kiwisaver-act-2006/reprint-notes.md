@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the KiwiSaver Act 2006.
-The reprint incorporates all the amendments to the Act as at 16 December 2008, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 April 2009, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -81,7 +81,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 Employment Relations Amendment Act 2008 (2008 No 106): section 10
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 47, 49
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 43–46, 48, 50
 
 Policing Act 2008 (2008 No 72): section 116(a)(vii)
 
@@ -89,7 +89,7 @@ Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): section 58(2)
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27–55, 56(1), 57–62, 63(2), (3), 64, 65, 67–90, 92(1), (2), 93, 95–103
+Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 27–62, 63(2), (3), 64–103
 
 Income Tax Act 2007 (2007 No 97): sections ZA 1(1), ZA 2(1)
 

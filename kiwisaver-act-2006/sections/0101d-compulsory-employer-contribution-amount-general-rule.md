@@ -12,11 +12,11 @@
 
   - **(a)** 1%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2008:
 
-  - **(b)** 2%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2009:
+  - **(b)** 2%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2009.
 
-  - **(c)** 3%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2010:
+  - **(c)**
 
-  - **(d)** 4%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2011.
+  - **(d)**
 
 - **(5)** **Other contributions** is the total of amounts that the employer pays or credits in relation to the employee for the period to which the payment of gross salary or wages relates, to the extent to which the amounts are—
 
@@ -61,4 +61,7 @@
 ## History
 
 - Section 101D: inserted, on 1 April 2008, by section 65 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 101D(4)(b): substituted, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4)(c): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4)(d): repealed, on 1 April 2009, by section 48 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101D(5)(c)(i): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).

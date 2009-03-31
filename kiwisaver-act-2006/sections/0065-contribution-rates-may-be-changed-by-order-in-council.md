@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council, do either or both of the following:
 
-  - **(a)** alter either or both of the rates specified in section 64:
+  - **(a)** alter a rate specified in section 64:
 
   - **(b)** provide for additional rates at which employees may contribute under this subpart, instead of at the rates under that section.
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 65(1)(a): amended, on 1 April 2009, by section 44 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 65(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
