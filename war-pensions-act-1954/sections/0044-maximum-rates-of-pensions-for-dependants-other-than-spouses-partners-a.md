@@ -4,4 +4,4 @@ The rates of pension payable to any dependant of a disabled or deceased member o
 
 ## History
 
-- Section 44 was substituted, as from 15 December 2001, by section 14 War Pensions Amendment Act 2001 (2001 No 97).
+- Section 44: substituted, on 15 December 2001, by section 14 of the War Pensions Amendment Act 2001 (2001 No 97).

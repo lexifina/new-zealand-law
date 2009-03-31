@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was inserted by section 16 War Pensions Amendment Act 1973. *See* section 94(2) of this Act.
+- Section 90(2): added, on 14 November 1973, by section 16 of the War Pensions Amendment Act 1973 (1973 No 33).

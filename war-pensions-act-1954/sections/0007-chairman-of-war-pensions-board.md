@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 6 and 7 were repealed, as from 1 April 1989, by section 5(1) War Pensions Amendment Act 1988 (1988 No 148).
+- Section 7: repealed, on 1 April 1989, by section 5(1) of the War Pensions Amendment Act 1988 (1988 No 148).

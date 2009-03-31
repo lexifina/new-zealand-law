@@ -6,5 +6,6 @@
 
 ## History
 
-- Part 1A (comprising sections 18A to 18S) was inserted, as from 12 December 1968, by section 2 of the War Pensions Amendment Act 1968 (1968 No 56).
-- Section 18M was amended, as from 1 April 1989, by section 10(1)(e) War Pensions Amendment Act 1988 (1988 No 148) by substituting the words Advisory Board for the word Board.
+- Section 18M: inserted, on 12 December 1968, by section 2 of the War Pensions Amendment Act 1968 (1968 No 56).
+- Section 18M(1): amended, on 1 April 1989, by section 10(1)(e) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 18M(2): amended, on 1 April 1989, by section 10(1)(e) of the War Pensions Amendment Act 1988 (1988 No 148).

@@ -4,4 +4,4 @@ Except as may be otherwise provided in this or any other Act, no account shall b
 
 ## History
 
-- The words in square brackets were substituted for the words No account by section 17 of the War Pensions Amendment Act 1973.
+- Section 91: amended, on 14 November 1973, by section 17 of the War Pensions Amendment Act 1973 (1973 No 33).

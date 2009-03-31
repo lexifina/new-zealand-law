@@ -4,4 +4,4 @@ Except as may be otherwise provided in this Act, all pensions and allowances gra
 
 ## History
 
-- Section 84 was amended, as from 1 April 1989, by section 5(2)(k) War Pensions Amendment Act 1988 (1988 No 148) by substituting the words the Secretary for the words the Board.
+- Section 84: amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).

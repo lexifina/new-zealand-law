@@ -6,4 +6,4 @@
 
 ## History
 
-- New sections 5A to 5I were inserted, as from 1 April 1989, by section 4 War Pensions Amendment Act 1988 (1988 No 148).
+- Section 5C: inserted, on 1 April 1989, by section 4 of the War Pensions Amendment Act 1988 (1988 No 148).

@@ -4,4 +4,4 @@ If any question arises as to whether or not any member of the forces while on se
 
 ## History
 
-- Part 6 (sections 67 to 74W) was inserted, as from 15 April 2003, by section 8 War Pensions Amendment Act 2003 (2003 No 18).
+- Section 70A: inserted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).

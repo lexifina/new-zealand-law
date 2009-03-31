@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 July 1999, by section 8 Veterans' Affairs Act 1999 (1999 No 76).
+- Section 4(1): substituted, on 1 July 1999, by section 8 of the Veterans’ Affairs Act 1999 (1999 No 76).

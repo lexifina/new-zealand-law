@@ -6,7 +6,8 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 1 April 1989, by section 5(2)(g) War Pensions Amendment Act 1988 (1988 No 148) by substituting the words the Secretary for the words a War Pensions Board.
-- Subsection (1) was amended, as from 1 April 1989, by section 5(2)(o) War Pensions Amendment Act 1988 (1988 No 148) by substituting the words the Secretary for the word it.
-- Subsection (1) was amended, as from 15 December 2001, by section 16 War Pensions Amendment Act 2001 (2001 No 97) by substituting the words spouse or partner, or surviving spouse or surviving partner, for the words wife or widow.
-- Subsection (2) was amended, as from 1 April 1989, by section 5(2)(k) War Pensions Amendment Act 1988 (1988 No 148) by substituting the words the Secretary for the words the Board.
+- Section 46(1): amended, on 15 December 2001, by section 16 of the War Pensions Amendment Act 2001 (2001 No 97).
+- Section 46(1): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 46(1): amended, on 1 April 1989, by section 5(2)(o) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 46(2): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 46(2): amended, on 1 April 1989, by section 5(2)(k) of the War Pensions Amendment Act 1988 (1988 No 148).

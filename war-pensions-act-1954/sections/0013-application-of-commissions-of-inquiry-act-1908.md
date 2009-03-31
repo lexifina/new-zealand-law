@@ -4,4 +4,4 @@ For the purpose of carrying out their several functions under this Act, the Secr
 
 ## History
 
-- Section 13 was amended, as from 1 April 1989, by section 5(2)(f) War Pensions Amendment Act 1988 (1988 No 148) by omitting the words , the War Pensions Boards,.
+- Section 13: amended, on 1 April 1989, by section 5(2)(f) of the War Pensions Amendment Act 1988 (1988 No 148).

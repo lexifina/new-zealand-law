@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Sections 30, 62, 65*
+*Made under ss 30, 62, 65*
 
 ## History
 
-- Schedule 3 was repealed, as from 1 April 1990, by section 15(4) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Schedule 3: repealed, on 1 April 1990, by section 15(4) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).

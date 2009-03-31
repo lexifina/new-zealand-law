@@ -2,7 +2,7 @@
 
 - **(1)** Where any claim for a pension under this Act is made by or in respect of a member of the forces who, on attesting for service or at any time thereafter, was medically graded as fit for service with the forces, the medical grading shall, except as otherwise provided in this section, be accepted as conclusive proof of the absolute physical and mental fitness of the member at the time of that grading, subject only to any physical or mental conditions qualifying that absolute fitness that may be specifically recorded in the medical record made at the time of the medical grading:
 
-  Provided that the foregoing provisions of this subsection shall not apply if the medical grading of the member has been altered by a competent authority within 2 months after he has been actually attached to the forces for service therein but before he has been subjected to any conditions that have in fact prejudicially affected his physical or mental fitness or to any conditions that may be regarded as having possibly or probably so affected his physical or mental fitness, and the member has been officially informed of the alteration of his grading within 3 months after he has been so attached to the forces for service therein.
+  provided that the foregoing provisions of this subsection shall not apply if the medical grading of the member has been altered by a competent authority within 2 months after he has been actually attached to the forces for service therein but before he has been subjected to any conditions that have in fact prejudicially affected his physical or mental fitness or to any conditions that may be regarded as having possibly or probably so affected his physical or mental fitness, and the member has been officially informed of the alteration of his grading within 3 months after he has been so attached to the forces for service therein.
 
 - **(2)** The foregoing presumption in favour of the claimant based on the medical grading of the member shall not operate in any case where it is proved that the member failed to reveal to the medical examiners, after proper inquiry made of him, any material facts in relation to his physical or mental health or history, or where it is proved that by reason of any false statement, non-disclosure, or misrepresentation he was erroneously graded.
 
@@ -12,5 +12,6 @@
 
 ## History
 
-- Subsection (3) was amended, as from 1 November 1976, by section 2 War Pensions Amendment Act 1976 (1976 No 41) by inserting the words in connection with any war or emergency.
-- Subsection (3) was amended, as from 1 April 1989, by section 5(2)(g) and (h) War Pensions Amendment Act 1988 (1988 No 148) by substituting the words the Secretary for the words a War Pensions Board and by substituting the words Secretary or Appeal Board for the word Board.
+- Section 17(3): amended, on 1 April 1989, by section 5(2)(g) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 17(3): amended, on 1 April 1989, by section 5(2)(h) of the War Pensions Amendment Act 1988 (1988 No 148).
+- Section 17(3): amended, on 1 November 1976, by section 2 of the War Pensions Amendment Act 1976 (1976 No 41).

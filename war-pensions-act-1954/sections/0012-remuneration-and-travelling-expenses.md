@@ -4,4 +4,4 @@ There shall be paid to the members of any Appeal Board remuneration by way of fe
 
 ## History
 
-- Section 12 was amended, as from 1 April 1989, by section 5(2)(e) War Pensions Amendment Act 1988 (1988 No 148) by omitting the words of any War Pensions Board or.
+- Section 12: amended, on 1 April 1989, by section 5(2)(e) of the War Pensions Amendment Act 1988 (1988 No 148).

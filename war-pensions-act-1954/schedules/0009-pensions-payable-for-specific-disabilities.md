@@ -1,8 +1,8 @@
 # Schedule 9: Pensions payable for specific disabilities
 
-*Made under Section 21*
+*Made under s 21*
 
-| Nature of Disability | Percentage of Full Pension Payable in Cases of Total Disablement |
+| *Nature of disability* | *Percentage of full pension payable in cases of total disablement* |
 | --- | --- |
 | Total blindness | 100 |
 | Incurable insanity | 100 |
@@ -10,8 +10,9 @@
 | Lower limb amputation through hip joint | 100 |
 | Lower limb amputation through upper third of thigh (if without useful stump) | 100 |
 | Upper limb amputation (where an artificial arm cannot be fitted with retention of elbow joint function) | 100 |
+| Lower limb amputation through upper third of thigh (if with useful stump) | 90 |
 | Permanent loss of speech | 90 |
-| Upper limb amputation (where an artificial arm can be fitted with retention of elbow joint function), but not beyond all the metacarpo- phalangeal joints | 90 |
+| Upper limb amputation (where an artificial arm can be fitted with retention of elbow joint function), but not beyond all the metacarpo-phalangeal joints | 90 |
 | Lower limb amputation through knee joint or middle or lower third of thigh | 85 |
 | Total deafness | 100 |
 | Severe facial disfigurement | 80 |
@@ -22,10 +23,12 @@
 | Loss of thumb | 40 |
 | Loss of 2 fingers | 25 |
 | Loss of index finger of either hand | 20 |
-| NOTE TO SCHEDULE |  |
-| For the purposes of this Schedule, **loss of** and **amputation of** include *permanent loss of the use of*. |  |
+|  |  |
+| *Note to schedule* |  |
+| For the purposes of this schedule, **loss of** and **amputation of** include *permanent loss of the use of*. |  |
+
+> Schedule 9 Total deafness: amended, on 9 April 1997, by clause 2 of the War Pensions (Total Deafness) Order 1997 (SR 1997/49).
 
 ## History
 
-- Schedule 9 was substituted for the former Schedule 9 (as substituted by section 4(1) of the War Pensions Amendment Act 1982) by section 7(1) War Pensions Amendment Act 1983, with effect on and after 20 July 1983. *See* section 7(3) of that Act.
-- Schedule 9 was amended, as from 9 April 1997, by clause 2 War Pensions (Total Deafness) Order 1997 (SR 1997/49) by substituting the expression 100, where it appears immediately opposite the words Total deafness, for the expression 85.
+- Schedule 9: substituted (with effect from 20 July 1983), on 7 December 1983, by section 7(1) of the War Pensions Amendment Act 1983 (1983 No 58).

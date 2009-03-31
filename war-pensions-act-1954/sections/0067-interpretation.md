@@ -1,6 +1,6 @@
 # Section 67: Interpretation
 
-- **(1)** In this Part and in Schedules 11 to 13, unless the context otherwise requires,-
+- **(1)** In this Part and in Schedules 11 to 13, unless the context otherwise requires,—
 
   **Department** means the New Zealand Defence Force (as defined in section 2(1) of the Defence Act 1990)
 
@@ -8,7 +8,7 @@
 
   - **(a)** whose care is primarily the responsibility of that person; and
 
-  - **(b)** who is being maintained as a member of that person's family; and
+  - **(b)** who is being maintained as a member of that person’s family; and
 
   - **(c)** who is financially dependent on that person; and
 
@@ -16,52 +16,44 @@
 
   **employment income** means any salary, wage, allowance, bonus, gratuity, extra salary, compensation for loss of office or employment, emolument (of whatever kind), or other benefit in money, for, or in connection with, the employment or service of the person; and—
 
-  - **(a)** includes-
+  - **(a)** includes—
 
     - **(i)** subject to paragraph (b), any expenditure on account of an employee (within the meaning of section YA 1 of the Income Tax Act 2007); and
 
-    - **(ii)** any benefit of a kind referred to in section CE 1(d) of the Income Tax Act 2007; and
+    - **(ii)** any benefit of a kind referred to in section CE 1(d) of the Income Tax Act 2007; and
 
     - **(iii)** in the case of a person who, in the relevant period, has been provided, in respect of any office or position held by the person, with board or lodging, or the use of a house or quarters, or has been paid an allowance instead of being provided with board or lodging, or with the use of a house or quarters, the value of those benefits (and the value of the benefits is to be determined, in the case of a dispute, by the Secretary); but
 
-  - **(b)** does not include any employer's superannuation contribution (within the meaning of section YA 1 of the Income Tax Act 2007)
+  - **(b)** does not include any employer’s superannuation contribution (within the meaning of section YA 1 of the Income Tax Act 2007)
 
   **income** has the same meaning as in section 3(1) of the Social Security Act 1964
 
-  **Income Test 3** means that the applicable rate of veterans' pension must be reduced by 70 cents for every $1 of the combined income of the person in receipt of a veteran's pension and his or her spouse or civil union partner or de facto partner in excess of $80 per week
-
-> Income Test 3: this definition was amended, as from 26 April 2005, by section 3 War Pensions Amendment Act 2005 (2005 No 24) by inserting or civil union partner after spouse. *See* section 4 of that Act as to the transitional provision regarding relationships.
-
-> Income Test 3: this definition was amended, as from 1 April 2007, by section 5 War Pensions Amendment Act 2005 (2005 No 24) by inserting or de facto partner after civil union partner.
+  **Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person in receipt of a veteran’s pension and his or her spouse or civil union partner or de facto partner in excess of $80 per week
 
   **New Zealand superannuation** means New Zealand superannuation paid or payable under the New Zealand Superannuation and Retirement Income Act 2001
 
-> New Zealand superannuation: this definition was amended, as from 21 April 2005, by section 9(1) New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42) by substituting New Zealand Superannuation and Retirement Income Act 2001 for New Zealand Superannuation Act 2001.
-
   **ordinarily resident**, in relation to any person, does not include being unlawfully resident in New Zealand
 
-  **partner** has the same meaning as in section 3(1) of the Social Security Act 1964.
-
-> partner: this definition was inserted, as from 1 July 2006, by section 4 War Pensions Amendment Act 2006 (2006 No 32).
+  **partner** has the same meaning as in section 3(1) of the Social Security Act 1964
 
   **Secretary** means the Secretary for War Pensions; and includes any person for the time being authorised to exercise or perform any of the powers, duties, or functions of the Secretary
 
   **single** means not married or in a civil union or a de facto relationship
 
-> single: this definition was inserted, as from 26 April 2005, by section 3 War Pensions Amendment Act 2005 (2005 No 24). *See* section 4 of that Act as to the transitional provision regarding relationships.
-
-> single: this definition was substituted, as from 1 April 2007, by section 5 War Pensions Amendment Act 2005 (2005 No 24).
-
-  **spouse** means the husband or wife of an applicant or person in receipt of a veteran's pension, as the case may require.
+  **spouse** means the husband or wife of an applicant or person in receipt of a veteran’s pension, as the case may require.
 
 - **(2)** Unless the context otherwise requires, any word or expression used in this Part or in Schedules 11 to 13, but not defined in this Part, has the same meaning as it has in section 2 of this Act or in section 3(1) of the Social Security Act 1964.
 
 ## History
 
-- Part 6 (sections 67 to 74W) was inserted, as from 15 April 2003, by section 8 War Pensions Amendment Act 2003 (2003 No 18).
-- Section 67(1) *employment income* paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- employment income: paragraph (a)(i) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting Income Tax Act 2004 for Income Tax Act 1994.
-- Section 67(1) *employment income* paragraph (a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- employment income: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting section CE 1(d) of the Income Tax Act 2004 for section CH 2 of the Income Tax Act 1994.
-- Section 67(1) *employment income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- employment income: paragraph (b) of this definition was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting employer's superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 2004 for employer superannuation contribution (within the meaning of section OB 1 of the Income Tax Act 1994.
+- Section 67: substituted, on 15 April 2003, by section 8 of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 67(1) *employment income* paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(1) *employment income* paragraph (a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(1) *employment income* paragraph (a)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 67(1) *employment income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 67(1) *employment income* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 67(1) *Income Test 3*: amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 67(1) *Income Test 3*: amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
+- Section 67(1) *New Zealand superannuation*: amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 67(1) *partner*: inserted, on 1 July 2006, by section 4 of the War Pensions Amendment Act 2006 (2006 No 32).
+- Section 67(1) *single*: substituted, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).

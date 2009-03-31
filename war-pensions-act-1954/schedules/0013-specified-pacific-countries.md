@@ -1,6 +1,6 @@
 # Schedule 13: Specified Pacific countries
 
-*Made under S 74N*
+*Made under s 74N*
 
 American Samoa
 
@@ -48,4 +48,4 @@ Wallis and Futuna
 
 ## History
 
-- Schedule 13 was inserted, as from 15 April 2003, by section 11 War Pensions Amendment Act 2003 (2003 No 18).
+- Schedule 13: added, on 15 April 2003, by section 11 of the War Pensions Amendment Act 2003 (2003 No 18).

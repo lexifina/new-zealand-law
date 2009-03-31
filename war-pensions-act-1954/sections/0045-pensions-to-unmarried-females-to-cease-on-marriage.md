@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 45 was repealed, as from 15 December 2001, by section 15 War Pensions Amendment Act 2001 (2001 No 97).
+- Section 45: repealed, on 15 December 2001, by section 15 of the War Pensions Amendment Act 2001 (2001 No 97).

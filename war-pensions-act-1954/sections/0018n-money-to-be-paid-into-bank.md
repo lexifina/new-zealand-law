@@ -6,5 +6,4 @@
 
 ## History
 
-- Part 1A (comprising sections 18A to 18S) was inserted, as from 12 December 1968, by section 2 of the War Pensions Amendment Act 1968 (1968 No 56).
-- Section 18N was substituted, as from 1 April 1989, by section 10(2) War Pensions Amendment Act 1988 (1988 No 148).
+- Section 18N: substituted, on 1 April 1989, by section 10(2) of the War Pensions Amendment Act 1988 (1988 No 148).
